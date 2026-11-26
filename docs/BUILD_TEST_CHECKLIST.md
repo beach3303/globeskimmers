@@ -5387,4 +5387,6 @@ scratchpad `bctest/run.mjs`): 39/39 ✅.
   (≤30 d) and an older one (≥7 d) records the referral (`refLinkFriends`, via 'friend') and awards once the new member has stamped
   (`refMaybeAward` now fires at ≥1 stamp). The link + code stay as the fallback. Not yet: Universal Links / Android App Links for
   `/m/` and `/p/` (AASA + associated domains + autoVerify = a store build) and the Play Install Referrer for automatic attribution.
+- 16:05 **PUSHED + DEPLOYED** (982b393): "Deploy Cloudflare Workers" success, "Apply Supabase Migrations" success (referrals table, invite kind).
+  Remaining activation: `npm run ota` for the app side (invite button, claim toast, reward card, Passport watcher).
 
