@@ -64,7 +64,8 @@ def load_names():
     for lf in LISTS:
         try: rows = json.load(open(lf))
         except Exception: continue
-        if isinstance(rows, dict): rows = [r for r in rows.values() if isinstance(r, dict)]
+        if isinstance(rows, dict):   # {"slug": {...}} or, like the Philippines list, {"top": [...], "next": [...], ...}
+            rows = [r for v in rows.values() for r in (v if isinstance(v, list) else [v]) if isinstance(r, dict)]
         country = Path(lf).parent.name.replace("-", " ").title().replace("United States", "United States")
         for r in rows:
             if not isinstance(r, dict) or not r.get("file"): continue
