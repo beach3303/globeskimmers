@@ -11,7 +11,7 @@ import cb3 from "@/assets/collectibles/cb-3.webp";
 import cb4 from "@/assets/collectibles/cb-4.webp";
 import cb5 from "@/assets/collectibles/cb-5.webp";
 import cb6 from "@/assets/collectibles/cb-6.webp";
-import cb7 from "@/assets/collectibles/cb-7.webp";   // Stamp with a friend (2026-11-26); placeholder art until the founder draws it
+import cb7 from "@/assets/collectibles/cb-7.webp";   // Stamp with a friend (2026-11-27): a typographic stamp — two overlapping rubber stamps, STAMP · with a · FRIEND (source: Claude outputs/collectible-7)
 
 export const REWARD_PHOTOS = 10;
 export const REWARD_CITIES = 3;
