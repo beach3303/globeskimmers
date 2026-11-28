@@ -1,0 +1,144 @@
+{
+  "SM Mall of Asia": {
+    "qid": "Q1435577",
+    "radius": 800
+  },
+  "People Power Monument": {
+    "qid": "Q2913846",
+    "radius": 300
+  },
+  "Mount Daraitan and Tinipak River": {
+    "qid": "Q31494965",
+    "radius": 3000
+  },
+  "Monasterio de Tarlac": {
+    "qid": "Q23808232",
+    "radius": 500
+  },
+  "UP Diliman Oblation": {
+    "lat": 14.6552,
+    "lng": 121.068,
+    "force": true,
+    "radius": 900,
+    "note": "Quezon Hall / Oblation Plaza, UP Diliman — OSM's artwork node and the hall sit ~600 m apart; the circle covers both (verify)"
+  },
+  "Pahiyas Festival Lucban": {
+    "lat": 14.1148,
+    "lng": 121.556,
+    "force": true,
+    "radius": 1200,
+    "note": "Lucban church + the festival streets"
+  },
+  "Millennium Tree": {
+    "lat": 15.7983,
+    "lng": 121.4723,
+    "force": true,
+    "radius": 8000,
+    "note": "Maria Aurora town; the balete tree is in Barangay Quirino a few km out — no map hit, VERIFY"
+  },
+  "Potipot Island": {
+    "lat": 15.678,
+    "lng": 119.9218,
+    "force": true,
+    "radius": 1000,
+    "note": "OSM islet"
+  },
+  "Giant Lantern Festival San Fernando": {
+    "lat": 15.0486,
+    "lng": 120.6984,
+    "force": true,
+    "radius": 3000,
+    "note": "Robinsons Starmills, the festival ground"
+  },
+  "San Juan Surf Town": {
+    "lat": 16.6589,
+    "lng": 120.3313,
+    "force": true,
+    "radius": 2000,
+    "note": "Urbiztondo, San Juan, La Union"
+  },
+  "Hapao Rice Terraces": {
+    "lat": 16.8779,
+    "lng": 121.0085,
+    "force": true,
+    "radius": 3000,
+    "note": "Hapao village, Hungduan"
+  },
+  "Valugan Boulder Beach": {
+    "lat": 20.436,
+    "lng": 121.9847,
+    "force": true,
+    "radius": 1500,
+    "note": "OSM Valugan Beach, San Joaquin, Basco"
+  },
+  "Sabtang Stone Houses": {
+    "lat": 20.2847,
+    "lng": 121.8719,
+    "force": true,
+    "radius": 2500,
+    "note": "Chavayan (and Savidug to the north)"
+  },
+  "Nakabuang Arch": {
+    "lat": 20.3524,
+    "lng": 121.8491,
+    "force": true,
+    "radius": 800,
+    "note": "Morong Beach, Sabtang"
+  },
+  "Donsol Whale Sharks": {
+    "lat": 12.9229,
+    "lng": 123.5789,
+    "force": true,
+    "radius": 6000,
+    "note": "Dancalan, the whale-shark interaction centre; the boats go out from here"
+  },
+  "Quitinday Green Hills": {
+    "lat": 13.0998,
+    "lng": 123.6157,
+    "force": true,
+    "radius": 2000,
+    "note": "OSM viewpoint"
+  },
+  "Puraran Beach": {
+    "lat": 13.6897,
+    "lng": 124.395,
+    "force": true,
+    "radius": 1500,
+    "note": "OSM beach"
+  },
+  "Binurong Point": {
+    "lat": 13.667,
+    "lng": 124.415,
+    "force": true,
+    "radius": 1200,
+    "note": "OSM viewpoint"
+  },
+  "Subic Beach Matnog": {
+    "lat": 12.566,
+    "lng": 124.107,
+    "force": true,
+    "radius": 2500,
+    "note": "Calintaan Island off Matnog — from memory, VERIFY"
+  },
+  "Borawan Island": {
+    "lat": 13.8996,
+    "lng": 121.8016,
+    "force": true,
+    "radius": 1500,
+    "note": "OSM Borawan camp site; the web kept picking neighbouring Dampalitan"
+  },
+  "Pansol Hot Springs": {
+    "lat": 14.176,
+    "lng": 121.1825,
+    "force": true,
+    "radius": 2000,
+    "note": "Pansol barangay, the resort strip"
+  },
+  "Batad Rice Terraces": {
+    "lat": 16.9341,
+    "lng": 121.1363,
+    "force": true,
+    "radius": 3000,
+    "note": "OSM Batad, Banaue, Ifugao, Cordillera Administrative R — the amphitheatre terraces around Batad village; Wikidata only knows the Banaue row"
+  }
+}

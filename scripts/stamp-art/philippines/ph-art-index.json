@@ -1,0 +1,1172 @@
+{
+"intramuros": {
+"id": "icon:Q772211",
+"name": "Intramuros",
+"n": 1
+},
+"fort-santiago": {
+"id": "wikidata:Q478181",
+"name": "Fort Santiago",
+"n": 2
+},
+"san-agustin-church": {
+"id": "wikidata:Q1306513",
+"name": "San Agustín Church",
+"n": 3
+},
+"manila-cathedral": {
+"id": "wikidata:Q773443",
+"name": "Minor Basilica of the Immaculate Conception (Manila Cathedral)",
+"n": 4
+},
+"rizal-park": {
+"id": "icon:Q2306339",
+"name": "Rizal Park",
+"n": 5
+},
+"national-museum-of-fine-arts": {
+"id": "wikidata:Q123815605",
+"name": "National Museum of Fine Arts",
+"n": 6
+},
+"national-museum-of-natural-history": {
+"id": "wikidata:Q28451570",
+"name": "National Museum of Natural History",
+"n": 7
+},
+"national-museum-of-anthropology": {
+"id": "wikidata:Q3330472",
+"name": "National Museum of Anthropology",
+"n": 12
+},
+"binondo-chinatown": {
+"id": "icon:binondo-chinatown",
+"name": "Binondo Chinatown",
+"n": 8
+},
+"quiapo-church": {
+"id": "wikidata:Q1899439",
+"name": "Quiapo Church",
+"n": 9
+},
+"manila-ocean-park": {
+"id": "wikidata:Q28980",
+"name": "Manila Ocean Park",
+"n": 13
+},
+"manila-baywalk": {
+"id": "icon:manila-baywalk",
+"name": "Manila Baywalk",
+"n": 14
+},
+"cultural-center-of-the-philippines": {
+"id": "wikidata:Q3544802",
+"name": "Cultural Center of the Philippines",
+"n": 15
+},
+"sm-mall-of-asia": {
+"id": "icon:Q1435577",
+"name": "SM Mall of Asia",
+"n": 10
+},
+"bonifacio-global-city": {
+"id": "icon:bonifacio-global-city",
+"name": "Bonifacio Global City",
+"n": 11
+},
+"ayala-museum": {
+"id": "wikidata:Q2110963",
+"name": "Ayala Museum",
+"n": 16
+},
+"quezon-memorial-circle": {
+"id": "icon:Q3543369",
+"name": "Quezon Memorial Circle",
+"n": 17
+},
+"la-mesa-eco-park": {
+"id": "wv:quezon-city-la-mesa-eco-park",
+"name": "La Mesa Eco Park",
+"n": 18
+},
+"up-diliman-oblation": {
+"id": "icon:up-diliman-oblation",
+"name": "UP Diliman Oblation",
+"n": 19
+},
+"smart-araneta-coliseum": {
+"id": "icon:Q625986",
+"name": "Smart Araneta Coliseum",
+"n": 20
+},
+"san-sebastian-church": {
+"id": "wikidata:Q174968",
+"name": "San Sebastian Church",
+"n": 21
+},
+"taal-volcano": {
+"id": "wikidata:Q818475",
+"name": "Taal Volcano",
+"n": 35
+},
+"tagaytay-ridge": {
+"id": "icon:Q30466200",
+"name": "Tagaytay Ridge",
+"n": 36
+},
+"peoples-park-in-the-sky": {
+"id": "wikidata:Q16898259",
+"name": "People's Park in the Sky",
+"n": 37
+},
+"picnic-grove": {
+"id": "icon:picnic-grove",
+"name": "Picnic Grove",
+"n": 50
+},
+"taal-basilica": {
+"id": "wikidata:Q810078",
+"name": "Taal Basilica",
+"n": 38
+},
+"caleruega-church": {
+"id": "icon:caleruega-church",
+"name": "Caleruega Church",
+"n": 51
+},
+"mount-batulao": {
+"id": "wikidata:Q31501787",
+"name": "Mount Batulao",
+"n": 52
+},
+"pico-de-loro": {
+"id": "wikidata:Q19862620",
+"name": "Mount Pico de Loro",
+"n": 53
+},
+"anilao": {
+"id": "icon:anilao",
+"name": "Anilao",
+"n": 39
+},
+"laiya-beach": {
+"id": "icon:Q30591705",
+"name": "Laiya Beach",
+"n": 54
+},
+"masasa-beach": {
+"id": "icon:masasa-beach",
+"name": "Masasa Beach",
+"n": 55
+},
+"corregidor-island": {
+"id": "icon:Q928075",
+"name": "Corregidor Island",
+"n": 40
+},
+"aguinaldo-shrine": {
+"id": "icon:Q3550173",
+"name": "Aguinaldo Shrine",
+"n": 41
+},
+"pagsanjan-falls": {
+"id": "wikidata:Q38832",
+"name": "Pagsanjan Falls",
+"n": 42
+},
+"enchanted-kingdom": {
+"id": "wikidata:Q5375375",
+"name": "Enchanted Kingdom",
+"n": 43
+},
+"rizal-shrine-calamba": {
+"id": "icon:Q17086673",
+"name": "Rizal Shrine Calamba",
+"n": 44
+},
+"hulugan-falls": {
+"id": "wv:luisiana-hulugan-falls",
+"name": "Hulugan Falls",
+"n": 56
+},
+"mount-makiling": {
+"id": "wikidata:Q1551536",
+"name": "Mount Makiling",
+"n": 57
+},
+"villa-escudero": {
+"id": "wikidata:Q4271406",
+"name": "Villa Escudero",
+"n": 45
+},
+"kamay-ni-hesus": {
+"id": "wikidata:Q119936982",
+"name": "Kamay Ni Hesus Healing Church",
+"n": 46
+},
+"mount-banahaw": {
+"id": "wikidata:Q806074",
+"name": "Mount Banahaw",
+"n": 58
+},
+"cagbalete-island": {
+"id": "icon:Q1024697",
+"name": "Cagbalete Island",
+"n": 59
+},
+"masungi-georeserve": {
+"id": "wikidata:Q28450291",
+"name": "Masungi Georeserve",
+"n": 47
+},
+"pinto-art-museum": {
+"id": "wikidata:Q122699264",
+"name": "Pinto Art Museum",
+"n": 48
+},
+"hinulugang-taktak": {
+"id": "wikidata:Q1364942",
+"name": "Hinulugang Taktak National Park",
+"n": 60
+},
+"daranak-falls": {
+"id": "wikidata:Q113639809",
+"name": "Daranak Falls",
+"n": 61
+},
+"mount-daraitan-and-tinipak-river": {
+"id": "icon:Q31494965",
+"name": "Mount Daraitan and Tinipak River",
+"n": 62
+},
+"mount-pinatubo-crater-lake": {
+"id": "wikidata:Q1451",
+"name": "Mount Pinatubo",
+"n": 78
+},
+"anawangin-cove": {
+"id": "wv:san-antonio-zambales-anawangin-cove",
+"name": "Anawangin Cove",
+"n": 79
+},
+"nagsasa-cove": {
+"id": "wv:san-antonio-zambales-nagsasa-cove",
+"name": "Nagsasa Cove",
+"n": 87
+},
+"subic-bay": {
+"id": "icon:Q1542528",
+"name": "Subic Bay",
+"n": 80
+},
+"las-casas-filipinas-de-acuzar": {
+"id": "icon:Q6492112",
+"name": "Las Casas Filipinas de Acuzar",
+"n": 81
+},
+"mount-samat-shrine": {
+"id": "wikidata:Q843937",
+"name": "Mount Samat National Shrine",
+"n": 82
+},
+"barasoain-church": {
+"id": "icon:Q4858463",
+"name": "Barasoain Church",
+"n": 83
+},
+"philippine-arena": {
+"id": "wikidata:Q7184961",
+"name": "Philippine Arena",
+"n": 84
+},
+"clark-freeport-zone": {
+"id": "wikidata:Q5127234",
+"name": "Clark Freeport and Special Economic Zone",
+"n": 85
+},
+"nayong-pilipino-clark": {
+"id": "wikidata:Q56277199",
+"name": "Nayong Pilipino Clark",
+"n": 88
+},
+"monasterio-de-tarlac": {
+"id": "icon:Q23808232",
+"name": "Monasterio de Tarlac",
+"n": 89
+},
+"minalungao-national-park": {
+"id": "icon:Q1936204",
+"name": "Minalungao National Park",
+"n": 90
+},
+"sabang-beach-baler": {
+"id": "wv:baler-sabang-beach",
+"name": "Sabang Beach",
+"n": 86
+},
+"ditumabo-mother-falls": {
+"id": "wv:baler-ditumabo-mother-falls",
+"name": "Ditumabo Mother Falls",
+"n": 91
+},
+"dicasalarin-cove": {
+"id": "icon:Q31566510",
+"name": "Dicasalarin Cove",
+"n": 92
+},
+"millennium-tree": {
+"id": "icon:millennium-tree",
+"name": "Millennium Tree",
+"n": 93
+},
+"calle-crisologo": {
+"id": "wv:vigan-calle-crisologo",
+"name": "Calle Crisologo",
+"n": 105
+},
+"bantay-bell-tower": {
+"id": "icon:Q123232110",
+"name": "Bantay Bell Tower",
+"n": 108
+},
+"vigan-cathedral": {
+"id": "wikidata:Q19899147",
+"name": "St. Paul's Metropolitan Cathedral",
+"n": 119
+},
+"santa-maria-church": {
+"id": "icon:Q16846708",
+"name": "Santa Maria Church",
+"n": 109
+},
+"paoay-church": {
+"id": "wikidata:Q2796994",
+"name": "Paoay Church",
+"n": 106
+},
+"paoay-sand-dunes": {
+"id": "wv:paoay-paoay-sand-dunes",
+"name": "Paoay Sand Dunes",
+"n": 110
+},
+"malacanang-of-the-north": {
+"id": "wikidata:Q30595915",
+"name": "Malacañang of the North",
+"n": 120
+},
+"bangui-windmills": {
+"id": "icon:bangui-windmills",
+"name": "Bangui Windmills",
+"n": 111
+},
+"kapurpurawan-rock-formation": {
+"id": "wikidata:Q117209854",
+"name": "Kapurpurawan Rock Formation",
+"n": 112
+},
+"cape-bojeador-lighthouse": {
+"id": "wikidata:Q5034595",
+"name": "Cape Bojeador Lighthouse",
+"n": 113
+},
+"saud-beach": {
+"id": "wv:pagudpud-saud-white-beach",
+"name": "Saud White Beach",
+"n": 114
+},
+"blue-lagoon-pagudpud": {
+"id": "icon:blue-lagoon-pagudpud",
+"name": "Blue Lagoon Pagudpud",
+"n": 115
+},
+"patapat-viaduct": {
+"id": "icon:Q7144246",
+"name": "Patapat Viaduct",
+"n": 121
+},
+"sinking-bell-tower": {
+"id": "icon:sinking-bell-tower",
+"name": "Sinking Bell Tower",
+"n": 122
+},
+"san-juan-surf-town": {
+"id": "icon:san-juan-surf-town",
+"name": "San Juan Surf Town",
+"n": 116
+},
+"tangadan-falls": {
+"id": "icon:tangadan-falls",
+"name": "Tangadan Falls",
+"n": 123
+},
+"hundred-islands-national-park": {
+"id": "icon:Q1155369",
+"name": "Hundred Islands National Park",
+"n": 107
+},
+"patar-beach": {
+"id": "icon:patar-beach",
+"name": "Patar Beach",
+"n": 117
+},
+"cape-bolinao-lighthouse": {
+"id": "icon:Q30016819",
+"name": "Cape Bolinao Lighthouse",
+"n": 124
+},
+"our-lady-of-manaoag": {
+"id": "icon:Q7110872",
+"name": "Our Lady of Manaoag",
+"n": 118
+},
+"tondol-beach": {
+"id": "wv:bolinao-tondol-white-beach",
+"name": "Tondol White Beach",
+"n": 125
+},
+"banaue-rice-terraces": {
+"id": "icon:Q826551",
+"name": "Banaue Rice Terraces",
+"n": 136
+},
+"batad-rice-terraces": {
+"id": "icon:batad-rice-terraces",
+"name": "Batad Rice Terraces",
+"n": 137
+},
+"tappiya-falls": {
+"id": "icon:tappiya-falls",
+"name": "Tappiya Falls",
+"n": 151
+},
+"sumaguing-cave": {
+"id": "wv:sagada-sumaguing-caves",
+"name": "Sumaguing Caves",
+"n": 140
+},
+"echo-valley": {
+"id": "icon:echo-valley",
+"name": "Echo Valley",
+"n": 152
+},
+"kiltepan-viewpoint": {
+"id": "icon:kiltepan-viewpoint",
+"name": "Kiltepan Viewpoint",
+"n": 141
+},
+"buscalan-village": {
+"id": "icon:buscalan-village",
+"name": "Buscalan Village",
+"n": 142
+},
+"burnham-park": {
+"id": "wikidata:Q4999753",
+"name": "Burnham Park",
+"n": 143
+},
+"mines-view-park": {
+"id": "wikidata:Q6864523",
+"name": "Mines View Park",
+"n": 144
+},
+"session-road": {
+"id": "icon:Q7456129",
+"name": "Session Road",
+"n": 145
+},
+"camp-john-hay": {
+"id": "wikidata:Q48767196",
+"name": "Camp John Hay",
+"n": 146
+},
+"wright-park-and-the-mansion": {
+"id": "wikidata:Q108597531",
+"name": "Wright Park",
+"n": 153
+},
+"baguio-botanical-garden": {
+"id": "wikidata:Q118152209",
+"name": "Baguio Botanical Garden",
+"n": 154
+},
+"bencab-museum": {
+"id": "icon:Q109537738",
+"name": "BenCab Museum",
+"n": 147
+},
+"tam-awan-village": {
+"id": "icon:tam-awan-village",
+"name": "Tam-awan Village",
+"n": 155
+},
+"strawberry-farm-la-trinidad": {
+"id": "wikidata:Q55616428",
+"name": "La Trinidad Strawberry Farm",
+"n": 148
+},
+"mount-pulag": {
+"id": "icon:Q948670",
+"name": "Mount Pulag",
+"n": 138
+},
+"northern-blossom-flower-farm": {
+"id": "icon:northern-blossom-flower-farm",
+"name": "Northern Blossom Flower Farm",
+"n": 156
+},
+"callao-cave": {
+"id": "wikidata:Q2081917",
+"name": "Callao Cave",
+"n": 149
+},
+"palaui-island": {
+"id": "icon:Q1410310",
+"name": "Palaui Island",
+"n": 150
+},
+"cape-engano-lighthouse": {
+"id": "wikidata:Q5034767",
+"name": "Cape Engaño Lighthouse",
+"n": 157
+},
+"our-lady-of-piat-basilica": {
+"id": "wikidata:Q4349362",
+"name": "Minor Basilica of Our Lady of Piat",
+"n": 158
+},
+"basco-lighthouse": {
+"id": "wikidata:Q4866328",
+"name": "Basco Lighthouse",
+"n": 168
+},
+"marlboro-hills": {
+"id": "icon:marlboro-hills",
+"name": "Marlboro Hills",
+"n": 169
+},
+"valugan-boulder-beach": {
+"id": "icon:valugan-boulder-beach",
+"name": "Valugan Boulder Beach",
+"n": 170
+},
+"vayang-rolling-hills": {
+"id": "icon:vayang-rolling-hills",
+"name": "Vayang Rolling Hills",
+"n": 171
+},
+"tukon-chapel": {
+"id": "icon:Q55642439",
+"name": "Tukon Chapel",
+"n": 172
+},
+"fundacion-pacita": {
+"id": "icon:fundacion-pacita",
+"name": "Fundacion Pacita",
+"n": 176
+},
+"honesty-coffee-shop": {
+"id": "icon:honesty-coffee-shop",
+"name": "Honesty Coffee Shop",
+"n": 173
+},
+"sabtang-stone-houses": {
+"id": "icon:sabtang-stone-houses",
+"name": "Sabtang Stone Houses",
+"n": 174
+},
+"nakabuang-arch": {
+"id": "icon:nakabuang-arch",
+"name": "Nakabuang Arch",
+"n": 175
+},
+"mahatao-church": {
+"id": "wikidata:Q18354298",
+"name": "Mahatao Church",
+"n": 177
+},
+"mayon-volcano": {
+"id": "icon:Q1484",
+"name": "Mayon Volcano",
+"n": 181
+},
+"cagsawa-ruins": {
+"id": "wikidata:Q5017375",
+"name": "Cagsawa Ruins",
+"n": 182
+},
+"daraga-church": {
+"id": "icon:Q18206325",
+"name": "Daraga Church",
+"n": 184
+},
+"lignon-hill": {
+"id": "wikidata:Q18353848",
+"name": "Ligñon Hill",
+"n": 185
+},
+"sumlang-lake": {
+"id": "wv:camalig-sumlang-lake",
+"name": "Sumlang Lake",
+"n": 190
+},
+"quitinday-green-hills": {
+"id": "icon:quitinday-green-hills",
+"name": "Quitinday Green Hills",
+"n": 191
+},
+"camsur-watersports-complex": {
+"id": "icon:Q5028799",
+"name": "CamSur Watersports Complex",
+"n": 186
+},
+"caramoan-islands": {
+"id": "icon:Q31828927",
+"name": "Caramoan Islands",
+"n": 183
+},
+"penafrancia-basilica": {
+"id": "icon:Q810077",
+"name": "Peñafrancia Basilica",
+"n": 187
+},
+"calaguas-islands": {
+"id": "icon:Q1026201",
+"name": "Calaguas Islands",
+"n": 188
+},
+"donsol-whale-sharks": {
+"id": "icon:donsol-whale-sharks",
+"name": "Donsol Whale Sharks",
+"n": 189
+},
+"bulusan-lake": {
+"id": "icon:Q6475099",
+"name": "Bulusan Lake",
+"n": 192
+},
+"puraran-beach": {
+"id": "icon:puraran-beach",
+"name": "Puraran Beach",
+"n": 193
+},
+"binurong-point": {
+"id": "icon:binurong-point",
+"name": "Binurong Point",
+"n": 194
+},
+"puerto-princesa-underground-river": {
+"id": "icon:Q111739",
+"name": "Puerto Princesa Underground River",
+"n": 202
+},
+"honda-bay": {
+"id": "wikidata:Q6764575",
+"name": "Honda Bay",
+"n": 210
+},
+"big-lagoon": {
+"id": "icon:big-lagoon",
+"name": "Big Lagoon",
+"n": 203
+},
+"small-lagoon": {
+"id": "icon:small-lagoon",
+"name": "Small Lagoon",
+"n": 204
+},
+"secret-lagoon": {
+"id": "icon:secret-lagoon",
+"name": "Secret Lagoon",
+"n": 211
+},
+"nacpan-beach": {
+"id": "icon:nacpan-beach",
+"name": "Nacpan Beach",
+"n": 205
+},
+"las-cabanas-beach": {
+"id": "icon:las-cabanas-beach",
+"name": "Las Cabañas Beach",
+"n": 222
+},
+"seven-commandos-beach": {
+"id": "icon:seven-commandos-beach",
+"name": "Seven Commandos Beach",
+"n": 212
+},
+"snake-island": {
+"id": "icon:snake-island",
+"name": "Snake Island",
+"n": 213
+},
+"hidden-beach": {
+"id": "icon:hidden-beach",
+"name": "Hidden Beach",
+"n": 223
+},
+"kayangan-lake": {
+"id": "icon:Q125206346",
+"name": "Kayangan Lake",
+"n": 206
+},
+"twin-lagoon": {
+"id": "icon:twin-lagoon",
+"name": "Twin Lagoon",
+"n": 207
+},
+"barracuda-lake": {
+"id": "icon:barracuda-lake",
+"name": "Barracuda Lake",
+"n": 214
+},
+"malcapuya-island": {
+"id": "icon:Q31826980",
+"name": "Malcapuya Island",
+"n": 215
+},
+"mount-tapyas": {
+"id": "icon:mount-tapyas",
+"name": "Mount Tapyas",
+"n": 224
+},
+"calauit-safari-park": {
+"id": "icon:Q1026285",
+"name": "Calauit Safari Park",
+"n": 216
+},
+"long-beach-san-vicente": {
+"id": "icon:long-beach-san-vicente",
+"name": "Long Beach San Vicente",
+"n": 217
+},
+"port-barton": {
+"id": "icon:Q14229805",
+"name": "Port Barton",
+"n": 218
+},
+"onuk-island": {
+"id": "icon:onuk-island",
+"name": "Onuk Island",
+"n": 219
+},
+"tubbataha-reef": {
+"id": "icon:Q927108",
+"name": "Tubbataha Reef",
+"n": 208
+},
+"tabon-caves": {
+"id": "icon:Q477329",
+"name": "Tabon Caves",
+"n": 220
+},
+"puerto-galera-white-beach": {
+"id": "icon:Q124055373",
+"name": "Puerto Galera White Beach",
+"n": 221
+},
+"tamaraw-falls": {
+"id": "wv:puerto-galera-tamaraw-falls",
+"name": "Tamaraw Falls",
+"n": 225
+},
+"apo-reef": {
+"id": "icon:Q445786",
+"name": "Apo Reef",
+"n": 209
+},
+"maniwaya-island": {
+"id": "icon:maniwaya-island",
+"name": "Maniwaya Island",
+"n": 226
+},
+"venice-grand-canal-mall": {
+"id": "icon:Q52789653",
+"name": "Venice Grand Canal Mall",
+"n": 22
+},
+"ayala-triangle-gardens": {
+"id": "auto:philippines-makati-city-ayala-triangle-gardens",
+"name": "Ayala Triangle Gardens",
+"n": 23
+},
+"paco-park": {
+"id": "wikidata:Q7123089",
+"name": "Paco Park",
+"n": 24
+},
+"marikina-shoe-museum": {
+"id": "icon:Q108403264",
+"name": "Marikina Shoe Museum",
+"n": 25
+},
+"las-pinas-bamboo-organ": {
+"id": "icon:Q6492411",
+"name": "Las Piñas Bamboo Organ",
+"n": 26
+},
+"sky-ranch-tagaytay": {
+"id": "icon:sky-ranch-tagaytay",
+"name": "Sky Ranch Tagaytay",
+"n": 63
+},
+"taal-heritage-town": {
+"id": "auto:philippines-taal-the-heritage-town-of-taal",
+"name": "The Heritage Town of Taal",
+"n": 64
+},
+"mount-maculot": {
+"id": "icon:mount-maculot",
+"name": "Mount Maculot",
+"n": 65
+},
+"fortune-island": {
+"id": "wikidata:Q5472875",
+"name": "Fortune Island",
+"n": 66
+},
+"lake-caliraya": {
+"id": "icon:Q1027024",
+"name": "Lake Caliraya",
+"n": 67
+},
+"sampaloc-lake": {
+"id": "wikidata:Q7357613",
+"name": "Lake Sampaloc",
+"n": 68
+},
+"borawan-island": {
+"id": "icon:borawan-island",
+"name": "Borawan Island",
+"n": 69
+},
+"treasure-mountain": {
+"id": "icon:treasure-mountain",
+"name": "Treasure Mountain",
+"n": 70
+},
+"wawa-dam": {
+"id": "wikidata:Q7975576",
+"name": "Wawa Dam",
+"n": 71
+},
+"capones-island": {
+"id": "wikidata:Q18343394",
+"name": "Capones Island",
+"n": 94
+},
+"potipot-island": {
+"id": "icon:potipot-island",
+"name": "Potipot Island",
+"n": 95
+},
+"ocean-adventure": {
+"id": "icon:ocean-adventure",
+"name": "Ocean Adventure",
+"n": 96
+},
+"biak-na-bato-national-park": {
+"id": "icon:Q855269",
+"name": "Biak-na-Bato National Park",
+"n": 97
+},
+"betis-church": {
+"id": "icon:Q7420213",
+"name": "Betis Church",
+"n": 98
+},
+"mount-arayat": {
+"id": "wikidata:Q626809",
+"name": "Mount Arayat Trek",
+"n": 99
+},
+"capas-national-shrine": {
+"id": "icon:Q5034523",
+"name": "Capas National Shrine",
+"n": 100
+},
+"capisaan-cave": {
+"id": "icon:capisaan-cave",
+"name": "Capisaan Cave",
+"n": 101
+},
+"baluarte-zoo": {
+"id": "icon:Q27963566",
+"name": "Baluarte Zoo",
+"n": 126
+},
+"plaza-salcedo": {
+"id": "wikidata:Q54806365",
+"name": "Plaza Salcedo (Luneta Park Musical Dancing Fountain)",
+"n": 127
+},
+"bantay-abot-cave": {
+"id": "wv:pagudpud-bantay-abot-caves",
+"name": "Bantay Abot Caves",
+"n": 128
+},
+"juan-luna-shrine": {
+"id": "icon:Q44818075",
+"name": "Juan Luna Shrine",
+"n": 129
+},
+"ma-cho-temple": {
+"id": "wikidata:Q6720636",
+"name": "Ma-Cho Temple",
+"n": 130
+},
+"bahay-na-bato": {
+"id": "wikidata:Q12961919",
+"name": "Bahay na Bato",
+"n": 131
+},
+"enchanted-cave": {
+"id": "wv:bolinao-enchanted-cave",
+"name": "Enchanted Cave",
+"n": 132
+},
+"hapao-rice-terraces": {
+"id": "icon:hapao-rice-terraces",
+"name": "Hapao Rice Terraces",
+"n": 159
+},
+"bomod-ok-falls": {
+"id": "wv:sagada-bomod-ok-falls",
+"name": "Bomod-ok Falls",
+"n": 160
+},
+"maligcong-rice-terraces": {
+"id": "wv:bontoc-maligcong-rice-terraces",
+"name": "Maligcong Rice Terraces",
+"n": 161
+},
+"baguio-cathedral": {
+"id": "icon:Q4842156",
+"name": "Baguio Cathedral",
+"n": 162
+},
+"mount-ulap": {
+"id": "icon:mount-ulap",
+"name": "Mount Ulap",
+"n": 163
+},
+"anguib-beach": {
+"id": "wv:santa-ana-philippines-anguib-beach",
+"name": "Anguib Beach",
+"n": 164
+},
+"tumauini-church": {
+"id": "icon:Q18217337",
+"name": "Tumauini Church",
+"n": 165
+},
+"house-of-dakay": {
+"id": "icon:house-of-dakay",
+"name": "House of Dakay",
+"n": 178
+},
+"chawa-view-deck": {
+"id": "wv:basco-chawa-view-deck",
+"name": "Chawa View Deck",
+"n": 179
+},
+"hoyop-hoyopan-cave": {
+"id": "wv:camalig-hoyop-hoyopan-cave",
+"name": "Hoyop-hoyopan Cave",
+"n": 195
+},
+"misibis-bay": {
+"id": "icon:misibis-bay",
+"name": "Misibis Bay",
+"n": 196
+},
+"bagasbas-beach": {
+"id": "wv:camarines-norte-bagasbas-beach",
+"name": "Bagasbas Beach",
+"n": 197
+},
+"subic-beach-matnog": {
+"id": "icon:subic-beach-matnog",
+"name": "Subic Beach Matnog",
+"n": 198
+},
+"shimizu-island": {
+"id": "icon:shimizu-island",
+"name": "Shimizu Island",
+"n": 227
+},
+"matinloc-shrine": {
+"id": "icon:matinloc-shrine",
+"name": "Matinloc Shrine",
+"n": 228
+},
+"siete-pecados": {
+"id": "icon:siete-pecados",
+"name": "Siete Pecados",
+"n": 229
+},
+"maquinit-hot-springs": {
+"id": "icon:maquinit-hot-springs",
+"name": "Maquinit Hot Springs",
+"n": 230
+},
+"bonbon-beach": {
+"id": "icon:bonbon-beach",
+"name": "Bonbon Beach",
+"n": 231
+},
+"manila-zoo": {
+"id": "wikidata:Q2307982",
+"name": "Manila Zoo",
+"n": 27
+},
+"arroceros-forest-park": {
+"id": "icon:Q20312079",
+"name": "Arroceros Forest Park",
+"n": 28
+},
+"escolta-street": {
+"id": "icon:Q15216775",
+"name": "Escolta Street",
+"n": 29
+},
+"divisoria": {
+"id": "icon:Q28197080",
+"name": "Divisoria",
+"n": 30
+},
+"star-city": {
+"id": "icon:star-city",
+"name": "Star City",
+"n": 31
+},
+"art-in-island": {
+"id": "wikidata:Q106185306",
+"name": "Art in Island",
+"n": 32
+},
+"people-power-monument": {
+"id": "icon:Q2913846",
+"name": "People Power Monument",
+"n": 0
+},
+"baclaran-church": {
+"id": "wikidata:Q6978434",
+"name": "Baclaran Church",
+"n": 34
+},
+"padre-pio-shrine": {
+"id": "wikidata:Q29586814",
+"name": "National Shrine of St. Padre Pio",
+"n": 72
+},
+"burot-beach": {
+"id": "icon:burot-beach",
+"name": "Burot Beach",
+"n": 73
+},
+"seven-lakes-of-san-pablo": {
+"id": "icon:seven-lakes-of-san-pablo",
+"name": "Seven Lakes of San Pablo",
+"n": 74
+},
+"pansol-hot-springs": {
+"id": "icon:pansol-hot-springs",
+"name": "Pansol Hot Springs",
+"n": 75
+},
+"pahiyas-festival-lucban": {
+"id": "icon:pahiyas-festival-lucban",
+"name": "Pahiyas Festival Lucban",
+"n": 76
+},
+"jomalig-island": {
+"id": "icon:Q31825714",
+"name": "Jomalig Island",
+"n": 77
+},
+"zoobic-safari": {
+"id": "icon:zoobic-safari",
+"name": "Zoobic Safari",
+"n": 102
+},
+"inflatable-island": {
+"id": "wv:olongapo-inflatable-island",
+"name": "Inflatable Island",
+"n": 103
+},
+"giant-lantern-festival-san-fernando": {
+"id": "icon:giant-lantern-festival-san-fernando",
+"name": "Giant Lantern Festival San Fernando",
+"n": 104
+},
+"syquia-mansion": {
+"id": "wikidata:Q94147928",
+"name": "Syquia Mansion",
+"n": 133
+},
+"marcos-museum-and-mausoleum": {
+"id": "wikidata:Q2110591",
+"name": "Marcos Museum and Mausoleum",
+"n": 134
+},
+"bolinao-falls": {
+"id": "wv:bolinao-bolinao-falls",
+"name": "Bolinao Falls",
+"n": 135
+},
+"mayoyao-rice-terraces": {
+"id": "wv:mayoyao-mayoyao-rice-terraces",
+"name": "Mayoyao Rice Terraces",
+"n": 166
+},
+"lourdes-grotto": {
+"id": "icon:lourdes-grotto",
+"name": "Lourdes Grotto",
+"n": 167
+},
+"mount-iraya": {
+"id": "wikidata:Q1672421",
+"name": "Mount Iraya",
+"n": 180
+},
+"mahabang-buhangin-beach": {
+"id": "icon:mahabang-buhangin-beach",
+"name": "Mahabang Buhangin Beach",
+"n": 199
+},
+"bulusan-volcano": {
+"id": "icon:Q473435",
+"name": "Bulusan Volcano",
+"n": 200
+},
+"ticao-island": {
+"id": "icon:Q1861798",
+"name": "Ticao Island",
+"n": 201
+},
+"cadlao-island": {
+"id": "icon:Q31524967",
+"name": "Cadlao Island",
+"n": 232
+},
+"helicopter-island": {
+"id": "icon:Q31567265",
+"name": "Helicopter Island",
+"n": 233
+},
+"secret-beach": {
+"id": "icon:Q31515417",
+"name": "Secret Beach",
+"n": 234
+},
+"banana-island": {
+"id": "icon:banana-island",
+"name": "Banana Island",
+"n": 235
+},
+"edsa-shrine": {
+"id": "wikidata:Q2914138",
+"name": "EDSA Shrine",
+"n": 33
+}
+}
