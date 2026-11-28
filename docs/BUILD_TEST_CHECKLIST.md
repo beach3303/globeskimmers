@@ -5390,3 +5390,23 @@ scratchpad `bctest/run.mjs`): 39/39 ✅.
 - 16:05 **PUSHED + DEPLOYED** (982b393): "Deploy Cloudflare Workers" success, "Apply Supabase Migrations" success (referrals table, invite kind).
   Remaining activation: `npm run ota` for the app side (invite button, claim toast, reward card, Passport watcher).
 
+
+### 2026-11-27 ~21:50 — Philippines stamps 001–235 ART LIVE on R2; rows SQL + app index COMMITTED, NOT PUSHED; design 7 redrawn
+- Art: 234 files chosen from her Nov 27 ChatGPT exports (001–091), two Finder folders, the Grok zips (086–235) and the Nov 14 set
+  (newest wins; `scripts/stamp-art/philippines/review-2026-11-27.md` says which). White ChatGPT paper keyed to clear pixels
+  (`scripts/stamp-art/key-white.mjs`), squared by intake (1254², clear), **233 uploaded by Claude via upload.sh — 233 of 233 live.**
+  Held: `sm-mall-of-asia` (SM logo on the globe; hold.json). 026 Las Piñas Bamboo Organ uses the Nov 14 drawing (the Nov 27 file was Fort Santiago).
+  Not drawn: 049 Antipolo Cathedral, 139 Hanging Coffins.
+- Rows: `scripts/stamp-art/philippines/d1-philippines-stamps.sql` — 38 already stampable · 64 promotions · 132 inserts (Wikidata P625,
+  OSM, 20 hand pins in hand-pins.json, two marked VERIFY: Millennium Tree, Subic Beach Matnog) + the Top-10 grounds and the Manila
+  Cathedral rename from the never-run d1-top10.sql (deleted). Review: `review-rows.txt`.
+- App: `src/lib/stampArtPhilippines.js` (generated; 234 files · 239 row ids · 254 aliases) consulted before the China and world indexes in
+  `stampArt.js`; REDRAWN "2026-11-27" = banaue-rice-terraces, intramuros, mayon-volcano, puerto-princesa-underground-river, taal-volcano
+  (world-set engravings replaced; backups in `scripts/stamp-art/philippines/replaced-live/`).
+- Design 7 "Stamp with a friend" is now a typographic stamp (two overlapping rubber stamps, STAMP · with a · FRIEND), `ba9c9aa`.
+- Gates: build ✓, boot-check ✓, lint ✓ (the only 2 errors are pre-existing, in android/ build intermediates).
+- **Activate:** (1) founder runs `npx wrangler d1 execute globeskimmers-attractions --remote --file=scripts/stamp-art/philippines/d1-philippines-stamps.sql`
+  (Claude's D1 writes are gate-denied) — until then the 132 inserted places and 64 promotions cannot be stamped; same-named rows already
+  stampable show the new art from the upload alone. (2) push (no worker change; nothing deploys) + `npm run ota` so phones get
+  stampArtPhilippines.js (rows whose name ≠ file, e.g. "St. Paul's Metropolitan Cathedral" → vigan-cathedral) and the new design 7.
+  Verify after the SQL: `SELECT COUNT(*) FROM attractions WHERE source='stamp_art' AND country='Philippines'` ≥ 132, and open #137 Batad on the map.
