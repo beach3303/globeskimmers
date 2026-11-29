@@ -119,6 +119,8 @@ const REDRAWN = { "2026-10-05": [
   // 2026-11-22: the China series redraws two stamps that were already live from the world set.
   // (Listed here only once the founder chooses the new files — see scripts/stamp-art/china/review-batches.md.)
   "2026-11-22": [],
+  // 2026-11-29: batch 53 (Tibet) replaces the world set's Mount Kailash. Backup: scripts/stamp-art/china/replaced-live/.
+  "2026-11-29": ["mount-kailash"],
 };
 const REVISION = Object.fromEntries(Object.entries(REDRAWN).flatMap(([rev, list]) => list.map((s) => [s, rev])));
 

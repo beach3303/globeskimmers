@@ -1,4 +1,4 @@
-# review of the database side · 2026-11-23 · ok 167 · promote 116 · insert 279 · hand pin 0
+# review of the database side · 2026-11-29 · ok 173 · promote 116 · insert 283 · hand pin 0
 
 005  ok       Tiananmen Square · Beijing  →  icon:Q164055 (Tiananmen Square)  ·  exact  ·  2 km from Beijing
 006  ok       Badaling Great Wall · Yanqing  →  icon:Q798826 (Great Wall — Badaling)  ·  hand alias  ·  12 km from Yanqing
@@ -512,6 +512,16 @@
 549  insert   Namtso Lake · Damxung  →  icon:Q651294 (Namtso Lake)  ·  world SQL  ·  — from Damxung
 550  insert   Yamdrok Lake · Nagarze  →  icon:Q939604 (Yamdrok Lake)  ·  world SQL  ·  — from Nagarze
 551  ok       Sera Monastery · Lhasa  →  wikidata:Q124848 (Sera Monastery)  ·  exact  ·  5 km from Lhasa
+552  ok       Drepung Monastery · Lhasa  →  wikidata:Q241937 (Drepung Monastery)  ·  exact  ·  9 km from Lhasa
+553  ok       Tashilhunpo Monastery · Shigatse  →  icon:Q877445 (Tashilhunpo Monastery)  ·  world row (live)  ·  — from Shigatse
+554  insert   Everest Base Camp · Tingri  →  icon:Q99671023 (Everest Base Camp)  ·  world SQL  ·  — from Tingri
+555  insert   Mount Kailash · Burang  →  icon:Q229107 (Mount Kailash)  ·  world SQL  ·  — from Burang
+556  ok       Norbulingka · Lhasa  →  wikidata:Q867537 (Norbulingka Summer Palace)  ·  hand alias  ·  4 km from Lhasa
+557  ok       Ganden Monastery · Dagze  →  wikidata:Q932446 (Ganden Monastery)  ·  hand alias  ·  212 km from Dagze
+558  ok       Samye Monastery · Zhanang  →  icon:Q1430211 (Samye)  ·  world row (live)  ·  — from Zhanang
+559  insert   Lulang · Nyingchi  →  icon:Q11173088 (Lulang)  ·  world SQL  ·  — from Nyingchi
+560  insert   Basum Tso · Gongbo'gyamda  →  icon:Q2011572 (Basum Tso)  ·  world SQL  ·  — from Gongbo'gyamda
+561  ok       Yarlung Tsangpo Grand Canyon · Nyingchi  →  icon:Q19742 (Yarlung Tsangpo Grand Canyon)  ·  world row (live)  ·  — from Nyingchi
 562  insert   Lake Manasarovar · Burang  →  icon:Q233627 (Lake Manasarovar)  ·  world SQL  ·  — from Burang
 563  insert   Karola Glacier · Nagarze  →  icon:karola-glacier (Karola Glacier)  ·  osm natural/glacier · 卡若拉冰川  ·  24 km from Nagarze
 564  insert   Gyantse Kumbum · Gyantse  →  icon:Q1785045 (Gyantse Kumbum)  ·  world SQL  ·  — from Gyantse

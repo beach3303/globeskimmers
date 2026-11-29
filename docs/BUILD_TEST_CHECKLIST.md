@@ -5416,3 +5416,12 @@ scratchpad `bctest/run.mjs`): 39/39 ✅.
 
 ### 2026-11-29 — Philippines 049 Antipolo Cathedral + 139 Hanging Coffins LIVE; 001–235 complete (236 files)
 - Pasted by the founder, keyed, squared, put to R2 by Claude (200 + md5 match). Both rows were already stampable, so no SQL change; `stampArtPhilippines.js` regenerated with the two files (build ✓, boot-check ✓) — rides the same push + OTA. The Bamboo Organ stays as the Nov 14 drawing (founder: fine).
+
+### 2026-11-29 — China batch 53 (Tibet, 552–561) ART LIVE; 4 rows + app index COMMITTED, NOT PUSHED
+- Pasted by the founder, trimmed (paste-batch.py), squared, put to R2 by Claude — 10 of 10 live. Mount Kailash replaces the world set's
+  file (REDRAWN "2026-11-29" in stampArt.js; backup scripts/stamp-art/china/replaced-live/mount-kailash.png).
+- Rows: `scripts/stamp-art/china/d1-batch-53-tibet.sql` — Everest Base Camp, Mount Kailash, Lulang, Basum Tso (the other six were stampable).
+  Ganden Monastery pinned by alias to wikidata:Q932446 (the resolver's Dagze anchor was 212 km off). `src/lib/stampArtChina.js` regenerated.
+- Gates: build ✓, boot-check ✓.
+- **Activate:** founder runs `npx wrangler d1 execute globeskimmers-attractions --remote --file=scripts/stamp-art/china/d1-batch-53-tibet.sql`;
+  push + `npm run ota` (same OTA as the Philippines index and design 7).

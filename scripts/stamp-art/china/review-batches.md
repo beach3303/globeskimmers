@@ -151,3 +151,16 @@ Everything else is clear.
 
 ## Running totals
 Batches 10 · stamps 562 (the zip drop replaces the 140 pasted) · concerns 2 firm + 1 soft + 1 founder's call
+
+## Batch 53 — Tibet — 2026-11-29 — 10 stamps (552–561), pasted (the zip never turned up)
+Trimmed, squared, **uploaded by Claude (10 of 10 live)**. Rows: 552 Drepung, 556 Norbulingka, 557 Ganden (hand alias →
+wikidata:Q932446; the "Dagze" anchor sat 212 km off and the web offered a namesake), 553 Tashilhunpo, 558 Samye and
+561 Yarlung Tsangpo already stampable; 554 Everest Base Camp, 555 Mount Kailash, 559 Lulang, 560 Basum Tso need rows →
+`d1-batch-53-tibet.sql` (4 inserts; also inside the full d1-china-stamps.sql). Mount Kailash replaces the world set's
+engraving (REDRAWN "2026-11-29"; backup in replaced-live/). stampArtChina.js regenerated (572 files).
+
+| No. | Stamp | Concern | Note |
+|---|---|---|---|
+| — | none | | 553 Tashilhunpo shows monks from behind — not recognizable people; the tambourine, sleeping bag, clog, tooth and hat frames are generic objects |
+
+Still held from earlier: 017 Universal globe, 060 Shanghai Disneyland castle, 602 Discoveryland castle, 429 Orange Isle (her call), Potala/Jokhang swap.

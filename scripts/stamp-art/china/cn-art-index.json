@@ -2559,6 +2559,56 @@
 "name": "Sera Monastery",
 "n": 551
 },
+"drepung-monastery": {
+"id": "wikidata:Q241937",
+"name": "Drepung Monastery",
+"n": 552
+},
+"tashilhunpo-monastery": {
+"id": "icon:Q877445",
+"name": "Tashilhunpo Monastery",
+"n": 553
+},
+"everest-base-camp": {
+"id": "icon:Q99671023",
+"name": "Everest Base Camp",
+"n": 554
+},
+"mount-kailash": {
+"id": "icon:Q229107",
+"name": "Mount Kailash",
+"n": 555
+},
+"norbulingka": {
+"id": "wikidata:Q867537",
+"name": "Norbulingka Summer Palace",
+"n": 556
+},
+"ganden-monastery": {
+"id": "wikidata:Q932446",
+"name": "Ganden Monastery",
+"n": 557
+},
+"samye-monastery": {
+"id": "icon:Q1430211",
+"name": "Samye",
+"n": 558
+},
+"lulang": {
+"id": "icon:Q11173088",
+"name": "Lulang",
+"n": 559
+},
+"basum-tso": {
+"id": "icon:Q2011572",
+"name": "Basum Tso",
+"n": 560
+},
+"yarlung-tsangpo-grand-canyon": {
+"id": "icon:Q19742",
+"name": "Yarlung Tsangpo Grand Canyon",
+"n": 561
+},
 "lake-manasarovar": {
 "id": "icon:Q233627",
 "name": "Lake Manasarovar",
