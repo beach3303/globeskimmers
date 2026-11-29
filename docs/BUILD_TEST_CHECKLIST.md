@@ -5410,3 +5410,6 @@ scratchpad `bctest/run.mjs`): 39/39 ✅.
   stampable show the new art from the upload alone. (2) push (no worker change; nothing deploys) + `npm run ota` so phones get
   stampArtPhilippines.js (rows whose name ≠ file, e.g. "St. Paul's Metropolitan Cathedral" → vigan-cathedral) and the new design 7.
   Verify after the SQL: `SELECT COUNT(*) FROM attractions WHERE source='stamp_art' AND country='Philippines'` ≥ 132, and open #137 Batad on the map.
+
+### 2026-11-29 — Philippines 010 SM Mall of Asia redraw LIVE (no commit needed)
+- The founder pasted a redraw without the SM logo (the globe shows the map; the sign on the building is the place's name in plain type). Keyed, squared, put to R2 by Claude; 200 on the server, md5 matches; released from hold.json. The row (icon:Q1435577) is already in d1-philippines-stamps.sql — still waiting on her to run it.

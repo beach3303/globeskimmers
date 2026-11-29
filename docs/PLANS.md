@@ -1754,6 +1754,6 @@ OTA.
 ### Philippines stamp series — 001–235 LIVE 2026-11-27 (founder drawing 236 → 439)
 Art for 233 of the first 235 places is on R2 (Claude uploaded; `scripts/stamp-art/philippines/review-2026-11-27.md`).
 Waiting on the founder: run `d1-philippines-stamps.sql` (64 promotions + 132 new rows) → push → `npm run ota`.
-Held: 010 SM Mall of Asia (SM logo — redraw the globe without it); 026 Las Piñas Bamboo Organ (the Nov 14 drawing is in,
+Held: ~~010 SM Mall of Asia~~ (redraw live 11-29); 026 Las Piñas Bamboo Organ (the Nov 14 drawing is in,
 the Nov 27 file was Fort Santiago); not drawn: 049 Antipolo Cathedral, 139 Hanging Coffins. Next batches: drop the zips in
 ~/Downloads (or files in `~/Desktop/Stamp inbox/philippines/`), say "upload" — same pipeline, one SQL per batch.
