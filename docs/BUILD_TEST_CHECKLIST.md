@@ -5413,3 +5413,6 @@ scratchpad `bctest/run.mjs`): 39/39 ✅.
 
 ### 2026-11-29 — Philippines 010 SM Mall of Asia redraw LIVE (no commit needed)
 - The founder pasted a redraw without the SM logo (the globe shows the map; the sign on the building is the place's name in plain type). Keyed, squared, put to R2 by Claude; 200 on the server, md5 matches; released from hold.json. The row (icon:Q1435577) is already in d1-philippines-stamps.sql — still waiting on her to run it.
+
+### 2026-11-29 — Philippines 049 Antipolo Cathedral + 139 Hanging Coffins LIVE; 001–235 complete (236 files)
+- Pasted by the founder, keyed, squared, put to R2 by Claude (200 + md5 match). Both rows were already stampable, so no SQL change; `stampArtPhilippines.js` regenerated with the two files (build ✓, boot-check ✓) — rides the same push + OTA. The Bamboo Organ stays as the Nov 14 drawing (founder: fine).

@@ -224,6 +224,11 @@
 "name": "Pinto Art Museum",
 "n": 48
 },
+"antipolo-cathedral": {
+"id": "wikidata:Q18138281",
+"name": "Antipolo Cathedral",
+"n": 49
+},
 "hinulugang-taktak": {
 "id": "wikidata:Q1364942",
 "name": "Hinulugang Taktak National Park",
@@ -438,6 +443,11 @@
 "id": "icon:tappiya-falls",
 "name": "Tappiya Falls",
 "n": 151
+},
+"hanging-coffins": {
+"id": "wikidata:Q915680",
+"name": "Hanging Coffins",
+"n": 139
 },
 "sumaguing-cave": {
 "id": "wv:sagada-sumaguing-caves",

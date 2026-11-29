@@ -1,4 +1,4 @@
-# review of the database side · 2026-11-27 · ok 38 · promote 64 · insert 132 · hand pin 0
+# review of the database side · 2026-11-29 · ok 40 · promote 64 · insert 132 · hand pin 0
 
 000  insert   People Power Monument · Quezon City  →  icon:Q2913846 (People Power Monument)  ·  hand pin (wikidata) · People Power Monument  ·  6 km from Quezon City
 001  ok       Intramuros · Manila  →  icon:Q772211 (Intramuros)  ·  list match  ·  1 km from Manila
@@ -49,6 +49,7 @@
 046  promote  Kamay ni Hesus · Lucban  →  wikidata:Q119936982 (Kamay Ni Hesus Healing Church)  ·  list match  ·  2 km from Lucban
 047  promote  Masungi Georeserve · Baras  →  wikidata:Q28450291 (Masungi Georeserve)  ·  list match  ·  2 km from Baras
 048  promote  Pinto Art Museum · Antipolo  →  wikidata:Q122699264 (Pinto Art Museum)  ·  list match  ·  1 km from Antipolo
+049  ok       Antipolo Cathedral · Antipolo  →  wikidata:Q18138281 (Antipolo Cathedral)  ·  list match  ·  0 km from Antipolo
 050  insert   Picnic Grove · Tagaytay  →  icon:picnic-grove (Picnic Grove)  ·  osm leisure/park · Picnic Grove  ·  7 km from Tagaytay
 051  insert   Caleruega Church · Nasugbu  →  icon:caleruega-church (Caleruega Church)  ·  world SQL  ·  — from Nasugbu
 052  ok       Mount Batulao · Nasugbu  →  wikidata:Q31501787 (Mount Batulao)  ·  list match  ·  19 km from Nasugbu
@@ -138,6 +139,7 @@
 136  ok       Banaue Rice Terraces · Banaue  →  icon:Q826551 (Banaue Rice Terraces)  ·  list match  ·  8 km from Banaue
 137  insert   Batad Rice Terraces · Banaue  →  icon:batad-rice-terraces (Batad Rice Terraces)  ·  hand pin (forced, verify) · Batad Rice Terraces  ·  8 km from Banaue
 138  insert   Mount Pulag · Kabayan  →  icon:Q948670 (Mount Pulag)  ·  world SQL  ·  — from Kabayan
+139  ok       Hanging Coffins · Sagada  →  wikidata:Q915680 (Hanging Coffins)  ·  list match  ·  1 km from Sagada
 140  promote  Sumaguing Cave · Sagada  →  wv:sagada-sumaguing-caves (Sumaguing Caves)  ·  list match  ·  2 km from Sagada
 141  insert   Kiltepan Viewpoint · Sagada  →  icon:kiltepan-viewpoint (Kiltepan Viewpoint)  ·  world SQL  ·  — from Sagada
 142  insert   Buscalan Village · Tinglayan  →  icon:buscalan-village (Buscalan Village)  ·  world SQL  ·  — from Tinglayan

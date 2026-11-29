@@ -1,6 +1,6 @@
--- Philippines stamp series · rows for the stamps the founder drew (234 stamps) · built 2026-11-27 by scripts/stamp-art/philippines/resolve_rows.py
+-- Philippines stamp series · rows for the stamps the founder drew (236 stamps) · built 2026-11-29 by scripts/stamp-art/philippines/resolve_rows.py
 -- Idempotent: UPDATEs set founder_scope on rows that exist; INSERT OR IGNORE adds the missing places (Wikidata P625 / OpenStreetMap / the world tracker's rows).
--- Already stampable: 38 · promote: 64 · insert: 132 · still need a hand pin: 0 (see review-rows.txt)
+-- Already stampable: 40 · promote: 64 · insert: 132 · still need a hand pin: 0 (see review-rows.txt)
 -- Run: npx wrangler d1 execute globeskimmers-attractions --remote --file=scripts/stamp-art/philippines/d1-philippines-stamps.sql
 
 UPDATE attractions SET founder_scope='regional', updated_at=datetime('now') WHERE id='wikidata:Q3330472'; -- 012 National Museum of Anthropology (row named National Museum of Anthropology)
