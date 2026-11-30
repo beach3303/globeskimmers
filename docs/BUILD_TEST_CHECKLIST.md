@@ -5452,3 +5452,11 @@ scratchpad `bctest/run.mjs`): 39/39 ✅.
   Pinatubo Lahar Canyon, plus promotions). **Activate:** founder re-runs
   `npx wrangler d1 execute globeskimmers-attractions --remote --file=scripts/stamp-art/philippines/d1-philippines-stamps.sql` (idempotent), then push + `npm run ota`.
 - Growth: `docs/plans/next-300.md`, `docs/growth/store-copy-2026-12.md`, `Claude outputs/ph-launch-kit/` (30 images + captions).
+
+### 2026-11-29 late — Stamp art: photo-visit stamps lost their art under the ONLY guard — FIXED, COMMITTED, NOT PUSHED
+- After OTA 1.0.2611300009 Erika's Boracay page printed typographic: her stamp is a photo visit (`visit:boracay:white-beach:2024-04-05`,
+  name "White Beach"), `isRowId` took any `xxx:` id for a database row, and the Philippine index's new ONLY list for `boracay` refused it.
+  Fix (3bad911): the guard applies only to the prefixes the attractions table really has (wikidata, wv, icon, curated, auto, film, secret).
+  Also cd00904: the world row `icon:white-beach` borrows the Boracay art (ONLY_ALSO). Gates: build ✓, boot-check ✓.
+- **Activate:** `npm run ota` (builds from the working tree; the push can follow). Every photo-visit stamp named like a PH or China place
+  had been typographic since the PH/CN indexes landed (11-22 / 11-27); this returns their art too.
