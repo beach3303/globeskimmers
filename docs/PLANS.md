@@ -1761,3 +1761,12 @@ Waiting on the founder: run `d1-philippines-stamps.sql` (64 promotions + 132 new
 Falls replace world-set files. Rows: `d1-philippines-stamps.sql` now covers the whole series (64 ok · 99 promote · 271 insert; 8 hand pins VERIFY).
 ACTIVATED 11-29 night: SQL run (D1: 274 stamp_art rows, 296 stampable), pushed (aa9f68e), OTA 1.0.2611300009 on phones. Ledger: `review-2026-11-27.md` (236–438 section).
 Open: the six undrawn places; ten hand pins to VERIFY (hand-pins.json notes).
+
+### The next 300 — 2026-11-29 (96 → 400 by 2027-01-31)
+Plan: `docs/plans/next-300.md` (first leg of the first-thousand plan). Checkpoints 150 by Dec 14 · 200 by Dec 31 · 300 by Jan 17 · 400 by Jan 31;
+if Dec 14 < 120, change the channel mix on Dec 15. Shipped 11-29 night: **globeskimmers.io/philippines** (434 stamps by region, store links
+count per channel), the **launch kit** (`Claude outputs/ph-launch-kit/`, 30 images + captions and messages), **store copy refresh**
+(`docs/growth/store-copy-2026-12.md`: promo text + Apple featuring nomination today, keywords/descriptions with the next build).
+Founder this week: promo text + featuring nomination; 5 posts/wk from the kit; 10 creator DMs/wk; 2 group posts/wk; the fastest fifty.
+Claude next: creator shortlist of 30 by Dec 2; stamp-of-the-day caption set; Simbang Gabi print card; Product Hunt kit Jan 5.
+China on RedNote waits until January. Sign-up source is "unknown" in-app; the consoles' campaign/referrer reports are the source of truth.
