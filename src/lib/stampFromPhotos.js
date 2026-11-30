@@ -32,7 +32,7 @@ export async function stampFromPhotos({ option, files, at = null, day = null, lo
   const exifs = await Promise.all(files.map((f) => (f.gsExif ? Promise.resolve(f.gsExif) : readPhotoExif(f).catch(() => null))));
   const days = exifs.map((x) => String(x?.taken_at || "").slice(0, 10)).filter(isDay).sort();
   const dateVal = isDay(day) ? day : (days[0] || localISODate());
-  if (dateVal < STAMP_EARLIEST) return { error: "Those photos are from before 2021. Stamps go back to January 1, 2021." };
+  if (dateVal < STAMP_EARLIEST) return { error: "Those photos are from before 2020. Stamps go back to January 1, 2020." };
   if (dateVal > localISODate()) return { error: "That date hasn’t happened yet" };
   const entity_id = `visit:${sl(cityName)}:${sl(venue)}:${dateVal}`;
   const lat = Number.isFinite(at?.lat) ? at.lat : null;

@@ -14672,9 +14672,9 @@ const ppDate = (s) => (/^\d{4}-\d{2}-\d{2}$/.test(String(s || '')) ? String(s) :
 // 2026"), and never later than tomorrow in UTC (a traveler ahead of UTC is already there).
 // Five years back (founder, 2026-10-16: a friend wants to fill his passport; EXIF GPS+date
 // verifies a 2021 photo exactly like last week's). Was 2026-01-01 from 2026-10-14 to 10-16.
-const PP_EARLIEST = '2021-01-01';
+const PP_EARLIEST = '2020-01-01';   // founder 2026-11-30: "a little back-stamping from 2020" (was 2021-01-01)
 const ppDateAllowed = (d) => !!d && d >= PP_EARLIEST && d <= new Date(Date.now() + 86400000).toISOString().slice(0, 10);
-const ppDateRefusal = (d) => jsonResponse({ error: d < PP_EARLIEST ? 'Stamps go back to January 1, 2021' : 'That date hasn’t happened yet', code: 'date_out_of_range' }, 400);
+const ppDateRefusal = (d) => jsonResponse({ error: d < PP_EARLIEST ? 'Stamps go back to January 1, 2020' : 'That date hasn’t happened yet', code: 'date_out_of_range' }, 400);
 // A place's own name when it's written in another alphabet ("東京都" beside "Tokyo";
 // founder, 2026-10-14: "both names in original character and tokyo"). One in Latin
 // letters ("Roma", "Tour Eiffel") adds nothing to the English name, so it isn't kept.

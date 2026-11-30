@@ -217,7 +217,7 @@ function StampCard({ stamp, onChanged, onEnlarge, fromName, homeCity, readOnly }
   );
   const saveDate = async () => {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(dateVal)) { setShowDate(false); return; }
-    if (dateVal < STAMP_EARLIEST) { showToast("Stamps go back to January 1, 2021", "error"); return; }
+    if (dateVal < STAMP_EARLIEST) { showToast("Stamps go back to January 1, 2020", "error"); return; }
     setBusy(true);
     const { error } = await setStampDate(stamp.id, dateVal);
     setBusy(false); setShowDate(false);
@@ -782,7 +782,7 @@ function StampPlaceModal({ onClose, onDone, preset = null, sharedPhotos = null, 
     const sensedOnly = !!sensed && !!coords && coords.lat === sensed.lat && coords.lng === sensed.lng;
     const dropSensed = sensedOnly && !sameCity(cityName, sensed.city);
     if (!cityName) { showToast("Add a city first", "error"); return; }
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(dateVal) || dateVal < STAMP_EARLIEST) { showToast("Stamps go back to January 1, 2021", "error"); return; }
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(dateVal) || dateVal < STAMP_EARLIEST) { showToast("Stamps go back to January 1, 2020", "error"); return; }
     if (dateVal > localISODate()) { showToast("That date hasn’t happened yet", "error"); return; }
     setBusy(true); setBusyMsg(null);
     // No stamp without proof (founder, 2026-10-03): being there now (GPS at the
@@ -817,7 +817,7 @@ function StampPlaceModal({ onClose, onDone, preset = null, sharedPhotos = null, 
     const photoDays = exifs.map((x) => String(x?.taken_at || "").slice(0, 10)).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d));
     if (verified !== "gps" && photoDays.length === sending.length && photoDays.every((d) => d < STAMP_EARLIEST)) {
       setBusy(false);
-      showToast("Those photos are from before 2021. Stamps go back to January 1, 2021.", "error");
+      showToast("Those photos are from before 2020. Stamps go back to January 1, 2020.", "error");
       return;
     }
     setBusyMsg("Placing your stamp…");
@@ -1701,7 +1701,7 @@ function PassportInner({ embedded = false }) {
                 {stamps.length > 0 ? <BookplateStats stats={statsView} style={{ marginTop: 6, color: INK2 }} /> : null}
                 {stamps.length === 0 && (
                   <>
-                    <p style={{ margin: "6px 0 0", fontSize: fs(14), lineHeight: 1.5, color: INK2 }}>Stamps are earned by being there, and your camera roll is the proof. Upload one photo from any trip since 2021, here or abroad. We read where and when it was taken, you confirm the place, and the stamp lands on your first page with that photo pinned under it and that date on it.</p>
+                    <p style={{ margin: "6px 0 0", fontSize: fs(14), lineHeight: 1.5, color: INK2 }}>Stamps are earned by being there, and your camera roll is the proof. Upload one photo from any trip since 2020, here or abroad. We read where and when it was taken, you confirm the place, and the stamp lands on your first page with that photo pinned under it and that date on it.</p>
                     <div className="mt-3 rounded-[18px] p-3" style={{ background: "#FBF6EC", border: "1px solid #EADFC9" }}>
                       <button type="button" onClick={async () => { if (!canPickNative()) { uploadRef.current?.click(); return; } const got = await pickPhotosNative(20); if (got) setSorter({ files: got.files, clips: got.clips, shared: false, n: Date.now() }); }} className="w-full font-semibold" style={{ minHeight: 54, borderRadius: 14, background: STAMP, color: "#fff", border: 0, fontSize: fs(15) }}>Upload photos</button>
                       <p style={{ color: INK3, fontSize: fs(12), lineHeight: 1.4, marginTop: 6, textAlign: "center" }}>One photo or many. Each place becomes a page: the stamp, the day you were there, your photo under it, and a ✓ because the photo proves it.</p>

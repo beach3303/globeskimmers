@@ -65,8 +65,8 @@ export async function listPassport() {
   return { stamps: data?.stamps || [], stats: data?.stats || {}, booklet: data?.booklet || null, collectibles: data?.collectibles || [], error };
 }
 
-// The earliest day a stamp can carry (the 5-year date picker, 2026-10-16).
-export const STAMP_EARLIEST = "2021-01-01";
+// The earliest day a stamp can carry (the date picker, 2026-10-16; back to 2020 on 2026-11-30). Mirrors PP_EARLIEST in the worker.
+export const STAMP_EARLIEST = "2020-01-01";
 
 // Up to three answers to "where was this photo taken?" (founder, 2026-10-14: "the app senses
 // which city and state the photo was taken from … give three options"): the famous places
