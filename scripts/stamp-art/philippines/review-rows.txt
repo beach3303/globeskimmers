@@ -1,4 +1,4 @@
-# review of the database side · 2026-11-29 · ok 40 · promote 64 · insert 132 · hand pin 0
+# review of the database side · 2026-11-29 · ok 64 · promote 99 · insert 271 · hand pin 0
 
 000  insert   People Power Monument · Quezon City  →  icon:Q2913846 (People Power Monument)  ·  hand pin (wikidata) · People Power Monument  ·  6 km from Quezon City
 001  ok       Intramuros · Manila  →  icon:Q772211 (Intramuros)  ·  list match  ·  1 km from Manila
@@ -236,3 +236,201 @@
 233  insert   Helicopter Island · El Nido  →  icon:Q31567265 (Helicopter Island)  ·  world SQL  ·  — from El Nido
 234  insert   Secret Beach · El Nido  →  icon:Q31515417 (Secret Beach)  ·  world SQL  ·  — from El Nido
 235  insert   Banana Island · Coron  →  icon:banana-island (Banana Island)  ·  osm place/islet · Dicalubuan Island  ·  25 km from Coron
+237  insert   Skeleton Wreck · Coron  →  icon:skeleton-wreck (Skeleton Wreck)  ·  world SQL  ·  — from Coron
+238  insert   Culion · Culion  →  icon:Q111427 (Culion)  ·  world SQL  ·  — from Culion
+239  insert   Cuyo Island · Cuyo  →  icon:Q2397545 (Cuyo Island)  ·  world SQL  ·  — from Cuyo
+240  insert   Cresta de Gallo · San Fernando  →  icon:Q31555652 (Cresta de Gallo)  ·  wikidata · Cresta de Gallo Island  ·  17 km from San Fernando
+242  ok       Miagao Church · Miagao  →  wikidata:Q2660525 (Miagao Church)  ·  list match  ·  0 km from Miagao
+243  insert   The Ruins · Talisay  →  icon:Q30607617 (The Ruins)  ·  wikidata · The Ruins  ·  4 km from Talisay
+244  ok       Puka Shell Beach · Boracay  →  icon:puka-shell-beach (Puka Shell Beach)  ·  list match  ·  3 km from Boracay
+246  promote  Molo Church · Iloilo City  →  wikidata:Q56599216 (Molo Church)  ·  list match  ·  1 km from Iloilo City
+247  promote  Jaro Cathedral · Iloilo City  →  wikidata:Q6160440 (Jaro Metropolitan Cathedral)  ·  wikidata · Jaro Cathedral → existing row wikidata:Q6160440  ·  2 km from Iloilo City
+248  insert   Garin Farm · San Joaquin  →  icon:garin-farm (Garin Farm)  ·  world SQL  ·  — from San Joaquin
+249  insert   Islas de Gigantes · Carles  →  icon:Q16892764 (Islas de Gigantes)  ·  world SQL  ·  — from Carles
+250  insert   Silay Heritage Houses · Silay  →  icon:Q106947892 (Silay Heritage Houses)  ·  world SQL  ·  — from Silay
+251  insert   Mambukal Resort · Murcia  →  icon:mambukal-resort (Mambukal Resort)  ·  world SQL  ·  — from Murcia
+252  insert   Lakawon Island · Cadiz  →  icon:Q1800838 (Lakawon Island)  ·  world SQL  ·  — from Cadiz
+253  ok       Mount Luho · Boracay  →  icon:mount-luho-viewpoint (Mount Luho Viewpoint)  ·  list match  ·  2 km from Boracay
+254  insert   Ariel's Point · Buruanga  →  icon:ariels-point (Ariel's Point)  ·  world SQL  ·  — from Buruanga
+255  insert   Iloilo Esplanade · Iloilo City  →  icon:Q6000953 (Iloilo Esplanade)  ·  world SQL  ·  — from Iloilo City
+256  insert   Calle Real · Iloilo City  →  icon:Q23048136 (Calle Real)  ·  world SQL  ·  — from Iloilo City
+257  insert   Guisi Lighthouse · Nueva Valencia  →  icon:Q42309560 (Guisi Lighthouse)  ·  world SQL  ·  — from Nueva Valencia
+258  insert   Alubihod Beach · Nueva Valencia  →  icon:alubihod-beach (Alubihod Beach)  ·  world SQL  ·  — from Nueva Valencia
+259  insert   Tibiao Kawa Bath · Tibiao  →  icon:tibiao-kawa-bath (Tibiao Kawa Bath)  ·  hand pin (forced, verify) · Tibiao Kawa Bath  ·  6 km from Tibiao
+260  insert   Mararison Island · Culasi  →  icon:Q1798301 (Mararison Island)  ·  world SQL  ·  — from Culasi
+261  insert   Campuestohan Highland Resort · Talisay  →  icon:campuestohan-highland-resort (Campuestohan Highland Resort)  ·  osm leisure/water_park · Campuestohan Highland Resort  ·  21 km from Talisay
+262  promote  San Sebastian Cathedral Bacolod · Bacolod  →  wikidata:Q15274948 (San Sebastian Cathedral)  ·  wikidata · San Sebastian Cathedral → existing row wikidata:Q15274948  ·  1 km from Bacolod
+263  insert   Sugar Beach · Sipalay  →  icon:sugar-beach (Sugar Beach)  ·  world SQL  ·  — from Sipalay
+264  insert   Mount Kanlaon · Canlaon / La Carlota  →  icon:Q1723814 (Mount Kanlaon)  ·  world SQL  ·  — from Canlaon
+265  insert   Diniwid Beach · Boracay  →  icon:diniwid-beach (Diniwid Beach)  ·  world SQL  ·  — from Boracay
+266  promote  Bulabog Beach · Boracay  →  wv:boracay-bulabog-beach (Bulabog Beach)  ·  list match  ·  1 km from Boracay
+267  insert   Bakhawan Eco-Park · Kalibo  →  icon:Q16766044 (Bakhawan Eco-Park)  ·  world SQL  ·  — from Kalibo
+268  ok       Trappist Monastery · Jordan  →  wikidata:Q276223 (Trappist Monastery)  ·  list match  ·  6 km from Jordan
+269  promote  Roxas City Baybay Beach · Roxas City  →  wv:roxas-city-baybay-beach (Baybay Beach)  ·  list match  ·  2 km from Roxas City
+270  insert   Danjugan Island · Cauayan  →  icon:Q1164200 (Danjugan Island)  ·  wikidata · Danjugan Island  ·  29 km from Cauayan
+271  insert   Crystal Cove Island · Boracay  →  icon:crystal-cove-island (Crystal Cove Island)  ·  hand pin (forced, verify) · Crystal Cove Island  ·  4 km from Boracay
+272  insert   Balay Negrense · Silay  →  icon:Q4850159 (Balay Negrense)  ·  world SQL  ·  — from Silay
+273  ok       Magellan's Cross · Cebu City  →  icon:Q107462441 (Magellan's Cross)  ·  list match  ·  1 km from Cebu City
+274  ok       Basilica del Santo Niño · Cebu City  →  icon:basilica-del-santo-nino (Basilica del Santo Nino)  ·  list match  ·  1 km from Cebu City
+275  ok       Kawasan Falls · Badian  →  icon:Q113639810 (Kawasan Falls)  ·  list match  ·  8 km from Badian
+276  insert   Oslob Whale Sharks · Oslob  →  icon:oslob-whale-sharks (Oslob Whale Sharks)  ·  hand pin (forced, verify) · Oslob Whale Sharks  ·  0 km from Oslob
+277  promote  Moalboal Sardine Run · Moalboal  →  wv:moalboal-sardine-run (Sardine Run)  ·  list match  ·  2 km from Moalboal
+278  insert   Bantayan Island · Bantayan  →  icon:Q806973 (Bantayan Island)  ·  world SQL  ·  — from Bantayan
+279  insert   Malapascua Island · Daanbantayan  →  icon:Q1674142 (Malapascua Island)  ·  world SQL  ·  — from Daanbantayan
+280  ok       Fort San Pedro · Cebu City  →  wikidata:Q1472845 (Fort San Pedro)  ·  list match  ·  1 km from Cebu City
+281  promote  Cebu Taoist Temple · Cebu City  →  auto:philippines-cebu-city-cebu-taoist-temple (Cebu Taoist Temple)  ·  list match  ·  4 km from Cebu City
+282  promote  Temple of Leah · Cebu City  →  auto:philippines-cebu-city-temple-of-leah (Temple of Leah)  ·  list match  ·  8 km from Cebu City
+283  promote  Tops Lookout · Cebu City  →  wv:cebu-city-tops-lookout (Tops Lookout)  ·  list match  ·  9 km from Cebu City
+284  promote  Sirao Flower Garden · Cebu City  →  auto:philippines-cebu-city-sirao-garden (Sirao Garden)  ·  list match  ·  12 km from Cebu City
+285  insert   Simala Shrine · Sibonga  →  icon:Q108872429 (Simala Shrine)  ·  world SQL  ·  — from Sibonga
+286  promote  Mactan Shrine · Lapu-Lapu City  →  auto:philippines-cebu-city-mactan-shrine (Mactan Shrine)  ·  list match  ·  27 km from Cebu
+287  insert   Cebu Safari and Adventure Park · Carmen  →  icon:Q85751068 (Cebu Safari and Adventure Park)  ·  world SQL  ·  — from Carmen
+288  insert   Osmeña Peak · Dalaguete  →  icon:Q2034393 (Osmeña Peak)  ·  world SQL  ·  — from Dalaguete
+289  ok       Tumalog Falls · Oslob  →  wikidata:Q316230 (Tumalog falls)  ·  list match  ·  3 km from Oslob
+290  ok       Pescador Island · Moalboal  →  wikidata:Q2223260 (Pescador Island)  ·  list match  ·  3 km from Moalboal
+291  insert   Sumilon Island · Oslob  →  icon:Q2365217 (Sumilon Island)  ·  world SQL  ·  — from Oslob
+292  insert   Virgin Island Bantayan · Santa Fe  →  icon:Q7515087 (Virgin Island Bantayan)  ·  hand pin (wikidata) · Silion  ·  7 km from Santa Fe
+293  insert   Camotes Islands · Camotes  →  icon:Q1029712 (Camotes Islands)  ·  world SQL  ·  — from Camotes
+294  ok       Cebu Metropolitan Cathedral · Cebu City  →  wikidata:Q2692999 (Cebu Metropolitan Cathedral)  ·  list match  ·  1 km from Cebu City
+295  promote  Yap-Sandiego Ancestral House · Cebu City  →  wv:cebu-city-yap-sandiego-ancestral-house (Yap-Sandiego Ancestral House)  ·  list match  ·  0 km from Cebu City
+296  insert   10,000 Roses Café · Cordova  →  icon:10-000-roses-cafe (10,000 Roses Café)  ·  hand pin (forced, verify) · 10,000 Roses Café  ·  1 km from Cordova
+297  promote  Lambug Beach · Badian  →  wv:moalboal-lambug-beach (Lambug Beach)  ·  list match  ·  4 km from Badian
+298  insert   Boljoon Church · Boljoon  →  icon:Q18750187 (Boljoon Church)  ·  world SQL  ·  — from Boljoon
+299  insert   Colon Street · Cebu City  →  icon:Q3545735 (Colon Street)  ·  world SQL  ·  — from Cebu City
+300  promote  Casa Gorordo Museum · Cebu City  →  auto:philippines-cebu-city-casa-gorordo-museum (Casa Gorordo Museum)  ·  list match  ·  0 km from Cebu City
+301  promote  Heritage of Cebu Monument · Cebu City  →  auto:philippines-cebu-city-heritage-of-cebu-monument (Heritage of Cebu Monument)  ·  list match  ·  0 km from Cebu City
+302  insert   Aguinid Falls · Samboan  →  icon:aguinid-falls (Aguinid Falls)  ·  world SQL  ·  — from Samboan
+303  insert   Inambakan Falls · Ginatilan  →  icon:inambakan-falls (Inambakan Falls)  ·  world SQL  ·  — from Ginatilan
+304  insert   Mantayupan Falls · Barili  →  icon:Q38208 (Mantayupan Falls)  ·  world SQL  ·  — from Barili
+305  promote  Cebu Ocean Park · Cebu City  →  auto:philippines-cebu-city-cebu-ocean-park (Cebu Ocean Park)  ·  list match  ·  3 km from Cebu City
+306  insert   Olango Island Wildlife Sanctuary · Lapu-Lapu City  →  icon:olango-island-wildlife-sanctuary (Olango Island Wildlife Sanctuary)  ·  world SQL  ·  — from Cebu
+307  insert   Monad Shoal · Malapascua  →  icon:monad-shoal (Monad Shoal)  ·  world SQL  ·  — from Malapascua
+308  insert   Alegria Canyoneering · Alegria  →  icon:alegria-canyoneering (Alegria Canyoneering)  ·  hand pin (forced, verify) · Alegria Canyoneering  ·  5 km from Alegria
+309  ok       Chocolate Hills · Carmen  →  icon:Q977422 (Chocolate Hills)  ·  list match  ·  11 km from Carmen
+310  ok       Philippine Tarsier Sanctuary · Corella  →  icon:philippine-tarsier-sanctuary (Philippine Tarsier Sanctuary)  ·  list match  ·  1 km from Corella
+311  ok       Alona Beach · Panglao  →  icon:alona-beach (Alona Beach)  ·  list match  ·  4 km from Panglao
+312  promote  Cambugahay Falls · Lazi  →  wv:siquijor-cambugahay-falls (Cambugahay Falls)  ·  list match  ·  2 km from Lazi
+313  insert   Apo Island · Dauin  →  icon:Q618753 (Apo Island)  ·  world SQL  ·  — from Dauin
+314  ok       Loboc River Cruise · Loboc  →  wv:loboc-loboc-river-cruise (Loboc River Cruise)  ·  list match  ·  0 km from Loboc
+315  insert   Blood Compact Shrine · Tagbilaran  →  icon:blood-compact-shrine (Blood Compact Shrine)  ·  hand pin (forced, verify) · Blood Compact Shrine  ·  3 km from Tagbilaran
+316  insert   Baclayon Church · Baclayon  →  icon:Q18216785 (Baclayon Church)  ·  world SQL  ·  — from Baclayon
+317  insert   Bilar Man-Made Forest · Bilar  →  icon:bilar-man-made-forest (Bilar Man-Made Forest)  ·  hand pin (forced, verify) · Bilar Man-Made Forest  ·  4 km from Bilar
+318  promote  Hinagdanan Cave · Dauis  →  wv:panglao-island-hinagdanan-cave (Hinagdanan cave)  ·  list match  ·  7 km from Dauis
+319  insert   Balicasag Island · Panglao  →  icon:Q31480260 (Balicasag Island)  ·  world SQL  ·  — from Panglao
+320  insert   Virgin Island Panglao · Panglao  →  icon:virgin-island-panglao (Virgin Island Panglao)  ·  world SQL  ·  — from Panglao
+321  insert   Anda Beach · Anda  →  icon:anda-beach (Anda Beach)  ·  osm natural/beach · Quinale Beach  ·  0 km from Anda
+322  promote  Salagdoong Beach · Maria  →  wv:siquijor-salagdoong-beach (Salagdoong Beach)  ·  list match  ·  4 km from Maria
+323  promote  Lazi Church and Convent · Lazi  →  wikidata:Q18750324 (San Isidro Labrador Convent)  ·  hand pin (wikidata) · Lazi Church → existing row wikidata:Q18750324  ·  0 km from Lazi
+324  insert   Old Enchanted Balete Tree · Lazi  →  icon:old-enchanted-balete-tree (Old Enchanted Balete Tree)  ·  world SQL  ·  — from Lazi
+325  insert   Rizal Boulevard Dumaguete · Dumaguete  →  icon:Q139736019 (Rizal Boulevard Dumaguete)  ·  world SQL  ·  — from Dumaguete
+326  insert   Manjuyod Sandbar · Manjuyod  →  icon:manjuyod-sandbar (Manjuyod Sandbar)  ·  world SQL  ·  — from Manjuyod
+327  insert   Can-umantad Falls · Candijay  →  icon:can-umantad-falls (Can-umantad Falls)  ·  world SQL  ·  — from Candijay
+328  insert   Bohol Bee Farm · Dauis  →  icon:bohol-bee-farm (Bohol Bee Farm)  ·  osm tourism/hotel · Bohol Bee Farm Resort  ·  7 km from Dauis
+329  insert   Paliton Beach · San Juan  →  icon:paliton-beach (Paliton Beach)  ·  osm natural/beach · Paliton Beach  ·  4 km from San Juan
+330  insert   Casaroro Falls · Valencia  →  icon:casaroro-falls (Casaroro Falls)  ·  world SQL  ·  — from Valencia
+331  insert   Twin Lakes Balinsasayao · Sibulan  →  icon:Q804980 (Twin Lakes Balinsasayao)  ·  world SQL  ·  — from Sibulan
+332  insert   Silliman University · Dumaguete  →  icon:Q1583940 (Silliman University)  ·  world SQL  ·  — from Dumaguete
+333  insert   Dumaluan Beach · Panglao  →  icon:dumaluan-beach (Dumaluan Beach)  ·  world SQL  ·  — from Panglao
+334  insert   Cabagnow Cave Pool · Anda  →  icon:cabagnow-cave-pool (Cabagnow Cave Pool)  ·  world SQL  ·  — from Anda
+335  insert   Danao Adventure Park · Danao  →  icon:danao-adventure-park (Danao Adventure Park)  ·  world SQL  ·  — from Danao
+336  promote  Loboc Church · Loboc  →  wv:loboc-loboc-church-of-san-pedro (Loboc Church Of San Pedro)  ·  list match  ·  0 km from Loboc
+337  insert   Pamilacan Island · Baclayon  →  icon:Q31827829 (Pamilacan Island)  ·  world SQL  ·  — from Baclayon
+338  insert   Pulangbato Falls · Valencia  →  icon:pulangbato-falls (Pulangbato Falls)  ·  world SQL  ·  — from Valencia
+339  promote  Sagbayan Peak · Sagbayan  →  wv:carmen-bohol-sagbayan-peak-park (Sagbayan Peak Park)  ·  list match  ·  3 km from Sagbayan
+340  insert   Dauin Marine Sanctuary · Dauin  →  icon:dauin-marine-sanctuary (Dauin Marine Sanctuary)  ·  world SQL  ·  — from Dauin
+341  insert   Bais Dolphin Watching · Bais  →  icon:bais-dolphin-watching (Bais Dolphin Watching)  ·  hand pin (forced, verify) · Bais Dolphin Watching  ·  2 km from Bais
+342  ok       San Juanico Bridge · Tacloban / Santa Rita  →  icon:Q2037013 (San Juanico Bridge)  ·  list match  ·  8 km from Tacloban
+343  insert   Kalanggaman Island · Palompon  →  icon:Q1026254 (Kalanggaman Island)  ·  world SQL  ·  — from Palompon
+344  insert   MacArthur Landing Memorial · Palo  →  icon:Q18157528 (MacArthur Landing Memorial)  ·  world SQL  ·  — from Palo
+345  insert   Sambawan Island · Maripipi  →  icon:Q2216944 (Sambawan Island)  ·  world SQL  ·  — from Maripipi
+346  insert   Sohoton Natural Bridge · Basey  →  icon:Q770357 (Sohoton Natural Bridge)  ·  world SQL  ·  — from Basey
+347  insert   Biri Rock Formations · Biri  →  icon:Q125208167 (Biri Rock Formations)  ·  world SQL  ·  — from Biri
+348  insert   Limasawa Island · Limasawa  →  icon:Q31826201 (Limasawa Island)  ·  world SQL  ·  — from Limasawa
+349  promote  Lake Danao Leyte · Ormoc  →  wikidata:Q1159268 (Lake Danao)  ·  list match  ·  12 km from Ormoc
+350  insert   Cuatro Islas · Inopacan  →  icon:Q31556606 (Cuatro Islas)  ·  world SQL  ·  — from Inopacan
+351  insert   Marabut Rock Formations · Marabut  →  icon:marabut-rock-formations (Marabut Rock Formations)  ·  hand pin (forced, verify) · Marabut Rock Formations  ·  2 km from Marabut
+352  insert   Calicoan Island · Guiuan  →  icon:Q2351290 (Calicoan Island)  ·  world SQL  ·  — from Guiuan
+353  promote  Santo Niño Shrine and Heritage Museum · Tacloban  →  wikidata:Q115804526 (Santo Niño Shrine and Heritage Museum)  ·  list match  ·  1 km from Tacloban
+354  insert   Calbiga Caves · Calbiga  →  icon:Q55616558 (Calbiga Caves)  ·  world SQL  ·  — from Calbiga
+355  insert   Sogod Bay · Pintuyan  →  icon:Q15278374 (Sogod Bay)  ·  world SQL  ·  — from Pintuyan
+356  insert   Canigao Island · Matalom  →  icon:Q2918140 (Canigao Island)  ·  world SQL  ·  — from Matalom
+357  insert   Homonhon Island · Guiuan  →  icon:Q1626237 (Homonhon Island)  ·  world SQL  ·  — from Guiuan
+358  insert   Balangiga Bells · Balangiga  →  icon:Q4850035 (Balangiga Bells)  ·  world SQL  ·  — from Balangiga
+359  insert   White Island Camiguin · Mambajao  →  icon:white-island-camiguin (White Island Camiguin)  ·  osm place/islet · White Island  ·  8 km from Mambajao  ·  REJECTED wikidata:Q344891 (White Island, San Jose (Mindoro)) is 528 km from Mambajao
+360  promote  Sunken Cemetery · Catarman  →  wikidata:Q125208083 (Sunken Cemetery)  ·  list match  ·  10 km from Catarman
+361  insert   Katibawasan Falls · Mambajao  →  icon:Q31808860 (Katibawasan Falls)  ·  world SQL  ·  — from Mambajao
+362  insert   Mantigue Island · Mahinog  →  icon:Q6752110 (Mantigue Island)  ·  world SQL  ·  — from Mahinog
+363  insert   Cagayan de Oro Whitewater Rafting · Cagayan de Oro  →  icon:cagayan-de-oro-whitewater-rafting (Cagayan de Oro Whitewater Rafting)  ·  hand pin (forced, verify) · Cagayan de Oro Whitewater Rafting  ·  17 km from Cagayan de Oro
+364  promote  Divine Mercy Shrine · El Salvador  →  wikidata:Q16775103 (Divine Mercy Shrine)  ·  list match  ·  1 km from El Salvador
+365  insert   Dahilayan Adventure Park · Manolo Fortich  →  icon:dahilayan-adventure-park (Dahilayan Adventure Park)  ·  world SQL  ·  — from Manolo Fortich
+366  ok       Maria Cristina Falls · Iligan  →  wikidata:Q38221 (Maria Cristina Falls)  ·  list match  ·  7 km from Iligan
+367  insert   Tinago Falls · Iligan  →  icon:Q37565 (Tinago Falls)  ·  world SQL  ·  — from Iligan
+368  insert   Ardent Hot Springs · Mambajao  →  icon:ardent-hot-springs (Ardent Hot Springs)  ·  world SQL  ·  — from Mambajao
+369  insert   Old Guiob Church Ruins · Catarman  →  icon:old-guiob-church-ruins (Old Guiob Church Ruins)  ·  hand pin (forced, verify) · Old Guiob Church Ruins  ·  5 km from Catarman
+370  insert   Monastery of the Transfiguration · Malaybalay  →  icon:Q124255534 (Monastery of the Transfiguration)  ·  world SQL  ·  — from Malaybalay
+371  ok       Lake Lanao · Marawi  →  wikidata:Q1384940 (Lake Lanao)  ·  list match  ·  5 km from Marawi
+372  insert   Walkway to the Old Volcano · Catarman  →  icon:walkway-to-the-old-volcano (Walkway to the Old Volcano)  ·  hand pin (forced, verify) · Walkway to the Old Volcano  ·  9 km from Catarman
+373  insert   Del Monte Pineapple Plantation · Manolo Fortich  →  icon:del-monte-pineapple-plantation (Del Monte Pineapple Plantation)  ·  hand pin (forced, verify) · Del Monte Pineapple Plantation  ·  7 km from Manolo Fortich
+374  insert   Mount Kitanglad · Malaybalay  →  icon:Q1586619 (Mount Kitanglad)  ·  world SQL  ·  — from Malaybalay
+375  insert   Mount Hibok-Hibok · Mambajao  →  icon:Q1319819 (Mount Hibok-Hibok)  ·  world SQL  ·  — from Mambajao
+376  insert   Mapawa Nature Park · Cagayan de Oro  →  icon:Q31817880 (Mapawa Nature Park)  ·  world SQL  ·  — from Cagayan de Oro
+377  insert   Seven Seas Waterpark · Opol  →  icon:seven-seas-waterpark (Seven Seas Waterpark)  ·  world SQL  ·  — from Opol
+378  ok       Lake Apo · Valencia  →  wikidata:Q6474804 (Lake Apo)  ·  list match  ·  10 km from Valencia
+379  insert   Marawi Grand Mosque · Marawi  →  icon:Q97495352 (Marawi Grand Mosque)  ·  world SQL  ·  — from Marawi
+380  ok       Cloud 9 · General Luna  →  icon:Q155784 (Cloud 9)  ·  list match  ·  0 km from General Luna
+381  insert   Sugba Lagoon · Del Carmen  →  icon:sugba-lagoon (Sugba Lagoon)  ·  world SQL  ·  — from Del Carmen
+382  insert   Magpupungko Rock Pools · Pilar  →  icon:magpupungko-rock-pools (Magpupungko Rock Pools)  ·  hand pin (forced, verify) · Magpupungko Rock Pools  ·  3 km from Pilar
+383  promote  Enchanted River · Hinatuan  →  wikidata:Q15224141 (Enchanted River Hianatuan)  ·  list match  ·  11 km from Hinatuan
+384  ok       Tinuy-an Falls · Bislig  →  wikidata:Q37647 (Tinuy-an Falls)  ·  list match  ·  10 km from Bislig
+385  insert   Naked Island · General Luna  →  icon:naked-island (Naked Island)  ·  world SQL  ·  — from General Luna
+386  insert   Daku Island · General Luna  →  icon:Q16555043 (Daku Island)  ·  world SQL  ·  — from General Luna
+387  insert   Guyam Island · General Luna  →  icon:Q18347720 (Guyam Island)  ·  world SQL  ·  — from General Luna
+388  ok       Sohoton Cove · Socorro  →  wikidata:Q729785 (Sohoton Cove)  ·  list match  ·  6 km from Socorro
+389  insert   Britania Islands · San Agustin  →  icon:Q16580126 (Britania Islands)  ·  world SQL  ·  — from San Agustin
+390  insert   Maasin River · San Benito  →  icon:Q35429134 (Maasin River)  ·  world SQL  ·  — from San Benito
+391  insert   Coconut Road · Dapa  →  icon:coconut-road (Coconut Road)  ·  world SQL  ·  — from Dapa
+392  insert   Pacifico Beach · San Isidro  →  icon:pacifico-beach (Pacifico Beach)  ·  world SQL  ·  — from San Isidro
+393  insert   Agusan Marsh · Bunawan  →  icon:Q398765 (Agusan Marsh)  ·  world SQL  ·  — from Bunawan
+394  insert   Tayangban Cave Pool · Pilar  →  icon:tayangban-cave-pool (Tayangban Cave Pool)  ·  osm tourism/attraction · Tayangban Cave Pool  ·  4 km from Pilar
+395  insert   Mabua Pebble Beach · Surigao City  →  icon:mabua-pebble-beach (Mabua Pebble Beach)  ·  hand pin (forced, verify) · Mabua Pebble Beach  ·  6 km from Surigao City
+398  insert   Taktak Falls · Santa Monica  →  icon:taktak-falls (Taktak Falls)  ·  hand pin (forced, verify) · Taktak Falls  ·  4 km from Santa Monica
+399  insert   Tojoman Lagoon · Socorro  →  icon:tojoman-lagoon (Tojoman Lagoon)  ·  world SQL  ·  — from Socorro
+400  promote  Balangay Shrine · Butuan  →  wv:butuan-balangay-shrine-museum (Balangay Shrine Museum)  ·  list match  ·  0 km from Butuan
+401  promote  Philippine Eagle Center · Davao City  →  wv:davao-philippine-eagle-center (Philippine Eagle Center)  ·  list match  ·  23 km from Davao City
+402  ok       Mount Apo · Davao del Sur / Cotabato  →  wikidata:Q455963 (Mount Apo)  ·  list match  ·  34 km from Davao del Sur
+403  promote  Eden Nature Park · Davao City  →  wv:davao-eden-nature-park (Eden Nature Park)  ·  list match  ·  21 km from Davao City
+404  insert   Samal Island · Island Garden City of Samal  →  icon:Q31829960 (Samal Island)  ·  world SQL  ·  — from Island Garden City of Samal
+405  insert   Aliwagwag Falls · Cateel  →  icon:Q122958659 (Aliwagwag Falls)  ·  world SQL  ·  — from Cateel
+406  insert   Mount Hamiguitan · San Isidro  →  icon:Q1573427 (Mount Hamiguitan)  ·  world SQL  ·  — from San Isidro
+407  insert   Dahican Beach · Mati  →  icon:dahican-beach (Dahican Beach)  ·  world SQL  ·  — from Mati
+408  insert   Hagimit Falls · Samal  →  icon:hagimit-falls (Hagimit Falls)  ·  osm waterway/waterfall · Hagimit Falls  ·  2 km from Samal
+409  insert   Monfort Bat Sanctuary · Samal  →  icon:Q6899368 (Monfort Bat Sanctuary)  ·  wikidata · Monfort Bat Sanctuary  ·  10 km from Samal
+410  insert   People's Park Davao · Davao City  →  icon:Q16966803 (People's Park Davao)  ·  world SQL  ·  — from Davao City
+411  insert   Roxas Night Market · Davao City  →  icon:roxas-night-market (Roxas Night Market)  ·  world SQL  ·  — from Davao City
+412  promote  Jack's Ridge · Davao City  →  wv:davao-jack-s-ridge (Jack's Ridge)  ·  list match  ·  1 km from Davao City
+413  promote  San Pedro Cathedral Davao · Davao City  →  wikidata:Q133235030 (San Pedro Cathedral)  ·  list match  ·  2 km from Davao City
+414  insert   Sleeping Dinosaur · Mati  →  icon:sleeping-dinosaur (Sleeping Dinosaur)  ·  world SQL  ·  — from Mati
+415  promote  Davao Crocodile Park · Davao City  →  wv:davao-crocodile-park (Crocodile Park)  ·  list match  ·  4 km from Davao City
+416  insert   Malagos Garden Resort · Davao City  →  icon:Q110300597 (Malagos Garden Resort)  ·  world SQL  ·  — from Davao City
+417  insert   Pearl Farm Beach Resort · Samal  →  icon:pearl-farm-beach-resort (Pearl Farm Beach Resort)  ·  osm tourism/hotel · Pearl Farm Beach Resort  ·  8 km from Samal
+418  insert   Talicud Island · Samal  →  icon:Q10690226 (Talicud Island)  ·  wikidata · Talicud  ·  16 km from Samal
+419  insert   Lake Venado · Mount Apo  →  icon:Q6478244 (Lake Venado)  ·  world SQL  ·  — from Davao del Sur
+420  insert   Lake Sebu · Lake Sebu  →  icon:Q173898 (Lake Sebu)  ·  world SQL  ·  — from Lake Sebu
+421  insert   Great Santa Cruz Island Pink Beach · Zamboanga City  →  icon:Q5599924 (Great Santa Cruz Island Pink Beach)  ·  hand pin (wikidata) · Great Santa Cruz Island  ·  4 km from Zamboanga City
+422  insert   Seven Falls Zipline · Lake Sebu  →  icon:seven-falls-zipline (Seven Falls Zipline)  ·  hand pin (forced, verify) · Seven Falls Zipline  ·  3 km from Lake Sebu
+423  insert   Asik-Asik Falls · Alamada  →  icon:Q122958743 (Asik-Asik Falls)  ·  world SQL  ·  — from Alamada
+424  insert   Grand Mosque of Cotabato · Cotabato City  →  icon:Q2364761 (Grand Mosque of Cotabato)  ·  world SQL  ·  — from Cotabato City
+425  promote  Fort Pilar · Zamboanga City  →  wv:zamboanga-city-fort-pilar-national-museum (Fort Pilar National Museum)  ·  list match  ·  1 km from Zamboanga City
+426  insert   Rizal Shrine Dapitan · Dapitan  →  icon:Q28877396 (Rizal Shrine Dapitan)  ·  world SQL  ·  — from Dapitan
+427  insert   Bud Bongao · Bongao  →  icon:Q42120391 (Bud Bongao)  ·  world SQL  ·  — from Bongao
+428  insert   Sheik Karimol Makhdum Mosque · Simunul  →  icon:Q7492873 (Sheik Karimol Makhdum Mosque)  ·  world SQL  ·  — from Simunul
+429  insert   Lake Holon · T'boli  →  icon:Q123698890 (Lake Holon)  ·  world SQL  ·  — from T'boli
+430  insert   Gumasa Beach · Glan  →  icon:gumasa-beach (Gumasa Beach)  ·  world SQL  ·  — from Glan
+431  ok       Mount Matutum · Tupi  →  wikidata:Q1910848 (Mount Matutum)  ·  list match  ·  14 km from Tupi
+432  insert   Merloquet Falls · Zamboanga City  →  icon:merloquet-falls (Merloquet Falls)  ·  world SQL  ·  — from Zamboanga City
+433  insert   Paseo del Mar · Zamboanga City  →  icon:paseo-del-mar (Paseo del Mar)  ·  world SQL  ·  — from Zamboanga City
+434  insert   Dakak Beach · Dapitan  →  icon:dakak-beach (Dakak Beach)  ·  world SQL  ·  — from Dapitan
+435  insert   Panampangan Island · Sapa-Sapa  →  icon:Q31827927 (Panampangan Island)  ·  world SQL  ·  — from Sapa-Sapa
+436  insert   Yakan Weaving Village · Zamboanga City  →  icon:yakan-weaving-village (Yakan Weaving Village)  ·  hand pin (forced, verify) · Yakan Weaving Village  ·  6 km from Zamboanga City
+437  promote  Pasonanca Park · Zamboanga City  →  wikidata:Q7142289 (Pasonanca Park)  ·  list match  ·  5 km from Zamboanga City
+438  insert   Once Islas · Zamboanga City  →  icon:Q125758885 (Once Islas)  ·  world SQL  ·  — from Zamboanga City

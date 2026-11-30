@@ -140,5 +140,146 @@
     "force": true,
     "radius": 3000,
     "note": "OSM Batad, Banaue, Ifugao, Cordillera Administrative R — the amphitheatre terraces around Batad village; Wikidata only knows the Banaue row"
+  },
+  "Tibiao Kawa Bath": {
+    "lat": 11.319,
+    "lng": 122.084,
+    "force": true,
+    "radius": 2500,
+    "note": "Tuno, Tibiao (OSM village + the Bugtong Bato Falls trail) — the kawa baths line the trailhead"
+  },
+  "Crystal Cove Island": {
+    "lat": 11.951,
+    "lng": 121.962,
+    "force": true,
+    "radius": 1500,
+    "note": "Laurel Island, east of Boracay's Tambisaan side — no map hit, from memory, VERIFY"
+  },
+  "Oslob Whale Sharks": {
+    "lat": 9.4616,
+    "lng": 123.378,
+    "force": true,
+    "radius": 2000,
+    "note": "Tan-awan, Oslob (OSM village), the whale-shark briefing beach"
+  },
+  "Virgin Island Bantayan": {
+    "qid": "Q7515087",
+    "radius": 4000,
+    "note": "Silion Island (Wikidata); the point sits a few km from the islet itself — wide circle, VERIFY"
+  },
+  "10,000 Roses Café": {
+    "lat": 10.255,
+    "lng": 123.956,
+    "force": true,
+    "radius": 1200,
+    "note": "Day-as, Cordova — the seaside tip of the barangay (OSM gives only the barangay point), VERIFY"
+  },
+  "Alegria Canyoneering": {
+    "lat": 9.7553,
+    "lng": 123.3724,
+    "force": true,
+    "radius": 4000,
+    "note": "OSM Kanlaob River, Alegria Diversion Road — the canyoneering jump-off; the route runs downstream to Kawasan"
+  },
+  "Blood Compact Shrine": {
+    "lat": 9.6218,
+    "lng": 123.8785,
+    "force": true,
+    "radius": 700,
+    "note": "Bool, Tagbilaran, on the coastal road to Baclayon — from memory, VERIFY"
+  },
+  "Bilar Man-Made Forest": {
+    "lat": 9.695,
+    "lng": 124.068,
+    "force": true,
+    "radius": 2500,
+    "note": "the mahogany stretch of the Loay Interior Road between Loboc and Bilar — from memory, VERIFY"
+  },
+  "Lazi Church and Convent": {
+    "qid": "Q18750324",
+    "radius": 400,
+    "note": "Lazi Church (Wikidata)"
+  },
+  "Bais Dolphin Watching": {
+    "lat": 9.5815,
+    "lng": 123.1379,
+    "force": true,
+    "radius": 10000,
+    "note": "Capiñahan Wharf, Bais (OSM pier) — the boats go out into Tañon Strait from here"
+  },
+  "Marabut Rock Formations": {
+    "lat": 11.11,
+    "lng": 125.235,
+    "force": true,
+    "radius": 6000,
+    "note": "the islets off Marabut's coast (OSM only has the municipality) — VERIFY"
+  },
+  "Cagayan de Oro Whitewater Rafting": {
+    "lat": 8.3276,
+    "lng": 124.5977,
+    "force": true,
+    "radius": 7000,
+    "note": "Mambuaya (OSM village), the main put-in; Dansolihon is the other"
+  },
+  "Old Guiob Church Ruins": {
+    "lat": 9.1681,
+    "lng": 124.6597,
+    "force": true,
+    "radius": 600,
+    "note": "Bonbon, Catarman, Camiguin — from memory, VERIFY"
+  },
+  "Walkway to the Old Volcano": {
+    "lat": 9.2,
+    "lng": 124.654,
+    "force": true,
+    "radius": 2500,
+    "note": "Stations of the Cross up Mount Vulcan (OSM volcano 9.2139,124.6488) from the Bonbon road — VERIFY"
+  },
+  "Del Monte Pineapple Plantation": {
+    "lat": 8.3299,
+    "lng": 124.8134,
+    "force": true,
+    "radius": 9000,
+    "note": "Camp Phillips (OSM quarter), the plantation around it"
+  },
+  "Magpupungko Rock Pools": {
+    "lat": 9.8757,
+    "lng": 126.1202,
+    "force": true,
+    "radius": 800,
+    "note": "OSM Magpupungko Tidal Lagoons, Pilar"
+  },
+  "Mabua Pebble Beach": {
+    "lat": 9.8099,
+    "lng": 125.4402,
+    "force": true,
+    "radius": 1500,
+    "note": "OSM Mabua, Surigao City"
+  },
+  "Taktak Falls": {
+    "lat": 9.988,
+    "lng": 126.03,
+    "force": true,
+    "radius": 1500,
+    "note": "about 1 km from Santa Monica town, Siargao — no map hit, from memory, VERIFY"
+  },
+  "Great Santa Cruz Island Pink Beach": {
+    "qid": "Q5599924",
+    "radius": 2500,
+    "note": "Great Santa Cruz Island (Wikidata)"
+  },
+  "Seven Falls Zipline": {
+    "lat": 6.2455,
+    "lng": 124.7265,
+    "force": true,
+    "radius": 2000,
+    "note": "OSM Seven Falls Road / 774 Steps, Lake Sebu"
+  },
+  "Yakan Weaving Village": {
+    "lat": 6.9249,
+    "lng": 122.0222,
+    "force": true,
+    "radius": 600,
+    "note": "OSM Yakan Weaving and Display Center, Upper Calarian"
   }
 }
