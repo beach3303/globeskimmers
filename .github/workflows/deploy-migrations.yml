@@ -41,7 +41,7 @@ jobs:
           # Pinned (2026-11-30): "latest" asks the GitHub releases API unauthenticated and failed on
           # "rate limit exceeded" with the migration never run. Bump when supabase/.temp/cli-latest moves.
           version: 2.122.0
-          token: ${{ github.token }}
+          github-token: ${{ github.token }}
 
       - name: Link to the project
         run: supabase link --project-ref "$SUPABASE_PROJECT_REF"
@@ -50,8 +50,9 @@ jobs:
         shell: bash          # explicit: the loop below relies on word-splitting
         run: |
           set -uo pipefail
-          # --remote (2026-11-03): the CLI now targets a local stack by default and refuses without it.
-          supabase db push --remote --dry-run 2>&1 | tee /tmp/plan.txt
+          # --linked (2026-11-30, CLI 2.122): the flag that targets the linked project; --remote (2026-11-03) is gone and
+# the CLI printed its help instead of a plan, which the step read as a failure.
+          supabase db push --linked --dry-run 2>&1 | tee /tmp/plan.txt
 
           # GitHub runs this shell with -e. When nothing is pending the CLI prints
           # "Remote database is up to date." and NO json line, so grep exits 1 and
@@ -88,4 +89,4 @@ jobs:
 
       - name: Apply
         # --yes (2026-11-03): the CLI now asks to confirm a production apply; CI has no terminal.
-        run: supabase db push --remote --yes
+        run: supabase db push --linked --yes
