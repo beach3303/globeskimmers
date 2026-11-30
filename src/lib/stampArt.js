@@ -62,6 +62,9 @@ const ALIAS = {
 // would have listed; the revive (scripts/stamp-art/d1-revive-icons.sql) brings those rows back.
 const ONLY_ALSO = {
   "arc-de-triomphe": ["curated:france-paris-arc-de-triomphe"],
+  // The world row "White Beach" on Boracay is the island's stamp too (2026-11-29: the Philippine index lists only the
+  // "Boracay White Beach" row for the art, and a stamp made on the other row must not fall back to type).
+  "boracay": ["icon:white-beach"],
 };
 // Hand-kept guards for art added after the 2026-10-04 index (the Philippines Top 10,
 // 2026-11-13). Generic names recur — a Rizal Park in many towns, a National Museum of
