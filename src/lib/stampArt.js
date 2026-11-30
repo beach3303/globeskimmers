@@ -85,9 +85,12 @@ const ccOf = (c) => {
   if (!v) return null;
   return /^[A-Za-z]{2}$/.test(v) ? v.toUpperCase() : countryCode(v);
 };
-// Ids of rows in the attractions DB (icon:Q…, wikidata:Q…, curated:…, wv:…);
-// "I was here" stamps carry places:/owned: ids instead.
-const isRowId = (id) => /^[a-z]+:/.test(id) && !/^(places|owned):/.test(id);
+// Ids of rows in the attractions DB — only these prefixes exist there (wikidata:, wv:, icon:, curated:, auto:, film:,
+// secret:). Everything else a stamp carries is the app's own key (visit:city:venue:date for a photo visit, lf:, c:,
+// airport:, places:, owned:…) and must never trip the ONLY guard below: a photo visit named "White Beach" is Boracay by
+// name, not a row that merely shares it (2026-11-29: Erika's Boracay went typographic the moment the Philippine index
+// gave boracay an ONLY list).
+const isRowId = (id) => /^(wikidata|wv|icon|curated|auto|film|secret):/.test(id);
 
 // The art slug for a stamp, or null. opts.entityId is the stamp's entity_id
 // (the DB row for an iconic stamp), opts.country its country (name or code).
