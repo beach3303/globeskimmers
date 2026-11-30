@@ -231,7 +231,7 @@ footer {{ border-top: 1px solid var(--rule); padding: 30px 0 40px; }}
 
 <main class="wrap">
   <div class="folders" id="folders"></div>
-  <p class="empty" id="empty">No stamp by that name yet. Try the province, or the nearest town.</p>
+  <p class="empty" id="empty">No stamp by that name yet. Try the nearest town, or the region.</p>
 
   <div class="folders" style="padding-top: 0">
     <section class="folder" id="how" aria-labelledby="how-t">
@@ -333,4 +333,4 @@ footer {{ border-top: 1px solid var(--rule); padding: 30px 0 40px; }}
 </html>
 """
 OUT.write_text(html)
-print(f"wrote {OUT.relative_to(REPO)}: {total} stamps · {len(regions)} regions · {nprov} provinces · {len(html)//1024} KB")
+print(f"wrote {OUT.relative_to(REPO)}: {total} stamps · {len(regions)} regions · {nprov} areas · {len(html)//1024} KB")

@@ -1776,4 +1776,8 @@ China on RedNote waits until January. Sign-up source is "unknown" in-app; the co
 Why (founder 11-30): members don't feel the need to stamp; "why would a stamp matter?" → make the loss visible, make the count
 brag-able, cue it at the place, and make stamps rare. She chose rarity first. Every verified stamp carries the member's number at
 the place; the nearby prompt says "3 travelers so far · be the 4th". Backfilled, so founding members hold the low numbers.
-Next levers in order: the provinces count ("17 of 81", a share card), then the arrive-near-a-stamp notification (store build).
+Founder 11-30, same hour: never the word "province" in anything member-facing (it reads as "from the farm" in Filipino culture);
+say places, destinations, tour spots, hometown. And "I love cue it at the place. I love a quiet notification" → the arrive-near-a-stamp
+notification is DECIDED: the next build after this ships (native: significant-location + a local notification "You're at Kawasan
+Falls. It has a stamp.", quiet hours respected, once per place per day; a store build). The count lever becomes "N of 441 Philippine
+destinations", not provinces.

@@ -78,9 +78,9 @@ The Philippines, drawn: 434 places, every region, as passport stamps. Stamp with
 
 ## 7. Apple featuring nomination (App Store Connect → Featuring Nominations → New)
 Submit this week; Apple asks for 2–3 weeks' notice. Choose **New content** (not a launch).
-- **What is new:** The Philippine stamp series — 434 places across all 14 regions, hand-drawn as passport stamps, with a public page (globeskimmers.io/philippines) where anyone finds their province. Plus Stamp with a friend (a collectible both people earn when an invited friend makes a first stamp).
+- **What is new:** The Philippine stamp series — 434 places across all 14 regions, hand-drawn as passport stamps, with a public page (globeskimmers.io/philippines) where anyone finds the spots near their hometown. Plus Stamp with a friend (a collectible both people earn when an invited friend makes a first stamp).
 - **Availability date:** live now (2026-11-29).
-- **Why people will love it:** Globeskimmers is a virtual passport that stamps the places people have actually been, proven by location or by their own photos. In December it adds the first complete national series: 434 Philippine places, every region, drawn by hand, with a public page where anyone can find their province. The timing matters: December is when millions of Filipinos abroad fly home (balikbayan season, Simbang Gabi Dec 16–24) and take the trips these stamps are for. The app is free, private by default, has no ads in the passport, and nobody can buy a stamp.
+- **Why people will love it:** Globeskimmers is a virtual passport that stamps the places people have actually been, proven by location or by their own photos. In December it adds the first complete national series: 434 Philippine places, every region, drawn by hand, with a public page where anyone can find the spots near their hometown. The timing matters: December is when millions of Filipinos abroad fly home (balikbayan season, Simbang Gabi Dec 16–24) and take the trips these stamps are for. The app is free, private by default, has no ads in the passport, and nobody can buy a stamp.
 - **Markets:** Philippines, United States (Filipino-American communities), Canada, UAE, Saudi Arabia, Singapore, Hong Kong, Australia (the largest overseas Filipino populations).
 - **Supporting materials:** globeskimmers.io/philippines; Claude outputs/ph-launch-kit/philippines-post.jpg and the Cebu card as screenshots; the App Store screenshots from 1.0.6.
 - **Accessibility and localization:** VoiceOver-labelled passport, Dynamic Type via the app's font scale, English UI.
@@ -88,7 +88,7 @@ Submit this week; Apple asks for 2–3 weeks' notice. Choose **New content** (no
 ## 8. Google Play — Custom store listing (optional, 20 minutes)
 Play Console → Store presence → Custom store listings → New, country Philippines: the same long description with the
 Philippine section first (already is), the national kit image as the first screenshot-style graphic, short description
-"Your province has a stamp. A virtual passport for the places you've been." (73 / 80).
+"Hiding in plain sight, near your hometown. A virtual passport for the places you've been." (89 / 80).
 
 ## Order of operations
 1. Today: promotional text (1) and the featuring nomination (7). Both take effect without a release.

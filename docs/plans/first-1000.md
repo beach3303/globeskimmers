@@ -22,7 +22,7 @@ Lead with the single-player value: count your countries and famous places from y
 ## Four engines, about 55 a week together
 
 ### 1. Filipino travelers, starting now (target 20 a week)
-Why now: December is balikbayan season and Simbang Gabi runs Dec 16–24; the Philippine series is the hook ("your province has a stamp"), with the Top 10 art live and the rest landing as you draw it.
+Why now: December is balikbayan season and Simbang Gabi runs Dec 16–24; the Philippine series is the hook ("hiding in plain sight, near your hometown"; never the word province, founder 11-30), with the Top 10 art live and the rest landing as you draw it.
 - Channels: Filipino-American and OFW Facebook groups; TikTok and Instagram travel creators in the Philippines with 5,000 to 50,000 followers; the FB Page, @globeskimmers.io on Instagram, @GlobeSkimmersHQ on X; in person at SoCal Filipino events and churches with the ph card.
 - The gift that opens doors: the drawn stamp of a creator's hometown or favourite place, sent as an image with one line: "We drew your place. It's in the passport now."
 - Founder: 10 creator messages a week; one community event with cards in December.

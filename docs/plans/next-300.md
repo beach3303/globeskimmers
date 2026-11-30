@@ -27,7 +27,7 @@ that decides whether the 300 become 1,000.
 
 ## What shipped tonight (the launch surface)
 
-- **globeskimmers.io/philippines** — all 434 stamps by region and province, search, store links that count per channel
+- **globeskimmers.io/philippines** — all 441 stamps by region and town, search, store links that count per channel
   (`?src=fb-ph`, `ig-ph`, `tiktok-ph`, `creator`, `dm`, `card-ph`), a Copy-link button per region, a social preview image.
   Live on push. Built by `scripts/site/build-philippines.py`; re-run when new art lands.
 - **The launch kit** — `Claude outputs/ph-launch-kit/`: a feed image (1080×1350) and a story image (1080×1920) for the
