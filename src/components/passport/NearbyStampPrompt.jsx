@@ -18,6 +18,7 @@ import { resolveStampVariant } from "@/lib/stampVariants";
 import { countryCode } from "@/lib/countries";
 import { localISODate } from "@/lib/localDate";
 import { stampArtUrl } from "@/lib/stampArt";
+import { nearbyLine } from "@/lib/travelerNo";
 import { STAMP_INK_STRENGTH } from "@/lib/stampDesign";
 import { showToast } from "@/components/Toast";
 import TypographicStamp from "@/components/passport/TypographicStamp";
@@ -225,6 +226,7 @@ export default function NearbyStampPrompt({ stamps, onStamped }) {
             {one.kind === "place" && one.a.film?.scene && <p style={{ color: INK2, fontSize: fs(12.5), lineHeight: 1.4, marginTop: 4, textAlign: "center", maxWidth: 320 }}>{one.a.film.scene}</p>}
             {one.kind === "airport" && one.ap.cc && <p style={{ fontFamily: MONO, fontSize: fs(11), color: INK3, marginTop: 6 }}>{regionName(one.ap.cc)}</p>}
             {one.kind === "place" && one.meters != null && <p style={{ fontFamily: MONO, fontSize: fs(11), color: INK3, marginTop: 6 }}>{distance(one.meters)}</p>}
+            {one.kind === "place" && nearbyLine(one.a.travelers) && <p style={{ fontFamily: MONO, fontSize: fs(11), color: STAMP, marginTop: 4, letterSpacing: ".02em" }}>{nearbyLine(one.a.travelers)}</p>}
             <div className="flex gap-2 mt-4 w-full">
               <button type="button" onClick={dismissAll} disabled={!!busy} className="flex-1 rounded-xl py-3 font-semibold" style={{ background: "#fff", color: INK2, border: `1px solid ${RULE}`, fontSize: fs(14), fontFamily: "inherit" }}>Not now</button>
               <button type="button" onClick={() => stampOne(one)} disabled={!!busy} className="flex-1 rounded-xl py-3 font-bold" style={{ background: STAMP, color: "#fff", border: "none", fontSize: fs(14), fontFamily: "inherit" }}>{busy === one.key ? "Stamping…" : refused?.key === one.key ? "Try GPS again" : "Stamp it ✓"}</button>
@@ -245,6 +247,7 @@ export default function NearbyStampPrompt({ stamps, onStamped }) {
                   <p className="truncate" style={{ fontFamily: SERIF, fontSize: fs(17), color: INK, lineHeight: 1.15 }}>{c.name}</p>
                   {c.kind === "place" && filmLabel(c.a.film) && <p className="truncate" style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: fs(12.5), color: INK2, marginTop: 1 }}>{filmLabel(c.a.film)}</p>}
                   <p style={{ fontFamily: MONO, fontSize: fs(10.5), color: INK3, marginTop: 2 }}>{c.kind === "airport" ? "Airport · you're inside" : (distance(c.meters) || "Right here")}</p>
+                  {c.kind === "place" && nearbyLine(c.a.travelers) && <p className="truncate" style={{ fontFamily: MONO, fontSize: fs(10.5), color: STAMP, marginTop: 1 }}>{nearbyLine(c.a.travelers)}</p>}
                 </div>
                 <button type="button" onClick={() => stampOne(c)} disabled={!!busy} className="flex-none rounded-lg px-3 py-2 font-bold" style={{ background: STAMP, color: "#fff", border: "none", fontSize: fs(12.5), fontFamily: "inherit" }}>{busy === c.key ? "…" : "Stamp"}</button>
               </div>

@@ -9,6 +9,7 @@ import { SHARE_TARGETS, targetById, shareUseLabel, composeShare, MAX_PHOTO_SLIDE
 import { getShareLink } from "@/lib/passport";
 import { countryCode } from "@/lib/countries";
 import { stampArtUrl } from "@/lib/stampArt";
+import { travelerLine, numbersFor } from "@/lib/travelerNo";
 import { isPlainArt } from "@/lib/respectPlaces";
 import { STAMP_INK_STRENGTH, typographicStampConfig } from "@/lib/stampDesign";
 import { isPhotoFirst } from "@/lib/passport";
@@ -141,7 +142,8 @@ const compactH = (s, pageW, fsScale = 1) => {
   // A place visit: "VISITED <city>, <country>" can wrap to two lines, then the
   // venue and the date. Everything else: "I was here!" and the date.
   const caption = (s.kind === "city" ? 84 : 50) * t;
-  return BOOK.art * pageW + caption + photosH + withTag + filmCaptionH(s.meta && s.meta.film) * t + 6;
+  const numbered = numbersFor(s) ? 16 * t : 0;   // "Traveler № 12 · 37 so far" under the date
+  return BOOK.art * pageW + caption + photosH + withTag + filmCaptionH(s.meta && s.meta.film) * t + numbered + 6;
 };
 // Two stamps fit one page when their heights together fit it (a tall photo stamp
 // can share with an airport stamp; two tall ones can't).
@@ -314,6 +316,7 @@ function StampToken({ stamp, idx, onOpen, pageW, frameW = pageW, compact = false
               {venue && <div style={{ fontFamily: SERIF, fontStyle: "italic", color: cityInk, fontSize: fs(17 * t), marginTop: 4 * t, lineHeight: 1.1 }}>I was here @ {venue}</div>}
               {localName}
               {bigDate && <div style={{ fontFamily: MONO, color: cityInk, opacity: 0.7, fontSize: fs(11.5 * t), letterSpacing: ".03em", marginTop: 6 * t }}>{bigDate}</div>}
+              {travelerLine(stamp) && <div style={{ fontFamily: MONO, color: cityInk, opacity: 0.85, fontSize: fs(10.5 * t), letterSpacing: ".08em", textTransform: "uppercase", marginTop: 4 * t }}>{travelerLine(stamp)}</div>}
             </>
           ) : (
             // The typographic stamp already says the name + date + "I was
@@ -357,6 +360,7 @@ function StampToken({ stamp, idx, onOpen, pageW, frameW = pageW, compact = false
           {!showTypo && (<>
             <div style={{ fontFamily: SERIF, fontStyle: "italic", color: iconicInk, fontSize: fs(19 * t), marginTop: 6 * t, lineHeight: 1 }}>I was here!</div>
             {bigDate && <div style={{ fontFamily: SERIF, color: iconicInk, fontSize: fs(23 * t), letterSpacing: ".01em", marginTop: 2, lineHeight: 1 }}>{bigDate}</div>}
+            {travelerLine(stamp) && <div style={{ fontFamily: MONO, color: iconicInk, opacity: 0.85, fontSize: fs(10.5 * t), letterSpacing: ".08em", textTransform: "uppercase", marginTop: 5 * t }}>{travelerLine(stamp)}</div>}
           </>)}
           <FilmCaption film={stamp.meta?.film} t={t} />
           {(stamp.tagged_by_name || stamp.tagged_by_handle) && (

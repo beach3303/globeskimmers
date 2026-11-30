@@ -16,6 +16,7 @@ import { showToast } from "@/components/Toast";
 import { callWorker } from "@/lib/callWorker";
 import { fs } from "@/components/redesign/constants";
 import { stampArtUrl } from "@/lib/stampArt";
+import { travelerLine } from "@/lib/travelerNo";
 import { isPlainArt } from "@/lib/respectPlaces";
 import { isVerified, uploadStampPhoto, setStampNote, socialFollow } from "@/lib/passport";
 import { readPhotoExif } from "@/lib/photoExif";
@@ -201,6 +202,7 @@ export default function PlacePage({ stamp, pages = null, fits = null, readOnly =
           <div className="flex items-baseline gap-2 flex-wrap">
             <span style={{ ...kicker, color: STAMP }}>{arrival ? "You arrived" : "You were here"}</span>
             <span style={{ fontSize: fs(13), color: INK2 }}>{fmtDate(stamp.visited_on) || "Date not set"} · {verifiedWord}</span>
+            {travelerLine(stamp) && <span style={{ fontFamily: MONO, fontSize: fs(11.5), letterSpacing: ".04em", color: STAMP }}>{travelerLine(stamp)}</span>}
             {!readOnly && <button type="button" onClick={onDetails} style={{ padding: 0, border: 0, background: "transparent", font: "inherit", fontSize: fs(12.5), fontWeight: 650, color: "#2B4C8C" }}>Change the date ›</button>}
           </div>
           <div className="flex gap-2 overflow-x-auto pb-1" style={{ scrollbarWidth: "none" }}>

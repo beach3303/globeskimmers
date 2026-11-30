@@ -20,6 +20,7 @@ import { AirmailChevron } from "@/components/redesign/ornaments";
 import { useDismissable } from "@/lib/dismissStack";
 import { stampCard } from "@/lib/shareCanvas";
 import { stampArtUrl } from "@/lib/stampArt";
+import { earnedLine } from "@/lib/travelerNo";
 import { logEvent } from "@/lib/analytics";
 import StampThumb from "@/components/passport/StampThumb";
 import { setStampVisibility } from "@/lib/passport";
@@ -59,7 +60,8 @@ export default function StampEarnedSheet({ stamp = null, slug = null, onClose = 
   const share = async () => {
     if (busy) return;
     setBusy(true);
-    const text = `I just stamped ${stamp.name}${where ? ` in ${where}` : ""} on GlobeSkimmers 🛂 ${url}`;
+    const nth = earnedLine(stamp) ? ` ${earnedLine(stamp).replace(/^You're/, "I'm")}` : "";
+    const text = `I just stamped ${stamp.name}${where ? ` in ${where}` : ""} on GlobeSkimmers 🛂${nth} ${url}`;
     try {
       let artSrc = null;
       try { artSrc = stampArtUrl(stamp.name, { entityId: stamp.entity_id, country: stamp.country }) || null; } catch { artSrc = null; }
@@ -91,6 +93,7 @@ export default function StampEarnedSheet({ stamp = null, slug = null, onClose = 
           <div style={{ fontFamily: MONO, fontSize: fs(9.5), letterSpacing: ".2em", textTransform: "uppercase", color: NEUTRAL.stamp }}>{verified ? "Verified ✓ · stamped" : "Stamped"}</div>
           <h3 id="gs-earned-h" style={{ margin: "4px 0 0", fontFamily: SERIF, fontSize: fs(26), fontWeight: 400, lineHeight: 1.1, color: NEUTRAL.ink }}>{stamp.name}</h3>
           {where ? <p style={{ margin: "4px 0 0", fontSize: fs(13.5), color: NEUTRAL.ink3 }}>{where}{stamp.visited_on ? ` · ${stamp.visited_on}` : ""}</p> : null}
+          {earnedLine(stamp) ? <p style={{ margin: "8px 0 0", fontFamily: SERIF, fontStyle: "italic", fontSize: fs(17), lineHeight: 1.2, color: NEUTRAL.stamp }}>{earnedLine(stamp)}</p> : null}
           <div style={{ display: "flex", justifyContent: "center", margin: "14px 0 6px" }}>
             <StampThumb stamp={stamp} size={150} />
           </div>

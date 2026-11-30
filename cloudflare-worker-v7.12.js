@@ -6889,6 +6889,11 @@ async function handleAttractionsNearby(request, env, ctx) {
   if (ctx && within.length < 5 && countryName) {
     ctx.waitUntil(seedCityNow(env, latitude, longitude, cityName, countryName));
   }
+  // Stampable places carry how many members hold a traveler number there (0 = be the first).
+  if (stampsOnly === true && within.length) {
+    const travelers = await ppTravelers(env, within.map((a) => a && a.id));
+    for (const a of within) if (a && a.id) a.travelers = travelers[a.id] ?? 0;
+  }
 
   return jsonResponse({
     source: 'd1',
@@ -15374,6 +15379,23 @@ async function handlePassportStampVisibility(request, env) {
 
 // Load a user's whole passport (stamps + photos + stats). Shared by the owner's
 // list and the public read-only view.
+// Traveler numbers (founder, 2026-11-30: "I'm down with the rarity plan"). The database gives every
+// verified stamp traveler_no, the member's place in line at that place (migration 20261201000000; a member
+// keeps one number per place; the demo account takes none). travelers = how many members hold a number
+// there, so a page can say "№ 12 · 37 so far" and the nearby prompt "3 so far · be the 4th". Numbers only,
+// never names. A garnish: any failure here leaves the stamps as they were.
+async function ppTravelers(env, keys) {
+  const out = {};
+  const ks = [...new Set((keys || []).filter(Boolean).map(String))].slice(0, 500);
+  if (!ks.length) return out;
+  try {
+    const r = await gbRest(env, 'rpc/pp_place_travelers', { method: 'POST', body: JSON.stringify({ p_keys: ks }) });
+    if (!r.ok) return out;
+    for (const row of await r.json()) if (row && row.place_key) out[row.place_key] = Number(row.travelers) || 0;
+  } catch { /* the numbers are a garnish */ }
+  return out;
+}
+
 async function ppLoad(env, userId) {
   const q = await gbRest(env, `passport_stamps?user_id=eq.${userId}&order=visited_on.desc.nullslast,created_at.desc&select=*`, {});
   const stamps = q.ok ? await q.json() : [];
@@ -15393,6 +15415,8 @@ async function ppLoad(env, userId) {
   const byStamp = {};
   for (const p of photos) (byStamp[p.stamp_id] = byStamp[p.stamp_id] || []).push(p);
   let out = stamps.map((s) => ({ ...s, photos: byStamp[s.id] || [] }));
+  const travelers = await ppTravelers(env, out.map((s) => s.place_key));
+  out = out.map((s) => (s.place_key && travelers[s.place_key] != null ? { ...s, travelers: travelers[s.place_key] } : s));
   // "with @friend" (2026-09-30): a claimed tag stamped tagged_by — resolve the
   // tagger's handle/name once so booklet chips need no extra call.
   const taggers = [...new Set(out.map((s) => s.tagged_by).filter(Boolean))].slice(0, 50);
