@@ -38,7 +38,10 @@ jobs:
 
       - uses: supabase/setup-cli@v1
         with:
-          version: latest
+          # Pinned (2026-11-30): "latest" asks the GitHub releases API unauthenticated and failed on
+          # "rate limit exceeded" with the migration never run. Bump when supabase/.temp/cli-latest moves.
+          version: 2.122.0
+          token: ${{ github.token }}
 
       - name: Link to the project
         run: supabase link --project-ref "$SUPABASE_PROJECT_REF"
