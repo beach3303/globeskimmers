@@ -3,7 +3,9 @@
 // Each page shows the real stamp on a passport page and loose beside it, drawn by the same
 // components the booklet uses (AirportStamp, LandStamp, the stamp art), so the promise and the
 // product are the same picture. Shown by the Passport when it loads with no stamps and the
-// tour has not been seen on this phone (FIRST_TOUR_KEY); Skip or the last page's button ends it.
+// tour has not been seen on this phone (FIRST_TOUR_KEY). The member swipes (or taps Next) from page
+// to page; only the last page closes it (founder, 2026-11-30: "the pop up close when user closes
+// the last pop up page"), by its Close or by the button that opens the photo picker.
 //
 //   <FirstStampsTour onClose={(action) => …} />   action: "upload" from the last page's button, else undefined
 import React, { useRef, useState } from "react";
@@ -111,7 +113,9 @@ export default function FirstStampsTour({ onClose }) {
     <div role="dialog" aria-modal="true" aria-labelledby="gs-tour-h" className="fixed inset-0 z-[10006] flex flex-col" style={{ background: IVORY, color: INK, paddingTop: "env(safe-area-inset-top)", paddingBottom: "env(safe-area-inset-bottom)" }} onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
       <div className="flex items-center justify-between" style={{ padding: "14px 20px 0" }}>
         <div style={{ fontFamily: MONO, fontSize: fs(10), letterSpacing: ".2em", textTransform: "uppercase", color: STAMP, fontWeight: 700 }}>{i + 1} of 3 · {pg.k}</div>
-        <button type="button" onClick={() => close()} style={{ background: "transparent", border: 0, padding: "6px 0", font: "inherit", fontSize: fs(14), fontWeight: 600, color: INK3 }}>Skip</button>
+        {i === 2
+          ? <button type="button" onClick={() => close()} aria-label="Close" style={{ width: 36, height: 36, borderRadius: 18, background: "#fff", border: `1px solid ${RULE}`, font: "inherit", fontSize: fs(18), lineHeight: 1, color: INK2 }}>×</button>
+          : <span style={{ fontFamily: MONO, fontSize: fs(10), letterSpacing: ".12em", textTransform: "uppercase", color: INK3 }}>Swipe →</span>}
       </div>
       <div className="flex-1 flex flex-col items-center justify-center" style={{ padding: "0 20px", minHeight: 0 }}>
         <div style={{ height: 330 }}>{pg.art}</div>
