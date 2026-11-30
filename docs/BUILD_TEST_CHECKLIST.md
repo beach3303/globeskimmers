@@ -5483,3 +5483,12 @@ scratchpad `bctest/run.mjs`): 39/39 ✅.
 - `~/Desktop/Travel buddies to draw 2026-11-30.pdf` (+ `Claude outputs/pets-to-draw-2026-11-30.md/.csv`): 304 of 391 breeds.
 - **Activate:** push (workflow fix → migration applies) → `npm run ota` (vintage Boracay/Coron on phones; numbers appear once the
   migration is in).
+
+### 2026-11-30 — Traveler numbers ACTIVATED (migration applied run 46490915426; OTA 1.0.2611301903) + one line per place — COMMITTED, NOT PUSHED
+- The migrations workflow is green again (CLI pinned 2.122.0, `db push --linked`, comment indent). `pp_place_travelers` answers: Hollywood Sign
+  = 2 travelers. Boracay answered 0 because Erika's stamp is a photo visit keyed `place:…:white-beach`, not the row.
+- Fix (worker): `ppRowKeyFor()` keys a photo visit to the stampable row whose footprint holds the photo and whose name matches (exact
+  wins, then scope); `PP_SAME_PLACE` folds the duplicate `icon:white-beach` into `icon:Q855235`; `travelerRekeySweep()` runs ONCE on the
+  hourly cron (KV `tn:rekey:v1`) to re-key older visits and renumber every touched line by first verified stamp. Unit-tested against the
+  Boracay rows (White Beach → Q855235; Puerto Galera's White Beach stays its own; D'Mall → none).
+- **Activate:** push (worker deploys; the sweep runs at the next full hour). No OTA needed for this part.

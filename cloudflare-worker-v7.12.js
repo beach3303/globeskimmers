@@ -14722,7 +14722,7 @@ async function ppUpsertStamp(env, row) {
   if (!ins.ok && row.visibility !== undefined) {
     // The ~20 s between this worker deploying and the tiers migration landing: the column
     // isn't there yet, so the stamp is made without it (it backfills like the rest).
-    const { visibility, pos, ...bare } = row;
+    const { visibility, pos, place_key, ...bare } = row;
     ins = await gbRest(env, 'passport_stamps', { method: 'POST', headers: { Prefer: 'return=representation' }, body: JSON.stringify(bare) });
   }
   if (!ins.ok) throw new Error(await ins.text().catch(() => 'insert failed'));
@@ -15247,6 +15247,12 @@ async function handlePassportStamp(request, env, ctx) {
       ...(startPrivate ? { hidden: true } : {}),
     };
     if (row.visibility === 'me') row.hidden = true;
+    // Traveler numbers (2026-11-30): a photo visit at a stampable place shares that place's line; a stamp
+    // at a duplicate row counts under the canonical one. Anything else is keyed by the database.
+    if (kind === 'city' && String(b.entity_type || '') === 'visit') {
+      const rk = await ppRowKeyFor(env, name, lat, lng);
+      if (rk) row.place_key = rk;
+    } else if (entityId && PP_SAME_PLACE[entityId]) row.place_key = PP_SAME_PLACE[entityId];
     // A Stamp-a-place visit to an inside-only place: the phone measured its own GPS, which the worker
     // can't see, so it is proven by a photo taken inside instead (founder, 2026-10-18).
     const insideVisit = kind === 'city' && String(b.entity_type || '') === 'visit' ? ppShapeNear(name, lat, lng) : null;
@@ -15379,6 +15385,84 @@ async function handlePassportStampVisibility(request, env) {
 
 // Load a user's whole passport (stamps + photos + stats). Shared by the owner's
 // list and the public read-only view.
+// One place, one line (traveler numbers, 2026-11-30): the attractions table holds duplicate rows for a few
+// places (the world set's "White Beach" and the Philippine series' "Boracay White Beach" are the same sand).
+// A stamp at the duplicate counts under the canonical row, so there is one "first traveler" there.
+const PP_SAME_PLACE = {
+  'icon:white-beach': 'icon:Q855235',   // Boracay
+};
+const ppCanonKey = (id) => PP_SAME_PLACE[id] || id;
+
+// The stampable row a photo visit stands at, or null: a row whose footprint holds the photo's spot and
+// whose name is the visit's name (or one holds the other). An exact name wins, then the widest scope. A
+// visit at Kawasan Falls then shares its line with the GPS stamps at Kawasan Falls; the database keys
+// everything else by country + city + name (api.pp_place_key).
+async function ppRowKeyFor(env, name, lat, lng) {
+  try {
+    if (!env.ATTRACTIONS_DB || !Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+    const want = ppSlug(name);
+    if (!want || want.length < 4) return null;
+    const d = 0.04;   // ~4 km box; the footprint check below does the real work
+    const q = await env.ATTRACTIONS_DB.prepare(
+      `SELECT id, name, category, lat, lng, footprint_radius_m, popularity, coalesce(founder_scope, scope) AS sc
+         FROM attractions
+        WHERE lat BETWEEN ?1 AND ?2 AND lng BETWEEN ?3 AND ?4
+          AND coalesce(founder_scope, scope) IN ('world','national','regional')
+        LIMIT 200`).bind(lat - d, lat + d, lng - d, lng + d).all();
+    const rank = { world: 3, national: 2, regional: 1 };
+    let best = null;
+    for (const r of (q.results || [])) {
+      const have = ppSlug(r.name);
+      if (!have) continue;
+      const exact = have === want;
+      const near = !exact && (have.length >= 6 && want.length >= 6) && (have.includes(want) || want.includes(have));
+      if (!exact && !near) continue;
+      const m = haversineMilesLoc(+r.lat, +r.lng, lat, lng) * 1609.34;
+      if (m > ppStampRadius(r) + 150) continue;
+      const score = (exact ? 100 : 0) + (rank[r.sc] || 0) * 10 + Math.min(9, Math.log10((+r.popularity || 1) + 1));
+      if (!best || score > best.score) best = { id: r.id, score };
+    }
+    return best ? ppCanonKey(best.id) : null;
+  } catch { return null; }
+}
+
+// Once (hourly cron, KV-flagged): the visit stamps made before 2026-11-30 get the row key the rule
+// above gives them, and every line touched is renumbered by each member's first verified stamp, so
+// a photo from 2024 keeps its place ahead of a GPS stamp from last week.
+async function travelerRekeySweep(env) {
+  if (!env.GLOBESKIMMERS_KV || await env.GLOBESKIMMERS_KV.get('tn:rekey:v1')) return;
+  const touched = new Set();
+  for (let off = 0; off < 20000; off += 500) {
+    const q = await gbRest(env, `passport_stamps?place_key=like.place%3A*&lat=not.is.null&lng=not.is.null&select=id,name,lat,lng,place_key&order=id.asc&limit=500&offset=${off}`, {});
+    if (!q.ok) throw new Error('rekey read failed');
+    const rows = await q.json();
+    for (const s of rows) {
+      const rk = await ppRowKeyFor(env, s.name, +s.lat, +s.lng);
+      if (!rk || rk === s.place_key) continue;
+      const w = await gbRest(env, `passport_stamps?id=eq.${s.id}`, { method: 'PATCH', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ place_key: rk }) });
+      if (w.ok) { touched.add(s.place_key); touched.add(rk); }
+    }
+    if (rows.length < 500) break;
+  }
+  // Stamps keyed by a duplicate row move to the canonical one.
+  for (const [dup, canon] of Object.entries(PP_SAME_PLACE)) {
+    const w = await gbRest(env, `passport_stamps?place_key=eq.${encodeURIComponent(dup)}`, { method: 'PATCH', headers: { Prefer: 'return=representation' }, body: JSON.stringify({ place_key: canon }) });
+    if (w.ok && (await w.json()).length) { touched.add(dup); touched.add(canon); }
+  }
+  const xq = await gbRest(env, 'traveler_no_excluded?select=user_id', {});
+  const excluded = new Set((xq.ok ? await xq.json() : []).map((r) => String(r.user_id).toLowerCase()));
+  for (const key of touched) {
+    const q = await gbRest(env, `passport_stamps?place_key=eq.${encodeURIComponent(key)}&verified=in.(gps,photo_loc,photo_ai)&select=user_id,created_at&order=created_at.asc`, {});
+    if (!q.ok) continue;
+    const seen = new Map();
+    for (const r of await q.json()) { const u = String(r.user_id).toLowerCase(); if (!excluded.has(u) && !seen.has(u)) seen.set(u, seen.size + 1); }
+    for (const [u, n] of seen) {
+      await gbRest(env, `passport_stamps?place_key=eq.${encodeURIComponent(key)}&user_id=eq.${u}`, { method: 'PATCH', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ traveler_no: n }) });
+    }
+  }
+  await env.GLOBESKIMMERS_KV.put('tn:rekey:v1', new Date().toISOString());
+}
+
 // Traveler numbers (founder, 2026-11-30: "I'm down with the rarity plan"). The database gives every
 // verified stamp traveler_no, the member's place in line at that place (migration 20261201000000; a member
 // keeps one number per place; the demo account takes none). travelers = how many members hold a number
@@ -31985,6 +32069,8 @@ export default {
       try { await pushHourly(env); } catch (_e) { /* next hour tries again */ }
       // Sealed mail that has opened since the last hour gets its knock (2026-11-03).
       try { await sealedMailSweep(env); } catch (_e) { /* next hour tries again */ }
+      // Traveler numbers: the one-time re-key of older photo visits (2026-11-30; KV-flagged, retries until done).
+      try { await travelerRekeySweep(env); } catch (_e) { /* next hour tries again */ }
       // The admin alerts ntfy refused this hour, in one roundup (2026-10-20).
       try { await gbBellFlush(env); } catch (_e) { /* next hour tries again */ }
       return;
