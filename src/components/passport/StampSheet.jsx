@@ -76,7 +76,7 @@ export default function StampSheet({ onClose, onContribute = undefined }) {
           <span aria-hidden="true" style={chip(STAMP)}><ImagePlus size={24} strokeWidth={2} color="#fff" /></span>
           <span style={{ minWidth: 0 }}>
             <span style={{ display: "block", fontSize: fs(16), fontWeight: 700, color: INK }}>Upload photos</span>
-            <span style={{ display: "block", fontSize: fs(12.5), lineHeight: 1.4, color: INK2, marginTop: 2 }}>One photo or many, from any trip. We find where and when each was taken.</span>
+            <span style={{ display: "block", fontSize: fs(12.5), lineHeight: 1.4, color: INK2, marginTop: 2 }}>One photo or many, from any trip in the last five years, here or abroad. We read where and when each was taken and stamp the place.</span>
           </span>
         </button>
         <button type="button" onClick={here} style={{ ...card("#fff", "#E5DDC8"), marginTop: 10 }}>
