@@ -5425,3 +5425,14 @@ scratchpad `bctest/run.mjs`): 39/39 ✅.
 - Gates: build ✓, boot-check ✓.
 - **Activate:** founder runs `npx wrangler d1 execute globeskimmers-attractions --remote --file=scripts/stamp-art/china/d1-batch-53-tibet.sql`;
   push + `npm run ota` (same OTA as the Philippines index and design 7).
+
+### 2026-11-29 — Philippines stamps 236–438 ART LIVE (198 files, 434 of 440 drawn); rows SQL + app index COMMITTED, NOT PUSHED
+- From the founder's Downloads folders (+ the 356-365 zip), squared by intake, put to R2 by Claude — **198 of 198 live**; 232–235
+  re-exports skipped (identical). Not drawn: 236, 241, 245, 396, 397 (and 439 by design). Review: no logos or brands; ledger
+  `scripts/stamp-art/philippines/review-2026-11-27.md` (236–438 section, soft notes only).
+- Chocolate Hills and Kawasan Falls replace the world set's files (REDRAWN "2026-11-29"; backups in `replaced-live/`).
+- Rows: `d1-philippines-stamps.sql` regenerated for the whole series — ok 64 · promote 99 · insert 271 (21 hand pins, 8 marked VERIFY
+  in `hand-pins.json`). `src/lib/stampArtPhilippines.js` → 434 files · 446 row ids.
+- Gates: build ✓, boot-check ✓, lint = the 2 pre-existing android/ intermediates errors.
+- **Activate:** founder runs `npx wrangler d1 execute globeskimmers-attractions --remote --file=scripts/stamp-art/philippines/d1-philippines-stamps.sql`
+  (idempotent — fine if the 001–235 version already ran); push + `npm run ota`.
