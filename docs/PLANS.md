@@ -1699,8 +1699,9 @@ the same road: stored with the clip, drawn at playback, OTA, nothing re-encoded.
 - Distance from home — "6,012 miles from home" from the member's home city; a public board shows the miles, never the city.
 - Golden hour and local time — sunrise/sunset from the coordinates (no API); "golden hour, 7:42 PM"; the viewer may
   show the city's time right now.
-- Nth traveler — "You're the 14th traveler to film this spot this year." **ON HOLD (founder, 2026-11-03: "hold off
-  on the Nth traveler mark").**
+- Nth traveler — "You're the 14th traveler to film this spot this year." ~~ON HOLD (founder, 2026-11-03)~~ **REOPENED as
+  traveler numbers on STAMPS 2026-11-30 ("I'm down with the rarity plan"): built the same night, see the 11-30 checklist entry.
+  The clip mark can reuse `place_key` later.**
 - House frames — Airmail, Postmark, Passport page, Print; founder "curious", wants to see them first: mock-up canvas
   https://claude.ai/artifact/9T8zBNUdS8RNQYoF2n27Rr (2026-11-03).
 
@@ -1770,3 +1771,9 @@ count per channel), the **launch kit** (`Claude outputs/ph-launch-kit/`, 30 imag
 Founder this week: promo text + featuring nomination; 5 posts/wk from the kit; 10 creator DMs/wk; 2 group posts/wk; the fastest fifty.
 Claude next: creator shortlist of 30 by Dec 2; stamp-of-the-day caption set; Simbang Gabi print card; Product Hunt kit Jan 5.
 China on RedNote waits until January. Sign-up source is "unknown" in-app; the consoles' campaign/referrer reports are the source of truth.
+
+### Traveler numbers — the rarity lever — 2026-11-30 (BUILT, push + OTA pending)
+Why (founder 11-30): members don't feel the need to stamp; "why would a stamp matter?" → make the loss visible, make the count
+brag-able, cue it at the place, and make stamps rare. She chose rarity first. Every verified stamp carries the member's number at
+the place; the nearby prompt says "3 travelers so far · be the 4th". Backfilled, so founding members hold the low numbers.
+Next levers in order: the provinces count ("17 of 81", a share card), then the arrive-near-a-stamp notification (store build).

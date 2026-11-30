@@ -5460,3 +5460,17 @@ scratchpad `bctest/run.mjs`): 39/39 ✅.
   Also cd00904: the world row `icon:white-beach` borrows the Boracay art (ONLY_ALSO). Gates: build ✓, boot-check ✓.
 - **Activate:** `npm run ota` (builds from the working tree; the push can follow). Every photo-visit stamp named like a PH or China place
   had been typographic since the PH/CN indexes landed (11-22 / 11-27); this returns their art too.
+
+### 2026-11-30 — Traveler numbers (the rarity plan) — BUILT, COMMITTED, NOT PUSHED
+- Founder: "I'm down with the rarity plan." Every verified stamp now carries `traveler_no`, the member's place in line at that
+  place ("the 12th traveler to stamp Lake Holon"); the database assigns it (migration `20261201000000_traveler_numbers.sql`:
+  `place_key` + `traveler_no` columns, `pp_place_key()`, a BEFORE INSERT/UPDATE OF verified trigger with a per-place advisory lock,
+  backfill by each member's first verified stamp, `pp_place_travelers(keys)` RPC for counts, `traveler_no_excluded` seeded with the
+  App Review account). Verified only (gps / photo_loc / photo_ai); one number per member per place; never changes.
+- Worker: `ppTravelers()` → `/passport/list` rows carry `travelers`; `/attractions/nearby` with `stampsOnly` carries `travelers` per place.
+- App (`src/lib/travelerNo.js`): nearby prompt "3 travelers so far · be the 4th" / "Nobody has stamped this yet · be the first";
+  earned sheet "You're the 12th traveler to stamp X." (+ in the share text); stamp page "Traveler № 12 · 37 so far" /
+  "First traveler here"; booklet caption under the date. Numbers only, never names; country/airport/land stamps print none.
+- Gates: node --check ✓, build ✓, boot-check ✓, lint ✓ on the touched files.
+- **Activate:** push (migration applies on its own ~20 s after; worker deploys) → `npm run ota`. Order matters: the worker's RPC
+  call fails soft until the migration lands, so stamps simply show no numbers for those seconds.
