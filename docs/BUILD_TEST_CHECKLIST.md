@@ -5436,3 +5436,8 @@ scratchpad `bctest/run.mjs`): 39/39 ✅.
 - Gates: build ✓, boot-check ✓, lint = the 2 pre-existing android/ intermediates errors.
 - **Activate:** founder runs `npx wrangler d1 execute globeskimmers-attractions --remote --file=scripts/stamp-art/philippines/d1-philippines-stamps.sql`
   (idempotent — fine if the 001–235 version already ran); push + `npm run ota`.
+
+### 2026-11-29 — Philippines 001–438 + China batch 53 ACTIVATED: SQL run, pushed, OTA 1.0.2611300009
+- Founder ran both SQL files (verified from D1: 274 `stamp_art` Philippine rows, 296 stampable Philippine places; the four Tibet rows present),
+  Claude pushed stamping-v2 → main (aa9f68e; no CI run, nothing deployable changed), founder ran `npm run ota` — Capgo production
+  = 1.0.2611300009 (iOS + Android). Phones now carry the Philippine index (434 files), the Tibet rows and design 7.

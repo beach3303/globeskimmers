@@ -1759,4 +1759,5 @@ Waiting on the founder: run `d1-philippines-stamps.sql` (64 promotions + 132 new
 **11-29 evening: 236–438 LIVE** (198 files from her Downloads folders + the 356-365 zip; 232–235 re-exports skipped). Not drawn: 236 Coron Island,
 241 White Beach Boracay, 245 Willy's Rock, 396 Alegria Beach Siargao, 397 Secret Beach Siargao, 439 Malamawi White Beach. Chocolate Hills + Kawasan
 Falls replace world-set files. Rows: `d1-philippines-stamps.sql` now covers the whole series (64 ok · 99 promote · 271 insert; 8 hand pins VERIFY).
-Waiting on the founder: run that SQL → push → `npm run ota`. Ledger: `review-2026-11-27.md` (236–438 section).
+ACTIVATED 11-29 night: SQL run (D1: 274 stamp_art rows, 296 stampable), pushed (aa9f68e), OTA 1.0.2611300009 on phones. Ledger: `review-2026-11-27.md` (236–438 section).
+Open: the six undrawn places; ten hand pins to VERIFY (hand-pins.json notes).
