@@ -65,5 +65,7 @@ China (RedNote "stamp of the day") waits until January so December is one audien
   hours you actually have and the quotas move to match.
 - Activation is still unproven: 74 of 80 accounts had never stamped in October. The table script exists to learn why,
   in person, before January.
-- Six Philippine places are still undrawn (Coron Island, White Beach Boracay, Willy's Rock, Alegria Beach, Secret Beach
-  Siargao, Malamawi); Boracay and Coron are the two the audience will look for first.
+- Boracay and Coron were never missing: the world set (her earlier 1,000) draws them under the town's name, and Willy's
+  Rock already shows the Boracay art. Audit 11-29: the page now carries six world-set engravings (Boracay, Coron, El Nido,
+  Sagada, Vigan, Siargao) beside her 434. Still without any art: Alegria Beach Siargao, Secret Beach Siargao, Malamawi
+  White Beach.

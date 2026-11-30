@@ -1756,8 +1756,8 @@ Art for 233 of the first 235 places is on R2 (Claude uploaded; `scripts/stamp-ar
 Waiting on the founder: run `d1-philippines-stamps.sql` (64 promotions + 132 new rows) → push → `npm run ota`.
 001–235 complete 11-29 (236 files live: SM Mall of Asia redraw, Antipolo Cathedral, Hanging Coffins added; Bamboo Organ keeps the Nov 14 drawing, founder's call). Next batches: drop the zips in
 ~/Downloads (or files in `~/Desktop/Stamp inbox/philippines/`), say "upload" — same pipeline, one SQL per batch.
-**11-29 evening: 236–438 LIVE** (198 files from her Downloads folders + the 356-365 zip; 232–235 re-exports skipped). Not drawn: 236 Coron Island,
-241 White Beach Boracay, 245 Willy's Rock, 396 Alegria Beach Siargao, 397 Secret Beach Siargao, 439 Malamawi White Beach. Chocolate Hills + Kawasan
+**11-29 evening: 236–438 LIVE** (198 files from her Downloads folders + the 356-365 zip; 232–235 re-exports skipped). Not drawn as list entries: 236, 241, 245, 396, 397, 439 — but Boracay (241, 245 via alias) and Coron (236) show the world set's
+engravings (audit 11-29; aliases coron-island / white-beach-boracay added in stampArt.js); truly without art: 396, 397, 439. Chocolate Hills + Kawasan
 Falls replace world-set files. Rows: `d1-philippines-stamps.sql` now covers the whole series (64 ok · 99 promote · 271 insert; 8 hand pins VERIFY).
 ACTIVATED 11-29 night: SQL run (D1: 274 stamp_art rows, 296 stampable), pushed (aa9f68e), OTA 1.0.2611300009 on phones. Ledger: `review-2026-11-27.md` (236–438 section).
 Open: the six undrawn places; ten hand pins to VERIFY (hand-pins.json notes).
