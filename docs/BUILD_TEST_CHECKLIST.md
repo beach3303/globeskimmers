@@ -5441,3 +5441,14 @@ scratchpad `bctest/run.mjs`): 39/39 ✅.
 - Founder ran both SQL files (verified from D1: 274 `stamp_art` Philippine rows, 296 stampable Philippine places; the four Tibet rows present),
   Claude pushed stamping-v2 → main (aa9f68e; no CI run, nothing deployable changed), founder ran `npm run ota` — Capgo production
   = 1.0.2611300009 (iOS + Android). Phones now carry the Philippine index (434 files), the Tibet rows and design 7.
+
+### 2026-11-29 night — Philippines: five towns redrawn + 078 redrawn + Pinatubo Lahar Canyon NEW; /philippines page, launch kit, store copy — COMMITTED, NOT PUSHED
+- Art: boracay, coron, el-nido, sagada, siargao (replacing the world set's files), mount-pinatubo-crater-lake (redraw), pinatubo-lahar-canyon (new) —
+  7 of 7 live on R2 + 360px thumbs under `stamp-art/thumb/`. REDRAWN "2026-11-29" carries the six redraws; `stampArt.js` aliases coron-island /
+  white-beach-boracay / boracay-island. `stampArtPhilippines.js` regenerated (440 files). Gates: build ✓, boot-check ✓.
+- Site: `site/philippines/` (441 stamps by region/province, per-channel store links, og image, sitemap, nav link) — built by
+  `scripts/site/build-philippines.py`. Deploys with the push (deploy-site.yml).
+- Rows: `d1-philippines-stamps.sql` regenerated (ok 67 · promote 99 · insert 274; four new rows since her 11-29 run: Coron, Sagada,
+  Pinatubo Lahar Canyon, plus promotions). **Activate:** founder re-runs
+  `npx wrangler d1 execute globeskimmers-attractions --remote --file=scripts/stamp-art/philippines/d1-philippines-stamps.sql` (idempotent), then push + `npm run ota`.
+- Growth: `docs/plans/next-300.md`, `docs/growth/store-copy-2026-12.md`, `Claude outputs/ph-launch-kit/` (30 images + captions).
