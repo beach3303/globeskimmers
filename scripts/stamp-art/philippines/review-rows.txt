@@ -1,6 +1,12 @@
-# review of the database side · 2026-11-29 · ok 64 · promote 99 · insert 271 · hand pin 0
+# review of the database side · 2026-11-29 · ok 67 · promote 99 · insert 274 · hand pin 0
 
 000  insert   People Power Monument · Quezon City  →  icon:Q2913846 (People Power Monument)  ·  hand pin (wikidata) · People Power Monument  ·  6 km from Quezon City
+000  ok       Boracay · Malay  →  icon:Q855235 (Boracay White Beach)  ·  wikidata · Boracay → existing row icon:Q855235  ·  8 km from Malay
+000  insert   Coron · Coron  →  icon:Q1134477 (Coron)  ·  wikidata · Coron Island  ·  7 km from Coron
+000  ok       El Nido · El Nido  →  icon:Q111483 (El Nido (Bacuit Bay))  ·  hand pin (forced, verify) · El Nido → existing row icon:Q111483  ·  0 km from El Nido
+000  insert   Sagada · Sagada  →  icon:sagada (Sagada)  ·  hand pin (forced, verify) · Sagada  ·  0 km from Sagada
+000  ok       Siargao · General Luna  →  icon:Q2280814 (Siargao)  ·  wikidata · Siargao → existing row icon:Q2280814  ·  15 km from General Luna
+000  insert   Pinatubo Lahar Canyon · Capas  →  icon:pinatubo-lahar-canyon (Pinatubo Lahar Canyon)  ·  hand pin (forced, verify) · Pinatubo Lahar Canyon  ·  9 km from Capas
 001  ok       Intramuros · Manila  →  icon:Q772211 (Intramuros)  ·  list match  ·  1 km from Manila
 002  ok       Fort Santiago · Intramuros, Manila  →  wikidata:Q478181 (Fort Santiago)  ·  list match  ·  1 km from Intramuros
 003  ok       San Agustin Church · Intramuros, Manila  →  wikidata:Q1306513 (San Agustín Church)  ·  list match  ·  0 km from Intramuros

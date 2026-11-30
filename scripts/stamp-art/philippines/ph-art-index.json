@@ -2168,5 +2168,35 @@
 "id": "wikidata:Q2914138",
 "name": "EDSA Shrine",
 "n": 33
+},
+"boracay": {
+"id": "icon:Q855235",
+"name": "Boracay White Beach",
+"n": 0
+},
+"coron": {
+"id": "icon:Q1134477",
+"name": "Coron",
+"n": 0
+},
+"el-nido": {
+"id": "icon:Q111483",
+"name": "El Nido (Bacuit Bay)",
+"n": 0
+},
+"sagada": {
+"id": "icon:sagada",
+"name": "Sagada",
+"n": 0
+},
+"siargao": {
+"id": "icon:Q2280814",
+"name": "Siargao",
+"n": 0
+},
+"pinatubo-lahar-canyon": {
+"id": "icon:pinatubo-lahar-canyon",
+"name": "Pinatubo Lahar Canyon",
+"n": 0
 }
 }

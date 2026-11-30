@@ -123,7 +123,8 @@ const REDRAWN = { "2026-10-05": [
   "2026-11-22": [],
   // 2026-11-29: China batch 53 (Tibet) replaces the world set's Mount Kailash (backup: scripts/stamp-art/china/replaced-live/);
   // the Philippines series 236–438 replaces two more world-set engravings (backups: scripts/stamp-art/philippines/replaced-live/).
-  "2026-11-29": ["mount-kailash", "chocolate-hills", "kawasan-falls"],
+  // Same day, later: the founder redrew five world-set Philippine towns and her own 078 Mount Pinatubo Crater Lake.
+  "2026-11-29": ["mount-kailash", "chocolate-hills", "kawasan-falls", "boracay", "coron", "el-nido", "sagada", "siargao", "mount-pinatubo-crater-lake"],
 };
 const REVISION = Object.fromEntries(Object.entries(REDRAWN).flatMap(([rev, list]) => list.map((s) => [s, rev])));
 

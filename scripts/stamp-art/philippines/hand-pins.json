@@ -281,5 +281,26 @@
     "force": true,
     "radius": 600,
     "note": "OSM Yakan Weaving and Display Center, Upper Calarian"
+  },
+  "Pinatubo Lahar Canyon": {
+    "lat": 15.365,
+    "lng": 120.45,
+    "force": true,
+    "radius": 6000,
+    "note": "the lahar canyon (Crow Valley) between Santa Juliana, Capas and the Pinatubo trailhead — from memory, VERIFY"
+  },
+  "El Nido": {
+    "lat": 11.179,
+    "lng": 119.391,
+    "force": true,
+    "radius": 3000,
+    "note": "El Nido town on Bacuit Bay (Wikidata's first hit was the airport)"
+  },
+  "Sagada": {
+    "lat": 17.084,
+    "lng": 120.901,
+    "force": true,
+    "radius": 3000,
+    "note": "Sagada town (Wikidata's first hit was a Hanging Coffins item; her 139 has its own row)"
   }
 }

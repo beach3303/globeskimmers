@@ -1,5 +1,89 @@
 [
-  {"region": "Metro Manila", "name": "EDSA Shrine", "where": "Quezon City", "province": "Metro Manila", "tier": "R", "category": "church",
-   "file": "edsa-shrine.png", "art": "", "status": "Exists — needs promotion", "dbName": "EDSA Shrine", "dbId": "wikidata:Q2914138", "dbScope": "local",
-   "note": "#33 of the founder's numbered list (2026-11-13 PDF). The 11-14 list swapped it for People Power Monument; she drew both, so both get art."}
+ {
+  "region": "Metro Manila",
+  "name": "EDSA Shrine",
+  "where": "Quezon City",
+  "province": "Metro Manila",
+  "tier": "R",
+  "category": "church",
+  "file": "edsa-shrine.png",
+  "art": "",
+  "status": "Exists — needs promotion",
+  "dbName": "EDSA Shrine",
+  "dbId": "wikidata:Q2914138",
+  "dbScope": "local",
+  "note": "#33 of the founder's numbered list (2026-11-13 PDF). The 11-14 list swapped it for People Power Monument; she drew both, so both get art."
+ },
+ {
+  "region": "Boracay and Western Visayas",
+  "name": "Boracay",
+  "where": "Malay",
+  "province": "Aklan",
+  "tier": "W",
+  "category": "island",
+  "file": "boracay.png",
+  "art": "",
+  "status": "Exists",
+  "note": "World-set town stamp redrawn by the founder 2026-11-29 (the series names only Boracay's spots)."
+ },
+ {
+  "region": "Palawan and Mimaropa",
+  "name": "Coron",
+  "where": "Coron",
+  "province": "Palawan",
+  "tier": "W",
+  "category": "island",
+  "file": "coron.png",
+  "art": "",
+  "status": "Exists",
+  "note": "World-set town stamp redrawn by the founder 2026-11-29 (list #236 Coron Island stays undrawn as such; the app aliases it here)."
+ },
+ {
+  "region": "Palawan and Mimaropa",
+  "name": "El Nido",
+  "where": "El Nido",
+  "province": "Palawan",
+  "tier": "W",
+  "category": "town",
+  "file": "el-nido.png",
+  "art": "",
+  "status": "Exists",
+  "note": "World-set town stamp redrawn by the founder 2026-11-29."
+ },
+ {
+  "region": "Cordillera and Cagayan Valley",
+  "name": "Sagada",
+  "where": "Sagada",
+  "province": "Mountain Province",
+  "tier": "N",
+  "category": "town",
+  "file": "sagada.png",
+  "art": "",
+  "status": "Exists",
+  "note": "World-set town stamp redrawn by the founder 2026-11-29."
+ },
+ {
+  "region": "Siargao and Caraga",
+  "name": "Siargao",
+  "where": "General Luna",
+  "province": "Surigao del Norte",
+  "tier": "W",
+  "category": "island",
+  "file": "siargao.png",
+  "art": "",
+  "status": "Exists",
+  "note": "World-set town stamp redrawn by the founder 2026-11-29."
+ },
+ {
+  "region": "Central Luzon",
+  "name": "Pinatubo Lahar Canyon",
+  "where": "Capas",
+  "province": "Tarlac",
+  "tier": "R",
+  "category": "canyon",
+  "file": "pinatubo-lahar-canyon.png",
+  "art": "",
+  "status": "Needs a hand pin",
+  "note": "New place drawn by the founder 2026-11-29 (not on the 439 list): the 4x4 lahar run from Santa Juliana, Capas, toward the crater trail."
+ }
 ]
