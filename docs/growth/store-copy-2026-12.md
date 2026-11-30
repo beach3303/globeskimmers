@@ -43,7 +43,7 @@ Globeskimmers is your Virtual Passport: a real-looking travel booklet that stamp
 Stand at the Chocolate Hills, Intramuros, the Eiffel Tower or your own hometown church with the app open, and the place can be stamped. Or upload the photos from your last trip: the ones taken at a stamp place earn it, dated the day you were there. Hand-drawn, dated, yours.
 
 THE PHILIPPINES, DRAWN
-434 Philippine places, from Batanes to Tawi-Tawi, each with its own stamp: churches, falls, islands, viewpoints, the hometown spots. Every region. Your province has a stamp.
+434 Philippine places, from Batanes to Tawi-Tawi, each with its own stamp: churches, falls, islands, viewpoints, the hometown spots. Every region. Hiding in plain sight, near your hometown.
 
 THE WORLD'S FAMOUS PLACES
 Hundreds of hand-drawn stamps for the places people cross oceans for, plus 570 across China, airports, countries, and movie scenes where famous films were shot.
