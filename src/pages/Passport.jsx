@@ -1701,10 +1701,10 @@ function PassportInner({ embedded = false }) {
                 {stamps.length > 0 ? <BookplateStats stats={statsView} style={{ marginTop: 6, color: INK2 }} /> : null}
                 {stamps.length === 0 && (
                   <>
-                    <p style={{ margin: "6px 0 0", fontSize: fs(14), lineHeight: 1.5, color: INK2 }}>Stamps are earned by being there, and you already have the proof. Pick one photo from any trip in the last five years, here or abroad: the photo’s own location and date become your first stamp.</p>
+                    <p style={{ margin: "6px 0 0", fontSize: fs(14), lineHeight: 1.5, color: INK2 }}>Stamps are earned by being there, and your camera roll is the proof. Upload one photo from any trip since 2021, here or abroad. We read where and when it was taken, you confirm the place, and the stamp lands on your first page with that photo pinned under it and that date on it.</p>
                     <div className="mt-3 rounded-[18px] p-3" style={{ background: "#FBF6EC", border: "1px solid #EADFC9" }}>
                       <button type="button" onClick={async () => { if (!canPickNative()) { uploadRef.current?.click(); return; } const got = await pickPhotosNative(20); if (got) setSorter({ files: got.files, clips: got.clips, shared: false, n: Date.now() }); }} className="w-full font-semibold" style={{ minHeight: 54, borderRadius: 14, background: STAMP, color: "#fff", border: 0, fontSize: fs(15) }}>Upload photos</button>
-                      <p style={{ color: INK3, fontSize: fs(12), lineHeight: 1.4, marginTop: 6, textAlign: "center" }}>One photo or many, from the last five years. We read where and when each was taken; every place that has a stamp gets one, dated that day.</p>
+                      <p style={{ color: INK3, fontSize: fs(12), lineHeight: 1.4, marginTop: 6, textAlign: "center" }}>One photo or many. Each place becomes a page: the stamp, the day you were there, your photo under it, and a ✓ because the photo proves it.</p>
                       <button type="button" onClick={() => setShowStampPlace(true)} className="w-full font-semibold mt-2" style={{ minHeight: 48, borderRadius: 14, background: "#fff", color: INK2, border: `1px solid ${RULE}`, fontSize: fs(14) }}>Stamp where I am</button>
                     </div>
                     {hereCity ? (
