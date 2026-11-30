@@ -1769,7 +1769,9 @@ if Dec 14 < 120, change the channel mix on Dec 15. Shipped 11-29 night: **globes
 count per channel), the **launch kit** (`Claude outputs/ph-launch-kit/`, 30 images + captions and messages), **store copy refresh**
 (`docs/growth/store-copy-2026-12.md`: promo text + Apple featuring nomination today, keywords/descriptions with the next build).
 Founder this week: promo text + featuring nomination; 5 posts/wk from the kit; 10 creator DMs/wk; 2 group posts/wk; the fastest fifty.
-Claude next: creator shortlist of 30 by Dec 2; stamp-of-the-day caption set; Simbang Gabi print card; Product Hunt kit Jan 5.
+Claude 11-30 DONE: creator shortlist (docs/growth/creators-ph-2026-11-30.md), stamp-of-the-day week 1 (7 images + captions in the kit),
+the Simbang Gabi print card (Desktop PDF + kit), Facebook groups list (docs/growth/facebook-groups-ph-2026-11-30.md). Next: Product Hunt kit Jan 5;
+Monday numbers each week; week-2 stamp-of-the-day set on Dec 6.
 China on RedNote waits until January. Sign-up source is "unknown" in-app; the consoles' campaign/referrer reports are the source of truth.
 
 ### Traveler numbers — the rarity lever — 2026-11-30 (BUILT, push + OTA pending)
