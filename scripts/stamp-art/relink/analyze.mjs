@@ -35,7 +35,7 @@ const slug = (s) => String(s || "")
   .toLowerCase().replace(/['’]/g, "").replace(/œ/g, "oe").replace(/æ/g, "ae")
   .trim().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 const ccOf = (c) => { const v = String(c || "").trim(); if (!v) return null; return /^[A-Za-z]{2}$/.test(v) ? v.toUpperCase() : countryCode(v); };
-const isRowId = (id) => /^[a-z]+:/.test(id) && !/^(places|owned):/.test(id);
+const isRowId = (id) => /^(wikidata|wv|icon|curated|auto|film|secret):/.test(id);   // mirrors src/lib/stampArt.js (2026-11-29)
 function stampArtSlug(name, { entityId, country } = {}) {
   const id = entityId == null ? "" : String(entityId);
   if (id && (PH_BY_ID[id] || CN_BY_ID[id] || ART_BY_ID[id])) return PH_BY_ID[id] || CN_BY_ID[id] || ART_BY_ID[id];
