@@ -60,14 +60,14 @@ html = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Philippines in {total} stamps — Globeskimmers</title>
-<meta name="description" content="Your province has a stamp. {total} Philippine places, from Batanes to Tawi-Tawi, drawn as passport stamps. Be there and it is yours, free, in the Globeskimmers virtual passport.">
+<meta name="description" content="Travel spots hiding in plain sight near your hometown: {total} Philippine places, from Batanes to Tawi-Tawi, drawn as passport stamps. Be there and the stamp is yours, free, in the Globeskimmers virtual passport.">
 <link rel="canonical" href="https://globeskimmers.io/philippines/">
 <link rel="icon" href="/img/icon-64.png" sizes="64x64">
 <link rel="apple-touch-icon" href="/img/icon-192.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Globeskimmers">
-<meta property="og:title" content="The Philippines in {total} stamps — your province has a stamp.">
-<meta property="og:description" content="{total} Philippine places drawn as passport stamps, every region. Be there and it is yours, free. Go collect your world.">
+<meta property="og:title" content="Hiding in plain sight, near your hometown: the Philippines in {total} stamps.">
+<meta property="og:description" content="{total} Philippine places drawn as passport stamps: the famous ones, and the spots you drove past all your life. Be there and the stamp is yours, free. Go collect your world.">
 <meta property="og:url" content="https://globeskimmers.io/philippines/">
 <meta property="og:image" content="https://globeskimmers.io/img/og-philippines.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -208,8 +208,8 @@ footer {{ border-top: 1px solid var(--rule); padding: 30px 0 40px; }}
   <div class="wrap">
     <div>
       <div class="k">The Philippines · {total} stamps · {len(regions)} regions</div>
-      <h1 id="t">Your province <em>has a stamp.</em></h1>
-      <p class="lead">From Batanes to Tawi-Tawi, {total} Philippine places drawn as passport stamps: the churches, the falls, the islands, the hometown spots. Be there, and the stamp is yours. Free.</p>
+      <h1 id="t">Hiding in plain sight, <em>near your hometown.</em></h1>
+      <p class="lead">{total} Philippine places, from Batanes to Tawi-Tawi, drawn as passport stamps: the famous ones, and the spots you drove past all your life. Be there, and the stamp is yours. Free.</p>
       <div class="ctas" id="get">
         <a class="btn btn-gold" id="ios" href="https://apps.apple.com/us/app/globeskimmers/id6753154199">Download on the App Store</a>
         <a class="btn btn-line" id="play" href="https://play.google.com/store/apps/details?id=com.globeskimmers.app">Get it on Google Play</a>
@@ -222,7 +222,7 @@ footer {{ border-top: 1px solid var(--rule); padding: 30px 0 40px; }}
 <div class="finder" role="search">
   <div class="wrap">
     <div class="search">
-      <input id="q" type="search" placeholder="Find your place or province — Vigan, Siargao, Bohol…" aria-label="Find a place or province" autocomplete="off">
+      <input id="q" type="search" placeholder="Find your hometown or a place — Vigan, Siargao, Bohol…" aria-label="Find your hometown or a place" autocomplete="off">
       <span class="n" id="n">{total} stamps</span>
     </div>
     <div class="chips" id="chips" aria-label="Regions"></div>
@@ -251,7 +251,7 @@ footer {{ border-top: 1px solid var(--rule); padding: 30px 0 40px; }}
       <div class="tab">Send it home</div>
       <div class="box">
         <h2 class="h2" id="send-t">Know someone from <em>one of these places?</em></h2>
-        <p>Send them their province. The link opens on this page; the app is free on iPhone and Android. Go collect your world.</p>
+        <p>Send them their hometown. The link opens on this page; the app is free on iPhone and Android. Go collect your world.</p>
         <div class="ctas"><button class="btn btn-gold" type="button" id="share">Copy the link to this page</button><a class="btn btn-line" href="/">About Globeskimmers</a></div>
       </div>
     </section>
