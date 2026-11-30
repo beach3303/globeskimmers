@@ -50,8 +50,8 @@ jobs:
         shell: bash          # explicit: the loop below relies on word-splitting
         run: |
           set -uo pipefail
-          # --linked (2026-11-30, CLI 2.122): the flag that targets the linked project; --remote (2026-11-03) is gone and
-# the CLI printed its help instead of a plan, which the step read as a failure.
+          # --linked (2026-11-30, CLI 2.122): the flag that targets the linked project; --remote (2026-11-03)
+          # is gone, and the CLI printed its help instead of a plan, which the step read as a failure.
           supabase db push --linked --dry-run 2>&1 | tee /tmp/plan.txt
 
           # GitHub runs this shell with -e. When nothing is pending the CLI prints
