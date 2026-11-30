@@ -5474,3 +5474,12 @@ scratchpad `bctest/run.mjs`): 39/39 ✅.
 - Gates: node --check ✓, build ✓, boot-check ✓, lint ✓ on the touched files.
 - **Activate:** push (migration applies on its own ~20 s after; worker deploys) → `npm run ota`. Order matters: the worker's RPC
   call fails soft until the migration lands, so stamps simply show no numbers for those seconds.
+
+### 2026-11-30 — Vintage pass begins: Boracay + Coron redrawn (LIVE); migrations workflow fixed; buddies-to-draw PDF
+- Founder is redrawing China and the Philippines in a vintage engraved look; Boracay and Coron first — live on R2 with thumbs
+  (backups `replaced-live/*-2026-11-29.png`), REDRAWN "2026-11-30" in stampArt.js (needs an OTA to show on phones). Kit regenerated.
+- `.github/workflows/deploy-migrations.yml`: CLI pinned 2.122.0 + `github-token`; `db push --linked` (not `--remote`); a comment
+  indentation fix — the traveler-numbers migration (20261201000000) is still NOT applied until this runs green.
+- `~/Desktop/Travel buddies to draw 2026-11-30.pdf` (+ `Claude outputs/pets-to-draw-2026-11-30.md/.csv`): 304 of 391 breeds.
+- **Activate:** push (workflow fix → migration applies) → `npm run ota` (vintage Boracay/Coron on phones; numbers appear once the
+  migration is in).
