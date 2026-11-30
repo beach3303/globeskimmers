@@ -995,6 +995,133 @@ async function gbBellQueue(env, text, tag) {
   } catch { /* the bell never breaks the app */ }
 }
 // The hourly roundup of alerts that couldn't go out: one ntfy message, else one email.
+// ── Stamp of the day, the social poster (founder, 2026-11-30: "what do you need me to do to start
+// automating") ───────────────────────────────────────────────────────────────────────────────────
+// The queue is a file on the site (site/sotd/queue.json: [{ date, image, text: { fb, ig, x, li } }]),
+// the images next to it; this job runs on the hourly cron and, once the day has reached 8 in the
+// morning in Manila, posts the day's entry to every channel that has a token. One KV mark per
+// day and channel, so a post is never repeated; three failed tries, then it stops and tells the
+// founder's bell why. No token for a channel = that channel is simply skipped. Tokens are worker
+// secrets the founder sets herself (docs/growth/social-poster-setup.md); the worker never sees a
+// password.
+const SOTD_QUEUE_URL = 'https://globeskimmers.io/sotd/queue.json';
+const SOTD_TZ = 'Asia/Manila';
+const SOTD_HOUR = 8;
+function sotdNow() {
+  const f = new Intl.DateTimeFormat('en-CA', { timeZone: SOTD_TZ, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hour12: false });
+  const parts = Object.fromEntries(f.formatToParts(new Date()).map((p) => [p.type, p.value]));
+  return { date: `${parts.year}-${parts.month}-${parts.day}`, hour: Number(parts.hour) % 24 };
+}
+async function sotdSweep(env, force = null) {
+  if (!env.GLOBESKIMMERS_KV) return { skipped: 'no kv' };
+  const { date, hour } = sotdNow();
+  const day = force || date;
+  if (!force && hour < SOTD_HOUR) return { skipped: 'before 8am Manila' };
+  const q = await fetch(SOTD_QUEUE_URL, { cf: { cacheTtl: 300, cacheEverything: true } });
+  if (!q.ok) return { skipped: `queue HTTP ${q.status}` };
+  const list = await q.json().catch(() => []);
+  const item = (Array.isArray(list) ? list : []).find((e) => e && e.date === day);
+  if (!item || !item.image) return { skipped: 'nothing queued for ' + day };
+  const out = {};
+  for (const [ch, post] of [['fb', sotdFacebook], ['ig', sotdInstagram], ['x', sotdX], ['li', sotdLinkedIn]]) {
+    const text = item.text && item.text[ch];
+    if (!text) { out[ch] = 'no text'; continue; }
+    const key = `sotd:${day}:${ch}`;
+    if (await env.GLOBESKIMMERS_KV.get(key)) { out[ch] = 'done'; continue; }
+    const tries = Number((await env.GLOBESKIMMERS_KV.get(key + ':tries')) || 0);
+    if (tries >= 3) { out[ch] = 'gave up'; continue; }
+    let r;
+    try { r = await post(env, item.image, text); } catch (e) { r = { error: String(e && e.message || e).slice(0, 160) }; }
+    if (r && r.skip) { out[ch] = 'no token'; continue; }
+    if (r && r.ok) {
+      await env.GLOBESKIMMERS_KV.put(key, JSON.stringify({ at: new Date().toISOString(), id: r.id || null }));
+      out[ch] = 'posted';
+      try { await founderAlert(env, `📣 Stamp of the day ${day} posted to ${ch.toUpperCase()}`, 'bell', {}); } catch { /* best effort */ }
+    } else {
+      await env.GLOBESKIMMERS_KV.put(key + ':tries', String(tries + 1), { expirationTtl: 3 * 86400 });
+      out[ch] = 'failed: ' + ((r && r.error) || 'unknown');
+      try { await founderAlert(env, `⚠️ Stamp of the day ${day} failed on ${ch.toUpperCase()} (try ${tries + 1} of 3): ${(r && r.error) || 'unknown'}`, 'bell', {}); } catch { /* best effort */ }
+    }
+  }
+  return { day, ...out };
+}
+// Facebook Page: one photo post. META_PAGE_TOKEN (a Page token from a system user), META_PAGE_ID.
+async function sotdFacebook(env, image, text) {
+  if (!env.META_PAGE_TOKEN || !env.META_PAGE_ID) return { skip: true };
+  const r = await fetch(`https://graph.facebook.com/v21.0/${env.META_PAGE_ID}/photos`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url: image, message: text, access_token: env.META_PAGE_TOKEN }) });
+  const j = await r.json().catch(() => ({}));
+  return r.ok ? { ok: true, id: j.post_id || j.id || null } : { error: (j.error && j.error.message) || `HTTP ${r.status}` };
+}
+// Instagram (a professional account linked to the Page): a container, then publish. META_IG_USER_ID.
+async function sotdInstagram(env, image, text) {
+  if (!env.META_PAGE_TOKEN || !env.META_IG_USER_ID) return { skip: true };
+  const base = `https://graph.facebook.com/v21.0/${env.META_IG_USER_ID}`;
+  const c = await fetch(`${base}/media`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ image_url: image, caption: text, access_token: env.META_PAGE_TOKEN }) });
+  const cj = await c.json().catch(() => ({}));
+  if (!c.ok || !cj.id) return { error: (cj.error && cj.error.message) || `HTTP ${c.status}` };
+  for (let i = 0; i < 10; i++) {
+    const st = await fetch(`https://graph.facebook.com/v21.0/${cj.id}?fields=status_code&access_token=${encodeURIComponent(env.META_PAGE_TOKEN)}`);
+    const sj = await st.json().catch(() => ({}));
+    if (sj.status_code === 'FINISHED') break;
+    if (sj.status_code === 'ERROR' || sj.status_code === 'EXPIRED') return { error: 'media container ' + sj.status_code };
+    await new Promise((res) => setTimeout(res, 3000));
+  }
+  const pub = await fetch(`${base}/media_publish`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ creation_id: cj.id, access_token: env.META_PAGE_TOKEN }) });
+  const pj = await pub.json().catch(() => ({}));
+  return pub.ok ? { ok: true, id: pj.id || null } : { error: (pj.error && pj.error.message) || `HTTP ${pub.status}` };
+}
+// X: OAuth 1.0a user context (the developer app's key + the account's access token), media then post.
+const sotdPct = (v) => encodeURIComponent(String(v)).replace(/[!'()*]/g, (c) => '%' + c.charCodeAt(0).toString(16).toUpperCase());
+async function sotdOAuth1(env, method, url) {
+  const p = { oauth_consumer_key: env.X_API_KEY, oauth_nonce: crypto.randomUUID().replace(/-/g, ''), oauth_signature_method: 'HMAC-SHA1', oauth_timestamp: String(Math.floor(Date.now() / 1000)), oauth_token: env.X_ACCESS_TOKEN, oauth_version: '1.0' };
+  const base = [method.toUpperCase(), sotdPct(url), sotdPct(Object.keys(p).sort().map((k) => `${sotdPct(k)}=${sotdPct(p[k])}`).join('&'))].join('&');
+  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(`${sotdPct(env.X_API_SECRET)}&${sotdPct(env.X_ACCESS_SECRET)}`), { name: 'HMAC', hash: 'SHA-1' }, false, ['sign']);
+  const sig = btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(base)))));
+  const h = { ...p, oauth_signature: sig };
+  return 'OAuth ' + Object.keys(h).sort().map((k) => `${sotdPct(k)}="${sotdPct(h[k])}"`).join(', ');
+}
+async function sotdX(env, image, text) {
+  if (!env.X_API_KEY || !env.X_API_SECRET || !env.X_ACCESS_TOKEN || !env.X_ACCESS_SECRET) return { skip: true };
+  const img = await fetch(image); if (!img.ok) return { error: `image HTTP ${img.status}` };
+  const fd = new FormData(); fd.append('media', await img.blob(), 'stamp.jpg');
+  const upUrl = 'https://upload.twitter.com/1.1/media/upload.json';
+  const up = await fetch(upUrl, { method: 'POST', headers: { Authorization: await sotdOAuth1(env, 'POST', upUrl) }, body: fd });
+  const uj = await up.json().catch(() => ({}));
+  const mediaId = uj.media_id_string;
+  if (!up.ok || !mediaId) return { error: (uj.errors && uj.errors[0] && uj.errors[0].message) || uj.error || `upload HTTP ${up.status}` };
+  const twUrl = 'https://api.x.com/2/tweets';
+  const tw = await fetch(twUrl, { method: 'POST', headers: { Authorization: await sotdOAuth1(env, 'POST', twUrl), 'Content-Type': 'application/json' }, body: JSON.stringify({ text, media: { media_ids: [mediaId] } }) });
+  const tj = await tw.json().catch(() => ({}));
+  return tw.ok ? { ok: true, id: (tj.data && tj.data.id) || null } : { error: tj.detail || tj.title || `HTTP ${tw.status}` };
+}
+// LinkedIn: an image post by the token's member (LINKEDIN_AUTHOR_URN urn:li:person:…) or, once LinkedIn
+// approves the Community Management API, a Page (urn:li:organization:…). Tokens last 60 days.
+async function sotdLinkedIn(env, image, text) {
+  if (!env.LINKEDIN_TOKEN || !env.LINKEDIN_AUTHOR_URN) return { skip: true };
+  const H = { Authorization: `Bearer ${env.LINKEDIN_TOKEN}`, 'LinkedIn-Version': '202411', 'X-Restli-Protocol-Version': '2.0.0', 'Content-Type': 'application/json' };
+  const init = await fetch('https://api.linkedin.com/rest/images?action=initializeUpload', { method: 'POST', headers: H, body: JSON.stringify({ initializeUploadRequest: { owner: env.LINKEDIN_AUTHOR_URN } }) });
+  const ij = await init.json().catch(() => ({}));
+  const uploadUrl = ij.value && ij.value.uploadUrl, imageUrn = ij.value && ij.value.image;
+  if (!init.ok || !uploadUrl || !imageUrn) return { error: ij.message || `init HTTP ${init.status}` };
+  const img = await fetch(image); if (!img.ok) return { error: `image HTTP ${img.status}` };
+  const put = await fetch(uploadUrl, { method: 'PUT', headers: { Authorization: `Bearer ${env.LINKEDIN_TOKEN}`, 'Content-Type': 'application/octet-stream' }, body: await img.arrayBuffer() });
+  if (!put.ok) return { error: `upload HTTP ${put.status}` };
+  const post = await fetch('https://api.linkedin.com/rest/posts', { method: 'POST', headers: H, body: JSON.stringify({ author: env.LINKEDIN_AUTHOR_URN, commentary: text, visibility: 'PUBLIC', distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] }, content: { media: { id: imageUrn } }, lifecycleState: 'PUBLISHED', isReshareDisabledByAuthor: false }) });
+  if (!post.ok) { const t = await post.text().catch(() => ''); return { error: `post HTTP ${post.status} ${t.slice(0, 120)}` }; }
+  return { ok: true, id: post.headers.get('x-restli-id') || null };
+}
+// POST /admin/sotd { date? } — an admin runs the day's posts now (a test the first day, or a catch-up).
+async function handleAdminSotd(request, env) {
+  try {
+    const user = await gbUser(request, env);
+    const email = String(user?.email || '').trim().toLowerCase();
+    if (!user || !ADMIN_EMAILS_WORKER.includes(email)) return jsonResponse({ error: 'Forbidden' }, 403);
+    const b = await request.json().catch(() => ({}));
+    const date = /^\d{4}-\d{2}-\d{2}$/.test(String(b.date || '')) ? String(b.date) : sotdNow().date;
+    return jsonResponse(await sotdSweep(env, date));
+  } catch (e) { return jsonResponse({ error: e.message }, 500); }
+}
+
 async function gbBellFlush(env) {
   const kv = env.GLOBESKIMMERS_KV;
   if (!kv) return;
@@ -31772,6 +31899,7 @@ export default {
       if (pathname === '/admin-user-stats') return await handleAdminUserStats(request, env);
       if (pathname === '/contact' && request.method === 'POST') return await handleContactSubmit(request, env);
       if (pathname === '/admin/contact' && request.method === 'POST') return await handleAdminContact(request, env);
+      if (pathname === '/admin/sotd' && request.method === 'POST') return await handleAdminSotd(request, env);
       if (pathname === '/admin/age-appeal' && request.method === 'POST') return await handleAdminAgeAppeal(request, env, ctx);
       if (pathname === '/admin/stamp-reports' && request.method === 'POST') return await handleAdminStampReports(request, env);
       if (pathname === '/admin/place-suggestions' && request.method === 'POST') return await handleAdminPlaceSuggestions(request, env, ctx);
@@ -32071,6 +32199,8 @@ export default {
       try { await sealedMailSweep(env); } catch (_e) { /* next hour tries again */ }
       // Traveler numbers: the one-time re-key of older photo visits (2026-11-30; KV-flagged, retries until done).
       try { await travelerRekeySweep(env); } catch (_e) { /* next hour tries again */ }
+      // Stamp of the day to the social channels, once it is 8 in the morning in Manila (2026-11-30).
+      try { await sotdSweep(env); } catch (_e) { /* next hour tries again */ }
       // The admin alerts ntfy refused this hour, in one roundup (2026-10-20).
       try { await gbBellFlush(env); } catch (_e) { /* next hour tries again */ }
       return;

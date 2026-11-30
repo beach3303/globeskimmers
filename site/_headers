@@ -22,3 +22,7 @@
 /review/*
   X-Robots-Tag: noindex, nofollow, noarchive
   Cache-Control: public, max-age=3600
+/sotd/queue.json
+  Cache-Control: public, max-age=300
+/sotd/*
+  Cache-Control: public, max-age=86400
