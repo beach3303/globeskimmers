@@ -20,6 +20,16 @@ REGIONS = [("METRO MANILA", "Metro Manila"), ("SOUTHERN LUZON (CALABARZON)", "So
            ("BICOL", "Bicol"), ("PALAWAN AND MIMAROPA", "Palawan & Mimaropa"), ("BORACAY AND WESTERN VISAYAS", "Boracay & Western Visayas"),
            ("CEBU", "Cebu, Bohol & Negros Oriental"), ("EASTERN VISAYAS", "Eastern Visayas"), ("NORTHERN MINDANAO AND CAMIGUIN", "Northern Mindanao & Camiguin"),
            ("SIARGAO AND CARAGA", "Siargao & Caraga"), ("DAVAO", "Davao, Soccsksargen & Zamboanga")]
+# World-set engravings (the founder's earlier 1,000) for Philippine places her series names differently or not at all —
+# the 2026-11-29 audit: Boracay and Coron were never missing, they live under the town's name.
+EXTRA = [
+    {"s": "boracay", "n": "Boracay", "w": "Malay", "p": "Aklan", "r": "BORACAY AND WESTERN VISAYAS", "t": "W"},
+    {"s": "coron", "n": "Coron", "w": "Coron", "p": "Palawan", "r": "PALAWAN AND MIMAROPA", "t": "W"},
+    {"s": "el-nido", "n": "El Nido", "w": "El Nido", "p": "Palawan", "r": "PALAWAN AND MIMAROPA", "t": "W"},
+    {"s": "sagada", "n": "Sagada", "w": "Sagada", "p": "Mountain Province", "r": "CORDILLERA AND CAGAYAN VALLEY", "t": "N"},
+    {"s": "vigan", "n": "Vigan", "w": "Vigan", "p": "Ilocos Sur", "r": "ILOCOS AND PANGASINAN", "t": "W"},
+    {"s": "siargao", "n": "Siargao", "w": "Siargao Island", "p": "Surigao del Norte", "r": "SIARGAO AND CARAGA", "t": "W"},
+]
 HERO = ["intramuros", "chocolate-hills", "mayon-volcano", "banaue-rice-terraces", "cloud-9", "kawasan-falls", "puerto-princesa-underground-river", "taal-volcano"]
 anchor = lambda s: re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
@@ -28,6 +38,9 @@ drawn = {p.stem for p in INBOX.glob("*.png")}
 rows = [{"s": k, "n": v["name"], "w": v["where"], "p": v["province"], "r": v["region"], "t": v["tier"]} for k, v in num.items() if k in drawn]
 if "people-power-monument" in drawn:
     rows.append({"s": "people-power-monument", "n": "People Power Monument", "w": "Quezon City", "p": "Metro Manila", "r": "METRO MANILA", "t": "N"})
+# World-set extras go first in their region (the island before its beaches), only if nothing in the series uses the slug.
+for e in EXTRA:
+    if e["s"] not in drawn: rows.insert(0, dict(e))
 regions = []
 for key, label in REGIONS:
     items = [r for r in rows if r["r"] == key]

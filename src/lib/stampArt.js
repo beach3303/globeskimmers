@@ -31,6 +31,8 @@ const slug = (s) => String(s || "")
 // Hand-kept name variants (incl. local-language) → the canonical file slug.
 // The generated ART_ALIAS covers every name the attractions DB uses.
 const ALIAS = {
+  // The Philippine list names two places the world set already drew under the town's name (2026-11-29 audit).
+  "coron-island": "coron", "white-beach-boracay": "boracay", "boracay-island": "boracay",
   "tour-eiffel": "eiffel-tower",
   "big-ben-elizabeth-tower": "big-ben", "elizabeth-tower": "big-ben",
   "colosseo": "colosseum",
