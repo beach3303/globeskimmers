@@ -5492,3 +5492,12 @@ scratchpad `bctest/run.mjs`): 39/39 ✅.
   hourly cron (KV `tn:rekey:v1`) to re-key older visits and renumber every touched line by first verified stamp. Unit-tested against the
   Boracay rows (White Beach → Q855235; Puerto Galera's White Beach stays its own; D'Mall → none).
 - **Activate:** push (worker deploys; the sweep runs at the next full hour). No OTA needed for this part.
+
+### 2026-11-30 — First-stamps tour (3 pages for a new member) — BUILT, COMMITTED, NOT PUSHED
+- Founder: "give first time users like a 3 page pop up": airports (stamp at any airport, domestic or international), borders (land, sea
+  or air), landmarks (memories in the passport). `src/components/onboarding/FirstStampsTour.jsx`: full-screen, swipe or Next, Skip,
+  each page = the real stamp on a cream passport page + two loose stamps (AirportStamp MNL/LAX/CDG; LandStamp PH-by-air/Nevada/Mexico;
+  Intramuros art + "I was here!" + three drawn memory tiles, Boracay + Great Wall loose). Last page's button = "Upload a photo from your
+  last trip" → the Passport's upload picker. Shown once per phone (`gs_first_stamps_tour_v1`) when the Passport loads with no stamps.
+- Captured in the real app with the demo account (scripts/shots/cdp-shot.mjs + an inject): `Claude outputs/first-stamps-tour/`.
+- Gates: lint ✓, build ✓, boot-check ✓. **Activate:** push + `npm run ota` (app only).

@@ -49,6 +49,7 @@ import { distanceUnit } from "@/lib/units";
 import { Wrench } from "lucide-react";
 import { useFlag } from "@/lib/remoteFlags";
 import { canPickNative, pickPhotosNative } from "@/lib/pickPhotosNative";
+import FirstStampsTour, { firstTourSeen, markFirstTourSeen } from "@/components/onboarding/FirstStampsTour";
 import PhotoSorter from "@/components/passport/PhotoSorter";
 import ContributeAlbum, { SharedContributeSheet } from "@/components/passport/ContributeAlbum";
 import BoardPostcards from "@/components/passport/BoardPostcards";
@@ -1381,6 +1382,10 @@ function PassportInner({ embedded = false }) {
   const [contrib, setContrib] = useState(null);     // { files, n } — a share going to City Boards (2026-10-30)
   const [stampQueue, setStampQueue] = useState(null); // { items: [{ files, placeHint }], i, n }
   const uploadRef = useRef(null);
+  // The three-page tour a new member sees once, before the first stamp (founder, 2026-11-30).
+  const [tour, setTour] = useState(false);
+  useEffect(() => { if (!loading && stamps.length === 0 && !firstTourSeen()) setTour(true); }, [loading, stamps.length]);
+  const startUpload = async () => { if (!canPickNative()) { uploadRef.current?.click(); return; } const got = await pickPhotosNative(20); if (got) setSorter({ files: got.files, clips: got.clips, shared: false, n: Date.now() }); };
   useEffect(() => {
     if (readOnly) return;
     const take = () => {
@@ -1882,6 +1887,7 @@ function PassportInner({ embedded = false }) {
         <ArrangeSheet stamps={bookStamps} onClose={() => setArranging(false)}
           onSaved={(ids) => { setArranging(false); setBooklet((b) => ({ ...(b || {}), order: "custom", custom: ids })); }} />
       )}
+      {tour && <FirstStampsTour onClose={(action) => { markFirstTourSeen(); setTour(false); if (action === "upload") startUpload(); }} />}
       {showStampPlace && <StampPlaceModal preset={stampPreset} onClose={() => { setShowStampPlace(false); setStampPreset(null); }} onDone={(d) => { setShowStampPlace(false); setStampPreset(null); load(); offerShare(d); }} />}
       {sorter && (
         <PhotoSorter key={sorter.n} files={sorter.files} clips={sorter.clips || []} shared={sorter.shared} stamps={stamps}
