@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useAuth } from "@/lib/AuthContext";
 import { getAgeGate, getHandle, heldForMe, setAgeGate, setHandle, splitDob } from "@/lib/passport";
 import { workerMessage } from "@/components/social/FollowByHandle";
+import { showToast } from "@/components/Toast";
 
 // Picking an @username, shared by sign-up's step and Home's ask for members who still have
 // none (founder, 2026-10-16: everyone has one). The worker takes a username only once it has
@@ -75,6 +76,8 @@ export default function useUsernameClaim(onDone, enabled = true) {
       return;
     }
     if (res.heldClaim) { try { sessionStorage.removeItem("gs_held_token"); } catch { /* fine */ } }
+    // A Seal link made with this account's email (2026-12-01): the worker placed it as the username saved.
+    if (res.sealClaimed && !res.sealClaimed.kept && res.sealClaimed.handle) showToast(`Your ${res.sealClaimed.seal === "silver" ? "Silver Seal" : "Seal"} is on @${res.sealClaimed.handle} ✦${res.sealClaimed.seal === "silver" ? " Welcome aboard the First Flight" : ""}`, "success");
     setMine(res.handle);
     onDone?.(res.handle);
   };

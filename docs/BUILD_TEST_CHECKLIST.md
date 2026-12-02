@@ -5569,6 +5569,17 @@ first users… give them a link to claim it for free… then we send them an ema
   (hand-written GIF89a, 36 frames) animates in the letter. `scripts/growth/seal-ink.mjs` regenerates every ink image.
   "First Flight" is Claude's name for the cohort (she floated "wave makers"); five strings to change if she prefers another.
 
+- **Seal link + email** (founder 12-01: "would love the sign up with email"): the desk's link maker takes an optional
+  email (`meta.email`); `sealAutoClaim(env, user, ctx)` matches the signed-in email against live seal links and claims
+  one — called from `/social/handle` after the username saves (the sign-up welcome screen) and from
+  `/social/held-for-me` (every Passport open, so an existing account gets it next time they open the app). Response
+  carries `seal_claimed { seal, handle, kept }`; the app toasts once. `sealClaimGrant` now also sends the quiet push.
+- **Founding seats** are set aside in the count (`silverSeatsDetail`: 1,000 − silver − founding members without a
+  Seal; `FOUNDING_CUTOFF` 2026-12-02 08:00 UTC); the desk prints the breakdown.
+
+**Deployed 2026-12-02 ~07:25 UTC** (push of 15 commits: worker, site, migration all green). Not yet pushed: the seat
+reservation and the email match.
+
 **Activate:** push (worker + migration + the seal PNGs/GIF deploy themselves) → wait for the migration run to go green →
 `npm run ota` (Mailbox toast, the silver ink in the app, the desk block). Then make the first link in the desk and open it in Safari
 to see the page. Test with a throwaway account before sending any to a creator.

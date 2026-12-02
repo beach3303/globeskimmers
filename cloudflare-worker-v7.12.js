@@ -25261,16 +25261,18 @@ async function handleSocialHandle(request, env, ctx) {
     if (ctx) ctx.waitUntil(sp.social_tier === 'teen' || gbNeedsConfirm(sp)
       ? founderAlert(env, `🆔 A member under 18 ${mine?.handle ? 'changed their username' : 'picked a username'}`, 'new')
       : gbActivityBell(env, user, 'new', (who) => (mine?.handle ? `🆔 ${who} changed @${mine.handle} to @${want}` : `🆔 ${who} is now @${want}${held && !held.claimed_at ? ' (a held name)' : ''}`), request));
-    return jsonResponse({ handle: want, ...(held && !held.claimed_at ? { held_claim: true, held_name: held.display_name || null } : {}) });
+    const sealed = await sealAutoClaim(env, user, ctx).catch(() => null);   // a Seal link made with this email (2026-12-01)
+    return jsonResponse({ handle: want, ...(held && !held.claimed_at ? { held_claim: true, held_name: held.display_name || null } : {}), ...(sealed ? { seal_claimed: sealed } : {}) });
   } catch (e) { return jsonResponse({ error: e.message }, 500); }
 }
 
 // POST /social/held-for-me {} — is a username waiting for THIS account?
 // Matched by sign-in email; powers the claim ceremony card on the Passport.
-async function handleSocialHeldForMe(request, env) {
+async function handleSocialHeldForMe(request, env, ctx) {
   try {
     const user = await gbUser(request, env);
     if (!user) return jsonResponse({ error: 'Sign in' }, 401);
+    const sealed = await sealAutoClaim(env, user, ctx).catch(() => null);   // a Seal link made with this email (2026-12-01)
     const b = await request.json().catch(() => ({}));
     const token = String(b.token || '').replace(/[^a-f0-9]/gi, '');
     let row = null;
@@ -25284,9 +25286,9 @@ async function handleSocialHeldForMe(request, env) {
       const q = await gbRest(env, `held_handles?email=in.(${emails.map((e) => encodeURIComponent(e)).join(',')})&claimed_at=is.null&select=handle,display_name&limit=1`, {});
       row = (q.ok ? await q.json() : [])[0] || null;
     }
-    if (!row) return jsonResponse({ held: null });
+    if (!row) return jsonResponse({ held: null, ...(sealed ? { seal_claimed: sealed } : {}) });
     const hq = await gbRest(env, `passport_shares?user_id=eq.${user.id}&select=handle`, {});
-    return jsonResponse({ held: { handle: row.handle, name: row.display_name || null }, current: (hq.ok ? await hq.json() : [])[0]?.handle || null });
+    return jsonResponse({ held: { handle: row.handle, name: row.display_name || null }, current: (hq.ok ? await hq.json() : [])[0]?.handle || null, ...(sealed ? { seal_claimed: sealed } : {}) });
   } catch (e) { return jsonResponse({ error: e.message }, 500); }
 }
 
@@ -25819,7 +25821,7 @@ async function sealLinksList(env) {
   const by = {};
   for (const r of (hq && hq.ok ? await hq.json().catch(() => []) : [])) by[r.user_id] = r;
   return links.map((l) => ({
-    code: l.code, url: `https://globeskimmers.io/m/${l.code}`, label: l.meta?.label || null, seal: l.meta?.seal || 'silver',
+    code: l.code, url: `https://globeskimmers.io/m/${l.code}`, label: l.meta?.label || null, email: l.meta?.email || null, seal: l.meta?.seal || 'silver',
     claims: l.claims, max_claims: l.max_claims, created_at: l.created_at, expires_at: l.expires_at,
     live: Date.parse(l.expires_at) > Date.now() && l.claims < l.max_claims,
     claimed_by: claims.filter((c) => c.link_id === l.id).map((c) => ({ handle: by[c.user_id]?.handle || null, seal: by[c.user_id]?.verified ? (by[c.user_id].seal || null) : null, at: c.claimed_at })),
@@ -25847,7 +25849,8 @@ async function sealClaimGrant(env, user, link, ctx) {
     }
     try { const pq = await gbRest(env, `social_profiles?user_id=eq.${user.id}&select=display_name`, {}); name = (pq.ok ? await pq.json() : [])[0]?.display_name || null; } catch { /* fine */ }
     await gbSendSealLetter(env, { email, name, handle: mine.handle, tier: seal, kind: 'person' }).catch(() => {});
-    await gbLogEvent(env, 'seal_claimed', { seal, label: link.meta?.label || null }, user.id).catch(() => {});
+    if (seal === 'silver') await pushNotify(env, user.id, 'follows', { title: `Your Silver Seal is on @${mine.handle} ✦`, body: 'Welcome aboard the First Flight, the first 1,000 members. It sits beside your username everywhere.', route: '/Profile', collapse: 'silver-seal' }, { each: true }).catch(() => {});
+    await gbLogEvent(env, 'seal_claimed', { seal, label: link.meta?.label || null, via: link.meta?.via || 'link' }, user.id).catch(() => {});
   };
   if (ctx) ctx.waitUntil(after()); else await after();
   return { id: null, handle: mine.handle, seal, kept: false };
@@ -25882,6 +25885,33 @@ async function silverSeatsDetail(env) {
   return { left: Math.max(0, SILVER_CAP - silver - reserved), silver, reserved, founding: founding.length };
 }
 async function silverSeats(env) { return (await silverSeatsDetail(env)).left; }
+// A Seal link made with the person's email (founder, 2026-12-01: "would love the sign up with email"): the moment
+// they sign up — or sign in, for an account that already exists — with that address, the Seal lands with no tapping
+// back to the page. Called when a member sets their @username (sign-up's welcome screen) and from /social/held-for-me
+// (the Passport asks on every open). Counted like a link claim; the same seal/letter/push path as the page's button.
+async function sealAutoClaim(env, user, ctx) {
+  const email = String(user?.email || '').trim().toLowerCase();
+  if (!email || !user?.id) return null;
+  const q = await gbRest(env, `message_links?kind=eq.seal&meta->>email=eq.${encodeURIComponent(email)}&expires_at=gt.${new Date().toISOString()}&select=*&order=created_at.asc&limit=3`, {});
+  const links = q.ok ? await q.json().catch(() => []) : [];
+  for (const link of links) {
+    if (link.sender_id === user.id) continue;
+    const cq = await gbRest(env, `message_link_claims?link_id=eq.${link.id}&user_id=eq.${user.id}&select=link_id`, {});
+    if (cq.ok && (await cq.json().catch(() => [])).length) return null;   // already theirs
+    const mine = await gbRest(env, 'message_link_claims', { method: 'POST', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ link_id: link.id, user_id: user.id }) });
+    if (!mine.ok) return null;
+    const made = await sealClaimGrant(env, user, { ...link, meta: { ...(link.meta || {}), via: 'email' } }, ctx);
+    if (made?.error) {
+      await gbRest(env, `message_link_claims?link_id=eq.${link.id}&user_id=eq.${user.id}`, { method: 'DELETE', headers: { Prefer: 'return=minimal' } }).catch(() => {});
+      return null;   // no @username yet: the welcome screen sets one and asks again
+    }
+    await gbRest(env, `message_links?id=eq.${link.id}`, { method: 'PATCH', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ claims: link.claims + 1 }) }).catch(() => {});
+    const bell = () => gbActivityBell(env, user, 'new', (who) => `✦ ${who} signed up with the email on a Seal link — ${made.kept ? 'keeps their own Seal' : `the ${made.seal === 'silver' ? 'Silver ' : ''}Seal is on @${made.handle}`}${link.meta?.label ? ` (${link.meta.label})` : ''}`, null);
+    if (ctx) ctx.waitUntil(bell().catch(() => {})); else await bell().catch(() => {});
+    return { seal: made.seal, handle: made.handle, kept: !!made.kept };
+  }
+  return null;
+}
 async function silverMaybeAward(env, userId, via) {
   try {
     const q = await gbRest(env, `passport_shares?user_id=eq.${userId}&select=handle,verified,seal`, {});
@@ -25921,9 +25951,11 @@ async function handleAdminVerified(request, env) {
       if (!admin) return jsonResponse({ error: 'Sign in again' }, 401);
       const seal = SEAL_TIERS.has(b.seal) ? b.seal : 'silver';
       const label = String(b.label || '').replace(/\s+/g, ' ').trim().slice(0, 80) || null;
+      const emailIn = String(b.email || '').trim().toLowerCase();
+      if (emailIn && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailIn)) return jsonResponse({ error: 'That email doesn’t look right' }, 400);
       const max = Math.min(1000, Math.max(1, parseInt(b.max_claims, 10) || 1));
       const days = Math.min(365, Math.max(1, parseInt(b.days, 10) || 90));
-      const row = { sender_id: admin.id, kind: 'seal', meta: { seal, label }, max_claims: max, expires_at: new Date(Date.now() + days * 86400000).toISOString() };
+      const row = { sender_id: admin.id, kind: 'seal', meta: { seal, label, ...(emailIn ? { email: emailIn } : {}) }, max_claims: max, expires_at: new Date(Date.now() + days * 86400000).toISOString() };
       let code = null, status = 0;
       for (let i = 0; i < 4 && !code; i++) {
         const c = linkCode();
@@ -32198,7 +32230,7 @@ export default {
       if (pathname === '/passport/stamp/date' && request.method === 'POST') return await handlePassportStampDate(request, env);
       if (pathname === '/passport/stamp/layout' && request.method === 'POST') return await handlePassportStampLayout(request, env);
       if (pathname === '/social/handle' && request.method === 'POST') return await handleSocialHandle(request, env, ctx);
-      if (pathname === '/social/held-for-me' && request.method === 'POST') return await handleSocialHeldForMe(request, env);
+      if (pathname === '/social/held-for-me' && request.method === 'POST') return await handleSocialHeldForMe(request, env, ctx);
       if (pathname === '/admin/held-handles' && request.method === 'POST') return await handleAdminHeldHandles(request, env);
       if (pathname === '/admin/verified' && request.method === 'POST') return await handleAdminVerified(request, env);
       if (pathname === '/social/request' && request.method === 'POST') return await handleSocialRequest(request, env, ctx);

@@ -304,7 +304,7 @@ export async function setPhotoCaption(photo_id, caption) {
 // Is a username being held for THIS account (founder's family list)?
 export async function heldForMe(token) {
   const { data, error } = await callWorker('social/held-for-me', token ? { token } : {});
-  return { held: data?.held || null, current: data?.current || null, error };
+  return { held: data?.held || null, current: data?.current || null, sealClaimed: data?.seal_claimed || null, error };
 }
 // Age gate (Social P1): read state, or set the birth year once (it locks).
 export async function getAgeGate() {
@@ -518,7 +518,7 @@ export async function setHandle(handle, heldToken) {
   // A saved username announces itself (2026-11-08): the sign-up gate re-reads instead of asking for one
   // again — the founder claimed @lily from Settings, then the passport's "Pick your @username" still came.
   if (data?.handle && !error) { try { window.dispatchEvent(new CustomEvent('gs:handle', { detail: { handle: data.handle } })); } catch { /* ignore */ } }
-  return { handle: data?.handle || null, suggestions: data?.suggestions || [], heldClaim: data?.held_claim === true, heldName: data?.held_name || null, code: data?.code || null, error: error || data?.error || null };
+  return { handle: data?.handle || null, suggestions: data?.suggestions || [], heldClaim: data?.held_claim === true, heldName: data?.held_name || null, code: data?.code || null, error: error || data?.error || null, sealClaimed: data?.seal_claimed || null };
 }
 // My incoming pending tags (the passive "Tagged you" inbox — email path).
 export async function listTags() {

@@ -1458,6 +1458,7 @@ export default function AdminAnalytics() {
   // sign up with their @username, claim it in the app, and the Seal lands with its letter. One claim by default.
   const [sealLinks, setSealLinks] = useState([]);
   const [sealLinkLabel, setSealLinkLabel] = useState('');
+  const [sealLinkEmail, setSealLinkEmail] = useState('');   // optional: the Seal lands the moment they sign up with it
   const [sealLinkMax, setSealLinkMax] = useState('1');
   const [sealLinkMade, setSealLinkMade] = useState(null);   // { url, code } of the last one, for the copy button
   const [sealLinkBusy, setSealLinkBusy] = useState(false);
@@ -1466,13 +1467,13 @@ export default function AdminAnalytics() {
   const makeSealLink = async () => {
     if (sealLinkBusy) return;
     setSealLinkBusy(true); setSealLinkMade(null);
-    const { data, error } = await callWorker('admin/verified', { op: 'link', seal: 'silver', label: sealLinkLabel, max_claims: sealLinkMax });
+    const { data, error } = await callWorker('admin/verified', { op: 'link', seal: 'silver', label: sealLinkLabel, email: sealLinkEmail.trim(), max_claims: sealLinkMax });
     setSealLinkBusy(false);
     if (error || data?.error) { setSeals((v) => ({ ...v, error: error || data?.error })); return; }
     setSealLinkMade({ url: data.url, code: data.code });
     if (Array.isArray(data.links)) setSealLinks(data.links);
     loadSealLinks();
-    setSealLinkLabel('');
+    setSealLinkLabel(''); setSealLinkEmail('');
     try { await navigator.clipboard.writeText(data.url); } catch { /* the link shows below */ }
   };
   // Burgundy is for businesses AND people: a business gets the welcome letter (2026-10-16).
@@ -1915,11 +1916,14 @@ export default function AdminAnalytics() {
                 <b>{Number(sealSeats.left).toLocaleString()} seats left</b> · {sealSeats.silver} silver issued · {sealSeats.reserved} set aside for the {sealSeats.founding} founding members (joined before Dec 2) until their batch runs{sealSeats.unknown ? ' · count unavailable right now, so links refuse' : ''}
               </div>
             )}
-            <div style={{ fontSize: 12, color: COLORS.gray, margin: '4px 0 8px' }}>Make one per person. They open it, sign up with their @username, and claim it in the app; the Silver Seal lands on the username and the letter goes out. A member who already carries a Seal keeps theirs. The same thousand pays the silver that passes friend to friend on a first stamp.</div>
+            <div style={{ fontSize: 12, color: COLORS.gray, margin: '4px 0 8px' }}>Make one per person. They open it, sign up with their @username, and claim it in the app; the Silver Seal lands on the username and the letter goes out. Add their email and it lands the moment they sign up with it, no tapping back (works for an existing account too, next time they open the app). A member who already carries a Seal keeps theirs. The same thousand pays the silver that passes friend to friend on a first stamp.</div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
               <input value={sealLinkLabel} onChange={(e) => setSealLinkLabel(e.target.value)} placeholder="Who it's for (a name or @handle, for your list)"
                 onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); makeSealLink(); } }} enterKeyHint="done"
                 aria-label="Who the Silver Seal link is for" style={{ flex: '1 1 100%', minWidth: 0, padding: '10px 12px', borderRadius: 8, border: `1px solid ${COLORS.border}`, fontSize: 14 }} />
+              <input value={sealLinkEmail} onChange={(e) => setSealLinkEmail(e.target.value)} placeholder="Their email (optional) — the Seal lands when they sign up with it" type="email" autoCapitalize="none" autoCorrect="off"
+                onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); makeSealLink(); } }} enterKeyHint="done"
+                aria-label="Email the Seal should land on at sign-up" style={{ flex: '1 1 100%', minWidth: 0, padding: '10px 12px', borderRadius: 8, border: `1px solid ${COLORS.border}`, fontSize: 14 }} />
               <select value={sealLinkMax} onChange={(e) => setSealLinkMax(e.target.value)} aria-label="How many may claim it"
                 style={{ flex: '1 1 160px', minWidth: 0, padding: '10px 8px', borderRadius: 8, border: `1px solid ${COLORS.border}`, fontSize: 13, background: '#fff' }}>
                 <option value="1">One person</option>
@@ -1941,6 +1945,7 @@ export default function AdminAnalytics() {
               <div key={l.code} style={{ padding: '8px 0', borderTop: `1px solid ${COLORS.border}`, fontSize: 12.5, color: l.live ? COLORS.dark : COLORS.gray }}>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'baseline' }}>
                   <span style={{ fontWeight: 700 }}>{l.label || 'No label'}</span>
+                  {l.email ? <span style={{ color: COLORS.gray }}>{l.email}</span> : null}
                   <span style={{ fontFamily: 'ui-monospace, Menlo, monospace' }}>{l.code.slice(0, 4)} {l.code.slice(4)}</span>
                   <span>{l.claims}/{l.max_claims} claimed</span>
                   <span style={{ marginLeft: 'auto' }}>{l.live ? `until ${String(l.expires_at).slice(0, 10)}` : l.claims >= l.max_claims ? 'spent' : 'expired'}</span>

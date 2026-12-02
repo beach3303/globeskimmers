@@ -33,7 +33,12 @@ export default function HeldHandleClaim({ fs = (n) => n }) {
     let gone = false;
     try { if (!token && sessionStorage.getItem("gsk_held_snooze") === "1") return; } catch { /* fine */ }
     (async () => {
-      const { held: h, current: c, error } = await heldForMe(token);
+      const { held: h, current: c, sealClaimed, error } = await heldForMe(token);
+      // A Seal link made with this account's email (2026-12-01): the worker just placed it — say so once.
+      if (!gone && sealClaimed && !sealClaimed.kept && sealClaimed.handle) {
+        showToast(`Your ${sealClaimed.seal === "silver" ? "Silver Seal" : "Seal"} is on @${sealClaimed.handle} ✦${sealClaimed.seal === "silver" ? " Welcome aboard the First Flight" : ""}`, "success");
+        try { window.dispatchEvent(new CustomEvent("gs:handle", { detail: { handle: sealClaimed.handle } })); } catch { /* fine */ }
+      }
       if (gone || error || !h) return;
       setHeld(h); setCurrent(c);
     })();
