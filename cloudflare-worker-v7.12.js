@@ -19872,6 +19872,122 @@ async function handleLinkCreate(request, env, ctx) {
 // GET /m/<code> — the page a texted link opens (on globeskimmers.io via the site worker). Who sent
 // what and from where, sealed; Open in GlobeSkimmers (the app claims it), Get the app, the code to
 // type in the Mailbox, and what the app is. An unknown or spent code reads as expired, never more.
+// POST /links/reserve { code, email } — from the gift page (founder, 2026-12-01: "make the sign up pretty easy when
+// they click the link"). The person types the email they'll sign up with; it goes on the link, and the Seal lands the
+// moment that account exists — no code, no coming back. Only when the founder left the email blank; first email wins
+// (the link went to one person); five tries an hour per code and per address.
+async function handleLinkReserve(request, env, ctx) {
+  try {
+    const b = await request.json().catch(() => ({}));
+    const code = linkCodeOf(b.code);
+    const email = String(b.email || '').trim().toLowerCase();
+    if (code.length !== 8) return jsonResponse({ error: 'That link doesn’t look right' }, 400);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 120) return jsonResponse({ error: 'That email doesn’t look right' }, 400);
+    const ip = request.headers.get('CF-Connecting-IP') || 'x';
+    const hour = Math.floor(Date.now() / 3600000);
+    const [t1, t2] = await Promise.all([gbDayCount(env, `lnkr:${code}:${hour}`), gbDayCount(env, `lnkr:${ip}:${hour}`)]);
+    if ((t1 != null && t1 > 5) || (t2 != null && t2 > 10)) return jsonResponse({ error: 'Too many tries. Wait an hour, then try again.' }, 429);
+    const q = await gbRest(env, `message_links?code=eq.${code}&kind=eq.seal&select=id,meta,claims,max_claims,expires_at`, {});
+    const link = q.ok ? (await q.json().catch(() => []))[0] || null : null;
+    if (!link || Date.parse(link.expires_at) <= Date.now() || link.claims >= link.max_claims) return jsonResponse({ error: 'That link has expired or doesn’t exist' }, 404);
+    if (link.meta?.email && link.meta.email !== email) return jsonResponse({ error: 'This Seal is already reserved for another email' }, 409);
+    if (!link.meta?.email) {
+      const w = await gbRest(env, `message_links?id=eq.${link.id}`, { method: 'PATCH', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ meta: { ...(link.meta || {}), email, reserved_at: new Date().toISOString() } }) });
+      if (!w.ok) return jsonResponse({ error: 'Couldn’t reserve it right now — try again' }, 502);
+    }
+    if (ctx) ctx.waitUntil(gbLogEvent(env, 'seal_reserved', { label: link.meta?.label || null }));
+    return jsonResponse({ ok: true });
+  } catch (e) { return jsonResponse({ error: e.message }, 500); }
+}
+// The gift page (founder, 2026-12-01: "don't make it boring… I thought you were gonna gift them with a popular stamp
+// or coming from their hometown"). A Seal link made with a place opens on that place, drawn, big: "We drew your
+// Kawasan Falls." The Silver Seal is the second gift on the same page. The DM preview (og:image) is the stamp itself.
+const STAMP_ART_REV = '2026-12-01';
+function gbSealGiftHtml({ code, first, handle, ink, seats, place, hasEmail, src }) {
+  const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const inkName = { silver: 'Silver', gold: 'Gold', burgundy: 'GlobeSkimmers', teal: 'Teal', 'sunshine-heart': 'Sunshine', 'sunshine-star': 'Sunshine' }[ink] || 'Silver';
+  const art = place?.slug ? `https://globeskimmers-api.maizasimeon.workers.dev/stamp-art/${encodeURIComponent(place.slug)}.png?r=${STAMP_ART_REV}` : null;
+  const sealImg = `https://globeskimmers.io/img/seal-${ink === 'silver' ? 'silver.gif' : `${ink}.png`}`;
+  const title = place ? `We drew your ${place.name} · GlobeSkimmers` : `A ${inkName} Seal, set aside for you · GlobeSkimmers`;
+  const desc = place ? `${place.name}, drawn as a passport stamp, and a ${inkName} Seal set aside for you. Free on iPhone and Android.` : `One of the first 1,000 Seals, set aside for you by the founder. Free on iPhone and Android.`;
+  const seatsLine = ink === 'silver' && seats != null ? ` <b>${Number(seats).toLocaleString('en-US')} of 1,000 seats left.</b>` : '';
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(title)}</title><meta name="robots" content="noindex">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
+<meta property="og:image" content="${esc(art || 'https://globeskimmers.io/img/og-get.jpg')}">${art ? '<meta property="og:image:width" content="1254"><meta property="og:image:height" content="1254">' : '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'}
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/img/icon-64.png">
+<style>
+body{margin:0;background:#FBF6EC;color:#16110D;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+main{max-width:440px;margin:0 auto;padding:max(36px,env(safe-area-inset-top)) 22px 44px;text-align:center}
+.eyebrow{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#736657}
+.stamp{margin:22px auto 10px;width:min(78vw,300px);height:min(78vw,300px);display:grid;place-items:center}
+.stamp img{max-width:100%;max-height:100%;transform:rotate(-4deg);filter:drop-shadow(0 12px 22px rgba(22,17,13,.22))}
+.bigseal{margin:34px auto 8px;width:120px;height:120px}
+h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:38px;line-height:1.04;letter-spacing:-.01em;margin:8px 0 0}h1 em{color:#B0472F;font-style:italic}
+.where{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#736657;margin-top:10px}
+.lead{font-size:16px;line-height:1.5;color:#3A3128;margin:16px 0 0}
+.seal{margin:22px 0 0;padding:14px 16px;border:1px dashed #C9BFAE;border-radius:14px;background:#FFFCF7;text-align:left;display:flex;gap:12px;align-items:flex-start;font-size:14.5px;line-height:1.45;color:#3A3128}
+.seal img{width:34px;height:34px;flex:none;margin-top:2px}.seal b{color:#16110D}
+.btn{display:block;text-align:center;text-decoration:none;margin-top:10px;padding:15px 18px;border-radius:13px;font-weight:700;font-size:16px;border:1px solid rgba(22,17,13,.14);color:#16110D;background:#fff}
+.btn.primary{background:#0E7C73;border-color:#0E7C73;color:#fff;margin-top:22px}
+.steps{margin:20px 0 0;padding-left:20px;font-size:14px;line-height:1.55;color:#4A3F35;text-align:left}.code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;color:#16110D}
+.foot{margin-top:26px;font-family:Georgia,serif;font-style:italic;font-size:15px;color:#736657}
+.from{margin-top:14px;font-size:13px;color:#736657}.from span{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#2C4A8C}
+.reserve{margin:22px 0 0;padding:16px;border-radius:14px;background:#FFFFFF;border:1px solid rgba(22,17,13,.12);text-align:left}
+.reserve label{display:block;font-size:14.5px;line-height:1.4;color:#16110D;font-weight:600}
+.reserve .row{display:flex;gap:8px;margin-top:10px}.reserve input{flex:1;min-width:0;padding:13px 12px;border-radius:11px;border:1px solid rgba(22,17,13,.18);font-size:16px;background:#FFFCF7}
+.reserve button{flex:none;padding:13px 14px;border-radius:11px;border:none;background:#B0472F;color:#fff;font-weight:700;font-size:15px}
+.reserve .note{margin-top:8px;font-size:12.5px;line-height:1.4;color:#736657}.reserve .note.err{color:#B0472F}
+.reserve.done{background:#F0F7F4;border-color:#BFD9CC}.reserve .ok{font-size:14.5px;line-height:1.45;color:#16110D}
+</style></head><body><main>
+<div class="eyebrow">A gift from ${esc(first)} · GlobeSkimmers</div>
+${art ? `<div class="stamp"><img src="${esc(art)}" alt="${esc(place.name)}, drawn as a passport stamp"></div>
+<h1>We drew <em>your ${esc(place.name)}.</em></h1>${place.where ? `<div class="where">${esc(place.where)}</div>` : ''}
+<p class="lead">It’s in the passport now. Be there with the app open, or upload a photo you took there, and the stamp is yours, dated the day you went.</p>
+<div class="seal"><img src="${esc(sealImg)}" alt=""><div><b>And a ${inkName} Seal, set aside for you.</b> ${ink === 'silver' ? 'The ink of the First Flight: the first 1,000 members. It sits beside your @username for good.' : 'It sits beside your @username for good.'}${seatsLine}</div></div>`
+: `<img class="bigseal" src="${esc(sealImg)}" alt="">
+<h1>A <em>${inkName} Seal,</em> set aside for you.</h1>
+<p class="lead">${ink === 'silver' ? 'The ink of the First Flight: the first 1,000 members of GlobeSkimmers. It sits beside your @username everywhere you post, sign or send, and it says you were aboard before the crowd.' : 'It sits beside your @username everywhere you post, sign or send.'}${seatsLine}</p>`}
+${hasEmail ? '' : `<form class="reserve" id="rsv" autocomplete="on">
+<label for="rsv-email">Which email will you sign up with? The Seal lands on your username the moment you do.</label>
+<div class="row"><input id="rsv-email" name="email" type="email" inputmode="email" autocapitalize="none" autocorrect="off" placeholder="you@example.com" required><button type="submit">Reserve my seat</button></div>
+<div class="note" id="rsv-note">No code to type, nothing to come back for. We write to this address once, with your Seal.</div>
+</form>`}
+<div id="stores">
+<a class="btn primary" id="btn-ios" href="/go/ios?src=${esc(src)}">Get GlobeSkimmers for iPhone</a>
+<a class="btn" id="btn-android" href="/go/android?src=${esc(src)}">Get it for Android</a>
+</div>
+<a class="btn" href="globeskimmers://message/claim?code=${esc(code)}">Already have it? Open in GlobeSkimmers</a>
+<ol class="steps"><li>Get the app. It’s free.</li><li id="step-signup">Sign up and pick your @username${hasEmail ? ' with the email this was sent to: the Seal lands on it at once' : ''}.</li>${hasEmail ? '' : `<li id="step-code">Didn’t reserve? Come back here and tap <b>Open in GlobeSkimmers</b>, or type <b class="code">${esc(code.slice(0, 4))} ${esc(code.slice(4))}</b> in Mailbox → Have a code from a text?</li>`}${place ? `<li>Upload one photo from ${esc(place.name)}. Your first stamp, with the day you were there.</li>` : '<li>Upload one photo from any trip since 2020. Your first stamp, with the day you were there.</li>'}</ol>
+<script>
+(function(){
+  // The big button is this phone's store; the other store drops to a plain link.
+  var android = /Android/i.test(navigator.userAgent), ios = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+  var a = document.getElementById('btn-android'), i = document.getElementById('btn-ios'), st = document.getElementById('stores');
+  if (android) { a.className = 'btn primary'; a.textContent = 'Get GlobeSkimmers for Android'; i.className = 'btn'; i.textContent = 'Get it for iPhone'; st.insertBefore(a, i); }
+  else if (!ios) { i.textContent = 'Get GlobeSkimmers for iPhone'; }
+  var f = document.getElementById('rsv');
+  if (!f) return;
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var em = (document.getElementById('rsv-email').value || '').trim(), note = document.getElementById('rsv-note'), btn = f.querySelector('button');
+    btn.disabled = true; btn.textContent = 'Reserving…';
+    fetch('https://globeskimmers-api.maizasimeon.workers.dev/links/reserve', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ code: ${JSON.stringify(code)}, email: em }) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (x) {
+        if (!x.ok || !x.j.ok) { btn.disabled = false; btn.textContent = 'Reserve my seat'; note.textContent = (x.j && x.j.error) || 'Couldn’t reserve it right now — try again.'; note.className = 'note err'; return; }
+        f.className = 'reserve done'; f.innerHTML = '<div class="ok">&#10022; Seat reserved for <b>' + em.replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }) + '</b>. Sign up with it and the Seal is on your username at once.</div>';
+        var sc = document.getElementById('step-code'); if (sc) sc.parentNode.removeChild(sc);
+        var ss = document.getElementById('step-signup'); if (ss) ss.textContent = 'Sign up with that email and pick your @username. The Seal lands on it at once.';
+      })
+      .catch(function () { btn.disabled = false; btn.textContent = 'Reserve my seat'; note.textContent = 'Couldn’t reach us — check your connection and try again.'; note.className = 'note err'; });
+  });
+})();
+</script>
+<div class="from">From ${esc(first)}${handle ? ` <span>@${esc(handle)}</span>` : ''}, who drew it for the passport</div>
+<div class="foot">Go collect your world.</div>
+</main></body></html>`;
+}
 async function handleLinkLanding(request, env, ctx) {
   const code = linkCodeOf(new URL(request.url).pathname.replace(/^\/m\/?/, ''));
   let link = null;
@@ -19891,6 +20007,10 @@ async function handleLinkLanding(request, env, ctx) {
   const slInk = sl ? ({ silver: 'Silver', gold: 'Gold', burgundy: 'GlobeSkimmers', teal: 'Teal', 'sunshine-heart': 'Sunshine', 'sunshine-star': 'Sunshine' }[link?.meta?.seal] || 'Silver') : null;
   const thing = wire ? 'telegram' : inv ? 'invite' : sl ? 'seal' : 'postcard';
   const seats = sl && live && link?.meta?.seal !== 'gold' && link?.meta?.seal !== 'burgundy' ? await silverSeats(env).catch(() => null) : null;
+  if (sl && who) {
+    const html = gbSealGiftHtml({ code, first: who.first || 'Maiza', handle: who.handle, ink: SEAL_TIERS.has(link.meta?.seal) ? link.meta.seal : 'silver', seats, place: link.meta?.place?.slug ? link.meta.place : null, hasEmail: !!link.meta?.email, src: 'link_seal' });
+    return new Response(html, { status: 200, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer', 'X-Robots-Tag': 'noindex' } });
+  }
   const first = who?.first || 'A friend';
   const where = !wire ? (link?.place_name || link?.city || null) : null;
   const src = `link_${thing}`;
@@ -25684,7 +25804,7 @@ async function handleAdminHandleRequests(request, env) {
 // then the letter's own paragraphs. The plain text rides along for clients that want it. Sign-off per the founder:
 // "Maiza & GlobeSkimmers 🌎✈️" (2026-12-01: "include airplane and world/earth emoji").
 const SEAL_TITLE = { gold: 'The Gold Seal · Honored', burgundy: 'The GlobeSkimmers Seal · Official', teal: 'The House Seal', 'sunshine-heart': 'The Sunshine Seal · Friends & Family', 'sunshine-star': 'The Sunshine Seal · Friends & Family', silver: 'The Silver Seal · First Flight' };
-function gbSealLetterHtml({ text, handle, name, tier }) {
+function gbSealLetterHtml({ text, handle, name, tier, place = null }) {
   const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const SERIF = "Georgia,'Times New Roman',serif";
   const SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif";
@@ -25708,25 +25828,30 @@ ${name ? `<div style="font-family:${SERIF};font-style:italic;font-size:28px;line
 <div style="margin-top:14px;font-family:${SANS};font-size:12.5px;line-height:1.45;color:#736657">This is how your username reads everywhere you post, sign or send.</div>
 </td></tr></table>
 </td></tr>
+${place?.slug ? `<tr><td align="center" style="padding:22px 26px 0">
+<img src="https://globeskimmers-api.maizasimeon.workers.dev/stamp-art/${esc(encodeURIComponent(place.slug))}.png?r=${STAMP_ART_REV}" width="220" height="220" alt="${esc(place.name)}, drawn as a passport stamp" style="display:block;width:220px;height:220px;margin:0 auto;border:0">
+<div style="margin-top:8px;font-family:${SERIF};font-size:20px;line-height:1.2;color:#16110D">We drew <em style="color:#B0472F">your ${esc(place.name)}.</em></div>
+<div style="margin-top:4px;font-family:${SANS};font-size:12.5px;color:#736657">Waiting on your first page for one photo you took there.</div>
+</td></tr>` : ''}
 <tr><td style="padding:22px 26px 12px">${paras}</td></tr>
 </table>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px"><tr><td style="padding:14px 18px;font-family:${SANS};font-size:12px;line-height:1.5;color:#8A7D6E;text-align:center">Sent once, because the Seal was just placed on your account. Reply and it reaches Maiza.</td></tr></table>
 </td></tr></table></body></html>`;
 }
-async function sealLetterPost(env, { email, subject, text, handle, name, tier }) {
+async function sealLetterPost(env, { email, subject, text, handle, name, tier, place = null }) {
   if (!email) return { sent: false, subject, text, reason: 'no-email' };
   if (!env.RESEND_API_KEY) return { sent: false, subject, text, reason: 'no-key' };
   try {
     const r = await fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ from: env.RESEND_FROM || 'GlobeSkimmers <hello@globeskimmers.io>', reply_to: env.RESEND_REPLY_TO || 'founder@globeskimmers.io', to: [email], subject, text, html: gbSealLetterHtml({ text, handle, name, tier }), tags: [{ name: 'kind', value: 'seal_letter' }] }),
+      body: JSON.stringify({ from: env.RESEND_FROM || 'GlobeSkimmers <hello@globeskimmers.io>', reply_to: env.RESEND_REPLY_TO || 'founder@globeskimmers.io', to: [email], subject, text, html: gbSealLetterHtml({ text, handle, name, tier, place }), tags: [{ name: 'kind', value: 'seal_letter' }] }),
     });
     if (!r.ok) return { sent: false, subject, text, reason: `resend-${r.status}` };
     return { sent: true, subject, text };
   } catch (e) { return { sent: false, subject, text, reason: e.message }; }
 }
-async function gbSendSealLetter(env, { email, name, handle, tier, kind = 'person' }) {
+async function gbSendSealLetter(env, { email, name, handle, tier, kind = 'person', place = null }) {
   const who = name || 'there';
   if (tier === 'silver') {
     // The Silver Seal letter (founder, 2026-12-01): the first members' ink, claimed through a link she made.
@@ -25741,13 +25866,13 @@ Only 1,000 will ever carry it. When the First Flight is full, the silver ink is 
 
 It passes along while there are seats. Invite your friends from your Passport page; when one signs up through your link and stamps a first place, the silver lands on their username too, and you both earn the Stamp-with-a-friend collectible.
 
-Your passport is waiting. Open the app at a place, or upload a photo from any trip since 2020, and your first stamp lands dated the day you were there.
+${place?.name ? `And your ${place.name}: we drew it as a passport stamp, and it's waiting on your first page. Upload one photo you took there and it lands, dated the day you went.` : 'Your passport is waiting. Open the app at a place, or upload a photo from any trip since 2020, and your first stamp lands dated the day you were there.'}
 
 Welcome aboard.
 
 Maiza & GlobeSkimmers \uD83C\uDF0E\u2708\uFE0F
 "Collect your world."`;
-    return await sealLetterPost(env, { email, subject, text, handle, name, tier });
+    return await sealLetterPost(env, { email, subject, text, handle, name, tier, place });
   }
   if (tier === 'sunshine-heart' || tier === 'sunshine-star' || (tier === 'burgundy' && kind === 'business')) {
     const sunshine = tier !== 'burgundy';
@@ -25821,7 +25946,7 @@ async function sealLinksList(env) {
   const by = {};
   for (const r of (hq && hq.ok ? await hq.json().catch(() => []) : [])) by[r.user_id] = r;
   return links.map((l) => ({
-    code: l.code, url: `https://globeskimmers.io/m/${l.code}`, label: l.meta?.label || null, email: l.meta?.email || null, seal: l.meta?.seal || 'silver',
+    code: l.code, url: `https://globeskimmers.io/m/${l.code}`, label: l.meta?.label || null, email: l.meta?.email || null, place: l.meta?.place?.name || null, seal: l.meta?.seal || 'silver',
     claims: l.claims, max_claims: l.max_claims, created_at: l.created_at, expires_at: l.expires_at,
     live: Date.parse(l.expires_at) > Date.now() && l.claims < l.max_claims,
     claimed_by: claims.filter((c) => c.link_id === l.id).map((c) => ({ handle: by[c.user_id]?.handle || null, seal: by[c.user_id]?.verified ? (by[c.user_id].seal || null) : null, at: c.claimed_at })),
@@ -25848,7 +25973,7 @@ async function sealClaimGrant(env, user, link, ctx) {
       } catch { /* the letter falls back to no-email */ }
     }
     try { const pq = await gbRest(env, `social_profiles?user_id=eq.${user.id}&select=display_name`, {}); name = (pq.ok ? await pq.json() : [])[0]?.display_name || null; } catch { /* fine */ }
-    await gbSendSealLetter(env, { email, name, handle: mine.handle, tier: seal, kind: 'person' }).catch(() => {});
+    await gbSendSealLetter(env, { email, name, handle: mine.handle, tier: seal, kind: 'person', place: link.meta?.place?.slug ? link.meta.place : null }).catch(() => {});
     if (seal === 'silver') await pushNotify(env, user.id, 'follows', { title: `Your Silver Seal is on @${mine.handle} ✦`, body: 'Welcome aboard the First Flight, the first 1,000 members. It sits beside your username everywhere.', route: '/Profile', collapse: 'silver-seal' }, { each: true }).catch(() => {});
     await gbLogEvent(env, 'seal_claimed', { seal, label: link.meta?.label || null, via: link.meta?.via || 'link' }, user.id).catch(() => {});
   };
@@ -25955,7 +26080,15 @@ async function handleAdminVerified(request, env) {
       if (emailIn && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailIn)) return jsonResponse({ error: 'That email doesn’t look right' }, 400);
       const max = Math.min(1000, Math.max(1, parseInt(b.max_claims, 10) || 1));
       const days = Math.min(365, Math.max(1, parseInt(b.days, 10) || 90));
-      const row = { sender_id: admin.id, kind: 'seal', meta: { seal, label, ...(emailIn ? { email: emailIn } : {}) }, max_claims: max, expires_at: new Date(Date.now() + days * 86400000).toISOString() };
+      // Their place (2026-12-01): a stamp slug; the gift page and the letter open on it. Name and where from D1.
+      const slug = String(b.place || '').trim().toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 80) || null;
+      let place = null;
+      if (slug) {
+        const titled = slug.split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+        const row = await env.ATTRACTIONS_DB.prepare('SELECT name, city, country FROM attractions WHERE name = ?1 COLLATE NOCASE ORDER BY popularity DESC LIMIT 1').bind(titled).first().catch(() => null);
+        place = { slug, name: row?.name || titled, where: [row?.city, row?.country].filter(Boolean).join(', ') || null };
+      }
+      const row = { sender_id: admin.id, kind: 'seal', meta: { seal, label, ...(emailIn ? { email: emailIn } : {}), ...(place ? { place } : {}) }, max_claims: max, expires_at: new Date(Date.now() + days * 86400000).toISOString() };
       let code = null, status = 0;
       for (let i = 0; i < 4 && !code; i++) {
         const c = linkCode();
@@ -32267,6 +32400,7 @@ export default {
       if (pathname === '/telegrams/send' && request.method === 'POST') return await handleTelegramSend(request, env, ctx);
       if (pathname === '/links/create' && request.method === 'POST') return await handleLinkCreate(request, env, ctx);
       if (pathname === '/links/claim' && request.method === 'POST') return await handleLinkClaim(request, env, ctx);
+      if (pathname === '/links/reserve' && request.method === 'POST') return await handleLinkReserve(request, env, ctx);
       if (pathname === '/telegrams/delete' && request.method === 'POST') return await handleTelegramDelete(request, env);
       if (pathname === '/telegrams/open' && request.method === 'POST') return await handleTelegramOpen(request, env);
       if (pathname === '/social/world' && request.method === 'POST') return await handleSocialWorld(request, env, ctx);

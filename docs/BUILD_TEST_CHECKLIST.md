@@ -5577,6 +5577,15 @@ first users… give them a link to claim it for free… then we send them an ema
 - **Founding seats** are set aside in the count (`silverSeatsDetail`: 1,000 − silver − founding members without a
   Seal; `FOUNDING_CUTOFF` 2026-12-02 08:00 UTC); the desk prints the breakdown.
 
+- **The gift page** (founder 12-01: "don't make it boring… I thought you were gonna gift them with a popular stamp or
+  coming from their hometown" / "make the sign up pretty easy when they click the link, entice them"): a Seal link
+  made with a **place** (stamp slug, `meta.place {slug,name,where}`; name from D1 by title, else the slug titled) opens
+  `gbSealGiftHtml`: their place drawn big ("We drew your Kawasan Falls."), the Seal under it with seats left, the
+  stamp as og:image. **Reserve my seat**: when the founder left the email blank, the page asks for the email they'll
+  sign up with → `POST /links/reserve {code,email}` (public; 5/h per code, 10/h per IP; first email wins) → the same
+  `sealAutoClaim` path, so no code and no coming back. The big store button follows the phone (UA). The letter shows
+  the stamp and says it's waiting for one photo.
+
 **Deployed 2026-12-02 ~07:25 UTC** (push of 15 commits: worker, site, migration all green). Not yet pushed: the seat
 reservation and the email match.
 
