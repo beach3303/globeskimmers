@@ -19917,8 +19917,9 @@ function gbSealGiftHtml({ code, first, handle, ink, seats, place, hasEmail, src 
 <meta property="og:image" content="${esc(art || 'https://globeskimmers.io/img/og-get.jpg')}">${art ? '<meta property="og:image:width" content="1254"><meta property="og:image:height" content="1254">' : '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'}
 <meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/img/icon-64.png">
 <style>
-body{margin:0;background:#FBF6EC;color:#16110D;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
-main{max-width:440px;margin:0 auto;padding:max(36px,env(safe-area-inset-top)) 22px 44px;text-align:center}
+*{box-sizing:border-box}
+body{margin:0;background:#FBF6EC;color:#16110D;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;overflow-x:hidden}
+main{max-width:480px;margin:0 auto;padding:max(36px,env(safe-area-inset-top)) 22px 44px;text-align:center}
 .eyebrow{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#736657}
 .stamp{margin:22px auto 10px;width:min(78vw,300px);height:min(78vw,300px);display:grid;place-items:center}
 .stamp img{max-width:100%;max-height:100%;transform:rotate(-4deg);filter:drop-shadow(0 12px 22px rgba(22,17,13,.22))}
