@@ -25117,7 +25117,7 @@ ${link}
 
 New to GlobeSkimmers? The link will help you download it first.${business ? ' Questions? Just reply.' : ''}
 
-Maiza & GlobeSkimmers \u2708\uFE0F
+Maiza & GlobeSkimmers \uD83C\uDF0D\u2708\uFE0F
 "Collect your world."`;
   return { subject: SEAL[0], text };
 }
@@ -25151,7 +25151,7 @@ If you already use another username, claiming will change it to @${row.handle}.
 "The world is a book, and those who do not travel read only one page." \u2014 Saint Augustine
 
 Enjoy stamping your world and making memories,
-Maiza & GlobeSkimmers \u2708\uFE0F
+Maiza & GlobeSkimmers \uD83C\uDF0D\u2708\uFE0F
 "Collect your world."`;
   if (!env.RESEND_API_KEY) return { sent: false, subject, text, reason: 'no-key' };
   try {
@@ -25672,6 +25672,54 @@ async function handleAdminHandleRequests(request, env) {
 // burgundy confirms (a business gets its welcome), Sunshine thanks; teal (House) sends
 // nothing. Sent on grant when Resend is configured, otherwise returned composed for the
 // desk to copy.
+// The Seal letter as HTML (founder, 2026-12-01: "i want the email to have sample photo mock-up like what silver seal
+// would look like next to their @handle"): a passport-page card up top with their name, their @username and the Seal
+// after it, as the app prints them (the ink is a PNG on the site — mail clients drop inline SVG; see site/img/seal-*.png),
+// then the letter's own paragraphs. The plain text rides along for clients that want it. Sign-off per the founder:
+// "Maiza & GlobeSkimmers 🌍✈️" (2026-12-01: "include airplane and world/earth emoji").
+const SEAL_TITLE = { gold: 'The Gold Seal · Honored', burgundy: 'The GlobeSkimmers Seal · Official', teal: 'The House Seal', 'sunshine-heart': 'The Sunshine Seal · Friends & Family', 'sunshine-star': 'The Sunshine Seal · Friends & Family', silver: 'The Silver Seal · One of the first' };
+function gbSealLetterHtml({ text, handle, name, tier }) {
+  const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const SERIF = "Georgia,'Times New Roman',serif";
+  const SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif";
+  const MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace";
+  const ink = SEAL_TITLE[tier] ? tier : 'burgundy';
+  const paras = String(text || '').trim().split(/\n{2,}/).map((p) => {
+    const sig = /^Maiza & GlobeSkimmers/.test(p);
+    return `<p style="margin:0 0 14px;font-family:${sig ? SERIF : SANS};${sig ? 'font-style:italic;' : ''}font-size:${sig ? 16 : 15}px;line-height:1.55;color:${sig ? '#3A3128' : '#2A2219'}">${esc(p).replace(/\n/g, '<br>')}</p>`;
+  }).join('');
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(SEAL_TITLE[ink])}</title></head>
+<body style="margin:0;padding:0;background:#FBF6EC">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FBF6EC"><tr><td align="center" style="padding:28px 14px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#FFFCF7;border:1px solid #E6DDCF;border-radius:16px">
+<tr><td style="padding:24px 26px 0">
+<div style="font-family:${MONO};font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#B0472F">GlobeSkimmers · ${esc(SEAL_TITLE[ink])}</div>
+</td></tr>
+<tr><td style="padding:16px 26px 0">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FBF6EC;border:1px dashed #C9BFAE;border-radius:12px"><tr><td align="center" style="padding:22px 18px 20px">
+${name ? `<div style="font-family:${SERIF};font-style:italic;font-size:28px;line-height:1.1;color:#16110D">${esc(name)}</div>` : ''}
+<div style="margin-top:${name ? 8 : 0}px;font-family:${MONO};font-size:20px;line-height:1.2;color:#4A3F35;white-space:nowrap">@${esc(handle)}<img src="https://globeskimmers.io/img/seal-${ink}.png" width="22" height="22" alt="the Seal" style="display:inline-block;vertical-align:-4px;margin-left:5px;border:0"></div>
+<div style="margin-top:14px;font-family:${SANS};font-size:12.5px;line-height:1.45;color:#736657">This is how your username reads everywhere you post, sign or send.</div>
+</td></tr></table>
+</td></tr>
+<tr><td style="padding:22px 26px 12px">${paras}</td></tr>
+</table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px"><tr><td style="padding:14px 18px;font-family:${SANS};font-size:12px;line-height:1.5;color:#8A7D6E;text-align:center">Sent once, because the Seal was just placed on your account. Reply and it reaches Maiza.</td></tr></table>
+</td></tr></table></body></html>`;
+}
+async function sealLetterPost(env, { email, subject, text, handle, name, tier }) {
+  if (!email) return { sent: false, subject, text, reason: 'no-email' };
+  if (!env.RESEND_API_KEY) return { sent: false, subject, text, reason: 'no-key' };
+  try {
+    const r = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ from: env.RESEND_FROM || 'GlobeSkimmers <hello@globeskimmers.io>', reply_to: env.RESEND_REPLY_TO || 'founder@globeskimmers.io', to: [email], subject, text, html: gbSealLetterHtml({ text, handle, name, tier }), tags: [{ name: 'kind', value: 'seal_letter' }] }),
+    });
+    if (!r.ok) return { sent: false, subject, text, reason: `resend-${r.status}` };
+    return { sent: true, subject, text };
+  } catch (e) { return { sent: false, subject, text, reason: e.message }; }
+}
 async function gbSendSealLetter(env, { email, name, handle, tier, kind = 'person' }) {
   const who = name || 'there';
   if (tier === 'silver') {
@@ -25689,19 +25737,9 @@ Your passport is waiting. Open the app at a place, or upload a photo from any tr
 
 Thank you for being one of the first.
 
-Maiza & GlobeSkimmers \u2708\uFE0F
+Maiza & GlobeSkimmers \uD83C\uDF0D\u2708\uFE0F
 "Collect your world."`;
-    if (!email) return { sent: false, subject, text, reason: 'no-email' };
-    if (!env.RESEND_API_KEY) return { sent: false, subject, text, reason: 'no-key' };
-    try {
-      const r = await fetch('https://api.resend.com/emails', {
-        method: 'POST',
-        headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ from: env.RESEND_FROM || 'GlobeSkimmers <hello@globeskimmers.io>', reply_to: env.RESEND_REPLY_TO || 'founder@globeskimmers.io', to: [email], subject, text }),
-      });
-      if (!r.ok) return { sent: false, subject, text, reason: `resend-${r.status}` };
-      return { sent: true, subject, text };
-    } catch (e) { return { sent: false, subject, text, reason: e.message }; }
+    return await sealLetterPost(env, { email, subject, text, handle, name, tier });
   }
   if (tier === 'sunshine-heart' || tier === 'sunshine-star' || (tier === 'burgundy' && kind === 'business')) {
     const sunshine = tier !== 'burgundy';
@@ -25715,7 +25753,7 @@ Everywhere you post, sign or send, it sits beside your name.
 
 Thank you for being a part of GlobeSkimmers.
 
-Maiza & GlobeSkimmers \u2708\uFE0F
+Maiza & GlobeSkimmers \uD83C\uDF0D\u2708\uFE0F
 "Collect your world."`
       : `Hello ${who},
 
@@ -25727,19 +25765,9 @@ Travelers leave kind notes, tips and doodles in your place's guestbook. Kind not
 
 We're so glad you're here. If there's anything we can do to help travelers find you, just reply to this email.
 
-Maiza & GlobeSkimmers \u2708\uFE0F
+Maiza & GlobeSkimmers \uD83C\uDF0D\u2708\uFE0F
 "Collect your world."`;
-    if (!email) return { sent: false, subject, text, reason: 'no-email' };
-    if (!env.RESEND_API_KEY) return { sent: false, subject, text, reason: 'no-key' };
-    try {
-      const r = await fetch('https://api.resend.com/emails', {
-        method: 'POST',
-        headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ from: env.RESEND_FROM || 'GlobeSkimmers <hello@globeskimmers.io>', reply_to: env.RESEND_REPLY_TO || 'founder@globeskimmers.io', to: [email], subject, text }),
-      });
-      if (!r.ok) return { sent: false, subject, text, reason: `resend-${r.status}` };
-      return { sent: true, subject, text };
-    } catch (e) { return { sent: false, subject, text, reason: e.message }; }
+    return await sealLetterPost(env, { email, subject, text, handle, name, tier });
   }
   const base = `Hello ${who},
 
@@ -25761,19 +25789,9 @@ We're glad you're here.`;
   const subject = tier === 'gold' ? '\u272A The Gold Seal \u2014 Honored' : '\u272A Your GlobeSkimmers Seal is official';
   const text = (tier === 'gold' ? base + gold : person) + `
 
-Maiza & GlobeSkimmers \u2708\uFE0F
+Maiza & GlobeSkimmers \uD83C\uDF0D\u2708\uFE0F
 "Collect your world."`;
-  if (!email) return { sent: false, subject, text, reason: 'no-email' };
-  if (!env.RESEND_API_KEY) return { sent: false, subject, text, reason: 'no-key' };
-  try {
-    const r = await fetch('https://api.resend.com/emails', {
-      method: 'POST',
-      headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ from: env.RESEND_FROM || 'GlobeSkimmers <hello@globeskimmers.io>', reply_to: env.RESEND_REPLY_TO || 'founder@globeskimmers.io', to: [email], subject, text }),
-    });
-    if (!r.ok) return { sent: false, subject, text, reason: `resend-${r.status}` };
-    return { sent: true, subject, text };
-  } catch (e) { return { sent: false, subject, text, reason: e.message }; }
+  return await sealLetterPost(env, { email, subject, text, handle, name, tier });
 }
 
 // POST /admin/verified { op, handle?, seal? } — the founder's Seal desk.

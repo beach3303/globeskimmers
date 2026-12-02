@@ -5553,7 +5553,13 @@ first users… give them a link to claim it for free… then we send them an ema
 - **Gift pack**: `scripts/growth/hometown-gift.mjs <slug>` now writes `<slug>-post.jpg`, `<slug>-story.jpg`,
   `<slug>-stamp.png` (trimmed, clear). Creator script in the kit updated with the Seal paragraph and the desk steps.
 
-**Activate:** push (worker + migration deploy themselves) → wait for the migration run to go green → `npm run ota`
-(Mailbox toast, the silver ink in the app, the desk block). Then make the first link in the desk and open it in Safari
+- **Seal letters are HTML now** (`gbSealLetterHtml` + `sealLetterPost`, every tier): a passport-page card up top with
+  the name, the @username and the Seal after it (PNG inks at `site/img/seal-{silver,gold,burgundy,sunshine-heart,
+  sunshine-star}.png`, 240 px, shipped by the site deploy on the same push), then the paragraphs; plain text rides along.
+  Founder 12-01: "sample photo mock-up like what silver seal would look like next to their @handle".
+- **Sign-off** on all six letters (seal + held handle): "Maiza & GlobeSkimmers 🌍✈️" (founder 12-01).
+
+**Activate:** push (worker + migration + the seal PNGs deploy themselves) → wait for the migration run to go green →
+`npm run ota` (Mailbox toast, the silver ink in the app, the desk block). Then make the first link in the desk and open it in Safari
 to see the page. Test with a throwaway account before sending any to a creator.
 
