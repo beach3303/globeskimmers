@@ -35,6 +35,7 @@ const HELD_SEAL_OPTS = [
   ['burgundy:business', 'Burgundy — Official business'],
   ['sunshine-heart', 'Sunshine ♥ — Friends & Family'],
   ['sunshine-star', 'Sunshine ★ — Friends & Family'],
+  ['silver', 'Silver — One of the first'],
   ['teal', 'Teal — GlobeSkimmers team'],
 ];
 const heldSealValue = (r) => (r?.seal ? (r.seal === 'burgundy' ? `burgundy:${r.seal_kind || 'person'}` : r.seal) : '');
@@ -47,7 +48,7 @@ function HeldSealPicker({ value, onPick, label }) {
     </select>
   );
 }
-const SEAL_TIER_LABEL = { gold: 'Gold · Honored', burgundy: 'Burgundy · Official', teal: 'Teal · GlobeSkimmers team', 'sunshine-heart': 'Sunshine ♥ · Friends & Family', 'sunshine-star': 'Sunshine ★ · Friends & Family' };
+const SEAL_TIER_LABEL = { gold: 'Gold · Honored', burgundy: 'Burgundy · Official', teal: 'Teal · GlobeSkimmers team', 'sunshine-heart': 'Sunshine ♥ · Friends & Family', 'sunshine-star': 'Sunshine ★ · Friends & Family', silver: 'Silver · One of the first' };
 
 const COLORS = {
   bg: '#F0F4F8',
@@ -1453,6 +1454,25 @@ export default function AdminAnalytics() {
   const [seals, setSeals] = useState({ rows: [], error: null });
   const [sealDraft, setSealDraft] = useState('');
   const [sealTierDraft, setSealTierDraft] = useState('burgundy');
+  // Silver Seal links (founder, 2026-12-01): a link set aside for one person (a creator, a friend). They open it,
+  // sign up with their @username, claim it in the app, and the Seal lands with its letter. One claim by default.
+  const [sealLinks, setSealLinks] = useState([]);
+  const [sealLinkLabel, setSealLinkLabel] = useState('');
+  const [sealLinkMax, setSealLinkMax] = useState('1');
+  const [sealLinkMade, setSealLinkMade] = useState(null);   // { url, code } of the last one, for the copy button
+  const [sealLinkBusy, setSealLinkBusy] = useState(false);
+  const loadSealLinks = async () => { const { data } = await callWorker('admin/verified', { op: 'links' }); if (Array.isArray(data?.links)) setSealLinks(data.links); };
+  const makeSealLink = async () => {
+    if (sealLinkBusy) return;
+    setSealLinkBusy(true); setSealLinkMade(null);
+    const { data, error } = await callWorker('admin/verified', { op: 'link', seal: 'silver', label: sealLinkLabel, max_claims: sealLinkMax });
+    setSealLinkBusy(false);
+    if (error || data?.error) { setSeals((v) => ({ ...v, error: error || data?.error })); return; }
+    setSealLinkMade({ url: data.url, code: data.code });
+    if (Array.isArray(data.links)) setSealLinks(data.links);
+    setSealLinkLabel('');
+    try { await navigator.clipboard.writeText(data.url); } catch { /* the link shows below */ }
+  };
   // Burgundy is for businesses AND people: a business gets the welcome letter (2026-10-16).
   const [sealKindDraft, setSealKindDraft] = useState('person');
   const [brandOpen, setBrandOpen] = useState(null);   // brand handle with controls expanded
@@ -1652,7 +1672,7 @@ export default function AdminAnalytics() {
 
   // The Seal and Seal-request desks sit above the analytics and load on their own (2026-11-13): a slow or
   // failed analytics pull used to hide them, since every desk waited inside `data && (…)`.
-  useEffect(() => { sealCall({ op: 'list' }); reqCall({ op: 'list' }); load(); }, []);
+  useEffect(() => { sealCall({ op: 'list' }); loadSealLinks(); reqCall({ op: 'list' }); load(); }, []);
 
   const totals = data?.totals_7d?.results?.[0] || {};
   const pageViews = data?.page_views_7d?.results || [];
@@ -1870,6 +1890,7 @@ export default function AdminAnalytics() {
               <option value="teal">Teal — GlobeSkimmers team</option>
               <option value="sunshine-heart">Sunshine ♥ — Friends & Family</option>
               <option value="sunshine-star">Sunshine ★ — Friends & Family</option>
+              <option value="silver">Silver — One of the first</option>
             </select>
             {sealTierDraft === 'burgundy' && (
               <select value={sealKindDraft} onChange={(e) => setSealKindDraft(e.target.value)} aria-label="Business or person"
@@ -1880,6 +1901,52 @@ export default function AdminAnalytics() {
             )}
             <button type="button" onClick={grantSeal} disabled={!sealDraft.trim()}
               style={{ flex: '1 1 100%', minHeight: 44, padding: '10px 14px', borderRadius: 10, border: 'none', background: COLORS.accent, color: '#fff', fontSize: 14, fontWeight: 700, cursor: 'pointer', opacity: sealDraft.trim() ? 1 : 0.5 }}>Grant the Seal</button>
+          </div>
+
+          {/* Silver Seal links (founder, 2026-12-01). The label is who it's for; the link is copied the moment it's
+              made. They sign up, pick their @username, tap Open in GlobeSkimmers on the page (or type the code in
+              Mailbox), and the Seal lands with its letter. Spent or expired links stay listed, greyed. */}
+          <div style={{ marginTop: 16, paddingTop: 12, borderTop: `1px solid ${COLORS.border}` }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 13, fontWeight: 700, color: COLORS.dark }}>Silver Seal links <OfficialSeal size={14} tier="silver" /> <span style={{ fontWeight: 400, color: COLORS.gray }}>— one of the first, claimed by link</span></div>
+            <div style={{ fontSize: 12, color: COLORS.gray, margin: '4px 0 8px' }}>Make one per person. They open it, sign up with their @username, and claim it in the app; the Silver Seal lands on the username and the letter goes out. A member who already carries a Seal keeps theirs.</div>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+              <input value={sealLinkLabel} onChange={(e) => setSealLinkLabel(e.target.value)} placeholder="Who it's for (a name or @handle, for your list)"
+                onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); makeSealLink(); } }} enterKeyHint="done"
+                aria-label="Who the Silver Seal link is for" style={{ flex: '1 1 100%', minWidth: 0, padding: '10px 12px', borderRadius: 8, border: `1px solid ${COLORS.border}`, fontSize: 14 }} />
+              <select value={sealLinkMax} onChange={(e) => setSealLinkMax(e.target.value)} aria-label="How many may claim it"
+                style={{ flex: '1 1 160px', minWidth: 0, padding: '10px 8px', borderRadius: 8, border: `1px solid ${COLORS.border}`, fontSize: 13, background: '#fff' }}>
+                <option value="1">One person</option>
+                <option value="5">Up to 5 people</option>
+                <option value="25">Up to 25 people</option>
+                <option value="100">Up to 100 people</option>
+              </select>
+              <button type="button" onClick={makeSealLink} disabled={sealLinkBusy}
+                style={{ flex: '1 1 160px', minHeight: 44, padding: '10px 14px', borderRadius: 10, border: `1px solid ${COLORS.accent}`, background: '#fff', color: COLORS.accent, fontSize: 14, fontWeight: 700, cursor: 'pointer', opacity: sealLinkBusy ? 0.6 : 1 }}>{sealLinkBusy ? 'Making…' : 'Make a Silver Seal link'}</button>
+            </div>
+            {sealLinkMade && (
+              <div role="status" style={{ marginTop: 8, padding: '10px 12px', borderRadius: 10, background: '#E7F8F0', border: `1px solid ${COLORS.border}`, fontSize: 13, color: COLORS.dark, wordBreak: 'break-all' }}>
+                ✦ Copied: <b>{sealLinkMade.url}</b> <span style={{ color: COLORS.gray }}>· code {sealLinkMade.code.slice(0, 4)} {sealLinkMade.code.slice(4)}</span>
+                <button type="button" onClick={async () => { try { await navigator.clipboard.writeText(sealLinkMade.url); } catch { /* shown */ } }}
+                  style={{ marginLeft: 8, padding: '4px 10px', borderRadius: 8, border: `1px solid ${COLORS.border}`, background: '#fff', fontSize: 12, fontWeight: 600, cursor: 'pointer' }}>Copy again</button>
+              </div>
+            )}
+            {sealLinks.map((l) => (
+              <div key={l.code} style={{ padding: '8px 0', borderTop: `1px solid ${COLORS.border}`, fontSize: 12.5, color: l.live ? COLORS.dark : COLORS.gray }}>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'baseline' }}>
+                  <span style={{ fontWeight: 700 }}>{l.label || 'No label'}</span>
+                  <span style={{ fontFamily: 'ui-monospace, Menlo, monospace' }}>{l.code.slice(0, 4)} {l.code.slice(4)}</span>
+                  <span>{l.claims}/{l.max_claims} claimed</span>
+                  <span style={{ marginLeft: 'auto' }}>{l.live ? `until ${String(l.expires_at).slice(0, 10)}` : l.claims >= l.max_claims ? 'spent' : 'expired'}</span>
+                  <button type="button" onClick={async () => { try { await navigator.clipboard.writeText(l.url); } catch { /* fine */ } }}
+                    style={{ padding: '3px 9px', borderRadius: 8, border: `1px solid ${COLORS.border}`, background: '#fff', fontSize: 11.5, fontWeight: 600, cursor: 'pointer', color: COLORS.dark }}>Copy link</button>
+                </div>
+                {l.claimed_by?.length ? (
+                  <div style={{ marginTop: 3, display: 'flex', flexWrap: 'wrap', gap: 10 }}>
+                    {l.claimed_by.map((c, i) => <span key={i} style={{ display: 'inline-flex', alignItems: 'center' }}>{c.handle ? `@${c.handle}` : 'a member'}{c.seal ? <OfficialSeal size={12} tier={c.seal} /> : null} <span style={{ color: COLORS.gray, marginLeft: 4 }}>{String(c.at || '').slice(0, 10)}</span></span>)}
+                  </div>
+                ) : null}
+              </div>
+            ))}
           </div>
         </Section>
 

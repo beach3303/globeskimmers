@@ -1783,3 +1783,12 @@ say places, destinations, tour spots, hometown. And "I love cue it at the place.
 notification is DECIDED: the next build after this ships (native: significant-location + a local notification "You're at Kawasan
 Falls. It has a stamp.", quiet hours respected, once per place per day; a store build). The count lever becomes "N of 441 Philippine
 destinations", not provinces.
+
+## 2026-12-01 — The Silver Seal for the first members (DECIDED, BUILT, push + OTA pending)
+
+Founder: creators (and anyone she chooses) who join through a link she makes get the **Silver Seal** on their
+@username, free, with a letter. Built the same night: `silver` tier, Seal links from the Seal desk (`/m/<code>`, one
+claim, 90 days), the landing page copy, the claim in Mailbox, the letter. The gift pack per creator is now three files
+(post, story, clear stamp PNG) plus the Seal link. **Open:** the letter's "retired when the first members are in" line
+needs her number (the plan says 1,000) or softer wording. **Copyright redraws: ON HOLD** (founder, 12-01) — the held
+stamps stay held.

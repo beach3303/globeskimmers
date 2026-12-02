@@ -9,6 +9,8 @@ import React, { useId } from "react";
 //   teal     — House: GlobeSkimmers' own team accounts
 //   sunshine — Friends & Family: daffodil (never metallic — gold must outshine
 //              it), founder picks the glyph per person: heart or star
+//   silver   — One of the first: the first members' ink (2026-12-01), claimed
+//              through a link the founder makes; brushed silver, quieter than gold
 // On DARK surfaces every ink brightens a step and gains a faint ink-glow halo
 // (founder 2026-10-03: "improve popping the seal colors on dark") — pass
 // dark when the seal sits on a dark card, map chrome, or a share graphic.
@@ -40,6 +42,13 @@ const TIERS = {
     foil: ["#FFC400", "#FFE565", "#FFB300"],
     foilDark: ["#FFB628", "#FFEFAF", "#FFC53D"],
     glow: "rgba(255,197,61,.6)", glyph: "star",
+  },
+  silver: {
+    label: "One of the first — the GlobeSkimmers Silver Seal",
+    // Brushed silver: pewter shadow to a bright highlight, cooler than gold so gold still outshines it.
+    foil: ["#5F666E", "#E8ECF1", "#8F979F"],
+    foilDark: ["#9AA3AD", "#F6F8FA", "#C5CCD4"],
+    glow: "rgba(205,212,220,.6)",
   },
 };
 const STAR_D = "M10 4.6 L11.45 8.1 L15.2 8.35 L12.3 10.75 L13.25 14.4 L10 12.35 L6.75 14.4 L7.7 10.75 L4.8 8.35 L8.55 8.1 Z";

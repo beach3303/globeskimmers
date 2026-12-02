@@ -5533,3 +5533,27 @@ still on the earlier look: 420 | vintage live: 150 | held: 2
   kit + stamp-of-the-day images regenerated; og image regenerated. Backups: `~/Desktop/Stamp inbox/_replaced/philippines-2026-12-01/`.
 - Gates: build ✓, boot-check ✓. Ledger: `scripts/stamp-art/philippines/review-2026-11-27.md` (12-01 section).
 - **Activate:** push (site deploys the page + thumbs refs) + `npm run ota` (the app shows the vintage files). No SQL: no new places.
+
+## 2026-12-01 (late) — The Silver Seal, claimed by link; the gift pack
+
+**Committed on `stamping-v2`, not pushed.** Founder: "maybe if they join we can gift them with silver seal… like the
+first users… give them a link to claim it for free… then we send them an email."
+
+- **Silver Seal** (`silver` in `SEAL_TIERS`, `OfficialSeal` TIERS, the desk's labels and selects): the first members'
+  ink; brushed silver so gold still outshines it. Grantable by hand from the desk too; its letter rides the grant.
+- **Seal links**: `POST /admin/verified { op: 'link', seal, label, max_claims, days }` → a `message_links` row of kind
+  `seal` (sender = the admin, `meta: { seal, label }`, 1 claim / 90 days by default) → `https://globeskimmers.io/m/<code>`.
+  `op: 'links'` lists them with who claimed. `GET /m/<code>` has Seal copy ("Maiza set aside a Silver Seal for you").
+  `POST /links/claim` on kind `seal` → `sealClaimGrant`: needs an @username (428 `handle_required`), never overwrites an
+  existing Seal (`kept`), PATCHes `verified` + `seal`, sends the Silver letter, logs `seal_claimed` with the user id,
+  bells the founder (an under-18 is never named). Teens may claim. Mailbox shows the toast and opens Profile.
+- **Admin Portal → Grant a Seal → Silver Seal links**: label, how many, Make (copies the URL), the list with claims.
+- **Migration** `20261202000000_seal_links.sql`: `message_links.kind` check gains `'seal'`. Auto-applies on push; until
+  it lands the desk says "the migration is still applying".
+- **Gift pack**: `scripts/growth/hometown-gift.mjs <slug>` now writes `<slug>-post.jpg`, `<slug>-story.jpg`,
+  `<slug>-stamp.png` (trimmed, clear). Creator script in the kit updated with the Seal paragraph and the desk steps.
+
+**Activate:** push (worker + migration deploy themselves) → wait for the migration run to go green → `npm run ota`
+(Mailbox toast, the silver ink in the app, the desk block). Then make the first link in the desk and open it in Safari
+to see the page. Test with a throwaway account before sending any to a creator.
+

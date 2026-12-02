@@ -414,9 +414,16 @@ function MailboxBody() {
     const { data, error } = await claimLink(code);
     setClaiming(false);
     if (error === "age_required") { showToast("Set your birth year in Settings first (one time)", "error"); return; }
+    if (data?.code === "handle_required") { showToast("Pick your @username first — the Seal sits on it", "error"); navigate(createPageUrl("Profile")); return; }
     if (error) { showToast(workerMessage(error, "Couldn’t open it. Try again."), "error"); return; }
     setCodeOpen(false);
     setCodeText("");
+    if (data?.kind === "seal") {   // a Seal set aside by the founder (2026-12-01): it sits on the @username now
+      const ink = data.seal === "silver" ? "Silver Seal" : "Seal";
+      showToast(data?.already ? "You already claimed this Seal" : data?.kept ? "You already carry a Seal, so it stays as it is" : `Your ${ink} is on @${data.handle || "your username"} ✦`, "success");
+      navigate(createPageUrl("Profile"));
+      return;
+    }
     if (data?.kind === "invite") {   // Stamp with a friend (2026-11-26)
       showToast(data?.already ? "You already opened this invite" : "You’re in 🏅 Stamp your first place and you both earn the Stamp-with-a-friend collectible", "success");
       navigate(createPageUrl("Passport"));

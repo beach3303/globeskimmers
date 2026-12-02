@@ -19877,7 +19877,7 @@ async function handleLinkLanding(request, env, ctx) {
   let link = null;
   try {
     if (code.length === 8) {
-      const q = await gbRest(env, `message_links?code=eq.${code}&select=sender_id,kind,place_name,city,expires_at,claims,max_claims`, {});
+      const q = await gbRest(env, `message_links?code=eq.${code}&select=sender_id,kind,place_name,city,meta,expires_at,claims,max_claims`, {});
       link = q.ok ? (await q.json())[0] || null : null;
     }
   } catch { link = null; }
@@ -19887,24 +19887,26 @@ async function handleLinkLanding(request, env, ctx) {
   const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const wire = link?.kind === 'telegram';
   const inv = link?.kind === 'invite';
-  const thing = wire ? 'telegram' : inv ? 'invite' : 'postcard';
+  const sl = link?.kind === 'seal';   // a Seal set aside by the founder (2026-12-01)
+  const slInk = sl ? ({ silver: 'Silver', gold: 'Gold', burgundy: 'GlobeSkimmers', teal: 'Teal', 'sunshine-heart': 'Sunshine', 'sunshine-star': 'Sunshine' }[link?.meta?.seal] || 'Silver') : null;
+  const thing = wire ? 'telegram' : inv ? 'invite' : sl ? 'seal' : 'postcard';
   const first = who?.first || 'A friend';
   const where = !wire ? (link?.place_name || link?.city || null) : null;
   const src = `link_${thing}`;
-  const ogTitle = who ? (inv ? `${first} invited you to GlobeSkimmers` : `${first} sent you a ${thing} · GlobeSkimmers`) : 'GlobeSkimmers — collect the world, one stamp at a time';
-  const ogDesc = who ? (inv ? 'Stamp your first place and you both earn the Stamp-with-a-friend collectible. Free on iPhone and Android.' : `It’s sealed until you open it in GlobeSkimmers — free on iPhone and Android.`) : 'Turn your trip photos into passport stamps. Free on iPhone and Android.';
+  const ogTitle = who ? (sl ? `A ${slInk} Seal is waiting for you · GlobeSkimmers` : inv ? `${first} invited you to GlobeSkimmers` : `${first} sent you a ${thing} · GlobeSkimmers`) : 'GlobeSkimmers — collect the world, one stamp at a time';
+  const ogDesc = who ? (sl ? 'One of GlobeSkimmers’ first-member Seals, set aside for you by the founder. Free on iPhone and Android.' : inv ? 'Stamp your first place and you both earn the Stamp-with-a-friend collectible. Free on iPhone and Android.' : `It’s sealed until you open it in GlobeSkimmers — free on iPhone and Android.`) : 'Turn your trip photos into passport stamps. Free on iPhone and Android.';
   const body = who ? `
-  <div class="eyebrow">GlobeSkimmers ${wire ? 'telegraph' : inv ? 'invitation' : 'mail'}</div>
-  <h1>${esc(first)} ${inv ? 'invited you to <em>Globeskimmers</em>' : `sent you a <em>${thing}</em>`}</h1>
+  <div class="eyebrow">GlobeSkimmers ${wire ? 'telegraph' : inv ? 'invitation' : sl ? 'Seal' : 'mail'}</div>
+  <h1>${esc(first)} ${sl ? `set aside a <em>${slInk} Seal</em> for you` : inv ? 'invited you to <em>Globeskimmers</em>' : `sent you a <em>${thing}</em>`}</h1>
   <div class="card ${wire ? 'wire' : ''}">
     <div class="k">From</div><div class="from">${esc(first)}${who.handle ? ` <span>@${esc(who.handle)}</span>` : ''}</div>
     <div class="k">To</div><div class="to">You</div>
-    <div class="seal">${inv ? '&#127941; Stamp your first place in the app and you both earn the Stamp-with-a-friend collectible.' : `${wire ? '&#9889; Four words by wire' : `&#9993;&#65039; A photo and a note${where ? ` from ${esc(where)}` : ''}`}, sealed until you open it in the app.`}</div>
+    <div class="seal">${sl ? '&#10022; One of the first members’ Seals. Sign up, pick your @username, and it sits beside it for good. Free, and yours to keep.' : inv ? '&#127941; Stamp your first place in the app and you both earn the Stamp-with-a-friend collectible.' : `${wire ? '&#9889; Four words by wire' : `&#9993;&#65039; A photo and a note${where ? ` from ${esc(where)}` : ''}`}, sealed until you open it in the app.`}</div>
   </div>
   <a class="btn primary" href="globeskimmers://message/claim?code=${code}">Open in GlobeSkimmers</a>
   <a class="btn" href="/go/ios?src=${src}">Download for iPhone</a>
   <a class="btn" href="/go/android?src=${src}">Download for Android</a>
-  <ol class="steps"><li>Get GlobeSkimmers — it’s free.</li><li>Sign up.</li><li>Come back to this message and tap <b>Open in GlobeSkimmers</b>, or type the code <b class="code">${linkShown(code)}</b> in Mailbox &rarr; Have a code from a text?</li></ol>` : `
+  <ol class="steps"><li>Get GlobeSkimmers — it’s free.</li><li>${sl ? 'Sign up and pick your @username — the Seal sits on it.' : 'Sign up.'}</li><li>Come back to this ${sl ? 'page' : 'message'} and tap <b>Open in GlobeSkimmers</b>, or type the code <b class="code">${linkShown(code)}</b> in Mailbox &rarr; Have a code from a text?</li></ol>` : `
   <div class="eyebrow">GlobeSkimmers</div>
   <h1>This link has <em>expired</em></h1>
   <p class="muted">It may be older than 90 days, or everyone it was for has opened it. Ask your friend to send it again — or start your own passport.</p>
@@ -19961,7 +19963,7 @@ async function handleLinkClaim(request, env, ctx) {
     const q = await gbRest(env, `message_links?code=eq.${code}&select=*`, {});
     const link = q.ok ? (await q.json())[0] || null : null;
     if (!link || Date.parse(link.expires_at) <= Date.now()) return gone;
-    if (teen && link.kind !== 'invite') return jsonResponse({ error: 'Postcards and telegrams open at age 18', code: 'teen_hold' }, 403);
+    if (teen && link.kind !== 'invite' && link.kind !== 'seal') return jsonResponse({ error: 'Postcards and telegrams open at age 18', code: 'teen_hold' }, 403);
     if (link.sender_id === user.id) return jsonResponse({ error: 'That one’s yours — send the link to someone else 🙂' }, 400);
     const cq = await gbRest(env, `message_link_claims?link_id=eq.${link.id}&user_id=eq.${user.id}&select=link_id`, {});
     if (cq.ok && (await cq.json()).length) return jsonResponse({ ok: true, kind: link.kind, already: true });
@@ -19975,6 +19977,12 @@ async function handleLinkClaim(request, env, ctx) {
     let made = null;
     if (link.kind === 'invite') {
       made = await refRecord(env, user, link);
+    } else if (link.kind === 'seal') {
+      made = await sealClaimGrant(env, user, link, ctx);
+      if (made?.error) { await undo(); return jsonResponse({ error: made.error, ...(made.code ? { code: made.code } : {}) }, made.status || 400); }
+      if (ctx) ctx.waitUntil(sp.social_tier === 'teen' || gbNeedsConfirm(sp)
+        ? founderAlert(env, `✦ A member under 18 claimed a ${made.kept ? 'Seal link (they keep their own Seal)' : 'Silver Seal'}`, 'new')
+        : gbActivityBell(env, user, 'new', (who) => `✦ ${who} ${made.kept ? 'opened a Seal link but keeps their own Seal' : `now carries the ${made.seal === 'silver' ? 'Silver ' : ''}Seal`}${link.meta?.label ? ` (${link.meta.label})` : ''}`, request));
     } else if (link.kind === 'telegram') {
       const w = await gbRest(env, 'telegrams', { method: 'POST', headers: { Prefer: 'return=representation' }, body: JSON.stringify({ sender_id: link.sender_id, to_user_id: user.id, body: link.body, created_at: link.created_at, ...(link.ink ? { ink: link.ink } : {}) }) });
       made = w.ok ? (await w.json().catch(() => []))[0] || null : null;
@@ -19991,7 +19999,7 @@ async function handleLinkClaim(request, env, ctx) {
     if (!made) { await undo(); return jsonResponse({ error: 'Couldn’t open it right now — try again' }, 502); }
     await gbRest(env, `message_links?id=eq.${link.id}`, { method: 'PATCH', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ claims: link.claims + 1 }) }).catch(() => {});
     if (ctx) ctx.waitUntil(gbLogEvent(env, 'link_claim', { kind: link.kind }));
-    return jsonResponse({ ok: true, kind: link.kind, id: made.id || null, ...(link.kind === 'invite' ? { counted: !!made.counted, inviter: made.inviter || null } : {}) });
+    return jsonResponse({ ok: true, kind: link.kind, id: made.id || null, ...(link.kind === 'invite' ? { counted: !!made.counted, inviter: made.inviter || null } : {}), ...(link.kind === 'seal' ? { seal: made.seal || null, handle: made.handle || null, kept: !!made.kept } : {}) });
   } catch (e) { return jsonResponse({ error: e.message }, 500); }
 }
 // Stamp with a friend (2026-11-26). refRecord: a member opened an invite link → one referral row, if
@@ -25666,6 +25674,35 @@ async function handleAdminHandleRequests(request, env) {
 // desk to copy.
 async function gbSendSealLetter(env, { email, name, handle, tier, kind = 'person' }) {
   const who = name || 'there';
+  if (tier === 'silver') {
+    // The Silver Seal letter (founder, 2026-12-01): the first members' ink, claimed through a link she made.
+    const subject = '\u2726 Your Silver Seal \u2014 one of the first';
+    const text = `Hello ${who},
+
+Your account @${handle} now carries the Silver Seal, the mark of GlobeSkimmers' first members.
+
+It isn't a checkmark. It's a small stamp in worn silver ink, drawn in the same hand as the stamps people collect for the places they've been. It sits beside your @username everywhere you post, sign or send, and it says one thing: you were here before the crowd.
+
+The silver ink is for the first members only. When they're in, it's retired, and nobody can earn it later.
+
+Your passport is waiting. Open the app at a place, or upload a photo from any trip since 2020, and your first stamp lands dated the day you were there.
+
+Thank you for being one of the first.
+
+Maiza & GlobeSkimmers \u2708\uFE0F
+"Collect your world."`;
+    if (!email) return { sent: false, subject, text, reason: 'no-email' };
+    if (!env.RESEND_API_KEY) return { sent: false, subject, text, reason: 'no-key' };
+    try {
+      const r = await fetch('https://api.resend.com/emails', {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ from: env.RESEND_FROM || 'GlobeSkimmers <hello@globeskimmers.io>', reply_to: env.RESEND_REPLY_TO || 'founder@globeskimmers.io', to: [email], subject, text }),
+      });
+      if (!r.ok) return { sent: false, subject, text, reason: `resend-${r.status}` };
+      return { sent: true, subject, text };
+    } catch (e) { return { sent: false, subject, text, reason: e.message }; }
+  }
   if (tier === 'sunshine-heart' || tier === 'sunshine-star' || (tier === 'burgundy' && kind === 'business')) {
     const sunshine = tier !== 'burgundy';
     const subject = sunshine ? '\u2600 Your Sunshine Seal \u2014 Friends & Family' : '\u272A Welcome to GlobeSkimmers \u2014 your business Seal is official';
@@ -25741,15 +25778,83 @@ Maiza & GlobeSkimmers \u2708\uFE0F
 
 // POST /admin/verified { op, handle?, seal? } — the founder's Seal desk.
 // Tiers: gold = Honored (the founder's personal honor), burgundy = Official
-// (businesses, partners, public figures), teal = House (GlobeSkimmers team).
-// No user-facing path ever writes verified or seal.
-const SEAL_TIERS = new Set(['gold', 'burgundy', 'teal', 'sunshine-heart', 'sunshine-star']);
+// (businesses, partners, public figures), teal = House (GlobeSkimmers team),
+// silver = one of the first members (2026-12-01), claimed through a link made here.
+// The only member-facing write of verified/seal is that claim (handleLinkClaim →
+// sealClaimGrant), and it needs a link the founder made.
+const SEAL_TIERS = new Set(['gold', 'burgundy', 'teal', 'sunshine-heart', 'sunshine-star', 'silver']);
+// Seal links: GET /m/<code> lands them, POST /links/claim grants them. The list the desk shows.
+async function sealLinksList(env) {
+  const q = await gbRest(env, 'message_links?kind=eq.seal&select=id,code,meta,claims,max_claims,created_at,expires_at&order=created_at.desc&limit=200', {});
+  const links = q.ok ? await q.json().catch(() => []) : [];
+  if (!Array.isArray(links) || !links.length) return [];
+  const cq = await gbRest(env, `message_link_claims?link_id=in.(${links.map((l) => l.id).join(',')})&select=link_id,user_id,claimed_at`, {});
+  const claims = cq.ok ? await cq.json().catch(() => []) : [];
+  const ids = [...new Set(claims.map((c) => c.user_id))];
+  const hq = ids.length ? await gbRest(env, `passport_shares?user_id=in.(${ids.join(',')})&select=user_id,handle,seal,verified`, {}) : null;
+  const by = {};
+  for (const r of (hq && hq.ok ? await hq.json().catch(() => []) : [])) by[r.user_id] = r;
+  return links.map((l) => ({
+    code: l.code, url: `https://globeskimmers.io/m/${l.code}`, label: l.meta?.label || null, seal: l.meta?.seal || 'silver',
+    claims: l.claims, max_claims: l.max_claims, created_at: l.created_at, expires_at: l.expires_at,
+    live: Date.parse(l.expires_at) > Date.now() && l.claims < l.max_claims,
+    claimed_by: claims.filter((c) => c.link_id === l.id).map((c) => ({ handle: by[c.user_id]?.handle || null, seal: by[c.user_id]?.verified ? (by[c.user_id].seal || null) : null, at: c.claimed_at })),
+  }));
+}
+// A Silver Seal link claimed (2026-12-01). The claimer's @username gets the ink and the letter; a member who
+// already carries a Seal keeps the one they have (silver never overwrites gold or burgundy). Returns what the
+// Mailbox shows, or { error } — then the claim is undone and the link keeps its count.
+async function sealClaimGrant(env, user, link, ctx) {
+  const seal = SEAL_TIERS.has(link.meta?.seal) ? link.meta.seal : 'silver';
+  const q = await gbRest(env, `passport_shares?user_id=eq.${user.id}&select=handle,verified,seal`, {});
+  const mine = (q.ok ? await q.json().catch(() => []) : [])[0] || null;
+  if (!mine?.handle) return { error: 'Pick your @username first — the Seal sits on it', code: 'handle_required', status: 428 };
+  if (mine.verified === true && mine.seal) return { id: null, handle: mine.handle, seal: mine.seal, kept: true };
+  const w = await gbRest(env, `passport_shares?user_id=eq.${user.id}`, { method: 'PATCH', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ verified: true, seal, updated_at: new Date().toISOString() }) });
+  if (!w.ok) return { error: 'Couldn’t place the Seal right now — try again', status: 502 };
+  const after = async () => {
+    let email = user.email ? String(user.email).toLowerCase() : null, name = null;
+    if (!email) {
+      try {
+        const uq = await fetch(`${GB_URL(env)}/auth/v1/admin/users/${user.id}`, { headers: { apikey: GB_KEY(env), Authorization: `Bearer ${GB_KEY(env)}` } });
+        if (uq.ok) email = String((await uq.json())?.email || '').toLowerCase() || null;
+      } catch { /* the letter falls back to no-email */ }
+    }
+    try { const pq = await gbRest(env, `social_profiles?user_id=eq.${user.id}&select=display_name`, {}); name = (pq.ok ? await pq.json() : [])[0]?.display_name || null; } catch { /* fine */ }
+    await gbSendSealLetter(env, { email, name, handle: mine.handle, tier: seal, kind: 'person' }).catch(() => {});
+    await gbLogEvent(env, 'seal_claimed', { seal, label: link.meta?.label || null }, user.id).catch(() => {});
+  };
+  if (ctx) ctx.waitUntil(after()); else await after();
+  return { id: null, handle: mine.handle, seal, kept: false };
+}
 async function handleAdminVerified(request, env) {
   const denied = await requireAdmin(request, env);
   if (denied) return denied;
   const b = await request.json().catch(() => ({}));
   const op = String(b.op || 'list');
   try {
+    if (op === 'link' || op === 'links') {
+      // Silver Seal links (founder, 2026-12-01: "if they click the link and if they claim the handle and if they
+      // sign up, they can get the silver seal... for free then we send them an email"). One message_links row,
+      // kind 'seal', the ink and a label (who it's for) in meta; globeskimmers.io/m/<code> lands it, the app
+      // claims it, each claim seals the claimer's @username and sends the letter. Default one claim, 90 days.
+      if (op === 'links') return jsonResponse({ links: await sealLinksList(env) });
+      const admin = await gbUser(request, env);
+      if (!admin) return jsonResponse({ error: 'Sign in again' }, 401);
+      const seal = SEAL_TIERS.has(b.seal) ? b.seal : 'silver';
+      const label = String(b.label || '').replace(/\s+/g, ' ').trim().slice(0, 80) || null;
+      const max = Math.min(1000, Math.max(1, parseInt(b.max_claims, 10) || 1));
+      const days = Math.min(365, Math.max(1, parseInt(b.days, 10) || 90));
+      const row = { sender_id: admin.id, kind: 'seal', meta: { seal, label }, max_claims: max, expires_at: new Date(Date.now() + days * 86400000).toISOString() };
+      let code = null, status = 0;
+      for (let i = 0; i < 4 && !code; i++) {
+        const c = linkCode();
+        const w = await gbRest(env, 'message_links', { method: 'POST', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ ...row, code: c }) });
+        if (w.ok) code = c; else { status = w.status; if (status !== 409) break; }
+      }
+      if (!code) return jsonResponse({ error: status === 400 ? 'The database doesn’t take seal links yet — the migration is still applying; try again in a minute' : 'Couldn’t make the link — try again' }, 502);
+      return jsonResponse({ ok: true, code, url: `https://globeskimmers.io/m/${code}`, links: await sealLinksList(env) });
+    }
     if (op === 'recolor') {
       // Change the ink on an existing Seal — anyone's, the founder's own
       // included. Never re-sends a letter.
@@ -25770,8 +25875,8 @@ async function handleAdminVerified(request, env) {
       const w = await gbRest(env, `passport_shares?handle=eq.${encodeURIComponent(handle)}`, { method: 'PATCH', headers: { Prefer: 'return=representation' }, body: JSON.stringify({ verified: op === 'grant', seal, updated_at: new Date().toISOString() }) });
       const rows = w.ok ? await w.json() : [];
       if (!rows.length) return jsonResponse({ error: 'No user with that handle' }, 404);
-      if (op === 'grant' && !wasSealed && (seal === 'gold' || seal === 'burgundy' || seal === 'sunshine-heart' || seal === 'sunshine-star')) {
-        // Letters go to gold, burgundy (a business gets its welcome) and Sunshine; House sends none.
+      if (op === 'grant' && !wasSealed && (seal === 'gold' || seal === 'burgundy' || seal === 'sunshine-heart' || seal === 'sunshine-star' || seal === 'silver')) {
+        // Letters go to gold, burgundy (a business gets its welcome), Sunshine and Silver; House sends none.
         // The letter rides the grant. Email from the auth admin API, name
         // from the social profile; failures just fall back to desk copy.
         let email = null, name = null;
