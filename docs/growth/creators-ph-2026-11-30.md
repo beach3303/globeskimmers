@@ -4,10 +4,13 @@ For the founder's 10 messages a week (docs/plans/next-300.md, engine 1). Thirty 
 directories on Nov 30; follower counts are what those pages showed on their dates and are **not verified by us**. Before
 each message: open the profile, confirm they are in the 5k–50k band (or a little above), that they post about their own
 region, and that they answer comments. Strike anyone who turns out to be a celebrity, a brand, or a visiting tourist.
-The gift is their place's drawn stamp (the `.png` on R2 at `stamp-art/<slug>.png`, or the thumbnail) and the message in
-`Claude outputs/ph-launch-kit/captions-and-messages.md`. Link: `globeskimmers.io/philippines/?src=creator`.
+The gift is their place's drawn stamp as a pack (`node scripts/growth/hometown-gift.mjs <slug>` → post, story and the
+clear stamp PNG in `Claude outputs/gifts/`), the two messages in `Claude outputs/ph-launch-kit/captions-and-messages.md`,
+and, since 2026-12-01, a **Silver Seal link** made per creator in Admin Portal → Grant a Seal → Silver Seal links (the
+Seal for the first members; it lands on their @username when they sign up and claim it). Link in the message:
+`globeskimmers.io/philippines/?src=creator`.
 
-| # | Region | Name | Where to find | Followers (source, date) | Why | Gift stamp |
+| # | Region | Name | Where to find | Followers (source, date) | Why | Gift stamp (slug for the pack) |
 |---|---|---|---|---|---|---|
 | 1 | Cebu | Nil Enriquez | Instagram, "travel content creator", Cebu | ~65.5K (influData, Oct 2026) | Cebu travel, in band-ish | kawasan-falls |
 | 2 | Cebu | Jack Ponpon | Instagram, travel creator based in Cebu | not shown (influData) | Cebu travel | magellans-cross |
