@@ -164,3 +164,15 @@ engraving (REDRAWN "2026-11-29"; backup in replaced-live/). stampArtChina.js reg
 | — | none | | 553 Tashilhunpo shows monks from behind — not recognizable people; the tambourine, sleeping bag, clog, tooth and hat frames are generic objects |
 
 Still held from earlier: 017 Universal globe, 060 Shanghai Disneyland castle, 602 Discoveryland castle, 429 Orange Isle (her call), Potala/Jokhang swap.
+
+## The vintage pass · 2026-12-01 (first 150)
+Founder: "I have redone and modified all the China stamps to make it a little more vintage… use these newer tweaked files and replace
+the old ones." What was on disk: `~/Downloads/china_vintage_fixes_001-100` (21), `_201-300` (11), `_301-400` (6), `_401-450` (25),
+`_451-500` (34), `_551-611` (5) and `china_vintage_501-550` (50) = 152 files, all current slugs, all clear-pixel. 150 put to R2 under the
+same slugs (`REDRAWN "2026-12-01"` in stampArt.js); Potala Palace and Jokhang Temple stay in hold.json (the world-set swap is still her
+call). Previous versions: `~/Desktop/Stamp inbox/_replaced/china-2026-12-01/` (outside the repo, 152 files). Grok's own note named 601,
+603, 606, 609 as needing a touch-up (marks outside the frame; 601's number) — at stamp size they read clean, so they went up; a later
+fix replaces them the same way. Review: four sheets of thirteen read, no logos; 423 Tianmen Mountain's town line is garbled
+("ZHANGJI… N"), 501 Chaka Salt Lake's is clipped — both worth a redraw when convenient. No folder for 101–200 and none of the other
+ranges is complete: see the coverage table in the 12-01 checklist entry. The rest of the pass lands the same way as the founder
+downloads it from Grok.

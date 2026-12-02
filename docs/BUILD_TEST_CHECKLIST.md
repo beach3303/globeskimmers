@@ -5501,3 +5501,21 @@ scratchpad `bctest/run.mjs`): 39/39 ✅.
   last trip" → the Passport's upload picker. Shown once per phone (`gs_first_stamps_tour_v1`) when the Passport loads with no stamps.
 - Captured in the real app with the demo account (scripts/shots/cdp-shot.mjs + an inject): `Claude outputs/first-stamps-tour/`.
 - Gates: lint ✓, build ✓, boot-check ✓. **Activate:** push + `npm run ota` (app only).
+
+### 2026-12-01 — China vintage pass, first 150 LIVE on R2; cache-bust COMMITTED, NOT PUSHED
+- 152 vintage files from the founder's Downloads folders; 150 live (Potala/Jokhang held), previous files backed up on the Desktop
+  (`Stamp inbox/_replaced/china-2026-12-01/`). `REDRAWN "2026-12-01"` lists the 150. Gates: build ✓, boot-check ✓. Ledger: review-batches.md.
+- Coverage by her numbering (drawn = has a file; vintage-now = replaced today; still-old = waiting on her next download):
+```
+range      drawn  vintage-now  still-old  held
+001-100     91         21         70   0
+101-200     87          0         87   0
+201-300     92         11         81   0
+301-400     95          6         89   0
+401-450     48         25         23   0
+451-500     48         34         14   0
+501-550     50         48          0   2
+551-611     61          5         56   0
+still on the earlier look: 420 | vintage live: 150 | held: 2
+```
+- **Activate:** push + `npm run ota`.
