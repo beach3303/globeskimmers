@@ -5526,3 +5526,10 @@ still on the earlier look: 420 | vintage live: 150 | held: 2
   `stampArtChina.js` regenerated (580 files). Gates: build ✓, boot-check ✓. Ledger: review-batches.md.
 - **Activate:** founder runs `npx wrangler d1 execute globeskimmers-attractions --remote --file=scripts/stamp-art/china/d1-vintage-new-8.sql`;
   push; `npm run ota` (the whole China series turns vintage on phones).
+
+### 2026-12-01 — Philippines vintage pass (086–438 + six extras) LIVE on R2; cache-bust + page thumbs COMMITTED, NOT PUSHED
+- 354 files from four Downloads folders replace their earlier versions under the same slugs (001–085 and 139 unchanged); page
+  thumbs regenerated + re-uploaded with `?r=2026-12-01` on every `<img>`; `SERIES_REV.PH = "2026-12-01"` (newest date wins);
+  kit + stamp-of-the-day images regenerated; og image regenerated. Backups: `~/Desktop/Stamp inbox/_replaced/philippines-2026-12-01/`.
+- Gates: build ✓, boot-check ✓. Ledger: `scripts/stamp-art/philippines/review-2026-11-27.md` (12-01 section).
+- **Activate:** push (site deploys the page + thumbs refs) + `npm run ota` (the app shows the vintage files). No SQL: no new places.

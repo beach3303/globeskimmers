@@ -136,10 +136,11 @@ const REDRAWN = { "2026-10-05": [
 };
 const REVISION = Object.fromEntries(Object.entries(REDRAWN).flatMap(([rev, list]) => list.map((s) => [s, rev])));
 // A whole series redrawn at once (the founder's vintage pass): every file of that series takes the
-// series' date unless REDRAWN names a later one. China first, 2026-12-01 (578 of 580 files); the
-// Philippines joins when her redraw lands. CN_ONLY's keys are exactly the China series' files.
-const SERIES_REV = { CN: "2026-12-01" };
-const revisionOf = (art) => REVISION[art] || (CN_ONLY[art] ? SERIES_REV.CN : null);
+// series' date unless REDRAWN names a later one. China 2026-12-01 (576 of 580 files) and the
+// Philippines the same night (086–438; 001–085 re-fetch once, unchanged). CN_ONLY / PH_ONLY keys = the series' files.
+const SERIES_REV = { CN: "2026-12-01", PH: "2026-12-01" };
+// The newest date wins (ISO dates sort as text): a file redrawn again after its series pass keeps its own later date.
+const revisionOf = (art) => [REVISION[art], CN_ONLY[art] ? SERIES_REV.CN : null, PH_ONLY[art] ? SERIES_REV.PH : null].filter(Boolean).sort().pop() || null;
 
 // Returns a stamp-art URL (a candidate — the caller falls back on <img>
 // onError). Only for place-like stamps (icons/attractions/wonders/cities) —

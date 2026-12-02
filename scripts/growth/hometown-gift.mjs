@@ -34,7 +34,7 @@ h1 em{color:#B0472F}
 .sig small{display:block;font-family:'JetBrains Mono',monospace;font-style:normal;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#736657;margin-top:8px}
 </style></head><body><div class="card">
 <div class="k">Drawn for the Globeskimmers passport · 2026</div>
-<div class="stamp"><img src="https://globeskimmers-api.maizasimeon.workers.dev/stamp-art/${slug}.png"></div>
+<div class="stamp"><img src="https://globeskimmers-api.maizasimeon.workers.dev/stamp-art/${slug}.png?r=2026-12-01"></div>
 <h1>We drew <em>your ${esc(p.name)}.</em></h1><div class="wh">${esc(p.where)}</div>
 <div class="sig">It's in the passport now. Be there, and it's yours.<small>— Maiza · globeskimmers.io/philippines</small></div>
 </div></body></html>`;

@@ -15,6 +15,7 @@ NUM = REPO / "scripts/stamp-art/philippines/numbering-2026-11-13.json"
 INBOX = Path(os.environ.get("STAMP_INBOX") or Path.home() / "Desktop/Stamp inbox/philippines")
 OUT = REPO / "site/philippines/index.html"
 THUMB = "https://globeskimmers-api.maizasimeon.workers.dev/stamp-art/thumb/"
+THUMB_REV = "2026-12-01"   # bumps every <img src> so browsers drop the 30-day cache after a redraw (the vintage pass)
 REGIONS = [("METRO MANILA", "Metro Manila"), ("SOUTHERN LUZON (CALABARZON)", "Southern Luzon"), ("CENTRAL LUZON", "Central Luzon"),
            ("ILOCOS AND PANGASINAN", "Ilocos & Pangasinan"), ("CORDILLERA AND CAGAYAN VALLEY", "Cordillera & Cagayan Valley"), ("BATANES", "Batanes"),
            ("BICOL", "Bicol"), ("PALAWAN AND MIMAROPA", "Palawan & Mimaropa"), ("BORACAY AND WESTERN VISAYAS", "Boracay & Western Visayas"),
@@ -52,7 +53,7 @@ for key, label in REGIONS:
 assert sum(x["count"] for x in regions) == len(rows)
 total = len(rows); nprov = len({r["p"] for r in rows})
 data = json.dumps({"regions": regions, "stamps": rows}, ensure_ascii=False, separators=(",", ":"))
-hero_imgs = "".join(f'<img src="{THUMB}{s}.webp" alt="" width="150" height="150" style="--r:{(-7, 5, -3, 6, -5, 4, -6, 3)[i]}deg">' for i, s in enumerate(HERO) if s in drawn)
+hero_imgs = "".join(f'<img src="{THUMB}{s}.webp?r={THUMB_REV}" alt="" width="150" height="150" style="--r:{(-7, 5, -3, 6, -5, 4, -6, 3)[i]}deg">' for i, s in enumerate(HERO) if s in drawn)
 
 html = f"""<!DOCTYPE html>
 <html lang="en">
@@ -283,7 +284,7 @@ footer {{ border-top: 1px solid var(--rule); padding: 30px 0 40px; }}
     D.stamps.forEach(function (s) {{ if (s.r === r.key) (byProv[s.p] = byProv[s.p] || []).push(s); }});
     var provs = r.provinces.map(function (p) {{
       var cards = byProv[p].map(function (s) {{
-        return '<div class="card" data-k="' + esc(fold(s.n + " " + s.w + " " + s.p + " " + r.label)) + '"><img loading="lazy" decoding="async" width="180" height="180" src="' + THUMB + s.s + '.webp" alt="' + esc(s.n) + ' stamp" style="--r:' + tilt(s.s) + '"><div class="nm">' + esc(s.n) + '</div><div class="wh">' + esc(s.w) + '</div></div>';
+        return '<div class="card" data-k="' + esc(fold(s.n + " " + s.w + " " + s.p + " " + r.label)) + '"><img loading="lazy" decoding="async" width="180" height="180" src="' + THUMB + s.s + '.webp?r={THUMB_REV}" alt="' + esc(s.n) + ' stamp" style="--r:' + tilt(s.s) + '"><div class="nm">' + esc(s.n) + '</div><div class="wh">' + esc(s.w) + '</div></div>';
       }}).join("");
       return '<div class="prov"><h3>' + esc(p) + '<span>' + byProv[p].length + '</span></h3><div class="grid">' + cards + '</div></div>';
     }}).join("");
