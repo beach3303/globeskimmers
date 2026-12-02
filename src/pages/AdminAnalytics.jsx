@@ -35,7 +35,7 @@ const HELD_SEAL_OPTS = [
   ['burgundy:business', 'Burgundy — Official business'],
   ['sunshine-heart', 'Sunshine ♥ — Friends & Family'],
   ['sunshine-star', 'Sunshine ★ — Friends & Family'],
-  ['silver', 'Silver — One of the first'],
+  ['silver', 'Silver — First Flight (the first 1,000)'],
   ['teal', 'Teal — GlobeSkimmers team'],
 ];
 const heldSealValue = (r) => (r?.seal ? (r.seal === 'burgundy' ? `burgundy:${r.seal_kind || 'person'}` : r.seal) : '');
@@ -48,7 +48,7 @@ function HeldSealPicker({ value, onPick, label }) {
     </select>
   );
 }
-const SEAL_TIER_LABEL = { gold: 'Gold · Honored', burgundy: 'Burgundy · Official', teal: 'Teal · GlobeSkimmers team', 'sunshine-heart': 'Sunshine ♥ · Friends & Family', 'sunshine-star': 'Sunshine ★ · Friends & Family', silver: 'Silver · One of the first' };
+const SEAL_TIER_LABEL = { gold: 'Gold · Honored', burgundy: 'Burgundy · Official', teal: 'Teal · GlobeSkimmers team', 'sunshine-heart': 'Sunshine ♥ · Friends & Family', 'sunshine-star': 'Sunshine ★ · Friends & Family', silver: 'Silver · First Flight' };
 
 const COLORS = {
   bg: '#F0F4F8',
@@ -1890,7 +1890,7 @@ export default function AdminAnalytics() {
               <option value="teal">Teal — GlobeSkimmers team</option>
               <option value="sunshine-heart">Sunshine ♥ — Friends & Family</option>
               <option value="sunshine-star">Sunshine ★ — Friends & Family</option>
-              <option value="silver">Silver — One of the first</option>
+              <option value="silver">Silver — First Flight (the first 1,000)</option>
             </select>
             {sealTierDraft === 'burgundy' && (
               <select value={sealKindDraft} onChange={(e) => setSealKindDraft(e.target.value)} aria-label="Business or person"
@@ -1907,8 +1907,8 @@ export default function AdminAnalytics() {
               made. They sign up, pick their @username, tap Open in GlobeSkimmers on the page (or type the code in
               Mailbox), and the Seal lands with its letter. Spent or expired links stay listed, greyed. */}
           <div style={{ marginTop: 16, paddingTop: 12, borderTop: `1px solid ${COLORS.border}` }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 13, fontWeight: 700, color: COLORS.dark }}>Silver Seal links <OfficialSeal size={14} tier="silver" /> <span style={{ fontWeight: 400, color: COLORS.gray }}>— one of the first, claimed by link</span></div>
-            <div style={{ fontSize: 12, color: COLORS.gray, margin: '4px 0 8px' }}>Make one per person. They open it, sign up with their @username, and claim it in the app; the Silver Seal lands on the username and the letter goes out. A member who already carries a Seal keeps theirs.</div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 13, fontWeight: 700, color: COLORS.dark }}>Silver Seal links <OfficialSeal size={14} tier="silver" /> <span style={{ fontWeight: 400, color: COLORS.gray }}>— the First Flight, 1,000 seats, claimed by link</span></div>
+            <div style={{ fontSize: 12, color: COLORS.gray, margin: '4px 0 8px' }}>Make one per person. They open it, sign up with their @username, and claim it in the app; the Silver Seal lands on the username and the letter goes out. A member who already carries a Seal keeps theirs. The same thousand pays the silver that passes friend to friend on a first stamp.</div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
               <input value={sealLinkLabel} onChange={(e) => setSealLinkLabel(e.target.value)} placeholder="Who it's for (a name or @handle, for your list)"
                 onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); makeSealLink(); } }} enterKeyHint="done"

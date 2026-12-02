@@ -420,7 +420,7 @@ function MailboxBody() {
     setCodeText("");
     if (data?.kind === "seal") {   // a Seal set aside by the founder (2026-12-01): it sits on the @username now
       const ink = data.seal === "silver" ? "Silver Seal" : "Seal";
-      showToast(data?.already ? "You already claimed this Seal" : data?.kept ? "You already carry a Seal, so it stays as it is" : `Your ${ink} is on @${data.handle || "your username"} ✦`, "success");
+      showToast(data?.already ? "You already claimed this Seal" : data?.kept ? "You already carry a Seal, so it stays as it is" : `Your ${ink} is on @${data.handle || "your username"} ✦${data.seal === "silver" ? " Welcome aboard the First Flight" : ""}`, "success");
       navigate(createPageUrl("Profile"));
       return;
     }

@@ -19890,6 +19890,7 @@ async function handleLinkLanding(request, env, ctx) {
   const sl = link?.kind === 'seal';   // a Seal set aside by the founder (2026-12-01)
   const slInk = sl ? ({ silver: 'Silver', gold: 'Gold', burgundy: 'GlobeSkimmers', teal: 'Teal', 'sunshine-heart': 'Sunshine', 'sunshine-star': 'Sunshine' }[link?.meta?.seal] || 'Silver') : null;
   const thing = wire ? 'telegram' : inv ? 'invite' : sl ? 'seal' : 'postcard';
+  const seats = sl && live && link?.meta?.seal !== 'gold' && link?.meta?.seal !== 'burgundy' ? await silverSeats(env).catch(() => null) : null;
   const first = who?.first || 'A friend';
   const where = !wire ? (link?.place_name || link?.city || null) : null;
   const src = `link_${thing}`;
@@ -19901,7 +19902,7 @@ async function handleLinkLanding(request, env, ctx) {
   <div class="card ${wire ? 'wire' : ''}">
     <div class="k">From</div><div class="from">${esc(first)}${who.handle ? ` <span>@${esc(who.handle)}</span>` : ''}</div>
     <div class="k">To</div><div class="to">You</div>
-    <div class="seal">${sl ? '&#10022; One of the first members’ Seals. Sign up, pick your @username, and it sits beside it for good. Free, and yours to keep.' : inv ? '&#127941; Stamp your first place in the app and you both earn the Stamp-with-a-friend collectible.' : `${wire ? '&#9889; Four words by wire' : `&#9993;&#65039; A photo and a note${where ? ` from ${esc(where)}` : ''}`}, sealed until you open it in the app.`}</div>
+    <div class="seal">${sl ? `&#10022; The Silver Seal of the First Flight: the first 1,000 members. Sign up, pick your @username, and it sits beside it for good. Free, and yours to keep.${seats != null ? ` <b>${seats.toLocaleString('en-US')} seats left.</b>` : ''}` : inv ? '&#127941; Stamp your first place in the app and you both earn the Stamp-with-a-friend collectible.' : `${wire ? '&#9889; Four words by wire' : `&#9993;&#65039; A photo and a note${where ? ` from ${esc(where)}` : ''}`}, sealed until you open it in the app.`}</div>
   </div>
   <a class="btn primary" href="globeskimmers://message/claim?code=${code}">Open in GlobeSkimmers</a>
   <a class="btn" href="/go/ios?src=${src}">Download for iPhone</a>
@@ -20053,6 +20054,9 @@ async function refMaybeAward(env, user) {
   const [mine, theirs] = await Promise.all([grant(user.id), grant(ref.referrer_id)]);
   await gbRest(env, `referrals?referred_id=eq.${user.id}`, { method: 'PATCH', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ awarded_at: new Date().toISOString() }) }).catch(() => {});
   await gbLogEvent(env, 'referral_awarded', { friend_got: !!mine, inviter_got: !!theirs }, user.id);
+  // The First Flight (2026-12-01): the silver passes along — the friend who just stamped, then the one who brought them.
+  await silverMaybeAward(env, user.id, 'friend');
+  await silverMaybeAward(env, ref.referrer_id, 'inviter');
   const { first, handle } = await linkSender(env, user.id).catch(() => ({ first: null, handle: null }));
   const who = handle ? `@${handle}` : first || 'Your friend';
   await pushNotify(env, ref.referrer_id, 'follows', { title: `${who} stamped their first place`, body: 'You both earned Stamp with a friend 🏅 It’s waiting in your passport', route: '/Passport', collapse: `friend-${user.id}` }, { each: true });
@@ -25117,7 +25121,7 @@ ${link}
 
 New to GlobeSkimmers? The link will help you download it first.${business ? ' Questions? Just reply.' : ''}
 
-Maiza & GlobeSkimmers \uD83C\uDF0D\u2708\uFE0F
+Maiza & GlobeSkimmers \uD83C\uDF0E\u2708\uFE0F
 "Collect your world."`;
   return { subject: SEAL[0], text };
 }
@@ -25151,7 +25155,7 @@ If you already use another username, claiming will change it to @${row.handle}.
 "The world is a book, and those who do not travel read only one page." \u2014 Saint Augustine
 
 Enjoy stamping your world and making memories,
-Maiza & GlobeSkimmers \uD83C\uDF0D\u2708\uFE0F
+Maiza & GlobeSkimmers \uD83C\uDF0E\u2708\uFE0F
 "Collect your world."`;
   if (!env.RESEND_API_KEY) return { sent: false, subject, text, reason: 'no-key' };
   try {
@@ -25676,8 +25680,8 @@ async function handleAdminHandleRequests(request, env) {
 // would look like next to their @handle"): a passport-page card up top with their name, their @username and the Seal
 // after it, as the app prints them (the ink is a PNG on the site — mail clients drop inline SVG; see site/img/seal-*.png),
 // then the letter's own paragraphs. The plain text rides along for clients that want it. Sign-off per the founder:
-// "Maiza & GlobeSkimmers 🌍✈️" (2026-12-01: "include airplane and world/earth emoji").
-const SEAL_TITLE = { gold: 'The Gold Seal · Honored', burgundy: 'The GlobeSkimmers Seal · Official', teal: 'The House Seal', 'sunshine-heart': 'The Sunshine Seal · Friends & Family', 'sunshine-star': 'The Sunshine Seal · Friends & Family', silver: 'The Silver Seal · One of the first' };
+// "Maiza & GlobeSkimmers 🌎✈️" (2026-12-01: "include airplane and world/earth emoji").
+const SEAL_TITLE = { gold: 'The Gold Seal · Honored', burgundy: 'The GlobeSkimmers Seal · Official', teal: 'The House Seal', 'sunshine-heart': 'The Sunshine Seal · Friends & Family', 'sunshine-star': 'The Sunshine Seal · Friends & Family', silver: 'The Silver Seal · First Flight' };
 function gbSealLetterHtml({ text, handle, name, tier }) {
   const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const SERIF = "Georgia,'Times New Roman',serif";
@@ -25698,7 +25702,7 @@ function gbSealLetterHtml({ text, handle, name, tier }) {
 <tr><td style="padding:16px 26px 0">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FBF6EC;border:1px dashed #C9BFAE;border-radius:12px"><tr><td align="center" style="padding:22px 18px 20px">
 ${name ? `<div style="font-family:${SERIF};font-style:italic;font-size:28px;line-height:1.1;color:#16110D">${esc(name)}</div>` : ''}
-<div style="margin-top:${name ? 8 : 0}px;font-family:${MONO};font-size:20px;line-height:1.2;color:#4A3F35;white-space:nowrap">@${esc(handle)}<img src="https://globeskimmers.io/img/seal-${ink}.png" width="22" height="22" alt="the Seal" style="display:inline-block;vertical-align:-4px;margin-left:5px;border:0"></div>
+<div style="margin-top:${name ? 8 : 0}px;font-family:${MONO};font-size:20px;line-height:1.2;color:#4A3F35;white-space:nowrap">@${esc(handle)}<img src="https://globeskimmers.io/img/seal-${ink}.${ink === 'silver' ? 'gif' : 'png'}" width="26" height="26" alt="the Seal" style="display:inline-block;vertical-align:-6px;margin-left:5px;border:0"></div>
 <div style="margin-top:14px;font-family:${SANS};font-size:12.5px;line-height:1.45;color:#736657">This is how your username reads everywhere you post, sign or send.</div>
 </td></tr></table>
 </td></tr>
@@ -25724,20 +25728,22 @@ async function gbSendSealLetter(env, { email, name, handle, tier, kind = 'person
   const who = name || 'there';
   if (tier === 'silver') {
     // The Silver Seal letter (founder, 2026-12-01): the first members' ink, claimed through a link she made.
-    const subject = '\u2726 Your Silver Seal \u2014 one of the first';
+    const subject = '\u2726 Your Silver Seal \u2014 you\u2019re on the First Flight';
     const text = `Hello ${who},
 
-Your account @${handle} now carries the Silver Seal, the mark of GlobeSkimmers' first members.
+Your account @${handle} now carries the Silver Seal, the mark of the First Flight: the first 1,000 members of GlobeSkimmers.
 
-It isn't a checkmark. It's a small stamp in worn silver ink, drawn in the same hand as the stamps people collect for the places they've been. It sits beside your @username everywhere you post, sign or send, and it says one thing: you were here before the crowd.
+It isn't a checkmark. It's a small stamp in worn silver ink, drawn in the same hand as the stamps people collect for the places they've been. It sits beside your @username everywhere you post, sign or send, and it says one thing: you were aboard before the crowd.
 
-The silver ink is for the first members only. When they're in, it's retired, and nobody can earn it later.
+Only 1,000 will ever carry it. When the First Flight is full, the silver ink is retired, and nobody can earn it later.
+
+It passes along while there are seats. Invite your friends from your Passport page; when one signs up through your link and stamps a first place, the silver lands on their username too, and you both earn the Stamp-with-a-friend collectible.
 
 Your passport is waiting. Open the app at a place, or upload a photo from any trip since 2020, and your first stamp lands dated the day you were there.
 
-Thank you for being one of the first.
+Welcome aboard.
 
-Maiza & GlobeSkimmers \uD83C\uDF0D\u2708\uFE0F
+Maiza & GlobeSkimmers \uD83C\uDF0E\u2708\uFE0F
 "Collect your world."`;
     return await sealLetterPost(env, { email, subject, text, handle, name, tier });
   }
@@ -25753,7 +25759,7 @@ Everywhere you post, sign or send, it sits beside your name.
 
 Thank you for being a part of GlobeSkimmers.
 
-Maiza & GlobeSkimmers \uD83C\uDF0D\u2708\uFE0F
+Maiza & GlobeSkimmers \uD83C\uDF0E\u2708\uFE0F
 "Collect your world."`
       : `Hello ${who},
 
@@ -25765,7 +25771,7 @@ Travelers leave kind notes, tips and doodles in your place's guestbook. Kind not
 
 We're so glad you're here. If there's anything we can do to help travelers find you, just reply to this email.
 
-Maiza & GlobeSkimmers \uD83C\uDF0D\u2708\uFE0F
+Maiza & GlobeSkimmers \uD83C\uDF0E\u2708\uFE0F
 "Collect your world."`;
     return await sealLetterPost(env, { email, subject, text, handle, name, tier });
   }
@@ -25789,7 +25795,7 @@ We're glad you're here.`;
   const subject = tier === 'gold' ? '\u272A The Gold Seal \u2014 Honored' : '\u272A Your GlobeSkimmers Seal is official';
   const text = (tier === 'gold' ? base + gold : person) + `
 
-Maiza & GlobeSkimmers \uD83C\uDF0D\u2708\uFE0F
+Maiza & GlobeSkimmers \uD83C\uDF0E\u2708\uFE0F
 "Collect your world."`;
   return await sealLetterPost(env, { email, subject, text, handle, name, tier });
 }
@@ -25828,6 +25834,7 @@ async function sealClaimGrant(env, user, link, ctx) {
   const mine = (q.ok ? await q.json().catch(() => []) : [])[0] || null;
   if (!mine?.handle) return { error: 'Pick your @username first — the Seal sits on it', code: 'handle_required', status: 428 };
   if (mine.verified === true && mine.seal) return { id: null, handle: mine.handle, seal: mine.seal, kept: true };
+  if (seal === 'silver' && (await silverSeats(env)) < 1) return { error: 'The First Flight is full — the Silver Seal is retired', code: 'silver_full', status: 410 };
   const w = await gbRest(env, `passport_shares?user_id=eq.${user.id}`, { method: 'PATCH', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ verified: true, seal, updated_at: new Date().toISOString() }) });
   if (!w.ok) return { error: 'Couldn’t place the Seal right now — try again', status: 502 };
   const after = async () => {
@@ -25844,6 +25851,40 @@ async function sealClaimGrant(env, user, link, ctx) {
   };
   if (ctx) ctx.waitUntil(after()); else await after();
   return { id: null, handle: mine.handle, seal, kept: false };
+}
+// The First Flight (founder, 2026-12-01: "only first 1000 gets this… come invite your friends and when they sign up
+// they too can share the special seal"): 1,000 Silver Seals, ever. silverSeats = how many are left. silverMaybeAward
+// gives one to a member who has a @username, no Seal yet and at least one stamp, the moment a friendship pays out:
+// refMaybeAward calls it for the friend who just made a first stamp AND for the member who invited them. Creator
+// links (sealClaimGrant) draw from the same thousand. The letter and a quiet push go with it; the founder's bell rings.
+const SILVER_CAP = 1000;
+async function silverSeats(env) {
+  const r = await gbRest(env, 'passport_shares?seal=eq.silver&verified=eq.true&select=user_id&limit=1', { headers: { Prefer: 'count=exact' } });
+  const total = parseInt(String(r.headers.get('content-range') || '').split('/')[1] || '', 10);
+  return Number.isFinite(total) ? Math.max(0, SILVER_CAP - total) : 0;   // an unknown count reads as full: never over-issue
+}
+async function silverMaybeAward(env, userId, via) {
+  try {
+    const q = await gbRest(env, `passport_shares?user_id=eq.${userId}&select=handle,verified,seal`, {});
+    const mine = (q.ok ? await q.json().catch(() => []) : [])[0] || null;
+    if (!mine?.handle || (mine.verified === true && mine.seal)) return false;
+    const c = await gbRest(env, `passport_stamps?user_id=eq.${userId}&select=id&limit=1`, {});
+    if (!c.ok || !(await c.json().catch(() => [])).length) return false;
+    if ((await silverSeats(env)) < 1) return false;
+    const w = await gbRest(env, `passport_shares?user_id=eq.${userId}`, { method: 'PATCH', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ verified: true, seal: 'silver', updated_at: new Date().toISOString() }) });
+    if (!w.ok) return false;
+    let email = null, name = null;
+    try { const uq = await fetch(`${GB_URL(env)}/auth/v1/admin/users/${userId}`, { headers: { apikey: GB_KEY(env), Authorization: `Bearer ${GB_KEY(env)}` } }); if (uq.ok) email = String((await uq.json())?.email || '').toLowerCase() || null; } catch { /* no letter then */ }
+    try { const pq = await gbRest(env, `social_profiles?user_id=eq.${userId}&select=display_name`, {}); name = (pq.ok ? await pq.json() : [])[0]?.display_name || null; } catch { /* fine */ }
+    await gbSendSealLetter(env, { email, name, handle: mine.handle, tier: 'silver', kind: 'person' }).catch(() => {});
+    await pushNotify(env, userId, 'follows', { title: `Your Silver Seal is on @${mine.handle} ✦`, body: 'Welcome aboard the First Flight, the first 1,000 members. It sits beside your username everywhere.', route: '/Profile', collapse: 'silver-seal' }, { each: true }).catch(() => {});
+    await gbLogEvent(env, 'seal_claimed', { seal: 'silver', via }, userId).catch(() => {});
+    try {
+      const { who, n } = await gbWhoLine(env, { id: userId });
+      await founderAlert(env, `✦ ${who} now carries the Silver Seal (${via === 'inviter' ? 'brought a friend aboard' : 'came aboard through a friend'})`, 'new', n ? { click: gbMemberLink(n) } : {});
+    } catch { /* the bell is a courtesy */ }
+    return true;
+  } catch { return false; }
 }
 async function handleAdminVerified(request, env) {
   const denied = await requireAdmin(request, env);

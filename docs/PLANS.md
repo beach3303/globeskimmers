@@ -1789,6 +1789,7 @@ destinations", not provinces.
 Founder: creators (and anyone she chooses) who join through a link she makes get the **Silver Seal** on their
 @username, free, with a letter. Built the same night: `silver` tier, Seal links from the Seal desk (`/m/<code>`, one
 claim, 90 days), the landing page copy, the claim in Mailbox, the letter. The gift pack per creator is now three files
-(post, story, clear stamp PNG) plus the Seal link. **Open:** the letter's "retired when the first members are in" line
-needs her number (the plan says 1,000) or softer wording. **Copyright redraws: ON HOLD** (founder, 12-01) — the held
+(post, story, clear stamp PNG) plus the Seal link. **12-01 later:** she loves the letter; cap = **1,000** ("the First
+Flight", Claude's name, hers was "wave makers"); the silver passes friend to friend on a first stamp (built); the ink
+redrawn shinier with a sheen. **Open:** confirm the name; whether the 96 existing members get it outright. **Copyright redraws: ON HOLD** (founder, 12-01) — the held
 stamps stay held.

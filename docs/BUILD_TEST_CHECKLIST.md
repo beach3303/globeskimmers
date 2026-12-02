@@ -5557,9 +5557,19 @@ first users… give them a link to claim it for free… then we send them an ema
   the name, the @username and the Seal after it (PNG inks at `site/img/seal-{silver,gold,burgundy,sunshine-heart,
   sunshine-star}.png`, 240 px, shipped by the site deploy on the same push), then the paragraphs; plain text rides along.
   Founder 12-01: "sample photo mock-up like what silver seal would look like next to their @handle".
-- **Sign-off** on all six letters (seal + held handle): "Maiza & GlobeSkimmers 🌍✈️" (founder 12-01).
+- **Sign-off** on all six letters (seal + held handle): "Maiza & GlobeSkimmers 🌎✈️" (founder 12-01).
 
-**Activate:** push (worker + migration + the seal PNGs deploy themselves) → wait for the migration run to go green →
+- **The First Flight** (founder 12-01: "only first 1000 gets this… invite your friends and when they sign up they too
+  can share the special seal"): `SILVER_CAP = 1000`; `silverSeats` counts `passport_shares` silver rows (PostgREST
+  `count=exact`; an unknown count reads as full). `silverMaybeAward(userId, via)` runs from `refMaybeAward` for the
+  friend who just made a first stamp and for the inviter: needs a @username, no Seal, ≥1 stamp, a seat → PATCH, the
+  letter, a quiet push (`/Profile`), `seal_claimed` event, founder bell. Creator links refuse when full (410
+  `silver_full`). The landing page prints "N seats left". The silver ink is polished now (five-stop specular gradient,
+  a SMIL sheen that sweeps every 3.6 s, reduced-motion aware, a hairline lift on cream); `site/img/seal-silver.gif`
+  (hand-written GIF89a, 36 frames) animates in the letter. `scripts/growth/seal-ink.mjs` regenerates every ink image.
+  "First Flight" is Claude's name for the cohort (she floated "wave makers"); five strings to change if she prefers another.
+
+**Activate:** push (worker + migration + the seal PNGs/GIF deploy themselves) → wait for the migration run to go green →
 `npm run ota` (Mailbox toast, the silver ink in the app, the desk block). Then make the first link in the desk and open it in Safari
 to see the page. Test with a throwaway account before sending any to a creator.
 
