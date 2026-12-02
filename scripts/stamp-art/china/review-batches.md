@@ -176,3 +176,20 @@ fix replaces them the same way. Review: four sheets of thirteen read, no logos; 
 ("ZHANGJI… N"), 501 Chaka Salt Lake's is clipped — both worth a redraw when convenient. No folder for 101–200 and none of the other
 ranges is complete: see the coverage table in the 12-01 checklist entry. The rest of the pass lands the same way as the founder
 downloads it from Grok.
+
+## The vintage pass · 2026-12-01, the whole series
+Fourteen folders `~/Downloads/china_vintage_001-050 … 601-611` = 580 files: the 572 drawn slugs plus eight places drawn for the
+first time (066 People's Square, 090 Lingering Garden, 099 Lingshan Grand Buddha, 104 Hanshan Temple, 119 Leifeng Pagoda,
+124 Wuzhen, 134 Yandang Mountain, 343 Danxia Mountain — reviewed on their own sheet: clean, no logos, the Buddha is the public
+statue). The 152 "fixes" from earlier the same evening are newer than the full set for 102 of them (identical for 50), so those
+kept the fix; the other 428 were squared and put up — **426 live** (Universal Beijing and Shanghai Disneyland held; Potala and
+Jokhang already held from the fixes). Previous versions of all 572: `~/Desktop/Stamp inbox/_replaced/china-2026-12-01/`.
+Cache-bust: `SERIES_REV.CN = "2026-12-01"` in stampArt.js (every China file takes the series date; the 150-slug list is gone).
+Rows: `d1-vintage-new-8.sql` (three INSERTs — People's Square, Wuzhen, Danxia Mountain — and Leifeng Pagoda's promotion); the
+other four were stampable. `stampArtChina.js`: 580 files · 593 row ids. Still undrawn: 31 of 611.
+
+Held, reviewed with the founder the same night (her ask: "which are copyrighted… let's tweak"): 017 Universal (the globe + a
+Hogwarts-shaped castle — trademark/trade dress, redraw without), 060 Shanghai Disneyland (the castle — Disney's design and logo,
+redraw without), 429 Orange Isle (the Young Mao sculpture — PRC freedom of panorama allows it; the hold is political, redraw
+with the island, groves, pagoda, fireworks), 602 Discoveryland (a generic castle — release), Potala/Jokhang (no IP question;
+swap to hers). Grok prompts given. Her decision pending.

@@ -5519,3 +5519,10 @@ range      drawn  vintage-now  still-old  held
 still on the earlier look: 420 | vintage live: 150 | held: 2
 ```
 - **Activate:** push + `npm run ota`.
+
+### 2026-12-01 — China vintage pass COMPLETE on R2 (576 of 580 files vintage; 4 held) + 8 new places — COMMITTED, NOT PUSHED
+- Full set from 14 Downloads folders: 426 more files live tonight (after the 150 fixes this afternoon). `SERIES_REV.CN = "2026-12-01"`
+  replaces the slug list. 8 first-time drawings → `scripts/stamp-art/china/d1-vintage-new-8.sql` (3 inserts + 1 promotion);
+  `stampArtChina.js` regenerated (580 files). Gates: build ✓, boot-check ✓. Ledger: review-batches.md.
+- **Activate:** founder runs `npx wrangler d1 execute globeskimmers-attractions --remote --file=scripts/stamp-art/china/d1-vintage-new-8.sql`;
+  push; `npm run ota` (the whole China series turns vintage on phones).

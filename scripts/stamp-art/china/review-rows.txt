@@ -1,4 +1,4 @@
-# review of the database side · 2026-11-29 · ok 173 · promote 116 · insert 283 · hand pin 0
+# review of the database side · 2026-12-01 · ok 177 · promote 117 · insert 286 · hand pin 0
 
 005  ok       Tiananmen Square · Beijing  →  icon:Q164055 (Tiananmen Square)  ·  exact  ·  2 km from Beijing
 006  ok       Badaling Great Wall · Yanqing  →  icon:Q798826 (Great Wall — Badaling)  ·  hand alias  ·  12 km from Yanqing
@@ -59,6 +59,7 @@
 063  promote  Xintiandi · Shanghai  →  curated:china-shanghai-xintiandi (Xintiandi)  ·  exact  ·  2 km from Shanghai
 064  ok       Tianzifang · Shanghai  →  curated:china-shanghai-tianzifang (Tianzifang)  ·  exact  ·  2 km from Shanghai
 065  ok       Jade Buddha Temple · Shanghai  →  wikidata:Q967601 (Jade Buddha Temple)  ·  exact  ·  3 km from Shanghai
+066  insert   People's Square · Shanghai  →  icon:Q1078123 (People's Square)  ·  world SQL  ·  — from Shanghai  ·  REJECTED wikidata:Q10883549 (People's Square, Changchun) is 1448 km from Shanghai
 067  ok       Shanghai Museum · Shanghai  →  curated:china-shanghai-shanghai-museum (Shanghai Museum)  ·  exact  ·  2 km from Shanghai
 068  ok       Shanghai World Financial Center · Shanghai  →  wikidata:Q80852 (Shanghai World Financial Center)  ·  exact  ·  5 km from Shanghai
 069  ok       Jin Mao Tower · Shanghai  →  wikidata:Q80813 (Jinmao Tower)  ·  fuzzy:jinmao tower  ·  5 km from Shanghai
@@ -82,6 +83,7 @@
 087  promote  Thames Town · Shanghai  →  wikidata:Q30191 (Thames Town)  ·  exact  ·  32 km from Shanghai
 088  ok       Humble Administrator's Garden · Suzhou  →  wikidata:Q1076650 (The Humble Administrator's Garden)  ·  core  ·  1 km from Suzhou
 089  insert   Zhouzhuang · Suzhou  →  icon:Q198070 (Zhouzhuang)  ·  world SQL  ·  — from Suzhou
+090  ok       Lingering Garden · Suzhou  →  wikidata:Q6553852 (The Lingering Garden)  ·  core  ·  3 km from Suzhou
 091  ok       Tiger Hill · Suzhou  →  wikidata:Q1581102 (Tiger Hill Pagoda)  ·  hand alias  ·  5 km from Suzhou
 092  ok       Suzhou Museum · Suzhou  →  wikidata:Q998042 (Suzhou Museum)  ·  exact  ·  1 km from Suzhou
 093  promote  Pingjiang Road · Suzhou  →  wikidata:Q10281548 (Ping Jiang Road)  ·  fuzzy:ping jiang road  ·  1 km from Suzhou
@@ -90,10 +92,12 @@
 096  ok       Confucius Temple of Nanjing · Nanjing  →  wikidata:Q835494 (Confucius Temple)  ·  hand alias  ·  3 km from Nanjing
 097  ok       Ming Xiaoling Mausoleum · Nanjing  →  wikidata:Q28769 (Ming Xiaoling Mausoleum)  ·  exact  ·  5 km from Nanjing
 098  ok       Nanjing Massacre Memorial Hall · Nanjing  →  wikidata:Q32391 (Nanjing Massacre Memorial Hall)  ·  exact  ·  4 km from Nanjing
+099  ok       Lingshan Grand Buddha · Wuxi  →  wikidata:Q2520201 (Grand Buddha at Ling Shan)  ·  hand alias  ·  20 km from Wuxi
 100  ok       Slender West Lake · Yangzhou  →  wikidata:Q3215751 (Slender West Lake)  ·  exact  ·  1 km from Yangzhou
 101  ok       Master of the Nets Garden · Suzhou  →  wikidata:Q1193715 (The Garden of the Master of the Nets)  ·  hand alias  ·  2 km from Suzhou
 102  insert   Tongli · Suzhou  →  icon:Q1026454 (Tongli)  ·  world SQL  ·  — from Suzhou
 103  insert   Jinji Lake · Suzhou  →  icon:Q4921017 (Jinji Lake)  ·  world SQL  ·  — from Suzhou
+104  ok       Hanshan Temple · Suzhou  →  wikidata:Q1146619 (Cold Mountain Temple)  ·  wikidata · Hanshan Temple → existing row wikidata:Q1146619  ·  5 km from Suzhou  ·  REJECTED wikidata:Q4570148 (Zhanshan Temple, Qingdao) is 529 km from Suzhou
 105  ok       Nanjing City Wall · Nanjing  →  wikidata:Q927701 (City Wall of Nanjing)  ·  hand alias  ·  4 km from Nanjing
 106  ok       Xuanwu Lake · Nanjing  →  wikidata:Q7361660 (Xuanwu Lake)  ·  exact  ·  3 km from Nanjing
 107  ok       Presidential Palace · Nanjing  →  wikidata:Q1065016 (Presidential Palace)  ·  exact  ·  1 km from Nanjing
@@ -107,10 +111,12 @@
 115  promote  Jinshan Temple · Zhenjiang  →  wv:zhenjiang-jinshan-park (Jinshan Park)  ·  core  ·  3 km from Zhenjiang
 116  insert   Changzhou Dinosaur Park · Changzhou  →  icon:Q2963705 (Changzhou Dinosaur Park)  ·  world SQL  ·  — from Changzhou
 118  insert   Lingyin Temple · Hangzhou  →  icon:Q1070228 (Lingyin Temple)  ·  wikidata · Lingyin Temple  ·  4 km from Hangzhou  ·  REJECTED wikidata:Q117690 (Lingyan Temple, Jinan) is 741 km from Hangzhou
+119  promote  Leifeng Pagoda · Hangzhou  →  wv:hangzhou-leifeng-pagoda-in-evening-glow (Leifeng Pagoda in Evening Glow)  ·  hand alias  ·  1 km from Hangzhou
 120  insert   Hefang Street · Hangzhou  →  icon:hefang-street (Hefang Street)  ·  osm highway/tertiary · Hefang Street  ·  2 km from Hangzhou
 121  ok       Xixi National Wetland Park · Hangzhou  →  wikidata:Q1089272 (Xixi National Wetlands Park)  ·  fuzzy:xixi national wetlands park  ·  8 km from Hangzhou
 122  promote  Longjing Tea Plantations · Hangzhou  →  wv:hangzhou-longjing-dragon-well-tea-fields (Longjing (Dragon Well) Tea Fields)  ·  hand alias  ·  5 km from Hangzhou
 123  ok       Qiandao Lake · Chun'an  →  icon:Q2470528 (Qiandao Lake)  ·  world row (live)  ·  — from Chun'an
+124  insert   Wuzhen · Tongxiang  →  icon:wuzhen (Wuzhen)  ·  world SQL  ·  — from Tongxiang
 125  insert   Xitang · Jiashan  →  icon:Q781255 (Xitang)  ·  world SQL  ·  — from Jiashan
 126  insert   Putuoshan · Zhoushan  →  icon:Q716232 (Putuoshan)  ·  world SQL  ·  — from Zhoushan
 127  promote  Songcheng · Hangzhou  →  wv:hangzhou-song-dynasty-town (Song Dynasty Town)  ·  hand alias  ·  10 km from Hangzhou
@@ -120,6 +126,7 @@
 131  insert   Hangzhou Grand Canal · Hangzhou  →  icon:hangzhou-grand-canal (Hangzhou Grand Canal)  ·  world SQL  ·  — from Hangzhou
 132  ok       Tianyi Pavilion · Ningbo  →  wikidata:Q2066117 (TianYi Pavilion)  ·  exact  ·  1 km from Ningbo
 133  insert   Lu Xun's Hometown · Shaoxing  →  icon:Q11173165 (Lu Xun's Hometown)  ·  wikidata · Lu Xun Guli  ·  1 km from Shaoxing
+134  ok       Yandang Mountain · Wenzhou  →  wikidata:Q21283576 (Yandang Mountains)  ·  core  ·  55 km from Wenzhou
 135  insert   Tiantai Mountain · Taizhou  →  icon:tiantai-mountain (Tiantai Mountain)  ·  world SQL  ·  — from Taizhou  ·  REJECTED wv:fuzhou-yantai-mountain (Yantai Mountain, Fuzhou) is 357 km from Taizhou
 136  insert   Shenxianju · Xianju  →  icon:Q15894216 (Shenxianju)  ·  world SQL  ·  — from Xianju
 137  ok       Moganshan · Deqing  →  wikidata:Q12062116 (moganshan)  ·  exact  ·  17 km from Deqing
@@ -309,6 +316,7 @@
 340  promote  Fubo Hill · Guilin  →  wv:guilin-fubo-hill (Fubo Hill)  ·  exact  ·  2 km from Guilin
 341  ok       Canton Tower · Guangzhou  →  wikidata:Q168400 (Canton Tower)  ·  exact  ·  5 km from Guangzhou
 342  insert   Kaiping Diaolou · Kaiping  →  icon:Q16303641 (Kaiping Diaolou)  ·  world SQL  ·  — from Kaiping
+343  insert   Danxia Mountain · Shaoguan  →  icon:Q1165197 (Danxia Mountain)  ·  wikidata · Mount Danxia  ·  23 km from Shaoguan  ·  REJECTED wikidata:Q1165197 (Danxia Mountain, Liupanshui) is 930 km from Shaoguan
 344  insert   Chimelong Paradise · Guangzhou  →  icon:Q2963655 (Chimelong Paradise)  ·  world SQL  ·  — from Guangzhou
 345  promote  Chimelong Safari Park · Guangzhou  →  wv:guangzhou-chimelong-safari-park (Chimelong Safari Park)  ·  exact  ·  14 km from Guangzhou
 346  ok       Shamian Island · Guangzhou  →  wikidata:Q529977 (Shamian Island)  ·  exact  ·  4 km from Guangzhou

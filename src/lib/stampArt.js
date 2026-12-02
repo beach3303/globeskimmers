@@ -133,38 +133,13 @@ const REDRAWN = { "2026-10-05": [
   "2026-11-29": ["mount-kailash", "chocolate-hills", "kawasan-falls", "el-nido", "sagada", "siargao", "mount-pinatubo-crater-lake"],
   // 2026-11-30: the vintage pass begins — the founder is redrawing China and the Philippines in an older engraved look.
   "2026-11-30": ["boracay", "coron"],
-  // 2026-12-01: the China vintage pass, first 150 (the founder's "fixes" folders + 501–550). Potala and Jokhang stay held.
-  "2026-12-01": [
-    "aizhai-bridge", "apak-hoja-tomb", "baiyangdian-lake", "baofeng-lake", "barkhor-street", "bayanbulak-grassland",
-    "benxi-water-cave", "bezeklik-thousand-buddha-caves", "bingling-temple-grottoes", "chaka-salt-lake", "chishui-waterfall",
-    "city-god-temple-of-shanghai", "confucius-temple-of-nanjing", "crescent-lake-and-mingsha-dunes", "dazu-rock-carvings",
-    "dehang-miao-village", "dongguan-mosque", "dragon-palace-cave", "dukezong-old-town", "duku-highway", "emin-minaret",
-    "enshi-grand-canyon", "fanjingshan", "flaming-mountains", "getu-river", "grape-valley", "green-lake-park",
-    "guide-national-geopark", "guifeng", "guiyuan-temple", "hailuogou-glacier", "haitang-bay", "heavenly-lake-of-tianshan",
-    "helan-mountain-rock-art", "hemu-village", "heshun-ancient-town", "hongfeng-lake", "huangling", "huanglongxi-ancient-town",
-    "hubei-provincial-museum", "hubu-alley", "hunan-museum", "id-kah-mosque", "jade-buddha-temple", "jianghan-road",
-    "jiaohe-ruins", "jiaxiu-tower", "jiayuguan-pass", "jin-mao-tower", "jinggangshan", "jingzhou-ancient-city",
-    "jinli-street", "jinshitan", "kalajun-grassland", "kanas-lake", "karakoram-highway", "karakul-lake", "kashgar-old-city",
-    "kizil-caves", "kumbum-monastery", "labrang-monastery", "langmusi", "libo-xiaoqikong", "longhua-temple",
-    "luoyi-ancient-city", "m50-art-district", "maijishan-grottoes", "malinghe-canyon", "marco-polo-bridge",
-    "mati-temple", "menyuan-rapeseed-fields", "ming-xiaoling-mausoleum", "mount-heng-nanyue", "mount-sanqing",
-    "mount-wawu", "mulan-tianchi", "namtso-lake", "nanao-island", "nanshan-temple", "narat-grassland", "orange-isle",
-    "qianling-mountain-park", "qibao-ancient-town", "qingdao-polar-ocean-world", "qinghai-lake", "qingjiang-gallery",
-    "qingyan-ancient-town", "sand-lake", "sayram-lake", "shanghai-natural-history-museum", "shanghai-science-and-technology-museum",
-    "shapotou", "sheshan", "shimei-bay", "st-michaels-cathedral", "suzhou-museum", "taining", "taiping-street",
-    "taklamakan-desert-highway", "tashkurgan-stone-city", "tengchong-volcanic-geopark", "three-gorges-tribe",
-    "tianlong-tunbao", "tianmen-mountain", "tianshan-grand-canyon", "tianya-haijiao", "tianzi-mountain", "tianzifang",
-    "tiger-beach-ocean-park", "tiger-hill", "urho-ghost-city", "urumqi-international-grand-bazaar", "water-cube",
-    "waterwheel-garden", "western-xia-imperial-tombs", "wucaitan-rainbow-beach", "wugong-mountain", "wuhan-university",
-    "wuhan-yangtze-river-bridge", "wuyuan", "wuzhishan", "xanadu", "xiamen-university", "xibaipo", "xijiang-qianhu-miao-village",
-    "xiling-gorge", "xingcheng-ancient-city", "xinglong-tropical-botanical-garden", "xintiandi", "yadan-national-geopark",
-    "yalong-bay", "yamdrok-lake", "yanoda-rainforest", "yellow-dragon-cave", "yili-lavender-fields", "yuanjiajie",
-    "yueyang-tower", "yumen-pass", "yunnan-nationalities-village", "yunshuiyao", "zengcuoan", "zhagana", "zhangjiajie-glass-bridge",
-    "zhenbeibu-western-film-studio", "zhenyuan-ancient-town", "zhongshan-bridge", "zhouzhuang", "zhujiajiao-water-town",
-    "zhuoer-mountain", "zigong-dinosaur-museum",
-  ],
 };
 const REVISION = Object.fromEntries(Object.entries(REDRAWN).flatMap(([rev, list]) => list.map((s) => [s, rev])));
+// A whole series redrawn at once (the founder's vintage pass): every file of that series takes the
+// series' date unless REDRAWN names a later one. China first, 2026-12-01 (578 of 580 files); the
+// Philippines joins when her redraw lands. CN_ONLY's keys are exactly the China series' files.
+const SERIES_REV = { CN: "2026-12-01" };
+const revisionOf = (art) => REVISION[art] || (CN_ONLY[art] ? SERIES_REV.CN : null);
 
 // Returns a stamp-art URL (a candidate — the caller falls back on <img>
 // onError). Only for place-like stamps (icons/attractions/wonders/cities) —
@@ -172,5 +147,6 @@ const REVISION = Object.fromEntries(Object.entries(REDRAWN).flatMap(([rev, list]
 export function stampArtUrl(name, opts) {
   const art = stampArtSlug(name, opts);
   if (!art) return null;
-  return `${WORKER}/stamp-art/${art}.png${REVISION[art] ? `?r=${REVISION[art]}` : ""}`;
+  const rev = revisionOf(art);
+  return `${WORKER}/stamp-art/${art}.png${rev ? `?r=${rev}` : ""}`;
 }

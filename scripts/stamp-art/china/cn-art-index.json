@@ -294,6 +294,11 @@
 "name": "Jade Buddha Temple",
 "n": 65
 },
+"peoples-square": {
+"id": "icon:Q1078123",
+"name": "People's Square",
+"n": 66
+},
 "shanghai-museum": {
 "id": "curated:china-shanghai-shanghai-museum",
 "name": "Shanghai Museum",
@@ -409,6 +414,11 @@
 "name": "Zhouzhuang",
 "n": 89
 },
+"lingering-garden": {
+"id": "wikidata:Q6553852",
+"name": "The Lingering Garden",
+"n": 90
+},
 "tiger-hill": {
 "id": "wikidata:Q1581102",
 "name": "Tiger Hill Pagoda",
@@ -449,6 +459,11 @@
 "name": "Nanjing Massacre Memorial Hall",
 "n": 98
 },
+"lingshan-grand-buddha": {
+"id": "wikidata:Q2520201",
+"name": "Grand Buddha at Ling Shan",
+"n": 99
+},
 "slender-west-lake": {
 "id": "wikidata:Q3215751",
 "name": "Slender West Lake",
@@ -468,6 +483,11 @@
 "id": "icon:Q4921017",
 "name": "Jinji Lake",
 "n": 103
+},
+"hanshan-temple": {
+"id": "wikidata:Q1146619",
+"name": "Cold Mountain Temple",
+"n": 104
 },
 "nanjing-city-wall": {
 "id": "wikidata:Q927701",
@@ -534,6 +554,11 @@
 "name": "Lingyin Temple",
 "n": 118
 },
+"leifeng-pagoda": {
+"id": "wv:hangzhou-leifeng-pagoda-in-evening-glow",
+"name": "Leifeng Pagoda in Evening Glow",
+"n": 119
+},
 "hefang-street": {
 "id": "icon:hefang-street",
 "name": "Hefang Street",
@@ -553,6 +578,11 @@
 "id": "icon:Q2470528",
 "name": "Qiandao Lake",
 "n": 123
+},
+"wuzhen": {
+"id": "icon:wuzhen",
+"name": "Wuzhen",
+"n": 124
 },
 "xitang": {
 "id": "icon:Q781255",
@@ -598,6 +628,11 @@
 "id": "icon:Q11173165",
 "name": "Lu Xun's Hometown",
 "n": 133
+},
+"yandang-mountain": {
+"id": "wikidata:Q21283576",
+"name": "Yandang Mountains",
+"n": 134
 },
 "tiantai-mountain": {
 "id": "icon:tiantai-mountain",
@@ -1543,6 +1578,11 @@
 "id": "icon:Q16303641",
 "name": "Kaiping Diaolou",
 "n": 342
+},
+"danxia-mountain": {
+"id": "icon:Q1165197",
+"name": "Danxia Mountain",
+"n": 343
 },
 "chimelong-paradise": {
 "id": "icon:Q2963655",
