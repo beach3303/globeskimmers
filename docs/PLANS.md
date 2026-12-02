@@ -1791,5 +1791,10 @@ Founder: creators (and anyone she chooses) who join through a link she makes get
 claim, 90 days), the landing page copy, the claim in Mailbox, the letter. The gift pack per creator is now three files
 (post, story, clear stamp PNG) plus the Seal link. **12-01 later:** she loves the letter; cap = **1,000** ("the First
 Flight", Claude's name, hers was "wave makers"); the silver passes friend to friend on a first stamp (built); the ink
-redrawn shinier with a sheen. **Open:** confirm the name; whether the 96 existing members get it outright. **Copyright redraws: ON HOLD** (founder, 12-01) — the held
+redrawn shinier with a sheen. **Decided 12-01 (her words): "we can give the first 1000
+users a silver seal but later when the app gets more active."** So the members already here get theirs in one batch
+later, not now; nothing is sent to them today. When she calls it: build the desk's one-click "founding members" grant
+(every member with a @username and no Seal, oldest member number first, letter each) and run it before the seats left
+fall under their count, so the letter's "first 1,000 members" stays true. **Still open:** confirm the cohort name
+(First Flight is Claude's; hers was "wave makers"). **Copyright redraws: ON HOLD** (founder, 12-01) — the held
 stamps stay held.
