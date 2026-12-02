@@ -1461,7 +1461,8 @@ export default function AdminAnalytics() {
   const [sealLinkMax, setSealLinkMax] = useState('1');
   const [sealLinkMade, setSealLinkMade] = useState(null);   // { url, code } of the last one, for the copy button
   const [sealLinkBusy, setSealLinkBusy] = useState(false);
-  const loadSealLinks = async () => { const { data } = await callWorker('admin/verified', { op: 'links' }); if (Array.isArray(data?.links)) setSealLinks(data.links); };
+  const [sealSeats, setSealSeats] = useState(null);   // { left, silver, reserved, founding } — the First Flight's count
+  const loadSealLinks = async () => { const { data } = await callWorker('admin/verified', { op: 'links' }); if (Array.isArray(data?.links)) setSealLinks(data.links); if (data?.seats) setSealSeats(data.seats); };
   const makeSealLink = async () => {
     if (sealLinkBusy) return;
     setSealLinkBusy(true); setSealLinkMade(null);
@@ -1470,6 +1471,7 @@ export default function AdminAnalytics() {
     if (error || data?.error) { setSeals((v) => ({ ...v, error: error || data?.error })); return; }
     setSealLinkMade({ url: data.url, code: data.code });
     if (Array.isArray(data.links)) setSealLinks(data.links);
+    loadSealLinks();
     setSealLinkLabel('');
     try { await navigator.clipboard.writeText(data.url); } catch { /* the link shows below */ }
   };
@@ -1908,6 +1910,11 @@ export default function AdminAnalytics() {
               Mailbox), and the Seal lands with its letter. Spent or expired links stay listed, greyed. */}
           <div style={{ marginTop: 16, paddingTop: 12, borderTop: `1px solid ${COLORS.border}` }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 13, fontWeight: 700, color: COLORS.dark }}>Silver Seal links <OfficialSeal size={14} tier="silver" /> <span style={{ fontWeight: 400, color: COLORS.gray }}>— the First Flight, 1,000 seats, claimed by link</span></div>
+            {sealSeats && (
+              <div role="status" style={{ fontSize: 12.5, color: COLORS.dark, marginTop: 4 }}>
+                <b>{Number(sealSeats.left).toLocaleString()} seats left</b> · {sealSeats.silver} silver issued · {sealSeats.reserved} set aside for the {sealSeats.founding} founding members (joined before Dec 2) until their batch runs{sealSeats.unknown ? ' · count unavailable right now, so links refuse' : ''}
+              </div>
+            )}
             <div style={{ fontSize: 12, color: COLORS.gray, margin: '4px 0 8px' }}>Make one per person. They open it, sign up with their @username, and claim it in the app; the Silver Seal lands on the username and the letter goes out. A member who already carries a Seal keeps theirs. The same thousand pays the silver that passes friend to friend on a first stamp.</div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
               <input value={sealLinkLabel} onChange={(e) => setSealLinkLabel(e.target.value)} placeholder="Who it's for (a name or @handle, for your list)"

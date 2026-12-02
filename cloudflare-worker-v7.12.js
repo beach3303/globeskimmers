@@ -25858,11 +25858,30 @@ async function sealClaimGrant(env, user, link, ctx) {
 // refMaybeAward calls it for the friend who just made a first stamp AND for the member who invited them. Creator
 // links (sealClaimGrant) draw from the same thousand. The letter and a quiet push go with it; the founder's bell rings.
 const SILVER_CAP = 1000;
-async function silverSeats(env) {
-  const r = await gbRest(env, 'passport_shares?seal=eq.silver&verified=eq.true&select=user_id&limit=1', { headers: { Prefer: 'count=exact' } });
-  const total = parseInt(String(r.headers.get('content-range') || '').split('/')[1] || '', 10);
-  return Number.isFinite(total) ? Math.max(0, SILVER_CAP - total) : 0;   // an unknown count reads as full: never over-issue
+// The founding members — everyone who joined before the First Flight boarded — get theirs later, in one batch
+// (founder, 2026-12-01: "later when the app gets more active"). Their seats are set aside in the count from day
+// one, so links and friend awards can never use them up: seats left = 1,000 − silver issued − founding members
+// still without a Seal. silverSeatsDetail is what the desk shows; silverSeats is the number everything else checks.
+const FOUNDING_CUTOFF = '2026-12-02T08:00:00Z';   // midnight Pacific, Dec 2 — the day the First Flight shipped
+const pgCount = (r) => { const n = parseInt(String(r.headers.get('content-range') || '').split('/')[1] || '', 10); return Number.isFinite(n) ? n : null; };
+async function silverSeatsDetail(env) {
+  const [sr, fq] = await Promise.all([
+    gbRest(env, 'passport_shares?seal=eq.silver&verified=eq.true&select=user_id&limit=1', { headers: { Prefer: 'count=exact' } }),
+    gbRest(env, `profiles?created_at=lt.${FOUNDING_CUTOFF}&select=id&limit=2000`, { headers: { 'Accept-Profile': 'public' } }),
+  ]);
+  const silver = pgCount(sr);
+  const founding = fq.ok ? (await fq.json().catch(() => [])).map((r) => r.id).filter(Boolean) : null;
+  if (silver == null || founding == null) return { left: 0, silver: silver ?? 0, reserved: 0, founding: founding ? founding.length : 0, unknown: true };   // unknown reads as full: never over-issue
+  let sealed = 0;
+  for (let i = 0; i < founding.length; i += 200) {
+    const c = await gbRest(env, `passport_shares?user_id=in.(${founding.slice(i, i + 200).join(',')})&verified=eq.true&select=user_id&limit=1`, { headers: { Prefer: 'count=exact' } });
+    const n = pgCount(c); if (n == null) return { left: 0, silver, reserved: 0, founding: founding.length, unknown: true };
+    sealed += n;
+  }
+  const reserved = Math.max(0, founding.length - sealed);
+  return { left: Math.max(0, SILVER_CAP - silver - reserved), silver, reserved, founding: founding.length };
 }
+async function silverSeats(env) { return (await silverSeatsDetail(env)).left; }
 async function silverMaybeAward(env, userId, via) {
   try {
     const q = await gbRest(env, `passport_shares?user_id=eq.${userId}&select=handle,verified,seal`, {});
@@ -25897,7 +25916,7 @@ async function handleAdminVerified(request, env) {
       // sign up, they can get the silver seal... for free then we send them an email"). One message_links row,
       // kind 'seal', the ink and a label (who it's for) in meta; globeskimmers.io/m/<code> lands it, the app
       // claims it, each claim seals the claimer's @username and sends the letter. Default one claim, 90 days.
-      if (op === 'links') return jsonResponse({ links: await sealLinksList(env) });
+      if (op === 'links') { const [links, seats] = await Promise.all([sealLinksList(env), silverSeatsDetail(env).catch(() => null)]); return jsonResponse({ links, seats }); }
       const admin = await gbUser(request, env);
       if (!admin) return jsonResponse({ error: 'Sign in again' }, 401);
       const seal = SEAL_TIERS.has(b.seal) ? b.seal : 'silver';
