@@ -583,11 +583,13 @@ function Paper({ children, coverH, pageNo, watermark, grow = false, running = nu
 }
 
 // Page 0 — the ownership page (passport-inspired, clearly fictional). It carries the collectible
-// stamp (City Boards, 2026-10-28: "place the stamp in the first page … reasonable in size, not too
-// big, not too small … good size enough for one to be proud of receiving it") in the open space
-// under the counts, pressed slightly askew like a real stamp. The owner taps it to change who sees
-// it. Unless it's set to Everyone, it stays out of a shared picture of the page.
-function OwnershipPage({ holder, homeCountry, countries, totalStamps, coverH, pageNo, watermark, collectible = null, tiers = false, onOpenCollectible = null }) {
+// stamps (City Boards, 2026-10-28: "place the stamp in the first page … reasonable in size, not too
+// big, not too small"; Stamp with a friend, 2026-11-26) in the open space under the counts, pressed
+// slightly askew like real stamps. Founder 2026-12-08: the one stamp was "too big" and all of them
+// must fit, so they sit in a row, about a quarter of the page wide each, smaller when there are
+// several. The owner taps one to change who sees it. Unless it's set to Everyone, it stays out of a
+// shared picture of the page.
+function OwnershipPage({ holder, homeCountry, countries, totalStamps, coverH, pageNo, watermark, collectibles = [], tiers = false, onOpenCollectible = null }) {
   const Field = ({ label, value }) => (
     <div>
       <div className="uppercase" style={{ fontFamily: MONO, fontSize: fs(8.5), letterSpacing: ".1em", color: INK3 }}>{label}</div>
@@ -612,7 +614,7 @@ function OwnershipPage({ holder, homeCountry, countries, totalStamps, coverH, pa
           A personal collection of places explored with Globeskimmers.
         </p>
 
-        {collectible ? <CollectibleOnPage item={collectible} tiers={tiers} onOpen={onOpenCollectible} /> : null}
+        {collectibles.length ? <CollectiblesOnPage items={collectibles} tiers={tiers} onOpen={onOpenCollectible} /> : null}
 
         <div style={{ marginTop: "auto", paddingTop: 16 }}>
           <div className="uppercase" style={{ fontFamily: MONO, fontSize: fs(8), letterSpacing: ".12em", color: INK3, opacity: 0.8 }}>
@@ -624,22 +626,41 @@ function OwnershipPage({ holder, homeCountry, countries, totalStamps, coverH, pa
   );
 }
 
-function CollectibleOnPage({ item, tiers, onOpen }) {
+// What each collectible was earned for — the small line under it, and its spoken label.
+const CB_SOURCE_LINE = { city_boards: "City Boards", friend: "With a friend" };
+const CB_SOURCE_FOR = { city_boards: "for sharing photos with City Boards", friend: "for stamping with a friend" };
+const CB_TILT = [-3, 2.5, -2, 3];
+// The page is min(94vw, 440px) wide (coverH = 1.6× that); the art is sized off that width, not the
+// viewport height, so it keeps its share of the page on every phone.
+const PAGE_W = "min(94vw, 440px)";
+
+function CollectiblesOnPage({ items, tiers, onOpen }) {
+  const several = items.length > 1;
+  return (
+    <div style={{ flex: 1, minHeight: 0, display: "flex", flexWrap: "wrap", alignItems: "flex-start", alignContent: "center", justifyContent: "center", gap: several ? "6px 14px" : 0, padding: "12px 0 4px" }}>
+      {items.map((item, i) => <CollectibleOnPage key={item.id || item.badge} item={item} idx={i} small={several} tiers={tiers} onOpen={onOpen} />)}
+    </div>
+  );
+}
+
+function CollectibleOnPage({ item, idx = 0, small = false, tiers, onOpen }) {
   const c = collectibleOf(item.badge);
   if (!c) return null;
   const tier = tiers ? item.visibility || null : null;
-  const label = `${c.title}, collectible stamp for sharing photos with City Boards${tier ? `, ${PP_TIER_WORD[tier]}` : ""}`;
+  const source = item.source === "friend" ? "friend" : "city_boards";
+  const label = `${c.title}, collectible stamp ${CB_SOURCE_FOR[source]}${tier ? `, ${PP_TIER_WORD[tier]}` : ""}`;
+  const artH = `calc(${PAGE_W} * ${small ? 0.24 : 0.3})`;   // ≈ 88px / 110px on a 390px phone, 106 / 132 at most
   const body = (
     <>
       <img src={c.art} alt="" draggable={false}
-        style={{ display: "block", flex: "0 1 auto", minHeight: 0, height: "clamp(150px, 30vh, 220px)", maxWidth: "70%", width: "auto", objectFit: "contain", transform: "rotate(-3deg)", filter: "drop-shadow(0 6px 10px rgba(7,27,51,.28))" }} />
-      <span style={{ display: "block", flex: "none", marginTop: 8, fontFamily: SERIF, fontSize: fs(18), color: INK, lineHeight: 1.1 }}>{c.title}</span>
-      <span style={{ display: "block", flex: "none", marginTop: 3, fontFamily: MONO, fontSize: fs(8.5), letterSpacing: ".14em", textTransform: "uppercase", color: INK3 }}>
-        {tier ? `${PP_TIER_MARK[tier]} ` : ""}Collectible stamp · City Boards
+        style={{ display: "block", height: artH, width: "auto", maxWidth: "100%", objectFit: "contain", transform: `rotate(${CB_TILT[idx % CB_TILT.length]}deg)`, filter: "drop-shadow(0 4px 8px rgba(7,27,51,.26))" }} />
+      <span style={{ display: "block", marginTop: 6, fontFamily: SERIF, fontSize: fs(small ? 13 : 15), color: INK, lineHeight: 1.1 }}>{c.title}</span>
+      <span style={{ display: "block", marginTop: 2, fontFamily: MONO, fontSize: fs(7.5), letterSpacing: ".12em", textTransform: "uppercase", color: INK3, whiteSpace: "nowrap" }}>
+        {tier ? `${PP_TIER_MARK[tier]} ` : ""}Collectible · {CB_SOURCE_LINE[source]}
       </span>
     </>
   );
-  const box = { flex: 1, minHeight: 0, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: "14px 0 4px", background: "transparent", border: 0, textAlign: "center" };
+  const box = { flex: small ? "0 1 46%" : "0 1 100%", minWidth: 0, display: "flex", flexDirection: "column", alignItems: "center", padding: 0, background: "transparent", border: 0, textAlign: "center" };
   // A picture of the page (Share) leaves it out unless the owner set it to Everyone.
   const skip = tiers && item.visibility !== "public" ? "true" : undefined;
   return onOpen
@@ -749,7 +770,7 @@ export default function PassportBook({
   showTiers = false,      // the owner's view: corner marks + tier-aware picture shares
   visiting = false,       // someone else's passport: their name on the cover and atop each page
   swipeToOpen = true,     // false inside Home's Virtual Passport tab: a swipe on the closed cover changes tabs
-  collectibles = null,    // the collectible stamp (City Boards), placed: it sits on the ownership page
+  collectibles = null,    // the placed collectible stamps (City Boards, Stamp with a friend): all of them sit on the ownership page
   onOpenCollectible = null, // (item) => void — the owner's tap on it
 }) {
   // The cover art reads "My Virtual Passport" (founder, 2026-10-25: a friend's "looks like mine"),
@@ -853,7 +874,7 @@ export default function PassportBook({
     const pageNo = idx + 1;
     const watermark = idx % 2 === 0 ? "🌍" : "✈️"; // alternate earth / airplane
     if (idx === 0) return <OwnershipPage holder={holder} homeCountry={homeCountry} countries={countries} totalStamps={totalStamps} coverH={coverH} pageNo={pageNo} watermark={watermark}
-      collectible={(collectibles || []).find((c) => collectibleOf(c.badge)) || null} tiers={showTiers} onOpenCollectible={onOpenCollectible} />;
+      collectibles={(collectibles || []).filter((c) => collectibleOf(c.badge))} tiers={showTiers} onOpenCollectible={onOpenCollectible} />;
     const ci = idx - 1; // 0-based index into the collection (stamp pages, then blanks)
     const running = owner ? bookName : null;
     if (ci < stampCount) return <StampPage pg={bookPages[ci]} onOpenStamp={onOpenStamp} onOpenPhoto={onOpenPhoto} coverH={coverH} pageNo={pageNo} watermark={watermark} pageW={pageW} tiers={showTiers} running={running} />;
