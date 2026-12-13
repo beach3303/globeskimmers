@@ -1505,7 +1505,8 @@ store build — the share target already exists).
 **On hold (founder, same day):** "hold off attempt partnership with pink's incase i get accepted and my partners want to
 solidify a better more credible process". Don't contact Pink's or build the Pink's stamp until the founder says so
 (after YC / a16z Speedrun decisions). The letter and files stay ready. **2026-11-26: Speedrun said no; YC W27 is the one
-decision still open — the hold is hers to lift.**
+decision still open — the hold is hers to lift.** **2026-12-13: YC W27 DECLINED too (email of Dec 11, no interview, no
+feedback, "apply again"). Both decisions the hold waited for are in. The hold stays until she lifts it.**
 
 The founder picked Pink's (original La Brea stand, since 1939) as the first iconic LA restaurant to stamp. Letter + PDF:
 https://claude.ai/artifact/SQwDHdXgx6mRLnVqkwvv37 (`Claude outputs/GlobeSkimmers-letter-to-Pinks.pdf`). Offer: official
@@ -1540,7 +1541,12 @@ monthly report by hand until it's built.
   by 11-02) are in; Edge is the one credible door open today.
   **2026-11-26 — a16z Speedrun SR008: DECLINED** ("we won't be moving forward with your application this cycle … not a
   reflection of what you're building … a meaningful number of teams selected applied more than once, so we hope you'll
-  apply again"; no feedback given). Reapply next cycle (SR009) with more traction. YC W27 still unanswered.
+  apply again"; no feedback given). Reapply next cycle (SR009) with more traction.
+  **2026-12-11 — YC W27: DECLINED** (email Fri Dec 11 5:06 PM, shared by the founder 12-13: "not selected for an
+  interview … we can't give you individual feedback … over 50% of the startups we accept are repeat applicants").
+  Not a verdict on the product: the 11-26 research already named the day job, not users, as the blocker every door
+  names. Nothing in the queue waited on YC. Reapply YC Spring 2027 (projected early-Feb deadline) with the first-1,000
+  numbers and a dated full-time plan; Slauson & Co. / Wonder / Greylock Edge remain the open doors.
 
 - **2026-11-03 — Border grace, PROPOSED (decisions open):** the founder drove I-10 into Arizona and never got the
   crossing prompt (Home-only, live-fix-only, 8-hour baseline, and one failed lookup at the river consumes the
