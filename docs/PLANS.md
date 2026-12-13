@@ -6,7 +6,53 @@ changes; keep dates absolute. Item-level to-dos live in the pinned Launch Ledger
 (https://claude.ai/code/artifact/c1a784c9-8694-46df-b0e0-f4bffeb00843); IDs like G11 or N7
 point there.
 
-Last updated: 2026-10-30 night (stores: 1.0.6 (17) + 1.0.10 (13) in review; luggage retired; onboarding country+keyboard fixes; follow pills undo; City Boards shelf upload-first; Virtual Passport tab → page)
+Last updated: 2026-12-13 (course change played back; YC W27 declined 12-11; earlier: 2026-10-30 night (stores: 1.0.6 (17) + 1.0.10 (13) in review; luggage retired; onboarding country+keyboard fixes; follow pills undo; City Boards shelf upload-first; Virtual Passport tab → page)
+
+## Course change — founder, 2026-12-13 late night (played back for her yes; nothing below is built yet)
+
+Said after the YC W27 no (Dec 11): "I still am on board with building our stamps until we build all of the steps of the
+whole world … the most visited, the most popular places." The 600+ places inside China were "mind-blowing"; the point
+of the product is that people like her, well travelled, still don't know those places exist.
+
+**Stays**
+- Stamps for the whole world, country by country, most-visited first. Her Grok bot ($100/mo) draws; Claude builds the
+  lists, rows, SQL and the art index. Done by the bot: the Philippines (the rest of it; some PH art came from ChatGPT)
+  and China 600+ — the zips are NOT uploaded yet (drop them in ~/Downloads → intake per [[grok-stamp-pipeline]]).
+- **The first thousand are sacred.** The original world icon list (1,364 rows, the "Stamp Atlas") stays as it is, with
+  its art, and no country series may insert a duplicate of one of them. The pipeline already matches by qid/name and
+  PROMOTES the existing row instead of inserting (US list: 800 stampable · 661 promote · 1,364 insert); add a hard
+  refusal in the SQL builders for any insert whose qid already exists.
+- Members never pay for stamps. Monetisation starts around 1,000 TRUE users, aimed at tourism boards / destination
+  offices (official stamps, counts-only reports), never at members. "Prove the concept, then find our people": the
+  first 100,000 may take a while; the audience is true travellers of the world (her brother: Philippine Airlines +
+  Boeing ambassador, flies weekly, would love airport stamps).
+
+**Starts, in order**
+1. Intake China 600+ and the rest of PH from the bot (hers: the zips; mine: intake, index, SQL for her to run).
+2. **United States series** next (list ready: 2,825 places incl. 39 LA28 venues; SQL when the art lands).
+3. **Tokyo** — the first city series; Claude builds the list the PH/China way, she draws.
+4. **Explore — the map** (the new big build; a tab on the bar). A world map that looks like a paper map; scroll /
+   pan / pinch; tap a country → it highlights and zooms; inside it tap a state / region / city → a sheet: "California ·
+   100 places you can stamp" with the list; tap a stamp → a clean, modern card ("digitally nice, like the future"):
+   the stamp art, where it sits on the map, and one short line on why it's worth the trip (we already keep
+   `why_visit` per place, guarded), then Collect it. Switzerland example: tap a canton/city → "9 tour spots here".
+   Data: D1 attractions (name, city, country, lat/lng, qid, popularity, why_visit). MISSING: a region/state column →
+   compute once from lat/lng with admin-1 boundaries, one SQL for her. Philippines level = islands/regions/cities,
+   NEVER the P-word ([[never-province]]). Tech: SVG paper map (Natural Earth boundaries bundled, no tiles, no third
+   party, works offline) + pins; MapLibre later only if streets are needed. Phases: (a) world + per-country counts;
+   (b) country zoom + regions + lists; (c) the stamp card + pins; (d) paper texture and polish.
+5. Then the queue as before: Stamp-with-a-friend referral polish, achievements, typographic cards.
+
+**Pauses**
+- No new accelerator applications until the numbers change (YC Spring 2027 ~Feb noted; Slauson/Wonder/Edge remain).
+
+**Open for the founder (morning)**
+1. The bar: five tabs (Passport · Stamp · Explore · Friends · Profile) or Explore in place of Friends?
+2. Philippines map level: islands → regions → cities? (never province)
+3. Tokyo scope: the 23 wards only, or Tokyo + day trips (Kamakura, Hakone, Nikko)? About how many places (150)?
+4. The stamp card's "why it's a tour spot" line: AI-drafted with the forbidden-word guard and her approval per series
+   (recommended; the report button exists), or Wikidata descriptions?
+5. Explore phase (a)+(b) first, as a tappable version within the week, before (c)+(d)? Or the full thing at once?
 
 ## Passport first — founder brainstorm 2026-11-20 (ALL SEVEN DECIDED 2026-11-20; achievements + typographic cards are the open builds)
 
