@@ -46,6 +46,13 @@ of the product is that people like her, well travelled, still don't know those p
 **Pauses**
 - No new accelerator applications until the numbers change (YC Spring 2027 ~Feb noted; Slauson/Wonder/Edge remain).
 
+**Explore mock, 12-13 (six versions in one afternoon; link in memory):** 3D globe in space, paper/night, dots for every
+stamp, counts under country names, dashed regions for 39 countries, capitals/cities/airports, traveller card in decision
+order (Reachable from YOUR city, time in parts, prices in THEIR money ≈ US$ ≈ yours, stays in-app, where-you-are-from on
+Want to go). **Founder, 12-13, tabled:** monetisation is NOT affiliate. Collect interest now ("Want to go" + where the
+traveller is from); later sell the demand ("people from these countries want to come") to tourism boards and airlines in
+exchange for discounts for our travellers, and be paid for the information. Build the collection first; sell nothing yet.
+
 **Open for the founder (morning)**
 1. The bar: five tabs (Passport · Stamp · Explore · Friends · Profile) or Explore in place of Friends?
 2. Philippines map level: islands → regions → cities? (never province)
