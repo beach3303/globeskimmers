@@ -5593,3 +5593,28 @@ reservation and the email match.
 `npm run ota` (Mailbox toast, the silver ink in the app, the desk block). Then make the first link in the desk and open it in Safari
 to see the page. Test with a throwaway account before sending any to a creator.
 
+### 2026-12-16 — The Founding stamp — COMMITTED 02e6daf on stamping-v2, NOT PUSHED
+
+Founder found the 11-13 "Sunshine Seal mockup" canvas again: "I love it. Can we do this and also make it feel exclusive where
+you always say the first thousand innovators only" / "i meant the stamp". Built in the morning, gates green (node --check,
+eslint clean, build, boot-check ✅).
+
+- **Worker:** `fsCheck` runs on the owner's `/passport/list` (the router now hands it `ctx`): member number ≤ 1,000
+  (`gbMemberNumber`, handed out in sign-up order), ≥ 5 distinct places (`place_key` / `entity_id` / name+city+country),
+  ≥ 1 verified (`PP_VERIFIED`: gps / photo_loc / photo_ai) → one `collectibles` row `{source:'founding', badge:1,
+  milestone:<member number>, visibility:'public', placed_at:now}` (on_conflict user_id,source ignore) pushed into the
+  response's `collectibles`, plus `founding {number, eligible, places, verified, need, line, earned, fresh}` for page one.
+  Event `founding_stamp` with the user id; founder bell 🏛️. `/collectibles/place` refuses `remove` for it (400 "The
+  Founding stamp stays on page one. You choose who sees it."); `/collectibles` leaves it out of `items` (the album sheet
+  reads items[0] as their City Boards stamp); a visitor's reduced collectible row now carries `source` + `milestone`.
+- **App:** `src/components/passport/FoundingStamp.jsx` (SVG: double ring, FOUNDING SKIMMER / FIRST THOUSAND INNOVATORS
+  arcs, No. + the number, MMXXVI, worn-ink mask). `PassportBook` → `OwnershipPage` gets `founding` + `foundingProgress`:
+  alone → bottom-right with "Founding stamp · No. 37 · first thousand innovators only"; with collectibles → leads their
+  row at the small size; eligible-not-earned owner → the ledger line; past the thousand → nothing. `listPassport` returns
+  `founding`; Passport.jsx toasts once when `fresh`. Preview: scratchpad `founding/founding-preview.png` (sent to her).
+- **Not done:** no share card, no push notification (the toast is the moment), no admin report line. "First Flight" is
+  still the Silver Seal's cohort name — one commit to rename if she wants "innovators" everywhere.
+
+**Activate:** push → (worker deploys itself; no SQL) → `npm run ota`. Verify: a first-thousand account with ≥ 5 places and
+one ✓ opens the Passport → the stamp is on page one and `select * from events where event_type='founding_stamp'` has a row.
+

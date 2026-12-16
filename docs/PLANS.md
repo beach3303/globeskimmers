@@ -6,7 +6,7 @@ changes; keep dates absolute. Item-level to-dos live in the pinned Launch Ledger
 (https://claude.ai/code/artifact/c1a784c9-8694-46df-b0e0-f4bffeb00843); IDs like G11 or N7
 point there.
 
-Last updated: 2026-12-13 (course change played back; YC W27 declined 12-11; earlier: 2026-10-30 night (stores: 1.0.6 (17) + 1.0.10 (13) in review; luggage retired; onboarding country+keyboard fixes; follow pills undo; City Boards shelf upload-first; Virtual Passport tab → page)
+Last updated: 2026-12-16 (the Founding stamp built; 12-13 course change played back; YC W27 declined 12-11; earlier: 2026-10-30 night (stores: 1.0.6 (17) + 1.0.10 (13) in review; luggage retired; onboarding country+keyboard fixes; follow pills undo; City Boards shelf upload-first; Virtual Passport tab → page)
 
 ## Course change — founder, 2026-12-13 late night (played back for her yes; nothing below is built yet)
 
@@ -207,9 +207,11 @@ read PHAsset.location in the VideoShrink plugin's probe for photos too.
 Brainstormed and parked, nothing decided, nothing built. Canvas with both sketches: https://claude.ai/artifact/DksqnJCch5ZC8dTjy9k5aw
 (boards FoundingStamp and LifeBook; private to the founder).
 
-- **Founding stamp** instead of a "silver seal": a numbered "Founding Skimmer No. N" collectible on the passport's page one
-  (by the member number), earned at 5 distinct places with ≥1 verified, capped at 1,000, in-app nudge + share card; show
-  "No. 37", never "37 of 1,000". Not a Seal: Seals mean verified. Drives activation, not installs.
+- **Founding stamp** — OFF THE SHELF: founder 2026-12-16 ("I love it. Can we do this… make it feel exclusive where you
+  always say the first thousand innovators only"), BUILT the same morning (see the 2026-12-16 section at the end). The
+  Silver Seal (12-01) stayed too: the Seal is the invitation ink on the handle, the Founding stamp is the number on page one.
+  Original note: a numbered "Founding Skimmer No. N" collectible on the passport's page one (by the member number), earned
+  at 5 distinct places with ≥1 verified, capped at 1,000; show "No. 37", never "37 of 1,000". Not a Seal: Seals mean verified.
 - **Second book for life moments** (quinceañera, wedding, graduation, kids' school photos, sports, first job, engagement,
   first child, milestones), a swipe to the right of the passport. Name offered: **Keepsake** ("Keep it"); alt Life Book,
   Chapters, Milestones. Same booklet, cream pages, moment stamps in their own ink; every page starts Only me; kids never
@@ -1857,3 +1859,24 @@ later, not now; nothing is sent to them today. When she calls it: build the desk
 fall under their count, so the letter's "first 1,000 members" stays true. **Still open:** confirm the cohort name
 (First Flight is Claude's; hers was "wave makers"). **Copyright redraws: ON HOLD** (founder, 12-01) — the held
 stamps stay held.
+
+## 2026-12-16 — The Founding stamp (DECIDED, BUILT, push + OTA pending)
+
+Founder, on the 11-13 mock she found again: "I just saw this right now and by the way I love it. Can we do this and also
+make it feel exclusive where you always say the first thousand innovators only." / "i meant the stamp".
+
+**The rule (commit 02e6daf):** member numbers 1–1,000 only. The stamp inks itself onto page one, with the member's number
+and the year in Roman numerals, the first time the passport opens after five different places are stamped, one of them
+verified. It never expires, is never exchanged, and nobody can take it off the page (who sees it is still theirs to set).
+The line that goes with it everywhere: **"The first thousand innovators only."** Members past the thousand never see a
+slot for it. Before it is earned, one of the thousand sees a ledger line on page one ("Founding stamp · first thousand
+innovators only · 3 of 5 places" / "one verified stamp to go"), not a promise. Founder bell + `founding_stamp` event with
+the user id when it lands.
+
+**Open, her call:** the Silver Seal copy still calls the cohort "First Flight" (five strings + the letter). If she wants
+one name for the first thousand, "innovators" replaces it everywhere in one commit. Nothing to draw: the stamp is drawn
+in code (`src/components/passport/FoundingStamp.jsx`) because the number changes per member.
+
+**Activate:** "push" (the worker deploys itself; no migration — it is one more `collectibles` row kind) → "run the OTA"
+(page one, the ledger line, the toast). The first thousand numbers are already handed out in order (`member_numbers`),
+so existing members who qualify get it on their next passport open after the OTA.
