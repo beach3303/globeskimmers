@@ -19,6 +19,7 @@ import LandStamp from "@/components/passport/LandStamp";
 import TypographicStamp from "@/components/passport/TypographicStamp";
 import LocalFavoriteStamp, { isLocalFavorite, localFavoriteLine } from "@/components/passport/LocalFavoriteStamp";
 import { collectibleOf } from "@/lib/collectibles";
+import FoundingStamp, { FOUNDING_LINE } from "@/components/passport/FoundingStamp";
 
 // ============================================================================
 // PassportBook — the Virtual Passport rendered as a real booklet you open and
@@ -589,7 +590,10 @@ function Paper({ children, coverH, pageNo, watermark, grow = false, running = nu
 // must fit, so they sit in a row, about a quarter of the page wide each, smaller when there are
 // several. The owner taps one to change who sees it. Unless it's set to Everyone, it stays out of a
 // shared picture of the page.
-function OwnershipPage({ holder, homeCountry, countries, totalStamps, coverH, pageNo, watermark, collectibles = [], tiers = false, onOpenCollectible = null }) {
+function OwnershipPage({ holder, homeCountry, countries, totalStamps, coverH, pageNo, watermark, collectibles = [], tiers = false, onOpenCollectible = null, founding = null, foundingProgress = null }) {
+  // The Founding stamp (2026-12-16): alone, it sits bottom-right the way the mock had it; with collectibles
+  // on the page it leads their row so everything still fits on page one.
+  const withRow = founding && collectibles.length > 0;
   const Field = ({ label, value }) => (
     <div>
       <div className="uppercase" style={{ fontFamily: MONO, fontSize: fs(8.5), letterSpacing: ".1em", color: INK3 }}>{label}</div>
@@ -614,15 +618,61 @@ function OwnershipPage({ holder, homeCountry, countries, totalStamps, coverH, pa
           A personal collection of places explored with Globeskimmers.
         </p>
 
-        {collectibles.length ? <CollectiblesOnPage items={collectibles} tiers={tiers} onOpen={onOpenCollectible} /> : null}
+        {collectibles.length ? <CollectiblesOnPage items={collectibles} tiers={tiers} onOpen={onOpenCollectible} founding={withRow ? founding : null} /> : null}
 
-        <div style={{ marginTop: "auto", paddingTop: 16 }}>
-          <div className="uppercase" style={{ fontFamily: MONO, fontSize: fs(8), letterSpacing: ".12em", color: INK3, opacity: 0.8 }}>
+        <div style={{ marginTop: "auto", paddingTop: 10 }}>
+          {founding && !withRow ? <FoundingOnPage item={founding} tiers={tiers} /> : null}
+          {!founding && foundingProgress?.eligible ? <FoundingLine p={foundingProgress} /> : null}
+          <div className="uppercase" style={{ fontFamily: MONO, fontSize: fs(8), letterSpacing: ".12em", color: INK3, opacity: 0.8, paddingTop: 10 }}>
             Not a government document · A keepsake travel journal
           </div>
         </div>
       </div>
     </Paper>
+  );
+}
+
+// The Founding stamp on its own: the words on the left, the stamp bottom-right (the 2026-12-16 mock).
+function FoundingOnPage({ item, tiers }) {
+  const tier = tiers ? item.visibility || null : null;
+  const year = new Date(item.earned_at || Date.now()).getFullYear();
+  return (
+    <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between", gap: 12 }} data-html2canvas-ignore={tiers && item.visibility !== "public" ? "true" : undefined}>
+      <div style={{ minWidth: 0, paddingBottom: 6 }}>
+        <div style={{ fontFamily: SERIF, fontSize: fs(15), color: INK, lineHeight: 1.1 }}>Founding stamp</div>
+        <div className="uppercase" style={{ marginTop: 3, fontFamily: MONO, fontSize: fs(7.5), letterSpacing: ".12em", color: INK3 }}>
+          {tier ? `${PP_TIER_MARK[tier]} ` : ""}No. {item.milestone} · {FOUNDING_LINE.replace("The ", "")}
+        </div>
+      </div>
+      <div style={{ flex: "0 0 auto", height: `calc(${PAGE_W} * 0.3)`, width: `calc(${PAGE_W} * 0.3)`, marginRight: 4 }}>
+        <FoundingStamp number={item.milestone} year={year} size="100%" />
+      </div>
+    </div>
+  );
+}
+// The Founding stamp in the collectibles row (same sizing as the small collectibles).
+function FoundingInRow({ item, tiers }) {
+  const tier = tiers ? item.visibility || null : null;
+  const year = new Date(item.earned_at || Date.now()).getFullYear();
+  const artH = `calc(${PAGE_W} * 0.24)`;
+  return (
+    <div style={{ flex: "0 1 46%", minWidth: 0, display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }} data-html2canvas-ignore={tiers && item.visibility !== "public" ? "true" : undefined}>
+      <div style={{ height: artH, width: artH }}><FoundingStamp number={item.milestone} year={year} size="100%" tilt={-4} /></div>
+      <span style={{ display: "block", marginTop: 6, fontFamily: SERIF, fontSize: fs(13), color: INK, lineHeight: 1.1 }}>Founding stamp</span>
+      <span style={{ display: "block", marginTop: 2, fontFamily: MONO, fontSize: fs(7.5), letterSpacing: ".12em", textTransform: "uppercase", color: INK3, whiteSpace: "nowrap" }}>
+        {tier ? `${PP_TIER_MARK[tier]} ` : ""}No. {item.milestone} · First thousand
+      </span>
+    </div>
+  );
+}
+// Before it is earned, one of the first thousand sees where they stand — a ledger line, not a promise.
+function FoundingLine({ p }) {
+  const need = p.need || 5;
+  const left = p.places >= need ? "one verified stamp to go" : `${p.places} of ${need} places`;
+  return (
+    <div className="uppercase" style={{ fontFamily: MONO, fontSize: fs(7.5), letterSpacing: ".12em", color: INK3, paddingBottom: 2 }}>
+      Founding stamp · {FOUNDING_LINE.replace("The ", "")} · {left}
+    </div>
   );
 }
 
@@ -634,10 +684,11 @@ const CB_TILT = [-3, 2.5, -2, 3];
 // viewport height, so it keeps its share of the page on every phone.
 const PAGE_W = "min(94vw, 440px)";
 
-function CollectiblesOnPage({ items, tiers, onOpen }) {
-  const several = items.length > 1;
+function CollectiblesOnPage({ items, tiers, onOpen, founding = null }) {
+  const several = items.length + (founding ? 1 : 0) > 1;
   return (
     <div style={{ flex: 1, minHeight: 0, display: "flex", flexWrap: "wrap", alignItems: "flex-start", alignContent: "center", justifyContent: "center", gap: several ? "6px 14px" : 0, padding: "12px 0 4px" }}>
+      {founding ? <FoundingInRow item={founding} tiers={tiers} /> : null}
       {items.map((item, i) => <CollectibleOnPage key={item.id || item.badge} item={item} idx={i} small={several} tiers={tiers} onOpen={onOpen} />)}
     </div>
   );
@@ -772,6 +823,7 @@ export default function PassportBook({
   swipeToOpen = true,     // false inside Home's Virtual Passport tab: a swipe on the closed cover changes tabs
   collectibles = null,    // the placed collectible stamps (City Boards, Stamp with a friend): all of them sit on the ownership page
   onOpenCollectible = null, // (item) => void — the owner's tap on it
+  foundingProgress = null,  // the owner's standing toward the Founding stamp ({ eligible, places, verified, need }) — null for visitors
 }) {
   // The cover art reads "My Virtual Passport" (founder, 2026-10-25: a friend's "looks like mine"),
   // so someone else's names them: "Mary’s Virtual Passport" on the cover and every page.
@@ -874,7 +926,8 @@ export default function PassportBook({
     const pageNo = idx + 1;
     const watermark = idx % 2 === 0 ? "🌍" : "✈️"; // alternate earth / airplane
     if (idx === 0) return <OwnershipPage holder={holder} homeCountry={homeCountry} countries={countries} totalStamps={totalStamps} coverH={coverH} pageNo={pageNo} watermark={watermark}
-      collectibles={(collectibles || []).filter((c) => collectibleOf(c.badge))} tiers={showTiers} onOpenCollectible={onOpenCollectible} />;
+      collectibles={(collectibles || []).filter((c) => c.source !== "founding" && collectibleOf(c.badge))} founding={(collectibles || []).find((c) => c.source === "founding") || null}
+      foundingProgress={foundingProgress} tiers={showTiers} onOpenCollectible={onOpenCollectible} />;
     const ci = idx - 1; // 0-based index into the collection (stamp pages, then blanks)
     const running = owner ? bookName : null;
     if (ci < stampCount) return <StampPage pg={bookPages[ci]} onOpenStamp={onOpenStamp} onOpenPhoto={onOpenPhoto} coverH={coverH} pageNo={pageNo} watermark={watermark} pageW={pageW} tiers={showTiers} running={running} />;

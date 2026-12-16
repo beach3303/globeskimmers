@@ -1064,6 +1064,7 @@ function PassportInner({ embedded = false }) {
   const [preview, setPreview] = useState(false);
   // Collectible stamps placed in this passport (City Boards, 2026-10-28), and the owner's open one.
   const [collectibles, setCollectibles] = useState([]);
+  const [founding, setFounding] = useState(null);   // the owner's standing toward the Founding stamp (2026-12-16)
   const [colOpen, setColOpen] = useState(null);
   // Stamp with a friend (2026-11-26): the collectible earned when a friend you invited makes a first
   // stamp, or when you were that friend. Shown once, the first time the passport opens after it lands.
@@ -1119,7 +1120,9 @@ function PassportInner({ embedded = false }) {
       setTags([]); setLoading(false); return;
     }
     const [pp, tg] = await Promise.all([listPassport(), listTags()]);
-    setStamps(pp.stamps); setStats(pp.stats); setBooklet(pp.booklet || null); setCollectibles(pp.collectibles || []); setTags(tg.tags || []); setLoading(false);
+    setStamps(pp.stamps); setStats(pp.stats); setBooklet(pp.booklet || null); setCollectibles(pp.collectibles || []); setFounding(pp.founding || null); setTags(tg.tags || []); setLoading(false);
+    // It inks itself the moment it is due; this open is that moment.
+    if (pp.founding?.fresh) showToast(`Your Founding stamp just inked itself onto page one — No. ${pp.founding.number}. The first thousand innovators only.`, "success", 6000);
   }, [viewSlug, viewUid]);
   useEffect(() => { load(); }, [load]);
 
@@ -1767,6 +1770,7 @@ function PassportInner({ embedded = false }) {
               visiting={readOnly}
               collectibles={preview ? null : collectibles}
               onOpenCollectible={!readOnly && !preview ? setColOpen : null}
+              foundingProgress={!readOnly && !preview ? founding : null}
               holder={holder}
               homeCountry={readOnly ? null : (profile?.home_country || null)}
               countries={statsView.countries || 0}

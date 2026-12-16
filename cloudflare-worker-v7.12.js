@@ -15668,7 +15668,7 @@ function ppStats(out) {
     verified: out.filter((s) => PP_VERIFIED.has(s.verified)).length,
   };
 }
-async function handlePassportList(request, env) {
+async function handlePassportList(request, env, ctx = null) {
   try {
     const user = await gbUser(request, env);
     if (!user) return jsonResponse({ stamps: [], stats: {} });
@@ -15683,7 +15683,9 @@ async function handlePassportList(request, env) {
     const audience = ppAud(shq.ok ? (await shq.json())[0] : null);
     // The collectible stamps placed in it (City Boards, 2026-10-28), every level.
     const collectibles = await cbPlaced(env, user.id);
-    return jsonResponse({ ...loaded, collectibles, booklet: { order: sp.booklet_order || 'newest', seed: sp.shuffle_seed ?? null, custom: Array.isArray(sp.custom_order) ? sp.custom_order : null, default_tier: PP_TIERS.includes(sp.default_stamp_tier) ? sp.default_stamp_tier : 'inner', albums: sp.albums_audience || 'passport', audience } });
+    // The Founding stamp: progress for page one's quiet line, and the award the moment it is due (2026-12-16).
+    const founding = await fsCheck(env, user, loaded.stamps, collectibles, ctx);
+    return jsonResponse({ ...loaded, collectibles, founding, booklet: { order: sp.booklet_order || 'newest', seed: sp.shuffle_seed ?? null, custom: Array.isArray(sp.custom_order) ? sp.custom_order : null, default_tier: PP_TIERS.includes(sp.default_stamp_tier) ? sp.default_stamp_tier : 'inner', albums: sp.albums_audience || 'passport', audience } });
   } catch (e) { return jsonResponse({ error: e.message, stamps: [], stats: {} }, 500); }
 }
 
@@ -16042,7 +16044,7 @@ async function handlePassportPublic(request, env, ctx) {
     // Collectible stamps at this viewer's level (unset reads Friends); a viewer never learns the level.
     const collectibles = (await cbPlaced(env, share.user_id))
       .filter((c) => lvl >= 3 || lvl >= (PP_TIER_NEED[c.visibility || 'inner'] ?? 2))
-      .map((c) => (lvl >= 3 ? c : { id: c.id, badge: c.badge, title: c.title, earned_at: c.earned_at }));
+      .map((c) => (lvl >= 3 ? c : { id: c.id, source: c.source, badge: c.badge, title: c.title, milestone: c.milestone, earned_at: c.earned_at }));
     if (!shared.length && !collectibles.length && lvl < 3) return jsonResponse({ private: true });
     // The cloth the owner's world is bound in (B2), for the visit page's cover.
     const holderCloth = (await gbFaces(env, [share.user_id], origin))[share.user_id]?.cloth || null;
@@ -23394,6 +23396,51 @@ async function cbPlaced(env, userId) {
   return q && q.ok ? (await q.json()).map(cbRow) : [];
 }
 
+// ── The Founding stamp (founder, 2026-12-16: "I love it… make it feel exclusive: the first thousand
+// innovators only") ──────────────────────────────────────────────────────────────────────────────
+// Member numbers 1–1,000 only. It inks itself onto page one with the member's number the first time the
+// passport opens after five different places are stamped, one of them verified. It never expires, is never
+// exchanged, and nobody can take it off the page (who sees it stays the member's choice). One row in
+// collectibles: source 'founding', badge 1, milestone = the member number. Members past the thousand never
+// see a slot for it; the line that goes with it everywhere is FS_LINE.
+const FS_CAP = 1000, FS_PLACES = 5;
+const FS_LINE = 'The first thousand innovators only';
+function fsProgress(stamps) {
+  const keys = new Set();
+  let verified = 0;
+  for (const s of stamps || []) {
+    const k = String(s.place_key || s.entity_id || [s.name, s.city, s.country].map((v) => v || '').join('|')).toLowerCase().trim();
+    if (k && k !== '||') keys.add(k);
+    if (PP_VERIFIED.has(s.verified)) verified++;
+  }
+  return { places: keys.size, verified };
+}
+// { number, eligible, places, verified, need, line, earned, fresh }; null only when nothing can be read.
+// Pushes the new row into `collectibles` so the page that is loading shows it at once.
+async function fsCheck(env, user, stamps, collectibles, ctx) {
+  try {
+    const have = (collectibles || []).find((c) => c.source === 'founding');
+    const n = await gbMemberNumber(env, user.id);
+    const p = fsProgress(stamps);
+    const base = { number: n, eligible: !!n && n <= FS_CAP, need: FS_PLACES, line: FS_LINE, ...p };
+    if (have) return { ...base, earned: true, fresh: false };
+    if (!base.eligible || p.places < FS_PLACES || p.verified < 1) return { ...base, earned: false, fresh: false };
+    const now = new Date().toISOString();
+    const ins = await gbRest(env, 'collectibles?on_conflict=user_id,source', { method: 'POST', headers: { Prefer: 'resolution=ignore-duplicates,return=representation' },
+      body: JSON.stringify({ user_id: user.id, source: 'founding', badge: 1, milestone: n, visibility: 'public', placed_at: now, earned_at: now }) });
+    const row = ins.ok ? (await ins.json())[0] : null;
+    if (!row) return { ...base, earned: false, fresh: false };
+    if (Array.isArray(collectibles)) collectibles.push(cbRow(row));
+    const tell = (async () => {
+      await gbLogEvent(env, 'founding_stamp', { n, places: p.places, verified: p.verified }, user.id);
+      const { who } = await gbWhoLine(env, user);
+      await founderAlert(env, `🏛️ ${who} earned the Founding stamp — No. ${n} of the first thousand (${p.places} places, ${p.verified} verified)`, 'bell', { click: gbMemberLink(n) });
+    })().catch(() => {});
+    if (ctx) ctx.waitUntil(tell); else await tell;
+    return { ...base, earned: true, fresh: true };
+  } catch { return null; }
+}
+
 // POST /collectibles → { items: [cbRow] (none or their one), progress: { posted, cities, need_photos, need_cities, earned } }
 async function handleCollectibles(request, env) {
   try {
@@ -23405,7 +23452,7 @@ async function handleCollectibles(request, env) {
     ]);
     if (q.status === 404) return jsonResponse({ items: [], progress: null, unavailable: true });
     if (!q.ok) return jsonResponse({ error: 'Couldn’t load your stamp — try again', items: [] }, 502);
-    const items = (await q.json()).map(cbRow);
+    const items = (await q.json()).map(cbRow).filter((i) => i.source !== 'founding');
     return jsonResponse({ items, progress: { ...t, need_photos: BC_REWARD_PHOTOS, need_cities: BC_REWARD_CITIES, earned: items.some((i) => i.source === 'city_boards') } });
   } catch (e) { return jsonResponse({ error: e.message, items: [] }, 500); }
 }
@@ -23420,9 +23467,10 @@ async function handleCollectiblePlace(request, env) {
     const b = await request.json().catch(() => ({}));
     const id = String(b.id || '');
     if (!BL_UUID.test(id)) return jsonResponse({ error: 'Not found' }, 404);
-    const cur = await gbRest(env, `collectibles?id=eq.${id}&user_id=eq.${user.id}&select=placed_at`, {});
+    const cur = await gbRest(env, `collectibles?id=eq.${id}&user_id=eq.${user.id}&select=placed_at,source`, {});
     const row = (cur.ok ? await cur.json() : [])[0];
     if (!row) return jsonResponse({ error: 'Not found' }, 404);
+    if (b.remove === true && row.source === 'founding') return jsonResponse({ error: 'The Founding stamp stays on page one. You choose who sees it.' }, 400);
     let patch;
     if (b.remove === true) patch = { placed_at: null };
     else {
@@ -32359,7 +32407,7 @@ export default {
       if (pathname === '/photo-place' && request.method === 'POST') return await handlePhotoPlace(request, env);
       if (pathname.startsWith('/stamp-art/') && request.method === 'GET') return await handleStampArtServe(request, env);
       if (pathname === '/passport/stamp' && request.method === 'POST') return await handlePassportStamp(request, env, ctx);
-      if (pathname === '/passport/list' && request.method === 'POST') return await handlePassportList(request, env);
+      if (pathname === '/passport/list' && request.method === 'POST') return await handlePassportList(request, env, ctx);
       if (pathname === '/passport/photo' && request.method === 'POST') return await handlePassportPhotoUpload(request, env, ctx);
       if (pathname === '/passport/stamp/date' && request.method === 'POST') return await handlePassportStampDate(request, env);
       if (pathname === '/passport/stamp/layout' && request.method === 'POST') return await handlePassportStampLayout(request, env);
