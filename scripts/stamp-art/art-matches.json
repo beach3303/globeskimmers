@@ -3239,9 +3239,7 @@
    "art": "intramuros",
    "live": true,
    "same": [
-    "icon:Q772211",
-    "icon:fort-santiago-intramuros",
-    "wikidata:Q478181"
+    "icon:Q772211"
    ],
    "not": [],
    "promote": null,
@@ -4953,9 +4951,11 @@
    "art": "summer-palace",
    "live": true,
    "same": [
+    "icon:Q4132"
+   ],
+   "not": [
     "icon:Q907894"
    ],
-   "not": [],
    "promote": null,
    "missing": false,
    "big": true,

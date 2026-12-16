@@ -1,0 +1,44 @@
+## China — 611 list rows · 601 drawn (31 in the world set) · 10 share another file · 594 with a live stampable row checked
+
+- **list name vs D1 name differ: 23**
+  - 008 Lama Temple [lama-temple] → D1 'Yonghe Temple' (Beijing)
+  - 030 Water Cube [water-cube] → D1 'National Aquatics Center' (Beijing)
+  - 039 Longqing Gorge [longqing-gorge] → D1 'Longqingxia (Longqing Gorge)' (Beijing)
+  - 104 Hanshan Temple [hanshan-temple] → D1 'Cold Mountain Temple' (Suzhou)
+  - 127 Songcheng [songcheng] → D1 'Song Dynasty Town' (Hangzhou)
+  - 170 Han Yangling Mausoleum [han-yangling-mausoleum] → D1 'Tomb of Emperor Jingdi' (Xianyang)
+  - 193 White Horse Temple [white-horse-temple] → D1 'Baima Temple' (Luoyang)
+  - 195 Millennium City Park [millennium-city-park] → D1 'Kaifeng Qingming River Garden' (Kaifeng)
+  - 207 Lijing Gate [lijing-gate] → D1 'Lijingmen Scenic Area' (Luoyang)
+  - 210 Zhanqiao Pier [zhanqiao-pier] → D1 'Zhan Qiao' (Qingdao)
+  - 232 Mount Emei [mount-emei] → D1 'Golden Summit' (Emei)
+  - 233 Hongya Cave [hongya-cave] → D1 'Hongyadong' (Chongqing)
+  - 236 Wuhou Shrine [wuhou-shrine] → D1 'Wuhouci Temple' (Chengdu)
+  - 314 Lashi Lake [lashi-lake] → D1 'Lashihai Lake Wetland Park' (Lijiang)
+  - 359 Temple of the Six Banyan Trees [temple-of-the-six-banyan-trees] → D1 'Liurong Temple' (Guangzhou)
+  - 366 Lianhuashan Park [lianhuashan-park] → D1 'Lianhua Mountain Park' (Shenzhen)
+  - 385 Mount Wuyi [mount-wuyi] → D1 'Mount Yi' (Zoucheng)
+  - 429 Orange Isle [orange-isle] → D1 'Tangerine Island' (Changsha)
+  - 515 Western Xia Imperial Tombs [western-xia-imperial-tombs] → D1 'Xixia Wangling National Park' (Yinchuan)
+  - 527 Jiaohe Ruins [jiaohe-ruins] → D1 'Yarghol Ancient City' (Turpan)
+  - 570 Dazhao Temple [dazhao-temple] → D1 'Da Zhao Temple' (Hohhot)
+  - 584 Central Street [central-street] → D1 'Zhongyang Dajie' (Harbin)
+  - 602 Discoveryland [discoveryland] → D1 'Dalian Discovery Kingdom' (Dalian)
+- **no live D1 row: 7**
+  - 153 Terracotta Army [terracotta-army] → icon:Q47672
+  - 176 Pingyao Ancient City [pingyao-ancient-city] → 
+  - 282 Yuanyang Rice Terraces [yuanyang-rice-terraces] → 
+  - 319 Detian Falls [detian-falls] → 
+  - 495 Zhangye Danxia [zhangye-danxia] → 
+  - 555 Mount Kailash [mount-kailash] → icon:Q229107
+  - 586 Changbai Mountain [changbai-mountain] → icon:Q107635
+- **D1 row not stampable: 2**
+  - 385 Mount Wuyi [mount-wuyi] → wikidata:Q36034 scope=local
+  - 424 Fenghuang Ancient Town [fenghuang-ancient-town] → wv:hangzhou-fenghuang-temple scope=local
+- **world-set art: row name does not resolve to the art (needs an alias): 2**
+  - 385 Mount Wuyi [mount-wuyi] → D1 'Mount Yi' (wikidata:Q36034)
+  - 424 Fenghuang Ancient Town [fenghuang-ancient-town] → D1 'Fenghuang Temple' (wv:hangzhou-fenghuang-temple)
+- **several files share one D1 row: 2**
+  - icon:Q907894 ← ['summer-palace', 'old-summer-palace']
+  -  ← ['pingyao-ancient-city', 'yuanyang-rice-terraces', 'detian-falls', 'zhangye-danxia']
+- shares: 006 Badaling Great Wall [badaling-great-wall] shares great-wall-of-china.png; 007 Mutianyu Great Wall [mutianyu-great-wall] shares great-wall-of-china.png; 024 Simatai Great Wall [simatai-great-wall] shares great-wall-of-china.png; 025 Juyongguan Great Wall [juyongguan-great-wall] shares great-wall-of-china.png; 026 Huanghuacheng Great Wall [huanghuacheng-great-wall] shares great-wall-of-china.png; 047 Jinshanling Great Wall [jinshanling-great-wall] shares great-wall-of-china.png; 088 Humble Administrator's Garden [humble-administrators-garden] shares suzhou-classical-gardens.png; 426 Tianzi Mountain [tianzi-mountain] shares wulingyuan.png; 427 Yuanjiajie [yuanjiajie] shares wulingyuan.png; 604 Hushan Great Wall [hushan-great-wall] shares great-wall-of-china.png

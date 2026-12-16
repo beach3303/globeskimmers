@@ -1,0 +1,137 @@
+[
+ {
+  "sheet": "sheet-01.png",
+  "cell": "row 3, col 2",
+  "label": "010 · SM Mall of Asia · Pasay",
+  "slug": "sm-mall-of-asia",
+  "problem": "The picture carries the SM globe and the 'SM Mall of Asia' wordmark lettered on the building façade, a third-party corporate brand mark rather than plain scenery.",
+  "confidence": "medium",
+  "series": "PH"
+ },
+ {
+  "sheet": "sheet-02.png",
+  "cell": "row 1, col 3",
+  "label": "015 · Cultural Center of the Philippines · Pasay",
+  "slug": "cultural-center-of-the-philippines",
+  "problem": "A small sliver of a second ornament or frame edge sits outside the stamp's left border, cut off at the cell edge; the art looks cropped on that side.",
+  "confidence": "medium",
+  "series": "PH"
+ },
+ {
+  "sheet": "sheet-02.png",
+  "cell": "row 2, col 4",
+  "label": "020 · Smart Araneta Coliseum · Quezon City",
+  "slug": "smart-araneta-coliseum",
+  "problem": "The dome is lettered 'SMART ARANETA COLISEUM', putting the Smart telecom sponsor brand name on the artwork itself (the ribbon already names it; the signage repeats a third-party brand).",
+  "confidence": "medium",
+  "series": "PH"
+ },
+ {
+  "sheet": "sheet-03.png",
+  "cell": "row 2, col 3",
+  "label": "031 · Star City · Pasay",
+  "slug": "star-city",
+  "problem": "The park gate in the picture reproduces the 'STAR CITY' star-burst sign, a rendering of the amusement park's own logo/wordmark.",
+  "confidence": "medium",
+  "series": "PH"
+ },
+ {
+  "sheet": "sheet-08.png",
+  "cell": "row 1, col 1",
+  "label": "085 · Clark Freeport Zone · Angeles / Mabalacat",
+  "slug": "clark-freeport-zone",
+  "problem": "The welcome arch shows 'CLARK' with a red-and-blue swoosh device above it, which reads as the Clark Development Corporation logo rather than plain lettering.",
+  "confidence": "medium",
+  "series": "PH"
+ },
+ {
+  "sheet": "sheet-21.png",
+  "cell": "row 3, col 3",
+  "label": "254 · Ariel's Point · Buruanga",
+  "slug": "ariels-point",
+  "problem": "Ribbon reads ARIELS POINT with no apostrophe (label: Ariel's Point); punctuation only, picture and place are right.",
+  "confidence": "medium",
+  "series": "PH"
+ },
+ {
+  "sheet": "sheet-23.png",
+  "cell": "row 2, col 3",
+  "label": "274 · Basilica del Santo Niño · Cebu City",
+  "slug": "basilica-del-santo-nino",
+  "problem": "Ribbon reads BASILICA DEL SANTO NINO with no tilde on the Ñ (label: Santo Niño); diacritic only, picture and place are right.",
+  "confidence": "medium",
+  "series": "PH"
+ },
+ {
+  "sheet": "sheet-24.png",
+  "cell": "row 3, col 1",
+  "label": "288 · Osmeña Peak · Dalaguete",
+  "slug": "osmena-peak",
+  "problem": "Ribbon reads OSMENA PEAK with no tilde on the Ñ (label: Osmeña); diacritic only, picture and place are right.",
+  "confidence": "medium",
+  "series": "PH"
+ },
+ {
+  "sheet": "sheet-30.png",
+  "cell": "row 1, col 2",
+  "label": "353 · Santo Niño Shrine and Heritage Museum · Tacloban",
+  "slug": "santo-nino-shrine-and-heritage-museum",
+  "problem": "Ribbon reads SANTO NINO SHRINE AND HERITAGE MUSEUM with no tilde on the Ñ (label: Santo Niño); diacritic only, picture and place are right.",
+  "confidence": "medium",
+  "series": "PH"
+ },
+ {
+  "sheet": "sheet-34.png",
+  "cell": "row 3, col 3",
+  "label": "410 · People's Park Davao · Davao City",
+  "slug": "peoples-park-davao",
+  "problem": "Ribbon appears to read PEOPLES PARK DAVAO with the apostrophe missing or illegible (label: People's Park); punctuation only, picture and place are right.",
+  "confidence": "medium",
+  "series": "PH"
+ },
+ {
+  "sheet": "sheet-35.png",
+  "cell": "row 1, col 1",
+  "label": "412 · Jack's Ridge · Davao City",
+  "slug": "jacks-ridge",
+  "problem": "Ribbon reads JACK S RIDGE with a gap where the apostrophe should be, missing or illegible (label: Jack's Ridge); punctuation only, picture and place are right.",
+  "confidence": "medium",
+  "series": "PH"
+ },
+ {
+  "sheet": "sheet-01.png",
+  "cell": "row 3, col 3",
+  "label": "017 · Universal Beijing Resort · Tongzhou",
+  "slug": "universal-beijing-resort",
+  "problem": "The picture is built around the Universal Studios globe (the brand's logo) as its centrepiece, with a Hogwarts-style castle beside it.",
+  "confidence": "high",
+  "series": "CN"
+ },
+ {
+  "sheet": "sheet-04.png",
+  "cell": "row 3, col 4",
+  "label": "060 · Shanghai Disneyland · Shanghai",
+  "slug": "shanghai-disneyland",
+  "problem": "The whole picture is Disney's trademarked fairy-tale castle silhouette (the Walt Disney Pictures logo castle) rather than a neutral view of the resort.",
+  "confidence": "medium",
+  "series": "CN"
+ },
+ {
+  "sheet": "sheet-33.png",
+  "cell": "row 2, col 3",
+  "label": "429 · Orange Isle · Changsha",
+  "slug": "orange-isle",
+  "problem": "The picture is dominated by the giant Mao Zedong head sculpture, a recognisable real person's face; it is the island's actual landmark, but it falls under the real-face rule.",
+  "confidence": "high",
+  "series": "CN"
+ },
+ {
+  "sheet": "sheet-47.png",
+  "cell": "row 2, col 2",
+  "label": "598 · Zhang Zuolin Mansion · Shenyang",
+  "slug": "zhang-zuolin-mansion",
+  "problem": "The city line under the ribbon is clipped: it reads '…ENYANG · LIAONING' with the 'SH' of SHENYANG hidden or cut off at the left edge.",
+  "confidence": "medium",
+  "series": "CN"
+ }
+]

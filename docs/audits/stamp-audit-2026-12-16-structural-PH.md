@@ -1,0 +1,134 @@
+# Structural audit — Philippines + China stamp series — 2026-12-16
+
+## Philippines — 443 index entries, 443 drawn, 440 with a live stampable row checked
+
+- **list name vs D1 name differ: 1**
+  - 004 Minor Basilica of the Immaculate Conception (Manila Cathedral) [manila-cathedral] → D1 'Manila Cathedral' (Manila)
+- **pin outside the Philippines: 1**
+  - 358 Balangiga Bells [balangiga-bells] → 41.1526,-104.857
+- **no live D1 row (SQL not run or id differs): 3**
+  - 396 Alegria Beach Siargao [alegria-beach-siargao] → icon:alegria-beach-siargao
+  - 397 Secret Beach Siargao [secret-beach-siargao] → icon:secret-beach-siargao
+  - 439 Malamawi White Beach [malamawi-white-beach] → icon:malamawi-white-beach
+
+## China — 611 list rows, 41 drawn, 31 with a live stampable row checked
+
+- **drawn but not in cn-art-index: 31**
+  - 001 Great Wall of China [great-wall-of-china]
+  - 002 Forbidden City [forbidden-city]
+  - 003 Temple of Heaven [temple-of-heaven]
+  - 004 Summer Palace [summer-palace]
+  - 056 The Bund [the-bund]
+  - 057 Oriental Pearl Tower [oriental-pearl-tower]
+  - 117 West Lake [west-lake]
+  - 142 Huangshan [huangshan]
+  - 143 Hongcun Village [hongcun-village]
+  - 153 Terracotta Army [terracotta-army]
+  - 155 Mount Hua [mount-hua]
+  - 176 Pingyao Ancient City [pingyao-ancient-city]
+  - 177 Yungang Grottoes [yungang-grottoes]
+  - 178 Hanging Temple [hanging-temple]
+  - 191 Longmen Grottoes [longmen-grottoes]
+  - 208 Mount Tai [mount-tai]
+  - 229 Chengdu Panda Base [chengdu-panda-base]
+  - 230 Leshan Giant Buddha [leshan-giant-buddha]
+  - 231 Jiuzhaigou Valley [jiuzhaigou-valley]
+  - 232 Mount Emei [mount-emei]
+  - 280 Lijiang Old Town [lijiang-old-town]
+  - 281 Stone Forest [stone-forest]
+  - 282 Yuanyang Rice Terraces [yuanyang-rice-terraces]
+  - 316 Li River [li-river]
+  - 318 Reed Flute Cave [reed-flute-cave]
+  - 319 Detian Falls [detian-falls]
+  - 385 Mount Wuyi [mount-wuyi]
+  - 422 Zhangjiajie National Forest Park [zhangjiajie]
+  - 424 Fenghuang Ancient Town [fenghuang-ancient-town]
+  - 494 Mogao Caves [mogao-caves]
+  - 495 Zhangye Danxia [zhangye-danxia]
+- **id missing from stampArtChina.js / stampArtIndex.js: 25**
+  - 001 Great Wall of China [great-wall-of-china]
+  - 002 Forbidden City [forbidden-city]
+  - 003 Temple of Heaven [temple-of-heaven]
+  - 056 The Bund [the-bund]
+  - 057 Oriental Pearl Tower [oriental-pearl-tower]
+  - 117 West Lake [west-lake]
+  - 142 Huangshan [huangshan]
+  - 143 Hongcun Village [hongcun-village]
+  - 155 Mount Hua [mount-hua]
+  - 177 Yungang Grottoes [yungang-grottoes]
+  - 178 Hanging Temple [hanging-temple]
+  - 191 Longmen Grottoes [longmen-grottoes]
+  - 208 Mount Tai [mount-tai]
+  - 229 Chengdu Panda Base [chengdu-panda-base]
+  - 230 Leshan Giant Buddha [leshan-giant-buddha]
+  - 231 Jiuzhaigou Valley [jiuzhaigou-valley]
+  - 232 Mount Emei [mount-emei]
+  - 280 Lijiang Old Town [lijiang-old-town]
+  - 281 Stone Forest [stone-forest]
+  - 316 Li River [li-river]
+  - 318 Reed Flute Cave [reed-flute-cave]
+  - 385 Mount Wuyi [mount-wuyi]
+  - 422 Zhangjiajie National Forest Park [zhangjiajie]
+  - 424 Fenghuang Ancient Town [fenghuang-ancient-town]
+  - 494 Mogao Caves [mogao-caves]
+- **not drawn yet: 570**
+  - 005 Tiananmen Square [tiananmen-square]
+  - 008 Lama Temple [lama-temple]
+  - 009 Beihai Park [beihai-park]
+  - 010 Jingshan Park [jingshan-park]
+  - 011 Nanluoguxiang [nanluoguxiang]
+  - 012 Shichahai [shichahai]
+  - 013 798 Art District [798-art-district]
+  - 014 Ming Tombs [ming-tombs]
+  - 015 Old Summer Palace [old-summer-palace]
+  - 016 Bird's Nest Stadium [birds-nest-stadium]
+  - 017 Universal Beijing Resort [universal-beijing-resort]
+  - 018 National Museum of China [national-museum-of-china]
+  - 019 Wangfujing Street [wangfujing-street]
+  - 020 Qianmen Street [qianmen-street]
+  - 021 Prince Gong Mansion [prince-gong-mansion]
+  - 022 Gubei Water Town [gubei-water-town]
+  - 023 Beijing Zoo [beijing-zoo]
+  - 027 Drum Tower and Bell Tower [drum-tower-and-bell-tower]
+  - 028 Confucius Temple and Imperial College [confucius-temple-and-imperial-college]
+  - 029 Fragrant Hills Park [fragrant-hills-park]
+  - 030 Water Cube [water-cube]
+  - 031 Panjiayuan Antique Market [panjiayuan-antique-market]
+  - 032 Marco Polo Bridge [marco-polo-bridge]
+  - 033 Tanzhe Temple [tanzhe-temple]
+  - 034 Happy Valley Beijing [happy-valley-beijing]
+  - 035 Sanlitun [sanlitun]
+  - 036 CCTV Headquarters [cctv-headquarters]
+  - 037 National Centre for the Performing Arts [national-centre-for-the-performing-arts]
+  - 038 Yuyuantan Park [yuyuantan-park]
+  - 039 Longqing Gorge [longqing-gorge]
+  - 040 Chengde Mountain Resort [chengde-mountain-resort]
+  - 041 Tianjin Eye [tianjin-eye]
+  - 042 Five Great Avenues [five-great-avenues]
+  - 043 Ancient Culture Street [ancient-culture-street]
+  - 044 Italian Style Town [italian-style-town]
+  - 045 Shanhaiguan Old Dragon's Head [shanhaiguan-old-dragons-head]
+  - 046 Beidaihe Beach [beidaihe-beach]
+  - 048 Puning Temple [puning-temple]
+  - 049 Putuo Zongcheng Temple [putuo-zongcheng-temple]
+  - 050 Tianjin Porcelain House [tianjin-porcelain-house]
+  - … 530 more
+- **no live D1 row: 10**
+  - 024 Simatai Great Wall [shares great-wall-of-china] → 
+  - 025 Juyongguan Great Wall [shares great-wall-of-china] → 
+  - 026 Huanghuacheng Great Wall [shares great-wall-of-china] → 
+  - 047 Jinshanling Great Wall [shares great-wall-of-china] → 
+  - 153 Terracotta Army [terracotta-army] → icon:Q47672
+  - 176 Pingyao Ancient City [pingyao-ancient-city] → 
+  - 282 Yuanyang Rice Terraces [yuanyang-rice-terraces] → 
+  - 319 Detian Falls [detian-falls] → 
+  - 495 Zhangye Danxia [zhangye-danxia] → 
+  - 604 Hushan Great Wall [shares great-wall-of-china] → 
+- **list name vs D1 name differ: 2**
+  - 232 Mount Emei [mount-emei] → D1 'Golden Summit' (Emei)
+  - 385 Mount Wuyi [mount-wuyi] → D1 'Mount Yi' (Zoucheng)
+- **D1 row not stampable: 2**
+  - 385 Mount Wuyi [mount-wuyi] → wikidata:Q36034 scope=local
+  - 424 Fenghuang Ancient Town [fenghuang-ancient-town] → wv:hangzhou-fenghuang-temple scope=local
+- **several files share one D1 row: 1**
+  -  ← ['shares great-wall-of-china', 'shares great-wall-of-china', 'shares great-wall-of-china', 'shares great-wall-of-china', 'pingyao-ancient-city', 'yuanyang-rice-terraces', 'detian-falls', 'zhangye-danxia', 'shares great-wall-of-china']

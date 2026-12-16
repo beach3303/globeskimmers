@@ -4,7 +4,7 @@
 //   node scripts/stamp-art/china/build-art-index.mjs
 //
 // Reads cn-art-index.json (file slug → the database row resolve_rows.py chose), list-2026-11-14.json,
-// db-cn-2026-11-22.json (every live China row) and d1-china-stamps.sql (the rows it will insert), and writes:
+// db-cn-2026-12-16.json (every live China row) and d1-china-stamps.sql (the rows it will insert), and writes:
 //   CN_BY_ID  row id → file          every row that IS the place (the chosen row + same-named rows within 10 km)
 //   CN_ALIAS  name slug → file       the list name itself (so the 2026-10-04 index can't redirect it) + each row's own name
 //   CN_ONLY   file → [row ids]       a row that merely shares the name never borrows the art
@@ -22,7 +22,7 @@ const km = (a, b, c, d) => { const p = Math.PI / 180, x = Math.sin((c - a) * p /
 
 const index = JSON.parse(fs.readFileSync(path.join(HERE, "cn-art-index.json"), "utf8"));
 const list = JSON.parse(fs.readFileSync(path.join(HERE, "list-2026-11-14.json"), "utf8"));
-const db = JSON.parse(fs.readFileSync(path.join(HERE, "db-cn-2026-11-22.json"), "utf8"));
+const db = JSON.parse(fs.readFileSync(path.join(HERE, "db-cn-2026-12-16.json"), "utf8"));
 const sql = fs.existsSync(path.join(HERE, "d1-china-stamps.sql")) ? fs.readFileSync(path.join(HERE, "d1-china-stamps.sql"), "utf8") : "";
 const byId = new Map(db.map((r) => [r.id, r]));
 // rows the SQL will insert: id, name, lat, lng
