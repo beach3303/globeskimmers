@@ -6,7 +6,7 @@ changes; keep dates absolute. Item-level to-dos live in the pinned Launch Ledger
 (https://claude.ai/code/artifact/c1a784c9-8694-46df-b0e0-f4bffeb00843); IDs like G11 or N7
 point there.
 
-Last updated: 2026-12-16 (the Founding stamp built; 12-13 course change played back; YC W27 declined 12-11; earlier: 2026-10-30 night (stores: 1.0.6 (17) + 1.0.10 (13) in review; luggage retired; onboarding country+keyboard fixes; follow pills undo; City Boards shelf upload-first; Virtual Passport tab → page)
+Last updated: 2026-12-16 (PH 136–186 vintage + 3 new LIVE on R2; stamp audit + protected lists; the Founding stamp built; 12-13 course change played back; YC W27 declined 12-11; earlier: 2026-10-30 night (stores: 1.0.6 (17) + 1.0.10 (13) in review; luggage retired; onboarding country+keyboard fixes; follow pills undo; City Boards shelf upload-first; Virtual Passport tab → page)
 
 ## Course change — founder, 2026-12-13 late night (played back for her yes; nothing below is built yet)
 
@@ -1880,3 +1880,22 @@ in code (`src/components/passport/FoundingStamp.jsx`) because the number changes
 **Activate:** "push" (the worker deploys itself; no migration — it is one more `collectibles` row kind) → "run the OTA"
 (page one, the ledger line, the toast). The first thousand numbers are already handed out in order (`member_numbers`),
 so existing members who qualify get it on their next passport open after the OTA.
+
+## 2026-12-16 — Stamp audit, the protected lists, the globe (founder, mid-day)
+
+Founder: "can we protect the list of places we have… please audit if we have the correct art with the correct place
+matching" / "i want to make sure that all of our stamp art locations are in the globe" / "can we build the globe in the app
+and only put it in admin's phone for now? i want to find a cheaper way to get information for the globe places".
+
+- **Done:** docs/audits/stamp-audit-2026-12-16.md (no wrong art on any of 1,044 files; Summer Palace fix; nine China ids;
+  Balangiga pin SQL). Protected lists = the two manifests + `manifest.py verify`. Globe mock now carries every drawn stamp
+  as its own dot (3,160). Philippines 136–186 vintage + 396/397/439 LIVE on R2 (push + OTA pending).
+- **Decided by her words, queued next:** the globe inside the app as an admin-only page (Admin Portal link, not the tab
+  bar), data served from globeskimmers.io so the bundle stays small, shipped by OTA. Build starts after this audit lands.
+- **Cheaper cards:** no Anthropic key needed. Claude writes the place cards in-session from the Wikipedia/Wikivoyage
+  sources already pulled (guide/sources, 438 PH), in batches; the API batch stays an option (Haiku 5.5 ≈ US$ 0.15 for the
+  Philippines, Opus 5.5 ≈ US$ 5.66).
+- **Founding stamp wording:** she wants "the first thousand ___" — options given (Skimmers / passports / travelers /
+  collectors); Silver Seal copy untouched ("hold on silver seal for now").
+- **Open, hers:** Secret Beach Siargao pin (San Isidro on the ribbon, Dapa on Google); the Terracotta twin line in the
+  fixes SQL; the PH logo softs and dropped diacritics listed in the audit; the held IP items.

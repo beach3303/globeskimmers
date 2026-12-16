@@ -5618,3 +5618,20 @@ eslint clean, build, boot-check ✅).
 **Activate:** push → (worker deploys itself; no SQL) → `npm run ota`. Verify: a first-thousand account with ≥ 5 places and
 one ✓ opens the Passport → the stamp is on page one and `select * from events where event_type='founding_stamp'` has a row.
 
+### 2026-12-16 — Philippines 136–186 redrawn + 396/397/439 drawn (LIVE on R2) · stamp audit · protected lists — COMMITTED 2d29c6d + 4814bac, NOT PUSHED
+
+- **Art LIVE on the server** (upload.sh run by Claude at her word, 53/53 + 53 thumbs): the second Philippine vintage pass
+  136–186 (50 redraws, backups `~/Desktop/Stamp inbox/_replaced/philippines-2026-12-16{,-raw}/`) and the three first-time
+  places 396 Alegria Beach Siargao, 397 Secret Beach Siargao, 439 Malamawi White Beach. 001–085 and 139 still wear the
+  earlier look. REDRAWN "2026-12-16" (50 slugs) + THUMB_REV 2026-12-16 + site/philippines rebuilt (444).
+- **Audit** (docs/audits/stamp-audit-2026-12-16.md): no stamp carries another place's art (1,044 files, structure + eye).
+  Fixed in code: the Summer Palace mix-up (icon:Q4132 resolved to the Old Summer Palace art), Fort Santiago out of
+  Intramuros's list, nine stale China list ids, globe mock coverage (3,160 dots, every drawn stamp its own).
+- **Protected lists:** `scripts/stamp-art/{philippines,china}/manifest.json` + `python3 scripts/stamp-art/manifest.py verify <series>`.
+
+**Activate:** founder runs `scripts/stamp-art/philippines/d1-ph-new-3.sql` (3 rows) and `scripts/stamp-art/d1-audit-fixes-2026-12-16.sql`
+(Balangiga pin, Old Summer Palace rename, Terracotta twin → local [delete the line to keep both], Changbai row) and the
+older `china/d1-vintage-new-8.sql` → "push" → "run the OTA" (REDRAWN + the Founding stamp + Silver Seal gift page + smaller
+collectibles all ride the same OTA). Verify after: Mayon Volcano on a phone shows the 12-16 drawing; Secret Beach Siargao
+pin (Dapa) — her VERIFY.
+
