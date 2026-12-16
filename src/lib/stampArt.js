@@ -133,6 +133,19 @@ const REDRAWN = { "2026-10-05": [
   "2026-11-29": ["mount-kailash", "chocolate-hills", "kawasan-falls", "el-nido", "sagada", "siargao", "mount-pinatubo-crater-lake"],
   // 2026-11-30: the vintage pass begins — the founder is redrawing China and the Philippines in an older engraved look.
   "2026-11-30": ["boracay", "coron"],
+  // 2026-12-16: the founder's second Philippine vintage pass — 136–186 redrawn (50 files); the same slugs, new URLs.
+  "2026-12-16": [
+    "anguib-beach", "baguio-botanical-garden", "baguio-cathedral", "banaue-rice-terraces", "basco-lighthouse",
+    "batad-rice-terraces", "bencab-museum", "bomod-ok-falls", "burnham-park", "buscalan-village", "cagsawa-ruins",
+    "callao-cave", "camp-john-hay", "camsur-watersports-complex", "cape-engano-lighthouse", "caramoan-islands",
+    "chawa-view-deck", "daraga-church", "echo-valley", "fundacion-pacita", "hapao-rice-terraces", "honesty-coffee-shop",
+    "house-of-dakay", "kiltepan-viewpoint", "lignon-hill", "lourdes-grotto", "mahatao-church", "maligcong-rice-terraces",
+    "marlboro-hills", "mayon-volcano", "mayoyao-rice-terraces", "mines-view-park", "mount-iraya", "mount-pulag",
+    "mount-ulap", "nakabuang-arch", "northern-blossom-flower-farm", "our-lady-of-piat-basilica", "palaui-island",
+    "sabtang-stone-houses", "session-road", "strawberry-farm-la-trinidad", "sumaguing-cave", "tam-awan-village",
+    "tappiya-falls", "tukon-chapel", "tumauini-church", "valugan-boulder-beach", "vayang-rolling-hills",
+    "wright-park-and-the-mansion",
+  ],
 };
 const REVISION = Object.fromEntries(Object.entries(REDRAWN).flatMap(([rev, list]) => list.map((s) => [s, rev])));
 // A whole series redrawn at once (the founder's vintage pass): every file of that series takes the

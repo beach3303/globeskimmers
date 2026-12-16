@@ -26,7 +26,8 @@ const raw = JSON.parse(fs.readFileSync(path.join(HERE, "list-2026-11-13.json"), 
 const extra = fs.existsSync(path.join(HERE, "list-extra.json")) ? JSON.parse(fs.readFileSync(path.join(HERE, "list-extra.json"), "utf8")) : [];
 const list = [...raw.top, ...raw.next, ...extra];
 const db = JSON.parse(fs.readFileSync(path.join(HERE, "db-ph-2026-11-27.json"), "utf8"));
-const sql = fs.existsSync(path.join(HERE, "d1-philippines-stamps.sql")) ? fs.readFileSync(path.join(HERE, "d1-philippines-stamps.sql"), "utf8") : "";
+// Every d1-*.sql in this folder: the series SQL plus later additions (d1-ph-new-3.sql, 2026-12-16).
+const sql = fs.readdirSync(HERE).filter((f) => /^d1-.*\.sql$/.test(f)).sort().map((f) => fs.readFileSync(path.join(HERE, f), "utf8")).join("\n");
 const byId = new Map(db.map((r) => [r.id, r]));
 for (const m of sql.matchAll(/INSERT OR IGNORE INTO attractions .*? VALUES \('([^']+)','((?:[^']|'')*)','(?:[^']|'')*',(-?[\d.]+),(-?[\d.]+)/g)) {
   if (!byId.has(m[1])) byId.set(m[1], { id: m[1], name: m[2].replace(/''/g, "'"), lat: +m[3], lng: +m[4], pending: true });

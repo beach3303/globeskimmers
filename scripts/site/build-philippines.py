@@ -15,7 +15,7 @@ NUM = REPO / "scripts/stamp-art/philippines/numbering-2026-11-13.json"
 INBOX = Path(os.environ.get("STAMP_INBOX") or Path.home() / "Desktop/Stamp inbox/philippines")
 OUT = REPO / "site/philippines/index.html"
 THUMB = "https://globeskimmers-api.maizasimeon.workers.dev/stamp-art/thumb/"
-THUMB_REV = "2026-12-01"   # bumps every <img src> so browsers drop the 30-day cache after a redraw (the vintage pass)
+THUMB_REV = "2026-12-16"   # bumps every <img src> so browsers drop the 30-day cache after a redraw (the vintage pass)
 REGIONS = [("METRO MANILA", "Metro Manila"), ("SOUTHERN LUZON (CALABARZON)", "Southern Luzon"), ("CENTRAL LUZON", "Central Luzon"),
            ("ILOCOS AND PANGASINAN", "Ilocos & Pangasinan"), ("CORDILLERA AND CAGAYAN VALLEY", "Cordillera & Cagayan Valley"), ("BATANES", "Batanes"),
            ("BICOL", "Bicol"), ("PALAWAN AND MIMAROPA", "Palawan & Mimaropa"), ("BORACAY AND WESTERN VISAYAS", "Boracay & Western Visayas"),
