@@ -1,0 +1,161 @@
+## Hong Kong Island
+Victoria Peak | The Peak | Central and Western | W | viewpoint
+Victoria Harbour | Central | Central and Western | W | landmark
+Star Ferry | Central | Central and Western | W | experience
+Peak Tram | Central | Central and Western | W | experience
+Central–Mid-Levels Escalator | Central | Central and Western | N | landmark
+Man Mo Temple | Sheung Wan | Central and Western | N | temple
+Lan Kwai Fong | Central | Central and Western | N | district
+SoHo Hong Kong | Central | Central and Western | N | district
+Tai Kwun Centre for Heritage and Arts | Central | Central and Western | N | heritage
+Hong Kong Park | Central | Central and Western | N | park
+Hong Kong Zoological and Botanical Gardens | Central | Central and Western | N | garden
+Statue Square | Central | Central and Western | N | landmark
+Hollywood Road and Cat Street Antiques | Sheung Wan | Central and Western | N | market
+Hong Kong Observation Wheel | Central | Central and Western | N | landmark
+International Finance Centre (IFC) | Central | Central and Western | N | tower
+Bank of China Tower | Central | Central and Western | N | tower
+Peak Circle Walk (Lugard Road) | The Peak | Central and Western | R | trail
+PMQ | Central | Central and Western | R | district
+St John's Cathedral | Central | Central and Western | R | church
+Government House | Central | Central and Western | R | heritage
+Flagstaff House Museum of Tea Ware | Central | Central and Western | R | museum
+Jamia Mosque | Mid-Levels | Central and Western | R | mosque
+Sheung Wan Dried Seafood Street | Sheung Wan | Central and Western | R | market
+Sai Wan Swimming Shed | Kennedy Town | Central and Western | R | landmark
+Golden Bauhinia Square | Wan Chai | Wan Chai | N | monument
+Hong Kong Convention and Exhibition Centre | Wan Chai | Wan Chai | N | landmark
+Happy Valley Racecourse | Happy Valley | Wan Chai | N | experience
+Causeway Bay | Causeway Bay | Wan Chai | N | district
+Tai Hang Fire Dragon Dance | Tai Hang | Wan Chai | N | festival
+Blue House | Wan Chai | Wan Chai | R | heritage
+Pak Tai Temple Wan Chai | Wan Chai | Wan Chai | R | temple
+Noon Day Gun | Causeway Bay | Wan Chai | R | heritage
+Victoria Park | Causeway Bay | Wan Chai | R | park
+Yick Cheong Building (Monster Building) | Quarry Bay | Eastern | R | landmark
+Hong Kong Museum of Coastal Defence | Shau Kei Wan | Eastern | R | museum
+Braemar Hill Lookout | North Point | Eastern | R | viewpoint
+Ocean Park Hong Kong | Aberdeen | Southern | N | theme_park
+Repulse Bay Beach | Repulse Bay | Southern | N | beach
+Stanley Market and Waterfront | Stanley | Southern | N | market
+Dragon's Back | Shek O | Southern | N | trail
+Shek O Beach | Shek O | Southern | N | beach
+Aberdeen Harbour Sampan Ride | Aberdeen | Southern | N | experience
+Murray House and Blake Pier | Stanley | Southern | R | heritage
+Stanley Main Beach | Stanley | Southern | R | beach
+Longevity Bridge (Repulse Bay Kwun Yam Shrine) | Repulse Bay | Southern | R | shrine
+Big Wave Bay Beach | Shek O | Southern | R | beach
+Pokfulam Village | Pok Fu Lam | Southern | R | village
+Cape D'Aguilar (Hok Tsui) | Shek O | Southern | R | viewpoint
+Tai Tam Country Park and Reservoirs | Tai Tam | Southern | R | park
+## Kowloon
+Tsim Sha Tsui Promenade | Tsim Sha Tsui | Yau Tsim Mong | W | viewpoint
+Temple Street Night Market | Yau Ma Tei | Yau Tsim Mong | W | market
+Avenue of Stars | Tsim Sha Tsui | Yau Tsim Mong | N | landmark
+A Symphony of Lights | Tsim Sha Tsui | Yau Tsim Mong | N | experience
+Ladies' Market | Mong Kok | Yau Tsim Mong | N | market
+Clock Tower Tsim Sha Tsui | Tsim Sha Tsui | Yau Tsim Mong | N | tower
+Nathan Road (Golden Mile) | Tsim Sha Tsui | Yau Tsim Mong | N | district
+Mong Kok | Mong Kok | Yau Tsim Mong | N | district
+Hong Kong Museum of Art | Tsim Sha Tsui | Yau Tsim Mong | N | museum
+Hong Kong Space Museum | Tsim Sha Tsui | Yau Tsim Mong | N | museum
+Hong Kong Museum of History | Tsim Sha Tsui East | Yau Tsim Mong | N | museum
+Kowloon Park | Tsim Sha Tsui | Yau Tsim Mong | N | park
+Chungking Mansions | Tsim Sha Tsui | Yau Tsim Mong | N | landmark
+The Peninsula Hong Kong | Tsim Sha Tsui | Yau Tsim Mong | N | landmark
+Sky100 Observation Deck | West Kowloon | Yau Tsim Mong | N | tower
+West Kowloon Cultural District | West Kowloon | Yau Tsim Mong | N | district
+M+ Museum | West Kowloon | Yau Tsim Mong | N | museum
+Palace Museum (Hong Kong) | West Kowloon | Yau Tsim Mong | N | museum
+Kowloon Mosque and Islamic Centre | Tsim Sha Tsui | Yau Tsim Mong | R | mosque
+1881 Heritage | Tsim Sha Tsui | Yau Tsim Mong | R | heritage
+Jade Market | Yau Ma Tei | Yau Tsim Mong | R | market
+Yau Ma Tei Wholesale Fruit Market | Yau Ma Tei | Yau Tsim Mong | R | market
+Flower Market Road | Mong Kok | Yau Tsim Mong | R | market
+Yuen Po Street Bird Garden | Mong Kok | Yau Tsim Mong | R | market
+Sham Shui Po Street Markets | Sham Shui Po | Sham Shui Po | N | market
+Lei Cheng Uk Han Tomb Museum | Sham Shui Po | Sham Shui Po | R | museum
+Mei Ho House | Sham Shui Po | Sham Shui Po | R | heritage
+Wong Tai Sin Temple | Wong Tai Sin | Wong Tai Sin | N | temple
+Chi Lin Nunnery | Diamond Hill | Wong Tai Sin | N | temple
+Nan Lian Garden | Diamond Hill | Wong Tai Sin | N | garden
+Lion Rock | Wong Tai Sin | Wong Tai Sin | N | mountain
+Choi Hung Estate | Choi Hung | Wong Tai Sin | R | landmark
+Kowloon Peak (Fei Ngo Shan) | Ngau Chi Wan | Wong Tai Sin | R | mountain
+Kowloon Walled City Park | Kowloon City | Kowloon City | N | park
+Lei Yue Mun Seafood Village | Lei Yue Mun | Kwun Tong | N | village
+Devil's Peak | Lei Yue Mun | Kwun Tong | R | viewpoint
+## New Territories
+Ten Thousand Buddhas Monastery | Sha Tin | Sha Tin | N | temple
+Hong Kong Heritage Museum | Sha Tin | Sha Tin | N | museum
+Che Kung Temple | Sha Tin | Sha Tin | N | temple
+Sha Tin Racecourse | Sha Tin | Sha Tin | N | experience
+Tsang Tai Uk Walled Village | Sha Tin | Sha Tin | R | village
+Ma On Shan | Ma On Shan | Sha Tin | R | mountain
+Kam Shan Country Park (Monkey Hill) | Sha Tin | Sha Tin | R | park
+Tai Mo Shan | Tsuen Wan | Tsuen Wan | N | mountain
+Shing Mun Reservoir | Tsuen Wan | Tsuen Wan | R | lake
+Sam Tung Uk Museum | Tsuen Wan | Tsuen Wan | R | heritage
+Noah's Ark Hong Kong | Ma Wan | Tsuen Wan | R | theme_park
+Tsing Ma Bridge | Tsing Yi | Kwai Tsing | N | bridge
+Lam Tsuen Wishing Trees | Lam Tsuen | Tai Po | N | landmark
+Plover Cove Reservoir | Tai Mei Tuk | Tai Po | N | lake
+Kadoorie Farm and Botanic Garden | Lam Tsuen | Tai Po | N | garden
+Tai Po Market | Tai Po | Tai Po | R | market
+Hong Kong Railway Museum | Tai Po | Tai Po | R | museum
+Bride's Pool | Tai Po | Tai Po | R | waterfall
+Ng Tung Chai Waterfalls | Tai Po | Tai Po | R | waterfall
+Pat Sin Leng | Tai Po | Tai Po | R | mountain
+Lai Chi Wo Village | Plover Cove | North | R | village
+Lung Yeuk Tau Heritage Trail | Fanling | North | R | trail
+Fung Ying Seen Koon | Fanling | North | R | temple
+Hong Kong Wetland Park | Tin Shui Wai | Yuen Long | N | park
+Ping Shan Heritage Trail | Ping Shan | Yuen Long | N | trail
+Kat Hing Wai Walled Village | Kam Tin | Yuen Long | N | village
+Mai Po Nature Reserve | Mai Po | Yuen Long | N | park
+Tsui Sing Lau Pagoda | Ping Shan | Yuen Long | R | heritage
+Lau Fau Shan Oyster Village | Lau Fau Shan | Yuen Long | R | village
+Ha Pak Nai Sunset | Pak Nai | Yuen Long | R | viewpoint
+Nam Sang Wai | Yuen Long | Yuen Long | R | park
+Tai Fu Tai Mansion | San Tin | Yuen Long | R | heritage
+Miu Fat Monastery | Lam Tei | Tuen Mun | R | temple
+Tsing Shan Monastery | Tuen Mun | Tuen Mun | R | temple
+Tai Lam Chung Reservoir (Thousand Islands) | Tai Lam | Tuen Mun | R | lake
+Sai Kung Town | Sai Kung | Sai Kung | N | district
+Tai Long Wan Sai Kung | Sai Kung | Sai Kung | N | beach
+Hong Kong UNESCO Global Geopark | Sai Kung | Sai Kung | N | national_park
+High Island Reservoir East Dam | Sai Kung | Sai Kung | N | landmark
+MacLehose Trail | Sai Kung | Sai Kung | N | trail
+Sharp Island and Hap Mun Bay | Sai Kung | Sai Kung | R | island
+Yim Tin Tsai | Sai Kung | Sai Kung | R | island
+Clear Water Bay | Clear Water Bay | Sai Kung | R | beach
+Tai Miu Temple (Joss House Bay) | Clear Water Bay | Sai Kung | R | temple
+## Lantau
+Tian Tan Big Buddha | Ngong Ping | Islands | W | monument
+Ngong Ping 360 | Tung Chung | Islands | W | experience
+Hong Kong Disneyland | Penny's Bay | Islands | W | theme_park
+Po Lin Monastery | Ngong Ping | Islands | N | temple
+Tai O Fishing Village | Tai O | Islands | N | village
+Lantau Peak | Lantau | Islands | N | mountain
+Cheung Sha Beach | Cheung Sha | Islands | N | beach
+Hong Kong–Zhuhai–Macau Bridge | Lantau | Islands | N | bridge
+Wisdom Path | Ngong Ping | Islands | R | trail
+Sunset Peak | Lantau | Islands | R | mountain
+Pui O Beach | Pui O | Islands | R | beach
+Mui Wo and Silvermine Waterfall | Mui Wo | Islands | R | village
+Discovery Bay | Discovery Bay | Islands | R | district
+Tung Chung Fort | Tung Chung | Islands | R | fortress
+Inspiration Lake | Penny's Bay | Islands | R | lake
+## The Outlying Islands
+Cheung Chau | Cheung Chau | Islands | N | island
+Bun Festival (Cheung Chau) | Cheung Chau | Islands | N | festival
+Lamma Island | Lamma Island | Islands | N | island
+Pak Tai Temple (Cheung Chau) | Cheung Chau | Islands | R | temple
+Cheung Po Tsai Cave | Cheung Chau | Islands | R | cave
+Yung Shue Wan | Lamma Island | Islands | R | village
+Sok Kwu Wan Seafood Village | Lamma Island | Islands | R | village
+Hung Shing Yeh Beach | Lamma Island | Islands | R | beach
+Peng Chau | Peng Chau | Islands | R | island
+Po Toi Island | Po Toi | Islands | R | island
+Tap Mun (Grass Island) | Tap Mun | Tai Po | R | island
+Tung Ping Chau | Mirs Bay | Tai Po | R | island

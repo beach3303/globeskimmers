@@ -1,0 +1,71 @@
+## Macau Peninsula
+Ruins of St. Paul's | Macau | Santo António | W | heritage
+Senado Square | Macau | Sé | W | landmark
+A-Ma Temple | Macau | São Lourenço | W | temple
+Macau Tower Convention and Entertainment Centre | Macau | Sé | W | tower
+Mount Fortress | Macau | Santo António | N | fortress
+Macau Museum | Macau | Santo António | N | museum
+Guia Fortress and Lighthouse | Macau | São Lázaro | N | fortress
+St. Dominic's Church | Macau | Sé | N | church
+Leal Senado Building | Macau | Sé | N | heritage
+Sé Cathedral | Macau | Sé | N | church
+St. Joseph's Seminary and Church | Macau | São Lourenço | N | church
+Mandarin's House | Macau | São Lourenço | N | heritage
+Penha Hill and Chapel of Our Lady of Penha | Macau | São Lourenço | N | viewpoint
+Grand Lisboa | Macau | Sé | N | landmark
+Rua da Felicidade | Macau | Sé | N | district
+Kun Iam Temple | Macau | Nossa Senhora de Fátima | N | temple
+Lou Lim Ieoc Garden | Macau | São Lázaro | N | garden
+Holy House of Mercy | Macau | Sé | R | heritage
+Na Tcha Temple and Old City Walls | Macau | Santo António | R | temple
+St. Anthony's Church | Macau | Santo António | R | church
+Camões Garden and Grotto | Macau | Santo António | R | garden
+Casa Garden and the Protestant Cemetery | Macau | Santo António | R | garden
+Lou Kau Mansion | Macau | Sé | R | heritage
+Sam Kai Vui Kun Temple | Macau | Sé | R | temple
+Dom Pedro V Theatre | Macau | São Lourenço | R | heritage
+St. Augustine's Church and Square | Macau | São Lourenço | R | church
+Sir Robert Ho Tung Library | Macau | São Lourenço | R | heritage
+St. Lawrence's Church | Macau | São Lourenço | R | church
+Lilau Square | Macau | São Lourenço | R | heritage
+Moorish Barracks | Macau | São Lourenço | R | heritage
+Macau Maritime Museum | Macau | São Lourenço | R | museum
+Macau Fisherman's Wharf | Macau | Sé | R | theme_park
+Wynn Macau Performance Lake | Macau | Sé | R | landmark
+Guanyin Statue (Kun Iam Ecumenical Centre) | Macau | Sé | R | monument
+Macao Science Center | Macau | Sé | R | museum
+Macao Museum of Art | Macau | Sé | R | museum
+Macau Grand Prix Museum | Macau | Sé | R | museum
+Nam Van Lake | Macau | Sé | R | lake
+Pawnshop Museum (Tak Seng On) | Macau | Sé | R | museum
+St. Lazarus Quarter and Tap Seac Square | Macau | São Lázaro | R | district
+Lin Fung Temple | Macau | Nossa Senhora de Fátima | R | temple
+Red Market | Macau | Nossa Senhora de Fátima | R | market
+Three Lamps District | Macau | Nossa Senhora de Fátima | R | district
+Portas do Cerco | Macau | Nossa Senhora de Fátima | R | monument
+## Taipa
+Taipa Village | Taipa | Taipa | N | village
+Rua do Cunha | Taipa | Taipa | N | market
+Taipa Houses-Museum | Taipa | Taipa | N | heritage
+Our Lady of Carmel Church | Taipa | Taipa | R | church
+Pak Tai Temple Taipa | Taipa | Taipa | R | temple
+Taipa Grande Trail | Taipa | Taipa | R | trail
+## Cotai
+The Venetian Macao | Cotai | Cotai | W | landmark
+Cotai Strip | Cotai | Cotai | N | district
+The Parisian Macao | Cotai | Cotai | N | landmark
+City of Dreams and Morpheus | Cotai | Cotai | N | landmark
+Galaxy Macau | Cotai | Cotai | R | landmark
+Studio City Golden Reel | Cotai | Cotai | R | landmark
+The Londoner Macao | Cotai | Cotai | R | landmark
+Wynn Palace SkyCab | Cotai | Cotai | R | landmark
+## Coloane
+Coloane Village | Coloane | Coloane | N | village
+Chapel of St. Francis Xavier | Coloane | Coloane | N | church
+Lord Stow's Bakery | Coloane | Coloane | N | experience
+Hac Sa Beach | Coloane | Coloane | N | beach
+Macau Giant Panda Pavilion | Coloane | Coloane | N | zoo
+Cheoc Van Beach | Coloane | Coloane | R | beach
+Alto de Coloane (A-Ma Statue) | Coloane | Coloane | R | monument
+Tam Kung Temple Coloane | Coloane | Coloane | R | temple
+Coloane Trail | Coloane | Coloane | R | trail

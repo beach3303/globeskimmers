@@ -59,6 +59,18 @@
   "to_insert": 200,
   "pinned": 190
  },
+ "HK": {
+  "country": "Hong Kong",
+  "folder": "hong-kong",
+  "list": "list-2026-12-17.json",
+  "date": "2026-12-17",
+  "places": 156,
+  "to_draw": 154,
+  "stampable_today": 33,
+  "to_promote": 33,
+  "to_insert": 88,
+  "pinned": 0
+ },
  "ID": {
   "country": "Indonesia",
   "folder": "indonesia",
@@ -118,6 +130,18 @@
   "to_promote": 111,
   "to_insert": 174,
   "pinned": 156
+ },
+ "MO": {
+  "country": "Macau",
+  "folder": "macau",
+  "list": "list-2026-12-17.json",
+  "date": "2026-12-17",
+  "places": 67,
+  "to_draw": 67,
+  "stampable_today": 26,
+  "to_promote": 9,
+  "to_insert": 32,
+  "pinned": 0
  },
  "MX": {
   "country": "Mexico",
