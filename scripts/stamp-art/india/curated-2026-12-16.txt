@@ -1,0 +1,522 @@
+## Delhi
+Red Fort | Old Delhi | Delhi | W | fortress
+Qutub Minar | Mehrauli | Delhi | W | monument
+India Gate | New Delhi | Delhi | W | monument
+Humayun's Tomb | Nizamuddin | Delhi | W | heritage
+Lotus Temple | Kalkaji | Delhi | W | temple
+Jama Masjid | Old Delhi | Delhi | N | mosque
+Akshardham Temple | New Delhi | Delhi | N | temple
+Chandni Chowk | Old Delhi | Delhi | N | market
+Raj Ghat | New Delhi | Delhi | N | monument
+Rashtrapati Bhavan | New Delhi | Delhi | N | palace
+Connaught Place | New Delhi | Delhi | N | district
+Lodhi Garden | New Delhi | Delhi | N | garden
+Hauz Khas Village | South Delhi | Delhi | N | district
+Gurudwara Bangla Sahib | New Delhi | Delhi | N | temple
+National Museum | New Delhi | Delhi | R | museum
+Jantar Mantar Delhi | New Delhi | Delhi | R | heritage
+Safdarjung Tomb | New Delhi | Delhi | R | heritage
+Purana Qila | New Delhi | Delhi | R | fortress
+Agrasen ki Baoli | New Delhi | Delhi | R | heritage
+Dilli Haat | New Delhi | Delhi | R | market
+Garden of Five Senses | Saket | Delhi | R | garden
+Nizamuddin Dargah | Nizamuddin | Delhi | R | heritage
+ISKCON Temple Delhi | East of Kailash | Delhi | R | temple
+Chhatarpur Temple | Chhatarpur | Delhi | R | temple
+National Rail Museum | Chanakyapuri | Delhi | R | museum
+## North India
+Taj Mahal | Agra | Uttar Pradesh | W | heritage
+Agra Fort | Agra | Uttar Pradesh | W | fortress
+Varanasi Ghats | Varanasi | Uttar Pradesh | W | heritage
+Fatehpur Sikri | Agra | Uttar Pradesh | N | heritage
+Itmad-ud-Daulah (Baby Taj) | Agra | Uttar Pradesh | N | heritage
+Mehtab Bagh | Agra | Uttar Pradesh | R | garden
+Kashi Vishwanath Temple | Varanasi | Uttar Pradesh | N | temple
+Sarnath | Varanasi | Uttar Pradesh | N | heritage
+Dashashwamedh Ghat Ganga Aarti | Varanasi | Uttar Pradesh | N | experience
+Bara Imambara | Lucknow | Uttar Pradesh | N | heritage
+Rumi Darwaza | Lucknow | Uttar Pradesh | R | monument
+Hazratganj | Lucknow | Uttar Pradesh | R | district
+Ram Mandir Ayodhya | Ayodhya | Uttar Pradesh | N | temple
+Krishna Janmabhoomi | Mathura | Uttar Pradesh | N | temple
+Prem Mandir | Vrindavan | Uttar Pradesh | N | temple
+Banke Bihari Temple | Vrindavan | Uttar Pradesh | R | temple
+Triveni Sangam | Prayagraj | Uttar Pradesh | N | heritage
+Dudhwa National Park | Lakhimpur Kheri | Uttar Pradesh | R | national_park
+Golden Temple | Amritsar | Punjab | W | temple
+Wagah Border Ceremony | Amritsar | Punjab | N | experience
+Jallianwala Bagh | Amritsar | Punjab | N | monument
+Partition Museum | Amritsar | Punjab | R | museum
+Virasat-e-Khalsa | Anandpur Sahib | Punjab | R | museum
+Rock Garden of Chandigarh | Chandigarh | Chandigarh | N | garden
+Sukhna Lake | Chandigarh | Chandigarh | R | lake
+Rose Garden Chandigarh | Chandigarh | Chandigarh | R | garden
+Kurukshetra Brahma Sarovar | Kurukshetra | Haryana | R | heritage
+Sultanpur Bird Sanctuary | Gurugram | Haryana | R | national_park
+Kingdom of Dreams | Gurugram | Haryana | R | theme_park
+Shimla Mall Road & The Ridge | Shimla | Himachal Pradesh | N | district
+Kufri | Shimla | Himachal Pradesh | R | viewpoint
+Jakhoo Temple | Shimla | Himachal Pradesh | R | temple
+Kalka-Shimla Toy Train | Shimla | Himachal Pradesh | N | experience
+Manali Old Town & Hadimba Temple | Manali | Himachal Pradesh | N | temple
+Rohtang Pass | Manali | Himachal Pradesh | N | mountain
+Solang Valley | Manali | Himachal Pradesh | N | experience
+Atal Tunnel | Manali | Himachal Pradesh | R | landmark
+Dharamshala & McLeod Ganj | Dharamshala | Himachal Pradesh | N | district
+Tsuglagkhang (Dalai Lama Temple) | McLeod Ganj | Himachal Pradesh | N | temple
+Triund Trek | Dharamshala | Himachal Pradesh | R | trail
+Bir Billing | Bir | Himachal Pradesh | R | experience
+Spiti Valley | Kaza | Himachal Pradesh | N | mountain
+Key Monastery | Kaza | Himachal Pradesh | N | temple
+Chandratal Lake | Spiti | Himachal Pradesh | R | lake
+Kasol & Parvati Valley | Kasol | Himachal Pradesh | N | district
+Kheerganga Trek | Parvati Valley | Himachal Pradesh | R | trail
+Dalhousie | Dalhousie | Himachal Pradesh | R | district
+Khajjiar | Chamba | Himachal Pradesh | R | viewpoint
+Kinnaur Kalpa | Kalpa | Himachal Pradesh | R | viewpoint
+Chitkul | Kinnaur | Himachal Pradesh | R | village
+Rishikesh Laxman Jhula | Rishikesh | Uttarakhand | W | bridge
+Triveni Ghat Ganga Aarti | Rishikesh | Uttarakhand | N | experience
+Beatles Ashram | Rishikesh | Uttarakhand | R | heritage
+Rishikesh River Rafting | Rishikesh | Uttarakhand | N | experience
+Har Ki Pauri | Haridwar | Uttarakhand | N | heritage
+Nainital Naini Lake | Nainital | Uttarakhand | N | lake
+Mussoorie Mall Road | Mussoorie | Uttarakhand | N | district
+Kempty Falls | Mussoorie | Uttarakhand | R | waterfall
+Jim Corbett National Park | Ramnagar | Uttarakhand | N | national_park
+Valley of Flowers | Chamoli | Uttarakhand | W | national_park
+Kedarnath Temple | Kedarnath | Uttarakhand | N | temple
+Badrinath Temple | Badrinath | Uttarakhand | N | temple
+Auli | Joshimath | Uttarakhand | R | mountain
+Hemkund Sahib | Chamoli | Uttarakhand | R | temple
+Tungnath & Chopta | Chopta | Uttarakhand | R | trail
+Ranikhet | Ranikhet | Uttarakhand | R | district
+Almora & Binsar | Almora | Uttarakhand | R | viewpoint
+Rajaji National Park | Haridwar | Uttarakhand | R | national_park
+Dal Lake & Shikaras | Srinagar | Jammu and Kashmir | W | lake
+Mughal Gardens Srinagar | Srinagar | Jammu and Kashmir | N | garden
+Shankaracharya Temple | Srinagar | Jammu and Kashmir | R | temple
+Gulmarg Gondola | Gulmarg | Jammu and Kashmir | N | mountain
+Pahalgam & Betaab Valley | Pahalgam | Jammu and Kashmir | N | viewpoint
+Sonamarg | Sonamarg | Jammu and Kashmir | N | mountain
+Vaishno Devi Temple | Katra | Jammu and Kashmir | N | temple
+Patnitop | Udhampur | Jammu and Kashmir | R | viewpoint
+Tulip Garden Srinagar | Srinagar | Jammu and Kashmir | R | garden
+Leh Palace | Leh | Ladakh | N | palace
+Shanti Stupa Leh | Leh | Ladakh | N | monument
+Pangong Lake | Leh | Ladakh | W | lake
+Nubra Valley & Hunder Dunes | Nubra | Ladakh | N | experience
+Khardung La | Leh | Ladakh | N | mountain
+Thiksey Monastery | Leh | Ladakh | N | temple
+Hemis Monastery | Leh | Ladakh | R | temple
+Magnetic Hill | Leh | Ladakh | R | landmark
+Diskit Monastery | Nubra | Ladakh | R | temple
+Tso Moriri | Changthang | Ladakh | R | lake
+Zanskar Valley & Chadar Trek | Zanskar | Ladakh | R | trail
+Lamayuru Monastery | Lamayuru | Ladakh | R | temple
+Kargil War Memorial | Dras | Ladakh | R | monument
+## Rajasthan
+Hawa Mahal | Jaipur | Rajasthan | W | palace
+Amber Fort | Jaipur | Rajasthan | W | fortress
+City Palace Jaipur | Jaipur | Rajasthan | N | palace
+Jantar Mantar Jaipur | Jaipur | Rajasthan | N | heritage
+Nahargarh Fort | Jaipur | Rajasthan | N | fortress
+Jal Mahal | Jaipur | Rajasthan | N | palace
+Albert Hall Museum | Jaipur | Rajasthan | R | museum
+Jaigarh Fort | Jaipur | Rajasthan | R | fortress
+Patrika Gate | Jaipur | Rajasthan | R | landmark
+Birla Mandir Jaipur | Jaipur | Rajasthan | R | temple
+Galtaji Monkey Temple | Jaipur | Rajasthan | R | temple
+Chokhi Dhani | Jaipur | Rajasthan | R | experience
+Mehrangarh Fort | Jodhpur | Rajasthan | W | fortress
+Umaid Bhawan Palace | Jodhpur | Rajasthan | N | palace
+Jaswant Thada | Jodhpur | Rajasthan | N | monument
+Blue City Jodhpur | Jodhpur | Rajasthan | N | district
+Mandore Gardens | Jodhpur | Rajasthan | R | garden
+Clock Tower & Sardar Market | Jodhpur | Rajasthan | R | market
+City Palace Udaipur | Udaipur | Rajasthan | W | palace
+Lake Pichola | Udaipur | Rajasthan | W | lake
+Jag Mandir | Udaipur | Rajasthan | N | palace
+Jagdish Temple | Udaipur | Rajasthan | R | temple
+Saheliyon ki Bari | Udaipur | Rajasthan | R | garden
+Fateh Sagar Lake | Udaipur | Rajasthan | R | lake
+Sajjangarh Monsoon Palace | Udaipur | Rajasthan | R | palace
+Jaisalmer Fort | Jaisalmer | Rajasthan | W | fortress
+Sam Sand Dunes | Jaisalmer | Rajasthan | N | experience
+Patwon ki Haveli | Jaisalmer | Rajasthan | N | heritage
+Gadisar Lake | Jaisalmer | Rajasthan | R | lake
+Kuldhara Abandoned Village | Jaisalmer | Rajasthan | R | village
+Pushkar Lake & Brahma Temple | Pushkar | Rajasthan | N | temple
+Pushkar Camel Fair | Pushkar | Rajasthan | N | festival
+Ajmer Sharif Dargah | Ajmer | Rajasthan | N | heritage
+Ranthambore National Park | Sawai Madhopur | Rajasthan | W | national_park
+Chittorgarh Fort | Chittorgarh | Rajasthan | N | fortress
+Kumbhalgarh Fort | Rajsamand | Rajasthan | N | fortress
+Ranakpur Jain Temple | Pali | Rajasthan | N | temple
+Dilwara Temples | Mount Abu | Rajasthan | N | temple
+Nakki Lake | Mount Abu | Rajasthan | R | lake
+Junagarh Fort | Bikaner | Rajasthan | N | fortress
+Karni Mata Temple | Deshnoke | Rajasthan | N | temple
+Keoladeo National Park | Bharatpur | Rajasthan | N | national_park
+Bundi Palace & Stepwells | Bundi | Rajasthan | R | palace
+Mandawa Havelis | Mandawa | Rajasthan | R | heritage
+Bhangarh Fort | Alwar | Rajasthan | R | fortress
+Sariska Tiger Reserve | Alwar | Rajasthan | R | national_park
+Chand Baori | Abhaneri | Rajasthan | N | heritage
+Sambhar Salt Lake | Sambhar | Rajasthan | R | lake
+Jhalana Leopard Reserve | Jaipur | Rajasthan | R | national_park
+## West India
+Gateway of India | Mumbai | Maharashtra | W | monument
+Marine Drive | Mumbai | Maharashtra | W | landmark
+Chhatrapati Shivaji Maharaj Terminus | Mumbai | Maharashtra | W | heritage
+Elephanta Caves | Mumbai | Maharashtra | N | heritage
+Haji Ali Dargah | Mumbai | Maharashtra | N | heritage
+Siddhivinayak Temple | Mumbai | Maharashtra | N | temple
+Juhu Beach | Mumbai | Maharashtra | N | beach
+Bandra-Worli Sea Link | Mumbai | Maharashtra | N | bridge
+Colaba Causeway | Mumbai | Maharashtra | R | market
+Chhatrapati Shivaji Maharaj Vastu Sangrahalaya | Mumbai | Maharashtra | R | museum
+Sanjay Gandhi National Park & Kanheri Caves | Mumbai | Maharashtra | R | national_park
+Dhobi Ghat | Mumbai | Maharashtra | R | landmark
+Global Vipassana Pagoda | Mumbai | Maharashtra | R | temple
+Mahalaxmi Temple | Mumbai | Maharashtra | R | temple
+Bandstand Promenade | Mumbai | Maharashtra | R | landmark
+Ajanta Caves | Aurangabad | Maharashtra | W | heritage
+Ellora Caves | Aurangabad | Maharashtra | W | heritage
+Bibi Ka Maqbara | Aurangabad | Maharashtra | N | heritage
+Daulatabad Fort | Aurangabad | Maharashtra | R | fortress
+Shirdi Sai Baba Temple | Shirdi | Maharashtra | N | temple
+Shaniwar Wada | Pune | Maharashtra | N | palace
+Aga Khan Palace | Pune | Maharashtra | R | palace
+Sinhagad Fort | Pune | Maharashtra | R | fortress
+Dagdusheth Halwai Ganpati | Pune | Maharashtra | R | temple
+Lonavala & Khandala | Lonavala | Maharashtra | N | viewpoint
+Mahabaleshwar | Mahabaleshwar | Maharashtra | N | viewpoint
+Pratapgad Fort | Mahabaleshwar | Maharashtra | R | fortress
+Matheran | Matheran | Maharashtra | R | viewpoint
+Trimbakeshwar Temple | Nashik | Maharashtra | N | temple
+Sula Vineyards | Nashik | Maharashtra | R | experience
+Alibaug Beach | Alibaug | Maharashtra | R | beach
+Tadoba Tiger Reserve | Chandrapur | Maharashtra | N | national_park
+Raigad Fort | Raigad | Maharashtra | R | fortress
+Kaas Plateau | Satara | Maharashtra | R | viewpoint
+Ganpatipule Beach | Ratnagiri | Maharashtra | R | beach
+Tarkarli Beach | Malvan | Maharashtra | R | beach
+Statue of Unity | Kevadia | Gujarat | W | monument
+Rann of Kutch | Dhordo | Gujarat | W | experience
+Gir National Park | Sasan Gir | Gujarat | N | national_park
+Somnath Temple | Somnath | Gujarat | N | temple
+Dwarkadhish Temple | Dwarka | Gujarat | N | temple
+Sabarmati Ashram | Ahmedabad | Gujarat | N | heritage
+Adalaj Stepwell | Ahmedabad | Gujarat | N | heritage
+Rani ki Vav | Patan | Gujarat | N | heritage
+Modhera Sun Temple | Modhera | Gujarat | N | temple
+Champaner-Pavagadh | Panchmahal | Gujarat | R | heritage
+Palitana Jain Temples | Palitana | Gujarat | N | temple
+Laxmi Vilas Palace | Vadodara | Gujarat | N | palace
+Diu Fort & Beaches | Diu | Daman and Diu | R | fortress
+Kankaria Lake | Ahmedabad | Gujarat | R | lake
+Sidi Saiyyed Mosque | Ahmedabad | Gujarat | R | mosque
+Akshardham Gandhinagar | Gandhinagar | Gujarat | R | temple
+Mandvi Beach | Mandvi | Gujarat | R | beach
+Saputara | Dang | Gujarat | R | viewpoint
+Velavadar Blackbuck National Park | Bhavnagar | Gujarat | R | national_park
+Baga Beach | Baga | Goa | W | beach
+Calangute Beach | Calangute | Goa | N | beach
+Palolem Beach | Canacona | Goa | N | beach
+Anjuna Beach & Flea Market | Anjuna | Goa | N | beach
+Basilica of Bom Jesus | Old Goa | Goa | N | church
+Se Cathedral | Old Goa | Goa | R | church
+Fort Aguada | Candolim | Goa | N | fortress
+Chapora Fort | Vagator | Goa | N | fortress
+Dudhsagar Falls | Mollem | Goa | N | waterfall
+Fontainhas Latin Quarter | Panaji | Goa | N | district
+Vagator Beach | Vagator | Goa | R | beach
+Arambol Beach | Arambol | Goa | R | beach
+Candolim Beach | Candolim | Goa | R | beach
+Morjim Beach | Morjim | Goa | R | beach
+Agonda Beach | Agonda | Goa | R | beach
+Colva Beach | Colva | Goa | R | beach
+Cabo de Rama Fort | Canacona | Goa | R | fortress
+Divar Island | Old Goa | Goa | R | island
+Sinquerim Beach | Candolim | Goa | R | beach
+Butterfly Beach | Palolem | Goa | R | beach
+Shri Mangeshi Temple | Ponda | Goa | R | temple
+Grand Island Scuba | Vasco da Gama | Goa | R | experience
+Khajuraho Temples | Khajuraho | Madhya Pradesh | W | temple
+Sanchi Stupa | Sanchi | Madhya Pradesh | N | heritage
+Bhimbetka Rock Shelters | Raisen | Madhya Pradesh | N | heritage
+Kanha National Park | Mandla | Madhya Pradesh | N | national_park
+Bandhavgarh National Park | Umaria | Madhya Pradesh | N | national_park
+Pench National Park | Seoni | Madhya Pradesh | R | national_park
+Gwalior Fort | Gwalior | Madhya Pradesh | N | fortress
+Jai Vilas Palace | Gwalior | Madhya Pradesh | R | palace
+Orchha Fort & Temples | Orchha | Madhya Pradesh | N | fortress
+Mandu | Mandu | Madhya Pradesh | R | heritage
+Mahakaleshwar Temple | Ujjain | Madhya Pradesh | N | temple
+Omkareshwar | Omkareshwar | Madhya Pradesh | R | temple
+Pachmarhi | Pachmarhi | Madhya Pradesh | R | viewpoint
+Marble Rocks Bhedaghat | Jabalpur | Madhya Pradesh | N | gorge
+Upper Lake Bhopal | Bhopal | Madhya Pradesh | R | lake
+Taj-ul-Masajid | Bhopal | Madhya Pradesh | R | mosque
+Chitrakote Falls | Bastar | Chhattisgarh | N | waterfall
+Tirathgarh Falls | Bastar | Chhattisgarh | R | waterfall
+Sirpur | Mahasamund | Chhattisgarh | R | heritage
+Bhoramdeo Temple | Kabirdham | Chhattisgarh | R | temple
+## South India
+Mysore Palace | Mysuru | Karnataka | W | palace
+Hampi | Hampi | Karnataka | W | heritage
+Virupaksha Temple | Hampi | Karnataka | N | temple
+Vittala Temple Stone Chariot | Hampi | Karnataka | N | temple
+Lalbagh Botanical Garden | Bengaluru | Karnataka | N | garden
+Vidhana Soudha | Bengaluru | Karnataka | N | landmark
+Cubbon Park | Bengaluru | Karnataka | R | park
+Bangalore Palace | Bengaluru | Karnataka | N | palace
+ISKCON Temple Bangalore | Bengaluru | Karnataka | R | temple
+Nandi Hills | Bengaluru | Karnataka | N | viewpoint
+Chamundi Hills | Mysuru | Karnataka | N | temple
+Brindavan Gardens | Mysuru | Karnataka | R | garden
+Coorg (Madikeri) | Madikeri | Karnataka | N | district
+Abbey Falls | Madikeri | Karnataka | R | waterfall
+Dubare Elephant Camp | Kushalnagar | Karnataka | R | experience
+Namdroling Golden Temple | Bylakuppe | Karnataka | R | temple
+Jog Falls | Sagara | Karnataka | N | waterfall
+Gokarna Beaches | Gokarna | Karnataka | N | beach
+Murudeshwar Temple | Murudeshwar | Karnataka | N | temple
+Belur Chennakeshava Temple | Belur | Karnataka | N | temple
+Halebidu Hoysaleswara Temple | Halebidu | Karnataka | N | temple
+Badami Cave Temples | Badami | Karnataka | N | heritage
+Pattadakal | Pattadakal | Karnataka | R | heritage
+Aihole | Aihole | Karnataka | R | heritage
+Gol Gumbaz | Vijayapura | Karnataka | N | heritage
+Chikmagalur Mullayanagiri | Chikmagalur | Karnataka | R | mountain
+Shravanabelagola | Shravanabelagola | Karnataka | N | temple
+Bandipur National Park | Chamarajanagar | Karnataka | R | national_park
+Nagarhole & Kabini | Kodagu | Karnataka | R | national_park
+Udupi Sri Krishna Temple | Udupi | Karnataka | R | temple
+St. Mary's Island | Malpe | Karnataka | R | island
+Dandeli | Dandeli | Karnataka | R | experience
+Kerala Backwaters Alleppey | Alappuzha | Kerala | W | experience
+Munnar Tea Gardens | Munnar | Kerala | W | viewpoint
+Fort Kochi & Chinese Fishing Nets | Kochi | Kerala | N | heritage
+Mattancherry Palace & Jew Town | Kochi | Kerala | R | heritage
+Kathakali Performance | Kochi | Kerala | R | experience
+Kovalam Beach | Thiruvananthapuram | Kerala | N | beach
+Varkala Cliff | Varkala | Kerala | N | beach
+Padmanabhaswamy Temple | Thiruvananthapuram | Kerala | N | temple
+Periyar Tiger Reserve | Thekkady | Kerala | N | national_park
+Wayanad | Kalpetta | Kerala | N | district
+Edakkal Caves | Wayanad | Kerala | R | cave
+Athirappilly Falls | Thrissur | Kerala | N | waterfall
+Kumarakom | Kottayam | Kerala | N | lake
+Eravikulam National Park | Munnar | Kerala | R | national_park
+Top Station | Munnar | Kerala | R | viewpoint
+Guruvayur Temple | Guruvayur | Kerala | R | temple
+Bekal Fort | Kasaragod | Kerala | R | fortress
+Marari Beach | Mararikulam | Kerala | R | beach
+Thrissur Pooram | Thrissur | Kerala | R | festival
+Sabarimala | Pathanamthitta | Kerala | N | temple
+Vagamon | Idukki | Kerala | R | viewpoint
+Jatayu Earth's Center | Kollam | Kerala | R | landmark
+Ponmudi | Thiruvananthapuram | Kerala | R | viewpoint
+Meenakshi Amman Temple | Madurai | Tamil Nadu | W | temple
+Mahabalipuram Shore Temple | Mamallapuram | Tamil Nadu | W | heritage
+Brihadeeswarar Temple | Thanjavur | Tamil Nadu | N | temple
+Marina Beach | Chennai | Tamil Nadu | N | beach
+Kapaleeshwarar Temple | Chennai | Tamil Nadu | R | temple
+Fort St. George | Chennai | Tamil Nadu | R | fortress
+Ooty & Nilgiri Mountain Railway | Udhagamandalam | Tamil Nadu | N | experience
+Doddabetta Peak | Ooty | Tamil Nadu | R | viewpoint
+Ooty Botanical Garden | Ooty | Tamil Nadu | R | garden
+Kodaikanal Lake | Kodaikanal | Tamil Nadu | N | lake
+Rameswaram Ramanathaswamy Temple | Rameswaram | Tamil Nadu | N | temple
+Pamban Bridge | Rameswaram | Tamil Nadu | N | bridge
+Dhanushkodi | Rameswaram | Tamil Nadu | N | landmark
+Vivekananda Rock Memorial | Kanyakumari | Tamil Nadu | N | monument
+Thiruvalluvar Statue | Kanyakumari | Tamil Nadu | R | monument
+Rockfort Temple | Tiruchirappalli | Tamil Nadu | R | temple
+Sri Ranganathaswamy Temple | Srirangam | Tamil Nadu | N | temple
+Chettinad Mansions | Karaikudi | Tamil Nadu | R | heritage
+Velankanni Basilica | Velankanni | Tamil Nadu | R | church
+Yercaud | Salem | Tamil Nadu | R | viewpoint
+Coonoor | Coonoor | Tamil Nadu | R | viewpoint
+Hogenakkal Falls | Dharmapuri | Tamil Nadu | R | waterfall
+Arunachaleswarar Temple | Tiruvannamalai | Tamil Nadu | R | temple
+Pichavaram Mangroves | Chidambaram | Tamil Nadu | R | experience
+Auroville Matrimandir | Auroville | Tamil Nadu | N | landmark
+Promenade Beach & White Town | Puducherry | Puducherry | N | district
+Paradise Beach Pondicherry | Puducherry | Puducherry | R | beach
+Tirumala Venkateswara Temple | Tirupati | Andhra Pradesh | W | temple
+Araku Valley | Araku | Andhra Pradesh | N | viewpoint
+Borra Caves | Araku | Andhra Pradesh | R | cave
+RK Beach & Kailasagiri | Visakhapatnam | Andhra Pradesh | N | beach
+Lepakshi Temple | Lepakshi | Andhra Pradesh | R | temple
+Gandikota Canyon | Kadapa | Andhra Pradesh | R | gorge
+Amaravati Stupa | Amaravathi | Andhra Pradesh | R | heritage
+Srisailam Temple | Srisailam | Andhra Pradesh | R | temple
+Charminar | Hyderabad | Telangana | W | monument
+Golconda Fort | Hyderabad | Telangana | N | fortress
+Ramoji Film City | Hyderabad | Telangana | N | theme_park
+Hussain Sagar & Buddha Statue | Hyderabad | Telangana | N | lake
+Salar Jung Museum | Hyderabad | Telangana | R | museum
+Chowmahalla Palace | Hyderabad | Telangana | R | palace
+Qutb Shahi Tombs | Hyderabad | Telangana | R | heritage
+Birla Mandir Hyderabad | Hyderabad | Telangana | R | temple
+Laad Bazaar | Hyderabad | Telangana | R | market
+Ramappa Temple | Mulugu | Telangana | N | temple
+Warangal Fort & Thousand Pillar Temple | Warangal | Telangana | R | fortress
+Bangaram & Agatti Islands | Agatti | Lakshadweep | N | island
+Kavaratti | Kavaratti | Lakshadweep | R | island
+## East India
+Victoria Memorial | Kolkata | West Bengal | W | monument
+Howrah Bridge | Kolkata | West Bengal | W | bridge
+Dakshineswar Kali Temple | Kolkata | West Bengal | N | temple
+Kalighat Temple | Kolkata | West Bengal | R | temple
+Belur Math | Howrah | West Bengal | N | temple
+Indian Museum | Kolkata | West Bengal | R | museum
+Park Street & New Market | Kolkata | West Bengal | R | district
+Eden Gardens | Kolkata | West Bengal | R | landmark
+Prinsep Ghat | Kolkata | West Bengal | R | landmark
+Kumartuli | Kolkata | West Bengal | R | district
+Science City Kolkata | Kolkata | West Bengal | R | museum
+Darjeeling Himalayan Railway | Darjeeling | West Bengal | W | experience
+Tiger Hill Sunrise | Darjeeling | West Bengal | N | viewpoint
+Batasia Loop | Darjeeling | West Bengal | R | viewpoint
+Darjeeling Tea Gardens | Darjeeling | West Bengal | N | experience
+Peace Pagoda Darjeeling | Darjeeling | West Bengal | R | temple
+Sundarbans National Park | South 24 Parganas | West Bengal | N | national_park
+Kalimpong | Kalimpong | West Bengal | R | district
+Digha Beach | Digha | West Bengal | R | beach
+Shantiniketan | Bolpur | West Bengal | R | heritage
+Mandarmani Beach | Mandarmani | West Bengal | R | beach
+Konark Sun Temple | Konark | Odisha | W | temple
+Jagannath Temple Puri | Puri | Odisha | N | temple
+Puri Beach | Puri | Odisha | R | beach
+Lingaraj Temple | Bhubaneswar | Odisha | N | temple
+Chilika Lake | Puri | Odisha | N | lake
+Udayagiri & Khandagiri Caves | Bhubaneswar | Odisha | R | heritage
+Dhauli Shanti Stupa | Bhubaneswar | Odisha | R | monument
+Mukteshwar Temple | Bhubaneswar | Odisha | R | temple
+Chandipur Beach | Balasore | Odisha | R | beach
+Simlipal National Park | Mayurbhanj | Odisha | R | national_park
+Mahabodhi Temple | Bodh Gaya | Bihar | W | temple
+Nalanda Ruins | Nalanda | Bihar | N | heritage
+Rajgir | Rajgir | Bihar | R | heritage
+Vishwa Shanti Stupa Rajgir | Rajgir | Bihar | R | monument
+Golghar | Patna | Bihar | R | landmark
+Takht Sri Patna Sahib | Patna | Bihar | R | temple
+Vaishali | Vaishali | Bihar | R | heritage
+Baidyanath Temple | Deoghar | Jharkhand | N | temple
+Hundru Falls | Ranchi | Jharkhand | R | waterfall
+Betla National Park | Latehar | Jharkhand | R | national_park
+Dassam Falls | Ranchi | Jharkhand | R | waterfall
+Netarhat | Latehar | Jharkhand | R | viewpoint
+## Northeast India
+Kaziranga National Park | Golaghat | Assam | W | national_park
+Kamakhya Temple | Guwahati | Assam | N | temple
+Majuli Island | Majuli | Assam | N | island
+Manas National Park | Barpeta | Assam | R | national_park
+Umananda Island | Guwahati | Assam | R | island
+Sivasagar Ahom Monuments | Sivasagar | Assam | R | heritage
+Haflong | Dima Hasao | Assam | R | viewpoint
+Living Root Bridges | Cherrapunji | Meghalaya | W | bridge
+Nohkalikai Falls | Cherrapunji | Meghalaya | N | waterfall
+Mawlynnong Village | Mawlynnong | Meghalaya | N | village
+Dawki River | Dawki | Meghalaya | N | experience
+Mawsmai Cave | Cherrapunji | Meghalaya | R | cave
+Elephant Falls | Shillong | Meghalaya | R | waterfall
+Shillong Peak | Shillong | Meghalaya | R | viewpoint
+Umiam Lake | Shillong | Meghalaya | R | lake
+Seven Sisters Falls | Cherrapunji | Meghalaya | R | waterfall
+Laitlum Canyons | Shillong | Meghalaya | R | viewpoint
+Ward's Lake | Shillong | Meghalaya | R | lake
+Tsomgo Lake | Gangtok | Sikkim | N | lake
+Nathu La Pass | Gangtok | Sikkim | N | mountain
+MG Marg Gangtok | Gangtok | Sikkim | N | district
+Rumtek Monastery | Gangtok | Sikkim | R | temple
+Pelling Kanchenjunga Viewpoint | Pelling | Sikkim | N | viewpoint
+Yumthang Valley | Lachung | Sikkim | N | viewpoint
+Gurudongmar Lake | Lachen | Sikkim | N | lake
+Pemayangtse Monastery | Pelling | Sikkim | R | temple
+Zuluk Silk Route | Zuluk | Sikkim | R | viewpoint
+Ravangla Buddha Park | Ravangla | Sikkim | R | monument
+Tawang Monastery | Tawang | Arunachal Pradesh | N | temple
+Sela Pass | Tawang | Arunachal Pradesh | R | mountain
+Ziro Valley | Ziro | Arunachal Pradesh | R | viewpoint
+Namdapha National Park | Changlang | Arunachal Pradesh | R | national_park
+Bomdila | Bomdila | Arunachal Pradesh | R | district
+Dzukou Valley | Kohima | Nagaland | N | trail
+Hornbill Festival | Kisama | Nagaland | N | festival
+Kohima War Cemetery | Kohima | Nagaland | R | monument
+Loktak Lake | Moirang | Manipur | N | lake
+Kangla Fort | Imphal | Manipur | R | fortress
+Keibul Lamjao National Park | Bishnupur | Manipur | R | national_park
+Aizawl | Aizawl | Mizoram | R | district
+Phawngpui Blue Mountain | Lawngtlai | Mizoram | R | mountain
+Ujjayanta Palace | Agartala | Tripura | R | palace
+Neermahal | Melaghar | Tripura | R | palace
+Unakoti | Kailashahar | Tripura | R | heritage
+## Andaman & Nicobar Islands
+Radhanagar Beach | Havelock | Andaman and Nicobar Islands | W | beach
+Cellular Jail | Port Blair | Andaman and Nicobar Islands | N | heritage
+Ross Island | Port Blair | Andaman and Nicobar Islands | N | island
+Neil Island | Neil Island | Andaman and Nicobar Islands | N | island
+Elephant Beach | Havelock | Andaman and Nicobar Islands | R | beach
+Baratang Limestone Caves | Baratang | Andaman and Nicobar Islands | R | cave
+North Bay Island | Port Blair | Andaman and Nicobar Islands | R | island
+Chidiya Tapu | Port Blair | Andaman and Nicobar Islands | R | viewpoint
+Mahatma Gandhi Marine National Park | Wandoor | Andaman and Nicobar Islands | R | national_park
+Kalapathar Beach | Havelock | Andaman and Nicobar Islands | R | beach
+Corbyn's Cove | Port Blair | Andaman and Nicobar Islands | R | beach
+## Delhi
+Tughlaqabad Fort | South Delhi | Delhi | R | fortress
+Jama Masjid Rooftop & Karim's Lane | Old Delhi | Delhi | R | district
+Sunder Nursery | Nizamuddin | Delhi | R | garden
+## North India
+Tomb of Akbar Sikandra | Agra | Uttar Pradesh | R | heritage
+Chunar Fort | Mirzapur | Uttar Pradesh | R | fortress
+Munsiyari | Pithoragarh | Uttarakhand | R | viewpoint
+Chakrata | Dehradun | Uttarakhand | R | viewpoint
+Tirthan Valley | Kullu | Himachal Pradesh | R | national_park
+Turtuk Village | Nubra | Ladakh | R | village
+Betaab Valley | Pahalgam | Jammu and Kashmir | R | viewpoint
+Mata Vaishno Devi Bhawan | Katra | Jammu and Kashmir | R | temple
+## Rajasthan
+Nathdwara Shrinathji Temple | Nathdwara | Rajasthan | R | temple
+Osian Temples | Osian | Rajasthan | R | temple
+Jhalawar Gagron Fort | Jhalawar | Rajasthan | R | fortress
+Ranakpur to Kumbhalgarh Hills | Rajsamand | Rajasthan | R | viewpoint
+## West India
+Lonar Crater Lake | Buldhana | Maharashtra | R | lake
+Bhandardara | Ahmednagar | Maharashtra | R | lake
+Worli Sea Face | Mumbai | Maharashtra | R | landmark
+Kolhapur Mahalaxmi Temple | Kolhapur | Maharashtra | R | temple
+Dholavira | Kutch | Gujarat | N | heritage
+Lothal | Ahmedabad | Gujarat | R | heritage
+Polo Forest | Sabarkantha | Gujarat | R | national_park
+Chanderi | Ashoknagar | Madhya Pradesh | R | heritage
+Pachmarhi Bee Falls | Pachmarhi | Madhya Pradesh | R | waterfall
+## South India
+Belum Caves | Kurnool | Andhra Pradesh | R | cave
+Gingee Fort | Villupuram | Tamil Nadu | R | fortress
+Vedanthangal Bird Sanctuary | Chengalpattu | Tamil Nadu | R | national_park
+Kappad Beach | Kozhikode | Kerala | R | beach
+Nelliyampathy | Palakkad | Kerala | R | viewpoint
+Belgaum Fort | Belagavi | Karnataka | R | fortress
+Karwar Beaches | Karwar | Karnataka | R | beach
+Kudremukh | Chikmagalur | Karnataka | R | mountain
+Papikondalu | Rajahmundry | Andhra Pradesh | R | experience
+Minicoy Island | Minicoy | Lakshadweep | R | island
+## East India
+Bhitarkanika National Park | Kendrapara | Odisha | R | national_park
+Vikramshila Ruins | Bhagalpur | Bihar | R | heritage
+Dalma Wildlife Sanctuary | Jamshedpur | Jharkhand | R | national_park
+Jaldapara National Park | Alipurduar | West Bengal | R | national_park
+Gorumara National Park | Jalpaiguri | West Bengal | R | national_park
+## Northeast India
+Pobitora Wildlife Sanctuary | Morigaon | Assam | R | national_park
+Nameri National Park | Sonitpur | Assam | R | national_park
+Mechuka Valley | Mechuka | Arunachal Pradesh | R | viewpoint
+Dibru-Saikhowa National Park | Tinsukia | Assam | R | national_park
+## Andaman & Nicobar Islands
+Long Island | Long Island | Andaman and Nicobar Islands | R | island

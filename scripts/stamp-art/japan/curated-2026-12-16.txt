@@ -1,0 +1,471 @@
+## Tokyo
+Senso-ji | Asakusa | Tokyo | W | temple
+Shibuya Crossing | Shibuya | Tokyo | W | landmark
+Tokyo Tower | Minato | Tokyo | W | tower
+Tokyo Skytree | Sumida | Tokyo | W | tower
+Meiji Jingu | Shibuya | Tokyo | W | shrine
+Imperial Palace East Gardens | Chiyoda | Tokyo | N | palace
+Tsukiji Outer Market | Chuo | Tokyo | N | market
+Akihabara Electric Town | Chiyoda | Tokyo | N | district
+Takeshita Street Harajuku | Shibuya | Tokyo | N | district
+Shinjuku Gyoen | Shinjuku | Tokyo | N | garden
+Ueno Park | Taito | Tokyo | N | park
+Tokyo National Museum | Taito | Tokyo | N | museum
+teamLab Planets | Toyosu | Tokyo | N | museum
+Odaiba & Rainbow Bridge | Minato | Tokyo | N | district
+Unicorn Gundam Odaiba | Odaiba | Tokyo | R | landmark
+Tokyo Disneyland | Urayasu | Chiba | W | theme_park
+Tokyo DisneySea | Urayasu | Chiba | N | theme_park
+Ghibli Museum | Mitaka | Tokyo | N | museum
+Roppongi Hills Mori Tower | Minato | Tokyo | N | tower
+Tokyo Station Marunouchi | Chiyoda | Tokyo | N | heritage
+Ginza | Chuo | Tokyo | N | district
+Shinjuku Omoide Yokocho | Shinjuku | Tokyo | N | district
+Golden Gai | Shinjuku | Tokyo | R | district
+Kabukicho & Godzilla Head | Shinjuku | Tokyo | R | district
+Tokyo Metropolitan Government Building | Shinjuku | Tokyo | N | tower
+Zojo-ji | Minato | Tokyo | R | temple
+Hamarikyu Gardens | Chuo | Tokyo | R | garden
+Yanaka Ginza | Taito | Tokyo | R | district
+Nezu Shrine | Bunkyo | Tokyo | R | shrine
+Gotokuji Temple (Lucky Cats) | Setagaya | Tokyo | R | temple
+Kanda Myojin | Chiyoda | Tokyo | R | shrine
+Ryogoku Kokugikan Sumo Hall | Sumida | Tokyo | R | landmark
+Tokyo Dome | Bunkyo | Tokyo | R | landmark
+Shibuya Sky | Shibuya | Tokyo | N | viewpoint
+Nakamise Shopping Street | Asakusa | Tokyo | R | market
+Sumida River Cruise | Asakusa | Tokyo | R | experience
+Toyosu Market | Koto | Tokyo | R | market
+Mount Takao | Hachioji | Tokyo | N | mountain
+Showa Kinen Park | Tachikawa | Tokyo | R | park
+Sanrio Puroland | Tama | Tokyo | R | theme_park
+Jindai-ji | Chofu | Tokyo | R | temple
+Yasukuni Shrine | Chiyoda | Tokyo | R | shrine
+Shimokitazawa | Setagaya | Tokyo | R | district
+Nakano Broadway | Nakano | Tokyo | R | market
+Koishikawa Korakuen | Bunkyo | Tokyo | R | garden
+Rikugien Garden | Bunkyo | Tokyo | R | garden
+Ogasawara Islands | Chichijima | Tokyo | R | island
+## Kanto
+Kamakura Great Buddha | Kamakura | Kanagawa | W | monument
+Hase-dera | Kamakura | Kanagawa | N | temple
+Tsurugaoka Hachimangu | Kamakura | Kanagawa | N | shrine
+Enoshima | Fujisawa | Kanagawa | N | island
+Yokohama Chinatown | Yokohama | Kanagawa | N | district
+Minato Mirai & Cosmo Clock | Yokohama | Kanagawa | N | district
+Cup Noodles Museum | Yokohama | Kanagawa | R | museum
+Sankeien Garden | Yokohama | Kanagawa | R | garden
+Hakone Open-Air Museum | Hakone | Kanagawa | N | museum
+Owakudani | Hakone | Kanagawa | N | viewpoint
+Hakone Shrine Torii | Hakone | Kanagawa | N | shrine
+Odawara Castle | Odawara | Kanagawa | R | castle
+Yokohama Red Brick Warehouse | Yokohama | Kanagawa | R | heritage
+Shonan Beaches | Kamakura | Kanagawa | R | beach
+Nikko Toshogu | Nikko | Tochigi | W | shrine
+Kegon Falls | Nikko | Tochigi | N | waterfall
+Lake Chuzenji | Nikko | Tochigi | N | lake
+Shinkyo Bridge | Nikko | Tochigi | N | bridge
+Ashikaga Flower Park | Ashikaga | Tochigi | N | garden
+Nasu Highlands | Nasu | Tochigi | R | district
+Edo Wonderland | Nikko | Tochigi | R | theme_park
+Kusatsu Onsen Yubatake | Kusatsu | Gunma | N | hot_spring
+Tomioka Silk Mill | Tomioka | Gunma | R | heritage
+Ikaho Onsen Stone Steps | Shibukawa | Gunma | R | hot_spring
+Oze National Park | Katashina | Gunma | R | national_park
+Hitachi Seaside Park | Hitachinaka | Ibaraki | N | park
+Kairakuen Garden | Mito | Ibaraki | R | garden
+Fukuroda Falls | Daigo | Ibaraki | R | waterfall
+Ushiku Daibutsu | Ushiku | Ibaraki | R | monument
+Kawagoe Little Edo | Kawagoe | Saitama | N | district
+Chichibu Hitsujiyama Park | Chichibu | Saitama | R | park
+Railway Museum Omiya | Saitama | Saitama | R | museum
+Moominvalley Park | Hanno | Saitama | R | theme_park
+Narita-san Shinsho-ji | Narita | Chiba | N | temple
+Nokogiriyama | Futtsu | Chiba | R | mountain
+Mother Farm | Futtsu | Chiba | R | experience
+Kamogawa Sea World | Kamogawa | Chiba | R | aquarium
+## Mount Fuji & Chubu
+Fuji Five Lakes Kawaguchiko | Fujikawaguchiko | Yamanashi | W | lake
+Chureito Pagoda | Fujiyoshida | Yamanashi | W | viewpoint
+Oshino Hakkai | Oshino | Yamanashi | N | village
+Fuji-Q Highland | Fujiyoshida | Yamanashi | N | theme_park
+Lake Yamanaka | Yamanakako | Yamanashi | R | lake
+Shosenkyo Gorge | Kofu | Yamanashi | R | gorge
+Miho no Matsubara | Shizuoka | Shizuoka | N | beach
+Shiraito Falls | Fujinomiya | Shizuoka | N | waterfall
+Fujisan Hongu Sengen Taisha | Fujinomiya | Shizuoka | R | shrine
+Jogasaki Coast | Ito | Shizuoka | R | viewpoint
+Atami | Atami | Shizuoka | R | hot_spring
+Shimoda Shirahama Beach | Shimoda | Shizuoka | R | beach
+Kunozan Toshogu | Shizuoka | Shizuoka | R | shrine
+Mishima Skywalk | Mishima | Shizuoka | R | bridge
+Izu Shuzenji | Izu | Shizuoka | R | hot_spring
+Zenko-ji | Nagano | Nagano | N | temple
+Jigokudani Snow Monkey Park | Yamanouchi | Nagano | W | national_park
+Kamikochi | Matsumoto | Nagano | N | national_park
+Hakuba | Hakuba | Nagano | N | mountain
+Karuizawa | Karuizawa | Nagano | N | district
+Togakushi Shrine | Nagano | Nagano | R | shrine
+Narai-juku | Shiojiri | Nagano | R | village
+Tsumago-juku & Magome | Nagiso | Nagano | N | village
+Nozawa Onsen | Nozawaonsen | Nagano | R | hot_spring
+Lake Suwa | Suwa | Nagano | R | lake
+Takayama Old Town | Takayama | Gifu | W | district
+Gero Onsen | Gero | Gifu | R | hot_spring
+Gujo Hachiman | Gujo | Gifu | R | district
+Gifu Castle & Cormorant Fishing | Gifu | Gifu | R | castle
+Hida Folk Village | Takayama | Gifu | R | village
+Kanazawa Castle | Kanazawa | Ishikawa | N | castle
+Higashi Chaya District | Kanazawa | Ishikawa | N | district
+Omicho Market | Kanazawa | Ishikawa | R | market
+21st Century Museum of Contemporary Art | Kanazawa | Ishikawa | N | museum
+Noto Peninsula | Wajima | Ishikawa | R | viewpoint
+Wajima Morning Market | Wajima | Ishikawa | R | market
+Tateyama Kurobe Alpine Route | Tateyama | Toyama | W | mountain
+Kurobe Gorge Railway | Kurobe | Toyama | N | gorge
+Gokayama Ainokura | Nanto | Toyama | N | village
+Toyama Glass Art Museum | Toyama | Toyama | R | museum
+Eihei-ji | Eiheiji | Fukui | N | temple
+Tojinbo Cliffs | Sakai | Fukui | N | viewpoint
+Fukui Dinosaur Museum | Katsuyama | Fukui | R | museum
+Sado Island | Sado | Niigata | N | island
+Naeba & Yuzawa Ski | Yuzawa | Niigata | R | mountain
+Nagaoka Fireworks | Nagaoka | Niigata | R | festival
+Nagoya Castle | Nagoya | Aichi | W | castle
+Atsuta Shrine | Nagoya | Aichi | N | shrine
+Osu Shopping District | Nagoya | Aichi | R | district
+Toyota Commemorative Museum | Nagoya | Aichi | R | museum
+Ghibli Park | Nagakute | Aichi | N | theme_park
+Inuyama Castle | Inuyama | Aichi | N | castle
+Meiji Mura | Inuyama | Aichi | R | museum
+Legoland Japan | Nagoya | Aichi | R | theme_park
+Nagoya Port Aquarium | Nagoya | Aichi | R | aquarium
+Meoto Iwa Wedded Rocks | Ise | Mie | N | landmark
+Nabana no Sato | Kuwana | Mie | N | garden
+Toba Mikimoto Pearl Island | Toba | Mie | R | island
+Okage Yokocho | Ise | Mie | R | district
+Shima Spain Village | Shima | Mie | R | theme_park
+## Kyoto
+Gion | Kyoto | Kyoto | W | district
+Nijo Castle | Kyoto | Kyoto | W | castle
+Ginkaku-ji | Kyoto | Kyoto | N | temple
+Philosopher's Path | Kyoto | Kyoto | N | trail
+Ryoan-ji Rock Garden | Kyoto | Kyoto | N | temple
+Sanjusangen-do | Kyoto | Kyoto | N | temple
+Tenryu-ji | Kyoto | Kyoto | N | temple
+Nishiki Market | Kyoto | Kyoto | N | market
+Heian Shrine | Kyoto | Kyoto | N | shrine
+Yasaka Shrine | Kyoto | Kyoto | N | shrine
+Pontocho Alley | Kyoto | Kyoto | N | district
+Kodai-ji | Kyoto | Kyoto | R | temple
+Tofuku-ji | Kyoto | Kyoto | N | temple
+Byodo-in | Uji | Kyoto | N | temple
+Kyoto Tower | Kyoto | Kyoto | R | tower
+Kyoto Imperial Palace | Kyoto | Kyoto | N | palace
+Nanzen-ji | Kyoto | Kyoto | N | temple
+Eikan-do | Kyoto | Kyoto | R | temple
+Kurama-dera | Kyoto | Kyoto | R | temple
+Kifune Shrine | Kyoto | Kyoto | R | shrine
+Sanzen-in Ohara | Kyoto | Kyoto | R | temple
+Amanohashidate | Miyazu | Kyoto | N | viewpoint
+Ine Funaya Boathouses | Ine | Kyoto | R | village
+Togetsukyo Bridge | Kyoto | Kyoto | R | bridge
+Iwatayama Monkey Park | Kyoto | Kyoto | R | park
+Kyoto Railway Museum | Kyoto | Kyoto | R | museum
+Toji Temple | Kyoto | Kyoto | R | temple
+Nishi Hongan-ji | Kyoto | Kyoto | R | temple
+Kinkaku-ji Ryoan-ji Ninna-ji Walk | Kyoto | Kyoto | R | trail
+Uji Tea Town | Uji | Kyoto | R | district
+## Osaka · Nara · Kansai
+Dotonbori | Osaka | Osaka | W | district
+Universal Studios Japan | Osaka | Osaka | W | theme_park
+Umeda Sky Building | Osaka | Osaka | N | tower
+Shinsekai & Tsutenkaku | Osaka | Osaka | N | district
+Kuromon Market | Osaka | Osaka | N | market
+Osaka Aquarium Kaiyukan | Osaka | Osaka | N | aquarium
+Sumiyoshi Taisha | Osaka | Osaka | R | shrine
+Shitenno-ji | Osaka | Osaka | R | temple
+Abeno Harukas | Osaka | Osaka | R | tower
+Tower of the Sun Expo Park | Suita | Osaka | R | monument
+Minoo Falls | Minoh | Osaka | R | waterfall
+Namba Yasaka Shrine | Osaka | Osaka | R | shrine
+Kasuga Taisha | Nara | Nara | N | shrine
+Horyu-ji | Ikaruga | Nara | N | temple
+Mount Yoshino Cherry Blossoms | Yoshino | Nara | N | mountain
+Mount Wakakusa | Nara | Nara | R | mountain
+Naramachi | Nara | Nara | R | district
+Kofuku-ji | Nara | Nara | R | temple
+Hasedera Nara | Sakurai | Nara | R | temple
+Kobe Harborland | Kobe | Hyogo | N | district
+Kitano Ijinkan | Kobe | Hyogo | R | district
+Arima Onsen | Kobe | Hyogo | N | hot_spring
+Mount Rokko | Kobe | Hyogo | R | viewpoint
+Akashi Kaikyo Bridge | Kobe | Hyogo | N | bridge
+Takeda Castle Ruins | Asago | Hyogo | N | castle
+Kinosaki Onsen | Toyooka | Hyogo | N | hot_spring
+Awaji Island | Awaji | Hyogo | R | island
+Kobe Nunobiki Herb Gardens | Kobe | Hyogo | R | garden
+Kumano Hongu Taisha | Tanabe | Wakayama | N | shrine
+Shirahama Beach | Shirahama | Wakayama | N | beach
+Wakayama Castle | Wakayama | Wakayama | R | castle
+Okunoin Cemetery Koyasan | Koya | Wakayama | N | heritage
+Kumano Kodo Trail | Tanabe | Wakayama | N | trail
+Lake Biwa | Otsu | Shiga | N | lake
+Hikone Castle | Hikone | Shiga | N | castle
+Shirahige Shrine Torii | Takashima | Shiga | N | shrine
+Enryaku-ji Mount Hiei | Otsu | Shiga | R | temple
+Omihachiman | Omihachiman | Shiga | R | district
+Miho Museum | Koka | Shiga | R | museum
+## Chugoku
+Hiroshima Peace Memorial Park & Atomic Bomb Dome | Hiroshima | Hiroshima | W | monument
+Hiroshima Castle | Hiroshima | Hiroshima | R | castle
+Shukkeien Garden | Hiroshima | Hiroshima | R | garden
+Miyajima Island & Mount Misen | Hatsukaichi | Hiroshima | N | island
+Onomichi Temple Walk | Onomichi | Hiroshima | N | district
+Shimanami Kaido | Onomichi | Hiroshima | N | trail
+Okunoshima Rabbit Island | Takehara | Hiroshima | N | island
+Tomonoura | Fukuyama | Hiroshima | R | village
+Korakuen Garden | Okayama | Okayama | N | garden
+Okayama Castle | Okayama | Okayama | R | castle
+Kurashiki Bikan Historical Quarter | Kurashiki | Okayama | N | district
+Kibitsu Shrine | Okayama | Okayama | R | shrine
+Mount Daisen | Daisen | Tottori | R | mountain
+Sand Museum Tottori | Tottori | Tottori | R | museum
+Mizuki Shigeru Road | Sakaiminato | Tottori | R | district
+Izumo Taisha | Izumo | Shimane | N | shrine
+Adachi Museum of Art | Yasugi | Shimane | N | museum
+Matsue Castle | Matsue | Shimane | N | castle
+Iwami Ginzan Silver Mine | Oda | Shimane | R | heritage
+Oki Islands | Oki | Shimane | R | island
+Motonosumi Inari Shrine | Nagato | Yamaguchi | N | shrine
+Akiyoshido Cave | Mine | Yamaguchi | N | cave
+Kintaikyo Bridge | Iwakuni | Yamaguchi | N | bridge
+Tsunoshima Bridge | Shimonoseki | Yamaguchi | N | bridge
+Hagi Castle Town | Hagi | Yamaguchi | R | district
+Ruriko-ji Pagoda | Yamaguchi | Yamaguchi | R | temple
+## Shikoku
+Ritsurin Garden | Takamatsu | Kagawa | N | garden
+Naoshima Art Island | Naoshima | Kagawa | W | island
+Kotohira-gu | Kotohira | Kagawa | N | shrine
+Angel Road Shodoshima | Shodoshima | Kagawa | R | beach
+Teshima Art Museum | Teshima | Kagawa | R | museum
+Dogo Onsen | Matsuyama | Ehime | W | hot_spring
+Matsuyama Castle | Matsuyama | Ehime | N | castle
+Uchiko | Uchiko | Ehime | R | district
+Naruto Whirlpools | Naruto | Tokushima | N | experience
+Iya Valley Kazurabashi Vine Bridge | Miyoshi | Tokushima | N | bridge
+Awa Odori Festival | Tokushima | Tokushima | N | festival
+Otsuka Museum of Art | Naruto | Tokushima | R | museum
+Mount Tsurugi | Miyoshi | Tokushima | R | mountain
+Kochi Castle | Kochi | Kochi | N | castle
+Katsurahama Beach | Kochi | Kochi | R | beach
+Shimanto River | Shimanto | Kochi | R | experience
+Cape Muroto | Muroto | Kochi | R | viewpoint
+Hirome Market | Kochi | Kochi | R | market
+## Kyushu
+Dazaifu Tenmangu | Dazaifu | Fukuoka | N | shrine
+Fukuoka Tower | Fukuoka | Fukuoka | N | tower
+Canal City Hakata | Fukuoka | Fukuoka | R | district
+Ohori Park | Fukuoka | Fukuoka | R | park
+Nanzoin Reclining Buddha | Sasaguri | Fukuoka | N | temple
+Yanagawa Canal Boats | Yanagawa | Fukuoka | R | experience
+Itoshima | Itoshima | Fukuoka | R | beach
+Mojiko Retro | Kitakyushu | Fukuoka | R | district
+Kokura Castle | Kitakyushu | Fukuoka | R | castle
+Kawachi Wisteria Garden | Kitakyushu | Fukuoka | R | garden
+Nakasu Yatai Food Stalls | Fukuoka | Fukuoka | N | market
+Nagasaki Peace Park | Nagasaki | Nagasaki | W | monument
+Nagasaki Atomic Bomb Museum | Nagasaki | Nagasaki | N | museum
+Glover Garden | Nagasaki | Nagasaki | N | garden
+Gunkanjima (Hashima Island) | Nagasaki | Nagasaki | N | island
+Dejima | Nagasaki | Nagasaki | R | heritage
+Oura Cathedral | Nagasaki | Nagasaki | R | church
+Huis Ten Bosch | Sasebo | Nagasaki | N | theme_park
+Mount Inasa Night View | Nagasaki | Nagasaki | N | viewpoint
+Kujukushima | Sasebo | Nagasaki | R | island
+Megane Bridge | Nagasaki | Nagasaki | R | bridge
+Kumamoto Castle | Kumamoto | Kumamoto | W | castle
+Mount Aso | Aso | Kumamoto | N | mountain
+Kurokawa Onsen | Minamioguni | Kumamoto | N | hot_spring
+Suizenji Garden | Kumamoto | Kumamoto | R | garden
+Amakusa Dolphin Watching | Amakusa | Kumamoto | R | experience
+Beppu Hells (Jigoku Meguri) | Beppu | Oita | W | hot_spring
+Yufuin | Yufu | Oita | N | hot_spring
+Usuki Stone Buddhas | Usuki | Oita | R | heritage
+Kunisaki Peninsula Temples | Kunisaki | Oita | R | temple
+Takasakiyama Monkey Park | Oita | Oita | R | park
+Takachiho Gorge | Takachiho | Miyazaki | W | gorge
+Udo Shrine | Nichinan | Miyazaki | N | shrine
+Aoshima | Miyazaki | Miyazaki | N | island
+Sun Messe Nichinan Moai | Nichinan | Miyazaki | R | landmark
+Sakurajima | Kagoshima | Kagoshima | W | mountain
+Yakushima | Yakushima | Kagoshima | W | island
+Ibusuki Sand Bath | Ibusuki | Kagoshima | N | hot_spring
+Sengan-en Garden | Kagoshima | Kagoshima | N | garden
+Kirishima Shrine | Kirishima | Kagoshima | R | shrine
+Amami Oshima | Amami | Kagoshima | N | island
+Tanegashima Space Center | Minamitane | Kagoshima | R | landmark
+Yoshinogari Historical Park | Yoshinogari | Saga | R | heritage
+Yutoku Inari Shrine | Kashima | Saga | N | shrine
+Arita Porcelain Town | Arita | Saga | R | district
+Karatsu Castle | Karatsu | Saga | R | castle
+Mifuneyama Rakuen | Takeo | Saga | R | garden
+## Okinawa
+Churaumi Aquarium | Motobu | Okinawa | W | aquarium
+Kokusai Dori | Naha | Okinawa | N | district
+Cape Manzamo | Onna | Okinawa | N | viewpoint
+Kouri Island & Bridge | Nakijin | Okinawa | N | island
+Yonaha Maehama Beach | Miyakojima | Okinawa | W | beach
+Kabira Bay | Ishigaki | Okinawa | W | beach
+Taketomi Island | Taketomi | Okinawa | N | island
+Iriomote Island | Taketomi | Okinawa | N | island
+Zamami Island | Zamami | Okinawa | R | island
+Sefa Utaki | Nanjo | Okinawa | N | heritage
+American Village | Chatan | Okinawa | R | district
+Nakagusuku Castle Ruins | Nakagusuku | Okinawa | R | castle
+Okinawa World & Gyokusendo Cave | Nanjo | Okinawa | R | cave
+Irabu Bridge | Miyakojima | Okinawa | R | bridge
+Emerald Beach | Motobu | Okinawa | R | beach
+Cape Hedo | Kunigami | Okinawa | R | viewpoint
+Kerama Islands | Tokashiki | Okinawa | R | island
+Nakijin Castle Ruins | Nakijin | Okinawa | R | castle
+Yonaguni Island | Yonaguni | Okinawa | R | island
+## Hokkaido
+Odori Park & Sapporo Snow Festival | Sapporo | Hokkaido | W | park
+Sapporo Clock Tower | Sapporo | Hokkaido | N | heritage
+Susukino | Sapporo | Hokkaido | R | district
+Mount Moiwa Ropeway | Sapporo | Hokkaido | N | viewpoint
+Sapporo Beer Museum | Sapporo | Hokkaido | R | museum
+Shiroi Koibito Park | Sapporo | Hokkaido | R | theme_park
+Hokkaido Shrine | Sapporo | Hokkaido | R | shrine
+Otaru Canal | Otaru | Hokkaido | W | district
+Biei Blue Pond | Biei | Hokkaido | W | lake
+Shikisai no Oka | Biei | Hokkaido | N | garden
+Asahiyama Zoo | Asahikawa | Hokkaido | N | zoo
+Shiretoko National Park | Shari | Hokkaido | N | national_park
+Lake Toya | Toyako | Hokkaido | N | lake
+Noboribetsu Hell Valley | Noboribetsu | Hokkaido | N | hot_spring
+Mount Hakodate Night View | Hakodate | Hokkaido | W | viewpoint
+Goryokaku Fort | Hakodate | Hokkaido | N | fortress
+Hakodate Morning Market | Hakodate | Hokkaido | R | market
+Niseko | Niseko | Hokkaido | N | mountain
+Daisetsuzan National Park | Kamikawa | Hokkaido | R | national_park
+Lake Mashu | Teshikaga | Hokkaido | R | lake
+Lake Akan | Kushiro | Hokkaido | R | lake
+Kushiro Marsh | Kushiro | Hokkaido | R | national_park
+Abashiri Drift Ice | Abashiri | Hokkaido | R | experience
+Cape Soya | Wakkanai | Hokkaido | R | viewpoint
+Rishiri & Rebun Islands | Wakkanai | Hokkaido | R | island
+Lake Shikotsu | Chitose | Hokkaido | R | lake
+Furano Lavender Fields | Furano | Hokkaido | N | garden
+Jozankei Onsen | Sapporo | Hokkaido | R | hot_spring
+Cape Kamui | Shakotan | Hokkaido | R | viewpoint
+Aoi Ike Winter Illumination | Biei | Hokkaido | R | experience
+## Tohoku
+Nebuta Museum Wa Rasse | Aomori | Aomori | N | museum
+Hirosaki Castle | Hirosaki | Aomori | N | castle
+Oirase Gorge | Towada | Aomori | N | gorge
+Lake Towada | Towada | Aomori | N | lake
+Mount Hakkoda | Aomori | Aomori | R | mountain
+Sannai-Maruyama | Aomori | Aomori | R | heritage
+Chuson-ji Golden Hall | Hiraizumi | Iwate | N | temple
+Geibikei Gorge | Ichinoseki | Iwate | R | gorge
+Jodogahama Beach | Miyako | Iwate | R | beach
+Morioka Castle Site | Morioka | Iwate | R | castle
+Matsushima Bay | Matsushima | Miyagi | W | viewpoint
+Zuigan-ji | Matsushima | Miyagi | R | temple
+Zao Fox Village | Shiroishi | Miyagi | N | park
+Sendai Castle Site | Sendai | Miyagi | R | castle
+Naruko Gorge | Osaki | Miyagi | R | gorge
+Kakunodate Samurai District | Semboku | Akita | N | district
+Lake Tazawa | Semboku | Akita | N | lake
+Nyuto Onsen | Semboku | Akita | R | hot_spring
+Namahage Museum Oga | Oga | Akita | R | museum
+Yamadera (Risshaku-ji) | Yamagata | Yamagata | N | temple
+Ginzan Onsen | Obanazawa | Yamagata | W | hot_spring
+Zao Snow Monsters | Yamagata | Yamagata | N | mountain
+Mount Haguro Five-Story Pagoda | Tsuruoka | Yamagata | N | temple
+Ouchi-juku | Shimogo | Fukushima | N | village
+Tsuruga Castle | Aizuwakamatsu | Fukushima | N | castle
+Goshikinuma Ponds | Kitashiobara | Fukushima | R | lake
+Hanamiyama Park | Fukushima | Fukushima | R | park
+Abukuma Cave | Tamura | Fukushima | R | cave
+Spa Resort Hawaiians | Iwaki | Fukushima | R | theme_park
+## Tokyo
+Asakusa Shrine | Asakusa | Tokyo | R | shrine
+National Museum of Western Art | Taito | Tokyo | R | museum
+Edo-Tokyo Open Air Architectural Museum | Koganei | Tokyo | R | museum
+Tsukiji Hongwanji | Chuo | Tokyo | R | temple
+Nippon Budokan | Chiyoda | Tokyo | R | landmark
+Kiyosumi Garden | Koto | Tokyo | R | garden
+Ikegami Honmon-ji | Ota | Tokyo | R | temple
+Sumida Aquarium | Sumida | Tokyo | R | aquarium
+## Kanto
+Yamashita Park | Yokohama | Kanagawa | R | park
+Yokohama Landmark Tower | Yokohama | Kanagawa | R | tower
+Hikawa Maru | Yokohama | Kanagawa | R | heritage
+Kamakura Komachi Street | Kamakura | Kanagawa | R | district
+Inamuragasaki Sunset | Kamakura | Kanagawa | R | viewpoint
+Katori Jingu | Katori | Chiba | R | shrine
+Rinno-ji Nikko | Nikko | Tochigi | R | temple
+Mount Asama & Onioshidashi | Tsumagoi | Gunma | R | mountain
+Kitain Temple | Kawagoe | Saitama | R | temple
+## Mount Fuji & Chubu
+Lake Motosu | Fujikawaguchiko | Yamanashi | R | lake
+Fuji Shibazakura Festival | Fujikawaguchiko | Yamanashi | N | festival
+Saruhashi Bridge | Otsuki | Yamanashi | R | bridge
+Shizuoka Sengen Shrine | Shizuoka | Shizuoka | R | shrine
+Tokugawa Art Museum | Nagoya | Aichi | R | museum
+Maruoka Castle | Sakai | Fukui | R | castle
+Ichijodani Asakura Ruins | Fukui | Fukui | R | heritage
+Oyama Shrine | Kanazawa | Ishikawa | R | shrine
+Suzuka Circuit | Suzuka | Mie | R | landmark
+Yokkaichi Industrial Night View | Yokkaichi | Mie | R | viewpoint
+## Kyoto
+Chion-in | Kyoto | Kyoto | N | temple
+Daigo-ji | Kyoto | Kyoto | N | temple
+Shimogamo Shrine | Kyoto | Kyoto | N | shrine
+Kamigamo Shrine | Kyoto | Kyoto | R | shrine
+Daitoku-ji | Kyoto | Kyoto | R | temple
+Kennin-ji | Kyoto | Kyoto | R | temple
+Shoren-in | Kyoto | Kyoto | R | temple
+Higashi Hongan-ji | Kyoto | Kyoto | R | temple
+Kiyomizu Sannenzaka & Ninenzaka | Kyoto | Kyoto | N | district
+Fushimi Sake District | Kyoto | Kyoto | R | district
+Jojakko-ji | Kyoto | Kyoto | R | temple
+Saiho-ji Moss Temple | Kyoto | Kyoto | R | temple
+## Osaka · Nara · Kansai
+Kashihara Shrine | Kashihara | Nara | R | shrine
+Hiyoshi Taisha | Otsu | Shiga | R | shrine
+Ishiyama-dera | Otsu | Shiga | R | temple
+Mii-dera | Otsu | Shiga | R | temple
+Nachi Katsuura | Nachikatsuura | Wakayama | R | hot_spring
+Sumoto Castle | Sumoto | Hyogo | R | castle
+Osaka Expo 2025 Site Yumeshima | Osaka | Osaka | R | landmark
+## Chugoku
+Fukuyama Castle | Fukuyama | Hiroshima | R | castle
+Hofu Tenmangu | Hofu | Yamaguchi | R | shrine
+Tsuwano | Tsuwano | Shimane | R | district
+Jinpukaku | Tottori | Tottori | R | heritage
+Kinojo Castle | Soja | Okayama | R | castle
+Bitchu Matsuyama Castle | Takahashi | Okayama | N | castle
+## Shikoku
+Tokushima Castle Site | Tokushima | Tokushima | R | castle
+Ozu Castle | Ozu | Ehime | R | castle
+Marugame Castle | Marugame | Kagawa | R | castle
+Zentsu-ji | Zentsuji | Kagawa | R | temple
+## Kyushu
+Saga Castle | Saga | Saga | R | castle
+Miyazaki Jingu | Miyazaki | Miyazaki | R | shrine
+Twenty-Six Martyrs Monument | Nagasaki | Nagasaki | R | monument
+Fukuoka Yatai Street Nakasu | Fukuoka | Fukuoka | R | district
+Kirishima Open-Air Museum | Yusui | Kagoshima | R | museum
+## Okinawa
+Katsuren Castle Ruins | Uruma | Okinawa | R | castle
+Zakimi Castle Ruins | Yomitan | Okinawa | R | castle
+Shikinaen Garden | Naha | Okinawa | R | garden
+## Tohoku
+Takizakura Miharu | Miharu | Fukushima | R | landmark
+Osaki Hachimangu | Sendai | Miyagi | R | shrine
+Iwakiyama Shrine | Hirosaki | Aomori | R | shrine
+Tono Furusato Village | Tono | Iwate | R | village
