@@ -34,7 +34,7 @@ REGION = {  # area → region, in display order, for countries whose file lists 
         ("Shikoku", ["Kagawa", "Ehime", "Tokushima", "Kochi"]), ("Kyushu", ["Fukuoka", "Nagasaki", "Kumamoto", "Oita", "Miyazaki", "Kagoshima", "Saga"]),
         ("Okinawa", ["Okinawa"]), ("Hokkaido", ["Hokkaido"]), ("Tohoku", ["Aomori", "Iwate", "Miyagi", "Akita", "Yamagata", "Fukushima"])]}
 NOT_DRAWN = {"sand-museum-tottori", "hakone-shrine-torii", "miyajima-island-mount-misen", "lotte-world", "erawan-shrine", "erawan-museum", "plaza-mayor-of-salamanca"}   # near a drawn place, but their own stamps (Lotte World ≠ Lotte World Tower)
-TRACKER_ART_IGNORE = {"FR": {"pantheon", "notre-dame"}}   # tracker art that is NOT this country's: pantheon.png is Rome's (IT); notre-dame.png is a loose
+TRACKER_ART_IGNORE = {"FR": {"pantheon", "notre-dame"}, "TR": {"roman-baths"}}   # tracker art that is NOT this country's: pantheon.png is Rome's (IT); notre-dame.png is a loose
                                                             # duplicate of the Paris cathedral hung on Dijon's "Notre Dame" — its two tokens would mark every Notre-Dame-… drawn
 ALIAS = {"IN": {"city-palace": "city-palace-udaipur", "meenakshi-temple": "meenakshi-amman-temple", "kerala-backwaters": "kerala-backwaters-alleppey", "dal-lake": "dal-lake-shikaras"},
          "JP": {"senso-ji-temple": "senso-ji", "great-buddha-of-kamakura": "kamakura-great-buddha", "hakone-lake-ashi": "lake-ashi", "blue-pond": "biei-blue-pond", "kumano-kodo": "kumano-kodo-trail", "shurijo-castle": "shuri-castle"}}

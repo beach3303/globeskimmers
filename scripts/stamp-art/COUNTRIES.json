@@ -143,6 +143,18 @@
   "to_insert": 207,
   "pinned": 0
  },
+ "TR": {
+  "country": "Türkiye",
+  "folder": "turkiye",
+  "list": "list-2026-12-17.json",
+  "date": "2026-12-17",
+  "places": 476,
+  "to_draw": 460,
+  "stampable_today": 115,
+  "to_promote": 21,
+  "to_insert": 324,
+  "pinned": 0
+ },
  "US": {
   "country": "United States",
   "folder": "united-states",
