@@ -23,6 +23,18 @@
   "to_insert": 118,
   "pinned": 0
  },
+ "ES": {
+  "country": "Spain",
+  "folder": "spain",
+  "list": "list-2026-12-17.json",
+  "date": "2026-12-17",
+  "places": 543,
+  "to_draw": 524,
+  "stampable_today": 203,
+  "to_promote": 17,
+  "to_insert": 304,
+  "pinned": 0
+ },
  "FR": {
   "country": "France",
   "folder": "france",

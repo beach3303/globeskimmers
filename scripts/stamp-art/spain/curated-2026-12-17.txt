@@ -1,0 +1,563 @@
+## Madrid
+Prado Museum | Madrid | Community of Madrid | W | museum
+Royal Palace of Madrid | Madrid | Community of Madrid | W | palace
+Plaza Mayor | Madrid | Community of Madrid | W | landmark
+Puerta del Sol | Madrid | Community of Madrid | W | landmark
+Retiro Park | Madrid | Community of Madrid | W | park
+Reina Sofía Museum | Madrid | Community of Madrid | W | museum
+Thyssen-Bornemisza Museum | Madrid | Community of Madrid | W | museum
+Gran Vía | Madrid | Community of Madrid | W | landmark
+Temple of Debod | Madrid | Community of Madrid | W | temple
+Plaza de Cibeles | Madrid | Community of Madrid | W | landmark
+Alcalá Gate (Puerta de Alcalá) | Madrid | Community of Madrid | W | monument
+Catedral de la Almudena | Madrid | Community of Madrid | W | church
+Mercado de San Miguel | Madrid | Community of Madrid | W | market
+Monastery of El Escorial | San Lorenzo de El Escorial | Community of Madrid | W | palace
+Plaza de Toros de Las Ventas | Madrid | Community of Madrid | N | landmark
+Palacio de Cristal | Madrid | Community of Madrid | N | landmark
+Real Jardín Botánico | Madrid | Community of Madrid | N | garden
+Museo Sorolla | Madrid | Community of Madrid | N | museum
+National Archaeological Museum | Madrid | Community of Madrid | N | museum
+El Rastro | Madrid | Community of Madrid | N | market
+Oriente Square (Plaza de Oriente) | Madrid | Community of Madrid | N | landmark
+Sabatini Gardens | Madrid | Community of Madrid | N | garden
+Teatro Real | Madrid | Community of Madrid | N | landmark
+Basilica of San Francisco el Grande | Madrid | Community of Madrid | N | church
+Convent of Las Descalzas Reales | Madrid | Community of Madrid | N | church
+Palacio de Cibeles | Madrid | Community of Madrid | N | palace
+Metrópolis Building | Madrid | Community of Madrid | N | landmark
+Ermita de San Antonio de la Florida | Madrid | Community of Madrid | N | church
+Madrid Río | Madrid | Community of Madrid | N | park
+La Latina | Madrid | Community of Madrid | N | district
+Malasaña | Madrid | Community of Madrid | N | district
+Barrio de las Letras | Madrid | Community of Madrid | N | district
+Casa de Campo | Madrid | Community of Madrid | N | park
+San Isidro Festival | Madrid | Community of Madrid | N | festival
+Parque Warner Madrid | San Martín de la Vega | Community of Madrid | N | theme_park
+Royal Palace of Aranjuez | Aranjuez | Community of Madrid | N | palace
+Alcalá de Henares Old Town | Alcalá de Henares | Community of Madrid | N | heritage
+Chinchón | Chinchón | Community of Madrid | N | village
+Castle of Manzanares el Real | Manzanares el Real | Community of Madrid | N | castle
+La Pedriza | Manzanares el Real | Community of Madrid | N | mountain
+Guadarrama National Park | Cercedilla | Community of Madrid | N | national_park
+Valle de los Caídos | San Lorenzo de El Escorial | Community of Madrid | N | monument
+Museo Lázaro Galdiano | Madrid | Community of Madrid | R | museum
+CaixaForum Madrid | Madrid | Community of Madrid | R | museum
+Parque de El Capricho | Madrid | Community of Madrid | R | garden
+Zoo Aquarium de Madrid | Madrid | Community of Madrid | R | zoo
+Parque de Atracciones de Madrid | Madrid | Community of Madrid | R | theme_park
+Palacio Real de El Pardo | Madrid | Community of Madrid | R | palace
+Hayedo de Montejo | Montejo de la Sierra | Community of Madrid | R | park
+## Castile and León
+Alcázar of Segovia | Segovia | Castile and León | W | castle
+Aqueduct of Segovia | Segovia | Castile and León | W | monument
+Walls of Ávila | Ávila | Castile and León | W | fortress
+Plaza Mayor of Salamanca | Salamanca | Castile and León | W | landmark
+Burgos Cathedral | Burgos | Castile and León | W | church
+León Cathedral | León | Castile and León | W | church
+Segovia Cathedral | Segovia | Castile and León | N | church
+New & Old Cathedrals of Salamanca | Salamanca | Castile and León | N | church
+Casa de las Conchas | Salamanca | Castile and León | N | landmark
+Ávila Cathedral | Ávila | Castile and León | N | church
+Collegiate Church of San Isidoro | León | Castile and León | N | church
+Casa Botines | León | Castile and León | N | landmark
+Hostal de San Marcos | León | Castile and León | N | palace
+Royal Palace of La Granja de San Ildefonso | Real Sitio de San Ildefonso | Castile and León | N | palace
+Atapuerca Archaeological Site | Atapuerca | Castile and León | N | heritage
+Museum of Human Evolution | Burgos | Castile and León | N | museum
+Castle of La Mota | Medina del Campo | Castile and León | N | castle
+Castle of Coca | Coca | Castile and León | N | castle
+Peñafiel Castle | Peñafiel | Castile and León | N | castle
+Ponferrada Castle | Ponferrada | Castile and León | N | castle
+Las Médulas | Carucedo | Castile and León | N | heritage
+National Sculpture Museum | Valladolid | Castile and León | N | museum
+Astorga Episcopal Palace | Astorga | Castile and León | N | palace
+Pedraza | Pedraza | Castile and León | N | village
+Hoces del Río Duratón | Sepúlveda | Castile and León | N | gorge
+Sanabria Lake | Puebla de Sanabria | Castile and León | N | lake
+Santo Domingo de Silos Abbey | Santo Domingo de Silos | Castile and León | N | church
+Ciudad Rodrigo | Ciudad Rodrigo | Castile and León | N | heritage
+La Alberca | La Alberca | Castile and León | N | village
+Arribes del Duero | Fermoselle | Castile and León | N | gorge
+Numantia | Garray | Castile and León | N | heritage
+Laguna Negra | Vinuesa | Castile and León | N | lake
+Cañón del Río Lobos | Ucero | Castile and León | N | gorge
+Sepúlveda | Sepúlveda | Castile and León | R | village
+Frías | Frías | Castile and León | R | village
+Orbaneja del Castillo | Orbaneja del Castillo | Castile and León | R | village
+Cementerio de Sad Hill | Santo Domingo de Silos | Castile and León | R | landmark
+## Castile-La Mancha
+Toledo Old City | Toledo | Castile-La Mancha | W | heritage
+Toledo Cathedral | Toledo | Castile-La Mancha | W | church
+Windmills of Consuegra | Consuegra | Castile-La Mancha | W | landmark
+Hanging Houses of Cuenca | Cuenca | Castile-La Mancha | W | landmark
+Alcázar of Toledo | Toledo | Castile-La Mancha | N | fortress
+Monastery of San Juan de los Reyes | Toledo | Castile-La Mancha | N | church
+Synagogue of Santa María la Blanca | Toledo | Castile-La Mancha | N | temple
+Synagogue of El Tránsito | Toledo | Castile-La Mancha | N | temple
+Mosque of Cristo de la Luz | Toledo | Castile-La Mancha | N | mosque
+Puente de San Martín | Toledo | Castile-La Mancha | N | bridge
+Puerta de Bisagra | Toledo | Castile-La Mancha | N | monument
+Mirador del Valle | Toledo | Castile-La Mancha | N | viewpoint
+Church of Santo Tomé | Toledo | Castile-La Mancha | N | church
+Puy du Fou España | Toledo | Castile-La Mancha | N | theme_park
+Cuenca Cathedral | Cuenca | Castile-La Mancha | N | church
+Ciudad Encantada | Valdecabras | Castile-La Mancha | N | park
+Windmills of Campo de Criptana | Campo de Criptana | Castile-La Mancha | N | landmark
+Almagro | Almagro | Castile-La Mancha | N | heritage
+Tablas de Daimiel National Park | Daimiel | Castile-La Mancha | N | national_park
+Cabañeros National Park | Horcajo de los Montes | Castile-La Mancha | N | national_park
+Lagunas de Ruidera | Ossa de Montiel | Castile-La Mancha | N | lake
+Castle of Belmonte | Belmonte | Castile-La Mancha | N | castle
+Sigüenza Cathedral | Sigüenza | Castile-La Mancha | N | church
+Alcalá del Júcar | Alcalá del Júcar | Castile-La Mancha | N | village
+Palacio del Infantado | Guadalajara | Castile-La Mancha | N | palace
+Puente de San Pablo | Cuenca | Castile-La Mancha | R | bridge
+Nacimiento del Río Cuervo | Vega del Codorno | Castile-La Mancha | R | waterfall
+## Barcelona
+Sagrada Família | Barcelona | Catalonia | W | church
+Park Güell | Barcelona | Catalonia | W | park
+La Rambla | Barcelona | Catalonia | W | landmark
+Casa Batlló | Barcelona | Catalonia | W | landmark
+Casa Milà | Barcelona | Catalonia | W | landmark
+Gothic Quarter | Barcelona | Catalonia | W | district
+Barcelona Cathedral | Barcelona | Catalonia | W | church
+La Boqueria Market | Barcelona | Catalonia | W | market
+Magic Fountain of Montjuïc | Barcelona | Catalonia | W | landmark
+Palau de la Música Catalana | Barcelona | Catalonia | W | landmark
+Barceloneta Beach | Barcelona | Catalonia | W | beach
+Picasso Museum | Barcelona | Catalonia | N | museum
+Casa Vicens | Barcelona | Catalonia | N | landmark
+Palau Güell | Barcelona | Catalonia | N | palace
+Sant Pau Art Nouveau Site | Barcelona | Catalonia | N | heritage
+Montjuïc Castle | Barcelona | Catalonia | N | castle
+National Art Museum of Catalonia | Barcelona | Catalonia | N | museum
+Fundació Joan Miró | Barcelona | Catalonia | N | museum
+Santa Maria del Mar | Barcelona | Catalonia | N | church
+Arc de Triomf | Barcelona | Catalonia | N | monument
+Parc de la Ciutadella | Barcelona | Catalonia | N | park
+Plaça de Catalunya | Barcelona | Catalonia | N | landmark
+Plaça Reial | Barcelona | Catalonia | N | landmark
+Tibidabo Amusement Park | Barcelona | Catalonia | N | theme_park
+Temple of the Sacred Heart of Tibidabo | Barcelona | Catalonia | N | church
+Bunkers del Carmel | Barcelona | Catalonia | N | viewpoint
+El Born | Barcelona | Catalonia | N | district
+Passeig de Gràcia | Barcelona | Catalonia | N | landmark
+Poble Espanyol | Barcelona | Catalonia | N | museum
+Columbus Monument | Barcelona | Catalonia | N | monument
+Port Vell | Barcelona | Catalonia | N | district
+La Mercè Festival | Barcelona | Catalonia | N | festival
+Sant Jordi Festival | Barcelona | Catalonia | N | festival
+Barcelona Aquarium | Barcelona | Catalonia | R | aquarium
+Gràcia | Barcelona | Catalonia | R | district
+MACBA | Barcelona | Catalonia | R | museum
+Barcelona Pavilion | Barcelona | Catalonia | R | landmark
+## Catalonia
+Montserrat | Monistrol de Montserrat | Catalonia | W | mountain
+Dalí Theatre-Museum | Figueres | Catalonia | W | museum
+Cadaqués | Cadaqués | Catalonia | W | village
+Sitges | Sitges | Catalonia | W | beach
+PortAventura World | Salou | Catalonia | W | theme_park
+Girona Old Town | Girona | Catalonia | N | heritage
+Girona Cathedral | Girona | Catalonia | N | church
+Houses on the Onyar | Girona | Catalonia | N | landmark
+Jewish Quarter of Girona | Girona | Catalonia | N | district
+Salvador Dalí House in Portlligat | Cadaqués | Catalonia | N | museum
+Cap de Creus | Cadaqués | Catalonia | N | park
+Besalú | Besalú | Catalonia | N | village
+Tossa de Mar | Tossa de Mar | Catalonia | N | village
+Calella de Palafrugell | Palafrugell | Catalonia | N | village
+Begur | Begur | Catalonia | N | village
+Aiguablava Beach | Begur | Catalonia | N | beach
+Empúries | L'Escala | Catalonia | N | heritage
+Lloret de Mar Beaches | Lloret de Mar | Catalonia | N | beach
+Sant Pere de Rodes Monastery | El Port de la Selva | Catalonia | N | church
+Castellfollit de la Roca | Castellfollit de la Roca | Catalonia | N | village
+Garrotxa Volcanic Zone | Olot | Catalonia | N | park
+Vall de Núria | Queralbs | Catalonia | N | mountain
+Tarragona Amphitheatre | Tarragona | Catalonia | N | heritage
+Pont del Diable | Tarragona | Catalonia | N | bridge
+Ebro Delta | Deltebre | Catalonia | N | park
+Poblet Monastery | Vimbodí i Poblet | Catalonia | N | church
+Siurana | Cornudella de Montsant | Catalonia | N | village
+Aigüestortes i Estany de Sant Maurici National Park | Espot | Catalonia | N | national_park
+Sant Climent de Taüll | Taüll | Catalonia | N | church
+Val d'Aran | Vielha | Catalonia | N | park
+Congost de Mont-rebei | Àger | Catalonia | N | gorge
+Colònia Güell | Santa Coloma de Cervelló | Catalonia | N | church
+Human Towers of Tarragona | Tarragona | Catalonia | N | festival
+Camí de Ronda | Palafrugell | Catalonia | N | trail
+Pals | Pals | Catalonia | R | village
+Peratallada | Forallac | Catalonia | R | village
+Fageda d'en Jordà | Santa Pau | Catalonia | R | park
+Rupit | Rupit i Pruit | Catalonia | R | village
+Tarragona Cathedral | Tarragona | Catalonia | R | church
+Priorat Wine Country | Falset | Catalonia | R | experience
+## Valencia region
+City of Arts and Sciences | Valencia | Valencian Community | W | landmark
+Oceanogràfic | Valencia | Valencian Community | W | aquarium
+Las Fallas | Valencia | Valencian Community | W | festival
+La Tomatina | Buñol | Valencian Community | W | festival
+Catedral de Santa María de València | Valencia | Valencian Community | N | church
+Mercado Central de Valencia | Valencia | Valencian Community | N | market
+Llotja de la Seda | Valencia | Valencian Community | N | heritage
+Turia Gardens | Valencia | Valencian Community | N | park
+Malvarrosa Beach | Valencia | Valencian Community | N | beach
+Torres de Serranos | Valencia | Valencian Community | N | monument
+Plaza de la Virgen | Valencia | Valencian Community | N | landmark
+Barrio del Carmen | Valencia | Valencian Community | N | district
+Plaça de l'Ajuntament | Valencia | Valencian Community | N | landmark
+Albufera Natural Park | Valencia | Valencian Community | N | park
+Castell de Peníscola | Peñíscola | Valencian Community | N | castle
+Morella | Morella | Valencian Community | N | village
+Sagunto Castle | Sagunto | Valencian Community | N | fortress
+Castell de Xàtiva | Xàtiva | Valencian Community | N | castle
+Benidorm Beaches | Benidorm | Valencian Community | N | beach
+Balcón del Mediterráneo | Benidorm | Valencian Community | N | viewpoint
+Guadalest | El Castell de Guadalest | Valencian Community | N | village
+Fonts de l'Algar | Callosa d'en Sarrià | Valencian Community | N | waterfall
+Altea Old Town | Altea | Valencian Community | N | village
+Peñón de Ifach | Calp | Valencian Community | N | mountain
+Cala Granadella | Xàbia | Valencian Community | N | beach
+Santa Bárbara Castle | Alicante | Valencian Community | N | castle
+Explanada de España | Alicante | Valencian Community | N | landmark
+Tabarca Island | Alicante | Valencian Community | N | island
+Hogueras de San Juan | Alicante | Valencian Community | N | festival
+Palmeral of Elche | Elche | Valencian Community | N | garden
+Torrevieja Pink Lagoon | Torrevieja | Valencian Community | N | lake
+Moors and Christians of Alcoy | Alcoi | Valencian Community | N | festival
+Ruzafa | Valencia | Valencian Community | R | district
+Bioparc Valencia | Valencia | Valencian Community | R | zoo
+Terra Mítica | Benidorm | Valencian Community | R | theme_park
+Cap de la Nau | Xàbia | Valencian Community | R | viewpoint
+Villajoyosa Coloured Houses | La Vila Joiosa | Valencian Community | R | village
+## Seville
+Seville Cathedral | Seville | Andalusia | W | church
+Royal Alcázar of Seville | Seville | Andalusia | W | palace
+Plaza de España | Seville | Andalusia | W | landmark
+Metropol Parasol | Seville | Andalusia | W | landmark
+Torre del Oro | Seville | Andalusia | W | tower
+Barrio Santa Cruz | Seville | Andalusia | W | district
+Semana Santa in Seville | Seville | Andalusia | W | festival
+Feria de Abril | Seville | Andalusia | W | festival
+Triana | Seville | Andalusia | N | district
+María Luisa Park | Seville | Andalusia | N | park
+Plaza de Toros de la Real Maestranza | Seville | Andalusia | N | landmark
+Casa de Pilatos | Seville | Andalusia | N | palace
+Archivo de Indias | Seville | Andalusia | N | heritage
+Museum of Fine Arts of Seville | Seville | Andalusia | N | museum
+Triana Bridge | Seville | Andalusia | N | bridge
+Basílica de la Macarena | Seville | Andalusia | N | church
+Flamenco in Seville | Seville | Andalusia | N | experience
+Italica | Santiponce | Andalusia | N | heritage
+Palacio de las Dueñas | Seville | Andalusia | R | palace
+Palacio de la Condesa de Lebrija | Seville | Andalusia | R | palace
+Isla Mágica | Seville | Andalusia | R | theme_park
+## Andalusia
+Alhambra | Granada | Andalusia | W | palace
+Generalife | Granada | Andalusia | W | garden
+Albaicín | Granada | Andalusia | W | district
+Mirador de San Nicolás | Granada | Andalusia | W | viewpoint
+Mezquita of Córdoba | Córdoba | Andalusia | W | mosque
+Roman Bridge of Córdoba | Córdoba | Andalusia | W | bridge
+Caminito del Rey | Ardales | Andalusia | W | trail
+Ronda | Ronda | Andalusia | W | landmark
+Doñana National Park | Almonte | Andalusia | W | national_park
+Granada Cathedral | Granada | Andalusia | N | church
+Royal Chapel of Granada | Granada | Andalusia | N | church
+Sacromonte | Granada | Andalusia | N | district
+Sierra Nevada Ski Resort | Monachil | Andalusia | N | mountain
+Mulhacén | Capileira | Andalusia | N | mountain
+Capileira | Capileira | Andalusia | N | village
+Pampaneira | Pampaneira | Andalusia | N | village
+Guadix Cave Houses | Guadix | Andalusia | N | village
+Alcázar de los Reyes Cristianos | Córdoba | Andalusia | N | palace
+Jewish Quarter of Córdoba | Córdoba | Andalusia | N | district
+Calleja de las Flores | Córdoba | Andalusia | N | landmark
+Medina Azahara | Córdoba | Andalusia | N | heritage
+Patios de Córdoba Festival | Córdoba | Andalusia | N | festival
+Castle of Almodóvar del Río | Almodóvar del Río | Andalusia | N | castle
+Alcazaba of Málaga | Málaga | Andalusia | N | fortress
+Gibralfaro Castle | Málaga | Andalusia | N | castle
+Málaga Cathedral | Málaga | Andalusia | N | church
+Picasso Museum Málaga | Málaga | Andalusia | N | museum
+Playa de la Malagueta | Málaga | Andalusia | N | beach
+Calle Larios | Málaga | Andalusia | N | landmark
+El Torcal de Antequera | Antequera | Andalusia | N | park
+Antequera Dolmens | Antequera | Andalusia | N | heritage
+Nerja Caves | Nerja | Andalusia | N | cave
+Balcón de Europa | Nerja | Andalusia | N | viewpoint
+Frigiliana | Frigiliana | Andalusia | N | village
+Mijas Pueblo | Mijas | Andalusia | N | village
+Marbella Old Town | Marbella | Andalusia | N | district
+Puerto Banús | Marbella | Andalusia | N | district
+Ronda Bullring | Ronda | Andalusia | N | landmark
+Setenil de las Bodegas | Setenil de las Bodegas | Andalusia | N | village
+Sierra de las Nieves National Park | Ronda | Andalusia | N | national_park
+Catedral de Cádiz | Cádiz | Andalusia | N | church
+Caleta Beach | Cádiz | Andalusia | N | beach
+Torre Tavira | Cádiz | Andalusia | N | tower
+Cádiz Carnival | Cádiz | Andalusia | N | festival
+Royal Andalusian School of Equestrian Art | Jerez de la Frontera | Andalusia | N | experience
+Tío Pepe Bodega | Jerez de la Frontera | Andalusia | N | experience
+Arcos de la Frontera | Arcos de la Frontera | Andalusia | N | village
+Grazalema | Grazalema | Andalusia | N | village
+Zahara de la Sierra | Zahara de la Sierra | Andalusia | N | village
+Vejer de la Frontera | Vejer de la Frontera | Andalusia | N | village
+Bolonia Beach | Tarifa | Andalusia | N | beach
+Baelo Claudia | Tarifa | Andalusia | N | heritage
+Tarifa Old Town | Tarifa | Andalusia | N | district
+Romería del Rocío | Almonte | Andalusia | N | festival
+Riotinto Mines | Minas de Riotinto | Andalusia | N | heritage
+Gruta de las Maravillas | Aracena | Andalusia | N | cave
+La Rábida Monastery | Palos de la Frontera | Andalusia | N | church
+Úbeda | Úbeda | Andalusia | N | heritage
+Baeza | Baeza | Andalusia | N | heritage
+Jaén Cathedral | Jaén | Andalusia | N | church
+Sierras de Cazorla Natural Park | Cazorla | Andalusia | N | park
+Cabo de Gata-Níjar Natural Park | Níjar | Andalusia | N | park
+Playa de los Muertos | Carboneras | Andalusia | N | beach
+Playa de Mónsul | Níjar | Andalusia | N | beach
+Alcazaba of Almería | Almería | Andalusia | N | fortress
+Tabernas Desert | Tabernas | Andalusia | N | park
+Oasys MiniHollywood | Tabernas | Andalusia | N | theme_park
+Mojácar | Mojácar | Andalusia | N | village
+Carrera del Darro | Granada | Andalusia | R | landmark
+Cartuja Monastery of Granada | Granada | Andalusia | R | church
+Hammam Al Ándalus | Granada | Andalusia | R | experience
+Palacio de Viana | Córdoba | Andalusia | R | palace
+Zuheros | Zuheros | Andalusia | R | village
+Roman Theatre of Málaga | Málaga | Andalusia | R | heritage
+Centre Pompidou Málaga | Málaga | Andalusia | R | museum
+Atarazanas Market | Málaga | Andalusia | R | market
+Baños Árabes de Ronda | Ronda | Andalusia | R | heritage
+Alcázar de Jerez | Jerez de la Frontera | Andalusia | R | fortress
+Zahara de los Atunes | Zahara de los Atunes | Andalusia | R | beach
+## Basque Country
+Guggenheim Bilbao | Bilbao | Basque Country | W | museum
+La Concha Beach | San Sebastián | Basque Country | W | beach
+Gaztelugatxe (San Juan de Gaztelugatxe) | Bermeo | Basque Country | W | landmark
+Casco Viejo | Bilbao | Basque Country | N | district
+Mercado de la Ribera | Bilbao | Basque Country | N | market
+Vizcaya Bridge | Portugalete | Basque Country | N | bridge
+Bilbao Fine Arts Museum | Bilbao | Basque Country | N | museum
+Artxanda Viewpoint | Bilbao | Basque Country | N | viewpoint
+Parte Vieja | San Sebastián | Basque Country | N | district
+Monte Igueldo | San Sebastián | Basque Country | N | viewpoint
+Peine del Viento | San Sebastián | Basque Country | N | monument
+Pintxos in San Sebastián | San Sebastián | Basque Country | N | experience
+Getaria | Getaria | Basque Country | N | village
+Zumaia Flysch | Zumaia | Basque Country | N | heritage
+Zarautz Beach | Zarautz | Basque Country | N | beach
+Hondarribia | Hondarribia | Basque Country | N | village
+Mundaka | Mundaka | Basque Country | N | beach
+Tree of Gernika | Gernika-Lumo | Basque Country | N | monument
+Vitoria-Gasteiz Old Town | Vitoria-Gasteiz | Basque Country | N | district
+Salinas de Añana | Añana | Basque Country | N | heritage
+Laguardia | Laguardia | Basque Country | N | village
+Marqués de Riscal Winery | Elciego | Basque Country | N | landmark
+Sanctuary of Loyola | Azpeitia | Basque Country | N | church
+Chillida Leku | Hernani | Basque Country | N | museum
+## Navarre
+San Fermín | Pamplona | Navarre | W | festival
+Pamplona Old Town | Pamplona | Navarre | N | district
+Plaza del Castillo | Pamplona | Navarre | N | landmark
+Bardenas Reales | Arguedas | Navarre | N | park
+Royal Palace of Olite | Olite | Navarre | N | palace
+Castle of Javier | Javier | Navarre | N | castle
+Irati Forest | Ochagavía | Navarre | N | park
+Roncesvalles | Roncesvalles | Navarre | N | church
+Zugarramurdi Caves | Zugarramurdi | Navarre | N | cave
+Urederra Spring | Baquedano | Navarre | N | waterfall
+Puente la Reina | Puente la Reina | Navarre | N | bridge
+Foz de Lumbier | Lumbier | Navarre | R | gorge
+## La Rioja
+Calle Laurel | Logroño | La Rioja | N | experience
+Yuso Monastery (San Millán) | San Millán de la Cogolla | La Rioja | N | church
+Haro Wine Battle | Haro | La Rioja | N | festival
+Barrio de la Estación | Haro | La Rioja | N | experience
+Santo Domingo de la Calzada Cathedral | Santo Domingo de la Calzada | La Rioja | N | church
+Vivanco Wine Museum | Briones | La Rioja | N | museum
+Arnedillo Hot Springs | Arnedillo | La Rioja | R | hot_spring
+## Aragon
+Basílica del Pilar | Zaragoza | Aragon | W | church
+Ordesa y Monte Perdido National Park | Torla-Ordesa | Aragon | W | national_park
+Palacio de la Aljafería | Zaragoza | Aragon | N | palace
+La Seo Cathedral | Zaragoza | Aragon | N | church
+Plaza del Pilar | Zaragoza | Aragon | N | landmark
+Fiestas del Pilar | Zaragoza | Aragon | N | festival
+Cola de Caballo Waterfall | Torla-Ordesa | Aragon | N | waterfall
+Aínsa | Aínsa | Aragon | N | village
+Alquézar | Alquézar | Aragon | N | village
+Albarracín | Albarracín | Aragon | N | village
+Mudéjar Towers of Teruel | Teruel | Aragon | N | heritage
+Dinópolis | Teruel | Aragon | N | theme_park
+Loarre Castle | Loarre | Aragon | N | castle
+San Juan de la Peña Monastery | Jaca | Aragon | N | church
+Monasterio de Piedra | Nuévalos | Aragon | N | park
+Belchite Old Town | Belchite | Aragon | N | heritage
+Valderrobres | Valderrobres | Aragon | N | village
+Mallos de Riglos | Riglos | Aragon | N | mountain
+Aneto | Benasque | Aragon | N | mountain
+Sos del Rey Católico | Sos del Rey Católico | Aragon | N | village
+Pasarelas del Vero | Alquézar | Aragon | R | trail
+Mausoleum of the Lovers of Teruel | Teruel | Aragon | R | monument
+## Cantabria
+Altamira Cave | Santillana del Mar | Cantabria | W | cave
+Santillana del Mar | Santillana del Mar | Cantabria | W | village
+El Capricho de Gaudí | Comillas | Cantabria | N | landmark
+Sardinero | Santander | Cantabria | N | beach
+Palacio de la Magdalena | Santander | Cantabria | N | palace
+Centro Botín | Santander | Cantabria | N | museum
+Cabárceno Natural Park | Obregón | Cantabria | N | zoo
+Fuente Dé Cable Car | Camaleño | Cantabria | N | experience
+Potes | Potes | Cantabria | N | village
+El Soplao Cave | Rionansa | Cantabria | N | cave
+San Vicente de la Barquera | San Vicente de la Barquera | Cantabria | N | village
+Castro Urdiales | Castro Urdiales | Cantabria | N | village
+Santo Toribio de Liébana | Camaleño | Cantabria | R | church
+## Asturias
+Picos de Europa National Park | Cangas de Onís | Asturias | W | national_park
+Lakes of Covadonga | Cangas de Onís | Asturias | W | lake
+Basilica of Covadonga | Cangas de Onís | Asturias | N | church
+Ruta del Cares | Poncebos | Asturias | N | trail
+Naranjo de Bulnes | Bulnes | Asturias | N | mountain
+Puente Romano de Cangas de Onís | Cangas de Onís | Asturias | N | bridge
+Oviedo Cathedral | Oviedo | Asturias | N | church
+Santa María del Naranco | Oviedo | Asturias | N | church
+Cimadevilla | Gijón | Asturias | N | district
+Cudillero | Cudillero | Asturias | N | village
+Llanes | Llanes | Asturias | N | village
+Playa de Gulpiyuri | Llanes | Asturias | N | beach
+Playa del Silencio | Cudillero | Asturias | N | beach
+Somiedo Natural Park | Pola de Somiedo | Asturias | N | park
+Cider Houses of Asturias | Nava | Asturias | N | experience
+Bufones de Pría | Llanes | Asturias | R | landmark
+Tito Bustillo Cave | Ribadesella | Asturias | R | cave
+Niemeyer Centre | Avilés | Asturias | R | museum
+## Galicia
+Santiago de Compostela Cathedral | Santiago de Compostela | Galicia | W | church
+Camino de Santiago | Santiago de Compostela | Galicia | W | trail
+Praza do Obradoiro | Santiago de Compostela | Galicia | W | landmark
+As Catedrais Beach | Ribadeo | Galicia | W | beach
+Tower of Hercules | A Coruña | Galicia | N | tower
+Cíes Islands | Vigo | Galicia | N | island
+Cabo Fisterra | Fisterra | Galicia | N | viewpoint
+Combarro | Poio | Galicia | N | village
+Ribeira Sacra | Monforte de Lemos | Galicia | N | gorge
+Roman Walls of Lugo | Lugo | Galicia | N | fortress
+As Burgas Thermal Springs | Ourense | Galicia | N | hot_spring
+A Lanzada Beach | Sanxenxo | Galicia | N | beach
+Monte de Santa Trega | A Guarda | Galicia | N | heritage
+Ézaro Waterfall | Dumbría | Galicia | N | waterfall
+Fragas do Eume | Pontedeume | Galicia | N | park
+O Cebreiro | Pedrafita do Cebreiro | Galicia | N | village
+Hostal dos Reis Católicos | Santiago de Compostela | Galicia | R | palace
+Monterreal Fortress | Baiona | Galicia | R | fortress
+A Toxa Island | O Grove | Galicia | R | island
+Cambados | Cambados | Galicia | R | village
+Rapa das Bestas | Sabucedo | Galicia | R | festival
+## Extremadura
+Roman Theatre of Emerita Augusta (Mérida) | Mérida | Extremadura | W | heritage
+Cáceres Old Town | Cáceres | Extremadura | N | heritage
+Trujillo Castle | Trujillo | Extremadura | N | castle
+Trujillo Old Town | Trujillo | Extremadura | N | heritage
+Monastery of Guadalupe | Guadalupe | Extremadura | N | church
+Monfragüe National Park | Torrejón el Rubio | Extremadura | N | national_park
+Yuste Monastery | Cuacos de Yuste | Extremadura | N | church
+Valle del Jerte | Cabezuela del Valle | Extremadura | N | festival
+Hervás | Hervás | Extremadura | N | village
+Alcántara Bridge | Alcántara | Extremadura | N | bridge
+National Museum of Roman Art | Mérida | Extremadura | N | museum
+Badajoz Alcazaba | Badajoz | Extremadura | N | fortress
+Puente Romano de Mérida | Mérida | Extremadura | R | bridge
+Salto del Gitano | Torrejón el Rubio | Extremadura | R | viewpoint
+Garganta de los Infiernos | Jerte | Extremadura | R | gorge
+## Murcia
+Murcia Cathedral | Murcia | Region of Murcia | N | church
+Real Casino de Murcia | Murcia | Region of Murcia | N | landmark
+Roman Theatre of Cartagena | Cartagena | Region of Murcia | N | heritage
+Mar Menor | San Javier | Region of Murcia | N | lake
+La Manga | Cartagena | Region of Murcia | N | beach
+Calblanque | Cartagena | Region of Murcia | N | beach
+Basilica of the Vera Cruz | Caravaca de la Cruz | Region of Murcia | N | church
+Lorca Castle | Lorca | Region of Murcia | N | castle
+Sierra Espuña | Alhama de Murcia | Region of Murcia | N | park
+Bolnuevo Eroded Rocks | Mazarrón | Region of Murcia | R | landmark
+## Balearic Islands
+Palma Cathedral | Palma | Balearic Islands | W | church
+Serra de Tramuntana | Sóller | Balearic Islands | W | mountain
+Dalt Vila | Ibiza Town | Balearic Islands | W | heritage
+Es Vedrà | Sant Josep de sa Talaia | Balearic Islands | W | island
+Ses Illetes Beach | Formentera | Balearic Islands | W | beach
+Cala Macarella | Ciutadella de Menorca | Balearic Islands | W | beach
+Castell de Bellver | Palma | Balearic Islands | N | castle
+Royal Palace of La Almudaina | Palma | Balearic Islands | N | palace
+Palma Old Town | Palma | Balearic Islands | N | district
+Sóller Tram | Sóller | Balearic Islands | N | experience
+Sa Calobra | Escorca | Balearic Islands | N | gorge
+Valldemossa | Valldemossa | Balearic Islands | N | village
+Deià | Deià | Balearic Islands | N | village
+Cap de Formentor | Pollença | Balearic Islands | N | viewpoint
+Alcúdia Old Town | Alcúdia | Balearic Islands | N | heritage
+Drach Caves | Manacor | Balearic Islands | N | cave
+Es Trenc Beach | Campos | Balearic Islands | N | beach
+Caló des Moro | Santanyí | Balearic Islands | N | beach
+Cala Comte | Sant Josep de sa Talaia | Balearic Islands | N | beach
+San Antonio Sunset Strip | Sant Antoni de Portmany | Balearic Islands | N | experience
+Ciutadella Old Town | Ciutadella de Menorca | Balearic Islands | N | heritage
+Cala Turqueta | Ciutadella de Menorca | Balearic Islands | N | beach
+Monte Toro | Es Mercadal | Balearic Islands | N | viewpoint
+Naveta des Tudons | Ciutadella de Menorca | Balearic Islands | N | heritage
+Camí de Cavalls | Maó | Balearic Islands | N | trail
+Mahón Harbour | Maó | Balearic Islands | N | landmark
+Binibeca Vell | Sant Lluís | Balearic Islands | N | village
+Cova d'en Xoroi | Alaior | Balearic Islands | N | experience
+Miró Mallorca Foundation | Palma | Balearic Islands | R | museum
+## Canary Islands
+Teide Volcano | La Orotava | Canary Islands | W | mountain
+Siam Park | Adeje | Canary Islands | W | theme_park
+Loro Parque | Puerto de la Cruz | Canary Islands | W | zoo
+Maspalomas Dunes | San Bartolomé de Tirajana | Canary Islands | W | beach
+Timanfaya National Park | Yaiza | Canary Islands | W | national_park
+Tenerife Carnival | Santa Cruz de Tenerife | Canary Islands | W | festival
+Teide Cable Car | La Orotava | Canary Islands | N | experience
+Roques de García | La Orotava | Canary Islands | N | landmark
+Masca | Buenavista del Norte | Canary Islands | N | village
+Los Gigantes Cliffs | Santiago del Teide | Canary Islands | N | viewpoint
+Playa de las Teresitas | Santa Cruz de Tenerife | Canary Islands | N | beach
+Playa de las Américas | Arona | Canary Islands | N | beach
+La Laguna Historic Centre | San Cristóbal de La Laguna | Canary Islands | N | heritage
+Auditorio de Tenerife | Santa Cruz de Tenerife | Canary Islands | N | landmark
+Anaga Rural Park | Santa Cruz de Tenerife | Canary Islands | N | park
+Garachico Natural Pools | Garachico | Canary Islands | N | beach
+Parque del Drago | Icod de los Vinos | Canary Islands | N | landmark
+La Orotava Historic Centre | La Orotava | Canary Islands | N | heritage
+Playa de Las Canteras | Las Palmas de Gran Canaria | Canary Islands | N | beach
+Roque Nublo | Tejeda | Canary Islands | N | mountain
+Vegueta | Las Palmas de Gran Canaria | Canary Islands | N | district
+Puerto de Mogán | Mogán | Canary Islands | N | village
+Jameos del Agua | Haría | Canary Islands | N | landmark
+Cueva de los Verdes | Haría | Canary Islands | N | cave
+Mirador del Río | Haría | Canary Islands | N | viewpoint
+César Manrique Foundation | Teguise | Canary Islands | N | museum
+Papagayo Beaches | Yaiza | Canary Islands | N | beach
+La Geria Wine Region | Yaiza | Canary Islands | N | experience
+El Golfo Green Lagoon | Yaiza | Canary Islands | N | lake
+La Graciosa | Teguise | Canary Islands | N | island
+Corralejo Dunes | La Oliva | Canary Islands | N | beach
+Cofete | Pájara | Canary Islands | N | beach
+Sotavento Beach | Pájara | Canary Islands | N | beach
+Lobos Island | La Oliva | Canary Islands | N | island
+Caldera de Taburiente National Park | El Paso | Canary Islands | N | national_park
+Roque de los Muchachos | Garafía | Canary Islands | N | viewpoint
+Tajogaite Volcano | El Paso | Canary Islands | N | mountain
+Garajonay National Park | San Sebastián de La Gomera | Canary Islands | N | national_park
+Teror | Teror | Canary Islands | R | village
+Jardín de Cactus | Teguise | Canary Islands | R | garden
+Los Tilos Forest | San Andrés y Sauces | Canary Islands | R | park
+Valle Gran Rey | Valle Gran Rey | Canary Islands | R | village
+El Sabinar | El Pinar de El Hierro | Canary Islands | R | landmark
+## Ceuta and Melilla
+Royal Walls of Ceuta | Ceuta | Ceuta | N | fortress
+Melilla la Vieja | Melilla | Melilla | N | fortress
