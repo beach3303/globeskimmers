@@ -5655,3 +5655,11 @@ Philippine redraws 136–186 + the three new places, the Founding stamp on page 
 email reservation, the smaller collectibles, the first-stamps tour, the social poster. Verify on her phone: Mayon Volcano shows the 12-16
 drawing; Admin → Analytics → Explore the globe opens; a first-thousand account with 5 places + 1 ✓ sees the Founding stamp.
 
+### 2026-12-16 (evening) — Explore moves into the bottom bar (admins only) — COMMITTED 4ffbbde, NOT PUSHED
+
+Founder: "instead of putting explorer, the globe in Analytics put it in a bottom dashboard so that we get ready to act like it
+would be on other people's phones as well." FloatingNav: Passport · Explore · Stamp · Friends · Profile; the Explore tab has
+`admin: true` (hidden for members; 58 px tabs when five). Explore.jsx sits between the banner and the pill, no back bar; the
+Analytics link is gone. Gates green. **Activate:** "push" (no worker/site change — nothing deploys) → "run the OTA".
+To open it to members later: drop `admin: true` on the tab and the gate in Explore.jsx.
+
