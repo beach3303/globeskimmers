@@ -71,6 +71,18 @@
   "to_insert": 200,
   "pinned": 190
  },
+ "GR": {
+  "country": "Greece",
+  "folder": "greece",
+  "list": "list-2026-12-17.json",
+  "date": "2026-12-17",
+  "places": 447,
+  "to_draw": 435,
+  "stampable_today": 97,
+  "to_promote": 26,
+  "to_insert": 312,
+  "pinned": 0
+ },
  "HK": {
   "country": "Hong Kong",
   "folder": "hong-kong",
@@ -81,7 +93,7 @@
   "stampable_today": 33,
   "to_promote": 33,
   "to_insert": 88,
-  "pinned": 0
+  "pinned": 55
  },
  "ID": {
   "country": "Indonesia",
@@ -201,7 +213,7 @@
   "stampable_today": 51,
   "to_promote": 21,
   "to_insert": 58,
-  "pinned": 0
+  "pinned": 55
  },
  "TH": {
   "country": "Thailand",
@@ -262,17 +274,5 @@
   "to_promote": 62,
   "to_insert": 261,
   "pinned": 242
- },
- "GR": {
-  "country": "Greece",
-  "folder": "greece",
-  "list": "list-2026-12-17.json",
-  "date": "2026-12-17",
-  "places": 447,
-  "to_draw": 435,
-  "stampable_today": 97,
-  "to_promote": 26,
-  "to_insert": 312,
-  "pinned": 0
  }
 }

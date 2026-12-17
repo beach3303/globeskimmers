@@ -13,3 +13,5 @@ UPDATE attractions SET founder_scope='local', scope='local' WHERE id='wikidata:Q
 -- 4. Changbai Mountain (CN 586) had no Chinese-side row: the list pointed at Mount Paektu, North Korea. The Chinese side,
 --    Tianchi (Heaven Lake) from Antu County, Jilin (Google Places, 2026-12-16). The world-set art changbai-mountain resolves by name.
 INSERT OR IGNORE INTO attractions (id,name,category,lat,lng,city,country,source,source_id,footprint_radius_m,tier,scope,founder_scope,qid,popularity) VALUES ('icon:changbai-mountain','Changbai Mountain','mountain',42.01823,128.05920,'Antu','China','stamp_art','changbai-mountain',3000,'page','national','national',NULL,150000);
+-- 5. (2026-12-17, the Greece list) wikidata:Q1231816 "Plaka" (Athens, world) sat in Tzoumerka, Epirus; the Plaka under the Acropolis.
+UPDATE attractions SET lat=37.9725, lng=23.7300 WHERE id='wikidata:Q1231816' AND lat>39;
