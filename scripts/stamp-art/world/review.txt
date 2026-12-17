@@ -1,0 +1,886 @@
+== new row, source label differs (308) ==
+  China: Chengde Mountain Resort  ->  Chengde Mountain Resort and its outlying temples  | UNESCO culture heritage of Chengde, Hebei Province, China  [wikidata, no city check]
+  China: Detian Falls  ->  Ban Gioc–Detian Falls  | waterfall  [wikidata, no city check]
+  China: Fanjingshan  ->  Mount Fanjing  | mountain in People's Republic of China  [wikidata, no city check]
+  China: Fenghuang Ancient Town  ->  Tuojiang, Fenghuang County  | town in Fenghuang, Xiangxi, Hunan, China  [wikidata, no city check]
+  China: Fujian Tulou  ->  Fujian Tulou sites  | Chinese rural dwellings and a world heritage site  [wikidata, no city check]
+  China: Harbin Ice and Snow World  ->  China Harbin Ice And Snow World  | theme park in Songbei, Harbin  [wikidata]
+  China: Hongcun Village  ->  Hongcun  | village in Yi County, Huangshan, Anhui, China  [wikidata, no city check]
+  China: Mount Wuyi  ->  Wuyi Mountains  | mountain range in China  [wikidata, no city check]
+  China: Pingyao Ancient City  ->  Pingyao  | town in central Shanxi, China, preserving Ming and Qing era   [wikidata]
+  China: Yangshuo  ->  Yangshuo County  | county in Guangxi, China  [wikidata]
+  China: Yuanyang Rice Terraces  ->  Honghe Hani Rice Terraces  | terraces in Honghe Prefecture, Yunnan, China  [wikidata, no city check]
+  China: Zhangye Danxia  ->  Zhangye Danxia National Geological Park  | national geopark in China  [wikidata, no city check]
+  China: 798 Art District  ->  798 Art Zone  | arts district in Dashanzi, Chaoyang district, Beijing, PRC  [wikidata]
+  China: Changbai Mountain  ->  Baekdu Mountain  | volcano on the border between North Korea and China  [wikidata, no city check]
+  China: Chaozhou Ancient City  ->  Ancient residential buildings in the old city of Chaozhou  |   [wikidata]
+  China: Five Great Avenues  ->  Five Main Avenues  | area of Tianjin, China  [wikidata]
+  China: Gubei Water Town  ->  Beijing WTown  |   [wikidata, no city check]
+  China: Heavenly Lake of Tianshan  ->  Heaven Lake of Tian Shan  | lake  [wikidata, no city check]
+  China: Jiayuguan Pass  ->  Jiayuguan  | mountain pass in China  [wikidata, no city check]
+  China: Jinli Street  ->  Jinli  | Chengdu old street in the style of Qing dynasty  [wikidata]
+  China: Jinshanling Great Wall  ->  Jinshanling  | building in Luanping County, China  [wikidata, no city check]
+  China: Kaiping Diaolou  ->  Kaiping Diaolou and Villages  | UNESCO site in Jiangmen, Guangdong Province  [wikidata, no city check]
+  China: Kuanzhai Alley  ->  Kuanzhai Xiangzi  | street in Chengdu, China  [wikidata]
+  China: Libo Xiaoqikong  ->  Xiaoqikong Town  |   [wikidata, no city check]
+  China: Lushan  ->  Mount Lu  | mountain in central China  [wikidata, no city check]
+  China: Meili Snow Mountain  ->  Meili Xue Shan  | mountain range in People's Republic of China  [wikidata, no city check]
+  China: Mount Heng Nanyue  ->  Grand Temple of Mount Heng  | building in Grand Temple of Mount Heng, China  [wikidata, no city check]
+  China: Namtso Lake  ->  Namtso  | lake in Nagqu, Tibet, China  [wikidata, no city check]
+  China: Qiao Family Compound  ->  Qiao's Compound  | Courtyard house in China  [wikidata, no city check]
+  China: Saint Sophia Cathedral  ->  Saint Sophia Cathedral in Harbin  | church building in Harbin, China  [wikidata]
+  China: Silver Beach  ->  Beihai Silver Beach  | beach in Beihai, Guangxi, China  [wikidata, no city check]
+  China: Songcheng  ->  Hangzhou Songcheng  | performance-based theme park in China  [wikidata]
+  China: Taikoo Li Chengdu  ->  Sino-Ocean Taikoo Li Chengdu  | shopping mall in Chengdu, China  [wikidata]
+  China: Wangfujing Street  ->  Wangfujing  | Shopping street in Beijing  [wikidata]
+  China: Wuyuan  ->  Wuyuan County  | county in Shangrao, Jiangxi, China  [wikidata, no city check]
+  China: Xijiang Qianhu Miao Village  ->  Xijiang thousand miao village  | Great Miao village in Guizhou province, China  [wikidata, no city check]
+  China: Zhanqiao Pier  ->  Zhan Qiao  | pier in Qingdao, China  [wikidata]
+  China: Zhouzhuang  ->  Zhouzhuang Town  | town in Jiangyin, Wuxi, Jiangsu, China  [wikidata]
+  China: Basum Tso  ->  Pagsum Lake  | lake in Kongpo Gyamda County, Nyingchi Prefecture, Tibet, Ch  [wikidata, no city check]
+  China: Bayanbulak Grassland  ->  Bayanbulak Grassland National Nature Reserve  | Protected grassland in China  [wikidata, no city check]
+  China: Benxi Water Cave  ->  Benxi Shuidong National Park  | national park of China  [wikidata, no city check]
+  China: Bingling Temple Grottoes  ->  Bingling Temple  | Buddhist caves and sculptures in Yongjing County, Gansu, Chi  [wikidata, no city check]
+  China: CCTV Headquarters  ->  China Media Group Guanghua Road Office Area  | skyscraper  [wikidata]
+  China: Changzhou Dinosaur Park  ->  China Dinosaurs Park  | theme park in China  [wikidata]
+  China: FAST Telescope  ->  Five-hundred-meter Aperture Spherical Telescope  | radio telescope located in Pingtang County, Guizhou Province  [wikidata, no city check]
+  China: Green Lake Park  ->  Green Lake  | lake in Wuhua, Kunming, China  [wikidata]
+  China: Gushan  ->  Gushan Town  | town in Jin'an District, Fuzhou City, Fujian Province, China  [wikidata]
+  China: Gyantse Kumbum  ->  Palcho Monastery  | Buddhist monastery in Gyantsé county, Shigatse, Tibet, China  [wikidata, no city check]
+  China: Holiday Beach  ->  Holiday Beach, Hainan  | beach in Haikou, China  [wikidata]
+  China: Huanghuacheng Great Wall  ->  Great Wall of China at Huanghuacheng  | portion of the Great Wall in Huairou, Beijing  [wikidata, no city check]
+  China: Huangling  ->  minibus to Huangling scenic area  | amenity/bus_station  [osm, no city check]
+  China: Huashan Rock Art  ->  Rock Paintings of Hua Mountain  | rock paintings on cliffs in Ningming County, Guangxi, China  [wikidata, no city check]
+  China: Jade Buddha Palace  ->  Anshan Jade Buddha  | temple complex in Anshan, Liaoning, China  [wikidata, no city check]
+  China: Ji'an Koguryo Sites  ->  Hwando  | UNESCO World Heritage Site in Jilin, China  [wikidata, no city check]
+  China: Jinfo Mountain  ->  Mount Jinfo  | mountain in People's Republic of China  [wikidata, no city check]
+  China: Jinggangshan  ->  Jinggangshan City  | county-level city  [wikidata, no city check]
+  China: Jingjiang Princes' Palace  ->  Jingjiang Princes' City  | historical site in Guangxi, China  [wikidata]
+  China: Jingyuetan  ->  Jingyuetan National Forest Park  | forest park in Jilin, China  [wikidata]
+  China: Jingzhou Ancient City  ->  East Gate  | eastern gate at Jingzhou Ancient City  [wikidata, no city check]
+  China: Jinshitan  ->  Jinshitan Subdistrict  |   [wikidata]
+  China: Juyongguan Great Wall  ->  Cloud Platform at Juyongguan  | architectural feature of the Great Wall of China  [wikidata, no city check]
+  China: Karakul Lake  ->  Black Lake  | lake in Akto, Kizilsu, Xinjiang, China  [wikidata, no city check]
+  China: Kunming Golden Temple  ->  Golden Temple Park  | Taoist temple in Yunnan, China  [wikidata]
+  China: Langmusi  ->  Lhamo  | town in Luqu, Gannan, Gansu, China  [wikidata, no city check]
+  China: Langya Mountain  ->  Cliff Inscriptions and Steles at Langya Mountain  |   [wikidata, no city check]
+  China: Lashi Lake  ->  Lashi sea  | lake in People's Republic of China  [wikidata]
+  China: Lulang  ->  Lunang  | town in Bayi, Nyingchi, Tibet, China  [wikidata, no city check]
+  China: Mati Temple  ->  Matisi Grottoes  | archaeological site  [wikidata, no city check]
+  China: Mian Mountain  ->  Mount Mian  | mountain (Shanxi Sheng, China)  [wikidata, no city check]
+  China: Nantou Ancient Town  ->  Nantou, Shenzhen  | historic neighborhood in Shenzhen, China  [wikidata]
+  China: Niushou Mountain  ->  Niushoushan  | Buddhist cultural park and mountain in Nanjing, China  [wikidata]
+  China: Nuodeng  ->  Nuodeng Town  | town in Dali, Yunnan, China  [wikidata, no city check]
+  China: Panjiayuan Antique Market  ->  Beijing Antique Market  | Chaoyang, Beijing  [wikidata]
+  China: Samye Monastery  ->  Samye  | Buddhist monastery in Samye, Zhanang, Shannan, Tibet, China  [wikidata, no city check]
+  China: Simatai Great Wall  ->  Simatai  | cultural heritage  [wikidata, no city check]
+  China: Six Harmonies Pagoda  ->  Liuhe Pagoda  | pagoda overlooking the Qiantang River in Hangzhou, Zhejiang,  [wikidata]
+  China: Songshan  ->  Mount Song  | mountain in Henan province, China  [wikidata]
+  China: St. Michael's Cathedral  ->  St. Michael's Cathedral, Qingdao  | church building in Qingdao, China  [wikidata]
+  China: Taihang Grand Canyon  ->  Huguan Taihang Grand Canyon  | Geographical feature in Shanxi, China  [wikidata, no city check]
+  China: Taihu Lake  ->  Lake Tai  | lake in Jiangsu and Zhejiang, China  [wikidata]
+  China: Taimu Mountain  ->  Mount Taimu  | mountain in People's Republic of China  [wikidata, no city check]
+  China: Taining  ->  Taining County  | county in Sanming, Fujian  [wikidata, no city check]
+  China: Tang West Market  ->  Tang West Market Museum  | museum in Xi'an, China  [wikidata]
+  China: Tashkurgan Stone City  ->  Tashkurgan Fort  |   [wikidata, no city check]
+  China: Tengchong Volcanic Geopark  ->  National GEO Park of Tengchong Volcanic and Geological  | a national geopark of the People's Republic of China located  [wikidata]
+  China: Tiantai Mountain  ->  Tiantai Mountain Tourist Center  | tourism/information  [osm, no city check]
+  China: Wudangzhao Monastery  ->  Wudang Lamasery  | building in Xiguit District, China  [wikidata, no city check]
+  China: Wugong Mountain  ->  Wugong Mountains  | mountain range in People's Republic of China  [wikidata, no city check]
+  China: Xiapu Mudflats  ->  Xiapu Mudflat  | mudflats in Xiapu, China  [wikidata, no city check]
+  China: Xingcheng Ancient City  ->  Ancient City of Xingcheng  | building in China  [wikidata, no city check]
+  China: Yanoda Rainforest  ->  Yanoda  | park in Baoting Li and Miao Autonomous County, Hainan, Peopl  [wikidata, no city check]
+  China: Yantai Mountain  ->  Yantai Mountain Lighthouse  | lighthouse in People's Republic of China  [wikidata]
+  China: Yellow Emperor Mausoleum  ->  Mausoleum of the Yellow Emperor  | mausoleum  [wikidata, no city check]
+  China: Yuanmou Earth Forest  ->  Yuanmoutulin Earth Forest  | natural wonder in Yunnan, China  [wikidata, no city check]
+  China: Zhengding Longxing Temple  ->  Longxing Monastery  | monastery  [wikidata, no city check]
+  China: Zhongjie Pedestrian Street  ->  Zhongjie  | commercial pedestrian street in Shenyang, China  [wikidata]
+  China: Zhujiajian  ->  Zhujiajian Island  | island in Putuo District, Zhoushan Prefecture, Zhejiang Prov  [wikidata, no city check]
+  China: Zoige Grassland  ->  Zoigê Marsh  | Wetlands in Sichuan province, China  [wikidata, no city check]
+  Hong Kong: Ladies' Market  ->  Tung Choi Street  | street situated between south of Sai Yeung Choi Street and F  [wikidata, no city check]
+  Hong Kong: Sai Kung  ->  Sai Kung District  | district of Hong Kong  [wikidata]
+  Japan: Kamakura Great Buddha  ->  Great Buddha of Kamakura  |   [wikidata]
+  Japan: Minato Mirai  ->  Minatomirai  | neighborhood in Nishi-ku, Yokohama  [wikidata]
+  Malaysia: Jonker Street  ->  Jonker Street Night Market  | tourist attraction in Malacca, Malaysia  [wikidata]
+  Malaysia: Ipoh Old Town  ->  Pekan Lama Ipoh  | landuse/retail  [osm]
+  Malaysia: Jalan Alor  ->  Alor Street  | street with food stalls and restaurants in Kuala Lumpur, Mal  [wikidata]
+  Malaysia: Port Dickson Beach  ->  Port Dickson Resort & Convention Centre (PRCC)  | leisure/resort  [osm, no city check]
+  Macau: Taipa Village  ->  Cheok Ka Village  | village in Taipa, Macau  [wikidata, no city check]
+  Macau: The Venetian Macao  ->  Venetian Arena  | an indoor arena, located in Macao  [wikidata, no city check]
+  Thailand: Koh Larn  ->  Ko Lan  | island near Pattaya, Thailand  [wikidata]
+  Thailand: Pattaya Walking Street  ->  Walking Street  | Entertainment and red-light district in the Pattaya, Thailan  [wikidata]
+  Saudi Arabia: Al-Masjid an-Nabawi  ->  Prophet's Mosque  | mosque in Medina, Saudi Arabia  [wikidata]
+  Saudi Arabia: Al Khobar Corniche  ->  Al Khobar Corniche Playground  | leisure/playground  [osm, no city check]
+  Saudi Arabia: Riyadh Boulevard City  ->  Boulevard City  | mixed-use development at the Prince Turki al-Awwal Road in t  [wikidata]
+  Vietnam: Train Street  ->  Hanoi Train Street  | alley in Hanoi, Vietnam  [wikidata]
+  Indonesia: Padar Island  ->  Padar Besar Island  | island in West Manggarai Regency, East Nusa Tenggara Provinc  [wikidata, no city check]
+  Indonesia: Ancol Dreamland  ->  Taman Impian Jaya Ancol  | tourism/theme_park  [osm]
+  Indonesia: Kota Tua  ->  Kota Tua Jakarta  | neighborhood in Jakarta, Indonesia  [wikidata]
+  Indonesia: Puncak  ->  Puncak Pass  | natural/saddle  [osm]
+  Uzbekistan: Khast Imam Complex  ->  Ensemble Hazrat Imam  | religious complex in Tashkent, Uzbekistan  [wikidata]
+  Uzbekistan: Lyab-i Hauz  ->  Lab-i Hauz  | Hauz complex in Bukhara, Uzbekistan  [wikidata]
+  India: Lodhi Garden  ->  Lodi Gardens  | city park in India  [wikidata]
+  Taiwan: Alishan  ->  Alishan Township  | A mountain indigenous township in Chiayi County, Taiwan  [wikidata]
+  Taiwan: Raohe Night Market  ->  Raohe Street Night Market  | night market in Taipei  [wikidata]
+  Taiwan: Tamsui Old Street  ->  Danshui Old Street  | street in Tamsui, New Taipei, Taiwan  [wikidata, no city check]
+  Taiwan: Yangmingshan  ->  Yangmingshan National Park  | national park in northern Taiwan  [wikidata]
+  Cambodia: Koh Rong Samloem  ->  Koh Rong Sanloem  | island in Cambodia  [wikidata, no city check]
+  Philippines: Bantayan Island  ->  Bantayan  | island in the Philippines  [wikidata, no city check]
+  Philippines: Caramoan Islands  ->  Puling Island  | island in Caramoan, Camarines Sur, Philippines  [wikidata, no city check]
+  Philippines: Kalanggaman Island  ->  Calangaman Island  | islet in the Philippines  [wikidata, no city check]
+  Philippines: Malapascua Island  ->  Malapascua  | island in the Philippines  [wikidata, no city check]
+  Philippines: Anilao  ->  Anilao Proper  | place/village  [osm, no city check]
+  Philippines: Bantay Bell Tower  ->  Bantay Church bell tower  | church bell tower in Bantay, Ilocos Sur, Philippines  [wikidata, no city check]
+  Philippines: Biri Rock Formations  ->  Caranas Rock Formation  | rock formation in Biri, Philippines  [wikidata, no city check]
+  Philippines: Blue Lagoon Pagudpud  ->  Blue Lagoon  | natural/beach  [osm]
+  Philippines: Bud Bongao  ->  Mount Bongao  | mountain in Bongao Island, Tawi-Tawi  [wikidata]
+  Philippines: Buscalan Village  ->  Buscalan  | place/village  [osm, no city check]
+  Philippines: Calaguas Islands  ->  Calaguas Group of Islands  | group of islands in the Philippines  [wikidata, no city check]
+  Philippines: Corregidor Island  ->  Corregidor  | island in the Philippines  [wikidata]
+  Philippines: Daku Island  ->  Daco Island  | island in the Philippines  [wikidata, no city check]
+  Philippines: Grand Mosque of Cotabato  ->  Sultan Haji Hassanal Bolkiah Mosque  | mosque in Philippines  [wikidata]
+  Philippines: Honesty Coffee Shop  ->  Honesty Coffee Shop and Souvenir  | amenity/cafe  [osm, no city check]
+  Philippines: Islas de Gigantes  ->  Gigantes Islands  | group of islands in the Philippines  [wikidata, no city check]
+  Philippines: Kamay ni Hesus  ->  Kamay ni Hesus Healing Church  | church and tourist attraction in Lucban, Philippines  [wikidata]
+  Philippines: Kiltepan Viewpoint  ->  Kiltepan Peak  | tourism/viewpoint  [osm]
+  Philippines: Lakawon Island  ->  Lakawon  | island in Philippines  [wikidata, no city check]
+  Philippines: Limasawa Island  ->  Limasawa  | island in the Philippines  [wikidata, no city check]
+  Philippines: Long Beach San Vicente  ->  Long Beach  | natural/beach  [osm, no city check]
+  Philippines: MacArthur Landing Memorial  ->  MacArthur Landing Memorial National Park  | national park in the Philippines  [wikidata, no city check]
+  Philippines: Mambukal Resort  ->  Mambukal Spring Resort  | leisure/resort  [osm, no city check]
+  Philippines: Rizal Shrine Calamba  ->  Rizal Shrine  | museum dedicated to José Rizal in Calamba, Laguna; birthplac  [wikidata]
+  Philippines: Rizal Shrine Dapitan  ->  Jose Rizal historical marker  | PHC historical marker for José Rizal at the Rizal Shrine in   [wikidata]
+  Philippines: Sambawan Island  ->  Sambawan  | island in Philippines  [wikidata, no city check]
+  Philippines: Santa Maria Church  ->  Immaculate Conception Parish Church  | Roman Catholic parish church in Santa Maria, Bulacan, Philip  [wikidata]
+  Philippines: Silay Heritage Houses  ->  Generoso Reyes Gamboa Ancestral House  | declared Heritage House in Silay, Negros Occidental, Philipp  [wikidata, no city check]
+  Philippines: Sohoton Natural Bridge  ->  Sohoton Natural Bridge National Park  | National Park  [wikidata, no city check]
+  Philippines: Sumilon Island  ->  Sumilon  | island in municipality of Oslob, Cebu  [wikidata]
+  Philippines: Virgin Island Panglao  ->  Virgin Island  | natural/shoal  [osm, no city check]
+  Philippines: Agusan Marsh  ->  Agusan Marsh Wildlife Sanctuary  | wildlife reserve  [wikidata, no city check]
+  Philippines: Balangay Shrine  ->  Balangay Shrine Museum  | tourism/museum  [osm]
+  Philippines: Bulusan Lake  ->  Lake Bulusan  | body of water  [wikidata, no city check]
+  Philippines: Bulusan Volcano  ->  Mount Bulusan  | active volcano in the Philippines  [wikidata, no city check]
+  Philippines: Cagbalete Island  ->  Cagbalete  | island in the Philippines  [wikidata]
+  Philippines: Calbiga Caves  ->  Langun-Gobingob Cave  | cave system in Calbiga, Samar, Philippines  [wikidata, no city check]
+  Philippines: Caleruega Church  ->  Caleruega Transfiguration Chapel  | amenity/place_of_worship  [osm]
+  Philippines: Calle Real  ->  J. M. Basa Street  | historic street in Iloilo City, Philippines  [wikidata]
+  Philippines: Capisaan Cave  ->  Capisaan  | place/village  [osm, no city check]
+  Philippines: Cuatro Islas  ->  Cuatro Islands  | group of islands in the Philippines  [wikidata, no city check]
+  Philippines: Dakak Beach  ->  Dakak Park and Beach Resort  | leisure/resort  [osm]
+  Philippines: Danao Adventure Park  ->  Danao Eco-Adventure Park  | leisure/pitch  [osm, no city check]
+  Philippines: Dauin Marine Sanctuary  ->  Dauin Marine Reserve and Sanctuary  | natural/reef  [osm, no city check]
+  Philippines: Davao Crocodile Park  ->  Davao River Bridge  | man_made/bridge  [osm]
+  Philippines: Guisi Lighthouse  ->  Guisi Point lighthouse  | lighthouse in the Philippines  [wikidata, no city check]
+  Philippines: Helicopter Island  ->  Dilumacad Island  | island in the Philippines  [wikidata, no city check]
+  Philippines: Homonhon Island  ->  Homonhon  | island in the Philippines  [wikidata]
+  Philippines: Iloilo Esplanade  ->  Iloilo River Esplanade  | linear park in Iloilo City, Philippines  [wikidata]
+  Philippines: Lake Danao Leyte  ->  Lake Danao  | lake in Leyte, Philippines  [wikidata, no city check]
+  Philippines: Lourdes Grotto  ->  Lourdes Grotto Welcome Sign  | information/board  [osm]
+  Philippines: Mahabang Buhangin Beach  ->  Mahabang Buhangin  | natural/beach  [osm, no city check]
+  Philippines: Manila Baywalk  ->  Baywalk  | esplanade between Roxas Boulevard and Manila Bay in Manila,   [wikidata]
+  Philippines: Mararison Island  ->  Malalison Island  | islet in Philippines  [wikidata, no city check]
+  Philippines: Misibis Bay  ->  Misibis Bay Resort  | leisure/beach_resort  [osm]
+  Philippines: Mount Kanlaon  ->  Kanlaon Volcano  | active stratovolcano on the island of Negros, Philippines  [wikidata, no city check]
+  Philippines: People's Park Davao  ->  People's Park  | urban public park in Davao City, Mindanao, Philippines  [wikidata]
+  Philippines: Seven Seas Waterpark  ->  Seven Seas Waterpark & Resort  | leisure/water_park  [osm, no city check]
+  Philippines: Sky Ranch Tagaytay  ->  Sky Ranch  | tourism/theme_park  [osm]
+  Philippines: Twin Lakes Balinsasayao  ->  Balinsasayao Twin Lakes Natural Park  | national park in the Philippines  [wikidata, no city check]
+  Jordan: Roman Theatre  ->  Roman Theatre of Amman  | ancient Roman theatre in Amman, Jordan  [wikidata]
+  Qatar: Khor Al Adaid (Inland Sea)  ->  Khawr al Udayd  | geographical object  [wikidata, no city check]
+  Qatar: Msheireb Downtown  ->  Msheireb Downtown Doha  | planned city in Doha, Qatar  [wikidata]
+  Sri Lanka: Horton Plains  ->  Horton Plains National Park  | national park in Sri Lanka  [wikidata]
+  Maldives: Vaadhoo Island  ->  Vaadhoo  | island in Raa Atoll, Maldives  [wikidata, no city check]
+  Israel: Akko Old City  ->  Old City of Acre  | Old city in Israel  [wikidata, no city check]
+  Israel: Jaffa Old City  ->  Old Jaffa  | historical part of the Israeli city of Jaffa  [wikidata]
+  Spain: Mezquita-Cathedral of Córdoba  ->  Mosque-Cathedral of Cordoba  | cathedral (former mosque) in Cordoba, Spain  [wikidata]
+  Spain: Malvarrosa Beach  ->  Malvarrosa Beach, Valencia  | beach in Spain  [wikidata]
+  Spain: Mercado Central de Valencia  ->  Mercat Central  | Valencian Art Nouveau work. Cultural property in Valencia (S  [wikidata]
+  Türkiye: Bosphorus  ->  Bosporus Strait  | narrow strait in northwestern Turkey  [wikidata]
+  Italy: St. Mark's Square  ->  Piazza San Marco  | square in Venice, Italy  [wikidata]
+  United Kingdom: Camden Market  ->  Camden Davidet  | series of market's within the London Borough of Camden  [wikidata]
+  Germany: Hamburg Fish Market  ->  Fish Auction Hall  | fish market building in Hamburg, Germany  [wikidata]
+  Greece: Cape Sounion  ->  Sounion  | cape and archaeological site in Lavreotiki municipality, Att  [wikidata, no city check]
+  Austria: Salzburg Old Town  ->  Historic Centre of the City of Salzburg  | old town of Salzburg, Austria, UNESCO World Heritage site  [wikidata]
+  Portugal: São Jorge Castle  ->  Castle of Saint George  | Moorish castle in Lisbon, Portugal  [wikidata]
+  Portugal: Foz do Douro  ->  Freguesia de Foz do Douro  | locality and former civil parish in Portugal  [wikidata]
+  Netherlands: Markthal  ->  Market Hall  | residential building with market hall underneath, located in  [wikidata]
+  Netherlands: Zandvoort Beach  ->  Zandvoort  | human settlement in the Netherlands  [wikidata]
+  Croatia: Kornati Islands  ->  Sestrica Vela  | island in Croatia  [wikidata]
+  Croatia: Marjan Hill  ->  Marjan  | hill in Split, Croatia  [wikidata]
+  Poland: Wrocław Market Square  ->  New Market Square in Wrocław  | square in Wrocław, Poland  [wikidata]
+  Hungary: Szimpla Kert  ->  Szimpla  | ruin pub  [wikidata]
+  Switzerland: Interlaken  ->  Interlaken-Oberhasli administrative district  | administrative district of the canton of Bern, Switzerland (  [wikidata, no city check]
+  Switzerland: Lavaux Vineyards  ->  Lavaux  | region of terraced vineyards in Switzerland  [wikidata, no city check]
+  Czechia: Karlovy Vary Colonnades  ->  Mill Colonnade  | colonnade in Karlovy Vary, Czechia  [wikidata]
+  Czechia: Náplavka  ->  Rašínovo nábřeží  | street in Prague  [wikidata]
+  Belgium: Antwerp Central Station  ->  Antwerp-Central railway station  | railway station in Belgium  [wikidata]
+  Belgium: Bruges Markt  ->  Markt  | square in Bruges, Belgium  [wikidata]
+  Belgium: Sablon  ->    | neighbourhood in the Pentagon, Brussels, Belgium  [wikidata]
+  Ireland: Dingle Peninsula  ->  Corkaguiny  | barony in County Kerry, Ireland  [wikidata, no city check]
+  Ireland: Dún Laoghaire Pier  ->  Carlisle Pier  | Port in Ireland  [wikidata]
+  Ireland: Salthill Promenade  ->  Blackrock Diving Tower  | diving tower into the sea on the Salthill Promenade in Galwa  [wikidata]
+  Norway: Fisketorget  ->  Bergen Fishmarket  |   [wikidata]
+  Iceland: Sun Voyager  ->  The Sun Voyager  | sculpture in Reykjavík by Jón Gunnar Árnason  [wikidata]
+  Mexico: Zócalo de Oaxaca  ->  Zócalo  | place/square  [osm]
+  Canada: Halifax Waterfront  ->  Historic Properties  | warehouses in Halifax, Nova Scotia  [wikidata]
+  Dominican Republic: Catedral Primada de América  ->  Basílica Catedral Metropolitana Santa María de la Encarnación  | catholic cathedral of Santo Domingo, Dominica Republic  [wikidata]
+  Dominican Republic: Juan Dolio Beach  ->  Playa Juan Dolio  | natural/beach  [osm, no city check]
+  Dominican Republic: Los Tres Ojos  ->  Los Tres Ojos National Park  | open-air limestone cave in the Dominican Republic  [wikidata]
+  Puerto Rico: Old San Juan  ->  Old San Juan Historic District  | historic district in San Juan, Puerto Rico  [wikidata]
+  Puerto Rico: Luquillo Beach  ->  Balneario Luquillo  | beach in Puerto Rico  [wikidata, no city check]
+  Puerto Rico: Piñones  ->  Piñones State Forest  | state forest in Puerto Rico  [wikidata, no city check]
+  Guatemala: Pacaya Volcano  ->  Pacaya  | mountain and national park in Guatemala  [wikidata, no city check]
+  Guatemala: Paseo Cayalá  ->  Información de Paseo Cayalá  | tourism/information  [osm, no city check]
+  Guatemala: Río Dulce  ->  Rio Dulce National Park  | park in Izabal Department, Guatemala  [wikidata, no city check]
+  Jamaica: Luminous Lagoon  ->  Glistening Waters  | lagoon and natural attraction in Jamaica  [wikidata, no city check]
+  Jamaica: YS Falls  ->  YS Falls Office  | tourism/attraction  [osm, no city check]
+  Jamaica: Frenchman's Cove  ->  Frenchman's Cove Resort  | building in Port Antonio, Jamaica  [wikidata, no city check]
+  Costa Rica: Jacó Beach  ->  Playa Jacó  | natural/beach  [osm, no city check]
+  Costa Rica: Puerto Viejo  ->  Puerto Viejo de Talamanca  | human settlement in Costa Rica  [wikidata, no city check]
+  Costa Rica: Mercado Central  ->  Mercado Central de San José  | amenity/marketplace  [osm]
+  Cuba: Parque José Martí  ->  José Martí Park  | principal urban square in Cienfuegos, Cuba  [wikidata]
+  Cuba: Parque Central  ->  Parque Central, Havana  | park in the city center of Havana, Cuba  [wikidata]
+  Panama: Miraflores Locks  ->  Miraflores Locks Visitors Center  | visitors center in Panama  [wikidata, no city check]
+  Panama: Coronado Beach  ->  Playa Coronado (oeste)  | natural/beach  [osm, no city check]
+  Bahamas: Paradise Island  ->  Paradise Island Light  | lighthouse in the Bahamas  [wikidata]
+  Bahamas: Straw Market  ->  Nassau Straw Market  | crafts market in Nassau  [wikidata]
+  Bahamas: Goodman's Bay  ->  Goodman Bay  |   [wikidata]
+  Colombia: Cartagena Walled City  ->  Port, Fortresses and Group of Monuments, Cartagena  | UNESCO World Heritage site in the historic center of Cartage  [wikidata]
+  Colombia: Cristo Rey  ->  Christ the King statue  | in Cali, Colombia  [wikidata, no city check]
+  Brazil: Mercado Municipal de São Paulo  ->  Municipal Market of São Paulo  | market in São Paulo  [wikidata]
+  Argentina: Iguazú Falls  ->  Iguaçu Falls  | waterfalls on the Igazú River on the border of Misiones, Arg  [wikidata, no city check]
+  Argentina: Bosques de Palermo  ->  Parque Tres de Febrero  | park in Buenos Aires, Argentina  [wikidata]
+  Argentina: Mar del Plata Beach  ->  Playa Varese  | beach in Mar del Plata, Argentina  [wikidata, no city check]
+  Chile: Easter Island Moai  ->  Te Tokanga  | unfinished giant moai on Easter Island  [wikidata, no city check]
+  Chile: Flower Clock  ->  Flower clock of Viña del Mar  |   [wikidata, no city check]
+  Chile: Osorno Volcano  ->  Osorno  | stratovolcano in Chile  [wikidata, no city check]
+  Chile: Bellavista  ->  Barrio Bellavista  | area of Santiago de Chile  [wikidata]
+  Chile: La Serena Beach  ->  Playa Grande de La Serena  | natural/beach  [osm]
+  Chile: Reñaca Beach  ->  Reñaca  | town and beach area in Viña del Mar, Chile  [wikidata, no city check]
+  Chile: Valle Nevado  ->  Centro de Esqui Valle Nevado  | park in Chile  [wikidata]
+  Uruguay: José Ignacio Lighthouse  ->  Faro de José Ignacio  | lighthouse in Uruguay  [wikidata, no city check]
+  Uruguay: La Mano  ->  The Hand  | sculpture in Punta del Este  [wikidata]
+  Uruguay: Rambla de Montevideo  ->  Rambla of Montevideo  | avenue bordering the coast of the Río de la Plata in Montevi  [wikidata]
+  Peru: Plaza de Armas de Cusco  ->  Plaza de Armas  | square in Cusco, Peru  [wikidata]
+  Peru: Barranco  ->  Barranco District  | district of Lima, Peru  [wikidata]
+  Peru: Mercado San Pedro  ->  Mercado Central de San Pedro  |   [wikidata]
+  Peru: Máncora Beach  ->  Playa Mancora  | natural/beach  [osm, no city check]
+  Peru: Paracas National Reserve  ->  Paracas National Reservation  | natural reserve in Peru  [wikidata, no city check]
+  Peru: Parque Kennedy  ->  Parque Central de Miraflores  | park in Peru  [wikidata]
+  Ecuador: Cuenca Cathedral  ->  New Cathedral of Cuenca  | church building in Cuenca, Azuay, Ecuador  [wikidata]
+  Ecuador: La Carolina Park  ->  Parque La Carolina  | public park in Quito, Ecuador  [wikidata]
+  Bolivia: Death Road  ->  Yungas Road  | very dangerous old road in Bolivia  [wikidata, no city check]
+  Morocco: Cap Spartel  ->  Cape Spartel  | promontory on the northwestern tip of Morocco  [wikidata]
+  Egypt: Citadel of Saladin  ->  Cairo Citadel  | medieval Islamic-era fortification in Cairo, Egypt  [wikidata]
+  Egypt: Al-Muizz Street  ->  Muizz Street  | street in Cairo Governorate, Egypt  [wikidata]
+  Egypt: Nile Corniche  ->  Corniche el-Nil Street  | road along the Nile in Egypt  [wikidata]
+  Tunisia: Belvédère Park  ->  Parc du Belvédère  | park in Tunisia  [wikidata]
+  Tunisia: Mahdia Beach  ->  LTI Mahdia Beach  | leisure/beach_resort  [osm, no city check]
+  Tunisia: Port El Kantaoui  ->  Golf course Port El-Kantaoui  | golf course in Tunisia  [wikidata]
+  South Africa: Garden Route  ->  Garden Route District Municipality  | district municipality in the Western Cape, South Africa  [wikidata, no city check]
+  South Africa: Stellenbosch Winelands  ->  Simonsberg  | mountain at Stellenbosch, Boland, South Africa  [wikidata]
+  South Africa: Maboneng  ->  Maboneng Precinct  | precinct in Johannesburg, Gauteng, South Africa  [wikidata]
+  Algeria: Front de Mer  ->  Esplanade front de mer  | leisure/park  [osm]
+  Tanzania: Prison Island  ->  Changuu Island  | small island off East African coast, in Tanzania  [wikidata]
+  Tanzania: Coco Beach  ->  Oyster Bay  | place in Dar es Salaam, Tanzania  [wikidata]
+  Tanzania: Kunduchi Beach  ->  Kunduchi  | ward in Dar es Salaam, Tanzania  [wikidata]
+  Zimbabwe: Gonarezhou  ->  Gonarezhou National Park  | national park in Zimbabwe  [wikidata, no city check]
+  Zimbabwe: Domboshava  ->  Domboshawa  | human settlement in Mashonaland East Province, Zimbabwe  [wikidata]
+  Zimbabwe: Harare Gardens  ->  National Botanic Garden  | botanical garden in Harare, Zimbabwe  [wikidata]
+  Mauritius: Belle Mare Beach  ->  Belle Mare Public Beach  | tourism/attraction  [osm, no city check]
+  Mauritius: Mont Choisy Beach  ->  Mont Choisy  |   [wikidata, no city check]
+  Rwanda: King's Palace Museum  ->  Kings Palace Museum Rukari  | Museum in Nyanza, Rwanda  [wikidata, no city check]
+  Rwanda: Mount Bisoke  ->  Bisoke Crater Lake  | Crater Lake at the top of Mount Bisoke in Rwanda  [wikidata, no city check]
+  Rwanda: Nyungwe Canopy Walk  ->  Canopy Walk  | Canopy walkway in Nyungwe Forest National Park, Rwanda  [wikidata, no city check]
+  Rwanda: BK Arena  ->  Kigali Arena  | arena in Kigali, Rwanda  [wikidata]
+  Rwanda: Nyamirambo  ->  Nyamirambo Sector  | sector of Nyarugenge District in the City of Kigali, Rwanda  [wikidata]
+  Ethiopia: Omo Valley  ->  Omo Valley (low lands) View Point  | tourism/viewpoint  [osm, no city check]
+  Ethiopia: Merkato  ->  Addis Mercato  | marketplace in Addis Ababa, Ethiopia  [wikidata]
+  New Zealand: Piha Beach  ->  Piha  | locality in Auckland Region, New Zealand  [wikidata]
+  Fiji: Denarau Island  ->  Denarau  | Fijian Island  [wikidata]
+  Fiji: Colo-i-Suva Forest Park  ->  Colo-i-Suva Forest Reserve  | nature reserve in Fiji  [wikidata, no city check]
+  Fiji: Nadi Town  ->  Nadi  | town in Ba Province, Fiji  [wikidata]
+  French Polynesia: Mount Otemanu  ->  Otemanu  | mountain on Bora Bora  [wikidata, no city check]
+  Samoa: Togitogiga Waterfall  ->  Togitogiga Waterfalls  | waterway/waterfall  [osm]
+  Cook Islands: Black Rock  ->  Black Rock / Tuoro  | natural/cliff  [osm, no city check]
+  Vanuatu: Blue Hole Santo  ->  Blue hole  | tourism/attraction  [osm, no city check]
+  Vanuatu: Hideaway Island  ->  Mele  | island in Vanuatu  [wikidata]
+  Vanuatu: Port Vila Market  ->  Port Vila Central Market  | amenity/marketplace  [osm]
+  Palau: Ngatpang Waterfall  ->  Ngatpang Waterfalls  | waterfalls of Palau  [wikidata, no city check]
+
+== new row, no city check (306) ==
+  China: Huangguoshu Waterfall (Anshun)  ->  Huangguoshu Waterfall  | waterfall in Guizhou, China
+  China: Longji Rice Terraces (Longsheng)  ->  Longji Rice Terraces  | rice plantation in Guangxi, China
+  China: Chaka Salt Lake (Ulan)  ->  Chaka Salt Lake  | lake of China
+  China: China Snow Town (Hailin)  ->  China Snow Town  | town in China
+  China: Enshi Grand Canyon (Enshi)  ->  Enshi Grand Canyon  | natural area in Hubei, China
+  China: Everest Base Camp (Tingri)  ->  Everest Base Camp (North, Tibet)  | northern base camp at Mount Everest in Tibet
+  China: Furong Town (Yongshun)  ->  Furong Town  | 
+  China: Kanas Lake (Burqin)  ->  Kanas Lake  | lake in People's Republic of China
+  China: Labrang Monastery (Xiahe)  ->  Labrang Monastery  | monastery in Xiahe County, Gansu, China
+  China: Lugu Lake (Ninglang)  ->  Lugu Lake  | lake in Sichuan and Yunnan, People's Republic of China
+  China: Mount Jiuhua (Chizhou)  ->  Mount Jiuhua  | mountain in Anhui, China
+  China: Mount Kailash (Burang)  ->  Mount Kailash  | mountain in Tibet, China
+  China: Mount Sanqing (Shangrao)  ->  Mount Sanqing  | mountain range
+  China: Mount Siguniang (Xiaojin)  ->  Mount Siguniang  | mountain in China
+  China: Putuoshan (Zhoushan)  ->  Putuoshan  | island off the coast of China
+  China: Qiandao Lake (Chun'an)  ->  Qiandao Lake  | freshwater lake in Zhejiang, China
+  China: Qinghai Lake (Gonghe)  ->  Qinghai Lake  | lake in Qinghai, China
+  China: Sayram Lake (Bortala)  ->  Sayram Lake  | lake in China
+  China: Shennongjia (Shennongjia)  ->  Shennongjia  | protected forest in western Hubei Province, China
+  China: Tashilhunpo Monastery (Shigatse)  ->  Tashilhunpo Monastery  | building in Shigatse, Tibet, China
+  China: Tiger Leaping Gorge (Shangri-La)  ->  Tiger Leaping Gorge  | River canyon in China
+  China: Wang Family Compound (Lingshi)  ->  Wang Family Compound  | historic building complex in Lingshi County, Shanxi, China
+  China: Wulong Karst (Wulong)  ->  Wulong Karst  | Karst landscape located in Wulong county, Chongqing municipa
+  China: Xidi (Yi County)  ->  Xidi  | village in Anhui province, China
+  China: Xitang (Jiashan)  ->  Xitang  | town in Jiashan
+  China: Yamdrok Lake (Nagarze)  ->  Yamdrok Lake  | lake in Shannan, Tibet, China
+  China: Yuntai Mountain (Jiaozuo)  ->  Yuntai Mountain  | mountain in People's Republic of China
+  China: Aizhai Bridge (Jishou)  ->  Aizhai Bridge  | bridge in China
+  China: Asihatu Stone Forest (Chifeng)  ->  Asihatu Stone Forest  | landuse/conservation
+  China: Badain Jaran Desert (Alxa)  ->  Badain Jaran Desert  | desert in China
+  China: Baidicheng (Fengjie)  ->  Baidicheng  | castle
+  China: Cemetery of Confucius (Qufu)  ->  Cemetery of Confucius  | cemetery
+  China: Dongguan Mosque (Xining)  ->  Dongguan Mosque  | mosque in Xining, Qinghai, China
+  China: Dongshan Island (Dongshan)  ->  Dongshan Island  | island in Fujian, China
+  China: Enhe Russian Ethnic Township (Ergun)  ->  Enhe Russian Ethnic Township  | ethnic township
+  China: Famen Temple (Baoji)  ->  Famen Temple  | Buddhist temple in Fufeng County, Shaanxi, China
+  China: Guifeng (Yiyang)  ->  Guifeng  | mountain in People's Republic of China
+  China: Guoliang Tunnel (Huixian)  ->  Guoliang Tunnel  | tunnel in China
+  China: Hailing Island (Yangjiang)  ->  Hailing Island  | island in Yangjiang, Guangdong
+  China: Hailuogou Glacier (Luding)  ->  Hailuogou Glacier  | glacier in China
+  China: Hemu Village (Burqin)  ->  Hemu Village  | village in China
+  China: Hushan Great Wall (Dandong)  ->  Hushan Great Wall  | cordon
+  China: Jianmen Pass (Jiange)  ->  Jianmen Pass  | mountain pass in Jiange, Guangyuan, Sichuan, China
+  China: Jingpo Lake (Mudanjiang)  ->  Jingpo Lake  | lake in China
+  China: Kizil Caves (Baicheng)  ->  Kizil Caves  | cave in People's Republic of China
+  China: Kong Family Mansion (Qufu)  ->  Kong Family Mansion  | UNESCO World Heritage Site in Shandong, China
+  China: Lake Manasarovar (Burang)  ->  Lake Manasarovar  | freshwater lake in Purang County, Ngari Prefecture, Tibet, C
+  China: Longqing Gorge (Yanqing)  ->  Longqing Gorge  | scenic area in Beijing, China
+  China: Manting Park (Jinghong)  ->  Manting Park  | Park in Jinghong
+  China: Mount Gongga (Kangding)  ->  Mount Gongga  | highest mountain in Sichuan, China
+  China: Pingtan Island (Pingtan)  ->  Pingtan Island  | island in Fujian, People's Republic of China
+  China: Poyang Lake (Jiujiang)  ->  Poyang Lake  | freshwater lake in Jiangxi, China
+  China: Puning Temple (Chengde)  ->  Puning Temple  | building in Chengde, China
+  China: Putuo Zongcheng Temple (Chengde)  ->  Putuo Zongcheng Temple  | Qing dynasty era Buddhist temple complex
+  China: Qingjiang Gallery (Changyang)  ->  Qingjiang Gallery  | It is the largest national 5A scenic spot in the Three Gorge
+  China: Shaoshan (Shaoshan)  ->  Shaoshan  | county-level city in China
+  China: Shenxianju (Xianju)  ->  Shenxianju  | park in Xianju County, People's Republic of China
+  China: Silver Cave (Lipu)  ->  Silver Cave  | cave in Guilin, China
+  China: South Lake (Jiaxing)  ->  South Lake  | lake in Jiaxing, Zhejiang
+  China: Tenglong Cave (Lichuan)  ->  Tenglong Cave  | cave in Hubei, China
+  China: Wanfenglin (Xingyi)  ->  Wanfenglin  | karst peak forest scenic area in Xingyi, Guizhou, China
+  China: Weifang World Kite Museum (Weifang)  ->  Weifang World Kite Museum  | museum in Weifang, Shandong, China
+  China: Wudalianchi (Wudalianchi)  ->  Wudalianchi  | county-level city in Heilongjiang province, China
+  China: Xanadu (Zhenglan Banner)  ->  Xanadu  | former summer capital of Kublai Khan's Yuan Dynasty
+  China: Xibaipo (Pingshan)  ->  Xibaipo  | town in Hebei, China
+  China: Xiling Snow Mountain (Dayi)  ->  Xiling Snow Mountain  | mountain in People's Republic of China
+  China: Yabuli Ski Resort (Shangzhi)  ->  Yabuli Ski Resort  | ski resort in China
+  China: Yanmen Pass (Daixian)  ->  Yanmen Pass  | mountain pass in China which includes three fortified gateho
+  China: Yarlung Tsangpo Grand Canyon (Nyingchi)  ->  Yarlung Tsangpo Grand Canyon  | canyon in Tibet, China
+  China: Yellow River Delta (Dongying)  ->  Yellow River Delta  | 
+  China: Yinxu (Anyang)  ->  Yinxu  | archeological site of the last capital of China's Shang dyna
+  China: Zhagana (Diebu)  ->  Zhagana  | village in Tewo County, China
+  China: Zhaozhou Bridge (Zhao County)  ->  Zhaozhou Bridge  | open-spandrel arch bridge in Hebei Province, China
+  China: Zhijin Cave (Zhijin)  ->  Zhijin Cave  | Zhijin Cave, China
+  Hong Kong: Avenue of Stars (Tsim Sha Tsui)  ->  Avenue of Stars  | waterfront walkway in Tsim Sha Tsui, Hong Kong
+  Hong Kong: Dragon's Back (Shek O)  ->  Dragon's Back  | Ridge in southeastern Hong Kong Island, Hong Kong
+  Japan: Shirakawa-go (Shirakawa)  ->  Shirakawa-gō  | historic village in Gifu prefecture, Japan
+  Malaysia: Genting Highlands (Pahang)  ->  Genting Highlands  | highland in Pahang and Selangor, Malaysia
+  Malaysia: Perhentian Islands (Terengganu)  ->  Perhentian Islands  | islands in Malaysia
+  Macau: Cotai Strip (Cotai)  ->  Cotai Strip  | street in People's Republic of China
+  Macau: Rua do Cunha (Taipa)  ->  Rua do Cunha  | street in Macau
+  Thailand: Khao Yai National Park (Nakhon Ratchasima)  ->  Khao Yai National Park  | nature reserve in Thailand
+  Saudi Arabia: Half Moon Bay (Al Khobar)  ->  Half Moon Bay  | bay near Khobar city in the Eastern Province of Saudi Arabia
+  Vietnam: Mui Ne Sand Dunes (Phan Thiet)  ->  Mui Ne Sand dunes  | sand dune in Viet Nam
+  Vietnam: Phong Nha Cave (Quang Binh)  ->  Phong Nha Cave  | cave in Vietnam
+  Vietnam: Phu Quoc (Kien Giang)  ->  Phú Quốc  | Special zone of An Giang province, Vietnam
+  Vietnam: Xuan Huong Lake (Da Lat)  ->  Xuan Huong Lake  | lake in Da Lat, Vietnam
+  Singapore: Jewel Changi Airport (Changi)  ->  Jewel Changi Airport  | Mixed-use development at Changi Airport
+  Singapore: Haji Lane (Kampong Glam)  ->  Haji Lane  | lane in Singapore
+  Singapore: Henderson Waves (Southern Ridges)  ->  Henderson Waves  | highest pedestrian bridge in Singapore
+  Singapore: Maxwell Food Centre (Chinatown)  ->  Maxwell Food Centre  | hawker centre in Singapore
+  Indonesia: Jimbaran Bay (Bali)  ->  Jimbaran Bay  | bight in Indonesia
+  Indonesia: Sanur Beach (Bali)  ->  Sanur Beach  | beach strip in Denpasar, Bali, Indonesia
+  India: Alleppey Backwaters (Kerala)  ->  Alleppey Backwaters  | tourism/attraction
+  Cambodia: Koh Rong (Sihanoukville)  ->  Koh Rong  | island
+  Philippines: Alona Beach (Panglao)  ->  Alona Beach  | tourist beach in the province of Bohol, Philippines
+  Philippines: Apo Island (Dauin)  ->  Apo Island  | island in the Philippines
+  Philippines: Apo Reef (Sablayan)  ->  Apo Reef  | reef
+  Philippines: Big Lagoon (El Nido)  ->  Big Lagoon  | water/lagoon
+  Philippines: Lake Sebu (Lake Sebu)  ->  Lake Sebu  | municipality of the Philippines in the province of South Cot
+  Philippines: Marlboro Hills (Mahatao)  ->  Marlboro Hills  | natural/grassland
+  Philippines: Nacpan Beach (El Nido)  ->  Nacpan Beach  | natural/beach
+  Philippines: Small Lagoon (El Nido)  ->  Small Lagoon  | water/lagoon
+  Philippines: Sugba Lagoon (Del Carmen)  ->  Sugba Lagoon  | amenity/restaurant
+  Philippines: Tubbataha Reef (Cagayancillo)  ->  Tubbataha Reef  | protected area
+  Philippines: Aliwagwag Falls (Cateel)  ->  Aliwagwag Falls  | waterfall in Cateel, Philippines
+  Philippines: Asik-Asik Falls (Alamada)  ->  Asik-Asik Falls  | waterfall in Alamada, Philippines
+  Philippines: Baclayon Church (Baclayon)  ->  Baclayon Church  | Roman Catholic parish church in Baclayon, Bohol
+  Philippines: Balicasag Island (Panglao)  ->  Balicasag Island  | islet in the Philippines
+  Philippines: BenCab Museum (Tuba)  ->  BenCab Museum  | art museum in Benguet, Philippines
+  Philippines: Britania Islands (San Agustin)  ->  Britania Islands  | island group in Surigao del Sur, Philippines
+  Philippines: Calauit Safari Park (Busuanga)  ->  Calauit Safari Park  | Philippine animal sanctuary
+  Philippines: Camotes Islands (Camotes)  ->  Camotes Islands  | group of islands in the Philippines
+  Philippines: Cebu Safari and Adventure Park (Carmen)  ->  Cebu Safari and Adventure Park  | zoo in Cebu, Philippines
+  Philippines: Dahilayan Adventure Park (Manolo Fortich)  ->  Dahilayan Adventure Park  | tourism/attraction
+  Philippines: Garin Farm (San Joaquin)  ->  Garin Farm  | leisure/resort
+  Philippines: Guyam Island (General Luna)  ->  Guyam Island  | islet in Surigao del Norte, Philippines
+  Philippines: Katibawasan Falls (Mambajao)  ->  Katibawasan Falls  | waterfalls in Mambajao, Camiguin
+  Philippines: Manjuyod Sandbar (Manjuyod)  ->  Manjuyod Sandbar  | natural/shoal
+  Philippines: Mantigue Island (Mahinog)  ->  Mantigue Island  | island in the Philippines
+  Philippines: Mount Hamiguitan (San Isidro)  ->  Mount Hamiguitan  | mountain in Philippines
+  Philippines: Naked Island (General Luna)  ->  Naked Island  | place/islet
+  Philippines: Onuk Island (Balabac)  ->  Onuk Island  | place/islet
+  Philippines: Osmeña Peak (Dalaguete)  ->  Osmeña Peak  | mountain in Cebu, Philippines
+  Philippines: Port Barton (San Vicente)  ->  Port Barton  | barangay in San Vicente, Palawan, Philippines
+  Philippines: Samal Island (Island Garden City of Samal)  ->  Samal Island  | island in the Philippines
+  Philippines: Secret Lagoon (El Nido)  ->  Secret Lagoon  | water/lagoon
+  Philippines: Seven Commandos Beach (El Nido)  ->  Seven Commandos Beach  | natural/beach
+  Philippines: Simala Shrine (Sibonga)  ->  Simala Shrine  | Roman Catholic church to Mary in Cebu, Philippines
+  Philippines: Snake Island (El Nido)  ->  Snake Island  | place/island
+  Philippines: Tabon Caves (Quezon)  ->  Tabon Caves  | caves located on Quezon, Palawan, Filipina,
+  Philippines: Tinago Falls (Iligan)  ->  Tinago Falls  | waterfall on the Agus River in the Philippines
+  Philippines: Aguinid Falls (Samboan)  ->  Aguinid Falls  | waterway/waterfall
+  Philippines: Alubihod Beach (Nueva Valencia)  ->  Alubihod Beach  | natural/beach
+  Philippines: Ardent Hot Springs (Mambajao)  ->  Ardent Hot Springs  | natural/spring
+  Philippines: Ariel's Point (Buruanga)  ->  Ariel's Point  | tourism/viewpoint
+  Philippines: Balangiga Bells (Balangiga)  ->  Balangiga bells  | Church bells that had been taken by the United States Army f
+  Philippines: Balay Negrense (Silay)  ->  Balay Negrense  | declared Heritage House and museum in Silay, Negros Occident
+  Philippines: Boljoon Church (Boljoon)  ->  Boljoon Church  | Roman Catholic parish church in Boljoon, Cebu, Philippines
+  Philippines: Bonbon Beach (Romblon)  ->  Bonbon Beach  | natural/beach
+  Philippines: Burot Beach (Calatagan)  ->  Burot Beach  | natural/beach
+  Philippines: Cabagnow Cave Pool (Anda)  ->  Cabagnow Cave Pool  | natural/cave_entrance
+  Philippines: Cadlao Island (El Nido)  ->  Cadlao Island  | island in the Philippines
+  Philippines: Can-umantad Falls (Candijay)  ->  Can-Umantad Falls  | waterway/waterfall
+  Philippines: Canigao Island (Matalom)  ->  Canigao Island  | island in Philippines
+  Philippines: Casaroro Falls (Valencia)  ->  Casaroro Falls  | waterway/waterfall
+  Philippines: Coconut Road (Dapa)  ->  Coconut Road  | tourism/viewpoint
+  Philippines: Culion (Culion)  ->  Culion  | municipality of the Philippines in the province of Palawan
+  Philippines: Cuyo Island (Cuyo)  ->  Cuyo Island  | island in Philippines
+  Philippines: Dumaluan Beach (Panglao)  ->  Dumaluan beach  | natural/beach
+  Philippines: Gumasa Beach (Glan)  ->  Gumasa Beach  | natural/beach
+  Philippines: Hidden Beach (El Nido)  ->  Hidden Beach  | natural/beach
+  Philippines: House of Dakay (Ivana)  ->  House of Dakay  | tourism/attraction
+  Philippines: Inambakan Falls (Ginatilan)  ->  Inambakan Falls  | waterway/waterfall
+  Philippines: Jomalig Island (Jomalig)  ->  Jomalig Island  | island in the Philippines
+  Philippines: Lake Holon (T'boli)  ->  Lake Holon  | volcanic crater lake in the Philippines
+  Philippines: Lake Venado (Mount Apo)  ->  Lake Venado  | body of water in the Philippines
+  Philippines: Las Cabañas Beach (El Nido)  ->  Las Cabañas Beach  | natural/beach
+  Philippines: Maasin River (San Benito)  ->  Maasin River  | stream in Palawan, Philippines
+  Philippines: Malamawi White Beach (Isabela City)  ->  Malamawi White Beach  | natural/beach
+  Philippines: Mantayupan Falls (Barili)  ->  Mantayupan Falls  | waterfall
+  Philippines: Mapawa Nature Park (Cagayan de Oro)  ->  Mapawa Nature Park  | 
+  Philippines: Masasa Beach (Tingloy)  ->  Masasa Beach  | natural/beach
+  Philippines: Matinloc Shrine (El Nido)  ->  Matinloc Shrine  | tourism/viewpoint
+  Philippines: Minalungao National Park (General Tinio)  ->  Minalungao National Park  | protected area in the Philippines
+  Philippines: Monad Shoal (Malapascua)  ->  Monad Shoal  | natural/reef
+  Philippines: Monastery of the Transfiguration (Malaybalay)  ->  Monastery of the Transfiguration  | Roman Catholic monastery in Bukidnon, Philippines
+  Philippines: Mount Hibok-Hibok (Mambajao)  ->  Mount Hibok-Hibok  | stratovolcano on Camiguin Island in the Philippines
+  Philippines: Mount Kitanglad (Malaybalay)  ->  Mount Kitanglad  | mountain
+  Philippines: Mount Maculot (Cuenca)  ->  Mount Maculot  | natural/peak
+  Philippines: Mount Ulap (Itogon)  ->  Mount Ulap  | natural/peak
+  Philippines: Ocean Adventure (Subic Bay)  ->  Ocean Adventure  | tourism/theme_park
+  Philippines: Olango Island Wildlife Sanctuary (Lapu-Lapu City)  ->  Olango Island Wildlife Sanctuary  | leisure/nature_reserve
+  Philippines: Pacifico Beach (San Isidro)  ->  Pacifico Beach  | natural/beach
+  Philippines: Pamilacan Island (Baclayon)  ->  Pamilacan Island  | island in the Philippines
+  Philippines: Panampangan Island (Sapa-Sapa)  ->  Panampangan Island  | island in Tawi-Tawi Province of Mindanao, Philippines
+  Philippines: Pulangbato Falls (Valencia)  ->  Pulangbato Falls  | waterway/waterfall
+  Philippines: Secret Beach (El Nido)  ->  Secret Beach  | 
+  Philippines: Shimizu Island (El Nido)  ->  Shimizu Island  | place/islet
+  Philippines: Sogod Bay (Pintuyan)  ->  Sogod Bay  | bay in the Philippines
+  Philippines: Sugar Beach (Sipalay)  ->  Sugar Beach  | natural/beach
+  Philippines: Tangadan Falls (San Gabriel)  ->  Tangadan Falls  | waterway/waterfall
+  Philippines: Ticao Island (San Jacinto)  ->  Ticao Island  | island in the Philippines
+  Philippines: Tojoman Lagoon (Socorro)  ->  Tojoman Lagoon  | tourism/attraction
+  Philippines: Zoobic Safari (Subic Bay)  ->  Zoobic Safari  | tourism/zoo
+  Jordan: Dana Biosphere Reserve (Tafilah)  ->  Dana Biosphere Reserve  | biosphere reserve
+  Jordan: Dead Sea (Sweimeh)  ->  Dead Sea  | lake with no outflow (sea) in Western Asia
+  Jordan: Kerak Castle (Al-Karak)  ->  Kerak Castle  | historical castle in Jordan
+  Qatar: Lusail Boulevard (Lusail)  ->  Lusail Boulevard  | tourist attraction in Lusail, Qatar
+  Qatar: Sealine Beach (Mesaieed)  ->  Sealine Beach  | beach in Mesaieed, Qatar
+  Sri Lanka: Mirissa Beach (Mirissa)  ->  Mirissa beach  | beach in the south of Sri Lanka
+  Sri Lanka: Kataragama Temple (Kataragama)  ->  Kataragama temple  | Temple complex in Kataragama, Sri Lanka
+  Maldives: Addu Atoll (Addu)  ->  Addu Atoll  | atoll of the Maldives
+  Maldives: Banana Reef (North Malé Atoll)  ->  Banana Reef  | natural/reef
+  Maldives: Fuvahmulah (Fuvahmulah)  ->  Fuvahmulah  | inhabited island in Gnaviyani Atoll, Maldives
+  Maldives: Maafushi (Kaafu Atoll)  ->  Maafushi  | island in Kaafu Atoll, Maldives
+  Maldives: Thulusdhoo (Kaafu Atoll)  ->  Thulusdhoo  | island in Kaafu Atoll, Maldives
+  Nepal: Annapurna Base Camp (Kaski)  ->  Annapurna Base Camp  | base camp in the Annapurna mountain range, Nepal
+  Nepal: Bhaktapur Durbar Square (Bhaktapur)  ->  Bhaktapur Durbar Square  | Royal square in Bhaktapur, Nepal
+  Nepal: Everest Base Camp (Solukhumbu)  ->  Everest Base Camp (South, Nepal)  | southern base camp at Mount Everest in Nepal
+  Nepal: Manakamana Temple (Gorkha)  ->  Manakamana Temple  | Hindu temple in Gorkha District, Nepal
+  Nepal: Nagarkot (Bhaktapur)  ->  Nagarkot  | village in Nepal
+  Nepal: Poon Hill (Myagdi)  ->  Poon Hill  | mountain in Nepal
+  Türkiye: Alaçatı (Çeşme)  ->  Alaçatı  | mahalle (administrative quarter) in Çeşme, İzmir, western Tu
+  Italy: Positano (Amalfi Coast)  ->  Positano  | Italian commune
+  United Kingdom: Stonehenge (Wiltshire)  ->  Stonehenge  | Neolithic henge monument in Amesbury, Wiltshire, England, UK
+  United Kingdom: Peak District (Derbyshire)  ->  Peak District  | upland area in central and northern England
+  United Kingdom: Snowdon (Gwynedd)  ->  Snowdon  | highest mountain in Wales
+  Greece: Oia (Santorini)  ->  Oia  | village in Thira, Greece
+  Austria: Wolfgangsee (Salzkammergut)  ->  Wolfgangsee  | lake in the Salzkammergut in Upper Austria and Salzburg
+  Czechia: Karlštejn Castle (Karlštejn)  ->  Karlštejn Castle  | Gothic castle in the Czech Republic founded by Charles IV
+  Ireland: Ring of Kerry (County Kerry)  ->  Ring of Kerry  | tourist route in Ireland
+  Iceland: Diamond Beach (Vatnajökull)  ->  Diamond Beach  | 
+  Iceland: Kirkjufell (Snæfellsnes)  ->  Kirkjufell  | mountain in Snæfellsnes peninsula
+  Iceland: Sky Lagoon (Kópavogur)  ->  Sky Lagoon  | Hot spring spa
+  Mexico: Isla Mujeres (Quintana Roo)  ->  Isla Mujeres  | municipal seat of Isla Mujeres, State of Quintana Roo, Mexic
+  Dominican Republic: Pico Duarte (Cordillera Central)  ->  Pico Duarte  | highest mountain in Dominican Republic
+  Dominican Republic: Jarabacoa (La Vega)  ->  Jarabacoa  | town in the La Vega province, Dominican Republic
+  Puerto Rico: Cueva Ventana (Arecibo)  ->  Cueva Ventana  | cave in Arecibo, Puerto Rico
+  Puerto Rico: Flamenco Beach (Culebra)  ->  Flamenco Beach  | beach in Culebra, Puerto Rico
+  Puerto Rico: Plaza Las Delicias (Ponce)  ->  Plaza Las Delicias  | public square in Ponce, Puerto Rico
+  Puerto Rico: Guavate (Cayey)  ->  Guavate  | barrio in Cayey, Puerto Rico
+  Puerto Rico: Isla Verde Beach (Carolina)  ->  Isla Verde Beach  | beach in Puerto Rico
+  Guatemala: Flores Island (Petén)  ->  Flores Island  | island in Peten Itza Lake, Peten Department, Guatemala
+  Guatemala: Quiriguá (Izabal)  ->  Quiriguá  | ancient Maya archaeological site in south-eastern Guatemala
+  Guatemala: Lake Amatitlán (Amatitlán)  ->  Lake Amatitlán  | crater lake in Guatemala Department
+  Guatemala: Livingston (Izabal)  ->  Livingston  | municipality of Izabal Departament, Guatemala
+  Guatemala: Monterrico Beach (Santa Rosa)  ->  Monterrico Beach  | beach in Guatemala
+  Guatemala: Plaza de la Constitución (Guatemala City)  ->  Plaza de la Constitución  | park in Guatemala City, Guatemala
+  Jamaica: Blue Hole (Ocho Rios)  ->  Blue Hole  | place/hamlet
+  Jamaica: Mystic Mountain (Ocho Rios)  ->  Mystic Mountain  | amenity/restaurant
+  Jamaica: Rick's Café (Negril)  ->  Rick's Cafe  | tourism/attraction
+  Jamaica: Hellshire Beach (Portmore)  ->  Hellshire Beach  | beach in St Catherine, Jamaica
+  Jamaica: Treasure Beach (Saint Elizabeth)  ->  Treasure Beach  | place/village
+  Costa Rica: Cahuita (Limón)  ->  Cahuita  | district in Talamanca canton, Limón province, Costa Rica
+  Costa Rica: Playa Hermosa (Guanacaste)  ->  Playa Hermosa  | village in Costa Rica
+  Cuba: Cayo Coco (Ciego de Ávila)  ->  Cayo Coco  | human island settlement that is part of Cuba
+  Cuba: Che Guevara Mausoleum (Santa Clara)  ->  Che Guevara Mausoleum  | memorial in Santa Clara, Cuba
+  Cuba: Baracoa (Guantánamo)  ->  Baracoa  | city in Cuba
+  Panama: Boquete (Chiriquí)  ->  Boquete  | place in Chiriquí, Panama
+  Panama: Taboga Island (Panama Bay)  ->  Taboga Island  | island in Panama
+  Panama: El Valle de Antón (Coclé)  ->  El Valle de Antón  | town in Coclé, Panama
+  Panama: Playa Venao (Los Santos)  ->  Playa Venao  | beach in Panama
+  Bahamas: Dean's Blue Hole (Long Island)  ->  Dean's Blue Hole  | world's deepest known blue hole
+  Bahamas: Thunderball Grotto (Exuma)  ->  Thunderball Grotto  | natural/cave_entrance
+  Colombia: Parque Lleras (Medellín)  ->  Parque Lleras  | park in Colombia
+  Colombia: Pueblito Paisa (Medellín)  ->  Pueblito Paisa  | amenity/commercial
+  Brazil: Chapada Diamantina (Bahia)  ->  Chapada Diamantina  | mountain range
+  Brazil: Porto de Galinhas (Pernambuco)  ->  Porto de Galinhas  | district in Ipojuca municipality, Brazil
+  Argentina: Salinas Grandes (Jujuy)  ->  Salinas Grandes  | salt pan in Argentina
+  Peru: Uros Floating Islands (Lake Titicaca)  ->  Uros floating islands  | island in Peru
+  Ecuador: Chimborazo (Chimborazo)  ->  Chimborazo  | volcano and highest mountain in Ecuador
+  Ecuador: Montañita (Santa Elena)  ->  Montañita  | town in Santa Elena Province, Ecuador
+  Ecuador: Yasuní National Park (Orellana)  ->  Yasuni National Park  | national park in Amazonian Ecuador
+  Ecuador: Las Peñas (Guayaquil)  ->  Las Peñas  | 
+  Ecuador: Malecón 2000 (Guayaquil)  ->  Malecón 2000  | Guayaquil, Ecuador
+  Bolivia: Cerro Rico (Potosí)  ->  Cerro Rico  | mountain in the Andes near the Bolivian city of Potosí
+  Bolivia: Copacabana (Lake Titicaca)  ->  Copacabana  | Bolivian town on the shore of Lake Titicaca
+  Bolivia: Isla del Sol (Lake Titicaca)  ->  Isla del Sol  | island in the southern part of Lake Titicaca, Bolivia
+  Bolivia: Coroico (Yungas)  ->  Coroico  | town in Bolivia
+  Morocco: Chouara Tannery (Fes)  ->  Chouara Tannery  | Moroccan Tannery in Fez
+  Morocco: Ifrane (Ifrane)  ->  Ifrane  | city in Morocco
+  Morocco: Legzira Beach (Sidi Ifni)  ->  Legzira Beach  | beach in Morocco
+  Egypt: Naama Bay (Sharm El Sheikh)  ->  Na'ama Bay  | bay in the area of Sharm ash-Shaykh
+  Egypt: Ain Sokhna (Suez)  ->  Ain Sokhna  | Human settlement
+  Tunisia: Douz (Douz)  ->  Douz  | Tunisian town
+  Tunisia: Tozeur (Tozeur)  ->  Tozeur  | city in southwest Tunisia
+  Algeria: Hoggar Mountains (Tamanrasset)  ->  Hoggar Mountains  | highland region in Algeria
+  Algeria: Timimoun (Timimoun)  ->  Timimoun  | commune in Timimoun Province, Algeria
+  Kenya: Lake Naivasha (Naivasha)  ->  Lake Naivasha  | lake in Kenya
+  Kenya: Tsavo (Taita Taveta)  ->  Tsavo  | region of Kenya
+  Kenya: Ngong Hills (Kajiado)  ->  Ngong Hills  | range of hills in Kenya
+  Tanzania: Materuni Waterfalls (Moshi)  ->  Materuni Waterfalls  | waterfall in Tanzania
+  Tanzania: Serengeti (Mara Region)  ->  Serengeti  | geographical region in Africa
+  Zimbabwe: Chinhoyi Caves (Chinhoyi)  ->  Chinhoyi Caves  | group of caves in north central Zimbabwe
+  Zimbabwe: Lake Kariba (Kariba)  ->  Lake Kariba  | reservoir in Zimbabwe
+  Zimbabwe: Nyanga (Eastern Highlands)  ->  Nyanga  | city in Zimbabwe
+  Mauritius: Blue Bay Marine Park (Blue Bay)  ->  Blue Bay Marine Park  | located in the South East coast, Mauritius
+  Mauritius: Flic en Flac Beach (Flic en Flac)  ->  Flic-en-Flac beach  | 
+  Ghana: Lake Volta (Volta Region)  ->  Lake Volta  | world's largest man-made reservoir by surface area, located 
+  Ghana: Wli Waterfalls (Hohoe)  ->  Wli waterfalls  | highest waterfall in Ghana
+  Ghana: Aburi Botanical Gardens (Aburi)  ->  Aburi Botanical Gardens  | It was established in 1890 under the governorship of sir.W.B
+  Ghana: Shai Hills (Greater Accra)  ->  Shai Hills  | suburban Area in Shai Osudoku District, Greater Accra Region
+  Namibia: Cape Cross Seal Reserve (Erongo)  ->  Cape Cross Seal Reserve  | National park in Namibia
+  Namibia: Dune 45 (Sossusvlei)  ->  Dune 45  | dune in the Namib Desert, Namibie
+  Namibia: Skeleton Coast (Kunene)  ->  Skeleton Coast  | coast in southwest Africa
+  Namibia: Sossusvlei (Namib-Naukluft)  ->  Sossusvlei  | salt and clay pan in the Namib Desert, Namibia
+  Namibia: Dune 7 (Walvis Bay)  ->  dune 7  | highest dune in Namibia
+  Ethiopia: Bale Mountains (Oromia)  ->  Bale Mountains  | mountain ranges in southeastern Ethiopia
+  Ethiopia: Erta Ale (Afar)  ->  Erta Ale  | volcano in Ethiopia
+  Ethiopia: Lake Langano (Oromia)  ->  Lake Langano  | one of the Rift Valley lakes of Ethiopia
+  Australia: Great Barrier Reef (Queensland)  ->  Great Barrier Reef  | over 2300 km long coral reef off Australia's northeast coast
+  Australia: Great Ocean Road (Victoria)  ->  Great Ocean Road  | road in Victoria
+  Australia: Three Sisters (Blue Mountains)  ->  Three Sisters  | rock formation in the Blue Mountains of New South Wales, Aus
+  Fiji: Albert Park (Suva)  ->  Albert Park  | sports venue in Suva, Fiji
+  Fiji: Lautoka (Lautoka)  ->  Lautoka  | city in Ba Province, Fiji
+  French Polynesia: Point Venus (Tahiti)  ->  Point Venus  | peninsula in Mahina, Tahiti
+  French Polynesia: Teahupo'o (Tahiti)  ->  Teahupo'o  | human settlement
+  Cook Islands: Muri Lagoon (Rarotonga)  ->  Muri Lagoon  | natural/bay
+  Cook Islands: One Foot Island (Aitutaki)  ->  One Foot Island ⭐️⭐️⭐️  | amenity/bar
+  Cook Islands: Punanga Nui Market (Rarotonga)  ->  Punanga Nui Market  | amenity/marketplace
+  Cook Islands: Te Rua Manga (The Needle) (Rarotonga)  ->  Te Rua Manga  | mountain in New Zealand
+  Cook Islands: Avarua (Rarotonga)  ->  Avarua  | capital city of the Cook Islands
+  Vanuatu: Eton Beach (Efate)  ->  Eton Beach  | natural/beach
+  Palau: Ngardmau Waterfall (Ngardmau)  ->  Ngardmau Waterfall  | waterfall of Palau
+  Palau: Peleliu (Peleliu)  ->  Peleliu  | state of Palau
+
+== existing row under another name (266) ==
+  China: Wudang Mountains  =>  Mount Wudang  [in app]
+  China: Ancient Culture Street  =>  Ancient Cultural Street  [promote]
+  China: Baotu Spring  =>  Baotu Spring Park  [promote]
+  China: Confucius Temple of Nanjing  =>  Confucius Temple  [in app]
+  China: Daming Lake  =>  Daming Lake Park  [promote]
+  China: Dujiangyan  =>  Dujiangyan irrigation system  [in app]
+  China: Genghis Khan Mausoleum  =>  Mausoleum of Genghis Khan  [in app]
+  China: Jiefangbei  =>  Jiefangbei Pedestrian Street  [promote]
+  China: Leifeng Pagoda  =>  Leifeng Pagoda in Evening Glow  [promote]
+  China: Millennium City Park  =>  Kaifeng Qingming River Garden  [promote]
+  China: Muslim Quarter  =>  Hui Muslim Quarter  [promote]
+  China: Pingjiang Road  =>  Ping Jiang Road  [promote]
+  China: Quanzhou Kaiyuan Temple  =>  Kaiyuan Temple  [in app]
+  China: Shenyang Imperial Palace  =>  Mukden Palace  [in app]
+  China: Tsingtao Beer Museum  =>  Tsingtao Brewery Museum  [promote]
+  China: Baiyangdian Lake  =>  Baiyang Lake  [in app]
+  China: Chongqing People's Hall  =>  Great Hall of the People  [promote]
+  China: Dapeng Fortress  =>  Dapeng Ancient Fort  [promote]
+  China: Discoveryland  =>  Dalian Discovery Kingdom  [promote]
+  China: Han Yangling Mausoleum  =>  Tomb of Emperor Jingdi  [in app]
+  China: Hanshan Temple  =>  Cold Mountain Temple  [in app]
+  China: Happy Valley Shenzhen  =>  Happy Valley Theme Park  [promote]
+  China: Hunan Museum  =>  Hunan Provincial Museum  [in app]
+  China: Lianhuashan Park  =>  Lianhua Mountain Park  [promote]
+  China: Marco Polo Bridge  =>  Lugou Bridge  [in app]
+  China: Nanxun  =>  Nanxun Ancient Town  [promote]
+  China: Pagoda Hill  =>  Tiger Hill Pagoda  [in app]
+  China: Sea World Shekou  =>  Shekou Sea World  [promote]
+  China: Seven Star Crags  =>  Seven Star Crags Park  [promote]
+  China: Temple of the Six Banyan Trees  =>  Liurong Temple  [in app]
+  China: Western Xia Imperial Tombs  =>  Xixia Wangling National Park  [in app]
+  China: Zhangbi Ancient Castle  =>  Zhangbi Castle  [promote]
+  Hong Kong: Repulse Bay  =>  Repulse Bay Beach  [promote]
+  Japan: Nara Park  =>  Todai-ji & Nara Deer Park  [in app]
+  Japan: Kuromon Market  =>  Kuromon Ichiba Market  [promote]
+  Japan: Meiji Shrine  =>  Meiji Jingu  [in app]
+  Japan: Odaiba  =>  Odaiba Marine Park  [in app]
+  Malaysia: Cameron Highlands  =>  Cameron Highlands Tea Plantations  [in app]
+  Malaysia: Kuala Lumpur Tower  =>  KL Tower  [in app]
+  Malaysia: Mount Kinabalu  =>  Kinabalu Park (Mount Kinabalu)  [in app]
+  Malaysia: Bukit Bintang  =>  KLCC-Bukit Bintang Pedestrian Walkway  [promote]
+  Macau: Monte Fort  =>  Mount Fortress  [in app]
+  Macau: Senado Square  =>  Senate Square  [in app]
+  Macau: Hac Sa Beach  =>  Hac Sa  [promote]
+  Macau: Lou Lim Ieoc Garden  =>  Lou Lim Ioc  [in app]
+  Thailand: Grand Palace  =>  Grand Palace Bangkok  [in app]
+  Thailand: Wat Saket Golden Mount  =>  Wat Saket and the Golden Mount  [promote]
+  Saudi Arabia: Al-Balad  =>  Al-Balad Old Jeddah  [in app]
+  Saudi Arabia: Diriyah At-Turaif  =>  Diriyah (At-Turaif)  [in app]
+  Vietnam: Hue Imperial City  =>  Imperial City of Hue  [in app]
+  Vietnam: Nguyen Hue Walking Street  =>  Nguyen Hue Flower Street  [promote]
+  Vietnam: Notre-Dame Cathedral of Saigon  =>  Notre Dame Cathedral  [in app]
+  South Korea: Cheonggyecheon Stream  =>  Cheonggyecheon  [in app]
+  South Korea: Jagalchi Market  =>  Jagalchi Fish Market  [in app]
+  Singapore: Chinatown  =>  Chinatown Singapore  [promote]
+  Singapore: Sentosa  =>  Sentosa Island  [promote]
+  Singapore: Singapore Zoo  =>  Singapore Zoo & Night Safari  [in app]
+  Indonesia: Mount Ijen  =>  Ijen Crater  [in app]
+  Indonesia: Ubud Monkey Forest  =>  Monkey Forest  [in app]
+  Indonesia: Taman Sari Water Castle  =>  Water Castle  [in app]
+  Uzbekistan: Ark of Bukhara  =>  Ark Citadel  [in app]
+  Uzbekistan: Gur-e-Amir  =>  Gur-e-Emir Mausoleum  [in app]
+  Uzbekistan: Po-i-Kalyan  =>  Po-i-Kalyan Complex  [in app]
+  Uzbekistan: Charvak Lake  =>  Lake Charvak  [in app]
+  India: Dashashwamedh Ghat  =>  Varanasi Ghats  [in app]
+  India: Ellora Caves  =>  Ajanta & Ellora Caves  [in app]
+  India: Meenakshi Temple  =>  Meenakshi Amman Temple  [in app]
+  India: Siddhivinayak Temple  =>  Shri Siddhivinayak Temple  [in app]
+  Taiwan: Fo Guang Shan Buddha Museum  =>  Fo Guang Shan Buddha Museum and Memorial Building  [in app]
+  Taiwan: Yehliu Geopark  =>  Yehliu  [in app]
+  Cambodia: Choeung Ek Killing Fields  =>  Choeung Ek Killing Fields Memorial  [in app]
+  Cambodia: Phnom Kulen  =>  Phnom Kulen Waterfall  [promote]
+  Philippines: Basilica del Santo Niño  =>  Basilica of Santo Niño  [in app]
+  Philippines: Batad Rice Terraces  =>  Banaue Rice Terraces  [in app]
+  Philippines: Enchanted River  =>  Enchanted River Hianatuan  [promote]
+  Philippines: Clark Freeport Zone  =>  Clark Freeport and Special Economic Zone  [promote]
+  Philippines: Jaro Cathedral  =>  Jaro Metropolitan Cathedral  [promote]
+  Philippines: Mount Samat Shrine  =>  Mount Samat National Shrine  [promote]
+  Philippines: Patar Beach  =>  Patar White Sand Beach  [promote]
+  Philippines: Peñafrancia Basilica  =>  Basilica of Our Lady Of Peñafrancia  [in app]
+  Philippines: Puerto Galera White Beach  =>  White Beach Reef  [promote]
+  Philippines: Sabang Beach Baler  =>  Sabang Beach  [promote]
+  Philippines: Strawberry Farm La Trinidad  =>  La Trinidad Strawberry Farm  [promote]
+  Philippines: Sumaguing Cave  =>  Sumaguing Caves  [promote]
+  Philippines: Vayang Rolling Hills  =>  Basco Rolling Hills  [in app]
+  Philippines: Bantay Abot Cave  =>  Bantay Abot Caves  [promote]
+  Philippines: Loboc Church  =>  Loboc Church Of San Pedro  [promote]
+  Philippines: Padre Pio Shrine  =>  National Shrine of St. Padre Pio  [promote]
+  Philippines: Picnic Grove  =>  Tagaytay Picnic Grove  [promote]
+  Philippines: Sagbayan Peak  =>  Sagbayan Peak Park  [promote]
+  Philippines: Sampaloc Lake  =>  Lake Sampaloc  [promote]
+  Philippines: San Pedro Cathedral Davao  =>  San Pedro Cathedral  [promote]
+  Philippines: San Sebastian Cathedral Bacolod  =>  San Sebastian Cathedral  [promote]
+  Philippines: Taal Heritage Town  =>  The Heritage Town of Taal  [promote]
+  Philippines: Tondol Beach  =>  Tondol White Beach  [promote]
+  Philippines: Vigan Cathedral  =>  St. Paul's Metropolitan Cathedral  [in app]
+  Jordan: Ajloun Castle  =>  Ajlun Castle  [in app]
+  Jordan: Jerash  =>  Jerash Roman Ruins  [in app]
+  Sri Lanka: Sigiriya  =>  Sigiriya Rock Fortress  [in app]
+  Sri Lanka: Temple of the Tooth  =>  Temple of the Sacred Tooth Relic  [in app]
+  Sri Lanka: Galle Face Green  =>  Galle Face Green Promenade  [in app]
+  Sri Lanka: Peradeniya Botanical Gardens  =>  Royal Botanical Garden in Peradeniya  [in app]
+  Nepal: Phewa Lake  =>  Phewa Lake & Annapurna Views  [in app]
+  Nepal: Thamel  =>  Thamel Chowk  [promote]
+  Israel: Ein Gedi  =>  Ein Gedi Nature Reserve  [in app]
+  Israel: Park HaYarkon  =>  Yarkon Park  [in app]
+  France: Sacré-Cœur  =>  Sacré-Cœur, Paris  [promote]
+  France: Jardin du Luxembourg  =>  Luxembourg Gardens  [in app]
+  France: Montmartre  =>  Vigne du Clos Montmartre  [promote]
+  Spain: Seville Cathedral  =>  Seville Cathedral & La Giralda  [in app]
+  Spain: La Boqueria Market  =>  Mercat de la Boqueria  [in app]
+  Spain: Retiro Park  =>  Parque del Retiro  [in app]
+  Türkiye: Kaleiçi  =>  Kaleici Old Town  [promote]
+  Türkiye: Pamukkale  =>  Pamukkale Travertines  [in app]
+  Türkiye: Ölüdeniz  =>  Oludeniz Blue Lagoon  [in app]
+  Italy: Grand Canal  =>  Grand Canal & Rialto Bridge  [in app]
+  Italy: Rialto Bridge  =>  Grand Canal & Rialto Bridge  [in app]
+  Italy: Navigli  =>  Navigli District  [promote]
+  United Kingdom: Big Ben  =>  Big Ben & Houses of Parliament  [in app]
+  United Kingdom: Lake District  =>  Lake District National Park  [in app]
+  United Kingdom: Oxford University  =>  University of Oxford Botanic Garden  [in app]
+  United Kingdom: Royal Albert Dock  =>  Albert Dock  [in app]
+  United Kingdom: Brighton Palace Pier  =>  Brighton Pier  [in app]
+  Germany: Frauenkirche Dresden  =>  Frauenkirche  [in app]
+  Germany: Marienplatz  =>  Marienplatz & Glockenspiel  [in app]
+  Germany: Reichstag  =>  Reichstagsgebäude  [in app]
+  Germany: Tiergarten  =>  Großer Tiergarten  [in app]
+  Greece: Knossos  =>  Palace of Knossos  [in app]
+  Greece: Meteora  =>  Meteora Monasteries  [in app]
+  Greece: Olympia  =>  Ancient Olympia  [in app]
+  Greece: Parthenon  =>  Acropolis & Parthenon  [in app]
+  Greece: Lake Vouliagmeni  =>  Vouliagmeni Lake  [promote]
+  Greece: White Tower of Thessaloniki  =>  White Tower  [in app]
+  Austria: Grossglockner High Alpine Road  =>  Großglockner High Alpine Road  [in app]
+  Austria: Melk Abbey  =>  Melk Benedictine Abbey  [in app]
+  Austria: Mirabell Palace and Gardens  =>  Schloss Mirabell  [in app]
+  Austria: Danube Island  =>  Donauinsel  [in app]
+  Portugal: Dom Luís I Bridge  =>  Ribeira & Dom Luís I Bridge  [in app]
+  Portugal: Óbidos  =>  Castelo de Óbidos  [in app]
+  Portugal: Nazaré  =>  Praia da Nazaré  [promote]
+  Netherlands: Cube Houses  =>  Kubuswoningen  [in app]
+  Netherlands: Kinderdijk  =>  Kinderdijk Windmills  [in app]
+  Netherlands: Peace Palace  =>  Vredespaleis  [in app]
+  Netherlands: Zaanse Schans  =>  Zaanse Schans Windmills  [in app]
+  Netherlands: Hoge Veluwe National Park  =>  National Park de Hoge Veluwe  [in app]
+  Croatia: Dubrovnik City Walls  =>  Dubrovnik Old Town & City Walls  [in app]
+  Croatia: Dubrovnik Old Town  =>  Dubrovnik Old Town & City Walls  [in app]
+  Croatia: Plitvice Lakes  =>  Plitvice Lakes National Park  [in app]
+  Croatia: Pula Arena  =>  Arena  [in app]
+  Croatia: Sea Organ  =>  Morske orgulje  [in app]
+  Poland: Poznań Old Market Square  =>  Stary Rynek  [in app]
+  Hungary: Buda Castle  =>  Fisherman's Bastion & Buda Castle  [in app]
+  Hungary: Eger Castle  =>  Castle of Eger  [in app]
+  Hungary: Fisherman's Bastion  =>  Fisherman's Bastion & Buda Castle  [in app]
+  Hungary: Hungarian Parliament  =>  Hungarian Parliament Building  [in app]
+  Hungary: Váci Street  =>  Vaci utca  [in app]
+  Switzerland: Château de Chillon  =>  Chillon Castle  [in app]
+  Switzerland: Mount Titlis  =>  Titlis  [in app]
+  Switzerland: Old Town of Bern  =>  Bern Old Town (Zytglogge)  [in app]
+  Czechia: Petřín Tower  =>  Petrin Lookout Tower  [in app]
+  Czechia: Prague Astronomical Clock  =>  Old Town Square & Astronomical Clock  [in app]
+  Belgium: Gravensteen  =>  Het Gravensteen  [in app]
+  Belgium: Lion's Mound  =>  Waterloo Battlefield, Lion's Mound  [promote]
+  Belgium: Dinant  =>  Collégiale Notre Dame de Dinant  [in app]
+  Belgium: Grote Markt  =>  Grand Place  [in app]
+  Belgium: Parc du Cinquantenaire  =>  Cinquantenaire Park  [in app]
+  Ireland: Kylemore Abbey  =>  Kylemore Abbey & Victorian Walled Gardens  [in app]
+  Ireland: Temple Bar  =>  Temple Bar District  [in app]
+  Norway: Atlantic Ocean Road  =>  Atlanterhavsveien  [promote]
+  Norway: Bryggen  =>  Bryggen Wharf  [in app]
+  Norway: Oslo Opera House  =>  Opera House  [in app]
+  Norway: Vigeland Park  =>  Frogner and Vigeland park  [in app]
+  Iceland: Geysir  =>  Geysir Geothermal Area (Strokkur)  [in app]
+  Iceland: Jökulsárlón Glacier Lagoon  =>  Jökulsárlón Glacier Lagoon & Diamond Beach  [in app]
+  Iceland: Seljalandsfoss  =>  Seljalandsfoss & Skógafoss Waterfalls  [in app]
+  Iceland: Nauthólsvík Beach  =>  Nautholsvík Thermal Beach  [promote]
+  United States: White House  =>  The White House  [in app]
+  Mexico: El Arco de Cabo San Lucas  =>  El Arco (Land's End)  [promote]
+  Mexico: Xcaret  =>  Xcaret Park  [promote]
+  Mexico: Basilica of Guadalupe  =>  Basilica of Our Lady of Guadalupe  [in app]
+  Canada: Notre-Dame Basilica of Montreal  =>  Notre-Dame Basilica  [in app]
+  Canada: Peggy's Cove  =>  Peggy's Cove Lighthouse  [promote]
+  Canada: Whistler  =>  Whistler Blackcomb  [in app]
+  Puerto Rico: El Morro  =>  Castillo San Felipe del Morro  [promote]
+  Guatemala: Acatenango  =>  Acatenango Volcano  [in app]
+  Guatemala: Chichicastenango Market  =>  Chichi Market  [promote]
+  Jamaica: Rose Hall Great House  =>  Rose Hall, Montego Bay  [in app]
+  Costa Rica: Irazú Volcano  =>  Volcán Irazú  [in app]
+  Costa Rica: La Fortuna Waterfall  =>  Fortuna Waterfall  [in app]
+  Costa Rica: Monteverde Cloud Forest  =>  Monteverde Cloud Forest Reserve  [in app]
+  Costa Rica: Rincón de la Vieja  =>  Rincón de la Vieja Volcano  [in app]
+  Costa Rica: Basílica de los Ángeles  =>  Basílica de Nuestra Señora de los Ángeles  [promote]
+  Costa Rica: La Sabana Park  =>  La Sabana  [promote]
+  Cuba: El Capitolio  =>  National Capitol Building  [in app]
+  Cuba: Malecón  =>  El Malecón  [in app]
+  Cuba: Morro Castle  =>  Castillo Morro  [in app]
+  Cuba: Plaza Mayor de Trinidad  =>  Plaza Mayor  [promote]
+  Panama: Ancon Hill  =>  Cerro Ancón  [in app]
+  Brazil: Amazon Theatre  =>  Teatro Amazonas  [in app]
+  Brazil: Lençóis Maranhenses  =>  Lençóis Maranhenses National Park  [in app]
+  Brazil: Pelourinho  =>  Largo do Pelourinho  [promote]
+  Brazil: Curitiba Botanical Garden  =>  Botanical Garden of Curitiba  [in app]
+  Brazil: Ibirapuera Park  =>  Parque do Ibirapuera  [in app]
+  Brazil: Jericoacoara  =>  Jericoacoara Beach  [promote]
+  Brazil: Lagoa Rodrigo de Freitas  =>  Rodrigo de Freitas Lagoon  [in app]
+  Brazil: Pedra do Arpoador  =>  Arpoador  [in app]
+  Argentina: Caminito  =>  Caminito, La Boca  [in app]
+  Argentina: San Telmo Market  =>  Mercado San Telmo  [promote]
+  Chile: El Tatio Geysers  =>  El Tatio  [in app]
+  Chile: San Cristóbal Hill  =>  Cerro San Cristóbal  [in app]
+  Uruguay: Ciudad Vieja  =>  Ciudad Vieja & Mercado del Puerto  [promote]
+  Uruguay: Colonia del Sacramento  =>  Colonia del Sacramento Historic Quarter  [in app]
+  Uruguay: Mercado del Puerto  =>  Ciudad Vieja & Mercado del Puerto  [promote]
+  Peru: Huacachina  =>  Huacachina Oasis  [in app]
+  Peru: Ollantaytambo  =>  Ruins of Ollantaytambo  [promote]
+  Peru: Plaza Mayor de Lima  =>  Plaza Mayor of Lima  [in app]
+  Peru: Plaza de Armas de Arequipa  =>  Plaza de Armas  [promote]
+  Peru: Huaca Pucllana  =>  Pucllana  [in app]
+  Ecuador: Cotopaxi  =>  Cotopaxi National Park  [in app]
+  Ecuador: El Panecillo  =>  La Vírgen del Panecillo  [promote]
+  Bolivia: Witches' Market  =>  The Witches' Market  [promote]
+  Morocco: Erg Chebbi  =>  Erg Chebbi Dunes  [in app]
+  Morocco: Fes el Bali  =>  Fes el-Bali Medina  [in app]
+  Morocco: Hassan Tower  =>  Hassan Tower and the Royal Mausoleum  [in app]
+  Morocco: Todra Gorge  =>  Todgha Gorge  [in app]
+  Egypt: Great Sphinx  =>  Pyramids of Giza & Great Sphinx  [in app]
+  Egypt: Hurghada  =>  Hurghada & Giftun Islands  [in app]
+  Egypt: Khan el-Khalili  =>  Khan el-Khalili Bazaar  [in app]
+  Egypt: Pyramids of Giza  =>  Pyramids of Giza & Great Sphinx  [in app]
+  Egypt: Qaitbay Citadel  =>  Citadel of Qaitbay  [in app]
+  Tunisia: Bardo Museum  =>  Bardo National Museum  [in app]
+  Tunisia: El Jem Amphitheatre  =>  Amphitheatre of El Jem  [in app]
+  Tunisia: Matmata  =>  Matmata Troglodyte Houses  [in app]
+  Tunisia: Ribat of Monastir  =>  Ribat  [in app]
+  South Africa: Blyde River Canyon  =>  Blyde River Canyon & God's Window  [in app]
+  South Africa: Boulders Beach  =>  Boulders Beach Penguin Colony  [in app]
+  South Africa: Drakensberg  =>  uKhahlamba-Drakensberg Amphitheatre  [in app]
+  South Africa: Kirstenbosch  =>  Kirstenbosch National Botanical Garden  [in app]
+  South Africa: Union Buildings  =>  The Union Buildings  [in app]
+  Algeria: Bridges of Constantine  =>  Constantine Suspension Bridges  [in app]
+  Algeria: Timgad  =>  Timgad Roman Ruins  [in app]
+  Algeria: Jardin d'Essai du Hamma  =>  Jardin d'essais of el-hamma  [promote]
+  Kenya: Maasai Mara  =>  Masai Mara National Reserve  [in app]
+  Kenya: Kenyatta International Convention Centre  =>  Kenyatta International Conference Centre (KICC)  [in app]
+  Tanzania: Lake Manyara  =>  Lake Manyara National Park  [in app]
+  Zimbabwe: Great Zimbabwe  =>  Great Zimbabwe Ruins  [in app]
+  Zimbabwe: Mana Pools  =>  Mana Pools National Park  [in app]
+  Mauritius: Ganga Talao  =>  Ganga Talao - Grand Bassin  [promote]
+  Mauritius: Pamplemousses Botanical Garden  =>  Sir Seewoosagur Ramgoolam Botanical Garden  [in app]
+  Mauritius: Seven Coloured Earth  =>  Seven Coloured Earths  [in app]
+  Mauritius: Champ de Mars  =>  Champs de Mars  [promote]
+  Ghana: Kakum National Park  =>  Kakum Canopy Walkway  [in app]
+  Ghana: Kwame Nkrumah Mausoleum  =>  Kwame Nkrumah Memorial Park  [in app]
+  Namibia: Deadvlei  =>  Sossusvlei & Deadvlei  [in app]
+  Namibia: Kolmanskop  =>  Kolmanskop Ghost Town  [in app]
+  Namibia: Twyfelfontein  =>  Twyfelfontein Rock Engravings  [in app]
+  Ethiopia: Danakil Depression  =>  Danakil Depression & Erta Ale  [in app]
+  Ethiopia: Fasil Ghebbi  =>  Fasil Ghebbi Castles  [in app]
+  Ethiopia: Harar Jugol  =>  Harar Jugol Old City  [in app]
+  Australia: Kings Park  =>  Kings Park & Botanic Gardens  [promote]
+  Australia: South Bank  =>  South Bank and Cultural Precinct  [promote]
+  Australia: St Kilda  =>  St Kilda Beach  [promote]
+  New Zealand: Aoraki / Mount Cook  =>  Aoraki / Mount Cook National Park  [in app]
+  New Zealand: Mount Eden  =>  Mount Eden / Maungawhau  [promote]
+  Fiji: Sigatoka Sand Dunes  =>  Sigatoka Sand Dunes National Park  [promote]
+  Samoa: Lalomanu Beach  =>  Lalomanu  [promote]
+

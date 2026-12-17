@@ -298,7 +298,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 15,
-   "file": "mouth-of-truth.png"
+   "file": "mouth-of-truth.png",
+   "lat": 41.88826,
+   "lng": 12.48154,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Villa d'Este",
@@ -651,7 +655,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 34,
-   "file": "appian-way.png"
+   "file": "appian-way.png",
+   "lat": 40.6411,
+   "lng": 17.94674,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ara Pacis",
@@ -834,7 +842,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 44,
-   "file": "aventine-keyhole.png"
+   "file": "aventine-keyhole.png",
+   "lat": 41.88369,
+   "lng": 12.47942,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parco Savello (Orange Garden)",
@@ -1036,7 +1048,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "vatican-gardens.png"
+   "file": "vatican-gardens.png",
+   "lat": 41.90305,
+   "lng": 12.464,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Papal Palace of Castel Gandolfo",
@@ -1089,7 +1105,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "civita-di-bagnoregio.png"
+   "file": "civita-di-bagnoregio.png",
+   "lat": 42.61914,
+   "lng": 12.16435,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sacro Bosco (Monster Park of Bomarzo)",
@@ -1142,7 +1162,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "sperlonga.png"
+   "file": "sperlonga.png",
+   "lat": 41.26021,
+   "lng": 13.43311,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ponza",
@@ -1157,7 +1181,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "ponza.png"
+   "file": "ponza.png",
+   "lat": 40.90633,
+   "lng": 12.95221,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Garden of Ninfa",
@@ -1172,7 +1200,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "garden-of-ninfa.png"
+   "file": "garden-of-ninfa.png",
+   "lat": 41.58121,
+   "lng": 12.95448,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Necropolis of Monterozzi (Tarquinia)",
@@ -1470,7 +1502,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "frascati.png"
+   "file": "frascati.png",
+   "lat": 41.80825,
+   "lng": 12.68037,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Villa Gregoriana",
@@ -1504,7 +1540,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 81,
-   "file": "lake-bracciano.png"
+   "file": "lake-bracciano.png",
+   "lat": 42.10446,
+   "lng": 12.17696,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Villa Lante",
@@ -1575,7 +1615,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "sacro-speco-of-subiaco.png"
+   "file": "sacro-speco-of-subiaco.png",
+   "lat": 41.91687,
+   "lng": 13.11826,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Florence Cathedral (Duomo)",
@@ -1703,7 +1747,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "san-gimignano.png"
+   "file": "san-gimignano.png",
+   "lat": 43.46784,
+   "lng": 11.04318,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Val d'Orcia",
@@ -1793,7 +1841,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "chianti-wine-country.png"
+   "file": "chianti-wine-country.png",
+   "lat": 43.52287,
+   "lng": 11.30622,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saturnia Hot Springs (Cascate del Mulino)",
@@ -1808,7 +1860,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "saturnia-hot-springs.png"
+   "file": "saturnia-hot-springs.png",
+   "lat": 42.64826,
+   "lng": 11.51278,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Campanile di Giotto (Giotto's Bell Tower)",
@@ -2119,7 +2175,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "palio-di-siena.png"
+   "file": "palio-di-siena.png",
+   "lat": 43.33094,
+   "lng": 11.31365,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pienza",
@@ -2134,7 +2194,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "pienza.png"
+   "file": "pienza.png",
+   "lat": 43.07655,
+   "lng": 11.67891,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Montalcino",
@@ -2149,7 +2213,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "montalcino.png"
+   "file": "montalcino.png",
+   "lat": 43.05756,
+   "lng": 11.49028,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Montepulciano",
@@ -2164,7 +2232,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "montepulciano.png"
+   "file": "montepulciano.png",
+   "lat": 43.13513,
+   "lng": 11.85677,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bagno Vignoni",
@@ -2179,7 +2251,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "bagno-vignoni.png"
+   "file": "bagno-vignoni.png",
+   "lat": 43.02812,
+   "lng": 11.61868,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monteriggioni",
@@ -2212,7 +2288,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "volterra.png"
+   "file": "volterra.png",
+   "lat": 43.36199,
+   "lng": 10.81304,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cortona",
@@ -2227,7 +2307,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "cortona.png"
+   "file": "cortona.png",
+   "lat": 43.2753,
+   "lng": 11.98506,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arezzo Old Town (Piazza Grande)",
@@ -2310,7 +2394,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "elba-island.png"
+   "file": "elba-island.png",
+   "lat": 42.78,
+   "lng": 10.275,
+   "pin": "wikidata",
+   "qid": "Q45328"
   },
   {
    "name": "Viareggio Carnival",
@@ -2325,7 +2413,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "viareggio-carnival.png"
+   "file": "viareggio-carnival.png",
+   "lat": 43.86724,
+   "lng": 10.25061,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Forte dei Marmi",
@@ -2340,7 +2432,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "forte-dei-marmi.png"
+   "file": "forte-dei-marmi.png",
+   "lat": 43.95959,
+   "lng": 10.16994,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Carrara Marble Quarries",
@@ -2355,7 +2451,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "carrara-marble-quarries.png"
+   "file": "carrara-marble-quarries.png",
+   "lat": 44.09032,
+   "lng": 10.13402,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pitigliano",
@@ -2370,7 +2470,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "pitigliano.png"
+   "file": "pitigliano.png",
+   "lat": 42.63483,
+   "lng": 11.67355,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Abbey of San Galgano",
@@ -2385,7 +2489,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "abbey-of-san-galgano.png"
+   "file": "abbey-of-san-galgano.png",
+   "lat": 41.85769,
+   "lng": 12.47699,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oltrarno",
@@ -2400,7 +2508,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "oltrarno.png"
+   "file": "oltrarno.png",
+   "lat": 43.76461,
+   "lng": 11.26117,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Brancacci Chapel",
@@ -2489,7 +2601,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "fiesole.png"
+   "file": "fiesole.png",
+   "lat": 43.80667,
+   "lng": 11.29307,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Abbey of Sant'Antimo",
@@ -2561,7 +2677,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "maremma-regional-park.png"
+   "file": "maremma-regional-park.png",
+   "lat": 42.6693,
+   "lng": 11.10363,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Giglio Island",
@@ -2576,7 +2696,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "giglio-island.png"
+   "file": "giglio-island.png",
+   "lat": 42.35317,
+   "lng": 10.89643,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pinocchio Park",
@@ -2591,7 +2715,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "pinocchio-park.png"
+   "file": "pinocchio-park.png",
+   "lat": 43.89924,
+   "lng": 10.65261,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Abbazia di Monte Oliveto Maggiore",
@@ -2644,7 +2772,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "assisi.png"
+   "file": "assisi.png",
+   "lat": 43.07485,
+   "lng": 12.60581,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basilica of Santa Maria degli Angeli (Porziuncola)",
@@ -2752,7 +2884,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "ponte-delle-torri.png"
+   "file": "ponte-delle-torri.png",
+   "lat": 42.733,
+   "lng": 12.74385,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palazzo dei Consoli",
@@ -2804,7 +2940,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "lake-trasimeno.png"
+   "file": "lake-trasimeno.png",
+   "lat": 43.12722,
+   "lng": 12.04547,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelluccio di Norcia",
@@ -2819,7 +2959,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "castelluccio-di-norcia.png"
+   "file": "castelluccio-di-norcia.png",
+   "lat": 42.81931,
+   "lng": 13.22609,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Spello",
@@ -2834,7 +2978,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "spello.png"
+   "file": "spello.png",
+   "lat": 42.99095,
+   "lng": 12.67178,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rocca Maggiore",
@@ -2887,7 +3035,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "corsa-dei-ceri.png"
+   "file": "corsa-dei-ceri.png",
+   "lat": 44.35095,
+   "lng": 9.22573,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Norcia",
@@ -2902,7 +3054,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "norcia.png"
+   "file": "norcia.png",
+   "lat": 42.79241,
+   "lng": 13.09293,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Todi",
@@ -2917,7 +3073,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 163,
-   "file": "todi.png"
+   "file": "todi.png",
+   "lat": 42.78244,
+   "lng": 12.40626,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basilica of Santa Rita",
@@ -2932,7 +3092,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "basilica-of-santa-rita.png"
+   "file": "basilica-of-santa-rita.png",
+   "lat": 42.71891,
+   "lng": 13.01266,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ducal Palace of Urbino",
@@ -2980,7 +3144,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "spiaggia-delle-due-sorelle.png"
+   "file": "spiaggia-delle-due-sorelle.png",
+   "lat": 43.54625,
+   "lng": 13.62712,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ascoli Piceno Old Town (Piazza del Popolo)",
@@ -2995,7 +3163,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "ascoli-piceno-old-town.png"
+   "file": "ascoli-piceno-old-town.png",
+   "lat": 42.85466,
+   "lng": 13.5755,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basilica of the Holy House",
@@ -3028,7 +3200,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 170,
-   "file": "gradara-castle.png"
+   "file": "gradara-castle.png",
+   "lat": 43.93887,
+   "lng": 12.77125,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Recanati",
@@ -3043,7 +3219,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "recanati.png"
+   "file": "recanati.png",
+   "lat": 43.40351,
+   "lng": 13.5486,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Velvet Beach of Senigallia",
@@ -3178,7 +3358,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "venice-carnival.png"
+   "file": "venice-carnival.png",
+   "lat": 45.44609,
+   "lng": 12.32041,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Verona Arena",
@@ -3246,7 +3430,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "gondola-ride.png"
+   "file": "gondola-ride.png",
+   "lat": 45.4372,
+   "lng": 12.33756,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Casa di Giulietta (Juliet's House)",
@@ -3280,7 +3468,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "scaliger-castle-of-sirmione.png"
+   "file": "scaliger-castle-of-sirmione.png",
+   "lat": 45.4923,
+   "lng": 10.60851,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Campanile di San Marco (St. Mark's Campanile)",
@@ -3389,7 +3581,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "rialto-market.png"
+   "file": "rialto-market.png",
+   "lat": 45.43964,
+   "lng": 12.33452,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "San Giorgio Maggiore",
@@ -3422,7 +3618,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "libreria-acqua-alta.png"
+   "file": "libreria-acqua-alta.png",
+   "lat": 45.43806,
+   "lng": 12.34227,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Venice Biennale",
@@ -3437,7 +3637,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "venice-biennale.png"
+   "file": "venice-biennale.png",
+   "lat": 45.43146,
+   "lng": 12.35619,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Piazza delle Erbe, Verona",
@@ -3706,7 +3910,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "riva-del-garda.png"
+   "file": "riva-del-garda.png",
+   "lat": 45.88477,
+   "lng": 10.83969,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Limone sul Garda",
@@ -3721,7 +3929,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "limone-sul-garda.png"
+   "file": "limone-sul-garda.png",
+   "lat": 45.81411,
+   "lng": 10.79153,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Prosecco Hills",
@@ -3736,7 +3948,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 211,
-   "file": "prosecco-hills.png"
+   "file": "prosecco-hills.png",
+   "lat": 45.90186,
+   "lng": 12.00155,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ponte degli Alpini",
@@ -3751,7 +3967,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "ponte-degli-alpini.png"
+   "file": "ponte-degli-alpini.png",
+   "lat": 45.76751,
+   "lng": 11.73111,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cortina d'Ampezzo",
@@ -3766,7 +3986,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "cortina-dampezzo.png"
+   "file": "cortina-dampezzo.png",
+   "lat": 46.53833,
+   "lng": 12.13735,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sorapiss Lake (Lago di Sorapis)",
@@ -3815,7 +4039,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 216,
-   "file": "cadini-di-misurina.png"
+   "file": "cadini-di-misurina.png",
+   "lat": 46.60093,
+   "lng": 12.29547,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marmolada",
@@ -3830,7 +4058,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "marmolada.png"
+   "file": "marmolada.png",
+   "lat": 46.43766,
+   "lng": 11.87937,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Santa Maria Gloriosa dei Frari",
@@ -3920,7 +4152,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 222,
-   "file": "torcello.png"
+   "file": "torcello.png",
+   "lat": 45.49715,
+   "lng": 12.41528,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Punta della Dogana",
@@ -4007,7 +4243,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "orto-botanico-di-padova.png"
+   "file": "orto-botanico-di-padova.png",
+   "lat": 45.40025,
+   "lng": 11.88061,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bardolino",
@@ -4022,7 +4262,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "bardolino.png"
+   "file": "bardolino.png",
+   "lat": 45.54756,
+   "lng": 10.72421,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Asolo",
@@ -4037,7 +4281,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 229,
-   "file": "asolo.png"
+   "file": "asolo.png",
+   "lat": 45.80073,
+   "lng": 11.91424,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marostica Chess Square",
@@ -4086,7 +4334,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 232,
-   "file": "lago-di-braies.png"
+   "file": "lago-di-braies.png",
+   "lat": 46.69472,
+   "lng": 12.08584,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seceda",
@@ -4101,7 +4353,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 233,
-   "file": "seceda.png"
+   "file": "seceda.png",
+   "lat": 46.59387,
+   "lng": 11.71334,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alpe di Siusi (Seiser Alm)",
@@ -4116,7 +4372,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "alpe-di-siusi.png"
+   "file": "alpe-di-siusi.png",
+   "lat": 46.53689,
+   "lng": 11.66666,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Val Gardena",
@@ -4148,7 +4408,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "val-di-funes.png"
+   "file": "val-di-funes.png",
+   "lat": 46.63669,
+   "lng": 11.74763,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lago di Carezza",
@@ -4163,7 +4427,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 237,
-   "file": "lago-di-carezza.png"
+   "file": "lago-di-carezza.png",
+   "lat": 46.40931,
+   "lng": 11.57587,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sella Pass",
@@ -4178,7 +4446,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "sella-pass.png"
+   "file": "sella-pass.png",
+   "lat": 46.50941,
+   "lng": 11.75751,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lago di Resia (Submerged Bell Tower)",
@@ -4193,7 +4465,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "lago-di-resia.png"
+   "file": "lago-di-resia.png",
+   "lat": 46.81072,
+   "lng": 10.53661,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Merano Thermal Baths",
@@ -4208,7 +4484,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "merano-thermal-baths.png"
+   "file": "merano-thermal-baths.png",
+   "lat": 38.4161,
+   "lng": 14.95939,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trauttmansdorff Castle Gardens",
@@ -4223,7 +4503,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "trauttmansdorff-castle-gardens.png"
+   "file": "trauttmansdorff-castle-gardens.png",
+   "lat": 46.65999,
+   "lng": 11.18596,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "South Tyrol Museum of Archaeology (Ötzi)",
@@ -4257,7 +4541,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 243,
-   "file": "lake-molveno.png"
+   "file": "lake-molveno.png",
+   "lat": 46.12556,
+   "lng": 10.96111,
+   "pin": "wikidata",
+   "qid": "Q1112151"
   },
   {
    "name": "Madonna di Campiglio",
@@ -4272,7 +4560,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 244,
-   "file": "madonna-di-campiglio.png"
+   "file": "madonna-di-campiglio.png",
+   "lat": 46.22699,
+   "lng": 10.82702,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castello del Buonconsiglio",
@@ -4323,7 +4615,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "plan-de-corones.png"
+   "file": "plan-de-corones.png",
+   "lat": 46.76046,
+   "lng": 11.9473,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Messner Mountain Museum Firmian",
@@ -4357,7 +4653,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 249,
-   "file": "renon-earth-pyramids.png"
+   "file": "renon-earth-pyramids.png",
+   "lat": 46.55221,
+   "lng": 11.46925,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "MART",
@@ -4391,7 +4691,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 251,
-   "file": "sass-pordoi.png"
+   "file": "sass-pordoi.png",
+   "lat": 46.49451,
+   "lng": 11.80917,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Miramare Castle",
@@ -4443,7 +4747,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 254,
-   "file": "basilica-of-aquileia.png"
+   "file": "basilica-of-aquileia.png",
+   "lat": 45.76963,
+   "lng": 13.37087,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grotta Gigante",
@@ -4477,7 +4785,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "grado.png"
+   "file": "grado.png",
+   "lat": 45.67811,
+   "lng": 13.39791,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Devil's Bridge",
@@ -4507,7 +4819,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 258,
-   "file": "piazza-della-liberta.png"
+   "file": "piazza-della-liberta.png",
+   "lat": 46.06345,
+   "lng": 13.23581,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "San Giusto Castle",
@@ -4653,7 +4969,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "bellagio.png"
+   "file": "bellagio.png",
+   "lat": 45.98725,
+   "lng": 9.2613,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pinacoteca di Brera",
@@ -4800,7 +5120,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 274,
-   "file": "varenna.png"
+   "file": "varenna.png",
+   "lat": 46.00998,
+   "lng": 9.28316,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Villa del Balbianello",
@@ -4853,7 +5177,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 277,
-   "file": "monte-isola.png"
+   "file": "monte-isola.png",
+   "lat": 45.70643,
+   "lng": 10.08511,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bergamo Città Alta",
@@ -4868,7 +5196,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 278,
-   "file": "bergamo-citta-alta.png"
+   "file": "bergamo-citta-alta.png",
+   "lat": 45.70376,
+   "lng": 9.66391,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Santa Giulia Museum",
@@ -4975,7 +5307,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 284,
-   "file": "bormio-thermal-baths.png"
+   "file": "bormio-thermal-baths.png",
+   "lat": 38.4161,
+   "lng": 14.95939,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Livigno",
@@ -4990,7 +5326,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 285,
-   "file": "livigno.png"
+   "file": "livigno.png",
+   "lat": 46.53817,
+   "lng": 10.13599,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stelvio Pass",
@@ -5005,7 +5345,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 286,
-   "file": "stelvio-pass.png"
+   "file": "stelvio-pass.png",
+   "lat": 46.51462,
+   "lng": 10.40509,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bernina Express",
@@ -5020,7 +5364,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 287,
-   "file": "bernina-express.png"
+   "file": "bernina-express.png",
+   "lat": 46.21564,
+   "lng": 10.16776,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arco della Pace",
@@ -5072,7 +5420,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 290,
-   "file": "fondazione-prada.png"
+   "file": "fondazione-prada.png",
+   "lat": 45.44392,
+   "lng": 9.20432,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Villa Monastero",
@@ -5179,7 +5531,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 296,
-   "file": "sabbioneta.png"
+   "file": "sabbioneta.png",
+   "lat": 44.99832,
+   "lng": 10.4898,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo del Violino",
@@ -5285,7 +5641,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 302,
-   "file": "skyway-monte-bianco.png"
+   "file": "skyway-monte-bianco.png",
+   "lat": 45.83754,
+   "lng": 6.94086,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palazzo Madama, Turin",
@@ -5318,7 +5678,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 304,
-   "file": "piazza-san-carlo.png"
+   "file": "piazza-san-carlo.png",
+   "lat": 45.06792,
+   "lng": 7.68272,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Royal Palace of Turin",
@@ -5475,7 +5839,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 313,
-   "file": "lake-orta.png"
+   "file": "lake-orta.png",
+   "lat": 45.79808,
+   "lng": 8.40695,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Maggiore",
@@ -5490,7 +5858,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 314,
-   "file": "lake-maggiore.png"
+   "file": "lake-maggiore.png",
+   "lat": 45.89493,
+   "lng": 8.50684,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gran Paradiso National Park",
@@ -5523,7 +5895,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 316,
-   "file": "courmayeur.png"
+   "file": "courmayeur.png",
+   "lat": 45.82838,
+   "lng": 6.86967,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort Bard",
@@ -5556,7 +5932,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 318,
-   "file": "breuil-cervinia.png"
+   "file": "breuil-cervinia.png",
+   "lat": 45.92226,
+   "lng": 7.61795,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palazzina di Caccia di Stupinigi (Stupinigi Hunting Lodge)",
@@ -5605,7 +5985,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 321,
-   "file": "isola-dei-pescatori.png"
+   "file": "isola-dei-pescatori.png",
+   "lat": 45.90105,
+   "lng": 8.5203,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fénis Castle",
@@ -5657,7 +6041,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 324,
-   "file": "portofino.png"
+   "file": "portofino.png",
+   "lat": 44.30325,
+   "lng": 9.20956,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Manarola",
@@ -5672,7 +6060,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 325,
-   "file": "manarola.png"
+   "file": "manarola.png",
+   "lat": 44.10633,
+   "lng": 9.72748,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vernazza",
@@ -5687,7 +6079,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 326,
-   "file": "vernazza.png"
+   "file": "vernazza.png",
+   "lat": 44.13494,
+   "lng": 9.68278,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Portovenere",
@@ -5702,7 +6098,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 327,
-   "file": "portovenere.png"
+   "file": "portovenere.png",
+   "lat": 41.85543,
+   "lng": 12.20297,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "San Fruttuoso Abbey",
@@ -5717,7 +6117,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 328,
-   "file": "san-fruttuoso-abbey.png"
+   "file": "san-fruttuoso-abbey.png",
+   "lat": 44.31649,
+   "lng": 9.17519,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aquarium (Acquario di Genova)",
@@ -5788,7 +6192,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 332,
-   "file": "monterosso-al-mare.png"
+   "file": "monterosso-al-mare.png",
+   "lat": 44.14652,
+   "lng": 9.65556,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Camogli",
@@ -5803,7 +6211,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 333,
-   "file": "camogli.png"
+   "file": "camogli.png",
+   "lat": 44.35114,
+   "lng": 9.15249,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Santa Margherita Ligure",
@@ -5818,7 +6230,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 334,
-   "file": "santa-margherita-ligure.png"
+   "file": "santa-margherita-ligure.png",
+   "lat": 44.33468,
+   "lng": 9.21272,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Piazza De Ferrari",
@@ -5870,7 +6286,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 337,
-   "file": "lerici-castle.png"
+   "file": "lerici-castle.png",
+   "lat": 44.07285,
+   "lng": 9.90721,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Dolceacqua",
@@ -5885,7 +6305,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 338,
-   "file": "dolceacqua.png"
+   "file": "dolceacqua.png",
+   "lat": 43.85093,
+   "lng": 7.62364,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baia del Silenzio",
@@ -5900,7 +6324,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 339,
-   "file": "baia-del-silenzio.png"
+   "file": "baia-del-silenzio.png",
+   "lat": 44.26987,
+   "lng": 9.39403,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo Ferrari (Ferrari Museum)",
@@ -6113,7 +6541,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 351,
-   "file": "lamborghini-museum.png"
+   "file": "lamborghini-museum.png",
+   "lat": 44.65914,
+   "lng": 11.12583,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parma Cathedral",
@@ -6200,7 +6632,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 356,
-   "file": "dantes-tomb.png"
+   "file": "dantes-tomb.png",
+   "lat": 40.46407,
+   "lng": 17.25881,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rimini Beach",
@@ -6215,7 +6651,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 357,
-   "file": "rimini-beach.png"
+   "file": "rimini-beach.png",
+   "lat": 44.06654,
+   "lng": 12.58482,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mirabilandia",
@@ -6267,7 +6707,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 360,
-   "file": "san-leo-fortress.png"
+   "file": "san-leo-fortress.png",
+   "lat": 43.89696,
+   "lng": 12.34364,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seven Churches (Basilica di Santo Stefano)",
@@ -6282,7 +6726,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 361,
-   "file": "seven-churches.png"
+   "file": "seven-churches.png",
+   "lat": 44.49203,
+   "lng": 11.34872,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Finestrella di Via Piella",
@@ -6406,7 +6854,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 368,
-   "file": "comacchio.png"
+   "file": "comacchio.png",
+   "lat": 44.69587,
+   "lng": 12.18125,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castell'Arquato",
@@ -6421,7 +6873,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 369,
-   "file": "castellarquato.png"
+   "file": "castellarquato.png",
+   "lat": 44.85118,
+   "lng": 9.86712,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Brisighella",
@@ -6436,7 +6892,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 370,
-   "file": "brisighella.png"
+   "file": "brisighella.png",
+   "lat": 44.2222,
+   "lng": 11.77332,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rocca Calascio",
@@ -6469,7 +6929,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 372,
-   "file": "campo-imperatore.png"
+   "file": "campo-imperatore.png",
+   "lat": 42.39877,
+   "lng": 13.66558,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lago di Scanno (Lake Scanno)",
@@ -6503,7 +6967,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 374,
-   "file": "abruzzo-national-park.png"
+   "file": "abruzzo-national-park.png",
+   "lat": 41.80656,
+   "lng": 13.80598,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trabocchi Coast",
@@ -6518,7 +6986,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 375,
-   "file": "trabocchi-coast.png"
+   "file": "trabocchi-coast.png",
+   "lat": 42.2544,
+   "lng": 14.50588,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sulmona",
@@ -6533,7 +7005,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 376,
-   "file": "sulmona.png"
+   "file": "sulmona.png",
+   "lat": 42.04742,
+   "lng": 13.92701,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basilica of Santa Maria di Collemaggio",
@@ -6566,7 +7042,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 378,
-   "file": "fortress-of-civitella-del-tronto.png"
+   "file": "fortress-of-civitella-del-tronto.png",
+   "lat": 42.77345,
+   "lng": 13.67229,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Termoli Old Town",
@@ -6687,7 +7167,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 385,
-   "file": "positano.png"
+   "file": "positano.png",
+   "lat": 40.62866,
+   "lng": 14.4855,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Capri",
@@ -6702,7 +7186,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 386,
-   "file": "capri.png"
+   "file": "capri.png",
+   "lat": 40.54884,
+   "lng": 14.22837,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Blue Grotto",
@@ -6736,7 +7224,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 388,
-   "file": "faraglioni-of-capri.png"
+   "file": "faraglioni-of-capri.png",
+   "lat": 40.54002,
+   "lng": 14.25291,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Spaccanapoli",
@@ -6752,7 +7244,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 389,
-   "file": "spaccanapoli.png"
+   "file": "spaccanapoli.png",
+   "lat": 40.84986,
+   "lng": 14.25977,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Naples National Archeological Museum",
@@ -6786,7 +7282,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 391,
-   "file": "royal-palace-of-caserta.png"
+   "file": "royal-palace-of-caserta.png",
+   "lat": 41.08732,
+   "lng": 14.32823,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paestum",
@@ -6838,7 +7338,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 394,
-   "file": "ravello.png"
+   "file": "ravello.png",
+   "lat": 40.64966,
+   "lng": 14.61228,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Villa Rufolo",
@@ -6891,7 +7395,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 397,
-   "file": "path-of-the-gods.png"
+   "file": "path-of-the-gods.png",
+   "lat": 40.16148,
+   "lng": 15.15633,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gardens of Augustus",
@@ -6906,7 +7414,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 398,
-   "file": "gardens-of-augustus.png"
+   "file": "gardens-of-augustus.png",
+   "lat": 40.54678,
+   "lng": 14.24302,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monte Solaro Chairlift",
@@ -6921,7 +7433,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 399,
-   "file": "monte-solaro-chairlift.png"
+   "file": "monte-solaro-chairlift.png",
+   "lat": 40.54513,
+   "lng": 14.22374,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castello Aragonese",
@@ -6955,7 +7471,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 401,
-   "file": "procida.png"
+   "file": "procida.png",
+   "lat": 40.75492,
+   "lng": 14.01342,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sorrento",
@@ -6970,7 +7490,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 402,
-   "file": "sorrento.png"
+   "file": "sorrento.png",
+   "lat": 40.62491,
+   "lng": 14.37484,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castel dell'Ovo",
@@ -7243,7 +7767,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 417,
-   "file": "capo-palinuro.png"
+   "file": "capo-palinuro.png",
+   "lat": 40.02462,
+   "lng": 15.27361,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Furore Fjord",
@@ -7258,7 +7786,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 418,
-   "file": "furore-fjord.png"
+   "file": "furore-fjord.png",
+   "lat": 40.61436,
+   "lng": 14.55453,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Atrani",
@@ -7273,7 +7805,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 419,
-   "file": "atrani.png"
+   "file": "atrani.png",
+   "lat": 40.63691,
+   "lng": 14.60754,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Villa San Michele",
@@ -7340,7 +7876,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 423,
-   "file": "quartieri-spagnoli.png"
+   "file": "quartieri-spagnoli.png",
+   "lat": 40.84148,
+   "lng": 14.24642,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Flavian Amphitheater (Pozzuoli)",
@@ -7428,7 +7968,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 428,
-   "file": "ostuni.png"
+   "file": "ostuni.png",
+   "lat": 40.79003,
+   "lng": 17.58577,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castel del Monte",
@@ -7462,7 +8006,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 430,
-   "file": "grotte-di-castellana.png"
+   "file": "grotte-di-castellana.png",
+   "lat": 40.87635,
+   "lng": 17.14849,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Church of the Holy Cross (Basilica di Santa Croce)",
@@ -7496,7 +8044,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 432,
-   "file": "otranto.png"
+   "file": "otranto.png",
+   "lat": 40.14567,
+   "lng": 18.49076,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gallipoli",
@@ -7511,7 +8063,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 433,
-   "file": "gallipoli.png"
+   "file": "gallipoli.png",
+   "lat": 40.05469,
+   "lng": 17.97578,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Capo di Leuca (Santa Maria di Leuca)",
@@ -7526,7 +8082,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 434,
-   "file": "capo-di-leuca.png"
+   "file": "capo-di-leuca.png",
+   "lat": 39.7959,
+   "lng": 18.36841,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grotta della Poesia",
@@ -7541,7 +8101,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 435,
-   "file": "grotta-della-poesia.png"
+   "file": "grotta-della-poesia.png",
+   "lat": 40.28587,
+   "lng": 18.42962,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Locorotondo",
@@ -7556,7 +8120,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 436,
-   "file": "locorotondo.png"
+   "file": "locorotondo.png",
+   "lat": 40.75523,
+   "lng": 17.3265,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monopoli",
@@ -7571,7 +8139,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 437,
-   "file": "monopoli.png"
+   "file": "monopoli.png",
+   "lat": 40.95224,
+   "lng": 17.29995,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basilica of Saint Nicholas (San Nicola)",
@@ -7605,7 +8177,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 439,
-   "file": "bari-vecchia.png"
+   "file": "bari-vecchia.png",
+   "lat": 41.05593,
+   "lng": 16.70906,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trani Cathedral",
@@ -7639,7 +8215,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 441,
-   "file": "vieste.png"
+   "file": "vieste.png",
+   "lat": 41.88276,
+   "lng": 16.17918,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baia delle Zagare",
@@ -7654,7 +8234,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 442,
-   "file": "baia-delle-zagare.png"
+   "file": "baia-delle-zagare.png",
+   "lat": 41.75012,
+   "lng": 16.14832,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sanctuary of Saint Michael the Archangel (Monte Sant'Angelo)",
@@ -7706,7 +8290,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 445,
-   "file": "san-giovanni-rotondo.png"
+   "file": "san-giovanni-rotondo.png",
+   "lat": 41.70696,
+   "lng": 15.72896,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lecce Cathedral Square (Piazza del Duomo)",
@@ -7721,7 +8309,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 446,
-   "file": "lecce-cathedral-square.png"
+   "file": "lecce-cathedral-square.png",
+   "lat": 45.46391,
+   "lng": 9.19064,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Roman Amphitheatre of Lecce",
@@ -7787,7 +8379,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 450,
-   "file": "cisternino.png"
+   "file": "cisternino.png",
+   "lat": 40.74299,
+   "lng": 17.42574,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Peschici",
@@ -7802,7 +8398,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 451,
-   "file": "peschici.png"
+   "file": "peschici.png",
+   "lat": 41.94693,
+   "lng": 16.01479,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Foresta Umbra",
@@ -7817,7 +8417,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 452,
-   "file": "foresta-umbra.png"
+   "file": "foresta-umbra.png",
+   "lat": 41.9322,
+   "lng": 15.96238,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sassi di Matera",
@@ -7850,7 +8454,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 454,
-   "file": "tropea.png"
+   "file": "tropea.png",
+   "lat": 38.67527,
+   "lng": 15.89485,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Murgia Materana Park (Rock Churches)",
@@ -7880,7 +8488,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 456,
-   "file": "castelmezzano.png"
+   "file": "castelmezzano.png",
+   "lat": 40.53024,
+   "lng": 16.04655,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Volo dell'Angelo",
@@ -7895,7 +8507,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 457,
-   "file": "volo-dellangelo.png"
+   "file": "volo-dellangelo.png",
+   "lat": 40.52602,
+   "lng": 16.06333,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Christ the Redeemer of Maratea",
@@ -7910,7 +8526,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 458,
-   "file": "christ-the-redeemer-of-maratea.png"
+   "file": "christ-the-redeemer-of-maratea.png",
+   "lat": 40.32208,
+   "lng": 9.36888,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Craco",
@@ -7925,7 +8545,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 459,
-   "file": "craco.png"
+   "file": "craco.png",
+   "lat": 40.3784,
+   "lng": 16.43971,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Santa Maria dell'Isola",
@@ -7974,7 +8598,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 462,
-   "file": "scilla.png"
+   "file": "scilla.png",
+   "lat": 38.25628,
+   "lng": 15.71471,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo Nazionale della Magna Grecia (Riace Bronzes)",
@@ -8008,7 +8636,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 464,
-   "file": "le-castella.png"
+   "file": "le-castella.png",
+   "lat": 38.90932,
+   "lng": 17.02364,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arcomagno",
@@ -8023,7 +8655,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 465,
-   "file": "arcomagno.png"
+   "file": "arcomagno.png",
+   "lat": 39.85491,
+   "lng": 15.79181,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Matera Cathedral",
@@ -8057,7 +8693,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 467,
-   "file": "crypt-of-the-original-sin.png"
+   "file": "crypt-of-the-original-sin.png",
+   "lat": 44.50594,
+   "lng": 8.90272,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castle of Melfi",
@@ -8090,7 +8730,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 469,
-   "file": "pentedattilo.png"
+   "file": "pentedattilo.png",
+   "lat": 37.95147,
+   "lng": 15.76237,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gerace",
@@ -8105,7 +8749,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 470,
-   "file": "gerace.png"
+   "file": "gerace.png",
+   "lat": 38.27296,
+   "lng": 16.21876,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sila National Park",
@@ -8213,7 +8861,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 476,
-   "file": "cefalu.png"
+   "file": "cefalu.png",
+   "lat": 38.03981,
+   "lng": 14.02359,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Isola Bella",
@@ -8322,7 +8974,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 482,
-   "file": "aeolian-islands.png"
+   "file": "aeolian-islands.png",
+   "lat": 38.48137,
+   "lng": 14.93966,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stromboli",
@@ -8337,7 +8993,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 483,
-   "file": "stromboli.png"
+   "file": "stromboli.png",
+   "lat": 38.79303,
+   "lng": 15.21085,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rabbit Beach (Spiaggia dei Conigli)",
@@ -8352,7 +9012,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 484,
-   "file": "rabbit-beach.png"
+   "file": "rabbit-beach.png",
+   "lat": 35.51308,
+   "lng": 12.55754,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taormina (Corso Umberto)",
@@ -8367,7 +9031,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 485,
-   "file": "taormina.png"
+   "file": "taormina.png",
+   "lat": 37.85115,
+   "lng": 15.28239,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cefalù Cathedral",
@@ -8455,7 +9123,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 490,
-   "file": "ballaro-market.png"
+   "file": "ballaro-market.png",
+   "lat": 38.11183,
+   "lng": 13.36076,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Catacombe dei Cappuccini (Capuchin Catacombs)",
@@ -8489,7 +9161,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 492,
-   "file": "mondello-beach.png"
+   "file": "mondello-beach.png",
+   "lat": 38.20153,
+   "lng": 13.32731,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Parco Archeologico della Neapolis (Greek Theatre of Syracuse)",
@@ -8542,7 +9218,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 495,
-   "file": "ear-of-dionysius.png"
+   "file": "ear-of-dionysius.png",
+   "lat": 37.07634,
+   "lng": 15.27552,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Noto",
@@ -8557,7 +9237,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 496,
-   "file": "noto.png"
+   "file": "noto.png",
+   "lat": 36.89089,
+   "lng": 15.07065,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Noto Cathedral",
@@ -8572,7 +9256,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 497,
-   "file": "noto-cathedral.png"
+   "file": "noto-cathedral.png",
+   "lat": 36.89089,
+   "lng": 15.07065,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Modica",
@@ -8587,7 +9275,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 498,
-   "file": "modica.png"
+   "file": "modica.png",
+   "lat": 36.85892,
+   "lng": 14.7613,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ragusa Ibla",
@@ -8602,7 +9294,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 499,
-   "file": "ragusa-ibla.png"
+   "file": "ragusa-ibla.png",
+   "lat": 36.92624,
+   "lng": 14.74274,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Segesta (Doric Temple and Theatre)",
@@ -8653,7 +9349,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 502,
-   "file": "erice.png"
+   "file": "erice.png",
+   "lat": 38.03529,
+   "lng": 12.59214,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trapani Salt Pans",
@@ -8668,7 +9368,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 503,
-   "file": "trapani-salt-pans.png"
+   "file": "trapani-salt-pans.png",
+   "lat": 37.98329,
+   "lng": 12.50785,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "San Vito Lo Capo",
@@ -8750,7 +9454,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 508,
-   "file": "panarea.png"
+   "file": "panarea.png",
+   "lat": 38.63601,
+   "lng": 15.06725,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pantelleria",
@@ -8765,7 +9473,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 509,
-   "file": "pantelleria.png"
+   "file": "pantelleria.png",
+   "lat": 36.78689,
+   "lng": 11.99988,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Piazza del Duomo (Elephant Fountain)",
@@ -8799,7 +9511,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 511,
-   "file": "la-pescheria-fish-market.png"
+   "file": "la-pescheria-fish-market.png",
+   "lat": 45.58427,
+   "lng": 9.27977,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alcantara Gorges",
@@ -8814,7 +9530,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 512,
-   "file": "alcantara-gorges.png"
+   "file": "alcantara-gorges.png",
+   "lat": 37.88132,
+   "lng": 15.17138,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Savoca",
@@ -8829,7 +9549,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 513,
-   "file": "savoca.png"
+   "file": "savoca.png",
+   "lat": 37.95586,
+   "lng": 15.33932,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Caltagirone Staircase (Scala di Santa Maria del Monte)",
@@ -8844,7 +9568,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 514,
-   "file": "caltagirone-staircase.png"
+   "file": "caltagirone-staircase.png",
+   "lat": 37.23961,
+   "lng": 14.51194,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fontana Pretoria",
@@ -8859,7 +9587,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 515,
-   "file": "fontana-pretoria.png"
+   "file": "fontana-pretoria.png",
+   "lat": 38.11549,
+   "lng": 13.36208,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Martorana (Santa Maria dell'Ammiraglio)",
@@ -8910,7 +9642,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 518,
-   "file": "scicli.png"
+   "file": "scicli.png",
+   "lat": 36.79357,
+   "lng": 14.70696,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marzamemi",
@@ -8925,7 +9661,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 519,
-   "file": "marzamemi.png"
+   "file": "marzamemi.png",
+   "lat": 36.74184,
+   "lng": 15.11765,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vendicari Nature Reserve",
@@ -8940,7 +9680,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 520,
-   "file": "vendicari-nature-reserve.png"
+   "file": "vendicari-nature-reserve.png",
+   "lat": 36.80433,
+   "lng": 15.09283,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mozia",
@@ -8973,7 +9717,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 522,
-   "file": "salina.png"
+   "file": "salina.png",
+   "lat": 38.55905,
+   "lng": 14.83586,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castello Ursino",
@@ -9007,7 +9755,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 524,
-   "file": "castelmola.png"
+   "file": "castelmola.png",
+   "lat": 37.85835,
+   "lng": 15.27732,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Necropolis of Pantalica",
@@ -9040,7 +9792,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 526,
-   "file": "cavagrande-del-cassibile.png"
+   "file": "cavagrande-del-cassibile.png",
+   "lat": 36.9663,
+   "lng": 15.12792,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tindari (Sanctuary of the Black Madonna)",
@@ -9073,7 +9829,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 528,
-   "file": "costa-smeralda.png"
+   "file": "costa-smeralda.png",
+   "lat": 41.13391,
+   "lng": 9.53695,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "La Pelosa Beach",
@@ -9088,7 +9848,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 529,
-   "file": "la-pelosa-beach.png"
+   "file": "la-pelosa-beach.png",
+   "lat": 40.96528,
+   "lng": 8.20966,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arcipelago di La Maddalena National Park (La Maddalena Archipelago)",
@@ -9121,7 +9885,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 531,
-   "file": "cala-goloritze.png"
+   "file": "cala-goloritze.png",
+   "lat": 40.11171,
+   "lng": 9.68499,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cala Mariolu",
@@ -9136,7 +9904,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 532,
-   "file": "cala-mariolu.png"
+   "file": "cala-mariolu.png",
+   "lat": 40.12333,
+   "lng": 9.6767,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cala Luna",
@@ -9151,7 +9923,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 533,
-   "file": "cala-luna.png"
+   "file": "cala-luna.png",
+   "lat": 40.22648,
+   "lng": 9.62592,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gulf of Orosei",
@@ -9166,7 +9942,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 534,
-   "file": "gulf-of-orosei.png"
+   "file": "gulf-of-orosei.png",
+   "lat": 40.23358,
+   "lng": 9.68452,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Neptune's Grotto",
@@ -9199,7 +9979,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 536,
-   "file": "alghero-old-town.png"
+   "file": "alghero-old-town.png",
+   "lat": 40.5601,
+   "lng": 8.31293,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Su Nuraxi di Barumini",
@@ -9250,7 +10034,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 539,
-   "file": "chia-beaches.png"
+   "file": "chia-beaches.png",
+   "lat": 38.88401,
+   "lng": 8.86348,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tavolara Island",
@@ -9265,7 +10053,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 540,
-   "file": "tavolara-island.png"
+   "file": "tavolara-island.png",
+   "lat": 40.90779,
+   "lng": 9.71703,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelsardo",
@@ -9280,7 +10072,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 541,
-   "file": "castelsardo.png"
+   "file": "castelsardo.png",
+   "lat": 40.91627,
+   "lng": 8.71314,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bosa",
@@ -9295,7 +10091,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 542,
-   "file": "bosa.png"
+   "file": "bosa.png",
+   "lat": 40.29701,
+   "lng": 8.49861,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gorropu Gorge",
@@ -9310,7 +10110,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 543,
-   "file": "gorropu-gorge.png"
+   "file": "gorropu-gorge.png",
+   "lat": 40.1975,
+   "lng": 9.5356,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Capo Testa (Valle della Luna)",
@@ -9325,7 +10129,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 544,
-   "file": "capo-testa.png"
+   "file": "capo-testa.png",
+   "lat": 41.23817,
+   "lng": 9.14311,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Capo Caccia",
@@ -9340,7 +10148,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 545,
-   "file": "capo-caccia.png"
+   "file": "capo-caccia.png",
+   "lat": 40.56072,
+   "lng": 8.16279,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Poetto Beach",
@@ -9355,7 +10167,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 546,
-   "file": "poetto-beach.png"
+   "file": "poetto-beach.png",
+   "lat": 39.20779,
+   "lng": 9.1683,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cattedrale di Santa Maria di Castello (Cagliari Cathedral)",
@@ -9425,7 +10241,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 550,
-   "file": "tiscali.png"
+   "file": "tiscali.png",
+   "lat": 40.24379,
+   "lng": 9.49336,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Orgosolo Murals",
@@ -9440,7 +10260,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 551,
-   "file": "orgosolo-murals.png"
+   "file": "orgosolo-murals.png",
+   "lat": 40.20476,
+   "lng": 9.35494,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mamuthones of Mamoiada",
@@ -9455,7 +10279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 552,
-   "file": "mamuthones-of-mamoiada.png"
+   "file": "mamuthones-of-mamoiada.png",
+   "lat": 40.21629,
+   "lng": 9.28411,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Spiaggia Rosa (Budelli)",
@@ -9470,7 +10298,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 553,
-   "file": "spiaggia-rosa.png"
+   "file": "spiaggia-rosa.png",
+   "lat": 41.27933,
+   "lng": 9.3561,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Is Arutas",
@@ -9485,7 +10317,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 554,
-   "file": "is-arutas.png"
+   "file": "is-arutas.png",
+   "lat": 39.95134,
+   "lng": 8.4015,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Elephant Rock",
@@ -9500,7 +10336,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 555,
-   "file": "elephant-rock.png"
+   "file": "elephant-rock.png",
+   "lat": 40.88964,
+   "lng": 8.74624,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

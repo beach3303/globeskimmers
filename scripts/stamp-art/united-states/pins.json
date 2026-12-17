@@ -1,0 +1,9185 @@
+{
+"cadillac-mountain": {
+"lat": 44.35286,
+"lng": -68.2239,
+"qid": null,
+"src": "photon",
+"label": "Cadillac Mountain"
+},
+"old-orchard-beach-pier": {
+"lat": 43.51507,
+"lng": -70.37243,
+"qid": null,
+"src": "photon",
+"label": "Old Orchard Beach Pier"
+},
+"kennebunkport-dock-square": {
+"lat": 43.36115,
+"lng": -70.47814,
+"qid": null,
+"src": "photon",
+"label": "Dock Square"
+},
+"marginal-way": {
+"lat": 43.24254,
+"lng": -70.58904,
+"qid": null,
+"src": "photon",
+"label": "Marginal Way"
+},
+"nubble-lighthouse": {
+"lat": 43.1652,
+"lng": -70.5911,
+"qid": null,
+"src": "photon",
+"label": "Cape Neddick \"Nubble\" Lighthouse"
+},
+"l-l-bean-flagship-store": {
+"lat": 43.85702,
+"lng": -70.10365,
+"qid": null,
+"src": "photon",
+"label": "L.L.Bean Bike, Boat & Ski Store"
+},
+"kancamagus-highway": {
+"lat": 44.05758,
+"lng": -71.63518,
+"qid": null,
+"src": "photon",
+"label": "Kancamagus Highway"
+},
+"weirs-beach": {
+"lat": 43.60535,
+"lng": -71.45604,
+"qid": null,
+"src": "photon",
+"label": "Weirs Beach"
+},
+"ben-jerrys-factory": {
+"lat": 44.35273,
+"lng": -72.74004,
+"qid": null,
+"src": "photon",
+"label": "Ben & Jerry's Factory Tour"
+},
+"stowe": {
+"lat": 44.46438,
+"lng": -72.68562,
+"qid": null,
+"src": "photon",
+"label": "Stowe"
+},
+"boston-common": {
+"lat": 42.35504,
+"lng": -71.06607,
+"qid": null,
+"src": "photon",
+"label": "Boston Common"
+},
+"boston-public-garden": {
+"lat": 42.35409,
+"lng": -71.07004,
+"qid": null,
+"src": "photon",
+"label": "Boston Public Garden"
+},
+"uss-constitution": {
+"lat": 42.37244,
+"lng": -71.05655,
+"qid": null,
+"src": "photon",
+"label": "USS Constitution"
+},
+"cape-cod-national-seashore": {
+"lat": 41.90481,
+"lng": -69.97899,
+"qid": null,
+"src": "photon",
+"label": "Cape Cod National Seashore Headquarters"
+},
+"provincetown": {
+"lat": 42.05256,
+"lng": -70.18586,
+"qid": null,
+"src": "photon",
+"label": "Provincetown"
+},
+"nantucket": {
+"lat": 41.31573,
+"lng": -70.00901,
+"qid": null,
+"src": "photon",
+"label": "Nantucket"
+},
+"newport-mansions": {
+"lat": 41.47507,
+"lng": -71.30749,
+"qid": null,
+"src": "photon",
+"label": "Newport Mansions Preservation Society"
+},
+"foxwoods-resort-casino": {
+"lat": 41.47218,
+"lng": -71.95912,
+"qid": null,
+"src": "photon",
+"label": "Foxwoods Casino"
+},
+"desert-of-maine": {
+"lat": 43.85929,
+"lng": -70.15584,
+"qid": null,
+"src": "photon",
+"label": "Desert of Maine Farm Museum"
+},
+"lenny-the-chocolate-moose": {
+"lat": 39.20388,
+"lng": -86.24735,
+"qid": null,
+"src": "photon",
+"label": "The Chocolate Moose"
+},
+"wild-blueberry-land": {
+"lat": 44.64843,
+"lng": -67.70694,
+"qid": null,
+"src": "photon",
+"label": "Wild Blueberry Land"
+},
+"l-l-bean-boot": {
+"lat": 43.85791,
+"lng": -70.10384,
+"qid": null,
+"src": "photon",
+"label": "LL Bean Boot"
+},
+"clarks-bears": {
+"lat": 44.05391,
+"lng": -71.68629,
+"qid": null,
+"src": "photon",
+"label": "Clark's Bears"
+},
+"redstone-rocket": {
+"lat": 43.92521,
+"lng": -71.89164,
+"qid": null,
+"src": "photon",
+"label": "Redstone Rocket"
+},
+"ben-jerrys-flavor-graveyard": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"whale-tails": {
+"lat": 44.44561,
+"lng": -73.14314,
+"qid": null,
+"src": "photon",
+"label": "Reverence"
+},
+"bread-and-puppet-museum": {
+"lat": 44.68433,
+"lng": -72.17788,
+"qid": null,
+"src": "photon",
+"label": "Bread and Puppet Museum"
+},
+"vermont-teddy-bear-factory": {
+"lat": 44.3614,
+"lng": -73.22982,
+"qid": null,
+"src": "photon",
+"label": "Vermont Teddy Bear"
+},
+"dog-chapel": {
+"lat": 44.43536,
+"lng": -71.98192,
+"qid": null,
+"src": "photon",
+"label": "Stephen Huneck Dog Chapel"
+},
+"rock-of-ages-quarry": {
+"lat": 44.1564,
+"lng": -72.49152,
+"qid": null,
+"src": "photon",
+"label": "Rock of ages Quarry"
+},
+"dr-seuss-national-memorial-sculpture-garden": {
+"lat": 42.10379,
+"lng": -72.58564,
+"qid": null,
+"src": "photon",
+"label": "Dr. Seuss National Memorial Sculpture Garden"
+},
+"hood-milk-bottle": {
+"lat": 42.35166,
+"lng": -71.0502,
+"qid": null,
+"src": "photon",
+"label": "Hood Milk Bottle"
+},
+"cheers-beacon-hill": {
+"lat": 42.35595,
+"lng": -71.07126,
+"qid": null,
+"src": "photon",
+"label": "Cheers Beacon Hill"
+},
+"mapparium": {
+"lat": 42.34521,
+"lng": -71.08618,
+"qid": null,
+"src": "photon",
+"label": "The Mapparium"
+},
+"skinny-house": {
+"lat": 42.36691,
+"lng": -71.0562,
+"qid": null,
+"src": "photon",
+"label": "Skinny House"
+},
+"lizzie-borden-house": {
+"lat": 41.69893,
+"lng": -71.15621,
+"qid": null,
+"src": "photon",
+"label": "Lizzie Borden House"
+},
+"big-blue-bug": {
+"lat": 41.8071,
+"lng": -71.40578,
+"qid": null,
+"src": "photon",
+"label": "Big Blue Bug Solutions"
+},
+"louis-lunch": {
+"lat": 41.30647,
+"lng": -72.93041,
+"qid": null,
+"src": "photon",
+"label": "Louis' Lunch"
+},
+"frog-bridge": {
+"lat": 41.7099,
+"lng": -72.20956,
+"qid": null,
+"src": "photon",
+"label": "Frog Bridge"
+},
+"holy-land-usa": {
+"lat": 41.54721,
+"lng": -73.02992,
+"qid": null,
+"src": "photon",
+"label": "Holy Land Monument"
+},
+"mystic-pizza": {
+"lat": 41.35459,
+"lng": -71.97165,
+"qid": null,
+"src": "photon",
+"label": "Mystic Pizza"
+},
+"baxter-state-park": {
+"lat": 45.81667,
+"lng": -68.85893,
+"qid": null,
+"src": "photon",
+"label": "Long Beach, Lower Togue Pond, Baxter State Park, Millinocket"
+},
+"monhegan-island": {
+"lat": 43.76527,
+"lng": -69.31337,
+"qid": null,
+"src": "photon",
+"label": "Monhegan Island"
+},
+"camden-hills-state-park": {
+"lat": 44.25638,
+"lng": -69.06397,
+"qid": null,
+"src": "photon",
+"label": "Camden Hills State Park"
+},
+"castle-in-the-clouds": {
+"lat": 43.73067,
+"lng": -71.32126,
+"qid": null,
+"src": "photon",
+"label": "Castle in the Clouds"
+},
+"polar-caves-park": {
+"lat": 43.7812,
+"lng": -71.78112,
+"qid": null,
+"src": "photon",
+"label": "Polar Caves Park"
+},
+"smugglers-notch": {
+"lat": 44.52039,
+"lng": -72.77513,
+"qid": null,
+"src": "photon",
+"label": "Smuggler's Notch State Park"
+},
+"burlington-waterfront": {
+"lat": 44.48199,
+"lng": -73.22304,
+"qid": null,
+"src": "photon",
+"label": "Waterfront"
+},
+"boston-public-library": {
+"lat": 42.34933,
+"lng": -71.07865,
+"qid": null,
+"src": "photon",
+"label": "Boston Public Library"
+},
+"newbury-street": {
+"lat": 42.35119,
+"lng": -71.07667,
+"qid": null,
+"src": "photon",
+"label": "Newbury Street"
+},
+"mit-great-dome": {
+"lat": 42.37589,
+"lng": -71.12017,
+"qid": null,
+"src": "photon",
+"label": "Irish Famine Memorial"
+},
+"make-way-for-ducklings": {
+"lat": 42.35552,
+"lng": -71.06975,
+"qid": null,
+"src": "photon",
+"label": "Make Way For Ducklings"
+},
+"mikes-pastry": {
+"lat": 42.36419,
+"lng": -71.05424,
+"qid": null,
+"src": "photon",
+"label": "Mike's Pastry"
+},
+"waterfire": {
+"lat": 41.82888,
+"lng": -71.43309,
+"qid": null,
+"src": "photon",
+"label": "WaterFire Arts Center"
+},
+"brown-university": {
+"lat": 41.82386,
+"lng": -71.39692,
+"qid": null,
+"src": "photon",
+"label": "Brown University Student Garden"
+},
+"beinecke-rare-book-manuscript-library": {
+"lat": 41.3116,
+"lng": -72.92732,
+"qid": null,
+"src": "photon",
+"label": "Beinecke Rare Book and Manuscript Library"
+},
+"lake-compounce": {
+"lat": 41.63881,
+"lng": -72.92279,
+"qid": null,
+"src": "photon",
+"label": "Lake Compounce"
+},
+"essex-steam-train": {
+"lat": 41.35033,
+"lng": -72.40553,
+"qid": null,
+"src": "photon",
+"label": "Essex Steam Train & Riverboat"
+},
+"elizabeth-park-rose-garden": {
+"lat": 41.77395,
+"lng": -72.71865,
+"qid": null,
+"src": "photon",
+"label": "Elizabeth Park Rose Garden"
+},
+"frank-pepe-pizzeria-napoletana": {
+"lat": 41.30296,
+"lng": -72.91696,
+"qid": null,
+"src": "photon",
+"label": "Frank Pepe Pizzeria Napoletana"
+},
+"one-world-observatory": {
+"lat": 40.71295,
+"lng": -74.01304,
+"qid": null,
+"src": "photon",
+"label": "One World Observatory"
+},
+"staten-island-ferry": {
+"lat": 40.70096,
+"lng": -74.01306,
+"qid": null,
+"src": "photon",
+"label": "Staten Island Ferry Whitehall Terminal"
+},
+"maid-of-the-mist": {
+"lat": 43.08749,
+"lng": -79.069,
+"qid": null,
+"src": "photon",
+"label": "Maid of the Mist (American side)"
+},
+"letchworth-state-park": {
+"lat": 42.58198,
+"lng": -78.04509,
+"qid": null,
+"src": "photon",
+"label": "Balloons Over Letchworth Launch"
+},
+"national-baseball-hall-of-fame": {
+"lat": 42.69988,
+"lng": -74.92312,
+"qid": null,
+"src": "photon",
+"label": "National Baseball Hall of Fame and Museum"
+},
+"boldt-castle": {
+"lat": 44.34455,
+"lng": -75.92248,
+"qid": null,
+"src": "photon",
+"label": "Boldt Castle"
+},
+"cardiff-giant": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kazoo-museum": {
+"lat": 42.64911,
+"lng": -78.89839,
+"qid": null,
+"src": "photon",
+"label": "Kazoo Factory"
+},
+"lily-dale-assembly": {
+"lat": 42.35172,
+"lng": -79.32421,
+"qid": null,
+"src": "photon",
+"label": "Lily Dale"
+},
+"nipper": {
+"lat": 42.66419,
+"lng": -73.74289,
+"qid": null,
+"src": "photon",
+"label": "Nipper the RCA Dog"
+},
+"worlds-largest-kaleidoscope": {
+"lat": 42.04923,
+"lng": -74.28695,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Kaleidoscope"
+},
+"museum-of-ice-cream": {
+"lat": 40.72386,
+"lng": -73.99792,
+"qid": null,
+"src": "photon",
+"label": "Museum of Ice Cream"
+},
+"brooklyn-heights-promenade": {
+"lat": 40.69737,
+"lng": -73.99739,
+"qid": null,
+"src": "photon",
+"label": "Brooklyn Heights Promenade"
+},
+"dumbo": {
+"lat": 40.70291,
+"lng": -73.99012,
+"qid": null,
+"src": "photon",
+"label": "Dumbo"
+},
+"chelsea-market": {
+"lat": 40.74292,
+"lng": -74.007,
+"qid": null,
+"src": "photon",
+"label": "Chelsea Market"
+},
+"the-met-cloisters": {
+"lat": 40.86487,
+"lng": -73.93192,
+"qid": null,
+"src": "photon",
+"label": "The Met Cloisters"
+},
+"strand-bookstore": {
+"lat": 40.73328,
+"lng": -73.99094,
+"qid": null,
+"src": "photon",
+"label": "Strand Bookstore"
+},
+"roosevelt-island-tramway": {
+"lat": 40.76121,
+"lng": -73.96422,
+"qid": null,
+"src": "photon",
+"label": "Roosevelt Island Tramway"
+},
+"citi-field": {
+"lat": 40.75703,
+"lng": -73.84576,
+"qid": null,
+"src": "photon",
+"label": "Citi Field"
+},
+"arthur-avenue": {
+"lat": 40.8569,
+"lng": -73.88642,
+"qid": null,
+"src": "photon",
+"label": "Arthur Avenue"
+},
+"rockaway-beach": {
+"lat": 40.58098,
+"lng": -73.82249,
+"qid": null,
+"src": "photon",
+"label": "Rockaway Beach"
+},
+"katzs-delicatessen": {
+"lat": 40.72234,
+"lng": -73.98735,
+"qid": null,
+"src": "photon",
+"label": "Katz's Delicatessen"
+},
+"lake-george": {
+"lat": 43.426,
+"lng": -73.71242,
+"qid": null,
+"src": "photon",
+"label": "Lake George"
+},
+"mount-marcy": {
+"lat": 44.11278,
+"lng": -73.9237,
+"qid": null,
+"src": "photon",
+"label": "Mount Marcy"
+},
+"west-point": {
+"lat": 33.60762,
+"lng": -88.65033,
+"qid": null,
+"src": "photon",
+"label": "West Point"
+},
+"bear-mountain-state-park": {
+"lat": 41.29598,
+"lng": -74.00264,
+"qid": null,
+"src": "photon",
+"label": "Bear Mountain State Park"
+},
+"fire-island": {
+"lat": 40.69486,
+"lng": -72.97922,
+"qid": null,
+"src": "photon",
+"label": "Fire Island"
+},
+"main-beach-east-hampton": {
+"lat": 40.94401,
+"lng": -72.19082,
+"qid": null,
+"src": "photon",
+"label": "East Hampton Beach"
+},
+"anchor-bar": {
+"lat": 42.90239,
+"lng": -78.86849,
+"qid": null,
+"src": "photon",
+"label": "Anchor Bar"
+},
+"chautauqua-institution": {
+"lat": 42.20942,
+"lng": -79.46211,
+"qid": null,
+"src": "photon",
+"label": "Chautauqua Institution Dock"
+},
+"seneca-lake": {
+"lat": 42.86947,
+"lng": -76.97753,
+"qid": null,
+"src": "photon",
+"label": "Cayuga - Seneca Canal"
+},
+"atlantic-city-boardwalk": {
+"lat": 39.35111,
+"lng": -74.44659,
+"qid": null,
+"src": "photon",
+"label": "Atlantic City Boardwalk"
+},
+"wildwood-boardwalk": {
+"lat": 38.99017,
+"lng": -74.80466,
+"qid": null,
+"src": "photon",
+"label": "Hammock Inn & Suites Boardwalk Wildwood"
+},
+"delaware-water-gap-national-recreation-area": {
+"lat": 41.13844,
+"lng": -74.91102,
+"qid": null,
+"src": "photon",
+"label": "Delaware Water Gap National Recreation Area"
+},
+"lancaster-county-amish-country": {
+"lat": 40.03905,
+"lng": -76.15651,
+"qid": null,
+"src": "photon",
+"label": "Amish Country Motel"
+},
+"duquesne-incline": {
+"lat": 40.43877,
+"lng": -80.01845,
+"qid": null,
+"src": "photon",
+"label": "Duquesne Incline"
+},
+"rehoboth-beach-boardwalk": {
+"lat": 38.71058,
+"lng": -75.07544,
+"qid": null,
+"src": "photon",
+"label": "South Boardwalk"
+},
+"inner-harbor": {
+"lat": 39.28596,
+"lng": -76.61204,
+"qid": null,
+"src": "photon",
+"label": "Inner Harbor"
+},
+"ocean-city-boardwalk": {
+"lat": 38.32808,
+"lng": -75.08676,
+"qid": null,
+"src": "photon",
+"label": "Ocean City Police Department Boardwalk Substation"
+},
+"annapolis-city-dock": {
+"lat": 38.97635,
+"lng": -76.48461,
+"qid": null,
+"src": "photon",
+"label": "Charter Dock"
+},
+"antietam-national-battlefield": {
+"lat": 39.46776,
+"lng": -77.73132,
+"qid": null,
+"src": "photon",
+"label": "Antietam National Battlefield"
+},
+"great-falls-of-the-potomac": {
+"lat": 39.04716,
+"lng": -77.19166,
+"qid": null,
+"src": "photon",
+"label": "The Church of Jesus Christ of Latter-day Saints"
+},
+"tidal-basin": {
+"lat": 38.88465,
+"lng": -77.03481,
+"qid": null,
+"src": "photon",
+"label": "Tidal Basin Paddle Boats"
+},
+"united-states-holocaust-memorial-museum": {
+"lat": 38.88664,
+"lng": -77.03275,
+"qid": null,
+"src": "photon",
+"label": "U.S. Holocaust Memorial Museum"
+},
+"colonial-williamsburg": {
+"lat": 37.27205,
+"lng": -76.69677,
+"qid": null,
+"src": "photon",
+"label": "Williamsburg Historic District"
+},
+"skyline-drive": {
+"lat": 44.28287,
+"lng": -105.53741,
+"qid": null,
+"src": "photon",
+"label": "Skyline Drive"
+},
+"virginia-beach-boardwalk": {
+"lat": 36.84356,
+"lng": -75.97131,
+"qid": null,
+"src": "photon",
+"label": "Virginia Beach Fishing Pier"
+},
+"old-town-alexandria": {
+"lat": 38.80461,
+"lng": -77.04902,
+"qid": null,
+"src": "photon",
+"label": "Morrison House Old Town Alexandria, Autograph Collection"
+},
+"blue-ridge-parkway": {
+"lat": 37.21875,
+"lng": -79.94485,
+"qid": null,
+"src": "photon",
+"label": "Blue Ridge Parkway"
+},
+"mcafee-knob": {
+"lat": 37.39267,
+"lng": -80.03682,
+"qid": null,
+"src": "photon",
+"label": "McAfee Knob"
+},
+"new-river-gorge-national-park-and-preserve": {
+"lat": 37.89673,
+"lng": -81.04297,
+"qid": null,
+"src": "photon",
+"label": "New River Gorge National Park and Preserve"
+},
+"the-greenbrier": {
+"lat": 37.78576,
+"lng": -80.30805,
+"qid": null,
+"src": "photon",
+"label": "The Greenbrier"
+},
+"glade-creek-grist-mill": {
+"lat": 37.97946,
+"lng": -80.94681,
+"qid": null,
+"src": "photon",
+"label": "Glade Creek Grist Mill"
+},
+"northlandz": {
+"lat": 40.5171,
+"lng": -74.8193,
+"qid": "Q2001132",
+"src": "wikidata",
+"label": "Northlandz"
+},
+"wildwood-doo-wop-motels": {
+"lat": 38.9828,
+"lng": -74.8179,
+"qid": null,
+"src": "photon",
+"label": "The Doo Wop Experience"
+},
+"cowtown-rodeo": {
+"lat": 39.66018,
+"lng": -75.37582,
+"qid": null,
+"src": "photon",
+"label": "Cowtown Rodeo"
+},
+"randyland": {
+"lat": 40.45793,
+"lng": -80.00974,
+"qid": null,
+"src": "photon",
+"label": "Randyland"
+},
+"bicycle-heaven": {
+"lat": 40.45631,
+"lng": -80.03241,
+"qid": null,
+"src": "photon",
+"label": "Bicycle Heaven"
+},
+"centralia": {
+"lat": 38.52505,
+"lng": -89.1334,
+"qid": null,
+"src": "photon",
+"label": "Centralia"
+},
+"haines-shoe-house": {
+"lat": 39.999,
+"lng": -76.63716,
+"qid": null,
+"src": "photon",
+"label": "Haines Shoe House"
+},
+"mister-eds-elephant-museum": {
+"lat": 39.89827,
+"lng": -77.42995,
+"qid": null,
+"src": "photon",
+"label": "Mister Ed's Elephant Museum & Candy Emporium"
+},
+"zippo-case-museum": {
+"lat": 41.94339,
+"lng": -78.65071,
+"qid": null,
+"src": "photon",
+"label": "Zippo/Case Museum"
+},
+"gravity-hill": {
+"lat": 40.1134,
+"lng": -78.69953,
+"qid": null,
+"src": "photon",
+"label": "Gravity Hill Road"
+},
+"crayola-experience": {
+"lat": 40.6908,
+"lng": -75.20987,
+"qid": null,
+"src": "photon",
+"label": "Crayola Experience"
+},
+"miles-the-monster": {
+"lat": 41.65185,
+"lng": -93.50142,
+"qid": null,
+"src": "photon",
+"label": "The Monster"
+},
+"edgar-allan-poes-grave": {
+"lat": 39.30569,
+"lng": -76.6173,
+"qid": null,
+"src": "photon",
+"label": "Edgar Allan Poe"
+},
+"domino-sugars-sign": {
+"lat": 39.27531,
+"lng": -76.59531,
+"qid": null,
+"src": "photon",
+"label": "Domino Sugar"
+},
+"the-awakening": {
+"lat": 38.78516,
+"lng": -77.01719,
+"qid": null,
+"src": "photon",
+"label": "The Awakening"
+},
+"albert-einstein-memorial": {
+"lat": 38.8924,
+"lng": -77.04844,
+"qid": null,
+"src": "photon",
+"label": "Albert Einstein Memorial"
+},
+"dinosaur-land": {
+"lat": 41.70312,
+"lng": -70.23744,
+"qid": null,
+"src": "photon",
+"label": "Town of Yarmouth Land Bank"
+},
+"foamhenge": {
+"lat": 38.88065,
+"lng": -77.493,
+"qid": null,
+"src": "photon",
+"label": "Foamhenge"
+},
+"dinosaur-kingdom-ii": {
+"lat": 37.6444,
+"lng": -79.53275,
+"qid": null,
+"src": "photon",
+"label": "Dinosaur Kingdom II"
+},
+"gravelly-point-park": {
+"lat": 38.8675,
+"lng": -77.03913,
+"qid": null,
+"src": "photon",
+"label": "Gravelly Point Park"
+},
+"palace-of-gold": {
+"lat": 39.96205,
+"lng": -80.60387,
+"qid": null,
+"src": "photon",
+"label": "Palace of Gold"
+},
+"mystery-hole": {
+"lat": 38.12375,
+"lng": -81.14102,
+"qid": null,
+"src": "photon",
+"label": "The Mystery Hole"
+},
+"hillbilly-hot-dogs": {
+"lat": 38.50652,
+"lng": -82.29821,
+"qid": null,
+"src": "photon",
+"label": "Hillbilly Hot Dogs"
+},
+"asbury-park-boardwalk": {
+"lat": 40.218,
+"lng": -74.00061,
+"qid": null,
+"src": "photon",
+"label": "Asbury Park Boardwalk"
+},
+"the-stone-pony": {
+"lat": 40.21996,
+"lng": -74.00091,
+"qid": null,
+"src": "photon",
+"label": "The Stone Pony"
+},
+"point-pleasant-beach-boardwalk": {
+"lat": 40.09115,
+"lng": -74.0371,
+"qid": null,
+"src": "photon",
+"label": "Point Pleasant Boardwalk"
+},
+"island-beach-state-park": {
+"lat": 39.93395,
+"lng": -74.07523,
+"qid": null,
+"src": "photon",
+"label": "Barnegat Peninsula"
+},
+"paterson-great-falls": {
+"lat": 40.91554,
+"lng": -74.18053,
+"qid": null,
+"src": "photon",
+"label": "Paterson Great Falls National Historical Park"
+},
+"hoboken-waterfront": {
+"lat": 40.75014,
+"lng": -74.02373,
+"qid": null,
+"src": "photon",
+"label": "Hoboken Newport Walkway- Hudson River Waterfront Walkway"
+},
+"barnes-foundation": {
+"lat": 39.96055,
+"lng": -75.17266,
+"qid": null,
+"src": "photon",
+"label": "Barnes Foundation"
+},
+"citizens-bank-park": {
+"lat": 39.90592,
+"lng": -75.16648,
+"qid": null,
+"src": "photon",
+"label": "Citizens Bank Park"
+},
+"pats-king-of-steaks": {
+"lat": 39.93322,
+"lng": -75.15924,
+"qid": null,
+"src": "photon",
+"label": "Pat's King of Steaks"
+},
+"genos-steaks": {
+"lat": 39.93379,
+"lng": -75.15885,
+"qid": null,
+"src": "photon",
+"label": "Geno's Steaks"
+},
+"strasburg-rail-road": {
+"lat": 39.98298,
+"lng": -76.16033,
+"qid": null,
+"src": "photon",
+"label": "Strasburg Rail Road Old Time Photos"
+},
+"primanti-bros-strip-district": {
+"lat": 40.45076,
+"lng": -79.98555,
+"qid": null,
+"src": "photon",
+"label": "Primanti Bros."
+},
+"strip-district": {
+"lat": 40.45396,
+"lng": -79.98422,
+"qid": null,
+"src": "photon",
+"label": "Strip District"
+},
+"cathedral-of-learning": {
+"lat": 40.4443,
+"lng": -79.95319,
+"qid": null,
+"src": "photon",
+"label": "Cathedral of Learning"
+},
+"ricketts-glen-state-park": {
+"lat": 41.33195,
+"lng": -76.2794,
+"qid": null,
+"src": "photon",
+"label": "Ricketts Glen State Park"
+},
+"jim-thorpe": {
+"lat": 40.86361,
+"lng": -75.73869,
+"qid": null,
+"src": "photon",
+"label": "Jim Thorpe"
+},
+"dorney-park": {
+"lat": 40.57977,
+"lng": -75.53113,
+"qid": null,
+"src": "photon",
+"label": "Dorney Park"
+},
+"beaver-stadium": {
+"lat": 40.81207,
+"lng": -77.85594,
+"qid": null,
+"src": "photon",
+"label": "Beaver Stadium"
+},
+"martin-guitar-factory": {
+"lat": 40.75482,
+"lng": -75.30632,
+"qid": null,
+"src": "photon",
+"label": "Martin Guitar Museum"
+},
+"winterthur-museum": {
+"lat": 39.80611,
+"lng": -75.60088,
+"qid": null,
+"src": "photon",
+"label": "Winterthur Museum"
+},
+"nemours-estate": {
+"lat": 39.77864,
+"lng": -75.5648,
+"qid": null,
+"src": "photon",
+"label": "Nemours Estate"
+},
+"cape-henlopen-state-park": {
+"lat": 38.77093,
+"lng": -75.10333,
+"qid": null,
+"src": "photon",
+"label": "Cape Henlopen State Park"
+},
+"bethany-beach-boardwalk": {
+"lat": 38.53875,
+"lng": -75.05434,
+"qid": null,
+"src": "photon",
+"label": "Boardwalk Fries"
+},
+"dogfish-head-brewery": {
+"lat": 38.7706,
+"lng": -75.31037,
+"qid": null,
+"src": "photon",
+"label": "Dogfish Head Brewery"
+},
+"wilmington-riverfront": {
+"lat": 34.24224,
+"lng": -77.95201,
+"qid": null,
+"src": "photon",
+"label": "Embassy Suites by Hilton Wilmington Riverfront"
+},
+"fells-point": {
+"lat": 39.28352,
+"lng": -76.59329,
+"qid": null,
+"src": "photon",
+"label": "Fell's Point"
+},
+"babe-ruth-birthplace": {
+"lat": 39.32848,
+"lng": -76.60144,
+"qid": null,
+"src": "photon",
+"label": "Babe Ruth Plaza"
+},
+"swallow-falls-state-park": {
+"lat": 39.49892,
+"lng": -79.42355,
+"qid": null,
+"src": "photon",
+"label": "Swallow Falls State Park"
+},
+"georgetown": {
+"lat": 38.9052,
+"lng": -77.06279,
+"qid": null,
+"src": "photon",
+"label": "Georgetown"
+},
+"dupont-circle": {
+"lat": 38.91242,
+"lng": -77.04125,
+"qid": null,
+"src": "photon",
+"label": "Dupont Circle"
+},
+"embassy-row": {
+"lat": 38.91082,
+"lng": -77.04566,
+"qid": null,
+"src": "photon",
+"label": "The Ven at Embassy Row, Washington, D.C., A Tribute Portfoli"
+},
+"bens-chili-bowl": {
+"lat": 38.91716,
+"lng": -77.02877,
+"qid": null,
+"src": "photon",
+"label": "Ben's Chili Bowl"
+},
+"great-falls-park": {
+"lat": 38.99046,
+"lng": -77.25184,
+"qid": null,
+"src": "photon",
+"label": "Great Falls Park"
+},
+"carytown": {
+"lat": 37.55364,
+"lng": -77.48195,
+"qid": null,
+"src": "photon",
+"label": "Carytown"
+},
+"chincoteague-national-wildlife-refuge": {
+"lat": 37.94491,
+"lng": -75.32829,
+"qid": null,
+"src": "photon",
+"label": "Chincoteague National Wildlife Refuge"
+},
+"shenandoah-caverns": {
+"lat": 38.71551,
+"lng": -78.66928,
+"qid": null,
+"src": "photon",
+"label": "Shenandoah Caverns"
+},
+"humpback-rocks": {
+"lat": 37.9613,
+"lng": -78.90064,
+"qid": null,
+"src": "photon",
+"label": "Humpback Rocks"
+},
+"mabry-mill": {
+"lat": 36.74031,
+"lng": -80.39644,
+"qid": null,
+"src": "photon",
+"label": "Mabry Mill Road"
+},
+"grayson-highlands-state-park": {
+"lat": 36.62552,
+"lng": -81.49872,
+"qid": null,
+"src": "photon",
+"label": "Grayson Highlands State Park"
+},
+"snowshoe-mountain": {
+"lat": 46.32837,
+"lng": -69.12347,
+"qid": null,
+"src": "photon",
+"label": "Snowshoe Mountain"
+},
+"kuwohi": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"grandfather-mountain": {
+"lat": 36.09537,
+"lng": -81.83431,
+"qid": null,
+"src": "photon",
+"label": "Grandfather Mountain"
+},
+"jockeys-ridge-state-park": {
+"lat": 35.96263,
+"lng": -75.63387,
+"qid": null,
+"src": "photon",
+"label": "Jockey's Ridge State Park"
+},
+"north-carolina-museum-of-natural-sciences": {
+"lat": 35.78216,
+"lng": -78.6395,
+"qid": null,
+"src": "photon",
+"label": "North Carolina Museum of Natural Sciences"
+},
+"duke-chapel": {
+"lat": 36.00187,
+"lng": -78.94029,
+"qid": null,
+"src": "photon",
+"label": "Duke Chapel"
+},
+"linville-falls": {
+"lat": 35.94972,
+"lng": -81.92691,
+"qid": null,
+"src": "photon",
+"label": "Linville Falls"
+},
+"mount-mitchell": {
+"lat": 35.86015,
+"lng": -82.29779,
+"qid": null,
+"src": "photon",
+"label": "Mount Mitchell State Park"
+},
+"blowing-rock": {
+"lat": 36.13502,
+"lng": -81.67779,
+"qid": null,
+"src": "photon",
+"label": "Blowing Rock"
+},
+"myrtle-beach-boardwalk": {
+"lat": 33.68976,
+"lng": -78.88111,
+"qid": null,
+"src": "photon",
+"label": "Myrtle Beach Boardwalk"
+},
+"myrtle-beach-skywheel": {
+"lat": 33.69385,
+"lng": -78.87735,
+"qid": null,
+"src": "photon",
+"label": "SkyWheel"
+},
+"charleston-historic-district": {
+"lat": 39.82506,
+"lng": -83.63492,
+"qid": null,
+"src": "photon",
+"label": "South Charleston Historic District"
+},
+"rainbow-row": {
+"lat": 32.77581,
+"lng": -79.92722,
+"qid": null,
+"src": "photon",
+"label": "Rainbow Row Marker"
+},
+"charleston-city-market": {
+"lat": 32.78092,
+"lng": -79.92931,
+"qid": null,
+"src": "photon",
+"label": "Charleston City Market"
+},
+"harbour-town-lighthouse": {
+"lat": 32.13865,
+"lng": -80.81264,
+"qid": null,
+"src": "photon",
+"label": "Harbour Town Lighthouse"
+},
+"river-street": {
+"lat": 35.94744,
+"lng": -115.08813,
+"qid": null,
+"src": "photon",
+"label": "Savannah River Street"
+},
+"wormsloe-historic-site": {
+"lat": 31.96569,
+"lng": -81.07109,
+"qid": null,
+"src": "photon",
+"label": "Wormsloe State Historic Site"
+},
+"driftwood-beach": {
+"lat": 29.67596,
+"lng": -84.8174,
+"qid": null,
+"src": "photon",
+"label": "Driftwood"
+},
+"rock-city-gardens": {
+"lat": 34.97406,
+"lng": -85.34897,
+"qid": null,
+"src": "photon",
+"label": "Rock City Gardens"
+},
+"helen": {
+"lat": 34.7009,
+"lng": -83.72945,
+"qid": null,
+"src": "photon",
+"label": "Helen"
+},
+"gulf-shores-public-beach": {
+"lat": 30.24478,
+"lng": -87.70285,
+"qid": null,
+"src": "photon",
+"label": "Gulf Shores Public Beach"
+},
+"orange-beach": {
+"lat": 30.29437,
+"lng": -87.57359,
+"qid": null,
+"src": "photon",
+"label": "Orange Beach"
+},
+"national-memorial-for-peace-and-justice": {
+"lat": 32.37209,
+"lng": -86.31274,
+"qid": null,
+"src": "photon",
+"label": "National Memorial for Peace and Justice"
+},
+"legacy-museum": {
+"lat": 32.38239,
+"lng": -86.30836,
+"qid": null,
+"src": "photon",
+"label": "The Legacy Museum"
+},
+"vulcan-park-and-museum": {
+"lat": 33.49126,
+"lng": -86.79504,
+"qid": null,
+"src": "photon",
+"label": "Vulcan Park And Museum"
+},
+"talladega-superspeedway": {
+"lat": 33.56493,
+"lng": -86.06657,
+"qid": null,
+"src": "photon",
+"label": "Talladega Superspeedway"
+},
+"natchez-trace-parkway": {
+"lat": 34.31351,
+"lng": -88.71811,
+"qid": null,
+"src": "photon",
+"label": "Natchez Trace Parkway"
+},
+"biloxi-beach": {
+"lat": 30.39442,
+"lng": -88.90122,
+"qid": null,
+"src": "photon",
+"label": "Biloxi Lighthouse"
+},
+"cades-cove": {
+"lat": 35.63422,
+"lng": -83.40237,
+"qid": null,
+"src": "photon",
+"label": "Great Smoky Mountains National Park"
+},
+"gatlinburg-parkway": {
+"lat": 35.70731,
+"lng": -83.52231,
+"qid": null,
+"src": "photon",
+"label": "Days Inn And Suites Downtown Gatlinburg Parkway"
+},
+"gatlinburg-skybridge": {
+"lat": 35.71532,
+"lng": -83.52112,
+"qid": null,
+"src": "photon",
+"label": "Gatlinburg SkyBridge"
+},
+"ripleys-aquarium-of-the-smokies": {
+"lat": 35.71419,
+"lng": -83.51316,
+"qid": null,
+"src": "photon",
+"label": "Ripley's Aquarium of the Smokies"
+},
+"beale-street": {
+"lat": 35.13899,
+"lng": -90.04874,
+"qid": null,
+"src": "photon",
+"label": "Beale Street Baptist Church"
+},
+"broadway": {
+"lat": 36.16177,
+"lng": -86.77547,
+"qid": null,
+"src": "photon",
+"label": "Broadway"
+},
+"ryman-auditorium": {
+"lat": 36.16125,
+"lng": -86.7785,
+"qid": null,
+"src": "photon",
+"label": "Ryman Auditorium"
+},
+"cumberland-falls": {
+"lat": 36.91829,
+"lng": -84.12791,
+"qid": null,
+"src": "photon",
+"label": "Cumberland Falls Highway"
+},
+"mystery-hill": {
+"lat": 36.1633,
+"lng": -81.64417,
+"qid": null,
+"src": "photon",
+"label": "Mystery Hill"
+},
+"land-of-oz": {
+"lat": 37.03464,
+"lng": -100.91095,
+"qid": null,
+"src": "photon",
+"label": "Dorothy's House and Land of Oz"
+},
+"shell-shaped-shell-station": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"worlds-largest-chest-of-drawers": {
+"lat": 35.96358,
+"lng": -80.00826,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Chest of Drawers"
+},
+"vollis-simpson-whirligig-park": {
+"lat": 35.72254,
+"lng": -77.91279,
+"qid": null,
+"src": "photon",
+"label": "Vollis Simpson Whirligig Park"
+},
+"krispy-kreme-original-store": {
+"lat": 36.08768,
+"lng": -80.24219,
+"qid": null,
+"src": "photon",
+"label": "Original Site of Krispy Kreme Doughnuts"
+},
+"south-of-the-border": {
+"lat": 34.49543,
+"lng": -79.3074,
+"qid": null,
+"src": "photon",
+"label": "South of the Border"
+},
+"peachoid": {
+"lat": 35.09531,
+"lng": -81.68592,
+"qid": null,
+"src": "photon",
+"label": "Peachoid"
+},
+"ufo-welcome-center": {
+"lat": 33.35182,
+"lng": -80.68471,
+"qid": null,
+"src": "photon",
+"label": "UFO Welcome Center"
+},
+"button-king-museum": {
+"lat": 40.70316,
+"lng": -73.80375,
+"qid": null,
+"src": "photon",
+"label": "King Manor Museum"
+},
+"busted-plug-plaza": {
+"lat": 39.27728,
+"lng": -76.83826,
+"qid": null,
+"src": "photon",
+"label": "Valley Mede Plaza"
+},
+"mars-bluff-crater": {
+"lat": 34.19266,
+"lng": -79.57117,
+"qid": null,
+"src": "photon",
+"label": "Mars Bluff"
+},
+"babyland-general-hospital": {
+"lat": 34.62197,
+"lng": -83.7618,
+"qid": null,
+"src": "photon",
+"label": "Babyland General Hospital"
+},
+"worlds-largest-peanut": {
+"lat": 31.70637,
+"lng": -83.63533,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Peanut Monument"
+},
+"dolls-head-trail": {
+"lat": 33.68166,
+"lng": -84.33652,
+"qid": null,
+"src": "photon",
+"label": "Doll's Head Trail"
+},
+"lunchbox-museum": {
+"lat": 39.9644,
+"lng": -82.98778,
+"qid": null,
+"src": "photon",
+"label": "Columbus Museum of Art"
+},
+"the-varsity": {
+"lat": 33.77171,
+"lng": -84.38932,
+"qid": null,
+"src": "photon",
+"label": "The Varsity"
+},
+"chick-fil-a-dwarf-house": {
+"lat": 33.65635,
+"lng": -84.404,
+"qid": null,
+"src": "photon",
+"label": "The Dwarf House: Chick-fil-A"
+},
+"waffle-house-museum": {
+"lat": 33.77457,
+"lng": -84.27843,
+"qid": null,
+"src": "photon",
+"label": "Waffle House Museum"
+},
+"unclaimed-baggage-center": {
+"lat": 34.67318,
+"lng": -86.04438,
+"qid": null,
+"src": "photon",
+"label": "Unclaimed baggage center"
+},
+"boll-weevil-monument": {
+"lat": 31.31445,
+"lng": -85.85402,
+"qid": null,
+"src": "photon",
+"label": "Boll Weevil Monument"
+},
+"rattlesnake-saloon": {
+"lat": 34.64867,
+"lng": -87.90674,
+"qid": null,
+"src": "photon",
+"label": "Rattlesnake Saloon"
+},
+"cross-garden": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"coon-dog-cemetery": {
+"lat": 34.63004,
+"lng": -87.96667,
+"qid": null,
+"src": "photon",
+"label": "Key Underwood Coon Dog Memorial Graveyard"
+},
+"worlds-largest-office-chair": {
+"lat": 33.65257,
+"lng": -85.82954,
+"qid": null,
+"src": "photon",
+"label": "World’s Largest Chair"
+},
+"devils-crossroads": {
+"lat": 34.19482,
+"lng": -90.56389,
+"qid": null,
+"src": "photon",
+"label": "The Crossroads"
+},
+"mammys-cupboard": {
+"lat": 31.47803,
+"lng": -91.37136,
+"qid": null,
+"src": "photon",
+"label": "Mammy's Cupboard"
+},
+"margarets-grocery": {
+"lat": 42.12032,
+"lng": -85.53334,
+"qid": null,
+"src": "photon",
+"label": "Family Fare Grocery Store"
+},
+"birthplace-of-kermit-the-frog": {
+"lat": 33.40019,
+"lng": -90.89067,
+"qid": null,
+"src": "photon",
+"label": "Birthplace of the Frog: An Exhibit of Jim Henson’s Delta Boy"
+},
+"titanic-museum-attraction": {
+"lat": 35.82056,
+"lng": -83.57891,
+"qid": null,
+"src": "photon",
+"label": "The Titanic Museum"
+},
+"bass-pro-shops-at-the-pyramid": {
+"lat": 35.15545,
+"lng": -90.05198,
+"qid": null,
+"src": "photon",
+"label": "Bass Pro Shops at the Pyramid"
+},
+"peabody-ducks": {
+"lat": 35.12646,
+"lng": -89.9923,
+"qid": null,
+"src": "photon",
+"label": "Peabody Park"
+},
+"chattanooga-choo-choo": {
+"lat": 35.0372,
+"lng": -85.30638,
+"qid": null,
+"src": "photon",
+"label": "Chattanooga Choo Choo"
+},
+"the-lost-sea": {
+"lat": 35.53564,
+"lng": -84.43096,
+"qid": null,
+"src": "photon",
+"label": "The Lost Sea"
+},
+"salt-and-pepper-shaker-museum": {
+"lat": 35.71621,
+"lng": -83.50244,
+"qid": null,
+"src": "photon",
+"label": "The Salt and Pepper Shaker Museum;The Salt & Pepper Shaker M"
+},
+"worlds-largest-cedar-bucket": {
+"lat": 35.84376,
+"lng": -86.39694,
+"qid": "Q8035243",
+"src": "wikidata",
+"label": "World's Largest Cedar Bucket"
+},
+"vent-haven-museum": {
+"lat": 39.05298,
+"lng": -84.55197,
+"qid": null,
+"src": "photon",
+"label": "Vent Haven Museum"
+},
+"harland-sanders-cafe-and-museum": {
+"lat": 36.95996,
+"lng": -84.09379,
+"qid": null,
+"src": "photon",
+"label": "Harland Sanders Café and Museum"
+},
+"colonel-sanders-grave": {
+"lat": 38.19939,
+"lng": -85.69522,
+"qid": null,
+"src": "photon",
+"label": "Colonel Sanders Museum"
+},
+"wigwam-village-no-2": {
+"lat": 37.14507,
+"lng": -85.94531,
+"qid": null,
+"src": "photon",
+"label": "Wigwam Village Inn #2"
+},
+"brown-hotel": {
+"lat": 38.24639,
+"lng": -85.75797,
+"qid": null,
+"src": "photon",
+"label": "The Brown Hotel"
+},
+"asheville-river-arts-district": {
+"lat": 35.58557,
+"lng": -82.56634,
+"qid": null,
+"src": "photon",
+"label": "River Arts District"
+},
+"ocracoke-island": {
+"lat": 35.12796,
+"lng": -75.92208,
+"qid": null,
+"src": "photon",
+"label": "Ocracoke Island"
+},
+"wilmington-riverwalk": {
+"lat": 39.73696,
+"lng": -75.55401,
+"qid": null,
+"src": "photon",
+"label": "Wilmington Riverwalk"
+},
+"wrightsville-beach": {
+"lat": 34.20799,
+"lng": -77.79559,
+"qid": null,
+"src": "photon",
+"label": "Wrightsville Beach"
+},
+"u-s-national-whitewater-center": {
+"lat": 35.29196,
+"lng": -80.98468,
+"qid": null,
+"src": "photon",
+"label": "U.S. National Whitewater Center"
+},
+"north-carolina-museum-of-art": {
+"lat": 35.8105,
+"lng": -78.70218,
+"qid": null,
+"src": "photon",
+"label": "North Carolina Museum of Art"
+},
+"old-well": {
+"lat": 35.91206,
+"lng": -79.05123,
+"qid": null,
+"src": "photon",
+"label": "Old Well"
+},
+"old-salem": {
+"lat": 36.08761,
+"lng": -80.24346,
+"qid": null,
+"src": "photon",
+"label": "Old Salem"
+},
+"hanging-rock-state-park": {
+"lat": 36.39354,
+"lng": -80.26721,
+"qid": null,
+"src": "photon",
+"label": "Hanging Rock State Park"
+},
+"pilot-mountain-state-park": {
+"lat": 36.28962,
+"lng": -80.53796,
+"qid": null,
+"src": "photon",
+"label": "Pilot Mountain State Park"
+},
+"lake-lure": {
+"lat": 35.43843,
+"lng": -82.19509,
+"qid": null,
+"src": "photon",
+"label": "Lake Lure"
+},
+"tweetsie-railroad": {
+"lat": 36.17078,
+"lng": -81.6485,
+"qid": null,
+"src": "photon",
+"label": "Tweetsie Railroad"
+},
+"fontana-dam": {
+"lat": 35.45218,
+"lng": -83.80527,
+"qid": null,
+"src": "photon",
+"label": "Fontana Dam"
+},
+"bald-head-island": {
+"lat": 33.85985,
+"lng": -77.98953,
+"qid": null,
+"src": "photon",
+"label": "Bald Head Island"
+},
+"folly-beach": {
+"lat": 32.65548,
+"lng": -79.94078,
+"qid": null,
+"src": "photon",
+"label": "Folly Beach"
+},
+"isle-of-palms": {
+"lat": 32.78677,
+"lng": -79.78804,
+"qid": null,
+"src": "photon",
+"label": "Isle of Palms"
+},
+"sullivans-island": {
+"lat": 32.76161,
+"lng": -79.83652,
+"qid": null,
+"src": "photon",
+"label": "Sullivan's Island"
+},
+"shem-creek": {
+"lat": 32.81458,
+"lng": -79.85206,
+"qid": null,
+"src": "photon",
+"label": "Shem Creek"
+},
+"kiawah-island": {
+"lat": 32.60824,
+"lng": -80.08482,
+"qid": null,
+"src": "photon",
+"label": "Kiawah Island"
+},
+"caesars-head-state-park": {
+"lat": 35.10631,
+"lng": -82.64972,
+"qid": null,
+"src": "photon",
+"label": "Caesars Head State Park"
+},
+"pawleys-island": {
+"lat": 33.42935,
+"lng": -79.12159,
+"qid": null,
+"src": "photon",
+"label": "Pawleys Island"
+},
+"beaufort-historic-district": {
+"lat": 32.43353,
+"lng": -80.67177,
+"qid": null,
+"src": "photon",
+"label": "Beaufort Historic District"
+},
+"hunting-island-lighthouse": {
+"lat": 32.37557,
+"lng": -80.43753,
+"qid": null,
+"src": "photon",
+"label": "Hunting Island Lighthouse"
+},
+"edisto-beach": {
+"lat": 32.52111,
+"lng": -80.29891,
+"qid": null,
+"src": "photon",
+"label": "Edisto Beach Library"
+},
+"williams-brice-stadium": {
+"lat": 33.97312,
+"lng": -81.01916,
+"qid": null,
+"src": "photon",
+"label": "Williams-Brice Stadium"
+},
+"ripleys-aquarium-of-myrtle-beach": {
+"lat": 33.71593,
+"lng": -78.87785,
+"qid": null,
+"src": "photon",
+"label": "Ripley's Aquarium"
+},
+"atlanta-beltline-eastside-trail": {
+"lat": 33.75347,
+"lng": -84.36446,
+"qid": null,
+"src": "photon",
+"label": "Atlanta Beltline Eastside Trail"
+},
+"truist-park": {
+"lat": 33.89074,
+"lng": -84.46762,
+"qid": null,
+"src": "photon",
+"label": "Truist Park"
+},
+"high-museum-of-art": {
+"lat": 33.78955,
+"lng": -84.38627,
+"qid": null,
+"src": "photon",
+"label": "High Museum of Art"
+},
+"krog-street-tunnel": {
+"lat": 33.75237,
+"lng": -84.36298,
+"qid": null,
+"src": "photon",
+"label": "Tiny Door 1 - Krog Street Tunnel"
+},
+"tybee-island-light-station": {
+"lat": 32.02222,
+"lng": -80.84536,
+"qid": null,
+"src": "photon",
+"label": "Historic Tybee Island Light Station"
+},
+"cumberland-island-national-seashore": {
+"lat": 30.84585,
+"lng": -81.45008,
+"qid": null,
+"src": "photon",
+"label": "Cumberland Island National Seashore"
+},
+"dahlonega": {
+"lat": 34.53285,
+"lng": -83.98457,
+"qid": null,
+"src": "photon",
+"label": "Dahlonega"
+},
+"brasstown-bald": {
+"lat": 34.87445,
+"lng": -83.81127,
+"qid": null,
+"src": "photon",
+"label": "Brasstown Bald Visitors Center"
+},
+"sanford-stadium": {
+"lat": 33.94979,
+"lng": -83.37321,
+"qid": null,
+"src": "photon",
+"label": "Sanford Stadium"
+},
+"augusta-riverwalk": {
+"lat": 33.46509,
+"lng": -81.93199,
+"qid": null,
+"src": "photon",
+"label": "Augusta Riverwalk"
+},
+"sweet-auburn-curb-market": {
+"lat": 33.75438,
+"lng": -84.38001,
+"qid": null,
+"src": "photon",
+"label": "Sweet Auburn Market"
+},
+"bryant-denny-stadium": {
+"lat": 33.20772,
+"lng": -87.55045,
+"qid": null,
+"src": "photon",
+"label": "Bryant-Denny Stadium"
+},
+"jordan-hare-stadium": {
+"lat": 32.60216,
+"lng": -85.48916,
+"qid": null,
+"src": "photon",
+"label": "Jordan-Hare Stadium"
+},
+"cheaha-state-park": {
+"lat": 33.47759,
+"lng": -85.81154,
+"qid": null,
+"src": "photon",
+"label": "Cheaha State Park"
+},
+"dauphin-island": {
+"lat": 30.24573,
+"lng": -88.10125,
+"qid": null,
+"src": "photon",
+"label": "Dauphin Island"
+},
+"fairhope-municipal-pier": {
+"lat": 30.52507,
+"lng": -87.91512,
+"qid": null,
+"src": "photon",
+"label": "Fairhope Municipal Pier"
+},
+"cathedral-caverns-state-park": {
+"lat": 34.57425,
+"lng": -86.221,
+"qid": null,
+"src": "photon",
+"label": "Cathedral Caverns"
+},
+"railroad-park": {
+"lat": 33.50968,
+"lng": -86.80989,
+"qid": null,
+"src": "photon",
+"label": "Railroad Park"
+},
+"rickwood-field": {
+"lat": 33.50236,
+"lng": -86.85584,
+"qid": null,
+"src": "photon",
+"label": "Rickwood Field"
+},
+"fame-studios": {
+"lat": 34.74505,
+"lng": -87.66668,
+"qid": null,
+"src": "photon",
+"label": "FAME Recording Studios"
+},
+"dreamland-bar-b-que": {
+"lat": 33.49403,
+"lng": -86.80267,
+"qid": null,
+"src": "photon",
+"label": "Dreamland Bar-B-Que"
+},
+"ship-island": {
+"lat": 30.365,
+"lng": -89.08968,
+"qid": null,
+"src": "photon",
+"label": "Ship Island Light"
+},
+"ground-zero-blues-club": {
+"lat": 34.19999,
+"lng": -90.57455,
+"qid": null,
+"src": "photon",
+"label": "Ground Zero Blues Club"
+},
+"mississippi-state-capitol": {
+"lat": 32.30382,
+"lng": -90.18208,
+"qid": null,
+"src": "photon",
+"label": "Mississippi State Capitol"
+},
+"square-books": {
+"lat": 34.36588,
+"lng": -89.51898,
+"qid": null,
+"src": "photon",
+"label": "Square Books"
+},
+"tishomingo-state-park": {
+"lat": 34.60094,
+"lng": -88.1783,
+"qid": null,
+"src": "photon",
+"label": "Tishomingo State Park"
+},
+"emerald-mound": {
+"lat": 38.6306,
+"lng": -89.78454,
+"qid": null,
+"src": "photon",
+"label": "Emerald Mound"
+},
+"pigeon-forge-parkway": {
+"lat": 35.77595,
+"lng": -83.54535,
+"qid": null,
+"src": "photon",
+"label": "Days Inn by Wyndham Pigeon Forge Parkway"
+},
+"ober-mountain": {
+"lat": 35.70037,
+"lng": -83.55669,
+"qid": null,
+"src": "photon",
+"label": "Ober Mountain Coaster"
+},
+"anakeesta": {
+"lat": 35.71079,
+"lng": -83.50641,
+"qid": null,
+"src": "photon",
+"label": "Anakeesta"
+},
+"bridgestone-arena": {
+"lat": 36.15898,
+"lng": -86.77838,
+"qid": null,
+"src": "photon",
+"label": "Bridgestone Arena"
+},
+"cheekwood-estate-gardens": {
+"lat": 38.94365,
+"lng": -77.05265,
+"qid": null,
+"src": "photon",
+"label": "Hillwood Estate, Museum & Gardens"
+},
+"walnut-street-bridge": {
+"lat": 35.05846,
+"lng": -85.30729,
+"qid": null,
+"src": "photon",
+"label": "Walnut Street Bridge"
+},
+"neyland-stadium": {
+"lat": 35.95502,
+"lng": -83.92412,
+"qid": null,
+"src": "photon",
+"label": "Neyland Stadium"
+},
+"roan-mountain": {
+"lat": 36.17037,
+"lng": -82.09767,
+"qid": null,
+"src": "photon",
+"label": "Roan Mountain State Park"
+},
+"charlie-vergos-rendezvous": {
+"lat": 35.14337,
+"lng": -90.05155,
+"qid": null,
+"src": "photon",
+"label": "Charlie Vergos' Rendezvous"
+},
+"princes-hot-chicken": {
+"lat": 36.04385,
+"lng": -86.71221,
+"qid": null,
+"src": "photon",
+"label": "Prince's Hot Chicken"
+},
+"loveless-cafe": {
+"lat": 36.03531,
+"lng": -86.97204,
+"qid": null,
+"src": "photon",
+"label": "Loveless Cafe"
+},
+"keeneland": {
+"lat": 38.06862,
+"lng": -84.53193,
+"qid": null,
+"src": "photon",
+"label": "Holiday Inn Express & Suites Lexington Dtwn Area-Keeneland"
+},
+"woodford-reserve-distillery": {
+"lat": 38.11292,
+"lng": -84.81057,
+"qid": null,
+"src": "photon",
+"label": "Woodford Reserve Distillery"
+},
+"jim-beam-american-stillhouse": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"shaker-village-of-pleasant-hill": {
+"lat": 37.81883,
+"lng": -84.73841,
+"qid": null,
+"src": "photon",
+"label": "Shaker Village of Pleasant Hill"
+},
+"land-between-the-lakes": {
+"lat": 36.7883,
+"lng": -88.02837,
+"qid": null,
+"src": "photon",
+"label": "Golden Pond Target Range at Land Between The Lakes"
+},
+"lake-cumberland": {
+"lat": 36.93653,
+"lng": -85.04914,
+"qid": null,
+"src": "photon",
+"label": "Lake Cumberland Info Office"
+},
+"rupp-arena": {
+"lat": 38.04941,
+"lng": -84.50236,
+"qid": null,
+"src": "photon",
+"label": "Rupp Arena"
+},
+"old-louisville": {
+"lat": 38.76652,
+"lng": -88.50748,
+"qid": null,
+"src": "photon",
+"label": "Old Louisville Cemetery"
+},
+"icon-park": {
+"lat": 28.44553,
+"lng": -81.47342,
+"qid": null,
+"src": "photon",
+"label": "Hotel Monreale Inn & Studios I-Drive Icon Park Orlando"
+},
+"ocean-drive": {
+"lat": 25.76861,
+"lng": -80.13329,
+"qid": null,
+"src": "photon",
+"label": "Ocean Drive"
+},
+"art-deco-historic-district": {
+"lat": 25.79049,
+"lng": -80.13642,
+"qid": null,
+"src": "photon",
+"label": "South Beach Art Deco District"
+},
+"wynwood-walls": {
+"lat": 25.80114,
+"lng": -80.19966,
+"qid": null,
+"src": "photon",
+"label": "Wynwood Walls"
+},
+"little-havana": {
+"lat": 25.76815,
+"lng": -80.23347,
+"qid": null,
+"src": "photon",
+"label": "Little Havana"
+},
+"duval-street": {
+"lat": 24.54698,
+"lng": -81.79619,
+"qid": null,
+"src": "photon",
+"label": "Duval Street"
+},
+"mallory-square": {
+"lat": 24.55997,
+"lng": -81.80748,
+"qid": null,
+"src": "photon",
+"label": "Mallory Square"
+},
+"bahia-honda-state-park": {
+"lat": 24.66668,
+"lng": -81.36076,
+"qid": null,
+"src": "photon",
+"label": "Bahih Honda Road"
+},
+"the-dali-museum": {
+"lat": 27.76599,
+"lng": -82.63146,
+"qid": null,
+"src": "photon",
+"label": "Salvador Dalí Museum"
+},
+"sanibel-island": {
+"lat": 26.44036,
+"lng": -82.1137,
+"qid": null,
+"src": "photon",
+"label": "Sanibel Island"
+},
+"daytona-beach-boardwalk": {
+"lat": 29.22668,
+"lng": -81.00672,
+"qid": null,
+"src": "photon",
+"label": "Daytona Beach Boardwalk"
+},
+"destin-harbor-boardwalk": {
+"lat": 30.39483,
+"lng": -86.50935,
+"qid": null,
+"src": "photon",
+"label": "Destin Harbor Boardwalk"
+},
+"crab-island": {
+"lat": 30.39225,
+"lng": -86.49776,
+"qid": null,
+"src": "photon",
+"label": "Crab Island Tiki Boats"
+},
+"pensacola-beach": {
+"lat": 30.33512,
+"lng": -87.14155,
+"qid": null,
+"src": "photon",
+"label": "Pensacola Beach Band Shell"
+},
+"fort-lauderdale-beach": {
+"lat": 26.14701,
+"lng": -80.10134,
+"qid": null,
+"src": "photon",
+"label": "Fort Lauderdale Beach"
+},
+"weeki-wachee-springs-state-park": {
+"lat": 28.51713,
+"lng": -82.57483,
+"qid": null,
+"src": "photon",
+"label": "Weeki Wachee Springs State Park"
+},
+"fountain-of-youth-archaeological-park": {
+"lat": 29.90686,
+"lng": -81.31492,
+"qid": null,
+"src": "photon",
+"label": "Ponce de Leon's Fountain of Youth Archeological Park"
+},
+"ron-jon-surf-shop": {
+"lat": 28.35631,
+"lng": -80.60767,
+"qid": null,
+"src": "photon",
+"label": "Ron Jon Surf Shop"
+},
+"cassadaga-spiritualist-camp": {
+"lat": 41.3365,
+"lng": -72.18763,
+"qid": null,
+"src": "photon",
+"label": "Pine Grove Spiritualist Camp"
+},
+"spook-hill": {
+"lat": 27.91133,
+"lng": -81.58445,
+"qid": null,
+"src": "photon",
+"label": "Spook Hill Elementary"
+},
+"solomons-castle": {
+"lat": 27.37319,
+"lng": -81.97725,
+"qid": null,
+"src": "photon",
+"label": "Solomon's Castle"
+},
+"skunk-ape-research-headquarters": {
+"lat": 39.1024,
+"lng": -77.2118,
+"qid": null,
+"src": "photon",
+"label": "API World Headquarters"
+},
+"robert-the-doll": {
+"lat": 38.88113,
+"lng": -77.07264,
+"qid": null,
+"src": "photon",
+"label": "Arlington House, The Robert E. Lee Memorial"
+},
+"monkey-jungle": {
+"lat": 25.5665,
+"lng": -80.43172,
+"qid": null,
+"src": "photon",
+"label": "Monkey Jungle"
+},
+"stiltsville": {
+"lat": 25.65116,
+"lng": -80.17052,
+"qid": null,
+"src": "photon",
+"label": "Stiltsville"
+},
+"lake-eola-park": {
+"lat": 28.54397,
+"lng": -81.37043,
+"qid": null,
+"src": "photon",
+"label": "Lake Eola Park"
+},
+"mount-dora": {
+"lat": 28.8005,
+"lng": -81.6447,
+"qid": null,
+"src": "photon",
+"label": "Mount Dora"
+},
+"shark-valley": {
+"lat": 25.74014,
+"lng": -80.76348,
+"qid": null,
+"src": "photon",
+"label": "Shark Valley"
+},
+"ybor-city": {
+"lat": 27.96005,
+"lng": -82.44116,
+"qid": null,
+"src": "photon",
+"label": "Ybor City"
+},
+"pier-60": {
+"lat": 27.97721,
+"lng": -82.8289,
+"qid": null,
+"src": "photon",
+"label": "Pier 60"
+},
+"st-pete-pier": {
+"lat": 27.77383,
+"lng": -82.6228,
+"qid": null,
+"src": "photon",
+"label": "St. Pete Pier"
+},
+"naples-pier": {
+"lat": 26.13155,
+"lng": -81.80773,
+"qid": null,
+"src": "photon",
+"label": "Naples Pier"
+},
+"fort-myers-beach": {
+"lat": 26.45202,
+"lng": -81.94814,
+"qid": null,
+"src": "photon",
+"label": "Fort Myers Beach"
+},
+"rainbow-springs-state-park": {
+"lat": 29.10289,
+"lng": -82.43498,
+"qid": null,
+"src": "photon",
+"label": "Rainbow Springs State Park"
+},
+"ichetucknee-springs-state-park": {
+"lat": 29.96821,
+"lng": -82.76837,
+"qid": null,
+"src": "photon",
+"label": "Ichetucknee Springs State Park"
+},
+"ginnie-springs": {
+"lat": 29.83439,
+"lng": -82.7023,
+"qid": null,
+"src": "photon",
+"label": "Ginnie Springs Outdoors"
+},
+"st-augustine-alligator-farm": {
+"lat": 29.88196,
+"lng": -81.2891,
+"qid": null,
+"src": "photon",
+"label": "Saint Augustine Alligator Farm Zoological Park"
+},
+"lightner-museum": {
+"lat": 29.89064,
+"lng": -81.3137,
+"qid": null,
+"src": "photon",
+"label": "Lightner Museum"
+},
+"jacksonville-beach-pier": {
+"lat": 30.29357,
+"lng": -81.38771,
+"qid": null,
+"src": "photon",
+"label": "Jacksonville Beach Fishing Pier"
+},
+"fernandina-beach": {
+"lat": 30.63971,
+"lng": -81.43983,
+"qid": null,
+"src": "photon",
+"label": "Hampton Inn Amelia Island at Fernandina Beach"
+},
+"fort-pickens": {
+"lat": 30.33268,
+"lng": -87.14194,
+"qid": null,
+"src": "photon",
+"label": "Fort Pickens Road"
+},
+"wakulla-springs-state-park": {
+"lat": 30.22579,
+"lng": -84.27287,
+"qid": null,
+"src": "photon",
+"label": "Edward Ball Wakulla Springs State Park"
+},
+"apalachicola": {
+"lat": 29.72551,
+"lng": -84.98277,
+"qid": null,
+"src": "photon",
+"label": "Apalachicola"
+},
+"cocoa-beach-pier": {
+"lat": 28.36768,
+"lng": -80.6019,
+"qid": null,
+"src": "photon",
+"label": "Cocoa Beach Pier"
+},
+"canaveral-national-seashore": {
+"lat": 28.61313,
+"lng": -80.80773,
+"qid": null,
+"src": "photon",
+"label": "Canaveral Nat'l Seashore Park HQ"
+},
+"bok-tower-gardens": {
+"lat": 27.93603,
+"lng": -81.57582,
+"qid": null,
+"src": "photon",
+"label": "Bok Tower Gardens"
+},
+"worth-avenue": {
+"lat": 26.70048,
+"lng": -80.03694,
+"qid": null,
+"src": "photon",
+"label": "Worth Avenue"
+},
+"las-olas-boulevard": {
+"lat": 26.11944,
+"lng": -80.14392,
+"qid": null,
+"src": "photon",
+"label": "West Las Olas Boulevard"
+},
+"hollywood-beach-broadwalk": {
+"lat": 26.01952,
+"lng": -80.11514,
+"qid": null,
+"src": "photon",
+"label": "Hollywood Beach Theatre"
+},
+"myakka-river-state-park": {
+"lat": 27.24125,
+"lng": -82.29348,
+"qid": null,
+"src": "photon",
+"label": "Myakka River State Park"
+},
+"paynes-prairie-preserve": {
+"lat": 29.57242,
+"lng": -82.29433,
+"qid": null,
+"src": "photon",
+"label": "Paynes Prairie Preserve State Park"
+},
+"hard-rock-stadium": {
+"lat": 25.9579,
+"lng": -80.23885,
+"qid": null,
+"src": "photon",
+"label": "Hard Rock Stadium"
+},
+"ben-hill-griffin-stadium": {
+"lat": 29.65004,
+"lng": -82.34877,
+"qid": null,
+"src": "photon",
+"label": "Ben Hill Griffin Stadium"
+},
+"doak-campbell-stadium": {
+"lat": 30.43815,
+"lng": -84.30439,
+"qid": null,
+"src": "photon",
+"label": "Doak S. Campbell Stadium"
+},
+"columbia-restaurant": {
+"lat": 27.96001,
+"lng": -82.43513,
+"qid": null,
+"src": "photon",
+"label": "Columbia Restaurant"
+},
+"joes-stone-crab": {
+"lat": 25.76841,
+"lng": -80.13524,
+"qid": null,
+"src": "photon",
+"label": "Joe's Stone Crab"
+},
+"versailles-restaurant": {
+"lat": 25.76499,
+"lng": -80.25277,
+"qid": null,
+"src": "photon",
+"label": "Versailles Restaurant"
+},
+"sloppy-joes-bar": {
+"lat": 24.55911,
+"lng": -81.80496,
+"qid": null,
+"src": "photon",
+"label": "Sloppy Joe's Bar"
+},
+"cafe-du-monde": {
+"lat": 29.95756,
+"lng": -90.06185,
+"qid": null,
+"src": "photon",
+"label": "Café du Monde"
+},
+"garden-district": {
+"lat": 29.92961,
+"lng": -90.08441,
+"qid": null,
+"src": "photon",
+"label": "Garden District"
+},
+"st-charles-avenue-streetcar": {
+"lat": 29.95547,
+"lng": -90.12089,
+"qid": null,
+"src": "photon",
+"label": "St Charles Streetcar"
+},
+"whitney-plantation": {
+"lat": 30.03844,
+"lng": -90.65043,
+"qid": null,
+"src": "photon",
+"label": "Whitney Plantation"
+},
+"whitaker-point": {
+"lat": 35.89098,
+"lng": -93.44042,
+"qid": null,
+"src": "photon",
+"label": "Whitaker Point"
+},
+"mardi-gras-world": {
+"lat": 29.93466,
+"lng": -90.06158,
+"qid": null,
+"src": "photon",
+"label": "Mardi Gras World"
+},
+"tabasco-factory": {
+"lat": 29.90978,
+"lng": -91.90232,
+"qid": null,
+"src": "photon",
+"label": "Tabasco Factory"
+},
+"abita-mystery-house": {
+"lat": 30.47739,
+"lng": -90.03621,
+"qid": null,
+"src": "photon",
+"label": "Abita Mystery House / UCM Museum"
+},
+"nicolas-cages-pyramid-tomb": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mike-the-tiger-habitat": {
+"lat": 30.41342,
+"lng": -91.18507,
+"qid": null,
+"src": "photon",
+"label": "Mike the Tiger Habitat"
+},
+"bonnie-and-clyde-ambush-museum": {
+"lat": 32.54478,
+"lng": -93.05329,
+"qid": null,
+"src": "photon",
+"label": "Bonnie & Clyde Ambush Museum"
+},
+"global-wildlife-center": {
+"lat": 30.62729,
+"lng": -90.28581,
+"qid": null,
+"src": "photon",
+"label": "Global Wildlife Center"
+},
+"rock-n-bowl": {
+"lat": 44.28037,
+"lng": -76.01671,
+"qid": null,
+"src": "photon",
+"label": "Rock Island Lighthouse State Park"
+},
+"quigleys-castle": {
+"lat": 36.34616,
+"lng": -93.7561,
+"qid": null,
+"src": "photon",
+"label": "Quigley's Castle"
+},
+"walmart-museum": {
+"lat": 36.37255,
+"lng": -94.20909,
+"qid": null,
+"src": "photon",
+"label": "Walmart Museum"
+},
+"popeye-statue": {
+"lat": 35.47674,
+"lng": -94.22167,
+"qid": null,
+"src": "photon",
+"label": "Popeye's Garden"
+},
+"daisy-airgun-museum": {
+"lat": 36.33295,
+"lng": -94.11761,
+"qid": null,
+"src": "photon",
+"label": "Daisy Airgun Museum"
+},
+"frenchmen-street": {
+"lat": 29.9981,
+"lng": -90.06049,
+"qid": null,
+"src": "photon",
+"label": "Frenchmen Street"
+},
+"lafayette-cemetery-no-1": {
+"lat": 29.92877,
+"lng": -90.08535,
+"qid": null,
+"src": "photon",
+"label": "Lafayette Cemetery Number 1"
+},
+"magazine-street": {
+"lat": 29.92539,
+"lng": -90.12915,
+"qid": null,
+"src": "photon",
+"label": "Magazine Street"
+},
+"crescent-park": {
+"lat": 29.96108,
+"lng": -90.04286,
+"qid": null,
+"src": "photon",
+"label": "Crescent Park"
+},
+"new-orleans-pharmacy-museum": {
+"lat": 29.95605,
+"lng": -90.0649,
+"qid": null,
+"src": "photon",
+"label": "New Orleans Pharmacy Museum"
+},
+"commanders-palace": {
+"lat": 29.92883,
+"lng": -90.08421,
+"qid": null,
+"src": "photon",
+"label": "Commander's Palace"
+},
+"central-grocery": {
+"lat": 29.95887,
+"lng": -90.06101,
+"qid": null,
+"src": "photon",
+"label": "Central Grocery"
+},
+"uss-kidd": {
+"lat": 30.44437,
+"lng": -91.19149,
+"qid": null,
+"src": "photon",
+"label": "USS Kidd"
+},
+"breaux-bridge": {
+"lat": 30.27353,
+"lng": -91.89928,
+"qid": null,
+"src": "photon",
+"label": "Breaux Bridge"
+},
+"honey-island-swamp": {
+"lat": 34.166,
+"lng": -78.39889,
+"qid": null,
+"src": "photon",
+"label": "Honey Island Swamp"
+},
+"atchafalaya-basin": {
+"lat": 30.36211,
+"lng": -91.64951,
+"qid": null,
+"src": "photon",
+"label": "Atchafalaya Basin Bridge"
+},
+"jean-lafitte-national-historical-park": {
+"lat": 29.94327,
+"lng": -89.99031,
+"qid": null,
+"src": "photon",
+"label": "Jean Lafitte National Historical Park and Preserve"
+},
+"chalmette-battlefield": {
+"lat": 29.94327,
+"lng": -89.99031,
+"qid": null,
+"src": "photon",
+"label": "Chalmette Battlefield"
+},
+"petit-jean-state-park": {
+"lat": 35.17196,
+"lng": -92.71862,
+"qid": null,
+"src": "photon",
+"label": "Petit Jean Liquor Store"
+},
+"big-dam-bridge": {
+"lat": 34.79058,
+"lng": -92.36312,
+"qid": null,
+"src": "photon",
+"label": "Big Dam Bridge"
+},
+"blanchard-springs-caverns": {
+"lat": 35.96386,
+"lng": -92.17933,
+"qid": null,
+"src": "photon",
+"label": "Blanchard Springs Caverns"
+},
+"dickson-street": {
+"lat": 36.06637,
+"lng": -94.16249,
+"qid": null,
+"src": "photon",
+"label": "West Dickson Street"
+},
+"ozark-folk-center-state-park": {
+"lat": 35.88282,
+"lng": -92.11837,
+"qid": null,
+"src": "photon",
+"label": "Ozark Folk Center State Park"
+},
+"mammoth-spring-state-park": {
+"lat": 36.49616,
+"lng": -91.53388,
+"qid": null,
+"src": "photon",
+"label": "Mammoth Spring State Park"
+},
+"turpentine-creek-wildlife-refuge": {
+"lat": 36.31146,
+"lng": -93.75458,
+"qid": null,
+"src": "photon",
+"label": "Turpentine Creek Wildlife Refuge"
+},
+"mount-nebo-state-park": {
+"lat": 35.22807,
+"lng": -93.25549,
+"qid": null,
+"src": "photon",
+"label": "Mount Nebo State Park Visitor Center"
+},
+"the-ohio-club": {
+"lat": 34.51481,
+"lng": -93.054,
+"qid": null,
+"src": "photon",
+"label": "The Ohio Club"
+},
+"kings-island": {
+"lat": 39.34383,
+"lng": -84.26581,
+"qid": null,
+"src": "photon",
+"label": "Kings Island"
+},
+"hocking-hills-state-park": {
+"lat": 39.43751,
+"lng": -82.53801,
+"qid": null,
+"src": "photon",
+"label": "Hocking Hills State Park Office"
+},
+"cincinnati-museum-center-at-union-terminal": {
+"lat": 39.10983,
+"lng": -84.53535,
+"qid": null,
+"src": "photon",
+"label": "Cincinnati Museum Center at Union Terminal"
+},
+"grand-hotel": {
+"lat": 45.85509,
+"lng": -84.62525,
+"qid": null,
+"src": "photon",
+"label": "Grand Hotel Horse Carriage Museum"
+},
+"arch-rock": {
+"lat": 45.85773,
+"lng": -84.60675,
+"qid": null,
+"src": "photon",
+"label": "Arch Rock"
+},
+"sleeping-bear-dunes-national-lakeshore": {
+"lat": 44.93094,
+"lng": -85.89838,
+"qid": null,
+"src": "photon",
+"label": "Sleeping Bear Dunes National Lakeshore"
+},
+"pictured-rocks-national-lakeshore": {
+"lat": 46.48451,
+"lng": -86.47747,
+"qid": null,
+"src": "photon",
+"label": "Pictured Rocks National Lakeshore (Inner Buffer Zone)"
+},
+"greenfield-village": {
+"lat": 42.30456,
+"lng": -83.21994,
+"qid": null,
+"src": "photon",
+"label": "Greenfield Village"
+},
+"holland": {
+"lat": 42.7876,
+"lng": -86.10908,
+"qid": null,
+"src": "photon",
+"label": "Holland"
+},
+"lake-of-the-clouds": {
+"lat": 46.80469,
+"lng": -89.74914,
+"qid": null,
+"src": "photon",
+"label": "Lake of the Clouds"
+},
+"west-baden-springs-hotel": {
+"lat": 38.5702,
+"lng": -86.60968,
+"qid": null,
+"src": "photon",
+"label": "West Baden Springs"
+},
+"360-chicago": {
+"lat": 41.89898,
+"lng": -87.62318,
+"qid": null,
+"src": "photon",
+"label": "360 Chicago"
+},
+"chicago-riverwalk": {
+"lat": 41.88723,
+"lng": -87.62723,
+"qid": null,
+"src": "photon",
+"label": "Chicago Riverwalk"
+},
+"chicago-architecture-river-cruise": {
+"lat": 41.8982,
+"lng": -87.65174,
+"qid": null,
+"src": "photon",
+"label": "SEEK Design + Architecture"
+},
+"chicago-theatre": {
+"lat": 41.8855,
+"lng": -87.62719,
+"qid": null,
+"src": "photon",
+"label": "Chicago Theatre"
+},
+"starved-rock-state-park": {
+"lat": 41.29627,
+"lng": -89.07739,
+"qid": null,
+"src": "photon",
+"label": "Days Inn by Wyndham Oglesby/Starved Rock"
+},
+"worlds-largest-cuckoo-clock": {
+"lat": 40.50311,
+"lng": -81.64058,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Cuckoo Clock"
+},
+"longaberger-basket-building": {
+"lat": 40.06367,
+"lng": -82.34646,
+"qid": null,
+"src": "photon",
+"label": "Longaberger Headquarters"
+},
+"hartman-rock-garden": {
+"lat": 39.3728,
+"lng": -82.93737,
+"qid": null,
+"src": "photon",
+"label": "Rock Garden Hill"
+},
+"warther-museum": {
+"lat": 40.52566,
+"lng": -81.48804,
+"qid": null,
+"src": "photon",
+"label": "Warther Museum"
+},
+"jungle-jims-international-market": {
+"lat": 39.33574,
+"lng": -84.52467,
+"qid": null,
+"src": "photon",
+"label": "Jungle Jim’s International Market"
+},
+"skyline-chili": {
+"lat": 39.15226,
+"lng": -84.43089,
+"qid": null,
+"src": "photon",
+"label": "Skyline Chili"
+},
+"bronners-christmas-wonderland": {
+"lat": 43.31404,
+"lng": -83.73722,
+"qid": null,
+"src": "photon",
+"label": "Bronner's CHRISTmas Wonderland"
+},
+"kitch-iti-kipi": {
+"lat": 46.00416,
+"lng": -86.38194,
+"qid": null,
+"src": "photon",
+"label": "Kitch-iti-kipi"
+},
+"da-yoopers-tourist-trap": {
+"lat": 46.49223,
+"lng": -87.69812,
+"qid": null,
+"src": "photon",
+"label": "Da Yoopers Tourist Trap & Rock Shop"
+},
+"uniroyal-giant-tire": {
+"lat": 42.27052,
+"lng": -83.20901,
+"qid": null,
+"src": "photon",
+"label": "Uniroyal Tire (World's Largest Tire)"
+},
+"hell": {
+"lat": 40.78255,
+"lng": -73.92201,
+"qid": null,
+"src": "photon",
+"label": "Hell Gate Bridge"
+},
+"lakenenland-sculpture-park": {
+"lat": 40.76825,
+"lng": -73.93671,
+"qid": null,
+"src": "photon",
+"label": "Socrates Sculpture Park"
+},
+"worlds-largest-ball-of-paint": {
+"lat": 40.25886,
+"lng": -85.70909,
+"qid": null,
+"src": "photon",
+"label": "Worlds Largest Ball Of Paint"
+},
+"old-ben": {
+"lat": 40.46997,
+"lng": -86.14443,
+"qid": null,
+"src": "photon",
+"label": "Old Ben Drive"
+},
+"worlds-largest-sycamore-stump": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"superdawg-drive-in": {
+"lat": 42.13502,
+"lng": -87.90291,
+"qid": null,
+"src": "photon",
+"label": "Superdawg Drive In"
+},
+"gemini-giant": {
+"lat": 41.3061,
+"lng": -88.14966,
+"qid": null,
+"src": "photon",
+"label": "Gemini Giant"
+},
+"cozy-dog-drive-in": {
+"lat": 39.76241,
+"lng": -89.64884,
+"qid": null,
+"src": "photon",
+"label": "Cozy Dog Drive In"
+},
+"henrys-rabbit-ranch": {
+"lat": 39.00415,
+"lng": -89.78173,
+"qid": null,
+"src": "photon",
+"label": "Henry's Rabbit Ranch"
+},
+"worlds-largest-catsup-bottle": {
+"lat": 38.6629,
+"lng": -89.98224,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Catsup Bottle"
+},
+"worlds-largest-wind-chime": {
+"lat": 39.29958,
+"lng": -87.99106,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Windchime"
+},
+"worlds-largest-rocking-chair": {
+"lat": 39.30001,
+"lng": -87.99111,
+"qid": null,
+"src": "photon",
+"label": "Worlds Largest Rocking Chair"
+},
+"kaskaskia-dragon": {
+"lat": 38.97445,
+"lng": -89.11981,
+"qid": null,
+"src": "photon",
+"label": "Kaskaskia Dragon"
+},
+"superman-statue": {
+"lat": 37.15224,
+"lng": -88.7327,
+"qid": null,
+"src": "photon",
+"label": "Superman Statue"
+},
+"west-side-market": {
+"lat": 41.48466,
+"lng": -81.703,
+"qid": null,
+"src": "photon",
+"label": "West Side Market"
+},
+"progressive-field": {
+"lat": 41.49588,
+"lng": -81.68534,
+"qid": null,
+"src": "photon",
+"label": "Progressive Field"
+},
+"findlay-market": {
+"lat": 39.11531,
+"lng": -84.51906,
+"qid": null,
+"src": "photon",
+"label": "Findlay Market"
+},
+"over-the-rhine": {
+"lat": 39.1115,
+"lng": -84.51439,
+"qid": null,
+"src": "photon",
+"label": "Over-the-Rhine"
+},
+"north-market": {
+"lat": 39.97237,
+"lng": -83.00459,
+"qid": null,
+"src": "photon",
+"label": "North Market District"
+},
+"short-north-arts-district": {
+"lat": 39.98688,
+"lng": -83.00639,
+"qid": null,
+"src": "photon",
+"label": "Short North Church"
+},
+"german-village": {
+"lat": 39.9464,
+"lng": -82.99285,
+"qid": null,
+"src": "photon",
+"label": "German Village"
+},
+"put-in-bay": {
+"lat": 41.64719,
+"lng": -82.82786,
+"qid": null,
+"src": "photon",
+"label": "South Bass Island"
+},
+"kelleys-island": {
+"lat": 41.59699,
+"lng": -82.71018,
+"qid": null,
+"src": "photon",
+"label": "Kelleys Island"
+},
+"ohio-amish-country": {
+"lat": 40.55767,
+"lng": -81.79671,
+"qid": null,
+"src": "photon",
+"label": "Ohio Amish Country"
+},
+"ash-cave": {
+"lat": 39.39563,
+"lng": -82.54606,
+"qid": null,
+"src": "photon",
+"label": "Ash Cave Parking"
+},
+"conkles-hollow": {
+"lat": 39.45769,
+"lng": -82.57615,
+"qid": null,
+"src": "photon",
+"label": "Conkles Hollow State Nature Preserve"
+},
+"ohio-caverns": {
+"lat": 40.23809,
+"lng": -83.69643,
+"qid": null,
+"src": "photon",
+"label": "Ohio Caverns"
+},
+"serpent-mound": {
+"lat": 39.02421,
+"lng": -83.42944,
+"qid": null,
+"src": "photon",
+"label": "Serpent Mound Park"
+},
+"detroit-riverwalk": {
+"lat": 42.34535,
+"lng": -83.0001,
+"qid": null,
+"src": "photon",
+"label": "Detroit Riverwalk"
+},
+"comerica-park": {
+"lat": 42.33922,
+"lng": -83.04886,
+"qid": null,
+"src": "photon",
+"label": "Comerica Park"
+},
+"zingermans-delicatessen": {
+"lat": 42.2847,
+"lng": -83.74515,
+"qid": null,
+"src": "photon",
+"label": "Zingerman's Deli"
+},
+"front-street": {
+"lat": 44.7633,
+"lng": -85.62101,
+"qid": null,
+"src": "photon",
+"label": "Front Street District"
+},
+"grand-haven-pier": {
+"lat": 43.05694,
+"lng": -86.256,
+"qid": null,
+"src": "photon",
+"label": "Grand Haven South Pierhead Entrance Light"
+},
+"warren-dunes-state-park": {
+"lat": 41.92058,
+"lng": -86.58972,
+"qid": null,
+"src": "photon",
+"label": "Warren Dunes State Park"
+},
+"porcupine-mountains-wilderness-state-park": {
+"lat": 46.74178,
+"lng": -89.80183,
+"qid": null,
+"src": "photon",
+"label": "Porcupine Mountains Wilderness State Park"
+},
+"brockway-mountain-drive": {
+"lat": 47.46804,
+"lng": -87.90201,
+"qid": null,
+"src": "photon",
+"label": "Brockway Mountain Drive"
+},
+"torch-lake": {
+"lat": 44.94277,
+"lng": -85.2837,
+"qid": null,
+"src": "photon",
+"label": "Dockside Torch Lake"
+},
+"cranbrook": {
+"lat": 42.56521,
+"lng": -83.23944,
+"qid": null,
+"src": "photon",
+"label": "Cranbrook Court Estates"
+},
+"lafayette-coney-island": {
+"lat": 42.33141,
+"lng": -83.04882,
+"qid": null,
+"src": "photon",
+"label": "Lafayette Coney Island"
+},
+"buddys-pizza": {
+"lat": 42.41894,
+"lng": -83.06411,
+"qid": null,
+"src": "photon",
+"label": "Buddy's Pizza"
+},
+"indiana-statehouse": {
+"lat": 39.76771,
+"lng": -86.16161,
+"qid": null,
+"src": "photon",
+"label": "Statehouse"
+},
+"gainbridge-fieldhouse": {
+"lat": 39.76393,
+"lng": -86.1555,
+"qid": null,
+"src": "photon",
+"label": "Gainbridge Fieldhouse"
+},
+"indianapolis-canal-walk": {
+"lat": 39.76912,
+"lng": -86.16583,
+"qid": null,
+"src": "photon",
+"label": "Canal Walk"
+},
+"nashville": {
+"lat": 36.16228,
+"lng": -86.7743,
+"qid": null,
+"src": "photon",
+"label": "Nashville"
+},
+"turkey-run-state-park": {
+"lat": 39.88447,
+"lng": -87.2058,
+"qid": null,
+"src": "photon",
+"label": "Turkey Run Inn"
+},
+"clifty-falls-state-park": {
+"lat": 38.75423,
+"lng": -85.41971,
+"qid": null,
+"src": "photon",
+"label": "Clifty Falls State Park"
+},
+"parke-county-covered-bridges": {
+"lat": 39.76282,
+"lng": -87.22867,
+"qid": null,
+"src": "photon",
+"label": "Covered Bridge Art Gallery"
+},
+"sample-gates": {
+"lat": 39.16656,
+"lng": -86.5266,
+"qid": null,
+"src": "photon",
+"label": "Sample Gates"
+},
+"shipshewana": {
+"lat": 41.67283,
+"lng": -85.58026,
+"qid": null,
+"src": "photon",
+"label": "Shipshewana"
+},
+"madison-historic-district": {
+"lat": 34.6953,
+"lng": -86.74839,
+"qid": null,
+"src": "photon",
+"label": "Madison Station Historic District"
+},
+"chicago-lakefront-trail": {
+"lat": 41.85946,
+"lng": -87.61335,
+"qid": null,
+"src": "photon",
+"label": "Lakefront Trail"
+},
+"wicker-park": {
+"lat": 41.90816,
+"lng": -87.67683,
+"qid": null,
+"src": "photon",
+"label": "Wicker Park"
+},
+"pilsen-murals": {
+"lat": 41.85704,
+"lng": -87.66188,
+"qid": null,
+"src": "photon",
+"label": "Pilsen"
+},
+"chicago-chinatown": {
+"lat": 41.84972,
+"lng": -87.63151,
+"qid": null,
+"src": "photon",
+"label": "SpringHill Suites Chicago Chinatown"
+},
+"the-second-city": {
+"lat": 41.91161,
+"lng": -87.63489,
+"qid": null,
+"src": "photon",
+"label": "The Second City"
+},
+"robie-house": {
+"lat": 41.78979,
+"lng": -87.59599,
+"qid": null,
+"src": "photon",
+"label": "Frederick C. Robie House"
+},
+"matthiessen-state-park": {
+"lat": 41.28644,
+"lng": -89.03028,
+"qid": null,
+"src": "photon",
+"label": "Matthiessen State Park"
+},
+"galena-main-street": {
+"lat": 39.34277,
+"lng": -75.88168,
+"qid": null,
+"src": "photon",
+"label": "Galena Town Park"
+},
+"anderson-japanese-gardens": {
+"lat": 42.28978,
+"lng": -89.05789,
+"qid": null,
+"src": "photon",
+"label": "Anderson Japanese Gardens"
+},
+"brookfield-zoo": {
+"lat": 41.83153,
+"lng": -87.83639,
+"qid": null,
+"src": "photon",
+"label": "Brookfield Zoo Chicago"
+},
+"allerton-park": {
+"lat": 39.99822,
+"lng": -88.64607,
+"qid": null,
+"src": "photon",
+"label": "Robert Allerton Park"
+},
+"ravinia-festival": {
+"lat": 42.15791,
+"lng": -87.77539,
+"qid": null,
+"src": "photon",
+"label": "Ravinia Festival"
+},
+"jay-pritzker-pavilion": {
+"lat": 41.88353,
+"lng": -87.62189,
+"qid": null,
+"src": "photon",
+"label": "Jay Pritzker Pavilion"
+},
+"pullman-national-historical-park": {
+"lat": 41.69427,
+"lng": -87.60866,
+"qid": null,
+"src": "photon",
+"label": "National Park Service Pullman Visitor Center"
+},
+"the-606": {
+"lat": 41.91396,
+"lng": -87.68597,
+"qid": null,
+"src": "photon",
+"label": "Bloomingdale Trail Park"
+},
+"pizzeria-uno": {
+"lat": 41.89229,
+"lng": -87.62691,
+"qid": null,
+"src": "photon",
+"label": "Pizzeria Uno"
+},
+"lou-malnatis-pizzeria": {
+"lat": 41.87155,
+"lng": -87.62734,
+"qid": null,
+"src": "photon",
+"label": "Lou Malnati's Pizzeria"
+},
+"billy-goat-tavern": {
+"lat": 41.88118,
+"lng": -87.66588,
+"qid": null,
+"src": "photon",
+"label": "Billy Goat Tavern & Grill"
+},
+"cave-in-rock-state-park": {
+"lat": 37.47203,
+"lng": -88.15516,
+"qid": null,
+"src": "photon",
+"label": "Cave In Rock State Park"
+},
+"mississippi-palisades-state-park": {
+"lat": 42.14099,
+"lng": -90.1576,
+"qid": null,
+"src": "photon",
+"label": "Mississippi Palisades State Park"
+},
+"illinois-beach-state-park": {
+"lat": 42.42413,
+"lng": -87.81211,
+"qid": null,
+"src": "photon",
+"label": "Adeline Jay Geo-Karis Illinois Beach State Park"
+},
+"lambeau-field": {
+"lat": 44.50097,
+"lng": -88.06197,
+"qid": null,
+"src": "photon",
+"label": "Lambeau Field"
+},
+"cave-point-county-park": {
+"lat": 44.93087,
+"lng": -87.17434,
+"qid": null,
+"src": "photon",
+"label": "Cave Point County Park"
+},
+"apostle-islands-national-lakeshore": {
+"lat": 46.81302,
+"lng": -90.82053,
+"qid": null,
+"src": "photon",
+"label": "Apostle Islands National Lakeshore Visitor Center"
+},
+"mall-of-america": {
+"lat": 44.85502,
+"lng": -93.24212,
+"qid": null,
+"src": "photon",
+"label": "Mall of America"
+},
+"spoonbridge-and-cherry": {
+"lat": 44.97028,
+"lng": -93.28914,
+"qid": null,
+"src": "photon",
+"label": "Spoonbridge and Cherry"
+},
+"paisley-park": {
+"lat": 44.86236,
+"lng": -93.56067,
+"qid": null,
+"src": "photon",
+"label": "Paisley Park"
+},
+"minnesota-state-fairgrounds": {
+"lat": 44.98237,
+"lng": -93.17323,
+"qid": null,
+"src": "photon",
+"label": "Minnesota State Fairgrounds"
+},
+"boundary-waters-canoe-area-wilderness": {
+"lat": 47.8167,
+"lng": -91.2,
+"qid": "Q14692538",
+"src": "wikidata",
+"label": "Boundary Waters Canoe Area Wilderness"
+},
+"gooseberry-falls-state-park": {
+"lat": 47.11818,
+"lng": -91.50865,
+"qid": null,
+"src": "photon",
+"label": "Gooseberry Park Cottages & Motel"
+},
+"canal-park": {
+"lat": 46.78379,
+"lng": -92.09289,
+"qid": null,
+"src": "photon",
+"label": "Canal Park"
+},
+"itasca-state-park": {
+"lat": 47.18818,
+"lng": -95.21961,
+"qid": null,
+"src": "photon",
+"label": "Itasca State Park"
+},
+"mars-cheese-castle": {
+"lat": 42.61462,
+"lng": -87.95441,
+"qid": null,
+"src": "photon",
+"label": "Mars Cheese Castle"
+},
+"national-mustard-museum": {
+"lat": 43.0953,
+"lng": -89.51116,
+"qid": null,
+"src": "photon",
+"label": "National Mustard Museum"
+},
+"dr-evermors-forevertron": {
+"lat": 43.36349,
+"lng": -89.77068,
+"qid": null,
+"src": "photon",
+"label": "Dr. Evermor's Park"
+},
+"dickeyville-grotto": {
+"lat": 42.6273,
+"lng": -90.59471,
+"qid": null,
+"src": "photon",
+"label": "Dickeyville Grotto"
+},
+"wisconsin-concrete-park": {
+"lat": 45.67129,
+"lng": -90.3888,
+"qid": null,
+"src": "photon",
+"label": "Wisconsin Concrete Park"
+},
+"hodag-statue": {
+"lat": 45.65473,
+"lng": -89.40783,
+"qid": null,
+"src": "photon",
+"label": "Hodag Beach"
+},
+"worlds-largest-six-pack": {
+"lat": 43.80284,
+"lng": -91.25323,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Six-Pack"
+},
+"chatty-belle": {
+"lat": 44.55315,
+"lng": -90.58051,
+"qid": null,
+"src": "photon",
+"label": "Chatty Belle"
+},
+"jurustic-park": {
+"lat": 44.73568,
+"lng": -90.16676,
+"qid": null,
+"src": "photon",
+"label": "Jurustic Park & Hobbit House"
+},
+"bronze-fonz": {
+"lat": 43.04038,
+"lng": -87.91099,
+"qid": null,
+"src": "photon",
+"label": "Bronze Fonz"
+},
+"spam-museum": {
+"lat": 43.66946,
+"lng": -92.97441,
+"qid": null,
+"src": "photon",
+"label": "SPAM Museum"
+},
+"paul-bunyan-and-babe-the-blue-ox": {
+"lat": 47.47043,
+"lng": -94.87894,
+"qid": null,
+"src": "photon",
+"label": "Paul Bunyan and Babe the Blue Ox Statue"
+},
+"jolly-green-giant-statue": {
+"lat": 43.65067,
+"lng": -94.09571,
+"qid": null,
+"src": "photon",
+"label": "Jolly Green Giant"
+},
+"worlds-largest-ball-of-twine-rolled-by-one-man": {
+"lat": 45.09634,
+"lng": -94.41016,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Ball of Twine Made By One Man"
+},
+"big-fish-supper-club": {
+"lat": 45.11287,
+"lng": -87.1944,
+"qid": null,
+"src": "photon",
+"label": "Greenwood Supper Club"
+},
+"worlds-largest-boot": {
+"lat": 29.51999,
+"lng": -98.49398,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Cowboy Boots"
+},
+"judy-garland-museum": {
+"lat": 47.2064,
+"lng": -93.52979,
+"qid": null,
+"src": "photon",
+"label": "Judy Garland Museum"
+},
+"mary-tyler-moore-statue": {
+"lat": 44.9768,
+"lng": -93.27239,
+"qid": null,
+"src": "photon",
+"label": "Mary Tyler Moore Statue"
+},
+"mitchell-park-domes": {
+"lat": 43.02638,
+"lng": -87.94541,
+"qid": null,
+"src": "photon",
+"label": "Mitchell Park Horticultural Conservatory"
+},
+"summerfest-grounds": {
+"lat": 43.03086,
+"lng": -87.89955,
+"qid": null,
+"src": "photon",
+"label": "Henry Maier Festival Park"
+},
+"state-street": {
+"lat": 43.0748,
+"lng": -89.3908,
+"qid": null,
+"src": "photon",
+"label": "State Street"
+},
+"memorial-union-terrace": {
+"lat": 43.07673,
+"lng": -89.39965,
+"qid": null,
+"src": "photon",
+"label": "Memorial Union Terrace"
+},
+"camp-randall-stadium": {
+"lat": 43.07005,
+"lng": -89.41265,
+"qid": null,
+"src": "photon",
+"label": "Camp Randall Stadium"
+},
+"olbrich-botanical-gardens": {
+"lat": 43.09262,
+"lng": -89.33458,
+"qid": null,
+"src": "photon",
+"label": "Olbrich Botanical Gardens"
+},
+"cave-of-the-mounds": {
+"lat": 43.01674,
+"lng": -89.81486,
+"qid": null,
+"src": "photon",
+"label": "Cave of the Mounds"
+},
+"new-glarus-brewing": {
+"lat": 42.81779,
+"lng": -89.62945,
+"qid": null,
+"src": "photon",
+"label": "New Glarus Brewing Gift Shop"
+},
+"grandad-bluff": {
+"lat": 43.81311,
+"lng": -91.21059,
+"qid": null,
+"src": "photon",
+"label": "Grandad Bluff"
+},
+"lake-geneva-shore-path": {
+"lat": 42.5867,
+"lng": -88.44756,
+"qid": null,
+"src": "photon",
+"label": "Lake Geneva Shore Path"
+},
+"road-america": {
+"lat": 38.75594,
+"lng": -90.61106,
+"qid": null,
+"src": "photon",
+"label": "Elkhart Lake Road"
+},
+"holy-hill-basilica": {
+"lat": 43.24447,
+"lng": -88.32754,
+"qid": null,
+"src": "photon",
+"label": "Holy Hill National Shrine of Mary, Help of Christians"
+},
+"kopps-frozen-custard": {
+"lat": 43.03696,
+"lng": -88.14748,
+"qid": null,
+"src": "photon",
+"label": "Kopp's Frozen Custard"
+},
+"titletown": {
+"lat": 44.51944,
+"lng": -88.01786,
+"qid": null,
+"src": "photon",
+"label": "Titletown Brewing Company"
+},
+"first-avenue": {
+"lat": 44.97826,
+"lng": -93.27603,
+"qid": null,
+"src": "photon",
+"label": "First Avenue"
+},
+"u-s-bank-stadium": {
+"lat": 44.97499,
+"lng": -93.25987,
+"qid": null,
+"src": "photon",
+"label": "U.S. Bank Stadium"
+},
+"tettegouche-state-park": {
+"lat": 47.34315,
+"lng": -91.26341,
+"qid": null,
+"src": "photon",
+"label": "Tettegouche State Park"
+},
+"grand-marais": {
+"lat": 47.75047,
+"lng": -90.33468,
+"qid": null,
+"src": "photon",
+"label": "Grand Marais"
+},
+"lake-minnetonka": {
+"lat": 44.97284,
+"lng": -93.44465,
+"qid": null,
+"src": "photon",
+"label": "Keller Williams Premier Realty Lake Minnetonka"
+},
+"pipestone-national-monument": {
+"lat": 44.01235,
+"lng": -96.32465,
+"qid": null,
+"src": "photon",
+"label": "Pipestone National Monument"
+},
+"grand-portage-national-monument": {
+"lat": 47.98946,
+"lng": -89.71465,
+"qid": null,
+"src": "photon",
+"label": "Grand Portage National Monument"
+},
+"matts-bar": {
+"lat": 44.93942,
+"lng": -93.24764,
+"qid": null,
+"src": "photon",
+"label": "Matt's Bar"
+},
+"mickeys-diner": {
+"lat": 44.94743,
+"lng": -93.09813,
+"qid": null,
+"src": "photon",
+"label": "Mickey's Diner"
+},
+"bridges-of-madison-county": {
+"lat": 45.54403,
+"lng": -112.33069,
+"qid": null,
+"src": "photon",
+"label": "Twin Bridges Post Office"
+},
+"country-club-plaza": {
+"lat": 39.04204,
+"lng": -94.5928,
+"qid": null,
+"src": "photon",
+"label": "Country Club Plaza"
+},
+"lake-of-the-ozarks": {
+"lat": 38.14437,
+"lng": -92.65939,
+"qid": null,
+"src": "photon",
+"label": "Lake of the Ozarks"
+},
+"wonders-of-wildlife-national-museum-aquarium": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cosmosphere": {
+"lat": 38.06561,
+"lng": -97.92159,
+"qid": null,
+"src": "photon",
+"label": "Cosmosphere"
+},
+"rowe-sanctuary": {
+"lat": 40.66979,
+"lng": -98.88643,
+"qid": null,
+"src": "photon",
+"label": "Iain Nicolson Audubon Center at Rowe Sanctuary"
+},
+"custer-state-park": {
+"lat": 43.74298,
+"lng": -103.41871,
+"qid": null,
+"src": "photon",
+"label": "Custer State Park"
+},
+"needles-highway": {
+"lat": 43.84093,
+"lng": -103.563,
+"qid": null,
+"src": "photon",
+"label": "Needles Highway"
+},
+"sylvan-lake": {
+"lat": 43.84614,
+"lng": -103.56241,
+"qid": null,
+"src": "photon",
+"label": "Sylvan Lake Beach"
+},
+"deadwood-main-street": {
+"lat": 44.37962,
+"lng": -103.72678,
+"qid": null,
+"src": "photon",
+"label": "Deadwood Gulch Saloon"
+},
+"spearfish-canyon": {
+"lat": 44.34695,
+"lng": -103.92335,
+"qid": null,
+"src": "photon",
+"label": "Spearfish Canyon Nature Area"
+},
+"sturgis-main-street": {
+"lat": 44.41458,
+"lng": -103.50874,
+"qid": null,
+"src": "photon",
+"label": "Sturgis Motorcycle Museum"
+},
+"iron-mountain-road": {
+"lat": 39.57966,
+"lng": -105.9422,
+"qid": null,
+"src": "photon",
+"label": "Keystone Mountain Road"
+},
+"painted-canyon": {
+"lat": 35.51499,
+"lng": -114.68053,
+"qid": null,
+"src": "photon",
+"label": "Painted Canyon Cove"
+},
+"first-americans-museum": {
+"lat": 35.45723,
+"lng": -97.47966,
+"qid": null,
+"src": "photon",
+"label": "First Americans Museum"
+},
+"gathering-place": {
+"lat": 36.1196,
+"lng": -95.98556,
+"qid": null,
+"src": "photon",
+"label": "The Gathering Place"
+},
+"american-gothic-house": {
+"lat": 40.92097,
+"lng": -92.21403,
+"qid": null,
+"src": "photon",
+"label": "American Gothic House Center"
+},
+"albert-the-bull": {
+"lat": 41.7114,
+"lng": -94.92695,
+"qid": null,
+"src": "photon",
+"label": "Albert the Bull"
+},
+"future-birthplace-of-captain-james-t-kirk": {
+"lat": 41.47995,
+"lng": -91.58027,
+"qid": null,
+"src": "photon",
+"label": "Future Birthplace of Captain James T. Kirk"
+},
+"matchstick-marvels": {
+"lat": 42.18789,
+"lng": -92.71547,
+"qid": "Q99106670",
+"src": "wikidata",
+"label": "Matchstick Marvels Museum"
+},
+"iowa-80-truckstop": {
+"lat": 41.61754,
+"lng": -90.77963,
+"qid": null,
+"src": "photon",
+"label": "Iowa 80 Truckstop - Walcott - TA"
+},
+"hobo-museum": {
+"lat": 43.09614,
+"lng": -93.80152,
+"qid": null,
+"src": "photon",
+"label": "Hobo Museum"
+},
+"villisca-axe-murder-house": {
+"lat": 40.93072,
+"lng": -94.9733,
+"qid": null,
+"src": "photon",
+"label": "Villisca Axe Murder House"
+},
+"freedom-rock": {
+"lat": 40.41384,
+"lng": -84.62943,
+"qid": null,
+"src": "photon",
+"label": "Freedom Rock"
+},
+"precious-moments-chapel": {
+"lat": 37.11042,
+"lng": -94.3471,
+"qid": null,
+"src": "photon",
+"label": "Precious Moments Chapel"
+},
+"uranus-fudge-factory": {
+"lat": 37.82873,
+"lng": -92.10544,
+"qid": null,
+"src": "photon",
+"label": "Uranus Fudge Factory"
+},
+"vacuum-cleaner-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lamberts-cafe": {
+"lat": 37.06936,
+"lng": -93.2247,
+"qid": null,
+"src": "photon",
+"label": "Lambert's Cafe"
+},
+"chuck-berry-statue": {
+"lat": 38.65614,
+"lng": -90.30532,
+"qid": null,
+"src": "photon",
+"label": "Chuck Berry Statue"
+},
+"titanic-museum-attraction-branson": {
+"lat": 36.63843,
+"lng": -93.28003,
+"qid": null,
+"src": "photon",
+"label": "Titanic Museum"
+},
+"strataca": {
+"lat": 38.04352,
+"lng": -97.86768,
+"qid": null,
+"src": "photon",
+"label": "Strataca"
+},
+"oz-museum": {
+"lat": 39.20259,
+"lng": -96.30545,
+"qid": null,
+"src": "photon",
+"label": "Oz Museum"
+},
+"dorothys-house": {
+"lat": 37.03464,
+"lng": -100.91095,
+"qid": null,
+"src": "photon",
+"label": "Dorothy's House and Land of Oz"
+},
+"worlds-largest-ball-of-twine": {
+"lat": 39.50923,
+"lng": -98.43369,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Ball of Sisal Twine"
+},
+"garden-of-eden": {
+"lat": 39.05784,
+"lng": -98.535,
+"qid": null,
+"src": "photon",
+"label": "Garden of Eden"
+},
+"worlds-largest-easel": {
+"lat": 39.33801,
+"lng": -101.7049,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Easel"
+},
+"big-brutus": {
+"lat": 37.2738,
+"lng": -94.93997,
+"qid": null,
+"src": "photon",
+"label": "Big Brutus Museum"
+},
+"worlds-largest-hand-dug-well": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mushroom-rock-state-park": {
+"lat": 38.72595,
+"lng": -98.03061,
+"qid": null,
+"src": "photon",
+"label": "Mushroom Rock State Park"
+},
+"pizza-hut-museum": {
+"lat": 37.72103,
+"lng": -97.28654,
+"qid": null,
+"src": "photon",
+"label": "The Original Pizza Hut Museum"
+},
+"cozy-inn": {
+"lat": 38.84098,
+"lng": -97.61011,
+"qid": null,
+"src": "photon",
+"label": "Cozy Inn Hamburgers"
+},
+"the-archway": {
+"lat": 40.67011,
+"lng": -99.03852,
+"qid": null,
+"src": "photon",
+"label": "The Great Platte River Road Archway"
+},
+"worlds-largest-ball-of-stamps": {
+"lat": 45.09634,
+"lng": -94.41016,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Ball of Twine Made By One Man"
+},
+"worlds-largest-time-capsule": {
+"lat": 46.96447,
+"lng": -94.84205,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Tiger Muskie"
+},
+"worlds-largest-porch-swing": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kool-aid-exhibit-at-hastings-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ogallala-front-street": {
+"lat": 41.12595,
+"lng": -101.71385,
+"qid": null,
+"src": "photon",
+"label": "Front Street"
+},
+"wall-drug": {
+"lat": 43.98736,
+"lng": -102.23416,
+"qid": null,
+"src": "photon",
+"label": "Wall Drug 80-foot Dinosaur"
+},
+"dignity-of-earth-sky": {
+"lat": 34.0671,
+"lng": -106.90895,
+"qid": null,
+"src": "photon",
+"label": "Passage of the Earth and the Sky"
+},
+"1880-town": {
+"lat": 43.88314,
+"lng": -101.1403,
+"qid": null,
+"src": "photon",
+"label": "1880 Town"
+},
+"cosmos-mystery-area": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"porter-sculpture-park": {
+"lat": 43.66397,
+"lng": -97.18062,
+"qid": null,
+"src": "photon",
+"label": "Porter Sculpture Park"
+},
+"petrified-wood-park": {
+"lat": 45.93947,
+"lng": -102.15861,
+"qid": null,
+"src": "photon",
+"label": "Lemmon Petrified Wood Park"
+},
+"als-oasis": {
+"lat": 43.80324,
+"lng": -99.38155,
+"qid": null,
+"src": "photon",
+"label": "Al's Oasis"
+},
+"salem-sue": {
+"lat": 46.85278,
+"lng": -101.42629,
+"qid": null,
+"src": "photon",
+"label": "Salem Sue"
+},
+"worlds-largest-buffalo": {
+"lat": 46.88929,
+"lng": -98.69858,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Buffalo"
+},
+"geographical-center-of-north-america": {
+"lat": 48.35583,
+"lng": -99.98305,
+"qid": null,
+"src": "photon",
+"label": "Heart of America Medical Center"
+},
+"fargo-woodchipper": {
+"lat": 46.87723,
+"lng": -96.78982,
+"qid": null,
+"src": "photon",
+"label": "Fargo"
+},
+"weel-turtle": {
+"lat": 48.80781,
+"lng": -100.06201,
+"qid": null,
+"src": "photon",
+"label": "W'eel Turtle"
+},
+"sandy-the-sandhill-crane": {
+"lat": 46.8617,
+"lng": -99.91314,
+"qid": null,
+"src": "photon",
+"label": "Sandy"
+},
+"golden-driller": {
+"lat": 36.13376,
+"lng": -95.93111,
+"qid": null,
+"src": "photon",
+"label": "Golden Driller"
+},
+"blue-whale-of-catoosa": {
+"lat": 36.19352,
+"lng": -95.7331,
+"qid": null,
+"src": "photon",
+"label": "Blue Whale of Catoosa Visitor's Center"
+},
+"pops-66-soda-ranch": {
+"lat": 35.65809,
+"lng": -97.33553,
+"qid": null,
+"src": "photon",
+"label": "Pops Soda Ranch"
+},
+"milk-bottle-grocery": {
+"lat": 35.49421,
+"lng": -97.53216,
+"qid": null,
+"src": "photon",
+"label": "Milk Grocery"
+},
+"heavener-runestone-park": {
+"lat": 34.89878,
+"lng": -94.5866,
+"qid": null,
+"src": "photon",
+"label": "Runestone RV Park"
+},
+"pioneer-woman-mercantile": {
+"lat": 36.66362,
+"lng": -96.33978,
+"qid": null,
+"src": "photon",
+"label": "Pioneer Woman Mercantile and Deli"
+},
+"meers-store-restaurant": {
+"lat": 36.35714,
+"lng": -81.02596,
+"qid": null,
+"src": "photon",
+"label": "Stone Mountain Country Store & Restaurant"
+},
+"eskimo-joes": {
+"lat": 36.12197,
+"lng": -97.06409,
+"qid": null,
+"src": "photon",
+"label": "Eskimo Joe's"
+},
+"effigy-mounds-national-monument": {
+"lat": 43.08707,
+"lng": -91.19209,
+"qid": null,
+"src": "photon",
+"label": "Effigy Mounds National Monument"
+},
+"maquoketa-caves-state-park": {
+"lat": 42.11857,
+"lng": -90.77609,
+"qid": null,
+"src": "photon",
+"label": "Maquoketa Caves State Park"
+},
+"amana-colonies": {
+"lat": 41.79965,
+"lng": -91.86964,
+"qid": null,
+"src": "photon",
+"label": "Amana Colonies Bakery & Cafe"
+},
+"vermeer-windmill": {
+"lat": 41.40648,
+"lng": -92.91448,
+"qid": null,
+"src": "photon",
+"label": "Vermeer Windmill"
+},
+"loess-hills": {
+"lat": 42.50781,
+"lng": -96.44461,
+"qid": null,
+"src": "photon",
+"label": "Loess Hills Elementary School"
+},
+"ledges-state-park": {
+"lat": 41.99541,
+"lng": -93.88072,
+"qid": null,
+"src": "photon",
+"label": "Ledges State Park"
+},
+"arnolds-park": {
+"lat": 43.37045,
+"lng": -95.12589,
+"qid": null,
+"src": "photon",
+"label": "Arnolds Park"
+},
+"surf-ballroom": {
+"lat": 43.13987,
+"lng": -93.38966,
+"qid": null,
+"src": "photon",
+"label": "Surf Ballroom and Museum"
+},
+"busch-stadium": {
+"lat": 38.62251,
+"lng": -90.193,
+"qid": null,
+"src": "photon",
+"label": "Busch Stadium"
+},
+"branson-landing": {
+"lat": 36.6476,
+"lng": -93.21685,
+"qid": null,
+"src": "photon",
+"label": "Branson Landing Boulevard"
+},
+"boulevard-brewing-company": {
+"lat": 39.08196,
+"lng": -94.59682,
+"qid": null,
+"src": "photon",
+"label": "Boulevard Brewing Company"
+},
+"loose-park": {
+"lat": 39.0317,
+"lng": -94.59457,
+"qid": null,
+"src": "photon",
+"label": "Jacob L. Loose Memorial Park"
+},
+"ha-ha-tonka-state-park": {
+"lat": 38.00797,
+"lng": -92.74727,
+"qid": null,
+"src": "photon",
+"label": "Ha Ha Tonka Cut Thru"
+},
+"onondaga-cave-state-park": {
+"lat": 38.06041,
+"lng": -91.23406,
+"qid": null,
+"src": "photon",
+"label": "Onondaga Cave State Park"
+},
+"taum-sauk-mountain": {
+"lat": 37.57119,
+"lng": -90.72922,
+"qid": null,
+"src": "photon",
+"label": "Taum Sauk Mountain"
+},
+"mizzou-columns": {
+"lat": 38.93248,
+"lng": -92.33373,
+"qid": null,
+"src": "photon",
+"label": "Mizzou Arena"
+},
+"ted-drewes-frozen-custard": {
+"lat": 38.74218,
+"lng": -90.3625,
+"qid": null,
+"src": "photon",
+"label": "Ted Drewes Frozen Custard"
+},
+"arthur-bryants-barbeque": {
+"lat": 39.09148,
+"lng": -94.55606,
+"qid": null,
+"src": "photon",
+"label": "Arthur Bryant's"
+},
+"joes-kansas-city-bar-b-que": {
+"lat": 39.04445,
+"lng": -94.62076,
+"qid": null,
+"src": "photon",
+"label": "Joe's Kansas City Bar-B-Que"
+},
+"botanica-wichita": {
+"lat": 37.69597,
+"lng": -97.36459,
+"qid": null,
+"src": "photon",
+"label": "The Wichita Botanica Gardens"
+},
+"brown-v-board-of-education-national-historical-park": {
+"lat": 39.03795,
+"lng": -95.67649,
+"qid": null,
+"src": "photon",
+"label": "Brown v Board of Education National Historic Site"
+},
+"bill-snyder-family-stadium": {
+"lat": 39.20204,
+"lng": -96.59378,
+"qid": null,
+"src": "photon",
+"label": "Bill Snyder Family Stadium"
+},
+"massachusetts-street": {
+"lat": 38.95771,
+"lng": -95.2359,
+"qid": null,
+"src": "photon",
+"label": "Massachusetts Street"
+},
+"coronado-heights": {
+"lat": 32.26052,
+"lng": -110.97499,
+"qid": null,
+"src": "photon",
+"label": "Coronado Heights"
+},
+"cathedral-of-the-plains": {
+"lat": 28.82429,
+"lng": -96.99186,
+"qid": null,
+"src": "photon",
+"label": "The Cathedral of Our Lady of Victory"
+},
+"fort-scott-national-historic-site": {
+"lat": 37.8434,
+"lng": -94.70449,
+"qid": null,
+"src": "photon",
+"label": "Fort Scott National Historic Site"
+},
+"fort-larned-national-historic-site": {
+"lat": 38.18207,
+"lng": -99.21705,
+"qid": null,
+"src": "photon",
+"label": "Fort Larned National Historic Site"
+},
+"cheyenne-bottoms": {
+"lat": 38.37493,
+"lng": -98.77183,
+"qid": null,
+"src": "photon",
+"label": "Cheyenne Drive"
+},
+"wilson-lake": {
+"lat": 38.91629,
+"lng": -98.50497,
+"qid": null,
+"src": "photon",
+"label": "Wilson State Park"
+},
+"little-jerusalem-badlands-state-park": {
+"lat": 38.80371,
+"lng": -100.93679,
+"qid": null,
+"src": "photon",
+"label": "Little Jerusalem Badlands State Park"
+},
+"old-market": {
+"lat": 41.25494,
+"lng": -95.9319,
+"qid": null,
+"src": "photon",
+"label": "The Old Market"
+},
+"bob-kerrey-pedestrian-bridge": {
+"lat": 41.26485,
+"lng": -95.92014,
+"qid": null,
+"src": "photon",
+"label": "Bob Kerrey Pedestrian Bridge"
+},
+"haymarket-district": {
+"lat": 41.88488,
+"lng": -87.64413,
+"qid": null,
+"src": "photon",
+"label": "Haymarket Memorial"
+},
+"toadstool-geologic-park": {
+"lat": 42.85649,
+"lng": -103.58288,
+"qid": null,
+"src": "photon",
+"label": "Toadstool Geological Park and Campground"
+},
+"ashfall-fossil-beds": {
+"lat": 42.42004,
+"lng": -98.15769,
+"qid": null,
+"src": "photon",
+"label": "Ashfall Fossil Beds State Historical Park"
+},
+"smith-falls-state-park": {
+"lat": 42.88878,
+"lng": -100.31499,
+"qid": null,
+"src": "photon",
+"label": "Smith Falls State Park"
+},
+"lake-mcconaughy": {
+"lat": 41.24748,
+"lng": -101.77458,
+"qid": null,
+"src": "photon",
+"label": "Lake McConaughy State Recreation Area"
+},
+"homestead-national-historical-park": {
+"lat": 40.28886,
+"lng": -96.83443,
+"qid": null,
+"src": "photon",
+"label": "Homestead National Historical Park"
+},
+"arbor-lodge-state-historical-park": {
+"lat": 40.68041,
+"lng": -95.8783,
+"qid": null,
+"src": "photon",
+"label": "Arbor Lodge State Historical Park"
+},
+"indian-cave-state-park": {
+"lat": 40.26208,
+"lng": -95.57159,
+"qid": null,
+"src": "photon",
+"label": "Indian Cave State Park"
+},
+"black-elk-peak": {
+"lat": 43.85282,
+"lng": -103.55257,
+"qid": null,
+"src": "photon",
+"label": "Highpointers Black Elk Peak Bench"
+},
+"bear-country-usa": {
+"lat": 43.978,
+"lng": -103.29814,
+"qid": null,
+"src": "photon",
+"label": "Bear Country USA"
+},
+"palisades-state-park": {
+"lat": 43.68776,
+"lng": -96.51734,
+"qid": null,
+"src": "photon",
+"label": "Palisades State Park"
+},
+"roughlock-falls": {
+"lat": 44.34695,
+"lng": -103.92335,
+"qid": null,
+"src": "photon",
+"label": "Spearfish Canyon Nature Area"
+},
+"medora": {
+"lat": 39.17449,
+"lng": -90.14317,
+"qid": null,
+"src": "photon",
+"label": "Medora"
+},
+"maah-daah-hey-trail": {
+"lat": 47.58551,
+"lng": -103.27751,
+"qid": null,
+"src": "photon",
+"label": "Maah Daah Hey Trail"
+},
+"pembina-gorge": {
+"lat": 48.94171,
+"lng": -98.06388,
+"qid": null,
+"src": "photon",
+"label": "Pembina Gorge State Park"
+},
+"chateau-de-mores": {
+"lat": 46.91448,
+"lng": -103.52558,
+"qid": null,
+"src": "photon",
+"label": "de Mores Park"
+},
+"scissortail-park": {
+"lat": 35.46022,
+"lng": -97.51777,
+"qid": null,
+"src": "photon",
+"label": "Scissortail Park"
+},
+"stockyards-city": {
+"lat": 35.45331,
+"lng": -97.55831,
+"qid": null,
+"src": "photon",
+"label": "Oklahoma National Stockyards Company"
+},
+"cattlemens-steakhouse": {
+"lat": 35.45232,
+"lng": -97.55499,
+"qid": null,
+"src": "photon",
+"label": "Cattlemen's Steakhouse"
+},
+"cains-ballroom": {
+"lat": 36.16097,
+"lng": -95.9947,
+"qid": null,
+"src": "photon",
+"label": "Cain's Ballroom"
+},
+"blue-dome-district": {
+"lat": 36.15563,
+"lng": -95.98691,
+"qid": null,
+"src": "photon",
+"label": "Blue Dome District"
+},
+"mount-scott": {
+"lat": 34.77285,
+"lng": -98.51173,
+"qid": null,
+"src": "photon",
+"label": "Mount Scott Kiowa Methodist Church"
+},
+"robbers-cave-state-park": {
+"lat": 34.98561,
+"lng": -95.35595,
+"qid": null,
+"src": "photon",
+"label": "Robbers Cave State Park"
+},
+"talimena-national-scenic-byway": {
+"lat": 39.05032,
+"lng": -108.08003,
+"qid": null,
+"src": "photon",
+"label": "Grand Mesa National Scenic & Historic Byway"
+},
+"natural-falls-state-park": {
+"lat": 36.17339,
+"lng": -94.66842,
+"qid": null,
+"src": "photon",
+"label": "Natural Falls State Park"
+},
+"woolaroc": {
+"lat": 36.66329,
+"lng": -96.10931,
+"qid": null,
+"src": "photon",
+"label": "Woolaroc Museum"
+},
+"will-rogers-memorial-museum": {
+"lat": 36.32105,
+"lng": -95.63147,
+"qid": null,
+"src": "photon",
+"label": "Will Rogers Museum"
+},
+"gaylord-family-oklahoma-memorial-stadium": {
+"lat": 35.20568,
+"lng": -97.44226,
+"qid": null,
+"src": "photon",
+"label": "Gaylord Family - Oklahoma Memorial Stadium"
+},
+"boone-pickens-stadium": {
+"lat": 36.1257,
+"lng": -97.06761,
+"qid": null,
+"src": "photon",
+"label": "Boone Pickens Stadium"
+},
+"guthrie-historic-district": {
+"lat": 35.87753,
+"lng": -97.42635,
+"qid": null,
+"src": "photon",
+"label": "Guthrie Historic District"
+},
+"gloss-mountain-state-park": {
+"lat": 36.36568,
+"lng": -98.58185,
+"qid": null,
+"src": "photon",
+"label": "Gloss Mountain State Park"
+},
+"medicine-park": {
+"lat": 34.72748,
+"lng": -98.50136,
+"qid": null,
+"src": "photon",
+"label": "Medicine Park"
+},
+"spiro-mounds": {
+"lat": 35.3117,
+"lng": -94.56722,
+"qid": null,
+"src": "photon",
+"label": "Spiro Mounds"
+},
+"congress-avenue-bridge-bats": {
+"lat": 30.26139,
+"lng": -97.74529,
+"qid": null,
+"src": "photon",
+"label": "Ann W. Richards Congress Avenue Bridge"
+},
+"hamilton-pool-preserve": {
+"lat": 30.34287,
+"lng": -98.13252,
+"qid": null,
+"src": "photon",
+"label": "Hamilton Pool Preserve"
+},
+"fredericksburg-main-street": {
+"lat": 30.27628,
+"lng": -98.87264,
+"qid": null,
+"src": "photon",
+"label": "Marktplatz von Fredericksburg"
+},
+"san-jacinto-monument": {
+"lat": 29.65845,
+"lng": -95.11248,
+"qid": null,
+"src": "photon",
+"label": "San Jacinto Monument"
+},
+"dallas-arboretum-and-botanical-garden": {
+"lat": 32.82325,
+"lng": -96.71687,
+"qid": null,
+"src": "photon",
+"label": "Dallas Arboretum and Botanical Garden"
+},
+"at-t-stadium": {
+"lat": 32.74785,
+"lng": -97.09283,
+"qid": null,
+"src": "photon",
+"label": "AT&T Stadium"
+},
+"santa-elena-canyon": {
+"lat": 40.5261,
+"lng": -112.02491,
+"qid": null,
+"src": "photon",
+"label": "Santa Elena Cove"
+},
+"palo-duro-canyon-state-park": {
+"lat": 34.91244,
+"lng": -101.62537,
+"qid": null,
+"src": "photon",
+"label": "Palo Duro Canyon State Park"
+},
+"south-padre-island": {
+"lat": 26.10369,
+"lng": -97.16469,
+"qid": null,
+"src": "photon",
+"label": "South Padre Island"
+},
+"magnolia-market-at-the-silos": {
+"lat": 35.91047,
+"lng": -75.67008,
+"qid": null,
+"src": "photon",
+"label": "The Pavillion at Magnolia Market"
+},
+"big-texan-steak-ranch": {
+"lat": 35.19379,
+"lng": -101.75502,
+"qid": null,
+"src": "photon",
+"label": "The Big Texan Steak Ranch"
+},
+"slug-bug-ranch": {
+"lat": 35.19345,
+"lng": -101.77152,
+"qid": null,
+"src": "photon",
+"label": "Slug Bug Ranch"
+},
+"leaning-tower-of-texas": {
+"lat": 35.19816,
+"lng": -101.0819,
+"qid": null,
+"src": "photon",
+"label": "Britten Water Tower"
+},
+"devils-rope-museum": {
+"lat": 35.23143,
+"lng": -100.59718,
+"qid": null,
+"src": "photon",
+"label": "Devil's Rope and Route 66 Museum"
+},
+"prada-marfa": {
+"lat": 30.60346,
+"lng": -104.51851,
+"qid": null,
+"src": "photon",
+"label": "Prada Marfa"
+},
+"marfa-lights-viewing-area": {
+"lat": 30.27515,
+"lng": -103.88279,
+"qid": null,
+"src": "photon",
+"label": "Marfa Lights Viewing Shelter"
+},
+"beer-can-house": {
+"lat": 29.76377,
+"lng": -95.41901,
+"qid": null,
+"src": "photon",
+"label": "Beer Can House"
+},
+"the-orange-show": {
+"lat": 29.71772,
+"lng": -95.32427,
+"qid": null,
+"src": "photon",
+"label": "The Orange Show"
+},
+"big-tex": {
+"lat": 32.77975,
+"lng": -96.76228,
+"qid": null,
+"src": "photon",
+"label": "Big Tex Circle"
+},
+"luckenbach": {
+"lat": 30.17909,
+"lng": -98.75781,
+"qid": null,
+"src": "photon",
+"label": "Luckenbach"
+},
+"stonehenge-ii": {
+"lat": 30.07215,
+"lng": -99.24855,
+"qid": null,
+"src": "photon",
+"label": "Stonehenge II"
+},
+"toilet-seat-art-museum": {
+"lat": 47.6077,
+"lng": -122.33856,
+"qid": null,
+"src": "photon",
+"label": "Seattle Art Museum"
+},
+"munster-mansion": {
+"lat": 32.43561,
+"lng": -96.81077,
+"qid": null,
+"src": "photon",
+"label": "Munster Mansion"
+},
+"worlds-largest-cowboy-boots": {
+"lat": 29.51999,
+"lng": -98.49398,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Cowboy Boots"
+},
+"terlingua-ghost-town": {
+"lat": 29.32113,
+"lng": -103.61476,
+"qid": null,
+"src": "photon",
+"label": "Terlingua Ghost Town Road"
+},
+"pearl-district": {
+"lat": 45.52904,
+"lng": -122.6816,
+"qid": null,
+"src": "photon",
+"label": "Pearl District"
+},
+"south-congress-avenue": {
+"lat": 30.23789,
+"lng": -97.75435,
+"qid": null,
+"src": "photon",
+"label": "South Congress Avenue"
+},
+"zilker-park": {
+"lat": 30.26941,
+"lng": -97.77358,
+"qid": null,
+"src": "photon",
+"label": "Zilker Metropolitan Park"
+},
+"lbj-presidential-library": {
+"lat": 30.28589,
+"lng": -97.72929,
+"qid": null,
+"src": "photon",
+"label": "Lyndon Baines Johnson Library and Museum"
+},
+"ut-tower": {
+"lat": 30.28627,
+"lng": -97.73937,
+"qid": null,
+"src": "photon",
+"label": "UT Tower"
+},
+"darrell-k-royal-texas-memorial-stadium": {
+"lat": 30.28384,
+"lng": -97.73262,
+"qid": null,
+"src": "photon",
+"label": "Darrell K Royal-Texas Memorial Stadium"
+},
+"franklin-barbecue": {
+"lat": 30.27015,
+"lng": -97.73128,
+"qid": null,
+"src": "photon",
+"label": "Franklin Barbecue"
+},
+"jacobs-well": {
+"lat": 30.03854,
+"lng": -98.12704,
+"qid": null,
+"src": "photon",
+"label": "Jacob's Well Natural Area"
+},
+"comal-river": {
+"lat": 29.70788,
+"lng": -98.12537,
+"qid": null,
+"src": "photon",
+"label": "Comal River"
+},
+"the-galleria": {
+"lat": 29.73796,
+"lng": -95.46428,
+"qid": null,
+"src": "photon",
+"label": "The Galleria"
+},
+"minute-maid-park": {
+"lat": 29.75723,
+"lng": -95.35523,
+"qid": null,
+"src": "photon",
+"label": "Daikin Park"
+},
+"nrg-stadium": {
+"lat": 29.67718,
+"lng": -95.42954,
+"qid": null,
+"src": "photon",
+"label": "Motel 6 Houston, TX - Medical Center/NRG Stadium"
+},
+"gerald-d-hines-waterwall-park": {
+"lat": 29.73619,
+"lng": -95.46128,
+"qid": null,
+"src": "photon",
+"label": "Gerald D. Hines Waterwall Park"
+},
+"the-strand": {
+"lat": 29.31092,
+"lng": -94.77998,
+"qid": null,
+"src": "photon",
+"label": "The Strand"
+},
+"galveston-seawall": {
+"lat": 29.27266,
+"lng": -94.8152,
+"qid": null,
+"src": "photon",
+"label": "The Original Galveston Seawall"
+},
+"deep-ellum": {
+"lat": 32.7843,
+"lng": -96.78046,
+"qid": null,
+"src": "photon",
+"label": "Deep Ellum"
+},
+"bishop-arts-district": {
+"lat": 32.74933,
+"lng": -96.8279,
+"qid": null,
+"src": "photon",
+"label": "Bishop Arts District"
+},
+"globe-life-field": {
+"lat": 32.74764,
+"lng": -97.0841,
+"qid": null,
+"src": "photon",
+"label": "Globe Life Field"
+},
+"nasher-sculpture-center": {
+"lat": 32.78824,
+"lng": -96.80015,
+"qid": null,
+"src": "photon",
+"label": "Nasher Sculpture Center"
+},
+"pioneer-plaza": {
+"lat": 32.76365,
+"lng": -96.58356,
+"qid": null,
+"src": "photon",
+"label": "Pioneer Plaza"
+},
+"billy-bobs-texas": {
+"lat": 32.79088,
+"lng": -97.34777,
+"qid": null,
+"src": "photon",
+"label": "Billy Bob's Texas"
+},
+"mcdonald-observatory": {
+"lat": 30.67121,
+"lng": -104.02363,
+"qid": null,
+"src": "photon",
+"label": "McDonald Observatory of the University of Texas"
+},
+"balmorhea-state-park": {
+"lat": 30.94128,
+"lng": -103.77146,
+"qid": null,
+"src": "photon",
+"label": "Balmorhea State Park"
+},
+"caprock-canyons-state-park": {
+"lat": 34.37428,
+"lng": -101.05788,
+"qid": null,
+"src": "photon",
+"label": "Caprock Canyons Trailway"
+},
+"port-aransas": {
+"lat": 27.83322,
+"lng": -97.06183,
+"qid": null,
+"src": "photon",
+"label": "Port Aransas"
+},
+"mustang-island-state-park": {
+"lat": 27.80723,
+"lng": -97.08412,
+"qid": null,
+"src": "photon",
+"label": "Mustang Beach Airport"
+},
+"dr-pepper-museum": {
+"lat": 31.55477,
+"lng": -97.12892,
+"qid": null,
+"src": "photon",
+"label": "Dr Pepper Museum"
+},
+"waco-mammoth-national-monument": {
+"lat": 31.60445,
+"lng": -97.17517,
+"qid": null,
+"src": "photon",
+"label": "Waco Mammoth National Monument"
+},
+"kyle-field": {
+"lat": 30.60985,
+"lng": -96.34139,
+"qid": null,
+"src": "photon",
+"label": "Kyle Field"
+},
+"franklin-mountains-state-park": {
+"lat": 31.939,
+"lng": -106.49511,
+"qid": null,
+"src": "photon",
+"label": "Franklin Mountains State Park"
+},
+"hueco-tanks-state-park": {
+"lat": 31.91808,
+"lng": -106.04381,
+"qid": null,
+"src": "photon",
+"label": "Hueco Tanks State Park and Historic Site"
+},
+"el-paso-mission-trail": {
+"lat": 31.70629,
+"lng": -106.34117,
+"qid": null,
+"src": "photon",
+"label": "Mission Trail Village"
+},
+"big-thicket-national-preserve": {
+"lat": 30.45833,
+"lng": -94.38738,
+"qid": null,
+"src": "photon",
+"label": "Big Thicket National Preserve Visitor Information Center"
+},
+"inks-lake-state-park": {
+"lat": 30.73761,
+"lng": -98.36883,
+"qid": null,
+"src": "photon",
+"label": "Inks Lake State Park"
+},
+"garner-state-park": {
+"lat": 29.58826,
+"lng": -99.73728,
+"qid": null,
+"src": "photon",
+"label": "Garner State Park"
+},
+"lost-maples-state-natural-area": {
+"lat": 29.82093,
+"lng": -99.5875,
+"qid": null,
+"src": "photon",
+"label": "Lost Maples State Natural Area"
+},
+"gorman-falls": {
+"lat": 43.42112,
+"lng": -88.22452,
+"qid": null,
+"src": "photon",
+"label": "Gorman Way"
+},
+"circuit-of-the-americas": {
+"lat": 30.13563,
+"lng": -97.63662,
+"qid": null,
+"src": "photon",
+"label": "Circuit of The Americas"
+},
+"spoetzl-brewery": {
+"lat": 29.43345,
+"lng": -97.16722,
+"qid": null,
+"src": "photon",
+"label": "Spoetzl Brewery"
+},
+"kreuz-market": {
+"lat": 29.88987,
+"lng": -97.6719,
+"qid": null,
+"src": "photon",
+"label": "Kreuz Market"
+},
+"ennis-bluebonnet-trails": {
+"lat": 32.32872,
+"lng": -96.62795,
+"qid": null,
+"src": "photon",
+"label": "Ennis Bluebonnet Trails"
+},
+"tyler-municipal-rose-garden": {
+"lat": 32.34486,
+"lng": -95.32176,
+"qid": null,
+"src": "photon",
+"label": "Tyler Rose Garden"
+},
+"dinosaur-valley-state-park": {
+"lat": 32.24166,
+"lng": -97.80732,
+"qid": null,
+"src": "photon",
+"label": "Dinosaur Valley RV Park"
+},
+"selena-memorial": {
+"lat": 27.79664,
+"lng": -97.39101,
+"qid": null,
+"src": "photon",
+"label": "Selena Memorial Statue"
+},
+"bandelier-national-monument": {
+"lat": 35.77911,
+"lng": -106.27085,
+"qid": null,
+"src": "photon",
+"label": "Bandelier National Monument Visitor Center"
+},
+"old-town-albuquerque": {
+"lat": 35.09763,
+"lng": -106.66831,
+"qid": null,
+"src": "photon",
+"label": "The Albuquerque Museum of Art & History"
+},
+"balloon-fiesta-park": {
+"lat": 35.18963,
+"lng": -106.5967,
+"qid": null,
+"src": "photon",
+"label": "Balloon Fiesta Park"
+},
+"mather-point": {
+"lat": 36.06165,
+"lng": -112.10795,
+"qid": null,
+"src": "photon",
+"label": "Mather Point"
+},
+"lake-powell": {
+"lat": 36.90555,
+"lng": -111.46359,
+"qid": null,
+"src": "photon",
+"label": "Page Lake Powell Mobile Home Village"
+},
+"cathedral-rock": {
+"lat": 34.82002,
+"lng": -111.79321,
+"qid": null,
+"src": "photon",
+"label": "Cathedral Rock"
+},
+"bell-rock": {
+"lat": 34.77469,
+"lng": -111.76651,
+"qid": null,
+"src": "photon",
+"label": "Hilton Sedona Resort at Bell Rock"
+},
+"devils-bridge": {
+"lat": 34.90265,
+"lng": -111.8137,
+"qid": null,
+"src": "photon",
+"label": "Devil's Bridge Trail"
+},
+"old-town-scottsdale": {
+"lat": 33.49754,
+"lng": -111.92342,
+"qid": null,
+"src": "photon",
+"label": "Hyatt Place Scottsdale/Old Town"
+},
+"lake-mead-national-recreation-area": {
+"lat": 36.00315,
+"lng": -114.81833,
+"qid": null,
+"src": "photon",
+"label": "Lake Mead National Recreation Area"
+},
+"valley-of-fire-state-park": {
+"lat": 36.49885,
+"lng": -114.53412,
+"qid": null,
+"src": "photon",
+"label": "Valley of Fire State Park"
+},
+"the-venetian": {
+"lat": 36.12171,
+"lng": -115.16934,
+"qid": null,
+"src": "photon",
+"label": "The Venetian Las Vegas"
+},
+"reno-arch": {
+"lat": 39.52813,
+"lng": -119.81366,
+"qid": null,
+"src": "photon",
+"label": "Reno Arch"
+},
+"sand-harbor": {
+"lat": 39.24928,
+"lng": -119.93898,
+"qid": null,
+"src": "photon",
+"label": "Sand Iron Drive"
+},
+"meow-wolf-house-of-eternal-return": {
+"lat": 35.65465,
+"lng": -105.99651,
+"qid": null,
+"src": "photon",
+"label": "House of Eternal Return - Meow Wolf"
+},
+"earthship-biotecture": {
+"lat": 36.49536,
+"lng": -105.75298,
+"qid": null,
+"src": "photon",
+"label": "Earthship Biotecture's Visitors Center"
+},
+"musical-highway": {
+"lat": 35.07267,
+"lng": -106.4152,
+"qid": null,
+"src": "photon",
+"label": "Musical Highway"
+},
+"very-large-array": {
+"lat": 34.07866,
+"lng": -107.61851,
+"qid": null,
+"src": "photon",
+"label": "Very Large Array"
+},
+"truth-or-consequences": {
+"lat": 33.12835,
+"lng": -107.25291,
+"qid": null,
+"src": "photon",
+"label": "Truth or Consequences"
+},
+"spaceport-america": {
+"lat": 33.12921,
+"lng": -107.25485,
+"qid": null,
+"src": "photon",
+"label": "Spaceport America Visitor's Center"
+},
+"blue-swallow-motel": {
+"lat": 35.17202,
+"lng": -103.71641,
+"qid": null,
+"src": "photon",
+"label": "Blue Swallow Motel"
+},
+"smokey-bear-historical-park": {
+"lat": 33.5459,
+"lng": -105.57365,
+"qid": null,
+"src": "photon",
+"label": "Smokey Bear Historical Park"
+},
+"billy-the-kids-grave": {
+"lat": 34.46632,
+"lng": -104.22968,
+"qid": null,
+"src": "photon",
+"label": "Free Parking at Billy The Kid Museum"
+},
+"jerome": {
+"lat": 42.72385,
+"lng": -114.51881,
+"qid": null,
+"src": "photon",
+"label": "Jerome"
+},
+"tombstone": {
+"lat": 31.71423,
+"lng": -110.0652,
+"qid": null,
+"src": "photon",
+"label": "Tombstone"
+},
+"boneyard": {
+"lat": 40.12187,
+"lng": -88.23733,
+"qid": null,
+"src": "photon",
+"label": "Boneyard Creek"
+},
+"mystery-castle": {
+"lat": 33.3566,
+"lng": -112.06198,
+"qid": null,
+"src": "photon",
+"label": "Mystery Castle"
+},
+"arcosanti": {
+"lat": 34.34278,
+"lng": -112.10063,
+"qid": null,
+"src": "photon",
+"label": "Arcosanti"
+},
+"goldfield-ghost-town": {
+"lat": 33.45732,
+"lng": -111.49187,
+"qid": null,
+"src": "photon",
+"label": "Goldfield Ghost Town"
+},
+"delgadillos-snow-cap-drive-in": {
+"lat": 42.73159,
+"lng": -83.40604,
+"qid": null,
+"src": "photon",
+"label": "Snow Apple Drive"
+},
+"hackberry-general-store": {
+"lat": 35.37488,
+"lng": -113.7227,
+"qid": null,
+"src": "photon",
+"label": "Hackberry General Store"
+},
+"wigwam-motel": {
+"lat": 34.90257,
+"lng": -110.16883,
+"qid": null,
+"src": "photon",
+"label": "Wigwam Motel"
+},
+"jack-rabbit-trading-post": {
+"lat": 34.9682,
+"lng": -110.43049,
+"qid": null,
+"src": "photon",
+"label": "Jack Rabbit Trading Post"
+},
+"standin-on-the-corner-park": {
+"lat": 35.02371,
+"lng": -110.69826,
+"qid": null,
+"src": "photon",
+"label": "Standin' on the Corner Park"
+},
+"the-thing": {
+"lat": 39.98463,
+"lng": -105.29422,
+"qid": null,
+"src": "photon",
+"label": "The Thing"
+},
+"fountain-hills-fountain": {
+"lat": 33.61171,
+"lng": -111.71736,
+"qid": null,
+"src": "photon",
+"label": "Fountain Hills"
+},
+"space-age-lodge": {
+"lat": 32.94766,
+"lng": -112.71358,
+"qid": null,
+"src": "photon",
+"label": "Space Age Restaurant"
+},
+"omega-mart": {
+"lat": 36.13235,
+"lng": -115.18192,
+"qid": null,
+"src": "photon",
+"label": "Omega Mart - Meow Wolf"
+},
+"virginia-city": {
+"lat": 39.31081,
+"lng": -119.64952,
+"qid": null,
+"src": "photon",
+"label": "Virginia City"
+},
+"little-aleinn": {
+"lat": 37.64679,
+"lng": -115.74588,
+"qid": null,
+"src": "photon",
+"label": "Little A'Le'Inn"
+},
+"extraterrestrial-highway": {
+"lat": 37.70462,
+"lng": -115.85953,
+"qid": null,
+"src": "photon",
+"label": "Extraterrestrial Highway"
+},
+"area-51-alien-center": {
+"lat": 36.64377,
+"lng": -116.39598,
+"qid": null,
+"src": "photon",
+"label": "Area 51 Alien Center"
+},
+"clown-motel": {
+"lat": 38.07204,
+"lng": -117.23794,
+"qid": null,
+"src": "photon",
+"label": "Clown Motel Tonopah"
+},
+"goldwell-open-air-museum": {
+"lat": 36.89491,
+"lng": -116.83068,
+"qid": null,
+"src": "photon",
+"label": "Goldwell Open Air Museum"
+},
+"rhyolite-ghost-town": {
+"lat": 36.9009,
+"lng": -116.82933,
+"qid": null,
+"src": "photon",
+"label": "Rhyolite Ghost Town"
+},
+"international-car-forest-of-the-last-church": {
+"lat": 37.69793,
+"lng": -117.22906,
+"qid": null,
+"src": "photon",
+"label": "The International Car Forest of the Last Church"
+},
+"shoe-tree": {
+"lat": 39.29433,
+"lng": -117.98657,
+"qid": null,
+"src": "photon",
+"label": "Shoe Tree"
+},
+"nelson-ghost-town": {
+"lat": 42.7363,
+"lng": -91.02437,
+"qid": null,
+"src": "photon",
+"label": "Nelson Dewey State Park"
+},
+"ethel-m-botanical-cactus-garden": {
+"lat": 36.07394,
+"lng": -115.07215,
+"qid": null,
+"src": "photon",
+"label": "Ethel M. Chocolate Factory"
+},
+"gold-silver-pawn-shop": {
+"lat": 36.16169,
+"lng": -115.1453,
+"qid": null,
+"src": "photon",
+"label": "Gold & Silver Pawn Shop"
+},
+"heart-attack-grill": {
+"lat": 36.16953,
+"lng": -115.14079,
+"qid": null,
+"src": "photon",
+"label": "Heart Attack Grill"
+},
+"hole-n-the-rock": {
+"lat": 38.39083,
+"lng": -109.45435,
+"qid": null,
+"src": "photon",
+"label": "Hole N'' The Rock"
+},
+"sun-tunnels": {
+"lat": 41.30352,
+"lng": -113.8638,
+"qid": null,
+"src": "photon",
+"label": "Sun Tunnels"
+},
+"metaphor-the-tree-of-utah": {
+"lat": 40.73359,
+"lng": -113.55139,
+"qid": null,
+"src": "photon",
+"label": "Metaphor: The Tree of Utah"
+},
+"pando": {
+"lat": 38.10633,
+"lng": -111.50301,
+"qid": null,
+"src": "photon",
+"label": "Fishlake National Forest"
+},
+"great-saltair": {
+"lat": 40.74717,
+"lng": -112.18808,
+"qid": null,
+"src": "photon",
+"label": "The Great Saltair"
+},
+"fantasy-canyon": {
+"lat": 40.05736,
+"lng": -109.39237,
+"qid": null,
+"src": "photon",
+"label": "Fantasy Canyon"
+},
+"homestead-crater": {
+"lat": 40.52392,
+"lng": -111.48502,
+"qid": null,
+"src": "photon",
+"label": "Homestead Crater"
+},
+"san-miguel-chapel": {
+"lat": 35.68346,
+"lng": -105.93768,
+"qid": null,
+"src": "photon",
+"label": "San Miguel Chapel"
+},
+"taos-plaza": {
+"lat": 36.40718,
+"lng": -105.57451,
+"qid": null,
+"src": "photon",
+"label": "Taos Plaza"
+},
+"high-road-to-taos": {
+"lat": 36.04364,
+"lng": -105.81831,
+"qid": null,
+"src": "photon",
+"label": "The High Road to Taos Byway"
+},
+"kimo-theatre": {
+"lat": 35.10583,
+"lng": -106.58733,
+"qid": null,
+"src": "photon",
+"label": "Kimo Park"
+},
+"frontier-restaurant": {
+"lat": 35.08079,
+"lng": -106.61924,
+"qid": null,
+"src": "photon",
+"label": "Frontier Restaurant"
+},
+"bisti-badlands": {
+"lat": 36.26845,
+"lng": -108.22834,
+"qid": null,
+"src": "photon",
+"label": "Bisti Badlands"
+},
+"aztec-ruins-national-monument": {
+"lat": 36.83559,
+"lng": -108.00165,
+"qid": null,
+"src": "photon",
+"label": "Aztec Ruins National Monument"
+},
+"gila-cliff-dwellings": {
+"lat": 33.22681,
+"lng": -108.26965,
+"qid": null,
+"src": "photon",
+"label": "Gila Cliff Dwellings"
+},
+"city-of-rocks-state-park": {
+"lat": 32.58622,
+"lng": -107.97174,
+"qid": null,
+"src": "photon",
+"label": "City of Rocks State Park"
+},
+"soda-dam": {
+"lat": 43.3027,
+"lng": -122.49486,
+"qid": null,
+"src": "photon",
+"label": "Soda Springs Dam"
+},
+"cumbres-toltec-scenic-railroad": {
+"lat": 36.90296,
+"lng": -106.57801,
+"qid": null,
+"src": "photon",
+"label": "Cumbres & Toltec Scenic Railroad"
+},
+"valley-of-fires": {
+"lat": 33.68321,
+"lng": -105.92754,
+"qid": null,
+"src": "photon",
+"label": "Valley of Fires Recreation Area"
+},
+"cloudcroft": {
+"lat": 32.95766,
+"lng": -105.74272,
+"qid": null,
+"src": "photon",
+"label": "Cloudcroft"
+},
+"madrid": {
+"lat": 41.87665,
+"lng": -93.82328,
+"qid": null,
+"src": "photon",
+"label": "Madrid"
+},
+"oak-creek-canyon": {
+"lat": 34.85561,
+"lng": -111.76323,
+"qid": null,
+"src": "photon",
+"label": "Canyon Drive"
+},
+"tuzigoot-national-monument": {
+"lat": 34.7734,
+"lng": -112.02877,
+"qid": null,
+"src": "photon",
+"label": "Tuzigoot National Monument"
+},
+"humphreys-peak": {
+"lat": 35.34638,
+"lng": -111.67796,
+"qid": null,
+"src": "photon",
+"label": "Humphreys Peak"
+},
+"mount-lemmon": {
+"lat": 32.44244,
+"lng": -110.78903,
+"qid": null,
+"src": "photon",
+"label": "Mount Lemmon"
+},
+"old-tucson": {
+"lat": 32.21803,
+"lng": -111.1292,
+"qid": null,
+"src": "photon",
+"label": "Old Tucson"
+},
+"papago-park": {
+"lat": 33.4565,
+"lng": -111.95369,
+"qid": null,
+"src": "photon",
+"label": "Papago Park"
+},
+"chase-field": {
+"lat": 33.44534,
+"lng": -112.06677,
+"qid": null,
+"src": "photon",
+"label": "Chase Field"
+},
+"footprint-center": {
+"lat": 33.54654,
+"lng": -112.11282,
+"qid": null,
+"src": "photon",
+"label": "Islamic Community Center of Phoenix"
+},
+"roosevelt-row": {
+"lat": 33.45889,
+"lng": -112.06943,
+"qid": null,
+"src": "photon",
+"label": "Roosevelt Row"
+},
+"sun-devil-stadium": {
+"lat": 33.42631,
+"lng": -111.93266,
+"qid": null,
+"src": "photon",
+"label": "Mountain America Stadium"
+},
+"mill-avenue": {
+"lat": 33.37966,
+"lng": -111.94052,
+"qid": null,
+"src": "photon",
+"label": "MIll Avenue Business Park"
+},
+"apache-trail": {
+"lat": 33.41441,
+"lng": -111.55695,
+"qid": null,
+"src": "photon",
+"label": "Apache Trail High School"
+},
+"whiskey-row": {
+"lat": 34.54095,
+"lng": -112.47074,
+"qid": null,
+"src": "photon",
+"label": "Whiskey Row"
+},
+"hubbell-trading-post": {
+"lat": 35.70546,
+"lng": -109.56217,
+"qid": null,
+"src": "photon",
+"label": "Hubbell Trading Post National Historic Site"
+},
+"organ-pipe-cactus-national-monument": {
+"lat": 31.95481,
+"lng": -112.80114,
+"qid": null,
+"src": "photon",
+"label": "Organ Pipe Cactus National Monument Kris Eggle Visitors Cent"
+},
+"toroweap-overlook": {
+"lat": 36.214,
+"lng": -113.057,
+"qid": "Q16649014",
+"src": "wikidata",
+"label": "Toroweap Overlook"
+},
+"boyce-thompson-arboretum": {
+"lat": 33.27839,
+"lng": -111.15636,
+"qid": null,
+"src": "photon",
+"label": "Boyce Thompson Arboretum"
+},
+"bisbee": {
+"lat": 31.44172,
+"lng": -109.91599,
+"qid": null,
+"src": "photon",
+"label": "Bisbee"
+},
+"high-roller": {
+"lat": 36.1751,
+"lng": -115.29089,
+"qid": null,
+"src": "photon",
+"label": "High Roller"
+},
+"forum-shops-at-caesars": {
+"lat": 36.11892,
+"lng": -115.17646,
+"qid": null,
+"src": "photon",
+"label": "The Forum Shops at Caesars"
+},
+"the-strat": {
+"lat": 36.1477,
+"lng": -115.1561,
+"qid": null,
+"src": "photon",
+"label": "The Strat"
+},
+"las-vegas-arts-district": {
+"lat": 36.15953,
+"lng": -115.15128,
+"qid": null,
+"src": "photon",
+"label": "18b: The Las Vegas Arts District"
+},
+"mount-charleston": {
+"lat": 36.31017,
+"lng": -115.32304,
+"qid": null,
+"src": "photon",
+"label": "Mount Charleston Avenue"
+},
+"pyramid-lake": {
+"lat": 39.82234,
+"lng": -119.3657,
+"qid": null,
+"src": "photon",
+"label": "Pyramid Lake Paiute Tribe Museum and Visitors Center"
+},
+"sand-mountain": {
+"lat": 39.30853,
+"lng": -118.39708,
+"qid": null,
+"src": "photon",
+"label": "Sand Mountain"
+},
+"boulder-city": {
+"lat": 35.97876,
+"lng": -114.83376,
+"qid": null,
+"src": "photon",
+"label": "Boulder City"
+},
+"genoa": {
+"lat": 42.66787,
+"lng": -76.53576,
+"qid": null,
+"src": "photon",
+"label": "Genoa"
+},
+"moab-main-street": {
+"lat": 38.56253,
+"lng": -109.54853,
+"qid": null,
+"src": "photon",
+"label": "Main Street / Moab Valley Inn"
+},
+"great-salt-lake": {
+"lat": 40.77267,
+"lng": -111.89306,
+"qid": null,
+"src": "photon",
+"label": "Great Salt Lake Base and Meridian"
+},
+"red-butte-garden": {
+"lat": 40.76935,
+"lng": -111.82063,
+"qid": null,
+"src": "photon",
+"label": "Red Butte Garden and Arboretum"
+},
+"ensign-peak": {
+"lat": 40.79437,
+"lng": -111.89066,
+"qid": null,
+"src": "photon",
+"label": "Ensign Peak"
+},
+"rice-eccles-stadium": {
+"lat": 40.75982,
+"lng": -111.84891,
+"qid": null,
+"src": "photon",
+"label": "Rice-Eccles Stadium"
+},
+"lavell-edwards-stadium": {
+"lat": 40.25732,
+"lng": -111.65458,
+"qid": null,
+"src": "photon",
+"label": "LaVell Edwards Stadium"
+},
+"alta-ski-area": {
+"lat": 40.58824,
+"lng": -111.6384,
+"qid": null,
+"src": "photon",
+"label": "Alta Ski Area"
+},
+"deer-valley-resort": {
+"lat": 40.6374,
+"lng": -111.47825,
+"qid": null,
+"src": "photon",
+"label": "Deer Valley Resort"
+},
+"bear-lake": {
+"lat": 41.98425,
+"lng": -111.34074,
+"qid": null,
+"src": "photon",
+"label": "Bear Lake"
+},
+"snow-canyon-state-park": {
+"lat": 37.1957,
+"lng": -113.64952,
+"qid": null,
+"src": "photon",
+"label": "Snow Canyon State Park"
+},
+"kanarra-falls": {
+"lat": 37.53779,
+"lng": -113.17561,
+"qid": null,
+"src": "photon",
+"label": "Kanarra Creek Falls Trailhead"
+},
+"best-friends-animal-sanctuary": {
+"lat": 36.36326,
+"lng": -94.22693,
+"qid": null,
+"src": "photon",
+"label": "Best Friends Animal Sanctuary"
+},
+"moki-dugway": {
+"lat": 37.27505,
+"lng": -109.93785,
+"qid": null,
+"src": "photon",
+"label": "Moki Dugway"
+},
+"burr-trail": {
+"lat": 37.85499,
+"lng": -111.31163,
+"qid": null,
+"src": "photon",
+"label": "Burr Trail Road"
+},
+"grand-staircase-escalante-national-monument": {
+"lat": 37.50882,
+"lng": -111.50142,
+"qid": null,
+"src": "photon",
+"label": "Grand Staircase–Escalante National Monument"
+},
+"timpanogos-cave-national-monument": {
+"lat": 40.43902,
+"lng": -111.7094,
+"qid": null,
+"src": "photon",
+"label": "Timpanogos Cave National Monument"
+},
+"flaming-gorge": {
+"lat": 40.98877,
+"lng": -109.73101,
+"qid": null,
+"src": "photon",
+"label": "Flaming Gorge / Manila KOA"
+},
+"mirror-lake-scenic-byway": {
+"lat": 42.03067,
+"lng": -111.40016,
+"qid": null,
+"src": "photon",
+"label": "Oregon Trail-Bear Lake Scenic Byway"
+},
+"heber-valley-railroad": {
+"lat": 40.50221,
+"lng": -111.42452,
+"qid": null,
+"src": "photon",
+"label": "Heber Valley Railroad Depot"
+},
+"thanksgiving-point": {
+"lat": 40.42416,
+"lng": -111.88656,
+"qid": null,
+"src": "photon",
+"label": "Thanksgiving Point"
+},
+"historic-25th-street": {
+"lat": 41.22069,
+"lng": -111.97534,
+"qid": null,
+"src": "photon",
+"label": "25th Street"
+},
+"snowbasin": {
+"lat": 34.41613,
+"lng": -118.60739,
+"qid": null,
+"src": "photon",
+"label": "Snowbasin Lane"
+},
+"trail-ridge-road": {
+"lat": 39.97818,
+"lng": -77.44129,
+"qid": null,
+"src": "photon",
+"label": "Rocky Knob Trail Parking"
+},
+"stanley-hotel": {
+"lat": 40.383,
+"lng": -105.51944,
+"qid": null,
+"src": "photon",
+"label": "The Stanley Hotel"
+},
+"maroon-bells": {
+"lat": 39.16638,
+"lng": -106.87929,
+"qid": null,
+"src": "photon",
+"label": "Maroon Bells Guide And Outfitters"
+},
+"aspen": {
+"lat": 39.19111,
+"lng": -106.82356,
+"qid": null,
+"src": "photon",
+"label": "Aspen"
+},
+"vail-village": {
+"lat": 39.64198,
+"lng": -106.37504,
+"qid": null,
+"src": "photon",
+"label": "Vail Village Arts"
+},
+"breckenridge-main-street": {
+"lat": 39.47589,
+"lng": -106.04494,
+"qid": null,
+"src": "photon",
+"label": "Hyatt Residence Club Breckenridge, Main Street Station"
+},
+"million-dollar-highway": {
+"lat": 38.01692,
+"lng": -107.66975,
+"qid": null,
+"src": "photon",
+"label": "Million Dollar Highway"
+},
+"hanging-lake": {
+"lat": 39.56102,
+"lng": -107.34782,
+"qid": null,
+"src": "photon",
+"label": "Hanging Lake Inn"
+},
+"pearl-street-mall": {
+"lat": 40.0179,
+"lng": -105.27998,
+"qid": null,
+"src": "photon",
+"label": "Pearl Street Mall"
+},
+"flatirons": {
+"lat": 39.98892,
+"lng": -105.09273,
+"qid": null,
+"src": "photon",
+"label": "Flatirons Community Church"
+},
+"mount-blue-sky-scenic-byway": {
+"lat": 39.65618,
+"lng": -105.59586,
+"qid": null,
+"src": "photon",
+"label": "Mount Blue Sky Road"
+},
+"crystal-mill": {
+"lat": 39.05899,
+"lng": -107.10446,
+"qid": null,
+"src": "photon",
+"label": "Crystal Mill"
+},
+"lamar-valley": {
+"lat": 44.85902,
+"lng": -110.18797,
+"qid": null,
+"src": "photon",
+"label": "Lamar Valley"
+},
+"jenny-lake": {
+"lat": 43.76356,
+"lng": -110.73029,
+"qid": null,
+"src": "photon",
+"label": "Jenny Lake"
+},
+"mormon-row": {
+"lat": 43.67246,
+"lng": -110.66453,
+"qid": null,
+"src": "photon",
+"label": "Mormon Row Viewpoint"
+},
+"beartooth-highway": {
+"lat": 44.51359,
+"lng": -109.04119,
+"qid": null,
+"src": "photon",
+"label": "Beartooth Inn"
+},
+"lake-mcdonald": {
+"lat": 61.13296,
+"lng": -149.08075,
+"qid": null,
+"src": "photon",
+"label": "Glacier Lake"
+},
+"logan-pass": {
+"lat": 48.69657,
+"lng": -113.71805,
+"qid": null,
+"src": "photon",
+"label": "Logan Pass"
+},
+"many-glacier": {
+"lat": 48.79681,
+"lng": -113.65773,
+"qid": null,
+"src": "photon",
+"label": "Many Glacier Lodge"
+},
+"big-sky-resort": {
+"lat": 45.28398,
+"lng": -111.40112,
+"qid": null,
+"src": "photon",
+"label": "Big Sky Resort"
+},
+"sawtooth-mountains": {
+"lat": 32.95371,
+"lng": -116.43574,
+"qid": null,
+"src": "photon",
+"label": "Sawtooth Mountains A Wilderness Study Area"
+},
+"redfish-lake": {
+"lat": 44.16782,
+"lng": -114.90124,
+"qid": null,
+"src": "photon",
+"label": "Redfish-Stanley Trail"
+},
+"hells-canyon": {
+"lat": 45.45134,
+"lng": -116.61888,
+"qid": null,
+"src": "photon",
+"label": "Hells Canyon National Recreation Area"
+},
+"albertsons-stadium": {
+"lat": 43.60273,
+"lng": -116.19678,
+"qid": null,
+"src": "photon",
+"label": "Albertsons Stadium"
+},
+"casa-bonita": {
+"lat": 39.74194,
+"lng": -105.07103,
+"qid": null,
+"src": "photon",
+"label": "Casa Bonita"
+},
+"big-blue-bear": {
+"lat": 39.72143,
+"lng": -104.88594,
+"qid": null,
+"src": "photon",
+"label": "Big Bear Ice Arena"
+},
+"blue-mustang": {
+"lat": 39.83413,
+"lng": -104.67626,
+"qid": null,
+"src": "photon",
+"label": "Blue Mustang"
+},
+"bishop-castle": {
+"lat": 38.06123,
+"lng": -105.09424,
+"qid": null,
+"src": "photon",
+"label": "Bishop Castle"
+},
+"ufo-watchtower": {
+"lat": 37.78855,
+"lng": -105.88723,
+"qid": null,
+"src": "photon",
+"label": "UFO Watchtower"
+},
+"mike-the-headless-chicken-statue": {
+"lat": 39.15883,
+"lng": -108.73261,
+"qid": null,
+"src": "photon",
+"label": "Mike the Headless Chicken"
+},
+"coney-island-boardwalk": {
+"lat": 40.57273,
+"lng": -73.98826,
+"qid": null,
+"src": "photon",
+"label": "Ford Amphitheatre at Coney Island Boardwalk"
+},
+"celestial-seasonings-tea-factory": {
+"lat": 40.05889,
+"lng": -105.2192,
+"qid": null,
+"src": "photon",
+"label": "Celestial Seasonings Tea Shop"
+},
+"hammonds-candies-factory": {
+"lat": 39.7998,
+"lng": -104.97998,
+"qid": null,
+"src": "photon",
+"label": "Hammond's Candies"
+},
+"buford": {
+"lat": 34.12066,
+"lng": -84.00435,
+"qid": null,
+"src": "photon",
+"label": "Buford"
+},
+"saratoga-hobo-hot-pool": {
+"lat": 41.45011,
+"lng": -106.80273,
+"qid": null,
+"src": "photon",
+"label": "Saratoga Swimming Pool & Hot Springs"
+},
+"intermittent-spring": {
+"lat": 36.56131,
+"lng": -118.28313,
+"qid": null,
+"src": "photon",
+"label": "SB23 intermittent spring"
+},
+"worlds-largest-elkhorn-arch": {
+"lat": 42.7243,
+"lng": -110.93357,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Elkhorn Arch"
+},
+"jackalope-statue": {
+"lat": 43.133,
+"lng": -77.6084,
+"qid": null,
+"src": "photon",
+"label": "Frederick Douglas Statue"
+},
+"garnet-ghost-town": {
+"lat": 46.8252,
+"lng": -113.33941,
+"qid": null,
+"src": "photon",
+"label": "Garnet Ghost Town"
+},
+"berkeley-pit": {
+"lat": 46.01715,
+"lng": -112.51173,
+"qid": null,
+"src": "photon",
+"label": "Berkeley Pit"
+},
+"bannack-state-park": {
+"lat": 45.15883,
+"lng": -112.99672,
+"qid": null,
+"src": "photon",
+"label": "Bannack State Park"
+},
+"ringing-rocks": {
+"lat": 45.94384,
+"lng": -112.23898,
+"qid": null,
+"src": "photon",
+"label": "Ringing Rocks"
+},
+"sip-n-dip-lounge": {
+"lat": 47.50447,
+"lng": -111.29523,
+"qid": null,
+"src": "photon",
+"label": "Sip 'n Dip Lounge"
+},
+"polebridge-mercantile": {
+"lat": 48.7649,
+"lng": -114.28494,
+"qid": null,
+"src": "photon",
+"label": "Polebridge Mercantile"
+},
+"roe-river": {
+"lat": 39.00275,
+"lng": -77.26357,
+"qid": null,
+"src": "photon",
+"label": "River Bend Road"
+},
+"freak-alley-gallery": {
+"lat": 43.61708,
+"lng": -116.203,
+"qid": null,
+"src": "photon",
+"label": "Freak Alley Gallery"
+},
+"balanced-rock": {
+"lat": 32.81615,
+"lng": -118.35452,
+"qid": null,
+"src": "photon",
+"label": "Balanced Rock"
+},
+"yellowstone-bear-world": {
+"lat": 43.73724,
+"lng": -111.8666,
+"qid": null,
+"src": "photon",
+"label": "Yellowstone Bear World"
+},
+"dog-bark-park-inn": {
+"lat": 46.05754,
+"lng": -116.34447,
+"qid": null,
+"src": "photon",
+"label": "Dog Bark Park Inn"
+},
+"spud-drive-in": {
+"lat": 36.46542,
+"lng": -81.34365,
+"qid": null,
+"src": "photon",
+"label": "U.S. 221 Drive-in Campground"
+},
+"silver-city": {
+"lat": 32.77118,
+"lng": -108.27642,
+"qid": null,
+"src": "photon",
+"label": "Silver City"
+},
+"telluride-gondola": {
+"lat": 37.93604,
+"lng": -107.81386,
+"qid": null,
+"src": "photon",
+"label": "Free Gondola - Telluride Station"
+},
+"manitou-incline": {
+"lat": 38.85689,
+"lng": -104.93228,
+"qid": null,
+"src": "photon",
+"label": "The Incline Trailhead"
+},
+"manitou-springs": {
+"lat": 38.85858,
+"lng": -104.91787,
+"qid": null,
+"src": "photon",
+"label": "Manitou Springs"
+},
+"the-broadmoor": {
+"lat": 38.79104,
+"lng": -104.85139,
+"qid": null,
+"src": "photon",
+"label": "The Broadmoor"
+},
+"u-s-olympic-paralympic-museum": {
+"lat": 38.82948,
+"lng": -104.82962,
+"qid": null,
+"src": "photon",
+"label": "U.S. Olympic and Paralympic Museum"
+},
+"16th-street-mall": {
+"lat": 39.74956,
+"lng": -104.99787,
+"qid": null,
+"src": "photon",
+"label": "16th Street Mall"
+},
+"ball-arena": {
+"lat": 39.74868,
+"lng": -105.00754,
+"qid": null,
+"src": "photon",
+"label": "Ball Arena"
+},
+"larimer-square": {
+"lat": 39.74782,
+"lng": -104.99923,
+"qid": null,
+"src": "photon",
+"label": "Larimer Square Historic District"
+},
+"rino-art-district": {
+"lat": 39.76333,
+"lng": -104.98293,
+"qid": null,
+"src": "photon",
+"label": "River North RiNo Art District"
+},
+"folsom-field": {
+"lat": 40.00934,
+"lng": -105.26607,
+"qid": null,
+"src": "photon",
+"label": "Folsom Field"
+},
+"old-town-fort-collins": {
+"lat": 40.58384,
+"lng": -105.08122,
+"qid": null,
+"src": "photon",
+"label": "Old Town Station Fort Collins Post Office"
+},
+"georgetown-loop-railroad": {
+"lat": 39.69507,
+"lng": -105.72406,
+"qid": null,
+"src": "photon",
+"label": "Georgetown Loop Railroad"
+},
+"loveland-pass": {
+"lat": 39.66394,
+"lng": -105.87894,
+"qid": null,
+"src": "photon",
+"label": "Loveland Pass"
+},
+"crested-butte": {
+"lat": 38.86982,
+"lng": -106.98404,
+"qid": null,
+"src": "photon",
+"label": "Crested Butte"
+},
+"paint-mines-interpretive-park": {
+"lat": 39.0185,
+"lng": -104.26541,
+"qid": null,
+"src": "photon",
+"label": "Paint Mines Interpretive Park"
+},
+"grand-mesa": {
+"lat": 38.9005,
+"lng": -107.92383,
+"qid": null,
+"src": "photon",
+"label": "South Grand Mesa Drive"
+},
+"palisade": {
+"lat": 46.71329,
+"lng": -93.48857,
+"qid": null,
+"src": "photon",
+"label": "Palisade"
+},
+"pagosa-springs": {
+"lat": 37.26957,
+"lng": -107.01082,
+"qid": null,
+"src": "photon",
+"label": "Pagosa Springs"
+},
+"pueblo-riverwalk": {
+"lat": 38.26543,
+"lng": -104.61264,
+"qid": null,
+"src": "photon",
+"label": "Historic Arkansas Riverwalk of Pueblo"
+},
+"independence-pass": {
+"lat": 39.11961,
+"lng": -106.58028,
+"qid": null,
+"src": "photon",
+"label": "Independence Pass Viewpoint"
+},
+"rifle-falls-state-park": {
+"lat": 39.67406,
+"lng": -107.69945,
+"qid": null,
+"src": "photon",
+"label": "Rifle Falls State Park"
+},
+"mount-elbert": {
+"lat": 39.25494,
+"lng": -106.29828,
+"qid": null,
+"src": "photon",
+"label": "Mount Elbert Drive"
+},
+"leadville": {
+"lat": 39.25082,
+"lng": -106.29252,
+"qid": null,
+"src": "photon",
+"label": "Leadville"
+},
+"rocky-mountain-arsenal-national-wildlife-refuge": {
+"lat": 39.83288,
+"lng": -104.84388,
+"qid": null,
+"src": "photon",
+"label": "Rocky Mountain Arsenal National Wildlife Refuge"
+},
+"buckhorn-exchange": {
+"lat": 39.73225,
+"lng": -105.00511,
+"qid": null,
+"src": "photon",
+"label": "Buckhorn Exchange"
+},
+"jackson-hole-aerial-tram": {
+"lat": 43.58763,
+"lng": -110.82793,
+"qid": null,
+"src": "photon",
+"label": "Jackson Hole Aerial Tram"
+},
+"snake-river-overlook": {
+"lat": 43.7539,
+"lng": -110.62409,
+"qid": null,
+"src": "photon",
+"label": "Snake River Overlook"
+},
+"cody-nite-rodeo": {
+"lat": 44.51561,
+"lng": -109.09398,
+"qid": null,
+"src": "photon",
+"label": "Rodeo West Convenience"
+},
+"independence-rock": {
+"lat": 42.49413,
+"lng": -107.13256,
+"qid": null,
+"src": "photon",
+"label": "Independence Rock"
+},
+"vedauwoo": {
+"lat": 41.29834,
+"lng": -105.58289,
+"qid": null,
+"src": "photon",
+"label": "Vedauwoo Court"
+},
+"snowy-range-scenic-byway": {
+"lat": 36.64532,
+"lng": -87.97776,
+"qid": null,
+"src": "photon",
+"label": "Bison Range Overlook"
+},
+"medicine-wheel": {
+"lat": 44.82648,
+"lng": -107.92181,
+"qid": null,
+"src": "photon",
+"label": "Medicine Wheel"
+},
+"wind-river-canyon": {
+"lat": 43.63809,
+"lng": -108.21516,
+"qid": null,
+"src": "photon",
+"label": "Wind River Canyon Whitewater and Fly Fishing"
+},
+"fossil-butte-national-monument": {
+"lat": 41.85921,
+"lng": -110.76328,
+"qid": null,
+"src": "photon",
+"label": "Fossil Butte National Monument"
+},
+"oregon-trail-ruts": {
+"lat": 42.26668,
+"lng": -104.73992,
+"qid": null,
+"src": "photon",
+"label": "Oregon Trail Baptist Church"
+},
+"casper-mountain": {
+"lat": 42.75247,
+"lng": -106.31447,
+"qid": null,
+"src": "photon",
+"label": "Casper Mountain"
+},
+"million-dollar-cowboy-bar": {
+"lat": 43.47988,
+"lng": -110.76253,
+"qid": null,
+"src": "photon",
+"label": "Million Dollar Cowboy Bar"
+},
+"a-carousel-for-missoula": {
+"lat": 46.87032,
+"lng": -113.99806,
+"qid": null,
+"src": "photon",
+"label": "A Carousel for Missoula"
+},
+"world-museum-of-mining": {
+"lat": 46.0091,
+"lng": -112.56476,
+"qid": null,
+"src": "photon",
+"label": "World Museum of Mining"
+},
+"pompeys-pillar-national-monument": {
+"lat": 45.99382,
+"lng": -108.00372,
+"qid": null,
+"src": "photon",
+"label": "Pompeys Pillar National Monument"
+},
+"medicine-rocks-state-park": {
+"lat": 46.04444,
+"lng": -104.47134,
+"qid": null,
+"src": "photon",
+"label": "Medicine Rocks State Park"
+},
+"fort-peck-dam": {
+"lat": 48.00278,
+"lng": -106.42342,
+"qid": null,
+"src": "photon",
+"label": "Fort Peck Dam"
+},
+"holland-lake-falls": {
+"lat": 47.88225,
+"lng": -96.2732,
+"qid": null,
+"src": "photon",
+"label": "Red Lake Falls"
+},
+"philipsburg": {
+"lat": 40.89645,
+"lng": -78.22057,
+"qid": null,
+"src": "photon",
+"label": "Philipsburg"
+},
+"big-hole-national-battlefield": {
+"lat": 45.64919,
+"lng": -113.64605,
+"qid": null,
+"src": "photon",
+"label": "Big Hole National Battlefield"
+},
+"rimrocks": {
+"lat": 45.80217,
+"lng": -108.57958,
+"qid": null,
+"src": "photon",
+"label": "Rimrocks"
+},
+"national-bison-range": {
+"lat": 47.36691,
+"lng": -114.25638,
+"qid": null,
+"src": "photon",
+"label": "National Bison Range Visitor Center"
+},
+"st-ignatius-mission": {
+"lat": 45.89735,
+"lng": -91.18485,
+"qid": null,
+"src": "photon",
+"label": "St Ignatius Catholic Mission Parish"
+},
+"kootenai-falls": {
+"lat": 48.45298,
+"lng": -115.76516,
+"qid": null,
+"src": "photon",
+"label": "Kootenai Falls Park"
+},
+"ross-creek-cedars": {
+"lat": 48.20647,
+"lng": -115.91909,
+"qid": null,
+"src": "photon",
+"label": "Ross Creek Cedars Scenic Area"
+},
+"quake-lake": {
+"lat": 42.21763,
+"lng": -87.84946,
+"qid": null,
+"src": "photon",
+"label": "Lake Forest Friends Meeting (Quaker)"
+},
+"bobcat-stadium": {
+"lat": 45.6589,
+"lng": -111.0494,
+"qid": null,
+"src": "photon",
+"label": "Bobcat Stadium"
+},
+"washington-grizzly-stadium": {
+"lat": 46.86399,
+"lng": -113.9814,
+"qid": null,
+"src": "photon",
+"label": "Washington-Grizzly Stadium"
+},
+"perrine-bridge": {
+"lat": 42.60052,
+"lng": -114.45369,
+"qid": null,
+"src": "photon",
+"label": "Perrine Bridge"
+},
+"boise-river-greenbelt": {
+"lat": 43.61796,
+"lng": -116.22384,
+"qid": null,
+"src": "photon",
+"label": "Boise River Greenbelt"
+},
+"basque-block": {
+"lat": 43.61369,
+"lng": -116.20187,
+"qid": null,
+"src": "photon",
+"label": "Basque Block"
+},
+"bogus-basin": {
+"lat": 43.64321,
+"lng": -116.20727,
+"qid": null,
+"src": "photon",
+"label": "North Bogus Basin Road"
+},
+"schweitzer": {
+"lat": 48.30914,
+"lng": -116.55117,
+"qid": null,
+"src": "photon",
+"label": "Schweitzer Cutoff Road"
+},
+"route-of-the-hiawatha": {
+"lat": 47.37786,
+"lng": -115.66837,
+"qid": null,
+"src": "photon",
+"label": "Route of the Hiawatha Trail Road 506"
+},
+"bruneau-dunes-state-park": {
+"lat": 42.8909,
+"lng": -115.7028,
+"qid": null,
+"src": "photon",
+"label": "Bruneau Dunes State Park"
+},
+"city-of-rocks-national-reserve": {
+"lat": 42.09137,
+"lng": -113.63253,
+"qid": null,
+"src": "photon",
+"label": "City of Rocks National Reserve Visitor Center"
+},
+"thousand-springs-state-park": {
+"lat": 42.8291,
+"lng": -114.89024,
+"qid": null,
+"src": "photon",
+"label": "Hagerman National monument and thousand springs state park v"
+},
+"mesa-falls": {
+"lat": 44.07124,
+"lng": -111.38976,
+"qid": null,
+"src": "photon",
+"label": "Mesa Falls Scenic Byway"
+},
+"idaho-falls-greenbelt": {
+"lat": 43.49961,
+"lng": -112.04258,
+"qid": null,
+"src": "photon",
+"label": "Idaho Falls Greenbelt"
+},
+"minnetonka-cave": {
+"lat": 42.12609,
+"lng": -111.40068,
+"qid": null,
+"src": "photon",
+"label": "Minnetonka Cave Road"
+},
+"nez-perce-national-historical-park": {
+"lat": 46.44747,
+"lng": -116.82277,
+"qid": null,
+"src": "photon",
+"label": "Nez Perce National Historical Park Spalding Visitor Center"
+},
+"payette-lake": {
+"lat": 44.9528,
+"lng": -116.08968,
+"qid": null,
+"src": "photon",
+"label": "Payette Lake"
+},
+"malad-gorge": {
+"lat": 42.86546,
+"lng": -114.86061,
+"qid": null,
+"src": "photon",
+"label": "Malad Gorge State Park"
+},
+"san-francisco-chinatown": {
+"lat": 37.79566,
+"lng": -122.40409,
+"qid": null,
+"src": "photon",
+"label": "City College of San Francisco Chinatown Annex"
+},
+"san-francisco-cable-cars": {
+"lat": 37.79032,
+"lng": -122.42202,
+"qid": null,
+"src": "photon",
+"label": "Cable Cars"
+},
+"sfmoma": {
+"lat": 37.78637,
+"lng": -122.40035,
+"qid": null,
+"src": "photon",
+"label": "SFMOMA Garage"
+},
+"point-reyes-national-seashore": {
+"lat": 38.07053,
+"lng": -122.91761,
+"qid": null,
+"src": "photon",
+"label": "Point Reyes National Seashore"
+},
+"mcway-falls": {
+"lat": 36.27722,
+"lng": -121.82554,
+"qid": null,
+"src": "photon",
+"label": "Highbride Falls"
+},
+"cannery-row": {
+"lat": 36.61349,
+"lng": -121.89794,
+"qid": null,
+"src": "photon",
+"label": "Cannery Row"
+},
+"lone-cypress": {
+"lat": 36.56532,
+"lng": -121.95451,
+"qid": null,
+"src": "photon",
+"label": "Cypress Drive"
+},
+"santa-cruz-beach-boardwalk": {
+"lat": 36.96456,
+"lng": -122.01538,
+"qid": null,
+"src": "photon",
+"label": "Santa Cruz Beach Boardwalk"
+},
+"half-dome": {
+"lat": 40.53259,
+"lng": -112.01986,
+"qid": null,
+"src": "photon",
+"label": "Half Dome Lane"
+},
+"glacier-point": {
+"lat": 37.73067,
+"lng": -119.57367,
+"qid": null,
+"src": "photon",
+"label": "Glacier Point"
+},
+"tunnel-view": {
+"lat": 37.71557,
+"lng": -119.67689,
+"qid": null,
+"src": "photon",
+"label": "Tunnel View"
+},
+"general-sherman-tree": {
+"lat": 36.58165,
+"lng": -118.75144,
+"qid": null,
+"src": "photon",
+"label": "General Sherman Tree"
+},
+"badwater-basin": {
+"lat": 36.23026,
+"lng": -116.76744,
+"qid": null,
+"src": "photon",
+"label": "Badwater Basin"
+},
+"redwood-national-and-state-parks": {
+"lat": 41.75315,
+"lng": -124.19448,
+"qid": null,
+"src": "photon",
+"label": "Redwood National and State Parks Headquarters"
+},
+"avenue-of-the-giants": {
+"lat": 40.21034,
+"lng": -123.78654,
+"qid": null,
+"src": "photon",
+"label": "Avenue of the Giants"
+},
+"el-matador-state-beach": {
+"lat": 34.03798,
+"lng": -118.87449,
+"qid": null,
+"src": "photon",
+"label": "El Matador Beach"
+},
+"catalina-island": {
+"lat": 33.3889,
+"lng": -118.42393,
+"qid": null,
+"src": "photon",
+"label": "Santa Catalina Island"
+},
+"coronado-beach": {
+"lat": 32.68313,
+"lng": -117.18587,
+"qid": null,
+"src": "photon",
+"label": "Coronado Beach"
+},
+"solvang": {
+"lat": 34.59607,
+"lng": -120.13837,
+"qid": null,
+"src": "photon",
+"label": "Solvang"
+},
+"madonna-inn": {
+"lat": 35.26605,
+"lng": -120.67574,
+"qid": null,
+"src": "photon",
+"label": "Alex Madonna, Creator of Madonna Inn"
+},
+"bubblegum-alley": {
+"lat": 35.27915,
+"lng": -120.66385,
+"qid": null,
+"src": "photon",
+"label": "Bubblegum Alley"
+},
+"cabazon-dinosaurs": {
+"lat": 33.92075,
+"lng": -116.77398,
+"qid": null,
+"src": "photon",
+"label": "Cabazon Dinosaurs"
+},
+"forever-marilyn": {
+"lat": 33.82441,
+"lng": -116.54837,
+"qid": null,
+"src": "photon",
+"label": "Forever Marilyn"
+},
+"bombay-beach": {
+"lat": 33.35167,
+"lng": -115.72205,
+"qid": null,
+"src": "photon",
+"label": "Bombay Beach"
+},
+"integratron": {
+"lat": 34.29434,
+"lng": -116.40372,
+"qid": null,
+"src": "photon",
+"label": "Integratron"
+},
+"pioneertown": {
+"lat": 34.17175,
+"lng": -116.5469,
+"qid": null,
+"src": "photon",
+"label": "Pioneertown Mountains Preserve"
+},
+"elmers-bottle-tree-ranch": {
+"lat": 34.69034,
+"lng": -117.33963,
+"qid": null,
+"src": "photon",
+"label": "Elmer’s Bottle Tree Ranch"
+},
+"roys-motel-and-cafe": {
+"lat": 34.5588,
+"lng": -115.74357,
+"qid": null,
+"src": "photon",
+"label": "Roy's Motel and Café"
+},
+"calico-ghost-town": {
+"lat": 34.94845,
+"lng": -116.86362,
+"qid": null,
+"src": "photon",
+"label": "Calico Ghost Town"
+},
+"bodie-state-historic-park": {
+"lat": 38.21547,
+"lng": -119.01098,
+"qid": null,
+"src": "photon",
+"label": "Bodie State Historic Park"
+},
+"glass-beach": {
+"lat": 39.45365,
+"lng": -123.81294,
+"qid": null,
+"src": "photon",
+"label": "Glass Beach"
+},
+"chandelier-drive-thru-tree": {
+"lat": 39.8584,
+"lng": -123.71923,
+"qid": null,
+"src": "photon",
+"label": "Chandelier Tree"
+},
+"magic-castle": {
+"lat": 34.10452,
+"lng": -118.34241,
+"qid": null,
+"src": "photon",
+"label": "Magic Castle Hotel"
+},
+"bobs-big-boy-burbank": {
+"lat": 34.15249,
+"lng": -118.34609,
+"qid": null,
+"src": "photon",
+"label": "Bob's Big Boy"
+},
+"the-donut-hole": {
+"lat": 34.03714,
+"lng": -117.95171,
+"qid": null,
+"src": "photon",
+"label": "The Donut Hole"
+},
+"angels-flight-railway": {
+"lat": 34.05152,
+"lng": -118.25049,
+"qid": null,
+"src": "photon",
+"label": "Angels Flight"
+},
+"potato-chip-rock": {
+"lat": 33.00922,
+"lng": -116.97422,
+"qid": null,
+"src": "photon",
+"label": "Potato Chip Rock"
+},
+"galleta-meadows-sculptures": {
+"lat": 33.285,
+"lng": -116.37358,
+"qid": null,
+"src": "photon",
+"label": "Sky Art Desert Sculpture Garden"
+},
+"folsom-prison-museum": {
+"lat": 38.69237,
+"lng": -121.16088,
+"qid": null,
+"src": "photon",
+"label": "Folsom Prison Museum"
+},
+"lake-berryessa-glory-hole": {
+"lat": 38.51226,
+"lng": -122.1049,
+"qid": null,
+"src": "photon",
+"label": "Morning Glory Spillway Opening"
+},
+"giant-artichoke": {
+"lat": 36.76247,
+"lng": -121.75305,
+"qid": null,
+"src": "photon",
+"label": "Giant artichoke"
+},
+"ocean-beach": {
+"lat": 37.75615,
+"lng": -122.51019,
+"qid": null,
+"src": "photon",
+"label": "Ocean Beach"
+},
+"chase-center": {
+"lat": 37.7679,
+"lng": -122.38742,
+"qid": null,
+"src": "photon",
+"label": "Chase Center"
+},
+"haight-ashbury": {
+"lat": 37.77003,
+"lng": -122.44698,
+"qid": null,
+"src": "photon",
+"label": "Haight-Ashbury"
+},
+"sausalito": {
+"lat": 37.85903,
+"lng": -122.48547,
+"qid": null,
+"src": "photon",
+"label": "Sausalito"
+},
+"sonoma-plaza": {
+"lat": 38.29281,
+"lng": -122.4577,
+"qid": null,
+"src": "photon",
+"label": "Sonoma Plaza"
+},
+"carmel-by-the-sea": {
+"lat": 36.55527,
+"lng": -121.92328,
+"qid": null,
+"src": "photon",
+"label": "Carmel-by-the-Sea"
+},
+"mariposa-grove": {
+"lat": 37.5068,
+"lng": -119.63058,
+"qid": null,
+"src": "photon",
+"label": "Yosemite National Park, CA  - Mariposa Grove (YOM)"
+},
+"mammoth-lakes": {
+"lat": 37.64325,
+"lng": -118.96685,
+"qid": null,
+"src": "photon",
+"label": "Mammoth Lakes"
+},
+"mount-shasta": {
+"lat": 41.4092,
+"lng": -122.19486,
+"qid": null,
+"src": "photon",
+"label": "Mount Shasta"
+},
+"old-sacramento": {
+"lat": 38.58704,
+"lng": -121.50106,
+"qid": null,
+"src": "photon",
+"label": "Old Sacramento State Historic Park"
+},
+"tower-bridge": {
+"lat": 38.58057,
+"lng": -121.5083,
+"qid": null,
+"src": "photon",
+"label": "Tower Bridge"
+},
+"sunset-strip": {
+"lat": 34.09386,
+"lng": -118.37677,
+"qid": null,
+"src": "photon",
+"label": "Sunset Strip"
+},
+"hollywood-bowl": {
+"lat": 34.1117,
+"lng": -118.33717,
+"qid": null,
+"src": "photon",
+"label": "Edmund D. Edelman Hollywood Bowl Museum"
+},
+"universal-citywalk-hollywood": {
+"lat": 34.13631,
+"lng": -118.35486,
+"qid": null,
+"src": "photon",
+"label": "Universal CityWalk Hollywood"
+},
+"melrose-avenue": {
+"lat": 34.0838,
+"lng": -118.3606,
+"qid": null,
+"src": "photon",
+"label": "Melrose Avenue"
+},
+"grand-central-market": {
+"lat": 34.05082,
+"lng": -118.24893,
+"qid": null,
+"src": "photon",
+"label": "Grand Central Market"
+},
+"the-last-bookstore": {
+"lat": 34.04767,
+"lng": -118.24972,
+"qid": null,
+"src": "photon",
+"label": "The Last Bookstore"
+},
+"arts-district": {
+"lat": 34.04124,
+"lng": -118.23445,
+"qid": null,
+"src": "photon",
+"label": "Arts District"
+},
+"zuma-beach": {
+"lat": 34.02144,
+"lng": -118.83103,
+"qid": null,
+"src": "photon",
+"label": "Zuma Beach"
+},
+"malibu-pier": {
+"lat": 34.03643,
+"lng": -118.67614,
+"qid": null,
+"src": "photon",
+"label": "Malibu Pier"
+},
+"naples-canals": {
+"lat": 33.75455,
+"lng": -118.12364,
+"qid": null,
+"src": "photon",
+"label": "Naples"
+},
+"balboa-fun-zone": {
+"lat": 33.60309,
+"lng": -117.90008,
+"qid": null,
+"src": "photon",
+"label": "Balboa Fun Zone"
+},
+"dana-point-harbor": {
+"lat": 33.46336,
+"lng": -117.70536,
+"qid": null,
+"src": "photon",
+"label": "Dana Point Harbor Drive"
+},
+"lake-arrowhead": {
+"lat": 34.24897,
+"lng": -117.19133,
+"qid": null,
+"src": "photon",
+"label": "Lake Arrowhead"
+},
+"idyllwild": {
+"lat": 33.7505,
+"lng": -116.72215,
+"qid": null,
+"src": "photon",
+"label": "Idyllwild Nature Center"
+},
+"temecula-valley-wine-country": {
+"lat": 33.5335,
+"lng": -117.03349,
+"qid": null,
+"src": "photon",
+"label": "Temecula Valley Wine Country"
+},
+"seaport-village": {
+"lat": 32.70919,
+"lng": -117.17027,
+"qid": null,
+"src": "photon",
+"label": "Seaport Village"
+},
+"little-italy": {
+"lat": 32.72327,
+"lng": -117.16827,
+"qid": null,
+"src": "photon",
+"label": "Little Italy"
+},
+"carlsbad-flower-fields": {
+"lat": 33.12881,
+"lng": -117.3198,
+"qid": null,
+"src": "photon",
+"label": "Carlsbad Flower Fields"
+},
+"julian": {
+"lat": 33.07396,
+"lng": -116.58785,
+"qid": null,
+"src": "photon",
+"label": "Julian"
+},
+"ventura-pier": {
+"lat": 34.27419,
+"lng": -119.29145,
+"qid": null,
+"src": "photon",
+"label": "Ventura Pier"
+},
+"ojai": {
+"lat": 34.44805,
+"lng": -119.24289,
+"qid": null,
+"src": "photon",
+"label": "Ojai"
+},
+"pismo-beach-monarch-butterfly-grove": {
+"lat": 35.12975,
+"lng": -120.63261,
+"qid": null,
+"src": "photon",
+"label": "Monarch Butterfly Grove"
+},
+"piedras-blancas-elephant-seal-rookery": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"paso-robles": {
+"lat": 35.62626,
+"lng": -120.69013,
+"qid": null,
+"src": "photon",
+"label": "Paso Robles"
+},
+"half-moon-bay": {
+"lat": 37.47849,
+"lng": -122.4494,
+"qid": null,
+"src": "photon",
+"label": "Half Moon Bay State Beach"
+},
+"ano-nuevo-state-park": {
+"lat": 37.16481,
+"lng": -122.32824,
+"qid": null,
+"src": "photon",
+"label": "Año Nuevo State Park"
+},
+"computer-history-museum": {
+"lat": 37.41425,
+"lng": -122.07746,
+"qid": null,
+"src": "photon",
+"label": "Computer History Museum"
+},
+"sather-tower": {
+"lat": 37.87206,
+"lng": -122.25783,
+"qid": null,
+"src": "photon",
+"label": "The Campanile (Sather Tower)"
+},
+"mount-diablo-state-park": {
+"lat": 37.87213,
+"lng": -121.94142,
+"qid": null,
+"src": "photon",
+"label": "Mount Diablo State Park"
+},
+"mount-tamalpais-state-park": {
+"lat": 37.91652,
+"lng": -122.59384,
+"qid": null,
+"src": "photon",
+"label": "Mount Tamalpais West Point"
+},
+"stinson-beach": {
+"lat": 37.89515,
+"lng": -122.63921,
+"qid": null,
+"src": "photon",
+"label": "Stinson Beach"
+},
+"mendocino": {
+"lat": 39.30767,
+"lng": -123.79946,
+"qid": null,
+"src": "photon",
+"label": "Mendocino"
+},
+"skunk-train": {
+"lat": 39.44531,
+"lng": -123.80756,
+"qid": null,
+"src": "photon",
+"label": "Skunk Train Fort Bragg Depot"
+},
+"fern-canyon": {
+"lat": 35.26291,
+"lng": -120.53036,
+"qid": null,
+"src": "photon",
+"label": "Fern Canyon"
+},
+"lost-coast": {
+"lat": 40.03461,
+"lng": -124.07849,
+"qid": null,
+"src": "photon",
+"label": "Inn of The Lost Coast"
+},
+"lava-beds-national-monument": {
+"lat": 41.76992,
+"lng": -121.52648,
+"qid": null,
+"src": "photon",
+"label": "Lava Beds National Monument"
+},
+"manzanar-national-historic-site": {
+"lat": 36.72787,
+"lng": -118.1552,
+"qid": null,
+"src": "photon",
+"label": "Manzanar National Historic Site"
+},
+"ancient-bristlecone-pine-forest": {
+"lat": 37.41365,
+"lng": -118.15077,
+"qid": null,
+"src": "photon",
+"label": "Ancient Bristlecone Pine Forest"
+},
+"convict-lake": {
+"lat": 37.59769,
+"lng": -118.85074,
+"qid": null,
+"src": "photon",
+"label": "Convict Lake Resort"
+},
+"devils-postpile-national-monument": {
+"lat": 37.61225,
+"lng": -119.08768,
+"qid": null,
+"src": "photon",
+"label": "Devils Postpile National Monument"
+},
+"columbia-state-historic-park": {
+"lat": 38.02404,
+"lng": -120.40742,
+"qid": null,
+"src": "photon",
+"label": "Columbia State Historic Park"
+},
+"truckee": {
+"lat": 39.32795,
+"lng": -120.18358,
+"qid": null,
+"src": "photon",
+"label": "Truckee"
+},
+"vikingsholm": {
+"lat": 38.93193,
+"lng": -119.97802,
+"qid": null,
+"src": "photon",
+"label": "South Lake Tahoe"
+},
+"bodega-bay": {
+"lat": 38.27353,
+"lng": -123.00611,
+"qid": null,
+"src": "photon",
+"label": "Bodega Bay"
+},
+"whiskeytown-lake": {
+"lat": 40.61496,
+"lng": -122.52038,
+"qid": null,
+"src": "photon",
+"label": "Whiskeytown National Recreation Area Visitors Center Viewpoi"
+},
+"castle-crags-state-park": {
+"lat": 41.16493,
+"lng": -122.3107,
+"qid": null,
+"src": "photon",
+"label": "Castle Crags State Park"
+},
+"carmel-mission": {
+"lat": 36.53984,
+"lng": -121.90869,
+"qid": null,
+"src": "photon",
+"label": "Carmel Mission Inn"
+},
+"nepenthe": {
+"lat": 36.22181,
+"lng": -121.75966,
+"qid": null,
+"src": "photon",
+"label": "Nepenthe"
+},
+"montana-de-oro-state-park": {
+"lat": 35.29381,
+"lng": -120.86156,
+"qid": null,
+"src": "photon",
+"label": "Montaña de Oro State Park"
+},
+"pinks-hot-dogs": {
+"lat": 34.08391,
+"lng": -118.34428,
+"qid": null,
+"src": "photon",
+"label": "Pink's Hot Dogs"
+},
+"philippe-the-original": {
+"lat": 34.05967,
+"lng": -118.23694,
+"qid": null,
+"src": "photon",
+"label": "Philippe The Original"
+},
+"musso-frank-grill": {
+"lat": 34.10176,
+"lng": -118.3353,
+"qid": null,
+"src": "photon",
+"label": "Musso & Frank"
+},
+"canters-deli": {
+"lat": 34.07893,
+"lng": -118.36179,
+"qid": null,
+"src": "photon",
+"label": "Canter's Bakery Deli and Bar"
+},
+"haystack-rock": {
+"lat": 45.88445,
+"lng": -123.96874,
+"qid": null,
+"src": "photon",
+"label": "Haystack Rock Marine Garden"
+},
+"timberline-lodge": {
+"lat": 45.30108,
+"lng": -121.6772,
+"qid": null,
+"src": "photon",
+"label": "Aubrey Watzek Lodge"
+},
+"powells-city-of-books": {
+"lat": 45.52333,
+"lng": -122.68164,
+"qid": null,
+"src": "photon",
+"label": "Powell's City of Books"
+},
+"thors-well": {
+"lat": 44.27842,
+"lng": -124.11352,
+"qid": null,
+"src": "photon",
+"label": "Thor's Well"
+},
+"heceta-head-lighthouse": {
+"lat": 44.13474,
+"lng": -124.11592,
+"qid": null,
+"src": "photon",
+"label": "Heceta Head Lighthouse State Scenic Viewpoint"
+},
+"oregon-dunes-national-recreation-area": {
+"lat": 43.55271,
+"lng": -124.22448,
+"qid": null,
+"src": "photon",
+"label": "Oregon Dunes National Recreation Area"
+},
+"samuel-h-boardman-state-scenic-corridor": {
+"lat": 42.16054,
+"lng": -124.35838,
+"qid": null,
+"src": "photon",
+"label": "Samuel H. Boardman State Scenic Corridor"
+},
+"painted-hills": {
+"lat": 44.56631,
+"lng": -120.15148,
+"qid": null,
+"src": "photon",
+"label": "The Painted Hills Vacation Rentals"
+},
+"trillium-lake": {
+"lat": 45.28772,
+"lng": -121.74003,
+"qid": null,
+"src": "photon",
+"label": "Trillium Lake Basin Cabin"
+},
+"washington-state-ferries": {
+"lat": 47.61825,
+"lng": -122.35207,
+"qid": null,
+"src": "photon",
+"label": "Washington State Ferries"
+},
+"ruby-beach": {
+"lat": 47.71945,
+"lng": -124.41919,
+"qid": null,
+"src": "photon",
+"label": "Ruby Beach"
+},
+"deception-pass-state-park": {
+"lat": 48.42257,
+"lng": -122.63754,
+"qid": null,
+"src": "photon",
+"label": "Deception Pass State Park"
+},
+"diablo-lake": {
+"lat": 48.70981,
+"lng": -121.09715,
+"qid": null,
+"src": "photon",
+"label": "Diablo Lake Overlook"
+},
+"johnston-ridge-observatory": {
+"lat": 46.27535,
+"lng": -122.21719,
+"qid": null,
+"src": "photon",
+"label": "Johnston Ridge Observatory"
+},
+"artist-point": {
+"lat": 48.84679,
+"lng": -121.69261,
+"qid": null,
+"src": "photon",
+"label": "Artist Point Trailhead"
+},
+"grand-coulee-dam": {
+"lat": 47.9574,
+"lng": -118.97643,
+"qid": null,
+"src": "photon",
+"label": "Grand Coulee Dam"
+},
+"colchuck-lake": {
+"lat": 47.49314,
+"lng": -120.83325,
+"qid": null,
+"src": "photon",
+"label": "Colchuck Lake"
+},
+"rattlesnake-ledge": {
+"lat": 44.09052,
+"lng": -121.24959,
+"qid": null,
+"src": "photon",
+"label": "Northeast Rock Ledge Avenue"
+},
+"voodoo-doughnut": {
+"lat": 45.52266,
+"lng": -122.67312,
+"qid": null,
+"src": "photon",
+"label": "Voodoo Doughnut"
+},
+"keep-portland-weird-sign": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"shanghai-tunnels": {
+"lat": 45.52262,
+"lng": -122.67258,
+"qid": null,
+"src": "photon",
+"label": "Shanghai Tunnel"
+},
+"prehistoric-gardens": {
+"lat": 42.61212,
+"lng": -124.39306,
+"qid": null,
+"src": "photon",
+"label": "Prehistoric Gardens"
+},
+"oregon-vortex": {
+"lat": 45.48538,
+"lng": -122.74974,
+"qid": null,
+"src": "photon",
+"label": "Vortex Cycle Studio"
+},
+"mcmenamins-kennedy-school": {
+"lat": 45.56448,
+"lng": -122.62998,
+"qid": null,
+"src": "photon",
+"label": "Kennedy School"
+},
+"gum-wall": {
+"lat": 47.60842,
+"lng": -122.34038,
+"qid": null,
+"src": "photon",
+"label": "Gum Wall"
+},
+"statue-of-lenin": {
+"lat": 47.65136,
+"lng": -122.35095,
+"qid": null,
+"src": "photon",
+"label": "Lenin"
+},
+"seattle-underground-tour": {
+"lat": 47.60235,
+"lng": -122.33372,
+"qid": null,
+"src": "photon",
+"label": "Underground Tour"
+},
+"starbucks-reserve-roastery-seattle": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"original-starbucks": {
+"lat": 47.5376,
+"lng": -122.28299,
+"qid": null,
+"src": "photon",
+"label": "Starbucks"
+},
+"amazon-spheres": {
+"lat": 47.61558,
+"lng": -122.33953,
+"qid": null,
+"src": "photon",
+"label": "General Porpoise Doughnuts - Amazon Spheres"
+},
+"hat-n-boots": {
+"lat": 47.54514,
+"lng": -122.32187,
+"qid": null,
+"src": "photon",
+"label": "Hat 'n' Boots"
+},
+"forks": {
+"lat": 47.92521,
+"lng": -97.03063,
+"qid": null,
+"src": "photon",
+"label": "Grand Forks"
+},
+"leavenworth": {
+"lat": 39.31133,
+"lng": -94.92276,
+"qid": null,
+"src": "photon",
+"label": "Leavenworth"
+},
+"maryhill-stonehenge": {
+"lat": 45.69476,
+"lng": -120.80598,
+"qid": null,
+"src": "photon",
+"label": "Stonehenge Memorial"
+},
+"teapot-dome-service-station": {
+"lat": 46.40467,
+"lng": -120.26954,
+"qid": null,
+"src": "photon",
+"label": "Teapot Dome Gas Station"
+},
+"bobs-java-jive": {
+"lat": 47.23171,
+"lng": -122.46448,
+"qid": null,
+"src": "photon",
+"label": "Bob's Java Jive"
+},
+"wild-horse-monument": {
+"lat": 47.01249,
+"lng": -120.20177,
+"qid": null,
+"src": "photon",
+"label": "Wild Horse Renewable Energy Center"
+},
+"codger-pole": {
+"lat": 46.87801,
+"lng": -117.36544,
+"qid": null,
+"src": "photon",
+"label": "Codger Pole"
+},
+"radio-flyer-red-wagon": {
+"lat": 41.92314,
+"lng": -87.78835,
+"qid": null,
+"src": "photon",
+"label": "Giant Radio Flyer Wagon"
+},
+"marshs-free-museum": {
+"lat": 46.34927,
+"lng": -124.05523,
+"qid": null,
+"src": "photon",
+"label": "Marsh's Free Museum"
+},
+"mima-mounds": {
+"lat": 46.89945,
+"lng": -123.04338,
+"qid": null,
+"src": "photon",
+"label": "Mima Mounds Natural Area Preserve"
+},
+"twedes-cafe": {
+"lat": 47.49522,
+"lng": -121.78676,
+"qid": null,
+"src": "photon",
+"label": "Twede's Cafe"
+},
+"portland-saturday-market": {
+"lat": 45.52272,
+"lng": -122.66979,
+"qid": null,
+"src": "photon",
+"label": "Portland Saturday Market"
+},
+"omsi": {
+"lat": 45.50707,
+"lng": -122.66333,
+"qid": null,
+"src": "photon",
+"label": "Southeast Water/OMSI"
+},
+"moda-center": {
+"lat": 45.53158,
+"lng": -122.66683,
+"qid": null,
+"src": "photon",
+"label": "Moda Center"
+},
+"st-johns-bridge": {
+"lat": 45.58515,
+"lng": -122.76463,
+"qid": null,
+"src": "photon",
+"label": "Saint Johns Bridge"
+},
+"council-crest-park": {
+"lat": 45.49898,
+"lng": -122.7081,
+"qid": null,
+"src": "photon",
+"label": "Council Crest Park"
+},
+"bonneville-dam": {
+"lat": 45.66951,
+"lng": -121.8904,
+"qid": null,
+"src": "photon",
+"label": "Cascade Locks"
+},
+"bridge-of-the-gods": {
+"lat": 45.66236,
+"lng": -121.90122,
+"qid": null,
+"src": "photon",
+"label": "Bridge of the Gods"
+},
+"latourell-falls": {
+"lat": 45.54329,
+"lng": -122.25883,
+"qid": null,
+"src": "photon",
+"label": "Latourell Creek"
+},
+"devils-punchbowl": {
+"lat": 44.74748,
+"lng": -124.06225,
+"qid": null,
+"src": "photon",
+"label": "Devils Punchbowl State Natural Area"
+},
+"depoe-bay": {
+"lat": 44.81042,
+"lng": -124.06201,
+"qid": null,
+"src": "photon",
+"label": "Depoe Bay"
+},
+"seaside-promenade": {
+"lat": 39.92411,
+"lng": -74.07477,
+"qid": null,
+"src": "photon",
+"label": "Seaside Park Promenade"
+},
+"peter-iredale-shipwreck": {
+"lat": 46.18141,
+"lng": -123.96304,
+"qid": null,
+"src": "photon",
+"label": "Peter Iredale Road"
+},
+"deschutes-brewery": {
+"lat": 44.04674,
+"lng": -121.32205,
+"qid": null,
+"src": "photon",
+"label": "Deschutes Brewery"
+},
+"lava-butte": {
+"lat": 43.91761,
+"lng": -121.35593,
+"qid": null,
+"src": "photon",
+"label": "Lava Butte"
+},
+"tumalo-falls": {
+"lat": 44.03217,
+"lng": -121.56643,
+"qid": null,
+"src": "photon",
+"label": "Tumalo Falls"
+},
+"sparks-lake": {
+"lat": 44.064,
+"lng": -121.34555,
+"qid": null,
+"src": "photon",
+"label": "Sparks Lake"
+},
+"sisters": {
+"lat": 44.29095,
+"lng": -121.54925,
+"qid": null,
+"src": "photon",
+"label": "Sisters"
+},
+"dundee-hills": {
+"lat": 45.28656,
+"lng": -123.07406,
+"qid": null,
+"src": "photon",
+"label": "Red Hills of Dundee"
+},
+"oregon-state-capitol": {
+"lat": 44.93827,
+"lng": -123.03078,
+"qid": null,
+"src": "photon",
+"label": "Oregon State Capitol"
+},
+"toketee-falls": {
+"lat": 46.08766,
+"lng": -88.43466,
+"qid": null,
+"src": "photon",
+"label": "Bewabic State Park"
+},
+"jacksonville": {
+"lat": 30.32622,
+"lng": -81.65792,
+"qid": null,
+"src": "photon",
+"label": "Jacksonville"
+},
+"oregon-caves-national-monument": {
+"lat": 42.09511,
+"lng": -123.40297,
+"qid": null,
+"src": "photon",
+"label": "Oregon Caves National Monument"
+},
+"sahalie-falls": {
+"lat": 44.34913,
+"lng": -121.9972,
+"qid": null,
+"src": "photon",
+"label": "Sahalie Falls"
+},
+"proxy-falls": {
+"lat": 44.16791,
+"lng": -121.92714,
+"qid": null,
+"src": "photon",
+"label": "Proxy Falls Trailhead"
+},
+"tamolitch-blue-pool": {
+"lat": 44.31261,
+"lng": -122.02584,
+"qid": null,
+"src": "photon",
+"label": "Tamolitch Blue Pool via McKenzie River Trail"
+},
+"autzen-stadium": {
+"lat": 44.05822,
+"lng": -123.06844,
+"qid": null,
+"src": "photon",
+"label": "Autzen Stadium"
+},
+"wallowa-lake-tramway": {
+"lat": 45.26998,
+"lng": -117.19366,
+"qid": null,
+"src": "photon",
+"label": "Wallowa Lake Tramway"
+},
+"alvord-desert": {
+"lat": 42.57508,
+"lng": -118.11938,
+"qid": null,
+"src": "photon",
+"label": "Alvord Desert Wilderness Study Area"
+},
+"pendleton-round-up-grounds": {
+"lat": 45.66963,
+"lng": -118.80034,
+"qid": null,
+"src": "photon",
+"label": "Pendleton Round-Up Stadium"
+},
+"lost-lake": {
+"lat": 45.48934,
+"lng": -121.82362,
+"qid": null,
+"src": "photon",
+"label": "Lost Lake"
+},
+"willamette-falls": {
+"lat": 45.35486,
+"lng": -122.6049,
+"qid": null,
+"src": "photon",
+"label": "Unitarian Universalist Congregation at Willamette Falls"
+},
+"florence-old-town": {
+"lat": 43.96616,
+"lng": -124.10677,
+"qid": null,
+"src": "photon",
+"label": "Old Town Park"
+},
+"sauvie-island": {
+"lat": 45.65474,
+"lng": -122.83809,
+"qid": null,
+"src": "photon",
+"label": "Sauvie Island Boat Ramp"
+},
+"salt-straw": {
+"lat": 45.55925,
+"lng": -122.64412,
+"qid": null,
+"src": "photon",
+"label": "Salt & Straw"
+},
+"seattle-center": {
+"lat": 47.62156,
+"lng": -122.35154,
+"qid": null,
+"src": "photon",
+"label": "Seattle Center"
+},
+"green-lake-park": {
+"lat": 47.67775,
+"lng": -122.33237,
+"qid": null,
+"src": "photon",
+"label": "Green Lake Park"
+},
+"washington-park-arboretum": {
+"lat": 47.63518,
+"lng": -122.29647,
+"qid": null,
+"src": "photon",
+"label": "Washington Park Arboretum"
+},
+"volunteer-park": {
+"lat": 47.62957,
+"lng": -122.31561,
+"qid": null,
+"src": "photon",
+"label": "Volunteer Park"
+},
+"climate-pledge-arena": {
+"lat": 47.6219,
+"lng": -122.35399,
+"qid": null,
+"src": "photon",
+"label": "Climate Pledge Arena"
+},
+"husky-stadium": {
+"lat": 47.65037,
+"lng": -122.30198,
+"qid": null,
+"src": "photon",
+"label": "Husky Stadium"
+},
+"capitol-hill": {
+"lat": 47.62383,
+"lng": -122.31837,
+"qid": null,
+"src": "photon",
+"label": "Capitol Hill"
+},
+"ballard": {
+"lat": 47.67651,
+"lng": -122.38622,
+"qid": null,
+"src": "photon",
+"label": "Ballard"
+},
+"dicks-drive-in": {
+"lat": 47.66106,
+"lng": -122.32781,
+"qid": null,
+"src": "photon",
+"label": "Dick's Drive-In - Wallingford"
+},
+"ivars-acres-of-clams": {
+"lat": 47.604,
+"lng": -122.33906,
+"qid": null,
+"src": "photon",
+"label": "Ivar's Acres of Clams"
+},
+"reflection-lakes": {
+"lat": 46.76958,
+"lng": -121.73021,
+"qid": null,
+"src": "photon",
+"label": "Reflection Lakes"
+},
+"sol-duc-falls": {
+"lat": 47.95559,
+"lng": -123.8366,
+"qid": null,
+"src": "photon",
+"label": "Olympic National Park - Sol Duc River Valley"
+},
+"la-push": {
+"lat": 47.9092,
+"lng": -124.63738,
+"qid": null,
+"src": "photon",
+"label": "La Push"
+},
+"port-townsend": {
+"lat": 48.11797,
+"lng": -122.76954,
+"qid": null,
+"src": "photon",
+"label": "Port Townsend"
+},
+"whidbey-island": {
+"lat": 48.2145,
+"lng": -122.68386,
+"qid": null,
+"src": "photon",
+"label": "Whidbey Island Health Paramedics"
+},
+"lake-chelan": {
+"lat": 48.34852,
+"lng": -120.69037,
+"qid": null,
+"src": "photon",
+"label": "Lake Chelan National Recreation Area"
+},
+"winthrop": {
+"lat": 42.37465,
+"lng": -70.98258,
+"qid": null,
+"src": "photon",
+"label": "Winthrop"
+},
+"ape-cave": {
+"lat": 42.36191,
+"lng": -111.26598,
+"qid": null,
+"src": "photon",
+"label": "Cougar Cave"
+},
+"beacon-rock-state-park": {
+"lat": 45.64562,
+"lng": -122.01809,
+"qid": null,
+"src": "photon",
+"label": "Beacon Rock State Park"
+},
+"manito-park": {
+"lat": 47.63587,
+"lng": -117.41355,
+"qid": null,
+"src": "photon",
+"label": "Manito Park"
+},
+"lemay-americas-car-museum": {
+"lat": 47.23621,
+"lng": -122.43044,
+"qid": null,
+"src": "photon",
+"label": "LeMay - America's Car Museum"
+},
+"chambers-bay": {
+"lat": 47.18752,
+"lng": -122.57595,
+"qid": null,
+"src": "photon",
+"label": "Chambers Bay"
+},
+"chuckanut-drive": {
+"lat": 48.67099,
+"lng": -122.48635,
+"qid": null,
+"src": "photon",
+"label": "Chuckanut Drive"
+},
+"long-beach-boardwalk": {
+"lat": 40.58394,
+"lng": -73.67544,
+"qid": null,
+"src": "photon",
+"label": "West Boardwalk"
+},
+"ocean-shores": {
+"lat": 46.9737,
+"lng": -124.15628,
+"qid": null,
+"src": "photon",
+"label": "Ocean Shores"
+},
+"lake-quinault": {
+"lat": 47.47679,
+"lng": -123.86608,
+"qid": null,
+"src": "photon",
+"label": "Lake Quinault"
+},
+"billy-frank-jr-nisqually-national-wildlife-refuge": {
+"lat": 47.09178,
+"lng": -122.71503,
+"qid": null,
+"src": "photon",
+"label": "Billy Frank Jr. Nisqually National Wildlife Refuge"
+},
+"northwest-trek-wildlife-park": {
+"lat": 46.91468,
+"lng": -122.27621,
+"qid": null,
+"src": "photon",
+"label": "Northwest Trek Wildlife Park- Main Entrance"
+},
+"mount-si": {
+"lat": 47.49142,
+"lng": -121.78047,
+"qid": null,
+"src": "photon",
+"label": "Mount Si Apartments"
+},
+"walla-walla-wine-country": {
+"lat": 46.07758,
+"lng": -118.33855,
+"qid": null,
+"src": "photon",
+"label": "Wine Country Amphitheater"
+},
+"ohme-gardens": {
+"lat": 47.47712,
+"lng": -120.32414,
+"qid": null,
+"src": "photon",
+"label": "Ohme Road Storage"
+},
+"lake-wenatchee-state-park": {
+"lat": 47.83805,
+"lng": -120.79868,
+"qid": null,
+"src": "photon",
+"label": "Lake Wenatchee Ranger Station"
+},
+"creek-street": {
+"lat": 55.3424,
+"lng": -131.6419,
+"qid": null,
+"src": "photon",
+"label": "Creek Street"
+},
+"white-pass-yukon-route": {
+"lat": 59.45323,
+"lng": -135.31783,
+"qid": null,
+"src": "photon",
+"label": "White Pass and Yukon Route Railroad Station"
+},
+"matanuska-glacier": {
+"lat": 61.79325,
+"lng": -147.79733,
+"qid": null,
+"src": "photon",
+"label": "Matanuska Glacier Park"
+},
+"kennecott-mines": {
+"lat": 61.48506,
+"lng": -142.88811,
+"qid": null,
+"src": "photon",
+"label": "Kennecott Mines National Historic Landmark"
+},
+"hubbard-glacier": {
+"lat": 59.59297,
+"lng": -138.64004,
+"qid": null,
+"src": "photon",
+"label": "Yakutat Glacier"
+},
+"waimea-bay": {
+"lat": 21.64137,
+"lng": -158.06684,
+"qid": null,
+"src": "photon",
+"label": "Waimea Bay"
+},
+"lanikai-beach": {
+"lat": 21.39173,
+"lng": -157.71481,
+"qid": null,
+"src": "photon",
+"label": "Lanikai Beach"
+},
+"nuuanu-pali-lookout": {
+"lat": 21.34735,
+"lng": -157.82013,
+"qid": null,
+"src": "photon",
+"label": "Nu'uanu Pali Drive"
+},
+"road-to-hana": {
+"lat": 39.3736,
+"lng": -76.65098,
+"qid": null,
+"src": "photon",
+"label": "Sushi Hana"
+},
+"kaanapali-beach": {
+"lat": 20.91417,
+"lng": -156.69358,
+"qid": null,
+"src": "photon",
+"label": "Hyatt Residence Club Maui, Kāʻanapali Beach"
+},
+"molokini-crater": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"waianapanapa-state-park": {
+"lat": 20.78655,
+"lng": -156.00212,
+"qid": null,
+"src": "photon",
+"label": "Waiʻānapanapa State Park"
+},
+"kilauea": {
+"lat": 19.26083,
+"lng": -155.35787,
+"qid": null,
+"src": "photon",
+"label": "Hawaiʻi Volcanoes National Park"
+},
+"mauna-kea": {
+"lat": 19.82476,
+"lng": -155.47336,
+"qid": null,
+"src": "photon",
+"label": "Mauna Kea Observatories"
+},
+"akaka-falls": {
+"lat": 19.86629,
+"lng": -155.11549,
+"qid": null,
+"src": "photon",
+"label": "Akaka Falls Road"
+},
+"punaluu-black-sand-beach": {
+"lat": 19.1353,
+"lng": -155.50489,
+"qid": null,
+"src": "photon",
+"label": "Punalu'u Black Sand Beach"
+},
+"waimea-canyon": {
+"lat": 22.07079,
+"lng": -159.66495,
+"qid": null,
+"src": "photon",
+"label": "Waimea Canyon State Park"
+},
+"hanalei-bay": {
+"lat": 22.21,
+"lng": -159.50917,
+"qid": null,
+"src": "photon",
+"label": "Hanalei Bay"
+},
+"aurora-ice-museum": {
+"lat": 65.05391,
+"lng": -146.05978,
+"qid": null,
+"src": "photon",
+"label": "Aurora Ice Museum"
+},
+"trans-alaska-pipeline-viewpoint": {
+"lat": 66.81258,
+"lng": -150.6632,
+"qid": null,
+"src": "photon",
+"label": "Trans-Alaska Pipeline Pump Station 5"
+},
+"arctic-circle-sign": {
+"lat": 66.55603,
+"lng": -150.81134,
+"qid": null,
+"src": "photon",
+"label": "Arctic Circle Wayside"
+},
+"chicken": {
+"lat": 64.06816,
+"lng": -141.95284,
+"qid": null,
+"src": "photon",
+"label": "Chicken Airport"
+},
+"igloo-city": {
+"lat": 63.18814,
+"lng": -149.36069,
+"qid": null,
+"src": "photon",
+"label": "Igloo City"
+},
+"mukluk-land": {
+"lat": 63.34146,
+"lng": -143.07965,
+"qid": null,
+"src": "photon",
+"label": "Mukluk Land"
+},
+"begich-towers": {
+"lat": 60.77223,
+"lng": -148.68593,
+"qid": null,
+"src": "photon",
+"label": "Begich Towers"
+},
+"matsumoto-shave-ice": {
+"lat": 21.5911,
+"lng": -158.10294,
+"qid": null,
+"src": "photon",
+"label": "Matsumoto Shave Ice"
+},
+"giovannis-shrimp-truck": {
+"lat": 21.6772,
+"lng": -157.94842,
+"qid": null,
+"src": "photon",
+"label": "Giovanni's Shrimp Truck"
+},
+"teds-bakery": {
+"lat": 21.67744,
+"lng": -158.03639,
+"qid": null,
+"src": "photon",
+"label": "Ted's Bakery"
+},
+"papakolea-green-sand-beach": {
+"lat": 18.93584,
+"lng": -155.64671,
+"qid": null,
+"src": "photon",
+"label": "Papakōlea Beach"
+},
+"spouting-horn": {
+"lat": 44.27748,
+"lng": -124.11282,
+"qid": null,
+"src": "photon",
+"label": "Spouting Horn"
+},
+"mount-roberts-tramway": {
+"lat": 58.30193,
+"lng": -134.39665,
+"qid": null,
+"src": "photon",
+"label": "Mount Roberts Trail"
+},
+"red-dog-saloon": {
+"lat": 58.29889,
+"lng": -134.40395,
+"qid": null,
+"src": "photon",
+"label": "Red Dog Saloon"
+},
+"misty-fjords-national-monument": {
+"lat": 55.58498,
+"lng": -130.41665,
+"qid": null,
+"src": "photon",
+"label": "Misty Fjords National Monument Wilderness"
+},
+"tony-knowles-coastal-trail": {
+"lat": 61.20823,
+"lng": -149.9238,
+"qid": null,
+"src": "photon",
+"label": "Tony Knowles Coastal Trail"
+},
+"flattop-mountain": {
+"lat": 61.08963,
+"lng": -149.66841,
+"qid": null,
+"src": "photon",
+"label": "Flattop Mountain"
+},
+"alaska-sealife-center": {
+"lat": 60.09979,
+"lng": -149.44107,
+"qid": null,
+"src": "photon",
+"label": "Alaska SeaLife Center"
+},
+"talkeetna": {
+"lat": 62.32348,
+"lng": -150.11257,
+"qid": null,
+"src": "photon",
+"label": "Talkeetna"
+},
+"hatcher-pass": {
+"lat": 61.77733,
+"lng": -149.2766,
+"qid": null,
+"src": "photon",
+"label": "Hatcher Pass Lodge"
+},
+"museum-of-the-north": {
+"lat": 64.85847,
+"lng": -147.84243,
+"qid": null,
+"src": "photon",
+"label": "University of Alaska Museum of the North"
+},
+"worthington-glacier": {
+"lat": 61.16802,
+"lng": -145.7838,
+"qid": null,
+"src": "photon",
+"label": "Worthington Glacier"
+},
+"kodiak": {
+"lat": 57.79017,
+"lng": -152.40671,
+"qid": null,
+"src": "photon",
+"label": "Kodiak"
+},
+"sitka-national-historical-park": {
+"lat": 57.04843,
+"lng": -135.31579,
+"qid": null,
+"src": "photon",
+"label": "Sitka National Historical Park"
+},
+"iditarod-trail-sled-dog-race-headquarters": {
+"lat": 61.56078,
+"lng": -149.47886,
+"qid": null,
+"src": "photon",
+"label": "Iditarod Trail Sled Dog Museum"
+},
+"musk-ox-farm": {
+"lat": 61.63512,
+"lng": -149.12752,
+"qid": null,
+"src": "photon",
+"label": "Musk Ox Farm"
+},
+"earthquake-park": {
+"lat": 61.19814,
+"lng": -149.97182,
+"qid": null,
+"src": "photon",
+"label": "Earthquake Park"
+},
+"byron-glacier": {
+"lat": 60.7604,
+"lng": -148.84647,
+"qid": null,
+"src": "photon",
+"label": "Byron Glacier"
+},
+"eklutna-lake": {
+"lat": 61.40777,
+"lng": -149.14376,
+"qid": null,
+"src": "photon",
+"label": "Eklutna Campground"
+},
+"kailua-beach": {
+"lat": 21.4145,
+"lng": -157.74296,
+"qid": null,
+"src": "photon",
+"label": "Kailua Beach"
+},
+"honolulu-chinatown": {
+"lat": 21.3129,
+"lng": -157.8628,
+"qid": null,
+"src": "photon",
+"label": "Chinatown"
+},
+"battleship-missouri-memorial": {
+"lat": 21.36217,
+"lng": -157.95332,
+"qid": null,
+"src": "photon",
+"label": "USS Missouri"
+},
+"lanikai-pillbox-trail": {
+"lat": 21.3902,
+"lng": -157.71947,
+"qid": null,
+"src": "photon",
+"label": "PillBox Trail"
+},
+"sharks-cove": {
+"lat": 21.65132,
+"lng": -158.06237,
+"qid": null,
+"src": "photon",
+"label": "Shark's Cove"
+},
+"sandy-beach": {
+"lat": 21.28521,
+"lng": -157.67408,
+"qid": null,
+"src": "photon",
+"label": "Sandy Beach"
+},
+"kakaako-murals": {
+"lat": 21.29863,
+"lng": -157.85795,
+"qid": null,
+"src": "photon",
+"label": "Kaka‘ako"
+},
+"ko-olina-lagoons": {
+"lat": 21.32816,
+"lng": -158.12199,
+"qid": null,
+"src": "photon",
+"label": "Ko Olina"
+},
+"kaena-point": {
+"lat": 20.91029,
+"lng": -157.0569,
+"qid": null,
+"src": "photon",
+"label": "Kaʻena Point"
+},
+"lahaina-banyan-tree": {
+"lat": 20.92184,
+"lng": -156.69395,
+"qid": null,
+"src": "photon",
+"label": "Banyan Tree Tattoo"
+},
+"wailea-beach": {
+"lat": 20.68256,
+"lng": -156.44311,
+"qid": null,
+"src": "photon",
+"label": "Wailea Beach"
+},
+"paia": {
+"lat": 20.90926,
+"lng": -156.37013,
+"qid": null,
+"src": "photon",
+"label": "Paia"
+},
+"hookipa-beach": {
+"lat": 19.67873,
+"lng": -156.02177,
+"qid": null,
+"src": "photon",
+"label": "Hale Hoʻokipa Visitor Contact Station"
+},
+"hamoa-beach": {
+"lat": 20.71911,
+"lng": -155.98775,
+"qid": null,
+"src": "photon",
+"label": "Hamoa beach"
+},
+"hapuna-beach": {
+"lat": 20.00491,
+"lng": -155.79584,
+"qid": null,
+"src": "photon",
+"label": "Mauna Kea Helicopters Hapuna Heliport"
+},
+"kealakekua-bay": {
+"lat": 19.48742,
+"lng": -155.90655,
+"qid": null,
+"src": "photon",
+"label": "Kealakekua Ranch Center"
+},
+"puuhonua-o-honaunau": {
+"lat": 19.42176,
+"lng": -155.91069,
+"qid": null,
+"src": "photon",
+"label": "Pu'uhonua O Honaunau National Historic Park Ampitheatre"
+},
+"hilo-farmers-market": {
+"lat": 19.72313,
+"lng": -155.08463,
+"qid": null,
+"src": "photon",
+"label": "Hilo Farmers Market - Crafts"
+},
+"kalalau-trail": {
+"lat": 22.22042,
+"lng": -159.58271,
+"qid": null,
+"src": "photon",
+"label": "Kalalau Trail Head"
+},
+"tunnels-beach": {
+"lat": 22.22385,
+"lng": -159.56092,
+"qid": null,
+"src": "photon",
+"label": "Tunnels Beach"
+},
+"fern-grotto": {
+"lat": 36.98779,
+"lng": -121.90682,
+"qid": null,
+"src": "photon",
+"label": "Fern Grotto"
+},
+"shipwreck-beach": {
+"lat": 30.19287,
+"lng": -85.82718,
+"qid": null,
+"src": "photon",
+"label": "Shipwreck Island Water Park"
+},
+"keahiakawelo": {
+"lat": 20.82608,
+"lng": -156.91978,
+"qid": null,
+"src": "photon",
+"label": "Lanai City"
+},
+"halawa-valley": {
+"lat": 21.39349,
+"lng": -157.88246,
+"qid": null,
+"src": "photon",
+"label": "Halawa Valley"
+},
+"leonards-bakery": {
+"lat": 21.28491,
+"lng": -157.81328,
+"qid": null,
+"src": "photon",
+"label": "Leonard's Bakery"
+},
+"rainbow-drive-in": {
+"lat": 21.27594,
+"lng": -157.81456,
+"qid": null,
+"src": "photon",
+"label": "Rainbow Drive-In"
+},
+"galen-center": {
+"lat": 34.02075,
+"lng": -118.2798,
+"qid": null,
+"src": "photon",
+"label": "Galen Center"
+},
+"long-beach-convention-entertainment-center": {
+"lat": 33.76409,
+"lng": -118.18837,
+"qid": null,
+"src": "photon",
+"label": "Long Beach Convention & Entertainment Center"
+},
+"alamitos-beach": {
+"lat": 33.79022,
+"lng": -118.14195,
+"qid": null,
+"src": "photon",
+"label": "Los Alamitos Circle"
+},
+"long-beach-marine-stadium": {
+"lat": 33.7624,
+"lng": -118.12179,
+"qid": null,
+"src": "photon",
+"label": "Long Beach Marine Stadium"
+},
+"long-beach-waterfront": {
+"lat": 33.76606,
+"lng": -118.12108,
+"qid": null,
+"src": "photon",
+"label": "Waterfront Place"
+},
+"sepulveda-basin-recreation-area": {
+"lat": 34.1733,
+"lng": -118.48686,
+"qid": null,
+"src": "photon",
+"label": "Sepulveda Basin Recreation Area"
+},
+"universal-studios-lot": {
+"lat": 34.13923,
+"lng": -118.35438,
+"qid": null,
+"src": "photon",
+"label": "Universal Studios Hollywood"
+},
+"riviera-country-club": {
+"lat": 34.04516,
+"lng": -118.50249,
+"qid": null,
+"src": "photon",
+"label": "Riviera Country Club"
+},
+"ucla-campus": {
+"lat": 34.06743,
+"lng": -118.44632,
+"qid": null,
+"src": "photon",
+"label": "UCLA South Campus Cogen Project"
+},
+"la-clays-shooting-park": {
+"lat": 39.94575,
+"lng": -104.62011,
+"qid": null,
+"src": "photon",
+"label": "Colorado Clays Shooting Park"
+},
+"industry-hills-mountain-bike-course": {
+"lat": 34.02222,
+"lng": -117.93238,
+"qid": null,
+"src": "photon",
+"label": "The Industry Hills Golf Club - Ike (Dwight D Eisenhower) Cou"
+},
+"lower-trestles": {
+"lat": 33.42583,
+"lng": -117.61545,
+"qid": null,
+"src": "photon",
+"label": "Trestles Clothing Company"
+},
+"devon-park": {
+"lat": 35.52471,
+"lng": -97.46428,
+"qid": null,
+"src": "photon",
+"label": "Devon Park"
+},
+"riversport-okc": {
+"lat": 35.45882,
+"lng": -97.5008,
+"qid": null,
+"src": "photon",
+"label": "Riversport White Water Rafting"
+},
+"etihad-park": {
+"lat": 40.75834,
+"lng": -73.84336,
+"qid": null,
+"src": "photon",
+"label": "Etihad Park"
+},
+"lower-com-field": {
+"lat": 39.96836,
+"lng": -83.01666,
+"qid": null,
+"src": "photon",
+"label": "ScottsMiracle-Gro Field"
+},
+"geodis-park": {
+"lat": 36.13003,
+"lng": -86.76594,
+"qid": null,
+"src": "photon",
+"label": "GEODIS Park"
+},
+"energizer-park": {
+"lat": 38.63061,
+"lng": -90.21055,
+"qid": null,
+"src": "photon",
+"label": "Energizer Park"
+},
+"paypal-park": {
+"lat": 37.35131,
+"lng": -121.92467,
+"qid": null,
+"src": "photon",
+"label": "PayPal Park"
+}
+}

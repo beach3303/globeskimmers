@@ -50,7 +50,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 2,
-   "file": "kota-tua.png"
+   "file": "kota-tua.png",
+   "lat": -6.13118,
+   "lng": 106.81075,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Istiqlal Mosque",
@@ -103,7 +107,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 5,
-   "file": "fatahillah-square.png"
+   "file": "fatahillah-square.png",
+   "lat": -6.13472,
+   "lng": 106.81323,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jakarta History Museum (Fatahillah Museum)",
@@ -137,7 +145,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 7,
-   "file": "sunda-kelapa-harbour.png"
+   "file": "sunda-kelapa-harbour.png",
+   "lat": -6.12159,
+   "lng": 106.81029,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Museum of Indonesia (Museum Gajah)",
@@ -152,7 +164,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 8,
-   "file": "national-museum-of-indonesia.png"
+   "file": "national-museum-of-indonesia.png",
+   "lat": -6.17623,
+   "lng": 106.82165,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taman Mini Indonesia Indah",
@@ -187,7 +203,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 10,
-   "file": "ancol-dreamland.png"
+   "file": "ancol-dreamland.png",
+   "lat": -6.12158,
+   "lng": 106.83714,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dunia Fantasi (Dufan)",
@@ -202,7 +222,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 11,
-   "file": "dunia-fantasi.png"
+   "file": "dunia-fantasi.png",
+   "lat": -6.1272,
+   "lng": 106.83362,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ragunan Zoo",
@@ -236,7 +260,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 13,
-   "file": "thousand-islands.png"
+   "file": "thousand-islands.png",
+   "lat": -5.63505,
+   "lng": 106.58035,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Selamat Datang Monument (Bundaran HI)",
@@ -251,7 +279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 14,
-   "file": "selamat-datang-monument.png"
+   "file": "selamat-datang-monument.png",
+   "lat": -6.19498,
+   "lng": 106.82307,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Merdeka Palace",
@@ -284,7 +316,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 16,
-   "file": "glodok.png"
+   "file": "glodok.png",
+   "lat": -6.14618,
+   "lng": 106.81318,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jin De Yuan Temple (Vihara Dharma Bhakti)",
@@ -332,7 +368,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 19,
-   "file": "wayang-museum.png"
+   "file": "wayang-museum.png",
+   "lat": -6.13481,
+   "lng": 106.81251,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museum MACAN",
@@ -347,7 +387,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 20,
-   "file": "museum-macan.png"
+   "file": "museum-macan.png",
+   "lat": -6.19115,
+   "lng": 106.76762,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taman Ismail Marzuki",
@@ -380,7 +424,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 22,
-   "file": "menteng.png"
+   "file": "menteng.png",
+   "lat": -6.19828,
+   "lng": 106.83616,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Setu Babakan Betawi Cultural Village",
@@ -414,7 +462,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "pasar-baru.png"
+   "file": "pasar-baru.png",
+   "lat": -6.16571,
+   "lng": 106.83464,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sea World Ancol",
@@ -429,7 +481,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 25,
-   "file": "sea-world-ancol.png"
+   "file": "sea-world-ancol.png",
+   "lat": -6.12718,
+   "lng": 106.84161,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kebun Raya Bogor (Bogor Botanical Gardens)",
@@ -444,7 +500,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 26,
-   "file": "kebun-raya-bogor.png"
+   "file": "kebun-raya-bogor.png",
+   "lat": -6.5983,
+   "lng": 106.79942,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gedung Sate",
@@ -553,7 +613,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 32,
-   "file": "baduy-villages.png"
+   "file": "baduy-villages.png",
+   "lat": -6.59608,
+   "lng": 106.22586,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bogor Presidential Palace",
@@ -605,7 +669,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 35,
-   "file": "puncak-pass.png"
+   "file": "puncak-pass.png",
+   "lat": -6.70501,
+   "lng": 106.994,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Gede Pangrango National Park",
@@ -657,7 +725,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 38,
-   "file": "braga-street.png"
+   "file": "braga-street.png",
+   "lat": -6.91725,
+   "lng": 107.60529,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Asia-Africa Conference Museum (Gedung Merdeka)",
@@ -760,7 +832,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 44,
-   "file": "pangandaran-beach.png"
+   "file": "pangandaran-beach.png",
+   "lat": -7.69302,
+   "lng": 108.64944,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ciletuh-Palabuhanratu Geopark",
@@ -775,7 +851,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "ciletuh-palabuhanratu-geopark.png"
+   "file": "ciletuh-palabuhanratu-geopark.png",
+   "lat": -7.12316,
+   "lng": 106.47902,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kasepuhan Palace (Keraton Kasepuhan)",
@@ -790,7 +870,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 46,
-   "file": "kasepuhan-palace.png"
+   "file": "kasepuhan-palace.png",
+   "lat": -6.72757,
+   "lng": 108.57183,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tanjung Lesung",
@@ -822,7 +906,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 48,
-   "file": "anyer-beach.png"
+   "file": "anyer-beach.png",
+   "lat": -6.1444,
+   "lng": 105.85591,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sawarna Beach",
@@ -837,7 +925,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 49,
-   "file": "sawarna-beach.png"
+   "file": "sawarna-beach.png",
+   "lat": -6.97846,
+   "lng": 106.29943,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cibodas Botanical Garden",
@@ -867,7 +959,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "gunung-mas-tea-plantation.png"
+   "file": "gunung-mas-tea-plantation.png",
+   "lat": -6.70298,
+   "lng": 106.97156,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Situ Patenggang",
@@ -901,7 +997,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "floating-market-lembang.png"
+   "file": "floating-market-lembang.png",
+   "lat": -6.81883,
+   "lng": 107.61803,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dusun Bambu",
@@ -916,7 +1016,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 54,
-   "file": "dusun-bambu.png"
+   "file": "dusun-bambu.png",
+   "lat": -6.78947,
+   "lng": 107.57951,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bosscha Observatory",
@@ -950,7 +1054,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 56,
-   "file": "ciater-hot-springs.png"
+   "file": "ciater-hot-springs.png",
+   "lat": -6.76143,
+   "lng": 107.62591,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trans Studio Bandung",
@@ -1038,7 +1146,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "tebing-keraton.png"
+   "file": "tebing-keraton.png",
+   "lat": -6.83486,
+   "lng": 107.6639,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cipanas Garut Hot Springs",
@@ -1087,7 +1199,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 64,
-   "file": "batu-karas-beach.png"
+   "file": "batu-karas-beach.png",
+   "lat": -7.74888,
+   "lng": 108.50122,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palabuhanratu Beach",
@@ -1102,7 +1218,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "palabuhanratu-beach.png"
+   "file": "palabuhanratu-beach.png",
+   "lat": -6.98824,
+   "lng": 106.55037,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kanoman Palace (Keraton Kanoman)",
@@ -1117,7 +1237,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "kanoman-palace.png"
+   "file": "kanoman-palace.png",
+   "lat": -6.72277,
+   "lng": 108.56817,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sunyaragi Cave (Gua Sunyaragi)",
@@ -1132,7 +1256,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "sunyaragi-cave.png"
+   "file": "sunyaragi-cave.png",
+   "lat": -6.73665,
+   "lng": 108.54343,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trusmi Batik Village",
@@ -1147,7 +1275,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "trusmi-batik-village.png"
+   "file": "trusmi-batik-village.png",
+   "lat": -6.70131,
+   "lng": 108.50775,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Ciremai",
@@ -1162,7 +1294,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 69,
-   "file": "mount-ciremai.png"
+   "file": "mount-ciremai.png",
+   "lat": -6.88002,
+   "lng": 108.41048,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Golden Dome Mosque (Masjid Kubah Emas)",
@@ -1250,7 +1386,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "malioboro-street.png"
+   "file": "malioboro-street.png",
+   "lat": -7.79826,
+   "lng": 110.3633,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Merapi",
@@ -1265,7 +1405,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "mount-merapi.png"
+   "file": "mount-merapi.png",
+   "lat": -7.5599,
+   "lng": 110.43028,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jomblang Cave",
@@ -1298,7 +1442,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "dieng-plateau.png"
+   "file": "dieng-plateau.png",
+   "lat": -7.21579,
+   "lng": 109.90656,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lawang Sewu",
@@ -1332,7 +1480,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "taman-sari-water-castle.png"
+   "file": "taman-sari-water-castle.png",
+   "lat": -7.81005,
+   "lng": 110.35921,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ratu Boko",
@@ -1403,7 +1555,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "punthuk-setumbu.png"
+   "file": "punthuk-setumbu.png",
+   "lat": -7.6108,
+   "lng": 110.18129,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gereja Ayam (Chicken Church)",
@@ -1452,7 +1608,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "tugu-yogyakarta.png"
+   "file": "tugu-yogyakarta.png",
+   "lat": -7.78291,
+   "lng": 110.36707,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Prambanan Ramayana Ballet",
@@ -1522,7 +1682,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "timang-beach.png"
+   "file": "timang-beach.png",
+   "lat": -8.17565,
+   "lng": 110.66328,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arjuna Temple Complex",
@@ -1537,7 +1701,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "arjuna-temple-complex.png"
+   "file": "arjuna-temple-complex.png",
+   "lat": -7.20496,
+   "lng": 109.90782,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sikidang Crater",
@@ -1585,7 +1753,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 94,
-   "file": "sikunir-hill.png"
+   "file": "sikunir-hill.png",
+   "lat": -7.97109,
+   "lng": 112.60246,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sam Poo Kong Temple",
@@ -1619,7 +1791,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "semarang-old-town.png"
+   "file": "semarang-old-town.png",
+   "lat": -6.96802,
+   "lng": 110.42975,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karimunjawa Islands",
@@ -1634,7 +1810,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "karimunjawa-islands.png"
+   "file": "karimunjawa-islands.png",
+   "lat": -5.82967,
+   "lng": 110.46864,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kasunanan Palace (Keraton Surakarta)",
@@ -1649,7 +1829,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "kasunanan-palace.png"
+   "file": "kasunanan-palace.png",
+   "lat": -7.57793,
+   "lng": 110.82723,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mangkunegaran Palace",
@@ -1664,7 +1848,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "mangkunegaran-palace.png"
+   "file": "mangkunegaran-palace.png",
+   "lat": -7.566,
+   "lng": 110.8231,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sukuh Temple",
@@ -1716,7 +1904,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "great-mosque-of-demak.png"
+   "file": "great-mosque-of-demak.png",
+   "lat": -6.8947,
+   "lng": 110.63735,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Menara Kudus Mosque",
@@ -1825,7 +2017,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "merapi-lava-tour.png"
+   "file": "merapi-lava-tour.png",
+   "lat": -7.58932,
+   "lng": 110.44508,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alun-Alun Kidul",
@@ -1840,7 +2036,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "alun-alun-kidul.png"
+   "file": "alun-alun-kidul.png",
+   "lat": -7.81184,
+   "lng": 110.3632,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kotagede",
@@ -1874,7 +2074,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "beringharjo-market.png"
+   "file": "beringharjo-market.png",
+   "lat": -7.79949,
+   "lng": 110.36739,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort Vredeburg",
@@ -1889,7 +2093,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "fort-vredeburg.png"
+   "file": "fort-vredeburg.png",
+   "lat": -7.79974,
+   "lng": 110.36694,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sonobudoyo Museum",
@@ -1957,7 +2165,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "imogiri-royal-cemetery.png"
+   "file": "imogiri-royal-cemetery.png",
+   "lat": -7.92041,
+   "lng": 110.39579,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hutan Pinus Mangunan",
@@ -1972,7 +2184,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "hutan-pinus-mangunan.png"
+   "file": "hutan-pinus-mangunan.png",
+   "lat": -7.92106,
+   "lng": 110.43542,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Indrayanti Beach",
@@ -2004,7 +2220,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "sri-gethuk-waterfall.png"
+   "file": "sri-gethuk-waterfall.png",
+   "lat": -7.94324,
+   "lng": 110.48954,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kalibiru",
@@ -2019,7 +2239,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "kalibiru.png"
+   "file": "kalibiru.png",
+   "lat": -7.86724,
+   "lng": 110.14836,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Breksi Cliff (Tebing Breksi)",
@@ -2034,7 +2258,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "breksi-cliff.png"
+   "file": "breksi-cliff.png",
+   "lat": -7.78143,
+   "lng": 110.50498,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Prau",
@@ -2066,7 +2294,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "mount-sindoro.png"
+   "file": "mount-sindoro.png",
+   "lat": -7.30139,
+   "lng": 109.99893,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Sumbing",
@@ -2081,7 +2313,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "mount-sumbing.png"
+   "file": "mount-sumbing.png",
+   "lat": -7.40178,
+   "lng": 110.06601,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dieng Culture Festival",
@@ -2111,7 +2347,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "blenduk-church.png"
+   "file": "blenduk-church.png",
+   "lat": -6.96816,
+   "lng": 110.42746,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Great Mosque of Central Java",
@@ -2144,7 +2384,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "gedong-songo-temples.png"
+   "file": "gedong-songo-temples.png",
+   "lat": -7.20565,
+   "lng": 110.33785,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ambarawa Railway Museum",
@@ -2178,7 +2422,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "rawa-pening.png"
+   "file": "rawa-pening.png",
+   "lat": -7.28779,
+   "lng": 110.4344,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Klewer Market",
@@ -2193,7 +2441,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "klewer-market.png"
+   "file": "klewer-market.png",
+   "lat": -7.57551,
+   "lng": 110.82653,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kampung Batik Laweyan",
@@ -2208,7 +2460,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "kampung-batik-laweyan.png"
+   "file": "kampung-batik-laweyan.png",
+   "lat": -7.56576,
+   "lng": 110.82746,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cetho Temple",
@@ -2223,7 +2479,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "cetho-temple.png"
+   "file": "cetho-temple.png",
+   "lat": -7.59574,
+   "lng": 111.15813,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grojogan Sewu Waterfall",
@@ -2255,7 +2515,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "mount-lawu.png"
+   "file": "mount-lawu.png",
+   "lat": -7.62738,
+   "lng": 111.19432,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Merbabu",
@@ -2270,7 +2534,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "mount-merbabu.png"
+   "file": "mount-merbabu.png",
+   "lat": -7.45424,
+   "lng": 110.43969,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pekalongan Batik Museum",
@@ -2304,7 +2572,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "baturaden.png"
+   "file": "baturaden.png",
+   "lat": -7.31216,
+   "lng": 109.22781,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Slamet",
@@ -2319,7 +2591,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "mount-slamet.png"
+   "file": "mount-slamet.png",
+   "lat": -7.38201,
+   "lng": 109.33366,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Menganti Beach",
@@ -2404,7 +2680,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "penanjakan-viewpoint.png"
+   "file": "penanjakan-viewpoint.png",
+   "lat": -7.91139,
+   "lng": 112.95304,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tengger Sand Sea (Pasir Berbisik)",
@@ -2434,7 +2714,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "mount-semeru.png"
+   "file": "mount-semeru.png",
+   "lat": -8.10784,
+   "lng": 112.92248,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ranu Kumbolo",
@@ -2449,7 +2733,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "ranu-kumbolo.png"
+   "file": "ranu-kumbolo.png",
+   "lat": -8.04922,
+   "lng": 112.92151,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Madakaripura Waterfall",
@@ -2501,7 +2789,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "red-island.png"
+   "file": "red-island.png",
+   "lat": -8.60508,
+   "lng": 114.02613,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "G-Land (Plengkung Beach)",
@@ -2531,7 +2823,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 152,
-   "file": "heroes-monument.png"
+   "file": "heroes-monument.png",
+   "lat": -7.24586,
+   "lng": 112.73782,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "House of Sampoerna",
@@ -2582,7 +2878,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "jatim-park.png"
+   "file": "jatim-park.png",
+   "lat": -7.88414,
+   "lng": 112.52539,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museum Angkut",
@@ -2615,7 +2915,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "jodipan-rainbow-village.png"
+   "file": "jodipan-rainbow-village.png",
+   "lat": -7.98335,
+   "lng": 112.63774,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Penataran Temple",
@@ -2630,7 +2934,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "penataran-temple.png"
+   "file": "penataran-temple.png",
+   "lat": -8.01642,
+   "lng": 112.2095,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bung Karno's Grave (Makam Bung Karno)",
@@ -2645,7 +2953,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "bung-karnos-grave.png"
+   "file": "bung-karnos-grave.png",
+   "lat": -8.09108,
+   "lng": 112.18367,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trowulan (Majapahit Capital)",
@@ -2660,7 +2972,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "trowulan.png"
+   "file": "trowulan.png",
+   "lat": -7.56006,
+   "lng": 112.38053,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karapan Sapi (Madura Bull Racing)",
@@ -2726,7 +3042,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "bangsring-underwater.png"
+   "file": "bangsring-underwater.png",
+   "lat": -8.06574,
+   "lng": 114.42226,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Submarine Monument (Monkasel)",
@@ -2741,7 +3061,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "submarine-monument.png"
+   "file": "submarine-monument.png",
+   "lat": -7.26543,
+   "lng": 112.75031,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ampel Mosque",
@@ -2756,7 +3080,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "ampel-mosque.png"
+   "file": "ampel-mosque.png",
+   "lat": -7.22997,
+   "lng": 112.74287,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Al-Akbar Mosque",
@@ -2771,7 +3099,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "al-akbar-mosque.png"
+   "file": "al-akbar-mosque.png",
+   "lat": -7.25807,
+   "lng": 112.6783,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sanggar Agung Temple (Kenjeran)",
@@ -2786,7 +3118,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "sanggar-agung-temple.png"
+   "file": "sanggar-agung-temple.png",
+   "lat": -7.24723,
+   "lng": 112.8023,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tunjungan Street",
@@ -2801,7 +3137,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "tunjungan-street.png"
+   "file": "tunjungan-street.png",
+   "lat": -7.26239,
+   "lng": 112.73901,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Batu Secret Zoo",
@@ -2834,7 +3174,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "selecta.png"
+   "file": "selecta.png",
+   "lat": -7.81858,
+   "lng": 112.52589,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Coban Rondo Waterfall",
@@ -2867,7 +3211,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "paralayang-hill.png"
+   "file": "paralayang-hill.png",
+   "lat": -8.02688,
+   "lng": 110.34614,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ijen Boulevard (Jalan Ijen)",
@@ -2918,7 +3266,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "kidal-temple.png"
+   "file": "kidal-temple.png",
+   "lat": -8.02584,
+   "lng": 112.70911,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Balekambang Beach",
@@ -2933,7 +3285,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "balekambang-beach.png"
+   "file": "balekambang-beach.png",
+   "lat": -8.40331,
+   "lng": 112.53977,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tiga Warna Beach",
@@ -2948,7 +3304,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "tiga-warna-beach.png"
+   "file": "tiga-warna-beach.png",
+   "lat": -8.44413,
+   "lng": 112.67156,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sempu Island",
@@ -2963,7 +3323,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "sempu-island.png"
+   "file": "sempu-island.png",
+   "lat": -8.44658,
+   "lng": 112.69536,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Arjuno-Welirang",
@@ -2978,7 +3342,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "mount-arjuno-welirang.png"
+   "file": "mount-arjuno-welirang.png",
+   "lat": -7.73426,
+   "lng": 112.57499,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bajang Ratu Gate",
@@ -2993,7 +3361,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 181,
-   "file": "bajang-ratu-gate.png"
+   "file": "bajang-ratu-gate.png",
+   "lat": -7.56774,
+   "lng": 112.39876,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Kelud",
@@ -3008,7 +3380,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "mount-kelud.png"
+   "file": "mount-kelud.png",
+   "lat": -7.86285,
+   "lng": 112.07029,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Simpang Lima Gumul Monument",
@@ -3041,7 +3417,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 184,
-   "file": "papuma-beach.png"
+   "file": "papuma-beach.png",
+   "lat": -8.43278,
+   "lng": 113.55319,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jember Fashion Carnaval",
@@ -3254,7 +3634,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 196,
-   "file": "jatiluwih-rice-terraces.png"
+   "file": "jatiluwih-rice-terraces.png",
+   "lat": -8.3702,
+   "lng": 115.1312,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Batur",
@@ -3269,7 +3653,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 197,
-   "file": "mount-batur.png"
+   "file": "mount-batur.png",
+   "lat": -8.23942,
+   "lng": 115.37796,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Besakih Temple (Pura Besakih)",
@@ -3359,7 +3747,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "seminyak.png"
+   "file": "seminyak.png",
+   "lat": -8.68986,
+   "lng": 115.16678,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Canggu",
@@ -3374,7 +3766,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "canggu.png"
+   "file": "canggu.png",
+   "lat": -8.6399,
+   "lng": 115.1436,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Garuda Wisnu Kencana (GWK Cultural Park)",
@@ -3456,7 +3852,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 208,
-   "file": "ubud-palace.png"
+   "file": "ubud-palace.png",
+   "lat": -8.50672,
+   "lng": 115.26271,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ubud Art Market",
@@ -3471,7 +3871,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "ubud-art-market.png"
+   "file": "ubud-art-market.png",
+   "lat": -8.50643,
+   "lng": 115.26156,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Campuhan Ridge Walk",
@@ -3578,7 +3982,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "bali-safari-marine-park.png"
+   "file": "bali-safari-marine-park.png",
+   "lat": -8.5805,
+   "lng": 115.34389,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Handara Gate",
@@ -3593,7 +4001,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 216,
-   "file": "handara-gate.png"
+   "file": "handara-gate.png",
+   "lat": -8.25307,
+   "lng": 115.15832,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sekumpul Waterfall",
@@ -3644,7 +4056,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 219,
-   "file": "menjangan-island.png"
+   "file": "menjangan-island.png",
+   "lat": -8.16699,
+   "lng": 114.46259,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Batur",
@@ -3659,7 +4075,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "lake-batur.png"
+   "file": "lake-batur.png",
+   "lat": -8.25496,
+   "lng": 115.41211,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Penglipuran Village",
@@ -3692,7 +4112,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 222,
-   "file": "mount-agung.png"
+   "file": "mount-agung.png",
+   "lat": -8.34289,
+   "lng": 115.50721,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taman Ujung Water Palace",
@@ -3725,7 +4149,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 224,
-   "file": "amed.png"
+   "file": "amed.png",
+   "lat": -8.33458,
+   "lng": 115.64094,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "USAT Liberty Shipwreck",
@@ -3740,7 +4168,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "usat-liberty-shipwreck.png"
+   "file": "usat-liberty-shipwreck.png",
+   "lat": -8.27391,
+   "lng": 115.59261,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Batu Bolong Beach",
@@ -3755,7 +4187,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "batu-bolong-beach.png"
+   "file": "batu-bolong-beach.png",
+   "lat": -8.65953,
+   "lng": 115.13014,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Echo Beach",
@@ -3770,7 +4206,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "echo-beach.png"
+   "file": "echo-beach.png",
+   "lat": -8.65368,
+   "lng": 115.1276,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pura Taman Ayun",
@@ -3822,7 +4262,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "bingin-beach.png"
+   "file": "bingin-beach.png",
+   "lat": -8.80567,
+   "lng": 115.11307,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Melasti Beach",
@@ -3855,7 +4299,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 232,
-   "file": "pandawa-beach.png"
+   "file": "pandawa-beach.png",
+   "lat": -8.8458,
+   "lng": 115.18509,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jimbaran Bay",
@@ -3871,7 +4319,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 233,
-   "file": "jimbaran-bay.png"
+   "file": "jimbaran-bay.png",
+   "lat": -8.78338,
+   "lng": 115.15942,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Geger Beach, Nusa Dua",
@@ -3886,7 +4338,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "geger-beach-nusa-dua.png"
+   "file": "geger-beach-nusa-dua.png",
+   "lat": -8.8198,
+   "lng": 115.22436,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sanur Beach",
@@ -3938,7 +4394,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 237,
-   "file": "angels-billabong.png"
+   "file": "angels-billabong.png",
+   "lat": -8.73353,
+   "lng": 115.44899,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Broken Beach (Pasih Uug)",
@@ -3953,7 +4413,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "broken-beach.png"
+   "file": "broken-beach.png",
+   "lat": -8.73313,
+   "lng": 115.4508,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Crystal Bay",
@@ -3986,7 +4450,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "diamond-beach.png"
+   "file": "diamond-beach.png",
+   "lat": -8.77614,
+   "lng": 115.61864,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Manta Point",
@@ -4001,7 +4469,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "manta-point.png"
+   "file": "manta-point.png",
+   "lat": -8.79848,
+   "lng": 115.52949,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nusa Lembongan",
@@ -4016,7 +4488,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "nusa-lembongan.png"
+   "file": "nusa-lembongan.png",
+   "lat": -8.67873,
+   "lng": 115.45755,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Devil's Tear",
@@ -4048,7 +4524,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 244,
-   "file": "tukad-cepung-waterfall.png"
+   "file": "tukad-cepung-waterfall.png",
+   "lat": -8.44232,
+   "lng": 115.3879,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Neka Art Museum",
@@ -4082,7 +4562,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 246,
-   "file": "arma-museum.png"
+   "file": "arma-museum.png",
+   "lat": -8.52287,
+   "lng": 115.26477,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bali Bird Park",
@@ -4116,7 +4600,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 248,
-   "file": "bali-zoo.png"
+   "file": "bali-zoo.png",
+   "lat": -8.59127,
+   "lng": 115.26454,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sukawati Art Market",
@@ -4131,7 +4619,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 249,
-   "file": "sukawati-art-market.png"
+   "file": "sukawati-art-market.png",
+   "lat": -8.59645,
+   "lng": 115.28234,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bali Swing",
@@ -4146,7 +4638,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 250,
-   "file": "bali-swing.png"
+   "file": "bali-swing.png",
+   "lat": -8.49049,
+   "lng": 115.24012,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kanto Lampo Waterfall",
@@ -4179,7 +4675,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 252,
-   "file": "bali-botanic-garden.png"
+   "file": "bali-botanic-garden.png",
+   "lat": -8.27398,
+   "lng": 115.15383,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Buyan & Lake Tamblingan",
@@ -4194,7 +4694,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 253,
-   "file": "lake-buyan-lake-tamblingan.png"
+   "file": "lake-buyan-lake-tamblingan.png",
+   "lat": -8.26038,
+   "lng": 115.09932,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wanagiri Hidden Hills",
@@ -4224,7 +4728,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 255,
-   "file": "banyumala-twin-waterfalls.png"
+   "file": "banyumala-twin-waterfalls.png",
+   "lat": -8.2173,
+   "lng": 115.10166,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gitgit Waterfall",
@@ -4257,7 +4765,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "munduk.png"
+   "file": "munduk.png",
+   "lat": -8.26837,
+   "lng": 115.07771,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Brahmavihara-Arama",
@@ -4272,7 +4784,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 258,
-   "file": "brahmavihara-arama.png"
+   "file": "brahmavihara-arama.png",
+   "lat": -8.21136,
+   "lng": 114.97415,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Banjar Hot Springs",
@@ -4322,7 +4838,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 261,
-   "file": "pemuteran.png"
+   "file": "pemuteran.png",
+   "lat": -8.17338,
+   "lng": 114.64212,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pura Ulun Danu Batur",
@@ -4337,7 +4857,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 262,
-   "file": "pura-ulun-danu-batur.png"
+   "file": "pura-ulun-danu-batur.png",
+   "lat": -8.25463,
+   "lng": 115.33606,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Toya Devasya Hot Springs",
@@ -4352,7 +4876,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 263,
-   "file": "toya-devasya-hot-springs.png"
+   "file": "toya-devasya-hot-springs.png",
+   "lat": 2.40716,
+   "lng": 99.04386,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trunyan Village",
@@ -4367,7 +4895,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 264,
-   "file": "trunyan-village.png"
+   "file": "trunyan-village.png",
+   "lat": -8.21022,
+   "lng": 115.365,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pura Kehen",
@@ -4416,7 +4948,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 267,
-   "file": "candidasa.png"
+   "file": "candidasa.png",
+   "lat": -8.5097,
+   "lng": 115.57159,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tenganan Village",
@@ -4431,7 +4967,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 268,
-   "file": "tenganan-village.png"
+   "file": "tenganan-village.png",
+   "lat": -8.47647,
+   "lng": 115.57222,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sidemen Valley",
@@ -4446,7 +4986,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 269,
-   "file": "sidemen-valley.png"
+   "file": "sidemen-valley.png",
+   "lat": -8.48443,
+   "lng": 115.43867,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Goa Lawah (Bat Cave Temple)",
@@ -4476,7 +5020,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 271,
-   "file": "kerta-gosa.png"
+   "file": "kerta-gosa.png",
+   "lat": -8.53557,
+   "lng": 115.40333,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sangeh Monkey Forest",
@@ -4525,7 +5073,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 274,
-   "file": "dreamland-beach.png"
+   "file": "dreamland-beach.png",
+   "lat": -8.79956,
+   "lng": 115.11764,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Balangan Beach",
@@ -4540,7 +5092,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "balangan-beach.png"
+   "file": "balangan-beach.png",
+   "lat": -8.79233,
+   "lng": 115.1232,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bajra Sandhi Monument",
@@ -4648,7 +5204,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 281,
-   "file": "medewi-beach.png"
+   "file": "medewi-beach.png",
+   "lat": -8.41981,
+   "lng": 114.80522,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Rinjani",
@@ -4697,7 +5257,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 284,
-   "file": "gili-trawangan.png"
+   "file": "gili-trawangan.png",
+   "lat": -8.35034,
+   "lng": 116.03626,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kuta Lombok (Kuta Mandalika)",
@@ -4712,7 +5276,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 285,
-   "file": "kuta-lombok.png"
+   "file": "kuta-lombok.png",
+   "lat": -8.89394,
+   "lng": 116.28337,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Komodo Island",
@@ -4743,7 +5311,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 287,
-   "file": "padar-island.png"
+   "file": "padar-island.png",
+   "lat": -8.60699,
+   "lng": 119.57294,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pink Beach Komodo",
@@ -4758,7 +5330,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 288,
-   "file": "pink-beach-komodo.png"
+   "file": "pink-beach-komodo.png",
+   "lat": -8.60137,
+   "lng": 119.52052,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Labuan Bajo",
@@ -4773,7 +5349,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 289,
-   "file": "labuan-bajo.png"
+   "file": "labuan-bajo.png",
+   "lat": -8.48993,
+   "lng": 119.87646,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kelimutu",
@@ -4806,7 +5386,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 291,
-   "file": "wae-rebo-village.png"
+   "file": "wae-rebo-village.png",
+   "lat": -8.76932,
+   "lng": 120.28398,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Segara Anak Lake",
@@ -4839,7 +5423,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 293,
-   "file": "gili-air-lombok.png"
+   "file": "gili-air-lombok.png",
+   "lat": -8.35771,
+   "lng": 116.08116,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gili Meno, Lombok",
@@ -4854,7 +5442,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 294,
-   "file": "gili-meno-lombok.png"
+   "file": "gili-meno-lombok.png",
+   "lat": -8.35056,
+   "lng": 116.05696,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Senggigi Beach",
@@ -4869,7 +5461,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 295,
-   "file": "senggigi-beach.png"
+   "file": "senggigi-beach.png",
+   "lat": -8.50072,
+   "lng": 116.04657,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tanjung Aan Beach",
@@ -4937,7 +5533,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 299,
-   "file": "sade-village.png"
+   "file": "sade-village.png",
+   "lat": -8.8394,
+   "lng": 116.29219,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sendang Gile & Tiu Kelep Waterfalls",
@@ -4952,7 +5552,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 300,
-   "file": "sendang-gile-tiu-kelep-waterfalls.png"
+   "file": "sendang-gile-tiu-kelep-waterfalls.png",
+   "lat": -8.30536,
+   "lng": 116.4067,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Tambora",
@@ -4967,7 +5571,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 301,
-   "file": "mount-tambora.png"
+   "file": "mount-tambora.png",
+   "lat": -8.4889,
+   "lng": 117.41888,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Moyo Island",
@@ -4982,7 +5590,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 302,
-   "file": "moyo-island.png"
+   "file": "moyo-island.png",
+   "lat": -8.38923,
+   "lng": 117.52806,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rinca Island",
@@ -4997,7 +5609,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 303,
-   "file": "rinca-island.png"
+   "file": "rinca-island.png",
+   "lat": -8.60699,
+   "lng": 119.57294,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Manta Point Komodo",
@@ -5012,7 +5628,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 304,
-   "file": "manta-point-komodo.png"
+   "file": "manta-point-komodo.png",
+   "lat": -8.58366,
+   "lng": 119.99156,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Spider Web Rice Fields (Lingko Cancar)",
@@ -5027,7 +5647,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 305,
-   "file": "spider-web-rice-fields.png"
+   "file": "spider-web-rice-fields.png",
+   "lat": -8.59302,
+   "lng": 120.36348,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Liang Bua Cave",
@@ -5042,7 +5666,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 306,
-   "file": "liang-bua-cave.png"
+   "file": "liang-bua-cave.png",
+   "lat": -8.53083,
+   "lng": 120.44347,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bena Traditional Village",
@@ -5057,7 +5685,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "bena-traditional-village.png"
+   "file": "bena-traditional-village.png",
+   "lat": -8.87763,
+   "lng": 120.98583,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alor Archipelago",
@@ -5072,7 +5704,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 308,
-   "file": "alor-archipelago.png"
+   "file": "alor-archipelago.png",
+   "lat": -8.29114,
+   "lng": 124.77772,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Weekuri Lagoon",
@@ -5087,7 +5723,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 309,
-   "file": "weekuri-lagoon.png"
+   "file": "weekuri-lagoon.png",
+   "lat": -9.49109,
+   "lng": 118.95983,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Walakiri Beach",
@@ -5102,7 +5742,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 310,
-   "file": "walakiri-beach.png"
+   "file": "walakiri-beach.png",
+   "lat": -9.62861,
+   "lng": 120.42751,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wairinding Hill",
@@ -5117,7 +5761,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 311,
-   "file": "wairinding-hill.png"
+   "file": "wairinding-hill.png",
+   "lat": -10.18771,
+   "lng": 120.27761,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ratenggaro Village",
@@ -5132,7 +5780,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 312,
-   "file": "ratenggaro-village.png"
+   "file": "ratenggaro-village.png",
+   "lat": -9.62737,
+   "lng": 119.00422,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nihiwatu Beach",
@@ -5147,7 +5799,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 313,
-   "file": "nihiwatu-beach.png"
+   "file": "nihiwatu-beach.png",
+   "lat": -9.74508,
+   "lng": 119.17999,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pasola Festival",
@@ -5177,7 +5833,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 315,
-   "file": "nemberala-beach.png"
+   "file": "nemberala-beach.png",
+   "lat": -10.8914,
+   "lng": 122.82247,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mawun Beach",
@@ -5192,7 +5852,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 316,
-   "file": "mawun-beach.png"
+   "file": "mawun-beach.png",
+   "lat": -8.90221,
+   "lng": 116.23234,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Benang Stokel & Benang Kelambu Waterfalls",
@@ -5222,7 +5886,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 318,
-   "file": "pink-beach-lombok.png"
+   "file": "pink-beach-lombok.png",
+   "lat": -8.85931,
+   "lng": 116.58086,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pura Lingsar",
@@ -5237,7 +5905,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 319,
-   "file": "pura-lingsar.png"
+   "file": "pura-lingsar.png",
+   "lat": -8.57581,
+   "lng": 116.18014,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Narmada Park (Taman Narmada)",
@@ -5270,7 +5942,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 321,
-   "file": "mayura-water-palace.png"
+   "file": "mayura-water-palace.png",
+   "lat": -8.58685,
+   "lng": 116.1336,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gili Nanggu",
@@ -5285,7 +5961,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 322,
-   "file": "gili-nanggu.png"
+   "file": "gili-nanggu.png",
+   "lat": -8.71774,
+   "lng": 116.00866,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lakey Peak",
@@ -5300,7 +5980,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 323,
-   "file": "lakey-peak.png"
+   "file": "lakey-peak.png",
+   "lat": -8.79645,
+   "lng": 118.37855,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kenawa Island",
@@ -5315,7 +5999,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 324,
-   "file": "kenawa-island.png"
+   "file": "kenawa-island.png",
+   "lat": -8.49857,
+   "lng": 116.83295,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kanawa Island",
@@ -5330,7 +6018,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 325,
-   "file": "kanawa-island.png"
+   "file": "kanawa-island.png",
+   "lat": -8.60699,
+   "lng": 119.57294,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kelor Island",
@@ -5345,7 +6037,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 326,
-   "file": "kelor-island.png"
+   "file": "kelor-island.png",
+   "lat": -8.60699,
+   "lng": 119.57294,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taka Makassar",
@@ -5360,7 +6056,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 327,
-   "file": "taka-makassar.png"
+   "file": "taka-makassar.png",
+   "lat": -5.15347,
+   "lng": 119.48643,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gili Lawa Darat",
@@ -5375,7 +6075,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 328,
-   "file": "gili-lawa-darat.png"
+   "file": "gili-lawa-darat.png",
+   "lat": -8.46933,
+   "lng": 119.55799,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Batu Cermin Cave",
@@ -5390,7 +6094,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 329,
-   "file": "batu-cermin-cave.png"
+   "file": "batu-cermin-cave.png",
+   "lat": -8.47726,
+   "lng": 119.89701,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cunca Wulang Waterfall",
@@ -5405,7 +6113,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 330,
-   "file": "cunca-wulang-waterfall.png"
+   "file": "cunca-wulang-waterfall.png",
+   "lat": -8.56455,
+   "lng": 120.01371,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Inerie",
@@ -5420,7 +6132,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 331,
-   "file": "mount-inerie.png"
+   "file": "mount-inerie.png",
+   "lat": -8.87803,
+   "lng": 120.95442,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Riung 17 Islands Marine Park",
@@ -5450,7 +6166,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 333,
-   "file": "blue-stone-beach.png"
+   "file": "blue-stone-beach.png",
+   "lat": -8.79851,
+   "lng": 121.47711,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koka Beach",
@@ -5465,7 +6185,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 334,
-   "file": "koka-beach.png"
+   "file": "koka-beach.png",
+   "lat": -8.79545,
+   "lng": 122.01799,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Larantuka Semana Santa",
@@ -5480,7 +6204,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 335,
-   "file": "larantuka-semana-santa.png"
+   "file": "larantuka-semana-santa.png",
+   "lat": -8.30248,
+   "lng": 123.01592,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lamalera Whaling Village",
@@ -5510,7 +6238,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 337,
-   "file": "tanggedu-waterfall.png"
+   "file": "tanggedu-waterfall.png",
+   "lat": -9.57452,
+   "lng": 120.09084,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praijing Village",
@@ -5540,7 +6272,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 339,
-   "file": "lapopu-waterfall.png"
+   "file": "lapopu-waterfall.png",
+   "lat": -9.67832,
+   "lng": 119.49298,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mandorak Beach",
@@ -5619,7 +6355,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 344,
-   "file": "samosir-island.png"
+   "file": "samosir-island.png",
+   "lat": 2.59363,
+   "lng": 98.80108,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bukit Lawang (Orangutan Sanctuary)",
@@ -5649,7 +6389,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 346,
-   "file": "weh-island.png"
+   "file": "weh-island.png",
+   "lat": 5.90788,
+   "lng": 95.23216,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baiturrahman Grand Mosque",
@@ -5697,7 +6441,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 349,
-   "file": "pagaruyung-palace.png"
+   "file": "pagaruyung-palace.png",
+   "lat": -0.47139,
+   "lng": 100.62139,
+   "pin": "wikidata",
+   "qid": "Q12486845"
   },
   {
    "name": "Mentawai Islands",
@@ -5712,7 +6460,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 350,
-   "file": "mentawai-islands.png"
+   "file": "mentawai-islands.png",
+   "lat": -1.35878,
+   "lng": 98.89501,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ampera Bridge",
@@ -5727,7 +6479,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 351,
-   "file": "ampera-bridge.png"
+   "file": "ampera-bridge.png",
+   "lat": -2.98902,
+   "lng": 104.76197,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tanjung Tinggi Beach",
@@ -5759,7 +6515,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 353,
-   "file": "krakatau.png"
+   "file": "krakatau.png",
+   "lat": -6.09958,
+   "lng": 105.42466,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aceh Tsunami Museum",
@@ -5792,7 +6552,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 355,
-   "file": "kilometre-zero-monument.png"
+   "file": "kilometre-zero-monument.png",
+   "lat": 5.90597,
+   "lng": 95.21679,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Iboih Beach",
@@ -5807,7 +6571,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 356,
-   "file": "iboih-beach.png"
+   "file": "iboih-beach.png",
+   "lat": 5.88187,
+   "lng": 95.24492,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gunung Leuser National Park",
@@ -5840,7 +6608,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 358,
-   "file": "tuktuk.png"
+   "file": "tuktuk.png",
+   "lat": 2.67057,
+   "lng": 98.86082,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tomok (King Sidabutar's Tomb)",
@@ -5855,7 +6627,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 359,
-   "file": "tomok.png"
+   "file": "tomok.png",
+   "lat": 2.65136,
+   "lng": 98.86059,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sipiso-piso Waterfall",
@@ -5888,7 +6664,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 361,
-   "file": "berastagi.png"
+   "file": "berastagi.png",
+   "lat": 3.19287,
+   "lng": 98.50918,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maimun Palace (Istana Maimun)",
@@ -5903,7 +6683,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 362,
-   "file": "maimun-palace.png"
+   "file": "maimun-palace.png",
+   "lat": 3.57523,
+   "lng": 98.68382,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Great Mosque of Medan (Masjid Raya Al-Mashun)",
@@ -5937,7 +6721,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 364,
-   "file": "lagundri-bay-sorake-beach.png"
+   "file": "lagundri-bay-sorake-beach.png",
+   "lat": 0.58137,
+   "lng": 97.73534,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bawomataluo Village (Stone Jumping)",
@@ -5985,7 +6773,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 367,
-   "file": "harau-valley.png"
+   "file": "harau-valley.png",
+   "lat": -0.09985,
+   "lng": 100.66616,
+   "pin": "wikidata",
+   "qid": "Q12494385"
   },
   {
    "name": "Lake Maninjau",
@@ -6000,7 +6792,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 368,
-   "file": "lake-maninjau.png"
+   "file": "lake-maninjau.png",
+   "lat": -0.32741,
+   "lng": 100.19481,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grand Mosque of West Sumatra",
@@ -6049,7 +6845,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 371,
-   "file": "mandeh-islands.png"
+   "file": "mandeh-islands.png",
+   "lat": -1.19045,
+   "lng": 100.43619,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Kerinci",
@@ -6121,7 +6921,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 375,
-   "file": "penyengat-island.png"
+   "file": "penyengat-island.png",
+   "lat": 0.92808,
+   "lng": 104.41793,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bintan Island (Lagoi Bay)",
@@ -6136,7 +6940,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 376,
-   "file": "bintan-island.png"
+   "file": "bintan-island.png",
+   "lat": 1.16055,
+   "lng": 104.33041,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Barelang Bridge",
@@ -6151,7 +6959,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 377,
-   "file": "barelang-bridge.png"
+   "file": "barelang-bridge.png",
+   "lat": 0.98334,
+   "lng": 104.04091,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort Marlborough",
@@ -6204,7 +7016,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 380,
-   "file": "lengkuas-island-lighthouse.png"
+   "file": "lengkuas-island-lighthouse.png",
+   "lat": -2.53728,
+   "lng": 107.62091,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Way Kambas National Park",
@@ -6237,7 +7053,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 382,
-   "file": "pahawang-island.png"
+   "file": "pahawang-island.png",
+   "lat": -5.67511,
+   "lng": 105.22081,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Sibayak",
@@ -6290,7 +7110,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 385,
-   "file": "lake-laut-tawar.png"
+   "file": "lake-laut-tawar.png",
+   "lat": 4.61118,
+   "lng": 96.92305,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kelok 44 (44 Hairpin Bends)",
@@ -6337,7 +7161,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 388,
-   "file": "laskar-pelangi-museum.png"
+   "file": "laskar-pelangi-museum.png",
+   "lat": -2.96698,
+   "lng": 108.16416,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kemaro Island",
@@ -6370,7 +7198,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 390,
-   "file": "kiluan-bay.png"
+   "file": "kiluan-bay.png",
+   "lat": -5.76977,
+   "lng": 105.1081,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tanjung Puting National Park",
@@ -6403,7 +7235,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 392,
-   "file": "derawan-islands.png"
+   "file": "derawan-islands.png",
+   "lat": 2.28412,
+   "lng": 118.24353,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lok Baintan Floating Market",
@@ -6418,7 +7254,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 393,
-   "file": "lok-baintan-floating-market.png"
+   "file": "lok-baintan-floating-market.png",
+   "lat": -3.29633,
+   "lng": 114.69202,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Camp Leakey",
@@ -6433,7 +7273,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 394,
-   "file": "camp-leakey.png"
+   "file": "camp-leakey.png",
+   "lat": -2.76187,
+   "lng": 111.94114,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kakaban Island (Jellyfish Lake)",
@@ -6463,7 +7307,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 396,
-   "file": "maratua-island.png"
+   "file": "maratua-island.png",
+   "lat": 2.23749,
+   "lng": 118.5728,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Labuan Cermin Lake",
@@ -6478,7 +7326,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 397,
-   "file": "labuan-cermin-lake.png"
+   "file": "labuan-cermin-lake.png",
+   "lat": 1.25401,
+   "lng": 118.6871,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Equator Monument (Tugu Khatulistiwa)",
@@ -6493,7 +7345,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 398,
-   "file": "equator-monument.png"
+   "file": "equator-monument.png",
+   "lat": 0.00091,
+   "lng": 109.32215,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Singkawang Cap Go Meh Festival",
@@ -6538,7 +7394,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 401,
-   "file": "mahakam-river.png"
+   "file": "mahakam-river.png",
+   "lat": -0.49266,
+   "lng": 117.15363,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Loksado (Bamboo Rafting)",
@@ -6568,7 +7428,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 403,
-   "file": "martapura-diamond-market.png"
+   "file": "martapura-diamond-market.png",
+   "lat": -3.31951,
+   "lng": 114.59349,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tana Toraja",
@@ -6601,7 +7465,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 405,
-   "file": "bunaken-national-marine-park.png"
+   "file": "bunaken-national-marine-park.png",
+   "lat": 1.67322,
+   "lng": 124.75824,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wakatobi National Park",
@@ -6651,7 +7519,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 408,
-   "file": "londa-burial-caves.png"
+   "file": "londa-burial-caves.png",
+   "lat": -3.01616,
+   "lng": 119.87647,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lemo Cliff Graves",
@@ -6681,7 +7553,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 410,
-   "file": "lolai.png"
+   "file": "lolai.png",
+   "lat": -2.94625,
+   "lng": 119.85843,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort Rotterdam",
@@ -6768,7 +7644,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 415,
-   "file": "rammang-rammang-karst.png"
+   "file": "rammang-rammang-karst.png",
+   "lat": -4.92665,
+   "lng": 119.59464,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Leang-Leang Prehistoric Cave Paintings",
@@ -6801,7 +7681,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 417,
-   "file": "bira-beach.png"
+   "file": "bira-beach.png",
+   "lat": -5.61394,
+   "lng": 120.45721,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lembeh Strait",
@@ -6816,7 +7700,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 418,
-   "file": "lembeh-strait.png"
+   "file": "lembeh-strait.png",
+   "lat": 1.4685,
+   "lng": 125.25898,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tangkoko Nature Reserve",
@@ -6850,7 +7738,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 420,
-   "file": "togean-islands.png"
+   "file": "togean-islands.png",
+   "lat": -0.36271,
+   "lng": 121.72487,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Buton Palace Fortress (Benteng Keraton Buton)",
@@ -6865,7 +7757,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 421,
-   "file": "buton-palace-fortress.png"
+   "file": "buton-palace-fortress.png",
+   "lat": -5.47373,
+   "lng": 122.60194,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Linow",
@@ -6880,7 +7776,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 422,
-   "file": "lake-linow.png"
+   "file": "lake-linow.png",
+   "lat": 1.27078,
+   "lng": 124.82648,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Labengki Island",
@@ -6895,7 +7795,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 423,
-   "file": "labengki-island.png"
+   "file": "labengki-island.png",
+   "lat": -2.04845,
+   "lng": 130.36541,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Banda Islands",
@@ -6910,7 +7814,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 424,
-   "file": "banda-islands.png"
+   "file": "banda-islands.png",
+   "lat": -4.51679,
+   "lng": 129.90454,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ora Beach",
@@ -6961,7 +7869,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 427,
-   "file": "banda-api-volcano.png"
+   "file": "banda-api-volcano.png",
+   "lat": -4.5204,
+   "lng": 129.87886,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Run Island (Pulau Run)",
@@ -6976,7 +7888,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 428,
-   "file": "run-island.png"
+   "file": "run-island.png",
+   "lat": -4.54496,
+   "lng": 129.68844,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ngurbloat Beach (Pasir Panjang, Kei Islands)",
@@ -6991,7 +7907,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 429,
-   "file": "ngurbloat-beach.png"
+   "file": "ngurbloat-beach.png",
+   "lat": -8.57672,
+   "lng": 119.74811,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort Oranje",
@@ -7006,7 +7926,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 430,
-   "file": "fort-oranje.png"
+   "file": "fort-oranje.png",
+   "lat": 0.79276,
+   "lng": 127.38772,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tidore Island",
@@ -7021,7 +7945,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 431,
-   "file": "tidore-island.png"
+   "file": "tidore-island.png",
+   "lat": 0.67868,
+   "lng": 127.44832,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dodola Island",
@@ -7091,7 +8019,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 435,
-   "file": "piaynemo-viewpoint.png"
+   "file": "piaynemo-viewpoint.png",
+   "lat": -0.56417,
+   "lng": 130.2706,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wayag Islands",
@@ -7106,7 +8038,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 436,
-   "file": "wayag-islands.png"
+   "file": "wayag-islands.png",
+   "lat": 0.17774,
+   "lng": 130.04205,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baliem Valley",
@@ -7121,7 +8057,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 437,
-   "file": "baliem-valley.png"
+   "file": "baliem-valley.png",
+   "lat": -4.09187,
+   "lng": 138.9463,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Puncak Jaya (Carstensz Pyramid)",
@@ -7136,7 +8076,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 438,
-   "file": "puncak-jaya.png"
+   "file": "puncak-jaya.png",
+   "lat": -4.0786,
+   "lng": 137.15861,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Misool",
@@ -7170,7 +8114,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 440,
-   "file": "arborek-village.png"
+   "file": "arborek-village.png",
+   "lat": -0.56536,
+   "lng": 130.51646,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cenderawasih Bay National Park (Whale Sharks)",
@@ -7200,7 +8148,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 442,
-   "file": "triton-bay.png"
+   "file": "triton-bay.png",
+   "lat": -3.48921,
+   "lng": 133.9676,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baliem Valley Festival",
@@ -7215,7 +8167,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 443,
-   "file": "baliem-valley-festival.png"
+   "file": "baliem-valley-festival.png",
+   "lat": -4.12465,
+   "lng": 138.91819,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Sentani",
@@ -7267,7 +8223,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 446,
-   "file": "asmat-villages.png"
+   "file": "asmat-villages.png",
+   "lat": -5.54084,
+   "lng": 138.13631,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sota (Easternmost Point of Indonesia)",

@@ -1,0 +1,2128 @@
+{
+"atakule-tower": {
+"lat": 39.88614,
+"lng": 32.85614,
+"qid": null,
+"src": "photon",
+"label": "Atakule"
+},
+"beypazar-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"salt-lake": {
+"lat": 39.07415,
+"lng": 33.41169,
+"qid": null,
+"src": "photon",
+"label": "Salt Lake"
+},
+"temple-of-augustus-and-rome": {
+"lat": 39.94417,
+"lng": 32.85824,
+"qid": null,
+"src": "photon",
+"label": "Temple of Augustus and Rome"
+},
+"hamamonu": {
+"lat": 39.93347,
+"lng": 32.86608,
+"qid": null,
+"src": "photon",
+"label": "Hamamönü"
+},
+"k-z-lay-square": {
+"lat": 39.92155,
+"lng": 32.85172,
+"qid": null,
+"src": "photon",
+"label": "Kızılay"
+},
+"genclik-park": {
+"lat": 39.93725,
+"lng": 32.84961,
+"qid": null,
+"src": "photon",
+"label": "Youth Park"
+},
+"rahmi-m-koc-museum-ankara": {
+"lat": 39.93707,
+"lng": 32.86343,
+"qid": null,
+"src": "photon",
+"label": "Ankara Rahmi M. Koç Museum"
+},
+"war-of-independence-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nall-han-rainbow-hills": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"odunpazar-houses": {
+"lat": 39.77439,
+"lng": 30.51912,
+"qid": null,
+"src": "photon",
+"label": "Eskisehir"
+},
+"odunpazar-modern-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mount-erciyes": {
+"lat": 38.53274,
+"lng": 35.45022,
+"qid": null,
+"src": "photon",
+"label": "Mount Erciyes"
+},
+"kapuzbas-waterfalls": {
+"lat": 37.77201,
+"lng": 35.39373,
+"qid": null,
+"src": "photon",
+"label": "Kapuzbasi Waterfalls"
+},
+"aladaglar-national-park": {
+"lat": 37.79656,
+"lng": 35.25459,
+"qid": null,
+"src": "photon",
+"label": "Aladağlar National Park"
+},
+"sultanhan-caravanserai": {
+"lat": 38.97301,
+"lng": 35.89536,
+"qid": null,
+"src": "photon",
+"label": "Sultanhan Caravanserai"
+},
+"mount-hasan": {
+"lat": 38.12653,
+"lng": 34.16511,
+"qid": null,
+"src": "photon",
+"label": "Hasan Dağı"
+},
+"midas-monument": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"phrygian-valley": {
+"lat": 39.58402,
+"lng": 30.12446,
+"qid": null,
+"src": "photon",
+"label": "Frig Valley Yellow Mehmet"
+},
+"cifte-minareli-medrese-of-sivas": {
+"lat": 39.74833,
+"lng": 37.01437,
+"qid": null,
+"src": "photon",
+"label": "Çifte Minareli Medrese"
+},
+"bal-kl-kapl-ca": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hunat-hatun-complex": {
+"lat": 38.72087,
+"lng": 35.49102,
+"qid": null,
+"src": "photon",
+"label": "Hunat Hatun Külliyesi"
+},
+"seljuk-civilization-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"doner-kumbet": {
+"lat": 38.71411,
+"lng": 35.49575,
+"qid": null,
+"src": "photon",
+"label": "Döner Kümbet"
+},
+"whirling-dervishes-sema-ceremony": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"karatay-medrese": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ince-minareli-medrese": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sille-village": {
+"lat": 37.92821,
+"lng": 32.41847,
+"qid": null,
+"src": "photon",
+"label": "Sille"
+},
+"aziziye-mosque": {
+"lat": 37.8704,
+"lng": 32.50414,
+"qid": null,
+"src": "photon",
+"label": "Selimiye Mosque"
+},
+"sems-i-tebrizi-mosque-and-tomb": {
+"lat": 37.87368,
+"lng": 32.49755,
+"qid": null,
+"src": "photon",
+"label": "Şems-i Tebrizi Camii"
+},
+"lake-beysehir-national-park": {
+"lat": 37.71066,
+"lng": 31.57644,
+"qid": null,
+"src": "photon",
+"label": "Lake Beyşehir National Park"
+},
+"nasreddin-hodja-tomb": {
+"lat": 38.35558,
+"lng": 31.41829,
+"qid": "Q131390882",
+"src": "wikidata",
+"label": "Nasreddin Hodja Tomb"
+},
+"t-naztepe-cave": {
+"lat": 37.24803,
+"lng": 31.93041,
+"qid": null,
+"src": "photon",
+"label": "Tinaztepe Caves"
+},
+"derinkuyu-underground-city": {
+"lat": 38.37358,
+"lng": 34.73512,
+"qid": null,
+"src": "photon",
+"label": "Derinkuyu Underground City"
+},
+"love-valley": {
+"lat": 38.65904,
+"lng": 34.82315,
+"qid": null,
+"src": "photon",
+"label": "Love Valley"
+},
+"red-valley-and-rose-valley": {
+"lat": 38.65608,
+"lng": 34.84945,
+"qid": null,
+"src": "photon",
+"label": "Rose Valley"
+},
+"pasabag": {
+"lat": 38.67701,
+"lng": 34.85491,
+"qid": null,
+"src": "photon",
+"label": "Pasabag valley"
+},
+"devrent-valley": {
+"lat": 38.67262,
+"lng": 34.88551,
+"qid": null,
+"src": "photon",
+"label": "Devrent Valley"
+},
+"zelve-open-air-museum": {
+"lat": 38.66574,
+"lng": 34.86529,
+"qid": null,
+"src": "photon",
+"label": "Zelve Open-Air Museum"
+},
+"kaymakl-underground-city": {
+"lat": 38.45993,
+"lng": 34.75249,
+"qid": null,
+"src": "photon",
+"label": "Kaymaklı Underground City"
+},
+"pigeon-valley": {
+"lat": 38.63038,
+"lng": 34.81307,
+"qid": null,
+"src": "photon",
+"label": "Pigeon-valley"
+},
+"avanos-pottery-town": {
+"lat": 38.68905,
+"lng": 34.87015,
+"qid": null,
+"src": "photon",
+"label": "Hitit Seramik & Pottery"
+},
+"urgup": {
+"lat": 38.63005,
+"lng": 34.9116,
+"qid": null,
+"src": "photon",
+"label": "Ürgüp"
+},
+"three-beauties": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ortahisar-castle": {
+"lat": 38.61981,
+"lng": 34.86443,
+"qid": null,
+"src": "photon",
+"label": "Ortahisar Castle"
+},
+"ihlara-valley": {
+"lat": 38.25595,
+"lng": 34.30105,
+"qid": null,
+"src": "photon",
+"label": "Ihlara Valley"
+},
+"selime-monastery": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hac-bektas-veli-complex": {
+"lat": 38.94312,
+"lng": 34.56285,
+"qid": null,
+"src": "photon",
+"label": "Haji Bektash Veli Complex"
+},
+"dark-church": {
+"lat": 38.6387,
+"lng": 34.84626,
+"qid": null,
+"src": "photon",
+"label": "Dark Church"
+},
+"cavusin-church": {
+"lat": 38.66754,
+"lng": 34.84317,
+"qid": null,
+"src": "photon",
+"label": "St. John the Baptist"
+},
+"goreme-sunset-point": {
+"lat": 38.6398,
+"lng": 34.83105,
+"qid": null,
+"src": "photon",
+"label": "Sunset Point"
+},
+"mustafapasa": {
+"lat": 38.5834,
+"lng": 34.89692,
+"qid": null,
+"src": "photon",
+"label": "Mustafapaşa"
+},
+"saruhan-caravanserai": {
+"lat": 38.71226,
+"lng": 34.85231,
+"qid": null,
+"src": "photon",
+"label": "Saruhan Caddesi"
+},
+"soganl-valley": {
+"lat": 38.34974,
+"lng": 34.96132,
+"qid": null,
+"src": "photon",
+"label": "Soganli Valley"
+},
+"guzelyurt": {
+"lat": 38.27084,
+"lng": 34.36757,
+"qid": null,
+"src": "photon",
+"label": "Güzelyurt Monastery valley"
+},
+"maidens-tower": {
+"lat": 41.02114,
+"lng": 29.00406,
+"qid": null,
+"src": "photon",
+"label": "Maiden's Tower"
+},
+"hippodrome-of-constantinople": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"eyup-sultan-mosque": {
+"lat": 41.04801,
+"lng": 28.93375,
+"qid": null,
+"src": "photon",
+"label": "Eyüp Sultan Mosque"
+},
+"pierre-loti-hill": {
+"lat": 41.05329,
+"lng": 28.93337,
+"qid": null,
+"src": "photon",
+"label": "Pierre Loti Teleferik İstasyonu"
+},
+"kad-koy": {
+"lat": 40.9913,
+"lng": 29.02456,
+"qid": null,
+"src": "photon",
+"label": "Kadıköy"
+},
+"princes-islands": {
+"lat": 40.85635,
+"lng": 29.11904,
+"qid": null,
+"src": "photon",
+"label": "Büyükada Island"
+},
+"bosphorus-cruise": {
+"lat": 41.03482,
+"lng": 28.99367,
+"qid": null,
+"src": "photon",
+"label": "Private Bosphorus Dinner Cruise Istanbul & Luxury Yacht Char"
+},
+"sultanahmet": {
+"lat": 41.00682,
+"lng": 28.97735,
+"qid": null,
+"src": "photon",
+"label": "Istanbul's Sultanahmet Foundation"
+},
+"kucuk-ayasofya-mosque": {
+"lat": 41.00811,
+"lng": 28.98079,
+"qid": null,
+"src": "photon",
+"label": "Hagia Sophia Grand Mosque Ticket  Office"
+},
+"sahaflar-cars-s": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"valens-aqueduct": {
+"lat": 41.01616,
+"lng": 28.95521,
+"qid": null,
+"src": "photon",
+"label": "Valens Aqueduct"
+},
+"fener-and-the-ecumenical-patriarchate": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"galata-mevlevi-lodge-museum": {
+"lat": 41.02801,
+"lng": 28.97512,
+"qid": null,
+"src": "photon",
+"label": "Galata Dervish House Museum"
+},
+"pera-palace-hotel": {
+"lat": 41.03105,
+"lng": 28.97347,
+"qid": null,
+"src": "photon",
+"label": "Pera Palace Hotel"
+},
+"cicek-pasaj": {
+"lat": 41.0341,
+"lng": 28.97792,
+"qid": null,
+"src": "photon",
+"label": "Çiçek Pasajı"
+},
+"yildiz-palace": {
+"lat": 41.05071,
+"lng": 29.0117,
+"qid": null,
+"src": "photon",
+"label": "Yıldız Palace"
+},
+"bebek": {
+"lat": 41.07902,
+"lng": 29.04396,
+"qid": null,
+"src": "photon",
+"label": "Bebek"
+},
+"anadolu-fortress": {
+"lat": 41.08409,
+"lng": 29.06837,
+"qid": null,
+"src": "photon",
+"label": "Anadolu Hisarı"
+},
+"heybeliada": {
+"lat": 40.87626,
+"lng": 29.09103,
+"qid": null,
+"src": "photon",
+"label": "Heybeliada"
+},
+"sile": {
+"lat": 41.17441,
+"lng": 29.61252,
+"qid": null,
+"src": "photon",
+"label": "Şile"
+},
+"gallipoli-peninsula-historical-site": {
+"lat": 40.20362,
+"lng": 26.35452,
+"qid": null,
+"src": "photon",
+"label": "DIRECTORATE OF GALLIPOLI HISTORIC SITE"
+},
+"anzac-cove": {
+"lat": 40.23593,
+"lng": 26.27681,
+"qid": null,
+"src": "photon",
+"label": "ANZAC Cove"
+},
+"troy-museum": {
+"lat": 39.95528,
+"lng": 26.24927,
+"qid": null,
+"src": "photon",
+"label": "Troy Museum"
+},
+"bozcaada": {
+"lat": 39.83473,
+"lng": 26.07019,
+"qid": null,
+"src": "photon",
+"label": "Bozcaada"
+},
+"gokceada": {
+"lat": 40.20039,
+"lng": 25.90846,
+"qid": null,
+"src": "photon",
+"label": "Gökçeada"
+},
+"assos-and-the-temple-of-athena": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mount-ida-national-park": {
+"lat": 39.67285,
+"lng": 26.76372,
+"qid": null,
+"src": "photon",
+"label": "Mount Ida"
+},
+"green-tomb": {
+"lat": 40.18141,
+"lng": 29.07488,
+"qid": null,
+"src": "photon",
+"label": "Green Tomb"
+},
+"cumal-k-z-k-village": {
+"lat": 40.17521,
+"lng": 29.17269,
+"qid": null,
+"src": "photon",
+"label": "Cumalıkızık"
+},
+"uludag": {
+"lat": 40.07053,
+"lng": 29.22201,
+"qid": null,
+"src": "photon",
+"label": "Uludağ"
+},
+"koza-han": {
+"lat": 40.18445,
+"lng": 29.06325,
+"qid": null,
+"src": "osm",
+"label": "Koza Han, Uzun Çarşı Caddeai, Hanlar Bölgesi, Nalbantoğlu, Nalbantoğlu Mahallesi"
+},
+"tophane-park-and-the-tombs-of-osman-and-orhan-gazi": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"iznik-old-town-and-walls": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"golyaz": {
+"lat": 40.1654,
+"lng": 28.67755,
+"qid": null,
+"src": "photon",
+"label": "Gölyazı"
+},
+"ayval-k-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cunda-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lake-sapanca": {
+"lat": 40.71723,
+"lng": 30.24203,
+"qid": null,
+"src": "photon",
+"label": "Lake Sapanca"
+},
+"tarakl": {
+"lat": 40.39658,
+"lng": 30.49216,
+"qid": null,
+"src": "photon",
+"label": "Taraklı"
+},
+"yalova-termal-hot-springs": {
+"lat": 40.6035,
+"lng": 29.17345,
+"qid": null,
+"src": "photon",
+"label": "Yalova Thermal Hot Spring"
+},
+"sogut": {
+"lat": 40.02548,
+"lng": 30.1793,
+"qid": null,
+"src": "photon",
+"label": "Tomb of Ertuğrul Gazi"
+},
+"k-rkp-nar-oil-wrestling-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ali-pasha-bazaar": {
+"lat": 41.67557,
+"lng": 26.5527,
+"qid": null,
+"src": "photon",
+"label": "Ali Pasha Bazaar"
+},
+"karaagac-and-the-lausanne-monument": {
+"lat": 41.65262,
+"lng": 26.52002,
+"qid": null,
+"src": "photon",
+"label": "Treaty of Lausanne Monument"
+},
+"lone-pine-memorial": {
+"lat": 40.23028,
+"lng": 26.28794,
+"qid": null,
+"src": "photon",
+"label": "Lone Pine Memorial"
+},
+"seytan-sofras": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sar-msakl-beach": {
+"lat": 39.27039,
+"lng": 26.66745,
+"qid": null,
+"src": "photon",
+"label": "Sarımsaklı"
+},
+"taksiyarhis-memorial-museum": {
+"lat": 39.31977,
+"lng": 26.69489,
+"qid": null,
+"src": "photon",
+"label": "Taxiarchis Church (Museum)"
+},
+"bursa-covered-bazaar": {
+"lat": 40.35122,
+"lng": 27.98118,
+"qid": null,
+"src": "photon",
+"label": "Bandırma Covered Bazaar"
+},
+"irgand-bridge": {
+"lat": 40.20441,
+"lng": 28.44182,
+"qid": null,
+"src": "photon",
+"label": "Constantine's Bridge (Mysia)"
+},
+"uludag-cable-car": {
+"lat": 39.13117,
+"lng": 27.18617,
+"qid": null,
+"src": "photon",
+"label": "Akropolis Cable Car - Upper Station"
+},
+"inkaya-plane-tree": {
+"lat": 40.18272,
+"lng": 29.01665,
+"qid": null,
+"src": "photon",
+"label": "Huge plane tree"
+},
+"iznik-ayasofya": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lake-iznik": {
+"lat": 40.44296,
+"lng": 29.52703,
+"qid": null,
+"src": "photon",
+"label": "Lake Iznik"
+},
+"tirilye": {
+"lat": 40.39274,
+"lng": 28.79622,
+"qid": null,
+"src": "photon",
+"label": "Tirilye"
+},
+"oylat-cave": {
+"lat": 39.94363,
+"lng": 29.59056,
+"qid": null,
+"src": "photon",
+"label": "Oylat Mağarası"
+},
+"saitabat-waterfall": {
+"lat": 40.14743,
+"lng": 29.22499,
+"qid": null,
+"src": "photon",
+"label": "Saitabat Waterfall"
+},
+"sudusen-waterfall": {
+"lat": 40.57188,
+"lng": 29.13911,
+"qid": null,
+"src": "photon",
+"label": "Su Dusen Waterfall"
+},
+"tomb-of-seyh-edebali": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dupnisa-cave": {
+"lat": 41.84058,
+"lng": 27.55587,
+"qid": null,
+"src": "photon",
+"label": "Dupnisa Mağarası"
+},
+"igneada-floodplain-forests-national-park": {
+"lat": 41.82332,
+"lng": 27.9565,
+"qid": null,
+"src": "photon",
+"label": "İğneada Longoz Forest National Park"
+},
+"temple-of-artemis": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mausoleum-at-halicarnassus": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bodrum-castle": {
+"lat": 37.0318,
+"lng": 27.42958,
+"qid": null,
+"src": "photon",
+"label": "Bodrum Museum of Underwater Archaeology"
+},
+"sirince": {
+"lat": 37.94235,
+"lng": 27.43283,
+"qid": null,
+"src": "photon",
+"label": "Şirince"
+},
+"pergamon-acropolis": {
+"lat": 39.13206,
+"lng": 27.18402,
+"qid": null,
+"src": "photon",
+"label": "Pergamon Acropolis"
+},
+"alacat": {
+"lat": 38.28476,
+"lng": 26.37452,
+"qid": null,
+"src": "photon",
+"label": "Alaçatı"
+},
+"il-ca-beach": {
+"lat": 38.30838,
+"lng": 26.36075,
+"qid": null,
+"src": "photon",
+"label": "Ilıca"
+},
+"kordon": {
+"lat": 38.43557,
+"lng": 27.14273,
+"qid": null,
+"src": "photon",
+"label": "Kordon Döviz"
+},
+"kemeralt-bazaar": {
+"lat": 38.41869,
+"lng": 27.1329,
+"qid": null,
+"src": "photon",
+"label": "Kemeraltī Bazaar"
+},
+"old-foca": {
+"lat": 38.66892,
+"lng": 26.75477,
+"qid": null,
+"src": "photon",
+"label": "Foça"
+},
+"birgi": {
+"lat": 38.25414,
+"lng": 28.0655,
+"qid": null,
+"src": "photon",
+"label": "Birgi"
+},
+"kusadas": {
+"lat": 37.86324,
+"lng": 27.26687,
+"qid": null,
+"src": "photon",
+"label": "Kuşadası"
+},
+"pigeon-island": {
+"lat": 37.86336,
+"lng": 27.24839,
+"qid": null,
+"src": "photon",
+"label": "Pigeon Island"
+},
+"temple-of-apollo-at-didyma": {
+"lat": 37.385,
+"lng": 27.25639,
+"qid": "Q5805723",
+"src": "wikidata",
+"label": "Temple of Apollo at Didyma"
+},
+"cleopatras-antique-pool": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gumusluk": {
+"lat": 37.05315,
+"lng": 27.23356,
+"qid": null,
+"src": "photon",
+"label": "Myndos"
+},
+"bodrum-windmills": {
+"lat": 37.02584,
+"lng": 27.41399,
+"qid": null,
+"src": "photon",
+"label": "Bodrum Windmills"
+},
+"bodrum-ancient-theatre": {
+"lat": 37.03391,
+"lng": 27.42022,
+"qid": null,
+"src": "photon",
+"label": "Ancient mosaic (free)"
+},
+"sedir-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"akyaka": {
+"lat": 37.05803,
+"lng": 28.32711,
+"qid": null,
+"src": "photon",
+"label": "Akyaka"
+},
+"marmaris-old-town-and-marina": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"datca": {
+"lat": 36.70749,
+"lng": 27.55245,
+"qid": null,
+"src": "photon",
+"label": "Datça Peninsula"
+},
+"dalyan": {
+"lat": 36.83502,
+"lng": 28.64239,
+"qid": null,
+"src": "photon",
+"label": "Dalyan"
+},
+"kaunos-ancient-city-and-rock-tombs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"iztuzu-beach": {
+"lat": 36.78835,
+"lng": 28.62502,
+"qid": null,
+"src": "photon",
+"label": "Iztuzu Beach"
+},
+"fethiye-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tomb-of-amyntas": {
+"lat": 36.61869,
+"lng": 29.11814,
+"qid": null,
+"src": "photon",
+"label": "Amyntas Rock Tombs"
+},
+"babadag-paragliding": {
+"lat": 36.55048,
+"lng": 29.1229,
+"qid": null,
+"src": "photon",
+"label": "Paragliding Fethiye Oludeniz"
+},
+"butterfly-valley": {
+"lat": 36.49712,
+"lng": 29.13116,
+"qid": null,
+"src": "photon",
+"label": "Butterfly Valley"
+},
+"kayakoy-ghost-village": {
+"lat": 36.57576,
+"lng": 29.09206,
+"qid": null,
+"src": "photon",
+"label": "Entrance to Kayakoy Ghost Village"
+},
+"sakl-kent-gorge": {
+"lat": 36.62559,
+"lng": 29.36886,
+"qid": null,
+"src": "photon",
+"label": "Kemer Saklıkent Yolu"
+},
+"tlos": {
+"lat": 36.55263,
+"lng": 29.4222,
+"qid": null,
+"src": "photon",
+"label": "Tlos"
+},
+"gocek-and-the-twelve-islands": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lycian-way": {
+"lat": 36.61012,
+"lng": 29.10801,
+"qid": null,
+"src": "photon",
+"label": "Lycian Way"
+},
+"kula-volcanic-geopark": {
+"lat": 38.57628,
+"lng": 28.54871,
+"qid": null,
+"src": "photon",
+"label": "Kula Volkanik Jeoparkı"
+},
+"manisa-mesir-paste-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"afyon-castle": {
+"lat": 38.7562,
+"lng": 30.53754,
+"qid": null,
+"src": "photon",
+"label": "Afyon Karahisar Belediye Otoparkı"
+},
+"afyon-great-mosque": {
+"lat": 39.37136,
+"lng": 38.12193,
+"qid": null,
+"src": "photon",
+"label": "Divriği Great Mosque"
+},
+"afyon-thermal-springs": {
+"lat": 38.80822,
+"lng": 30.43943,
+"qid": null,
+"src": "photon",
+"label": "Alila Deluxe Thermal Hotel & Spa"
+},
+"ulubey-canyon": {
+"lat": 38.41874,
+"lng": 29.30718,
+"qid": null,
+"src": "photon",
+"label": "Ulubey Canyon"
+},
+"isa-bey-mosque": {
+"lat": 37.95212,
+"lng": 27.36588,
+"qid": null,
+"src": "photon",
+"label": "İsa Bey Camii"
+},
+"asklepion-of-pergamon": {
+"lat": 39.13222,
+"lng": 27.18397,
+"qid": null,
+"src": "photon",
+"label": "Library of Pergamon"
+},
+"kulturpark": {
+"lat": 38.42789,
+"lng": 27.14553,
+"qid": null,
+"src": "photon",
+"label": "Kültürpark"
+},
+"alsancak": {
+"lat": 38.4392,
+"lng": 27.14378,
+"qid": null,
+"src": "photon",
+"label": "Alsancak"
+},
+"urla-vineyards-and-art-street": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"s-gac-k-and-teos": {
+"lat": 38.19137,
+"lng": 26.78458,
+"qid": null,
+"src": "photon",
+"label": "Sığacık Tema Lunapark"
+},
+"myndos-gate": {
+"lat": 37.03768,
+"lng": 27.41356,
+"qid": null,
+"src": "photon",
+"label": "Myndos Gate"
+},
+"zeki-muren-arts-museum": {
+"lat": 37.03026,
+"lng": 27.43973,
+"qid": null,
+"src": "photon",
+"label": "Zeki Müren Arts Mueum"
+},
+"bitez-beach": {
+"lat": 37.02762,
+"lng": 27.37376,
+"qid": null,
+"src": "photon",
+"label": "Bitez Han Beach Hotel"
+},
+"kara-ada": {
+"lat": 40.92936,
+"lng": 38.43656,
+"qid": null,
+"src": "photon",
+"label": "Giresun Island"
+},
+"azmak-river": {
+"lat": 37.05523,
+"lng": 28.33734,
+"qid": null,
+"src": "photon",
+"label": "Azmak Çayı"
+},
+"icmeler-beach": {
+"lat": 36.81035,
+"lng": 28.23803,
+"qid": null,
+"src": "photon",
+"label": "Nirvana Beach"
+},
+"turunc": {
+"lat": 36.77288,
+"lng": 28.24673,
+"qid": null,
+"src": "photon",
+"label": "Turunç"
+},
+"selimiye": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"palamutbuku": {
+"lat": 36.67448,
+"lng": 27.50359,
+"qid": null,
+"src": "photon",
+"label": "Palamutbükü"
+},
+"dalyan-mud-baths": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cal-s-beach": {
+"lat": 36.59565,
+"lng": 30.58053,
+"qid": null,
+"src": "photon",
+"label": "Beach"
+},
+"p-nara": {
+"lat": 36.4851,
+"lng": 29.26208,
+"qid": null,
+"src": "photon",
+"label": "Pınara - Sidyma old road"
+},
+"lake-bafa-and-herakleia": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"labraunda": {
+"lat": 37.41889,
+"lng": 27.82,
+"qid": null,
+"src": "photon",
+"label": "Labranda"
+},
+"stratonikeia": {
+"lat": 37.31289,
+"lng": 28.06537,
+"qid": null,
+"src": "photon",
+"label": "Stratonicea"
+},
+"mugla-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bin-tepe": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"spil-mountain-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ayazini-rock-church": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kocatepe-great-offensive-monument": {
+"lat": 38.79094,
+"lng": 30.38579,
+"qid": null,
+"src": "photon",
+"label": "Great Offensive Martyrs' Cemetery"
+},
+"kutahya-tile-museum-and-germiyan-street": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"usak-archaeology-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"yivli-minaret-mosque": {
+"lat": 36.88661,
+"lng": 30.70447,
+"qid": null,
+"src": "photon",
+"label": "Yivli Minaret Mosque"
+},
+"konyaalt-beach": {
+"lat": 36.865,
+"lng": 30.64444,
+"qid": "Q2493895",
+"src": "wikidata",
+"label": "Konyaaltı Beach"
+},
+"lara-beach": {
+"lat": 36.854,
+"lng": 30.92363,
+"qid": null,
+"src": "photon",
+"label": "Trendy Lara Beach"
+},
+"side-ancient-city-and-the-temple-of-apollo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"manavgat-waterfall": {
+"lat": 36.81354,
+"lng": 31.45444,
+"qid": null,
+"src": "photon",
+"label": "Manavgat Waterfall"
+},
+"koprulu-canyon-national-park": {
+"lat": 37.26915,
+"lng": 31.14469,
+"qid": null,
+"src": "photon",
+"label": "Köprülü Canyon National Park"
+},
+"termessos": {
+"lat": 36.98218,
+"lng": 30.46439,
+"qid": null,
+"src": "photon",
+"label": "Termessos"
+},
+"olympos-ancient-city": {
+"lat": 36.394,
+"lng": 30.47076,
+"qid": null,
+"src": "photon",
+"label": "Olympos Ancient City"
+},
+"chimaera": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"c-ral-beach": {
+"lat": 36.40851,
+"lng": 30.48013,
+"qid": null,
+"src": "photon",
+"label": "Çıralı Beach"
+},
+"olympos-cable-car": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kas": {
+"lat": 36.19938,
+"lng": 29.64134,
+"qid": null,
+"src": "photon",
+"label": "Kaş"
+},
+"kaputas-beach": {
+"lat": 36.22882,
+"lng": 29.44916,
+"qid": null,
+"src": "photon",
+"label": "Kaputaş Halk Plajı"
+},
+"kalkan": {
+"lat": 36.26527,
+"lng": 29.41526,
+"qid": null,
+"src": "photon",
+"label": "Kalkan"
+},
+"patara-beach": {
+"lat": 36.27161,
+"lng": 29.28959,
+"qid": null,
+"src": "photon",
+"label": "Patara Beach"
+},
+"patara-ancient-city": {
+"lat": 37.50522,
+"lng": 27.53978,
+"qid": null,
+"src": "photon",
+"label": "Latmos Ancient City"
+},
+"kekova-sunken-city": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"simena": {
+"lat": 36.19127,
+"lng": 29.86201,
+"qid": null,
+"src": "photon",
+"label": "Simena Castle"
+},
+"alanya-castle": {
+"lat": 36.69765,
+"lng": 31.7282,
+"qid": null,
+"src": "photon",
+"label": "Alara Castle"
+},
+"cleopatra-beach": {
+"lat": 36.55056,
+"lng": 31.97962,
+"qid": null,
+"src": "photon",
+"label": "Cleopatra golden beach"
+},
+"damlatas-cave": {
+"lat": 36.54187,
+"lng": 31.98879,
+"qid": null,
+"src": "photon",
+"label": "Damlataş Cave"
+},
+"sapadere-canyon": {
+"lat": 36.53021,
+"lng": 32.31448,
+"qid": null,
+"src": "photon",
+"label": "Sapadere Canyon"
+},
+"lake-salda": {
+"lat": 37.5476,
+"lng": 29.68161,
+"qid": null,
+"src": "photon",
+"label": "Lake Salda"
+},
+"lake-egirdir": {
+"lat": 38.0592,
+"lng": 30.8944,
+"qid": null,
+"src": "photon",
+"label": "Lake Eğirdir"
+},
+"isparta-rose-harvest": {
+"lat": 37.81554,
+"lng": 30.53242,
+"qid": null,
+"src": "photon",
+"label": "Lavin Rose Fabrika Satış Mağazası"
+},
+"kuyucak-lavender-fields": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"maidens-castle": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"st-pauls-well": {
+"lat": 36.91914,
+"lng": 34.89347,
+"qid": null,
+"src": "photon",
+"label": "St. Paul Well"
+},
+"taskopru": {
+"lat": 36.37872,
+"lng": 33.92482,
+"qid": null,
+"src": "photon",
+"label": "Tomb of Tawakkul Khatun"
+},
+"varda-bridge": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"adana-orange-blossom-carnival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"church-of-st-peter": {
+"lat": 36.20938,
+"lng": 36.17824,
+"qid": null,
+"src": "photon",
+"label": "Church of Saint Peter"
+},
+"hatay-archaeology-museum": {
+"lat": 36.22133,
+"lng": 36.18348,
+"qid": null,
+"src": "photon",
+"label": "Hatay Archaeology Museum"
+},
+"antakya-old-town-and-long-bazaar": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"titus-tunnel": {
+"lat": 36.12232,
+"lng": 35.92862,
+"qid": null,
+"src": "photon",
+"label": "Vespasian Titus Tunnel"
+},
+"harbiye-waterfalls": {
+"lat": 36.13003,
+"lng": 36.14415,
+"qid": null,
+"src": "photon",
+"label": "Harbiye Waterfalls"
+},
+"karatepe-aslantas-open-air-museum": {
+"lat": 37.30022,
+"lng": 36.25004,
+"qid": "Q24914998",
+"src": "wikidata",
+"label": "Karatepe-Aslantaş Open-Air Museum"
+},
+"side-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"green-canyon": {
+"lat": 36.91084,
+"lng": 31.53824,
+"qid": null,
+"src": "photon",
+"label": "Green Canyon Boat Tour"
+},
+"kemer": {
+"lat": 36.60138,
+"lng": 30.56386,
+"qid": null,
+"src": "photon",
+"label": "Kemer"
+},
+"yesilada": {
+"lat": 37.88289,
+"lng": 30.86789,
+"qid": null,
+"src": "photon",
+"label": "Yeşilada"
+},
+"cleopatras-gate": {
+"lat": 36.91305,
+"lng": 34.89201,
+"qid": null,
+"src": "photon",
+"label": "Cleopatra's Gate"
+},
+"anemurium": {
+"lat": 36.02399,
+"lng": 32.80393,
+"qid": null,
+"src": "photon",
+"label": "Anemurium"
+},
+"habib-i-neccar-mosque": {
+"lat": 36.20284,
+"lng": 36.16606,
+"qid": null,
+"src": "photon",
+"label": "Habib-i Neccar"
+},
+"safranbolu-old-town": {
+"lat": 41.24486,
+"lng": 32.69238,
+"qid": null,
+"src": "photon",
+"label": "Old Basar"
+},
+"uzungol": {
+"lat": 40.61913,
+"lng": 40.29481,
+"qid": null,
+"src": "photon",
+"label": "Uzungöl"
+},
+"trabzon-ayasofya": {
+"lat": 41.00309,
+"lng": 39.69611,
+"qid": null,
+"src": "photon",
+"label": "Hagia Sophia Mosque"
+},
+"ayder-plateau": {
+"lat": 40.95252,
+"lng": 41.10205,
+"qid": null,
+"src": "photon",
+"label": "Ayder"
+},
+"f-rt-na-valley": {
+"lat": 41.01232,
+"lng": 40.99354,
+"qid": null,
+"src": "photon",
+"label": "Fırtına Vadisi"
+},
+"zilkale": {
+"lat": 40.95939,
+"lng": 40.9632,
+"qid": null,
+"src": "photon",
+"label": "Zilkale"
+},
+"kackar-mountains-national-park": {
+"lat": 40.83167,
+"lng": 41.0873,
+"qid": null,
+"src": "photon",
+"label": "Kaçkar Mountains National Park"
+},
+"pokut-plateau": {
+"lat": 40.96338,
+"lng": 41.02883,
+"qid": null,
+"src": "photon",
+"label": "Pokut Dağı"
+},
+"rize-tea-gardens": {
+"lat": 41.0212,
+"lng": 40.51057,
+"qid": null,
+"src": "photon",
+"label": "Botanic Tea garden"
+},
+"amasra": {
+"lat": 41.74714,
+"lng": 32.38309,
+"qid": null,
+"src": "photon",
+"label": "Amasra Museum"
+},
+"lake-abant": {
+"lat": 40.61227,
+"lng": 31.27865,
+"qid": null,
+"src": "photon",
+"label": "Abant Lake"
+},
+"kartalkaya-ski-resort": {
+"lat": 40.59212,
+"lng": 31.80621,
+"qid": null,
+"src": "photon",
+"label": "DorukKaya Ski & Mountain Resort"
+},
+"pontic-rock-tombs": {
+"lat": 40.65323,
+"lng": 35.82968,
+"qid": null,
+"src": "photon",
+"label": "Pontic Kings Rock Tombs"
+},
+"yal-boyu-houses": {
+"lat": 40.65693,
+"lng": 35.83524,
+"qid": null,
+"src": "photon",
+"label": "Yalıboyu Apartmanı"
+},
+"harsena-castle": {
+"lat": 40.65266,
+"lng": 35.83142,
+"qid": null,
+"src": "photon",
+"label": "Harşena Sokak"
+},
+"historical-sinop-prison": {
+"lat": 42.02438,
+"lng": 35.14303,
+"qid": null,
+"src": "photon",
+"label": "Sinop Historical Prisons"
+},
+"hamsilos-bay": {
+"lat": 42.06222,
+"lng": 35.0459,
+"qid": null,
+"src": "photon",
+"label": "Hamsilos Bay"
+},
+"erfelek-waterfalls": {
+"lat": 41.87936,
+"lng": 34.90805,
+"qid": null,
+"src": "photon",
+"label": "Erfelek"
+},
+"band-rma-ferry-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"k-z-l-rmak-delta-bird-sanctuary": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sahinkaya-canyon": {
+"lat": 41.27079,
+"lng": 35.40571,
+"qid": null,
+"src": "photon",
+"label": "Vezirköprü Şahinkaya Kanyonu"
+},
+"ball-ca-cave": {
+"lat": 40.22731,
+"lng": 36.3015,
+"qid": null,
+"src": "photon",
+"label": "Ballıca Cave"
+},
+"mahmut-bey-mosque": {
+"lat": 41.48044,
+"lng": 33.68828,
+"qid": null,
+"src": "photon",
+"label": "Mahmut Bey Mosque"
+},
+"valla-canyon": {
+"lat": 41.74901,
+"lng": 33.04518,
+"qid": null,
+"src": "photon",
+"label": "Valla Canyon"
+},
+"persembe-plateau": {
+"lat": 40.62886,
+"lng": 37.28882,
+"qid": null,
+"src": "photon",
+"label": "Persembe"
+},
+"ordu-boztepe-cable-car": {
+"lat": 40.99367,
+"lng": 37.82551,
+"qid": null,
+"src": "photon",
+"label": "BOZTEPE MAHALLESİ ÇORBACIOĞLU CAMİİ"
+},
+"borcka-karagol": {
+"lat": 41.38522,
+"lng": 41.85422,
+"qid": null,
+"src": "photon",
+"label": "Karagöl"
+},
+"senyuva-bridge": {
+"lat": 40.99798,
+"lng": 40.97042,
+"qid": null,
+"src": "photon",
+"label": "Şenyuva"
+},
+"palovit-waterfall": {
+"lat": 40.85155,
+"lng": 41.09242,
+"qid": null,
+"src": "photon",
+"label": "Palovit Deresi"
+},
+"giresun-island": {
+"lat": 40.92936,
+"lng": 38.43656,
+"qid": null,
+"src": "photon",
+"label": "Giresun Island"
+},
+"amasra-castle": {
+"lat": 41.74892,
+"lng": 32.3867,
+"qid": null,
+"src": "photon",
+"label": "Amasra"
+},
+"hazeranlar-mansion": {
+"lat": 40.65228,
+"lng": 35.82939,
+"qid": null,
+"src": "photon",
+"label": "Ziyagil Mansion"
+},
+"mount-ararat": {
+"lat": 39.64821,
+"lng": 44.41382,
+"qid": null,
+"src": "photon",
+"label": "Mount Little Ararat"
+},
+"ishak-pasha-palace": {
+"lat": 39.52038,
+"lng": 44.12969,
+"qid": null,
+"src": "photon",
+"label": "Ishak Pasha Palace"
+},
+"lake-van": {
+"lat": 38.65628,
+"lng": 42.80737,
+"qid": null,
+"src": "photon",
+"label": "Lake Van"
+},
+"akdamar-island-and-the-church-of-the-holy-cross": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"van-castle": {
+"lat": 38.50307,
+"lng": 43.3385,
+"qid": null,
+"src": "photon",
+"label": "Van Castle"
+},
+"van-breakfast-street": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"muradiye-waterfall": {
+"lat": 38.9903,
+"lng": 43.76117,
+"qid": null,
+"src": "photon",
+"label": "Muradiye"
+},
+"hosap-castle": {
+"lat": 38.31715,
+"lng": 43.80177,
+"qid": null,
+"src": "photon",
+"label": "Hoşap Castle"
+},
+"nemrut-crater-lake": {
+"lat": 38.62499,
+"lng": 42.22407,
+"qid": null,
+"src": "photon",
+"label": "Nemrut Crater and Lake"
+},
+"ahlat-seljuk-cemetery": {
+"lat": 38.74209,
+"lng": 42.45803,
+"qid": null,
+"src": "photon",
+"label": "Medieval Muslim cemetery of Ahlat"
+},
+"mount-suphan": {
+"lat": 38.92655,
+"lng": 42.82769,
+"qid": null,
+"src": "photon",
+"label": "Mount Suphan"
+},
+"kars-cathedral": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"eastern-express": {
+"lat": 38.48874,
+"lng": 42.29147,
+"qid": null,
+"src": "photon",
+"label": "UPS Express"
+},
+"lake-c-ld-r": {
+"lat": 41.01939,
+"lng": 43.26364,
+"qid": null,
+"src": "photon",
+"label": "Lake Çıldır"
+},
+"sar-kam-s-ski-resort": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cifte-minareli-medrese-of-erzurum": {
+"lat": 39.90563,
+"lng": 41.27824,
+"qid": null,
+"src": "photon",
+"label": "Çifte Minareli Medrese"
+},
+"yakutiye-medrese": {
+"lat": 39.90639,
+"lng": 41.27207,
+"qid": null,
+"src": "photon",
+"label": "Yakutiye Medrese"
+},
+"palandoken-ski-resort": {
+"lat": 39.86972,
+"lng": 41.27333,
+"qid": "Q29830879",
+"src": "wikidata",
+"label": "Palandöken Ski Center"
+},
+"tortum-waterfall": {
+"lat": 40.66091,
+"lng": 41.66844,
+"qid": null,
+"src": "photon",
+"label": "Tortum Waterfall"
+},
+"kemaliye-and-the-dark-canyon": {
+"lat": 39.30788,
+"lng": 38.46338,
+"qid": null,
+"src": "photon",
+"label": "Karanlık Canyon"
+},
+"munzur-valley-national-park": {
+"lat": 39.30533,
+"lng": 39.36095,
+"qid": null,
+"src": "photon",
+"label": "Munzur Valley National Park"
+},
+"harput": {
+"lat": 38.70345,
+"lng": 39.25722,
+"qid": null,
+"src": "photon",
+"label": "Harput Castle"
+},
+"arslantepe-mound": {
+"lat": 38.38214,
+"lng": 38.36124,
+"qid": null,
+"src": "photon",
+"label": "Arslantepe Mound"
+},
+"tohma-canyon-and-darende": {
+"lat": 38.50444,
+"lng": 37.62883,
+"qid": null,
+"src": "photon",
+"label": "Tohma Çayı"
+},
+"levent-valley": {
+"lat": 38.4376,
+"lng": 37.86387,
+"qid": null,
+"src": "photon",
+"label": "Levent"
+},
+"cilo-sat-mountains-national-park": {
+"lat": 37.49154,
+"lng": 44.01641,
+"qid": null,
+"src": "photon",
+"label": "Hakkâri Cilo and Sat Mountains National Park"
+},
+"noahs-ark-site": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"van-cat-house": {
+"lat": 38.57549,
+"lng": 43.281,
+"qid": null,
+"src": "photon",
+"label": "Van Cat House"
+},
+"cavustepe-fortress": {
+"lat": 38.34767,
+"lng": 43.45017,
+"qid": null,
+"src": "photon",
+"label": "Çavuştepe"
+},
+"seytan-kalesi": {
+"lat": 41.15406,
+"lng": 43.13206,
+"qid": null,
+"src": "photon",
+"label": "Devil's Castle"
+},
+"uc-kumbetler": {
+"lat": 39.90394,
+"lng": 41.27868,
+"qid": null,
+"src": "photon",
+"label": "Three tombs"
+},
+"osvank-church": {
+"lat": 40.61401,
+"lng": 41.54272,
+"qid": null,
+"src": "photon",
+"label": "Öşvank Church"
+},
+"harput-castle": {
+"lat": 38.70345,
+"lng": 39.25722,
+"qid": null,
+"src": "photon",
+"label": "Harput Castle"
+},
+"bal-kl-gol": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mardin-old-town": {
+"lat": 37.31363,
+"lng": 40.73906,
+"qid": null,
+"src": "photon",
+"label": "Mardin Olgunlaşma Enstitüsü"
+},
+"hasankeyf": {
+"lat": 37.71062,
+"lng": 41.40889,
+"qid": null,
+"src": "photon",
+"label": "Hasankeyf Castle"
+},
+"harran": {
+"lat": 36.85983,
+"lng": 39.03212,
+"qid": null,
+"src": "photon",
+"label": "Beehive house & Cafe"
+},
+"haleplibahce-mosaic-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"urfa-bazaar": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"halfeti": {
+"lat": 37.24585,
+"lng": 37.86761,
+"qid": null,
+"src": "photon",
+"label": "Sunken minaret"
+},
+"s-ra-gecesi": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gaziantep-coppersmiths-bazaar": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"zeugma-ancient-city": {
+"lat": 36.52281,
+"lng": 30.55274,
+"qid": null,
+"src": "photon",
+"label": "Phaselis Ancient City"
+},
+"yesemek-open-air-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"zinciriye-medrese": {
+"lat": 37.31423,
+"lng": 40.73988,
+"qid": null,
+"src": "photon",
+"label": "Zinciriye Medresesi"
+},
+"kas-miye-medrese": {
+"lat": 37.30761,
+"lng": 40.71981,
+"qid": null,
+"src": "photon",
+"label": "Kasımiye Medrese"
+},
+"dara-ancient-city": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"midyat-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hevsel-gardens": {
+"lat": 37.92205,
+"lng": 40.24519,
+"qid": null,
+"src": "photon",
+"label": "Hevsel Gardens"
+},
+"ten-eyed-bridge": {
+"lat": 37.88717,
+"lng": 40.22889,
+"qid": null,
+"src": "photon",
+"label": "Ten-Arched Bridge"
+},
+"cendere-bridge": {
+"lat": 37.93274,
+"lng": 38.60853,
+"qid": null,
+"src": "photon",
+"label": "Cendere Bridge"
+},
+"veysel-karani-tomb": {
+"lat": 38.1317,
+"lng": 41.71456,
+"qid": null,
+"src": "photon",
+"label": "Veysel Karani"
+},
+"tillo": {
+"lat": 37.95006,
+"lng": 42.01252,
+"qid": null,
+"src": "photon",
+"label": "Tillo"
+},
+"halil-ur-rahman-mosque": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tahmis-coffee-house": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"emine-gogus-culinary-museum": {
+"lat": 37.0645,
+"lng": 37.38258,
+"qid": "Q56260284",
+"src": "wikidata",
+"label": "Emine Gogus Culinary Museum"
+},
+"mardin-grand-mosque": {
+"lat": 36.64141,
+"lng": 32.89025,
+"qid": null,
+"src": "photon",
+"label": "Grand Mosque"
+},
+"mardin-city-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mor-behnam-church": {
+"lat": 37.31346,
+"lng": 40.73282,
+"qid": null,
+"src": "photon",
+"label": "Kırklar Kilisesi"
+},
+"savur": {
+"lat": 37.5387,
+"lng": 40.88736,
+"qid": null,
+"src": "photon",
+"label": "Savur Ulu Camii"
+},
+"four-legged-minaret": {
+"lat": 37.9107,
+"lng": 40.23778,
+"qid": null,
+"src": "photon",
+"label": "Dört Ayaklı Minare"
+},
+"karakus-tumulus": {
+"lat": 37.86931,
+"lng": 38.58792,
+"qid": null,
+"src": "photon",
+"label": "Karakuş Tumulus"
+},
+"zeynel-bey-tomb": {
+"lat": 37.71566,
+"lng": 41.4055,
+"qid": null,
+"src": "photon",
+"label": "Zeynel Bey Türbesi Eski Yeri"
+},
+"cizre-red-medrese": {
+"lat": 37.32515,
+"lng": 42.18815,
+"qid": null,
+"src": "photon",
+"label": "Kırmızı Medrese"
+},
+"ravanda-castle": {
+"lat": 36.87307,
+"lng": 37.05386,
+"qid": null,
+"src": "photon",
+"label": "Ravanda Castle"
+}
+}

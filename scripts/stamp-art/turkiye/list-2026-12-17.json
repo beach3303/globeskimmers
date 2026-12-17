@@ -125,7 +125,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 6,
-   "file": "atakule-tower.png"
+   "file": "atakule-tower.png",
+   "lat": 39.88614,
+   "lng": 32.85614,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gordion (Midas Mound)",
@@ -174,7 +178,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "salt-lake.png"
+   "file": "salt-lake.png",
+   "lat": 39.07415,
+   "lng": 33.41169,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Temple of Augustus and Rome",
@@ -189,7 +197,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 10,
-   "file": "temple-of-augustus-and-rome.png"
+   "file": "temple-of-augustus-and-rome.png",
+   "lat": 39.94417,
+   "lng": 32.85824,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Roman Baths of Ankara",
@@ -222,7 +234,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 12,
-   "file": "hamamonu.png"
+   "file": "hamamonu.png",
+   "lat": 39.93347,
+   "lng": 32.86608,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kızılay Square",
@@ -237,7 +253,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 13,
-   "file": "k-z-lay-square.png"
+   "file": "k-z-lay-square.png",
+   "lat": 39.92155,
+   "lng": 32.85172,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gençlik Parkı (Youth Park)",
@@ -252,7 +272,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 14,
-   "file": "genclik-park.png"
+   "file": "genclik-park.png",
+   "lat": 39.93725,
+   "lng": 32.84961,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ethnography Museum of Ankara",
@@ -285,7 +309,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 16,
-   "file": "rahmi-m-koc-museum-ankara.png"
+   "file": "rahmi-m-koc-museum-ankara.png",
+   "lat": 39.93707,
+   "lng": 32.86343,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "War of Independence Museum (First Grand National Assembly)",
@@ -366,7 +394,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "odunpazar-houses.png"
+   "file": "odunpazar-houses.png",
+   "lat": 39.77439,
+   "lng": 30.51912,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Odunpazarı Modern Museum (OMM)",
@@ -396,7 +428,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 23,
-   "file": "mount-erciyes.png"
+   "file": "mount-erciyes.png",
+   "lat": 38.53274,
+   "lng": 35.45022,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kapuzbaşı Waterfalls",
@@ -411,7 +447,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "kapuzbas-waterfalls.png"
+   "file": "kapuzbas-waterfalls.png",
+   "lat": 37.77201,
+   "lng": 35.39373,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aladağlar National Park",
@@ -426,7 +466,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 25,
-   "file": "aladaglar-national-park.png"
+   "file": "aladaglar-national-park.png",
+   "lat": 37.79656,
+   "lng": 35.25459,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sultanhanı Caravanserai",
@@ -441,7 +485,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 26,
-   "file": "sultanhan-caravanserai.png"
+   "file": "sultanhan-caravanserai.png",
+   "lat": 38.97301,
+   "lng": 35.89536,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Hasan",
@@ -456,7 +504,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 27,
-   "file": "mount-hasan.png"
+   "file": "mount-hasan.png",
+   "lat": 38.12653,
+   "lng": 34.16511,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yazılıkaya Rock Sanctuary",
@@ -522,7 +574,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 31,
-   "file": "phrygian-valley.png"
+   "file": "phrygian-valley.png",
+   "lat": 39.58402,
+   "lng": 30.12446,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gök Medrese of Sivas",
@@ -555,7 +611,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 33,
-   "file": "cifte-minareli-medrese-of-sivas.png"
+   "file": "cifte-minareli-medrese-of-sivas.png",
+   "lat": 39.74833,
+   "lng": 37.01437,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Balıklı Kaplıca (Kangal Fish Spring)",
@@ -603,7 +663,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 36,
-   "file": "hunat-hatun-complex.png"
+   "file": "hunat-hatun-complex.png",
+   "lat": 38.72087,
+   "lng": 35.49102,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seljuk Civilization Museum (Gevher Nesibe)",
@@ -633,7 +697,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 38,
-   "file": "doner-kumbet.png"
+   "file": "doner-kumbet.png",
+   "lat": 38.71411,
+   "lng": 35.49575,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mevlana Museum (Rumi's Mausoleum)",
@@ -748,7 +816,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "sille-village.png"
+   "file": "sille-village.png",
+   "lat": 37.92821,
+   "lng": 32.41847,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eşrefoğlu Mosque",
@@ -782,7 +854,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "aziziye-mosque.png"
+   "file": "aziziye-mosque.png",
+   "lat": 37.8704,
+   "lng": 32.50414,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Şems-i Tebrizi Mosque and Tomb",
@@ -797,7 +873,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 48,
-   "file": "sems-i-tebrizi-mosque-and-tomb.png"
+   "file": "sems-i-tebrizi-mosque-and-tomb.png",
+   "lat": 37.87368,
+   "lng": 32.49755,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Beyşehir National Park",
@@ -812,7 +892,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 49,
-   "file": "lake-beysehir-national-park.png"
+   "file": "lake-beysehir-national-park.png",
+   "lat": 37.71066,
+   "lng": 31.57644,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nasreddin Hodja Tomb",
@@ -827,7 +911,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "nasreddin-hodja-tomb.png"
+   "file": "nasreddin-hodja-tomb.png",
+   "lat": 38.35558,
+   "lng": 31.41829,
+   "pin": "wikidata",
+   "qid": "Q131390882"
   },
   {
    "name": "Tınaztepe Cave",
@@ -842,7 +930,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "t-naztepe-cave.png"
+   "file": "t-naztepe-cave.png",
+   "lat": 37.24803,
+   "lng": 31.93041,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cappadocia (Hot Air Balloons)",
@@ -894,7 +986,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 54,
-   "file": "derinkuyu-underground-city.png"
+   "file": "derinkuyu-underground-city.png",
+   "lat": 38.37358,
+   "lng": 34.73512,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Uçhisar Castle",
@@ -926,7 +1022,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 56,
-   "file": "love-valley.png"
+   "file": "love-valley.png",
+   "lat": 38.65904,
+   "lng": 34.82315,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Red Valley and Rose Valley",
@@ -941,7 +1041,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "red-valley-and-rose-valley.png"
+   "file": "red-valley-and-rose-valley.png",
+   "lat": 38.65608,
+   "lng": 34.84945,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paşabağ (Monks Valley)",
@@ -956,7 +1060,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "pasabag.png"
+   "file": "pasabag.png",
+   "lat": 38.67701,
+   "lng": 34.85491,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Devrent (Imagination) Valley",
@@ -971,7 +1079,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 59,
-   "file": "devrent-valley.png"
+   "file": "devrent-valley.png",
+   "lat": 38.67262,
+   "lng": 34.88551,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zelve Open-Air Museum",
@@ -986,7 +1098,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "zelve-open-air-museum.png"
+   "file": "zelve-open-air-museum.png",
+   "lat": 38.66574,
+   "lng": 34.86529,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kaymaklı Underground City",
@@ -1001,7 +1117,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "kaymakl-underground-city.png"
+   "file": "kaymakl-underground-city.png",
+   "lat": 38.45993,
+   "lng": 34.75249,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pigeon Valley",
@@ -1016,7 +1136,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "pigeon-valley.png"
+   "file": "pigeon-valley.png",
+   "lat": 38.63038,
+   "lng": 34.81307,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Avanos Pottery Town",
@@ -1031,7 +1155,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "avanos-pottery-town.png"
+   "file": "avanos-pottery-town.png",
+   "lat": 38.68905,
+   "lng": 34.87015,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ürgüp",
@@ -1046,7 +1174,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 64,
-   "file": "urgup.png"
+   "file": "urgup.png",
+   "lat": 38.63005,
+   "lng": 34.9116,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Three Beauties (Üç Güzeller)",
@@ -1076,7 +1208,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "ortahisar-castle.png"
+   "file": "ortahisar-castle.png",
+   "lat": 38.61981,
+   "lng": 34.86443,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ihlara Valley",
@@ -1091,7 +1227,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "ihlara-valley.png"
+   "file": "ihlara-valley.png",
+   "lat": 38.25595,
+   "lng": 34.30105,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Selime Monastery (Selime Cathedral)",
@@ -1121,7 +1261,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 69,
-   "file": "hac-bektas-veli-complex.png"
+   "file": "hac-bektas-veli-complex.png",
+   "lat": 38.94312,
+   "lng": 34.56285,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dark Church (Karanlık Kilise)",
@@ -1136,7 +1280,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "dark-church.png"
+   "file": "dark-church.png",
+   "lat": 38.6387,
+   "lng": 34.84626,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Çavuşin Church (St. John the Baptist)",
@@ -1151,7 +1299,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "cavusin-church.png"
+   "file": "cavusin-church.png",
+   "lat": 38.66754,
+   "lng": 34.84317,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Göreme Sunset Point",
@@ -1166,7 +1318,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "goreme-sunset-point.png"
+   "file": "goreme-sunset-point.png",
+   "lat": 38.6398,
+   "lng": 34.83105,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mustafapaşa (Sinasos)",
@@ -1181,7 +1337,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 73,
-   "file": "mustafapasa.png"
+   "file": "mustafapasa.png",
+   "lat": 38.5834,
+   "lng": 34.89692,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saruhan Caravanserai",
@@ -1196,7 +1356,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "saruhan-caravanserai.png"
+   "file": "saruhan-caravanserai.png",
+   "lat": 38.71226,
+   "lng": 34.85231,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Soğanlı Valley",
@@ -1211,7 +1375,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "soganl-valley.png"
+   "file": "soganl-valley.png",
+   "lat": 38.34974,
+   "lng": 34.96132,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Güzelyurt (Monastery Valley)",
@@ -1226,7 +1394,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "guzelyurt.png"
+   "file": "guzelyurt.png",
+   "lat": 38.27084,
+   "lng": 34.36757,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hagia Sophia",
@@ -1425,7 +1597,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "maidens-tower.png"
+   "file": "maidens-tower.png",
+   "lat": 41.02114,
+   "lng": 29.00406,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Istiklal Avenue",
@@ -1640,7 +1816,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "eyup-sultan-mosque.png"
+   "file": "eyup-sultan-mosque.png",
+   "lat": 41.04801,
+   "lng": 28.93375,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pierre Loti Hill",
@@ -1655,7 +1835,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "pierre-loti-hill.png"
+   "file": "pierre-loti-hill.png",
+   "lat": 41.05329,
+   "lng": 28.93337,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Walls of Constantinople (Theodosian Walls)",
@@ -1764,7 +1948,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "kad-koy.png"
+   "file": "kad-koy.png",
+   "lat": 40.9913,
+   "lng": 29.02456,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Princes' Islands (Büyükada)",
@@ -1780,7 +1968,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "princes-islands.png"
+   "file": "princes-islands.png",
+   "lat": 40.85635,
+   "lng": 29.11904,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bosphorus Cruise",
@@ -1795,7 +1987,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "bosphorus-cruise.png"
+   "file": "bosphorus-cruise.png",
+   "lat": 41.03482,
+   "lng": 28.99367,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Istanbul Modern",
@@ -1847,7 +2043,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "sultanahmet.png"
+   "file": "sultanahmet.png",
+   "lat": 41.00682,
+   "lng": 28.97735,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gülhane Park",
@@ -1880,7 +2080,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "kucuk-ayasofya-mosque.png"
+   "file": "kucuk-ayasofya-mosque.png",
+   "lat": 41.00811,
+   "lng": 28.98079,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Column of Constantine (Çemberlitaş)",
@@ -1964,7 +2168,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "valens-aqueduct.png"
+   "file": "valens-aqueduct.png",
+   "lat": 41.01616,
+   "lng": 28.95521,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yedikule Fortress",
@@ -2050,7 +2258,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "galata-mevlevi-lodge-museum.png"
+   "file": "galata-mevlevi-lodge-museum.png",
+   "lat": 41.02801,
+   "lng": 28.97512,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pera Museum",
@@ -2103,7 +2315,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "pera-palace-hotel.png"
+   "file": "pera-palace-hotel.png",
+   "lat": 41.03105,
+   "lng": 28.97347,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Çiçek Pasajı (Flower Passage)",
@@ -2118,7 +2334,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "cicek-pasaj.png"
+   "file": "cicek-pasaj.png",
+   "lat": 41.0341,
+   "lng": 28.97792,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Çırağan Palace",
@@ -2151,7 +2371,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "yildiz-palace.png"
+   "file": "yildiz-palace.png",
+   "lat": 41.05071,
+   "lng": 29.0117,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ortaköy",
@@ -2185,7 +2409,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "bebek.png"
+   "file": "bebek.png",
+   "lat": 41.07902,
+   "lng": 29.04396,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Emirgan Park",
@@ -2275,7 +2503,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "anadolu-fortress.png"
+   "file": "anadolu-fortress.png",
+   "lat": 41.08409,
+   "lng": 29.06837,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kuzguncuk",
@@ -2326,7 +2558,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "heybeliada.png"
+   "file": "heybeliada.png",
+   "lat": 40.87626,
+   "lng": 29.09103,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Belgrad Forest",
@@ -2360,7 +2596,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "sile.png"
+   "file": "sile.png",
+   "lat": 41.17441,
+   "lng": 29.61252,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Troy (Archaeological Site)",
@@ -2413,7 +2653,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "gallipoli-peninsula-historical-site.png"
+   "file": "gallipoli-peninsula-historical-site.png",
+   "lat": 40.20362,
+   "lng": 26.35452,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Anzac Cove",
@@ -2428,7 +2672,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "anzac-cove.png"
+   "file": "anzac-cove.png",
+   "lat": 40.23593,
+   "lng": 26.27681,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Çanakkale Martyrs' Memorial",
@@ -2461,7 +2709,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "troy-museum.png"
+   "file": "troy-museum.png",
+   "lat": 39.95528,
+   "lng": 26.24927,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "1915 Çanakkale Bridge",
@@ -2494,7 +2746,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "bozcaada.png"
+   "file": "bozcaada.png",
+   "lat": 39.83473,
+   "lng": 26.07019,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gökçeada",
@@ -2509,7 +2765,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "gokceada.png"
+   "file": "gokceada.png",
+   "lat": 40.20039,
+   "lng": 25.90846,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Assos (Behramkale) and the Temple of Athena",
@@ -2539,7 +2799,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 152,
-   "file": "mount-ida-national-park.png"
+   "file": "mount-ida-national-park.png",
+   "lat": 39.67285,
+   "lng": 26.76372,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grand Mosque of Bursa (Ulu Cami)",
@@ -2591,7 +2855,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "green-tomb.png"
+   "file": "green-tomb.png",
+   "lat": 40.18141,
+   "lng": 29.07488,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cumalıkızık Village",
@@ -2606,7 +2874,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "cumal-k-z-k-village.png"
+   "file": "cumal-k-z-k-village.png",
+   "lat": 40.17521,
+   "lng": 29.17269,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Uludağ",
@@ -2621,7 +2893,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "uludag.png"
+   "file": "uludag.png",
+   "lat": 40.07053,
+   "lng": 29.22201,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koza Han (Silk Bazaar)",
@@ -2636,7 +2912,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "koza-han.png"
+   "file": "koza-han.png",
+   "lat": 40.18445,
+   "lng": 29.06325,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Tophane Park and the Tombs of Osman and Orhan Gazi",
@@ -2681,7 +2961,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "golyaz.png"
+   "file": "golyaz.png",
+   "lat": 40.1654,
+   "lng": 28.67755,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ayvalık Old Town",
@@ -2726,7 +3010,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "lake-sapanca.png"
+   "file": "lake-sapanca.png",
+   "lat": 40.71723,
+   "lng": 30.24203,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taraklı",
@@ -2741,7 +3029,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "tarakl.png"
+   "file": "tarakl.png",
+   "lat": 40.39658,
+   "lng": 30.49216,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yalova Termal Hot Springs",
@@ -2756,7 +3048,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "yalova-termal-hot-springs.png"
+   "file": "yalova-termal-hot-springs.png",
+   "lat": 40.6035,
+   "lng": 29.17345,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Söğüt (Tomb of Ertuğrul Gazi)",
@@ -2771,7 +3067,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "sogut.png"
+   "file": "sogut.png",
+   "lat": 40.02548,
+   "lng": 30.1793,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sultan Bayezid II Health Museum",
@@ -2873,7 +3173,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "ali-pasha-bazaar.png"
+   "file": "ali-pasha-bazaar.png",
+   "lat": 41.67557,
+   "lng": 26.5527,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karaağaç and the Lausanne Monument",
@@ -2888,7 +3192,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "karaagac-and-the-lausanne-monument.png"
+   "file": "karaagac-and-the-lausanne-monument.png",
+   "lat": 41.65262,
+   "lng": 26.52002,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lone Pine Memorial",
@@ -2903,7 +3211,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "lone-pine-memorial.png"
+   "file": "lone-pine-memorial.png",
+   "lat": 40.23028,
+   "lng": 26.28794,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Şeytan Sofrası (Devil's Table)",
@@ -2933,7 +3245,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "sar-msakl-beach.png"
+   "file": "sar-msakl-beach.png",
+   "lat": 39.27039,
+   "lng": 26.66745,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taksiyarhis Memorial Museum",
@@ -2948,7 +3264,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "taksiyarhis-memorial-museum.png"
+   "file": "taksiyarhis-memorial-museum.png",
+   "lat": 39.31977,
+   "lng": 26.69489,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bursa Covered Bazaar (Kapalı Çarşı)",
@@ -2963,7 +3283,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "bursa-covered-bazaar.png"
+   "file": "bursa-covered-bazaar.png",
+   "lat": 40.35122,
+   "lng": 27.98118,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Muradiye Complex",
@@ -3015,7 +3339,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "irgand-bridge.png"
+   "file": "irgand-bridge.png",
+   "lat": 40.20441,
+   "lng": 28.44182,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Uludağ Cable Car (Teleferik)",
@@ -3030,7 +3358,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "uludag-cable-car.png"
+   "file": "uludag-cable-car.png",
+   "lat": 39.13117,
+   "lng": 27.18617,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Inkaya Plane Tree",
@@ -3045,7 +3377,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 184,
-   "file": "inkaya-plane-tree.png"
+   "file": "inkaya-plane-tree.png",
+   "lat": 40.18272,
+   "lng": 29.01665,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karagöz Museum",
@@ -3093,7 +3429,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 187,
-   "file": "lake-iznik.png"
+   "file": "lake-iznik.png",
+   "lat": 40.44296,
+   "lng": 29.52703,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tirilye (Zeytinbağı)",
@@ -3108,7 +3448,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "tirilye.png"
+   "file": "tirilye.png",
+   "lat": 40.39274,
+   "lng": 28.79622,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mudanya Armistice House",
@@ -3141,7 +3485,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 190,
-   "file": "oylat-cave.png"
+   "file": "oylat-cave.png",
+   "lat": 39.94363,
+   "lng": 29.59056,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saitabat Waterfall",
@@ -3156,7 +3504,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "saitabat-waterfall.png"
+   "file": "saitabat-waterfall.png",
+   "lat": 40.14743,
+   "lng": 29.22499,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sudüşen Waterfall",
@@ -3171,7 +3523,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "sudusen-waterfall.png"
+   "file": "sudusen-waterfall.png",
+   "lat": 40.57188,
+   "lng": 29.13911,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tomb of Şeyh Edebali",
@@ -3201,7 +3557,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "dupnisa-cave.png"
+   "file": "dupnisa-cave.png",
+   "lat": 41.84058,
+   "lng": 27.55587,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "İğneada Floodplain Forests National Park",
@@ -3216,7 +3576,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 195,
-   "file": "igneada-floodplain-forests-national-park.png"
+   "file": "igneada-floodplain-forests-national-park.png",
+   "lat": 41.82332,
+   "lng": 27.9565,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ephesus",
@@ -3329,7 +3693,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "bodrum-castle.png"
+   "file": "bodrum-castle.png",
+   "lat": 37.0318,
+   "lng": 27.42958,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "House of the Virgin Mary",
@@ -3380,7 +3748,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "sirince.png"
+   "file": "sirince.png",
+   "lat": 37.94235,
+   "lng": 27.43283,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pergamon Acropolis",
@@ -3395,7 +3767,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "pergamon-acropolis.png"
+   "file": "pergamon-acropolis.png",
+   "lat": 39.13206,
+   "lng": 27.18402,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alaçatı",
@@ -3411,7 +3787,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "alacat.png"
+   "file": "alacat.png",
+   "lat": 38.28476,
+   "lng": 26.37452,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Çeşme Castle",
@@ -3444,7 +3824,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "il-ca-beach.png"
+   "file": "il-ca-beach.png",
+   "lat": 38.30838,
+   "lng": 26.36075,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kordon (Alsancak Waterfront)",
@@ -3460,7 +3844,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "kordon.png"
+   "file": "kordon.png",
+   "lat": 38.43557,
+   "lng": 27.14273,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Konak Square and the Izmir Clock Tower",
@@ -3493,7 +3881,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "kemeralt-bazaar.png"
+   "file": "kemeralt-bazaar.png",
+   "lat": 38.41869,
+   "lng": 27.1329,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Agora of Smyrna",
@@ -3544,7 +3936,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "old-foca.png"
+   "file": "old-foca.png",
+   "lat": 38.66892,
+   "lng": 26.75477,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Birgi",
@@ -3559,7 +3955,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 216,
-   "file": "birgi.png"
+   "file": "birgi.png",
+   "lat": 38.25414,
+   "lng": 28.0655,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kuşadası",
@@ -3574,7 +3974,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "kusadas.png"
+   "file": "kusadas.png",
+   "lat": 37.86324,
+   "lng": 27.26687,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pigeon Island (Güvercinada)",
@@ -3589,7 +3993,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "pigeon-island.png"
+   "file": "pigeon-island.png",
+   "lat": 37.86336,
+   "lng": 27.24839,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dilek Peninsula National Park",
@@ -3660,7 +4068,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 222,
-   "file": "temple-of-apollo-at-didyma.png"
+   "file": "temple-of-apollo-at-didyma.png",
+   "lat": 37.385,
+   "lng": 27.25639,
+   "pin": "wikidata",
+   "qid": "Q5805723"
   },
   {
    "name": "Aphrodisias",
@@ -3727,7 +4139,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "gumusluk.png"
+   "file": "gumusluk.png",
+   "lat": 37.05315,
+   "lng": 27.23356,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bodrum Windmills",
@@ -3742,7 +4158,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "bodrum-windmills.png"
+   "file": "bodrum-windmills.png",
+   "lat": 37.02584,
+   "lng": 27.41399,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bodrum Ancient Theatre",
@@ -3757,7 +4177,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "bodrum-ancient-theatre.png"
+   "file": "bodrum-ancient-theatre.png",
+   "lat": 37.03391,
+   "lng": 27.42022,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sedir Island (Cleopatra Beach)",
@@ -3787,7 +4211,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "akyaka.png"
+   "file": "akyaka.png",
+   "lat": 37.05803,
+   "lng": 28.32711,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marmaris Old Town and Marina",
@@ -3817,7 +4245,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 232,
-   "file": "datca.png"
+   "file": "datca.png",
+   "lat": 36.70749,
+   "lng": 27.55245,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Knidos",
@@ -3850,7 +4282,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "dalyan.png"
+   "file": "dalyan.png",
+   "lat": 36.83502,
+   "lng": 28.64239,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kaunos (Caunos) Ancient City and Rock Tombs",
@@ -3880,7 +4316,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "iztuzu-beach.png"
+   "file": "iztuzu-beach.png",
+   "lat": 36.78835,
+   "lng": 28.62502,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fethiye Old Town (Paspatur)",
@@ -3910,7 +4350,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "tomb-of-amyntas.png"
+   "file": "tomb-of-amyntas.png",
+   "lat": 36.61869,
+   "lng": 29.11814,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Babadağ Paragliding",
@@ -3925,7 +4369,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "babadag-paragliding.png"
+   "file": "babadag-paragliding.png",
+   "lat": 36.55048,
+   "lng": 29.1229,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Butterfly Valley (Kelebekler Vadisi)",
@@ -3940,7 +4388,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "butterfly-valley.png"
+   "file": "butterfly-valley.png",
+   "lat": 36.49712,
+   "lng": 29.13116,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kayaköy Ghost Village",
@@ -3955,7 +4407,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "kayakoy-ghost-village.png"
+   "file": "kayakoy-ghost-village.png",
+   "lat": 36.57576,
+   "lng": 29.09206,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saklıkent Gorge",
@@ -3970,7 +4426,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "sakl-kent-gorge.png"
+   "file": "sakl-kent-gorge.png",
+   "lat": 36.62559,
+   "lng": 29.36886,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tlos",
@@ -3985,7 +4445,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 243,
-   "file": "tlos.png"
+   "file": "tlos.png",
+   "lat": 36.55263,
+   "lng": 29.4222,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Göcek and the Twelve Islands",
@@ -4015,7 +4479,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 245,
-   "file": "lycian-way.png"
+   "file": "lycian-way.png",
+   "lat": 36.61012,
+   "lng": 29.10801,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sardis",
@@ -4048,7 +4516,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "kula-volcanic-geopark.png"
+   "file": "kula-volcanic-geopark.png",
+   "lat": 38.57628,
+   "lng": 28.54871,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Manisa Mesir Paste Festival",
@@ -4078,7 +4550,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 249,
-   "file": "afyon-castle.png"
+   "file": "afyon-castle.png",
+   "lat": 38.7562,
+   "lng": 30.53754,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Afyon Great Mosque (Ulu Cami)",
@@ -4093,7 +4569,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 250,
-   "file": "afyon-great-mosque.png"
+   "file": "afyon-great-mosque.png",
+   "lat": 39.37136,
+   "lng": 38.12193,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Afyon Thermal Springs",
@@ -4108,7 +4588,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 251,
-   "file": "afyon-thermal-springs.png"
+   "file": "afyon-thermal-springs.png",
+   "lat": 38.80822,
+   "lng": 30.43943,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aizanoi (Temple of Zeus)",
@@ -4141,7 +4625,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 253,
-   "file": "ulubey-canyon.png"
+   "file": "ulubey-canyon.png",
+   "lat": 38.41874,
+   "lng": 29.30718,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ephesus Archaeological Museum",
@@ -4174,7 +4662,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 255,
-   "file": "isa-bey-mosque.png"
+   "file": "isa-bey-mosque.png",
+   "lat": 37.95212,
+   "lng": 27.36588,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Asklepion of Pergamon",
@@ -4189,7 +4681,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "asklepion-of-pergamon.png"
+   "file": "asklepion-of-pergamon.png",
+   "lat": 39.13222,
+   "lng": 27.18397,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Red Basilica (Kızıl Avlu)",
@@ -4242,7 +4738,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "kulturpark.png"
+   "file": "kulturpark.png",
+   "lat": 38.42789,
+   "lng": 27.14553,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alsancak",
@@ -4257,7 +4757,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 260,
-   "file": "alsancak.png"
+   "file": "alsancak.png",
+   "lat": 38.4392,
+   "lng": 27.14378,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Urla Vineyards and Art Street",
@@ -4287,7 +4791,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 262,
-   "file": "s-gac-k-and-teos.png"
+   "file": "s-gac-k-and-teos.png",
+   "lat": 38.19137,
+   "lng": 26.78458,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Myndos Gate",
@@ -4302,7 +4810,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 263,
-   "file": "myndos-gate.png"
+   "file": "myndos-gate.png",
+   "lat": 37.03768,
+   "lng": 27.41356,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zeki Müren Arts Museum",
@@ -4317,7 +4829,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 264,
-   "file": "zeki-muren-arts-museum.png"
+   "file": "zeki-muren-arts-museum.png",
+   "lat": 37.03026,
+   "lng": 27.43973,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bitez Beach",
@@ -4332,7 +4848,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 265,
-   "file": "bitez-beach.png"
+   "file": "bitez-beach.png",
+   "lat": 37.02762,
+   "lng": 27.37376,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kara Ada (Black Island)",
@@ -4347,7 +4867,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "kara-ada.png"
+   "file": "kara-ada.png",
+   "lat": 40.92936,
+   "lng": 38.43656,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Azmak River",
@@ -4362,7 +4886,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 267,
-   "file": "azmak-river.png"
+   "file": "azmak-river.png",
+   "lat": 37.05523,
+   "lng": 28.33734,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "İçmeler Beach",
@@ -4377,7 +4905,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 268,
-   "file": "icmeler-beach.png"
+   "file": "icmeler-beach.png",
+   "lat": 36.81035,
+   "lng": 28.23803,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Turunç",
@@ -4392,7 +4924,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 269,
-   "file": "turunc.png"
+   "file": "turunc.png",
+   "lat": 36.77288,
+   "lng": 28.24673,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Selimiye (Bozburun)",
@@ -4440,7 +4976,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "palamutbuku.png"
+   "file": "palamutbuku.png",
+   "lat": 36.67448,
+   "lng": 27.50359,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dalyan Mud Baths (Sultaniye Hot Springs)",
@@ -4470,7 +5010,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 274,
-   "file": "cal-s-beach.png"
+   "file": "cal-s-beach.png",
+   "lat": 36.59565,
+   "lng": 30.58053,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gemiler Island (St. Nicholas Island)",
@@ -4521,7 +5065,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 277,
-   "file": "p-nara.png"
+   "file": "p-nara.png",
+   "lat": 36.4851,
+   "lng": 29.26208,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Bafa and Herakleia (Latmos)",
@@ -4551,7 +5099,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 279,
-   "file": "labraunda.png"
+   "file": "labraunda.png",
+   "lat": 37.41889,
+   "lng": 27.82,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stratonikeia",
@@ -4566,7 +5118,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 280,
-   "file": "stratonikeia.png"
+   "file": "stratonikeia.png",
+   "lat": 37.31289,
+   "lng": 28.06537,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Muğla Old Town (Saburhane)",
@@ -4678,7 +5234,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 287,
-   "file": "kocatepe-great-offensive-monument.png"
+   "file": "kocatepe-great-offensive-monument.png",
+   "lat": 38.79094,
+   "lng": 30.38579,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kütahya Castle",
@@ -4797,7 +5357,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 294,
-   "file": "yivli-minaret-mosque.png"
+   "file": "yivli-minaret-mosque.png",
+   "lat": 36.88661,
+   "lng": 30.70447,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Antalya Museum",
@@ -4851,7 +5415,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 297,
-   "file": "konyaalt-beach.png"
+   "file": "konyaalt-beach.png",
+   "lat": 36.865,
+   "lng": 30.64444,
+   "pin": "wikidata",
+   "qid": "Q2493895"
   },
   {
    "name": "Lara Beach",
@@ -4866,7 +5434,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 298,
-   "file": "lara-beach.png"
+   "file": "lara-beach.png",
+   "lat": 36.854,
+   "lng": 30.92363,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Perge",
@@ -4915,7 +5487,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 301,
-   "file": "manavgat-waterfall.png"
+   "file": "manavgat-waterfall.png",
+   "lat": 36.81354,
+   "lng": 31.45444,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Köprülü Canyon National Park",
@@ -4930,7 +5506,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 302,
-   "file": "koprulu-canyon-national-park.png"
+   "file": "koprulu-canyon-national-park.png",
+   "lat": 37.26915,
+   "lng": 31.14469,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Termessos",
@@ -4945,7 +5525,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 303,
-   "file": "termessos.png"
+   "file": "termessos.png",
+   "lat": 36.98218,
+   "lng": 30.46439,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phaselis",
@@ -4978,7 +5562,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 305,
-   "file": "olympos-ancient-city.png"
+   "file": "olympos-ancient-city.png",
+   "lat": 36.394,
+   "lng": 30.47076,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chimaera (Yanartaş, the Eternal Flames)",
@@ -5008,7 +5596,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "c-ral-beach.png"
+   "file": "c-ral-beach.png",
+   "lat": 36.40851,
+   "lng": 30.48013,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Olympos Cable Car (Tahtalı Mountain)",
@@ -5038,7 +5630,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 309,
-   "file": "kas.png"
+   "file": "kas.png",
+   "lat": 36.19938,
+   "lng": 29.64134,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kaputaş Beach",
@@ -5053,7 +5649,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 310,
-   "file": "kaputas-beach.png"
+   "file": "kaputas-beach.png",
+   "lat": 36.22882,
+   "lng": 29.44916,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kalkan",
@@ -5068,7 +5668,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 311,
-   "file": "kalkan.png"
+   "file": "kalkan.png",
+   "lat": 36.26527,
+   "lng": 29.41526,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Patara Beach",
@@ -5083,7 +5687,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 312,
-   "file": "patara-beach.png"
+   "file": "patara-beach.png",
+   "lat": 36.27161,
+   "lng": 29.28959,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Patara Ancient City",
@@ -5098,7 +5706,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 313,
-   "file": "patara-ancient-city.png"
+   "file": "patara-ancient-city.png",
+   "lat": 37.50522,
+   "lng": 27.53978,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Xanthos",
@@ -5146,7 +5758,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 316,
-   "file": "simena.png"
+   "file": "simena.png",
+   "lat": 36.19127,
+   "lng": 29.86201,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Myra (Lycian Rock Tombs and Theatre)",
@@ -5199,7 +5815,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 319,
-   "file": "alanya-castle.png"
+   "file": "alanya-castle.png",
+   "lat": 36.69765,
+   "lng": 31.7282,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Red Tower (Kızıl Kule)",
@@ -5233,7 +5853,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 321,
-   "file": "cleopatra-beach.png"
+   "file": "cleopatra-beach.png",
+   "lat": 36.55056,
+   "lng": 31.97962,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Damlataş Cave",
@@ -5248,7 +5872,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 322,
-   "file": "damlatas-cave.png"
+   "file": "damlatas-cave.png",
+   "lat": 36.54187,
+   "lng": 31.98879,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sapadere Canyon",
@@ -5263,7 +5891,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 323,
-   "file": "sapadere-canyon.png"
+   "file": "sapadere-canyon.png",
+   "lat": 36.53021,
+   "lng": 32.31448,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The Land of Legends",
@@ -5313,7 +5945,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 326,
-   "file": "lake-salda.png"
+   "file": "lake-salda.png",
+   "lat": 37.5476,
+   "lng": 29.68161,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sagalassos",
@@ -5346,7 +5982,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 328,
-   "file": "lake-egirdir.png"
+   "file": "lake-egirdir.png",
+   "lat": 38.0592,
+   "lng": 30.8944,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Isparta Rose Harvest",
@@ -5361,7 +6001,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 329,
-   "file": "isparta-rose-harvest.png"
+   "file": "isparta-rose-harvest.png",
+   "lat": 37.81554,
+   "lng": 30.53242,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kuyucak Lavender Fields",
@@ -5461,7 +6105,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 335,
-   "file": "st-pauls-well.png"
+   "file": "st-pauls-well.png",
+   "lat": 36.91914,
+   "lng": 34.89347,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gilindire Cave (Aynalıgöl)",
@@ -5495,7 +6143,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 337,
-   "file": "taskopru.png"
+   "file": "taskopru.png",
+   "lat": 36.37872,
+   "lng": 33.92482,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sabancı Central Mosque",
@@ -5559,7 +6211,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 341,
-   "file": "church-of-st-peter.png"
+   "file": "church-of-st-peter.png",
+   "lat": 36.20938,
+   "lng": 36.17824,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hatay Archaeology Museum",
@@ -5574,7 +6230,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 342,
-   "file": "hatay-archaeology-museum.png"
+   "file": "hatay-archaeology-museum.png",
+   "lat": 36.22133,
+   "lng": 36.18348,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Antakya Old Town and Long Bazaar (Uzun Çarşı)",
@@ -5604,7 +6264,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 344,
-   "file": "titus-tunnel.png"
+   "file": "titus-tunnel.png",
+   "lat": 36.12232,
+   "lng": 35.92862,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Harbiye Waterfalls (Daphne)",
@@ -5619,7 +6283,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 345,
-   "file": "harbiye-waterfalls.png"
+   "file": "harbiye-waterfalls.png",
+   "lat": 36.13003,
+   "lng": 36.14415,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karatepe-Aslantaş Open-Air Museum",
@@ -5634,7 +6302,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 346,
-   "file": "karatepe-aslantas-open-air-museum.png"
+   "file": "karatepe-aslantas-open-air-museum.png",
+   "lat": 37.30022,
+   "lng": 36.25004,
+   "pin": "wikidata",
+   "qid": "Q24914998"
   },
   {
    "name": "Hıdırlık Tower",
@@ -5700,7 +6372,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 350,
-   "file": "green-canyon.png"
+   "file": "green-canyon.png",
+   "lat": 36.91084,
+   "lng": 31.53824,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kemer",
@@ -5715,7 +6391,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 351,
-   "file": "kemer.png"
+   "file": "kemer.png",
+   "lat": 36.60138,
+   "lng": 30.56386,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yeşilada (Eğirdir Island)",
@@ -5730,7 +6410,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 352,
-   "file": "yesilada.png"
+   "file": "yesilada.png",
+   "lat": 37.88289,
+   "lng": 30.86789,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cleopatra's Gate",
@@ -5745,7 +6429,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 353,
-   "file": "cleopatras-gate.png"
+   "file": "cleopatras-gate.png",
+   "lat": 36.91305,
+   "lng": 34.89201,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Anemurium",
@@ -5760,7 +6448,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 354,
-   "file": "anemurium.png"
+   "file": "anemurium.png",
+   "lat": 36.02399,
+   "lng": 32.80393,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Great Clock Tower of Adana",
@@ -5793,7 +6485,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 356,
-   "file": "habib-i-neccar-mosque.png"
+   "file": "habib-i-neccar-mosque.png",
+   "lat": 36.20284,
+   "lng": 36.16606,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sumela Monastery",
@@ -5827,7 +6523,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 358,
-   "file": "safranbolu-old-town.png"
+   "file": "safranbolu-old-town.png",
+   "lat": 41.24486,
+   "lng": 32.69238,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Uzungöl",
@@ -5842,7 +6542,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 359,
-   "file": "uzungol.png"
+   "file": "uzungol.png",
+   "lat": 40.61913,
+   "lng": 40.29481,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trabzon Ayasofya (Hagia Sophia of Trabzon)",
@@ -5857,7 +6561,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 360,
-   "file": "trabzon-ayasofya.png"
+   "file": "trabzon-ayasofya.png",
+   "lat": 41.00309,
+   "lng": 39.69611,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ayder Plateau",
@@ -5872,7 +6580,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 361,
-   "file": "ayder-plateau.png"
+   "file": "ayder-plateau.png",
+   "lat": 40.95252,
+   "lng": 41.10205,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fırtına Valley",
@@ -5887,7 +6599,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 362,
-   "file": "f-rt-na-valley.png"
+   "file": "f-rt-na-valley.png",
+   "lat": 41.01232,
+   "lng": 40.99354,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zilkale",
@@ -5902,7 +6618,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 363,
-   "file": "zilkale.png"
+   "file": "zilkale.png",
+   "lat": 40.95939,
+   "lng": 40.9632,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kaçkar Mountains National Park",
@@ -5917,7 +6637,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 364,
-   "file": "kackar-mountains-national-park.png"
+   "file": "kackar-mountains-national-park.png",
+   "lat": 40.83167,
+   "lng": 41.0873,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pokut Plateau",
@@ -5932,7 +6656,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 365,
-   "file": "pokut-plateau.png"
+   "file": "pokut-plateau.png",
+   "lat": 40.96338,
+   "lng": 41.02883,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rize Tea Gardens (Ziraat Botanic Garden)",
@@ -5947,7 +6675,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 366,
-   "file": "rize-tea-gardens.png"
+   "file": "rize-tea-gardens.png",
+   "lat": 41.0212,
+   "lng": 40.51057,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Amasra",
@@ -5962,7 +6694,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 367,
-   "file": "amasra.png"
+   "file": "amasra.png",
+   "lat": 41.74714,
+   "lng": 32.38309,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Abant",
@@ -5977,7 +6713,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 368,
-   "file": "lake-abant.png"
+   "file": "lake-abant.png",
+   "lat": 40.61227,
+   "lng": 31.27865,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yedigöller National Park (Seven Lakes)",
@@ -6010,7 +6750,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 370,
-   "file": "kartalkaya-ski-resort.png"
+   "file": "kartalkaya-ski-resort.png",
+   "lat": 40.59212,
+   "lng": 31.80621,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pontic Rock Tombs (Tombs of the Kings)",
@@ -6025,7 +6769,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 371,
-   "file": "pontic-rock-tombs.png"
+   "file": "pontic-rock-tombs.png",
+   "lat": 40.65323,
+   "lng": 35.82968,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yalıboyu Houses",
@@ -6040,7 +6788,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 372,
-   "file": "yal-boyu-houses.png"
+   "file": "yal-boyu-houses.png",
+   "lat": 40.65693,
+   "lng": 35.83524,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Harşena Castle",
@@ -6055,7 +6807,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 373,
-   "file": "harsena-castle.png"
+   "file": "harsena-castle.png",
+   "lat": 40.65266,
+   "lng": 35.83142,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Historical Sinop Prison",
@@ -6070,7 +6826,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 374,
-   "file": "historical-sinop-prison.png"
+   "file": "historical-sinop-prison.png",
+   "lat": 42.02438,
+   "lng": 35.14303,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hamsilos Bay",
@@ -6085,7 +6845,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 375,
-   "file": "hamsilos-bay.png"
+   "file": "hamsilos-bay.png",
+   "lat": 42.06222,
+   "lng": 35.0459,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Erfelek Waterfalls",
@@ -6100,7 +6864,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 376,
-   "file": "erfelek-waterfalls.png"
+   "file": "erfelek-waterfalls.png",
+   "lat": 41.87936,
+   "lng": 34.90805,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bandırma Ferry Museum",
@@ -6145,7 +6913,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 379,
-   "file": "sahinkaya-canyon.png"
+   "file": "sahinkaya-canyon.png",
+   "lat": 41.27079,
+   "lng": 35.40571,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ballıca Cave",
@@ -6160,7 +6932,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 380,
-   "file": "ball-ca-cave.png"
+   "file": "ball-ca-cave.png",
+   "lat": 40.22731,
+   "lng": 36.3015,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karaca Cave",
@@ -6212,7 +6988,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 383,
-   "file": "mahmut-bey-mosque.png"
+   "file": "mahmut-bey-mosque.png",
+   "lat": 41.48044,
+   "lng": 33.68828,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valla Canyon",
@@ -6227,7 +7007,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 384,
-   "file": "valla-canyon.png"
+   "file": "valla-canyon.png",
+   "lat": 41.74901,
+   "lng": 33.04518,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Perşembe Plateau",
@@ -6242,7 +7026,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 385,
-   "file": "persembe-plateau.png"
+   "file": "persembe-plateau.png",
+   "lat": 40.62886,
+   "lng": 37.28882,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ordu Boztepe Cable Car",
@@ -6257,7 +7045,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 386,
-   "file": "ordu-boztepe-cable-car.png"
+   "file": "ordu-boztepe-cable-car.png",
+   "lat": 40.99367,
+   "lng": 37.82551,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Borçka Karagöl",
@@ -6272,7 +7064,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 387,
-   "file": "borcka-karagol.png"
+   "file": "borcka-karagol.png",
+   "lat": 41.38522,
+   "lng": 41.85422,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Atatürk Pavilion of Trabzon",
@@ -6305,7 +7101,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 389,
-   "file": "senyuva-bridge.png"
+   "file": "senyuva-bridge.png",
+   "lat": 40.99798,
+   "lng": 40.97042,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palovit Waterfall",
@@ -6320,7 +7120,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 390,
-   "file": "palovit-waterfall.png"
+   "file": "palovit-waterfall.png",
+   "lat": 40.85155,
+   "lng": 41.09242,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Giresun Island",
@@ -6335,7 +7139,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 391,
-   "file": "giresun-island.png"
+   "file": "giresun-island.png",
+   "lat": 40.92936,
+   "lng": 38.43656,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cinci Han",
@@ -6367,7 +7175,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 393,
-   "file": "amasra-castle.png"
+   "file": "amasra-castle.png",
+   "lat": 41.74892,
+   "lng": 32.3867,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hazeranlar Mansion",
@@ -6382,7 +7194,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 394,
-   "file": "hazeranlar-mansion.png"
+   "file": "hazeranlar-mansion.png",
+   "lat": 40.65228,
+   "lng": 35.82939,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Ararat",
@@ -6397,7 +7213,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 395,
-   "file": "mount-ararat.png"
+   "file": "mount-ararat.png",
+   "lat": 39.64821,
+   "lng": 44.41382,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ani Ruins",
@@ -6430,7 +7250,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 397,
-   "file": "ishak-pasha-palace.png"
+   "file": "ishak-pasha-palace.png",
+   "lat": 39.52038,
+   "lng": 44.12969,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Van",
@@ -6445,7 +7269,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 398,
-   "file": "lake-van.png"
+   "file": "lake-van.png",
+   "lat": 38.65628,
+   "lng": 42.80737,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Akdamar Island and the Church of the Holy Cross",
@@ -6475,7 +7303,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 400,
-   "file": "van-castle.png"
+   "file": "van-castle.png",
+   "lat": 38.50307,
+   "lng": 43.3385,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Van Breakfast Street (Kahvaltıcılar Sokağı)",
@@ -6505,7 +7337,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 402,
-   "file": "muradiye-waterfall.png"
+   "file": "muradiye-waterfall.png",
+   "lat": 38.9903,
+   "lng": 43.76117,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hoşap Castle",
@@ -6520,7 +7356,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 403,
-   "file": "hosap-castle.png"
+   "file": "hosap-castle.png",
+   "lat": 38.31715,
+   "lng": 43.80177,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nemrut Crater Lake",
@@ -6535,7 +7375,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 404,
-   "file": "nemrut-crater-lake.png"
+   "file": "nemrut-crater-lake.png",
+   "lat": 38.62499,
+   "lng": 42.22407,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ahlat Seljuk Cemetery",
@@ -6550,7 +7394,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 405,
-   "file": "ahlat-seljuk-cemetery.png"
+   "file": "ahlat-seljuk-cemetery.png",
+   "lat": 38.74209,
+   "lng": 42.45803,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Süphan",
@@ -6565,7 +7413,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 406,
-   "file": "mount-suphan.png"
+   "file": "mount-suphan.png",
+   "lat": 38.92655,
+   "lng": 42.82769,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kars Castle",
@@ -6614,7 +7466,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 409,
-   "file": "eastern-express.png"
+   "file": "eastern-express.png",
+   "lat": 38.48874,
+   "lng": 42.29147,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Çıldır",
@@ -6629,7 +7485,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 410,
-   "file": "lake-c-ld-r.png"
+   "file": "lake-c-ld-r.png",
+   "lat": 41.01939,
+   "lng": 43.26364,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sarıkamış Ski Resort",
@@ -6659,7 +7519,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 412,
-   "file": "cifte-minareli-medrese-of-erzurum.png"
+   "file": "cifte-minareli-medrese-of-erzurum.png",
+   "lat": 39.90563,
+   "lng": 41.27824,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yakutiye Medrese",
@@ -6674,7 +7538,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 413,
-   "file": "yakutiye-medrese.png"
+   "file": "yakutiye-medrese.png",
+   "lat": 39.90639,
+   "lng": 41.27207,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palandöken Ski Resort",
@@ -6689,7 +7557,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 414,
-   "file": "palandoken-ski-resort.png"
+   "file": "palandoken-ski-resort.png",
+   "lat": 39.86972,
+   "lng": 41.27333,
+   "pin": "wikidata",
+   "qid": "Q29830879"
   },
   {
    "name": "Tortum Waterfall",
@@ -6704,7 +7576,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 415,
-   "file": "tortum-waterfall.png"
+   "file": "tortum-waterfall.png",
+   "lat": 40.66091,
+   "lng": 41.66844,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kemaliye and the Dark Canyon (Karanlık Kanyon)",
@@ -6719,7 +7595,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 416,
-   "file": "kemaliye-and-the-dark-canyon.png"
+   "file": "kemaliye-and-the-dark-canyon.png",
+   "lat": 39.30788,
+   "lng": 38.46338,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Munzur Valley National Park",
@@ -6734,7 +7614,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 417,
-   "file": "munzur-valley-national-park.png"
+   "file": "munzur-valley-national-park.png",
+   "lat": 39.30533,
+   "lng": 39.36095,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Harput",
@@ -6749,7 +7633,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 418,
-   "file": "harput.png"
+   "file": "harput.png",
+   "lat": 38.70345,
+   "lng": 39.25722,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arslantepe Mound",
@@ -6764,7 +7652,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 419,
-   "file": "arslantepe-mound.png"
+   "file": "arslantepe-mound.png",
+   "lat": 38.38214,
+   "lng": 38.36124,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tohma Canyon and Darende",
@@ -6779,7 +7671,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 420,
-   "file": "tohma-canyon-and-darende.png"
+   "file": "tohma-canyon-and-darende.png",
+   "lat": 38.50444,
+   "lng": 37.62883,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Levent Valley",
@@ -6794,7 +7690,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 421,
-   "file": "levent-valley.png"
+   "file": "levent-valley.png",
+   "lat": 38.4376,
+   "lng": 37.86387,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cilo-Sat Mountains National Park",
@@ -6809,7 +7709,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 422,
-   "file": "cilo-sat-mountains-national-park.png"
+   "file": "cilo-sat-mountains-national-park.png",
+   "lat": 37.49154,
+   "lng": 44.01641,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Noah's Ark Site (Durupınar)",
@@ -6839,7 +7743,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 424,
-   "file": "van-cat-house.png"
+   "file": "van-cat-house.png",
+   "lat": 38.57549,
+   "lng": 43.281,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Çavuştepe Fortress",
@@ -6854,7 +7762,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 425,
-   "file": "cavustepe-fortress.png"
+   "file": "cavustepe-fortress.png",
+   "lat": 38.34767,
+   "lng": 43.45017,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Şeytan Kalesi (Devil's Castle)",
@@ -6869,7 +7781,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 426,
-   "file": "seytan-kalesi.png"
+   "file": "seytan-kalesi.png",
+   "lat": 41.15406,
+   "lng": 43.13206,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Üç Kümbetler",
@@ -6884,7 +7800,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 427,
-   "file": "uc-kumbetler.png"
+   "file": "uc-kumbetler.png",
+   "lat": 39.90394,
+   "lng": 41.27868,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Öşvank Church (Oshki)",
@@ -6899,7 +7819,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 428,
-   "file": "osvank-church.png"
+   "file": "osvank-church.png",
+   "lat": 40.61401,
+   "lng": 41.54272,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Harput Castle",
@@ -6914,7 +7838,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 429,
-   "file": "harput-castle.png"
+   "file": "harput-castle.png",
+   "lat": 38.70345,
+   "lng": 39.25722,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Göbekli Tepe",
@@ -7000,7 +7928,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 434,
-   "file": "mardin-old-town.png"
+   "file": "mardin-old-town.png",
+   "lat": 37.31363,
+   "lng": 40.73906,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Diyarbakır City Walls",
@@ -7033,7 +7965,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 436,
-   "file": "hasankeyf.png"
+   "file": "hasankeyf.png",
+   "lat": 37.71062,
+   "lng": 41.40889,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Harran (Beehive Houses)",
@@ -7048,7 +7984,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 437,
-   "file": "harran.png"
+   "file": "harran.png",
+   "lat": 36.85983,
+   "lng": 39.03212,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karahan Tepe",
@@ -7129,7 +8069,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 442,
-   "file": "halfeti.png"
+   "file": "halfeti.png",
+   "lat": 37.24585,
+   "lng": 37.86761,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rumkale",
@@ -7210,7 +8154,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 447,
-   "file": "zeugma-ancient-city.png"
+   "file": "zeugma-ancient-city.png",
+   "lat": 36.52281,
+   "lng": 30.55274,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yesemek Open-Air Museum",
@@ -7277,7 +8225,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 451,
-   "file": "zinciriye-medrese.png"
+   "file": "zinciriye-medrese.png",
+   "lat": 37.31423,
+   "lng": 40.73988,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kasımiye Medrese",
@@ -7292,7 +8244,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 452,
-   "file": "kas-miye-medrese.png"
+   "file": "kas-miye-medrese.png",
+   "lat": 37.30761,
+   "lng": 40.71981,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dara Ancient City",
@@ -7355,7 +8311,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 456,
-   "file": "hevsel-gardens.png"
+   "file": "hevsel-gardens.png",
+   "lat": 37.92205,
+   "lng": 40.24519,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ten-Eyed Bridge (On Gözlü Köprü)",
@@ -7370,7 +8330,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 457,
-   "file": "ten-eyed-bridge.png"
+   "file": "ten-eyed-bridge.png",
+   "lat": 37.88717,
+   "lng": 40.22889,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Malabadi Bridge",
@@ -7421,7 +8385,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 460,
-   "file": "cendere-bridge.png"
+   "file": "cendere-bridge.png",
+   "lat": 37.93274,
+   "lng": 38.60853,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Veysel Karani Tomb",
@@ -7436,7 +8404,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 461,
-   "file": "veysel-karani-tomb.png"
+   "file": "veysel-karani-tomb.png",
+   "lat": 38.1317,
+   "lng": 41.71456,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tillo",
@@ -7451,7 +8423,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 462,
-   "file": "tillo.png"
+   "file": "tillo.png",
+   "lat": 37.95006,
+   "lng": 42.01252,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Halil-ur Rahman Mosque",
@@ -7513,7 +8489,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 466,
-   "file": "emine-gogus-culinary-museum.png"
+   "file": "emine-gogus-culinary-museum.png",
+   "lat": 37.0645,
+   "lng": 37.38258,
+   "pin": "wikidata",
+   "qid": "Q56260284"
   },
   {
    "name": "Mardin Grand Mosque (Ulu Cami)",
@@ -7528,7 +8508,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 467,
-   "file": "mardin-grand-mosque.png"
+   "file": "mardin-grand-mosque.png",
+   "lat": 36.64141,
+   "lng": 32.89025,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mardin City Museum (Sakıp Sabancı Kent Müzesi)",
@@ -7558,7 +8542,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 469,
-   "file": "mor-behnam-church.png"
+   "file": "mor-behnam-church.png",
+   "lat": 37.31346,
+   "lng": 40.73282,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Savur",
@@ -7573,7 +8561,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 470,
-   "file": "savur.png"
+   "file": "savur.png",
+   "lat": 37.5387,
+   "lng": 40.88736,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Surp Giragos Armenian Church",
@@ -7607,7 +8599,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 472,
-   "file": "four-legged-minaret.png"
+   "file": "four-legged-minaret.png",
+   "lat": 37.9107,
+   "lng": 40.23778,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karakuş Tumulus",
@@ -7622,7 +8618,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 473,
-   "file": "karakus-tumulus.png"
+   "file": "karakus-tumulus.png",
+   "lat": 37.86931,
+   "lng": 38.58792,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zeynel Bey Tomb",
@@ -7637,7 +8637,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 474,
-   "file": "zeynel-bey-tomb.png"
+   "file": "zeynel-bey-tomb.png",
+   "lat": 37.71566,
+   "lng": 41.4055,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cizre Red Medrese (Kırmızı Medrese)",
@@ -7652,7 +8656,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 475,
-   "file": "cizre-red-medrese.png"
+   "file": "cizre-red-medrese.png",
+   "lat": 37.32515,
+   "lng": 42.18815,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ravanda Castle",
@@ -7667,7 +8675,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 476,
-   "file": "ravanda-castle.png"
+   "file": "ravanda-castle.png",
+   "lat": 36.87307,
+   "lng": 37.05386,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

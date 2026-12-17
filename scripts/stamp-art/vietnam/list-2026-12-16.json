@@ -329,7 +329,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "dong-xuan-market.png"
+   "file": "dong-xuan-market.png",
+   "lat": 21.03826,
+   "lng": 105.84967,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ta Hien Beer Street",
@@ -344,7 +348,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 18,
-   "file": "ta-hien-beer-street.png"
+   "file": "ta-hien-beer-street.png",
+   "lat": 21.03475,
+   "lng": 105.85218,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thang Long Water Puppet Theatre",
@@ -376,7 +384,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 20,
-   "file": "ba-dinh-square.png"
+   "file": "ba-dinh-square.png",
+   "lat": 21.03699,
+   "lng": 105.83579,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bat Trang Ceramic Village",
@@ -391,7 +403,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "bat-trang-ceramic-village.png"
+   "file": "bat-trang-ceramic-village.png",
+   "lat": 20.97308,
+   "lng": 105.91627,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Perfume Pagoda",
@@ -406,7 +422,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 22,
-   "file": "perfume-pagoda.png"
+   "file": "perfume-pagoda.png",
+   "lat": 20.4543,
+   "lng": 106.16319,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vietnam Military History Museum",
@@ -440,7 +460,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "vietnam-national-fine-arts-museum.png"
+   "file": "vietnam-national-fine-arts-museum.png",
+   "lat": 21.03069,
+   "lng": 105.83705,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Museum of Vietnamese History",
@@ -549,7 +573,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 30,
-   "file": "hanoi-flag-tower.png"
+   "file": "hanoi-flag-tower.png",
+   "lat": 21.03259,
+   "lng": 105.83982,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lotte Observation Deck",
@@ -564,7 +592,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 31,
-   "file": "lotte-observation-deck.png"
+   "file": "lotte-observation-deck.png",
+   "lat": 21.0322,
+   "lng": 105.81233,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phung Hung Mural Street",
@@ -579,7 +611,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 32,
-   "file": "phung-hung-mural-street.png"
+   "file": "phung-hung-mural-street.png",
+   "lat": 21.03085,
+   "lng": 105.84495,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Duong Lam Ancient Village",
@@ -594,7 +630,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 33,
-   "file": "duong-lam-ancient-village.png"
+   "file": "duong-lam-ancient-village.png",
+   "lat": 21.14806,
+   "lng": 105.47611,
+   "pin": "wikidata",
+   "qid": "Q139328975"
   },
   {
    "name": "Thay Pagoda",
@@ -609,7 +649,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 34,
-   "file": "thay-pagoda.png"
+   "file": "thay-pagoda.png",
+   "lat": 21.04788,
+   "lng": 105.83684,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tay Phuong Pagoda",
@@ -624,7 +668,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 35,
-   "file": "tay-phuong-pagoda.png"
+   "file": "tay-phuong-pagoda.png",
+   "lat": 21.04449,
+   "lng": 105.56968,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Co Loa Citadel",
@@ -639,7 +687,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 36,
-   "file": "co-loa-citadel.png"
+   "file": "co-loa-citadel.png",
+   "lat": 21.13334,
+   "lng": 105.87344,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ba Vi National Park",
@@ -740,7 +792,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "bai-tu-long-bay.png"
+   "file": "bai-tu-long-bay.png",
+   "lat": 21.07953,
+   "lng": 107.56577,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yen Tu Mountain",
@@ -755,7 +811,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 43,
-   "file": "yen-tu-mountain.png"
+   "file": "yen-tu-mountain.png",
+   "lat": 21.16556,
+   "lng": 106.71536,
+   "pin": "wikidata",
+   "qid": "Q10802059"
   },
   {
    "name": "Sun World Ha Long",
@@ -770,7 +830,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 44,
-   "file": "sun-world-ha-long.png"
+   "file": "sun-world-ha-long.png",
+   "lat": 21.02953,
+   "lng": 105.83686,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cat Ba Island",
@@ -803,7 +867,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 46,
-   "file": "lan-ha-bay.png"
+   "file": "lan-ha-bay.png",
+   "lat": 20.75157,
+   "lng": 107.10428,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pac Bo Cave",
@@ -818,7 +886,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "pac-bo-cave.png"
+   "file": "pac-bo-cave.png",
+   "lat": 20.85052,
+   "lng": 107.08886,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ba Be Lake",
@@ -851,7 +923,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 49,
-   "file": "thien-cung-cave.png"
+   "file": "thien-cung-cave.png",
+   "lat": 10.40596,
+   "lng": 107.1882,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cua Van Floating Village",
@@ -866,7 +942,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "cua-van-floating-village.png"
+   "file": "cua-van-floating-village.png",
+   "lat": 21.04563,
+   "lng": 105.80256,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vung Vieng Fishing Village",
@@ -881,7 +961,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "vung-vieng-fishing-village.png"
+   "file": "vung-vieng-fishing-village.png",
+   "lat": 20.83998,
+   "lng": 107.16595,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Quan Lan Island",
@@ -896,7 +980,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 52,
-   "file": "quan-lan-island.png"
+   "file": "quan-lan-island.png",
+   "lat": 20.8676,
+   "lng": 107.49658,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Co To Island",
@@ -911,7 +999,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "co-to-island.png"
+   "file": "co-to-island.png",
+   "lat": 21.05934,
+   "lng": 107.42869,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Quang Ninh Museum",
@@ -926,7 +1018,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 54,
-   "file": "quang-ninh-museum.png"
+   "file": "quang-ninh-museum.png",
+   "lat": 20.90844,
+   "lng": 107.06828,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ba Vang Pagoda",
@@ -941,7 +1037,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "ba-vang-pagoda.png"
+   "file": "ba-vang-pagoda.png",
+   "lat": 21.06855,
+   "lng": 106.76423,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cua Ong Temple",
@@ -989,7 +1089,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "monkey-island.png"
+   "file": "monkey-island.png",
+   "lat": 20.72788,
+   "lng": 107.07917,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cannon Fort",
@@ -1004,7 +1108,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 59,
-   "file": "cannon-fort.png"
+   "file": "cannon-fort.png",
+   "lat": 20.72458,
+   "lng": 107.05256,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hospital Cave",
@@ -1019,7 +1127,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "hospital-cave.png"
+   "file": "hospital-cave.png",
+   "lat": 20.77009,
+   "lng": 107.02074,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nguom Ngao Cave",
@@ -1069,7 +1181,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "phong-nam-valley.png"
+   "file": "phong-nam-valley.png",
+   "lat": 11.91714,
+   "lng": 109.14034,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "God's Eye Mountain (Nui Mat Than)",
@@ -1101,7 +1217,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "mau-son-mountain.png"
+   "file": "mau-son-mountain.png",
+   "lat": 20.08572,
+   "lng": 106.05664,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tam Thanh Cave",
@@ -1116,7 +1236,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "tam-thanh-cave.png"
+   "file": "tam-thanh-cave.png",
+   "lat": 21.85746,
+   "lng": 106.75154,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bac Son Valley",
@@ -1131,7 +1255,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "bac-son-valley.png"
+   "file": "bac-son-valley.png",
+   "lat": 21.45156,
+   "lng": 106.69085,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dinh Bang Communal House",
@@ -1146,7 +1274,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "dinh-bang-communal-house.png"
+   "file": "dinh-bang-communal-house.png",
+   "lat": 10.79217,
+   "lng": 106.69494,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "But Thap Pagoda",
@@ -1161,7 +1293,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 69,
-   "file": "but-thap-pagoda.png"
+   "file": "but-thap-pagoda.png",
+   "lat": 21.06108,
+   "lng": 106.0222,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dong Ho Painting Village",
@@ -1176,7 +1312,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "dong-ho-painting-village.png"
+   "file": "dong-ho-painting-village.png",
+   "lat": 10.37785,
+   "lng": 106.88042,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vinh Nghiem Pagoda",
@@ -1209,7 +1349,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "con-son-kiep-bac.png"
+   "file": "con-son-kiep-bac.png",
+   "lat": 21.151,
+   "lng": 106.38166,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nui Coc Lake",
@@ -1272,7 +1416,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "ha-giang-loop.png"
+   "file": "ha-giang-loop.png",
+   "lat": 22.83726,
+   "lng": 105.01257,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ma Pi Leng Pass",
@@ -1306,7 +1454,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 78,
-   "file": "cat-cat-village.png"
+   "file": "cat-cat-village.png",
+   "lat": 22.32853,
+   "lng": 103.83468,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Muong Hoa Valley",
@@ -1321,7 +1473,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "muong-hoa-valley.png"
+   "file": "muong-hoa-valley.png",
+   "lat": 22.31449,
+   "lng": 103.87737,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "O Quy Ho Pass",
@@ -1336,7 +1492,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "o-quy-ho-pass.png"
+   "file": "o-quy-ho-pass.png",
+   "lat": 22.36821,
+   "lng": 103.8025,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bac Ha Market",
@@ -1351,7 +1511,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 81,
-   "file": "bac-ha-market.png"
+   "file": "bac-ha-market.png",
+   "lat": 22.5356,
+   "lng": 104.2918,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sa Pa Town Centre",
@@ -1399,7 +1563,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "mu-cang-chai-rice-terraces.png"
+   "file": "mu-cang-chai-rice-terraces.png",
+   "lat": 21.85161,
+   "lng": 104.08962,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Moc Chau Plateau",
@@ -1414,7 +1582,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "moc-chau-plateau.png"
+   "file": "moc-chau-plateau.png",
+   "lat": 20.84499,
+   "lng": 104.64099,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mai Chau Valley",
@@ -1429,7 +1601,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "mai-chau-valley.png"
+   "file": "mai-chau-valley.png",
+   "lat": 20.65492,
+   "lng": 105.07928,
+   "pin": "wikidata",
+   "qid": "Q111862720"
   },
   {
    "name": "Pu Luong Nature Reserve",
@@ -1444,7 +1620,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "pu-luong-nature-reserve.png"
+   "file": "pu-luong-nature-reserve.png",
+   "lat": 20.49896,
+   "lng": 105.2013,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dien Bien Phu Battlefield (A1 Hill)",
@@ -1459,7 +1639,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 88,
-   "file": "dien-bien-phu-battlefield.png"
+   "file": "dien-bien-phu-battlefield.png",
+   "lat": 21.39571,
+   "lng": 103.01639,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hung Kings Temple",
@@ -1474,7 +1658,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "hung-kings-temple.png"
+   "file": "hung-kings-temple.png",
+   "lat": 10.78724,
+   "lng": 106.70571,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tam Dao",
@@ -1489,7 +1677,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "tam-dao.png"
+   "file": "tam-dao.png",
+   "lat": 21.52888,
+   "lng": 105.58483,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dong Van Old Quarter",
@@ -1504,7 +1696,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "dong-van-old-quarter.png"
+   "file": "dong-van-old-quarter.png",
+   "lat": 23.27967,
+   "lng": 105.36078,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ta Van Village",
@@ -1519,7 +1715,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "ta-van-village.png"
+   "file": "ta-van-village.png",
+   "lat": 13.79565,
+   "lng": 108.10406,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Silver Waterfall (Thac Bac)",
@@ -1534,7 +1734,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "silver-waterfall.png"
+   "file": "silver-waterfall.png",
+   "lat": 22.36324,
+   "lng": 103.77683,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sa Pa Stone Church",
@@ -1564,7 +1768,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 95,
-   "file": "hoang-a-tuong-palace.png"
+   "file": "hoang-a-tuong-palace.png",
+   "lat": 22.54116,
+   "lng": 104.29543,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Y Ty",
@@ -1579,7 +1787,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "y-ty.png"
+   "file": "y-ty.png",
+   "lat": 22.54607,
+   "lng": 103.88532,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hmong King Palace (Vuong Family Mansion)",
@@ -1629,7 +1841,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "nho-que-river-tu-san-canyon.png"
+   "file": "nho-que-river-tu-san-canyon.png",
+   "lat": 23.23088,
+   "lng": 105.42662,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Meo Vac Sunday Market",
@@ -1644,7 +1860,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "meo-vac-sunday-market.png"
+   "file": "meo-vac-sunday-market.png",
+   "lat": 23.16438,
+   "lng": 105.40877,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hoang Su Phi Rice Terraces",
@@ -1659,7 +1879,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "hoang-su-phi-rice-terraces.png"
+   "file": "hoang-su-phi-rice-terraces.png",
+   "lat": 22.74253,
+   "lng": 104.67917,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Du Gia Village",
@@ -1674,7 +1898,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "du-gia-village.png"
+   "file": "du-gia-village.png",
+   "lat": 22.93091,
+   "lng": 105.22457,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Moc Chau Tea Hills",
@@ -1689,7 +1917,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "moc-chau-tea-hills.png"
+   "file": "moc-chau-tea-hills.png",
+   "lat": 20.83148,
+   "lng": 104.69299,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ta Xua",
@@ -1704,7 +1936,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "ta-xua.png"
+   "file": "ta-xua.png",
+   "lat": 21.32694,
+   "lng": 104.49028,
+   "pin": "wikidata",
+   "qid": "Q10830265"
   },
   {
    "name": "Dien Bien Phu Victory Museum",
@@ -1719,7 +1955,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "dien-bien-phu-victory-museum.png"
+   "file": "dien-bien-phu-victory-museum.png",
+   "lat": 21.38074,
+   "lng": 103.01519,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hoa Binh Lake",
@@ -1734,7 +1974,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "hoa-binh-lake.png"
+   "file": "hoa-binh-lake.png",
+   "lat": 20.23159,
+   "lng": 105.9359,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tan Trao Historical Site",
@@ -1764,7 +2008,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "na-hang-lake.png"
+   "file": "na-hang-lake.png",
+   "lat": 20.85168,
+   "lng": 107.09671,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Long Coc Tea Hills",
@@ -1779,7 +2027,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "long-coc-tea-hills.png"
+   "file": "long-coc-tea-hills.png",
+   "lat": 11.93616,
+   "lng": 108.43279,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tay Thien Pagoda",
@@ -1794,7 +2046,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "tay-thien-pagoda.png"
+   "file": "tay-thien-pagoda.png",
+   "lat": 15.39085,
+   "lng": 109.12484,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trang An Landscape Complex",
@@ -1843,7 +2099,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "mua-cave-viewpoint.png"
+   "file": "mua-cave-viewpoint.png",
+   "lat": 20.2391,
+   "lng": 105.93574,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bai Dinh Pagoda",
@@ -1858,7 +2118,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "bai-dinh-pagoda.png"
+   "file": "bai-dinh-pagoda.png",
+   "lat": 20.27523,
+   "lng": 105.86547,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hoa Lu Ancient Capital",
@@ -1929,7 +2193,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "tam-chuc-pagoda.png"
+   "file": "tam-chuc-pagoda.png",
+   "lat": 20.56369,
+   "lng": 105.80417,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bich Dong Pagoda",
@@ -1995,7 +2263,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "thai-vi-temple.png"
+   "file": "thai-vi-temple.png",
+   "lat": 20.22053,
+   "lng": 105.93439,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Am Tien Cave (Tuyet Tinh Coc)",
@@ -2010,7 +2282,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "am-tien-cave.png"
+   "file": "am-tien-cave.png",
+   "lat": 20.28154,
+   "lng": 105.91144,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tran Temple",
@@ -2025,7 +2301,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "tran-temple.png"
+   "file": "tran-temple.png",
+   "lat": 21.04301,
+   "lng": 105.83659,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bui Chu Cathedral",
@@ -2040,7 +2320,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 125,
-   "file": "bui-chu-cathedral.png"
+   "file": "bui-chu-cathedral.png",
+   "lat": 10.35767,
+   "lng": 107.07461,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Xuan Thuy National Park",
@@ -2055,7 +2339,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "xuan-thuy-national-park.png"
+   "file": "xuan-thuy-national-park.png",
+   "lat": 20.22794,
+   "lng": 106.5826,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hai Ly Ruined Church",
@@ -2085,7 +2373,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "keo-pagoda.png"
+   "file": "keo-pagoda.png",
+   "lat": 20.32359,
+   "lng": 106.07315,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pho Hien Old Town",
@@ -2100,7 +2392,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "pho-hien-old-town.png"
+   "file": "pho-hien-old-town.png",
+   "lat": 15.8786,
+   "lng": 108.32774,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phong Nha-Ke Bang National Park",
@@ -2171,7 +2467,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "phong-nha-cave.png"
+   "file": "phong-nha-cave.png",
+   "lat": 17.58137,
+   "lng": 106.28308,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vinh Moc Tunnels",
@@ -2205,7 +2505,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "hien-luong-bridge.png"
+   "file": "hien-luong-bridge.png",
+   "lat": 17.04145,
+   "lng": 107.02466,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Khe Sanh Combat Base",
@@ -2238,7 +2542,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "sam-son-beach.png"
+   "file": "sam-son-beach.png",
+   "lat": 19.74399,
+   "lng": 105.9067,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ho Dynasty Citadel",
@@ -2305,7 +2613,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "hang-en-cave.png"
+   "file": "hang-en-cave.png",
+   "lat": 17.57378,
+   "lng": 106.25417,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tu Lan Cave System",
@@ -2320,7 +2632,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "tu-lan-cave-system.png"
+   "file": "tu-lan-cave-system.png",
+   "lat": 17.7645,
+   "lng": 106.069,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nhat Le Beach",
@@ -2335,7 +2651,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "nhat-le-beach.png"
+   "file": "nhat-le-beach.png",
+   "lat": 17.49468,
+   "lng": 106.62634,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dong Hoi Citadel Gates (Quang Binh Quan)",
@@ -2367,7 +2687,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "vung-chua-yen-island.png"
+   "file": "vung-chua-yen-island.png",
+   "lat": 17.91077,
+   "lng": 106.49539,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mooc Spring (Suoi Nuoc Mooc)",
@@ -2382,7 +2706,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "mooc-spring.png"
+   "file": "mooc-spring.png",
+   "lat": 17.55612,
+   "lng": 106.23678,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bong Lai Valley",
@@ -2397,7 +2725,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "bong-lai-valley.png"
+   "file": "bong-lai-valley.png",
+   "lat": 21.11877,
+   "lng": 106.30427,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hoang Phuc Pagoda",
@@ -2448,7 +2780,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "quang-tri-ancient-citadel.png"
+   "file": "quang-tri-ancient-citadel.png",
+   "lat": 16.75391,
+   "lng": 107.18952,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "La Vang Holy Land",
@@ -2495,7 +2831,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "lam-kinh-historical-site.png"
+   "file": "lam-kinh-historical-site.png",
+   "lat": 17.91114,
+   "lng": 105.82671,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hon Trong Mai Rock",
@@ -2510,7 +2850,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "hon-trong-mai-rock.png"
+   "file": "hon-trong-mai-rock.png",
+   "lat": 19.72678,
+   "lng": 105.89192,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cua Lo Beach",
@@ -2525,7 +2869,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "cua-lo-beach.png"
+   "file": "cua-lo-beach.png",
+   "lat": 18.76829,
+   "lng": 105.75688,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pu Mat National Park",
@@ -2557,7 +2905,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "thien-cam-beach.png"
+   "file": "thien-cam-beach.png",
+   "lat": 21.31841,
+   "lng": 105.64787,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Huong Tich Pagoda Ha Tinh",
@@ -2572,7 +2924,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "huong-tich-pagoda-ha-tinh.png"
+   "file": "huong-tich-pagoda-ha-tinh.png",
+   "lat": 18.53441,
+   "lng": 105.78855,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dong Loc T-Junction",
@@ -2587,7 +2943,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "dong-loc-t-junction.png"
+   "file": "dong-loc-t-junction.png",
+   "lat": 18.39899,
+   "lng": 105.73848,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Imperial City of Hue",
@@ -2713,7 +3073,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "perfume-river.png"
+   "file": "perfume-river.png",
+   "lat": 16.42779,
+   "lng": 107.56377,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trang Tien Bridge",
@@ -2728,7 +3092,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "trang-tien-bridge.png"
+   "file": "trang-tien-bridge.png",
+   "lat": 16.4689,
+   "lng": 107.58886,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dong Ba Market",
@@ -2743,7 +3111,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "dong-ba-market.png"
+   "file": "dong-ba-market.png",
+   "lat": 16.47245,
+   "lng": 107.58865,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lang Co Beach",
@@ -2758,7 +3130,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "lang-co-beach.png"
+   "file": "lang-co-beach.png",
+   "lat": 16.31644,
+   "lng": 107.92091,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tomb of Gia Long",
@@ -2827,7 +3203,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "hue-flag-tower.png"
+   "file": "hue-flag-tower.png",
+   "lat": 16.46635,
+   "lng": 107.58028,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hue Royal Antiquities Museum",
@@ -2842,7 +3222,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "hue-royal-antiquities-museum.png"
+   "file": "hue-royal-antiquities-museum.png",
+   "lat": 16.47131,
+   "lng": 107.58194,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ho Quyen Tiger Arena",
@@ -2857,7 +3241,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "ho-quyen-tiger-arena.png"
+   "file": "ho-quyen-tiger-arena.png",
+   "lat": 16.44855,
+   "lng": 107.55438,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tu Hieu Pagoda",
@@ -2872,7 +3260,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "tu-hieu-pagoda.png"
+   "file": "tu-hieu-pagoda.png",
+   "lat": 16.43891,
+   "lng": 107.57199,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thanh Toan Tile-Roofed Bridge",
@@ -2887,7 +3279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "thanh-toan-tile-roofed-bridge.png"
+   "file": "thanh-toan-tile-roofed-bridge.png",
+   "lat": 16.46677,
+   "lng": 107.6427,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hon Chen Temple",
@@ -2902,7 +3298,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "hon-chen-temple.png"
+   "file": "hon-chen-temple.png",
+   "lat": 16.42186,
+   "lng": 107.56272,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nam Giao Esplanade",
@@ -2917,7 +3317,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "nam-giao-esplanade.png"
+   "file": "nam-giao-esplanade.png",
+   "lat": 16.43763,
+   "lng": 107.58253,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "An Dinh Palace",
@@ -2932,7 +3336,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "an-dinh-palace.png"
+   "file": "an-dinh-palace.png",
+   "lat": 16.45741,
+   "lng": 107.59797,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bach Ma National Park",
@@ -2965,7 +3373,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "tam-giang-lagoon.png"
+   "file": "tam-giang-lagoon.png",
+   "lat": 16.62053,
+   "lng": 107.50497,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Elephant Springs (Suoi Voi)",
@@ -2980,7 +3392,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "elephant-springs.png"
+   "file": "elephant-springs.png",
+   "lat": 16.2442,
+   "lng": 107.98886,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vong Canh Hill",
@@ -2995,7 +3411,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 184,
-   "file": "vong-canh-hill.png"
+   "file": "vong-canh-hill.png",
+   "lat": 16.42836,
+   "lng": 107.56394,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phuoc Tich Ancient Village",
@@ -3157,7 +3577,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "sun-world-ba-na-hills.png"
+   "file": "sun-world-ba-na-hills.png",
+   "lat": 15.99586,
+   "lng": 107.98907,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Linh Ung Temple (Lady Buddha)",
@@ -3225,7 +3649,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 197,
-   "file": "thu-bon-river-lantern-boats.png"
+   "file": "thu-bon-river-lantern-boats.png",
+   "lat": 21.00711,
+   "lng": 105.82743,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nguyen Hoang Lantern Night Market",
@@ -3240,7 +3668,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "nguyen-hoang-lantern-night-market.png"
+   "file": "nguyen-hoang-lantern-night-market.png",
+   "lat": 15.87578,
+   "lng": 108.32593,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bay Mau Coconut Forest",
@@ -3255,7 +3687,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "bay-mau-coconut-forest.png"
+   "file": "bay-mau-coconut-forest.png",
+   "lat": 15.875,
+   "lng": 108.37417,
+   "pin": "wikidata",
+   "qid": "Q138660353"
   },
   {
    "name": "Cham Islands (Cu Lao Cham)",
@@ -3270,7 +3706,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "cham-islands.png"
+   "file": "cham-islands.png",
+   "lat": 15.95086,
+   "lng": 108.52272,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ly Son Island",
@@ -3285,7 +3725,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 201,
-   "file": "ly-son-island.png"
+   "file": "ly-son-island.png",
+   "lat": 15.42607,
+   "lng": 109.07974,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "My Lai Memorial (Son My)",
@@ -3300,7 +3744,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "my-lai-memorial.png"
+   "file": "my-lai-memorial.png",
+   "lat": 15.17726,
+   "lng": 108.87292,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Son Tra Peninsula",
@@ -3315,7 +3763,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "son-tra-peninsula.png"
+   "file": "son-tra-peninsula.png",
+   "lat": 16.12109,
+   "lng": 108.30614,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Han River Bridge",
@@ -3330,7 +3782,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "han-river-bridge.png"
+   "file": "han-river-bridge.png",
+   "lat": 16.07214,
+   "lng": 108.22681,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Han Market",
@@ -3345,7 +3801,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "han-market.png"
+   "file": "han-market.png",
+   "lat": 16.06835,
+   "lng": 108.22428,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Asia Park & Sun Wheel",
@@ -3375,7 +3835,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "da-nang-cathedral.png"
+   "file": "da-nang-cathedral.png",
+   "lat": 16.06668,
+   "lng": 108.22306,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ban Co Peak",
@@ -3407,7 +3871,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "nui-than-tai-hot-springs.png"
+   "file": "nui-than-tai-hot-springs.png",
+   "lat": 15.96813,
+   "lng": 108.01963,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cua Dai Beach",
@@ -3422,7 +3890,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "cua-dai-beach.png"
+   "file": "cua-dai-beach.png",
+   "lat": 15.89806,
+   "lng": 108.36623,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tra Que Vegetable Village",
@@ -3437,7 +3909,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 211,
-   "file": "tra-que-vegetable-village.png"
+   "file": "tra-que-vegetable-village.png",
+   "lat": 15.90218,
+   "lng": 108.33773,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thanh Ha Pottery Village",
@@ -3452,7 +3928,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "thanh-ha-pottery-village.png"
+   "file": "thanh-ha-pottery-village.png",
+   "lat": 15.88326,
+   "lng": 108.33147,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tan Ky Old House",
@@ -3535,7 +4015,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "precious-heritage-museum.png"
+   "file": "precious-heritage-museum.png",
+   "lat": 15.87718,
+   "lng": 108.33424,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tam Thanh Mural Village",
@@ -3550,7 +4034,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "tam-thanh-mural-village.png"
+   "file": "tam-thanh-mural-village.png",
+   "lat": 21.03591,
+   "lng": 105.80361,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "To Vo Gate",
@@ -3565,7 +4053,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 219,
-   "file": "to-vo-gate.png"
+   "file": "to-vo-gate.png",
+   "lat": 21.17256,
+   "lng": 106.06239,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thoi Loi Volcano Crater",
@@ -3680,7 +4172,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "ky-co-beach.png"
+   "file": "ky-co-beach.png",
+   "lat": 13.85012,
+   "lng": 109.29233,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eo Gio",
@@ -3695,7 +4191,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "eo-gio.png"
+   "file": "eo-gio.png",
+   "lat": 13.75736,
+   "lng": 109.21539,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ganh Da Dia",
@@ -3710,7 +4210,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "ganh-da-dia.png"
+   "file": "ganh-da-dia.png",
+   "lat": 13.35419,
+   "lng": 109.29382,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Po Klong Garai Towers",
@@ -3725,7 +4229,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 229,
-   "file": "po-klong-garai-towers.png"
+   "file": "po-klong-garai-towers.png",
+   "lat": 11.60187,
+   "lng": 108.94642,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vinh Hy Bay",
@@ -3740,7 +4248,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "vinh-hy-bay.png"
+   "file": "vinh-hy-bay.png",
+   "lat": 21.18397,
+   "lng": 106.07144,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fairy Stream (Suoi Tien)",
@@ -3772,7 +4284,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 232,
-   "file": "ham-tien-beach.png"
+   "file": "ham-tien-beach.png",
+   "lat": 10.9454,
+   "lng": 108.26916,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Red Sand Dunes (Mui Ne)",
@@ -3787,7 +4303,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 233,
-   "file": "red-sand-dunes.png"
+   "file": "red-sand-dunes.png",
+   "lat": 10.94907,
+   "lng": 108.29536,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Long Son Pagoda",
@@ -3837,7 +4357,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "hon-chong-promontory.png"
+   "file": "hon-chong-promontory.png",
+   "lat": 12.27284,
+   "lng": 109.20656,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Oceanographic Museum of Vietnam",
@@ -3869,7 +4393,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "hon-mun-island.png"
+   "file": "hon-mun-island.png",
+   "lat": 12.16669,
+   "lng": 109.30494,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bai Dai Beach Cam Ranh",
@@ -3884,7 +4412,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "bai-dai-beach-cam-ranh.png"
+   "file": "bai-dai-beach-cam-ranh.png",
+   "lat": 12.09565,
+   "lng": 109.19206,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Binh Ba Island",
@@ -3899,7 +4431,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "binh-ba-island.png"
+   "file": "binh-ba-island.png",
+   "lat": 11.83997,
+   "lng": 109.23097,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Doc Let Beach",
@@ -3949,7 +4485,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 243,
-   "file": "thap-doi-cham-towers.png"
+   "file": "thap-doi-cham-towers.png",
+   "lat": 13.78625,
+   "lng": 109.21108,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Banh It Towers",
@@ -3964,7 +4504,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 244,
-   "file": "banh-it-towers.png"
+   "file": "banh-it-towers.png",
+   "lat": 13.86843,
+   "lng": 109.13519,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bai Xep Quy Nhon",
@@ -3979,7 +4523,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 245,
-   "file": "bai-xep-quy-nhon.png"
+   "file": "bai-xep-quy-nhon.png",
+   "lat": 13.68604,
+   "lng": 109.23092,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ghenh Rang – Tien Sa",
@@ -3994,7 +4542,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 246,
-   "file": "ghenh-rang-tien-sa.png"
+   "file": "ghenh-rang-tien-sa.png",
+   "lat": 10.3531,
+   "lng": 106.36225,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mui Dien Lighthouse",
@@ -4009,7 +4561,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "mui-dien-lighthouse.png"
+   "file": "mui-dien-lighthouse.png",
+   "lat": 11.36076,
+   "lng": 109.01423,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "O Loan Lagoon",
@@ -4024,7 +4580,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 248,
-   "file": "o-loan-lagoon.png"
+   "file": "o-loan-lagoon.png",
+   "lat": 13.26857,
+   "lng": 109.25136,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bai Xep Phu Yen",
@@ -4039,7 +4599,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 249,
-   "file": "bai-xep-phu-yen.png"
+   "file": "bai-xep-phu-yen.png",
+   "lat": 13.3099,
+   "lng": 109.22496,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nhan Tower",
@@ -4054,7 +4618,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 250,
-   "file": "nhan-tower.png"
+   "file": "nhan-tower.png",
+   "lat": 13.08231,
+   "lng": 109.3016,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nui Chua National Park",
@@ -4069,7 +4637,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 251,
-   "file": "nui-chua-national-park.png"
+   "file": "nui-chua-national-park.png",
+   "lat": 11.70159,
+   "lng": 109.13177,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hang Rai",
@@ -4084,7 +4656,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 252,
-   "file": "hang-rai.png"
+   "file": "hang-rai.png",
+   "lat": 20.94654,
+   "lng": 107.07446,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nam Cuong Sand Dunes",
@@ -4099,7 +4675,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 253,
-   "file": "nam-cuong-sand-dunes.png"
+   "file": "nam-cuong-sand-dunes.png",
+   "lat": 11.50809,
+   "lng": 108.99757,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bau Truc Pottery Village",
@@ -4114,7 +4694,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 254,
-   "file": "bau-truc-pottery-village.png"
+   "file": "bau-truc-pottery-village.png",
+   "lat": 21.14986,
+   "lng": 106.2555,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mui Ne Fishing Village",
@@ -4129,7 +4713,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 255,
-   "file": "mui-ne-fishing-village.png"
+   "file": "mui-ne-fishing-village.png",
+   "lat": 10.94098,
+   "lng": 108.27936,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Poshanu Cham Tower",
@@ -4162,7 +4750,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "ta-cu-mountain.png"
+   "file": "ta-cu-mountain.png",
+   "lat": 10.83452,
+   "lng": 107.87032,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ke Ga Lighthouse",
@@ -4177,7 +4769,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 258,
-   "file": "ke-ga-lighthouse.png"
+   "file": "ke-ga-lighthouse.png",
+   "lat": 10.69529,
+   "lng": 107.99158,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phu Quy Island",
@@ -4192,7 +4788,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "phu-quy-island.png"
+   "file": "phu-quy-island.png",
+   "lat": 10.52613,
+   "lng": 108.9429,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bau Trang (White Lake)",
@@ -4207,7 +4807,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 260,
-   "file": "bau-trang.png"
+   "file": "bau-trang.png",
+   "lat": 11.06788,
+   "lng": 108.4273,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Xuan Huong Lake",
@@ -4223,7 +4827,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 261,
-   "file": "xuan-huong-lake.png"
+   "file": "xuan-huong-lake.png",
+   "lat": 11.94508,
+   "lng": 108.44872,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dalat Train Station",
@@ -4257,7 +4865,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 263,
-   "file": "crazy-house.png"
+   "file": "crazy-house.png",
+   "lat": 11.93456,
+   "lng": 108.43051,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Datanla Waterfall",
@@ -4272,7 +4884,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 264,
-   "file": "datanla-waterfall.png"
+   "file": "datanla-waterfall.png",
+   "lat": 11.90158,
+   "lng": 108.44875,
+   "pin": "wikidata",
+   "qid": "Q10825643"
   },
   {
    "name": "Truc Lam Zen Monastery",
@@ -4287,7 +4903,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 265,
-   "file": "truc-lam-zen-monastery.png"
+   "file": "truc-lam-zen-monastery.png",
+   "lat": 11.90416,
+   "lng": 108.43479,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Linh Phuoc Pagoda",
@@ -4302,7 +4922,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "linh-phuoc-pagoda.png"
+   "file": "linh-phuoc-pagoda.png",
+   "lat": 11.95026,
+   "lng": 108.43702,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lang Biang Mountain",
@@ -4317,7 +4941,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 267,
-   "file": "lang-biang-mountain.png"
+   "file": "lang-biang-mountain.png",
+   "lat": 12.0094,
+   "lng": 108.42608,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Da Lat Market",
@@ -4332,7 +4960,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 268,
-   "file": "da-lat-market.png"
+   "file": "da-lat-market.png",
+   "lat": 11.94352,
+   "lng": 108.43721,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Da Lat Flower Park",
@@ -4347,7 +4979,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 269,
-   "file": "da-lat-flower-park.png"
+   "file": "da-lat-flower-park.png",
+   "lat": 11.94291,
+   "lng": 108.43481,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valley of Love",
@@ -4362,7 +4998,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 270,
-   "file": "valley-of-love.png"
+   "file": "valley-of-love.png",
+   "lat": 11.97819,
+   "lng": 108.44992,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Elephant Waterfall (Thac Voi)",
@@ -4394,7 +5034,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "pongour-waterfall.png"
+   "file": "pongour-waterfall.png",
+   "lat": 11.6875,
+   "lng": 108.265,
+   "pin": "wikidata",
+   "qid": "Q10825668"
   },
   {
    "name": "Tuyen Lam Lake",
@@ -4409,7 +5053,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "tuyen-lam-lake.png"
+   "file": "tuyen-lam-lake.png",
+   "lat": 11.89955,
+   "lng": 108.4373,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bao Dai Summer Palace",
@@ -4424,7 +5072,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 274,
-   "file": "bao-dai-summer-palace.png"
+   "file": "bao-dai-summer-palace.png",
+   "lat": 11.94445,
+   "lng": 108.46987,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Da Lat Cathedral (Chicken Church)",
@@ -4439,7 +5091,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "da-lat-cathedral.png"
+   "file": "da-lat-cathedral.png",
+   "lat": 11.93419,
+   "lng": 108.41825,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Da Lat Pedagogical College",
@@ -4454,7 +5110,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 276,
-   "file": "da-lat-pedagogical-college.png"
+   "file": "da-lat-pedagogical-college.png",
+   "lat": 11.94789,
+   "lng": 108.45459,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cau Dat Tea Hill",
@@ -4469,7 +5129,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 277,
-   "file": "cau-dat-tea-hill.png"
+   "file": "cau-dat-tea-hill.png",
+   "lat": 11.93168,
+   "lng": 108.42321,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dambri Waterfall",
@@ -4484,7 +5148,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 278,
-   "file": "dambri-waterfall.png"
+   "file": "dambri-waterfall.png",
+   "lat": 11.64014,
+   "lng": 107.74228,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Linh Quy Phap An Pagoda",
@@ -4499,7 +5167,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 279,
-   "file": "linh-quy-phap-an-pagoda.png"
+   "file": "linh-quy-phap-an-pagoda.png",
+   "lat": 11.41663,
+   "lng": 107.82271,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "World Coffee Museum",
@@ -4514,7 +5186,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 280,
-   "file": "world-coffee-museum.png"
+   "file": "world-coffee-museum.png",
+   "lat": 12.69086,
+   "lng": 108.04452,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lak Lake",
@@ -4565,7 +5241,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 283,
-   "file": "buon-don-village.png"
+   "file": "buon-don-village.png",
+   "lat": 12.96709,
+   "lng": 107.65616,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yok Don National Park",
@@ -4580,7 +5260,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 284,
-   "file": "yok-don-national-park.png"
+   "file": "yok-don-national-park.png",
+   "lat": 12.96709,
+   "lng": 107.65616,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ta Dung Lake",
@@ -4595,7 +5279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 285,
-   "file": "ta-dung-lake.png"
+   "file": "ta-dung-lake.png",
+   "lat": 11.9328,
+   "lng": 107.94612,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bien Ho (T'Nung Lake)",
@@ -4610,7 +5298,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 286,
-   "file": "bien-ho.png"
+   "file": "bien-ho.png",
+   "lat": 14.04536,
+   "lng": 107.99807,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chu Dang Ya Volcano",
@@ -4625,7 +5317,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 287,
-   "file": "chu-dang-ya-volcano.png"
+   "file": "chu-dang-ya-volcano.png",
+   "lat": 14.12954,
+   "lng": 108.0544,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kon Tum Wooden Church",
@@ -4640,7 +5336,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 288,
-   "file": "kon-tum-wooden-church.png"
+   "file": "kon-tum-wooden-church.png",
+   "lat": 14.32964,
+   "lng": 108.06383,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mang Den",
@@ -4655,7 +5355,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 289,
-   "file": "mang-den.png"
+   "file": "mang-den.png",
+   "lat": 14.60146,
+   "lng": 108.29162,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Indochina Junction",
@@ -4670,7 +5374,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 290,
-   "file": "indochina-junction.png"
+   "file": "indochina-junction.png",
+   "lat": 21.03548,
+   "lng": 105.85275,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ben Thanh Market",
@@ -4941,7 +5649,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 305,
-   "file": "binh-tay-market.png"
+   "file": "binh-tay-market.png",
+   "lat": 10.7493,
+   "lng": 106.65073,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cho Lon (Chinatown)",
@@ -4971,7 +5683,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "tan-dinh-pink-church.png"
+   "file": "tan-dinh-pink-church.png",
+   "lat": 10.78836,
+   "lng": 106.69064,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cafe Apartments (42 Nguyen Hue)",
@@ -4986,7 +5702,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 308,
-   "file": "cafe-apartments.png"
+   "file": "cafe-apartments.png",
+   "lat": 16.47095,
+   "lng": 107.5972,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Buu Long Pagoda",
@@ -5001,7 +5721,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 309,
-   "file": "buu-long-pagoda.png"
+   "file": "buu-long-pagoda.png",
+   "lat": 10.81895,
+   "lng": 106.83223,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museum of Vietnamese History (Saigon)",
@@ -5053,7 +5777,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 312,
-   "file": "book-street.png"
+   "file": "book-street.png",
+   "lat": 20.22233,
+   "lng": 106.18314,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Turtle Lake (Ho Con Rua)",
@@ -5068,7 +5796,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 313,
-   "file": "turtle-lake.png"
+   "file": "turtle-lake.png",
+   "lat": 10.78261,
+   "lng": 106.69593,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ho Thi Ky Flower Market",
@@ -5083,7 +5815,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 314,
-   "file": "ho-thi-ky-flower-market.png"
+   "file": "ho-thi-ky-flower-market.png",
+   "lat": 10.76577,
+   "lng": 106.67727,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mariamman Hindu Temple",
@@ -5098,7 +5834,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 315,
-   "file": "mariamman-hindu-temple.png"
+   "file": "mariamman-hindu-temple.png",
+   "lat": 10.77169,
+   "lng": 106.69544,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Giac Lam Pagoda",
@@ -5149,7 +5889,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 318,
-   "file": "can-gio-mangrove-forest.png"
+   "file": "can-gio-mangrove-forest.png",
+   "lat": 10.52796,
+   "lng": 106.89928,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nha Rong Wharf (Ho Chi Minh Museum)",
@@ -5164,7 +5908,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 319,
-   "file": "nha-rong-wharf.png"
+   "file": "nha-rong-wharf.png",
+   "lat": 10.76829,
+   "lng": 106.70664,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saigon Central Mosque",
@@ -5179,7 +5927,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 320,
-   "file": "saigon-central-mosque.png"
+   "file": "saigon-central-mosque.png",
+   "lat": 10.77253,
+   "lng": 106.69804,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thich Quang Duc Monument",
@@ -5194,7 +5946,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 321,
-   "file": "thich-quang-duc-monument.png"
+   "file": "thich-quang-duc-monument.png",
+   "lat": 10.80806,
+   "lng": 106.67892,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dong Khoi Street",
@@ -5209,7 +5965,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 322,
-   "file": "dong-khoi-street.png"
+   "file": "dong-khoi-street.png",
+   "lat": 10.77816,
+   "lng": 106.70189,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Con Dao Islands",
@@ -5224,7 +5984,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 323,
-   "file": "con-dao-islands.png"
+   "file": "con-dao-islands.png",
+   "lat": 8.70034,
+   "lng": 106.60679,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phu Hai Prison (Con Dao)",
@@ -5239,7 +6003,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 324,
-   "file": "phu-hai-prison.png"
+   "file": "phu-hai-prison.png",
+   "lat": 8.68897,
+   "lng": 106.61484,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Christ of Vung Tau",
@@ -5307,7 +6075,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 328,
-   "file": "cao-dai-holy-see.png"
+   "file": "cao-dai-holy-see.png",
+   "lat": 10.42895,
+   "lng": 107.29248,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ba Den Mountain",
@@ -5322,7 +6094,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 329,
-   "file": "ba-den-mountain.png"
+   "file": "ba-den-mountain.png",
+   "lat": 11.38238,
+   "lng": 106.17022,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hang Duong Cemetery",
@@ -5337,7 +6113,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 330,
-   "file": "hang-duong-cemetery.png"
+   "file": "hang-duong-cemetery.png",
+   "lat": 8.69265,
+   "lng": 106.6142,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dam Trau Beach",
@@ -5352,7 +6132,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 331,
-   "file": "dam-trau-beach.png"
+   "file": "dam-trau-beach.png",
+   "lat": 8.73432,
+   "lng": 106.62352,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bay Canh Island",
@@ -5367,7 +6151,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 332,
-   "file": "bay-canh-island.png"
+   "file": "bay-canh-island.png",
+   "lat": 8.66682,
+   "lng": 106.70615,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vung Tau Lighthouse",
@@ -5382,7 +6170,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 333,
-   "file": "vung-tau-lighthouse.png"
+   "file": "vung-tau-lighthouse.png",
+   "lat": 10.33411,
+   "lng": 107.07766,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bach Dinh (White Palace)",
@@ -5414,7 +6206,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 335,
-   "file": "nghinh-phong-cape.png"
+   "file": "nghinh-phong-cape.png",
+   "lat": 10.32047,
+   "lng": 107.08372,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ho Tram Beach",
@@ -5429,7 +6225,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 336,
-   "file": "ho-tram-beach.png"
+   "file": "ho-tram-beach.png",
+   "lat": 10.56233,
+   "lng": 107.42225,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Long Hai Beach",
@@ -5462,7 +6262,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 338,
-   "file": "binh-chau-hot-springs.png"
+   "file": "binh-chau-hot-springs.png",
+   "lat": 10.57877,
+   "lng": 107.48249,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Crocodile Lake (Bau Sau)",
@@ -5477,7 +6281,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 339,
-   "file": "crocodile-lake.png"
+   "file": "crocodile-lake.png",
+   "lat": 11.45913,
+   "lng": 107.34534,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dai Nam Tourist Park (Dai Nam Wonderland)",
@@ -5509,7 +6317,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 341,
-   "file": "hoi-khanh-pagoda.png"
+   "file": "hoi-khanh-pagoda.png",
+   "lat": 10.98163,
+   "lng": 106.6591,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bu Gia Map National Park",
@@ -5524,7 +6336,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 342,
-   "file": "bu-gia-map-national-park.png"
+   "file": "bu-gia-map-national-park.png",
+   "lat": 12.18403,
+   "lng": 107.15877,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ba Ra Mountain",
@@ -5539,7 +6355,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 343,
-   "file": "ba-ra-mountain.png"
+   "file": "ba-ra-mountain.png",
+   "lat": 11.81868,
+   "lng": 107.00216,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mekong Delta River Cruise",
@@ -5569,7 +6389,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 345,
-   "file": "cai-rang-floating-market.png"
+   "file": "cai-rang-floating-market.png",
+   "lat": 10.0024,
+   "lng": 105.74439,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ninh Kieu Wharf & Riverfront",
@@ -5599,7 +6423,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 347,
-   "file": "thoi-son-island.png"
+   "file": "thoi-son-island.png",
+   "lat": 10.33241,
+   "lng": 106.3207,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vinh Trang Pagoda",
@@ -5631,7 +6459,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 349,
-   "file": "con-phung.png"
+   "file": "con-phung.png",
+   "lat": 10.33363,
+   "lng": 106.35728,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tram Chim National Park",
@@ -5646,7 +6478,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 350,
-   "file": "tram-chim-national-park.png"
+   "file": "tram-chim-national-park.png",
+   "lat": 10.72989,
+   "lng": 105.50011,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sa Dec Flower Village",
@@ -5693,7 +6529,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 353,
-   "file": "ba-chua-xu-temple.png"
+   "file": "ba-chua-xu-temple.png",
+   "lat": 10.68211,
+   "lng": 105.08017,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tra Su Cajuput Forest & Bird Sanctuary",
@@ -5723,7 +6563,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 355,
-   "file": "nam-du-islands.png"
+   "file": "nam-du-islands.png",
+   "lat": 9.68555,
+   "lng": 104.3523,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ca Mau Cape",
@@ -5738,7 +6582,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 356,
-   "file": "ca-mau-cape.png"
+   "file": "ca-mau-cape.png",
+   "lat": 9.18744,
+   "lng": 105.1405,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Can Tho Bridge",
@@ -5771,7 +6619,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 358,
-   "file": "binh-thuy-old-house.png"
+   "file": "binh-thuy-old-house.png",
+   "lat": 10.08259,
+   "lng": 105.73947,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chua Ong (Ong Pagoda, Can Tho)",
@@ -5803,7 +6655,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 360,
-   "file": "phong-dien-floating-market.png"
+   "file": "phong-dien-floating-market.png",
+   "lat": 9.99374,
+   "lng": 105.66771,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cai Be Floating Market",
@@ -5818,7 +6674,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 361,
-   "file": "cai-be-floating-market.png"
+   "file": "cai-be-floating-market.png",
+   "lat": 10.33272,
+   "lng": 106.0354,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ben Tre Coconut Candy Workshops",
@@ -5833,7 +6693,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 362,
-   "file": "ben-tre-coconut-candy-workshops.png"
+   "file": "ben-tre-coconut-candy-workshops.png",
+   "lat": 10.16681,
+   "lng": 106.38584,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "An Binh Island",
@@ -5848,7 +6712,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 363,
-   "file": "an-binh-island.png"
+   "file": "an-binh-island.png",
+   "lat": 10.27277,
+   "lng": 105.98855,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mang Thit Brick Kilns",
@@ -5893,7 +6761,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 366,
-   "file": "huynh-thuy-le-old-house.png"
+   "file": "huynh-thuy-le-old-house.png",
+   "lat": 10.29392,
+   "lng": 105.7683,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chau Doc Floating Village",
@@ -5908,7 +6780,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 367,
-   "file": "chau-doc-floating-village.png"
+   "file": "chau-doc-floating-village.png",
+   "lat": 10.70635,
+   "lng": 105.14071,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cam Mountain",
@@ -5923,7 +6799,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 368,
-   "file": "cam-mountain.png"
+   "file": "cam-mountain.png",
+   "lat": 18.27714,
+   "lng": 106.09807,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oc Eo Archaeological Site",
@@ -5953,7 +6833,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 370,
-   "file": "ha-tien.png"
+   "file": "ha-tien.png",
+   "lat": 10.38014,
+   "lng": 104.48428,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thach Dong Cave Pagoda",
@@ -5968,7 +6852,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 371,
-   "file": "thach-dong-cave-pagoda.png"
+   "file": "thach-dong-cave-pagoda.png",
+   "lat": 15.39085,
+   "lng": 109.12484,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ba Lua Archipelago",
@@ -5983,7 +6871,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 372,
-   "file": "ba-lua-archipelago.png"
+   "file": "ba-lua-archipelago.png",
+   "lat": 10.28505,
+   "lng": 104.64389,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nga Bay Floating Market",
@@ -5998,7 +6890,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 373,
-   "file": "nga-bay-floating-market.png"
+   "file": "nga-bay-floating-market.png",
+   "lat": 9.55769,
+   "lng": 105.58932,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bat Pagoda (Chua Doi)",
@@ -6013,7 +6909,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 374,
-   "file": "bat-pagoda.png"
+   "file": "bat-pagoda.png",
+   "lat": 9.57892,
+   "lng": 105.97222,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Clay Pagoda (Chua Dat Set)",
@@ -6028,7 +6928,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 375,
-   "file": "clay-pagoda.png"
+   "file": "clay-pagoda.png",
+   "lat": 9.62014,
+   "lng": 106.02616,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oc Om Boc Festival (Ngo Boat Race)",
@@ -6058,7 +6962,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 377,
-   "file": "bac-lieu-princes-mansion.png"
+   "file": "bac-lieu-princes-mansion.png",
+   "lat": 9.28736,
+   "lng": 105.64509,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bac Lieu Wind Farm",
@@ -6073,7 +6981,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 378,
-   "file": "bac-lieu-wind-farm.png"
+   "file": "bac-lieu-wind-farm.png",
+   "lat": 9.2212,
+   "lng": 105.8009,
+   "pin": "wikidata",
+   "qid": "Q10757741"
   },
   {
    "name": "Mui Ca Mau National Park",
@@ -6088,7 +7000,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 379,
-   "file": "mui-ca-mau-national-park.png"
+   "file": "mui-ca-mau-national-park.png",
+   "lat": 8.69773,
+   "lng": 104.8345,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "U Minh Ha National Park",
@@ -6103,7 +7019,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 380,
-   "file": "u-minh-ha-national-park.png"
+   "file": "u-minh-ha-national-park.png",
+   "lat": 9.2453,
+   "lng": 104.94722,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tan Lap Floating Village",
@@ -6118,7 +7038,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 381,
-   "file": "tan-lap-floating-village.png"
+   "file": "tan-lap-floating-village.png",
+   "lat": 10.71375,
+   "lng": 105.98874,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phu Quoc Pearl Island",
@@ -6133,7 +7057,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 382,
-   "file": "phu-quoc-pearl-island.png"
+   "file": "phu-quoc-pearl-island.png",
+   "lat": 10.18883,
+   "lng": 103.99297,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sao Beach (Bai Sao)",
@@ -6165,7 +7093,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 384,
-   "file": "long-beach.png"
+   "file": "long-beach.png",
+   "lat": 10.13606,
+   "lng": 103.9764,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hon Thom Cable Car",
@@ -6180,7 +7112,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 385,
-   "file": "hon-thom-cable-car.png"
+   "file": "hon-thom-cable-car.png",
+   "lat": 9.99201,
+   "lng": 104.01244,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sunset Town & Kiss Bridge",
@@ -6210,7 +7146,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 387,
-   "file": "vinwonders-phu-quoc.png"
+   "file": "vinwonders-phu-quoc.png",
+   "lat": 10.3384,
+   "lng": 103.85467,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vinpearl Safari Phu Quoc",
@@ -6225,7 +7165,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 388,
-   "file": "vinpearl-safari-phu-quoc.png"
+   "file": "vinpearl-safari-phu-quoc.png",
+   "lat": 10.3394,
+   "lng": 103.89501,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phu Quoc Prison",
@@ -6258,7 +7202,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 390,
-   "file": "duong-dong-night-market.png"
+   "file": "duong-dong-night-market.png",
+   "lat": 10.21599,
+   "lng": 103.9604,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ong Lang Beach",
@@ -6305,7 +7253,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 393,
-   "file": "grand-world-phu-quoc.png"
+   "file": "grand-world-phu-quoc.png",
+   "lat": 10.32552,
+   "lng": 103.85755,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dinh Cau Rock Temple",
@@ -6320,7 +7272,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 394,
-   "file": "dinh-cau-rock-temple.png"
+   "file": "dinh-cau-rock-temple.png",
+   "lat": 10.21722,
+   "lng": 103.95643,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ham Ninh Fishing Village",
@@ -6335,7 +7291,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 395,
-   "file": "ham-ninh-fishing-village.png"
+   "file": "ham-ninh-fishing-village.png",
+   "lat": 12.33525,
+   "lng": 109.20192,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Suoi Tranh Waterfalls",
@@ -6367,7 +7327,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 397,
-   "file": "ho-quoc-pagoda.png"
+   "file": "ho-quoc-pagoda.png",
+   "lat": 21.04788,
+   "lng": 105.83684,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Starfish Beach (Rach Vem)",
@@ -6382,7 +7346,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 398,
-   "file": "starfish-beach.png"
+   "file": "starfish-beach.png",
+   "lat": 10.3859,
+   "lng": 103.94343,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

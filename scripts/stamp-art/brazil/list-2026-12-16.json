@@ -42,7 +42,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 2,
-   "file": "national-congress.png"
+   "file": "national-congress.png",
+   "lat": -15.79952,
+   "lng": -47.8641,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Three Powers Square",
@@ -151,7 +155,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 8,
-   "file": "jk-memorial.png"
+   "file": "jk-memorial.png",
+   "lat": -15.78417,
+   "lng": -47.91339,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Brasília TV Tower",
@@ -166,7 +174,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "brasilia-tv-tower.png"
+   "file": "brasilia-tv-tower.png",
+   "lat": -15.79071,
+   "lng": -47.89297,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Santuário Dom Bosco",
@@ -181,7 +193,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 10,
-   "file": "santuario-dom-bosco.png"
+   "file": "santuario-dom-bosco.png",
+   "lat": -15.80057,
+   "lng": -47.89477,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paranoá Lake",
@@ -215,7 +231,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 12,
-   "file": "monumental-axis.png"
+   "file": "monumental-axis.png",
+   "lat": -15.80241,
+   "lng": -47.85165,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pontão do Lago Sul",
@@ -230,7 +250,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 13,
-   "file": "pontao-do-lago-sul.png"
+   "file": "pontao-do-lago-sul.png",
+   "lat": -15.82553,
+   "lng": -47.87153,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Museum of the Republic",
@@ -245,7 +269,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 14,
-   "file": "national-museum-of-the-republic.png"
+   "file": "national-museum-of-the-republic.png",
+   "lat": -15.79694,
+   "lng": -47.87933,
+   "pin": "wikidata",
+   "qid": "Q4818298"
   },
   {
    "name": "National Theater Claudio Santoro",
@@ -351,7 +379,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 20,
-   "file": "templo-da-boa-vontade.png"
+   "file": "templo-da-boa-vontade.png",
+   "lat": -22.90332,
+   "lng": -47.07713,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Supreme Federal Court Palace",
@@ -384,7 +416,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 22,
-   "file": "panteao-da-patria-tancredo-neves.png"
+   "file": "panteao-da-patria-tancredo-neves.png",
+   "lat": -15.80162,
+   "lng": -47.86023,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Digital TV Tower",
@@ -417,7 +453,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "vale-do-amanhecer.png"
+   "file": "vale-do-amanhecer.png",
+   "lat": -15.67169,
+   "lng": -47.64762,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Christ the Redeemer",
@@ -816,7 +856,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 46,
-   "file": "mosteiro-de-sao-bento.png"
+   "file": "mosteiro-de-sao-bento.png",
+   "lat": -22.89677,
+   "lng": -43.17792,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Metropolitan Cathedral of Saint Sebastian",
@@ -850,7 +894,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 48,
-   "file": "real-gabinete-portugues-de-leitura.png"
+   "file": "real-gabinete-portugues-de-leitura.png",
+   "lat": -22.90537,
+   "lng": -43.18221,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sambadrome",
@@ -884,7 +932,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "mirante-dona-marta.png"
+   "file": "mirante-dona-marta.png",
+   "lat": -22.94505,
+   "lng": -43.19639,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Corcovado Rack Railway",
@@ -899,7 +951,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "corcovado-rack-railway.png"
+   "file": "corcovado-rack-railway.png",
+   "lat": -22.9517,
+   "lng": -43.2112,
+   "pin": "wikidata",
+   "qid": "Q1132053"
   },
   {
    "name": "Rio–Niterói Bridge",
@@ -969,7 +1025,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "lopes-mendes-beach.png"
+   "file": "lopes-mendes-beach.png",
+   "lat": -30.09161,
+   "lng": -51.73817,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trindade Beach",
@@ -984,7 +1044,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 56,
-   "file": "trindade-beach.png"
+   "file": "trindade-beach.png",
+   "lat": -23.35073,
+   "lng": -44.72569,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Armação dos Búzios",
@@ -999,7 +1063,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "armacao-dos-buzios.png"
+   "file": "armacao-dos-buzios.png",
+   "lat": -22.75978,
+   "lng": -41.88753,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Geribá Beach",
@@ -1014,7 +1082,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "geriba-beach.png"
+   "file": "geriba-beach.png",
+   "lat": -22.78036,
+   "lng": -41.91363,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Praia do Forno",
@@ -1029,7 +1101,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 59,
-   "file": "praia-do-forno.png"
+   "file": "praia-do-forno.png",
+   "lat": -22.96612,
+   "lng": -42.01539,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pontal do Atalaia",
@@ -1044,7 +1120,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "pontal-do-atalaia.png"
+   "file": "pontal-do-atalaia.png",
+   "lat": -22.98334,
+   "lng": -42.01486,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia do Forte Cabo Frio",
@@ -1059,7 +1139,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "praia-do-forte-cabo-frio.png"
+   "file": "praia-do-forte-cabo-frio.png",
+   "lat": -22.88657,
+   "lng": -42.01818,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Imperial Museum of Brazil",
@@ -1111,7 +1195,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 64,
-   "file": "dedo-de-deus.png"
+   "file": "dedo-de-deus.png",
+   "lat": -22.43548,
+   "lng": -42.98265,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Serra dos Órgãos National Park",
@@ -1162,7 +1250,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "pedra-bonita.png"
+   "file": "pedra-bonita.png",
+   "lat": -22.98918,
+   "lng": -43.28409,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Morro Dois Irmãos",
@@ -1194,7 +1286,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 69,
-   "file": "vidigal.png"
+   "file": "vidigal.png",
+   "lat": -22.99521,
+   "lng": -43.24086,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Prainha Beach",
@@ -1281,7 +1377,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "mureta-da-urca.png"
+   "file": "mureta-da-urca.png",
+   "lat": -22.94856,
+   "lng": -43.16376,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rio Art Museum",
@@ -1314,7 +1414,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "confeitaria-colombo.png"
+   "file": "confeitaria-colombo.png",
+   "lat": -22.90517,
+   "lng": -43.17874,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paço Imperial",
@@ -1348,7 +1452,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 78,
-   "file": "praca-xv.png"
+   "file": "praca-xv.png",
+   "lat": -22.24527,
+   "lng": -43.70003,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Museum of Fine Arts",
@@ -1418,7 +1526,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "etnias-mural.png"
+   "file": "etnias-mural.png",
+   "lat": -22.89448,
+   "lng": -43.18665,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "AquaRio",
@@ -1433,7 +1545,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "aquario.png"
+   "file": "aquario.png",
+   "lat": -22.89313,
+   "lng": -43.19285,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Quinta da Boa Vista",
@@ -1486,7 +1602,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "bioparque-do-rio.png"
+   "file": "bioparque-do-rio.png",
+   "lat": -22.90539,
+   "lng": -43.22998,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pedra do Telégrafo",
@@ -1591,7 +1711,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "feira-de-sao-cristovao.png"
+   "file": "feira-de-sao-cristovao.png",
+   "lat": -22.89629,
+   "lng": -43.22027,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pedra do Sal",
@@ -1606,7 +1730,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "pedra-do-sal.png"
+   "file": "pedra-do-sal.png",
+   "lat": -22.898,
+   "lng": -43.18555,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valongo Wharf",
@@ -1657,7 +1785,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "joatinga-beach.png"
+   "file": "joatinga-beach.png",
+   "lat": -23.01468,
+   "lng": -43.29061,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ilha de Paquetá",
@@ -1672,7 +1804,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "ilha-de-paqueta.png"
+   "file": "ilha-de-paqueta.png",
+   "lat": -22.99411,
+   "lng": -44.40876,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lagoa Azul Ilha Grande",
@@ -1705,7 +1841,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "angra-dos-reis-bay.png"
+   "file": "angra-dos-reis-bay.png",
+   "lat": -23.0064,
+   "lng": -44.31633,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saco do Mamanguá",
@@ -1720,7 +1860,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "saco-do-mamangua.png"
+   "file": "saco-do-mamangua.png",
+   "lat": -23.29402,
+   "lng": -44.64093,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rua das Pedras",
@@ -1735,7 +1879,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "rua-das-pedras.png"
+   "file": "rua-das-pedras.png",
+   "lat": -22.75534,
+   "lng": -41.88744,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ferradura Beach",
@@ -1750,7 +1898,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "ferradura-beach.png"
+   "file": "ferradura-beach.png",
+   "lat": -22.76876,
+   "lng": -41.88092,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Orla Bardot",
@@ -1765,7 +1917,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "orla-bardot.png"
+   "file": "orla-bardot.png",
+   "lat": -22.75266,
+   "lng": -41.88424,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Forte São Mateus",
@@ -1832,7 +1988,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "casa-de-santos-dumont.png"
+   "file": "casa-de-santos-dumont.png",
+   "lat": -22.51035,
+   "lng": -43.18425,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cervejaria Bohemia",
@@ -1864,7 +2024,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "pico-da-caledonia.png"
+   "file": "pico-da-caledonia.png",
+   "lat": -22.35353,
+   "lng": -42.58707,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Visconde de Mauá",
@@ -1879,7 +2043,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "visconde-de-maua.png"
+   "file": "visconde-de-maua.png",
+   "lat": -22.3308,
+   "lng": -44.53768,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Penedo Finnish Village",
@@ -1909,7 +2077,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "itacoatiara-beach.png"
+   "file": "itacoatiara-beach.png",
+   "lat": -22.97486,
+   "lng": -43.03196,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Parque da Cidade de Niterói",
@@ -1942,7 +2114,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "fortaleza-de-santa-cruz-da-barra.png"
+   "file": "fortaleza-de-santa-cruz-da-barra.png",
+   "lat": -22.93802,
+   "lng": -43.13382,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Itaúna Beach",
@@ -1957,7 +2133,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "itauna-beach.png"
+   "file": "itauna-beach.png",
+   "lat": -22.93355,
+   "lng": -42.47566,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Conservatória",
@@ -1972,7 +2152,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "conservatoria.png"
+   "file": "conservatoria.png",
+   "lat": -22.28942,
+   "lng": -43.92766,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Avenida Paulista (MASP)",
@@ -2094,7 +2278,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "liberdade.png"
+   "file": "liberdade.png",
+   "lat": -23.56645,
+   "lng": -46.63136,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museu do Ipiranga",
@@ -2147,7 +2335,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "estacao-da-luz.png"
+   "file": "estacao-da-luz.png",
+   "lat": -23.53609,
+   "lng": -46.63477,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Municipal Theater of São Paulo",
@@ -2216,7 +2408,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "terraco-italia.png"
+   "file": "terraco-italia.png",
+   "lat": -23.54576,
+   "lng": -46.64365,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museu do Futebol",
@@ -2231,7 +2427,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "museu-do-futebol.png"
+   "file": "museu-do-futebol.png",
+   "lat": -21.77504,
+   "lng": -48.1706,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Instituto Butantan",
@@ -2318,7 +2518,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "campos-do-jordao.png"
+   "file": "campos-do-jordao.png",
+   "lat": -22.7383,
+   "lng": -45.59038,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pedra do Baú",
@@ -2333,7 +2537,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "pedra-do-bau.png"
+   "file": "pedra-do-bau.png",
+   "lat": -22.68835,
+   "lng": -45.66081,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ilhabela",
@@ -2348,7 +2556,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "ilhabela.png"
+   "file": "ilhabela.png",
+   "lat": -23.84463,
+   "lng": -45.3313,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maresias Beach",
@@ -2363,7 +2575,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "maresias-beach.png"
+   "file": "maresias-beach.png",
+   "lat": -23.79311,
+   "lng": -45.55721,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thermas dos Laranjais",
@@ -2378,7 +2594,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "thermas-dos-laranjais.png"
+   "file": "thermas-dos-laranjais.png",
+   "lat": -20.71973,
+   "lng": -48.9185,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hopi Hari",
@@ -2393,7 +2613,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "hopi-hari.png"
+   "file": "hopi-hari.png",
+   "lat": -23.09676,
+   "lng": -47.00793,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Santos Beachfront Gardens",
@@ -2425,7 +2649,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "coffee-museum-of-santos.png"
+   "file": "coffee-museum-of-santos.png",
+   "lat": -23.93223,
+   "lng": -46.33005,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Edifício Martinelli",
@@ -2440,7 +2668,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "edificio-martinelli.png"
+   "file": "edificio-martinelli.png",
+   "lat": -23.54552,
+   "lng": -46.63524,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mosteiro de São Bento de São Paulo",
@@ -2455,7 +2687,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "mosteiro-de-sao-bento-de-sao-paulo.png"
+   "file": "mosteiro-de-sao-bento-de-sao-paulo.png",
+   "lat": -23.54375,
+   "lng": -46.63425,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pátio do Colégio",
@@ -2470,7 +2706,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "patio-do-colegio.png"
+   "file": "patio-do-colegio.png",
+   "lat": -23.54823,
+   "lng": -46.63319,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rua 25 de Março",
@@ -2485,7 +2725,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "rua-25-de-marco.png"
+   "file": "rua-25-de-marco.png",
+   "lat": -23.54677,
+   "lng": -46.63144,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museu de Arte Contemporânea da USP",
@@ -2517,7 +2761,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "museu-catavento.png"
+   "file": "museu-catavento.png",
+   "lat": -23.54411,
+   "lng": -46.62788,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Japan House São Paulo",
@@ -2532,7 +2780,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "japan-house-sao-paulo.png"
+   "file": "japan-house-sao-paulo.png",
+   "lat": -23.57066,
+   "lng": -46.64461,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museu Afro Brasil",
@@ -2547,7 +2799,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "museu-afro-brasil.png"
+   "file": "museu-afro-brasil.png",
+   "lat": -23.58389,
+   "lng": -46.65919,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parque Villa-Lobos",
@@ -2671,7 +2927,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "pico-do-jaragua.png"
+   "file": "pico-do-jaragua.png",
+   "lat": -23.45843,
+   "lng": -46.76703,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cantareira State Park",
@@ -2721,7 +2981,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "embu-das-artes.png"
+   "file": "embu-das-artes.png",
+   "lat": -23.65005,
+   "lng": -46.8494,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paranapiacaba",
@@ -2736,7 +3000,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "paranapiacaba.png"
+   "file": "paranapiacaba.png",
+   "lat": -23.77767,
+   "lng": -46.30129,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monte Serrat",
@@ -2768,7 +3036,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "pele-museum.png"
+   "file": "pele-museum.png",
+   "lat": -23.9314,
+   "lng": -46.33313,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pitangueiras Beach",
@@ -2783,7 +3055,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "pitangueiras-beach.png"
+   "file": "pitangueiras-beach.png",
+   "lat": -23.9951,
+   "lng": -46.25889,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bonete Beach",
@@ -2798,7 +3074,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "bonete-beach.png"
+   "file": "bonete-beach.png",
+   "lat": -23.91681,
+   "lng": -45.34482,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelhanos Beach",
@@ -2813,7 +3093,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "castelhanos-beach.png"
+   "file": "castelhanos-beach.png",
+   "lat": -23.85839,
+   "lng": -45.28941,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Itamambuca Beach",
@@ -2828,7 +3112,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "itamambuca-beach.png"
+   "file": "itamambuca-beach.png",
+   "lat": -23.40115,
+   "lng": -45.0013,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia do Félix",
@@ -2843,7 +3131,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "praia-do-felix.png"
+   "file": "praia-do-felix.png",
+   "lat": -23.38931,
+   "lng": -44.97157,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ilha Anchieta",
@@ -2858,7 +3150,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 170,
-   "file": "ilha-anchieta.png"
+   "file": "ilha-anchieta.png",
+   "lat": -23.54356,
+   "lng": -45.06331,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Horto Florestal de Campos do Jordão",
@@ -2873,7 +3169,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "horto-florestal-de-campos-do-jordao.png"
+   "file": "horto-florestal-de-campos-do-jordao.png",
+   "lat": -22.68406,
+   "lng": -45.45492,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Morro do Elefante",
@@ -2888,7 +3188,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 172,
-   "file": "morro-do-elefante.png"
+   "file": "morro-do-elefante.png",
+   "lat": -22.7133,
+   "lng": -45.56618,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Felícia Leirner Museum",
@@ -2903,7 +3207,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "felicia-leirner-museum.png"
+   "file": "felicia-leirner-museum.png",
+   "lat": -22.74272,
+   "lng": -45.63422,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Holambra",
@@ -2918,7 +3226,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "holambra.png"
+   "file": "holambra.png",
+   "lat": -22.63448,
+   "lng": -47.06515,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Brotas",
@@ -2933,7 +3245,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "brotas.png"
+   "file": "brotas.png",
+   "lat": -12.9879,
+   "lng": -38.50145,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Caverna do Diabo",
@@ -2966,7 +3282,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "petar-caves.png"
+   "file": "petar-caves.png",
+   "lat": -24.54723,
+   "lng": -48.6858,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ilha do Cardoso",
@@ -2981,7 +3301,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "ilha-do-cardoso.png"
+   "file": "ilha-do-cardoso.png",
+   "lat": -25.16169,
+   "lng": -47.97441,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "São Luiz do Paraitinga",
@@ -2996,7 +3320,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "sao-luiz-do-paraitinga.png"
+   "file": "sao-luiz-do-paraitinga.png",
+   "lat": -23.22205,
+   "lng": -45.31084,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Santana de Parnaíba",
@@ -3011,7 +3339,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "santana-de-parnaiba.png"
+   "file": "santana-de-parnaiba.png",
+   "lat": -23.44467,
+   "lng": -46.91677,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ouro Preto",
@@ -3045,7 +3377,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "inhotim.png"
+   "file": "inhotim.png",
+   "lat": -20.11859,
+   "lng": -44.23459,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Igreja São Francisco de Assis de Ouro Preto",
@@ -3131,7 +3467,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 187,
-   "file": "mariana-historic-center.png"
+   "file": "mariana-historic-center.png",
+   "lat": -30.02767,
+   "lng": -51.22278,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tiradentes",
@@ -3146,7 +3486,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "tiradentes.png"
+   "file": "tiradentes.png",
+   "lat": -21.11047,
+   "lng": -44.17429,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Igreja Matriz de Santo Antônio",
@@ -3178,7 +3522,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 190,
-   "file": "sao-joao-del-rei-historic-center.png"
+   "file": "sao-joao-del-rei-historic-center.png",
+   "lat": -15.61493,
+   "lng": -56.00301,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sanctuary of Bom Jesus de Matosinhos",
@@ -3211,7 +3559,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "diamantina-historic-center.png"
+   "file": "diamantina-historic-center.png",
+   "lat": -11.18192,
+   "lng": -40.53458,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pampulha Modern Ensemble",
@@ -3226,7 +3578,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "pampulha-modern-ensemble.png"
+   "file": "pampulha-modern-ensemble.png",
+   "lat": -19.85194,
+   "lng": -43.97361,
+   "pin": "wikidata",
+   "qid": "Q9850285"
   },
   {
    "name": "Church of Saint Francis of Assisi",
@@ -3278,7 +3634,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 196,
-   "file": "mercado-central-de-belo-horizonte.png"
+   "file": "mercado-central-de-belo-horizonte.png",
+   "lat": -19.92296,
+   "lng": -43.94311,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Serra do Cipó National Park",
@@ -3293,7 +3653,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 197,
-   "file": "serra-do-cipo-national-park.png"
+   "file": "serra-do-cipo-national-park.png",
+   "lat": -19.33555,
+   "lng": -43.62559,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cânions de Furnas",
@@ -3308,7 +3672,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "canions-de-furnas.png"
+   "file": "canions-de-furnas.png",
+   "lat": -20.6483,
+   "lng": -46.26551,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Serra da Canastra National Park",
@@ -3377,7 +3745,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "ibitipoca-state-park.png"
+   "file": "ibitipoca-state-park.png",
+   "lat": -21.69609,
+   "lng": -43.88608,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mina da Passagem",
@@ -3409,7 +3781,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "maria-fumaca-tiradentes.png"
+   "file": "maria-fumaca-tiradentes.png",
+   "lat": -20.85794,
+   "lng": -49.3762,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Serro",
@@ -3424,7 +3800,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "serro.png"
+   "file": "serro.png",
+   "lat": -18.60444,
+   "lng": -43.37944,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praça do Papa",
@@ -3439,7 +3819,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "praca-do-papa.png"
+   "file": "praca-do-papa.png",
+   "lat": -19.95747,
+   "lng": -43.91461,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museu de Artes e Ofícios",
@@ -3454,7 +3838,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "museu-de-artes-e-oficios.png"
+   "file": "museu-de-artes-e-oficios.png",
+   "lat": -19.91631,
+   "lng": -43.9332,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Savassi",
@@ -3469,7 +3857,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 208,
-   "file": "savassi.png"
+   "file": "savassi.png",
+   "lat": -19.93725,
+   "lng": -43.93558,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "São Thomé das Letras",
@@ -3484,7 +3876,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "sao-thome-das-letras.png"
+   "file": "sao-thome-das-letras.png",
+   "lat": -21.72311,
+   "lng": -44.98123,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monte Verde",
@@ -3499,7 +3895,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "monte-verde.png"
+   "file": "monte-verde.png",
+   "lat": -22.85822,
+   "lng": -46.02774,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Santuário do Caraça",
@@ -3514,7 +3914,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 211,
-   "file": "santuario-do-caraca.png"
+   "file": "santuario-do-caraca.png",
+   "lat": -20.0975,
+   "lng": -43.48842,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gruta de Maquiné",
@@ -3529,7 +3933,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "gruta-de-maquine.png"
+   "file": "gruta-de-maquine.png",
+   "lat": -19.1251,
+   "lng": -44.35217,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cavernas do Peruaçu National Park",
@@ -3562,7 +3970,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "sabara.png"
+   "file": "sabara.png",
+   "lat": -19.88658,
+   "lng": -43.79934,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Araxá Thermal Springs",
@@ -3592,7 +4004,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 216,
-   "file": "pocos-de-caldas.png"
+   "file": "pocos-de-caldas.png",
+   "lat": -21.8047,
+   "lng": -46.50354,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parque das Águas de São Lourenço",
@@ -3607,7 +4023,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "parque-das-aguas-de-sao-lourenco.png"
+   "file": "parque-das-aguas-de-sao-lourenco.png",
+   "lat": -22.11253,
+   "lng": -45.05493,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parque das Águas de Caxambu",
@@ -3622,7 +4042,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "parque-das-aguas-de-caxambu.png"
+   "file": "parque-das-aguas-de-caxambu.png",
+   "lat": -20.72103,
+   "lng": -46.59042,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Topo do Mundo",
@@ -3637,7 +4061,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 219,
-   "file": "topo-do-mundo.png"
+   "file": "topo-do-mundo.png",
+   "lat": -20.19527,
+   "lng": -43.97905,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lavras Novas",
@@ -3652,7 +4080,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "lavras-novas.png"
+   "file": "lavras-novas.png",
+   "lat": -20.475,
+   "lng": -43.52207,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museu Mariano Procópio",
@@ -3667,7 +4099,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 221,
-   "file": "museu-mariano-procopio.png"
+   "file": "museu-mariano-procopio.png",
+   "lat": -21.74614,
+   "lng": -43.36002,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Convento da Penha",
@@ -3699,7 +4135,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "pedra-azul-state-park.png"
+   "file": "pedra-azul-state-park.png",
+   "lat": -17.0673,
+   "lng": -41.48604,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia do Morro",
@@ -3714,7 +4154,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 224,
-   "file": "praia-do-morro.png"
+   "file": "praia-do-morro.png",
+   "lat": -20.65117,
+   "lng": -40.48505,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Itaúnas State Park",
@@ -3729,7 +4173,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "itaunas-state-park.png"
+   "file": "itaunas-state-park.png",
+   "lat": -18.41898,
+   "lng": -39.70746,
+   "pin": "wikidata",
+   "qid": "Q10345055"
   },
   {
    "name": "Praia de Camburi",
@@ -3830,7 +4278,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 231,
-   "file": "terceira-ponte.png"
+   "file": "terceira-ponte.png",
+   "lat": -20.32558,
+   "lng": -40.28285,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Domingos Martins",
@@ -3845,7 +4297,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 232,
-   "file": "domingos-martins.png"
+   "file": "domingos-martins.png",
+   "lat": -20.36465,
+   "lng": -40.65858,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Venda Nova do Imigrante",
@@ -3860,7 +4316,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 233,
-   "file": "venda-nova-do-imigrante.png"
+   "file": "venda-nova-do-imigrante.png",
+   "lat": -20.33258,
+   "lng": -41.12958,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Santa Teresa Espírito Santo",
@@ -3892,7 +4352,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "santuario-nacional-de-sao-jose-de-anchieta.png"
+   "file": "santuario-nacional-de-sao-jose-de-anchieta.png",
+   "lat": -20.80427,
+   "lng": -40.65363,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "TAMAR Project",

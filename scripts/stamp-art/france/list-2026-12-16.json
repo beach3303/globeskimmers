@@ -311,7 +311,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 16,
-   "file": "seine-river-cruise.png"
+   "file": "seine-river-cruise.png",
+   "lat": 48.85531,
+   "lng": 2.42017,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Panthéon",
@@ -980,7 +984,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 52,
-   "file": "shakespeare-and-company.png"
+   "file": "shakespeare-and-company.png",
+   "lat": 48.85257,
+   "lng": 2.34711,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rue Mouffetard",
@@ -995,7 +1003,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "rue-mouffetard.png"
+   "file": "rue-mouffetard.png",
+   "lat": 48.83937,
+   "lng": 2.34994,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jardin des Plantes",
@@ -1122,7 +1134,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "galeries-lafayette-haussmann.png"
+   "file": "galeries-lafayette-haussmann.png",
+   "lat": 48.87336,
+   "lng": 2.33079,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Musée Grévin",
@@ -1213,7 +1229,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "place-du-tertre.png"
+   "file": "place-du-tertre.png",
+   "lat": 48.88667,
+   "lng": 2.34083,
+   "pin": "wikidata",
+   "qid": "Q526595"
   },
   {
    "name": "Bourse de Commerce - Pinault Collection",
@@ -1228,7 +1248,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "bourse-de-commerce-pinault-collection.png"
+   "file": "bourse-de-commerce-pinault-collection.png",
+   "lat": 48.86282,
+   "lng": 2.34283,
+   "pin": "wikidata",
+   "qid": "Q108740128"
   },
   {
    "name": "Hôtel de Ville",
@@ -1281,7 +1305,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 69,
-   "file": "marche-aux-puces-de-saint-ouen.png"
+   "file": "marche-aux-puces-de-saint-ouen.png",
+   "lat": 48.90295,
+   "lng": 2.33886,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paris Zoological Park",
@@ -1389,7 +1417,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "le-mur-des-je-taime.png"
+   "file": "le-mur-des-je-taime.png",
+   "lat": 48.85661,
+   "lng": 2.33464,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Promenade Plantée",
@@ -1537,7 +1569,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "galerie-vivienne.png"
+   "file": "galerie-vivienne.png",
+   "lat": 48.86673,
+   "lng": 2.33976,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Passage des Panoramas",
@@ -1552,7 +1588,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "passage-des-panoramas.png"
+   "file": "passage-des-panoramas.png",
+   "lat": 48.871,
+   "lng": 2.34163,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Place Dauphine",
@@ -1585,7 +1625,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "marche-des-enfants-rouges.png"
+   "file": "marche-des-enfants-rouges.png",
+   "lat": 48.86281,
+   "lng": 2.362,
+   "pin": "wikidata",
+   "qid": "Q3289922"
   },
   {
    "name": "Café des 2 Moulins",
@@ -1822,7 +1866,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "auvers-sur-oise.png"
+   "file": "auvers-sur-oise.png",
+   "lat": 49.07043,
+   "lng": 2.17179,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Villa Savoye",
@@ -1893,7 +1941,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "barbizon.png"
+   "file": "barbizon.png",
+   "lat": 48.44474,
+   "lng": 2.60644,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Forest of Fontainebleau",
@@ -1908,7 +1960,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "forest-of-fontainebleau.png"
+   "file": "forest-of-fontainebleau.png",
+   "lat": 48.40212,
+   "lng": 2.69985,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "France Miniature",
@@ -1979,7 +2035,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "chateau-et-parc-de-thoiry.png"
+   "file": "chateau-et-parc-de-thoiry.png",
+   "lat": 48.86186,
+   "lng": 1.79244,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mont Saint-Michel",
@@ -2108,7 +2168,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "pointe-du-hoc.png"
+   "file": "pointe-du-hoc.png",
+   "lat": 49.39782,
+   "lng": -0.98941,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arromanches Mulberry Harbour",
@@ -2123,7 +2187,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "arromanches-mulberry-harbour.png"
+   "file": "arromanches-mulberry-harbour.png",
+   "lat": 49.34018,
+   "lng": -0.61995,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Caen Memorial for Peace",
@@ -2156,7 +2224,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "honfleur-vieux-bassin.png"
+   "file": "honfleur-vieux-bassin.png",
+   "lat": 49.42018,
+   "lng": 0.23315,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Deauville Les Planches",
@@ -2171,7 +2243,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "deauville-les-planches.png"
+   "file": "deauville-les-planches.png",
+   "lat": 49.35939,
+   "lng": 0.07282,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rouen Cathedral",
@@ -2278,7 +2354,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 125,
-   "file": "sainte-mere-eglise-airborne-museum.png"
+   "file": "sainte-mere-eglise-airborne-museum.png",
+   "lat": 49.41177,
+   "lng": -1.32682,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Utah Beach",
@@ -2384,7 +2464,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "christian-dior-museum.png"
+   "file": "christian-dior-museum.png",
+   "lat": 48.84297,
+   "lng": -1.59255,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Îles Chausey",
@@ -2399,7 +2483,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "iles-chausey.png"
+   "file": "iles-chausey.png",
+   "lat": 48.83844,
+   "lng": -1.59879,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jumièges Abbey",
@@ -2451,7 +2539,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "camembert.png"
+   "file": "camembert.png",
+   "lat": 48.89327,
+   "lng": 0.17743,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Le Havre Perret City Centre",
@@ -2466,7 +2558,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "le-havre-perret-city-centre.png"
+   "file": "le-havre-perret-city-centre.png",
+   "lat": 49.49062,
+   "lng": 0.10684,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palais Bénédictine",
@@ -2481,7 +2577,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "palais-benedictine.png"
+   "file": "palais-benedictine.png",
+   "lat": 49.75903,
+   "lng": 0.36757,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Veules-les-Roses",
@@ -2496,7 +2596,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "veules-les-roses.png"
+   "file": "veules-les-roses.png",
+   "lat": 49.8722,
+   "lng": 0.79907,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saint-Malo Ramparts",
@@ -2511,7 +2615,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "saint-malo-ramparts.png"
+   "file": "saint-malo-ramparts.png",
+   "lat": 48.64952,
+   "lng": -2.02604,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Carnac Stones",
@@ -2544,7 +2652,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "dinan.png"
+   "file": "dinan.png",
+   "lat": 48.45398,
+   "lng": -2.04769,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pointe du Raz",
@@ -2559,7 +2671,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "pointe-du-raz.png"
+   "file": "pointe-du-raz.png",
+   "lat": 48.03992,
+   "lng": -4.73672,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pink Granite Coast",
@@ -2589,7 +2705,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "belle-ile-en-mer.png"
+   "file": "belle-ile-en-mer.png",
+   "lat": 47.36165,
+   "lng": -3.18516,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gulf of Morbihan",
@@ -2604,7 +2724,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "gulf-of-morbihan.png"
+   "file": "gulf-of-morbihan.png",
+   "lat": 47.5977,
+   "lng": -2.75334,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort La Latte",
@@ -2619,7 +2743,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "fort-la-latte.png"
+   "file": "fort-la-latte.png",
+   "lat": 48.6682,
+   "lng": -2.28486,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cap Fréhel",
@@ -2634,7 +2762,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "cap-frehel.png"
+   "file": "cap-frehel.png",
+   "lat": 48.68333,
+   "lng": -2.31806,
+   "pin": "wikidata",
+   "qid": "Q175676"
   },
   {
    "name": "Concarneau Ville Close",
@@ -2649,7 +2781,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "concarneau-ville-close.png"
+   "file": "concarneau-ville-close.png",
+   "lat": 47.87281,
+   "lng": -3.91376,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Océanopolis",
@@ -2681,7 +2817,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "parliament-of-brittany.png"
+   "file": "parliament-of-brittany.png",
+   "lat": 48.11219,
+   "lng": -1.67744,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Festival Interceltique de Lorient",
@@ -2696,7 +2836,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "festival-interceltique-de-lorient.png"
+   "file": "festival-interceltique-de-lorient.png",
+   "lat": 47.74821,
+   "lng": -3.36826,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Quimper Cathedral",
@@ -2744,7 +2888,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "ile-de-brehat.png"
+   "file": "ile-de-brehat.png",
+   "lat": 48.84611,
+   "lng": -3,
+   "pin": "wikidata",
+   "qid": "Q272373"
   },
   {
    "name": "Locronan",
@@ -2759,7 +2907,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "locronan.png"
+   "file": "locronan.png",
+   "lat": 48.09861,
+   "lng": -4.20722,
+   "pin": "wikidata",
+   "qid": "Q272369"
   },
   {
    "name": "Pont-Aven",
@@ -2774,7 +2926,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "pont-aven.png"
+   "file": "pont-aven.png",
+   "lat": 47.85474,
+   "lng": -3.74626,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Brocéliande Forest",
@@ -2789,7 +2945,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "broceliande-forest.png"
+   "file": "broceliande-forest.png",
+   "lat": 48.01725,
+   "lng": -2.18933,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Josselin Castle",
@@ -2804,7 +2964,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "josselin-castle.png"
+   "file": "josselin-castle.png",
+   "lat": 47.95236,
+   "lng": -2.5475,
+   "pin": "wikidata",
+   "qid": "Q1451798"
   },
   {
    "name": "Rochefort-en-Terre",
@@ -2819,7 +2983,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "rochefort-en-terre.png"
+   "file": "rochefort-en-terre.png",
+   "lat": 47.69906,
+   "lng": -2.33726,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ouessant",
@@ -2834,7 +3002,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "ouessant.png"
+   "file": "ouessant.png",
+   "lat": 48.45934,
+   "lng": -5.0906,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Îles de Glénan",
@@ -2849,7 +3021,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "iles-de-glenan.png"
+   "file": "iles-de-glenan.png",
+   "lat": 47.70602,
+   "lng": -3.99507,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Côte Sauvage de Quiberon",
@@ -2864,7 +3040,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "cote-sauvage-de-quiberon.png"
+   "file": "cote-sauvage-de-quiberon.png",
+   "lat": 47.47788,
+   "lng": -3.13353,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fougères Castle",
@@ -2879,7 +3059,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 163,
-   "file": "fougeres-castle.png"
+   "file": "fougeres-castle.png",
+   "lat": 48.35372,
+   "lng": -1.21043,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cancale Oyster Beds",
@@ -2962,7 +3146,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "chateau-damboise.png"
+   "file": "chateau-damboise.png",
+   "lat": 47.41363,
+   "lng": 0.98597,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château du Clos Lucé",
@@ -2977,7 +3165,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "chateau-du-clos-luce.png"
+   "file": "chateau-du-clos-luce.png",
+   "lat": 47.41032,
+   "lng": 0.99211,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château Royal de Blois",
@@ -3011,7 +3203,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "chateau-de-cheverny.png"
+   "file": "chateau-de-cheverny.png",
+   "lat": 47.48501,
+   "lng": 1.46026,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château d'Azay-le-Rideau",
@@ -3026,7 +3222,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 172,
-   "file": "chateau-dazay-le-rideau.png"
+   "file": "chateau-dazay-le-rideau.png",
+   "lat": 47.25905,
+   "lng": 0.46576,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château de Villandry",
@@ -3041,7 +3241,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "chateau-de-villandry.png"
+   "file": "chateau-de-villandry.png",
+   "lat": 47.34014,
+   "lng": 0.51514,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château d'Ussé",
@@ -3056,7 +3260,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "chateau-dusse.png"
+   "file": "chateau-dusse.png",
+   "lat": 47.24962,
+   "lng": 0.29123,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château de Chaumont-sur-Loire",
@@ -3071,7 +3279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "chateau-de-chaumont-sur-loire.png"
+   "file": "chateau-de-chaumont-sur-loire.png",
+   "lat": 47.47915,
+   "lng": 1.18152,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bourges Cathedral",
@@ -3141,7 +3353,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "chateau-de-langeais.png"
+   "file": "chateau-de-langeais.png",
+   "lat": 47.32468,
+   "lng": 0.40622,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château de Loches",
@@ -3174,7 +3390,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 181,
-   "file": "place-plumereau.png"
+   "file": "place-plumereau.png",
+   "lat": 48.77655,
+   "lng": 1.96128,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "La Cathédrale Sainte-Croix",
@@ -3208,7 +3428,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "chateau-de-valencay.png"
+   "file": "chateau-de-valencay.png",
+   "lat": 47.15755,
+   "lng": 1.56298,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château de Sully-sur-Loire",
@@ -3223,7 +3447,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 184,
-   "file": "chateau-de-sully-sur-loire.png"
+   "file": "chateau-de-sully-sur-loire.png",
+   "lat": 47.7685,
+   "lng": 2.37564,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sancerre",
@@ -3238,7 +3466,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "sancerre.png"
+   "file": "sancerre.png",
+   "lat": 47.33069,
+   "lng": 2.83905,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Puy du Fou",
@@ -3346,7 +3578,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "chateau-dangers.png"
+   "file": "chateau-dangers.png",
+   "lat": 47.47007,
+   "lng": -0.56007,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Apocalypse Tapestry",
@@ -3380,7 +3616,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "24-hours-of-le-mans.png"
+   "file": "24-hours-of-le-mans.png",
+   "lat": 47.94704,
+   "lng": 0.20872,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Passage du Gois",
@@ -3395,7 +3635,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "passage-du-gois.png"
+   "file": "passage-du-gois.png",
+   "lat": 46.93083,
+   "lng": -2.12611,
+   "pin": "wikidata",
+   "qid": "Q1753212"
   },
   {
    "name": "La Baule Beach",
@@ -3410,7 +3654,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 195,
-   "file": "la-baule-beach.png"
+   "file": "la-baule-beach.png",
+   "lat": 47.28612,
+   "lng": -2.39153,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castle of Brissac",
@@ -3462,7 +3710,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "troglodyte-villages-of-saumur.png"
+   "file": "troglodyte-villages-of-saumur.png",
+   "lat": 47.22996,
+   "lng": -0.23975,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Passage Pommeraye",
@@ -3477,7 +3729,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "passage-pommeraye.png"
+   "file": "passage-pommeraye.png",
+   "lat": 47.21346,
+   "lng": -1.55944,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Les Sables-d'Olonne",
@@ -3492,7 +3748,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "les-sables-dolonne.png"
+   "file": "les-sables-dolonne.png",
+   "lat": 46.49905,
+   "lng": -1.77679,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Île d'Yeu",
@@ -3507,7 +3767,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 201,
-   "file": "ile-dyeu.png"
+   "file": "ile-dyeu.png",
+   "lat": 46.71018,
+   "lng": -2.34918,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Guérande Salt Marshes",
@@ -3522,7 +3786,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "guerande-salt-marshes.png"
+   "file": "guerande-salt-marshes.png",
+   "lat": 47.30847,
+   "lng": -2.47661,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saint-Nazaire Submarine Base",
@@ -3537,7 +3805,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "saint-nazaire-submarine-base.png"
+   "file": "saint-nazaire-submarine-base.png",
+   "lat": 47.27569,
+   "lng": -2.20418,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Amiens Cathedral",
@@ -3552,7 +3824,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "amiens-cathedral.png"
+   "file": "amiens-cathedral.png",
+   "lat": 49.89462,
+   "lng": 2.30203,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lille Grand Place",
@@ -3567,7 +3843,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "lille-grand-place.png"
+   "file": "lille-grand-place.png",
+   "lat": 50.6367,
+   "lng": 3.05924,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "La Vieille Bourse",
@@ -3696,7 +3976,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "thiepval-memorial.png"
+   "file": "thiepval-memorial.png",
+   "lat": 50.05229,
+   "lng": 2.68815,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baie de Somme",
@@ -3711,7 +3995,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "baie-de-somme.png"
+   "file": "baie-de-somme.png",
+   "lat": 50.18706,
+   "lng": 1.63207,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cap Blanc-Nez",
@@ -3726,7 +4014,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "cap-blanc-nez.png"
+   "file": "cap-blanc-nez.png",
+   "lat": 50.92504,
+   "lng": 1.7094,
+   "pin": "wikidata",
+   "qid": "Q1034143"
   },
   {
    "name": "Nausicaá",
@@ -3795,7 +4087,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "armistice-clearing.png"
+   "file": "armistice-clearing.png",
+   "lat": 49.42786,
+   "lng": 2.90569,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cathédrale Notre-Dame de Laon",
@@ -3829,7 +4125,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "le-touquet-paris-plage.png"
+   "file": "le-touquet-paris-plage.png",
+   "lat": 50.52333,
+   "lng": 1.58528,
+   "pin": "wikidata",
+   "qid": "Q323164"
   },
   {
    "name": "L'Hôtel de Ville & Le Beffroi d'Arras",
@@ -3920,7 +4220,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "wellington-quarry.png"
+   "file": "wellington-quarry.png",
+   "lat": 50.27982,
+   "lng": 2.78364,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château de Compiègne",
@@ -3953,7 +4257,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "cap-gris-nez.png"
+   "file": "cap-gris-nez.png",
+   "lat": 50.8711,
+   "lng": 1.58341,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Les Bourgeois de Calais",
@@ -3987,7 +4295,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 229,
-   "file": "terrils-du-11-19.png"
+   "file": "terrils-du-11-19.png",
+   "lat": 50.44555,
+   "lng": 2.78255,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gerberoy",
@@ -4002,7 +4314,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "gerberoy.png"
+   "file": "gerberoy.png",
+   "lat": 49.53591,
+   "lng": 1.84939,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Historial of the Great War Péronne",
@@ -4084,7 +4400,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "strasbourg-christmas-market.png"
+   "file": "strasbourg-christmas-market.png",
+   "lat": 48.55535,
+   "lng": 7.76625,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "La Petite France",
@@ -4099,7 +4419,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "la-petite-france.png"
+   "file": "la-petite-france.png",
+   "lat": 48.58111,
+   "lng": 7.7415,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Little Venice",
@@ -4132,7 +4456,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "riquewihr.png"
+   "file": "riquewihr.png",
+   "lat": 48.16608,
+   "lng": 7.29801,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eguisheim",
@@ -4147,7 +4475,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "eguisheim.png"
+   "file": "eguisheim.png",
+   "lat": 48.0448,
+   "lng": 7.30796,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alsace Wine Route",
@@ -4162,7 +4494,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "alsace-wine-route.png"
+   "file": "alsace-wine-route.png",
+   "lat": 48.18192,
+   "lng": 7.32218,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château du Haut-Kœnigsbourg",
@@ -4196,7 +4532,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "mont-sainte-odile.png"
+   "file": "mont-sainte-odile.png",
+   "lat": 48.43746,
+   "lng": 7.40449,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Place Stanislas",
@@ -4266,7 +4606,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 246,
-   "file": "douaumont-ossuary.png"
+   "file": "douaumont-ossuary.png",
+   "lat": 49.20825,
+   "lng": 5.42369,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Avenue de Champagne",
@@ -4281,7 +4625,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "avenue-de-champagne.png"
+   "file": "avenue-de-champagne.png",
+   "lat": 48.70312,
+   "lng": 2.34399,
+   "pin": "wikidata",
+   "qid": "Q120494971"
   },
   {
    "name": "Moët & Chandon Cellars",
@@ -4296,7 +4644,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 248,
-   "file": "moet-chandon-cellars.png"
+   "file": "moet-chandon-cellars.png",
+   "lat": 49.04257,
+   "lng": 3.95974,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Unterlinden Museum",
@@ -4386,7 +4738,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 253,
-   "file": "kaysersberg.png"
+   "file": "kaysersberg.png",
+   "lat": 48.13934,
+   "lng": 7.26133,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ribeauvillé",
@@ -4401,7 +4757,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 254,
-   "file": "ribeauville.png"
+   "file": "ribeauville.png",
+   "lat": 48.19246,
+   "lng": 7.32489,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cité du Train",
@@ -4510,7 +4870,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 260,
-   "file": "troyes-old-town.png"
+   "file": "troyes-old-town.png",
+   "lat": 45.9363,
+   "lng": -1.30726,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort Douaumont",
@@ -4581,7 +4945,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 264,
-   "file": "grand-ballon.png"
+   "file": "grand-ballon.png",
+   "lat": 47.90084,
+   "lng": 7.0984,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lac de Gérardmer",
@@ -4596,7 +4964,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 265,
-   "file": "lac-de-gerardmer.png"
+   "file": "lac-de-gerardmer.png",
+   "lat": 48.06925,
+   "lng": 6.85315,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maison natale de Jeanne d'Arc",
@@ -4611,7 +4983,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "maison-natale-de-jeanne-darc.png"
+   "file": "maison-natale-de-jeanne-darc.png",
+   "lat": 48.44211,
+   "lng": 5.67452,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château de Fleckenstein",
@@ -4626,7 +5002,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 267,
-   "file": "chateau-de-fleckenstein.png"
+   "file": "chateau-de-fleckenstein.png",
+   "lat": 49.04556,
+   "lng": 7.77336,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort de Schoenenbourg",
@@ -4641,7 +5021,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 268,
-   "file": "fort-de-schoenenbourg.png"
+   "file": "fort-de-schoenenbourg.png",
+   "lat": 48.96616,
+   "lng": 7.91154,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hartmannswillerkopf National Monument",
@@ -4656,7 +5040,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 269,
-   "file": "hartmannswillerkopf-national-monument.png"
+   "file": "hartmannswillerkopf-national-monument.png",
+   "lat": 47.85879,
+   "lng": 7.15014,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hospices de Beaune",
@@ -4671,7 +5059,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 270,
-   "file": "hospices-de-beaune.png"
+   "file": "hospices-de-beaune.png",
+   "lat": 47.02216,
+   "lng": 4.83682,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Route des Grands Crus",
@@ -4686,7 +5078,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 271,
-   "file": "route-des-grands-crus.png"
+   "file": "route-des-grands-crus.png",
+   "lat": 47.23965,
+   "lng": 4.97109,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château du Clos de Vougeot",
@@ -4701,7 +5097,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "chateau-du-clos-de-vougeot.png"
+   "file": "chateau-du-clos-de-vougeot.png",
+   "lat": 47.17483,
+   "lng": 4.95522,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palace of the Dukes of Burgundy",
@@ -4864,7 +5264,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 281,
-   "file": "rock-of-solutre.png"
+   "file": "rock-of-solutre.png",
+   "lat": 46.29872,
+   "lng": 4.71814,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cascades du Hérisson",
@@ -4879,7 +5283,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 282,
-   "file": "cascades-du-herisson.png"
+   "file": "cascades-du-herisson.png",
+   "lat": 46.61483,
+   "lng": 5.84591,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baume-les-Messieurs",
@@ -4894,7 +5302,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 283,
-   "file": "baume-les-messieurs.png"
+   "file": "baume-les-messieurs.png",
+   "lat": 46.70856,
+   "lng": 5.64669,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lion of Belfort",
@@ -4927,7 +5339,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 285,
-   "file": "saut-du-doubs.png"
+   "file": "saut-du-doubs.png",
+   "lat": 47.05994,
+   "lng": 6.6714,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dijon Owl Trail",
@@ -4993,7 +5409,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 289,
-   "file": "chablis.png"
+   "file": "chablis.png",
+   "lat": 47.81521,
+   "lng": 3.80017,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Noyers-sur-Serein",
@@ -5008,7 +5428,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 290,
-   "file": "noyers-sur-serein.png"
+   "file": "noyers-sur-serein.png",
+   "lat": 47.70421,
+   "lng": 3.99516,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Semur-en-Auxois",
@@ -5023,7 +5447,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 291,
-   "file": "semur-en-auxois.png"
+   "file": "semur-en-auxois.png",
+   "lat": 47.49021,
+   "lng": 4.33287,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Flavigny-sur-Ozerain",
@@ -5038,7 +5466,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 292,
-   "file": "flavigny-sur-ozerain.png"
+   "file": "flavigny-sur-ozerain.png",
+   "lat": 47.51155,
+   "lng": 4.53051,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château de Joux",
@@ -5053,7 +5485,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 293,
-   "file": "chateau-de-joux.png"
+   "file": "chateau-de-joux.png",
+   "lat": 46.87212,
+   "lng": 6.37397,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château-Chalon",
@@ -5068,7 +5504,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 294,
-   "file": "chateau-chalon.png"
+   "file": "chateau-chalon.png",
+   "lat": 46.75472,
+   "lng": 5.62611,
+   "pin": "wikidata",
+   "qid": "Q680238"
   },
   {
    "name": "Arbois",
@@ -5083,7 +5523,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 295,
-   "file": "arbois.png"
+   "file": "arbois.png",
+   "lat": 46.90278,
+   "lng": 5.77389,
+   "pin": "wikidata",
+   "qid": "Q330888"
   },
   {
    "name": "Musée Courbet",
@@ -5098,7 +5542,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 296,
-   "file": "musee-courbet.png"
+   "file": "musee-courbet.png",
+   "lat": 47.10504,
+   "lng": 6.14776,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mont Blanc",
@@ -5131,7 +5579,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 298,
-   "file": "chamonix.png"
+   "file": "chamonix.png",
+   "lat": 45.9231,
+   "lng": 6.87,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lac d'Annecy",
@@ -5146,7 +5598,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 299,
-   "file": "lac-dannecy.png"
+   "file": "lac-dannecy.png",
+   "lat": 45.79171,
+   "lng": 6.22611,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Annecy Old Town",
@@ -5200,7 +5656,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 302,
-   "file": "vieux-lyon.png"
+   "file": "vieux-lyon.png",
+   "lat": 45.7625,
+   "lng": 4.82686,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fourvière basilica",
@@ -5291,7 +5751,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "fete-des-lumieres.png"
+   "file": "fete-des-lumieres.png",
+   "lat": 45.7675,
+   "lng": 4.98172,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Halles Paul Bocuse",
@@ -5306,7 +5770,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 308,
-   "file": "halles-paul-bocuse.png"
+   "file": "halles-paul-bocuse.png",
+   "lat": 45.76283,
+   "lng": 4.85055,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pérouges",
@@ -5321,7 +5789,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 309,
-   "file": "perouges.png"
+   "file": "perouges.png",
+   "lat": 45.90343,
+   "lng": 5.17946,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bastille de Grenoble",
@@ -5336,7 +5808,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 310,
-   "file": "bastille-de-grenoble.png"
+   "file": "bastille-de-grenoble.png",
+   "lat": 45.19895,
+   "lng": 5.72527,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vulcania",
@@ -5370,7 +5846,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 312,
-   "file": "puy-de-dome.png"
+   "file": "puy-de-dome.png",
+   "lat": 45.77265,
+   "lng": 2.96441,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Le Puy Cathedral",
@@ -5461,7 +5941,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 317,
-   "file": "aven-dorgnac.png"
+   "file": "aven-dorgnac.png",
+   "lat": 44.32,
+   "lng": 4.41197,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yvoire",
@@ -5476,7 +5960,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 318,
-   "file": "yvoire.png"
+   "file": "yvoire.png",
+   "lat": 46.36933,
+   "lng": 6.32545,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Val d'Isère",
@@ -5491,7 +5979,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 319,
-   "file": "val-disere.png"
+   "file": "val-disere.png",
+   "lat": 45.44956,
+   "lng": 6.97874,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Courchevel",
@@ -5506,7 +5998,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 320,
-   "file": "courchevel.png"
+   "file": "courchevel.png",
+   "lat": 45.4141,
+   "lng": 6.63499,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vanoise National Park",
@@ -5557,7 +6053,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 323,
-   "file": "vichy.png"
+   "file": "vichy.png",
+   "lat": 46.12402,
+   "lng": 3.42037,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gorges de l'Ardèche",
@@ -5572,7 +6072,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 324,
-   "file": "gorges-de-lardeche.png"
+   "file": "gorges-de-lardeche.png",
+   "lat": 44.36381,
+   "lng": 4.4632,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palais de l'Isle",
@@ -5625,7 +6129,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 327,
-   "file": "traboules-of-lyon.png"
+   "file": "traboules-of-lyon.png",
+   "lat": 45.76326,
+   "lng": 4.82597,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Place des Terreaux",
@@ -5659,7 +6167,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 329,
-   "file": "la-croix-rousse.png"
+   "file": "la-croix-rousse.png",
+   "lat": 45.77664,
+   "lng": 4.82874,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Beaujolais Vineyards",
@@ -5674,7 +6186,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 330,
-   "file": "beaujolais-vineyards.png"
+   "file": "beaujolais-vineyards.png",
+   "lat": 46.10901,
+   "lng": 4.74846,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Puy de Sancy",
@@ -5689,7 +6205,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 331,
-   "file": "puy-de-sancy.png"
+   "file": "puy-de-sancy.png",
+   "lat": 45.52824,
+   "lng": 2.81401,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Clermont-Ferrand Cathedral",
@@ -5722,7 +6242,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 333,
-   "file": "balazuc.png"
+   "file": "balazuc.png",
+   "lat": 44.50907,
+   "lng": 4.37298,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Évian-les-Bains",
@@ -5737,7 +6261,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 334,
-   "file": "evian-les-bains.png"
+   "file": "evian-les-bains.png",
+   "lat": 46.39779,
+   "lng": 6.57772,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lac du Bourget",
@@ -5790,7 +6318,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 337,
-   "file": "megeve.png"
+   "file": "megeve.png",
+   "lat": 45.85671,
+   "lng": 6.61793,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alpe d'Huez",
@@ -5805,7 +6337,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 338,
-   "file": "alpe-dhuez.png"
+   "file": "alpe-dhuez.png",
+   "lat": 45.1084,
+   "lng": 6.10004,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Col du Galibier",
@@ -5820,7 +6356,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 339,
-   "file": "col-du-galibier.png"
+   "file": "col-du-galibier.png",
+   "lat": 45.06433,
+   "lng": 6.4078,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grande Chartreuse",
@@ -5853,7 +6393,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 341,
-   "file": "salers.png"
+   "file": "salers.png",
+   "lat": 45.13859,
+   "lng": 2.49434,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lac Pavin",
@@ -5868,7 +6412,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 342,
-   "file": "lac-pavin.png"
+   "file": "lac-pavin.png",
+   "lat": 45.49595,
+   "lng": 2.88793,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château de Murol",
@@ -5883,7 +6431,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 343,
-   "file": "chateau-de-murol.png"
+   "file": "chateau-de-murol.png",
+   "lat": 45.57833,
+   "lng": 2.94547,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Garabit Viaduct",
@@ -6001,7 +6553,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 350,
-   "file": "la-croisette.png"
+   "file": "la-croisette.png",
+   "lat": 43.55156,
+   "lng": 7.01658,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saint-Tropez Harbour",
@@ -6088,7 +6644,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 355,
-   "file": "chateau-dif.png"
+   "file": "chateau-dif.png",
+   "lat": 43.28337,
+   "lng": 5.31994,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pont Saint-Bénezet",
@@ -6156,7 +6716,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 359,
-   "file": "nice-carnival.png"
+   "file": "nice-carnival.png",
+   "lat": 43.7034,
+   "lng": 7.2663,
+   "pin": "wikidata",
+   "qid": "Q35253"
   },
   {
    "name": "Èze",
@@ -6171,7 +6735,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 360,
-   "file": "eze.png"
+   "file": "eze.png",
+   "lat": 43.72889,
+   "lng": 7.36207,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saint-Paul-de-Vence",
@@ -6186,7 +6754,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 361,
-   "file": "saint-paul-de-vence.png"
+   "file": "saint-paul-de-vence.png",
+   "lat": 43.69639,
+   "lng": 7.12222,
+   "pin": "wikidata",
+   "qid": "Q208260"
   },
   {
    "name": "Cannes Film Festival",
@@ -6201,7 +6773,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 362,
-   "file": "cannes-film-festival.png"
+   "file": "cannes-film-festival.png",
+   "lat": 43.55663,
+   "lng": 7.02325,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Îles de Lérins",
@@ -6216,7 +6792,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 363,
-   "file": "iles-de-lerins.png"
+   "file": "iles-de-lerins.png",
+   "lat": 43.51945,
+   "lng": 7.04932,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pampelonne Beach",
@@ -6249,7 +6829,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 365,
-   "file": "cours-mirabeau.png"
+   "file": "cours-mirabeau.png",
+   "lat": 43.52652,
+   "lng": 5.44716,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Montagne Sainte-Victoire",
@@ -6264,7 +6848,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 366,
-   "file": "montagne-sainte-victoire.png"
+   "file": "montagne-sainte-victoire.png",
+   "lat": 43.53534,
+   "lng": 5.62473,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lac de Sainte-Croix",
@@ -6279,7 +6867,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 367,
-   "file": "lac-de-sainte-croix.png"
+   "file": "lac-de-sainte-croix.png",
+   "lat": 43.76732,
+   "lng": 6.18393,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Moustiers-Sainte-Marie",
@@ -6294,7 +6886,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 368,
-   "file": "moustiers-sainte-marie.png"
+   "file": "moustiers-sainte-marie.png",
+   "lat": 43.84601,
+   "lng": 6.22176,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Abbaye de Sénanque",
@@ -6328,7 +6924,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 370,
-   "file": "gordes.png"
+   "file": "gordes.png",
+   "lat": 43.91106,
+   "lng": 5.2002,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Roussillon Ochre Trail",
@@ -6343,7 +6943,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 371,
-   "file": "roussillon-ochre-trail.png"
+   "file": "roussillon-ochre-trail.png",
+   "lat": 43.89603,
+   "lng": 5.30585,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mont Ventoux",
@@ -6358,7 +6962,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 372,
-   "file": "mont-ventoux.png"
+   "file": "mont-ventoux.png",
+   "lat": 44.16951,
+   "lng": 5.2575,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Les Baux-de-Provence",
@@ -6373,7 +6981,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 373,
-   "file": "les-baux-de-provence.png"
+   "file": "les-baux-de-provence.png",
+   "lat": 43.74365,
+   "lng": 4.79503,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Carrières de Lumières",
@@ -6479,7 +7091,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 379,
-   "file": "picasso-museum-antibes.png"
+   "file": "picasso-museum-antibes.png",
+   "lat": 43.58071,
+   "lng": 7.12826,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parfumerie Fragonard - The History Factory",
@@ -6528,7 +7144,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 382,
-   "file": "villa-ephrussi-de-rothschild.png"
+   "file": "villa-ephrussi-de-rothschild.png",
+   "lat": 43.6966,
+   "lng": 7.3285,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Porquerolles",
@@ -6543,7 +7163,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 383,
-   "file": "porquerolles.png"
+   "file": "porquerolles.png",
+   "lat": 43.00447,
+   "lng": 6.23325,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mercantour National Park",
@@ -6576,7 +7200,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 385,
-   "file": "briancon-vauban-fortifications.png"
+   "file": "briancon-vauban-fortifications.png",
+   "lat": 44.90174,
+   "lng": 6.64381,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saint-Paul de Mausole",
@@ -6666,7 +7294,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 390,
-   "file": "cassis.png"
+   "file": "cassis.png",
+   "lat": 43.21404,
+   "lng": 5.53963,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Atelier Cézanne",
@@ -6699,7 +7331,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 392,
-   "file": "fontaine-de-vaucluse.png"
+   "file": "fontaine-de-vaucluse.png",
+   "lat": 43.92212,
+   "lng": 5.12729,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "L'Isle-sur-la-Sorgue Antiques Market",
@@ -6714,7 +7350,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 393,
-   "file": "lisle-sur-la-sorgue-antiques-market.png"
+   "file": "lisle-sur-la-sorgue-antiques-market.png",
+   "lat": 43.91854,
+   "lng": 5.05154,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lourmarin",
@@ -6729,7 +7369,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 394,
-   "file": "lourmarin.png"
+   "file": "lourmarin.png",
+   "lat": 43.76382,
+   "lng": 5.36223,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Avignon Festival",
@@ -6744,7 +7388,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 395,
-   "file": "avignon-festival.png"
+   "file": "avignon-festival.png",
+   "lat": 43.94485,
+   "lng": 4.81258,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saintes-Maries-de-la-Mer",
@@ -6759,7 +7407,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 396,
-   "file": "saintes-maries-de-la-mer.png"
+   "file": "saintes-maries-de-la-mer.png",
+   "lat": 43.45159,
+   "lng": 4.42772,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vaison-la-Romaine",
@@ -6774,7 +7426,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 397,
-   "file": "vaison-la-romaine.png"
+   "file": "vaison-la-romaine.png",
+   "lat": 44.24076,
+   "lng": 5.07574,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Châteauneuf-du-Pape",
@@ -6789,7 +7445,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 398,
-   "file": "chateauneuf-du-pape.png"
+   "file": "chateauneuf-du-pape.png",
+   "lat": 44.05599,
+   "lng": 4.83174,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cours Saleya Market",
@@ -6893,7 +7553,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 404,
-   "file": "port-grimaud.png"
+   "file": "port-grimaud.png",
+   "lat": 43.27181,
+   "lng": 6.58195,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Villefranche-sur-Mer",
@@ -6908,7 +7572,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 405,
-   "file": "villefranche-sur-mer.png"
+   "file": "villefranche-sur-mer.png",
+   "lat": 43.70423,
+   "lng": 7.30997,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Port-Cros National Park",
@@ -6941,7 +7609,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 407,
-   "file": "bormes-les-mimosas.png"
+   "file": "bormes-les-mimosas.png",
+   "lat": 43.1507,
+   "lng": 6.34193,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basilica of Saint Mary Magdalene",
@@ -6994,7 +7666,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 410,
-   "file": "lac-de-serre-poncon.png"
+   "file": "lac-de-serre-poncon.png",
+   "lat": 44.45685,
+   "lng": 6.36662,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sisteron Citadel",
@@ -7027,7 +7703,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 412,
-   "file": "entrevaux.png"
+   "file": "entrevaux.png",
+   "lat": 43.95003,
+   "lng": 6.81009,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Train des Pignes",
@@ -7042,7 +7722,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 413,
-   "file": "train-des-pignes.png"
+   "file": "train-des-pignes.png",
+   "lat": 43.76423,
+   "lng": 7.20816,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Martigues",
@@ -7057,7 +7741,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 414,
-   "file": "martigues.png"
+   "file": "martigues.png",
+   "lat": 43.40573,
+   "lng": 5.05482,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thoronet Abbey",
@@ -7072,7 +7760,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 415,
-   "file": "thoronet-abbey.png"
+   "file": "thoronet-abbey.png",
+   "lat": 43.45226,
+   "lng": 6.30233,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Carcassonne",
@@ -7180,7 +7872,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 421,
-   "file": "canal-du-midi.png"
+   "file": "canal-du-midi.png",
+   "lat": 43.61549,
+   "lng": 1.43456,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Capitole",
@@ -7308,7 +8004,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 428,
-   "file": "aigues-mortes.png"
+   "file": "aigues-mortes.png",
+   "lat": 43.56615,
+   "lng": 4.19154,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Albi Cathedral",
@@ -7341,7 +8041,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 430,
-   "file": "cordes-sur-ciel-bastide.png"
+   "file": "cordes-sur-ciel-bastide.png",
+   "lat": 44.06576,
+   "lng": 1.91189,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gorges du Tarn",
@@ -7374,7 +8078,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 432,
-   "file": "saint-guilhem-le-desert.png"
+   "file": "saint-guilhem-le-desert.png",
+   "lat": 43.734,
+   "lng": 3.54852,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Collioure",
@@ -7389,7 +8097,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 433,
-   "file": "collioure.png"
+   "file": "collioure.png",
+   "lat": 42.52505,
+   "lng": 3.08316,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cirque de Gavarnie",
@@ -7423,7 +8135,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 435,
-   "file": "pic-du-midi-de-bigorre.png"
+   "file": "pic-du-midi-de-bigorre.png",
+   "lat": 42.93678,
+   "lng": 0.14161,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Col du Tourmalet",
@@ -7438,7 +8154,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 436,
-   "file": "col-du-tourmalet.png"
+   "file": "col-du-tourmalet.png",
+   "lat": 42.90812,
+   "lng": 0.14524,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pyrénées National Park",
@@ -7544,7 +8264,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 442,
-   "file": "la-bambouseraie-en-cevennes.png"
+   "file": "la-bambouseraie-en-cevennes.png",
+   "lat": 44.07189,
+   "lng": 3.98057,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Uzès",
@@ -7559,7 +8283,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 443,
-   "file": "uzes.png"
+   "file": "uzes.png",
+   "lat": 44.01213,
+   "lng": 4.41967,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Abbey of Sainte-Foy",
@@ -7611,7 +8339,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 446,
-   "file": "roquefort-cheese-caves.png"
+   "file": "roquefort-cheese-caves.png",
+   "lat": 43.9746,
+   "lng": 2.99271,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saint-Cirq-Lapopie",
@@ -7626,7 +8358,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 447,
-   "file": "saint-cirq-lapopie.png"
+   "file": "saint-cirq-lapopie.png",
+   "lat": 44.46477,
+   "lng": 1.66875,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pont Valentré",
@@ -7696,7 +8432,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 451,
-   "file": "moissac-abbey.png"
+   "file": "moissac-abbey.png",
+   "lat": 44.10509,
+   "lng": 1.08467,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Train Jaune",
@@ -7711,7 +8451,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 452,
-   "file": "train-jaune.png"
+   "file": "train-jaune.png",
+   "lat": 42.5096,
+   "lng": 2.04562,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sète Canals",
@@ -7726,7 +8470,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 453,
-   "file": "sete-canals.png"
+   "file": "sete-canals.png",
+   "lat": 43.40144,
+   "lng": 3.69598,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The Grotto of Massabielle",
@@ -7816,7 +8564,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 458,
-   "file": "jardins-de-la-fontaine.png"
+   "file": "jardins-de-la-fontaine.png",
+   "lat": 43.84143,
+   "lng": 4.34973,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Musée Toulouse-Lautrec",
@@ -7867,7 +8619,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 461,
-   "file": "grotte-des-demoiselles.png"
+   "file": "grotte-des-demoiselles.png",
+   "lat": 43.90752,
+   "lng": 3.7446,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palais des Rois de Majorque",
@@ -7901,7 +8657,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 463,
-   "file": "forteresse-de-salses.png"
+   "file": "forteresse-de-salses.png",
+   "lat": 42.83844,
+   "lng": 2.91982,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Canigou",
@@ -7916,7 +8676,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 464,
-   "file": "canigou.png"
+   "file": "canigou.png",
+   "lat": 42.61741,
+   "lng": 2.4279,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Villefranche-de-Conflent",
@@ -7948,7 +8712,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 466,
-   "file": "pont-despagne.png"
+   "file": "pont-despagne.png",
+   "lat": 42.85023,
+   "lng": -0.13987,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cathedral of St. Bertrand de Comminges",
@@ -7982,7 +8750,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 468,
-   "file": "mirepoix.png"
+   "file": "mirepoix.png",
+   "lat": 43.74583,
+   "lng": 0.67194,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château de Quéribus",
@@ -8035,7 +8807,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 471,
-   "file": "minerve.png"
+   "file": "minerve.png",
+   "lat": 43.35396,
+   "lng": 2.74628,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Abbaye de Fontfroide",
@@ -8088,7 +8864,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 474,
-   "file": "pezenas.png"
+   "file": "pezenas.png",
+   "lat": 43.46118,
+   "lng": 3.42283,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Train à Vapeur des Cévennes",
@@ -8103,7 +8883,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 475,
-   "file": "train-a-vapeur-des-cevennes.png"
+   "file": "train-a-vapeur-des-cevennes.png",
+   "lat": 44.05069,
+   "lng": 3.98442,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Najac",
@@ -8118,7 +8902,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 476,
-   "file": "najac.png"
+   "file": "najac.png",
+   "lat": 44.22019,
+   "lng": 1.98093,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "La Couvertoirade",
@@ -8133,7 +8921,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 477,
-   "file": "la-couvertoirade.png"
+   "file": "la-couvertoirade.png",
+   "lat": 43.9135,
+   "lng": 3.31646,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Figeac",
@@ -8148,7 +8940,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 478,
-   "file": "figeac.png"
+   "file": "figeac.png",
+   "lat": 44.60923,
+   "lng": 2.03243,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jazz in Marciac",
@@ -8163,7 +8959,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 479,
-   "file": "jazz-in-marciac.png"
+   "file": "jazz-in-marciac.png",
+   "lat": 43.52532,
+   "lng": 0.16146,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rennes-le-Chateau",
@@ -8197,7 +8997,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 481,
-   "file": "lagrasse.png"
+   "file": "lagrasse.png",
+   "lat": 43.09044,
+   "lng": 2.62076,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chaos de Montpellier-le-Vieux",
@@ -8212,7 +9016,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 482,
-   "file": "chaos-de-montpellier-le-vieux.png"
+   "file": "chaos-de-montpellier-le-vieux.png",
+   "lat": 44.13725,
+   "lng": 3.20313,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Place de la Bourse",
@@ -8227,7 +9035,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 483,
-   "file": "place-de-la-bourse.png"
+   "file": "place-de-la-bourse.png",
+   "lat": 44.84146,
+   "lng": -0.57038,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dune du Pilat",
@@ -8279,7 +9091,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 486,
-   "file": "saint-emilion.png"
+   "file": "saint-emilion.png",
+   "lat": 44.89315,
+   "lng": -0.15607,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Biarritz Grande Plage",
@@ -8294,7 +9110,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 487,
-   "file": "biarritz-grande-plage.png"
+   "file": "biarritz-grande-plage.png",
+   "lat": 43.48533,
+   "lng": -1.55839,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rocher de la Vierge",
@@ -8309,7 +9129,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 488,
-   "file": "rocher-de-la-vierge.png"
+   "file": "rocher-de-la-vierge.png",
+   "lat": 43.48421,
+   "lng": -1.57058,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "La Cité du Vin",
@@ -8324,7 +9148,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 489,
-   "file": "la-cite-du-vin.png"
+   "file": "la-cite-du-vin.png",
+   "lat": 44.86145,
+   "lng": -0.54911,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Médoc Wine Route",
@@ -8339,7 +9167,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 490,
-   "file": "medoc-wine-route.png"
+   "file": "medoc-wine-route.png",
+   "lat": 44.94839,
+   "lng": -0.6307,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cap-Ferret lighthouse",
@@ -8372,7 +9204,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 492,
-   "file": "sarlat-la-caneda.png"
+   "file": "sarlat-la-caneda.png",
+   "lat": 44.88794,
+   "lng": 1.21613,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chateau de Beynac",
@@ -8424,7 +9260,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 495,
-   "file": "la-roque-gageac.png"
+   "file": "la-roque-gageac.png",
+   "lat": 44.82554,
+   "lng": 1.1835,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jardins de Marqueyssac",
@@ -8439,7 +9279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 496,
-   "file": "jardins-de-marqueyssac.png"
+   "file": "jardins-de-marqueyssac.png",
+   "lat": 44.82648,
+   "lng": 1.17079,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Collonges-la-Rouge",
@@ -8454,7 +9298,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 497,
-   "file": "collonges-la-rouge.png"
+   "file": "collonges-la-rouge.png",
+   "lat": 45.06046,
+   "lng": 1.65512,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St-Jean-de-Luz",
@@ -8469,7 +9317,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 498,
-   "file": "st-jean-de-luz.png"
+   "file": "st-jean-de-luz.png",
+   "lat": 43.38722,
+   "lng": -1.66369,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fêtes de Bayonne",
@@ -8484,7 +9336,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 499,
-   "file": "fetes-de-bayonne.png"
+   "file": "fetes-de-bayonne.png",
+   "lat": 43.48154,
+   "lng": -1.51504,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Le Train de la Rhune",
@@ -8518,7 +9374,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 501,
-   "file": "st-jean-pied-de-port.png"
+   "file": "st-jean-pied-de-port.png",
+   "lat": 43.16295,
+   "lng": -1.23805,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "La Rochelle Old Port",
@@ -8533,7 +9393,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 502,
-   "file": "la-rochelle-old-port.png"
+   "file": "la-rochelle-old-port.png",
+   "lat": 46.15852,
+   "lng": -1.23692,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aquarium La Rochelle",
@@ -8566,7 +9430,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 504,
-   "file": "ile-de-re.png"
+   "file": "ile-de-re.png",
+   "lat": 46.20411,
+   "lng": -1.36902,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort Boyard",
@@ -8618,7 +9486,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 507,
-   "file": "marais-poitevin.png"
+   "file": "marais-poitevin.png",
+   "lat": 46.32093,
+   "lng": -0.58697,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oradour-sur-Glane",
@@ -8633,7 +9505,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 508,
-   "file": "oradour-sur-glane.png"
+   "file": "oradour-sur-glane.png",
+   "lat": 45.93278,
+   "lng": 1.0325,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cognac Houses",
@@ -8648,7 +9524,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 509,
-   "file": "cognac-houses.png"
+   "file": "cognac-houses.png",
+   "lat": 45.69316,
+   "lng": -0.32502,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cordouan Lighthouse",
@@ -8681,7 +9561,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 511,
-   "file": "boulevard-des-pyrenees.png"
+   "file": "boulevard-des-pyrenees.png",
+   "lat": 43.29338,
+   "lng": -0.36788,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bordeaux Cathedral",
@@ -8750,7 +9634,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 515,
-   "file": "musee-national-de-prehistoire.png"
+   "file": "musee-national-de-prehistoire.png",
+   "lat": 44.93611,
+   "lng": 1.01384,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Domme",
@@ -8765,7 +9653,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 516,
-   "file": "domme.png"
+   "file": "domme.png",
+   "lat": 44.80227,
+   "lng": 1.214,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château des Milandes",
@@ -8798,7 +9690,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 518,
-   "file": "brantome.png"
+   "file": "brantome.png",
+   "lat": 45.36254,
+   "lng": 0.64941,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rouffignac Cave",
@@ -8831,7 +9727,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 520,
-   "file": "monpazier.png"
+   "file": "monpazier.png",
+   "lat": 44.67998,
+   "lng": 0.89374,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Espelette",
@@ -8846,7 +9746,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 521,
-   "file": "espelette.png"
+   "file": "espelette.png",
+   "lat": 43.34117,
+   "lng": -1.44808,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cathédrale Sainte-Marie",
@@ -8880,7 +9784,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 523,
-   "file": "hossegor.png"
+   "file": "hossegor.png",
+   "lat": 43.6584,
+   "lng": -1.42624,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dax Thermal Baths",
@@ -8895,7 +9803,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 524,
-   "file": "dax-thermal-baths.png"
+   "file": "dax-thermal-baths.png",
+   "lat": 43.70946,
+   "lng": -1.06263,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Île d'Oléron",
@@ -8910,7 +9822,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 525,
-   "file": "ile-doleron.png"
+   "file": "ile-doleron.png",
+   "lat": 45.94307,
+   "lng": -1.31618,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hermione",
@@ -8963,7 +9879,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 528,
-   "file": "angouleme-comics-festival.png"
+   "file": "angouleme-comics-festival.png",
+   "lat": 45.69276,
+   "lng": 0.43591,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Château de Pau",
@@ -8978,7 +9898,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 529,
-   "file": "chateau-de-pau.png"
+   "file": "chateau-de-pau.png",
+   "lat": 43.29499,
+   "lng": -0.37556,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gorges de Kakuetta",
@@ -8993,7 +9917,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 530,
-   "file": "gorges-de-kakuetta.png"
+   "file": "gorges-de-kakuetta.png",
+   "lat": 42.99872,
+   "lng": -0.84086,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pic du Midi d'Ossau",
@@ -9008,7 +9936,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 531,
-   "file": "pic-du-midi-dossau.png"
+   "file": "pic-du-midi-dossau.png",
+   "lat": 42.843,
+   "lng": -0.43806,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Talmont-sur-Gironde",
@@ -9023,7 +9955,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 532,
-   "file": "talmont-sur-gironde.png"
+   "file": "talmont-sur-gironde.png",
+   "lat": 45.53504,
+   "lng": -0.90726,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Citadelle de Blaye",
@@ -9038,7 +9974,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 533,
-   "file": "citadelle-de-blaye.png"
+   "file": "citadelle-de-blaye.png",
+   "lat": 45.12905,
+   "lng": -0.66579,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Abbey Church of Saint-Savin-sur-Gartempe",
@@ -9107,7 +10047,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 537,
-   "file": "scandola-nature-reserve.png"
+   "file": "scandola-nature-reserve.png",
+   "lat": 42.35688,
+   "lng": 8.56134,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bonifacio Citadel",
@@ -9137,7 +10081,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 539,
-   "file": "aiguilles-de-bavella.png"
+   "file": "aiguilles-de-bavella.png",
+   "lat": 41.80339,
+   "lng": 9.21456,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palombaggia Beach",
@@ -9152,7 +10100,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 540,
-   "file": "palombaggia-beach.png"
+   "file": "palombaggia-beach.png",
+   "lat": 41.56158,
+   "lng": 9.33383,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lavezzi Islands",
@@ -9167,7 +10119,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 541,
-   "file": "lavezzi-islands.png"
+   "file": "lavezzi-islands.png",
+   "lat": 41.33458,
+   "lng": 9.25903,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "GR20",
@@ -9182,7 +10138,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 542,
-   "file": "gr20.png"
+   "file": "gr20.png",
+   "lat": 42.51023,
+   "lng": 8.85028,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Calvi Citadel",
@@ -9197,7 +10157,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 543,
-   "file": "calvi-citadel.png"
+   "file": "calvi-citadel.png",
+   "lat": 42.56836,
+   "lng": 8.76068,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Îles Sanguinaires",
@@ -9212,7 +10176,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 544,
-   "file": "iles-sanguinaires.png"
+   "file": "iles-sanguinaires.png",
+   "lat": 41.87801,
+   "lng": 8.59343,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Napoleon's house",
@@ -9246,7 +10214,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 546,
-   "file": "corte-citadel.png"
+   "file": "corte-citadel.png",
+   "lat": 42.30445,
+   "lng": 9.14833,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Restonica Gorge",
@@ -9261,7 +10233,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 547,
-   "file": "restonica-gorge.png"
+   "file": "restonica-gorge.png",
+   "lat": 42.24828,
+   "lng": 9.05657,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cap Corse",
@@ -9276,7 +10252,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 548,
-   "file": "cap-corse.png"
+   "file": "cap-corse.png",
+   "lat": 43.02498,
+   "lng": 9.40671,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saint-Florent",
@@ -9291,7 +10271,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 549,
-   "file": "saint-florent.png"
+   "file": "saint-florent.png",
+   "lat": 42.68129,
+   "lng": 9.3025,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Porto-Vecchio Old Town",
@@ -9306,7 +10290,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 550,
-   "file": "porto-vecchio-old-town.png"
+   "file": "porto-vecchio-old-town.png",
+   "lat": 41.70063,
+   "lng": 9.37218,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Filitosa",
@@ -9340,7 +10328,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 552,
-   "file": "sartene.png"
+   "file": "sartene.png",
+   "lat": 41.62088,
+   "lng": 8.97219,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plage de Saleccia",
@@ -9355,7 +10347,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 553,
-   "file": "plage-de-saleccia.png"
+   "file": "plage-de-saleccia.png",
+   "lat": 42.72674,
+   "lng": 9.20555,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sant'Antonino",
@@ -9370,7 +10366,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 554,
-   "file": "santantonino.png"
+   "file": "santantonino.png",
+   "lat": 42.5889,
+   "lng": 8.90499,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Désert des Agriates",
@@ -9385,7 +10385,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 555,
-   "file": "desert-des-agriates.png"
+   "file": "desert-des-agriates.png",
+   "lat": 42.69605,
+   "lng": 9.16557,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lion de Roccapina",
@@ -9400,7 +10404,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 556,
-   "file": "lion-de-roccapina.png"
+   "file": "lion-de-roccapina.png",
+   "lat": 41.49776,
+   "lng": 8.93043,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Escalier du Roi d'Aragon",
@@ -9468,7 +10476,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 560,
-   "file": "piton-de-la-fournaise.png"
+   "file": "piton-de-la-fournaise.png",
+   "lat": -21.24312,
+   "lng": 55.70724,
+   "pin": "wikidata",
+   "qid": "Q1049644"
   },
   {
    "name": "Cirque de Mafate",
@@ -9483,7 +10495,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 561,
-   "file": "cirque-de-mafate.png"
+   "file": "cirque-de-mafate.png",
+   "lat": -21.05389,
+   "lng": 55.42056,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Piton des Neiges",
@@ -9498,7 +10514,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 562,
-   "file": "piton-des-neiges.png"
+   "file": "piton-des-neiges.png",
+   "lat": -21.09305,
+   "lng": 55.46706,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Réunion National Park",
@@ -9531,7 +10551,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 564,
-   "file": "la-soufriere.png"
+   "file": "la-soufriere.png",
+   "lat": -21.2403,
+   "lng": 55.7144,
+   "pin": "wikidata",
+   "qid": "Q20669795"
   },
   {
    "name": "Carbet Falls",
@@ -9561,7 +10585,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 566,
-   "file": "pointe-des-chateaux.png"
+   "file": "pointe-des-chateaux.png",
+   "lat": -21.1496,
+   "lng": 55.2718,
+   "pin": "wikidata",
+   "qid": "Q3393693"
   },
   {
    "name": "Les Saintes",
@@ -9756,7 +10784,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 579,
-   "file": "heart-of-voh.png"
+   "file": "heart-of-voh.png",
+   "lat": 48.88681,
+   "lng": 2.34302,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Guiana Space Centre",
@@ -9771,7 +10803,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 580,
-   "file": "guiana-space-centre.png"
+   "file": "guiana-space-centre.png",
+   "lat": 5.21238,
+   "lng": -52.77388,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Îles du Salut",
@@ -9786,7 +10822,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 581,
-   "file": "iles-du-salut.png"
+   "file": "iles-du-salut.png",
+   "lat": 5.1488,
+   "lng": -52.64317,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cirque de Cilaos",
@@ -9801,7 +10841,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 582,
-   "file": "cirque-de-cilaos.png"
+   "file": "cirque-de-cilaos.png",
+   "lat": -21.11775,
+   "lng": 55.45003,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hell-Bourg",
@@ -9816,7 +10860,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 583,
-   "file": "hell-bourg.png"
+   "file": "hell-bourg.png",
+   "lat": -21.0642,
+   "lng": 55.52226,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trou de Fer",
@@ -9831,7 +10879,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 584,
-   "file": "trou-de-fer.png"
+   "file": "trou-de-fer.png",
+   "lat": -21.03814,
+   "lng": 55.55311,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plage de Grande-Anse",

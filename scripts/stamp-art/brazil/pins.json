@@ -1,0 +1,824 @@
+{
+"national-congress": {
+"lat": -15.79952,
+"lng": -47.8641,
+"qid": null,
+"src": "photon",
+"label": "National Congress of Brazil"
+},
+"jk-memorial": {
+"lat": -15.78417,
+"lng": -47.91339,
+"qid": null,
+"src": "photon",
+"label": "JK Memorial"
+},
+"brasilia-tv-tower": {
+"lat": -15.79071,
+"lng": -47.89297,
+"qid": null,
+"src": "photon",
+"label": "TV Tower"
+},
+"santuario-dom-bosco": {
+"lat": -15.80057,
+"lng": -47.89477,
+"qid": null,
+"src": "photon",
+"label": "Santuário Dom Bosco"
+},
+"monumental-axis": {
+"lat": -15.80241,
+"lng": -47.85165,
+"qid": null,
+"src": "photon",
+"label": "Acesso Eixo Monumental"
+},
+"pontao-do-lago-sul": {
+"lat": -15.82553,
+"lng": -47.87153,
+"qid": null,
+"src": "photon",
+"label": "Pontão do Lago Sul"
+},
+"national-museum-of-the-republic": {
+"lat": -15.79694,
+"lng": -47.87933,
+"qid": "Q4818298",
+"src": "wikidata",
+"label": "Cultural Complex of the Republic"
+},
+"templo-da-boa-vontade": {
+"lat": -22.90332,
+"lng": -47.07713,
+"qid": null,
+"src": "photon",
+"label": "Praça Legião da Boa Vontade"
+},
+"panteao-da-patria-tancredo-neves": {
+"lat": -15.80162,
+"lng": -47.86023,
+"qid": null,
+"src": "photon",
+"label": "Panteão da Pátria e da Libertade Tancredo Neves"
+},
+"vale-do-amanhecer": {
+"lat": -15.67169,
+"lng": -47.64762,
+"qid": null,
+"src": "photon",
+"label": "Vale do Amanhecer"
+},
+"mosteiro-de-sao-bento": {
+"lat": -22.89677,
+"lng": -43.17792,
+"qid": null,
+"src": "photon",
+"label": "Igreja e Mosteiro de São Bento"
+},
+"real-gabinete-portugues-de-leitura": {
+"lat": -22.90537,
+"lng": -43.18221,
+"qid": null,
+"src": "photon",
+"label": "Real Gabinete Português de Leitura"
+},
+"mirante-dona-marta": {
+"lat": -22.94505,
+"lng": -43.19639,
+"qid": null,
+"src": "photon",
+"label": "Mirante Dona Marta"
+},
+"corcovado-rack-railway": {
+"lat": -22.9517,
+"lng": -43.2112,
+"qid": "Q1132053",
+"src": "wikidata",
+"label": "Corcovado Rack Railway"
+},
+"lopes-mendes-beach": {
+"lat": -30.09161,
+"lng": -51.73817,
+"qid": null,
+"src": "photon",
+"label": "Praça Ramão Lopes Mendes"
+},
+"trindade-beach": {
+"lat": -23.35073,
+"lng": -44.72569,
+"qid": null,
+"src": "photon",
+"label": "Trindade"
+},
+"armacao-dos-buzios": {
+"lat": -22.75978,
+"lng": -41.88753,
+"qid": null,
+"src": "photon",
+"label": "Armação dos Búzios"
+},
+"geriba-beach": {
+"lat": -22.78036,
+"lng": -41.91363,
+"qid": null,
+"src": "osm",
+"label": "Praia de Geribá, Geribá, Armação dos Búzios, Rio de Janeiro, Região Sudeste, Bra"
+},
+"praia-do-forno": {
+"lat": -22.96612,
+"lng": -42.01539,
+"qid": null,
+"src": "photon",
+"label": "Praia do Forno"
+},
+"pontal-do-atalaia": {
+"lat": -22.98334,
+"lng": -42.01486,
+"qid": null,
+"src": "photon",
+"label": "Pontal do Atalaia"
+},
+"praia-do-forte-cabo-frio": {
+"lat": -22.88657,
+"lng": -42.01818,
+"qid": null,
+"src": "photon",
+"label": "Praia do Forte"
+},
+"dedo-de-deus": {
+"lat": -22.43548,
+"lng": -42.98265,
+"qid": null,
+"src": "photon",
+"label": "Rua Dedo de Deus"
+},
+"pedra-bonita": {
+"lat": -22.98918,
+"lng": -43.28409,
+"qid": null,
+"src": "photon",
+"label": "Pedra Bonita"
+},
+"vidigal": {
+"lat": -22.99521,
+"lng": -43.24086,
+"qid": null,
+"src": "photon",
+"label": "Vidigal"
+},
+"mureta-da-urca": {
+"lat": -22.94856,
+"lng": -43.16376,
+"qid": null,
+"src": "photon",
+"label": "Mureta da Urca"
+},
+"confeitaria-colombo": {
+"lat": -22.90517,
+"lng": -43.17874,
+"qid": null,
+"src": "photon",
+"label": "Confeitaria Colombo"
+},
+"praca-xv": {
+"lat": -22.24527,
+"lng": -43.70003,
+"qid": null,
+"src": "photon",
+"label": "Praça XV de Novembro"
+},
+"etnias-mural": {
+"lat": -22.89448,
+"lng": -43.18665,
+"qid": null,
+"src": "photon",
+"label": "Olympic Mural"
+},
+"aquario": {
+"lat": -22.89313,
+"lng": -43.19285,
+"qid": null,
+"src": "photon",
+"label": "AquaRio"
+},
+"bioparque-do-rio": {
+"lat": -22.90539,
+"lng": -43.22998,
+"qid": null,
+"src": "photon",
+"label": "Rio de Janeiro Zoological Garden"
+},
+"feira-de-sao-cristovao": {
+"lat": -22.89629,
+"lng": -43.22027,
+"qid": null,
+"src": "photon",
+"label": "Feira de São Cristóvão"
+},
+"pedra-do-sal": {
+"lat": -22.898,
+"lng": -43.18555,
+"qid": null,
+"src": "photon",
+"label": "Pedra do Sal"
+},
+"joatinga-beach": {
+"lat": -23.01468,
+"lng": -43.29061,
+"qid": null,
+"src": "photon",
+"label": "Praia da Joatinga"
+},
+"ilha-de-paqueta": {
+"lat": -22.99411,
+"lng": -44.40876,
+"qid": null,
+"src": "photon",
+"label": "Ilha de Paquetá"
+},
+"angra-dos-reis-bay": {
+"lat": -23.0064,
+"lng": -44.31633,
+"qid": null,
+"src": "photon",
+"label": "Angra dos Reis"
+},
+"saco-do-mamangua": {
+"lat": -23.29402,
+"lng": -44.64093,
+"qid": null,
+"src": "photon",
+"label": "Mangue - Saco do Mamanguá"
+},
+"rua-das-pedras": {
+"lat": -22.75534,
+"lng": -41.88744,
+"qid": null,
+"src": "photon",
+"label": "Rua das Pedras"
+},
+"ferradura-beach": {
+"lat": -22.76876,
+"lng": -41.88092,
+"qid": null,
+"src": "photon",
+"label": "Condominio Ferradura Beach"
+},
+"orla-bardot": {
+"lat": -22.75266,
+"lng": -41.88424,
+"qid": null,
+"src": "photon",
+"label": "Brigitte Bardot"
+},
+"casa-de-santos-dumont": {
+"lat": -22.51035,
+"lng": -43.18425,
+"qid": null,
+"src": "photon",
+"label": "Casa de Santos Dumont"
+},
+"pico-da-caledonia": {
+"lat": -22.35353,
+"lng": -42.58707,
+"qid": null,
+"src": "photon",
+"label": "Caledônia"
+},
+"visconde-de-maua": {
+"lat": -22.3308,
+"lng": -44.53768,
+"qid": null,
+"src": "photon",
+"label": "Malharia Visconde de Mauá"
+},
+"penedo-finnish-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"itacoatiara-beach": {
+"lat": -22.97486,
+"lng": -43.03196,
+"qid": null,
+"src": "osm",
+"label": "Praia de Itacoatiara, Itacoatiara, Niterói, Rio de Janeiro, Região Sudeste, Bras"
+},
+"fortaleza-de-santa-cruz-da-barra": {
+"lat": -22.93802,
+"lng": -43.13382,
+"qid": null,
+"src": "photon",
+"label": "Fortaleza de Santa Cruz da Barra"
+},
+"itauna-beach": {
+"lat": -22.93355,
+"lng": -42.47566,
+"qid": null,
+"src": "photon",
+"label": "Itauna"
+},
+"conservatoria": {
+"lat": -22.28942,
+"lng": -43.92766,
+"qid": null,
+"src": "photon",
+"label": "Conservatória"
+},
+"liberdade": {
+"lat": -23.56645,
+"lng": -46.63136,
+"qid": null,
+"src": "photon",
+"label": "Liberdade"
+},
+"estacao-da-luz": {
+"lat": -23.53609,
+"lng": -46.63477,
+"qid": null,
+"src": "photon",
+"label": "Praça da Estação Luz"
+},
+"terraco-italia": {
+"lat": -23.54576,
+"lng": -46.64365,
+"qid": null,
+"src": "photon",
+"label": "Terraço Itália"
+},
+"museu-do-futebol": {
+"lat": -21.77504,
+"lng": -48.1706,
+"qid": null,
+"src": "photon",
+"label": "Museu do Futebol e dos Esportes de Araraquara"
+},
+"campos-do-jordao": {
+"lat": -22.7383,
+"lng": -45.59038,
+"qid": null,
+"src": "photon",
+"label": "Campos do Jordão"
+},
+"pedra-do-bau": {
+"lat": -22.68835,
+"lng": -45.66081,
+"qid": null,
+"src": "photon",
+"label": "Pedra do Baú"
+},
+"ilhabela": {
+"lat": -23.84463,
+"lng": -45.3313,
+"qid": null,
+"src": "photon",
+"label": "Ilhabela State Park"
+},
+"maresias-beach": {
+"lat": -23.79311,
+"lng": -45.55721,
+"qid": null,
+"src": "photon",
+"label": "Maresias Beach"
+},
+"thermas-dos-laranjais": {
+"lat": -20.71973,
+"lng": -48.9185,
+"qid": null,
+"src": "photon",
+"label": "Thermas dos Laranjais"
+},
+"hopi-hari": {
+"lat": -23.09676,
+"lng": -47.00793,
+"qid": null,
+"src": "photon",
+"label": "Hopi Hari"
+},
+"coffee-museum-of-santos": {
+"lat": -23.93223,
+"lng": -46.33005,
+"qid": null,
+"src": "photon",
+"label": "Museu do Café"
+},
+"edificio-martinelli": {
+"lat": -23.54552,
+"lng": -46.63524,
+"qid": null,
+"src": "photon",
+"label": "Edifício Martinelli"
+},
+"mosteiro-de-sao-bento-de-sao-paulo": {
+"lat": -23.54375,
+"lng": -46.63425,
+"qid": null,
+"src": "photon",
+"label": "Mosteiro de São Bento"
+},
+"patio-do-colegio": {
+"lat": -23.54823,
+"lng": -46.63319,
+"qid": null,
+"src": "photon",
+"label": "Largo Pátio do Colégio"
+},
+"rua-25-de-marco": {
+"lat": -23.54677,
+"lng": -46.63144,
+"qid": null,
+"src": "photon",
+"label": "Rua Vinte e Cinco de Março"
+},
+"museu-catavento": {
+"lat": -23.54411,
+"lng": -46.62788,
+"qid": null,
+"src": "photon",
+"label": "Catavento Cultural e Educacional"
+},
+"japan-house-sao-paulo": {
+"lat": -23.57066,
+"lng": -46.64461,
+"qid": null,
+"src": "photon",
+"label": "Japan House"
+},
+"museu-afro-brasil": {
+"lat": -23.58389,
+"lng": -46.65919,
+"qid": null,
+"src": "photon",
+"label": "Museu Afro-Brasil"
+},
+"pico-do-jaragua": {
+"lat": -23.45843,
+"lng": -46.76703,
+"qid": null,
+"src": "photon",
+"label": "Pico do Jaraguá"
+},
+"embu-das-artes": {
+"lat": -23.65005,
+"lng": -46.8494,
+"qid": null,
+"src": "photon",
+"label": "Feira Noturna de Embu das Artes"
+},
+"paranapiacaba": {
+"lat": -23.77767,
+"lng": -46.30129,
+"qid": null,
+"src": "photon",
+"label": "Paranapiacaba"
+},
+"pele-museum": {
+"lat": -23.9314,
+"lng": -46.33313,
+"qid": null,
+"src": "photon",
+"label": "Museu Pelé"
+},
+"pitangueiras-beach": {
+"lat": -23.9951,
+"lng": -46.25889,
+"qid": null,
+"src": "photon",
+"label": "Pitangueiras"
+},
+"bonete-beach": {
+"lat": -23.91681,
+"lng": -45.34482,
+"qid": null,
+"src": "photon",
+"label": "Bonete"
+},
+"castelhanos-beach": {
+"lat": -23.85839,
+"lng": -45.28941,
+"qid": null,
+"src": "photon",
+"label": "Castelhanos"
+},
+"itamambuca-beach": {
+"lat": -23.40115,
+"lng": -45.0013,
+"qid": null,
+"src": "photon",
+"label": "Itamambuca Beach"
+},
+"praia-do-felix": {
+"lat": -23.38931,
+"lng": -44.97157,
+"qid": null,
+"src": "photon",
+"label": "Praia do Félix"
+},
+"ilha-anchieta": {
+"lat": -23.54356,
+"lng": -45.06331,
+"qid": null,
+"src": "photon",
+"label": "Ilha Anchieta State Park"
+},
+"horto-florestal-de-campos-do-jordao": {
+"lat": -22.68406,
+"lng": -45.45492,
+"qid": null,
+"src": "photon",
+"label": "Campos do Jordão State Park"
+},
+"morro-do-elefante": {
+"lat": -22.7133,
+"lng": -45.56618,
+"qid": null,
+"src": "photon",
+"label": "Morro do Elefante"
+},
+"felicia-leirner-museum": {
+"lat": -22.74272,
+"lng": -45.63422,
+"qid": null,
+"src": "photon",
+"label": "Museu Felícia Leirner"
+},
+"holambra": {
+"lat": -22.63448,
+"lng": -47.06515,
+"qid": null,
+"src": "photon",
+"label": "Município da Estância Turística de Holambra"
+},
+"brotas": {
+"lat": -12.9879,
+"lng": -38.50145,
+"qid": null,
+"src": "photon",
+"label": "Engenho Velho de Brotas"
+},
+"petar-caves": {
+"lat": -24.54723,
+"lng": -48.6858,
+"qid": null,
+"src": "photon",
+"label": "Petar"
+},
+"ilha-do-cardoso": {
+"lat": -25.16169,
+"lng": -47.97441,
+"qid": null,
+"src": "photon",
+"label": "Ilha do Cardoso"
+},
+"sao-luiz-do-paraitinga": {
+"lat": -23.22205,
+"lng": -45.31084,
+"qid": null,
+"src": "photon",
+"label": "São Luiz do Paraitinga"
+},
+"santana-de-parnaiba": {
+"lat": -23.44467,
+"lng": -46.91677,
+"qid": null,
+"src": "photon",
+"label": "Santana de Parnaíba"
+},
+"inhotim": {
+"lat": -20.11859,
+"lng": -44.23459,
+"qid": null,
+"src": "photon",
+"label": "Reserva Particular do Patrimônio Natural Inhotim"
+},
+"mariana-historic-center": {
+"lat": -30.02767,
+"lng": -51.22278,
+"qid": null,
+"src": "photon",
+"label": "Mariana Simão"
+},
+"tiradentes": {
+"lat": -21.11047,
+"lng": -44.17429,
+"qid": null,
+"src": "photon",
+"label": "Tiradentes"
+},
+"sao-joao-del-rei-historic-center": {
+"lat": -15.61493,
+"lng": -56.00301,
+"qid": null,
+"src": "photon",
+"label": "São João Del Rei"
+},
+"diamantina-historic-center": {
+"lat": -11.18192,
+"lng": -40.53458,
+"qid": null,
+"src": "photon",
+"label": "Policlinica Regional do Piemonte da Diamantina"
+},
+"pampulha-modern-ensemble": {
+"lat": -19.85194,
+"lng": -43.97361,
+"qid": "Q9850285",
+"src": "wikidata",
+"label": "Pampulha Modern Ensemble"
+},
+"mercado-central-de-belo-horizonte": {
+"lat": -19.92296,
+"lng": -43.94311,
+"qid": null,
+"src": "photon",
+"label": "Mercado Central - Belo Horizonte"
+},
+"serra-do-cipo-national-park": {
+"lat": -19.33555,
+"lng": -43.62559,
+"qid": null,
+"src": "photon",
+"label": "Serra do Cipó"
+},
+"canions-de-furnas": {
+"lat": -20.6483,
+"lng": -46.26551,
+"qid": null,
+"src": "photon",
+"label": "Canyon de Furnas"
+},
+"ibitipoca-state-park": {
+"lat": -21.69609,
+"lng": -43.88608,
+"qid": null,
+"src": "photon",
+"label": "Ibitipoca State Park"
+},
+"maria-fumaca-tiradentes": {
+"lat": -20.85794,
+"lng": -49.3762,
+"qid": null,
+"src": "photon",
+"label": "Rua Maria Virgínia Tiradentes Agrelli"
+},
+"serro": {
+"lat": -18.60444,
+"lng": -43.37944,
+"qid": null,
+"src": "photon",
+"label": "Serro"
+},
+"praca-do-papa": {
+"lat": -19.95747,
+"lng": -43.91461,
+"qid": null,
+"src": "photon",
+"label": "Praça do Papa"
+},
+"museu-de-artes-e-oficios": {
+"lat": -19.91631,
+"lng": -43.9332,
+"qid": null,
+"src": "photon",
+"label": "Museu de Artes e Ofícios"
+},
+"savassi": {
+"lat": -19.93725,
+"lng": -43.93558,
+"qid": null,
+"src": "photon",
+"label": "Savassi"
+},
+"sao-thome-das-letras": {
+"lat": -21.72311,
+"lng": -44.98123,
+"qid": null,
+"src": "photon",
+"label": "Mirante de são thomé das letras"
+},
+"monte-verde": {
+"lat": -22.85822,
+"lng": -46.02774,
+"qid": null,
+"src": "photon",
+"label": "Monte Verde"
+},
+"santuario-do-caraca": {
+"lat": -20.0975,
+"lng": -43.48842,
+"qid": null,
+"src": "photon",
+"label": "Santuário do Caraça"
+},
+"gruta-de-maquine": {
+"lat": -19.1251,
+"lng": -44.35217,
+"qid": null,
+"src": "photon",
+"label": "Gruta de Maquiné"
+},
+"sabara": {
+"lat": -19.88658,
+"lng": -43.79934,
+"qid": null,
+"src": "photon",
+"label": "Rio Sabará"
+},
+"araxa-thermal-springs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pocos-de-caldas": {
+"lat": -21.8047,
+"lng": -46.50354,
+"qid": null,
+"src": "photon",
+"label": "Estância Poços de Caldas"
+},
+"parque-das-aguas-de-sao-lourenco": {
+"lat": -22.11253,
+"lng": -45.05493,
+"qid": null,
+"src": "photon",
+"label": "Parque das Águas de São Lourenço"
+},
+"parque-das-aguas-de-caxambu": {
+"lat": -20.72103,
+"lng": -46.59042,
+"qid": null,
+"src": "photon",
+"label": "Rua das Caçambas"
+},
+"topo-do-mundo": {
+"lat": -20.19527,
+"lng": -43.97905,
+"qid": null,
+"src": "photon",
+"label": "Topo do Mundo"
+},
+"lavras-novas": {
+"lat": -20.475,
+"lng": -43.52207,
+"qid": null,
+"src": "photon",
+"label": "Lavras Novas"
+},
+"museu-mariano-procopio": {
+"lat": -21.74614,
+"lng": -43.36002,
+"qid": null,
+"src": "photon",
+"label": "Mariano Procópio Museum"
+},
+"pedra-azul-state-park": {
+"lat": -17.0673,
+"lng": -41.48604,
+"qid": null,
+"src": "photon",
+"label": "Travessa Pedra Azul"
+},
+"praia-do-morro": {
+"lat": -20.65117,
+"lng": -40.48505,
+"qid": null,
+"src": "photon",
+"label": "Praia do Morro"
+},
+"itaunas-state-park": {
+"lat": -18.41898,
+"lng": -39.70746,
+"qid": "Q10345055",
+"src": "wikidata",
+"label": "Itaúnas State Park"
+},
+"terceira-ponte": {
+"lat": -20.32558,
+"lng": -40.28285,
+"qid": null,
+"src": "photon",
+"label": "Ponte Deputado Darcy Castello de Mendonça"
+},
+"domingos-martins": {
+"lat": -20.36465,
+"lng": -40.65858,
+"qid": null,
+"src": "photon",
+"label": "Domingos Martins"
+},
+"venda-nova-do-imigrante": {
+"lat": -20.33258,
+"lng": -41.12958,
+"qid": null,
+"src": "photon",
+"label": "Venda Nova do Imigrante"
+},
+"santuario-nacional-de-sao-jose-de-anchieta": {
+"lat": -20.80427,
+"lng": -40.65363,
+"qid": null,
+"src": "photon",
+"label": "Santuário Nacional de São José de Anchieta"
+}
+}

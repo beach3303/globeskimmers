@@ -197,7 +197,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 10,
-   "file": "gangnam.png"
+   "file": "gangnam.png",
+   "lat": 37.49646,
+   "lng": 127.02827,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cheonggyecheon Stream",
@@ -325,7 +329,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "namdaemun-market.png"
+   "file": "namdaemun-market.png",
+   "lat": 37.55928,
+   "lng": 126.97735,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Namdaemun Gate (Sungnyemun)",
@@ -492,7 +500,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 26,
-   "file": "itaewon.png"
+   "file": "itaewon.png",
+   "lat": 37.53867,
+   "lng": 126.99111,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ikseon-dong Hanok Village",
@@ -507,7 +519,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 27,
-   "file": "ikseon-dong-hanok-village.png"
+   "file": "ikseon-dong-hanok-village.png",
+   "lat": 37.5735,
+   "lng": 126.98985,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seongsu-dong",
@@ -522,7 +538,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 28,
-   "file": "seongsu-dong.png"
+   "file": "seongsu-dong.png",
+   "lat": 37.54048,
+   "lng": 127.05601,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yeouido Hangang Park",
@@ -537,7 +557,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 29,
-   "file": "yeouido-hangang-park.png"
+   "file": "yeouido-hangang-park.png",
+   "lat": 37.52567,
+   "lng": 126.93606,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Banpo Bridge Moonlight Rainbow Fountain",
@@ -570,7 +594,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 31,
-   "file": "starfield-library-coex.png"
+   "file": "starfield-library-coex.png",
+   "lat": 37.51017,
+   "lng": 127.06009,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seoul Forest",
@@ -697,7 +725,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 38,
-   "file": "mmca-seoul.png"
+   "file": "mmca-seoul.png",
+   "lat": 37.57553,
+   "lng": 126.9849,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Myeong-dong Cathedral",
@@ -859,7 +891,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "ihwa-mural-village.png"
+   "file": "ihwa-mural-village.png",
+   "lat": 37.57815,
+   "lng": 127.00722,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Inwangsan Mountain",
@@ -893,7 +929,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 49,
-   "file": "namsangol-hanok-village.png"
+   "file": "namsangol-hanok-village.png",
+   "lat": 37.55928,
+   "lng": 126.99448,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seochon Hanok Village",
@@ -908,7 +948,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "seochon-hanok-village.png"
+   "file": "seochon-hanok-village.png",
+   "lat": 37.57285,
+   "lng": 126.98952,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Samcheong-dong",
@@ -923,7 +967,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "samcheong-dong.png"
+   "file": "samcheong-dong.png",
+   "lat": 37.58509,
+   "lng": 126.98035,
+   "pin": "wikidata",
+   "qid": "Q2681229"
   },
   {
    "name": "Tongin Market",
@@ -938,7 +986,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 52,
-   "file": "tongin-market.png"
+   "file": "tongin-market.png",
+   "lat": 37.58076,
+   "lng": 126.97,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gyeongui Line Forest Park",
@@ -953,7 +1005,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "gyeongui-line-forest-park.png"
+   "file": "gyeongui-line-forest-park.png",
+   "lat": 37.5594,
+   "lng": 126.92487,
+   "pin": "wikidata",
+   "qid": "Q24861751"
   },
   {
    "name": "Seoullo 7017",
@@ -1004,7 +1060,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 56,
-   "file": "sinsa-dong-garosu-gil.png"
+   "file": "sinsa-dong-garosu-gil.png",
+   "lat": 37.52063,
+   "lng": 127.02317,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seonjeongneung Royal Tombs",
@@ -1090,7 +1150,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "haneul-park.png"
+   "file": "haneul-park.png",
+   "lat": 37.56806,
+   "lng": 126.88498,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Noryangjin Fish Market",
@@ -1105,7 +1169,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "noryangjin-fish-market.png"
+   "file": "noryangjin-fish-market.png",
+   "lat": 37.51345,
+   "lng": 126.9382,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Some Sevit (Sebitseom)",
@@ -1120,7 +1188,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "some-sevit.png"
+   "file": "some-sevit.png",
+   "lat": 37.51173,
+   "lng": 126.99491,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Korea Furniture Museum",
@@ -1188,7 +1260,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "national-folk-museum-of-korea.png"
+   "file": "national-folk-museum-of-korea.png",
+   "lat": 37.58083,
+   "lng": 126.97904,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Namsan Cable Car",
@@ -1203,7 +1279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "namsan-cable-car.png"
+   "file": "namsan-cable-car.png",
+   "lat": 37.55659,
+   "lng": 126.98179,
+   "pin": "wikidata",
+   "qid": "Q483222"
   },
   {
    "name": "DMZ & Joint Security Area (Panmunjom)",
@@ -1257,7 +1337,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "hwaseong-fortress.png"
+   "file": "hwaseong-fortress.png",
+   "lat": 37.28073,
+   "lng": 127.0102,
+   "pin": "wikidata",
+   "qid": "Q482423"
   },
   {
    "name": "Korean Folk Village",
@@ -1365,7 +1449,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "namhansanseong-fortress.png"
+   "file": "namhansanseong-fortress.png",
+   "lat": 37.47427,
+   "lng": 127.1941,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Petite France",
@@ -1380,7 +1468,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 78,
-   "file": "petite-france.png"
+   "file": "petite-france.png",
+   "lat": 37.71508,
+   "lng": 127.49053,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The Garden of Morning Calm",
@@ -1395,7 +1487,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "the-garden-of-morning-calm.png"
+   "file": "the-garden-of-morning-calm.png",
+   "lat": 37.74173,
+   "lng": 127.35202,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Heyri Art Village",
@@ -1446,7 +1542,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "seoul-zoo.png"
+   "file": "seoul-zoo.png",
+   "lat": 37.43394,
+   "lng": 127.01138,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chinatown (Incheon)",
@@ -1661,7 +1761,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 94,
-   "file": "icheon-ceramics-village.png"
+   "file": "icheon-ceramics-village.png",
+   "lat": 37.2951,
+   "lng": 127.4138,
+   "pin": "wikidata",
+   "qid": "Q136947704"
   },
   {
    "name": "Daebu Island",
@@ -1714,7 +1818,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "dumulmeori.png"
+   "file": "dumulmeori.png",
+   "lat": 37.53466,
+   "lng": 127.31254,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Semiwon Garden",
@@ -1729,7 +1837,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "semiwon-garden.png"
+   "file": "semiwon-garden.png",
+   "lat": 37.5387,
+   "lng": 127.32262,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hwadam Botanic Garden",
@@ -1744,7 +1856,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "hwadam-botanic-garden.png"
+   "file": "hwadam-botanic-garden.png",
+   "lat": 37.34146,
+   "lng": 127.28936,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gwangneung Royal Tomb & National Arboretum",
@@ -1954,7 +2070,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "eurwangni-beach.png"
+   "file": "eurwangni-beach.png",
+   "lat": 37.44692,
+   "lng": 126.37236,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jeondeungsa Temple",
@@ -1969,7 +2089,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "jeondeungsa-temple.png"
+   "file": "jeondeungsa-temple.png",
+   "lat": 37.63197,
+   "lng": 126.48465,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Manisan Mountain",
@@ -1984,7 +2108,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "manisan-mountain.png"
+   "file": "manisan-mountain.png",
+   "lat": 37.62973,
+   "lng": 126.41983,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ganghwa Peace Observatory",
@@ -2033,7 +2161,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "baengnyeongdo-island.png"
+   "file": "baengnyeongdo-island.png",
+   "lat": 37.9498,
+   "lng": 124.67243,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seoraksan National Park",
@@ -2085,7 +2217,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "ulsanbawi-rock.png"
+   "file": "ulsanbawi-rock.png",
+   "lat": 38.21458,
+   "lng": 128.57582,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sinheungsa Temple",
@@ -2154,7 +2290,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "jeongdongjin-beach.png"
+   "file": "jeongdongjin-beach.png",
+   "lat": 37.69766,
+   "lng": 129.02536,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ojukheon House",
@@ -2279,7 +2419,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "hwanseongul-cave.png"
+   "file": "hwanseongul-cave.png",
+   "lat": 37.32368,
+   "lng": 129.00834,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hwacheon Sancheoneo Ice Festival",
@@ -2309,7 +2453,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "sogeumsan-suspension-bridge.png"
+   "file": "sogeumsan-suspension-bridge.png",
+   "lat": 37.36837,
+   "lng": 127.82473,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museum SAN",
@@ -2356,7 +2504,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "sokcho-tourist-fishery-market.png"
+   "file": "sokcho-tourist-fishery-market.png",
+   "lat": 38.20477,
+   "lng": 128.5898,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Abai Village",
@@ -2371,7 +2523,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "abai-village.png"
+   "file": "abai-village.png",
+   "lat": 38.20328,
+   "lng": 128.5938,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baekdamsa Temple",
@@ -2386,7 +2542,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "baekdamsa-temple.png"
+   "file": "baekdamsa-temple.png",
+   "lat": 38.16493,
+   "lng": 128.37392,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hajodae Scenic Point",
@@ -2470,7 +2630,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "jumunjin-beach.png"
+   "file": "jumunjin-beach.png",
+   "lat": 37.90942,
+   "lng": 128.82121,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Haslla Art World",
@@ -2538,7 +2702,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "gangchon-rail-park.png"
+   "file": "gangchon-rail-park.png",
+   "lat": 37.8163,
+   "lng": 127.71286,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chiaksan National Park",
@@ -2553,7 +2721,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "chiaksan-national-park.png"
+   "file": "chiaksan-national-park.png",
+   "lat": 37.41409,
+   "lng": 128.05054,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Haesindang Park",
@@ -2640,7 +2812,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 152,
-   "file": "taebaeksan-national-park.png"
+   "file": "taebaeksan-national-park.png",
+   "lat": 37.1181,
+   "lng": 128.9156,
+   "pin": "wikidata",
+   "qid": "Q27306451"
   },
   {
    "name": "Hwaam Cave",
@@ -2672,7 +2848,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "cheongnyeongpo.png"
+   "file": "cheongnyeongpo.png",
+   "lat": 37.17067,
+   "lng": 128.44968,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seonam Village Korean Peninsula Terrain",
@@ -2751,7 +2931,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "gongsanseong-fortress.png"
+   "file": "gongsanseong-fortress.png",
+   "lat": 36.46314,
+   "lng": 127.12644,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tomb of King Muryeong",
@@ -2803,7 +2987,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "busosanseong-fortress.png"
+   "file": "busosanseong-fortress.png",
+   "lat": 36.28924,
+   "lng": 126.91519,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jeongnimsaji Temple and Museum",
@@ -2837,7 +3025,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "baekje-cultural-land.png"
+   "file": "baekje-cultural-land.png",
+   "lat": 36.30738,
+   "lng": 126.90724,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Beopjusa Temple",
@@ -2871,7 +3063,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "songnisan-national-park.png"
+   "file": "songnisan-national-park.png",
+   "lat": 36.62123,
+   "lng": 127.84401,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dodamsambong",
@@ -2886,7 +3082,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "dodamsambong.png"
+   "file": "dodamsambong.png",
+   "lat": 37,
+   "lng": 128.34389,
+   "pin": "wikidata",
+   "qid": "Q27267238"
   },
   {
    "name": "Guinsa Temple",
@@ -2901,7 +3101,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "guinsa-temple.png"
+   "file": "guinsa-temple.png",
+   "lat": 37.03129,
+   "lng": 128.47966,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gosu Cave",
@@ -2916,7 +3120,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "gosu-cave.png"
+   "file": "gosu-cave.png",
+   "lat": 36.98873,
+   "lng": 128.38163,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mancheonha Skywalk",
@@ -3017,7 +3225,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "boryeong-mud-festival.png"
+   "file": "boryeong-mud-festival.png",
+   "lat": 36.24633,
+   "lng": 126.57497,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Anmyeondo Island",
@@ -3032,7 +3244,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "anmyeondo-island.png"
+   "file": "anmyeondo-island.png",
+   "lat": 36.52653,
+   "lng": 126.34634,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Independence Hall of Korea",
@@ -3102,7 +3318,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "gungnamji-pond.png"
+   "file": "gungnamji-pond.png",
+   "lat": 36.26979,
+   "lng": 126.91256,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sobaeksan National Park",
@@ -3190,7 +3410,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "cheongju-early-printing-museum.png"
+   "file": "cheongju-early-printing-museum.png",
+   "lat": 36.64413,
+   "lng": 127.47146,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cheongnamdae",
@@ -3257,7 +3481,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "sejong-lake-park.png"
+   "file": "sejong-lake-park.png",
+   "lat": 36.494,
+   "lng": 127.274,
+   "pin": "wikidata",
+   "qid": "Q64506499"
   },
   {
    "name": "Kkotji Beach",
@@ -3287,7 +3515,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "taeanhaean-national-park.png"
+   "file": "taeanhaean-national-park.png",
+   "lat": 36.75327,
+   "lng": 126.29121,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oeam-ri Folk Village",
@@ -3442,7 +3674,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "suncheonman-national-garden.png"
+   "file": "suncheonman-national-garden.png",
+   "lat": 34.92697,
+   "lng": 127.49801,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Naganeupseong Castle (Folk Village)",
@@ -3506,7 +3742,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "metasequoia-lined-road.png"
+   "file": "metasequoia-lined-road.png",
+   "lat": 35.33414,
+   "lng": 127.0178,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mudeungsan National Park",
@@ -3540,7 +3780,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "may-18th-national-cemetery.png"
+   "file": "may-18th-national-cemetery.png",
+   "lat": 35.23165,
+   "lng": 126.94208,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Odongdo Island",
@@ -3555,7 +3799,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "odongdo-island.png"
+   "file": "odongdo-island.png",
+   "lat": 34.74373,
+   "lng": 127.74925,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hyangiram Hermitage",
@@ -3588,7 +3836,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "yeosu-maritime-cable-car.png"
+   "file": "yeosu-maritime-cable-car.png",
+   "lat": 34.73551,
+   "lng": 127.74726,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yudalsan Park",
@@ -3653,7 +3905,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "hongdo-island.png"
+   "file": "hongdo-island.png",
+   "lat": 34.53111,
+   "lng": 128.73139,
+   "pin": "wikidata",
+   "qid": "Q12625354"
   },
   {
    "name": "Purple Island (Banwoldo)",
@@ -3668,7 +3924,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "purple-island.png"
+   "file": "purple-island.png",
+   "lat": 34.7158,
+   "lng": 126.11413,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ttangkkeut Village (Land's End)",
@@ -3735,7 +3995,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "gyeonggijeon-shrine.png"
+   "file": "gyeonggijeon-shrine.png",
+   "lat": 35.81135,
+   "lng": 127.15152,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jeondong Cathedral",
@@ -3826,7 +4090,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "gwanghalluwon-garden.png"
+   "file": "gwanghalluwon-garden.png",
+   "lat": 35.4028,
+   "lng": 127.37954,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Deogyusan National Park",
@@ -3841,7 +4109,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 224,
-   "file": "deogyusan-national-park.png"
+   "file": "deogyusan-national-park.png",
+   "lat": 35.87173,
+   "lng": 127.77012,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maisan Mountain (Tapsa Temple)",
@@ -3856,7 +4128,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "maisan-mountain.png"
+   "file": "maisan-mountain.png",
+   "lat": 35.7586,
+   "lng": 127.41164,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gochang Jungnim-ri Dolmens",
@@ -3871,7 +4147,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "gochang-jungnim-ri-dolmens.png"
+   "file": "gochang-jungnim-ri-dolmens.png",
+   "lat": 35.44576,
+   "lng": 126.64219,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seonamsa Temple",
@@ -3903,7 +4183,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "soswaewon-garden.png"
+   "file": "soswaewon-garden.png",
+   "lat": 35.18363,
+   "lng": 127.01218,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Asia Culture Center",
@@ -3936,7 +4220,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "yangnim-dong-penguin-village.png"
+   "file": "yangnim-dong-penguin-village.png",
+   "lat": 35.14024,
+   "lng": 126.91687,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "1913 Songjeong Station Market",
@@ -3951,7 +4239,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 231,
-   "file": "1913-songjeong-station-market.png"
+   "file": "1913-songjeong-station-market.png",
+   "lat": 35.13591,
+   "lng": 126.79151,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gwangju National Museum",
@@ -3985,7 +4277,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 233,
-   "file": "jinnamgwan-hall.png"
+   "file": "jinnamgwan-hall.png",
+   "lat": 34.74169,
+   "lng": 127.7366,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Geomundo & Baekdo Islands",
@@ -4000,7 +4296,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "geomundo-baekdo-islands.png"
+   "file": "geomundo-baekdo-islands.png",
+   "lat": 34.02707,
+   "lng": 127.31109,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gatbawi (Mokpo)",
@@ -4051,7 +4351,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 237,
-   "file": "cheongsando-island.png"
+   "file": "cheongsando-island.png",
+   "lat": 34.18107,
+   "lng": 126.85744,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Heuksando Island",
@@ -4066,7 +4370,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "heuksando-island.png"
+   "file": "heuksando-island.png",
+   "lat": 34.68457,
+   "lng": 125.44157,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dasan Chodang",
@@ -4081,7 +4389,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "dasan-chodang.png"
+   "file": "dasan-chodang.png",
+   "lat": 34.57635,
+   "lng": 126.75021,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Daeheungsa Temple",
@@ -4096,7 +4408,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "daeheungsa-temple.png"
+   "file": "daeheungsa-temple.png",
+   "lat": 36.84046,
+   "lng": 127.42266,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Omokdae Pavilion",
@@ -4111,7 +4427,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "omokdae-pavilion.png"
+   "file": "omokdae-pavilion.png",
+   "lat": 35.81337,
+   "lng": 127.15201,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jeonju Nambu Market",
@@ -4126,7 +4446,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "jeonju-nambu-market.png"
+   "file": "jeonju-nambu-market.png",
+   "lat": 35.81219,
+   "lng": 127.14745,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gunsan Modern History Museum",
@@ -4177,7 +4501,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 245,
-   "file": "chaeseokgang-cliffs.png"
+   "file": "chaeseokgang-cliffs.png",
+   "lat": 35.62704,
+   "lng": 126.46818,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Naesosa Temple",
@@ -4192,7 +4520,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 246,
-   "file": "naesosa-temple.png"
+   "file": "naesosa-temple.png",
+   "lat": 35.61752,
+   "lng": 126.58725,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gochang-eupseong Fortress",
@@ -4207,7 +4539,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "gochang-eupseong-fortress.png"
+   "file": "gochang-eupseong-fortress.png",
+   "lat": 35.42956,
+   "lng": 126.7048,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seonunsa Temple",
@@ -4222,7 +4558,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 248,
-   "file": "seonunsa-temple.png"
+   "file": "seonunsa-temple.png",
+   "lat": 35.49724,
+   "lng": 126.57822,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Daedunsan Mountain",
@@ -4490,7 +4830,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 263,
-   "file": "huinnyeoul-culture-village.png"
+   "file": "huinnyeoul-culture-village.png",
+   "lat": 35.07776,
+   "lng": 129.04526,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "United Nations Memorial Cemetery",
@@ -4524,7 +4868,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 265,
-   "file": "busan-x-the-sky.png"
+   "file": "busan-x-the-sky.png",
+   "lat": 35.15983,
+   "lng": 129.16974,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "BIFF Square",
@@ -4557,7 +4905,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 267,
-   "file": "songdo-marine-cable-car.png"
+   "file": "songdo-marine-cable-car.png",
+   "lat": 34.79915,
+   "lng": 126.36971,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nurimaru APEC House",
@@ -4572,7 +4924,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 268,
-   "file": "nurimaru-apec-house.png"
+   "file": "nurimaru-apec-house.png",
+   "lat": 35.15235,
+   "lng": 129.15137,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oryukdo Skywalk",
@@ -4587,7 +4943,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 269,
-   "file": "oryukdo-skywalk.png"
+   "file": "oryukdo-skywalk.png",
+   "lat": 35.10057,
+   "lng": 129.12473,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Igidae Coastal Walk",
@@ -4602,7 +4962,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 270,
-   "file": "igidae-coastal-walk.png"
+   "file": "igidae-coastal-walk.png",
+   "lat": 35.13211,
+   "lng": 129.12047,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Songjeong Beach",
@@ -4652,7 +5016,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "spa-land-centum-city.png"
+   "file": "spa-land-centum-city.png",
+   "lat": 35.16872,
+   "lng": 129.1294,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Busan Cinema Center",
@@ -4703,7 +5071,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 276,
-   "file": "ahopsan-forest.png"
+   "file": "ahopsan-forest.png",
+   "lat": 35.19521,
+   "lng": 129.21848,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Maritime Museum",
@@ -4753,7 +5125,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 279,
-   "file": "geumjeongsanseong-fortress.png"
+   "file": "geumjeongsanseong-fortress.png",
+   "lat": 35.25149,
+   "lng": 129.04543,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Samgwangsa Temple",
@@ -4768,7 +5144,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 280,
-   "file": "samgwangsa-temple.png"
+   "file": "samgwangsa-temple.png",
+   "lat": 35.17476,
+   "lng": 129.04367,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bulguksa Temple",
@@ -4859,7 +5239,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 285,
-   "file": "daereungwon-tomb-complex.png"
+   "file": "daereungwon-tomb-complex.png",
+   "lat": 37.74419,
+   "lng": 127.08279,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hwangnidan-gil",
@@ -4947,7 +5331,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 290,
-   "file": "hahoe-folk-village.png"
+   "file": "hahoe-folk-village.png",
+   "lat": 36.53806,
+   "lng": 128.52056,
+   "pin": "wikidata",
+   "qid": "Q45865"
   },
   {
    "name": "Byeongsanseowon Confucian Academy",
@@ -4962,7 +5350,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 291,
-   "file": "byeongsanseowon-confucian-academy.png"
+   "file": "byeongsanseowon-confucian-academy.png",
+   "lat": 36.72658,
+   "lng": 128.84331,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dosan Seowon Confucian Academy",
@@ -4994,7 +5386,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 293,
-   "file": "buseoksa-temple.png"
+   "file": "buseoksa-temple.png",
+   "lat": 36.99739,
+   "lng": 128.68665,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Juwangsan National Park",
@@ -5009,7 +5405,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 294,
-   "file": "juwangsan-national-park.png"
+   "file": "juwangsan-national-park.png",
+   "lat": 36.39756,
+   "lng": 129.18986,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ulleungdo Island",
@@ -5024,7 +5424,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 295,
-   "file": "ulleungdo-island.png"
+   "file": "ulleungdo-island.png",
+   "lat": 37.50111,
+   "lng": 130.85861,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Homigot Sunrise Square",
@@ -5039,7 +5443,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 296,
-   "file": "homigot-sunrise-square.png"
+   "file": "homigot-sunrise-square.png",
+   "lat": 36.07679,
+   "lng": 129.56718,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mungyeongsaejae Pass",
@@ -5054,7 +5462,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 297,
-   "file": "mungyeongsaejae-pass.png"
+   "file": "mungyeongsaejae-pass.png",
+   "lat": 36.76155,
+   "lng": 128.07698,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gaya Tumuli (Goryeong Jisan-dong)",
@@ -5162,7 +5574,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 303,
-   "file": "namsan-mountain.png"
+   "file": "namsan-mountain.png",
+   "lat": 35.79947,
+   "lng": 129.24324,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Golgulsa Temple",
@@ -5196,7 +5612,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 305,
-   "file": "tomb-of-king-munmu.png"
+   "file": "tomb-of-king-munmu.png",
+   "lat": 35.73966,
+   "lng": 129.48369,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oksan Seowon",
@@ -5230,7 +5650,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "woryeonggyo-bridge.png"
+   "file": "woryeonggyo-bridge.png",
+   "lat": 35.80327,
+   "lng": 129.42438,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bongjeongsa Temple",
@@ -5245,7 +5669,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 308,
-   "file": "bongjeongsa-temple.png"
+   "file": "bongjeongsa-temple.png",
+   "lat": 36.65327,
+   "lng": 128.66272,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Andong Mask Dance Festival",
@@ -5260,7 +5688,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 309,
-   "file": "andong-mask-dance-festival.png"
+   "file": "andong-mask-dance-festival.png",
+   "lat": 36.56018,
+   "lng": 128.73109,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sosu Seowon Confucian Academy",
@@ -5275,7 +5707,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 310,
-   "file": "sosu-seowon-confucian-academy.png"
+   "file": "sosu-seowon-confucian-academy.png",
+   "lat": 36.72658,
+   "lng": 128.84331,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jusanji Pond",
@@ -5290,7 +5726,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 311,
-   "file": "jusanji-pond.png"
+   "file": "jusanji-pond.png",
+   "lat": 36.37419,
+   "lng": 129.18258,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pohang Space Walk",
@@ -5305,7 +5745,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 312,
-   "file": "pohang-space-walk.png"
+   "file": "pohang-space-walk.png",
+   "lat": 36.06511,
+   "lng": 129.39044,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Guryongpo Japanese House Street",
@@ -5335,7 +5779,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 314,
-   "file": "seongnyugul-cave.png"
+   "file": "seongnyugul-cave.png",
+   "lat": 36.95382,
+   "lng": 129.37966,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jikjisa Temple",
@@ -5368,7 +5816,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 316,
-   "file": "hoeryongpo-village.png"
+   "file": "hoeryongpo-village.png",
+   "lat": 36.61957,
+   "lng": 128.36738,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Haeinsa Temple",
@@ -5398,7 +5850,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 318,
-   "file": "seomun-market.png"
+   "file": "seomun-market.png",
+   "lat": 35.86943,
+   "lng": 128.58071,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mt. Palgong (Palgongsan)",
@@ -5432,7 +5888,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 320,
-   "file": "donghwasa-temple.png"
+   "file": "donghwasa-temple.png",
+   "lat": 35.98879,
+   "lng": 128.69771,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gatbawi (Daegu)",
@@ -5483,7 +5943,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 323,
-   "file": "daewangam-park.png"
+   "file": "daewangam-park.png",
+   "lat": 35.49236,
+   "lng": 129.44018,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ganjeolgot Cape",
@@ -5498,7 +5962,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 324,
-   "file": "ganjeolgot-cape.png"
+   "file": "ganjeolgot-cape.png",
+   "lat": 35.35921,
+   "lng": 129.36179,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taehwagang National Garden",
@@ -5513,7 +5981,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 325,
-   "file": "taehwagang-national-garden.png"
+   "file": "taehwagang-national-garden.png",
+   "lat": 35.54971,
+   "lng": 129.29969,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bangudae Petroglyphs",
@@ -5528,7 +6000,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 326,
-   "file": "bangudae-petroglyphs.png"
+   "file": "bangudae-petroglyphs.png",
+   "lat": 35.60388,
+   "lng": 129.1778,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hallyeosudo Viewing Ropeway",
@@ -5576,7 +6052,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 329,
-   "file": "hallyeohaesang-national-park.png"
+   "file": "hallyeohaesang-national-park.png",
+   "lat": 34.7197,
+   "lng": 128.6506,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oedo Island (Oedo Botania)",
@@ -5610,7 +6090,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 331,
-   "file": "windy-hill.png"
+   "file": "windy-hill.png",
+   "lat": 34.74329,
+   "lng": 128.66331,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "German Village",
@@ -5625,7 +6109,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 332,
-   "file": "german-village.png"
+   "file": "german-village.png",
+   "lat": 34.79923,
+   "lng": 128.04013,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gacheon Daraengi Village",
@@ -5640,7 +6128,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 333,
-   "file": "gacheon-daraengi-village.png"
+   "file": "gacheon-daraengi-village.png",
+   "lat": 35.09634,
+   "lng": 129.00879,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Boriam Hermitage",
@@ -5655,7 +6147,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 334,
-   "file": "boriam-hermitage.png"
+   "file": "boriam-hermitage.png",
+   "lat": 34.75216,
+   "lng": 127.983,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jinhae Gunhangje Cherry Blossom Festival",
@@ -5739,7 +6235,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 339,
-   "file": "upo-wetland.png"
+   "file": "upo-wetland.png",
+   "lat": 35.55302,
+   "lng": 128.41482,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Suseong Lake",
@@ -5839,7 +6339,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 345,
-   "file": "yeongnam-alps.png"
+   "file": "yeongnam-alps.png",
+   "lat": 35.55192,
+   "lng": 129.07755,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Somaemuldo Island",
@@ -5854,7 +6358,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 346,
-   "file": "somaemuldo-island.png"
+   "file": "somaemuldo-island.png",
+   "lat": 34.78758,
+   "lng": 128.47924,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Haegeumgang",
@@ -5887,7 +6395,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 348,
-   "file": "geoje-pow-camp-historic-park.png"
+   "file": "geoje-pow-camp-historic-park.png",
+   "lat": 34.87608,
+   "lng": 128.6246,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gyeonghwa Station Cherry Blossom Road",
@@ -5902,7 +6414,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 349,
-   "file": "gyeonghwa-station-cherry-blossom-road.png"
+   "file": "gyeonghwa-station-cherry-blossom-road.png",
+   "lat": 35.15935,
+   "lng": 128.6865,
+   "pin": "wikidata",
+   "qid": "Q124315902"
   },
   {
    "name": "Jeodo Skywalk",
@@ -5990,7 +6506,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 354,
-   "file": "hwagae-cherry-blossom-road.png"
+   "file": "hwagae-cherry-blossom-road.png",
+   "lat": 35.20874,
+   "lng": 127.63701,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yeongnamnu Pavilion",
@@ -6005,7 +6525,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 355,
-   "file": "yeongnamnu-pavilion.png"
+   "file": "yeongnamnu-pavilion.png",
+   "lat": 35.49245,
+   "lng": 128.75503,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tomb of King Suro",
@@ -6148,7 +6672,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 363,
-   "file": "cheonjeyeon-waterfall.png"
+   "file": "cheonjeyeon-waterfall.png",
+   "lat": 33.25386,
+   "lng": 126.41832,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jusangjeolli Cliff",
@@ -6199,7 +6727,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 366,
-   "file": "udo-island.png"
+   "file": "udo-island.png",
+   "lat": 33.50726,
+   "lng": 126.955,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hyeopjae Beach",
@@ -6214,7 +6746,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 367,
-   "file": "hyeopjae-beach.png"
+   "file": "hyeopjae-beach.png",
+   "lat": 33.39511,
+   "lng": 126.24028,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hamdeok Beach",
@@ -6229,7 +6765,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 368,
-   "file": "hamdeok-beach.png"
+   "file": "hamdeok-beach.png",
+   "lat": 33.54319,
+   "lng": 126.66988,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hallim Park",
@@ -6281,7 +6821,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 371,
-   "file": "yongmeori-coast.png"
+   "file": "yongmeori-coast.png",
+   "lat": 33.23182,
+   "lng": 126.31468,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jeju Olle Trail",
@@ -6296,7 +6840,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 372,
-   "file": "jeju-olle-trail.png"
+   "file": "jeju-olle-trail.png",
+   "lat": 33.209,
+   "lng": 126.26779,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seongeup Folklore Village",
@@ -6346,7 +6894,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 375,
-   "file": "osulloc-tea-museum.png"
+   "file": "osulloc-tea-museum.png",
+   "lat": 33.30595,
+   "lng": 126.28949,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dongmun Traditional Market",
@@ -6361,7 +6913,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 376,
-   "file": "dongmun-traditional-market.png"
+   "file": "dongmun-traditional-market.png",
+   "lat": 36.7826,
+   "lng": 126.45582,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yongduam Rock",
@@ -6394,7 +6950,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 378,
-   "file": "aqua-planet-jeju.png"
+   "file": "aqua-planet-jeju.png",
+   "lat": 33.43302,
+   "lng": 126.92773,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Woljeongri Beach",
@@ -6409,7 +6969,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 379,
-   "file": "woljeongri-beach.png"
+   "file": "woljeongri-beach.png",
+   "lat": 33.55599,
+   "lng": 126.79603,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jungmun Saekdal Beach",
@@ -6424,7 +6988,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 380,
-   "file": "jungmun-saekdal-beach.png"
+   "file": "jungmun-saekdal-beach.png",
+   "lat": 33.24485,
+   "lng": 126.40904,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Iho Tewoo Beach",
@@ -6457,7 +7025,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 382,
-   "file": "spirited-garden.png"
+   "file": "spirited-garden.png",
+   "lat": 33.32526,
+   "lng": 126.25493,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Love Land (Jeju Loveland)",
@@ -6490,7 +7062,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 384,
-   "file": "saryeoni-forest-path.png"
+   "file": "saryeoni-forest-path.png",
+   "lat": 33.3952,
+   "lng": 126.68504,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bijarim Forest",
@@ -6522,7 +7098,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 386,
-   "file": "oedolgae-rock.png"
+   "file": "oedolgae-rock.png",
+   "lat": 33.23922,
+   "lng": 126.54485,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jeju Stone Park",
@@ -6537,7 +7117,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 387,
-   "file": "jeju-stone-park.png"
+   "file": "jeju-stone-park.png",
+   "lat": 33.4509,
+   "lng": 126.66133,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eco Land Theme Park",
@@ -6552,7 +7136,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 388,
-   "file": "eco-land-theme-park.png"
+   "file": "eco-land-theme-park.png",
+   "lat": 37.43524,
+   "lng": 126.62934,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Geomunoreum",
@@ -6567,7 +7155,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 389,
-   "file": "geomunoreum.png"
+   "file": "geomunoreum.png",
+   "lat": 33.45913,
+   "lng": 126.72556,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Darangshi Oreum",
@@ -6582,7 +7174,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 390,
-   "file": "darangshi-oreum.png"
+   "file": "darangshi-oreum.png",
+   "lat": 33.47771,
+   "lng": 126.82153,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jeju April 3rd Peace Park",
@@ -6629,7 +7225,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 393,
-   "file": "bunker-de-lumieres.png"
+   "file": "bunker-de-lumieres.png",
+   "lat": 33.4403,
+   "lng": 126.89917,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Snoopy Garden",
@@ -6644,7 +7244,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 394,
-   "file": "snoopy-garden.png"
+   "file": "snoopy-garden.png",
+   "lat": 33.44474,
+   "lng": 126.7797,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seogwipo Maeil Olle Market",
@@ -6659,7 +7263,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 395,
-   "file": "seogwipo-maeil-olle-market.png"
+   "file": "seogwipo-maeil-olle-market.png",
+   "lat": 33.24925,
+   "lng": 126.56336,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lee Jung-seop Street",
@@ -6674,7 +7282,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 396,
-   "file": "lee-jung-seop-street.png"
+   "file": "lee-jung-seop-street.png",
+   "lat": 33.24586,
+   "lng": 126.56486,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Soesokkak Estuary",
@@ -6689,7 +7301,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 397,
-   "file": "soesokkak-estuary.png"
+   "file": "soesokkak-estuary.png",
+   "lat": 33.25259,
+   "lng": 126.62347,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marado Island",
@@ -6704,7 +7320,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 398,
-   "file": "marado-island.png"
+   "file": "marado-island.png",
+   "lat": 33.11606,
+   "lng": 126.26635,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jeju Mokgwana",
@@ -6719,7 +7339,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 399,
-   "file": "jeju-mokgwana.png"
+   "file": "jeju-mokgwana.png",
+   "lat": 33.51396,
+   "lng": 126.52204,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

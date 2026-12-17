@@ -1,0 +1,1862 @@
+{
+"kota-tua": {
+"lat": -6.13118,
+"lng": 106.81075,
+"qid": null,
+"src": "photon",
+"label": "Kota Tua Jakarta"
+},
+"fatahillah-square": {
+"lat": -6.13472,
+"lng": 106.81323,
+"qid": null,
+"src": "photon",
+"label": "Taman Fatahillah"
+},
+"sunda-kelapa-harbour": {
+"lat": -6.12159,
+"lng": 106.81029,
+"qid": null,
+"src": "photon",
+"label": "Pelabuhan Sunda Kelapa"
+},
+"national-museum-of-indonesia": {
+"lat": -6.17623,
+"lng": 106.82165,
+"qid": null,
+"src": "photon",
+"label": "National Museum of Indonesia"
+},
+"ancol-dreamland": {
+"lat": -6.12158,
+"lng": 106.83714,
+"qid": null,
+"src": "photon",
+"label": "Ancol Dreamland Theme Park"
+},
+"dunia-fantasi": {
+"lat": -6.1272,
+"lng": 106.83362,
+"qid": null,
+"src": "photon",
+"label": "Dunia Fantasi"
+},
+"thousand-islands": {
+"lat": -5.63505,
+"lng": 106.58035,
+"qid": null,
+"src": "photon",
+"label": "Thousand Islands"
+},
+"selamat-datang-monument": {
+"lat": -6.19498,
+"lng": 106.82307,
+"qid": null,
+"src": "photon",
+"label": "Welcome Monument"
+},
+"glodok": {
+"lat": -6.14618,
+"lng": 106.81318,
+"qid": null,
+"src": "photon",
+"label": "Taman Kantor Kelurahan Glodok"
+},
+"jin-de-yuan-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"wayang-museum": {
+"lat": -6.13481,
+"lng": 106.81251,
+"qid": null,
+"src": "photon",
+"label": "Wayang Museum"
+},
+"museum-macan": {
+"lat": -6.19115,
+"lng": 106.76762,
+"qid": null,
+"src": "photon",
+"label": "Museum MACAN"
+},
+"menteng": {
+"lat": -6.19828,
+"lng": 106.83616,
+"qid": null,
+"src": "photon",
+"label": "Menteng"
+},
+"pasar-baru": {
+"lat": -6.16571,
+"lng": 106.83464,
+"qid": null,
+"src": "photon",
+"label": "Pasar Baru"
+},
+"sea-world-ancol": {
+"lat": -6.12718,
+"lng": 106.84161,
+"qid": null,
+"src": "photon",
+"label": "Sea World"
+},
+"kebun-raya-bogor": {
+"lat": -6.5983,
+"lng": 106.79942,
+"qid": null,
+"src": "photon",
+"label": "Bogor Botanical Gardens"
+},
+"baduy-villages": {
+"lat": -6.59608,
+"lng": 106.22586,
+"qid": null,
+"src": "photon",
+"label": "Baduy"
+},
+"puncak-pass": {
+"lat": -6.70501,
+"lng": 106.994,
+"qid": null,
+"src": "photon",
+"label": "Puncak Pass"
+},
+"braga-street": {
+"lat": -6.91725,
+"lng": 107.60529,
+"qid": null,
+"src": "photon",
+"label": "Braga"
+},
+"asia-africa-conference-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pangandaran-beach": {
+"lat": -7.69302,
+"lng": 108.64944,
+"qid": null,
+"src": "photon",
+"label": "Pangandaran Beach"
+},
+"ciletuh-palabuhanratu-geopark": {
+"lat": -7.12316,
+"lng": 106.47902,
+"qid": null,
+"src": "photon",
+"label": "Geopark Ciletuh"
+},
+"kasepuhan-palace": {
+"lat": -6.72757,
+"lng": 108.57183,
+"qid": null,
+"src": "photon",
+"label": "Palace Kasepuhan"
+},
+"anyer-beach": {
+"lat": -6.1444,
+"lng": 105.85591,
+"qid": null,
+"src": "photon",
+"label": "ASTON Anyer Beach Hotel"
+},
+"sawarna-beach": {
+"lat": -6.97846,
+"lng": 106.29943,
+"qid": null,
+"src": "photon",
+"label": "Sawarna Beach"
+},
+"cibodas-botanical-garden": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gunung-mas-tea-plantation": {
+"lat": -6.70298,
+"lng": 106.97156,
+"qid": null,
+"src": "photon",
+"label": "Gunung Mas Tea Plantation Entry Point"
+},
+"floating-market-lembang": {
+"lat": -6.81883,
+"lng": 107.61803,
+"qid": null,
+"src": "photon",
+"label": "Lembang Floating Market"
+},
+"dusun-bambu": {
+"lat": -6.78947,
+"lng": 107.57951,
+"qid": null,
+"src": "photon",
+"label": "Dusun Bambu"
+},
+"ciater-hot-springs": {
+"lat": -6.76143,
+"lng": 107.62591,
+"qid": null,
+"src": "photon",
+"label": "Hot Springs"
+},
+"tebing-keraton": {
+"lat": -6.83486,
+"lng": 107.6639,
+"qid": null,
+"src": "photon",
+"label": "Tebing Keraton"
+},
+"cipanas-garut-hot-springs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"batu-karas-beach": {
+"lat": -7.74888,
+"lng": 108.50122,
+"qid": null,
+"src": "photon",
+"label": "Surfspot Batu Karas"
+},
+"palabuhanratu-beach": {
+"lat": -6.98824,
+"lng": 106.55037,
+"qid": null,
+"src": "photon",
+"label": "Palabuhanratu"
+},
+"kanoman-palace": {
+"lat": -6.72277,
+"lng": 108.56817,
+"qid": null,
+"src": "photon",
+"label": "Kanoman Palace"
+},
+"sunyaragi-cave": {
+"lat": -6.73665,
+"lng": 108.54343,
+"qid": null,
+"src": "photon",
+"label": "Taman Wisata Gua Sunyaragi"
+},
+"trusmi-batik-village": {
+"lat": -6.70131,
+"lng": 108.50775,
+"qid": null,
+"src": "photon",
+"label": "BT Batik Trusmi"
+},
+"mount-ciremai": {
+"lat": -6.88002,
+"lng": 108.41048,
+"qid": null,
+"src": "photon",
+"label": "Gunung Ciremai National Park"
+},
+"malioboro-street": {
+"lat": -7.79826,
+"lng": 110.3633,
+"qid": null,
+"src": "photon",
+"label": "KHAS Malioboro Hotel Yogyakarta"
+},
+"mount-merapi": {
+"lat": -7.5599,
+"lng": 110.43028,
+"qid": null,
+"src": "photon",
+"label": "Mount Merapi National Park"
+},
+"dieng-plateau": {
+"lat": -7.21579,
+"lng": 109.90656,
+"qid": null,
+"src": "photon",
+"label": "Dieng Plateau"
+},
+"taman-sari-water-castle": {
+"lat": -7.81005,
+"lng": 110.35921,
+"qid": null,
+"src": "photon",
+"label": "Taman Sari Water Castle"
+},
+"punthuk-setumbu": {
+"lat": -7.6108,
+"lng": 110.18129,
+"qid": null,
+"src": "photon",
+"label": "Borobudur Nirwana Sunrise / Punthuk Setumbu"
+},
+"gereja-ayam": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tugu-yogyakarta": {
+"lat": -7.78291,
+"lng": 110.36707,
+"qid": null,
+"src": "photon",
+"label": "Tugu Pal Putih Yogyakarta"
+},
+"timang-beach": {
+"lat": -8.17565,
+"lng": 110.66328,
+"qid": null,
+"src": "photon",
+"label": "Pantai Timang"
+},
+"arjuna-temple-complex": {
+"lat": -7.20496,
+"lng": 109.90782,
+"qid": null,
+"src": "photon",
+"label": "Arjuna Temple complex"
+},
+"dieng-coloured-lake": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sikunir-hill": {
+"lat": -7.97109,
+"lng": 112.60246,
+"qid": null,
+"src": "photon",
+"label": "Dieng Hill Regency"
+},
+"semarang-old-town": {
+"lat": -6.96802,
+"lng": 110.42975,
+"qid": null,
+"src": "photon",
+"label": "Soto seger semarang kota lama"
+},
+"karimunjawa-islands": {
+"lat": -5.82967,
+"lng": 110.46864,
+"qid": null,
+"src": "photon",
+"label": "Karimunjawa Islands"
+},
+"kasunanan-palace": {
+"lat": -7.57793,
+"lng": 110.82723,
+"qid": null,
+"src": "photon",
+"label": "keraton kasunanan"
+},
+"mangkunegaran-palace": {
+"lat": -7.566,
+"lng": 110.8231,
+"qid": null,
+"src": "photon",
+"label": "Museum Pura Mangkunegaran"
+},
+"great-mosque-of-demak": {
+"lat": -6.8947,
+"lng": 110.63735,
+"qid": null,
+"src": "photon",
+"label": "Demak Great Mosque"
+},
+"merapi-lava-tour": {
+"lat": -7.58932,
+"lng": 110.44508,
+"qid": null,
+"src": "photon",
+"label": "Treck Tour Merapi"
+},
+"alun-alun-kidul": {
+"lat": -7.81184,
+"lng": 110.3632,
+"qid": null,
+"src": "photon",
+"label": "Alun Alun Kidul"
+},
+"beringharjo-market": {
+"lat": -7.79949,
+"lng": 110.36739,
+"qid": null,
+"src": "photon",
+"label": "Masjid Muttaqien Beringharjo"
+},
+"fort-vredeburg": {
+"lat": -7.79974,
+"lng": 110.36694,
+"qid": null,
+"src": "photon",
+"label": "Museum Fort Vredeburg (Diorama 4)"
+},
+"parangkusumo-sand-dunes": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"imogiri-royal-cemetery": {
+"lat": -7.92041,
+"lng": 110.39579,
+"qid": null,
+"src": "photon",
+"label": "Royal Tombs of Imogiri"
+},
+"hutan-pinus-mangunan": {
+"lat": -7.92106,
+"lng": 110.43542,
+"qid": null,
+"src": "photon",
+"label": "Hutan Pinus Asri"
+},
+"sri-gethuk-waterfall": {
+"lat": -7.94324,
+"lng": 110.48954,
+"qid": null,
+"src": "photon",
+"label": "Sri Gethuk"
+},
+"kalibiru": {
+"lat": -7.86724,
+"lng": 110.14836,
+"qid": null,
+"src": "photon",
+"label": "Masjid Agung Kulon Progo"
+},
+"breksi-cliff": {
+"lat": -7.78143,
+"lng": 110.50498,
+"qid": null,
+"src": "photon",
+"label": "Breksi Cliff"
+},
+"mount-sindoro": {
+"lat": -7.30139,
+"lng": 109.99893,
+"qid": null,
+"src": "photon",
+"label": "Kawasan Gunung Sindoro"
+},
+"mount-sumbing": {
+"lat": -7.40178,
+"lng": 110.06601,
+"qid": null,
+"src": "photon",
+"label": "Kawasan Gunung Sumbing"
+},
+"dieng-culture-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"blenduk-church": {
+"lat": -6.96816,
+"lng": 110.42746,
+"qid": null,
+"src": "photon",
+"label": "Blenduk Church"
+},
+"gedong-songo-temples": {
+"lat": -7.20565,
+"lng": 110.33785,
+"qid": null,
+"src": "photon",
+"label": "Candi V Gedong Songgo"
+},
+"rawa-pening": {
+"lat": -7.28779,
+"lng": 110.4344,
+"qid": null,
+"src": "photon",
+"label": "Rawa Pening"
+},
+"klewer-market": {
+"lat": -7.57551,
+"lng": 110.82653,
+"qid": null,
+"src": "photon",
+"label": "Klewer Market"
+},
+"kampung-batik-laweyan": {
+"lat": -7.56576,
+"lng": 110.82746,
+"qid": null,
+"src": "photon",
+"label": "Solo Batik"
+},
+"cetho-temple": {
+"lat": -7.59574,
+"lng": 111.15813,
+"qid": null,
+"src": "photon",
+"label": "Candi Cetho"
+},
+"mount-lawu": {
+"lat": -7.62738,
+"lng": 111.19432,
+"qid": null,
+"src": "photon",
+"label": "Gunung Lawu"
+},
+"mount-merbabu": {
+"lat": -7.45424,
+"lng": 110.43969,
+"qid": null,
+"src": "photon",
+"label": "Mount Merbabu"
+},
+"baturaden": {
+"lat": -7.31216,
+"lng": 109.22781,
+"qid": null,
+"src": "photon",
+"label": "Lokawisata Baturraden"
+},
+"mount-slamet": {
+"lat": -7.38201,
+"lng": 109.33366,
+"qid": null,
+"src": "photon",
+"label": "SLAMET"
+},
+"penanjakan-viewpoint": {
+"lat": -7.91139,
+"lng": 112.95304,
+"qid": null,
+"src": "photon",
+"label": "Car park and lowest viewpoint"
+},
+"tengger-sand-sea": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mount-semeru": {
+"lat": -8.10784,
+"lng": 112.92248,
+"qid": null,
+"src": "photon",
+"label": "Mount Semeru"
+},
+"ranu-kumbolo": {
+"lat": -8.04922,
+"lng": 112.92151,
+"qid": null,
+"src": "photon",
+"label": "Ranu Kumbolo"
+},
+"red-island": {
+"lat": -8.60508,
+"lng": 114.02613,
+"qid": null,
+"src": "photon",
+"label": "Red Island"
+},
+"g-land": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"heroes-monument": {
+"lat": -7.24586,
+"lng": 112.73782,
+"qid": null,
+"src": "photon",
+"label": "Heroes Monument"
+},
+"jatim-park": {
+"lat": -7.88414,
+"lng": 112.52539,
+"qid": null,
+"src": "photon",
+"label": "Museum Etnik Jatim Park 1"
+},
+"jodipan-rainbow-village": {
+"lat": -7.98335,
+"lng": 112.63774,
+"qid": null,
+"src": "photon",
+"label": "Colorful Village Jodipan"
+},
+"penataran-temple": {
+"lat": -8.01642,
+"lng": 112.2095,
+"qid": null,
+"src": "photon",
+"label": "Penataran Temple"
+},
+"bung-karnos-grave": {
+"lat": -8.09108,
+"lng": 112.18367,
+"qid": null,
+"src": "photon",
+"label": "Patung Bung Karno"
+},
+"trowulan": {
+"lat": -7.56006,
+"lng": 112.38053,
+"qid": null,
+"src": "photon",
+"label": "Museum Majapahit Trowulan"
+},
+"karapan-sapi": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bangsring-underwater": {
+"lat": -8.06574,
+"lng": 114.42226,
+"qid": null,
+"src": "photon",
+"label": "02, Paras Putih, Bangsring"
+},
+"submarine-monument": {
+"lat": -7.26543,
+"lng": 112.75031,
+"qid": null,
+"src": "photon",
+"label": "Submarine Monument"
+},
+"ampel-mosque": {
+"lat": -7.22997,
+"lng": 112.74287,
+"qid": null,
+"src": "photon",
+"label": "Masjid Agung Sunan Ampel"
+},
+"al-akbar-mosque": {
+"lat": -7.25807,
+"lng": 112.6783,
+"qid": null,
+"src": "photon",
+"label": "Masjid Al-Akbar"
+},
+"sanggar-agung-temple": {
+"lat": -7.24723,
+"lng": 112.8023,
+"qid": null,
+"src": "photon",
+"label": "Sanggar Agung Temple"
+},
+"tunjungan-street": {
+"lat": -7.26239,
+"lng": 112.73901,
+"qid": null,
+"src": "photon",
+"label": "Tunjungan Plaza"
+},
+"selecta": {
+"lat": -7.81858,
+"lng": 112.52589,
+"qid": null,
+"src": "photon",
+"label": "Taman Rekreasi Selecta"
+},
+"paralayang-hill": {
+"lat": -8.02688,
+"lng": 110.34614,
+"qid": null,
+"src": "photon",
+"label": "Watuguprit Paralayang Hill"
+},
+"kidal-temple": {
+"lat": -8.02584,
+"lng": 112.70911,
+"qid": null,
+"src": "photon",
+"label": "Kidal Temple"
+},
+"balekambang-beach": {
+"lat": -8.40331,
+"lng": 112.53977,
+"qid": null,
+"src": "photon",
+"label": "Balekambang beach"
+},
+"tiga-warna-beach": {
+"lat": -8.44413,
+"lng": 112.67156,
+"qid": null,
+"src": "photon",
+"label": "Pantai Tiga Warna"
+},
+"sempu-island": {
+"lat": -8.44658,
+"lng": 112.69536,
+"qid": null,
+"src": "photon",
+"label": "Sempu Island Nature Reserve"
+},
+"mount-arjuno-welirang": {
+"lat": -7.73426,
+"lng": 112.57499,
+"qid": null,
+"src": "photon",
+"label": "Arjuno-Welirang"
+},
+"bajang-ratu-gate": {
+"lat": -7.56774,
+"lng": 112.39876,
+"qid": null,
+"src": "photon",
+"label": "Candi Bajang Ratu"
+},
+"mount-kelud": {
+"lat": -7.86285,
+"lng": 112.07029,
+"qid": null,
+"src": "photon",
+"label": "Jalan Kelud"
+},
+"papuma-beach": {
+"lat": -8.43278,
+"lng": 113.55319,
+"qid": null,
+"src": "photon",
+"label": "Papuma"
+},
+"jember-fashion-carnaval": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jatiluwih-rice-terraces": {
+"lat": -8.3702,
+"lng": 115.1312,
+"qid": null,
+"src": "photon",
+"label": "Jatiluwih Rice Terraces"
+},
+"mount-batur": {
+"lat": -8.23942,
+"lng": 115.37796,
+"qid": null,
+"src": "photon",
+"label": "Mount Batur"
+},
+"seminyak": {
+"lat": -8.68986,
+"lng": 115.16678,
+"qid": null,
+"src": "photon",
+"label": "Seminyak"
+},
+"canggu": {
+"lat": -8.6399,
+"lng": 115.1436,
+"qid": null,
+"src": "photon",
+"label": "Canggu"
+},
+"kecak-dance-at-uluwatu": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ubud-palace": {
+"lat": -8.50672,
+"lng": 115.26271,
+"qid": null,
+"src": "photon",
+"label": "Puri Saren Agung Ubud Palace"
+},
+"ubud-art-market": {
+"lat": -8.50643,
+"lng": 115.26156,
+"qid": null,
+"src": "photon",
+"label": "Prianka Ubud art market"
+},
+"bali-safari-marine-park": {
+"lat": -8.5805,
+"lng": 115.34389,
+"qid": null,
+"src": "photon",
+"label": "Bali Safari & Marine Park"
+},
+"handara-gate": {
+"lat": -8.25307,
+"lng": 115.15832,
+"qid": null,
+"src": "photon",
+"label": "Balinese Gates"
+},
+"menjangan-island": {
+"lat": -8.16699,
+"lng": 114.46259,
+"qid": null,
+"src": "photon",
+"label": "West Bali National Park"
+},
+"lake-batur": {
+"lat": -8.25496,
+"lng": 115.41211,
+"qid": null,
+"src": "photon",
+"label": "Lake Batur"
+},
+"mount-agung": {
+"lat": -8.34289,
+"lng": 115.50721,
+"qid": null,
+"src": "photon",
+"label": "Mount Agung"
+},
+"amed": {
+"lat": -8.33458,
+"lng": 115.64094,
+"qid": null,
+"src": "photon",
+"label": "Amed"
+},
+"usat-liberty-shipwreck": {
+"lat": -8.27391,
+"lng": 115.59261,
+"qid": null,
+"src": "photon",
+"label": "USAT Liberty Wreck"
+},
+"batu-bolong-beach": {
+"lat": -8.65953,
+"lng": 115.13014,
+"qid": null,
+"src": "osm",
+"label": "Pantai Batu Bolong, Canggu, Kuta Utara, Badung, Bali, 80363, Indonesia"
+},
+"echo-beach": {
+"lat": -8.65368,
+"lng": 115.1276,
+"qid": null,
+"src": "photon",
+"label": "Perissos Echo Beach Canggu"
+},
+"bingin-beach": {
+"lat": -8.80567,
+"lng": 115.11307,
+"qid": null,
+"src": "photon",
+"label": "Bingin Beach"
+},
+"pandawa-beach": {
+"lat": -8.8458,
+"lng": 115.18509,
+"qid": null,
+"src": "photon",
+"label": "Pandawa Beach"
+},
+"jimbaran-bay": {
+"lat": -8.78338,
+"lng": 115.15942,
+"qid": null,
+"src": "photon",
+"label": "Four Seasons Bali at Jimbaran Bay"
+},
+"geger-beach-nusa-dua": {
+"lat": -8.8198,
+"lng": 115.22436,
+"qid": null,
+"src": "photon",
+"label": "Pura Geger Beach"
+},
+"angels-billabong": {
+"lat": -8.73353,
+"lng": 115.44899,
+"qid": null,
+"src": "photon",
+"label": "Angel's Billabong"
+},
+"broken-beach": {
+"lat": -8.73313,
+"lng": 115.4508,
+"qid": null,
+"src": "photon",
+"label": "Broken Beach"
+},
+"diamond-beach": {
+"lat": -8.77614,
+"lng": 115.61864,
+"qid": null,
+"src": "photon",
+"label": "Diamond Beach"
+},
+"manta-point": {
+"lat": -8.79848,
+"lng": 115.52949,
+"qid": null,
+"src": "photon",
+"label": "Manta Point"
+},
+"nusa-lembongan": {
+"lat": -8.67873,
+"lng": 115.45755,
+"qid": null,
+"src": "photon",
+"label": "Nusa Lembongan"
+},
+"tukad-cepung-waterfall": {
+"lat": -8.44232,
+"lng": 115.3879,
+"qid": null,
+"src": "photon",
+"label": "Tukad Cepung Artifical Waterfall"
+},
+"arma-museum": {
+"lat": -8.52287,
+"lng": 115.26477,
+"qid": null,
+"src": "photon",
+"label": "Agung Rai Museum of Art (ARMA)"
+},
+"bali-zoo": {
+"lat": -8.59127,
+"lng": 115.26454,
+"qid": null,
+"src": "photon",
+"label": "Bali Zoo"
+},
+"sukawati-art-market": {
+"lat": -8.59645,
+"lng": 115.28234,
+"qid": null,
+"src": "photon",
+"label": "Sukawati Art Market"
+},
+"bali-swing": {
+"lat": -8.49049,
+"lng": 115.24012,
+"qid": null,
+"src": "photon",
+"label": "Bali-swing"
+},
+"bali-botanic-garden": {
+"lat": -8.27398,
+"lng": 115.15383,
+"qid": null,
+"src": "photon",
+"label": "Bali Botanic Garden"
+},
+"lake-buyan-lake-tamblingan": {
+"lat": -8.26038,
+"lng": 115.09932,
+"qid": null,
+"src": "photon",
+"label": "Buyan-Tamblingan Lakes Nature Park"
+},
+"wanagiri-hidden-hills": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"banyumala-twin-waterfalls": {
+"lat": -8.2173,
+"lng": 115.10166,
+"qid": null,
+"src": "photon",
+"label": "Banyumala Waterfall"
+},
+"munduk": {
+"lat": -8.26837,
+"lng": 115.07771,
+"qid": null,
+"src": "photon",
+"label": "Munduk"
+},
+"brahmavihara-arama": {
+"lat": -8.21136,
+"lng": 114.97415,
+"qid": null,
+"src": "photon",
+"label": "Brahma Vihara Arama Banjar"
+},
+"pemuteran": {
+"lat": -8.17338,
+"lng": 114.64212,
+"qid": null,
+"src": "photon",
+"label": "Pemuteran"
+},
+"pura-ulun-danu-batur": {
+"lat": -8.25463,
+"lng": 115.33606,
+"qid": null,
+"src": "photon",
+"label": "Pura Ulun Danu Batur"
+},
+"toya-devasya-hot-springs": {
+"lat": 2.40716,
+"lng": 99.04386,
+"qid": null,
+"src": "photon",
+"label": "Siregar aek na las (small hot springs)"
+},
+"trunyan-village": {
+"lat": -8.21022,
+"lng": 115.365,
+"qid": null,
+"src": "photon",
+"label": "Sunrise over Pinggan Village"
+},
+"virgin-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"candidasa": {
+"lat": -8.5097,
+"lng": 115.57159,
+"qid": null,
+"src": "photon",
+"label": "Candidasa"
+},
+"tenganan-village": {
+"lat": -8.47647,
+"lng": 115.57222,
+"qid": null,
+"src": "photon",
+"label": "Tenganan"
+},
+"sidemen-valley": {
+"lat": -8.48443,
+"lng": 115.43867,
+"qid": null,
+"src": "photon",
+"label": "Sidemen"
+},
+"goa-lawah": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kerta-gosa": {
+"lat": -8.53557,
+"lng": 115.40333,
+"qid": null,
+"src": "photon",
+"label": "Taman Kertha Gosa"
+},
+"dreamland-beach": {
+"lat": -8.79956,
+"lng": 115.11764,
+"qid": null,
+"src": "photon",
+"label": "Dreamland Beach"
+},
+"balangan-beach": {
+"lat": -8.79233,
+"lng": 115.1232,
+"qid": null,
+"src": "photon",
+"label": "Balangan Beach"
+},
+"medewi-beach": {
+"lat": -8.41981,
+"lng": 114.80522,
+"qid": null,
+"src": "photon",
+"label": "Medewi Beach"
+},
+"gili-trawangan": {
+"lat": -8.35034,
+"lng": 116.03626,
+"qid": null,
+"src": "photon",
+"label": "Gili Trawangan"
+},
+"kuta-lombok": {
+"lat": -8.89394,
+"lng": 116.28337,
+"qid": null,
+"src": "photon",
+"label": "Pantai Kuta Lombok / Kuta Mandalika"
+},
+"padar-island": {
+"lat": -8.60699,
+"lng": 119.57294,
+"qid": null,
+"src": "photon",
+"label": "Komodo National Park"
+},
+"pink-beach-komodo": {
+"lat": -8.60137,
+"lng": 119.52052,
+"qid": null,
+"src": "photon",
+"label": "Pink Beach"
+},
+"labuan-bajo": {
+"lat": -8.48993,
+"lng": 119.87646,
+"qid": null,
+"src": "photon",
+"label": "Labuan Bajo"
+},
+"wae-rebo-village": {
+"lat": -8.76932,
+"lng": 120.28398,
+"qid": null,
+"src": "photon",
+"label": "Wae Rebo"
+},
+"gili-air-lombok": {
+"lat": -8.35771,
+"lng": 116.08116,
+"qid": null,
+"src": "photon",
+"label": "Gili Air"
+},
+"gili-meno-lombok": {
+"lat": -8.35056,
+"lng": 116.05696,
+"qid": null,
+"src": "photon",
+"label": "Gili Meno"
+},
+"senggigi-beach": {
+"lat": -8.50072,
+"lng": 116.04657,
+"qid": null,
+"src": "photon",
+"label": "Kila Senggigi Beach Hotel"
+},
+"sade-village": {
+"lat": -8.8394,
+"lng": 116.29219,
+"qid": null,
+"src": "photon",
+"label": "Sade Sasak Village"
+},
+"sendang-gile-tiu-kelep-waterfalls": {
+"lat": -8.30536,
+"lng": 116.4067,
+"qid": null,
+"src": "photon",
+"label": "Path To Sendang Gile And Tiu Kelep Waterfall"
+},
+"mount-tambora": {
+"lat": -8.4889,
+"lng": 117.41888,
+"qid": null,
+"src": "photon",
+"label": "Tambora Market"
+},
+"moyo-island": {
+"lat": -8.38923,
+"lng": 117.52806,
+"qid": null,
+"src": "photon",
+"label": "Tanjung Pasir Moyo Island"
+},
+"rinca-island": {
+"lat": -8.60699,
+"lng": 119.57294,
+"qid": null,
+"src": "photon",
+"label": "Komodo National Park"
+},
+"manta-point-komodo": {
+"lat": -8.58366,
+"lng": 119.99156,
+"qid": null,
+"src": "photon",
+"label": "View point on Labuan Bajo & Komodo"
+},
+"spider-web-rice-fields": {
+"lat": -8.59302,
+"lng": 120.36348,
+"qid": null,
+"src": "photon",
+"label": "Lingko Spider Web Rice Fields"
+},
+"liang-bua-cave": {
+"lat": -8.53083,
+"lng": 120.44347,
+"qid": null,
+"src": "photon",
+"label": "Liang Bua cave (Hobbit cave)"
+},
+"bena-traditional-village": {
+"lat": -8.87763,
+"lng": 120.98583,
+"qid": null,
+"src": "photon",
+"label": "Bena traditional village"
+},
+"alor-archipelago": {
+"lat": -8.29114,
+"lng": 124.77772,
+"qid": null,
+"src": "photon",
+"label": "Alor Archipelago"
+},
+"weekuri-lagoon": {
+"lat": -9.49109,
+"lng": 118.95983,
+"qid": null,
+"src": "photon",
+"label": "Weekuri Lagoon"
+},
+"walakiri-beach": {
+"lat": -9.62861,
+"lng": 120.42751,
+"qid": null,
+"src": "photon",
+"label": "Walakiri beach"
+},
+"wairinding-hill": {
+"lat": -10.18771,
+"lng": 120.27761,
+"qid": null,
+"src": "photon",
+"label": "Luku Wairinding"
+},
+"ratenggaro-village": {
+"lat": -9.62737,
+"lng": 119.00422,
+"qid": null,
+"src": "photon",
+"label": "Ratenggaro Village"
+},
+"nihiwatu-beach": {
+"lat": -9.74508,
+"lng": 119.17999,
+"qid": null,
+"src": "photon",
+"label": "Nihiwatu Beach"
+},
+"pasola-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nemberala-beach": {
+"lat": -10.8914,
+"lng": 122.82247,
+"qid": null,
+"src": "photon",
+"label": "Hotel Nemberala Beach"
+},
+"mawun-beach": {
+"lat": -8.90221,
+"lng": 116.23234,
+"qid": null,
+"src": "photon",
+"label": "Mawun Beach"
+},
+"benang-stokel-benang-kelambu-waterfalls": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pink-beach-lombok": {
+"lat": -8.85931,
+"lng": 116.58086,
+"qid": null,
+"src": "photon",
+"label": "Pink Beach"
+},
+"pura-lingsar": {
+"lat": -8.57581,
+"lng": 116.18014,
+"qid": null,
+"src": "photon",
+"label": "Pura Lingsar"
+},
+"mayura-water-palace": {
+"lat": -8.58685,
+"lng": 116.1336,
+"qid": null,
+"src": "photon",
+"label": "Mayura Water Palace"
+},
+"gili-nanggu": {
+"lat": -8.71774,
+"lng": 116.00866,
+"qid": null,
+"src": "photon",
+"label": "Gili Nanggu"
+},
+"lakey-peak": {
+"lat": -8.79645,
+"lng": 118.37855,
+"qid": null,
+"src": "photon",
+"label": "Lakey peak"
+},
+"kenawa-island": {
+"lat": -8.49857,
+"lng": 116.83295,
+"qid": null,
+"src": "photon",
+"label": "Pulau Kenawa"
+},
+"kanawa-island": {
+"lat": -8.60699,
+"lng": 119.57294,
+"qid": null,
+"src": "photon",
+"label": "Komodo National Park"
+},
+"kelor-island": {
+"lat": -8.60699,
+"lng": 119.57294,
+"qid": null,
+"src": "photon",
+"label": "Komodo National Park"
+},
+"taka-makassar": {
+"lat": -5.15347,
+"lng": 119.48643,
+"qid": null,
+"src": "photon",
+"label": "Jalan Taka Bonerate"
+},
+"gili-lawa-darat": {
+"lat": -8.46933,
+"lng": 119.55799,
+"qid": null,
+"src": "photon",
+"label": "Gili Lawa Darat Island"
+},
+"batu-cermin-cave": {
+"lat": -8.47726,
+"lng": 119.89701,
+"qid": null,
+"src": "photon",
+"label": "Batu Cermin Cave"
+},
+"cunca-wulang-waterfall": {
+"lat": -8.56455,
+"lng": 120.01371,
+"qid": null,
+"src": "photon",
+"label": "Cunca Wulang"
+},
+"mount-inerie": {
+"lat": -8.87803,
+"lng": 120.95442,
+"qid": null,
+"src": "photon",
+"label": "Keli Inerie"
+},
+"riung-17-islands-marine-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"blue-stone-beach": {
+"lat": -8.79851,
+"lng": 121.47711,
+"qid": null,
+"src": "photon",
+"label": "Blue stone beach"
+},
+"koka-beach": {
+"lat": -8.79545,
+"lng": 122.01799,
+"qid": null,
+"src": "photon",
+"label": "Koka Beach"
+},
+"larantuka-semana-santa": {
+"lat": -8.30248,
+"lng": 123.01592,
+"qid": null,
+"src": "photon",
+"label": "Gereja Santa Maria Pembantu Abadi, Weri"
+},
+"lamalera-whaling-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tanggedu-waterfall": {
+"lat": -9.57452,
+"lng": 120.09084,
+"qid": null,
+"src": "photon",
+"label": "Tanggendu Waterfall"
+},
+"praijing-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lapopu-waterfall": {
+"lat": -9.67832,
+"lng": 119.49298,
+"qid": null,
+"src": "photon",
+"label": "Lapopu Waterfall"
+},
+"mandorak-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kolbano-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"boti-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"samosir-island": {
+"lat": 2.59363,
+"lng": 98.80108,
+"qid": null,
+"src": "photon",
+"label": "Samosir Island"
+},
+"bukit-lawang": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"weh-island": {
+"lat": 5.90788,
+"lng": 95.23216,
+"qid": null,
+"src": "photon",
+"label": "Weh Island Nature Park"
+},
+"jam-gadang": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pagaruyung-palace": {
+"lat": -0.47139,
+"lng": 100.62139,
+"qid": "Q12486845",
+"src": "wikidata",
+"label": "Pagaruyung Palace"
+},
+"mentawai-islands": {
+"lat": -1.35878,
+"lng": 98.89501,
+"qid": null,
+"src": "photon",
+"label": "Mentawai Islands"
+},
+"ampera-bridge": {
+"lat": -2.98902,
+"lng": 104.76197,
+"qid": null,
+"src": "photon",
+"label": "Ampera"
+},
+"krakatau": {
+"lat": -6.09958,
+"lng": 105.42466,
+"qid": null,
+"src": "photon",
+"label": "Anak Krakatau Island"
+},
+"kilometre-zero-monument": {
+"lat": 5.90597,
+"lng": 95.21679,
+"qid": null,
+"src": "photon",
+"label": "Monument Kilometer 0"
+},
+"iboih-beach": {
+"lat": 5.88187,
+"lng": 95.24492,
+"qid": null,
+"src": "photon",
+"label": "Long Beach"
+},
+"tuktuk": {
+"lat": 2.67057,
+"lng": 98.86082,
+"qid": null,
+"src": "photon",
+"label": "Tuktuk Siadong"
+},
+"tomok": {
+"lat": 2.65136,
+"lng": 98.86059,
+"qid": null,
+"src": "photon",
+"label": "Batak King Grave"
+},
+"berastagi": {
+"lat": 3.19287,
+"lng": 98.50918,
+"qid": null,
+"src": "photon",
+"label": "Berastagi"
+},
+"maimun-palace": {
+"lat": 3.57523,
+"lng": 98.68382,
+"qid": null,
+"src": "photon",
+"label": "Istana Maimun"
+},
+"lagundri-bay-sorake-beach": {
+"lat": 0.58137,
+"lng": 97.73534,
+"qid": null,
+"src": "photon",
+"label": "Lighthous and good a view on the bay."
+},
+"bawomataluo-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"harau-valley": {
+"lat": -0.09985,
+"lng": 100.66616,
+"qid": "Q12494385",
+"src": "wikidata",
+"label": "Harau Valley"
+},
+"lake-maninjau": {
+"lat": -0.32741,
+"lng": 100.19481,
+"qid": null,
+"src": "photon",
+"label": "Maninjau Lake"
+},
+"sawahlunto-old-coal-mining-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mandeh-islands": {
+"lat": -1.19045,
+"lng": 100.43619,
+"qid": null,
+"src": "photon",
+"label": "Mandeh"
+},
+"penyengat-island": {
+"lat": 0.92808,
+"lng": 104.41793,
+"qid": null,
+"src": "photon",
+"label": "Penyengat Island"
+},
+"bintan-island": {
+"lat": 1.16055,
+"lng": 104.33041,
+"qid": null,
+"src": "photon",
+"label": "Treasure Bay Bintan"
+},
+"barelang-bridge": {
+"lat": 0.98334,
+"lng": 104.04091,
+"qid": null,
+"src": "photon",
+"label": "Barelang Bridge Viewpoint"
+},
+"lengkuas-island-lighthouse": {
+"lat": -2.53728,
+"lng": 107.62091,
+"qid": null,
+"src": "photon",
+"label": "Lengkuas Island Lighthouse"
+},
+"pahawang-island": {
+"lat": -5.67511,
+"lng": 105.22081,
+"qid": null,
+"src": "photon",
+"label": "Pulau Pahawang"
+},
+"lake-laut-tawar": {
+"lat": 4.61118,
+"lng": 96.92305,
+"qid": null,
+"src": "photon",
+"label": "Danau Laut Tawar"
+},
+"kelok-44": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"laskar-pelangi-museum": {
+"lat": -2.96698,
+"lng": 108.16416,
+"qid": null,
+"src": "photon",
+"label": "Museum Kata Andrea Hirata"
+},
+"kiluan-bay": {
+"lat": -5.76977,
+"lng": 105.1081,
+"qid": null,
+"src": "photon",
+"label": "Kiluan Negeri"
+},
+"derawan-islands": {
+"lat": 2.28412,
+"lng": 118.24353,
+"qid": null,
+"src": "photon",
+"label": "Pulau Derawan"
+},
+"lok-baintan-floating-market": {
+"lat": -3.29633,
+"lng": 114.69202,
+"qid": null,
+"src": "photon",
+"label": "Lok Baintan Floating Market"
+},
+"camp-leakey": {
+"lat": -2.76187,
+"lng": 111.94114,
+"qid": null,
+"src": "photon",
+"label": "Camp Leakey"
+},
+"kakaban-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"maratua-island": {
+"lat": 2.23749,
+"lng": 118.5728,
+"qid": null,
+"src": "photon",
+"label": "Pulau Maratua"
+},
+"labuan-cermin-lake": {
+"lat": 1.25401,
+"lng": 118.6871,
+"qid": null,
+"src": "photon",
+"label": "Labuan Cermin Lake"
+},
+"equator-monument": {
+"lat": 0.00091,
+"lng": 109.32215,
+"qid": null,
+"src": "photon",
+"label": "Equator Monument"
+},
+"singkawang-cap-go-meh-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nusantara-capital-city": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mahakam-river": {
+"lat": -0.49266,
+"lng": 117.15363,
+"qid": null,
+"src": "photon",
+"label": "SMP Mahakam Samarinda"
+},
+"loksado": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"martapura-diamond-market": {
+"lat": -3.31951,
+"lng": 114.59349,
+"qid": null,
+"src": "photon",
+"label": "Floating Market"
+},
+"bunaken-national-marine-park": {
+"lat": 1.67322,
+"lng": 124.75824,
+"qid": null,
+"src": "photon",
+"label": "Bunaken National Park"
+},
+"londa-burial-caves": {
+"lat": -3.01616,
+"lng": 119.87647,
+"qid": null,
+"src": "photon",
+"label": "Burial caves Londa"
+},
+"lemo-cliff-graves": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lolai": {
+"lat": -2.94625,
+"lng": 119.85843,
+"qid": null,
+"src": "photon",
+"label": "Lolai Viewpoint"
+},
+"rammang-rammang-karst": {
+"lat": -4.92665,
+"lng": 119.59464,
+"qid": null,
+"src": "photon",
+"label": "Rammang-Rammang"
+},
+"bira-beach": {
+"lat": -5.61394,
+"lng": 120.45721,
+"qid": null,
+"src": "photon",
+"label": "Same Resort Bira Beach"
+},
+"lembeh-strait": {
+"lat": 1.4685,
+"lng": 125.25898,
+"qid": null,
+"src": "photon",
+"label": "Pulau Lembeh"
+},
+"togean-islands": {
+"lat": -0.36271,
+"lng": 121.72487,
+"qid": null,
+"src": "photon",
+"label": "Kepulauan Togean National Park"
+},
+"buton-palace-fortress": {
+"lat": -5.47373,
+"lng": 122.60194,
+"qid": null,
+"src": "photon",
+"label": "Benteng Keraton Kesultanan Buton"
+},
+"lake-linow": {
+"lat": 1.27078,
+"lng": 124.82648,
+"qid": null,
+"src": "photon",
+"label": "Lake Linow"
+},
+"labengki-island": {
+"lat": -2.04845,
+"lng": 130.36541,
+"qid": null,
+"src": "photon",
+"label": "Langkisi Yef Tonatao Island"
+},
+"banda-islands": {
+"lat": -4.51679,
+"lng": 129.90454,
+"qid": null,
+"src": "photon",
+"label": "Banda Neira Island"
+},
+"banda-api-volcano": {
+"lat": -4.5204,
+"lng": 129.87886,
+"qid": null,
+"src": "photon",
+"label": "Banda Api Island"
+},
+"run-island": {
+"lat": -4.54496,
+"lng": 129.68844,
+"qid": null,
+"src": "photon",
+"label": "Pulau Run"
+},
+"ngurbloat-beach": {
+"lat": -8.57672,
+"lng": 119.74811,
+"qid": null,
+"src": "photon",
+"label": "Pulau Papagaran Kecil"
+},
+"fort-oranje": {
+"lat": 0.79276,
+"lng": 127.38772,
+"qid": null,
+"src": "photon",
+"label": "Taman Fort Oranje"
+},
+"tidore-island": {
+"lat": 0.67868,
+"lng": 127.44832,
+"qid": null,
+"src": "photon",
+"label": "Tidore Islands"
+},
+"piaynemo-viewpoint": {
+"lat": -0.56417,
+"lng": 130.2706,
+"qid": null,
+"src": "photon",
+"label": "Piaynemo Raja Ampat"
+},
+"wayag-islands": {
+"lat": 0.17774,
+"lng": 130.04205,
+"qid": null,
+"src": "photon",
+"label": "Wayag Islands"
+},
+"baliem-valley": {
+"lat": -4.09187,
+"lng": 138.9463,
+"qid": null,
+"src": "photon",
+"label": "Kantor Klasis Baliem Gereja KINGMI"
+},
+"puncak-jaya": {
+"lat": -4.0786,
+"lng": 137.15861,
+"qid": null,
+"src": "photon",
+"label": "Puncak Jaya"
+},
+"arborek-village": {
+"lat": -0.56536,
+"lng": 130.51646,
+"qid": null,
+"src": "photon",
+"label": "Arborek Homestay"
+},
+"cenderawasih-bay-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"triton-bay": {
+"lat": -3.48921,
+"lng": 133.9676,
+"qid": null,
+"src": "photon",
+"label": "Jalan Trans Papua Kaimana - Triton"
+},
+"baliem-valley-festival": {
+"lat": -4.12465,
+"lng": 138.91819,
+"qid": null,
+"src": "photon",
+"label": "Festival Lembah Baliem"
+},
+"asmat-villages": {
+"lat": -5.54084,
+"lng": 138.13631,
+"qid": null,
+"src": "photon",
+"label": "Agats"
+},
+"sota": {
+"lat": null,
+"lng": null,
+"src": null
+}
+}

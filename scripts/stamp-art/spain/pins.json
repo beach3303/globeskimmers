@@ -1,0 +1,2100 @@
+{
+"palacio-de-cristal": {
+"lat": 40.39349,
+"lng": -3.70024,
+"qid": null,
+"src": "photon",
+"label": "Invernadero del Palacio de Cristal de Arganzuela"
+},
+"national-archaeological-museum": {
+"lat": 40.42343,
+"lng": -3.68889,
+"qid": null,
+"src": "photon",
+"label": "National Archaeological Museum of Spain"
+},
+"el-rastro": {
+"lat": 40.40697,
+"lng": -3.71214,
+"qid": null,
+"src": "photon",
+"label": "Mujeres y hombres de Lavapiés, el Rastro y la Paloma"
+},
+"sabatini-gardens": {
+"lat": 40.42056,
+"lng": -3.71398,
+"qid": null,
+"src": "photon",
+"label": "Jardines de Sabatini"
+},
+"basilica-of-san-francisco-el-grande": {
+"lat": 40.41044,
+"lng": -3.71448,
+"qid": null,
+"src": "photon",
+"label": "Real Basílica de San Francisco el Grande"
+},
+"metropolis-building": {
+"lat": 40.43601,
+"lng": -3.5997,
+"qid": null,
+"src": "photon",
+"label": "Riyadh Air Metropolitano"
+},
+"la-latina": {
+"lat": 40.41238,
+"lng": -3.71106,
+"qid": null,
+"src": "photon",
+"label": "Barrio de la Latina"
+},
+"malasana": {
+"lat": 40.42671,
+"lng": -3.70423,
+"qid": null,
+"src": "photon",
+"label": "Malasaña"
+},
+"barrio-de-las-letras": {
+"lat": 40.41527,
+"lng": -3.70089,
+"qid": null,
+"src": "photon",
+"label": "Barrio de las Letras"
+},
+"san-isidro-festival": {
+"lat": 40.39705,
+"lng": -3.72935,
+"qid": null,
+"src": "photon",
+"label": "San Isidro"
+},
+"alcala-de-henares-old-town": {
+"lat": 40.48195,
+"lng": -3.36398,
+"qid": null,
+"src": "photon",
+"label": "Alcalá de Henares"
+},
+"chinchon": {
+"lat": 40.14083,
+"lng": -3.42315,
+"qid": null,
+"src": "photon",
+"label": "Chinchón"
+},
+"la-pedriza": {
+"lat": 40.76512,
+"lng": -3.87336,
+"qid": null,
+"src": "photon",
+"label": "La Pedriza"
+},
+"hayedo-de-montejo": {
+"lat": 41.12051,
+"lng": -3.50404,
+"qid": null,
+"src": "photon",
+"label": "Hayedo de Montejo"
+},
+"plaza-mayor-of-salamanca": {
+"lat": 40.36479,
+"lng": -3.75799,
+"qid": null,
+"src": "photon",
+"label": "Calle de la Plaza Mayor de Salamanca"
+},
+"casa-de-las-conchas": {
+"lat": 40.96296,
+"lng": -5.66565,
+"qid": null,
+"src": "photon",
+"label": "Casa de las Conchas"
+},
+"hostal-de-san-marcos": {
+"lat": 40.46794,
+"lng": -6.04059,
+"qid": null,
+"src": "photon",
+"label": "Hostal San Marcos"
+},
+"penafiel-castle": {
+"lat": 41.59664,
+"lng": -4.12157,
+"qid": null,
+"src": "photon",
+"label": "Peñafiel"
+},
+"las-medulas": {
+"lat": 42.45444,
+"lng": -6.76292,
+"qid": null,
+"src": "photon",
+"label": "Las Médulas"
+},
+"pedraza": {
+"lat": 41.13273,
+"lng": -3.81424,
+"qid": null,
+"src": "photon",
+"label": "Castillo de Pedraza"
+},
+"hoces-del-rio-duraton": {
+"lat": 41.30855,
+"lng": -3.84534,
+"qid": null,
+"src": "photon",
+"label": "Parque Natural de la Hoces del Río Duratón"
+},
+"ciudad-rodrigo": {
+"lat": 40.59749,
+"lng": -6.53372,
+"qid": null,
+"src": "photon",
+"label": "Ciudad Rodrigo"
+},
+"la-alberca": {
+"lat": 40.48894,
+"lng": -6.11049,
+"qid": null,
+"src": "photon",
+"label": "La Alberca"
+},
+"arribes-del-duero": {
+"lat": 41.31548,
+"lng": -6.39862,
+"qid": null,
+"src": "photon",
+"label": "Casa del Parque Natural de Arribes del Duero (Convento de Sa"
+},
+"laguna-negra": {
+"lat": 41.99911,
+"lng": -2.84732,
+"qid": null,
+"src": "photon",
+"label": "Laguna Negra de Urbión"
+},
+"canon-del-rio-lobos": {
+"lat": 41.72185,
+"lng": -3.04736,
+"qid": null,
+"src": "photon",
+"label": "Casa del Parque del Cañón del Río Lobos"
+},
+"sepulveda": {
+"lat": 41.29725,
+"lng": -3.74865,
+"qid": null,
+"src": "photon",
+"label": "Sepúlveda"
+},
+"frias": {
+"lat": 40.33893,
+"lng": -1.61739,
+"qid": null,
+"src": "photon",
+"label": "Frías de Albarracín"
+},
+"orbaneja-del-castillo": {
+"lat": 42.83422,
+"lng": -3.79319,
+"qid": null,
+"src": "photon",
+"label": "Cascada de Orbaneja del Castillo"
+},
+"windmills-of-consuegra": {
+"lat": 39.45523,
+"lng": -3.60819,
+"qid": null,
+"src": "photon",
+"label": "Consuegra Windmills"
+},
+"hanging-houses-of-cuenca": {
+"lat": 36.83287,
+"lng": -3.97309,
+"qid": null,
+"src": "photon",
+"label": "Hanging Houses of Cómpeta"
+},
+"puente-de-san-martin": {
+"lat": 39.85668,
+"lng": -4.03413,
+"qid": null,
+"src": "photon",
+"label": "Puente de San Martín"
+},
+"puerta-de-bisagra": {
+"lat": 39.86247,
+"lng": -4.02532,
+"qid": null,
+"src": "photon",
+"label": "Puerta de Bisagra"
+},
+"mirador-del-valle": {
+"lat": 39.85037,
+"lng": -4.02251,
+"qid": null,
+"src": "photon",
+"label": "Mirador Del Valle"
+},
+"church-of-santo-tome": {
+"lat": 39.85675,
+"lng": -4.0282,
+"qid": null,
+"src": "photon",
+"label": "Church of Santo Tomé"
+},
+"puy-du-fou-espana": {
+"lat": 39.83876,
+"lng": -4.09286,
+"qid": null,
+"src": "photon",
+"label": "Puy du Fou España"
+},
+"ciudad-encantada": {
+"lat": 40.20649,
+"lng": -2.00608,
+"qid": null,
+"src": "photon",
+"label": "Ciudad Encantada"
+},
+"windmills-of-campo-de-criptana": {
+"lat": 39.40525,
+"lng": -3.12548,
+"qid": null,
+"src": "photon",
+"label": "Campo de Criptana"
+},
+"almagro": {
+"lat": 38.88824,
+"lng": -3.71182,
+"qid": null,
+"src": "photon",
+"label": "Almagro"
+},
+"lagunas-de-ruidera": {
+"lat": 38.93648,
+"lng": -2.84624,
+"qid": null,
+"src": "photon",
+"label": "Lagunas de Ruidera"
+},
+"castle-of-belmonte": {
+"lat": 39.55928,
+"lng": -2.70381,
+"qid": null,
+"src": "photon",
+"label": "Belmonte"
+},
+"alcala-del-jucar": {
+"lat": 39.19289,
+"lng": -1.42899,
+"qid": null,
+"src": "photon",
+"label": "Alcalá del Júcar"
+},
+"palacio-del-infantado": {
+"lat": 40.63582,
+"lng": -3.16886,
+"qid": null,
+"src": "photon",
+"label": "Palacio del Infantado"
+},
+"puente-de-san-pablo": {
+"lat": 40.07831,
+"lng": -2.12751,
+"qid": null,
+"src": "photon",
+"label": "Puente de San Pablo"
+},
+"nacimiento-del-rio-cuervo": {
+"lat": 40.43468,
+"lng": -1.92594,
+"qid": null,
+"src": "photon",
+"label": "Cueva del Nacimiento"
+},
+"barcelona-cathedral": {
+"lat": 41.38393,
+"lng": 2.17655,
+"qid": null,
+"src": "photon",
+"label": "Cathedral of Santa Eulalia"
+},
+"sant-pau-art-nouveau-site": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"temple-of-the-sacred-heart-of-tibidabo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"passeig-de-gracia": {
+"lat": 41.38963,
+"lng": 2.16831,
+"qid": null,
+"src": "photon",
+"label": "Passeig de Gràcia"
+},
+"la-merce-festival": {
+"lat": 41.37946,
+"lng": 2.18015,
+"qid": null,
+"src": "photon",
+"label": "Convent de la Mercè"
+},
+"sant-jordi-festival": {
+"lat": 41.36347,
+"lng": 2.15257,
+"qid": null,
+"src": "photon",
+"label": "Palau Sant Jordi"
+},
+"gracia": {
+"lat": 41.40658,
+"lng": 2.15828,
+"qid": null,
+"src": "photon",
+"label": "Gràcia"
+},
+"macba": {
+"lat": 41.38281,
+"lng": 2.16648,
+"qid": null,
+"src": "photon",
+"label": "MACBA"
+},
+"cadaques": {
+"lat": 42.28935,
+"lng": 3.27522,
+"qid": null,
+"src": "photon",
+"label": "Cadaqués"
+},
+"sitges": {
+"lat": 41.23536,
+"lng": 1.81141,
+"qid": null,
+"src": "photon",
+"label": "Sitges"
+},
+"girona-old-town": {
+"lat": 41.97588,
+"lng": 2.82608,
+"qid": null,
+"src": "photon",
+"label": "Hipoteca Girona"
+},
+"girona-cathedral": {
+"lat": 41.98643,
+"lng": 2.82535,
+"qid": null,
+"src": "photon",
+"label": "Monument to the builders of the Cathedral of Girona"
+},
+"houses-on-the-onyar": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jewish-quarter-of-girona": {
+"lat": 41.98611,
+"lng": 2.82556,
+"qid": "Q11910916",
+"src": "wikidata",
+"label": "Jewish quarter of Girona"
+},
+"salvador-dali-house-in-portlligat": {
+"lat": 42.29327,
+"lng": 3.28601,
+"qid": null,
+"src": "photon",
+"label": "House-Museum Salvador Dalí"
+},
+"besalu": {
+"lat": 42.19864,
+"lng": 2.69596,
+"qid": null,
+"src": "photon",
+"label": "Besalú"
+},
+"tossa-de-mar": {
+"lat": 41.71978,
+"lng": 2.93122,
+"qid": null,
+"src": "photon",
+"label": "Tossa de Mar"
+},
+"calella-de-palafrugell": {
+"lat": 41.88972,
+"lng": 3.18059,
+"qid": null,
+"src": "photon",
+"label": "Calella de Palafrugell"
+},
+"begur": {
+"lat": 41.95419,
+"lng": 3.20883,
+"qid": null,
+"src": "photon",
+"label": "Begur"
+},
+"aiguablava-beach": {
+"lat": 41.93348,
+"lng": 3.2174,
+"qid": null,
+"src": "photon",
+"label": "Aiguablava"
+},
+"lloret-de-mar-beaches": {
+"lat": 41.69735,
+"lng": 2.83924,
+"qid": null,
+"src": "photon",
+"label": "Lloret de Mar"
+},
+"sant-pere-de-rodes-monastery": {
+"lat": 42.32335,
+"lng": 3.16633,
+"qid": null,
+"src": "photon",
+"label": "Monestir de Sant Pere de Rodes"
+},
+"castellfollit-de-la-roca": {
+"lat": 42.21933,
+"lng": 2.55125,
+"qid": null,
+"src": "photon",
+"label": "Castellfollit de la Roca"
+},
+"garrotxa-volcanic-zone": {
+"lat": 42.14433,
+"lng": 2.51709,
+"qid": null,
+"src": "photon",
+"label": "Garrotxa Volcanic Zone Natural Park"
+},
+"tarragona-amphitheatre": {
+"lat": 41.11724,
+"lng": 1.25461,
+"qid": null,
+"src": "photon",
+"label": "Tarragona"
+},
+"ebro-delta": {
+"lat": 40.57222,
+"lng": 0.64302,
+"qid": null,
+"src": "photon",
+"label": "Ebro Delta Natural Park"
+},
+"siurana": {
+"lat": 41.24958,
+"lng": 0.91367,
+"qid": null,
+"src": "photon",
+"label": "Riu de Siurana"
+},
+"val-daran": {
+"lat": 42.70104,
+"lng": 0.7942,
+"qid": null,
+"src": "photon",
+"label": "Musèu dera Val d'Aran"
+},
+"congost-de-mont-rebei": {
+"lat": 42.08063,
+"lng": 0.68242,
+"qid": null,
+"src": "photon",
+"label": "Congost de Mont-rebei"
+},
+"human-towers-of-tarragona": {
+"lat": 40.32112,
+"lng": -3.75529,
+"qid": null,
+"src": "photon",
+"label": "Calle de Tarragona"
+},
+"cami-de-ronda": {
+"lat": 41.90794,
+"lng": 3.20644,
+"qid": null,
+"src": "photon",
+"label": "Camí de Ronda"
+},
+"pals": {
+"lat": 41.97099,
+"lng": 3.14604,
+"qid": null,
+"src": "photon",
+"label": "Pals"
+},
+"peratallada": {
+"lat": 41.97962,
+"lng": 3.09052,
+"qid": null,
+"src": "photon",
+"label": "Església de Sant Esteve de Peratallada"
+},
+"rupit": {
+"lat": 42.02433,
+"lng": 2.46539,
+"qid": null,
+"src": "photon",
+"label": "Rupit"
+},
+"tarragona-cathedral": {
+"lat": 41.11935,
+"lng": 1.25807,
+"qid": null,
+"src": "photon",
+"label": "Catedral de Tarragona"
+},
+"priorat-wine-country": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"oceanografic": {
+"lat": 39.45305,
+"lng": -0.34718,
+"qid": null,
+"src": "photon",
+"label": "Oceanogràfic of Valencia"
+},
+"las-fallas": {
+"lat": 39.48187,
+"lng": -0.38032,
+"qid": null,
+"src": "photon",
+"label": "Las Fallas a su Santo Patrón"
+},
+"la-tomatina": {
+"lat": 39.42409,
+"lng": -0.7868,
+"qid": null,
+"src": "photon",
+"label": "Tomatina"
+},
+"turia-gardens": {
+"lat": 39.54635,
+"lng": -0.56997,
+"qid": null,
+"src": "photon",
+"label": "Riba-roja de Túria"
+},
+"malvarrosa-beach": {
+"lat": 39.47939,
+"lng": -0.32372,
+"qid": null,
+"src": "photon",
+"label": "La Malvarrosa Beach"
+},
+"torres-de-serranos": {
+"lat": 38.40443,
+"lng": -6.00351,
+"qid": null,
+"src": "photon",
+"label": "Calle de los Serranos"
+},
+"plaza-de-la-virgen": {
+"lat": 39.46814,
+"lng": -1.01127,
+"qid": null,
+"src": "photon",
+"label": "Plaza de la Virgen"
+},
+"barrio-del-carmen": {
+"lat": 38.08592,
+"lng": -0.95081,
+"qid": null,
+"src": "photon",
+"label": "Iglesia del Carmen"
+},
+"placa-de-lajuntament": {
+"lat": 39.47065,
+"lng": -0.37683,
+"qid": null,
+"src": "photon",
+"label": "Plaça de l'Ajuntament"
+},
+"albufera-natural-park": {
+"lat": 39.30549,
+"lng": -0.34274,
+"qid": null,
+"src": "photon",
+"label": "Parc Natural de l'Albufera"
+},
+"morella": {
+"lat": 40.61883,
+"lng": -0.0998,
+"qid": null,
+"src": "photon",
+"label": "Morella"
+},
+"sagunto-castle": {
+"lat": 39.6771,
+"lng": -0.27588,
+"qid": null,
+"src": "photon",
+"label": "Three little castles"
+},
+"benidorm-beaches": {
+"lat": 38.54063,
+"lng": -0.12909,
+"qid": null,
+"src": "photon",
+"label": "Benidorm"
+},
+"balcon-del-mediterraneo": {
+"lat": 38.53319,
+"lng": -0.13147,
+"qid": null,
+"src": "photon",
+"label": "Balcón del Mediterráneo"
+},
+"guadalest": {
+"lat": 38.67546,
+"lng": -0.19959,
+"qid": null,
+"src": "photon",
+"label": "el Castell de Guadalest"
+},
+"fonts-de-lalgar": {
+"lat": 38.66045,
+"lng": -0.09736,
+"qid": null,
+"src": "photon",
+"label": "Fonts de l’Algar"
+},
+"altea-old-town": {
+"lat": 38.62151,
+"lng": -0.03278,
+"qid": null,
+"src": "photon",
+"label": "Olla Altea"
+},
+"penon-de-ifach": {
+"lat": 38.63396,
+"lng": 0.07393,
+"qid": null,
+"src": "photon",
+"label": "Peñón de Ifach"
+},
+"cala-granadella": {
+"lat": 38.72957,
+"lng": 0.1967,
+"qid": null,
+"src": "photon",
+"label": "Cala de la Granadella"
+},
+"explanada-de-espana": {
+"lat": 38.34314,
+"lng": -0.48329,
+"qid": null,
+"src": "photon",
+"label": "Explanada de España"
+},
+"hogueras-de-san-juan": {
+"lat": 37.71797,
+"lng": -1.04877,
+"qid": null,
+"src": "photon",
+"label": "Calle Hogueras de San Juan"
+},
+"torrevieja-pink-lagoon": {
+"lat": 43.39242,
+"lng": -5.65726,
+"qid": null,
+"src": "photon",
+"label": "Calle Torrevieja"
+},
+"moors-and-christians-of-alcoy": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ruzafa": {
+"lat": 39.46274,
+"lng": -0.37773,
+"qid": null,
+"src": "photon",
+"label": "Sercotel Valencia Ruzafa"
+},
+"villajoyosa-coloured-houses": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"semana-santa-in-seville": {
+"lat": 37.39346,
+"lng": -5.99004,
+"qid": null,
+"src": "photon",
+"label": "Convento de Santa Inés"
+},
+"feria-de-abril": {
+"lat": 37.38176,
+"lng": -5.98925,
+"qid": null,
+"src": "photon",
+"label": "La Feria de Abril"
+},
+"triana": {
+"lat": 37.38345,
+"lng": -6.00407,
+"qid": null,
+"src": "photon",
+"label": "Triana"
+},
+"archivo-de-indias": {
+"lat": 37.38472,
+"lng": -5.99376,
+"qid": null,
+"src": "photon",
+"label": "Archivo de Indias"
+},
+"museum-of-fine-arts-of-seville": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"basilica-de-la-macarena": {
+"lat": 37.40245,
+"lng": -5.98943,
+"qid": null,
+"src": "photon",
+"label": "Basílica de Santa María de la Esperanza Macarena"
+},
+"flamenco-in-seville": {
+"lat": 37.37519,
+"lng": -6.00762,
+"qid": null,
+"src": "photon",
+"label": "Tablao Flamenco Lola de los Reyes"
+},
+"albaicin": {
+"lat": 37.18157,
+"lng": -3.59467,
+"qid": null,
+"src": "photon",
+"label": "Albaicín"
+},
+"mirador-de-san-nicolas": {
+"lat": 37.18111,
+"lng": -3.59268,
+"qid": null,
+"src": "photon",
+"label": "Plaza Mirador de San Nicolás"
+},
+"sacromonte": {
+"lat": 37.18187,
+"lng": -3.58499,
+"qid": null,
+"src": "photon",
+"label": "Sacromonte"
+},
+"sierra-nevada-ski-resort": {
+"lat": 37.09361,
+"lng": -3.39879,
+"qid": null,
+"src": "photon",
+"label": "Reset sierra nevadad snow,ski"
+},
+"mulhacen": {
+"lat": 37.04425,
+"lng": -3.31208,
+"qid": null,
+"src": "photon",
+"label": "Mulhacén II"
+},
+"capileira": {
+"lat": 36.96136,
+"lng": -3.35856,
+"qid": null,
+"src": "photon",
+"label": "Capileira"
+},
+"pampaneira": {
+"lat": 36.93996,
+"lng": -3.36155,
+"qid": null,
+"src": "photon",
+"label": "Pampaneira"
+},
+"guadix-cave-houses": {
+"lat": 37.30123,
+"lng": -3.13618,
+"qid": null,
+"src": "photon",
+"label": "Catedral de la Encarnación de Guadix"
+},
+"jewish-quarter-of-cordoba": {
+"lat": 37.87899,
+"lng": -4.7817,
+"qid": "Q9016261",
+"src": "wikidata",
+"label": "Jewish quarter of Córdoba"
+},
+"calleja-de-las-flores": {
+"lat": 37.88035,
+"lng": -4.77962,
+"qid": null,
+"src": "photon",
+"label": "Calleja de las Flores"
+},
+"patios-de-cordoba-festival": {
+"lat": 37.87714,
+"lng": -4.78369,
+"qid": null,
+"src": "photon",
+"label": "Patios de Córdoba"
+},
+"gibralfaro-castle": {
+"lat": 36.72352,
+"lng": -4.41056,
+"qid": null,
+"src": "photon",
+"label": "Monte Gibralfaro"
+},
+"playa-de-la-malagueta": {
+"lat": 36.71644,
+"lng": -4.41094,
+"qid": null,
+"src": "photon",
+"label": "Malagueta Beach"
+},
+"calle-larios": {
+"lat": 36.72109,
+"lng": -4.42168,
+"qid": null,
+"src": "photon",
+"label": "Calle Larios"
+},
+"el-torcal-de-antequera": {
+"lat": 36.96108,
+"lng": -4.55849,
+"qid": null,
+"src": "photon",
+"label": "El Torcal de Antequera"
+},
+"balcon-de-europa": {
+"lat": 36.74427,
+"lng": -3.8754,
+"qid": null,
+"src": "photon",
+"label": "Balcón de Europa"
+},
+"frigiliana": {
+"lat": 36.79091,
+"lng": -3.89539,
+"qid": null,
+"src": "photon",
+"label": "Frigiliana"
+},
+"marbella-old-town": {
+"lat": 36.50917,
+"lng": -4.88381,
+"qid": null,
+"src": "photon",
+"label": "The Town House Marbella"
+},
+"puerto-banus": {
+"lat": 36.48886,
+"lng": -4.95474,
+"qid": null,
+"src": "photon",
+"label": "Puerto Banús"
+},
+"ronda-bullring": {
+"lat": 36.74213,
+"lng": -5.16659,
+"qid": null,
+"src": "photon",
+"label": "Ronda"
+},
+"setenil-de-las-bodegas": {
+"lat": 36.86218,
+"lng": -5.1787,
+"qid": null,
+"src": "photon",
+"label": "Setenil de las Bodegas"
+},
+"sierra-de-las-nieves-national-park": {
+"lat": 36.77837,
+"lng": -5.11823,
+"qid": null,
+"src": "photon",
+"label": "Calle Sierra de Las Nieves"
+},
+"caleta-beach": {
+"lat": 36.52848,
+"lng": -6.3065,
+"qid": null,
+"src": "photon",
+"label": "Playa de La Caleta"
+},
+"cadiz-carnival": {
+"lat": 36.52974,
+"lng": -6.2929,
+"qid": null,
+"src": "photon",
+"label": "Cádiz"
+},
+"tio-pepe-bodega": {
+"lat": 36.6809,
+"lng": -6.14314,
+"qid": null,
+"src": "photon",
+"label": "Bodegas Tío Pepe"
+},
+"arcos-de-la-frontera": {
+"lat": 36.75269,
+"lng": -5.81221,
+"qid": null,
+"src": "photon",
+"label": "Arcos de la Frontera"
+},
+"grazalema": {
+"lat": 36.75839,
+"lng": -5.36607,
+"qid": null,
+"src": "photon",
+"label": "Grazalema"
+},
+"zahara-de-la-sierra": {
+"lat": 36.84058,
+"lng": -5.39054,
+"qid": null,
+"src": "photon",
+"label": "Zahara de la Sierra"
+},
+"vejer-de-la-frontera": {
+"lat": 36.25194,
+"lng": -5.96705,
+"qid": null,
+"src": "photon",
+"label": "Vejer de la Frontera"
+},
+"bolonia-beach": {
+"lat": 36.08223,
+"lng": -5.76402,
+"qid": null,
+"src": "photon",
+"label": "Bolonia Beach"
+},
+"tarifa-old-town": {
+"lat": 40.34739,
+"lng": -3.25255,
+"qid": null,
+"src": "photon",
+"label": "Rotonda de Tarifa"
+},
+"romeria-del-rocio": {
+"lat": 37.13071,
+"lng": -6.48473,
+"qid": null,
+"src": "photon",
+"label": "Ermita de Nuestra Señora del Rocio"
+},
+"riotinto-mines": {
+"lat": 37.69346,
+"lng": -6.59578,
+"qid": null,
+"src": "photon",
+"label": "Minas de Riotinto"
+},
+"gruta-de-las-maravillas": {
+"lat": 37.89106,
+"lng": -6.56586,
+"qid": null,
+"src": "photon",
+"label": "Gruta de las Maravillas"
+},
+"la-rabida-monastery": {
+"lat": 37.20756,
+"lng": -6.92621,
+"qid": null,
+"src": "photon",
+"label": "Monasterio de la Rábida"
+},
+"ubeda": {
+"lat": 38.01114,
+"lng": -3.37191,
+"qid": null,
+"src": "photon",
+"label": "Úbeda"
+},
+"baeza": {
+"lat": 37.99452,
+"lng": -3.47082,
+"qid": null,
+"src": "photon",
+"label": "Baeza"
+},
+"sierras-de-cazorla-natural-park": {
+"lat": 38.09606,
+"lng": -2.74741,
+"qid": null,
+"src": "photon",
+"label": "Parque Natural de las Sierras de Cazorla, Segura y Las Villa"
+},
+"playa-de-los-muertos": {
+"lat": 36.95364,
+"lng": -1.89882,
+"qid": null,
+"src": "photon",
+"label": "Playa de los Muertos"
+},
+"playa-de-monsul": {
+"lat": 36.73044,
+"lng": -2.14543,
+"qid": null,
+"src": "photon",
+"label": "Playa de Mónsul"
+},
+"alcazaba-of-almeria": {
+"lat": 36.84091,
+"lng": -2.47135,
+"qid": null,
+"src": "photon",
+"label": "Conjunto Monumental la Alcazaba de Almería"
+},
+"tabernas-desert": {
+"lat": 37.06755,
+"lng": -2.52947,
+"qid": null,
+"src": "photon",
+"label": "Tabernas Desert"
+},
+"mojacar": {
+"lat": 37.14021,
+"lng": -1.85101,
+"qid": null,
+"src": "photon",
+"label": "Mojácar"
+},
+"carrera-del-darro": {
+"lat": 37.35111,
+"lng": -3.29432,
+"qid": null,
+"src": "photon",
+"label": "Calle Carrera del Darro"
+},
+"hammam-al-andalus": {
+"lat": 37.17763,
+"lng": -3.59397,
+"qid": null,
+"src": "photon",
+"label": "Hammam Al Ándalus"
+},
+"palacio-de-viana": {
+"lat": 37.8886,
+"lng": -4.77382,
+"qid": null,
+"src": "photon",
+"label": "Palacio Marqués de Viana"
+},
+"zuheros": {
+"lat": 37.54341,
+"lng": -4.31488,
+"qid": null,
+"src": "photon",
+"label": "Zuheros"
+},
+"roman-theatre-of-malaga": {
+"lat": 36.72127,
+"lng": -4.41683,
+"qid": null,
+"src": "photon",
+"label": "Roman Theatre"
+},
+"atarazanas-market": {
+"lat": 36.71841,
+"lng": -4.42406,
+"qid": null,
+"src": "photon",
+"label": "Mercado de Atarazanas"
+},
+"zahara-de-los-atunes": {
+"lat": 36.13611,
+"lng": -5.84559,
+"qid": null,
+"src": "photon",
+"label": "Zahara de los Atunes"
+},
+"casco-viejo": {
+"lat": 43.26001,
+"lng": -2.92265,
+"qid": null,
+"src": "photon",
+"label": "Casco Viejo"
+},
+"bilbao-fine-arts-museum": {
+"lat": 43.26546,
+"lng": -2.9381,
+"qid": null,
+"src": "photon",
+"label": "Bilbao Fine Arts Museum"
+},
+"artxanda-viewpoint": {
+"lat": 43.27612,
+"lng": -2.91632,
+"qid": null,
+"src": "photon",
+"label": "Caser Artxanda"
+},
+"parte-vieja": {
+"lat": 43.32301,
+"lng": -1.98342,
+"qid": null,
+"src": "photon",
+"label": "LOCK & enjoy! - PARTE VIEJA"
+},
+"monte-igueldo": {
+"lat": 43.32159,
+"lng": -2.0092,
+"qid": null,
+"src": "photon",
+"label": "Mercure San Sebastián Monte Igueldo"
+},
+"pintxos-in-san-sebastian": {
+"lat": 28.09104,
+"lng": -17.11101,
+"qid": null,
+"src": "photon",
+"label": "San Sebastián de la Gomera"
+},
+"getaria": {
+"lat": 43.30446,
+"lng": -2.20374,
+"qid": null,
+"src": "photon",
+"label": "Getaria"
+},
+"zumaia-flysch": {
+"lat": 43.29996,
+"lng": -2.26821,
+"qid": null,
+"src": "photon",
+"label": "Zumaia Flysch Formation"
+},
+"zarautz-beach": {
+"lat": 43.2888,
+"lng": -2.16364,
+"qid": "Q2881871",
+"src": "wikidata",
+"label": "Zarautz"
+},
+"hondarribia": {
+"lat": 43.36245,
+"lng": -1.79143,
+"qid": null,
+"src": "photon",
+"label": "Hondarribia"
+},
+"mundaka": {
+"lat": 43.40782,
+"lng": -2.69928,
+"qid": null,
+"src": "photon",
+"label": "Mundaka"
+},
+"tree-of-gernika": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vitoria-gasteiz-old-town": {
+"lat": 42.8463,
+"lng": -2.66837,
+"qid": null,
+"src": "photon",
+"label": "Clínica Dental Sanitas Vitoria"
+},
+"salinas-de-anana": {
+"lat": 42.80011,
+"lng": -2.98501,
+"qid": null,
+"src": "photon",
+"label": "Salinas de Añana"
+},
+"laguardia": {
+"lat": 42.5535,
+"lng": -2.58508,
+"qid": null,
+"src": "photon",
+"label": "Laguardia"
+},
+"marques-de-riscal-winery": {
+"lat": 42.51168,
+"lng": -2.6177,
+"qid": null,
+"src": "photon",
+"label": "Hotel Marqués de Riscal"
+},
+"chillida-leku": {
+"lat": 43.27886,
+"lng": -1.99872,
+"qid": null,
+"src": "photon",
+"label": "Chillida Leku"
+},
+"san-fermin": {
+"lat": 42.81997,
+"lng": -1.64393,
+"qid": null,
+"src": "photon",
+"label": "Iglesia de San Fermín de Aldapa"
+},
+"pamplona-old-town": {
+"lat": 42.81855,
+"lng": -1.64439,
+"qid": null,
+"src": "photon",
+"label": "Pamplona Town Hall"
+},
+"plaza-del-castillo": {
+"lat": 42.81641,
+"lng": -1.64278,
+"qid": null,
+"src": "photon",
+"label": "Parking de la Plaza del Castillo"
+},
+"bardenas-reales": {
+"lat": 42.17928,
+"lng": -1.5337,
+"qid": null,
+"src": "photon",
+"label": "Centro de información de Bardenas Reales"
+},
+"castle-of-javier": {
+"lat": 37.80596,
+"lng": -0.83455,
+"qid": null,
+"src": "photon",
+"label": "San Javier"
+},
+"irati-forest": {
+"lat": 42.99158,
+"lng": -1.11524,
+"qid": null,
+"src": "photon",
+"label": "Escobar de Irati"
+},
+"roncesvalles": {
+"lat": 40.56052,
+"lng": -3.97093,
+"qid": null,
+"src": "photon",
+"label": "Roncesvalles"
+},
+"zugarramurdi-caves": {
+"lat": 43.26841,
+"lng": -1.54806,
+"qid": null,
+"src": "photon",
+"label": "Cave of the Witches of Zugarramurdi"
+},
+"urederra-spring": {
+"lat": 42.78485,
+"lng": -2.11948,
+"qid": null,
+"src": "photon",
+"label": "Casa Lizarrosta en nacedero del Urederra"
+},
+"puente-la-reina": {
+"lat": 42.55635,
+"lng": -0.78598,
+"qid": null,
+"src": "photon",
+"label": "Puente la Reina de Jaca"
+},
+"foz-de-lumbier": {
+"lat": 42.6322,
+"lng": -1.3018,
+"qid": null,
+"src": "photon",
+"label": "Foz de Lumbier"
+},
+"calle-laurel": {
+"lat": 42.46552,
+"lng": -2.4484,
+"qid": null,
+"src": "photon",
+"label": "Calle de Laurel"
+},
+"haro-wine-battle": {
+"lat": 42.58472,
+"lng": -2.84763,
+"qid": null,
+"src": "photon",
+"label": "R. Lopez De Heredia Wine Pavilion"
+},
+"barrio-de-la-estacion": {
+"lat": 42.58175,
+"lng": -2.85025,
+"qid": null,
+"src": "photon",
+"label": "Barrio de La Estación"
+},
+"vivanco-wine-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"arnedillo-hot-springs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"basilica-del-pilar": {
+"lat": 41.65677,
+"lng": -0.87852,
+"qid": null,
+"src": "photon",
+"label": "Basílica de Nuestra Señora del Pilar"
+},
+"la-seo-cathedral": {
+"lat": 40.95012,
+"lng": -4.12538,
+"qid": null,
+"src": "photon",
+"label": "Segovia Cathedral"
+},
+"plaza-del-pilar": {
+"lat": 41.6563,
+"lng": -0.87894,
+"qid": null,
+"src": "photon",
+"label": "Plaza de Nuestra Señora del Pilar"
+},
+"fiestas-del-pilar": {
+"lat": 41.65677,
+"lng": -0.87852,
+"qid": null,
+"src": "photon",
+"label": "Basílica de Nuestra Señora del Pilar"
+},
+"cola-de-caballo-waterfall": {
+"lat": 42.65096,
+"lng": 0.01539,
+"qid": null,
+"src": "photon",
+"label": "Cascada Cola de Caballo"
+},
+"ainsa": {
+"lat": 42.41131,
+"lng": 0.15351,
+"qid": null,
+"src": "photon",
+"label": "Poligono de Ainsa"
+},
+"alquezar": {
+"lat": 42.17199,
+"lng": 0.02443,
+"qid": null,
+"src": "photon",
+"label": "Alquézar"
+},
+"albarracin": {
+"lat": 40.40728,
+"lng": -1.44428,
+"qid": null,
+"src": "photon",
+"label": "Albarracín"
+},
+"mudejar-towers-of-teruel": {
+"lat": 40.36297,
+"lng": -3.75454,
+"qid": null,
+"src": "photon",
+"label": "Calle del Arte Mudéjar de Teruel"
+},
+"monasterio-de-piedra": {
+"lat": 41.19326,
+"lng": -1.78234,
+"qid": null,
+"src": "photon",
+"label": "Monasterio de Piedra"
+},
+"belchite-old-town": {
+"lat": 41.30099,
+"lng": -0.74815,
+"qid": "Q138827649",
+"src": "wikidata",
+"label": "Belchite Viejo"
+},
+"valderrobres": {
+"lat": 40.87344,
+"lng": 0.15509,
+"qid": null,
+"src": "photon",
+"label": "Valderrobres"
+},
+"mallos-de-riglos": {
+"lat": 42.34803,
+"lng": -0.72719,
+"qid": null,
+"src": "photon",
+"label": "Maqueta de los Mallos de Riglos"
+},
+"aneto": {
+"lat": 42.63854,
+"lng": 0.64955,
+"qid": null,
+"src": "photon",
+"label": "Aneto Glacier"
+},
+"sos-del-rey-catolico": {
+"lat": 42.497,
+"lng": -1.21506,
+"qid": null,
+"src": "photon",
+"label": "Sos del Rey Católico"
+},
+"pasarelas-del-vero": {
+"lat": 42.17372,
+"lng": 0.02938,
+"qid": null,
+"src": "photon",
+"label": "Ruta de las Pasarelas del Vero"
+},
+"mausoleum-of-the-lovers-of-teruel": {
+"lat": 40.83749,
+"lng": 0.02243,
+"qid": null,
+"src": "photon",
+"label": "Castle of the Order of Calatrava"
+},
+"santillana-del-mar": {
+"lat": 43.39065,
+"lng": -4.10805,
+"qid": null,
+"src": "photon",
+"label": "Santillana del Mar"
+},
+"fuente-de-cable-car": {
+"lat": 43.15352,
+"lng": -4.80574,
+"qid": null,
+"src": "photon",
+"label": "Mirador de El Cable"
+},
+"potes": {
+"lat": 43.15368,
+"lng": -4.62343,
+"qid": null,
+"src": "photon",
+"label": "Potes"
+},
+"san-vicente-de-la-barquera": {
+"lat": 43.38318,
+"lng": -4.40027,
+"qid": null,
+"src": "photon",
+"label": "San Vicente de la Barquera"
+},
+"castro-urdiales": {
+"lat": 43.38433,
+"lng": -3.21626,
+"qid": null,
+"src": "photon",
+"label": "Castro-Urdiales"
+},
+"santo-toribio-de-liebana": {
+"lat": 43.15385,
+"lng": -4.65038,
+"qid": null,
+"src": "photon",
+"label": "Acceso a Santo Toribio de Liébana"
+},
+"lakes-of-covadonga": {
+"lat": 43.26992,
+"lng": -4.98615,
+"qid": null,
+"src": "photon",
+"label": "Lagos de Covadonga"
+},
+"basilica-of-covadonga": {
+"lat": 43.30886,
+"lng": -5.05352,
+"qid": null,
+"src": "photon",
+"label": "Basílica de Covadonga"
+},
+"ruta-del-cares": {
+"lat": 43.25369,
+"lng": -4.83782,
+"qid": null,
+"src": "photon",
+"label": "Poncebos – Ruta del Cares"
+},
+"naranjo-de-bulnes": {
+"lat": 40.36109,
+"lng": -3.54845,
+"qid": null,
+"src": "photon",
+"label": "Plaza del Naranjo de Bulnes"
+},
+"puente-romano-de-cangas-de-onis": {
+"lat": 43.35018,
+"lng": -5.13215,
+"qid": null,
+"src": "photon",
+"label": "Puente romano de Cangas de Onís"
+},
+"oviedo-cathedral": {
+"lat": 43.36252,
+"lng": -5.84329,
+"qid": null,
+"src": "photon",
+"label": "Catedral de San Salvador de Oviedo"
+},
+"cimadevilla": {
+"lat": 43.54611,
+"lng": -5.66419,
+"qid": null,
+"src": "photon",
+"label": "Plazuela de Cimadevilla"
+},
+"cudillero": {
+"lat": 43.56333,
+"lng": -6.14581,
+"qid": null,
+"src": "photon",
+"label": "Cudillero / Cuideiru"
+},
+"llanes": {
+"lat": 43.42112,
+"lng": -4.75308,
+"qid": null,
+"src": "photon",
+"label": "Llanes"
+},
+"playa-del-silencio": {
+"lat": 43.56739,
+"lng": -6.29487,
+"qid": null,
+"src": "photon",
+"label": "Playa del silencio"
+},
+"somiedo-natural-park": {
+"lat": 43.0929,
+"lng": -6.25732,
+"qid": null,
+"src": "photon",
+"label": "Calle Parque Natural de Somiedo"
+},
+"cider-houses-of-asturias": {
+"lat": 43.08934,
+"lng": -5.93012,
+"qid": null,
+"src": "photon",
+"label": "Colláu Cimeru"
+},
+"bufones-de-pria": {
+"lat": 43.45871,
+"lng": -4.97986,
+"qid": null,
+"src": "photon",
+"label": "Bufones de Pría"
+},
+"praza-do-obradoiro": {
+"lat": 42.8805,
+"lng": -8.54576,
+"qid": null,
+"src": "photon",
+"label": "Praza do Obradoiro"
+},
+"cabo-fisterra": {
+"lat": 42.8825,
+"lng": -9.27222,
+"qid": null,
+"src": "photon",
+"label": "Cabo Fisterra"
+},
+"combarro": {
+"lat": 42.43522,
+"lng": -8.703,
+"qid": null,
+"src": "photon",
+"label": "Combarro"
+},
+"ribeira-sacra": {
+"lat": 42.51959,
+"lng": -7.51412,
+"qid": null,
+"src": "photon",
+"label": "Ribeira Sacra"
+},
+"as-burgas-thermal-springs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"monte-de-santa-trega": {
+"lat": 41.88806,
+"lng": -8.87149,
+"qid": null,
+"src": "photon",
+"label": "Monte de Santa Trega"
+},
+"ezaro-waterfall": {
+"lat": 42.91288,
+"lng": -9.11644,
+"qid": null,
+"src": "photon",
+"label": "O Ézaro waterfall"
+},
+"fragas-do-eume": {
+"lat": 43.42677,
+"lng": -8.12823,
+"qid": null,
+"src": "photon",
+"label": "Fragas do Eume"
+},
+"o-cebreiro": {
+"lat": 42.70761,
+"lng": -7.04363,
+"qid": null,
+"src": "photon",
+"label": "Etnographic Complex of O Cebreiro"
+},
+"hostal-dos-reis-catolicos": {
+"lat": 42.88146,
+"lng": -8.54592,
+"qid": null,
+"src": "photon",
+"label": "Parador Hostal dos Reis Católicos"
+},
+"monterreal-fortress": {
+"lat": 42.12455,
+"lng": -8.8504,
+"qid": null,
+"src": "photon",
+"label": "Península de Monterreal"
+},
+"a-toxa-island": {
+"lat": 42.49134,
+"lng": -8.84647,
+"qid": null,
+"src": "photon",
+"label": "A Toxa's Island"
+},
+"cambados": {
+"lat": 42.86874,
+"lng": -7.90912,
+"qid": null,
+"src": "photon",
+"label": "Cambados"
+},
+"rapa-das-bestas": {
+"lat": 42.59319,
+"lng": -8.41447,
+"qid": null,
+"src": "photon",
+"label": "A Rapa das Bestas"
+},
+"caceres-old-town": {
+"lat": 38.34607,
+"lng": -6.76484,
+"qid": null,
+"src": "photon",
+"label": "Olivar de Cáceres"
+},
+"trujillo-castle": {
+"lat": 39.09412,
+"lng": -1.70489,
+"qid": null,
+"src": "photon",
+"label": "Hoya Trujillo"
+},
+"trujillo-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hervas": {
+"lat": 40.27386,
+"lng": -5.85874,
+"qid": null,
+"src": "photon",
+"label": "Hervás"
+},
+"badajoz-alcazaba": {
+"lat": 38.88317,
+"lng": -6.96858,
+"qid": null,
+"src": "photon",
+"label": "Alcazaba de Badajoz"
+},
+"salto-del-gitano": {
+"lat": 39.82767,
+"lng": -6.05768,
+"qid": null,
+"src": "photon",
+"label": "Salto del Gitano"
+},
+"murcia-cathedral": {
+"lat": 37.98407,
+"lng": -1.12864,
+"qid": null,
+"src": "photon",
+"label": "Murcia Cathedral"
+},
+"real-casino-de-murcia": {
+"lat": 37.9855,
+"lng": -1.12882,
+"qid": null,
+"src": "photon",
+"label": "Real Casino de Murcia"
+},
+"roman-theatre-of-cartagena": {
+"lat": 37.59961,
+"lng": -0.98417,
+"qid": null,
+"src": "photon",
+"label": "Teatro Romano de Cartagena"
+},
+"la-manga": {
+"lat": 37.65374,
+"lng": -0.72005,
+"qid": null,
+"src": "photon",
+"label": "La Manga del Mar Menor"
+},
+"calblanque": {
+"lat": 37.60034,
+"lng": -0.76834,
+"qid": null,
+"src": "photon",
+"label": "Parque Regional Calblanque, Monte de las Cenizas y Peña del "
+},
+"basilica-of-the-vera-cruz": {
+"lat": 38.10787,
+"lng": -1.85865,
+"qid": null,
+"src": "photon",
+"label": "Santuario de la Vera Cruz"
+},
+"lorca-castle": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sierra-espuna": {
+"lat": 37.85145,
+"lng": -1.43186,
+"qid": null,
+"src": "photon",
+"label": "Avenida de la Sierra Espuña"
+},
+"bolnuevo-eroded-rocks": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"serra-de-tramuntana": {
+"lat": 39.80075,
+"lng": 2.69759,
+"qid": null,
+"src": "photon",
+"label": "Carrer de Tramuntana"
+},
+"dalt-vila": {
+"lat": 38.90728,
+"lng": 1.43538,
+"qid": null,
+"src": "photon",
+"label": "Dalt Vila - Old Town Ibiza City"
+},
+"es-vedra": {
+"lat": 38.86674,
+"lng": 1.19793,
+"qid": null,
+"src": "photon",
+"label": "es Vedrà"
+},
+"palma-old-town": {
+"lat": 39.5695,
+"lng": 2.65509,
+"qid": "Q112012015",
+"src": "wikidata",
+"label": "Palma Old Town - Turismo de Interior"
+},
+"soller-tram": {
+"lat": 39.7663,
+"lng": 2.71505,
+"qid": null,
+"src": "photon",
+"label": "Sóller"
+},
+"sa-calobra": {
+"lat": 39.85066,
+"lng": 2.79985,
+"qid": null,
+"src": "photon",
+"label": "Sa Calobra"
+},
+"valldemossa": {
+"lat": 39.70876,
+"lng": 2.62161,
+"qid": null,
+"src": "photon",
+"label": "Valldemossa Charterhouse"
+},
+"deia": {
+"lat": 39.74774,
+"lng": 2.64834,
+"qid": null,
+"src": "photon",
+"label": "Deià"
+},
+"cap-de-formentor": {
+"lat": 39.96191,
+"lng": 3.21386,
+"qid": null,
+"src": "photon",
+"label": "Cap de Formentor"
+},
+"alcudia-old-town": {
+"lat": 39.19893,
+"lng": -0.50208,
+"qid": null,
+"src": "photon",
+"label": "Parc de Nieder-Olm"
+},
+"calo-des-moro": {
+"lat": 39.3137,
+"lng": 3.1216,
+"qid": null,
+"src": "photon",
+"label": "Caló des Moro"
+},
+"cala-comte": {
+"lat": 38.95497,
+"lng": 1.21821,
+"qid": null,
+"src": "photon",
+"label": "Cova de Cala Comte"
+},
+"san-antonio-sunset-strip": {
+"lat": 38.97584,
+"lng": 1.30765,
+"qid": null,
+"src": "photon",
+"label": "s'Arenal de San Antonio"
+},
+"ciutadella-old-town": {
+"lat": 39.99618,
+"lng": 3.82277,
+"qid": null,
+"src": "photon",
+"label": "Far de Ciutadella"
+},
+"monte-toro": {
+"lat": 40.02149,
+"lng": 4.16661,
+"qid": null,
+"src": "photon",
+"label": "Carrer Monte Toro"
+},
+"cami-de-cavalls": {
+"lat": 39.84578,
+"lng": 4.19693,
+"qid": null,
+"src": "photon",
+"label": "Camí de Cavalls"
+},
+"mahon-harbour": {
+"lat": 39.87364,
+"lng": 4.3112,
+"qid": null,
+"src": "photon",
+"label": "Entrada: Fortress of Isabella II on La Mola in Mahon Harbour"
+},
+"binibeca-vell": {
+"lat": 39.83805,
+"lng": 4.2402,
+"qid": null,
+"src": "photon",
+"label": "Torre de Binibeca Vell"
+},
+"cova-den-xoroi": {
+"lat": 39.86565,
+"lng": 4.13282,
+"qid": null,
+"src": "photon",
+"label": "Cova d'en Xoroi"
+},
+"miro-mallorca-foundation": {
+"lat": 39.55531,
+"lng": 2.60883,
+"qid": null,
+"src": "photon",
+"label": "Fundació Pilar i Joan Miró a Mallorca"
+},
+"tenerife-carnival": {
+"lat": 28.46718,
+"lng": -16.25078,
+"qid": null,
+"src": "photon",
+"label": "Santa Cruz de Tenerife"
+},
+"teide-cable-car": {
+"lat": 28.27269,
+"lng": -16.64227,
+"qid": null,
+"src": "photon",
+"label": "Teide"
+},
+"roques-de-garcia": {
+"lat": 28.23177,
+"lng": -16.63995,
+"qid": null,
+"src": "photon",
+"label": "Roques de García"
+},
+"masca": {
+"lat": 28.31563,
+"lng": -16.84108,
+"qid": null,
+"src": "photon",
+"label": "Cumbre de Masca"
+},
+"los-gigantes-cliffs": {
+"lat": 28.24564,
+"lng": -16.84014,
+"qid": null,
+"src": "photon",
+"label": "Los Gigantes"
+},
+"playa-de-las-americas": {
+"lat": 28.0602,
+"lng": -16.73105,
+"qid": null,
+"src": "photon",
+"label": "Playa de las Américas"
+},
+"la-laguna-historic-centre": {
+"lat": 28.48577,
+"lng": -16.31594,
+"qid": null,
+"src": "photon",
+"label": "San Cristóbal de La Laguna"
+},
+"anaga-rural-park": {
+"lat": 28.53361,
+"lng": -16.25756,
+"qid": null,
+"src": "photon",
+"label": "Parque Rural de Anaga"
+},
+"garachico-natural-pools": {
+"lat": 28.37948,
+"lng": -16.76258,
+"qid": null,
+"src": "photon",
+"label": "Monumento Natural del Roque de Garachico"
+},
+"la-orotava-historic-centre": {
+"lat": 28.39232,
+"lng": -16.52247,
+"qid": null,
+"src": "photon",
+"label": "Fundación Canaria Orotava de Historia de la Ciencia"
+},
+"vegueta": {
+"lat": 28.09936,
+"lng": -15.41447,
+"qid": null,
+"src": "photon",
+"label": "Vegueta"
+},
+"puerto-de-mogan": {
+"lat": 27.81656,
+"lng": -15.76561,
+"qid": null,
+"src": "photon",
+"label": "Puerto de Mogán"
+},
+"cesar-manrique-foundation": {
+"lat": 29.00308,
+"lng": -13.54727,
+"qid": null,
+"src": "photon",
+"label": "Fundación César Manrique"
+},
+"papagayo-beaches": {
+"lat": 28.85687,
+"lng": -13.79266,
+"qid": null,
+"src": "photon",
+"label": "Papagayo"
+},
+"la-geria-wine-region": {
+"lat": 38.60887,
+"lng": -1.10324,
+"qid": null,
+"src": "photon",
+"label": "Yecla wine cooperative La Purisima"
+},
+"el-golfo-green-lagoon": {
+"lat": 28.96191,
+"lng": -13.8297,
+"qid": null,
+"src": "photon",
+"label": "Green pond"
+},
+"la-graciosa": {
+"lat": 29.25376,
+"lng": -13.5062,
+"qid": null,
+"src": "photon",
+"label": "La Graciosa"
+},
+"corralejo-dunes": {
+"lat": 28.74007,
+"lng": -13.86935,
+"qid": null,
+"src": "photon",
+"label": "Corralejo"
+},
+"sotavento-beach": {
+"lat": 28.16529,
+"lng": -14.22265,
+"qid": null,
+"src": "photon",
+"label": "Sotavento Beach Club"
+},
+"lobos-island": {
+"lat": 28.75093,
+"lng": -13.8239,
+"qid": null,
+"src": "photon",
+"label": "Lobos Island"
+},
+"tajogaite-volcano": {
+"lat": 28.61325,
+"lng": -17.86641,
+"qid": null,
+"src": "photon",
+"label": "Tajogaite Volcano"
+},
+"teror": {
+"lat": 28.059,
+"lng": -15.54757,
+"qid": null,
+"src": "photon",
+"label": "Teror"
+},
+"royal-walls-of-ceuta": {
+"lat": null,
+"lng": null,
+"src": null
+}
+}

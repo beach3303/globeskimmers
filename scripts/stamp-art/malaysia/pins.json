@@ -1,0 +1,1283 @@
+{
+"kl-bird-park": {
+"lat": 3.14365,
+"lng": 101.68893,
+"qid": null,
+"src": "photon",
+"label": "Kuala Lumpur Bird Park"
+},
+"istana-negara": {
+"lat": 3.16147,
+"lng": 101.66332,
+"qid": null,
+"src": "photon",
+"label": "National Palace"
+},
+"kwai-chai-hong": {
+"lat": 3.14161,
+"lng": 101.69773,
+"qid": null,
+"src": "photon",
+"label": "Kwai Chai Hong"
+},
+"saloma-link-bridge": {
+"lat": 3.16096,
+"lng": 101.70898,
+"qid": null,
+"src": "photon",
+"label": "Saloma Link"
+},
+"royal-selangor-visitor-centre": {
+"lat": 3.19592,
+"lng": 101.72462,
+"qid": null,
+"src": "photon",
+"label": "Royal Selangor Visitor Centre"
+},
+"kuala-lumpur-city-gallery": {
+"lat": 3.14724,
+"lng": 101.69337,
+"qid": null,
+"src": "photon",
+"label": "Kuala Lumpur City Gallery"
+},
+"royal-museum": {
+"lat": 3.13253,
+"lng": 101.69589,
+"qid": null,
+"src": "photon",
+"label": "Royal Museum"
+},
+"st-marys-cathedral": {
+"lat": 3.15034,
+"lng": 101.69347,
+"qid": null,
+"src": "photon",
+"label": "St Mary's Cathedral"
+},
+"chow-kit-market": {
+"lat": 3.16439,
+"lng": 101.69945,
+"qid": null,
+"src": "photon",
+"label": "Chow Kit Market"
+},
+"sunway-lagoon": {
+"lat": 3.06973,
+"lng": 101.60736,
+"qid": null,
+"src": "photon",
+"label": "Sunway Lagoon"
+},
+"zoo-negara": {
+"lat": 3.20922,
+"lng": 101.76179,
+"qid": null,
+"src": "photon",
+"label": "Parking B Zoo Negara"
+},
+"kuala-selangor-fireflies": {
+"lat": 3.24653,
+"lng": 101.47248,
+"qid": null,
+"src": "photon",
+"label": "Jalan Kepong - Kuala Selangor"
+},
+"sky-mirror-kuala-selangor": {
+"lat": 3.21538,
+"lng": 101.19418,
+"qid": null,
+"src": "photon",
+"label": "Selangor Sky Mirror"
+},
+"bukit-melawati": {
+"lat": 3.34151,
+"lng": 101.24461,
+"qid": null,
+"src": "photon",
+"label": "Bukit Melawati Viewpoint"
+},
+"sekinchan-paddy-fields": {
+"lat": 3.512,
+"lng": 101.09856,
+"qid": null,
+"src": "photon",
+"label": "Paddy Village Hotel"
+},
+"bukit-tabur": {
+"lat": 3.23316,
+"lng": 101.7543,
+"qid": null,
+"src": "photon",
+"label": "Klang Gates Quartz Ridge"
+},
+"frim-kepong-forest-reserve": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"putra-square": {
+"lat": 2.93523,
+"lng": 101.69113,
+"qid": null,
+"src": "photon",
+"label": "Putra Square"
+},
+"tuanku-mizan-zainal-abidin-mosque": {
+"lat": 2.91922,
+"lng": 101.68127,
+"qid": null,
+"src": "photon",
+"label": "Tuanku Mizan Zainal Abidin Mosque"
+},
+"seri-wawasan-bridge": {
+"lat": 2.92818,
+"lng": 101.68387,
+"qid": null,
+"src": "photon",
+"label": "Seri Wawasan Bridge"
+},
+"putrajaya-lake-cruise": {
+"lat": 2.93343,
+"lng": 101.69069,
+"qid": null,
+"src": "photon",
+"label": "Jeti Putrajaya Cruise"
+},
+"i-city": {
+"lat": 3.06517,
+"lng": 101.48255,
+"qid": null,
+"src": "photon",
+"label": "City of Digital Lights"
+},
+"sultan-abdul-aziz-royal-gallery": {
+"lat": 3.04128,
+"lng": 101.44919,
+"qid": null,
+"src": "photon",
+"label": "Sultan Abdul Aziz Royal Gallery"
+},
+"istana-alam-shah": {
+"lat": 3.03611,
+"lng": 101.44955,
+"qid": null,
+"src": "photon",
+"label": "Istana Alam Shah"
+},
+"little-india-klang": {
+"lat": 3.04036,
+"lng": 101.447,
+"qid": null,
+"src": "photon",
+"label": "Little India"
+},
+"kanching-rapids": {
+"lat": 3.29534,
+"lng": 101.62505,
+"qid": null,
+"src": "photon",
+"label": "Kanching River"
+},
+"sungai-chiling-waterfall": {
+"lat": 3.59276,
+"lng": 101.7378,
+"qid": null,
+"src": "photon",
+"label": "We ♥︎ Sungai Chiling"
+},
+"pantai-redang-sekinchan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bagan-lalang-beach": {
+"lat": 2.60614,
+"lng": 101.6877,
+"qid": null,
+"src": "photon",
+"label": "Bagan Lalang Beach"
+},
+"tanjung-sepat-lovers-bridge": {
+"lat": 2.65572,
+"lng": 101.55563,
+"qid": null,
+"src": "photon",
+"label": "Tanjung Sepat Lovers' Bridge"
+},
+"mah-meri-cultural-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"putra-bridge": {
+"lat": 2.93258,
+"lng": 101.69025,
+"qid": null,
+"src": "photon",
+"label": "Putra Bridge"
+},
+"putrajaya-wetlands-park": {
+"lat": 2.96373,
+"lng": 101.69656,
+"qid": null,
+"src": "photon",
+"label": "Putrajaya Wetlands Park"
+},
+"istana-melawati": {
+"lat": 2.94586,
+"lng": 101.70038,
+"qid": null,
+"src": "photon",
+"label": "Istana Melawati"
+},
+"palace-of-justice": {
+"lat": 2.91693,
+"lng": 101.68702,
+"qid": null,
+"src": "photon",
+"label": "Palace of Justice"
+},
+"putrajaya-international-hot-air-balloon-fiesta": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"st-georges-church": {
+"lat": 5.41962,
+"lng": 100.33909,
+"qid": null,
+"src": "photon",
+"label": "St George's Church"
+},
+"little-india-george-town": {
+"lat": 5.41718,
+"lng": 100.33934,
+"qid": null,
+"src": "photon",
+"label": "Little India"
+},
+"gurney-drive": {
+"lat": 5.44038,
+"lng": 100.30828,
+"qid": null,
+"src": "photon",
+"label": "Gurney Drive"
+},
+"monkey-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"escape-penang": {
+"lat": 5.44865,
+"lng": 100.21663,
+"qid": null,
+"src": "photon",
+"label": "ESCAPE"
+},
+"wat-chaiyamangalaram": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"balik-pulau": {
+"lat": 5.3507,
+"lng": 100.2349,
+"qid": null,
+"src": "photon",
+"label": "Balik Pulau"
+},
+"the-top-komtar": {
+"lat": 5.41523,
+"lng": 100.32993,
+"qid": null,
+"src": "photon",
+"label": "Parking @ The Top"
+},
+"eastern-oriental-hotel": {
+"lat": 5.42346,
+"lng": 100.33556,
+"qid": null,
+"src": "photon",
+"label": "Eastern & Oriental Hotel"
+},
+"penang-ferry": {
+"lat": 5.39496,
+"lng": 100.37366,
+"qid": null,
+"src": "photon",
+"label": "Pertubuhan Bomba Sukarela New Ferry Butterworth"
+},
+"pantai-kerachut": {
+"lat": 5.45115,
+"lng": 100.18283,
+"qid": null,
+"src": "photon",
+"label": "Kerachut Beach"
+},
+"st-annes-church-bukit-mertajam": {
+"lat": 5.3526,
+"lng": 100.47717,
+"qid": null,
+"src": "photon",
+"label": "Minor Basilica of St Anne"
+},
+"st-pauls-hill-church-ruins": {
+"lat": 2.19277,
+"lng": 102.24968,
+"qid": null,
+"src": "photon",
+"label": "St. Paul's Hill"
+},
+"melaka-river-cruise": {
+"lat": 2.20738,
+"lng": 102.25148,
+"qid": null,
+"src": "photon",
+"label": "Melaka River Cruise (Spice Garden Jetty)"
+},
+"kampung-kling-mosque": {
+"lat": 2.19673,
+"lng": 102.24746,
+"qid": null,
+"src": "photon",
+"label": "Kampung Kling Mosque"
+},
+"menara-taming-sari": {
+"lat": 2.19098,
+"lng": 102.24726,
+"qid": null,
+"src": "photon",
+"label": "Taming Sari Tower"
+},
+"melaka-decorated-trishaw-ride": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"harmony-street": {
+"lat": 2.19791,
+"lng": 102.24546,
+"qid": null,
+"src": "photon",
+"label": "Temple Street"
+},
+"kampung-morten": {
+"lat": 2.20371,
+"lng": 102.25021,
+"qid": null,
+"src": "photon",
+"label": "Kampung Morten"
+},
+"taman-mini-malaysia-asean": {
+"lat": 2.28222,
+"lng": 102.3037,
+"qid": null,
+"src": "photon",
+"label": "Malaysia Heritage Studios"
+},
+"klebang-beach": {
+"lat": 4.69296,
+"lng": 101.12001,
+"qid": null,
+"src": "photon",
+"label": "Sungai Klebang"
+},
+"ipoh-old-town": {
+"lat": 4.59489,
+"lng": 101.07456,
+"qid": null,
+"src": "photon",
+"label": "Gudwara Sahib Police Ipoh"
+},
+"concubine-lane": {
+"lat": 4.59619,
+"lng": 101.07846,
+"qid": null,
+"src": "photon",
+"label": "Concubine Lane"
+},
+"pangkor-island": {
+"lat": 4.22736,
+"lng": 100.55908,
+"qid": null,
+"src": "photon",
+"label": "Pangkor Island"
+},
+"pangkor-laut": {
+"lat": 4.19513,
+"lng": 100.54568,
+"qid": null,
+"src": "photon",
+"label": "Pangkor Laut Island"
+},
+"bukit-larut": {
+"lat": 4.86187,
+"lng": 100.79305,
+"qid": null,
+"src": "photon",
+"label": "Bukit Larut"
+},
+"lenggong-valley": {
+"lat": 5.05497,
+"lng": 100.97365,
+"qid": null,
+"src": "photon",
+"label": "Lenggong Valley Archeological Gallery"
+},
+"royal-belum-state-park": {
+"lat": 5.75137,
+"lng": 101.54522,
+"qid": null,
+"src": "photon",
+"label": "Royal Belum State Park"
+},
+"birch-memorial-clock-tower": {
+"lat": 4.59683,
+"lng": 101.07619,
+"qid": null,
+"src": "photon",
+"label": "Birch Memorial Clock Tower"
+},
+"qing-xin-ling-leisure-cultural-village": {
+"lat": 4.56184,
+"lng": 101.1234,
+"qid": null,
+"src": "photon",
+"label": "Qing Xin Ling Leisure & Cultural Village"
+},
+"gopeng-rafting": {
+"lat": 4.4477,
+"lng": 101.19819,
+"qid": null,
+"src": "photon",
+"label": "Riverside Camp Gopeng"
+},
+"teluk-nipah-beach": {
+"lat": 4.23222,
+"lng": 100.54581,
+"qid": null,
+"src": "photon",
+"label": "Nipah Waterfront Beach Resort"
+},
+"dutch-fort-pangkor": {
+"lat": 4.20049,
+"lng": 100.57596,
+"qid": null,
+"src": "photon",
+"label": "Dutch Fort"
+},
+"perak-museum-taiping": {
+"lat": 4.8552,
+"lng": 100.7416,
+"qid": null,
+"src": "photon",
+"label": "Telegraph Museum, Taiping"
+},
+"kuala-sepetang-mangroves-charcoal-factory": {
+"lat": 4.83704,
+"lng": 100.63702,
+"qid": null,
+"src": "photon",
+"label": "Kuala Sepetang Charcoal Factory"
+},
+"pasir-salak-historical-complex": {
+"lat": 4.17295,
+"lng": 100.94722,
+"qid": null,
+"src": "photon",
+"label": "Pasir Salak Historical Complex"
+},
+"bukit-merah-laketown-orang-utan-island": {
+"lat": 5.00895,
+"lng": 100.67572,
+"qid": null,
+"src": "photon",
+"label": "Orang Utan Island"
+},
+"sungai-klah-hot-springs": {
+"lat": 3.99603,
+"lng": 101.39293,
+"qid": null,
+"src": "photon",
+"label": "Felda Sungai Klah Hot Springs"
+},
+"resorts-world-genting": {
+"lat": 3.42274,
+"lng": 101.7916,
+"qid": null,
+"src": "photon",
+"label": "Resorts World Station"
+},
+"tioman-island": {
+"lat": 2.80654,
+"lng": 104.17216,
+"qid": null,
+"src": "photon",
+"label": "Tioman Island"
+},
+"frasers-hill": {
+"lat": 3.71188,
+"lng": 101.73622,
+"qid": null,
+"src": "photon",
+"label": "Fraser's Hill"
+},
+"awana-skyway-cable-car": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kuala-tahan-canopy-walkway": {
+"lat": 4.39359,
+"lng": 102.41043,
+"qid": null,
+"src": "photon",
+"label": "Canopy Walkway"
+},
+"gunung-tahan": {
+"lat": 4.38537,
+"lng": 102.40013,
+"qid": null,
+"src": "photon",
+"label": "Gunung Tahan (Kuala Tahan trailhead)"
+},
+"kuala-gandah-elephant-sanctuary": {
+"lat": 3.59204,
+"lng": 102.1449,
+"qid": null,
+"src": "photon",
+"label": "Kuala Gandah Elephant Sanctuary"
+},
+"teluk-cempedak-beach": {
+"lat": 3.81006,
+"lng": 103.37266,
+"qid": null,
+"src": "photon",
+"label": "Teluk Cempedak Beach"
+},
+"cherating-beach": {
+"lat": 4.12115,
+"lng": 103.38869,
+"qid": null,
+"src": "photon",
+"label": "Cherating Beach"
+},
+"sungai-lembing-rainbow-waterfall": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tasik-chini": {
+"lat": 3.42762,
+"lng": 102.90379,
+"qid": null,
+"src": "photon",
+"label": "Chini Lake"
+},
+"colmar-tropicale": {
+"lat": 3.40151,
+"lng": 101.8395,
+"qid": null,
+"src": "photon",
+"label": "Colmar Tropicale"
+},
+"boh-sungai-palas-tea-centre": {
+"lat": 4.51586,
+"lng": 101.41622,
+"qid": null,
+"src": "photon",
+"label": "Sungai Palas Boh Tea Shop"
+},
+"cameron-lavender-garden": {
+"lat": 4.52684,
+"lng": 101.42655,
+"qid": null,
+"src": "photon",
+"label": "Lavender Garden Cameron"
+},
+"brinchang-night-market": {
+"lat": 4.48722,
+"lng": 101.37372,
+"qid": null,
+"src": "photon",
+"label": "Brinchang Night Market"
+},
+"bukit-panorama-sungai-lembing": {
+"lat": 3.91569,
+"lng": 103.03654,
+"qid": null,
+"src": "photon",
+"label": "Bukit Panorama"
+},
+"gua-charas": {
+"lat": 3.91124,
+"lng": 103.14735,
+"qid": null,
+"src": "photon",
+"label": "Charas Cave"
+},
+"sultan-abu-bakar-museum-pekan": {
+"lat": 3.49402,
+"lng": 103.39035,
+"qid": null,
+"src": "photon",
+"label": "Sultan Abu Bakar Museum"
+},
+"raub-musang-king-durian-orchards": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"juara-beach-tioman": {
+"lat": 2.79733,
+"lng": 104.20499,
+"qid": null,
+"src": "photon",
+"label": "Juara Beach"
+},
+"pulau-tulai": {
+"lat": 2.91287,
+"lng": 104.10944,
+"qid": null,
+"src": "photon",
+"label": "Coral Island"
+},
+"chamang-waterfall": {
+"lat": 3.5099,
+"lng": 101.85635,
+"qid": null,
+"src": "photon",
+"label": "Chamang Waterfall"
+},
+"lata-berkoh": {
+"lat": 4.441,
+"lng": 102.38592,
+"qid": null,
+"src": "photon",
+"label": "Lata Berkoh"
+},
+"istana-besar": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jalan-tan-hiok-nee-heritage-street": {
+"lat": 1.45633,
+"lng": 103.76335,
+"qid": null,
+"src": "photon",
+"label": "Jalan Tan Hiok Nee"
+},
+"desaru-beach": {
+"lat": 1.56412,
+"lng": 104.25158,
+"qid": null,
+"src": "photon",
+"label": "Lotus Desaru Beach Resort"
+},
+"gunung-ledang": {
+"lat": 2.34195,
+"lng": 102.61773,
+"qid": null,
+"src": "photon",
+"label": "Gunung Ledang - Lagenda Trail"
+},
+"kukup-fishing-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pulau-rawa": {
+"lat": 2.51994,
+"lng": 103.97608,
+"qid": null,
+"src": "photon",
+"label": "Rawa Island"
+},
+"sultan-ibrahim-building": {
+"lat": 1.45789,
+"lng": 103.76105,
+"qid": null,
+"src": "photon",
+"label": "Bangunan Sultan Ibrahim"
+},
+"pulau-sibu": {
+"lat": 2.2149,
+"lng": 104.07451,
+"qid": null,
+"src": "photon",
+"label": "Sibu Island"
+},
+"pulau-tinggi": {
+"lat": 2.29916,
+"lng": 104.11886,
+"qid": null,
+"src": "photon",
+"label": "Tinggi Island"
+},
+"pulau-aur": {
+"lat": 2.44741,
+"lng": 104.52146,
+"qid": null,
+"src": "photon",
+"label": "Aur Island"
+},
+"muar-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"port-dickson-beaches": {
+"lat": 2.52625,
+"lng": 101.81062,
+"qid": null,
+"src": "photon",
+"label": "Port Dickson"
+},
+"cape-rachado-lighthouse": {
+"lat": 2.40731,
+"lng": 101.85216,
+"qid": null,
+"src": "photon",
+"label": "Cape Rachado Lighthouse"
+},
+"seri-menanti-royal-museum": {
+"lat": 2.69793,
+"lng": 102.15691,
+"qid": null,
+"src": "photon",
+"label": "Muzium DiRaja Istana Lama Seri Menanti"
+},
+"blue-lagoon-port-dickson": {
+"lat": 2.41534,
+"lng": 101.85613,
+"qid": null,
+"src": "osm",
+"label": "Pantai Tanjung Biru, Alor Gajah, Melaka, Malaysia"
+},
+"jeram-toi-waterfall": {
+"lat": 2.86303,
+"lng": 102.01445,
+"qid": null,
+"src": "photon",
+"label": "Jeram Toi"
+},
+"seremban-lake-gardens": {
+"lat": 2.72147,
+"lng": 101.94325,
+"qid": null,
+"src": "photon",
+"label": "Seremban Lake Garden Park"
+},
+"pedas-hot-springs": {
+"lat": 2.63204,
+"lng": 102.05429,
+"qid": null,
+"src": "photon",
+"label": "Wet World Pedas Waterpark & Hotspring"
+},
+"gunung-datuk": {
+"lat": 2.55087,
+"lng": 102.18257,
+"qid": null,
+"src": "photon",
+"label": "Gunung Datuk"
+},
+"lukut-fort-museum": {
+"lat": 4.22152,
+"lng": 100.63146,
+"qid": null,
+"src": "photon",
+"label": "Lumut Forest Reserve"
+},
+"kilim-karst-geoforest-park": {
+"lat": 6.38534,
+"lng": 99.89621,
+"qid": null,
+"src": "photon",
+"label": "Kilim Karst Geoforest Park"
+},
+"pulau-payar-marine-park": {
+"lat": 6.07404,
+"lng": 100.05621,
+"qid": null,
+"src": "photon",
+"label": "Pulau Payar Marine Park"
+},
+"pulau-dayang-bunting": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mahsuris-tomb": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"alor-setar-tower": {
+"lat": 6.12451,
+"lng": 100.36754,
+"qid": null,
+"src": "photon",
+"label": "Alor Setar Tower"
+},
+"bujang-valley-archaeological-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gunung-jerai": {
+"lat": 5.84313,
+"lng": 100.46541,
+"qid": null,
+"src": "photon",
+"label": "Jalan Gunung Jerai"
+},
+"durian-perangin-waterfall": {
+"lat": 6.40171,
+"lng": 99.82054,
+"qid": null,
+"src": "photon",
+"label": "Durian Perangin Waterfall"
+},
+"temurun-waterfall": {
+"lat": 6.43185,
+"lng": 99.70679,
+"qid": null,
+"src": "photon",
+"label": "Temurun Waterfalls"
+},
+"paddy-museum": {
+"lat": 6.19142,
+"lng": 100.32596,
+"qid": null,
+"src": "photon",
+"label": "The Paddy Museum"
+},
+"ulu-legong-hot-springs": {
+"lat": 5.81722,
+"lng": 100.93597,
+"qid": null,
+"src": "photon",
+"label": "Ulu Legong Hot Spring"
+},
+"perlis-state-park": {
+"lat": 6.69769,
+"lng": 100.19125,
+"qid": null,
+"src": "photon",
+"label": "Entrance to the Perlis national park"
+},
+"timah-tasoh-lake": {
+"lat": 6.58944,
+"lng": 100.20211,
+"qid": null,
+"src": "photon",
+"label": "Jalan Lecongan Barat - Timah Tasoh"
+},
+"kuala-perlis-waterfront": {
+"lat": 6.40329,
+"lng": 100.13455,
+"qid": null,
+"src": "photon",
+"label": "Kuala Perlis"
+},
+"padang-besar-border-market": {
+"lat": 6.66121,
+"lng": 100.32507,
+"qid": null,
+"src": "photon",
+"label": "Border Bazzar Padang Besar"
+},
+"perhentian-islands": {
+"lat": 5.90289,
+"lng": 102.75575,
+"qid": null,
+"src": "photon",
+"label": "Perhentian Islands"
+},
+"redang-island": {
+"lat": 5.78342,
+"lng": 103.01408,
+"qid": null,
+"src": "photon",
+"label": "Redang Island"
+},
+"crystal-mosque": {
+"lat": 5.32211,
+"lng": 103.12068,
+"qid": null,
+"src": "photon",
+"label": "Crystal Mosque"
+},
+"lang-tengah-island": {
+"lat": 5.79518,
+"lng": 102.89632,
+"qid": null,
+"src": "photon",
+"label": "Lang Tengah Island"
+},
+"kapas-island": {
+"lat": 5.22101,
+"lng": 103.26519,
+"qid": null,
+"src": "photon",
+"label": "Kapas Island"
+},
+"kuala-terengganu-drawbridge": {
+"lat": 5.33986,
+"lng": 103.14495,
+"qid": null,
+"src": "photon",
+"label": "Kuala Terengganu Drawbridge"
+},
+"pasar-payang": {
+"lat": 5.33664,
+"lng": 103.13569,
+"qid": null,
+"src": "photon",
+"label": "Payang Market"
+},
+"tengku-tengah-zaharah-mosque": {
+"lat": 5.28385,
+"lng": 103.17071,
+"qid": null,
+"src": "photon",
+"label": "Tengku Tengah Zaharah Mosque"
+},
+"kenyir-lake": {
+"lat": 5.08481,
+"lng": 102.80004,
+"qid": null,
+"src": "photon",
+"label": "Pelan Taman Herba Pulau Sah Kecil Tasik Kenyir"
+},
+"pasar-siti-khadijah": {
+"lat": 6.13008,
+"lng": 102.23925,
+"qid": null,
+"src": "photon",
+"label": "Siti Khadijah Market"
+},
+"wat-photivihan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"islamic-heritage-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tenggol-island": {
+"lat": 4.80539,
+"lng": 103.68056,
+"qid": null,
+"src": "photon",
+"label": "Tenggol Island"
+},
+"chinatown-kuala-terengganu": {
+"lat": 5.33334,
+"lng": 103.1326,
+"qid": null,
+"src": "photon",
+"label": "Chinatown"
+},
+"pulau-duyong": {
+"lat": 5.33232,
+"lng": 103.1216,
+"qid": null,
+"src": "photon",
+"label": "Restoran Pulau Duyong"
+},
+"rantau-abang-turtle-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sekayu-waterfall": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"batu-buruk-beach": {
+"lat": 5.31251,
+"lng": 103.16116,
+"qid": null,
+"src": "photon",
+"label": "Batu Buruk Beach"
+},
+"istana-jahar": {
+"lat": 6.13211,
+"lng": 102.23734,
+"qid": null,
+"src": "photon",
+"label": "Royal Museum"
+},
+"wat-machimmaram": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pantai-cahaya-bulan": {
+"lat": 6.14626,
+"lng": 102.23774,
+"qid": null,
+"src": "photon",
+"label": "Jalan Pantai Cahaya Bulan"
+},
+"muhammadi-mosque": {
+"lat": 6.13222,
+"lng": 102.2363,
+"qid": null,
+"src": "photon",
+"label": "Masjid Muhammadi"
+},
+"gunung-stong-state-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"istana-batu": {
+"lat": 6.13211,
+"lng": 102.23734,
+"qid": null,
+"src": "photon",
+"label": "Royal Museum"
+},
+"kampung-kraftangan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kinabatangan-river-wildlife-cruise": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mabul-island": {
+"lat": 4.24579,
+"lng": 118.63133,
+"qid": null,
+"src": "photon",
+"label": "Mabul Island"
+},
+"tun-sakaran-marine-park": {
+"lat": 4.63386,
+"lng": 118.73307,
+"qid": null,
+"src": "photon",
+"label": "Tun Sakaran Marine Park"
+},
+"manukan-island": {
+"lat": 5.97419,
+"lng": 115.99821,
+"qid": null,
+"src": "photon",
+"label": "Manukan Island"
+},
+"gaya-street-sunday-market": {
+"lat": 5.98356,
+"lng": 116.077,
+"qid": null,
+"src": "photon",
+"label": "Gaya Street Sunday Market"
+},
+"kundasang-war-memorial": {
+"lat": 5.98735,
+"lng": 116.57631,
+"qid": null,
+"src": "photon",
+"label": "Kudasang War Memorial"
+},
+"desa-dairy-farm": {
+"lat": 6.0164,
+"lng": 116.59136,
+"qid": null,
+"src": "photon",
+"label": "Desa Dairy Farm"
+},
+"tip-of-borneo": {
+"lat": 7.03672,
+"lng": 116.74247,
+"qid": null,
+"src": "photon",
+"label": "The Tip of Borneo"
+},
+"danum-valley": {
+"lat": 4.93972,
+"lng": 117.69567,
+"qid": null,
+"src": "photon",
+"label": "Danum Valley Conservation Area"
+},
+"maliau-basin": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"klias-wetlands-river-cruise": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"padas-river-rafting": {
+"lat": 5.29814,
+"lng": 115.55481,
+"qid": null,
+"src": "photon",
+"label": "Padas River"
+},
+"north-borneo-railway": {
+"lat": 5.98171,
+"lng": 116.07467,
+"qid": null,
+"src": "photon",
+"label": "North Borneo War Monument"
+},
+"labuan-war-cemetery": {
+"lat": 5.28658,
+"lng": 115.26187,
+"qid": null,
+"src": "photon",
+"label": "Labuan War Cemetery CWGC"
+},
+"kuching-waterfront": {
+"lat": 1.55918,
+"lng": 110.34679,
+"qid": null,
+"src": "photon",
+"label": "Kuching Waterfront"
+},
+"semenggoh-wildlife-centre": {
+"lat": 1.3998,
+"lng": 110.32443,
+"qid": null,
+"src": "photon",
+"label": "Semenggoh Wildlife Centre"
+},
+"sarawak-cultural-village": {
+"lat": 1.74979,
+"lng": 110.31681,
+"qid": null,
+"src": "photon",
+"label": "Sarawak Cultural Village"
+},
+"deer-cave-mulu": {
+"lat": 4.02528,
+"lng": 114.8255,
+"qid": null,
+"src": "photon",
+"label": "Deer Cave"
+},
+"clearwater-cave-mulu": {
+"lat": 4.06523,
+"lng": 114.83189,
+"qid": null,
+"src": "photon",
+"label": "Clearwater Cave"
+},
+"mulu-pinnacles": {
+"lat": 4.08681,
+"lng": 114.90412,
+"qid": null,
+"src": "photon",
+"label": "Gunung Mulu National Park"
+},
+"darul-hana-bridge": {
+"lat": 1.56094,
+"lng": 110.34557,
+"qid": null,
+"src": "photon",
+"label": "Darul Hana Bridge"
+},
+"borneo-cultures-museum": {
+"lat": 1.55549,
+"lng": 110.34233,
+"qid": null,
+"src": "photon",
+"label": "Borneo Cultures Museum"
+},
+"carpenter-street-kuching-old-town": {
+"lat": 1.55615,
+"lng": 110.35577,
+"qid": null,
+"src": "photon",
+"label": "Old Street Town Kopitiam"
+},
+"damai-beach-mount-santubong": {
+"lat": 1.7475,
+"lng": 110.31175,
+"qid": null,
+"src": "photon",
+"label": "Damai Beach Resort"
+},
+"fairy-cave": {
+"lat": 1.38469,
+"lng": 110.11743,
+"qid": null,
+"src": "photon",
+"label": "Fairy cave"
+},
+"annah-rais-longhouse": {
+"lat": 1.15614,
+"lng": 110.26539,
+"qid": null,
+"src": "photon",
+"label": "Annah Rais Longhouse"
+},
+"batang-ai-national-park": {
+"lat": 1.13333,
+"lng": 111.88333,
+"qid": "Q4868577",
+"src": "wikidata",
+"label": "Batang Ai National Park"
+},
+"niah-caves": {
+"lat": 3.80657,
+"lng": 113.78515,
+"qid": null,
+"src": "photon",
+"label": "The Archaeological Heritage of Niah National Park’s Caves Co"
+},
+"rainforest-world-music-festival": {
+"lat": 1.74919,
+"lng": 110.31608,
+"qid": "Q7284881",
+"src": "wikidata",
+"label": "Rainforest World Music Festival"
+},
+"kubah-national-park": {
+"lat": 1.61258,
+"lng": 110.19662,
+"qid": null,
+"src": "photon",
+"label": "Kubah National Park"
+},
+"wind-cave-bau": {
+"lat": 1.41539,
+"lng": 110.13505,
+"qid": null,
+"src": "photon",
+"label": "Wind Cave"
+},
+"canada-hill": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tusan-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bario-highlands": {
+"lat": 3.74792,
+"lng": 115.46037,
+"qid": null,
+"src": "photon",
+"label": "Bario"
+}
+}

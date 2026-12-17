@@ -1,0 +1,486 @@
+{
+ "_doc": "Hand review 2026-11-15. pin = [lat, lng, radius_m] from a map check; reject = the automatic match was wrong (try OpenStreetMap, else hand pin); not_same = never attach to the nearby database row; same = attach to this database row name.",
+ "CN|Wuzhen": {
+  "pin": [
+   30.745,
+   120.49,
+   1000
+  ],
+  "why": "Wikidata search returned a Shaanxi town; this is the water town in Tongxiang"
+ },
+ "CN|Huanglong": {
+  "pin": [
+   32.75,
+   103.82,
+   3000
+  ],
+  "why": "search returned a Hunan town; this is the travertine terraces in Songpan"
+ },
+ "CN|Dujiangyan": {
+  "pin": [
+   31.005,
+   103.607,
+   1500
+  ],
+  "why": "the irrigation system, not the city centre"
+ },
+ "CN|Hangzhou Grand Canal": {
+  "pin": [
+   30.325,
+   120.138,
+   800
+  ],
+  "why": "Gongchen Bridge stretch; the canal item is 1,700 km long"
+ },
+ "CN|Xishuangbanna": {
+  "pin": [
+   22.007,
+   100.797,
+   15000
+  ],
+  "why": "the prefecture, pinned at Jinghong; the match was a botanical garden"
+ },
+ "CN|Marco Polo Bridge": {
+  "same": "Lugou Bridge",
+  "why": "same bridge; the search returned the 1937 incident"
+ },
+ "CN|Shapotou": {
+  "reject": true
+ },
+ "CN|Duku Highway": {
+  "reject": true
+ },
+ "CN|Huangling": {
+  "reject": true
+ },
+ "CN|Huizhou Ancient City": {
+  "reject": true
+ },
+ "CN|Lovers' Road": {
+  "reject": true
+ },
+ "CN|Puzhehei": {
+  "reject": true
+ },
+ "CN|Tiantai Mountain": {
+  "reject": true
+ },
+ "CN|Wuzhishan": {
+  "reject": true
+ },
+ "CN|Laojun Mountain": {
+  "reject": true
+ },
+ "CN|Langshan": {
+  "reject": true
+ },
+ "CN|Qianshan": {
+  "reject": true
+ },
+ "CN|Karakoram Highway": {
+  "pin": [
+   36.85,
+   75.42,
+   5000
+  ],
+  "why": "Khunjerab Pass, China side"
+ },
+ "CN|Henan Museum": {
+  "not_same": true
+ },
+ "CN|People's Square": {
+  "not_same": true
+ },
+ "CN|Gulangyu": {
+  "not_same": true
+ },
+ "VN|Vung Tau Beach": {
+  "pin": [
+   10.336,
+   107.093,
+   1500
+  ],
+  "why": "Back Beach; OSM returned a school"
+ },
+ "KR|DMZ": {
+  "pin": [
+   37.889,
+   126.74,
+   5000
+  ],
+  "why": "Imjingak / DMZ visitor area; the match was the generic concept"
+ },
+ "AE|Abu Dhabi Corniche": {
+  "pin": [
+   24.476,
+   54.333,
+   2000
+  ],
+  "why": "the match was Corniche Hospital"
+ },
+ "MV|Hukuru Miskiy": {
+  "pin": [
+   4.1771,
+   73.5119,
+   250
+  ],
+  "why": "Malé Old Friday Mosque; the match was a mosque in Felidhu"
+ },
+ "MV|Hanifaru Bay": {
+  "pin": [
+   5.1742,
+   73.1355,
+   1500
+  ],
+  "why": "the match was an NGO"
+ },
+ "IT|Navigli": {
+  "pin": [
+   45.452,
+   9.177,
+   800
+  ],
+  "why": "the Navigli district at the Darsena; the canal item is 50 km long"
+ },
+ "DE|English Garden": {
+  "pin": [
+   48.159,
+   11.6,
+   2500
+  ],
+  "why": "the park; the match was a building inside it"
+ },
+ "BS|Paradise Island": {
+  "not_same": true
+ },
+ "BR|Beira-Mar": {
+  "pin": [
+   -3.725,
+   -38.495,
+   1500
+  ],
+  "why": "Avenida Beira Mar, Fortaleza; the match was an office tower"
+ },
+ "AR|Tigre Delta": {
+  "pin": [
+   -34.421,
+   -58.579,
+   3000
+  ],
+  "why": "Tigre riverfront; OSM returned a school"
+ },
+ "PH|Star City": {
+  "pin": [
+   14.5565,
+   120.9838,
+   300
+  ],
+  "why": "the match was the 2019 fire"
+ },
+ "PH|Seven Lakes of San Pablo": {
+  "pin": [
+   14.077,
+   121.33,
+   2500
+  ],
+  "why": "Sampaloc Lake; OSM returned a bank"
+ },
+ "PH|Anilao": {
+  "reject": true,
+  "why": "search returned Anilao, Iloilo; this is the dive coast in Mabini, Batangas"
+ },
+ "PH|Davao Crocodile Park": {
+  "reject": true
+ },
+ "MY|Port Dickson Beach": {
+  "reject": true
+ },
+ "JM|Treasure Beach": {
+  "reject": true
+ },
+ "CU|Playas del Este": {
+  "reject": true
+ },
+ "PF|Temae Beach": {
+  "reject": true
+ },
+ "ZW|Devil's Pool": {
+  "reject": true,
+  "why": "Livingstone Island is on the Zambian side; the country needs the founder's call"
+ },
+ "PR|Mosquito Bay": {
+  "pin": [
+   18.096,
+   -65.444,
+   1500
+  ],
+  "why": "Vieques bioluminescent bay; the match was a swamp in Florida"
+ },
+ "GT|Acatenango": {
+  "pin": [
+   14.501,
+   -90.876,
+   3000
+  ],
+  "why": "the volcano, not the municipality"
+ },
+ "SA|Diriyah At-Turaif": {
+  "pin": [
+   24.734,
+   46.575,
+   600
+  ],
+  "why": "the At-Turaif district, not the governorate"
+ },
+ "TN|Hammamet Medina": {
+  "pin": [
+   36.395,
+   10.613,
+   300
+  ],
+  "why": "the old medina; the match was the Yasmine Hammamet replica"
+ },
+ "DZ|Tipaza": {
+  "pin": [
+   36.592,
+   2.443,
+   600
+  ],
+  "why": "the Roman ruins, not the province"
+ },
+ "DZ|Ghardaïa": {
+  "pin": [
+   32.49,
+   3.67,
+   2000
+  ],
+  "why": "the town, not the province"
+ },
+ "CA|Toronto Islands": {
+  "not_same": true
+ },
+ "NZ|Hagley Park": {
+  "not_same": true
+ },
+ "IL|Akko Old City": {
+  "not_same": true
+ },
+ "IL|Jaffa Old City": {
+  "not_same": true
+ },
+ "IL|Old City of Jerusalem": {
+  "not_same": true
+ },
+ "PL|Wrocław Market Square": {
+  "not_same": true
+ },
+ "ZW|Harare Gardens": {
+  "not_same": true
+ },
+ "AU|Queen Victoria Market": {
+  "not_same": true
+ },
+ "NP|Patan Durbar Square": {
+  "not_same": true
+ },
+ "EC|Cuenca Cathedral": {
+  "not_same": true
+ },
+ "MY|Ipoh Old Town": {
+  "not_same": true
+ },
+ "US|Boston Common": {
+  "not_same": true
+ },
+ "GB|Stonehenge": {
+  "not_same": true,
+  "why": "the nearby row is the Stonehenge Cursus, a different monument"
+ },
+ "JP|Shirakawa-go": {
+  "not_same": true,
+  "why": "the nearby row is a bath house"
+ },
+ "AT|Salzburg Old Town": {
+  "not_same": true
+ },
+ "MX|Xochimilco": {
+  "not_same": true
+ },
+ "MY|George Town Old Town": {
+  "pin": [
+   5.4164,
+   100.3327,
+   1500
+  ],
+  "why": "the UNESCO core; the match was a cemetery"
+ },
+ "EC|Cotopaxi": {
+  "pin": [
+   -0.6808,
+   -78.4378,
+   5000
+  ],
+  "why": "the volcano, not the province"
+ },
+ "CK|Aitutaki Lagoon": {
+  "pin": [
+   -18.9,
+   -159.78,
+   8000
+  ],
+  "why": "the lagoon; OSM returned a resort bar"
+ },
+ "BR|Avenida Paulista": {
+  "pin": [
+   -23.5614,
+   -46.6559,
+   1500
+  ],
+  "why": "the avenue at MASP; the match was one building"
+ },
+ "BR|Bonito": {
+  "pin": [
+   -21.126,
+   -56.484,
+   3000
+  ],
+  "why": "Bonito, Mato Grosso do Sul; the match was a Bonito in Bahia"
+ },
+ "TH|White Temple (Wat Rong Khun)": {
+  "pin": [
+   19.8243,
+   99.7633,
+   300
+  ]
+ },
+ "TW|Kenting": {
+  "pin": [
+   21.95,
+   120.8,
+   10000
+  ],
+  "why": "Kenting National Park"
+ },
+ "FR|Annecy Old Town": {
+  "pin": [
+   45.8992,
+   6.1294,
+   600
+  ]
+ },
+ "FR|Étretat Cliffs": {
+  "pin": [
+   49.707,
+   0.199,
+   1500
+  ]
+ },
+ "HR|Dubrovnik Old Town": {
+  "same": "Dubrovnik Old Town & City Walls"
+ },
+ "US|Lake Tahoe": {
+  "pin": [
+   39.0968,
+   -120.0324,
+   25000
+  ]
+ },
+ "MX|Cancún Hotel Zone Beach": {
+  "pin": [
+   21.135,
+   -86.748,
+   4000
+  ]
+ },
+ "CL|Marble Caves": {
+  "pin": [
+   -46.641,
+   -72.625,
+   1500
+  ]
+ },
+ "EG|Abu Simbel": {
+  "pin": [
+   22.3372,
+   31.6258,
+   800
+  ]
+ },
+ "ET|Simien Mountains": {
+  "pin": [
+   13.25,
+   38.25,
+   30000
+  ]
+ },
+ "PF|Blue Lagoon": {
+  "reject": true
+ },
+ "BE|Grote Markt": {
+  "same": "Grand Place"
+ },
+ "AT|Danube Island": {
+  "same": "Donauinsel"
+ },
+ "NL|Cube Houses": {
+  "same": "Kubuswoningen"
+ },
+ "NL|Peace Palace": {
+  "same": "Vredespaleis"
+ },
+ "BR|Amazon Theatre": {
+  "same": "Teatro Amazonas"
+ },
+ "CU|El Capitolio": {
+  "same": "National Capitol Building"
+ },
+ "HR|Sea Organ": {
+  "same": "Morske orgulje"
+ },
+ "DE|Reichstag": {
+  "same": "Reichstagsgebäude"
+ },
+ "NO|Atlantic Ocean Road": {
+  "same": "Atlanterhavsveien"
+ },
+ "MO|Monte Fort": {
+  "same": "Mount Fortress"
+ },
+ "PL|Poznań Old Market Square": {
+  "same": "Stary Rynek"
+ },
+ "MU|Pamplemousses Botanical Garden": {
+  "same": "Sir Seewoosagur Ramgoolam Botanical Garden"
+ },
+ "CN|Western Xia Imperial Tombs": {
+  "same": "Xixia Wangling National Park"
+ },
+ "CN|Discoveryland": {
+  "same": "Dalian Discovery Kingdom"
+ },
+ "CN|Millennium City Park": {
+  "same": "Kaifeng Qingming River Garden"
+ },
+ "CN|Han Yangling Mausoleum": {
+  "same": "Tomb of Emperor Jingdi"
+ },
+ "EG|Pyramids of Giza": {
+  "same": "Pyramids of Giza & Great Sphinx"
+ },
+ "CN|Dazu Rock Carvings": {
+  "not_same": true,
+  "why": "Beishan is one of several Dazu sites; the main site is Baodingshan"
+ },
+ "FR|Montmartre": {
+  "pin": [
+   48.8865,
+   2.3405,
+   800
+  ],
+  "why": "the hill and district; the search returned its vineyard"
+ },
+ "CN|Yangshuo": {
+  "not_same": true,
+  "why": "the county town and its karst, not a park in town"
+ }
+}
