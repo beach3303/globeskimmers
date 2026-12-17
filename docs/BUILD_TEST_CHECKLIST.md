@@ -5646,3 +5646,7 @@ pin (Dapa) — her VERIFY.
 **Activate:** "push" → site Action (globe live at globeskimmers.io/explore/) + worker → "run the OTA" (the Explore page for admins).
 Verify: open Admin → Analytics on a phone → Explore the globe → the globe spins, a Philippine stamp shows its thumb.
 
+**Deployed 2026-12-16 ~17:10 PT** — push of 15 commits (395c76b): Deploy Cloudflare Workers ✅, Deploy website ✅ (no migration in
+the batch). Live: globeskimmers.io/explore/ (200, data 1.0 MB), /philippines/ rebuilt, the worker with fsCheck (Founding stamp),
+the Seal gift page + reservation. OTA NOT yet run — the phones still carry 1.0.2611301903 until she says "run the OTA".
+
