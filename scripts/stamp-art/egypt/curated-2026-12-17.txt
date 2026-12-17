@@ -1,0 +1,323 @@
+## Cairo
+Egyptian Museum | Cairo | Cairo | W | museum
+Khan el-Khalili | Cairo | Cairo | W | market
+Citadel of Saladin | Cairo | Cairo | W | fortress
+Muhammad Ali Mosque | Cairo | Cairo | W | mosque
+Al-Azhar Mosque | Cairo | Cairo | W | mosque
+Al-Muizz Street | Cairo | Cairo | W | district
+Coptic Quarter of Old Cairo | Cairo | Cairo | W | district
+Hanging Church | Cairo | Cairo | W | church
+Tahrir Square | Cairo | Cairo | N | landmark
+Cairo Tower | Cairo | Cairo | N | tower
+Al-Azhar Park | Cairo | Cairo | N | park
+National Museum of Egyptian Civilization | Cairo | Cairo | N | museum
+Museum of Islamic Art | Cairo | Cairo | N | museum
+Sultan Hassan Mosque | Cairo | Cairo | N | mosque
+Al-Rifa'i Mosque | Cairo | Cairo | N | mosque
+Ibn Tulun Mosque | Cairo | Cairo | N | mosque
+Al-Hussein Mosque | Cairo | Cairo | N | mosque
+Bab Zuwayla | Cairo | Cairo | N | monument
+Coptic Museum | Cairo | Cairo | N | museum
+Ben Ezra Synagogue | Cairo | Cairo | N | heritage
+Church of St. Sergius and Bacchus | Cairo | Cairo | N | church
+Babylon Fortress | Cairo | Cairo | N | fortress
+Mosque of Amr ibn al-As | Cairo | Cairo | N | mosque
+Bayt al-Suhaymi | Cairo | Cairo | N | heritage
+Qalawun Complex | Cairo | Cairo | N | heritage
+Al-Hakim Mosque | Cairo | Cairo | N | mosque
+Gayer-Anderson Museum | Cairo | Cairo | N | museum
+Abdeen Palace | Cairo | Cairo | N | palace
+Baron Empain Palace | Heliopolis | Cairo | N | palace
+Manial Palace | Cairo | Cairo | N | palace
+Cairo Opera House | Cairo | Cairo | N | landmark
+Zamalek | Cairo | Cairo | N | district
+Nile Corniche | Cairo | Cairo | N | landmark
+Felucca ride on the Nile at Cairo | Cairo | Cairo | N | experience
+Qasr al-Nil Bridge | Cairo | Cairo | N | bridge
+City of the Dead | Cairo | Cairo | N | heritage
+Nilometer of Roda Island | Cairo | Cairo | N | monument
+Wekalet El Ghouri | Cairo | Cairo | N | experience
+Cave Church of St. Simon the Tanner | Mokattam | Cairo | N | church
+St. Mark's Coptic Orthodox Cathedral | Abbassia | Cairo | N | church
+Sayyida Zeinab Mosque | Cairo | Cairo | N | mosque
+Cathedral of the Nativity of Christ | New Administrative Capital | Cairo | N | church
+Al-Fattah Al-Aleem Mosque | New Administrative Capital | Cairo | N | mosque
+Iconic Tower | New Administrative Capital | Cairo | R | tower
+Grand Mosque of Egypt | New Administrative Capital | Cairo | R | mosque
+Bab al-Futuh | Cairo | Cairo | R | monument
+Qaitbay Mosque and Mausoleum | Cairo | Cairo | R | mosque
+Umm Kulthum Museum | Cairo | Cairo | R | museum
+Obelisk of Senusret I at Heliopolis | Matareya | Cairo | R | monument
+Wadi Degla Protectorate | Maadi | Cairo | R | park
+
+## Giza and the Pyramids
+Pyramids of Giza | Giza | Giza | W | heritage
+Great Sphinx of Giza | Giza | Giza | W | monument
+Grand Egyptian Museum | Giza | Giza | W | museum
+Great Pyramid of Khufu | Giza | Giza | W | monument
+Saqqara | Saqqara | Giza | W | heritage
+Step Pyramid of Djoser | Saqqara | Giza | W | monument
+Pyramid of Khafre | Giza | Giza | N | monument
+Pyramid of Menkaure | Giza | Giza | N | monument
+Giza Plateau Panorama Point | Giza | Giza | N | viewpoint
+Memphis Open-Air Museum | Mit Rahina | Giza | N | heritage
+Dahshur | Dahshur | Giza | N | heritage
+Red Pyramid | Dahshur | Giza | N | monument
+Bent Pyramid | Dahshur | Giza | N | monument
+Serapeum of Saqqara | Saqqara | Giza | N | heritage
+Giza Zoo | Giza | Giza | N | zoo
+Imhotep Museum | Saqqara | Giza | R | museum
+Pyramid of Unas | Saqqara | Giza | R | monument
+Pyramid of Teti | Saqqara | Giza | R | monument
+Mastaba of Ti | Saqqara | Giza | R | heritage
+Mastaba of Mereruka | Saqqara | Giza | R | heritage
+Black Pyramid of Amenemhat III | Dahshur | Giza | R | monument
+Abusir Pyramids | Abusir | Giza | R | heritage
+Orman Botanical Garden | Giza | Giza | R | garden
+Pharaonic Village | Giza | Giza | R | theme_park
+Mohammed Mahmoud Khalil Museum | Giza | Giza | R | museum
+Dream Park | 6th of October City | Giza | R | theme_park
+
+## Alexandria and the Mediterranean coast
+Bibliotheca Alexandrina | Alexandria | Alexandria | W | landmark
+Citadel of Qaitbay | Alexandria | Alexandria | W | fortress
+Alexandria Corniche | Alexandria | Alexandria | N | landmark
+Catacombs of Kom el Shoqafa | Alexandria | Alexandria | N | heritage
+Pompey's Pillar | Alexandria | Alexandria | N | monument
+Montaza Palace | Alexandria | Alexandria | N | palace
+Alexandria National Museum | Alexandria | Alexandria | N | museum
+Kom el-Dikka Roman Amphitheatre | Alexandria | Alexandria | N | heritage
+El-Mursi Abul-Abbas Mosque | Alexandria | Alexandria | N | mosque
+Royal Jewelry Museum | Alexandria | Alexandria | N | museum
+Graeco-Roman Museum | Alexandria | Alexandria | N | museum
+Stanley Bridge | Alexandria | Alexandria | N | bridge
+Abu Mena | Borg El Arab | Alexandria | N | heritage
+Ras el-Tin Palace | Alexandria | Alexandria | R | palace
+Cavafy Museum | Alexandria | Alexandria | R | museum
+Eliyahu Hanavi Synagogue | Alexandria | Alexandria | R | heritage
+St. Mark's Cathedral of Alexandria | Alexandria | Alexandria | R | church
+Mamoura Beach | Alexandria | Alexandria | R | beach
+Abu Qir | Alexandria | Alexandria | R | village
+Taposiris Magna | Borg El Arab | Alexandria | R | heritage
+El Alamein War Cemetery | El Alamein | Matrouh | N | monument
+Marsa Matruh | Marsa Matruh | Matrouh | N | beach
+Cleopatra's Beach | Marsa Matruh | Matrouh | N | beach
+Agiba Beach | Marsa Matruh | Matrouh | N | beach
+El Alamein Military Museum | El Alamein | Matrouh | R | museum
+Rommel's Cave Museum | Marsa Matruh | Matrouh | R | museum
+Marina El Alamein Archaeological Site | El Alamein | Matrouh | R | heritage
+Sidi Abdel Rahman Beach | El Alamein | Matrouh | R | beach
+
+## The Nile Delta
+Rosetta Old Town | Rashid | Beheira | N | heritage
+Fort Qaitbay of Rosetta | Rashid | Beheira | N | fortress
+Wadi El Natrun Monasteries | Wadi El Natrun | Beheira | N | heritage
+Monastery of Saint Pishoy | Wadi El Natrun | Beheira | N | church
+Nile Barrages at El Qanater | El Qanater El Khayreya | Qalyubia | N | park
+Tanis | San el-Hagar | Sharqia | N | heritage
+Sayyid Ahmad al-Badawi Mosque | Tanta | Gharbia | N | mosque
+Ras El Bar | Ras El Bar | Damietta | N | beach
+Monastery of Saint Macarius the Great | Wadi El Natrun | Beheira | R | church
+Syrian Monastery | Wadi El Natrun | Beheira | R | church
+Paromeos Monastery | Wadi El Natrun | Beheira | R | church
+Bubastis | Zagazig | Sharqia | R | heritage
+Ibrahim El-Desouki Mosque | Desouk | Kafr El Sheikh | R | mosque
+Lake Burullus | Baltim | Kafr El Sheikh | R | lake
+Baltim Beach | Baltim | Kafr El Sheikh | R | beach
+
+## The Suez Canal
+Suez Canal at Ismailia | Ismailia | Ismailia | W | landmark
+Suez Canal Bridge | El Qantara | Ismailia | N | bridge
+Port Said Lighthouse | Port Said | Port Said | N | tower
+Suez Canal Authority Building | Port Said | Port Said | N | landmark
+Ain Sokhna | Ain Sokhna | Suez | N | beach
+Port Said Old Quarter | Port Said | Port Said | R | district
+Port Said Military Museum | Port Said | Port Said | R | museum
+Port Fouad Ferry | Port Said | Port Said | R | experience
+Ismailia Museum | Ismailia | Ismailia | R | museum
+Lake Timsah | Ismailia | Ismailia | R | lake
+Great Bitter Lake | Fayed | Ismailia | R | lake
+
+## The Sinai
+Mount Sinai | Saint Catherine | South Sinai | W | mountain
+St. Catherine's Monastery | Saint Catherine | South Sinai | W | heritage
+Naama Bay | Sharm El Sheikh | South Sinai | W | beach
+Ras Mohammed National Park | Sharm El Sheikh | South Sinai | W | national_park
+Blue Hole | Dahab | South Sinai | W | experience
+Dahab | Dahab | South Sinai | N | village
+Dahab Lagoon | Dahab | South Sinai | N | beach
+Colored Canyon | Nuweiba | South Sinai | N | gorge
+Sharm Old Market | Sharm El Sheikh | South Sinai | N | market
+Al-Sahaba Mosque | Sharm El Sheikh | South Sinai | N | mosque
+SS Thistlegorm Wreck | Sharm El Sheikh | South Sinai | N | experience
+Abu Galum Protected Area | Dahab | South Sinai | N | national_park
+Pharaoh's Island | Taba | South Sinai | N | island
+Shark's Bay | Sharm El Sheikh | South Sinai | R | beach
+Ras Um Sid | Sharm El Sheikh | South Sinai | R | viewpoint
+Sharm El Sheikh Museum | Sharm El Sheikh | South Sinai | R | museum
+Nabq Protected Area | Sharm El Sheikh | South Sinai | R | national_park
+Blue Lagoon of Dahab | Dahab | South Sinai | R | beach
+Nuweiba | Nuweiba | South Sinai | R | beach
+Ras Shaitan | Nuweiba | South Sinai | R | beach
+Ain Khudra Oasis | Nuweiba | South Sinai | R | village
+White Canyon | Nuweiba | South Sinai | R | gorge
+Taba | Taba | South Sinai | R | beach
+Fjord Bay | Taba | South Sinai | R | beach
+Mount Catherine | Saint Catherine | South Sinai | R | mountain
+Sinai Trail | Saint Catherine | South Sinai | R | trail
+Serabit el-Khadim | Abu Zenima | South Sinai | R | heritage
+Hammam Pharaon | Ras Sudr | South Sinai | R | hot_spring
+Ras Sudr | Ras Sudr | South Sinai | R | beach
+Springs of Moses | Ras Sudr | South Sinai | R | heritage
+El Arish Beach | El Arish | North Sinai | R | beach
+Pelusium | Tell el-Farama | North Sinai | R | heritage
+
+## The Red Sea coast
+Hurghada | Hurghada | Red Sea | W | beach
+Giftun Islands | Hurghada | Red Sea | W | island
+Downtown El Gouna | El Gouna | Red Sea | N | district
+Marsa Alam | Marsa Alam | Red Sea | N | beach
+Hurghada Marina | Hurghada | Red Sea | N | landmark
+Hurghada Grand Aquarium | Hurghada | Red Sea | N | aquarium
+Orange Bay | Hurghada | Red Sea | N | beach
+Abu Dabbab Beach | Marsa Alam | Red Sea | N | beach
+Sharm El Luli | Marsa Alam | Red Sea | N | beach
+Wadi El Gemal National Park | Marsa Alam | Red Sea | N | national_park
+Sataya Dolphin House | Marsa Alam | Red Sea | N | experience
+Elphinstone Reef | Marsa Alam | Red Sea | N | experience
+El Quseir Old Town | El Quseir | Red Sea | N | heritage
+Monastery of Saint Anthony | Zaafarana | Red Sea | N | church
+Monastery of Saint Paul the Anchorite | Zaafarana | Red Sea | N | church
+El Dahar | Hurghada | Red Sea | R | district
+Sahl Hasheesh | Hurghada | Red Sea | R | beach
+Makadi Bay | Hurghada | Red Sea | R | beach
+Soma Bay | Safaga | Red Sea | R | beach
+Mahmya Beach | Hurghada | Red Sea | R | beach
+Hurghada Sand City | Hurghada | Red Sea | R | theme_park
+Abu Tig Marina | El Gouna | Red Sea | R | landmark
+Quseir Ottoman Fort | El Quseir | Red Sea | R | fortress
+Brothers Islands | El Quseir | Red Sea | R | island
+Hamata Islands | Hamata | Red Sea | R | island
+Shalateen Camel Market | Shalateen | Red Sea | R | market
+
+## Fayoum and Middle Egypt
+Wadi Al-Hitan | Fayoum | Faiyum | W | heritage
+Wadi El Rayan Waterfalls | Fayoum | Faiyum | N | waterfall
+Lake Qarun | Fayoum | Faiyum | N | lake
+Tunis Village | Fayoum | Faiyum | N | village
+Magic Lake | Fayoum | Faiyum | N | lake
+Fayoum Waterwheels | Fayoum | Faiyum | N | landmark
+Meidum Pyramid | Meidum | Beni Suef | N | monument
+Beni Hasan Tombs | Beni Hasan | Minya | N | heritage
+Tell el-Amarna | Amarna | Minya | N | heritage
+Tuna el-Gebel | Mallawi | Minya | N | heritage
+Monastery of the Virgin Mary at Gabal al-Tayr | Samalut | Minya | N | church
+Monastery of the Virgin Mary at Durunka | Asyut | Asyut | N | church
+Al-Muharraq Monastery | Al-Qusiya | Asyut | N | church
+Pyramid of Hawara | Hawara | Faiyum | R | monument
+Lahun Pyramid | Lahun | Faiyum | R | monument
+Karanis | Kom Aushim | Faiyum | R | heritage
+Medinet Madi | Fayoum | Faiyum | R | heritage
+Qasr Qarun Temple | Fayoum | Faiyum | R | temple
+Hermopolis Magna | Ashmunein | Minya | R | heritage
+Mallawi Museum | Mallawi | Minya | R | museum
+Meir Tombs | Al-Qusiya | Asyut | R | heritage
+
+## Abydos, Dendera and Upper Egypt
+Temple of Hathor | Dendera | Qena | W | temple
+Abydos | Al-Balyana | Sohag | W | heritage
+Osireion | Abydos | Sohag | N | heritage
+White Monastery | Sohag | Sohag | N | church
+Red Monastery | Sohag | Sohag | N | church
+Umm el-Qa'ab | Abydos | Sohag | R | heritage
+Temple of Ramesses II at Abydos | Abydos | Sohag | R | temple
+Sohag National Museum | Sohag | Sohag | R | museum
+Statue of Meritamen at Akhmim | Akhmim | Sohag | R | heritage
+Abdel Rahim al-Qenawi Mosque | Qena | Qena | R | mosque
+Wadi Hammamat | Qift | Qena | R | heritage
+
+## Luxor
+Karnak Temple | Luxor | Luxor | W | temple
+Luxor Temple | Luxor | Luxor | W | temple
+Valley of the Kings | Luxor | Luxor | W | heritage
+Temple of Hatshepsut | Luxor | Luxor | W | temple
+Colossi of Memnon | Luxor | Luxor | W | monument
+Tomb of Tutankhamun | Luxor | Luxor | W | heritage
+Hot Air Balloon over Luxor | Luxor | Luxor | W | experience
+Nile Cruise from Luxor to Aswan | Luxor | Luxor | W | experience
+Valley of the Queens | Luxor | Luxor | N | heritage
+Tomb of Nefertari | Luxor | Luxor | N | heritage
+Medinet Habu | Luxor | Luxor | N | temple
+Ramesseum | Luxor | Luxor | N | temple
+Luxor Museum | Luxor | Luxor | N | museum
+Deir el-Medina | Luxor | Luxor | N | heritage
+Avenue of Sphinxes | Luxor | Luxor | N | heritage
+Tombs of the Nobles at Sheikh Abd el-Qurna | Luxor | Luxor | N | heritage
+Tomb of Seti I | Luxor | Luxor | N | heritage
+Luxor Corniche | Luxor | Luxor | N | landmark
+Temple of Esna | Esna | Luxor | N | temple
+Mummification Museum | Luxor | Luxor | R | museum
+Temple of Seti I at Qurna | Luxor | Luxor | R | temple
+Tomb of Ramesses VI | Luxor | Luxor | R | heritage
+Tomb of Ramesses III | Luxor | Luxor | R | heritage
+Tomb of Sennedjem | Luxor | Luxor | R | heritage
+Al-Assasif Tombs | Luxor | Luxor | R | heritage
+Howard Carter House | Luxor | Luxor | R | museum
+Luxor Souq | Luxor | Luxor | R | market
+
+## Aswan and Nubia
+Abu Simbel Temples | Abu Simbel | Aswan | W | temple
+Philae Temple | Aswan | Aswan | W | temple
+Temple of Horus at Edfu | Edfu | Aswan | W | temple
+Temple of Kom Ombo | Kom Ombo | Aswan | W | temple
+Aswan High Dam | Aswan | Aswan | N | landmark
+Unfinished Obelisk | Aswan | Aswan | N | monument
+Nubian Museum | Aswan | Aswan | N | museum
+Elephantine Island | Aswan | Aswan | N | island
+Nubian Village of Gharb Soheil | Aswan | Aswan | N | village
+Felucca ride at Aswan | Aswan | Aswan | N | experience
+Aswan Botanical Garden | Aswan | Aswan | N | garden
+Mausoleum of Aga Khan | Aswan | Aswan | N | monument
+Kalabsha Temple | Aswan | Aswan | N | temple
+Lake Nasser | Aswan | Aswan | N | lake
+Monastery of St. Simeon | Aswan | Aswan | R | church
+Kubbet el-Hawa | Aswan | Aswan | R | heritage
+Crocodile Museum | Kom Ombo | Aswan | R | museum
+Gebel el-Silsila | Aswan | Aswan | R | heritage
+Aswan Souq | Aswan | Aswan | R | market
+Wadi el-Seboua | Lake Nasser | Aswan | R | temple
+Amada Temple | Lake Nasser | Aswan | R | temple
+Qasr Ibrim | Lake Nasser | Aswan | R | heritage
+Daraw Camel Market | Daraw | Aswan | R | market
+
+## The Western Desert oases
+Siwa Oasis | Siwa | Matrouh | W | village
+White Desert National Park | Farafra | New Valley | W | national_park
+Black Desert | Bahariya | Giza | N | landmark
+Crystal Mountain | Farafra | New Valley | N | landmark
+Shali Fortress | Siwa | Matrouh | N | fortress
+Temple of the Oracle of Amun | Siwa | Matrouh | N | temple
+Cleopatra's Spring | Siwa | Matrouh | N | hot_spring
+Gebel el-Mawta | Siwa | Matrouh | N | heritage
+Fatnas Island | Siwa | Matrouh | N | viewpoint
+Siwa Salt Lakes | Siwa | Matrouh | N | lake
+Great Sand Sea | Siwa | Matrouh | N | landmark
+Bahariya Oasis | Bawiti | Giza | N | village
+Agabat Valley | Farafra | New Valley | N | landmark
+Dakhla Oasis | Mut | New Valley | N | village
+Al-Qasr Islamic Village | Dakhla | New Valley | N | village
+Kharga Oasis | Kharga | New Valley | N | village
+Temple of Hibis | Kharga | New Valley | N | temple
+Bagawat Necropolis | Kharga | New Valley | N | heritage
+Bir Wahed Hot Spring | Siwa | Matrouh | R | hot_spring
+Dakrour Mountain | Siwa | Matrouh | R | mountain
+Valley of the Golden Mummies | Bawiti | Giza | R | heritage
+Temple of Alexander the Great at Bahariya | Bawiti | Giza | R | temple
+Farafra Oasis | Qasr al-Farafra | New Valley | R | village
+Badr Museum | Qasr al-Farafra | New Valley | R | museum
+Deir el-Hagar | Dakhla | New Valley | R | temple
+Al-Muzawaka Tombs | Dakhla | New Valley | R | heritage
+Qasr al-Ghueita | Kharga | New Valley | R | fortress
+Qasr Dush | Kharga | New Valley | R | heritage
+Gilf Kebir National Park | Gilf Kebir | New Valley | R | national_park
+Cave of Swimmers | Gilf Kebir | New Valley | R | cave

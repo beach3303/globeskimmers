@@ -35,6 +35,18 @@
   "to_insert": 275,
   "pinned": 0
  },
+ "EG": {
+  "country": "Egypt",
+  "folder": "egypt",
+  "list": "list-2026-12-17.json",
+  "date": "2026-12-17",
+  "places": 300,
+  "to_draw": 285,
+  "stampable_today": 109,
+  "to_promote": 17,
+  "to_insert": 159,
+  "pinned": 0
+ },
  "ES": {
   "country": "Spain",
   "folder": "spain",
