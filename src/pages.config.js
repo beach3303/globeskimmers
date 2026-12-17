@@ -52,6 +52,7 @@
 import ATMFinder from './pages/ATMFinder';
 import ActivityDetail from './components/attraction/ActivityRedirect';
 import AdminAnalytics from './pages/AdminAnalytics';
+import Explore from './pages/Explore';
 import BasicPhrases from './pages/BasicPhrases';
 import Boards from './pages/Boards';
 import FriendsNews from './pages/FriendsNews';
@@ -90,6 +91,7 @@ export const PAGES = {
     "ATMFinder": ATMFinder,
     "ActivityDetail": ActivityDetail,
     "AdminAnalytics": AdminAnalytics,
+    "Explore": Explore,
     "BasicPhrases": BasicPhrases,
     "Boards": Boards,
     "FriendsNews": FriendsNews,

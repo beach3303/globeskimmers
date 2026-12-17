@@ -95,6 +95,15 @@ def verify(cc, live=0):
             seen_row[m["row"]] = s
     for s in cur:
         if s not in {m["slug"] for m in doc["places"]}: bad.append(f"{s}: NEW slug not in the frozen manifest (rebuild after review)")
+    # Every drawn stamp is on the globe (founder 2026-12-16): by its own slug, or by its row when the series file is the
+    # same place as a world-set dot (mount-pinatubo-crater-lake → mount-pinatubo, zhangjiajie-national-forest-park → zhangjiajie).
+    gp = REPO / "site/explore/data/places.json"
+    if gp.exists():
+        globe = json.load(open(gp)); slugs = {g["s"] for g in globe}; rows_on = {g.get("id") for g in globe}
+        for m in doc["places"]:
+            if m["drawn"] and not m.get("shares") and m["slug"] not in slugs and m["row"] not in rows_on:
+                bad.append(f"{m['slug']}: drawn but not on the globe (python3 scripts/explore/build-places.py)")
+    else: bad.append("site/explore/data/places.json missing — run python3 scripts/explore/build-places.py")
     if live:
         pick = random.sample([m for m in doc["places"] if m["art_md5"]], min(live, len(doc["places"])))
         for m in pick:

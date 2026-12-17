@@ -1838,6 +1838,13 @@ export default function AdminAnalytics() {
         >
           Demand Report →
         </button>
+        {/* The globe, admins only for now (founder 2026-12-16): the website's /explore/ framed in the app. */}
+        <button
+          onClick={() => navigate(createPageUrl('Explore'))}
+          style={{ marginTop: 6, marginLeft: 14, background: 'transparent', border: 'none', padding: 0, color: 'rgba(255,255,255,0.85)', fontFamily: 'inherit', fontSize: 13, fontWeight: 600, cursor: 'pointer' }}
+        >
+          Explore the globe (admin preview) →
+        </button>
       </div>
 
       <div style={{ padding: 14 }}>
