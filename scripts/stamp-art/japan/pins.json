@@ -1,55 +1,10 @@
 {
-"imperial-palace-east-gardens": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"shinjuku-omoide-yokocho": {
-"lat": null,
-"lng": null,
-"src": null
-},
 "shibuya-sky": {
 "lat": 35.65846,
 "lng": 139.70226,
 "qid": "Q116281743",
 "src": "wikidata",
 "label": "SHIBUYA SKY"
-},
-"mount-takao": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"unicorn-gundam-odaiba": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"golden-gai": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kabukicho-godzilla-head": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"hamarikyu-gardens": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"yanaka-ginza": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"nezu-shrine": {
-"lat": null,
-"lng": null,
-"src": null
 },
 "nakamise-shopping-street": {
 "lat": 35.71205,
@@ -58,47 +13,12 @@
 "src": "wikidata",
 "label": "Nakamise Street"
 },
-"sumida-river-cruise": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"jindai-ji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"shimokitazawa": {
-"lat": null,
-"lng": null,
-"src": null
-},
 "nakano-broadway": {
 "lat": 35.70917,
 "lng": 139.66556,
 "qid": "Q10856007",
 "src": "wikidata",
 "label": "Nakano Broadway"
-},
-"rikugien-garden": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"ogasawara-islands": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"asakusa-shrine": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"sumida-aquarium": {
-"lat": null,
-"lng": null,
-"src": null
 },
 "hase-dera": {
 "lat": 34.53583,
@@ -114,31 +34,6 @@
 "src": "wikidata",
 "label": "Yokohama Chinatown"
 },
-"minato-mirai-cosmo-clock": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"lake-chuzenji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kusatsu-onsen-yubatake": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"hitachi-seaside-park": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kawagoe-little-edo": {
-"lat": null,
-"lng": null,
-"src": null
-},
 "narita-san-shinsho-ji": {
 "lat": 35.78608,
 "lng": 140.31831,
@@ -146,102 +41,12 @@
 "src": "wikidata",
 "label": "Narita-san"
 },
-"sankeien-garden": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"yokohama-red-brick-warehouse": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"shonan-beaches": {
-"lat": null,
-"lng": null,
-"src": null
-},
 "nasu-highlands": {
 "lat": 37.10968,
 "lng": 140.00118,
 "qid": "Q7570341",
 "src": "wikidata",
 "label": "Nasu Highlands"
-},
-"ikaho-onsen-stone-steps": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"fukuroda-falls": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"chichibu-hitsujiyama-park": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"railway-museum-omiya": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"moominvalley-park": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kamakura-komachi-street": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"inamuragasaki-sunset": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"katori-jingu": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"rinno-ji-nikko": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"mount-asama-onioshidashi": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"fuji-five-lakes-kawaguchiko": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"takayama-old-town": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"tateyama-kurobe-alpine-route": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"zenko-ji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kamikochi": {
-"lat": null,
-"lng": null,
-"src": null
 },
 "hakuba": {
 "lat": 36.69806,
@@ -257,11 +62,6 @@
 "src": "wikidata",
 "label": "Karuizawa"
 },
-"tsumago-juku-magome": {
-"lat": null,
-"lng": null,
-"src": null
-},
 "higashi-chaya-district": {
 "lat": 36.57245,
 "lng": 136.66716,
@@ -269,47 +69,12 @@
 "src": "wikidata",
 "label": "Higashiyama-Higashi"
 },
-"kurobe-gorge-railway": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"gokayama-ainokura": {
-"lat": null,
-"lng": null,
-"src": null
-},
 "eihei-ji": {
 "lat": 36.05659,
 "lng": 136.35688,
 "qid": "Q1303633",
 "src": "wikidata",
 "label": "Eihei-ji Temple"
-},
-"tojinbo-cliffs": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"sado-island": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"nabana-no-sato": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"fuji-shibazakura-festival": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"lake-yamanaka": {
-"lat": null,
-"lng": null,
-"src": null
 },
 "fujisan-hongu-sengen-taisha": {
 "lat": 35.2274,
@@ -325,36 +90,6 @@
 "src": "wikidata",
 "label": "Jōgasaki Coast"
 },
-"atami": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"shimoda-shirahama-beach": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kunozan-toshogu": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"mishima-skywalk": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"izu-shuzenji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"togakushi-shrine": {
-"lat": null,
-"lng": null,
-"src": null
-},
 "narai-juku": {
 "lat": 35.96528,
 "lng": 137.81139,
@@ -368,76 +103,6 @@
 "qid": "Q11645764",
 "src": "wikidata",
 "label": "Nozawa Onsen"
-},
-"lake-suwa": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"gujo-hachiman": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"omicho-market": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"noto-peninsula": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"wajima-morning-market": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"naeba-yuzawa-ski": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"nagaoka-fireworks": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"osu-shopping-district": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"okage-yokocho": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"yokkaichi-industrial-night-view": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"ginkaku-ji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"ryoan-ji-rock-garden": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"nishiki-market": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"pontocho-alley": {
-"lat": null,
-"lng": null,
-"src": null
 },
 "kyoto-imperial-palace": {
 "lat": 35.02528,
@@ -453,147 +118,12 @@
 "src": "wikidata",
 "label": "Nanzen-ji Temple"
 },
-"amanohashidate": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kiyomizu-sannenzaka-ninenzaka": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kodai-ji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"eikan-do": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kurama-dera": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"ine-funaya-boathouses": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"toji-temple": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"nishi-hongan-ji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kinkaku-ji-ryoan-ji-ninna-ji-walk": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"uji-tea-town": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"daitoku-ji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kennin-ji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"higashi-hongan-ji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"fushimi-sake-district": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"jojakko-ji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"saiho-ji-moss-temple": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"shinsekai-tsutenkaku": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"horyu-ji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"mount-yoshino-cherry-blossoms": {
-"lat": null,
-"lng": null,
-"src": null
-},
 "kobe-harborland": {
 "lat": 34.67906,
 "lng": 135.18181,
 "qid": "Q5364704",
 "src": "wikidata",
 "label": "Harborland"
-},
-"arima-onsen": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kinosaki-onsen": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"shirahama-beach": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"lake-biwa": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"shirahige-shrine-torii": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"shitenno-ji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"tower-of-the-sun-expo-park": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"minoo-falls": {
-"lat": null,
-"lng": null,
-"src": null
 },
 "mount-wakakusa": {
 "lat": 34.69111,
@@ -609,76 +139,6 @@
 "src": "wikidata",
 "label": "Naramachi"
 },
-"hasedera-nara": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"mount-rokko": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"awaji-island": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"enryaku-ji-mount-hiei": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"omihachiman": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"miho-museum": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"mii-dera": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"nachi-katsuura": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"osaka-expo-2025-site-yumeshima": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"miyajima-island-mount-misen": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"onomichi-temple-walk": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"shimanami-kaido": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"okunoshima-rabbit-island": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kurashiki-bikan-historical-quarter": {
-"lat": null,
-"lng": null,
-"src": null
-},
 "adachi-museum-of-art": {
 "lat": 35.38001,
 "lng": 133.19417,
@@ -693,72 +153,12 @@
 "src": "wikidata",
 "label": "Motonosumi Shrine"
 },
-"akiyoshido-cave": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kintaikyo-bridge": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"tsunoshima-bridge": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"shukkeien-garden": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"mount-daisen": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"mizuki-shigeru-road": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"oki-islands": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"ruriko-ji-pagoda": {
-"lat": null,
-"lng": null,
-"src": null
-},
 "hofu-tenmangu": {
 "lat": 34.06328,
 "lng": 131.57406,
 "qid": "Q704898",
 "src": "wikidata",
 "label": "Hōfu Tenmangū"
-},
-"tsuwano": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"jinpukaku": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"naoshima-art-island": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"ritsurin-garden": {
-"lat": null,
-"lng": null,
-"src": null
 },
 "kotohira-gu": {
 "lat": 34.18426,
@@ -767,352 +167,12 @@
 "src": "wikidata",
 "label": "Kotohira-gū"
 },
-"iya-valley-kazurabashi-vine-bridge": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"awa-odori-festival": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"angel-road-shodoshima": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"teshima-art-museum": {
-"lat": null,
-"lng": null,
-"src": null
-},
 "uchiko": {
 "lat": 33.53303,
 "lng": 132.65828,
 "qid": "Q1018717",
 "src": "wikidata",
 "label": "Uchiko-chō"
-},
-"mount-tsurugi": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"katsurahama-beach": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"shimanto-river": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"cape-muroto": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"hirome-market": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"tokushima-castle-site": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"zentsu-ji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"beppu-hells": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"yakushima": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"nanzoin-reclining-buddha": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"nakasu-yatai-food-stalls": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"mount-inasa-night-view": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"mount-aso": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kurokawa-onsen": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"yufuin": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"udo-shrine": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"aoshima": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"ibusuki-sand-bath": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"amami-oshima": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"canal-city-hakata": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"yanagawa-canal-boats": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"itoshima": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"mojiko-retro": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kawachi-wisteria-garden": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"oura-cathedral": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kujukushima": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"megane-bridge": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"suizenji-garden": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"amakusa-dolphin-watching": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"usuki-stone-buddhas": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kunisaki-peninsula-temples": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kirishima-shrine": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"yoshinogari-historical-park": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"twenty-six-martyrs-monument": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"fukuoka-yatai-street-nakasu": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kirishima-open-air-museum": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"yonaha-maehama-beach": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kokusai-dori": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"cape-manzamo": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kouri-island-bridge": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"taketomi-island": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"iriomote-island": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"sefa-utaki": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"zamami-island": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"nakagusuku-castle-ruins": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"irabu-bridge": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kerama-islands": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"nakijin-castle-ruins": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"yonaguni-island": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"katsuren-castle-ruins": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"zakimi-castle-ruins": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"odori-park-sapporo-snow-festival": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"mount-hakodate-night-view": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"sapporo-clock-tower": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"mount-moiwa-ropeway": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"lake-toya": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"goryokaku-fort": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"niseko": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"susukino": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"hakodate-morning-market": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kushiro-marsh": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"abashiri-drift-ice": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"cape-soya": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"rishiri-rebun-islands": {
-"lat": null,
-"lng": null,
-"src": null
 },
 "lake-shikotsu": {
 "lat": 42.75,
@@ -1121,121 +181,6 @@
 "src": "wikidata",
 "label": "Lake Shikotsu"
 },
-"jozankei-onsen": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"aoi-ike-winter-illumination": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"matsushima-bay": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"oirase-gorge": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"chuson-ji-golden-hall": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kakunodate-samurai-district": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"lake-tazawa": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"zao-snow-monsters": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"mount-haguro-five-story-pagoda": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"ouchi-juku": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"tsuruga-castle": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"mount-hakkoda": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"geibikei-gorge": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"jodogahama-beach": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"morioka-castle-site": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"zuigan-ji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"sendai-castle-site": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"naruko-gorge": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"nyuto-onsen": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"namahage-museum-oga": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"goshikinuma-ponds": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"abukuma-cave": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"spa-resort-hawaiians": {
-"lat": null,
-"lng": null,
-"src": null
-},
 "osaki-hachimangu": {
 "lat": 38.2722,
 "lng": 140.845,
@@ -1243,9 +188,1452 @@
 "src": "wikidata",
 "label": "Ōsaki Hachimangū"
 },
-"tono-furusato-village": {
+"imperial-palace-east-gardens": {
+"lat": 35.6867,
+"lng": 139.7574,
+"qid": null,
+"src": "photon",
+"label": "The East Gardens of the Imperial Palace"
+},
+"shinjuku-omoide-yokocho": {
+"lat": 35.69311,
+"lng": 139.69939,
+"qid": null,
+"src": "photon",
+"label": "Daikokuya Shinjuku Omoide Yokocho"
+},
+"mount-takao": {
+"lat": 35.62458,
+"lng": 139.24316,
+"qid": null,
+"src": "photon",
+"label": "Takaosan (Mount Takao)- Observation Deck"
+},
+"unicorn-gundam-odaiba": {
+"lat": 35.62444,
+"lng": 139.77549,
+"qid": null,
+"src": "photon",
+"label": "The Life-Sized Unicorn Gundam Statue Version Tokyo Water Fro"
+},
+"golden-gai": {
+"lat": 35.69399,
+"lng": 139.7047,
+"qid": null,
+"src": "photon",
+"label": "Shinjuku Golden Gai"
+},
+"kabukicho-godzilla-head": {
+"lat": 35.69507,
+"lng": 139.70188,
+"qid": null,
+"src": "photon",
+"label": "Godzilla Head"
+},
+"hamarikyu-gardens": {
+"lat": 35.66,
+"lng": 139.762,
+"qid": "Q1033333",
+"src": "wikidata",
+"label": "Hamarikyu Gardens"
+},
+"yanaka-ginza": {
+"lat": 35.72767,
+"lng": 139.76624,
+"qid": null,
+"src": "photon",
+"label": "Yanaka Ginza"
+},
+"nezu-shrine": {
+"lat": 35.71997,
+"lng": 139.76066,
+"qid": null,
+"src": "photon",
+"label": "Nezu Shrine"
+},
+"sumida-river-cruise": {
+"lat": 35.71079,
+"lng": 139.79849,
+"qid": null,
+"src": "photon",
+"label": "TOKYO CRUISE"
+},
+"jindai-ji": {
+"lat": 35.66746,
+"lng": 139.55028,
+"qid": null,
+"src": "photon",
+"label": "Jindai-ji"
+},
+"shimokitazawa": {
+"lat": 35.66168,
+"lng": 139.66633,
+"qid": null,
+"src": "photon",
+"label": "Shimokitazawa"
+},
+"rikugien-garden": {
+"lat": 35.73269,
+"lng": 139.74754,
+"qid": null,
+"src": "photon",
+"label": "Shinshu-Rikugien-hi"
+},
+"ogasawara-islands": {
+"lat": 24.78033,
+"lng": 141.32059,
+"qid": null,
+"src": "photon",
+"label": "Bonin Islands"
+},
+"asakusa-shrine": {
+"lat": 35.71481,
+"lng": 139.7975,
+"qid": null,
+"src": "photon",
+"label": "Asakusa Shrine"
+},
+"sumida-aquarium": {
+"lat": 35.7101,
+"lng": 139.80933,
+"qid": null,
+"src": "photon",
+"label": "Sumida Aquarium"
+},
+"minato-mirai-cosmo-clock": {
 "lat": null,
 "lng": null,
 "src": null
+},
+"lake-chuzenji": {
+"lat": 36.73685,
+"lng": 139.47687,
+"qid": null,
+"src": "photon",
+"label": "Lake Chūzenji"
+},
+"kusatsu-onsen-yubatake": {
+"lat": 36.63096,
+"lng": 138.57806,
+"qid": null,
+"src": "photon",
+"label": "Kusatsu Onsen Ski Resort"
+},
+"hitachi-seaside-park": {
+"lat": 36.40253,
+"lng": 140.59435,
+"qid": null,
+"src": "photon",
+"label": "Hitachi Seaside Park"
+},
+"kawagoe-little-edo": {
+"lat": 35.92738,
+"lng": 139.48413,
+"qid": null,
+"src": "photon",
+"label": "LITTLE EDO CAFE"
+},
+"sankeien-garden": {
+"lat": 35.41714,
+"lng": 139.65938,
+"qid": null,
+"src": "osm",
+"label": "三溪園, 中区, 横浜市, 神奈川県, 231-0017, 日本"
+},
+"yokohama-red-brick-warehouse": {
+"lat": 35.4524,
+"lng": 139.64292,
+"qid": null,
+"src": "photon",
+"label": "Yokohama Red Brick Warehouse"
+},
+"shonan-beaches": {
+"lat": 35.33288,
+"lng": 139.51887,
+"qid": null,
+"src": "photon",
+"label": "Shonan-Fukasawa"
+},
+"ikaho-onsen-stone-steps": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"fukuroda-falls": {
+"lat": 36.75441,
+"lng": 140.37959,
+"qid": null,
+"src": "photon",
+"label": "Fukuroda"
+},
+"chichibu-hitsujiyama-park": {
+"lat": 35.98532,
+"lng": 139.08831,
+"qid": null,
+"src": "photon",
+"label": "Hitsujiyama Park"
+},
+"railway-museum-omiya": {
+"lat": 35.92173,
+"lng": 139.61786,
+"qid": null,
+"src": "photon",
+"label": "The Railway Museum"
+},
+"moominvalley-park": {
+"lat": 35.87198,
+"lng": 139.32583,
+"qid": null,
+"src": "photon",
+"label": "Moominvalley Park"
+},
+"kamakura-komachi-street": {
+"lat": 35.31918,
+"lng": 139.5505,
+"qid": null,
+"src": "photon",
+"label": "Kamakura"
+},
+"inamuragasaki-sunset": {
+"lat": 35.3017,
+"lng": 139.52546,
+"qid": null,
+"src": "photon",
+"label": "Inamuragasaki"
+},
+"katori-jingu": {
+"lat": 35.88937,
+"lng": 140.50289,
+"qid": null,
+"src": "photon",
+"label": "Katori-jingu Shrine Ent."
+},
+"rinno-ji-nikko": {
+"lat": 36.75441,
+"lng": 139.60082,
+"qid": null,
+"src": "photon",
+"label": "Rinnō-ji Treasure House (Homotsuden)"
+},
+"mount-asama-onioshidashi": {
+"lat": 35.72005,
+"lng": 139.10226,
+"qid": null,
+"src": "photon",
+"label": "Asama Mountain"
+},
+"fuji-five-lakes-kawaguchiko": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"takayama-old-town": {
+"lat": 36.14087,
+"lng": 137.25966,
+"qid": null,
+"src": "photon",
+"label": "Takayama Old Town, Sanmachi Suji"
+},
+"tateyama-kurobe-alpine-route": {
+"lat": 36.57719,
+"lng": 137.49424,
+"qid": null,
+"src": "photon",
+"label": "Tateyama Kurobe Alpine Route"
+},
+"zenko-ji": {
+"lat": 35.71229,
+"lng": 139.74919,
+"qid": null,
+"src": "photon",
+"label": "Zenko-ji"
+},
+"kamikochi": {
+"lat": 36.24624,
+"lng": 137.63554,
+"qid": null,
+"src": "photon",
+"label": "Kamikochi"
+},
+"tsumago-juku-magome": {
+"lat": 35.57699,
+"lng": 137.59542,
+"qid": null,
+"src": "photon",
+"label": "Tsumago-juku"
+},
+"kurobe-gorge-railway": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gokayama-ainokura": {
+"lat": 36.42529,
+"lng": 136.93508,
+"qid": null,
+"src": "photon",
+"label": "Nanto Municipal Ainokura Folk Museum"
+},
+"tojinbo-cliffs": {
+"lat": 36.23768,
+"lng": 136.12583,
+"qid": null,
+"src": "photon",
+"label": "Tōjinbō cliffs"
+},
+"sado-island": {
+"lat": 38.06732,
+"lng": 138.35144,
+"qid": null,
+"src": "photon",
+"label": "Sado Island"
+},
+"nabana-no-sato": {
+"lat": 35.09751,
+"lng": 136.69669,
+"qid": null,
+"src": "photon",
+"label": "Bus to Nabana No Sato Park"
+},
+"fuji-shibazakura-festival": {
+"lat": 35.44331,
+"lng": 138.601,
+"qid": null,
+"src": "photon",
+"label": "Fuji Shibazakura festival"
+},
+"lake-yamanaka": {
+"lat": 35.41866,
+"lng": 138.87683,
+"qid": null,
+"src": "photon",
+"label": "Lake Yamanaka"
+},
+"atami": {
+"lat": 35.10387,
+"lng": 139.07809,
+"qid": null,
+"src": "photon",
+"label": "Atami"
+},
+"shimoda-shirahama-beach": {
+"lat": 34.69037,
+"lng": 138.97292,
+"qid": null,
+"src": "photon",
+"label": "Shirahama Beach"
+},
+"kunozan-toshogu": {
+"lat": 34.96479,
+"lng": 138.4676,
+"qid": null,
+"src": "photon",
+"label": "Kunōzan Tōshō-gū"
+},
+"mishima-skywalk": {
+"lat": 35.15245,
+"lng": 138.98056,
+"qid": null,
+"src": "photon",
+"label": "Mishima Skywalk"
+},
+"izu-shuzenji": {
+"lat": 34.97938,
+"lng": 138.95124,
+"qid": null,
+"src": "photon",
+"label": "Shuzenji"
+},
+"togakushi-shrine": {
+"lat": 36.76566,
+"lng": 138.06247,
+"qid": null,
+"src": "photon",
+"label": "Togakushi Okusha shrine"
+},
+"lake-suwa": {
+"lat": 36.04795,
+"lng": 138.08328,
+"qid": null,
+"src": "photon",
+"label": "Lake Suwa"
+},
+"gujo-hachiman": {
+"lat": 35.75308,
+"lng": 136.96145,
+"qid": null,
+"src": "photon",
+"label": "Gujō Hachiman Castle"
+},
+"omicho-market": {
+"lat": 36.57187,
+"lng": 136.65578,
+"qid": null,
+"src": "photon",
+"label": "Omicho Market"
+},
+"noto-peninsula": {
+"lat": 37.28779,
+"lng": 136.9254,
+"qid": null,
+"src": "photon",
+"label": "Noto-Satoyama Airport IC"
+},
+"wajima-morning-market": {
+"lat": 41.77224,
+"lng": 140.72482,
+"qid": null,
+"src": "photon",
+"label": "Hakodate Morning Market"
+},
+"naeba-yuzawa-ski": {
+"lat": 36.79502,
+"lng": 138.77876,
+"qid": null,
+"src": "photon",
+"label": "Naeba Ski Resort"
+},
+"nagaoka-fireworks": {
+"lat": 37.4474,
+"lng": 138.85326,
+"qid": null,
+"src": "photon",
+"label": "Launch Tube of 3-foot-diameter Shell Fireworks"
+},
+"osu-shopping-district": {
+"lat": 35.15936,
+"lng": 136.9011,
+"qid": null,
+"src": "photon",
+"label": "Osu Shopping Street"
+},
+"okage-yokocho": {
+"lat": 34.46235,
+"lng": 136.72199,
+"qid": null,
+"src": "photon",
+"label": "Okage Yokocho Ancient Street"
+},
+"yokkaichi-industrial-night-view": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ginkaku-ji": {
+"lat": 35.0269,
+"lng": 135.79837,
+"qid": null,
+"src": "photon",
+"label": "Ginkaku-ji temple"
+},
+"ryoan-ji-rock-garden": {
+"lat": 35.03305,
+"lng": 135.71936,
+"qid": null,
+"src": "photon",
+"label": "ROCK GARDEN ENTRANCE"
+},
+"nishiki-market": {
+"lat": 35.00502,
+"lng": 135.76557,
+"qid": null,
+"src": "photon",
+"label": "Nishiki Market"
+},
+"pontocho-alley": {
+"lat": 35.00598,
+"lng": 135.77109,
+"qid": null,
+"src": "photon",
+"label": "Pontochō Alley"
+},
+"amanohashidate": {
+"lat": 35.568,
+"lng": 135.19064,
+"qid": null,
+"src": "photon",
+"label": "Amanohashidate"
+},
+"kiyomizu-sannenzaka-ninenzaka": {
+"lat": 34.99648,
+"lng": 135.78132,
+"qid": null,
+"src": "photon",
+"label": "鈴 三年坂夢子 Rinn Sannenzaka Yumeko"
+},
+"kodai-ji": {
+"lat": 35.0003,
+"lng": 135.7806,
+"qid": null,
+"src": "photon",
+"label": "Kōdai-ji"
+},
+"eikan-do": {
+"lat": 35.01399,
+"lng": 135.795,
+"qid": null,
+"src": "photon",
+"label": "Eikan-dō Zenrin-ji Temple"
+},
+"kurama-dera": {
+"lat": 35.11787,
+"lng": 135.77065,
+"qid": null,
+"src": "photon",
+"label": "Kurama-dera"
+},
+"ine-funaya-boathouses": {
+"lat": 35.67442,
+"lng": 135.29097,
+"qid": null,
+"src": "photon",
+"label": "Important Traditional Buildings - Preservation District:Ine-"
+},
+"toji-temple": {
+"lat": 34.97948,
+"lng": 135.74787,
+"qid": null,
+"src": "photon",
+"label": "Main temple of the Toji of the Shingon sect"
+},
+"nishi-hongan-ji": {
+"lat": 34.99183,
+"lng": 135.75105,
+"qid": null,
+"src": "photon",
+"label": "Nishi-Hongan-ji"
+},
+"kinkaku-ji-ryoan-ji-ninna-ji-walk": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"uji-tea-town": {
+"lat": 34.89737,
+"lng": 135.78489,
+"qid": null,
+"src": "photon",
+"label": "Uji Tea Inn"
+},
+"daitoku-ji": {
+"lat": 35.04279,
+"lng": 135.74655,
+"qid": null,
+"src": "photon",
+"label": "Daitoku-ji"
+},
+"kennin-ji": {
+"lat": 35.00026,
+"lng": 135.77374,
+"qid": null,
+"src": "photon",
+"label": "Kennin-ji"
+},
+"higashi-hongan-ji": {
+"lat": 34.99123,
+"lng": 135.75839,
+"qid": null,
+"src": "photon",
+"label": "Higashi Hongan-ji"
+},
+"fushimi-sake-district": {
+"lat": 34.92888,
+"lng": 135.76163,
+"qid": null,
+"src": "photon",
+"label": "Gekkeikan Okura Sake Museum"
+},
+"jojakko-ji": {
+"lat": 35.01969,
+"lng": 135.66865,
+"qid": null,
+"src": "photon",
+"label": "Jōjakkō-ji"
+},
+"saiho-ji-moss-temple": {
+"lat": 34.89882,
+"lng": 135.81674,
+"qid": null,
+"src": "photon",
+"label": "Saigoku Kannon Temple No. 10, Mimuroto-ji Temple"
+},
+"shinsekai-tsutenkaku": {
+"lat": 34.65254,
+"lng": 135.50631,
+"qid": null,
+"src": "photon",
+"label": "Tsūtenkaku"
+},
+"horyu-ji": {
+"lat": 34.61499,
+"lng": 135.73984,
+"qid": null,
+"src": "photon",
+"label": "Chūgū Temple"
+},
+"mount-yoshino-cherry-blossoms": {
+"lat": 34.37335,
+"lng": 135.85414,
+"qid": null,
+"src": "photon",
+"label": "Cherry blossoms in Mt. Yoshino"
+},
+"arima-onsen": {
+"lat": 34.79926,
+"lng": 135.24627,
+"qid": null,
+"src": "photon",
+"label": "Arima Onsen"
+},
+"kinosaki-onsen": {
+"lat": 35.62371,
+"lng": 134.81356,
+"qid": null,
+"src": "photon",
+"label": "Kinosaki-Onsen"
+},
+"shirahama-beach": {
+"lat": 35.18915,
+"lng": 139.01197,
+"qid": null,
+"src": "photon",
+"label": "Shirahama  Beach"
+},
+"lake-biwa": {
+"lat": 34.99841,
+"lng": 135.83341,
+"qid": null,
+"src": "photon",
+"label": "Lake Biwa Canal followed by the siz tablets"
+},
+"shirahige-shrine-torii": {
+"lat": 35.27371,
+"lng": 136.0115,
+"qid": null,
+"src": "photon",
+"label": "Shirahige Shrine Torii"
+},
+"shitenno-ji": {
+"lat": 34.65472,
+"lng": 135.5168,
+"qid": null,
+"src": "photon",
+"label": "Shitennō-ji Temple"
+},
+"tower-of-the-sun-expo-park": {
+"lat": 34.80951,
+"lng": 135.5324,
+"qid": null,
+"src": "photon",
+"label": "Tower of the Sun"
+},
+"minoo-falls": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hasedera-nara": {
+"lat": 34.5267,
+"lng": 135.90609,
+"qid": null,
+"src": "photon",
+"label": "Hasedera"
+},
+"mount-rokko": {
+"lat": 34.71025,
+"lng": 135.19182,
+"qid": null,
+"src": "photon",
+"label": "Two kinds of granite forming Mount Rokko"
+},
+"awaji-island": {
+"lat": 34.39892,
+"lng": 134.83252,
+"qid": null,
+"src": "photon",
+"label": "Awaji Island"
+},
+"enryaku-ji-mount-hiei": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"omihachiman": {
+"lat": 35.12838,
+"lng": 136.09794,
+"qid": null,
+"src": "photon",
+"label": "Ōmihachiman"
+},
+"miho-museum": {
+"lat": 34.9149,
+"lng": 136.01613,
+"qid": null,
+"src": "photon",
+"label": "Miho Museum"
+},
+"mii-dera": {
+"lat": 34.96047,
+"lng": 135.90549,
+"qid": null,
+"src": "photon",
+"label": "Ishiyama-dera"
+},
+"nachi-katsuura": {
+"lat": 33.63075,
+"lng": 135.93802,
+"qid": null,
+"src": "photon",
+"label": "Nachi Katsuura-Asahi Post Office"
+},
+"osaka-expo-2025-site-yumeshima": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"miyajima-island-mount-misen": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"onomichi-temple-walk": {
+"lat": 34.41036,
+"lng": 133.19868,
+"qid": null,
+"src": "photon",
+"label": "Senkō Temple"
+},
+"shimanami-kaido": {
+"lat": 34.41122,
+"lng": 133.19514,
+"qid": null,
+"src": "photon",
+"label": "Tourist Map of Shimanami Kaido"
+},
+"okunoshima-rabbit-island": {
+"lat": 34.30923,
+"lng": 132.99436,
+"qid": null,
+"src": "photon",
+"label": "Rabbit Island"
+},
+"kurashiki-bikan-historical-quarter": {
+"lat": 34.59652,
+"lng": 133.77259,
+"qid": null,
+"src": "photon",
+"label": "Kurashiki Bikan Historical Quarter"
+},
+"akiyoshido-cave": {
+"lat": 34.22806,
+"lng": 131.30341,
+"qid": null,
+"src": "photon",
+"label": "Akiyoshido"
+},
+"kintaikyo-bridge": {
+"lat": 34.16581,
+"lng": 132.18895,
+"qid": null,
+"src": "photon",
+"label": "Kintaikyo Bridge Entrance"
+},
+"tsunoshima-bridge": {
+"lat": 34.35237,
+"lng": 130.88722,
+"qid": null,
+"src": "photon",
+"label": "Tsunoshima Big Bridge"
+},
+"shukkeien-garden": {
+"lat": 34.40034,
+"lng": 132.46745,
+"qid": null,
+"src": "osm",
+"label": "縮景園, 11, 中区, 広島市, 広島県, 730-0014, 日本"
+},
+"mount-daisen": {
+"lat": 35.08109,
+"lng": 138.97341,
+"qid": null,
+"src": "photon",
+"label": "Mount Daisen"
+},
+"mizuki-shigeru-road": {
+"lat": 35.54543,
+"lng": 133.22518,
+"qid": null,
+"src": "photon",
+"label": "Shigeru Mizuki Road Guide Map"
+},
+"oki-islands": {
+"lat": 26.52,
+"lng": 128.053,
+"qid": null,
+"src": "photon",
+"label": "Ryukyu Islands"
+},
+"ruriko-ji-pagoda": {
+"lat": 34.19018,
+"lng": 131.47292,
+"qid": null,
+"src": "photon",
+"label": "Rurikōji Pagoda"
+},
+"tsuwano": {
+"lat": 34.46922,
+"lng": 131.77529,
+"qid": null,
+"src": "photon",
+"label": "Tsuwano"
+},
+"jinpukaku": {
+"lat": 35.50717,
+"lng": 134.23751,
+"qid": null,
+"src": "photon",
+"label": "Jinpukaku"
+},
+"naoshima-art-island": {
+"lat": 34.4579,
+"lng": 133.99874,
+"qid": null,
+"src": "photon",
+"label": "Naoshima New Museum of Art"
+},
+"ritsurin-garden": {
+"lat": 34.3295,
+"lng": 134.04393,
+"qid": null,
+"src": "photon",
+"label": "Ritsurin Garden"
+},
+"iya-valley-kazurabashi-vine-bridge": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"awa-odori-festival": {
+"lat": 34.07007,
+"lng": 134.54492,
+"qid": null,
+"src": "photon",
+"label": "Awa Odori Hall"
+},
+"angel-road-shodoshima": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"teshima-art-museum": {
+"lat": 34.49001,
+"lng": 134.09132,
+"qid": null,
+"src": "photon",
+"label": "Teshima Art Museum"
+},
+"mount-tsurugi": {
+"lat": 42.84871,
+"lng": 142.88506,
+"qid": null,
+"src": "photon",
+"label": "Mount Tsurugi"
+},
+"katsurahama-beach": {
+"lat": 33.52178,
+"lng": 133.54495,
+"qid": null,
+"src": "photon",
+"label": "Katsurahama Harimaya Line"
+},
+"shimanto-river": {
+"lat": 32.98948,
+"lng": 132.91525,
+"qid": null,
+"src": "photon",
+"label": "Shimanto River Gakuyuu Hall"
+},
+"cape-muroto": {
+"lat": 33.24358,
+"lng": 134.17683,
+"qid": null,
+"src": "photon",
+"label": "Cape Muroto"
+},
+"hirome-market": {
+"lat": 33.56045,
+"lng": 133.53569,
+"qid": null,
+"src": "photon",
+"label": "Hirome market"
+},
+"tokushima-castle-site": {
+"lat": 33.63468,
+"lng": 134.37568,
+"qid": null,
+"src": "photon",
+"label": "Site of Kashima Castle"
+},
+"zentsu-ji": {
+"lat": 34.22501,
+"lng": 133.77433,
+"qid": null,
+"src": "photon",
+"label": "Zentsū-ji"
+},
+"beppu-hells": {
+"lat": 33.31602,
+"lng": 131.46909,
+"qid": null,
+"src": "osm",
+"label": "別府地獄めぐり, 国道500号, 小倉町, 御幸, 別府市, 大分県, 874-0045, 日本"
+},
+"yakushima": {
+"lat": 30.34793,
+"lng": 130.52448,
+"qid": null,
+"src": "photon",
+"label": "Yakushima"
+},
+"nanzoin-reclining-buddha": {
+"lat": 33.61819,
+"lng": 130.57417,
+"qid": null,
+"src": "photon",
+"label": "Nanzoin lying Buddha"
+},
+"nakasu-yatai-food-stalls": {
+"lat": 33.59027,
+"lng": 130.40845,
+"qid": null,
+"src": "photon",
+"label": "Yatai Food Stalls"
+},
+"mount-inasa-night-view": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mount-aso": {
+"lat": 32.8827,
+"lng": 131.09474,
+"qid": null,
+"src": "photon",
+"label": "Mount Aso"
+},
+"kurokawa-onsen": {
+"lat": 33.07771,
+"lng": 131.14194,
+"qid": null,
+"src": "photon",
+"label": "Kurokawa Onsen"
+},
+"yufuin": {
+"lat": 33.26689,
+"lng": 131.36541,
+"qid": null,
+"src": "photon",
+"label": "Yufuin Retro Motor Museum"
+},
+"udo-shrine": {
+"lat": 31.64394,
+"lng": 131.45619,
+"qid": null,
+"src": "photon",
+"label": "Udo-jingu Shrine"
+},
+"aoshima": {
+"lat": 31.79911,
+"lng": 131.46842,
+"qid": null,
+"src": "photon",
+"label": "Aoshima"
+},
+"ibusuki-sand-bath": {
+"lat": 31.23018,
+"lng": 130.65173,
+"qid": null,
+"src": "photon",
+"label": "Communication Plaza of the Natural Steam Sand Bath Town"
+},
+"amami-oshima": {
+"lat": 28.45376,
+"lng": 129.59362,
+"qid": null,
+"src": "photon",
+"label": "Amami Nature Observation Forest"
+},
+"canal-city-hakata": {
+"lat": 33.58967,
+"lng": 130.41114,
+"qid": null,
+"src": "photon",
+"label": "Canal City HAKATA"
+},
+"yanagawa-canal-boats": {
+"lat": 33.16397,
+"lng": 130.41352,
+"qid": null,
+"src": "photon",
+"label": "Yanagawa Canals"
+},
+"itoshima": {
+"lat": 33.55718,
+"lng": 130.19623,
+"qid": null,
+"src": "photon",
+"label": "Itoshima"
+},
+"mojiko-retro": {
+"lat": 33.94393,
+"lng": 130.96488,
+"qid": null,
+"src": "photon",
+"label": "Mojiko Retro"
+},
+"kawachi-wisteria-garden": {
+"lat": 33.8322,
+"lng": 130.79263,
+"qid": null,
+"src": "photon",
+"label": "Kawachi Wisteria Garden"
+},
+"oura-cathedral": {
+"lat": 32.73623,
+"lng": 129.87089,
+"qid": null,
+"src": "photon",
+"label": "Oura Cathedral"
+},
+"kujukushima": {
+"lat": 33.26558,
+"lng": 129.56307,
+"qid": null,
+"src": "photon",
+"label": "Shikamachicho-Kujukushima"
+},
+"megane-bridge": {
+"lat": 32.74729,
+"lng": 129.87999,
+"qid": null,
+"src": "photon",
+"label": "Megane Bridge"
+},
+"suizenji-garden": {
+"lat": 32.79411,
+"lng": 130.74147,
+"qid": null,
+"src": "photon",
+"label": "Kumamoto Suizenji Stadium"
+},
+"amakusa-dolphin-watching": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"usuki-stone-buddhas": {
+"lat": 33.08987,
+"lng": 131.7627,
+"qid": null,
+"src": "photon",
+"label": "Usuki Stone Buddhas"
+},
+"kunisaki-peninsula-temples": {
+"lat": 33.5741,
+"lng": 131.60353,
+"qid": null,
+"src": "photon",
+"label": "Futagoji Temple"
+},
+"kirishima-shrine": {
+"lat": 31.85837,
+"lng": 130.87113,
+"qid": null,
+"src": "photon",
+"label": "Kirishima Shrine"
+},
+"yoshinogari-historical-park": {
+"lat": 33.32709,
+"lng": 130.38426,
+"qid": null,
+"src": "photon",
+"label": "Yoshinogari Historical Park"
+},
+"twenty-six-martyrs-monument": {
+"lat": 32.75451,
+"lng": 129.87163,
+"qid": null,
+"src": "photon",
+"label": "Twenty-Six Martyrs Museum"
+},
+"fukuoka-yatai-street-nakasu": {
+"lat": 33.59451,
+"lng": 130.4036,
+"qid": null,
+"src": "photon",
+"label": "Yatai Neo-Nakasu Area"
+},
+"kirishima-open-air-museum": {
+"lat": 35.24428,
+"lng": 139.05208,
+"qid": null,
+"src": "photon",
+"label": "Hakone Open-Air Museum"
+},
+"yonaha-maehama-beach": {
+"lat": 24.73605,
+"lng": 125.26119,
+"qid": null,
+"src": "photon",
+"label": "Yonaha Beach"
+},
+"kokusai-dori": {
+"lat": 26.21795,
+"lng": 127.69314,
+"qid": null,
+"src": "photon",
+"label": "Kokusai-dori Street"
+},
+"cape-manzamo": {
+"lat": 26.49882,
+"lng": 127.85484,
+"qid": null,
+"src": "photon",
+"label": "Cape Manzamo"
+},
+"kouri-island-bridge": {
+"lat": 26.71381,
+"lng": 128.01929,
+"qid": null,
+"src": "photon",
+"label": "Kouri Island North Beach"
+},
+"taketomi-island": {
+"lat": 24.32631,
+"lng": 124.08903,
+"qid": null,
+"src": "photon",
+"label": "Taketomi Island"
+},
+"iriomote-island": {
+"lat": 24.42148,
+"lng": 123.77504,
+"qid": null,
+"src": "photon",
+"label": "Iriomote Island Hotel by Hoshino Resorts"
+},
+"sefa-utaki": {
+"lat": 26.17336,
+"lng": 127.82741,
+"qid": null,
+"src": "photon",
+"label": "Sefa-utaki"
+},
+"zamami-island": {
+"lat": 26.23495,
+"lng": 127.30191,
+"qid": null,
+"src": "photon",
+"label": "Zamami Island"
+},
+"nakagusuku-castle-ruins": {
+"lat": 26.28393,
+"lng": 127.80116,
+"qid": null,
+"src": "photon",
+"label": "Nakagusuku Castle Ruins"
+},
+"irabu-bridge": {
+"lat": 24.82381,
+"lng": 125.16552,
+"qid": null,
+"src": "photon",
+"label": "Kuninaka Bridge"
+},
+"kerama-islands": {
+"lat": 26.23017,
+"lng": 127.37041,
+"qid": null,
+"src": "photon",
+"label": "Kerama Islands"
+},
+"nakijin-castle-ruins": {
+"lat": 26.69089,
+"lng": 127.92973,
+"qid": null,
+"src": "photon",
+"label": "Nakijin Castle"
+},
+"yonaguni-island": {
+"lat": 24.45559,
+"lng": 122.98761,
+"qid": null,
+"src": "photon",
+"label": "Yonaguni Island"
+},
+"katsuren-castle-ruins": {
+"lat": 26.3305,
+"lng": 127.87903,
+"qid": null,
+"src": "photon",
+"label": "Katsuren Castle"
+},
+"zakimi-castle-ruins": {
+"lat": 26.40845,
+"lng": 127.74161,
+"qid": null,
+"src": "photon",
+"label": "Zakimi Castle"
+},
+"odori-park-sapporo-snow-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mount-hakodate-night-view": {
+"lat": 41.7614,
+"lng": 140.70815,
+"qid": null,
+"src": "photon",
+"label": "View of Hakodate city and bay"
+},
+"sapporo-clock-tower": {
+"lat": 43.06255,
+"lng": 141.35364,
+"qid": null,
+"src": "photon",
+"label": "Sapporo Clock Tower"
+},
+"mount-moiwa-ropeway": {
+"lat": 43.03161,
+"lng": 141.3331,
+"qid": null,
+"src": "photon",
+"label": "Mount Moiwa Ropeway"
+},
+"lake-toya": {
+"lat": 42.63872,
+"lng": 140.82659,
+"qid": null,
+"src": "photon",
+"label": "The Eight Views of Lake Toya - Ukimido"
+},
+"goryokaku-fort": {
+"lat": 41.79459,
+"lng": 140.75396,
+"qid": null,
+"src": "photon",
+"label": "Goryokaku Tower"
+},
+"niseko": {
+"lat": 42.80468,
+"lng": 140.6873,
+"qid": null,
+"src": "photon",
+"label": "Niseko"
+},
+"susukino": {
+"lat": 43.05537,
+"lng": 141.35341,
+"qid": null,
+"src": "photon",
+"label": "Susukino"
+},
+"hakodate-morning-market": {
+"lat": 41.77224,
+"lng": 140.72482,
+"qid": null,
+"src": "photon",
+"label": "Hakodate Morning Market"
+},
+"kushiro-marsh": {
+"lat": 43.09818,
+"lng": 144.44922,
+"qid": null,
+"src": "photon",
+"label": "細岡展望台 Kushiro Marsh Hosooka Observatory"
+},
+"abashiri-drift-ice": {
+"lat": 44.0222,
+"lng": 144.27392,
+"qid": null,
+"src": "photon",
+"label": "Abashiri Drift Ice Sightseeing & Ice Breaker Ship Aurora"
+},
+"cape-soya": {
+"lat": 45.52289,
+"lng": 141.9366,
+"qid": null,
+"src": "photon",
+"label": "Cape Soya"
+},
+"rishiri-rebun-islands": {
+"lat": 45.22219,
+"lng": 141.06789,
+"qid": null,
+"src": "photon",
+"label": "Rebun Channel"
+},
+"jozankei-onsen": {
+"lat": 42.96519,
+"lng": 141.16515,
+"qid": null,
+"src": "photon",
+"label": "JOZANKEI ONSEN"
+},
+"aoi-ike-winter-illumination": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"matsushima-bay": {
+"lat": 38.35469,
+"lng": 141.08606,
+"qid": null,
+"src": "photon",
+"label": "Matsushima Bay"
+},
+"oirase-gorge": {
+"lat": 40.58551,
+"lng": 140.9835,
+"qid": null,
+"src": "photon",
+"label": "Oirase Keiryu Onsen Ski Area"
+},
+"chuson-ji-golden-hall": {
+"lat": 35.05504,
+"lng": 135.66963,
+"qid": null,
+"src": "photon",
+"label": "Golden Hall"
+},
+"kakunodate-samurai-district": {
+"lat": 39.59783,
+"lng": 140.56216,
+"qid": null,
+"src": "photon",
+"label": "Samurai District"
+},
+"lake-tazawa": {
+"lat": 39.72484,
+"lng": 140.66327,
+"qid": null,
+"src": "photon",
+"label": "Lake Tazawa"
+},
+"zao-snow-monsters": {
+"lat": 38.15491,
+"lng": 140.43239,
+"qid": null,
+"src": "photon",
+"label": "Snow Monsters"
+},
+"mount-haguro-five-story-pagoda": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ouchi-juku": {
+"lat": 37.33363,
+"lng": 139.86066,
+"qid": null,
+"src": "photon",
+"label": "Ōuchi-juku"
+},
+"tsuruga-castle": {
+"lat": 37.48767,
+"lng": 139.93201,
+"qid": null,
+"src": "photon",
+"label": "Tsuruga Castle Park"
+},
+"mount-hakkoda": {
+"lat": 40.78475,
+"lng": 140.78971,
+"qid": null,
+"src": "photon",
+"label": "Hakkoda Mountain Snow Marching Victims Museum"
+},
+"geibikei-gorge": {
+"lat": 38.98878,
+"lng": 141.25324,
+"qid": null,
+"src": "photon",
+"label": "Geibikei"
+},
+"jodogahama-beach": {
+"lat": 39.65245,
+"lng": 141.97874,
+"qid": null,
+"src": "photon",
+"label": "Jōdogahama"
+},
+"morioka-castle-site": {
+"lat": 33.16098,
+"lng": 130.40118,
+"qid": null,
+"src": "photon",
+"label": "The site of Yanagawa Castle Donjon foundation"
+},
+"zuigan-ji": {
+"lat": 38.37218,
+"lng": 141.05956,
+"qid": null,
+"src": "photon",
+"label": "Zuigan-ji Temple"
+},
+"sendai-castle-site": {
+"lat": 38.25725,
+"lng": 140.85543,
+"qid": null,
+"src": "photon",
+"label": "Site of Sendai Castle"
+},
+"naruko-gorge": {
+"lat": 38.73359,
+"lng": 140.72454,
+"qid": null,
+"src": "photon",
+"label": "Naruko"
+},
+"nyuto-onsen": {
+"lat": 39.80076,
+"lng": 140.79502,
+"qid": null,
+"src": "photon",
+"label": "Kyukamura Nyuto Onsen"
+},
+"namahage-museum-oga": {
+"lat": 39.92924,
+"lng": 139.76655,
+"qid": null,
+"src": "photon",
+"label": "Namahage Museum"
+},
+"goshikinuma-ponds": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"abukuma-cave": {
+"lat": 37.34477,
+"lng": 140.6729,
+"qid": null,
+"src": "photon",
+"label": "Abukuma Caves"
+},
+"spa-resort-hawaiians": {
+"lat": 36.99363,
+"lng": 140.81652,
+"qid": "Q7572157",
+"src": "wikidata",
+"label": "Spa Resort Hawaiians"
+},
+"tono-furusato-village": {
+"lat": 39.39604,
+"lng": 141.54041,
+"qid": null,
+"src": "photon",
+"label": "Tōno Furusato Village"
 }
 }

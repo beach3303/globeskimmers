@@ -124,7 +124,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 6,
-   "file": "imperial-palace-east-gardens.png"
+   "file": "imperial-palace-east-gardens.png",
+   "lat": 35.6867,
+   "lng": 139.7574,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tsukiji Outer Market",
@@ -359,7 +363,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 19,
-   "file": "shinjuku-omoide-yokocho.png"
+   "file": "shinjuku-omoide-yokocho.png",
+   "lat": 35.69311,
+   "lng": 139.69939,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tokyo Metropolitan Government Building",
@@ -411,7 +419,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 22,
-   "file": "mount-takao.png"
+   "file": "mount-takao.png",
+   "lat": 35.62458,
+   "lng": 139.24316,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Unicorn Gundam Odaiba",
@@ -426,7 +438,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 23,
-   "file": "unicorn-gundam-odaiba.png"
+   "file": "unicorn-gundam-odaiba.png",
+   "lat": 35.62444,
+   "lng": 139.77549,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Golden Gai",
@@ -441,7 +457,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "golden-gai.png"
+   "file": "golden-gai.png",
+   "lat": 35.69399,
+   "lng": 139.7047,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kabukicho & Godzilla Head",
@@ -456,7 +476,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 25,
-   "file": "kabukicho-godzilla-head.png"
+   "file": "kabukicho-godzilla-head.png",
+   "lat": 35.69507,
+   "lng": 139.70188,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zojo-ji",
@@ -489,7 +513,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 27,
-   "file": "hamarikyu-gardens.png"
+   "file": "hamarikyu-gardens.png",
+   "lat": 35.66,
+   "lng": 139.762,
+   "pin": "wikidata",
+   "qid": "Q1033333"
   },
   {
    "name": "Yanaka Ginza",
@@ -504,7 +532,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 28,
-   "file": "yanaka-ginza.png"
+   "file": "yanaka-ginza.png",
+   "lat": 35.72767,
+   "lng": 139.76624,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nezu Shrine",
@@ -519,7 +551,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 29,
-   "file": "nezu-shrine.png"
+   "file": "nezu-shrine.png",
+   "lat": 35.71997,
+   "lng": 139.76066,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gotokuji Temple (Lucky Cats)",
@@ -626,7 +662,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 35,
-   "file": "sumida-river-cruise.png"
+   "file": "sumida-river-cruise.png",
+   "lat": 35.71079,
+   "lng": 139.79849,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Toyosu Market",
@@ -698,7 +738,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "jindai-ji.png"
+   "file": "jindai-ji.png",
+   "lat": 35.66746,
+   "lng": 139.55028,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yasukuni Shrine",
@@ -732,7 +776,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "shimokitazawa.png"
+   "file": "shimokitazawa.png",
+   "lat": 35.66168,
+   "lng": 139.66633,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nakano Broadway",
@@ -785,7 +833,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 44,
-   "file": "rikugien-garden.png"
+   "file": "rikugien-garden.png",
+   "lat": 35.73269,
+   "lng": 139.74754,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ogasawara Islands",
@@ -800,7 +852,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "ogasawara-islands.png"
+   "file": "ogasawara-islands.png",
+   "lat": 24.78033,
+   "lng": 141.32059,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Asakusa Shrine",
@@ -815,7 +871,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 46,
-   "file": "asakusa-shrine.png"
+   "file": "asakusa-shrine.png",
+   "lat": 35.71481,
+   "lng": 139.7975,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Museum of Western Art",
@@ -943,7 +1003,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "sumida-aquarium.png"
+   "file": "sumida-aquarium.png",
+   "lat": 35.7101,
+   "lng": 139.80933,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tokyo Disneyland",
@@ -1185,7 +1249,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "lake-chuzenji.png"
+   "file": "lake-chuzenji.png",
+   "lat": 36.73685,
+   "lng": 139.47687,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shinkyo Bridge",
@@ -1236,7 +1304,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "kusatsu-onsen-yubatake.png"
+   "file": "kusatsu-onsen-yubatake.png",
+   "lat": 36.63096,
+   "lng": 138.57806,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hitachi Seaside Park",
@@ -1251,7 +1323,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "hitachi-seaside-park.png"
+   "file": "hitachi-seaside-park.png",
+   "lat": 36.40253,
+   "lng": 140.59435,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kawagoe Little Edo",
@@ -1266,7 +1342,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "kawagoe-little-edo.png"
+   "file": "kawagoe-little-edo.png",
+   "lat": 35.92738,
+   "lng": 139.48413,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Narita-san Shinsho-ji",
@@ -1317,7 +1397,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "sankeien-garden.png"
+   "file": "sankeien-garden.png",
+   "lat": 35.41714,
+   "lng": 139.65938,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Odawara Castle",
@@ -1351,7 +1435,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "yokohama-red-brick-warehouse.png"
+   "file": "yokohama-red-brick-warehouse.png",
+   "lat": 35.4524,
+   "lng": 139.64292,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shonan Beaches",
@@ -1366,7 +1454,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 78,
-   "file": "shonan-beaches.png"
+   "file": "shonan-beaches.png",
+   "lat": 35.33288,
+   "lng": 139.51887,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nasu Highlands",
@@ -1487,7 +1579,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "fukuroda-falls.png"
+   "file": "fukuroda-falls.png",
+   "lat": 36.75441,
+   "lng": 140.37959,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ushiku Daibutsu",
@@ -1521,7 +1617,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "chichibu-hitsujiyama-park.png"
+   "file": "chichibu-hitsujiyama-park.png",
+   "lat": 35.98532,
+   "lng": 139.08831,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Railway Museum Omiya",
@@ -1536,7 +1636,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 88,
-   "file": "railway-museum-omiya.png"
+   "file": "railway-museum-omiya.png",
+   "lat": 35.92173,
+   "lng": 139.61786,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Moominvalley Park",
@@ -1551,7 +1655,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "moominvalley-park.png"
+   "file": "moominvalley-park.png",
+   "lat": 35.87198,
+   "lng": 139.32583,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nokogiriyama",
@@ -1678,7 +1786,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "kamakura-komachi-street.png"
+   "file": "kamakura-komachi-street.png",
+   "lat": 35.31918,
+   "lng": 139.5505,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Inamuragasaki Sunset",
@@ -1693,7 +1805,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "inamuragasaki-sunset.png"
+   "file": "inamuragasaki-sunset.png",
+   "lat": 35.3017,
+   "lng": 139.52546,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Katori Jingu",
@@ -1708,7 +1824,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "katori-jingu.png"
+   "file": "katori-jingu.png",
+   "lat": 35.88937,
+   "lng": 140.50289,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rinno-ji Nikko",
@@ -1723,7 +1843,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "rinno-ji-nikko.png"
+   "file": "rinno-ji-nikko.png",
+   "lat": 36.75441,
+   "lng": 139.60082,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Asama & Onioshidashi",
@@ -1738,7 +1862,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "mount-asama-onioshidashi.png"
+   "file": "mount-asama-onioshidashi.png",
+   "lat": 35.72005,
+   "lng": 139.10226,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kitain Temple",
@@ -1822,7 +1950,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "takayama-old-town.png"
+   "file": "takayama-old-town.png",
+   "lat": 36.14087,
+   "lng": 137.25966,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tateyama Kurobe Alpine Route",
@@ -1837,7 +1969,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "tateyama-kurobe-alpine-route.png"
+   "file": "tateyama-kurobe-alpine-route.png",
+   "lat": 36.57719,
+   "lng": 137.49424,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nagoya Castle",
@@ -1944,7 +2080,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "zenko-ji.png"
+   "file": "zenko-ji.png",
+   "lat": 35.71229,
+   "lng": 139.74919,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kamikochi",
@@ -1959,7 +2099,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "kamikochi.png"
+   "file": "kamikochi.png",
+   "lat": 36.24624,
+   "lng": 137.63554,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hakuba",
@@ -2012,7 +2156,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "tsumago-juku-magome.png"
+   "file": "tsumago-juku-magome.png",
+   "lat": 35.57699,
+   "lng": 137.59542,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kanazawa Castle",
@@ -2098,7 +2246,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "gokayama-ainokura.png"
+   "file": "gokayama-ainokura.png",
+   "lat": 36.42529,
+   "lng": 136.93508,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eihei-ji",
@@ -2132,7 +2284,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "tojinbo-cliffs.png"
+   "file": "tojinbo-cliffs.png",
+   "lat": 36.23768,
+   "lng": 136.12583,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sado Island",
@@ -2147,7 +2303,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "sado-island.png"
+   "file": "sado-island.png",
+   "lat": 38.06732,
+   "lng": 138.35144,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Atsuta Shrine",
@@ -2237,7 +2397,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "nabana-no-sato.png"
+   "file": "nabana-no-sato.png",
+   "lat": 35.09751,
+   "lng": 136.69669,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fuji Shibazakura Festival",
@@ -2252,7 +2416,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "fuji-shibazakura-festival.png"
+   "file": "fuji-shibazakura-festival.png",
+   "lat": 35.44331,
+   "lng": 138.601,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Yamanaka",
@@ -2267,7 +2435,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "lake-yamanaka.png"
+   "file": "lake-yamanaka.png",
+   "lat": 35.41866,
+   "lng": 138.87683,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shosenkyo Gorge",
@@ -2338,7 +2510,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "atami.png"
+   "file": "atami.png",
+   "lat": 35.10387,
+   "lng": 139.07809,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shimoda Shirahama Beach",
@@ -2353,7 +2529,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "shimoda-shirahama-beach.png"
+   "file": "shimoda-shirahama-beach.png",
+   "lat": 34.69037,
+   "lng": 138.97292,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kunozan Toshogu",
@@ -2368,7 +2548,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "kunozan-toshogu.png"
+   "file": "kunozan-toshogu.png",
+   "lat": 34.96479,
+   "lng": 138.4676,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mishima Skywalk",
@@ -2383,7 +2567,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "mishima-skywalk.png"
+   "file": "mishima-skywalk.png",
+   "lat": 35.15245,
+   "lng": 138.98056,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Izu Shuzenji",
@@ -2398,7 +2586,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "izu-shuzenji.png"
+   "file": "izu-shuzenji.png",
+   "lat": 34.97938,
+   "lng": 138.95124,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Togakushi Shrine",
@@ -2413,7 +2605,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "togakushi-shrine.png"
+   "file": "togakushi-shrine.png",
+   "lat": 36.76566,
+   "lng": 138.06247,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Narai-juku",
@@ -2466,7 +2662,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "lake-suwa.png"
+   "file": "lake-suwa.png",
+   "lat": 36.04795,
+   "lng": 138.08328,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gero Onsen",
@@ -2498,7 +2698,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "gujo-hachiman.png"
+   "file": "gujo-hachiman.png",
+   "lat": 35.75308,
+   "lng": 136.96145,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gifu Castle & Cormorant Fishing",
@@ -2548,7 +2752,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "omicho-market.png"
+   "file": "omicho-market.png",
+   "lat": 36.57187,
+   "lng": 136.65578,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Noto Peninsula",
@@ -2563,7 +2771,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "noto-peninsula.png"
+   "file": "noto-peninsula.png",
+   "lat": 37.28779,
+   "lng": 136.9254,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wajima Morning Market",
@@ -2578,7 +2790,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "wajima-morning-market.png"
+   "file": "wajima-morning-market.png",
+   "lat": 41.77224,
+   "lng": 140.72482,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Toyama Glass Art Museum",
@@ -2628,7 +2844,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "naeba-yuzawa-ski.png"
+   "file": "naeba-yuzawa-ski.png",
+   "lat": 36.79502,
+   "lng": 138.77876,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nagaoka Fireworks",
@@ -2643,7 +2863,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "nagaoka-fireworks.png"
+   "file": "nagaoka-fireworks.png",
+   "lat": 37.4474,
+   "lng": 138.85326,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Osu Shopping District",
@@ -2658,7 +2882,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "osu-shopping-district.png"
+   "file": "osu-shopping-district.png",
+   "lat": 35.15936,
+   "lng": 136.9011,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Toyota Commemorative Museum",
@@ -2764,7 +2992,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "okage-yokocho.png"
+   "file": "okage-yokocho.png",
+   "lat": 34.46235,
+   "lng": 136.72199,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shima Spain Village",
@@ -3000,7 +3232,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "ginkaku-ji.png"
+   "file": "ginkaku-ji.png",
+   "lat": 35.0269,
+   "lng": 135.79837,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Philosopher's Path",
@@ -3032,7 +3268,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "ryoan-ji-rock-garden.png"
+   "file": "ryoan-ji-rock-garden.png",
+   "lat": 35.03305,
+   "lng": 135.71936,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sanjusangen-do",
@@ -3086,7 +3326,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "nishiki-market.png"
+   "file": "nishiki-market.png",
+   "lat": 35.00502,
+   "lng": 135.76557,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Heian Shrine",
@@ -3139,7 +3383,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "pontocho-alley.png"
+   "file": "pontocho-alley.png",
+   "lat": 35.00598,
+   "lng": 135.77109,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tofuku-ji",
@@ -3229,7 +3477,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 187,
-   "file": "amanohashidate.png"
+   "file": "amanohashidate.png",
+   "lat": 35.568,
+   "lng": 135.19064,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chion-in",
@@ -3301,7 +3553,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "kiyomizu-sannenzaka-ninenzaka.png"
+   "file": "kiyomizu-sannenzaka-ninenzaka.png",
+   "lat": 34.99648,
+   "lng": 135.78132,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kodai-ji",
@@ -3316,7 +3572,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "kodai-ji.png"
+   "file": "kodai-ji.png",
+   "lat": 35.0003,
+   "lng": 135.7806,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kyoto Tower",
@@ -3350,7 +3610,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "eikan-do.png"
+   "file": "eikan-do.png",
+   "lat": 35.01399,
+   "lng": 135.795,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kurama-dera",
@@ -3365,7 +3629,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 195,
-   "file": "kurama-dera.png"
+   "file": "kurama-dera.png",
+   "lat": 35.11787,
+   "lng": 135.77065,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kifune Shrine",
@@ -3417,7 +3685,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "ine-funaya-boathouses.png"
+   "file": "ine-funaya-boathouses.png",
+   "lat": 35.67442,
+   "lng": 135.29097,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Togetsukyo Bridge",
@@ -3487,7 +3759,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "toji-temple.png"
+   "file": "toji-temple.png",
+   "lat": 34.97948,
+   "lng": 135.74787,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nishi Hongan-ji",
@@ -3502,7 +3778,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "nishi-hongan-ji.png"
+   "file": "nishi-hongan-ji.png",
+   "lat": 34.99183,
+   "lng": 135.75105,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kinkaku-ji Ryoan-ji Ninna-ji Walk",
@@ -3532,7 +3812,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "uji-tea-town.png"
+   "file": "uji-tea-town.png",
+   "lat": 34.89737,
+   "lng": 135.78489,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kamigamo Shrine",
@@ -3566,7 +3850,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "daitoku-ji.png"
+   "file": "daitoku-ji.png",
+   "lat": 35.04279,
+   "lng": 135.74655,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kennin-ji",
@@ -3581,7 +3869,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 208,
-   "file": "kennin-ji.png"
+   "file": "kennin-ji.png",
+   "lat": 35.00026,
+   "lng": 135.77374,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shoren-in",
@@ -3615,7 +3907,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "higashi-hongan-ji.png"
+   "file": "higashi-hongan-ji.png",
+   "lat": 34.99123,
+   "lng": 135.75839,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fushimi Sake District",
@@ -3630,7 +3926,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 211,
-   "file": "fushimi-sake-district.png"
+   "file": "fushimi-sake-district.png",
+   "lat": 34.92888,
+   "lng": 135.76163,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jojakko-ji",
@@ -3645,7 +3945,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "jojakko-ji.png"
+   "file": "jojakko-ji.png",
+   "lat": 35.01969,
+   "lng": 135.66865,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saiho-ji Moss Temple",
@@ -3660,7 +3964,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "saiho-ji-moss-temple.png"
+   "file": "saiho-ji-moss-temple.png",
+   "lat": 34.89882,
+   "lng": 135.81674,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dotonbori",
@@ -3732,7 +4040,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "shinsekai-tsutenkaku.png"
+   "file": "shinsekai-tsutenkaku.png",
+   "lat": 34.65254,
+   "lng": 135.50631,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kuromon Market",
@@ -3802,7 +4114,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 221,
-   "file": "horyu-ji.png"
+   "file": "horyu-ji.png",
+   "lat": 34.61499,
+   "lng": 135.73984,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Yoshino Cherry Blossoms",
@@ -3817,7 +4133,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 222,
-   "file": "mount-yoshino-cherry-blossoms.png"
+   "file": "mount-yoshino-cherry-blossoms.png",
+   "lat": 34.37335,
+   "lng": 135.85414,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kobe Harborland",
@@ -3851,7 +4171,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 224,
-   "file": "arima-onsen.png"
+   "file": "arima-onsen.png",
+   "lat": 34.79926,
+   "lng": 135.24627,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Akashi Kaikyo Bridge",
@@ -3904,7 +4228,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "kinosaki-onsen.png"
+   "file": "kinosaki-onsen.png",
+   "lat": 35.62371,
+   "lng": 134.81356,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kumano Hongu Taisha",
@@ -3938,7 +4266,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 229,
-   "file": "shirahama-beach.png"
+   "file": "shirahama-beach.png",
+   "lat": 35.18915,
+   "lng": 139.01197,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Okunoin Cemetery Koyasan",
@@ -3989,7 +4321,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 232,
-   "file": "lake-biwa.png"
+   "file": "lake-biwa.png",
+   "lat": 34.99841,
+   "lng": 135.83341,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hikone Castle",
@@ -4023,7 +4359,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "shirahige-shrine-torii.png"
+   "file": "shirahige-shrine-torii.png",
+   "lat": 35.27371,
+   "lng": 136.0115,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sumiyoshi Taisha",
@@ -4057,7 +4397,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "shitenno-ji.png"
+   "file": "shitenno-ji.png",
+   "lat": 34.65472,
+   "lng": 135.5168,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Abeno Harukas",
@@ -4090,7 +4434,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "tower-of-the-sun-expo-park.png"
+   "file": "tower-of-the-sun-expo-park.png",
+   "lat": 34.80951,
+   "lng": 135.5324,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Minoo Falls",
@@ -4194,7 +4542,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 244,
-   "file": "hasedera-nara.png"
+   "file": "hasedera-nara.png",
+   "lat": 34.5267,
+   "lng": 135.90609,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kitano Ijinkan",
@@ -4228,7 +4580,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 246,
-   "file": "mount-rokko.png"
+   "file": "mount-rokko.png",
+   "lat": 34.71025,
+   "lng": 135.19182,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Awaji Island",
@@ -4243,7 +4599,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "awaji-island.png"
+   "file": "awaji-island.png",
+   "lat": 34.39892,
+   "lng": 134.83252,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kobe Nunobiki Herb Gardens",
@@ -4310,7 +4670,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 251,
-   "file": "omihachiman.png"
+   "file": "omihachiman.png",
+   "lat": 35.12838,
+   "lng": 136.09794,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Miho Museum",
@@ -4325,7 +4689,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 252,
-   "file": "miho-museum.png"
+   "file": "miho-museum.png",
+   "lat": 34.9149,
+   "lng": 136.01613,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kashihara Shrine",
@@ -4397,7 +4765,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "mii-dera.png"
+   "file": "mii-dera.png",
+   "lat": 34.96047,
+   "lng": 135.90549,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nachi Katsuura",
@@ -4412,7 +4784,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "nachi-katsuura.png"
+   "file": "nachi-katsuura.png",
+   "lat": 33.63075,
+   "lng": 135.93802,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sumoto Castle",
@@ -4494,7 +4870,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 262,
-   "file": "onomichi-temple-walk.png"
+   "file": "onomichi-temple-walk.png",
+   "lat": 34.41036,
+   "lng": 133.19868,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shimanami Kaido",
@@ -4509,7 +4889,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 263,
-   "file": "shimanami-kaido.png"
+   "file": "shimanami-kaido.png",
+   "lat": 34.41122,
+   "lng": 133.19514,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Okunoshima Rabbit Island",
@@ -4524,7 +4908,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 264,
-   "file": "okunoshima-rabbit-island.png"
+   "file": "okunoshima-rabbit-island.png",
+   "lat": 34.30923,
+   "lng": 132.99436,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Korakuen Garden",
@@ -4556,7 +4944,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "kurashiki-bikan-historical-quarter.png"
+   "file": "kurashiki-bikan-historical-quarter.png",
+   "lat": 34.59652,
+   "lng": 133.77259,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Izumo Taisha",
@@ -4647,7 +5039,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 271,
-   "file": "akiyoshido-cave.png"
+   "file": "akiyoshido-cave.png",
+   "lat": 34.22806,
+   "lng": 131.30341,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kintaikyo Bridge",
@@ -4662,7 +5058,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "kintaikyo-bridge.png"
+   "file": "kintaikyo-bridge.png",
+   "lat": 34.16581,
+   "lng": 132.18895,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tsunoshima Bridge",
@@ -4677,7 +5077,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "tsunoshima-bridge.png"
+   "file": "tsunoshima-bridge.png",
+   "lat": 34.35237,
+   "lng": 130.88722,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bitchu Matsuyama Castle",
@@ -4730,7 +5134,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 276,
-   "file": "shukkeien-garden.png"
+   "file": "shukkeien-garden.png",
+   "lat": 34.40034,
+   "lng": 132.46745,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Tomonoura",
@@ -4801,7 +5209,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 280,
-   "file": "mount-daisen.png"
+   "file": "mount-daisen.png",
+   "lat": 35.08109,
+   "lng": 138.97341,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sand Museum Tottori",
@@ -4834,7 +5246,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 282,
-   "file": "mizuki-shigeru-road.png"
+   "file": "mizuki-shigeru-road.png",
+   "lat": 35.54543,
+   "lng": 133.22518,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Iwami Ginzan Silver Mine",
@@ -4867,7 +5283,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 284,
-   "file": "oki-islands.png"
+   "file": "oki-islands.png",
+   "lat": 26.52,
+   "lng": 128.053,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hagi Castle Town",
@@ -4899,7 +5319,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 286,
-   "file": "ruriko-ji-pagoda.png"
+   "file": "ruriko-ji-pagoda.png",
+   "lat": 34.19018,
+   "lng": 131.47292,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fukuyama Castle",
@@ -4952,7 +5376,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 289,
-   "file": "tsuwano.png"
+   "file": "tsuwano.png",
+   "lat": 34.46922,
+   "lng": 131.77529,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jinpukaku",
@@ -4967,7 +5395,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 290,
-   "file": "jinpukaku.png"
+   "file": "jinpukaku.png",
+   "lat": 35.50717,
+   "lng": 134.23751,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kinojo Castle",
@@ -5001,7 +5433,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 292,
-   "file": "naoshima-art-island.png"
+   "file": "naoshima-art-island.png",
+   "lat": 34.4579,
+   "lng": 133.99874,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dogo Onsen",
@@ -5035,7 +5471,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 294,
-   "file": "ritsurin-garden.png"
+   "file": "ritsurin-garden.png",
+   "lat": 34.3295,
+   "lng": 134.04393,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kotohira-gu",
@@ -5120,7 +5560,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 299,
-   "file": "awa-odori-festival.png"
+   "file": "awa-odori-festival.png",
+   "lat": 34.07007,
+   "lng": 134.54492,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kochi Castle",
@@ -5169,7 +5613,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 302,
-   "file": "teshima-art-museum.png"
+   "file": "teshima-art-museum.png",
+   "lat": 34.49001,
+   "lng": 134.09132,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Uchiko",
@@ -5220,7 +5668,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 305,
-   "file": "mount-tsurugi.png"
+   "file": "mount-tsurugi.png",
+   "lat": 42.84871,
+   "lng": 142.88506,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Katsurahama Beach",
@@ -5235,7 +5687,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 306,
-   "file": "katsurahama-beach.png"
+   "file": "katsurahama-beach.png",
+   "lat": 33.52178,
+   "lng": 133.54495,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shimanto River",
@@ -5250,7 +5706,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "shimanto-river.png"
+   "file": "shimanto-river.png",
+   "lat": 32.98948,
+   "lng": 132.91525,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Muroto",
@@ -5265,7 +5725,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 308,
-   "file": "cape-muroto.png"
+   "file": "cape-muroto.png",
+   "lat": 33.24358,
+   "lng": 134.17683,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hirome Market",
@@ -5280,7 +5744,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 309,
-   "file": "hirome-market.png"
+   "file": "hirome-market.png",
+   "lat": 33.56045,
+   "lng": 133.53569,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tokushima Castle Site",
@@ -5295,7 +5763,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 310,
-   "file": "tokushima-castle-site.png"
+   "file": "tokushima-castle-site.png",
+   "lat": 33.63468,
+   "lng": 134.37568,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ozu Castle",
@@ -5347,7 +5819,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 313,
-   "file": "zentsu-ji.png"
+   "file": "zentsu-ji.png",
+   "lat": 34.22501,
+   "lng": 133.77433,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nagasaki Peace Park",
@@ -5400,7 +5876,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 316,
-   "file": "beppu-hells.png"
+   "file": "beppu-hells.png",
+   "lat": 33.31602,
+   "lng": 131.46909,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Takachiho Gorge",
@@ -5453,7 +5933,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 319,
-   "file": "yakushima.png"
+   "file": "yakushima.png",
+   "lat": 30.34793,
+   "lng": 130.52448,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dazaifu Tenmangu",
@@ -5504,7 +5988,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 322,
-   "file": "nanzoin-reclining-buddha.png"
+   "file": "nanzoin-reclining-buddha.png",
+   "lat": 33.61819,
+   "lng": 130.57417,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nakasu Yatai Food Stalls",
@@ -5519,7 +6007,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 323,
-   "file": "nakasu-yatai-food-stalls.png"
+   "file": "nakasu-yatai-food-stalls.png",
+   "lat": 33.59027,
+   "lng": 130.40845,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nagasaki Atomic Bomb Museum",
@@ -5624,7 +6116,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 329,
-   "file": "mount-aso.png"
+   "file": "mount-aso.png",
+   "lat": 32.8827,
+   "lng": 131.09474,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kurokawa Onsen",
@@ -5639,7 +6135,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 330,
-   "file": "kurokawa-onsen.png"
+   "file": "kurokawa-onsen.png",
+   "lat": 33.07771,
+   "lng": 131.14194,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yufuin",
@@ -5654,7 +6154,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 331,
-   "file": "yufuin.png"
+   "file": "yufuin.png",
+   "lat": 33.26689,
+   "lng": 131.36541,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Udo Shrine",
@@ -5669,7 +6173,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 332,
-   "file": "udo-shrine.png"
+   "file": "udo-shrine.png",
+   "lat": 31.64394,
+   "lng": 131.45619,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aoshima",
@@ -5684,7 +6192,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 333,
-   "file": "aoshima.png"
+   "file": "aoshima.png",
+   "lat": 31.79911,
+   "lng": 131.46842,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ibusuki Sand Bath",
@@ -5699,7 +6211,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 334,
-   "file": "ibusuki-sand-bath.png"
+   "file": "ibusuki-sand-bath.png",
+   "lat": 31.23018,
+   "lng": 130.65173,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sengan-en Garden",
@@ -5733,7 +6249,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 336,
-   "file": "amami-oshima.png"
+   "file": "amami-oshima.png",
+   "lat": 28.45376,
+   "lng": 129.59362,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yutoku Inari Shrine",
@@ -5767,7 +6287,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 338,
-   "file": "canal-city-hakata.png"
+   "file": "canal-city-hakata.png",
+   "lat": 33.58967,
+   "lng": 130.41114,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ohori Park",
@@ -5801,7 +6325,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 340,
-   "file": "yanagawa-canal-boats.png"
+   "file": "yanagawa-canal-boats.png",
+   "lat": 33.16397,
+   "lng": 130.41352,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Itoshima",
@@ -5816,7 +6344,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 341,
-   "file": "itoshima.png"
+   "file": "itoshima.png",
+   "lat": 33.55718,
+   "lng": 130.19623,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mojiko Retro",
@@ -5831,7 +6363,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 342,
-   "file": "mojiko-retro.png"
+   "file": "mojiko-retro.png",
+   "lat": 33.94393,
+   "lng": 130.96488,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kokura Castle",
@@ -5865,7 +6401,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 344,
-   "file": "kawachi-wisteria-garden.png"
+   "file": "kawachi-wisteria-garden.png",
+   "lat": 33.8322,
+   "lng": 130.79263,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dejima",
@@ -5899,7 +6439,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 346,
-   "file": "oura-cathedral.png"
+   "file": "oura-cathedral.png",
+   "lat": 32.73623,
+   "lng": 129.87089,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kujukushima",
@@ -5914,7 +6458,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 347,
-   "file": "kujukushima.png"
+   "file": "kujukushima.png",
+   "lat": 33.26558,
+   "lng": 129.56307,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Megane Bridge",
@@ -5929,7 +6477,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 348,
-   "file": "megane-bridge.png"
+   "file": "megane-bridge.png",
+   "lat": 32.74729,
+   "lng": 129.87999,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Suizenji Garden",
@@ -5944,7 +6496,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 349,
-   "file": "suizenji-garden.png"
+   "file": "suizenji-garden.png",
+   "lat": 32.79411,
+   "lng": 130.74147,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Amakusa Dolphin Watching",
@@ -5974,7 +6530,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 351,
-   "file": "usuki-stone-buddhas.png"
+   "file": "usuki-stone-buddhas.png",
+   "lat": 33.08987,
+   "lng": 131.7627,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kunisaki Peninsula Temples",
@@ -5989,7 +6549,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 352,
-   "file": "kunisaki-peninsula-temples.png"
+   "file": "kunisaki-peninsula-temples.png",
+   "lat": 33.5741,
+   "lng": 131.60353,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Takasakiyama Monkey Park",
@@ -6039,7 +6603,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 355,
-   "file": "kirishima-shrine.png"
+   "file": "kirishima-shrine.png",
+   "lat": 31.85837,
+   "lng": 130.87113,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tanegashima Space Center",
@@ -6073,7 +6641,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 357,
-   "file": "yoshinogari-historical-park.png"
+   "file": "yoshinogari-historical-park.png",
+   "lat": 33.32709,
+   "lng": 130.38426,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arita Porcelain Town",
@@ -6181,7 +6753,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 363,
-   "file": "twenty-six-martyrs-monument.png"
+   "file": "twenty-six-martyrs-monument.png",
+   "lat": 32.75451,
+   "lng": 129.87163,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fukuoka Yatai Street Nakasu",
@@ -6196,7 +6772,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 364,
-   "file": "fukuoka-yatai-street-nakasu.png"
+   "file": "fukuoka-yatai-street-nakasu.png",
+   "lat": 33.59451,
+   "lng": 130.4036,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kirishima Open-Air Museum",
@@ -6211,7 +6791,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 365,
-   "file": "kirishima-open-air-museum.png"
+   "file": "kirishima-open-air-museum.png",
+   "lat": 35.24428,
+   "lng": 139.05208,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Churaumi Aquarium",
@@ -6244,7 +6828,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 367,
-   "file": "yonaha-maehama-beach.png"
+   "file": "yonaha-maehama-beach.png",
+   "lat": 24.73605,
+   "lng": 125.26119,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kabira Bay",
@@ -6278,7 +6866,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 369,
-   "file": "kokusai-dori.png"
+   "file": "kokusai-dori.png",
+   "lat": 26.21795,
+   "lng": 127.69314,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Manzamo",
@@ -6293,7 +6885,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 370,
-   "file": "cape-manzamo.png"
+   "file": "cape-manzamo.png",
+   "lat": 26.49882,
+   "lng": 127.85484,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kouri Island & Bridge",
@@ -6308,7 +6904,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 371,
-   "file": "kouri-island-bridge.png"
+   "file": "kouri-island-bridge.png",
+   "lat": 26.71381,
+   "lng": 128.01929,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taketomi Island",
@@ -6323,7 +6923,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 372,
-   "file": "taketomi-island.png"
+   "file": "taketomi-island.png",
+   "lat": 24.32631,
+   "lng": 124.08903,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Iriomote Island",
@@ -6338,7 +6942,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 373,
-   "file": "iriomote-island.png"
+   "file": "iriomote-island.png",
+   "lat": 24.42148,
+   "lng": 123.77504,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sefa Utaki",
@@ -6353,7 +6961,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 374,
-   "file": "sefa-utaki.png"
+   "file": "sefa-utaki.png",
+   "lat": 26.17336,
+   "lng": 127.82741,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zamami Island",
@@ -6368,7 +6980,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 375,
-   "file": "zamami-island.png"
+   "file": "zamami-island.png",
+   "lat": 26.23495,
+   "lng": 127.30191,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "American Village",
@@ -6400,7 +7016,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 377,
-   "file": "nakagusuku-castle-ruins.png"
+   "file": "nakagusuku-castle-ruins.png",
+   "lat": 26.28393,
+   "lng": 127.80116,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Okinawa World & Gyokusendo Cave",
@@ -6433,7 +7053,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 379,
-   "file": "irabu-bridge.png"
+   "file": "irabu-bridge.png",
+   "lat": 24.82381,
+   "lng": 125.16552,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Emerald Beach",
@@ -6485,7 +7109,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 382,
-   "file": "kerama-islands.png"
+   "file": "kerama-islands.png",
+   "lat": 26.23017,
+   "lng": 127.37041,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nakijin Castle Ruins",
@@ -6500,7 +7128,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 383,
-   "file": "nakijin-castle-ruins.png"
+   "file": "nakijin-castle-ruins.png",
+   "lat": 26.69089,
+   "lng": 127.92973,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yonaguni Island",
@@ -6515,7 +7147,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 384,
-   "file": "yonaguni-island.png"
+   "file": "yonaguni-island.png",
+   "lat": 24.45559,
+   "lng": 122.98761,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Katsuren Castle Ruins",
@@ -6530,7 +7166,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 385,
-   "file": "katsuren-castle-ruins.png"
+   "file": "katsuren-castle-ruins.png",
+   "lat": 26.3305,
+   "lng": 127.87903,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zakimi Castle Ruins",
@@ -6545,7 +7185,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 386,
-   "file": "zakimi-castle-ruins.png"
+   "file": "zakimi-castle-ruins.png",
+   "lat": 26.40845,
+   "lng": 127.74161,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shikinaen Garden",
@@ -6626,7 +7270,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 391,
-   "file": "mount-hakodate-night-view.png"
+   "file": "mount-hakodate-night-view.png",
+   "lat": 41.7614,
+   "lng": 140.70815,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sapporo Clock Tower",
@@ -6641,7 +7289,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 392,
-   "file": "sapporo-clock-tower.png"
+   "file": "sapporo-clock-tower.png",
+   "lat": 43.06255,
+   "lng": 141.35364,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Moiwa Ropeway",
@@ -6656,7 +7308,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 393,
-   "file": "mount-moiwa-ropeway.png"
+   "file": "mount-moiwa-ropeway.png",
+   "lat": 43.03161,
+   "lng": 141.3331,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shikisai no Oka",
@@ -6725,7 +7381,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 397,
-   "file": "lake-toya.png"
+   "file": "lake-toya.png",
+   "lat": 42.63872,
+   "lng": 140.82659,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Noboribetsu Hell Valley",
@@ -6758,7 +7418,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 399,
-   "file": "goryokaku-fort.png"
+   "file": "goryokaku-fort.png",
+   "lat": 41.79459,
+   "lng": 140.75396,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Niseko",
@@ -6773,7 +7437,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 400,
-   "file": "niseko.png"
+   "file": "niseko.png",
+   "lat": 42.80468,
+   "lng": 140.6873,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Furano Lavender Fields",
@@ -6803,7 +7471,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 402,
-   "file": "susukino.png"
+   "file": "susukino.png",
+   "lat": 43.05537,
+   "lng": 141.35341,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sapporo Beer Museum",
@@ -6873,7 +7545,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 406,
-   "file": "hakodate-morning-market.png"
+   "file": "hakodate-morning-market.png",
+   "lat": 41.77224,
+   "lng": 140.72482,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Daisetsuzan National Park",
@@ -6944,7 +7620,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 410,
-   "file": "kushiro-marsh.png"
+   "file": "kushiro-marsh.png",
+   "lat": 43.09818,
+   "lng": 144.44922,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Abashiri Drift Ice",
@@ -6959,7 +7639,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 411,
-   "file": "abashiri-drift-ice.png"
+   "file": "abashiri-drift-ice.png",
+   "lat": 44.0222,
+   "lng": 144.27392,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Soya",
@@ -6974,7 +7658,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 412,
-   "file": "cape-soya.png"
+   "file": "cape-soya.png",
+   "lat": 45.52289,
+   "lng": 141.9366,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rishiri & Rebun Islands",
@@ -6989,7 +7677,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 413,
-   "file": "rishiri-rebun-islands.png"
+   "file": "rishiri-rebun-islands.png",
+   "lat": 45.22219,
+   "lng": 141.06789,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Shikotsu",
@@ -7023,7 +7715,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 415,
-   "file": "jozankei-onsen.png"
+   "file": "jozankei-onsen.png",
+   "lat": 42.96519,
+   "lng": 141.16515,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Kamui",
@@ -7072,7 +7768,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 418,
-   "file": "matsushima-bay.png"
+   "file": "matsushima-bay.png",
+   "lat": 38.35469,
+   "lng": 141.08606,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ginzan Onsen",
@@ -7142,7 +7842,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 422,
-   "file": "oirase-gorge.png"
+   "file": "oirase-gorge.png",
+   "lat": 40.58551,
+   "lng": 140.9835,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Towada",
@@ -7176,7 +7880,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 424,
-   "file": "chuson-ji-golden-hall.png"
+   "file": "chuson-ji-golden-hall.png",
+   "lat": 35.05504,
+   "lng": 135.66963,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zao Fox Village",
@@ -7209,7 +7917,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 426,
-   "file": "kakunodate-samurai-district.png"
+   "file": "kakunodate-samurai-district.png",
+   "lat": 39.59783,
+   "lng": 140.56216,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Tazawa",
@@ -7224,7 +7936,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 427,
-   "file": "lake-tazawa.png"
+   "file": "lake-tazawa.png",
+   "lat": 39.72484,
+   "lng": 140.66327,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yamadera (Risshaku-ji)",
@@ -7258,7 +7974,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 429,
-   "file": "zao-snow-monsters.png"
+   "file": "zao-snow-monsters.png",
+   "lat": 38.15491,
+   "lng": 140.43239,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Haguro Five-Story Pagoda",
@@ -7288,7 +8008,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 431,
-   "file": "ouchi-juku.png"
+   "file": "ouchi-juku.png",
+   "lat": 37.33363,
+   "lng": 139.86066,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tsuruga Castle",
@@ -7303,7 +8027,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 432,
-   "file": "tsuruga-castle.png"
+   "file": "tsuruga-castle.png",
+   "lat": 37.48767,
+   "lng": 139.93201,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Hakkoda",
@@ -7318,7 +8046,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 433,
-   "file": "mount-hakkoda.png"
+   "file": "mount-hakkoda.png",
+   "lat": 40.78475,
+   "lng": 140.78971,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sannai-Maruyama",
@@ -7352,7 +8084,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 435,
-   "file": "geibikei-gorge.png"
+   "file": "geibikei-gorge.png",
+   "lat": 38.98878,
+   "lng": 141.25324,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jodogahama Beach",
@@ -7367,7 +8103,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 436,
-   "file": "jodogahama-beach.png"
+   "file": "jodogahama-beach.png",
+   "lat": 39.65245,
+   "lng": 141.97874,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Morioka Castle Site",
@@ -7382,7 +8122,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 437,
-   "file": "morioka-castle-site.png"
+   "file": "morioka-castle-site.png",
+   "lat": 33.16098,
+   "lng": 130.40118,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zuigan-ji",
@@ -7397,7 +8141,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 438,
-   "file": "zuigan-ji.png"
+   "file": "zuigan-ji.png",
+   "lat": 38.37218,
+   "lng": 141.05956,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sendai Castle Site",
@@ -7412,7 +8160,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 439,
-   "file": "sendai-castle-site.png"
+   "file": "sendai-castle-site.png",
+   "lat": 38.25725,
+   "lng": 140.85543,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Naruko Gorge",
@@ -7427,7 +8179,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 440,
-   "file": "naruko-gorge.png"
+   "file": "naruko-gorge.png",
+   "lat": 38.73359,
+   "lng": 140.72454,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nyuto Onsen",
@@ -7442,7 +8198,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 441,
-   "file": "nyuto-onsen.png"
+   "file": "nyuto-onsen.png",
+   "lat": 39.80076,
+   "lng": 140.79502,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Namahage Museum Oga",
@@ -7457,7 +8217,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 442,
-   "file": "namahage-museum-oga.png"
+   "file": "namahage-museum-oga.png",
+   "lat": 39.92924,
+   "lng": 139.76655,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Goshikinuma Ponds",
@@ -7505,7 +8269,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 445,
-   "file": "abukuma-cave.png"
+   "file": "abukuma-cave.png",
+   "lat": 37.34477,
+   "lng": 140.6729,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Spa Resort Hawaiians",
@@ -7520,7 +8288,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 446,
-   "file": "spa-resort-hawaiians.png"
+   "file": "spa-resort-hawaiians.png",
+   "lat": 36.99363,
+   "lng": 140.81652,
+   "pin": "wikidata",
+   "qid": "Q7572157"
   },
   {
    "name": "Takizakura Miharu",
@@ -7591,7 +8363,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 450,
-   "file": "tono-furusato-village.png"
+   "file": "tono-furusato-village.png",
+   "lat": 39.39604,
+   "lng": 141.54041,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

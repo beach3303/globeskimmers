@@ -214,7 +214,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 11,
-   "file": "connaught-place.png"
+   "file": "connaught-place.png",
+   "lat": 28.63278,
+   "lng": 77.21972,
+   "pin": "wikidata",
+   "qid": "Q2341950"
   },
   {
    "name": "Lodhi Garden",
@@ -322,7 +326,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "safdarjung-tomb.png"
+   "file": "safdarjung-tomb.png",
+   "lat": 28.58929,
+   "lng": 77.21316,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Purana Qila",
@@ -356,7 +364,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 19,
-   "file": "agrasen-ki-baoli.png"
+   "file": "agrasen-ki-baoli.png",
+   "lat": 28.62608,
+   "lng": 77.22501,
+   "pin": "wikidata",
+   "qid": "Q4693773"
   },
   {
    "name": "Dilli Haat",
@@ -371,7 +383,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 20,
-   "file": "dilli-haat.png"
+   "file": "dilli-haat.png",
+   "lat": 28.57316,
+   "lng": 77.20851,
+   "pin": "wikidata",
+   "qid": "Q3595641"
   },
   {
    "name": "Garden of Five Senses",
@@ -422,7 +438,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 23,
-   "file": "iskcon-temple-delhi.png"
+   "file": "iskcon-temple-delhi.png",
+   "lat": 28.55806,
+   "lng": 77.24333,
+   "pin": "wikidata",
+   "qid": "Q4500907"
   },
   {
    "name": "Chhatarpur Temple",
@@ -437,7 +457,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "chhatarpur-temple.png"
+   "file": "chhatarpur-temple.png",
+   "lat": 28.49438,
+   "lng": 77.18415,
+   "pin": "wikidata",
+   "qid": "Q12414975"
   },
   {
    "name": "National Rail Museum",
@@ -471,7 +495,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 26,
-   "file": "tughlaqabad-fort.png"
+   "file": "tughlaqabad-fort.png",
+   "lat": 28.51461,
+   "lng": 77.25997,
+   "pin": "wikidata",
+   "qid": "Q2511605"
   },
   {
    "name": "Jama Masjid Rooftop & Karim's Lane",
@@ -598,7 +626,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 33,
-   "file": "rishikesh-laxman-jhula.png"
+   "file": "rishikesh-laxman-jhula.png",
+   "lat": 30.13318,
+   "lng": 78.32192,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Valley of Flowers",
@@ -808,7 +840,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "prem-mandir.png"
+   "file": "prem-mandir.png",
+   "lat": 27.5725,
+   "lng": 77.6725,
+   "pin": "wikidata",
+   "qid": "Q16609019"
   },
   {
    "name": "Triveni Sangam",
@@ -823,7 +859,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 46,
-   "file": "triveni-sangam.png"
+   "file": "triveni-sangam.png",
+   "lat": 25.42223,
+   "lng": 81.89233,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Wagah Border Ceremony",
@@ -838,7 +878,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "wagah-border-ceremony.png"
+   "file": "wagah-border-ceremony.png",
+   "lat": 31.60469,
+   "lng": 74.57292,
+   "pin": "wikidata",
+   "qid": "Q7959468"
   },
   {
    "name": "Jallianwala Bagh",
@@ -978,7 +1022,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "dharamshala-mcleod-ganj.png"
+   "file": "dharamshala-mcleod-ganj.png",
+   "lat": 32.2345,
+   "lng": 76.32467,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Tsuglagkhang (Dalai Lama Temple)",
@@ -993,7 +1041,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 56,
-   "file": "tsuglagkhang.png"
+   "file": "tsuglagkhang.png",
+   "lat": 32.23244,
+   "lng": 76.32444,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Spiti Valley",
@@ -1008,7 +1060,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "spiti-valley.png"
+   "file": "spiti-valley.png",
+   "lat": 32.24694,
+   "lng": 78.05222,
+   "pin": "wikidata",
+   "qid": "Q2682249"
   },
   {
    "name": "Key Monastery",
@@ -1023,7 +1079,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "key-monastery.png"
+   "file": "key-monastery.png",
+   "lat": 32.29778,
+   "lng": 78.01194,
+   "pin": "wikidata",
+   "qid": "Q1341262"
   },
   {
    "name": "Kasol & Parvati Valley",
@@ -1038,7 +1098,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 59,
-   "file": "kasol-parvati-valley.png"
+   "file": "kasol-parvati-valley.png",
+   "lat": 32.00671,
+   "lng": 77.28733,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Triveni Ghat Ganga Aarti",
@@ -1071,7 +1135,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "rishikesh-river-rafting.png"
+   "file": "rishikesh-river-rafting.png",
+   "lat": 30.10884,
+   "lng": 78.38022,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Har Ki Pauri",
@@ -1105,7 +1173,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "nainital-naini-lake.png"
+   "file": "nainital-naini-lake.png",
+   "lat": 29.38558,
+   "lng": 79.46048,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mussoorie Mall Road",
@@ -1191,7 +1263,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "mughal-gardens-srinagar.png"
+   "file": "mughal-gardens-srinagar.png",
+   "lat": 34.12449,
+   "lng": 74.87888,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gulmarg Gondola",
@@ -1206,7 +1282,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 69,
-   "file": "gulmarg-gondola.png"
+   "file": "gulmarg-gondola.png",
+   "lat": 34.04527,
+   "lng": 74.38435,
+   "pin": "wikidata",
+   "qid": "Q1554360"
   },
   {
    "name": "Pahalgam & Betaab Valley",
@@ -1221,7 +1301,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "pahalgam-betaab-valley.png"
+   "file": "pahalgam-betaab-valley.png",
+   "lat": 34.01621,
+   "lng": 75.31712,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sonamarg",
@@ -1236,7 +1320,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "sonamarg.png"
+   "file": "sonamarg.png",
+   "lat": 34.30278,
+   "lng": 75.29583,
+   "pin": "wikidata",
+   "qid": "Q4379433"
   },
   {
    "name": "Vaishno Devi Temple",
@@ -1306,7 +1394,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "nubra-valley-hunder-dunes.png"
+   "file": "nubra-valley-hunder-dunes.png",
+   "lat": 34.45486,
+   "lng": 77.72286,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Khardung La",
@@ -1321,7 +1413,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "khardung-la.png"
+   "file": "khardung-la.png",
+   "lat": 34.27833,
+   "lng": 77.60417,
+   "pin": "wikidata",
+   "qid": "Q866388"
   },
   {
    "name": "Thiksey Monastery",
@@ -1336,7 +1432,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "thiksey-monastery.png"
+   "file": "thiksey-monastery.png",
+   "lat": 34.05656,
+   "lng": 77.66674,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Mehtab Bagh",
@@ -1389,7 +1489,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "hazratganj.png"
+   "file": "hazratganj.png",
+   "lat": 26.85198,
+   "lng": 80.94427,
+   "pin": "wikidata",
+   "qid": "Q5688438"
   },
   {
    "name": "Banke Bihari Temple",
@@ -1404,7 +1508,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 81,
-   "file": "banke-bihari-temple.png"
+   "file": "banke-bihari-temple.png",
+   "lat": 27.57976,
+   "lng": 77.69051,
+   "pin": "wikidata",
+   "qid": "Q3630572"
   },
   {
    "name": "Dudhwa National Park",
@@ -1455,7 +1563,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "virasat-e-khalsa.png"
+   "file": "virasat-e-khalsa.png",
+   "lat": 31.2329,
+   "lng": 76.5075,
+   "pin": "wikidata",
+   "qid": "Q7933650"
   },
   {
    "name": "Sukhna Lake",
@@ -1489,7 +1601,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "rose-garden-chandigarh.png"
+   "file": "rose-garden-chandigarh.png",
+   "lat": 30.74582,
+   "lng": 76.78148,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Kurukshetra Brahma Sarovar",
@@ -1504,7 +1620,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "kurukshetra-brahma-sarovar.png"
+   "file": "kurukshetra-brahma-sarovar.png",
+   "lat": 29.96128,
+   "lng": 76.8274,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sultanpur Bird Sanctuary",
@@ -1519,7 +1639,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 88,
-   "file": "sultanpur-bird-sanctuary.png"
+   "file": "sultanpur-bird-sanctuary.png",
+   "lat": 28.46001,
+   "lng": 76.88897,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Kingdom of Dreams",
@@ -1534,7 +1658,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "kingdom-of-dreams.png"
+   "file": "kingdom-of-dreams.png",
+   "lat": 28.46806,
+   "lng": 77.06917,
+   "pin": "wikidata",
+   "qid": "Q6412565"
   },
   {
    "name": "Kufri",
@@ -1549,7 +1677,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "kufri.png"
+   "file": "kufri.png",
+   "lat": 31.1,
+   "lng": 77.25,
+   "pin": "wikidata",
+   "qid": "Q3595453"
   },
   {
    "name": "Jakhoo Temple",
@@ -1583,7 +1715,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "atal-tunnel.png"
+   "file": "atal-tunnel.png",
+   "lat": 32.40186,
+   "lng": 77.14847,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Triund Trek",
@@ -1598,7 +1734,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "triund-trek.png"
+   "file": "triund-trek.png",
+   "lat": 32.25495,
+   "lng": 76.32649,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bir Billing",
@@ -1613,7 +1753,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 94,
-   "file": "bir-billing.png"
+   "file": "bir-billing.png",
+   "lat": 32.04722,
+   "lng": 76.74065,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Chandratal Lake",
@@ -1628,7 +1772,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 95,
-   "file": "chandratal-lake.png"
+   "file": "chandratal-lake.png",
+   "lat": 32.48262,
+   "lng": 77.61574,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Kheerganga Trek",
@@ -1658,7 +1806,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "dalhousie.png"
+   "file": "dalhousie.png",
+   "lat": 32.53,
+   "lng": 75.98,
+   "pin": "wikidata",
+   "qid": "Q1925180"
   },
   {
    "name": "Khajjiar",
@@ -1691,7 +1843,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "kinnaur-kalpa.png"
+   "file": "kinnaur-kalpa.png",
+   "lat": 31.53648,
+   "lng": 78.35476,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Chitkul",
@@ -1706,7 +1862,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "chitkul.png"
+   "file": "chitkul.png",
+   "lat": 31.35184,
+   "lng": 78.43682,
+   "pin": "wikidata",
+   "qid": "Q5102254"
   },
   {
    "name": "Beatles Ashram",
@@ -1721,7 +1881,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "beatles-ashram.png"
+   "file": "beatles-ashram.png",
+   "lat": 30.10975,
+   "lng": 78.31277,
+   "pin": "wikidata",
+   "qid": "Q55605098"
   },
   {
    "name": "Kempty Falls",
@@ -1736,7 +1900,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "kempty-falls.png"
+   "file": "kempty-falls.png",
+   "lat": 30.48732,
+   "lng": 78.03621,
+   "pin": "wikidata",
+   "qid": "Q4122030"
   },
   {
    "name": "Auli",
@@ -1751,7 +1919,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "auli.png"
+   "file": "auli.png",
+   "lat": 30.53779,
+   "lng": 79.56572,
+   "pin": "wikidata",
+   "qid": "Q3545462"
   },
   {
    "name": "Hemkund Sahib",
@@ -1766,7 +1938,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "hemkund-sahib.png"
+   "file": "hemkund-sahib.png",
+   "lat": 30.69875,
+   "lng": 79.61847,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tungnath & Chopta",
@@ -1781,7 +1957,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "tungnath-chopta.png"
+   "file": "tungnath-chopta.png",
+   "lat": 30.18019,
+   "lng": 79.36768,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ranikhet",
@@ -1796,7 +1976,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "ranikhet.png"
+   "file": "ranikhet.png",
+   "lat": 29.64306,
+   "lng": 79.43333,
+   "pin": "wikidata",
+   "qid": "Q1923840"
   },
   {
    "name": "Almora & Binsar",
@@ -1811,7 +1995,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "almora-binsar.png"
+   "file": "almora-binsar.png",
+   "lat": 29.65506,
+   "lng": 79.67241,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Rajaji National Park",
@@ -1845,7 +2033,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "shankaracharya-temple.png"
+   "file": "shankaracharya-temple.png",
+   "lat": 34.07889,
+   "lng": 74.84361,
+   "pin": "wikidata",
+   "qid": "Q7488715"
   },
   {
    "name": "Patnitop",
@@ -1860,7 +2052,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "patnitop.png"
+   "file": "patnitop.png",
+   "lat": 33.09028,
+   "lng": 75.32639,
+   "pin": "wikidata",
+   "qid": "Q7145131"
   },
   {
    "name": "Tulip Garden Srinagar",
@@ -1875,7 +2071,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "tulip-garden-srinagar.png"
+   "file": "tulip-garden-srinagar.png",
+   "lat": 34.09671,
+   "lng": 74.88075,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Hemis Monastery",
@@ -1928,7 +2128,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "diskit-monastery.png"
+   "file": "diskit-monastery.png",
+   "lat": 34.54111,
+   "lng": 77.56028,
+   "pin": "wikidata",
+   "qid": "Q2088516"
   },
   {
    "name": "Tso Moriri",
@@ -1943,7 +2147,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "tso-moriri.png"
+   "file": "tso-moriri.png",
+   "lat": 32.9,
+   "lng": 78.3,
+   "pin": "wikidata",
+   "qid": "Q2087758"
   },
   {
    "name": "Zanskar Valley & Chadar Trek",
@@ -2046,7 +2254,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "munsiyari.png"
+   "file": "munsiyari.png",
+   "lat": 30.12249,
+   "lng": 80.24153,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Chakrata",
@@ -2061,7 +2273,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "chakrata.png"
+   "file": "chakrata.png",
+   "lat": 30.69,
+   "lng": 77.86,
+   "pin": "wikidata",
+   "qid": "Q858555"
   },
   {
    "name": "Tirthan Valley",
@@ -2076,7 +2292,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "tirthan-valley.png"
+   "file": "tirthan-valley.png",
+   "lat": 31.64218,
+   "lng": 77.38674,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Turtuk Village",
@@ -2091,7 +2311,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "turtuk-village.png"
+   "file": "turtuk-village.png",
+   "lat": 34.8447,
+   "lng": 76.82795,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Betaab Valley",
@@ -2106,7 +2330,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 125,
-   "file": "betaab-valley.png"
+   "file": "betaab-valley.png",
+   "lat": 34.05041,
+   "lng": 75.36381,
+   "pin": "wikidata",
+   "qid": "Q4897311"
   },
   {
    "name": "Mata Vaishno Devi Bhawan",
@@ -2211,7 +2439,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "lake-pichola.png"
+   "file": "lake-pichola.png",
+   "lat": 24.572,
+   "lng": 73.679,
+   "pin": "wikidata",
+   "qid": "Q2723483"
   },
   {
    "name": "Jaisalmer Fort",
@@ -2264,7 +2496,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "city-palace-jaipur.png"
+   "file": "city-palace-jaipur.png",
+   "lat": 26.91132,
+   "lng": 75.72884,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Jantar Mantar Jaipur",
@@ -2374,7 +2610,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "blue-city-jodhpur.png"
+   "file": "blue-city-jodhpur.png",
+   "lat": 26.28375,
+   "lng": 73.03798,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Jag Mandir",
@@ -2425,7 +2665,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "patwon-ki-haveli.png"
+   "file": "patwon-ki-haveli.png",
+   "lat": 26.91631,
+   "lng": 70.91458,
+   "pin": "wikidata",
+   "qid": "Q110831260"
   },
   {
    "name": "Pushkar Lake & Brahma Temple",
@@ -2440,7 +2684,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "pushkar-lake-brahma-temple.png"
+   "file": "pushkar-lake-brahma-temple.png",
+   "lat": 26.48735,
+   "lng": 74.54883,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pushkar Camel Fair",
@@ -2455,7 +2703,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "pushkar-camel-fair.png"
+   "file": "pushkar-camel-fair.png",
+   "lat": 26.48765,
+   "lng": 74.55592,
+   "pin": "wikidata",
+   "qid": "Q7261803"
   },
   {
    "name": "Ajmer Sharif Dargah",
@@ -2489,7 +2741,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "chittorgarh-fort.png"
+   "file": "chittorgarh-fort.png",
+   "lat": 24.88722,
+   "lng": 74.64694,
+   "pin": "wikidata",
+   "qid": "Q3695769"
   },
   {
    "name": "Kumbhalgarh Fort",
@@ -2523,7 +2779,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "ranakpur-jain-temple.png"
+   "file": "ranakpur-jain-temple.png",
+   "lat": 25.135,
+   "lng": 73.447,
+   "pin": "wikidata",
+   "qid": "Q12448686"
   },
   {
    "name": "Dilwara Temples",
@@ -2594,7 +2854,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "keoladeo-national-park.png"
+   "file": "keoladeo-national-park.png",
+   "lat": 27.16667,
+   "lng": 77.51667,
+   "pin": "wikidata",
+   "qid": "Q235878"
   },
   {
    "name": "Chand Baori",
@@ -2701,7 +2965,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "galtaji-monkey-temple.png"
+   "file": "galtaji-monkey-temple.png",
+   "lat": 26.91706,
+   "lng": 75.85822,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Chokhi Dhani",
@@ -2733,7 +3001,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "mandore-gardens.png"
+   "file": "mandore-gardens.png",
+   "lat": 26.35048,
+   "lng": 73.03635,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Clock Tower & Sardar Market",
@@ -2785,7 +3057,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "saheliyon-ki-bari.png"
+   "file": "saheliyon-ki-bari.png",
+   "lat": 24.60278,
+   "lng": 73.68528,
+   "pin": "wikidata",
+   "qid": "Q7399592"
   },
   {
    "name": "Fateh Sagar Lake",
@@ -2819,7 +3095,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "sajjangarh-monsoon-palace.png"
+   "file": "sajjangarh-monsoon-palace.png",
+   "lat": 24.59135,
+   "lng": 73.65256,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gadisar Lake",
@@ -2853,7 +3133,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "kuldhara-abandoned-village.png"
+   "file": "kuldhara-abandoned-village.png",
+   "lat": 15.59113,
+   "lng": 74.29888,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nakki Lake",
@@ -2887,7 +3171,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 170,
-   "file": "bundi-palace-stepwells.png"
+   "file": "bundi-palace-stepwells.png",
+   "lat": 25.44634,
+   "lng": 75.63945,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mandawa Havelis",
@@ -2902,7 +3190,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "mandawa-havelis.png"
+   "file": "mandawa-havelis.png",
+   "lat": 18.803,
+   "lng": 72.88074,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bhangarh Fort",
@@ -2991,7 +3283,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "nathdwara-shrinathji-temple.png"
+   "file": "nathdwara-shrinathji-temple.png",
+   "lat": 24.92826,
+   "lng": 73.816,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Osian Temples",
@@ -3006,7 +3302,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "osian-temples.png"
+   "file": "osian-temples.png",
+   "lat": 26.72982,
+   "lng": 72.90393,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jhalawar Gagron Fort",
@@ -3021,7 +3321,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "jhalawar-gagron-fort.png"
+   "file": "jhalawar-gagron-fort.png",
+   "lat": 24.62571,
+   "lng": 76.18827,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ranakpur to Kumbhalgarh Hills",
@@ -3258,7 +3562,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "siddhivinayak-temple.png"
+   "file": "siddhivinayak-temple.png",
+   "lat": 19.01692,
+   "lng": 72.83041,
+   "pin": "wikidata",
+   "qid": "Q13115097"
   },
   {
    "name": "Juhu Beach",
@@ -3366,7 +3674,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 197,
-   "file": "lonavala-khandala.png"
+   "file": "lonavala-khandala.png",
+   "lat": 18.75473,
+   "lng": 73.39701,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mahabaleshwar",
@@ -3381,7 +3693,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "mahabaleshwar.png"
+   "file": "mahabaleshwar.png",
+   "lat": 17.925,
+   "lng": 73.6575,
+   "pin": "wikidata",
+   "qid": "Q463273"
   },
   {
    "name": "Trimbakeshwar Temple",
@@ -3396,7 +3712,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "trimbakeshwar-temple.png"
+   "file": "trimbakeshwar-temple.png",
+   "lat": 19.93224,
+   "lng": 73.53069,
+   "pin": "wikidata",
+   "qid": "Q2426825"
   },
   {
    "name": "Tadoba Tiger Reserve",
@@ -3411,7 +3731,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "tadoba-tiger-reserve.png"
+   "file": "tadoba-tiger-reserve.png",
+   "lat": 20.26703,
+   "lng": 79.49452,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Gir National Park",
@@ -3481,7 +3805,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "sabarmati-ashram.png"
+   "file": "sabarmati-ashram.png",
+   "lat": 23.06,
+   "lng": 72.58083,
+   "pin": "wikidata",
+   "qid": "Q1410702"
   },
   {
    "name": "Adalaj Stepwell",
@@ -3496,7 +3824,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "adalaj-stepwell.png"
+   "file": "adalaj-stepwell.png",
+   "lat": 23.16707,
+   "lng": 72.58012,
+   "pin": "wikidata",
+   "qid": "Q2722087"
   },
   {
    "name": "Rani ki Vav",
@@ -3530,7 +3862,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "modhera-sun-temple.png"
+   "file": "modhera-sun-temple.png",
+   "lat": 23.58381,
+   "lng": 72.13268,
+   "pin": "wikidata",
+   "qid": "Q2570737"
   },
   {
    "name": "Palitana Jain Temples",
@@ -3582,7 +3918,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "calangute-beach.png"
+   "file": "calangute-beach.png",
+   "lat": 15.53336,
+   "lng": 73.76533,
+   "pin": "wikidata",
+   "qid": "Q111052249"
   },
   {
    "name": "Palolem Beach",
@@ -3597,7 +3937,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 211,
-   "file": "palolem-beach.png"
+   "file": "palolem-beach.png",
+   "lat": 15.00889,
+   "lng": 74.02278,
+   "pin": "wikidata",
+   "qid": "Q2048357"
   },
   {
    "name": "Anjuna Beach & Flea Market",
@@ -3612,7 +3956,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "anjuna-beach-flea-market.png"
+   "file": "anjuna-beach-flea-market.png",
+   "lat": 15.57849,
+   "lng": 73.7395,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Basilica of Bom Jesus",
@@ -3646,7 +3994,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "fort-aguada.png"
+   "file": "fort-aguada.png",
+   "lat": 15.49229,
+   "lng": 73.77365,
+   "pin": "wikidata",
+   "qid": "Q4991900"
   },
   {
    "name": "Chapora Fort",
@@ -3661,7 +4013,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "chapora-fort.png"
+   "file": "chapora-fort.png",
+   "lat": 15.60611,
+   "lng": 73.73639,
+   "pin": "wikidata",
+   "qid": "Q5073352"
   },
   {
    "name": "Dudhsagar Falls",
@@ -3695,7 +4051,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "fontainhas-latin-quarter.png"
+   "file": "fontainhas-latin-quarter.png",
+   "lat": 15.49497,
+   "lng": 73.83081,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sanchi Stupa",
@@ -3710,7 +4070,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "sanchi-stupa.png"
+   "file": "sanchi-stupa.png",
+   "lat": 23.47944,
+   "lng": 77.73972,
+   "pin": "wikidata",
+   "qid": "Q181123"
   },
   {
    "name": "Bhimbetka Rock Shelters",
@@ -3797,7 +4161,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "orchha-fort-temples.png"
+   "file": "orchha-fort-temples.png",
+   "lat": 25.34991,
+   "lng": 78.64439,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mahakaleshwar Temple",
@@ -3849,7 +4217,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "chitrakote-falls.png"
+   "file": "chitrakote-falls.png",
+   "lat": 19.20337,
+   "lng": 81.70711,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dholavira",
@@ -3864,7 +4236,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "dholavira.png"
+   "file": "dholavira.png",
+   "lat": 23.88611,
+   "lng": 70.21667,
+   "pin": "wikidata",
+   "qid": "Q9468"
   },
   {
    "name": "Colaba Causeway",
@@ -3952,7 +4328,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 232,
-   "file": "global-vipassana-pagoda.png"
+   "file": "global-vipassana-pagoda.png",
+   "lat": 19.22806,
+   "lng": 72.80605,
+   "pin": "wikidata",
+   "qid": "Q768339"
   },
   {
    "name": "Mahalaxmi Temple",
@@ -3985,7 +4365,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "bandstand-promenade.png"
+   "file": "bandstand-promenade.png",
+   "lat": 19.04272,
+   "lng": 72.81913,
+   "pin": "wikidata",
+   "qid": "Q4854721"
   },
   {
    "name": "Daulatabad Fort",
@@ -4038,7 +4422,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 237,
-   "file": "sinhagad-fort.png"
+   "file": "sinhagad-fort.png",
+   "lat": 18.36472,
+   "lng": 73.75751,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Dagdusheth Halwai Ganpati",
@@ -4053,7 +4441,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "dagdusheth-halwai-ganpati.png"
+   "file": "dagdusheth-halwai-ganpati.png",
+   "lat": 18.51643,
+   "lng": 73.85611,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Pratapgad Fort",
@@ -4068,7 +4460,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "pratapgad-fort.png"
+   "file": "pratapgad-fort.png",
+   "lat": 17.93596,
+   "lng": 73.57835,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Matheran",
@@ -4083,7 +4479,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "matheran.png"
+   "file": "matheran.png",
+   "lat": 18.98889,
+   "lng": 73.27083,
+   "pin": "wikidata",
+   "qid": "Q463526"
   },
   {
    "name": "Sula Vineyards",
@@ -4098,7 +4498,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "sula-vineyards.png"
+   "file": "sula-vineyards.png",
+   "lat": 20.00689,
+   "lng": 73.68847,
+   "pin": "wikidata",
+   "qid": "Q17069969"
   },
   {
    "name": "Alibaug Beach",
@@ -4113,7 +4517,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "alibaug-beach.png"
+   "file": "alibaug-beach.png",
+   "lat": 18.6676,
+   "lng": 72.8792,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Raigad Fort",
@@ -4166,7 +4574,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 245,
-   "file": "ganpatipule-beach.png"
+   "file": "ganpatipule-beach.png",
+   "lat": 17.14693,
+   "lng": 73.2653,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Tarkarli Beach",
@@ -4181,7 +4593,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 246,
-   "file": "tarkarli-beach.png"
+   "file": "tarkarli-beach.png",
+   "lat": 16.01469,
+   "lng": 73.48953,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Champaner-Pavagadh",
@@ -4214,7 +4630,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 248,
-   "file": "diu-fort-beaches.png"
+   "file": "diu-fort-beaches.png",
+   "lat": 20.71542,
+   "lng": 70.99377,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kankaria Lake",
@@ -4267,7 +4687,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 251,
-   "file": "akshardham-gandhinagar.png"
+   "file": "akshardham-gandhinagar.png",
+   "lat": 23.22917,
+   "lng": 72.67417,
+   "pin": "wikidata",
+   "qid": "Q1852046"
   },
   {
    "name": "Mandvi Beach",
@@ -4300,7 +4724,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 253,
-   "file": "saputara.png"
+   "file": "saputara.png",
+   "lat": 20.57972,
+   "lng": 73.74667,
+   "pin": "wikidata",
+   "qid": "Q2723578"
   },
   {
    "name": "Velavadar Blackbuck National Park",
@@ -4315,7 +4743,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 254,
-   "file": "velavadar-blackbuck-national-park.png"
+   "file": "velavadar-blackbuck-national-park.png",
+   "lat": 22.04201,
+   "lng": 72.04964,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Se Cathedral",
@@ -4348,7 +4780,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "vagator-beach.png"
+   "file": "vagator-beach.png",
+   "lat": 15.59797,
+   "lng": 73.74484,
+   "pin": "wikidata",
+   "qid": "Q3553247"
   },
   {
    "name": "Arambol Beach",
@@ -4363,7 +4799,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "arambol-beach.png"
+   "file": "arambol-beach.png",
+   "lat": 15.68667,
+   "lng": 73.70247,
+   "pin": "wikidata",
+   "qid": "Q26794355"
   },
   {
    "name": "Candolim Beach",
@@ -4378,7 +4818,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 258,
-   "file": "candolim-beach.png"
+   "file": "candolim-beach.png",
+   "lat": 15.51807,
+   "lng": 73.76292,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Morjim Beach",
@@ -4393,7 +4837,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "morjim-beach.png"
+   "file": "morjim-beach.png",
+   "lat": 15.63984,
+   "lng": 73.72344,
+   "pin": "wikidata",
+   "qid": "Q111052474"
   },
   {
    "name": "Agonda Beach",
@@ -4408,7 +4856,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 260,
-   "file": "agonda-beach.png"
+   "file": "agonda-beach.png",
+   "lat": 15.04328,
+   "lng": 73.98524,
+   "pin": "wikidata",
+   "qid": "Q142642346"
   },
   {
    "name": "Colva Beach",
@@ -4423,7 +4875,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 261,
-   "file": "colva-beach.png"
+   "file": "colva-beach.png",
+   "lat": 15.27565,
+   "lng": 73.91373,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Cabo de Rama Fort",
@@ -4456,7 +4912,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 263,
-   "file": "divar-island.png"
+   "file": "divar-island.png",
+   "lat": 15.5269,
+   "lng": 73.90557,
+   "pin": "wikidata",
+   "qid": "Q31860163"
   },
   {
    "name": "Sinquerim Beach",
@@ -4471,7 +4931,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 264,
-   "file": "sinquerim-beach.png"
+   "file": "sinquerim-beach.png",
+   "lat": 15.50141,
+   "lng": 73.76747,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Butterfly Beach",
@@ -4486,7 +4950,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 265,
-   "file": "butterfly-beach.png"
+   "file": "butterfly-beach.png",
+   "lat": 15.00931,
+   "lng": 74.02423,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shri Mangeshi Temple",
@@ -4501,7 +4969,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "shri-mangeshi-temple.png"
+   "file": "shri-mangeshi-temple.png",
+   "lat": 15.4449,
+   "lng": 73.96641,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grand Island Scuba",
@@ -4585,7 +5057,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 271,
-   "file": "omkareshwar.png"
+   "file": "omkareshwar.png",
+   "lat": 22.24558,
+   "lng": 76.15106,
+   "pin": "wikidata",
+   "qid": "Q1093334"
   },
   {
    "name": "Pachmarhi",
@@ -4600,7 +5076,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "pachmarhi.png"
+   "file": "pachmarhi.png",
+   "lat": 22.4667,
+   "lng": 78.4333,
+   "pin": "wikidata",
+   "qid": "Q1949041"
   },
   {
    "name": "Upper Lake Bhopal",
@@ -4615,7 +5095,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "upper-lake-bhopal.png"
+   "file": "upper-lake-bhopal.png",
+   "lat": 23.23999,
+   "lng": 77.35466,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Taj-ul-Masajid",
@@ -4649,7 +5133,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "tirathgarh-falls.png"
+   "file": "tirathgarh-falls.png",
+   "lat": 18.91463,
+   "lng": 81.86501,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sirpur",
@@ -4682,7 +5170,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 277,
-   "file": "bhoramdeo-temple.png"
+   "file": "bhoramdeo-temple.png",
+   "lat": 22.116,
+   "lng": 81.148,
+   "pin": "wikidata",
+   "qid": "Q4902046"
   },
   {
    "name": "Lonar Crater Lake",
@@ -4714,7 +5206,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 279,
-   "file": "bhandardara.png"
+   "file": "bhandardara.png",
+   "lat": 19.52917,
+   "lng": 73.75139,
+   "pin": "wikidata",
+   "qid": "Q281031"
   },
   {
    "name": "Worli Sea Face",
@@ -4729,7 +5225,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 280,
-   "file": "worli-sea-face.png"
+   "file": "worli-sea-face.png",
+   "lat": 19.01003,
+   "lng": 72.81557,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Kolhapur Mahalaxmi Temple",
@@ -4744,7 +5244,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 281,
-   "file": "kolhapur-mahalaxmi-temple.png"
+   "file": "kolhapur-mahalaxmi-temple.png",
+   "lat": 16.69486,
+   "lng": 74.22289,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lothal",
@@ -4777,7 +5281,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 283,
-   "file": "polo-forest.png"
+   "file": "polo-forest.png",
+   "lat": 23.98506,
+   "lng": 73.26876,
+   "pin": "wikidata",
+   "qid": "Q20816980"
   },
   {
    "name": "Chanderi",
@@ -4792,7 +5300,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 284,
-   "file": "chanderi.png"
+   "file": "chanderi.png",
+   "lat": 24.72,
+   "lng": 78.13,
+   "pin": "wikidata",
+   "qid": "Q860192"
   },
   {
    "name": "Pachmarhi Bee Falls",
@@ -4807,7 +5319,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 285,
-   "file": "pachmarhi-bee-falls.png"
+   "file": "pachmarhi-bee-falls.png",
+   "lat": 22.47426,
+   "lng": 78.40816,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mysore Palace",
@@ -4915,7 +5431,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 291,
-   "file": "mahabalipuram-shore-temple.png"
+   "file": "mahabalipuram-shore-temple.png",
+   "lat": 12.61662,
+   "lng": 80.19916,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Tirumala Venkateswara Temple",
@@ -5058,7 +5578,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 299,
-   "file": "nandi-hills.png"
+   "file": "nandi-hills.png",
+   "lat": 13.38626,
+   "lng": 77.70093,
+   "pin": "wikidata",
+   "qid": "Q3518367"
   },
   {
    "name": "Chamundi Hills",
@@ -5073,7 +5597,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 300,
-   "file": "chamundi-hills.png"
+   "file": "chamundi-hills.png",
+   "lat": 12.273,
+   "lng": 76.67,
+   "pin": "wikidata",
+   "qid": "Q5070260"
   },
   {
    "name": "Coorg (Madikeri)",
@@ -5088,7 +5616,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 301,
-   "file": "coorg.png"
+   "file": "coorg.png",
+   "lat": 12.42676,
+   "lng": 75.73062,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Jog Falls",
@@ -5122,7 +5654,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 303,
-   "file": "gokarna-beaches.png"
+   "file": "gokarna-beaches.png",
+   "lat": 14.55185,
+   "lng": 74.31094,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Murudeshwar Temple",
@@ -5137,7 +5673,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 304,
-   "file": "murudeshwar-temple.png"
+   "file": "murudeshwar-temple.png",
+   "lat": 12.92725,
+   "lng": 77.5734,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Belur Chennakeshava Temple",
@@ -5152,7 +5692,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 305,
-   "file": "belur-chennakeshava-temple.png"
+   "file": "belur-chennakeshava-temple.png",
+   "lat": 13.1629,
+   "lng": 75.86029,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Halebidu Hoysaleswara Temple",
@@ -5167,7 +5711,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 306,
-   "file": "halebidu-hoysaleswara-temple.png"
+   "file": "halebidu-hoysaleswara-temple.png",
+   "lat": 13.21245,
+   "lng": 75.99426,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Badami Cave Temples",
@@ -5220,7 +5768,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 309,
-   "file": "shravanabelagola.png"
+   "file": "shravanabelagola.png",
+   "lat": 12.85708,
+   "lng": 76.48717,
+   "pin": "wikidata",
+   "qid": "Q1026193"
   },
   {
    "name": "Fort Kochi & Chinese Fishing Nets",
@@ -5272,7 +5824,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 312,
-   "file": "varkala-cliff.png"
+   "file": "varkala-cliff.png",
+   "lat": 8.73832,
+   "lng": 76.70663,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Padmanabhaswamy Temple",
@@ -5306,7 +5862,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 314,
-   "file": "periyar-tiger-reserve.png"
+   "file": "periyar-tiger-reserve.png",
+   "lat": 9.5772,
+   "lng": 77.17987,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Wayanad",
@@ -5321,7 +5881,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 315,
-   "file": "wayanad.png"
+   "file": "wayanad.png",
+   "lat": 11.62639,
+   "lng": 76.08889,
+   "pin": "wikidata",
+   "qid": "Q1364427"
   },
   {
    "name": "Athirappilly Falls",
@@ -5374,7 +5938,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 318,
-   "file": "sabarimala.png"
+   "file": "sabarimala.png",
+   "lat": 9.43729,
+   "lng": 77.08058,
+   "pin": "wikidata",
+   "qid": "Q60394786"
   },
   {
    "name": "Brihadeeswarar Temple",
@@ -5389,7 +5957,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 319,
-   "file": "brihadeeswarar-temple.png"
+   "file": "brihadeeswarar-temple.png",
+   "lat": 10.78278,
+   "lng": 79.13167,
+   "pin": "wikidata",
+   "qid": "Q16953757"
   },
   {
    "name": "Marina Beach",
@@ -5441,7 +6013,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 322,
-   "file": "kodaikanal-lake.png"
+   "file": "kodaikanal-lake.png",
+   "lat": 10.23444,
+   "lng": 77.48611,
+   "pin": "wikidata",
+   "qid": "Q6425075"
   },
   {
    "name": "Rameswaram Ramanathaswamy Temple",
@@ -5456,7 +6032,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 323,
-   "file": "rameswaram-ramanathaswamy-temple.png"
+   "file": "rameswaram-ramanathaswamy-temple.png",
+   "lat": 9.28806,
+   "lng": 79.31715,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pamban Bridge",
@@ -5489,7 +6069,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 325,
-   "file": "dhanushkodi.png"
+   "file": "dhanushkodi.png",
+   "lat": 9.17778,
+   "lng": 79.41667,
+   "pin": "wikidata",
+   "qid": "Q1207562"
   },
   {
    "name": "Vivekananda Rock Memorial",
@@ -5542,7 +6126,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 328,
-   "file": "auroville-matrimandir.png"
+   "file": "auroville-matrimandir.png",
+   "lat": 12.00383,
+   "lng": 79.80084,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Promenade Beach & White Town",
@@ -5572,7 +6160,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 330,
-   "file": "araku-valley.png"
+   "file": "araku-valley.png",
+   "lat": 18.3333,
+   "lng": 82.8667,
+   "pin": "wikidata",
+   "qid": "Q3536505"
   },
   {
    "name": "RK Beach & Kailasagiri",
@@ -5587,7 +6179,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 331,
-   "file": "rk-beach-kailasagiri.png"
+   "file": "rk-beach-kailasagiri.png",
+   "lat": 17.71133,
+   "lng": 83.3183,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Golconda Fort",
@@ -5602,7 +6198,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 332,
-   "file": "golconda-fort.png"
+   "file": "golconda-fort.png",
+   "lat": 17.38331,
+   "lng": 78.40105,
+   "pin": "wikidata",
+   "qid": "Q17986822"
   },
   {
    "name": "Ramoji Film City",
@@ -5673,7 +6273,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 336,
-   "file": "bangaram-agatti-islands.png"
+   "file": "bangaram-agatti-islands.png",
+   "lat": 10.94041,
+   "lng": 72.28716,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cubbon Park",
@@ -5707,7 +6311,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 338,
-   "file": "iskcon-temple-bangalore.png"
+   "file": "iskcon-temple-bangalore.png",
+   "lat": 13.01168,
+   "lng": 77.55165,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Brindavan Gardens",
@@ -5777,7 +6385,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 342,
-   "file": "namdroling-golden-temple.png"
+   "file": "namdroling-golden-temple.png",
+   "lat": 12.43125,
+   "lng": 75.967,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Pattadakal",
@@ -5792,7 +6404,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 343,
-   "file": "pattadakal.png"
+   "file": "pattadakal.png",
+   "lat": 15.95133,
+   "lng": 75.81464,
+   "pin": "wikidata",
+   "qid": "Q817250"
   },
   {
    "name": "Aihole",
@@ -5825,7 +6441,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 345,
-   "file": "chikmagalur-mullayanagiri.png"
+   "file": "chikmagalur-mullayanagiri.png",
+   "lat": 13.27651,
+   "lng": 75.7309,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bandipur National Park",
@@ -5858,7 +6478,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 347,
-   "file": "nagarhole-kabini.png"
+   "file": "nagarhole-kabini.png",
+   "lat": 12.05993,
+   "lng": 76.15415,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Udupi Sri Krishna Temple",
@@ -5873,7 +6497,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 348,
-   "file": "udupi-sri-krishna-temple.png"
+   "file": "udupi-sri-krishna-temple.png",
+   "lat": 13.34118,
+   "lng": 74.75204,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "St. Mary's Island",
@@ -5906,7 +6534,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 350,
-   "file": "dandeli.png"
+   "file": "dandeli.png",
+   "lat": 15.267,
+   "lng": 74.617,
+   "pin": "wikidata",
+   "qid": "Q721378"
   },
   {
    "name": "Mattancherry Palace & Jew Town",
@@ -5921,7 +6553,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 351,
-   "file": "mattancherry-palace-jew-town.png"
+   "file": "mattancherry-palace-jew-town.png",
+   "lat": 9.95835,
+   "lng": 76.25918,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Kathakali Performance",
@@ -5936,7 +6572,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 352,
-   "file": "kathakali-performance.png"
+   "file": "kathakali-performance.png",
+   "lat": 9.96389,
+   "lng": 76.24281,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Edakkal Caves",
@@ -6060,7 +6700,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 359,
-   "file": "thrissur-pooram.png"
+   "file": "thrissur-pooram.png",
+   "lat": 10.52236,
+   "lng": 76.21314,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vagamon",
@@ -6093,7 +6737,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 361,
-   "file": "jatayu-earths-center.png"
+   "file": "jatayu-earths-center.png",
+   "lat": 8.86589,
+   "lng": 76.86731,
+   "pin": "wikidata",
+   "qid": "Q24939915"
   },
   {
    "name": "Ponmudi",
@@ -6221,7 +6869,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 368,
-   "file": "rockfort-temple.png"
+   "file": "rockfort-temple.png",
+   "lat": 10.83489,
+   "lng": 78.68904,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chettinad Mansions",
@@ -6236,7 +6888,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 369,
-   "file": "chettinad-mansions.png"
+   "file": "chettinad-mansions.png",
+   "lat": 10.07384,
+   "lng": 77.06217,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Velankanni Basilica",
@@ -6251,7 +6907,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 370,
-   "file": "velankanni-basilica.png"
+   "file": "velankanni-basilica.png",
+   "lat": 10.68024,
+   "lng": 79.84957,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yercaud",
@@ -6266,7 +6926,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 371,
-   "file": "yercaud.png"
+   "file": "yercaud.png",
+   "lat": 11.7794,
+   "lng": 78.2034,
+   "pin": "wikidata",
+   "qid": "Q9878"
   },
   {
    "name": "Coonoor",
@@ -6281,7 +6945,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 372,
-   "file": "coonoor.png"
+   "file": "coonoor.png",
+   "lat": 11.345,
+   "lng": 76.795,
+   "pin": "wikidata",
+   "qid": "Q278964"
   },
   {
    "name": "Hogenakkal Falls",
@@ -6296,7 +6964,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 373,
-   "file": "hogenakkal-falls.png"
+   "file": "hogenakkal-falls.png",
+   "lat": 12.1192,
+   "lng": 77.774,
+   "pin": "wikidata",
+   "qid": "Q37729"
   },
   {
    "name": "Arunachaleswarar Temple",
@@ -6311,7 +6983,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 374,
-   "file": "arunachaleswarar-temple.png"
+   "file": "arunachaleswarar-temple.png",
+   "lat": 12.23187,
+   "lng": 79.06683,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pichavaram Mangroves",
@@ -6326,7 +7002,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 375,
-   "file": "pichavaram-mangroves.png"
+   "file": "pichavaram-mangroves.png",
+   "lat": 11.47736,
+   "lng": 79.78176,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paradise Beach Pondicherry",
@@ -6341,7 +7021,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 376,
-   "file": "paradise-beach-pondicherry.png"
+   "file": "paradise-beach-pondicherry.png",
+   "lat": 11.86983,
+   "lng": 79.81989,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Borra Caves",
@@ -6356,7 +7040,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 377,
-   "file": "borra-caves.png"
+   "file": "borra-caves.png",
+   "lat": 18.29391,
+   "lng": 83.05973,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lepakshi Temple",
@@ -6371,7 +7059,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 378,
-   "file": "lepakshi-temple.png"
+   "file": "lepakshi-temple.png",
+   "lat": 13.80171,
+   "lng": 77.60933,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gandikota Canyon",
@@ -6386,7 +7078,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 379,
-   "file": "gandikota-canyon.png"
+   "file": "gandikota-canyon.png",
+   "lat": 14.82209,
+   "lng": 78.28171,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Amaravati Stupa",
@@ -6420,7 +7116,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 381,
-   "file": "srisailam-temple.png"
+   "file": "srisailam-temple.png",
+   "lat": 9.67194,
+   "lng": 76.56124,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Salar Jung Museum",
@@ -6510,7 +7210,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 386,
-   "file": "laad-bazaar.png"
+   "file": "laad-bazaar.png",
+   "lat": 17.36251,
+   "lng": 78.47298,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Warangal Fort & Thousand Pillar Temple",
@@ -6540,7 +7244,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 388,
-   "file": "kavaratti.png"
+   "file": "kavaratti.png",
+   "lat": 10.56722,
+   "lng": 72.63946,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Belum Caves",
@@ -6631,7 +7339,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 393,
-   "file": "nelliyampathy.png"
+   "file": "nelliyampathy.png",
+   "lat": 10.53493,
+   "lng": 76.69327,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Belgaum Fort",
@@ -6646,7 +7358,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 394,
-   "file": "belgaum-fort.png"
+   "file": "belgaum-fort.png",
+   "lat": 15.85839,
+   "lng": 74.52416,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karwar Beaches",
@@ -6661,7 +7377,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 395,
-   "file": "karwar-beaches.png"
+   "file": "karwar-beaches.png",
+   "lat": 14.81219,
+   "lng": 74.13234,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kudremukh",
@@ -6676,7 +7396,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 396,
-   "file": "kudremukh.png"
+   "file": "kudremukh.png",
+   "lat": 13.25397,
+   "lng": 75.18309,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Papikondalu",
@@ -6691,7 +7415,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 397,
-   "file": "papikondalu.png"
+   "file": "papikondalu.png",
+   "lat": 17.58205,
+   "lng": 81.55923,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Minicoy Island",
@@ -6706,7 +7434,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 398,
-   "file": "minicoy-island.png"
+   "file": "minicoy-island.png",
+   "lat": 8.29523,
+   "lng": 73.06484,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Victoria Memorial",
@@ -6834,7 +7566,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 405,
-   "file": "belur-math.png"
+   "file": "belur-math.png",
+   "lat": 22.63261,
+   "lng": 88.35599,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tiger Hill Sunrise",
@@ -6867,7 +7603,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 407,
-   "file": "darjeeling-tea-gardens.png"
+   "file": "darjeeling-tea-gardens.png",
+   "lat": 23.23543,
+   "lng": 77.40111,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sundarbans National Park",
@@ -6901,7 +7641,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 409,
-   "file": "jagannath-temple-puri.png"
+   "file": "jagannath-temple-puri.png",
+   "lat": 17.64789,
+   "lng": 83.13829,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lingaraj Temple",
@@ -6916,7 +7660,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 410,
-   "file": "lingaraj-temple.png"
+   "file": "lingaraj-temple.png",
+   "lat": 20.23495,
+   "lng": 85.81587,
+   "pin": "wikidata",
+   "qid": "Q6553781"
   },
   {
    "name": "Chilika Lake",
@@ -6931,7 +7679,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 411,
-   "file": "chilika-lake.png"
+   "file": "chilika-lake.png",
+   "lat": 19.68532,
+   "lng": 85.25037,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nalanda Ruins",
@@ -6946,7 +7698,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 412,
-   "file": "nalanda-ruins.png"
+   "file": "nalanda-ruins.png",
+   "lat": 25.13649,
+   "lng": 85.44365,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baidyanath Temple",
@@ -6980,7 +7736,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 414,
-   "file": "kalighat-temple.png"
+   "file": "kalighat-temple.png",
+   "lat": 22.52021,
+   "lng": 88.34206,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Indian Museum",
@@ -7014,7 +7774,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 416,
-   "file": "park-street-new-market.png"
+   "file": "park-street-new-market.png",
+   "lat": 22.5589,
+   "lng": 88.35493,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eden Gardens",
@@ -7066,7 +7830,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 419,
-   "file": "kumartuli.png"
+   "file": "kumartuli.png",
+   "lat": 26.51639,
+   "lng": 88.24278,
+   "pin": "wikidata",
+   "qid": "Q79071969"
   },
   {
    "name": "Science City Kolkata",
@@ -7081,7 +7849,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 420,
-   "file": "science-city-kolkata.png"
+   "file": "science-city-kolkata.png",
+   "lat": 22.54006,
+   "lng": 88.39585,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Batasia Loop",
@@ -7114,7 +7886,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 422,
-   "file": "peace-pagoda-darjeeling.png"
+   "file": "peace-pagoda-darjeeling.png",
+   "lat": 27.02757,
+   "lng": 88.259,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kalimpong",
@@ -7129,7 +7905,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 423,
-   "file": "kalimpong.png"
+   "file": "kalimpong.png",
+   "lat": 27.07029,
+   "lng": 88.47237,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Digha Beach",
@@ -7144,7 +7924,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 424,
-   "file": "digha-beach.png"
+   "file": "digha-beach.png",
+   "lat": 21.62273,
+   "lng": 87.52481,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shantiniketan",
@@ -7159,7 +7943,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 425,
-   "file": "shantiniketan.png"
+   "file": "shantiniketan.png",
+   "lat": 23.68271,
+   "lng": 87.68803,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mandarmani Beach",
@@ -7174,7 +7962,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 426,
-   "file": "mandarmani-beach.png"
+   "file": "mandarmani-beach.png",
+   "lat": 21.66277,
+   "lng": 87.70109,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Puri Beach",
@@ -7244,7 +8036,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 430,
-   "file": "mukteshwar-temple.png"
+   "file": "mukteshwar-temple.png",
+   "lat": 20.24269,
+   "lng": 85.8405,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chandipur Beach",
@@ -7259,7 +8055,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 431,
-   "file": "chandipur-beach.png"
+   "file": "chandipur-beach.png",
+   "lat": 21.40978,
+   "lng": 86.97925,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Simlipal National Park",
@@ -7420,7 +8220,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 440,
-   "file": "dassam-falls.png"
+   "file": "dassam-falls.png",
+   "lat": 23.14676,
+   "lng": 85.46709,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Netarhat",
@@ -7435,7 +8239,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 441,
-   "file": "netarhat.png"
+   "file": "netarhat.png",
+   "lat": 23.4746,
+   "lng": 84.26776,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bhitarkanika National Park",
@@ -7468,7 +8276,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 443,
-   "file": "vikramshila-ruins.png"
+   "file": "vikramshila-ruins.png",
+   "lat": 25.2889,
+   "lng": 87.15068,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dalma Wildlife Sanctuary",
@@ -7483,7 +8295,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 444,
-   "file": "dalma-wildlife-sanctuary.png"
+   "file": "dalma-wildlife-sanctuary.png",
+   "lat": 21.12989,
+   "lng": 70.95722,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jaldapara National Park",
@@ -7552,7 +8368,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 448,
-   "file": "living-root-bridges.png"
+   "file": "living-root-bridges.png",
+   "lat": 25.20483,
+   "lng": 91.64284,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kamakhya Temple",
@@ -7603,7 +8423,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 451,
-   "file": "nohkalikai-falls.png"
+   "file": "nohkalikai-falls.png",
+   "lat": 25.27565,
+   "lng": 91.68658,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mawlynnong Village",
@@ -7618,7 +8442,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 452,
-   "file": "mawlynnong-village.png"
+   "file": "mawlynnong-village.png",
+   "lat": 25.20638,
+   "lng": 91.90925,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dawki River",
@@ -7633,7 +8461,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 453,
-   "file": "dawki-river.png"
+   "file": "dawki-river.png",
+   "lat": 25.18637,
+   "lng": 92.01647,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tsomgo Lake",
@@ -7648,7 +8480,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 454,
-   "file": "tsomgo-lake.png"
+   "file": "tsomgo-lake.png",
+   "lat": 27.37453,
+   "lng": 88.76198,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nathu La Pass",
@@ -7663,7 +8499,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 455,
-   "file": "nathu-la-pass.png"
+   "file": "nathu-la-pass.png",
+   "lat": 27.38683,
+   "lng": 88.8309,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "MG Marg Gangtok",
@@ -7678,7 +8518,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 456,
-   "file": "mg-marg-gangtok.png"
+   "file": "mg-marg-gangtok.png",
+   "lat": 27.32845,
+   "lng": 88.61239,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pelling Kanchenjunga Viewpoint",
@@ -7693,7 +8537,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 457,
-   "file": "pelling-kanchenjunga-viewpoint.png"
+   "file": "pelling-kanchenjunga-viewpoint.png",
+   "lat": 27.30018,
+   "lng": 88.23335,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yumthang Valley",
@@ -7708,7 +8556,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 458,
-   "file": "yumthang-valley.png"
+   "file": "yumthang-valley.png",
+   "lat": 27.68654,
+   "lng": 88.74777,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gurudongmar Lake",
@@ -7794,7 +8646,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 463,
-   "file": "loktak-lake.png"
+   "file": "loktak-lake.png",
+   "lat": 24.55843,
+   "lng": 93.81324,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Manas National Park",
@@ -7828,7 +8684,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 465,
-   "file": "umananda-island.png"
+   "file": "umananda-island.png",
+   "lat": 26.19649,
+   "lng": 91.74499,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sivasagar Ahom Monuments",
@@ -7858,7 +8718,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 467,
-   "file": "haflong.png"
+   "file": "haflong.png",
+   "lat": 25.1645,
+   "lng": 93.0176,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mawsmai Cave",
@@ -7945,7 +8809,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 472,
-   "file": "seven-sisters-falls.png"
+   "file": "seven-sisters-falls.png",
+   "lat": 25.23726,
+   "lng": 91.73283,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Laitlum Canyons",
@@ -7960,7 +8828,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 473,
-   "file": "laitlum-canyons.png"
+   "file": "laitlum-canyons.png",
+   "lat": 25.44882,
+   "lng": 91.91144,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ward's Lake",
@@ -8030,7 +8902,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 477,
-   "file": "zuluk-silk-route.png"
+   "file": "zuluk-silk-route.png",
+   "lat": 21.23634,
+   "lng": 81.68602,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ravangla Buddha Park",
@@ -8045,7 +8921,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 478,
-   "file": "ravangla-buddha-park.png"
+   "file": "ravangla-buddha-park.png",
+   "lat": 27.31167,
+   "lng": 88.36357,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sela Pass",
@@ -8079,7 +8959,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 480,
-   "file": "ziro-valley.png"
+   "file": "ziro-valley.png",
+   "lat": 27.56981,
+   "lng": 93.8277,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Namdapha National Park",
@@ -8112,7 +8996,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 482,
-   "file": "bomdila.png"
+   "file": "bomdila.png",
+   "lat": 27.26444,
+   "lng": 92.42065,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kohima War Cemetery",
@@ -8182,7 +9070,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 486,
-   "file": "aizawl.png"
+   "file": "aizawl.png",
+   "lat": 23.72776,
+   "lng": 92.71799,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phawngpui Blue Mountain",
@@ -8197,7 +9089,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 487,
-   "file": "phawngpui-blue-mountain.png"
+   "file": "phawngpui-blue-mountain.png",
+   "lat": 22.65518,
+   "lng": 93.04652,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ujjayanta Palace",
@@ -8269,7 +9165,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 491,
-   "file": "pobitora-wildlife-sanctuary.png"
+   "file": "pobitora-wildlife-sanctuary.png",
+   "lat": 26.2594,
+   "lng": 91.98477,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nameri National Park",
@@ -8302,7 +9202,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 493,
-   "file": "mechuka-valley.png"
+   "file": "mechuka-valley.png",
+   "lat": 28.59875,
+   "lng": 94.13358,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dibru-Saikhowa National Park",
@@ -8371,7 +9275,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 497,
-   "file": "ross-island.png"
+   "file": "ross-island.png",
+   "lat": 11.67543,
+   "lng": 92.76261,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Neil Island",
@@ -8386,7 +9294,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 498,
-   "file": "neil-island.png"
+   "file": "neil-island.png",
+   "lat": 11.83137,
+   "lng": 93.04193,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Elephant Beach",
@@ -8433,7 +9345,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 501,
-   "file": "north-bay-island.png"
+   "file": "north-bay-island.png",
+   "lat": 11.70001,
+   "lng": 92.75004,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chidiya Tapu",
@@ -8448,7 +9364,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 502,
-   "file": "chidiya-tapu.png"
+   "file": "chidiya-tapu.png",
+   "lat": 11.50322,
+   "lng": 92.7013,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mahatma Gandhi Marine National Park",
@@ -8499,7 +9419,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 505,
-   "file": "corbyns-cove.png"
+   "file": "corbyns-cove.png",
+   "lat": 11.64289,
+   "lng": 92.74755,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Long Island",
