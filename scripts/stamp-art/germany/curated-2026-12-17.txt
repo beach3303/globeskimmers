@@ -1,0 +1,535 @@
+## Berlin
+Brandenburg Gate | Mitte | Berlin | W | monument
+Reichstag Building | Mitte | Berlin | W | landmark
+Berlin Wall Memorial | Mitte | Berlin | W | monument
+East Side Gallery | Friedrichshain | Berlin | W | heritage
+Museum Island | Mitte | Berlin | W | heritage
+Checkpoint Charlie | Mitte | Berlin | W | landmark
+Fernsehturm Berlin | Mitte | Berlin | W | tower
+Memorial to the Murdered Jews of Europe | Mitte | Berlin | W | monument
+Berlin Cathedral | Mitte | Berlin | W | church
+Pergamon Museum | Mitte | Berlin | W | museum
+Charlottenburg Palace | Charlottenburg | Berlin | N | palace
+Unter den Linden Boulevard | Mitte | Berlin | N | district
+Alexanderplatz | Mitte | Berlin | N | landmark
+Potsdamer Platz | Mitte | Berlin | N | district
+Gendarmenmarkt | Mitte | Berlin | N | landmark
+Tiergarten | Mitte | Berlin | N | park
+Victory Column | Tiergarten | Berlin | N | monument
+Kaiser Wilhelm Memorial Church | Charlottenburg | Berlin | N | church
+Topography of Terror | Kreuzberg | Berlin | N | museum
+Jewish Museum Berlin | Kreuzberg | Berlin | N | museum
+Neues Museum | Mitte | Berlin | N | museum
+Altes Museum | Mitte | Berlin | N | museum
+Alte Nationalgalerie | Mitte | Berlin | N | museum
+Bode Museum | Mitte | Berlin | N | museum
+Humboldt Forum | Mitte | Berlin | N | museum
+Berlin Zoo | Tiergarten | Berlin | N | zoo
+Kurfürstendamm | Charlottenburg | Berlin | N | district
+Hackesche Höfe | Mitte | Berlin | N | district
+Oberbaum Bridge | Friedrichshain | Berlin | N | bridge
+Tempelhofer Feld | Tempelhof | Berlin | N | park
+Treptower Park Soviet War Memorial | Treptow | Berlin | N | monument
+Mauerpark | Prenzlauer Berg | Berlin | N | park
+Bebelplatz | Mitte | Berlin | N | landmark
+Neue Wache | Mitte | Berlin | N | monument
+Nikolaiviertel | Mitte | Berlin | N | district
+Rotes Rathaus | Mitte | Berlin | N | landmark
+Berlin Philharmonie | Tiergarten | Berlin | N | landmark
+DDR Museum | Mitte | Berlin | N | museum
+Spandau Citadel | Spandau | Berlin | N | fortress
+Pfaueninsel | Wannsee | Berlin | N | island
+Wannsee Lake | Wannsee | Berlin | N | lake
+Glienicke Palace | Wannsee | Berlin | N | palace
+Olympic Stadium Berlin | Westend | Berlin | N | landmark
+Deutsches Historisches Museum | Mitte | Berlin | N | museum
+Neue Nationalgalerie | Tiergarten | Berlin | N | museum
+Stasi Museum | Lichtenberg | Berlin | N | museum
+Hohenschönhausen Memorial | Lichtenberg | Berlin | N | museum
+Berlin Botanical Garden | Dahlem | Berlin | N | garden
+Teufelsberg | Grunewald | Berlin | R | viewpoint
+Müggelsee | Köpenick | Berlin | R | lake
+House of the Wannsee Conference | Wannsee | Berlin | R | museum
+## Brandenburg
+Sanssouci Palace | Potsdam | Brandenburg | W | palace
+Neues Palais | Potsdam | Brandenburg | N | palace
+Cecilienhof Palace | Potsdam | Brandenburg | N | palace
+Dutch Quarter | Potsdam | Brandenburg | N | district
+Glienicke Bridge | Potsdam | Brandenburg | N | bridge
+Babelsberg Palace and Park | Potsdam | Brandenburg | N | palace
+Filmpark Babelsberg | Potsdam | Brandenburg | N | theme_park
+Spreewald | Lübbenau | Brandenburg | N | experience
+Sachsenhausen Memorial | Oranienburg | Brandenburg | N | monument
+Tropical Islands | Krausnick | Brandenburg | N | theme_park
+Niederfinow Boat Lift | Niederfinow | Brandenburg | N | landmark
+Rheinsberg Palace | Rheinsberg | Brandenburg | N | palace
+Chorin Abbey | Chorin | Brandenburg | N | heritage
+Branitz Park | Cottbus | Brandenburg | N | garden
+Alexandrowka Russian Colony | Potsdam | Brandenburg | R | heritage
+Brandenburg Cathedral | Brandenburg an der Havel | Brandenburg | R | church
+Senftenberg Lake | Senftenberg | Brandenburg | R | lake
+Lower Oder Valley National Park | Schwedt | Brandenburg | R | national_park
+## Munich
+Marienplatz | Munich | Bavaria | W | landmark
+Oktoberfest | Munich | Bavaria | W | festival
+Nymphenburg Palace | Munich | Bavaria | W | palace
+English Garden | Munich | Bavaria | W | park
+Frauenkirche Munich | Munich | Bavaria | W | church
+Hofbräuhaus | Munich | Bavaria | W | experience
+Munich Residenz | Munich | Bavaria | N | palace
+Viktualienmarkt | Munich | Bavaria | N | market
+Deutsches Museum | Munich | Bavaria | N | museum
+BMW Welt and Museum | Munich | Bavaria | N | museum
+Olympiapark Munich | Munich | Bavaria | N | park
+Allianz Arena | Munich | Bavaria | N | landmark
+Alte Pinakothek | Munich | Bavaria | N | museum
+Neue Pinakothek | Munich | Bavaria | N | museum
+Pinakothek der Moderne | Munich | Bavaria | N | museum
+Asamkirche | Munich | Bavaria | N | church
+St. Peter's Church Munich | Munich | Bavaria | N | church
+Theatinerkirche | Munich | Bavaria | N | church
+Odeonsplatz | Munich | Bavaria | N | landmark
+Hellabrunn Zoo | Munich | Bavaria | N | zoo
+Eisbach Wave | Munich | Bavaria | N | experience
+Dachau Concentration Camp Memorial | Dachau | Bavaria | N | monument
+Schleissheim Palace | Oberschleissheim | Bavaria | N | palace
+Bavaria Statue and Theresienwiese | Munich | Bavaria | N | monument
+Lenbachhaus | Munich | Bavaria | N | museum
+Maximilianstrasse | Munich | Bavaria | R | district
+Olympic Tower | Munich | Bavaria | R | tower
+## Bavarian Alps
+Neuschwanstein Castle | Schwangau | Bavaria | W | castle
+Zugspitze | Garmisch-Partenkirchen | Bavaria | W | mountain
+Königssee | Schönau am Königssee | Bavaria | W | lake
+Eagle's Nest | Berchtesgaden | Bavaria | W | viewpoint
+Hohenschwangau Castle | Schwangau | Bavaria | N | castle
+Linderhof Palace | Ettal | Bavaria | N | palace
+Herrenchiemsee Palace | Chiemsee | Bavaria | N | palace
+Berchtesgaden National Park | Berchtesgaden | Bavaria | N | national_park
+Partnach Gorge | Garmisch-Partenkirchen | Bavaria | N | gorge
+Oberammergau | Oberammergau | Bavaria | N | village
+Ettal Abbey | Ettal | Bavaria | N | heritage
+Wieskirche | Steingaden | Bavaria | N | church
+Lake Tegernsee | Tegernsee | Bavaria | N | lake
+Chiemsee | Prien am Chiemsee | Bavaria | N | lake
+Lake Starnberg | Starnberg | Bavaria | N | lake
+Mittenwald | Mittenwald | Bavaria | N | village
+Garmisch-Partenkirchen | Garmisch-Partenkirchen | Bavaria | N | village
+Berchtesgaden Salt Mine | Berchtesgaden | Bavaria | N | experience
+Füssen Old Town | Füssen | Bavaria | N | district
+Lake Eibsee | Grainau | Bavaria | N | lake
+Wendelstein | Bayrischzell | Bavaria | N | mountain
+Ramsau Church | Ramsau | Bavaria | N | church
+Lake Forggensee | Füssen | Bavaria | R | lake
+Breitachklamm | Oberstdorf | Bavaria | R | gorge
+Nebelhorn | Oberstdorf | Bavaria | R | mountain
+Oberstdorf | Oberstdorf | Bavaria | R | village
+Hintersee Lake | Ramsau | Bavaria | R | lake
+Bad Tölz | Bad Tölz | Bavaria | R | village
+Kloster Andechs | Andechs | Bavaria | R | heritage
+Lake Walchensee | Kochel am See | Bavaria | R | lake
+Rossfeld Panorama Road | Berchtesgaden | Bavaria | R | experience
+## Franconia and the Romantic Road
+Rothenburg ob der Tauber | Rothenburg ob der Tauber | Bavaria | W | village
+Nuremberg Castle | Nuremberg | Bavaria | N | castle
+Christkindlesmarkt Nuremberg | Nuremberg | Bavaria | N | festival
+Nuremberg Old Town | Nuremberg | Bavaria | N | district
+Documentation Center Nazi Party Rally Grounds | Nuremberg | Bavaria | N | museum
+Germanisches Nationalmuseum | Nuremberg | Bavaria | N | museum
+Albrecht Dürer's House | Nuremberg | Bavaria | N | museum
+Memorium Nuremberg Trials | Nuremberg | Bavaria | N | museum
+Bamberg Old Town | Bamberg | Bavaria | N | district
+Bamberg Cathedral | Bamberg | Bavaria | N | church
+Bamberg Old Town Hall | Bamberg | Bavaria | N | landmark
+Little Venice Bamberg | Bamberg | Bavaria | N | district
+Würzburg Residence | Würzburg | Bavaria | N | palace
+Marienberg Fortress | Würzburg | Bavaria | N | fortress
+Old Main Bridge Würzburg | Würzburg | Bavaria | N | bridge
+Dinkelsbühl | Dinkelsbühl | Bavaria | N | village
+Nördlingen | Nördlingen | Bavaria | N | village
+Bayreuth Festival Theatre | Bayreuth | Bavaria | N | landmark
+Margravial Opera House | Bayreuth | Bavaria | N | heritage
+Coburg Veste | Coburg | Bavaria | N | fortress
+Vierzehnheiligen Basilica | Bad Staffelstein | Bavaria | N | church
+Franconian Switzerland | Pottenstein | Bavaria | N | experience
+Plönlein Rothenburg | Rothenburg ob der Tauber | Bavaria | N | landmark
+Rothenburg Town Wall | Rothenburg ob der Tauber | Bavaria | N | heritage
+Erlangen Bergkirchweih | Erlangen | Bavaria | R | festival
+Pottenstein Devil's Cave | Pottenstein | Bavaria | R | cave
+Banz Abbey | Bad Staffelstein | Bavaria | R | heritage
+Aschaffenburg Johannisburg Palace | Aschaffenburg | Bavaria | R | palace
+Mespelbrunn Castle | Mespelbrunn | Bavaria | R | castle
+Kulmbach Plassenburg | Kulmbach | Bavaria | R | fortress
+Playmobil FunPark | Zirndorf | Bavaria | R | theme_park
+## Eastern Bavaria and Swabia
+Regensburg Old Town | Regensburg | Bavaria | N | district
+Regensburg Cathedral | Regensburg | Bavaria | N | church
+Stone Bridge Regensburg | Regensburg | Bavaria | N | bridge
+Walhalla | Donaustauf | Bavaria | N | monument
+Passau Old Town | Passau | Bavaria | N | district
+St. Stephen's Cathedral Passau | Passau | Bavaria | N | church
+Bavarian Forest National Park | Grafenau | Bavaria | N | national_park
+Weltenburg Abbey | Kelheim | Bavaria | N | heritage
+Danube Gorge Weltenburg | Kelheim | Bavaria | N | gorge
+Augsburg Fuggerei | Augsburg | Bavaria | N | heritage
+Augsburg Town Hall | Augsburg | Bavaria | N | landmark
+Landshut Trausnitz Castle | Landshut | Bavaria | N | castle
+Altötting Chapel of Grace | Altötting | Bavaria | N | church
+Lindau Harbour | Lindau | Bavaria | N | landmark
+Legoland Deutschland | Günzburg | Bavaria | N | theme_park
+Befreiungshalle | Kelheim | Bavaria | N | monument
+Historic Sausage Kitchen Regensburg | Regensburg | Bavaria | R | experience
+Landshut Wedding | Landshut | Bavaria | R | festival
+Veste Oberhaus | Passau | Bavaria | R | fortress
+Great Arber | Bayerisch Eisenstein | Bavaria | R | mountain
+Baumwipfelpfad Neuschönau | Neuschönau | Bavaria | R | trail
+Augsburg Cathedral | Augsburg | Bavaria | R | church
+Ingolstadt Audi Forum | Ingolstadt | Bavaria | R | museum
+Burghausen Castle | Burghausen | Bavaria | R | castle
+Ottobeuren Abbey | Ottobeuren | Bavaria | R | church
+St. Emmeram Palace | Regensburg | Bavaria | R | palace
+## Baden-Württemberg
+Heidelberg Castle | Heidelberg | Baden-Württemberg | W | castle
+Black Forest | Freiburg im Breisgau | Baden-Württemberg | W | experience
+Hohenzollern Castle | Bisingen | Baden-Württemberg | W | castle
+Lake Constance | Konstanz | Baden-Württemberg | W | lake
+Heidelberg Old Bridge | Heidelberg | Baden-Württemberg | N | bridge
+Heidelberg Altstadt | Heidelberg | Baden-Württemberg | N | district
+Philosophers' Walk | Heidelberg | Baden-Württemberg | N | trail
+Mercedes-Benz Museum | Stuttgart | Baden-Württemberg | N | museum
+Porsche Museum | Stuttgart | Baden-Württemberg | N | museum
+Schlossplatz Stuttgart | Stuttgart | Baden-Württemberg | N | landmark
+Wilhelma Zoo | Stuttgart | Baden-Württemberg | N | zoo
+Ludwigsburg Palace | Ludwigsburg | Baden-Württemberg | N | palace
+Cannstatter Volksfest | Stuttgart | Baden-Württemberg | N | festival
+Fernsehturm Stuttgart | Stuttgart | Baden-Württemberg | N | tower
+Freiburg Minster | Freiburg im Breisgau | Baden-Württemberg | N | church
+Freiburg Old Town | Freiburg im Breisgau | Baden-Württemberg | N | district
+Triberg Waterfalls | Triberg | Baden-Württemberg | N | waterfall
+Lake Titisee | Titisee-Neustadt | Baden-Württemberg | N | lake
+Feldberg | Feldberg | Baden-Württemberg | N | mountain
+Baden-Baden Spa Town | Baden-Baden | Baden-Württemberg | N | experience
+Friedrichsbad | Baden-Baden | Baden-Württemberg | N | hot_spring
+Caracalla Spa | Baden-Baden | Baden-Württemberg | N | hot_spring
+Kurhaus Baden-Baden | Baden-Baden | Baden-Württemberg | N | landmark
+Lichtenstein Castle | Lichtenstein | Baden-Württemberg | N | castle
+Ulm Minster | Ulm | Baden-Württemberg | N | church
+Mainau Island | Konstanz | Baden-Württemberg | N | island
+Meersburg Castle | Meersburg | Baden-Württemberg | N | castle
+Reichenau Island | Reichenau | Baden-Württemberg | N | island
+Pfahlbauten Lake Dwelling Museum | Uhldingen-Mühlhofen | Baden-Württemberg | N | museum
+Zeppelin Museum | Friedrichshafen | Baden-Württemberg | N | museum
+Tübingen Old Town | Tübingen | Baden-Württemberg | N | district
+Maulbronn Monastery | Maulbronn | Baden-Württemberg | N | heritage
+Europa-Park | Rust | Baden-Württemberg | N | theme_park
+Schwetzingen Palace | Schwetzingen | Baden-Württemberg | N | palace
+Mannheim Baroque Palace | Mannheim | Baden-Württemberg | N | palace
+Mannheim Water Tower | Mannheim | Baden-Württemberg | N | tower
+Karlsruhe Palace | Karlsruhe | Baden-Württemberg | N | palace
+Sigmaringen Castle | Sigmaringen | Baden-Württemberg | N | castle
+Vogtsbauernhof Open-Air Museum | Gutach | Baden-Württemberg | N | museum
+Schauinsland | Freiburg im Breisgau | Baden-Württemberg | N | mountain
+Schwäbisch Hall | Schwäbisch Hall | Baden-Württemberg | N | village
+Technik Museum Sinsheim | Sinsheim | Baden-Württemberg | N | museum
+Burg Hohenbaden | Baden-Baden | Baden-Württemberg | R | castle
+Lake Schluchsee | Schluchsee | Baden-Württemberg | R | lake
+Ravenna Gorge | Breitnau | Baden-Württemberg | R | gorge
+Wutach Gorge | Bonndorf | Baden-Württemberg | R | gorge
+Hornisgrinde | Seebach | Baden-Württemberg | R | mountain
+Allerheiligen Waterfalls | Oppenau | Baden-Württemberg | R | waterfall
+Solitude Palace | Stuttgart | Baden-Württemberg | R | palace
+Staatsgalerie Stuttgart | Stuttgart | Baden-Württemberg | R | museum
+Esslingen Old Town | Esslingen am Neckar | Baden-Württemberg | R | district
+Bebenhausen Monastery | Tübingen | Baden-Württemberg | R | heritage
+Hohentübingen Castle | Tübingen | Baden-Württemberg | R | castle
+Blautopf | Blaubeuren | Baden-Württemberg | R | lake
+Bad Wimpfen | Bad Wimpfen | Baden-Württemberg | R | village
+Birnau Basilica | Uhldingen-Mühlhofen | Baden-Württemberg | R | church
+Salem Monastery and Palace | Salem | Baden-Württemberg | R | palace
+Rottweil Old Town | Rottweil | Baden-Württemberg | R | district
+## Hesse
+Römerberg | Frankfurt am Main | Hesse | N | landmark
+Eiserner Steg | Frankfurt am Main | Hesse | N | viewpoint
+Main Tower | Frankfurt am Main | Hesse | N | tower
+Frankfurt Cathedral | Frankfurt am Main | Hesse | N | church
+Palmengarten | Frankfurt am Main | Hesse | N | garden
+Städel Museum | Frankfurt am Main | Hesse | N | museum
+Goethe House | Frankfurt am Main | Hesse | N | museum
+Paulskirche | Frankfurt am Main | Hesse | N | heritage
+Senckenberg Natural History Museum | Frankfurt am Main | Hesse | N | museum
+Frankfurt Zoo | Frankfurt am Main | Hesse | N | zoo
+Alte Oper | Frankfurt am Main | Hesse | N | landmark
+Bergpark Wilhelmshöhe | Kassel | Hesse | N | heritage
+Hercules Monument Kassel | Kassel | Hesse | N | monument
+Marburg Castle | Marburg | Hesse | N | castle
+Wiesbaden Kurhaus | Wiesbaden | Hesse | N | landmark
+Rüdesheim Drosselgasse | Rüdesheim am Rhein | Hesse | N | district
+Niederwald Monument | Rüdesheim am Rhein | Hesse | N | monument
+Eberbach Abbey | Eltville am Rhein | Hesse | N | heritage
+Lorsch Abbey | Lorsch | Hesse | N | heritage
+Saalburg Roman Fort | Bad Homburg | Hesse | N | fortress
+Messel Pit | Messel | Hesse | N | heritage
+Fulda Cathedral | Fulda | Hesse | N | church
+Limburg Cathedral | Limburg an der Lahn | Hesse | N | church
+Frankenstein Castle | Mühltal | Hesse | N | castle
+Mathildenhöhe Darmstadt | Darmstadt | Hesse | N | heritage
+Kellerwald-Edersee National Park | Edertal | Hesse | N | national_park
+Edersee Lake | Waldeck | Hesse | R | lake
+Wiesbaden Neroberg | Wiesbaden | Hesse | R | viewpoint
+Russian Church Wiesbaden | Wiesbaden | Hesse | R | church
+Wasserkuppe | Gersfeld | Hesse | R | mountain
+Hessenpark Open Air Museum | Neu-Anspach | Hesse | R | museum
+Löwenburg Castle Kassel | Kassel | Hesse | R | castle
+Sababurg Sleeping Beauty Castle | Hofgeismar | Hesse | R | castle
+## North Rhine-Westphalia
+Cologne Cathedral | Cologne | North Rhine-Westphalia | W | church
+Aachen Cathedral | Aachen | North Rhine-Westphalia | W | church
+Zollverein Coal Mine | Essen | North Rhine-Westphalia | N | heritage
+Hohenzollern Bridge | Cologne | North Rhine-Westphalia | N | bridge
+Cologne Old Town | Cologne | North Rhine-Westphalia | N | district
+Cologne Chocolate Museum | Cologne | North Rhine-Westphalia | N | museum
+Museum Ludwig | Cologne | North Rhine-Westphalia | N | museum
+Cologne Carnival | Cologne | North Rhine-Westphalia | N | festival
+Cologne Weihnachtsmarkt | Cologne | North Rhine-Westphalia | N | festival
+Rheinturm | Düsseldorf | North Rhine-Westphalia | N | tower
+Düsseldorf Old Town | Düsseldorf | North Rhine-Westphalia | N | district
+Königsallee | Düsseldorf | North Rhine-Westphalia | N | district
+MedienHafen | Düsseldorf | North Rhine-Westphalia | N | district
+Rhine Promenade Düsseldorf | Düsseldorf | North Rhine-Westphalia | N | district
+Phantasialand | Brühl | North Rhine-Westphalia | N | theme_park
+Augustusburg Palace Brühl | Brühl | North Rhine-Westphalia | N | palace
+Drachenfels | Königswinter | North Rhine-Westphalia | N | viewpoint
+Schloss Drachenburg | Königswinter | North Rhine-Westphalia | N | castle
+Beethoven House | Bonn | North Rhine-Westphalia | N | museum
+Haus der Geschichte | Bonn | North Rhine-Westphalia | N | museum
+Externsteine | Horn-Bad Meinberg | North Rhine-Westphalia | N | monument
+Hermann Monument | Detmold | North Rhine-Westphalia | N | monument
+Münster Prinzipalmarkt | Münster | North Rhine-Westphalia | N | district
+Münster Cathedral | Münster | North Rhine-Westphalia | N | church
+Landschaftspark Duisburg-Nord | Duisburg | North Rhine-Westphalia | N | park
+Gasometer Oberhausen | Oberhausen | North Rhine-Westphalia | N | landmark
+German Football Museum | Dortmund | North Rhine-Westphalia | N | museum
+Signal Iduna Park | Dortmund | North Rhine-Westphalia | N | landmark
+Movie Park Germany | Bottrop | North Rhine-Westphalia | N | theme_park
+Monschau | Monschau | North Rhine-Westphalia | N | village
+Aachen Elisenbrunnen | Aachen | North Rhine-Westphalia | N | landmark
+Schloss Nordkirchen | Nordkirchen | North Rhine-Westphalia | N | palace
+Wuppertal Schwebebahn | Wuppertal | North Rhine-Westphalia | N | experience
+Neanderthal Museum | Mettmann | North Rhine-Westphalia | N | museum
+Villa Hügel | Essen | North Rhine-Westphalia | N | palace
+Museum Folkwang | Essen | North Rhine-Westphalia | N | museum
+Eifel National Park | Schleiden | North Rhine-Westphalia | N | national_park
+Groß St. Martin | Cologne | North Rhine-Westphalia | R | church
+Roman-Germanic Museum | Cologne | North Rhine-Westphalia | R | museum
+Rheinauhafen Crane Houses | Cologne | North Rhine-Westphalia | R | landmark
+Benrath Palace | Düsseldorf | North Rhine-Westphalia | R | palace
+Zeche Zollern | Dortmund | North Rhine-Westphalia | R | heritage
+German Mining Museum | Bochum | North Rhine-Westphalia | R | museum
+Tiger and Turtle Magic Mountain | Duisburg | North Rhine-Westphalia | R | monument
+Burg Altena | Altena | North Rhine-Westphalia | R | castle
+Dechen Cave | Iserlohn | North Rhine-Westphalia | R | cave
+Atta Cave | Attendorn | North Rhine-Westphalia | R | cave
+Wewelsburg | Büren | North Rhine-Westphalia | R | castle
+Xanten Archaeological Park | Xanten | North Rhine-Westphalia | R | heritage
+Burg Vischering | Lüdinghausen | North Rhine-Westphalia | R | castle
+Kahler Asten | Winterberg | North Rhine-Westphalia | R | mountain
+Müngsten Bridge | Solingen | North Rhine-Westphalia | R | bridge
+Schloss Burg | Solingen | North Rhine-Westphalia | R | castle
+## Rhineland-Palatinate and Saarland
+Rhine Gorge and Lorelei | Sankt Goarshausen | Rhineland-Palatinate | W | gorge
+Eltz Castle | Wierschem | Rhineland-Palatinate | W | castle
+Porta Nigra | Trier | Rhineland-Palatinate | N | monument
+Trier Cathedral | Trier | Rhineland-Palatinate | N | church
+Trier Imperial Baths | Trier | Rhineland-Palatinate | N | heritage
+Trier Roman Amphitheatre | Trier | Rhineland-Palatinate | N | heritage
+Deutsches Eck | Koblenz | Rhineland-Palatinate | N | monument
+Ehrenbreitstein Fortress | Koblenz | Rhineland-Palatinate | N | fortress
+Koblenz Cable Car | Koblenz | Rhineland-Palatinate | N | experience
+Marksburg | Braubach | Rhineland-Palatinate | N | castle
+Pfalzgrafenstein Castle | Kaub | Rhineland-Palatinate | N | castle
+Rheinfels Castle | Sankt Goar | Rhineland-Palatinate | N | castle
+Bacharach | Bacharach | Rhineland-Palatinate | N | village
+Boppard Rhine Loop | Boppard | Rhineland-Palatinate | N | viewpoint
+Cochem Reichsburg | Cochem | Rhineland-Palatinate | N | castle
+Bernkastel-Kues | Bernkastel-Kues | Rhineland-Palatinate | N | village
+Moselle Loop Bremm | Bremm | Rhineland-Palatinate | N | viewpoint
+Speyer Cathedral | Speyer | Rhineland-Palatinate | N | church
+Technik Museum Speyer | Speyer | Rhineland-Palatinate | N | museum
+Mainz Cathedral | Mainz | Rhineland-Palatinate | N | church
+Gutenberg Museum | Mainz | Rhineland-Palatinate | N | museum
+Worms Cathedral | Worms | Rhineland-Palatinate | N | church
+Hambach Castle | Neustadt an der Weinstraße | Rhineland-Palatinate | N | castle
+German Wine Route | Neustadt an der Weinstraße | Rhineland-Palatinate | N | experience
+Nürburgring | Nürburg | Rhineland-Palatinate | N | landmark
+Geierlay Suspension Bridge | Mörsdorf | Rhineland-Palatinate | N | bridge
+Völklingen Ironworks | Völklingen | Saarland | N | heritage
+Saar Loop | Mettlach | Saarland | N | viewpoint
+Burg Rheinstein | Trechtingshausen | Rhineland-Palatinate | R | castle
+Burg Katz | Sankt Goarshausen | Rhineland-Palatinate | R | castle
+Mouse Tower | Bingen am Rhein | Rhineland-Palatinate | R | tower
+Stolzenfels Castle | Koblenz | Rhineland-Palatinate | R | castle
+Beilstein Moselle | Beilstein | Rhineland-Palatinate | R | village
+Traben-Trarbach | Traben-Trarbach | Rhineland-Palatinate | R | village
+Maria Laach Abbey | Glees | Rhineland-Palatinate | R | heritage
+Laacher See | Glees | Rhineland-Palatinate | R | lake
+Mainz Old Town | Mainz | Rhineland-Palatinate | R | district
+St. Stephan Mainz Chagall Windows | Mainz | Rhineland-Palatinate | R | church
+Burg Trifels | Annweiler am Trifels | Rhineland-Palatinate | R | castle
+Dahner Felsenland | Dahn | Rhineland-Palatinate | R | trail
+Holiday Park Hassloch | Haßloch | Rhineland-Palatinate | R | theme_park
+Idar-Oberstein Church in the Rock | Idar-Oberstein | Rhineland-Palatinate | R | church
+Bad Dürkheim Giant Barrel | Bad Dürkheim | Rhineland-Palatinate | R | landmark
+Saarbrücken Ludwigskirche | Saarbrücken | Saarland | R | church
+Saarbrücken Castle | Saarbrücken | Saarland | R | palace
+Bostalsee | Nohfelden | Saarland | R | lake
+## Saxony
+Dresden Frauenkirche | Dresden | Saxony | W | church
+Zwinger Palace | Dresden | Saxony | W | palace
+Bastei Bridge | Rathen | Saxony | W | bridge
+Semperoper | Dresden | Saxony | N | landmark
+Dresden Royal Palace and Green Vault | Dresden | Saxony | N | palace
+Brühl's Terrace | Dresden | Saxony | N | viewpoint
+Fürstenzug | Dresden | Saxony | N | monument
+Saxon Switzerland National Park | Bad Schandau | Saxony | N | national_park
+Königstein Fortress | Königstein | Saxony | N | fortress
+St. Thomas Church Leipzig | Leipzig | Saxony | N | church
+Monument to the Battle of the Nations | Leipzig | Saxony | N | monument
+Leipzig Zoo | Leipzig | Saxony | N | zoo
+Albrechtsburg Meissen | Meissen | Saxony | N | castle
+Moritzburg Castle | Moritzburg | Saxony | N | castle
+Görlitz Old Town | Görlitz | Saxony | N | district
+Pillnitz Palace | Dresden | Saxony | N | palace
+Rakotzbrücke | Kromlau | Saxony | N | bridge
+Dresden Striezelmarkt | Dresden | Saxony | N | festival
+Meissen Porcelain Manufactory | Meissen | Saxony | N | museum
+Fichtelberg | Oberwiesenthal | Saxony | R | mountain
+Blue Wonder Bridge | Dresden | Saxony | R | bridge
+Leipzig Old Town Hall | Leipzig | Saxony | R | landmark
+Bautzen Old Town | Bautzen | Saxony | R | district
+Freiberg Cathedral | Freiberg | Saxony | R | church
+Seiffen Toy Village | Seiffen | Saxony | R | village
+Schrammsteine | Bad Schandau | Saxony | R | viewpoint
+## Thuringia
+Wartburg Castle | Eisenach | Thuringia | W | castle
+Goethe House Weimar | Weimar | Thuringia | N | museum
+Buchenwald Memorial | Weimar | Thuringia | N | monument
+Erfurt Cathedral | Erfurt | Thuringia | N | church
+Krämerbrücke | Erfurt | Thuringia | N | bridge
+Duchess Anna Amalia Library | Weimar | Thuringia | N | heritage
+Hainich National Park | Bad Langensalza | Thuringia | N | national_park
+Erfurt Old Town | Erfurt | Thuringia | N | district
+Bauhaus Museum Weimar | Weimar | Thuringia | N | museum
+Rennsteig Trail | Oberhof | Thuringia | R | trail
+Kyffhäuser Monument | Bad Frankenhausen | Thuringia | R | monument
+Saalfeld Fairy Grottoes | Saalfeld | Thuringia | R | cave
+Friedenstein Palace | Gotha | Thuringia | R | palace
+Zeiss Planetarium Jena | Jena | Thuringia | R | museum
+Petersberg Citadel | Erfurt | Thuringia | R | fortress
+## Saxony-Anhalt
+Quedlinburg Old Town | Quedlinburg | Saxony-Anhalt | N | district
+Wittenberg Castle Church | Lutherstadt Wittenberg | Saxony-Anhalt | N | church
+Bauhaus Dessau | Dessau-Roßlau | Saxony-Anhalt | N | heritage
+Wörlitz Gardens | Oranienbaum-Wörlitz | Saxony-Anhalt | N | garden
+Magdeburg Cathedral | Magdeburg | Saxony-Anhalt | N | church
+Naumburg Cathedral | Naumburg | Saxony-Anhalt | N | church
+Brocken | Wernigerode | Saxony-Anhalt | N | mountain
+Wernigerode Castle | Wernigerode | Saxony-Anhalt | N | castle
+Harz Narrow Gauge Railway | Wernigerode | Saxony-Anhalt | N | experience
+Luther House Wittenberg | Lutherstadt Wittenberg | Saxony-Anhalt | N | museum
+Green Citadel of Magdeburg | Magdeburg | Saxony-Anhalt | R | landmark
+Handel House | Halle | Saxony-Anhalt | R | museum
+Bode Gorge | Thale | Saxony-Anhalt | R | gorge
+Rappbode Dam Suspension Bridge | Oberharz am Brocken | Saxony-Anhalt | R | bridge
+Luther's Birth House | Lutherstadt Eisleben | Saxony-Anhalt | R | museum
+Nebra Sky Disc Visitor Centre | Nebra | Saxony-Anhalt | R | museum
+## Hamburg
+Elbphilharmonie | Hamburg | Hamburg | W | landmark
+Speicherstadt | Hamburg | Hamburg | W | heritage
+Miniatur Wunderland | Hamburg | Hamburg | W | museum
+Reeperbahn | Hamburg | Hamburg | N | district
+St. Michael's Church Hamburg | Hamburg | Hamburg | N | church
+Landungsbrücken | Hamburg | Hamburg | N | landmark
+Hamburg Fish Market | Hamburg | Hamburg | N | market
+Alster Lakes | Hamburg | Hamburg | N | lake
+Hamburg City Hall | Hamburg | Hamburg | N | landmark
+HafenCity | Hamburg | Hamburg | N | district
+Planten un Blomen | Hamburg | Hamburg | N | park
+Hagenbeck Zoo | Hamburg | Hamburg | N | zoo
+Old Elbe Tunnel | Hamburg | Hamburg | N | heritage
+International Maritime Museum | Hamburg | Hamburg | R | museum
+Hamburger Kunsthalle | Hamburg | Hamburg | R | museum
+Blankenese Treppenviertel | Hamburg | Hamburg | R | district
+Rickmer Rickmers | Hamburg | Hamburg | R | heritage
+Chilehaus | Hamburg | Hamburg | R | landmark
+## Bremen
+Bremen Town Musicians Statue | Bremen | Bremen | W | monument
+Bremen Market Square and Town Hall | Bremen | Bremen | N | heritage
+Bremen Roland | Bremen | Bremen | N | monument
+Schnoor Quarter | Bremen | Bremen | N | district
+Böttcherstraße | Bremen | Bremen | N | district
+German Emigration Center | Bremerhaven | Bremen | N | museum
+Klimahaus Bremerhaven | Bremerhaven | Bremen | R | museum
+Universum Bremen | Bremen | Bremen | R | museum
+## Lower Saxony
+Herrenhausen Gardens | Hannover | Lower Saxony | N | garden
+New Town Hall Hannover | Hannover | Lower Saxony | N | landmark
+Autostadt | Wolfsburg | Lower Saxony | N | museum
+Celle Old Town | Celle | Lower Saxony | N | district
+Goslar Old Town | Goslar | Lower Saxony | N | district
+Rammelsberg Mine | Goslar | Lower Saxony | N | heritage
+Lüneburg Old Town | Lüneburg | Lower Saxony | N | district
+Lüneburger Heide | Undeloh | Lower Saxony | N | park
+Hamelin Pied Piper Town | Hamelin | Lower Saxony | N | district
+Wadden Sea National Park | Cuxhaven | Lower Saxony | N | national_park
+Norderney | Norderney | Lower Saxony | N | island
+Helgoland Lange Anna | Helgoland | Schleswig-Holstein | N | landmark
+Hildesheim Cathedral | Hildesheim | Lower Saxony | N | church
+Hanover Zoo | Hannover | Lower Saxony | R | zoo
+Heide Park | Soltau | Lower Saxony | R | theme_park
+Serengeti Park | Hodenhagen | Lower Saxony | R | zoo
+Marienburg Castle | Pattensen | Lower Saxony | R | castle
+Worpswede Artists' Colony | Worpswede | Lower Saxony | R | village
+Borkum | Borkum | Lower Saxony | R | island
+Spiekeroog | Spiekeroog | Lower Saxony | R | island
+Steinhuder Meer | Wunstorf | Lower Saxony | R | lake
+Braunschweig Lion and Dankwarderode Castle | Braunschweig | Lower Saxony | R | castle
+Bergen-Belsen Memorial | Lohheide | Lower Saxony | R | monument
+## Schleswig-Holstein
+Holstentor | Lübeck | Schleswig-Holstein | W | monument
+Lübeck Old Town | Lübeck | Schleswig-Holstein | N | district
+Sylt | Westerland | Schleswig-Holstein | N | island
+Kiel Week | Kiel | Schleswig-Holstein | N | festival
+Laboe Naval Memorial | Laboe | Schleswig-Holstein | N | monument
+Travemünde Beach | Lübeck | Schleswig-Holstein | N | beach
+Gottorf Castle | Schleswig | Schleswig-Holstein | N | castle
+Flensburg Harbour | Flensburg | Schleswig-Holstein | N | district
+Marienkirche Lübeck | Lübeck | Schleswig-Holstein | N | church
+Plön Castle | Plön | Schleswig-Holstein | R | castle
+Glücksburg Castle | Glücksburg | Schleswig-Holstein | R | castle
+Hallig Hooge | Hooge | Schleswig-Holstein | R | island
+Westerhever Lighthouse | Westerhever | Schleswig-Holstein | R | tower
+Eutin Castle | Eutin | Schleswig-Holstein | R | palace
+Haithabu Viking Museum | Busdorf | Schleswig-Holstein | R | museum
+Fehmarn | Burg auf Fehmarn | Schleswig-Holstein | R | island
+Sankt Peter-Ording Beach | Sankt Peter-Ording | Schleswig-Holstein | R | beach
+## Mecklenburg-Vorpommern
+Rügen Chalk Cliffs | Sassnitz | Mecklenburg-Vorpommern | W | viewpoint
+Schwerin Castle | Schwerin | Mecklenburg-Vorpommern | W | palace
+Jasmund National Park | Sassnitz | Mecklenburg-Vorpommern | N | national_park
+Sellin Pier | Sellin | Mecklenburg-Vorpommern | N | landmark
+Stralsund Old Town | Stralsund | Mecklenburg-Vorpommern | N | district
+Ozeaneum | Stralsund | Mecklenburg-Vorpommern | N | aquarium
+Heiligendamm | Bad Doberan | Mecklenburg-Vorpommern | N | beach
+Warnemünde | Rostock | Mecklenburg-Vorpommern | N | beach
+Müritz National Park | Waren | Mecklenburg-Vorpommern | N | national_park
+Usedom Imperial Spas | Heringsdorf | Mecklenburg-Vorpommern | N | beach
+Wismar Old Town | Wismar | Mecklenburg-Vorpommern | N | district
+Binz | Binz | Mecklenburg-Vorpommern | N | beach
+Prora | Binz | Mecklenburg-Vorpommern | R | heritage
+Cape Arkona | Putgarten | Mecklenburg-Vorpommern | R | viewpoint
+Hiddensee | Hiddensee | Mecklenburg-Vorpommern | R | island
+St. Mary's Church Rostock | Rostock | Mecklenburg-Vorpommern | R | church
+Güstrow Castle | Güstrow | Mecklenburg-Vorpommern | R | palace
+Fischland-Darß-Zingst | Prerow | Mecklenburg-Vorpommern | R | beach
+Rasender Roland | Putbus | Mecklenburg-Vorpommern | R | experience
+Bad Doberan Minster | Bad Doberan | Mecklenburg-Vorpommern | R | church
