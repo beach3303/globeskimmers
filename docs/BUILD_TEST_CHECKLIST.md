@@ -5663,3 +5663,7 @@ would be on other people's phones as well." FloatingNav: Passport · Explore · 
 Analytics link is gone. Gates green. **Activate:** "push" (no worker/site change — nothing deploys) → "run the OTA".
 To open it to members later: drop `admin: true` on the tab and the gate in Explore.jsx.
 
+**2026-12-16 evening — all three SQL files RUN by the founder, verified live:** d1-ph-new-3 (396/397/439 rows), d1-audit-fixes
+(Balangiga 11.1096,125.3855 · icon:Q907894 "Old Summer Palace (Yuanmingyuan)" · wikidata:Q47672 → local · icon:changbai-mountain),
+d1-vintage-new-8 (People's Square, Danxia Mountain, Wuzhen … present). Nothing of today's D1 work is pending any more.
+
