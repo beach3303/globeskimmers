@@ -70,7 +70,7 @@
    "status": "Stampable today",
    "lat": 35.710139,
    "lng": 139.810833,
-   "drawn": null,
+   "drawn": "tokyo-skytree",
    "n": 4,
    "file": "tokyo-skytree.png"
   },

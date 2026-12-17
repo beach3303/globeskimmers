@@ -84,6 +84,17 @@ ALIAS = {"IN": {"city-palace": "city-palace-udaipur", "meenakshi-temple": "meena
          "JP": {"senso-ji-temple": "senso-ji", "great-buddha-of-kamakura": "kamakura-great-buddha", "hakone-lake-ashi": "lake-ashi", "blue-pond": "biei-blue-pond", "kumano-kodo": "kumano-kodo-trail", "todai-ji": "todai-ji", "shurijo-castle": "shuri-castle", "nikko-toshogu": "nikko-toshogu"}}[CC]
 NOT_DRAWN = {"sand-museum-tottori", "hakone-shrine-torii", "miyajima-island-mount-misen"}   # near a drawn place, but their own stamps
 drawn_slugs = {}
+# The tracker also marks art the world list does not carry under this country (Tokyo Skytree, 2026-12-16): trust it only
+# when the file is really on the server (one range request each; a handful per country).
+import urllib.request
+for r in tracker:
+    art = (r.get("art") or "")[:-4]
+    if not art or art in {w["art"] for w in world}: continue
+    try:
+        req = urllib.request.Request(f"https://globeskimmers-api.maizasimeon.workers.dev/stamp-art/{art}.png", headers={"User-Agent": "Mozilla/5.0", "Range": "bytes=0-0"})
+        with urllib.request.urlopen(req, timeout=60) as resp: live = resp.status in (200, 206)
+    except Exception: live = False
+    if live: world.append({"art": art, "name": r["name"], "same": [r["dbId"]] if r.get("dbId") else []})
 for w in world:
     drawn_slugs[w["art"]] = w; drawn_slugs[ALIAS.get(w["art"], w["art"])] = w
     for i in w.get("same", []): drawn_slugs["id:" + i] = w
