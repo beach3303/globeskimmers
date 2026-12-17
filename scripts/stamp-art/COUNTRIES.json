@@ -119,6 +119,18 @@
   "to_insert": 349,
   "pinned": 0
  },
+ "MY": {
+  "country": "Malaysia",
+  "folder": "malaysia",
+  "list": "list-2026-12-17.json",
+  "date": "2026-12-17",
+  "places": 343,
+  "to_draw": 334,
+  "stampable_today": 72,
+  "to_promote": 71,
+  "to_insert": 191,
+  "pinned": 0
+ },
  "TH": {
   "country": "Thailand",
   "folder": "thailand",

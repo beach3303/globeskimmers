@@ -1,0 +1,355 @@
+## Kuala Lumpur
+Petronas Twin Towers | Kuala Lumpur | Kuala Lumpur | W | tower
+KL Tower (Menara Kuala Lumpur) | Kuala Lumpur | Kuala Lumpur | W | tower
+Merdeka Square (Dataran Merdeka) | Kuala Lumpur | Kuala Lumpur | W | landmark
+Sultan Abdul Samad Building | Kuala Lumpur | Kuala Lumpur | W | landmark
+Petaling Street Chinatown | Kuala Lumpur | Kuala Lumpur | W | market
+Bukit Bintang | Kuala Lumpur | Kuala Lumpur | W | district
+Jalan Alor Food Street | Kuala Lumpur | Kuala Lumpur | W | market
+Merdeka 118 | Kuala Lumpur | Kuala Lumpur | N | tower
+Masjid Jamek (Jamek Mosque) | Kuala Lumpur | Kuala Lumpur | N | mosque
+National Mosque (Masjid Negara) | Kuala Lumpur | Kuala Lumpur | N | mosque
+Central Market (Pasar Seni) | Kuala Lumpur | Kuala Lumpur | N | market
+KLCC Park | Kuala Lumpur | Kuala Lumpur | N | park
+Aquaria KLCC | Kuala Lumpur | Kuala Lumpur | N | aquarium
+Thean Hou Temple | Kuala Lumpur | Kuala Lumpur | N | temple
+Sri Mahamariamman Temple | Kuala Lumpur | Kuala Lumpur | N | temple
+Islamic Arts Museum Malaysia | Kuala Lumpur | Kuala Lumpur | N | museum
+National Museum (Muzium Negara) | Kuala Lumpur | Kuala Lumpur | N | museum
+Perdana Botanical Gardens (Lake Gardens) | Kuala Lumpur | Kuala Lumpur | N | garden
+KL Bird Park | Kuala Lumpur | Kuala Lumpur | N | zoo
+National Monument (Tugu Negara) | Kuala Lumpur | Kuala Lumpur | N | monument
+Istana Negara (National Palace) | Kuala Lumpur | Kuala Lumpur | N | palace
+Old Kuala Lumpur Railway Station | Kuala Lumpur | Kuala Lumpur | N | landmark
+KL Forest Eco Park (Bukit Nanas) | Kuala Lumpur | Kuala Lumpur | N | park
+Brickfields Little India | Kuala Lumpur | Kuala Lumpur | N | district
+Kampung Baru | Kuala Lumpur | Kuala Lumpur | N | village
+Kwai Chai Hong | Kuala Lumpur | Kuala Lumpur | N | district
+River of Life | Kuala Lumpur | Kuala Lumpur | N | landmark
+Saloma Link Bridge | Kuala Lumpur | Kuala Lumpur | N | bridge
+Royal Selangor Visitor Centre | Kuala Lumpur | Kuala Lumpur | N | experience
+Kuala Lumpur City Gallery | Kuala Lumpur | Kuala Lumpur | R | museum
+Royal Museum (Old Istana Negara) | Kuala Lumpur | Kuala Lumpur | R | museum
+Titiwangsa Lake Gardens | Kuala Lumpur | Kuala Lumpur | R | park
+National Art Gallery (Balai Seni Negara) | Kuala Lumpur | Kuala Lumpur | R | museum
+Federal Territory Mosque (Masjid Wilayah) | Kuala Lumpur | Kuala Lumpur | R | mosque
+Guan Di Temple | Kuala Lumpur | Kuala Lumpur | R | temple
+St. Mary's Cathedral | Kuala Lumpur | Kuala Lumpur | R | church
+Chow Kit Market | Kuala Lumpur | Kuala Lumpur | R | market
+## Selangor & Putrajaya
+Batu Caves | Batu Caves | Selangor | W | cave
+Putra Mosque (Pink Mosque) | Putrajaya | Putrajaya | W | mosque
+Sunway Lagoon | Subang Jaya | Selangor | N | theme_park
+Zoo Negara | Ampang | Selangor | N | zoo
+Sultan Salahuddin Abdul Aziz Shah Mosque (Blue Mosque) | Shah Alam | Selangor | N | mosque
+Kuala Selangor Fireflies (Kampung Kuantan) | Kuala Selangor | Selangor | N | experience
+Sky Mirror Kuala Selangor | Kuala Selangor | Selangor | N | experience
+Bukit Melawati | Kuala Selangor | Selangor | N | viewpoint
+Sekinchan Paddy Fields | Sekinchan | Selangor | N | viewpoint
+Pulau Ketam (Crab Island) | Klang | Selangor | N | island
+Broga Hill | Semenyih | Selangor | N | viewpoint
+Bukit Tabur (Klang Gates Quartz Ridge) | Gombak | Selangor | N | trail
+FRIM Kepong Forest Reserve | Kepong | Selangor | N | park
+i-City (City of Digital Lights) | Shah Alam | Selangor | R | theme_park
+Sultan Abdul Aziz Royal Gallery | Klang | Selangor | R | museum
+Istana Alam Shah | Klang | Selangor | R | palace
+Little India Klang | Klang | Selangor | R | district
+Kanching Rapids | Rawang | Selangor | R | waterfall
+Sungai Chiling Waterfall | Kuala Kubu Bharu | Selangor | R | waterfall
+Pantai Redang Sekinchan (Wishing Tree) | Sekinchan | Selangor | R | beach
+Bagan Lalang Beach (Sepang Gold Coast) | Sepang | Selangor | R | beach
+Tanjung Sepat Lover's Bridge | Tanjung Sepat | Selangor | R | village
+Mah Meri Cultural Village (Carey Island) | Pulau Carey | Selangor | R | village
+Perdana Putra | Putrajaya | Putrajaya | N | landmark
+Putra Square (Dataran Putra) | Putrajaya | Putrajaya | N | landmark
+Tuanku Mizan Zainal Abidin Mosque (Iron Mosque) | Putrajaya | Putrajaya | N | mosque
+Seri Wawasan Bridge | Putrajaya | Putrajaya | N | bridge
+Putrajaya Lake Cruise | Putrajaya | Putrajaya | N | lake
+Putra Bridge | Putrajaya | Putrajaya | R | bridge
+Putrajaya Botanical Garden (Taman Botani) | Putrajaya | Putrajaya | R | garden
+Putrajaya Wetlands Park | Putrajaya | Putrajaya | R | park
+Millennium Monument | Putrajaya | Putrajaya | R | monument
+Istana Melawati | Putrajaya | Putrajaya | R | palace
+Palace of Justice (Istana Kehakiman) | Putrajaya | Putrajaya | R | landmark
+Putrajaya International Hot Air Balloon Fiesta | Putrajaya | Putrajaya | R | festival
+## Penang
+George Town | George Town | Penang | W | heritage
+Penang Hill (Bukit Bendera) | Air Itam | Penang | W | viewpoint
+Kek Lok Si Temple | Air Itam | Penang | W | temple
+Armenian Street Murals (Ernest Zacharevic) | George Town | Penang | W | district
+Khoo Kongsi | George Town | Penang | W | temple
+Cheong Fatt Tze Mansion (The Blue Mansion) | George Town | Penang | W | heritage
+Clan Jetties (Chew Jetty) | George Town | Penang | W | heritage
+Batu Ferringhi Beach | Batu Ferringhi | Penang | W | beach
+Pinang Peranakan Mansion | George Town | Penang | N | museum
+Fort Cornwallis | George Town | Penang | N | fortress
+Kapitan Keling Mosque | George Town | Penang | N | mosque
+Goddess of Mercy Temple (Kuan Yin Teng) | George Town | Penang | N | temple
+St. George's Church | George Town | Penang | N | church
+Little India George Town | George Town | Penang | N | district
+Gurney Drive | George Town | Penang | N | district
+Penang National Park | Teluk Bahang | Penang | N | national_park
+Monkey Beach (Teluk Duyung) | Teluk Bahang | Penang | N | beach
+Entopia Butterfly Farm | Teluk Bahang | Penang | N | garden
+Tropical Spice Garden | Teluk Bahang | Penang | N | garden
+ESCAPE Penang | Teluk Bahang | Penang | N | theme_park
+Penang Botanic Gardens | George Town | Penang | N | garden
+Snake Temple | Bayan Lepas | Penang | N | temple
+Penang Bridge | Gelugor | Penang | N | bridge
+Dhammikarama Burmese Temple | George Town | Penang | N | temple
+Wat Chaiyamangalaram (Reclining Buddha) | George Town | Penang | N | temple
+The Habitat (Penang Hill) | Air Itam | Penang | N | experience
+Balik Pulau | Balik Pulau | Penang | N | village
+The Top Komtar (Rainbow Skywalk) | George Town | Penang | N | tower
+Eastern & Oriental Hotel | George Town | Penang | N | landmark
+Penang Ferry | Butterworth | Penang | N | experience
+Pantai Kerachut (Turtle Beach) | Teluk Bahang | Penang | R | beach
+Penang State Museum | George Town | Penang | R | museum
+Penang War Museum | Batu Maung | Penang | R | museum
+Tanjung Bungah Floating Mosque | Tanjung Bungah | Penang | R | mosque
+Sultan Abdul Halim Muadzam Shah Bridge (Second Penang Bridge) | Batu Kawan | Penang | R | bridge
+Hin Bus Depot | George Town | Penang | R | district
+Sun Yat Sen Museum Penang | George Town | Penang | R | museum
+St. Anne's Church Bukit Mertajam | Bukit Mertajam | Penang | R | church
+## Melaka
+Jonker Street (Jonker Walk) | Malacca City | Melaka | W | district
+Dutch Square (Red Square) | Malacca City | Melaka | W | landmark
+A Famosa (Porta de Santiago) | Malacca City | Melaka | W | fortress
+St. Paul's Hill & Church Ruins | Malacca City | Melaka | W | heritage
+Stadthuys | Malacca City | Melaka | N | heritage
+Christ Church Melaka | Malacca City | Melaka | N | church
+Melaka River Cruise | Malacca City | Melaka | N | experience
+Melaka Straits Mosque (Floating Mosque) | Pulau Melaka | Melaka | N | mosque
+Cheng Hoon Teng Temple | Malacca City | Melaka | N | temple
+Kampung Kling Mosque | Malacca City | Melaka | N | mosque
+Baba & Nyonya Heritage Museum | Malacca City | Melaka | N | museum
+Melaka Sultanate Palace Museum | Malacca City | Melaka | N | museum
+Maritime Museum (Flor de la Mar) | Malacca City | Melaka | N | museum
+Menara Taming Sari | Malacca City | Melaka | N | tower
+Portuguese Settlement | Malacca City | Melaka | N | village
+Melaka Decorated Trishaw Ride | Malacca City | Melaka | N | experience
+Harmony Street (Jalan Tokong) | Malacca City | Melaka | R | district
+Kampung Morten | Malacca City | Melaka | R | village
+Bukit China | Malacca City | Melaka | R | heritage
+Poh San Teng Temple & Hang Li Po's Well | Malacca City | Melaka | R | heritage
+Melaka Zoo | Ayer Keroh | Melaka | R | zoo
+Taman Mini Malaysia & ASEAN | Ayer Keroh | Melaka | R | park
+Klebang Beach | Klebang | Melaka | R | beach
+Pulau Besar | Umbai | Melaka | R | island
+## Perak — Ipoh & the Kinta Valley
+Ipoh Old Town | Ipoh | Perak | W | district
+Concubine Lane (Lorong Panglima) | Ipoh | Perak | N | district
+Ipoh Railway Station | Ipoh | Perak | N | landmark
+Kek Lok Tong Cave Temple | Ipoh | Perak | N | cave
+Sam Poh Tong Temple | Ipoh | Perak | N | cave
+Perak Tong Cave Temple | Ipoh | Perak | N | cave
+Gua Tempurung | Gopeng | Perak | N | cave
+Kellie's Castle | Batu Gajah | Perak | N | castle
+Lost World of Tambun | Ipoh | Perak | N | theme_park
+Pangkor Island | Pangkor | Perak | N | island
+Pangkor Laut | Pangkor | Perak | N | island
+Taiping Lake Gardens | Taiping | Perak | N | garden
+Taiping Zoo & Night Safari | Taiping | Perak | N | zoo
+Bukit Larut (Maxwell Hill) | Taiping | Perak | N | viewpoint
+Ubudiah Mosque | Kuala Kangsar | Perak | N | mosque
+Lenggong Valley (Perak Man) | Lenggong | Perak | N | heritage
+Royal Belum State Park | Gerik | Perak | N | national_park
+Mural Art's Lane (Ipoh murals) | Ipoh | Perak | R | district
+Han Chin Pet Soo Museum | Ipoh | Perak | R | museum
+Birch Memorial Clock Tower | Ipoh | Perak | R | monument
+Qing Xin Ling Leisure & Cultural Village | Ipoh | Perak | R | village
+Gopeng Rafting (Kampar River) | Gopeng | Perak | R | experience
+Teluk Nipah Beach | Pangkor | Perak | R | beach
+Dutch Fort Pangkor (Kota Belanda) | Pangkor | Perak | R | fortress
+Perak Museum Taiping | Taiping | Perak | R | museum
+Kuala Sepetang Mangroves & Charcoal Factory | Kuala Sepetang | Perak | R | experience
+Istana Kenangan (Royal Museum Perak) | Kuala Kangsar | Perak | R | palace
+Pasir Salak Historical Complex | Kampung Gajah | Perak | R | heritage
+Bukit Merah Laketown & Orang Utan Island | Semanggol | Perak | R | theme_park
+Sungai Klah Hot Springs | Sungkai | Perak | R | hot_spring
+## Pahang — Highlands, Taman Negara & the East Coast
+Cameron Highlands Tea Plantations (BOH) | Tanah Rata | Pahang | W | garden
+Resorts World Genting (Genting Highlands) | Genting Highlands | Pahang | W | theme_park
+Taman Negara National Park | Kuala Tahan | Pahang | W | national_park
+Tioman Island | Tioman | Pahang | W | island
+Fraser's Hill (Bukit Fraser) | Fraser's Hill | Pahang | N | viewpoint
+Genting SkyWorlds Theme Park | Genting Highlands | Pahang | N | theme_park
+Chin Swee Caves Temple | Genting Highlands | Pahang | N | temple
+Awana SkyWay Cable Car | Genting Highlands | Pahang | N | experience
+Mossy Forest (Gunung Brinchang) | Brinchang | Pahang | N | trail
+Kuala Tahan Canopy Walkway | Kuala Tahan | Pahang | N | experience
+Gunung Tahan | Kuala Tahan | Pahang | N | mountain
+Kuala Gandah Elephant Sanctuary | Lanchang | Pahang | N | experience
+Teluk Cempedak Beach | Kuantan | Pahang | N | beach
+Cherating Beach | Cherating | Pahang | N | beach
+Sungai Lembing Rainbow Waterfall | Sungai Lembing | Pahang | N | waterfall
+Tasik Chini | Pekan | Pahang | N | lake
+Colmar Tropicale (Bukit Tinggi) | Bentong | Pahang | N | theme_park
+BOH Sungai Palas Tea Centre | Brinchang | Pahang | R | garden
+Cameron Lavender Garden | Brinchang | Pahang | R | garden
+Brinchang Night Market | Brinchang | Pahang | R | market
+Cherating Turtle Sanctuary | Cherating | Pahang | R | experience
+Bukit Panorama Sungai Lembing | Sungai Lembing | Pahang | R | viewpoint
+Gua Charas (Charah Cave Temple) | Panching | Pahang | R | cave
+Sultan Abu Bakar Museum Pekan | Pekan | Pahang | R | museum
+Raub Musang King Durian Orchards | Raub | Pahang | R | experience
+Juara Beach Tioman | Tioman | Pahang | R | beach
+Pulau Tulai (Coral Island) | Tioman | Pahang | R | island
+Chamang Waterfall | Bentong | Pahang | R | waterfall
+Lata Berkoh | Kuala Tahan | Pahang | R | waterfall
+## Johor
+Legoland Malaysia | Iskandar Puteri | Johor | W | theme_park
+Johor Bahru Old Chinese Temple | Johor Bahru | Johor | N | temple
+Sultan Abu Bakar State Mosque | Johor Bahru | Johor | N | mosque
+Arulmigu Sri Rajakaliamman Glass Temple | Johor Bahru | Johor | N | temple
+Istana Besar (Royal Abu Bakar Museum) | Johor Bahru | Johor | N | palace
+Jalan Tan Hiok Nee Heritage Street | Johor Bahru | Johor | N | district
+Desaru Beach | Desaru | Johor | N | beach
+Endau-Rompin National Park | Kahang | Johor | N | national_park
+Gunung Ledang (Mount Ophir) | Tangkak | Johor | N | mountain
+Kukup Fishing Village | Kukup | Johor | N | village
+Tanjung Piai (Southernmost Tip of Mainland Asia) | Pontian | Johor | N | national_park
+Pulau Rawa | Mersing | Johor | N | island
+Johor Zoo | Johor Bahru | Johor | R | zoo
+Sultan Ibrahim Building (Bukit Timbalan) | Johor Bahru | Johor | R | landmark
+Danga Bay | Johor Bahru | Johor | R | district
+Desaru Coast Adventure Waterpark | Desaru | Johor | R | theme_park
+Pulau Sibu | Mersing | Johor | R | island
+Pulau Tinggi | Mersing | Johor | R | island
+Pulau Aur | Mersing | Johor | R | island
+Sultan Ibrahim Jamek Mosque Muar | Muar | Johor | R | mosque
+Muar Old Town (Bandar Maharani) | Muar | Johor | R | district
+Kota Tinggi Waterfalls | Kota Tinggi | Johor | R | waterfall
+## Negeri Sembilan
+Port Dickson Beaches | Port Dickson | Negeri Sembilan | N | beach
+Cape Rachado Lighthouse (Tanjung Tuan) | Port Dickson | Negeri Sembilan | N | viewpoint
+Seri Menanti Royal Museum (Istana Lama) | Kuala Pilah | Negeri Sembilan | N | palace
+Army Museum Port Dickson | Port Dickson | Negeri Sembilan | R | museum
+Blue Lagoon Port Dickson | Port Dickson | Negeri Sembilan | R | beach
+Jeram Toi Waterfall | Jelebu | Negeri Sembilan | R | waterfall
+Negeri Sembilan State Museum (Minangkabau Complex) | Seremban | Negeri Sembilan | R | museum
+Seremban Lake Gardens | Seremban | Negeri Sembilan | R | park
+Pedas Hot Springs | Rembau | Negeri Sembilan | R | hot_spring
+Gunung Datuk | Rembau | Negeri Sembilan | R | mountain
+Lukut Fort & Museum | Lukut | Negeri Sembilan | R | fortress
+## Kedah & Perlis — Langkawi & the Rice Bowl
+Langkawi Sky Bridge | Langkawi | Kedah | W | bridge
+Langkawi SkyCab (Cable Car) | Langkawi | Kedah | W | experience
+Pantai Cenang | Langkawi | Kedah | W | beach
+Eagle Square (Dataran Lang) | Kuah | Kedah | N | monument
+Kilim Karst Geoforest Park | Langkawi | Kedah | N | park
+Tanjung Rhu Beach | Langkawi | Kedah | N | beach
+Pulau Payar Marine Park | Langkawi | Kedah | N | island
+Telaga Tujuh (Seven Wells Waterfall) | Langkawi | Kedah | N | waterfall
+Pulau Dayang Bunting (Lake of the Pregnant Maiden) | Langkawi | Kedah | N | lake
+Mahsuri's Tomb (Makam Mahsuri) | Langkawi | Kedah | N | heritage
+Alor Setar Tower (Menara Alor Setar) | Alor Setar | Kedah | N | tower
+Zahir Mosque (Masjid Zahir) | Alor Setar | Kedah | N | mosque
+Bujang Valley Archaeological Museum | Merbok | Kedah | N | heritage
+Gunung Jerai (Kedah Peak) | Yan | Kedah | N | mountain
+Gua Kelam | Kaki Bukit | Perlis | N | cave
+Underwater World Langkawi | Langkawi | Kedah | R | aquarium
+Gunung Raya | Langkawi | Kedah | R | mountain
+Durian Perangin Waterfall | Langkawi | Kedah | R | waterfall
+Temurun Waterfall | Langkawi | Kedah | R | waterfall
+Langkawi Wildlife Park | Langkawi | Kedah | R | zoo
+Pantai Kok & Telaga Harbour | Langkawi | Kedah | R | district
+Balai Besar Alor Setar | Alor Setar | Kedah | R | heritage
+Paddy Museum (Muzium Padi) | Alor Setar | Kedah | R | museum
+Ulu Legong Hot Springs | Baling | Kedah | R | hot_spring
+Perlis State Park (Wang Kelian) | Kaki Bukit | Perlis | R | national_park
+Timah Tasoh Lake | Padang Besar | Perlis | R | lake
+Kuala Perlis Waterfront | Kuala Perlis | Perlis | R | village
+Padang Besar Border Market | Padang Besar | Perlis | R | market
+## Terengganu & Kelantan — the East Coast
+Perhentian Islands | Kuala Besut | Terengganu | W | island
+Redang Island | Redang | Terengganu | W | island
+Crystal Mosque (Masjid Kristal) | Kuala Terengganu | Terengganu | N | mosque
+Lang Tengah Island | Lang Tengah | Terengganu | N | island
+Kapas Island | Marang | Terengganu | N | island
+Kuala Terengganu Drawbridge | Kuala Terengganu | Terengganu | N | bridge
+Pasar Payang (Central Market) | Kuala Terengganu | Terengganu | N | market
+Tengku Tengah Zaharah Mosque (Kuala Ibai floating mosque) | Kuala Ibai | Terengganu | N | mosque
+Kenyir Lake (Tasik Kenyir) | Kuala Berang | Terengganu | N | lake
+Pasar Siti Khadijah (Kota Bharu market) | Kota Bharu | Kelantan | N | market
+Wat Photivihan (Reclining Buddha) | Tumpat | Kelantan | N | temple
+Islamic Heritage Park (Taman Tamadun Islam) | Kuala Terengganu | Terengganu | R | park
+Tenggol Island | Dungun | Terengganu | R | island
+Chinatown Kuala Terengganu (Kampung Cina) | Kuala Terengganu | Terengganu | R | district
+Terengganu State Museum | Kuala Terengganu | Terengganu | R | museum
+Pulau Duyong | Kuala Terengganu | Terengganu | R | island
+Rantau Abang Turtle Beach | Rantau Abang | Terengganu | R | beach
+Sekayu Waterfall | Kuala Berang | Terengganu | R | waterfall
+Batu Buruk Beach | Kuala Terengganu | Terengganu | R | beach
+Bukit Puteri | Kuala Terengganu | Terengganu | R | viewpoint
+Istana Jahar (Royal Customs Museum) | Kota Bharu | Kelantan | R | palace
+Wat Machimmaram (Sitting Buddha) | Tumpat | Kelantan | R | temple
+Pantai Cahaya Bulan (PCB) | Kota Bharu | Kelantan | R | beach
+Muhammadi Mosque | Kota Bharu | Kelantan | R | mosque
+Kampung Laut Mosque | Nilam Puri | Kelantan | R | mosque
+Gunung Stong State Park (Jelawang Waterfall) | Dabong | Kelantan | R | waterfall
+Istana Batu (Royal Museum Kelantan) | Kota Bharu | Kelantan | R | palace
+Kampung Kraftangan (Handicraft Village) | Kota Bharu | Kelantan | R | museum
+## Sabah & Labuan
+Mount Kinabalu | Ranau | Sabah | W | mountain
+Sipadan Island | Semporna | Sabah | W | island
+Sepilok Orangutan Rehabilitation Centre | Sandakan | Sabah | W | experience
+Kinabatangan River Wildlife Cruise | Sukau | Sabah | N | experience
+Mabul Island | Semporna | Sabah | N | island
+Tun Sakaran Marine Park (Bohey Dulang) | Semporna | Sabah | N | island
+Tunku Abdul Rahman Marine Park | Kota Kinabalu | Sabah | N | national_park
+Manukan Island | Kota Kinabalu | Sabah | N | island
+Kota Kinabalu City Mosque (Floating Mosque) | Kota Kinabalu | Sabah | N | mosque
+Signal Hill Observatory | Kota Kinabalu | Sabah | N | viewpoint
+Tanjung Aru Beach | Kota Kinabalu | Sabah | N | beach
+Gaya Street Sunday Market | Kota Kinabalu | Sabah | N | market
+Mari Mari Cultural Village | Kota Kinabalu | Sabah | N | village
+Poring Hot Springs | Ranau | Sabah | N | hot_spring
+Kundasang War Memorial | Kundasang | Sabah | N | monument
+Desa Dairy Farm | Kundasang | Sabah | N | experience
+Tip of Borneo (Tanjung Simpang Mengayau) | Kudat | Sabah | N | viewpoint
+Gomantong Caves | Sandakan | Sabah | N | cave
+Labuk Bay Proboscis Monkey Sanctuary | Sandakan | Sabah | N | experience
+Bornean Sun Bear Conservation Centre | Sandakan | Sabah | N | experience
+Turtle Islands Park (Selingan) | Sandakan | Sabah | N | island
+Danum Valley | Lahad Datu | Sabah | N | national_park
+Gaya Island | Kota Kinabalu | Sabah | R | island
+Sabah State Museum | Kota Kinabalu | Sabah | R | museum
+Lok Kawi Wildlife Park | Kota Kinabalu | Sabah | R | zoo
+Sandakan Memorial Park | Sandakan | Sabah | R | monument
+Maliau Basin (Sabah's Lost World) | Tawau | Sabah | R | national_park
+Klias Wetlands River Cruise | Beaufort | Sabah | R | experience
+Padas River Rafting | Tenom | Sabah | R | experience
+North Borneo Railway | Kota Kinabalu | Sabah | R | experience
+Labuan War Cemetery | Labuan | Labuan | R | monument
+The Chimney Labuan | Labuan | Labuan | R | heritage
+Labuan Marine Park (Kuraman Island) | Labuan | Labuan | R | island
+## Sarawak
+Kuching Waterfront | Kuching | Sarawak | W | district
+Bako National Park | Kuching | Sarawak | W | national_park
+Gunung Mulu National Park | Mulu | Sarawak | W | national_park
+Semenggoh Wildlife Centre | Kuching | Sarawak | W | experience
+Sarawak Cultural Village | Santubong | Sarawak | N | village
+Deer Cave Mulu | Mulu | Sarawak | N | cave
+Clearwater Cave Mulu | Mulu | Sarawak | N | cave
+Mulu Pinnacles | Mulu | Sarawak | N | trail
+Fort Margherita (Brooke Gallery) | Kuching | Sarawak | N | fortress
+Darul Hana Bridge | Kuching | Sarawak | N | bridge
+Kuching Cat Museum | Kuching | Sarawak | N | museum
+Borneo Cultures Museum | Kuching | Sarawak | N | museum
+Carpenter Street & Kuching Old Town | Kuching | Sarawak | N | district
+Damai Beach & Mount Santubong | Santubong | Sarawak | N | beach
+Fairy Cave | Bau | Sarawak | N | cave
+Annah Rais Longhouse | Padawan | Sarawak | N | village
+Batang Ai National Park | Lubok Antu | Sarawak | N | national_park
+Niah Caves (Niah National Park) | Miri | Sarawak | N | cave
+Rainforest World Music Festival | Santubong | Sarawak | N | festival
+Tua Pek Kong Temple Kuching | Kuching | Sarawak | R | temple
+Kubah National Park | Kuching | Sarawak | R | national_park
+Wind Cave Bau | Bau | Sarawak | R | cave
+Gunung Gading National Park (Rafflesia) | Lundu | Sarawak | R | national_park
+Tua Pek Kong Pagoda Sibu | Sibu | Sarawak | R | temple
+Lambir Hills National Park | Miri | Sarawak | R | national_park
+Canada Hill (Grand Old Lady) | Miri | Sarawak | R | heritage
+Tusan Beach (Blue Tears) | Miri | Sarawak | R | beach
+Bario Highlands | Bario | Sarawak | R | village
