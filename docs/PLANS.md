@@ -1901,3 +1901,12 @@ and only put it in admin's phone for now? i want to find a cheaper way to get in
   collectors); Silver Seal copy untouched ("hold on silver seal for now").
 - **Open, hers:** Secret Beach Siargao pin (San Isidro on the ribbon, Dapa on Google); the Terracotta twin line in the
   fixes SQL; the PH logo softs and dropped diacritics listed in the audit; the held IP items.
+
+## 2026-12-16 (night) — "country list: <Country>": India and Japan lists delivered
+
+Founder's one-word order from now on: **"country list: <Country>"** → the curated destination list by region (world-famous
+first), tiers, categories, matched to the DB, places already drawn in the first thousand left out, xlsx + PDF on the Desktop,
+JSON in `scripts/stamp-art/<country>/` (tool: `scripts/stamp-art/country-list.py`). Delivered tonight: **India 506 places, 475
+to draw** (190 stampable today, 42 to promote, 243 to insert) and **Japan 450 places, 439 to draw** (162 / 39 / 238). When
+her art lands: SQL for rows + pins, the art index, thumbs, the globe rebuild — the Philippine recipe.
+
