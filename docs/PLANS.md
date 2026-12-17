@@ -1931,11 +1931,11 @@ place without a row + `d1-<folder>-stamps.sql` for her to run + lat/lng so the g
 again on request). `scripts/stamp-art/COUNTRIES.json` is the registry ("show me the X list" = `country-list.py pdf <folder>`).
 The globe builder places every saved list. Stampable = the founder runs the country's SQL file; until then the dots show as pending.
 
-**Done tonight:** United States (2,825 → 2,705 to draw; pins running), India and Japan rebuilt through the program (pins + SQL
-running). **Wave 1 agents launched:** Thailand, South Korea, Vietnam. **Order after that** (her word can reorder): Italy, France,
-Spain, United Kingdom, Mexico, South Korea done, Indonesia, Malaysia, Singapore, Taiwan, Hong Kong & Macau, Türkiye, Greece,
-Portugal, Germany, Switzerland, Austria, Netherlands, UAE, Egypt, Morocco, Australia, New Zealand, Canada, Brazil, Peru,
-Argentina, then every remaining country by visitor volume. About five countries a session, so the whole world takes a few weeks.
+**Founder's order (2026-12-16, 7:40 PM):** USA → France, Spain, Mexico, Thailand, UAE, Brazil → "then your call… provided you
+build all the list for the countries of the world." **Running tonight:** US (built; pins), Thailand, South Korea, Vietnam, France,
+Spain, Mexico, UAE, Brazil. **My order after that:** Italy, United Kingdom, Indonesia, Malaysia, Singapore, Taiwan, Hong Kong &
+Macau, Türkiye, Greece, Portugal, Germany, Switzerland, Austria, Netherlands, Egypt, Morocco, Australia, New Zealand, Canada,
+Peru, Argentina, then every remaining country by visitor volume. About five countries a session.
 
 **Card information:** every place outside the 32 hand-written cards has none yet; the honest count per country is in each
 agent's report. The cards get written in-session from Wikipedia/Wikivoyage sources (no API key), world-famous first.
