@@ -54,6 +54,20 @@ for ser,idx,db,cc in (('cn',cn_idx,cn_db,'CN'),('ph',ph_idx,ph_db,'PH')):
         places.append({'s':slug,'n':m['name'],'city':row.get('city') or '','cc':cc,'r':m['n'],'ser':ser,'id':rid,'q':row.get('qid'),'c':row.get('category') or '',
                        'la':round(row['lat'],4),'lo':round(row['lng'],4),'sc':row.get('founder_scope') or row.get('scope') or '','art':True,'live':True})
         seen_ids.add(rid); seen_slugs.add(slug)
+# 2b. Every country list the program has saved (scripts/stamp-art/<folder>/list-*.json, new shape): a dot for every place
+#     with coordinates — from its database row, or from the pin the list carries before the founder runs the SQL.
+import glob as _g
+for lp in sorted(_g.glob(os.path.join(REPO,'scripts/stamp-art/*/list-*.json'))):
+    try: doc=json.load(open(lp))
+    except Exception: continue
+    if not isinstance(doc,dict) or 'places' not in doc or doc.get('cc') in ('PH','CN','US'): continue
+    newest=sorted(_g.glob(os.path.join(os.path.dirname(lp),'list-*.json')))[-1]
+    if lp!=newest: continue
+    for q in doc['places']:
+        if q.get('lat') is None or q['slug'] in seen_slugs: continue
+        places.append({'s':q['slug'],'n':q['name'],'city':q.get('where') or '','cc':doc['cc'],'r':q['n'],'ser':doc['cc'].lower(),'id':q.get('row') or ('pending:'+q['slug']),'q':q.get('qid'),'c':q.get('category') or '',
+                       'la':round(q['lat'],4),'lo':round(q['lng'],4),'sc':{'World-famous':'world','National favorite':'national','Regional favorite':'regional'}.get(q['tier'],''),'art':bool(q.get('drawn')),'live':q['status']=='Stampable today','pending':q['status']!='Stampable today'})
+        seen_slugs.add(q['slug'])
 # 3. United States list (2,825; the drawn art is still to come — no art flag).
 for u in us_list:
     rid=u.get('dbId'); row=us_db.get(rid) if rid else None

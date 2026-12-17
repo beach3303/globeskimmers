@@ -1,0 +1,38 @@
+{
+ "IN": {
+  "country": "India",
+  "folder": "india",
+  "list": "list-2026-12-16.json",
+  "date": "2026-12-16",
+  "places": 506,
+  "to_draw": 475,
+  "stampable_today": 190,
+  "to_promote": 42,
+  "to_insert": 243,
+  "pinned": 0
+ },
+ "JP": {
+  "country": "Japan",
+  "folder": "japan",
+  "list": "list-2026-12-16.json",
+  "date": "2026-12-16",
+  "places": 450,
+  "to_draw": 438,
+  "stampable_today": 160,
+  "to_promote": 39,
+  "to_insert": 239,
+  "pinned": 0
+ },
+ "US": {
+  "country": "United States",
+  "folder": "united-states",
+  "list": "list-2026-12-16.json",
+  "date": "2026-12-16",
+  "places": 2825,
+  "to_draw": 2705,
+  "stampable_today": 727,
+  "to_promote": 656,
+  "to_insert": 1322,
+  "pinned": 0
+ }
+}

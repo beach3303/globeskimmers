@@ -1,22 +1,26 @@
 #!/usr/bin/env python3
-"""country list: <Country> — the founder's one-word order (2026-12-16). Builds a country's destination list the way the
-Philippines (11-13) and China (11-14) lists were built, and leaves OUT the places already drawn in the first thousand.
+"""country list: <Country> — the founder's one-word order (2026-12-16), now a program for every country.
 
-    python3 scripts/stamp-art/country-list.py india "India" IN scratch/lists/india.txt
+    python3 scripts/stamp-art/country-list.py build <folder> "<Country>" <CC> <curated.txt | prior-list.json> [--xlsx]
+    python3 scripts/stamp-art/country-list.py pins  <folder>            # coordinates for every place with no database row → d1-<folder>-stamps.sql
+    python3 scripts/stamp-art/country-list.py pdf   <folder>            # the PDF again, from the saved list ("show me the X list")
 
-Input: a curated text file — "## Region" headers, then "Name | Where | Area | W/N/R | category" lines (the Area is a state or
-prefecture; the header says "Area", never "province"). The world stamp tracker lends database ids by name. Every place is matched to the
-attractions DB (status: Stampable today / In the database / Not in the database) and to the first-thousand art (drawn →
-numbered but left out of the deliverables). Outputs: scripts/stamp-art/<country>/list-<date>.json, and on the Desktop
-Globeskimmers-<Country>-destinations-<date>.xlsx (Summary + All places + one sheet per region) and .pdf.
+build: a curated text file ("## Region" headers, then "Name | Where | Area | W/N/R | category"; the Area is a state or
+prefecture, the header word is always "Area", never "province") — or a prior list JSON (the US list) — is matched to the
+attractions DB (Stampable today / In the database / Not in the database), to the first-thousand art (drawn → numbered,
+left out of the deliverables), numbered by region (capital first) and tier, and saved: scripts/stamp-art/<folder>/list-<date>.json
+(+ the DB snapshot) and ~/Desktop/Globeskimmers-<Country>-destinations-<date>.pdf (xlsx only with --xlsx).
+pins: Wikidata (search → P625), then OpenStreetMap, for every place without a row; the pin must fall inside the country's
+own box. Writes pins.json, d1-<folder>-stamps.sql (INSERT OR IGNORE rows + founder_scope promotions, for the founder to run),
+and puts lat/lng into the list so the globe can place every place before the SQL runs. Places with no pin are listed for a hand pin.
+Every build updates scripts/stamp-art/COUNTRIES.json, the registry of every list made.
 """
-import json, os, re, sys, html, math, unicodedata, collections, subprocess, datetime
+import json, os, re, sys, html, time, unicodedata, collections, subprocess, datetime, urllib.request, urllib.parse
 from pathlib import Path
-REPO = Path(__file__).resolve().parents[2]
-folder, COUNTRY, CC, curated_path = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
-DAY = datetime.date.today().isoformat(); OUT = REPO / "scripts/stamp-art" / folder; OUT.mkdir(parents=True, exist_ok=True)
-DESK = Path.home() / "Desktop"; TIER = {"W": "World-famous", "N": "National favorite", "R": "Regional favorite"}
-REGION = {  # area → region, in display order
+REPO = Path(__file__).resolve().parents[2]; S = REPO / "scripts/stamp-art"; DESK = Path.home() / "Desktop"
+DAY = datetime.date.today().isoformat(); TIER = {"W": "World-famous", "N": "National favorite", "R": "Regional favorite"}
+STAMPABLE = {"world", "national", "regional"}; UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/130 Safari/537.36"
+REGION = {  # area → region, in display order, for countries whose file lists areas without regions
  "IN": [("Delhi", ["Delhi"]), ("North India", ["Uttar Pradesh", "Uttarakhand", "Himachal Pradesh", "Punjab", "Haryana", "Chandigarh", "Jammu and Kashmir", "Ladakh"]),
         ("Rajasthan", ["Rajasthan"]), ("West India", ["Maharashtra", "Gujarat", "Goa", "Madhya Pradesh", "Chhattisgarh", "Daman and Diu", "Dadra and Nagar Haveli"]),
         ("South India", ["Karnataka", "Kerala", "Tamil Nadu", "Andhra Pradesh", "Telangana", "Puducherry", "Lakshadweep"]),
@@ -26,148 +30,260 @@ REGION = {  # area → region, in display order
         ("Mount Fuji & Chubu", ["Yamanashi", "Shizuoka", "Nagano", "Gifu", "Ishikawa", "Toyama", "Fukui", "Niigata", "Aichi", "Mie"]),
         ("Kyoto", ["Kyoto"]), ("Osaka · Nara · Kansai", ["Osaka", "Nara", "Hyogo", "Wakayama", "Shiga"]), ("Chugoku", ["Hiroshima", "Okayama", "Tottori", "Shimane", "Yamaguchi"]),
         ("Shikoku", ["Kagawa", "Ehime", "Tokushima", "Kochi"]), ("Kyushu", ["Fukuoka", "Nagasaki", "Kumamoto", "Oita", "Miyazaki", "Kagoshima", "Saga"]),
-        ("Okinawa", ["Okinawa"]), ("Hokkaido", ["Hokkaido"]), ("Tohoku", ["Aomori", "Iwate", "Miyagi", "Akita", "Yamagata", "Fukushima"])]}[CC]
-AREA_REGION = {a: r for r, areas in REGION for a in areas}; REGION_ORDER = [r for r, _ in REGION]
-DROP = re.compile(r"stadium|high court|university|college|airport|hospital|railway station|metro|bus stand|mall\b|cinema|synagogue|club\b|office|secretariat|assembly|institute|school|library|cemetery|crematorium|bank\b|hotel|resort|golf|racecourse|cricket|football|arena|headquarters|corporation|municipal|police|court\b", re.I)
+        ("Okinawa", ["Okinawa"]), ("Hokkaido", ["Hokkaido"]), ("Tohoku", ["Aomori", "Iwate", "Miyagi", "Akita", "Yamagata", "Fukushima"])]}
+NOT_DRAWN = {"sand-museum-tottori", "hakone-shrine-torii", "miyajima-island-mount-misen"}   # near a drawn place, but their own stamps
+ALIAS = {"IN": {"city-palace": "city-palace-udaipur", "meenakshi-temple": "meenakshi-amman-temple", "kerala-backwaters": "kerala-backwaters-alleppey", "dal-lake": "dal-lake-shikaras"},
+         "JP": {"senso-ji-temple": "senso-ji", "great-buddha-of-kamakura": "kamakura-great-buddha", "hakone-lake-ashi": "lake-ashi", "blue-pond": "biei-blue-pond", "kumano-kodo": "kumano-kodo-trail", "shurijo-castle": "shuri-castle"}}
+COUNTRY_NAMES = {"US": ["US", "United States", "USA"], "IN": ["IN", "India"], "JP": ["JP", "Japan"], "PH": ["PH", "Philippines"], "CN": ["CN", "China"]}
 def slug(s):
     s = "".join(ch for ch in unicodedata.normalize("NFKD", str(s or "")) if not unicodedata.combining(ch))
     s = re.sub(r"\([^)]*\)", " ", s).lower().replace("'", "").replace("’", "")
     return re.sub(r"^-+|-+$", "", re.sub(r"[^a-z0-9]+", "-", s))
-FILLER = {"the", "of", "and", "temple", "shrine", "fort", "fortress", "palace", "park", "national", "beach", "island", "lake", "falls", "garden", "gardens", "museum", "city", "old", "town", "district", "castle", "mount", "mountain", "ji", "jingu", "taisha", "dera", "ruins", "site", "great"}
+FILLER = {"the", "of", "and", "temple", "shrine", "fort", "fortress", "palace", "park", "national", "beach", "island", "lake", "falls", "garden", "gardens", "museum", "city", "old", "town", "district", "castle", "mount", "mountain", "ji", "jingu", "taisha", "dera", "ruins", "site", "great", "state", "historic", "historical", "memorial"}
 tokens = lambda s: {t for t in slug(s).split("-") if t and t not in FILLER}
-# ── inputs ──────────────────────────────────────────────────────────────────────────────────────────────────────────
-S = REPO / "scripts/stamp-art"; LISTS = Path(curated_path).parent
-db = json.load(open(LISTS / f"db-{CC}.json"))[0]["results"]; by_id = {r["id"]: r for r in db}
-tracker = [r for r in json.load(open(LISTS / "tracker-INJP.json")) if r["cc"] == CC]
-world = json.load(open(LISTS / "world-INJP.json"))[CC]
-admin1 = [f["properties"] for f in json.load(open(REPO / "site/explore/data/admin1.json"))["features"] if f["properties"].get("cc") == CC]
-def nearest_area(lat, lng):
-    if lat is None or lng is None or not admin1: return ""
-    best = min(admin1, key=lambda a: (a["lat"] - lat) ** 2 + (a["lon"] - lng) ** 2); return best["name"]
-# ── the curated file ────────────────────────────────────────────────────────────────────────────────────────────────
-places = []; region = None
-for line in open(curated_path, encoding="utf-8"):
-    line = line.strip()
-    if not line: continue
-    if line.startswith("## "): region = line[3:].strip(); continue
-    parts = [p.strip() for p in line.split("|")]
-    if len(parts) != 5: print("bad line:", line); continue
-    name, where, area, tier, cat = parts
-    places.append({"name": name, "where": where, "area": area, "region": AREA_REGION.get(area, region), "tier": TIER[tier], "category": cat, "slug": slug(name), "source": "curated"})
-have = {p["slug"] for p in places}; have_tokens = [(tokens(p["name"]), p) for p in places]
-# The world tracker's extra rows are NOT merged in (2026-12-16 trial: nearest-centroid areas put Kyoto temples in Shiga and let
-# stations and TV studios through). The curated file is the list; the tracker only lends database ids by name.
-added = 0
-trk = {slug(r['name']): r for r in tracker}
-for p in places:
-    t = trk.get(p['slug'])
-    if t and t.get('dbId'): p['dbId'] = t['dbId']
-# ── match to the attractions DB ─────────────────────────────────────────────────────────────────────────────────────
-STAMPABLE = {"world", "national", "regional"}
-by_slug = collections.defaultdict(list)
-for r in db: by_slug[slug(r["name"])].append(r)
-def match(p):
-    if p.get("dbId") and p["dbId"] in by_id: return by_id[p["dbId"]]
-    cands = by_slug.get(p["slug"]) or []
-    if not cands:
-        tk = tokens(p["name"])
-        if len(tk) >= 2: cands = [r for r in db if tk <= tokens(r["name"]) or (tokens(r["name"]) and tokens(r["name"]) <= tk and len(tokens(r["name"])) >= 2)]
-    if not cands: return None
-    cands.sort(key=lambda r: (0 if (r.get("founder_scope") or r.get("scope")) in STAMPABLE else 1, 0 if slug(r.get("city") or "") in slug(p["where"]) or slug(p["where"]) in slug(r.get("city") or "") else 1))
-    return cands[0]
-for p in places:
-    r = match(p); p["row"] = r["id"] if r else None
-    p["status"] = ("Stampable today" if (r.get("founder_scope") or r.get("scope")) in STAMPABLE else "In the database") if r else "Not in the database"
-    if r and r.get("lat") is not None: p["lat"], p["lng"] = r["lat"], r["lng"]
-# ── the first thousand: drawn already → numbered, left out of the deliverables ──────────────────────────────────────
-ALIAS = {"IN": {"city-palace": "city-palace-udaipur", "meenakshi-temple": "meenakshi-amman-temple", "munnar-tea-gardens": "munnar-tea-gardens", "kerala-backwaters": "kerala-backwaters-alleppey", "ellora-caves": "ellora-caves", "dal-lake": "dal-lake-shikaras"},
-         "JP": {"senso-ji-temple": "senso-ji", "great-buddha-of-kamakura": "kamakura-great-buddha", "hakone-lake-ashi": "lake-ashi", "blue-pond": "biei-blue-pond", "kumano-kodo": "kumano-kodo-trail", "todai-ji": "todai-ji", "shurijo-castle": "shuri-castle", "nikko-toshogu": "nikko-toshogu"}}[CC]
-NOT_DRAWN = {"sand-museum-tottori", "hakone-shrine-torii", "miyajima-island-mount-misen"}   # near a drawn place, but their own stamps
-drawn_slugs = {}
-# The tracker also marks art the world list does not carry under this country (Tokyo Skytree, 2026-12-16): trust it only
-# when the file is really on the server (one range request each; a handful per country).
-import urllib.request
-for r in tracker:
-    art = (r.get("art") or "")[:-4]
-    if not art or art in {w["art"] for w in world}: continue
-    try:
-        req = urllib.request.Request(f"https://globeskimmers-api.maizasimeon.workers.dev/stamp-art/{art}.png", headers={"User-Agent": "Mozilla/5.0", "Range": "bytes=0-0"})
-        with urllib.request.urlopen(req, timeout=60) as resp: live = resp.status in (200, 206)
-    except Exception: live = False
-    if live: world.append({"art": art, "name": r["name"], "same": [r["dbId"]] if r.get("dbId") else []})
-for w in world:
-    drawn_slugs[w["art"]] = w; drawn_slugs[ALIAS.get(w["art"], w["art"])] = w
-    for i in w.get("same", []): drawn_slugs["id:" + i] = w
-for p in places:
-    w = None if p["slug"] in NOT_DRAWN else (drawn_slugs.get(p["slug"]) or drawn_slugs.get("id:" + str(p.get("row"))))
-    if not w and p["slug"] not in NOT_DRAWN:
-        tk = tokens(p["name"])
-        for art, ww in drawn_slugs.items():
-            if art.startswith("id:"): continue
-            at = tokens(ww["name"])
-            if tk and at and (tk == at or (len(tk) >= 2 and tk <= at) or (len(at) >= 2 and at <= tk)): w = ww; break
-    p["drawn"] = w["art"] if w else None
-# ── number: region order, world-famous → national → regional, in the file's order ───────────────────────────────────
-rank = {"World-famous": 0, "National favorite": 1, "Regional favorite": 2}
-places.sort(key=lambda p: (REGION_ORDER.index(p["region"]) if p["region"] in REGION_ORDER else 99, rank[p["tier"]]))
-for i, p in enumerate(places, 1): p["n"] = i; p["file"] = p["slug"] + ".png"
-json.dump({"country": COUNTRY, "cc": CC, "date": DAY, "places": places}, open(OUT / f"list-{DAY}.json", "w"), ensure_ascii=False, indent=1)
-todo = [p for p in places if not p["drawn"]]; drawn = [p for p in places if p["drawn"]]
-print(f"{COUNTRY}: {len(places)} places ({len(places) - added} curated + {added} from the tracker) · {len(drawn)} already drawn in the first thousand → {len(todo)} to draw")
-print("  tiers:", dict(collections.Counter(p['tier'] for p in todo)), "· status:", dict(collections.Counter(p['status'] for p in todo)))
-print("  left out (drawn):", ", ".join(f"{p['n']:03d} {p['name']}" for p in drawn))
-# ── deliverables ────────────────────────────────────────────────────────────────────────────────────────────────────
-from openpyxl import Workbook
-from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
-from openpyxl.utils import get_column_letter
-COLS = [("No.", "n", 6), ("Place", "name", 34), ("Where", "where", 22), ("Area", "area", 22), ("Region", "region", 22), ("Tier", "tier", 17), ("Category", "category", 14), ("In our database", "status", 20), ("Database row", "row", 28), ("File", "file", 30)]
-thin = Side(style="thin", color="DDDDDD"); HF = PatternFill("solid", fgColor="243447")
-def sheet(ws, rows, title):
-    ws.append([title]); ws["A1"].font = Font(name="Arial", bold=True, size=13)
-    ws.append([f"GlobeSkimmers · {DAY} · places still to draw, numbered within the full series (world-famous first inside each region; numbers already drawn in the first thousand are skipped)"]); ws["A2"].font = Font(name="Arial", italic=True, size=9, color="66717D")
-    ws.append([c[0] for c in COLS])
-    for i, c in enumerate(COLS, 1):
-        cell = ws.cell(row=3, column=i); cell.font = Font(name="Arial", bold=True, color="FFFFFF"); cell.fill = HF; ws.column_dimensions[get_column_letter(i)].width = c[2]
-    for r in rows: ws.append([r.get(c[1]) or "" for c in COLS])
-    for row in ws.iter_rows(min_row=4, max_row=ws.max_row, max_col=len(COLS)):
-        for cell in row: cell.font = Font(name="Arial", size=10); cell.border = Border(bottom=thin)
-    ws.freeze_panes = "A4"; ws.auto_filter.ref = f"A3:{get_column_letter(len(COLS))}{ws.max_row}"
-wb = Workbook(); s = wb.active; s.title = "Summary"; allname = "All places"
-s["A1"] = f"{COUNTRY} destination list — places still to draw"; s["A1"].font = Font(name="Arial", bold=True, size=14)
-s["A2"] = f"As of {DAY}. Counts are formulas over the \"{allname}\" sheet. {len(drawn)} places already drawn in the first thousand are left out (their numbers are skipped)."; s["A2"].font = Font(name="Arial", italic=True, size=9, color="66717D")
-s.append([]); s.append(["Count", "Formula result"]); s["A4"].font = Font(name="Arial", bold=True); s["B4"].font = Font(name="Arial", bold=True)
-last = len(todo) + 3
-for k, f in [("Places to draw", f"=COUNTA('{allname}'!B4:B{last})"), ("World-famous", f"=COUNTIF('{allname}'!F4:F{last},\"World-famous\")"), ("National favorites", f"=COUNTIF('{allname}'!F4:F{last},\"National favorite\")"), ("Regional favorites", f"=COUNTIF('{allname}'!F4:F{last},\"Regional favorite\")"),
-             ("Stampable today", f"=COUNTIF('{allname}'!H4:H{last},\"Stampable today\")"), ("In the database, to promote", f"=COUNTIF('{allname}'!H4:H{last},\"In the database\")"), ("Not in the database, to insert", f"=COUNTIF('{allname}'!H4:H{last},\"Not in the database\")")]:
-    s.append([k, f])
-s.append([]); s.append(["By region", "Places"]); s[f"A{s.max_row}"].font = Font(name="Arial", bold=True); s[f"B{s.max_row}"].font = Font(name="Arial", bold=True)
-for reg in REGION_ORDER:
-    if any(p["region"] == reg for p in todo): s.append([reg, f"=COUNTIF('{allname}'!E4:E{last},A{s.max_row + 1})"])
-s.append([]); s.append(["Already drawn in the first thousand (left out)"]); s[f"A{s.max_row}"].font = Font(name="Arial", bold=True)
-for p in drawn: s.append([f"{p['n']:03d} {p['name']}", p["drawn"]])
-for row in s.iter_rows(min_row=4, max_row=s.max_row):
-    for cell in row:
-        if not cell.font.bold: cell.font = Font(name="Arial", size=10)
-s.column_dimensions["A"].width = 44; s.column_dimensions["B"].width = 30
-sheet(wb.create_sheet(allname), todo, f"{COUNTRY} — {len(todo)} places to draw")
-for reg in REGION_ORDER:
-    sub = [p for p in todo if p["region"] == reg]
-    if sub: sheet(wb.create_sheet(reg[:28].replace("/", "-").replace(":", "")), sub, f"{COUNTRY} — {reg} ({len(sub)})")
-xlsx = DESK / f"Globeskimmers-{COUNTRY}-destinations-{DAY}.xlsx"; wb.save(xlsx)
-esc = lambda v: html.escape(str(v or ""))
-trs = "".join(f"<tr><td class=n>{p['n']}</td><td class=b>{esc(p['name'])}</td><td>{esc(p['where'])}</td><td>{esc(p['area'])}</td><td>{esc(p['region'])}</td><td>{esc(p['tier'])}</td><td>{esc(p['category'])}</td><td>{esc(p['status'])}</td></tr>" for p in todo)
-tiers = collections.Counter(p["tier"] for p in todo); st = collections.Counter(p["status"] for p in todo)
-page = f"""<!doctype html><meta charset="utf-8"><title>{COUNTRY} destinations — GlobeSkimmers</title><style>
+def get(url, tries=3):
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as r: return json.load(r)
+        except Exception as e:
+            if i == tries - 1: return None
+            time.sleep(2 * (i + 1))
+# ── inputs shared by the commands ────────────────────────────────────────────────────────────────────────────────────
+def db_rows(folder, cc, country):
+    """The attractions rows for this country, fetched from D1 once a day into the folder."""
+    out = S / folder / f"db-{DAY}.json"
+    if not out.exists():
+        names = COUNTRY_NAMES.get(cc, [cc, country]); w = ",".join(f"'{n}'" for n in names)
+        r = subprocess.run(["npx", "wrangler", "d1", "execute", "globeskimmers-attractions", "--remote", "--json", "--command",
+                            f"SELECT id,name,city,lat,lng,qid,scope,founder_scope,category FROM attractions WHERE country IN ({w}) ORDER BY id LIMIT 12000"], capture_output=True, text=True)
+        try: rows = json.loads(r.stdout)[0]["results"]
+        except Exception: rows = []
+        json.dump(rows, open(out, "w"), ensure_ascii=False)
+    return json.load(open(out))
+def world_drawn(cc):
+    w = [p for p in json.load(open(S / "art-matches.json"))["places"] if p.get("cc") == cc]
+    tracker = [r for r in json.load(open(S / "world/world-rows3.json")) if r.get("cc") == cc]
+    have = {x["art"] for x in w}
+    for r in tracker:   # art the tracker marks under this country that the world list does not carry: trust it only when the file is live
+        art = (r.get("art") or "")[:-4]
+        if not art or art in have: continue
+        try:
+            req = urllib.request.Request(f"https://globeskimmers-api.maizasimeon.workers.dev/stamp-art/{art}.png", headers={"User-Agent": UA, "Range": "bytes=0-0"})
+            with urllib.request.urlopen(req, timeout=60) as resp: live = resp.status in (200, 206)
+        except Exception: live = False
+        if live: w.append({"art": art, "name": r["name"], "same": [r["dbId"]] if r.get("dbId") else []}); have.add(art)
+    return w, tracker
+# ── build ────────────────────────────────────────────────────────────────────────────────────────────────────────────
+def read_curated(path, cc):
+    region_map = {a: r for r, areas in REGION.get(cc, []) for a in areas}; order = [r for r, _ in REGION.get(cc, [])]
+    places = []; region = None
+    for line in open(path, encoding="utf-8"):
+        line = line.strip()
+        if not line: continue
+        if line.startswith("## "): region = line[3:].strip(); continue
+        parts = [p.strip() for p in line.split("|")]
+        if len(parts) != 5: print("bad line:", line); continue
+        name, where, area, tier, cat = parts; reg = region_map.get(area, region)
+        if reg not in order: order.append(reg)
+        places.append({"name": name, "where": where, "area": area, "region": reg, "tier": TIER[tier], "category": cat, "slug": slug(name), "source": "curated"})
+    return places, order
+def read_prior_json(path):
+    """A list made before this tool (the US list of 2026-11-22): same places, this tool's shape."""
+    rows = json.load(open(path)); rows = rows if isinstance(rows, list) else [r for v in rows.values() for r in (v if isinstance(v, list) else [])]
+    places = []; order = []
+    for r in rows:
+        reg = r.get("region") or r.get("stateName") or ""
+        if reg not in order: order.append(reg)
+        kind = r.get("kind") or ""; tier = "World-famous" if r.get("dbScope") == "world" and r.get("art") else ("National favorite" if kind == "Tourist" else "Regional favorite")
+        places.append({"name": r["name"], "where": r.get("where") or "", "area": r.get("stateName") or r.get("state") or "", "region": reg, "tier": tier, "category": r.get("category") or "",
+                       "slug": (r.get("file") or slug(r["name"]) + ".png")[:-4], "source": "prior", "dbId": r.get("dbId") or None, "visitors": r.get("visitors") or ""})
+    return places, order
+def build(folder, country, cc, src, xlsx):
+    OUT = S / folder; OUT.mkdir(parents=True, exist_ok=True)
+    places, order = read_prior_json(src) if src.endswith(".json") else read_curated(src, cc)
+    db = db_rows(folder, cc, country); by_id = {r["id"]: r for r in db}
+    world, tracker = world_drawn(cc)
+    trk = {slug(r["name"]): r for r in tracker}
+    for p in places:
+        t = trk.get(p["slug"])
+        if t and t.get("dbId") and not p.get("dbId"): p["dbId"] = t["dbId"]
+    by_slug = collections.defaultdict(list)
+    for r in db: by_slug[slug(r["name"])].append(r)
+    def match(p):
+        if p.get("dbId") and p["dbId"] in by_id: return by_id[p["dbId"]]
+        cands = by_slug.get(p["slug"]) or []
+        if not cands:
+            tk = tokens(p["name"])
+            if len(tk) >= 2: cands = [r for r in db if tk <= tokens(r["name"]) or (tokens(r["name"]) and tokens(r["name"]) <= tk and len(tokens(r["name"])) >= 2)]
+        if not cands: return None
+        cands.sort(key=lambda r: (0 if (r.get("founder_scope") or r.get("scope")) in STAMPABLE else 1, 0 if slug(r.get("city") or "") in slug(p["where"]) or slug(p["where"]) in slug(r.get("city") or "") else 1))
+        return cands[0]
+    for p in places:
+        r = match(p); p["row"] = r["id"] if r else None
+        p["status"] = ("Stampable today" if (r.get("founder_scope") or r.get("scope")) in STAMPABLE else "In the database") if r else "Not in the database"
+        if r and r.get("lat") is not None: p["lat"], p["lng"] = r["lat"], r["lng"]
+        if r and r.get("qid"): p["qid"] = r["qid"]
+    alias = ALIAS.get(cc, {}); drawn_slugs = {}
+    for w in world:
+        drawn_slugs[w["art"]] = w; drawn_slugs[alias.get(w["art"], w["art"])] = w
+        for i in w.get("same", []): drawn_slugs["id:" + i] = w
+    for p in places:
+        w = None if p["slug"] in NOT_DRAWN else (drawn_slugs.get(p["slug"]) or drawn_slugs.get("id:" + str(p.get("row"))))
+        if not w and p["slug"] not in NOT_DRAWN:
+            tk = tokens(p["name"])
+            for art, ww in drawn_slugs.items():
+                if art.startswith("id:"): continue
+                at = tokens(ww["name"])
+                if tk and at and (tk == at or (len(tk) >= 2 and tk <= at) or (len(at) >= 2 and at <= tk)): w = ww; break
+        p["drawn"] = w["art"] if w else None
+    rank = {"World-famous": 0, "National favorite": 1, "Regional favorite": 2}
+    places.sort(key=lambda p: (order.index(p["region"]) if p["region"] in order else 99, rank[p["tier"]]))
+    prev = OUT / "pins.json"; pins = json.load(open(prev)) if prev.exists() else {}
+    for i, p in enumerate(places, 1):
+        p["n"] = i; p["file"] = p["slug"] + ".png"
+        if "lat" not in p and p["slug"] in pins and pins[p["slug"]].get("lat") is not None: p["lat"], p["lng"] = pins[p["slug"]]["lat"], pins[p["slug"]]["lng"]; p["pin"] = pins[p["slug"]]["src"]
+    doc = {"country": country, "cc": cc, "folder": folder, "date": DAY, "regions": order, "places": places}
+    json.dump(doc, open(OUT / f"list-{DAY}.json", "w"), ensure_ascii=False, indent=1)
+    todo = [p for p in places if not p["drawn"]]; drawn = [p for p in places if p["drawn"]]
+    print(f"{country}: {len(places)} places · {len(drawn)} already drawn in the first thousand → {len(todo)} to draw")
+    print("  tiers:", dict(collections.Counter(p['tier'] for p in todo)), "· status:", dict(collections.Counter(p['status'] for p in todo)))
+    deliver(doc, xlsx); registry(doc)
+def deliver(doc, xlsx):
+    country, places, order = doc["country"], doc["places"], doc["regions"]
+    todo = [p for p in places if not p["drawn"]]; drawn = [p for p in places if p["drawn"]]
+    esc = lambda v: html.escape(str(v or ""))
+    nopin = sum(1 for p in todo if p["status"] == "Not in the database" and "lat" not in p)
+    trs = "".join(f"<tr><td class=n>{p['n']}</td><td class=b>{esc(p['name'])}</td><td>{esc(p['where'])}</td><td>{esc(p['area'])}</td><td>{esc(p['region'])}</td><td>{esc(p['tier'])}</td><td>{esc(p['category'])}</td><td>{esc(p['status'])}{' · pin ready' if p['status']=='Not in the database' and 'lat' in p else ''}</td></tr>" for p in todo)
+    tiers = collections.Counter(p["tier"] for p in todo); st = collections.Counter(p["status"] for p in todo)
+    page = f"""<!doctype html><meta charset="utf-8"><title>{country} destinations — GlobeSkimmers</title><style>
 @page{{size:letter landscape;margin:12mm 11mm}} body{{font-family:Helvetica,Arial,sans-serif;color:#1d2733;font-size:8.4px}}
 h1{{font-size:17px;margin:0 0 4px}} p{{margin:0 0 4px;color:#4a5560}} table{{border-collapse:collapse;width:100%}}
 thead th{{background:#243447;color:#fff;text-align:left;padding:4px 5px;font-size:8px}} thead{{display:table-header-group}}
 td{{padding:2.5px 5px;border-bottom:.5px solid #ddd;vertical-align:top}} tr:nth-child(even) td{{background:#F6F1E7}}
 td.n{{text-align:right;width:26px;color:#66717D}} td.b{{font-weight:700}} tr{{page-break-inside:avoid}}</style>
-<h1>{COUNTRY} destination list — places still to draw</h1>
-<p>As of {DAY}. {len(todo)} places, numbered within the full series of {len(places)} (world-famous first inside each region, the capital's region first). The {len(drawn)} places already drawn in the first thousand are left out and their numbers skipped: {esc(', '.join(p['name'] for p in drawn))}.</p>
-<p>World-famous {tiers.get('World-famous', 0)} · National favorites {tiers.get('National favorite', 0)} · Regional favorites {tiers.get('Regional favorite', 0)} · Stampable today {st.get('Stampable today', 0)} · In the database {st.get('In the database', 0)} · Not in the database {st.get('Not in the database', 0)}</p>
+<h1>{country} destination list — places still to draw</h1>
+<p>As of {doc['date']}. {len(todo)} places, numbered within the full series of {len(places)} (world-famous first inside each region, the capital's region first). {len(drawn)} places already drawn in the first thousand are left out and their numbers skipped: {esc(', '.join(p['name'] for p in drawn)) or 'none'}.</p>
+<p>World-famous {tiers.get('World-famous', 0)} · National favorites {tiers.get('National favorite', 0)} · Regional favorites {tiers.get('Regional favorite', 0)} · Stampable today {st.get('Stampable today', 0)} · In the database {st.get('In the database', 0)} · Not in the database {st.get('Not in the database', 0)}{f' ({nopin} still need a pin)' if nopin else ''}</p>
 <table><thead><tr><th>No.</th><th>Place</th><th>Where</th><th>Area</th><th>Region</th><th>Tier</th><th>Category</th><th>In our database</th></tr></thead><tbody>{trs}</tbody></table>"""
-htmlp = OUT / f"list-{DAY}.html"; htmlp.write_text(page, encoding="utf-8")
-pdf = DESK / f"Globeskimmers-{COUNTRY}-destinations-{DAY}.pdf"
-subprocess.run(["/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "--headless=new", "--disable-gpu", "--no-pdf-header-footer", f"--print-to-pdf={pdf}", f"file://{htmlp}"], capture_output=True)
-htmlp.unlink(missing_ok=True); print("  →", xlsx.name, "·", pdf.name, f"({pdf.stat().st_size // 1024} KB)")
+    htmlp = S / doc["folder"] / f"list-{doc['date']}.html"; htmlp.write_text(page, encoding="utf-8")
+    pdf = DESK / f"Globeskimmers-{country.replace(' ', '-')}-destinations-{doc['date']}.pdf"
+    subprocess.run(["/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "--headless=new", "--disable-gpu", "--no-pdf-header-footer", f"--print-to-pdf={pdf}", f"file://{htmlp}"], capture_output=True)
+    htmlp.unlink(missing_ok=True); print("  →", pdf.name, f"({pdf.stat().st_size // 1024} KB)" if pdf.exists() else "(PDF failed)")
+    if xlsx: deliver_xlsx(doc, todo, drawn, st)
+def deliver_xlsx(doc, todo, drawn, st):
+    from openpyxl import Workbook
+    from openpyxl.styles import Font, PatternFill, Border, Side
+    from openpyxl.utils import get_column_letter
+    COLS = [("No.", "n", 6), ("Place", "name", 34), ("Where", "where", 22), ("Area", "area", 22), ("Region", "region", 22), ("Tier", "tier", 17), ("Category", "category", 14), ("In our database", "status", 20), ("Database row", "row", 28), ("File", "file", 30)]
+    thin = Side(style="thin", color="DDDDDD"); HF = PatternFill("solid", fgColor="243447")
+    def sheet(ws, rows, title):
+        ws.append([title]); ws["A1"].font = Font(name="Arial", bold=True, size=13); ws.append([f"GlobeSkimmers · {doc['date']} · places still to draw"]); ws.append([c[0] for c in COLS])
+        for i, c in enumerate(COLS, 1):
+            cell = ws.cell(row=3, column=i); cell.font = Font(name="Arial", bold=True, color="FFFFFF"); cell.fill = HF; ws.column_dimensions[get_column_letter(i)].width = c[2]
+        for r in rows: ws.append([r.get(c[1]) or "" for c in COLS])
+        for row in ws.iter_rows(min_row=4, max_row=ws.max_row, max_col=len(COLS)):
+            for cell in row: cell.font = Font(name="Arial", size=10); cell.border = Border(bottom=thin)
+        ws.freeze_panes = "A4"
+    wb = Workbook(); s = wb.active; s.title = "Summary"; last = len(todo) + 3
+    s["A1"] = f"{doc['country']} — places still to draw"; s["A1"].font = Font(name="Arial", bold=True, size=14); s.append([]); s.append(["Count", "Formula result"])
+    for k, f in [("Places to draw", f"=COUNTA('All places'!B4:B{last})"), ("Stampable today", f"=COUNTIF('All places'!H4:H{last},\"Stampable today\")"), ("In the database", f"=COUNTIF('All places'!H4:H{last},\"In the database\")"), ("Not in the database", f"=COUNTIF('All places'!H4:H{last},\"Not in the database\")")]: s.append([k, f])
+    sheet(wb.create_sheet("All places"), todo, f"{doc['country']} — {len(todo)} places to draw")
+    for reg in doc["regions"]:
+        sub = [p for p in todo if p["region"] == reg]
+        if sub: sheet(wb.create_sheet(reg[:28].replace("/", "-").replace(":", "")), sub, f"{reg} ({len(sub)})")
+    out = DESK / f"Globeskimmers-{doc['country'].replace(' ', '-')}-destinations-{doc['date']}.xlsx"; wb.save(out); print("  →", out.name)
+def registry(doc):
+    p = S / "COUNTRIES.json"; reg = json.load(open(p)) if p.exists() else {}
+    todo = [x for x in doc["places"] if not x["drawn"]]
+    reg[doc["cc"]] = {"country": doc["country"], "folder": doc["folder"], "list": f"list-{doc['date']}.json", "date": doc["date"], "places": len(doc["places"]), "to_draw": len(todo),
+                      "stampable_today": sum(1 for x in todo if x["status"] == "Stampable today"), "to_promote": sum(1 for x in todo if x["status"] == "In the database"),
+                      "to_insert": sum(1 for x in todo if x["status"] == "Not in the database"), "pinned": sum(1 for x in todo if x["status"] == "Not in the database" and "lat" in x)}
+    json.dump(dict(sorted(reg.items())), open(p, "w"), ensure_ascii=False, indent=1)
+def latest(folder):
+    files = sorted((S / folder).glob("list-*.json")); return json.load(open(files[-1])) if files else None
+# ── pins ─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+def wikidata_pin(name, where, country):
+    q = urllib.parse.quote(f"{name} {where}".strip())
+    d = get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&search={q}&language=en&format=json&limit=5") or {}
+    hits = d.get("search") or []
+    if not hits:
+        d = get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&search={urllib.parse.quote(name)}&language=en&format=json&limit=5") or {}; hits = d.get("search") or []
+    ids = [h["id"] for h in hits][:5]
+    if not ids: return None
+    e = get(f"https://www.wikidata.org/w/api.php?action=wbgetentities&ids={'|'.join(ids)}&props=claims|labels&languages=en&format=json") or {}
+    want = tokens(name)
+    for i in ids:
+        ent = (e.get("entities") or {}).get(i) or {}; lab = ((ent.get("labels") or {}).get("en") or {}).get("value", "")
+        lt = tokens(lab)
+        if want and lt and not (want <= lt or lt <= want or len(want & lt) >= max(1, len(want) - 1)): continue
+        c = ((ent.get("claims") or {}).get("P625") or [{}])[0].get("mainsnak", {}).get("datavalue", {}).get("value")
+        if c: return {"lat": round(c["latitude"], 5), "lng": round(c["longitude"], 5), "qid": i, "src": "wikidata", "label": lab}
+    return None
+import fcntl
+def osm_pin(name, where, area, country):
+    q = urllib.parse.quote(", ".join(x for x in (name, where, area, country) if x))
+    lock = open("/tmp/claude-501/osm.lock", "a+"); fcntl.flock(lock, fcntl.LOCK_EX)   # one request a second, Mac-wide
+    try:
+        try: last = float(open("/tmp/claude-501/osm.last").read())
+        except Exception: last = 0
+        wait = 1.1 - (time.time() - last)
+        if wait > 0: time.sleep(wait)
+        d = get(f"https://nominatim.openstreetmap.org/search?format=json&limit=1&q={q}")
+        open("/tmp/claude-501/osm.last", "w").write(str(time.time()))
+    finally: fcntl.flock(lock, fcntl.LOCK_UN); lock.close()
+    if d: return {"lat": round(float(d[0]["lat"]), 5), "lng": round(float(d[0]["lon"]), 5), "qid": None, "src": "osm", "label": d[0].get("display_name", "")[:80]}
+    return None
+def pins(folder):
+    doc = latest(folder); assert doc, "build first"
+    cc, country = doc["cc"], doc["country"]; db = db_rows(folder, cc, country)
+    lats = [r["lat"] for r in db if r.get("lat") is not None]; lngs = [r["lng"] for r in db if r.get("lng") is not None]
+    box = (min(lats) - 1.5, max(lats) + 1.5, min(lngs) - 1.5, max(lngs) + 1.5) if lats else None
+    inside = lambda p: not box or (box[0] <= p["lat"] <= box[1] and box[2] <= p["lng"] <= box[3])
+    pp = S / folder / "pins.json"; cache = json.load(open(pp)) if pp.exists() else {}
+    need = [p for p in doc["places"] if p["status"] == "Not in the database" and not p["drawn"]]
+    print(f"{country}: {len(need)} places need a pin · {sum(1 for p in need if p['slug'] in cache)} cached")
+    for k, p in enumerate(need, 1):
+        if p["slug"] in cache: continue
+        pin = wikidata_pin(p["name"], p["where"], country)
+        if pin and not inside(pin): pin = None
+        if not pin:
+            pin = osm_pin(p["name"], p["where"], p["area"], country)
+            if pin and not inside(pin): pin = None
+        cache[p["slug"]] = pin or {"lat": None, "lng": None, "src": None}
+        if k % 25 == 0: json.dump(cache, open(pp, "w"), ensure_ascii=False, indent=0); print(f"  {k}/{len(need)}", flush=True)
+        time.sleep(0.4)
+    json.dump(cache, open(pp, "w"), ensure_ascii=False, indent=0)
+    for p in doc["places"]:
+        c = cache.get(p["slug"])
+        if "lat" not in p and c and c.get("lat") is not None: p["lat"], p["lng"], p["pin"] = c["lat"], c["lng"], c["src"]; p["qid"] = c.get("qid") or p.get("qid")
+    json.dump(doc, open(S / folder / doc_file(folder), "w"), ensure_ascii=False, indent=1)
+    # the SQL: rows for the pinned places, promotions for the ones in the database but not stampable
+    scope = {"World-famous": "world", "National favorite": "national", "Regional favorite": "regional"}; pop = {"world": 500000, "national": 200000, "regional": 100000}
+    wide = {"national_park", "mountain", "island", "lake", "district", "beach", "trail", "viewpoint", "village", "gorge", "national park", "preserve", "scenic", "valley"}
+    lines = [f"-- {country}: the destination list of {doc['date']} made stampable (founder program, 2026-12-16). Idempotent. Run once:",
+             f"--   npx wrangler d1 execute globeskimmers-attractions --remote --file=scripts/stamp-art/{folder}/d1-{folder}-stamps.sql",
+             "-- Pins: Wikidata P625 where found, else OpenStreetMap, always inside the country's own box. A row with no pin is left out (hand pin)."]
+    ins = promo = nopin = 0; missing = []
+    for p in doc["places"]:
+        if p["drawn"]: continue
+        sc = scope[p["tier"]]
+        if p["status"] == "In the database" and p.get("row"):
+            lines.append(f"UPDATE attractions SET founder_scope='{sc}' WHERE id='{p['row']}' AND (founder_scope IS NULL OR founder_scope='local'); -- {p['n']:03d} {p['name']}"); promo += 1
+        elif p["status"] == "Not in the database":
+            if "lat" not in p: nopin += 1; missing.append(f"{p['n']:03d} {p['name']} · {p['where']}"); continue
+            rid = f"icon:{p['qid']}" if p.get("qid") else f"icon:{p['slug']}"; esc = lambda v: str(v or "").replace("'", "''")
+            cat = (p.get("category") or "landmark").replace(" ", "_"); rad = 3000 if cat in wide else 400
+            qid = "'" + p["qid"] + "'" if p.get("qid") else "NULL"
+            lines.append(f"INSERT OR IGNORE INTO attractions (id,name,category,lat,lng,city,country,source,source_id,footprint_radius_m,tier,scope,founder_scope,qid,popularity) VALUES ('{rid}','{esc(p['name'])}','{esc(cat)}',{p['lat']:.5f},{p['lng']:.5f},'{esc(p['where'])}','{esc(country)}','stamp_art','{p['slug']}',{rad},'page','{sc}','{sc}',{qid},{pop[sc]}); -- {p['n']:03d} pin ({p.get('pin')}) · {esc(p['name'])}"); ins += 1
+    if missing: lines.append("-- Still need a hand pin: " + "; ".join(missing))
+    (S / folder / f"d1-{folder}-stamps.sql").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"  SQL: {ins} rows to insert · {promo} promotions · {nopin} without a pin → scripts/stamp-art/{folder}/d1-{folder}-stamps.sql")
+    if missing: print("  no pin:", "; ".join(missing[:30]), "…" if len(missing) > 30 else "")
+    registry(doc)
+def doc_file(folder): return sorted((S / folder).glob("list-*.json"))[-1].name
+if __name__ == "__main__":
+    cmd = sys.argv[1]
+    if cmd == "build": build(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5], "--xlsx" in sys.argv)
+    elif cmd == "pins": pins(sys.argv[2])
+    elif cmd == "pdf": d = latest(sys.argv[2]); deliver(d, "--xlsx" in sys.argv)
+    else: print(__doc__)

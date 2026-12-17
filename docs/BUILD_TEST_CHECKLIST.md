@@ -5676,3 +5676,10 @@ files backed up to `~/Desktop/Stamp inbox/_replaced/china-2026-12-16/`, uploaded
 them, manifest rebuilt and verified (6 live spot checks). Orange Isle was among the identical files — the hold stands.
 **Activate:** "push" (manifest + REDRAWN) → "run the OTA" (phones drop the cached 27).
 
+### 2026-12-16 (night) — the world list program: tool, brief, registry; United States 2,705 to draw — COMMITTED
+
+`country-list.py build|pins|pdf`, `COUNTRY_LIST_BRIEF.md`, `COUNTRIES.json`; the globe builder places every saved list (pending dots
+before the SQL). US PDF on the Desktop. India/Japan/US pins + SQL files generating in the background; wave-1 agents on Thailand,
+South Korea, Vietnam. **Activate per country:** founder runs `scripts/stamp-art/<folder>/d1-<folder>-stamps.sql` → the places are
+stampable (typographic stamp until art lands) → push (globe data) → the art later via the intake recipe.
+

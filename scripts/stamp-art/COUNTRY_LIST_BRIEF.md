@@ -1,0 +1,45 @@
+# The country-list program — brief for every agent that makes one (founder, 2026-12-16)
+
+Founder's words: "I want an AI agent to create the list for the rest of the countries of the world, the same ask as we have
+asked for Philippines, China, India, and Japan. I only need the list in PDF… save that list so that anytime I need it I can
+ask it of you… only a list of places that are not in the top 1000… I want all of the cities we build to be in the globe and
+placed there… tell me which ones we don't have information of… ensure they are stampable by current day users."
+
+## What one country takes (do all of it, in this order)
+
+1. **Curate** `scripts/stamp-art/<folder>/curated-<date>.txt`. Format, exactly:
+   ```
+   ## Region name
+   Place name | Town or city | Area (state / prefecture / region unit) | W | category
+   ```
+   `W` world-famous (the places every traveler on Earth knows), `N` national favorite (every local knows), `R` regional
+   favorite (the pride of its own area). Categories from this set: landmark temple shrine church mosque castle fortress palace
+   museum park national_park beach island lake waterfall mountain viewpoint heritage monument market district garden theme_park
+   hot_spring gorge cave bridge tower zoo aquarium festival village trail experience.
+   - The capital's region first, then the country's natural regions in a sensible order; inside a region write the famous first.
+   - Size: 60–150 for a small country, 250–450 for a mid-size one, 450–650 for a large one. Quality over count: a place must be
+     something a visitor to that country would recognise or seek out. No stadiums, offices, universities, hospitals, stations,
+     shopping malls (unless they are the sight), private clubs, or anything that exists only on paper.
+   - Never the word "province" anywhere. The header word for the unit is "Area".
+   - Seeds you may read: `scripts/stamp-art/world/world-rows3.json` (the world tracker; filter by `cc`; its `name`, `where`, `tier`
+     are hints, its regional tier is noisy), and the country's attractions rows (`country-list.py build` fetches them to
+     `db-<date>.json`; you may run the build once to get the snapshot, then refine the file and build again).
+2. **Build**: `python3 scripts/stamp-art/country-list.py build <folder> "<Country>" <CC> scripts/stamp-art/<folder>/curated-<date>.txt`
+   → `list-<date>.json` (the saved list), the PDF on the Desktop, and a line in `scripts/stamp-art/COUNTRIES.json`. Read the
+   printout: fix bad lines, look at what matched as "drawn" (the first thousand) and make sure those are the right places.
+3. **Pins**: `python3 scripts/stamp-art/country-list.py pins <folder>` → coordinates for every place without a database row
+   (Wikidata, then OpenStreetMap, always inside the country's box), `d1-<folder>-stamps.sql` for the founder, and lat/lng in the
+   list so the globe can place every dot. Read the "no pin" line and pin those by hand in `pins.json` when you know the place
+   (`{"lat":…, "lng":…, "src":"hand"}`), then run `pins` again.
+4. **Globe**: `python3 scripts/explore/build-places.py` (every list with coordinates becomes dots) and
+   `python3 scripts/stamp-art/manifest.py verify philippines` + `… verify china` still pass.
+5. **Report back** (this is what the founder reads): places / to draw / drawn already / stampable today / to promote / to insert /
+   without a pin (named) — and the honest list of places with no card information yet (every place without an entry in
+   `site/explore/data/feat.json`; today that is almost all of them, so say the count and name the world-famous ones).
+6. **Commit** `scripts/stamp-art/<folder>/` with the subject `Stamp lists: <Country> (<N>, <M> to draw)`. Never push.
+
+## Rules that never bend
+- The first thousand are sacred: anything the build marks `drawn` keeps its number and stays out of the PDF.
+- Numbers are permanent once a list is published; a second pass appends, never renumbers.
+- No invented places, no invented pins: a place you cannot pin stays on the "no pin" line for a hand pin.
+- Never write to the live database, never push, never print the founder's name or the app's name into an outside request.

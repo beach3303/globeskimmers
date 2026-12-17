@@ -1918,3 +1918,25 @@ of view… build the most impressive out there." BUILT (site/explore, commit e62
 default and rising on a tap, 1×/2×/3× spin, oceans + 45 seas, the Earth look (NASA Blue Marble reprojected under the lines).
 Ships with the site on "push"; no OTA needed (the app frames the site page).
 
+## 2026-12-16 (night) — THE WORLD LIST PROGRAM (founder's standing order)
+
+Founder: "I want an AI agent to create the list for the rest of the countries of the world, the same ask as… Philippines,
+China, India, and Japan. I only need the list in PDF… save that list so that anytime I need it I can ask it of you. The next one
+I wanna make is the USA list… only a list of places that are not in the top 1000… I want all of the cities we build to be in
+the globe and placed there… tell me which ones we don't have information of… ensure they are stampable by current day users."
+
+**How it runs (built tonight):** `scripts/stamp-art/COUNTRY_LIST_BRIEF.md` is the brief every agent follows; the tool is
+`scripts/stamp-art/country-list.py` (build → PDF on the Desktop + `list-<date>.json` in the repo; pins → coordinates for every
+place without a row + `d1-<folder>-stamps.sql` for her to run + lat/lng so the globe places them before the SQL; pdf → the list
+again on request). `scripts/stamp-art/COUNTRIES.json` is the registry ("show me the X list" = `country-list.py pdf <folder>`).
+The globe builder places every saved list. Stampable = the founder runs the country's SQL file; until then the dots show as pending.
+
+**Done tonight:** United States (2,825 → 2,705 to draw; pins running), India and Japan rebuilt through the program (pins + SQL
+running). **Wave 1 agents launched:** Thailand, South Korea, Vietnam. **Order after that** (her word can reorder): Italy, France,
+Spain, United Kingdom, Mexico, South Korea done, Indonesia, Malaysia, Singapore, Taiwan, Hong Kong & Macau, Türkiye, Greece,
+Portugal, Germany, Switzerland, Austria, Netherlands, UAE, Egypt, Morocco, Australia, New Zealand, Canada, Brazil, Peru,
+Argentina, then every remaining country by visitor volume. About five countries a session, so the whole world takes a few weeks.
+
+**Card information:** every place outside the 32 hand-written cards has none yet; the honest count per country is in each
+agent's report. The cards get written in-session from Wikipedia/Wikivoyage sources (no API key), world-famous first.
+
