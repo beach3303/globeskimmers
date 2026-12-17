@@ -26,3 +26,11 @@
   Cache-Control: public, max-age=300
 /sotd/*
   Cache-Control: public, max-age=86400
+
+# /explore — the globe, framed inside the app's Explore tab (src/pages/Explore.jsx, 2026-12-16). The site-wide
+# X-Frame-Options: DENY would refuse the frame, so this path drops it and names the app's WebView origins
+# (capacitor://localhost on iOS, https://localhost and http://localhost on Android) plus the site itself.
+/explore/*
+  ! X-Frame-Options
+  Content-Security-Policy: frame-ancestors 'self' capacitor://localhost ionic://localhost https://localhost http://localhost
+
