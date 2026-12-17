@@ -1940,3 +1940,8 @@ Peru, Argentina, then every remaining country by visitor volume. About five coun
 **Card information:** every place outside the 32 hand-written cards has none yet; the honest count per country is in each
 agent's report. The cards get written in-session from Wikipedia/Wikivoyage sources (no API key), world-famous first.
 
+**2026-12-17 06:00 — lists done for 16 countries** (US, IN, JP, TH, KR, VN, FR, ES, MX, AE, BR*, GB, IT, MY, TR, ID; *Brazil short at 236,
+to extend) with pins and a SQL file each (4,481 rows, 1,406 promotions; 332 hand pins left). Globe rebuilt with all of them. Taiwan,
+Singapore, Hong Kong & Macau stopped by the usage limit, resumed 06:00. Next on my call: Greece, Portugal, Germany, Switzerland,
+Austria, Netherlands, Egypt, Morocco, Australia, New Zealand, Canada, Peru, Argentina, then the rest by visitor volume.
+
