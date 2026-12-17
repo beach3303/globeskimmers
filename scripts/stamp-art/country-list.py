@@ -38,7 +38,7 @@ TRACKER_ART_IGNORE = {"FR": {"pantheon", "notre-dame"}, "TR": {"roman-baths"}}  
                                                             # duplicate of the Paris cathedral hung on Dijon's "Notre Dame" — its two tokens would mark every Notre-Dame-… drawn
 ALIAS = {"IN": {"city-palace": "city-palace-udaipur", "meenakshi-temple": "meenakshi-amman-temple", "kerala-backwaters": "kerala-backwaters-alleppey", "dal-lake": "dal-lake-shikaras"},
          "JP": {"senso-ji-temple": "senso-ji", "great-buddha-of-kamakura": "kamakura-great-buddha", "hakone-lake-ashi": "lake-ashi", "blue-pond": "biei-blue-pond", "kumano-kodo": "kumano-kodo-trail", "shurijo-castle": "shuri-castle"}}
-COUNTRY_NAMES = {"US": ["US", "United States", "USA"], "IN": ["IN", "India"], "JP": ["JP", "Japan"], "PH": ["PH", "Philippines"], "CN": ["CN", "China"]}
+COUNTRY_NAMES = {"HK": ["HK", "Hong Kong", "Hong Kong (territory)"], "MO": ["MO", "Macau", "Macao", "Macau (territory)"], "TR": ["TR", "Türkiye", "Turkey"], "US": ["US", "United States", "USA"], "IN": ["IN", "India"], "JP": ["JP", "Japan"], "PH": ["PH", "Philippines"], "CN": ["CN", "China"]}
 def slug(s):
     s = "".join(ch for ch in unicodedata.normalize("NFKD", str(s or "")) if not unicodedata.combining(ch))
     s = re.sub(r"\([^)]*\)", " ", s).lower().replace("'", "").replace("’", "")
