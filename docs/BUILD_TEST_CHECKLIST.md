@@ -5635,3 +5635,14 @@ older `china/d1-vintage-new-8.sql` → "push" → "run the OTA" (REDRAWN + the F
 collectibles all ride the same OTA). Verify after: Mayon Volcano on a phone shows the 12-16 drawing; Secret Beach Siargao
 pin (Dapa) — her VERIFY.
 
+### 2026-12-16 (afternoon) — Explore globe on the site + admin-only app page — COMMITTED, NOT PUSHED
+
+- `site/explore/` (page + data) ships with the site Action on push; `src/pages/Explore.jsx` frames it, admins only; link under
+  Admin → Analytics → "Explore the globe (admin preview) →". Thumbs: Philippines (443) + China series (580) + world set (778)
+  uploaded to R2 `stamp-art/thumb/` (see the thumbs jobs); `scripts/stamp-art/thumbs.mjs` is the step for every future upload.
+- `python3 scripts/explore/build-places.py` after every reviewed upload; `manifest.py verify` fails when a drawn stamp is off the globe.
+- Founder ran d1-ph-new-3.sql (3 rows written) and is running d1-audit-fixes + d1-vintage-new-8.
+
+**Activate:** "push" → site Action (globe live at globeskimmers.io/explore/) + worker → "run the OTA" (the Explore page for admins).
+Verify: open Admin → Analytics on a phone → Explore the globe → the globe spins, a Philippine stamp shows its thumb.
+

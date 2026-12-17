@@ -1890,8 +1890,10 @@ and only put it in admin's phone for now? i want to find a cheaper way to get in
 - **Done:** docs/audits/stamp-audit-2026-12-16.md (no wrong art on any of 1,044 files; Summer Palace fix; nine China ids;
   Balangiga pin SQL). Protected lists = the two manifests + `manifest.py verify`. Globe mock now carries every drawn stamp
   as its own dot (3,160). Philippines 136–186 vintage + 396/397/439 LIVE on R2 (push + OTA pending).
-- **Decided by her words, queued next:** the globe inside the app as an admin-only page (Admin Portal link, not the tab
-  bar), data served from globeskimmers.io so the bundle stays small, shipped by OTA. Build starts after this audit lands.
+- **BUILT the same afternoon:** the globe inside the app as an admin-only page (`src/pages/Explore.jsx` framing
+  globeskimmers.io/explore/?app=1; link under Admin → Analytics), data on the site, stamp thumbs on R2; every drawn stamp is a
+  dot and `manifest.py verify` enforces it. Push + OTA pending. Next for members: a tab in the bar, the stamp-from-the-globe
+  hand-off (postMessage), the place cards written in-session.
 - **Cheaper cards:** no Anthropic key needed. Claude writes the place cards in-session from the Wikipedia/Wikivoyage
   sources already pulled (guide/sources, 438 PH), in batches; the API batch stays an option (Haiku 5.5 ≈ US$ 0.15 for the
   Philippines, Opus 5.5 ≈ US$ 5.66).
