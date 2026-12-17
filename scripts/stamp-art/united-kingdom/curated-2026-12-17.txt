@@ -1,0 +1,563 @@
+## London
+Big Ben (Elizabeth Tower) | London | London | W | tower
+Tower Bridge | London | London | W | bridge
+Buckingham Palace | London | London | W | palace
+Tower of London | London | London | W | castle
+British Museum | London | London | W | museum
+Westminster Abbey | London | London | W | church
+St Paul's Cathedral | London | London | W | church
+London Eye | London | London | W | landmark
+The Shard | London | London | W | tower
+Trafalgar Square | London | London | W | landmark
+Piccadilly Circus | London | London | W | landmark
+Hyde Park | London | London | W | park
+Abbey Road (Zebra Crossing & Studios) | London | London | W | landmark
+Tate Modern | London | London | W | museum
+National Gallery | London | London | W | museum
+Natural History Museum | London | London | W | museum
+Victoria and Albert Museum | London | London | W | museum
+Covent Garden | London | London | W | district
+Camden Market | London | London | W | market
+Borough Market | London | London | W | market
+Notting Hill & Portobello Road Market | London | London | W | district
+Kensington Palace | London | London | W | palace
+Royal Observatory Greenwich | London | London | W | landmark
+Royal Botanic Gardens, Kew | London | London | W | garden
+Hampton Court Palace | East Molesey | London | W | palace
+Oxford Street | London | London | W | district
+Soho | London | London | W | district
+Harrods | London | London | W | landmark
+Madame Tussauds London | London | London | W | museum
+Shakespeare's Globe | London | London | W | landmark
+Sherlock Holmes Museum (221B Baker Street) | London | London | W | museum
+Notting Hill Carnival | London | London | W | festival
+St James's Park | London | London | N | park
+Regent's Park | London | London | N | park
+Kensington Gardens | London | London | N | garden
+Science Museum | London | London | N | museum
+Tate Britain | London | London | N | museum
+National Portrait Gallery | London | London | N | museum
+Imperial War Museum | London | London | N | museum
+Churchill War Rooms | London | London | N | museum
+Sir John Soane's Museum | London | London | N | museum
+Wallace Collection | London | London | N | museum
+HMS Belfast | London | London | N | landmark
+Millennium Bridge | London | London | N | bridge
+Leadenhall Market | London | London | N | market
+Sky Garden | London | London | N | viewpoint
+30 St Mary Axe (The Gherkin) | London | London | N | tower
+Monument to the Great Fire of London | London | London | N | monument
+Royal Albert Hall | London | London | N | landmark
+Albert Memorial | London | London | N | monument
+Battersea Power Station | London | London | N | landmark
+Southbank Centre & South Bank | London | London | N | district
+Somerset House | London | London | N | landmark
+Leicester Square | London | London | N | landmark
+Chinatown London | London | London | N | district
+Carnaby Street | London | London | N | district
+Brick Lane Market & Street Art | London | London | N | district
+Shoreditch | London | London | N | district
+Cutty Sark | London | London | N | landmark
+Old Royal Naval College | London | London | N | heritage
+National Maritime Museum | London | London | N | museum
+Highgate Cemetery | London | London | N | heritage
+Hampstead Heath | London | London | N | park
+Richmond Park | London | London | N | park
+London Zoo | London | London | N | zoo
+Marble Arch | London | London | N | monument
+Downing Street | London | London | N | landmark
+Horse Guards Parade | London | London | N | landmark
+Royal Opera House | London | London | N | landmark
+Theatreland (Shaftesbury Avenue) | London | London | N | district
+Thames River Cruise (Westminster to Greenwich) | London | London | N | experience
+Afternoon Tea at The Ritz | London | London | N | experience
+Chelsea Flower Show | London | London | N | festival
+Chessington World of Adventures | Chessington | London | N | theme_park
+Kenwood House | London | London | R | heritage
+Westminster Cathedral | London | London | R | church
+Southwark Cathedral | London | London | R | church
+Liberty London | London | London | R | landmark
+Fortnum & Mason | London | London | R | landmark
+Columbia Road Flower Market | London | London | R | market
+Old Spitalfields Market | London | London | R | market
+Little Venice | London | London | R | district
+Alexandra Palace | London | London | R | landmark
+Eltham Palace | London | London | R | palace
+St Dunstan-in-the-East Garden | London | London | R | garden
+Neal's Yard | London | London | R | landmark
+London Dungeon | London | London | R | experience
+## South East England
+Windsor Castle | Windsor | South East England | W | castle
+Radcliffe Camera | Oxford | South East England | W | landmark
+Christ Church, Oxford | Oxford | South East England | W | heritage
+Blenheim Palace | Woodstock | South East England | W | palace
+Canterbury Cathedral | Canterbury | South East England | W | church
+White Cliffs of Dover | Dover | South East England | W | viewpoint
+Brighton Palace Pier | Brighton | South East England | W | landmark
+Seven Sisters Cliffs | Seaford | South East England | W | viewpoint
+Highclere Castle (Downton Abbey) | Newbury | South East England | W | castle
+Legoland Windsor Resort | Windsor | South East England | N | theme_park
+Bodleian Library | Oxford | South East England | N | heritage
+Ashmolean Museum | Oxford | South East England | N | museum
+Bridge of Sighs, Oxford (Hertford Bridge) | Oxford | South East England | N | bridge
+Pitt Rivers Museum & Oxford University Museum of Natural History | Oxford | South East England | N | museum
+Bicester Village | Bicester | South East England | N | district
+Dover Castle | Dover | South East England | N | castle
+Leeds Castle | Maidstone | South East England | N | castle
+Hever Castle | Edenbridge | South East England | N | castle
+Bodiam Castle | Robertsbridge | South East England | N | castle
+Arundel Castle | Arundel | South East England | N | castle
+Royal Pavilion | Brighton | South East England | N | palace
+The Lanes, Brighton | Brighton | South East England | N | district
+Beachy Head | Eastbourne | South East England | N | viewpoint
+South Downs National Park | Midhurst | South East England | N | national_park
+Battle Abbey & 1066 Battlefield | Battle | South East England | N | heritage
+Rye (Mermaid Street) | Rye | South East England | N | village
+Chartwell (Churchill's Home) | Westerham | South East England | N | heritage
+Sissinghurst Castle Garden | Cranbrook | South East England | N | garden
+Winchester Cathedral | Winchester | South East England | N | church
+Winchester Great Hall & King Arthur's Round Table | Winchester | South East England | N | heritage
+Jane Austen's House | Chawton | South East England | N | museum
+New Forest National Park | Lyndhurst | South East England | N | national_park
+Beaulieu National Motor Museum | Beaulieu | South East England | N | museum
+Portsmouth Historic Dockyard & HMS Victory | Portsmouth | South East England | N | museum
+Spinnaker Tower | Portsmouth | South East England | N | tower
+The Needles | Alum Bay | South East England | N | landmark
+Osborne House | East Cowes | South East England | N | palace
+Waddesdon Manor | Aylesbury | South East England | N | palace
+Bletchley Park | Milton Keynes | South East England | N | museum
+RHS Garden Wisley | Woking | South East England | N | garden
+Thorpe Park | Chertsey | South East England | N | theme_park
+Ashdown Forest (Pooh Corner) | Hartfield | South East England | N | park
+The Long Walk, Windsor Great Park | Windsor | South East England | R | park
+Oxford Covered Market | Oxford | South East England | R | market
+Brighton i360 | Brighton | South East England | R | tower
+Birling Gap | Eastbourne | South East England | R | beach
+Hastings Castle & Old Town | Hastings | South East England | R | castle
+Camber Sands | Camber | South East England | R | beach
+Turner Contemporary | Margate | South East England | R | museum
+Whitstable | Whitstable | South East England | R | village
+Knole | Sevenoaks | South East England | R | heritage
+Carisbrooke Castle | Newport | South East England | R | castle
+Cliveden | Taplow | South East England | R | garden
+## South West England
+Stonehenge | Amesbury | South West England | W | monument
+Roman Baths | Bath | South West England | W | heritage
+Royal Crescent | Bath | South West England | W | landmark
+Glastonbury Festival | Pilton | South West England | W | festival
+Durdle Door | West Lulworth | South West England | W | landmark
+Jurassic Coast | Lyme Regis | South West England | W | heritage
+St Michael's Mount | Marazion | South West England | W | island
+Eden Project | Bodelva | South West England | W | garden
+Land's End | Sennen | South West England | W | landmark
+Bath Abbey | Bath | South West England | N | church
+Pulteney Bridge | Bath | South West England | N | bridge
+Thermae Bath Spa | Bath | South West England | N | hot_spring
+Avebury Stone Circle | Avebury | South West England | N | monument
+Salisbury Cathedral | Salisbury | South West England | N | church
+Longleat Safari Park | Warminster | South West England | N | zoo
+Stourhead | Stourton | South West England | N | garden
+Lacock Village & Abbey | Lacock | South West England | N | village
+Castle Combe | Castle Combe | South West England | N | village
+Cheddar Gorge & Caves | Cheddar | South West England | N | gorge
+Wells Cathedral | Wells | South West England | N | church
+Glastonbury Tor | Glastonbury | South West England | N | viewpoint
+Clifton Suspension Bridge | Bristol | South West England | N | bridge
+SS Great Britain | Bristol | South West England | N | museum
+Bourton-on-the-Water | Bourton-on-the-Water | South West England | N | village
+Bibury (Arlington Row) | Bibury | South West England | N | village
+Hidcote Manor Garden | Chipping Campden | South West England | N | garden
+Gloucester Cathedral | Gloucester | South West England | N | church
+Lulworth Cove | West Lulworth | South West England | N | beach
+Corfe Castle | Corfe Castle | South West England | N | castle
+Old Harry Rocks | Studland | South West England | N | viewpoint
+The Cobb | Lyme Regis | South West England | N | village
+Cerne Abbas Giant | Cerne Abbas | South West England | N | monument
+Gold Hill, Shaftesbury (Hovis Hill) | Shaftesbury | South West England | N | viewpoint
+Bournemouth Beach & Pier | Bournemouth | South West England | N | beach
+Dartmoor National Park | Princetown | South West England | N | national_park
+Exmoor National Park | Dulverton | South West England | N | national_park
+Clovelly | Clovelly | South West England | N | village
+Exeter Cathedral | Exeter | South West England | N | church
+Plymouth Hoe & Smeaton's Tower | Plymouth | South West England | N | landmark
+Woolacombe Beach | Woolacombe | South West England | N | beach
+Tintagel Castle | Tintagel | South West England | N | castle
+Minack Theatre | Porthcurno | South West England | N | landmark
+Kynance Cove | Lizard | South West England | N | beach
+Lizard Point | Lizard | South West England | N | viewpoint
+St Ives Harbour & Porthmeor Beach | St Ives | South West England | N | village
+Fistral Beach | Newquay | South West England | N | beach
+Padstow | Padstow | South West England | N | village
+Bedruthan Steps | Mawgan Porth | South West England | N | viewpoint
+Lost Gardens of Heligan | Pentewan | South West England | N | garden
+Port Isaac | Port Isaac | South West England | N | village
+Botallack Mine (Poldark) | St Just | South West England | N | heritage
+Tresco Abbey Garden (Isles of Scilly) | Tresco | South West England | N | island
+The Circus, Bath | Bath | South West England | R | landmark
+Wookey Hole Caves | Wells | South West England | R | cave
+Glastonbury Abbey | Glastonbury | South West England | R | heritage
+Bristol Harbourside | Bristol | South West England | R | district
+Banksy Street Art Trail | Bristol | South West England | R | experience
+Stow-on-the-Wold | Stow-on-the-Wold | South West England | R | village
+Broadway Tower | Broadway | South West England | R | tower
+Chipping Campden | Chipping Campden | South West England | R | village
+Westonbirt Arboretum | Tetbury | South West England | R | garden
+Puzzlewood & Forest of Dean | Coleford | South West England | R | park
+Symonds Yat Rock | Symonds Yat | South West England | R | viewpoint
+Wistman's Wood | Two Bridges | South West England | R | trail
+Valley of Rocks | Lynton | South West England | R | viewpoint
+Dartmouth | Dartmouth | South West England | R | village
+Salcombe | Salcombe | South West England | R | village
+Burgh Island | Bigbury-on-Sea | South West England | R | island
+Lundy Island | Bideford | South West England | R | island
+Porthcurno Beach | Porthcurno | South West England | R | beach
+Polperro | Polperro | South West England | R | village
+Mousehole | Mousehole | South West England | R | village
+## East of England
+King's College Chapel | Cambridge | East of England | W | church
+The Backs (Punting on the River Cam) | Cambridge | East of England | W | experience
+Warner Bros. Studio Tour London - The Making of Harry Potter | Leavesden | East of England | W | experience
+Fitzwilliam Museum | Cambridge | East of England | N | museum
+Mathematical Bridge | Cambridge | East of England | N | bridge
+Ely Cathedral | Ely | East of England | N | church
+Southend Pier | Southend-on-Sea | East of England | N | landmark
+Sutton Hoo | Woodbridge | East of England | N | heritage
+Southwold Pier & Beach Huts | Southwold | East of England | N | beach
+Lavenham | Lavenham | East of England | N | village
+Norwich Cathedral | Norwich | East of England | N | church
+Norfolk Broads | Wroxham | East of England | N | national_park
+Sandringham House | Sandringham | East of England | N | palace
+Holkham Beach | Wells-next-the-Sea | East of England | N | beach
+Woburn Safari Park | Woburn | East of England | N | zoo
+IWM Duxford | Duxford | East of England | N | museum
+Bridge of Sighs, Cambridge (St John's College) | Cambridge | East of England | R | bridge
+Trinity College, Cambridge | Cambridge | East of England | R | heritage
+St Albans Cathedral | St Albans | East of England | R | church
+Audley End House & Gardens | Saffron Walden | East of England | R | palace
+Aldeburgh & The Scallop | Aldeburgh | East of England | R | beach
+Elm Hill | Norwich | East of England | R | district
+Blakeney Point Seal Trips | Blakeney | East of England | R | experience
+## The Midlands
+Shakespeare's Birthplace | Stratford-upon-Avon | West Midlands | W | museum
+Warwick Castle | Warwick | West Midlands | W | castle
+Chatsworth House | Bakewell | East Midlands | W | palace
+Peak District National Park | Bakewell | East Midlands | N | national_park
+Anne Hathaway's Cottage | Stratford-upon-Avon | West Midlands | N | heritage
+Royal Shakespeare Theatre | Stratford-upon-Avon | West Midlands | N | landmark
+Coventry Cathedral | Coventry | West Midlands | N | church
+Cadbury World | Bournville | West Midlands | N | experience
+Black Country Living Museum | Dudley | West Midlands | N | museum
+Ironbridge Gorge | Ironbridge | West Midlands | N | heritage
+Alton Towers | Alton | West Midlands | N | theme_park
+Malvern Hills | Great Malvern | West Midlands | N | mountain
+National Memorial Arboretum | Alrewas | West Midlands | N | monument
+Mam Tor | Castleton | East Midlands | N | mountain
+Dovedale Stepping Stones | Ashbourne | East Midlands | N | gorge
+Lincoln Cathedral | Lincoln | East Midlands | N | church
+Nottingham Castle | Nottingham | East Midlands | N | castle
+Sherwood Forest & the Major Oak | Edwinstowe | East Midlands | N | park
+Burghley House | Stamford | East Midlands | N | palace
+Holy Trinity Church (Shakespeare's Grave) | Stratford-upon-Avon | West Midlands | R | church
+Kenilworth Castle | Kenilworth | West Midlands | R | castle
+Selfridges Building, Bullring | Birmingham | West Midlands | R | landmark
+Jewellery Quarter | Birmingham | West Midlands | R | district
+Ludlow Castle | Ludlow | West Midlands | R | castle
+Lichfield Cathedral | Lichfield | West Midlands | R | church
+Haddon Hall | Bakewell | East Midlands | R | heritage
+Bakewell | Bakewell | East Midlands | R | village
+Peak Cavern & Blue John Cavern | Castleton | East Midlands | R | cave
+Stanage Edge | Hathersage | East Midlands | R | viewpoint
+Lincoln Castle (Magna Carta) | Lincoln | East Midlands | R | castle
+Ye Olde Trip to Jerusalem | Nottingham | East Midlands | R | landmark
+## Yorkshire & the North East
+York Minster | York | Yorkshire | W | church
+The Shambles | York | Yorkshire | W | district
+Hadrian's Wall | Hexham | North East England | W | heritage
+Durham Cathedral | Durham | North East England | W | church
+Alnwick Castle | Alnwick | North East England | W | castle
+York City Walls | York | Yorkshire | N | heritage
+Jorvik Viking Centre | York | Yorkshire | N | museum
+National Railway Museum | York | Yorkshire | N | museum
+Bettys Cafe Tea Rooms | Harrogate | Yorkshire | N | experience
+Castle Howard | Malton | Yorkshire | N | palace
+Whitby Abbey | Whitby | Yorkshire | N | heritage
+Robin Hood's Bay | Robin Hood's Bay | Yorkshire | N | village
+North York Moors National Park | Helmsley | Yorkshire | N | national_park
+North Yorkshire Moors Railway | Pickering | Yorkshire | N | experience
+Rievaulx Abbey | Helmsley | Yorkshire | N | heritage
+Yorkshire Dales National Park | Grassington | Yorkshire | N | national_park
+Malham Cove | Malham | Yorkshire | N | landmark
+Ribblehead Viaduct | Ribblehead | Yorkshire | N | bridge
+Bolton Abbey | Skipton | Yorkshire | N | heritage
+Fountains Abbey | Ripon | Yorkshire | N | heritage
+Haworth & the Bronte Parsonage | Haworth | Yorkshire | N | village
+Saltaire | Saltaire | Yorkshire | N | heritage
+Yorkshire Sculpture Park | Wakefield | Yorkshire | N | park
+Housesteads Roman Fort | Bardon Mill | North East England | N | heritage
+Vindolanda | Hexham | North East England | N | heritage
+Angel of the North | Gateshead | North East England | N | monument
+Tyne Bridge | Newcastle upon Tyne | North East England | N | bridge
+Gateshead Millennium Bridge | Gateshead | North East England | N | bridge
+Bamburgh Castle | Bamburgh | North East England | N | castle
+Alnwick Garden | Alnwick | North East England | N | garden
+Holy Island of Lindisfarne | Lindisfarne | North East England | N | island
+Beamish Museum | Beamish | North East England | N | museum
+High Force Waterfall | Middleton-in-Teesdale | North East England | N | waterfall
+Clifford's Tower | York | Yorkshire | R | castle
+Staithes | Staithes | Yorkshire | R | village
+Flamborough Head & Bempton Cliffs | Flamborough | Yorkshire | R | viewpoint
+Aysgarth Falls | Aysgarth | Yorkshire | R | waterfall
+Brimham Rocks | Pateley Bridge | Yorkshire | R | landmark
+Knaresborough & Mother Shipton's Cave | Knaresborough | Yorkshire | R | village
+Harrogate Turkish Baths | Harrogate | Yorkshire | R | hot_spring
+Skipton Castle | Skipton | Yorkshire | R | castle
+Durham Castle | Durham | North East England | R | castle
+Newcastle Quayside | Newcastle upon Tyne | North East England | R | district
+Barter Books | Alnwick | North East England | R | landmark
+Lindisfarne Castle | Lindisfarne | North East England | R | castle
+Dunstanburgh Castle | Craster | North East England | R | castle
+Farne Islands | Seahouses | North East England | R | island
+Kielder Water & Forest Park | Kielder | North East England | R | park
+Warkworth Castle | Warkworth | North East England | R | castle
+## North West England & the Lake District
+Lake District National Park | Keswick | North West England | W | national_park
+Lake Windermere | Windermere | North West England | W | lake
+Royal Albert Dock | Liverpool | North West England | W | district
+Cavern Club | Liverpool | North West England | W | landmark
+Scafell Pike | Wasdale Head | North West England | N | mountain
+Derwentwater | Keswick | North West England | N | lake
+Ullswater | Glenridding | North West England | N | lake
+Buttermere | Buttermere | North West England | N | lake
+Grasmere & Dove Cottage | Grasmere | North West England | N | village
+Hill Top (Beatrix Potter's Farm) | Near Sawrey | North West England | N | heritage
+Castlerigg Stone Circle | Keswick | North West England | N | monument
+Aira Force | Glenridding | North West England | N | waterfall
+The Beatles Story | Liverpool | North West England | N | museum
+Royal Liver Building & Pier Head | Liverpool | North West England | N | landmark
+Liverpool Cathedral | Liverpool | North West England | N | church
+Penny Lane & Strawberry Field | Liverpool | North West England | N | landmark
+Mersey Ferry | Liverpool | North West England | N | experience
+Another Place (Crosby Beach) | Crosby | North West England | N | beach
+John Rylands Library | Manchester | North West England | N | landmark
+Science and Industry Museum | Manchester | North West England | N | museum
+Northern Quarter | Manchester | North West England | N | district
+Salford Quays & The Lowry | Salford | North West England | N | district
+National Football Museum | Manchester | North West England | N | museum
+Chester Rows & City Walls | Chester | North West England | N | district
+Chester Zoo | Chester | North West England | N | zoo
+Blackpool Tower | Blackpool | North West England | N | tower
+Blackpool Pleasure Beach | Blackpool | North West England | N | theme_park
+Blackpool Illuminations | Blackpool | North West England | N | festival
+Jodrell Bank Observatory | Macclesfield | North West England | N | landmark
+Wastwater | Wasdale | North West England | R | lake
+Coniston Water | Coniston | North West England | R | lake
+Ambleside | Ambleside | North West England | R | village
+Bowness-on-Windermere | Bowness-on-Windermere | North West England | R | village
+Helvellyn | Glenridding | North West England | R | mountain
+Honister Slate Mine | Borrowdale | North West England | R | experience
+Carlisle Castle | Carlisle | North West England | R | castle
+Metropolitan Cathedral of Christ the King | Liverpool | North West England | R | church
+Formby Beach | Formby | North West England | R | beach
+Manchester Town Hall | Manchester | North West England | R | landmark
+Castlefield | Manchester | North West England | R | district
+Lancaster Castle | Lancaster | North West England | R | castle
+Lyme Park (Pemberley) | Disley | North West England | R | palace
+## Wales
+Snowdonia National Park (Mount Snowdon) | Llanberis | Wales | W | national_park
+Cardiff Castle | Cardiff | Wales | N | castle
+Cardiff Bay & Wales Millennium Centre | Cardiff | Wales | N | district
+St Fagans National Museum of History | Cardiff | Wales | N | museum
+Castell Coch | Tongwynlais | Wales | N | castle
+Caerphilly Castle | Caerphilly | Wales | N | castle
+Conwy Castle | Conwy | Wales | N | castle
+Caernarfon Castle | Caernarfon | Wales | N | castle
+Harlech Castle | Harlech | Wales | N | castle
+Beaumaris Castle | Beaumaris | Wales | N | castle
+Portmeirion | Penrhyndeudraeth | Wales | N | village
+Zip World Penrhyn Quarry | Bethesda | Wales | N | experience
+Pistyll Rhaeadr | Llanrhaeadr-ym-Mochnant | Wales | N | waterfall
+Llanfairpwllgwyngyll | Anglesey | Wales | N | village
+South Stack Lighthouse | Holyhead | Wales | N | landmark
+Llandudno Pier & the Great Orme | Llandudno | Wales | N | landmark
+Bodnant Garden | Tal-y-Cafn | Wales | N | garden
+Pontcysyllte Aqueduct | Llangollen | Wales | N | bridge
+Powis Castle & Garden | Welshpool | Wales | N | castle
+Hay-on-Wye | Hay-on-Wye | Wales | N | village
+Brecon Beacons National Park (Bannau Brycheiniog) | Brecon | Wales | N | national_park
+Pen y Fan | Brecon | Wales | N | mountain
+Four Waterfalls Walk (Sgwd yr Eira) | Ystradfellte | Wales | N | waterfall
+Big Pit National Coal Museum | Blaenavon | Wales | N | museum
+Tintern Abbey | Tintern | Wales | N | heritage
+Pembrokeshire Coast National Park | Tenby | Wales | N | national_park
+Tenby | Tenby | Wales | N | village
+Barafundle Bay | Stackpole | Wales | N | beach
+St Davids Cathedral | St Davids | Wales | N | church
+Pembroke Castle | Pembroke | Wales | N | castle
+Rhossili Bay & Worm's Head | Rhossili | Wales | N | beach
+National Museum Cardiff | Cardiff | Wales | R | museum
+Barry Island | Barry | Wales | R | beach
+Swallow Falls | Betws-y-Coed | Wales | R | waterfall
+Betws-y-Coed | Betws-y-Coed | Wales | R | village
+Llechwedd Slate Caverns | Blaenau Ffestiniog | Wales | R | cave
+Ffestiniog & Welsh Highland Railways | Porthmadog | Wales | R | experience
+Devil's Bridge Falls | Devil's Bridge | Wales | R | waterfall
+Chepstow Castle | Chepstow | Wales | R | castle
+Skomer Island | Marloes | Wales | R | island
+Blue Lagoon, Abereiddy | Abereiddy | Wales | R | experience
+Three Cliffs Bay | Gower | Wales | R | beach
+Dylan Thomas Boathouse | Laugharne | Wales | R | heritage
+Cadair Idris | Dolgellau | Wales | R | mountain
+Gwrych Castle | Abergele | Wales | R | castle
+## Edinburgh
+Edinburgh Castle | Edinburgh | Scotland | W | castle
+Royal Mile | Edinburgh | Scotland | W | district
+Arthur's Seat & Holyrood Park | Edinburgh | Scotland | W | mountain
+Edinburgh Festival Fringe | Edinburgh | Scotland | W | festival
+Royal Edinburgh Military Tattoo | Edinburgh | Scotland | W | festival
+Forth Bridge | South Queensferry | Scotland | W | bridge
+Palace of Holyroodhouse | Edinburgh | Scotland | N | palace
+Calton Hill | Edinburgh | Scotland | N | viewpoint
+Scott Monument | Edinburgh | Scotland | N | monument
+Princes Street Gardens | Edinburgh | Scotland | N | garden
+Victoria Street & Grassmarket | Edinburgh | Scotland | N | district
+National Museum of Scotland | Edinburgh | Scotland | N | museum
+Greyfriars Bobby & Greyfriars Kirkyard | Edinburgh | Scotland | N | monument
+St Giles' Cathedral | Edinburgh | Scotland | N | church
+Dean Village | Edinburgh | Scotland | N | village
+Royal Botanic Garden Edinburgh | Edinburgh | Scotland | N | garden
+Royal Yacht Britannia | Leith | Scotland | N | landmark
+The Real Mary King's Close | Edinburgh | Scotland | N | experience
+Hogmanay Edinburgh | Edinburgh | Scotland | N | festival
+Rosslyn Chapel | Roslin | Scotland | N | church
+New Town of Edinburgh | Edinburgh | Scotland | N | district
+Scottish National Gallery | Edinburgh | Scotland | R | museum
+Camera Obscura & World of Illusions | Edinburgh | Scotland | R | experience
+Scotch Whisky Experience | Edinburgh | Scotland | R | experience
+Edinburgh Zoo | Edinburgh | Scotland | R | zoo
+Portobello Beach | Edinburgh | Scotland | R | beach
+## Glasgow, the Lowlands & the Borders
+Loch Lomond & The Trossachs National Park | Balloch | Scotland | W | national_park
+Old Course (St Andrews Links) | St Andrews | Scotland | W | landmark
+Kelvingrove Art Gallery & Museum | Glasgow | Scotland | N | museum
+Glasgow Cathedral & Necropolis | Glasgow | Scotland | N | church
+Riverside Museum | Glasgow | Scotland | N | museum
+George Square & City Chambers | Glasgow | Scotland | N | landmark
+Burrell Collection | Glasgow | Scotland | N | museum
+The Kelpies | Falkirk | Scotland | N | monument
+Falkirk Wheel | Falkirk | Scotland | N | landmark
+Stirling Castle | Stirling | Scotland | N | castle
+Wallace Monument | Stirling | Scotland | N | monument
+Doune Castle | Doune | Scotland | N | castle
+Linlithgow Palace | Linlithgow | Scotland | N | palace
+St Andrews Cathedral & Castle | St Andrews | Scotland | N | heritage
+V&A Dundee | Dundee | Scotland | N | museum
+Glamis Castle | Forfar | Scotland | N | castle
+Scone Palace | Perth | Scotland | N | palace
+Melrose Abbey | Melrose | Scotland | N | heritage
+Abbotsford House | Melrose | Scotland | N | heritage
+Gretna Green Famous Blacksmiths Shop | Gretna Green | Scotland | N | village
+Caerlaverock Castle | Dumfries | Scotland | N | castle
+Culzean Castle | Maybole | Scotland | N | castle
+Robert Burns Birthplace Museum | Alloway | Scotland | N | museum
+Isle of Arran & Goatfell | Brodick | Scotland | N | island
+New Lanark | Lanark | Scotland | N | heritage
+Buchanan Street | Glasgow | Scotland | R | district
+Glasgow Botanic Gardens | Glasgow | Scotland | R | garden
+Mackintosh at the Willow | Glasgow | Scotland | R | experience
+Ashton Lane | Glasgow | Scotland | R | district
+Conic Hill | Balmaha | Scotland | R | viewpoint
+Luss | Luss | Scotland | R | village
+Loch Katrine | Trossachs | Scotland | R | lake
+Culross | Culross | Scotland | R | village
+West Sands Beach, Fife | St Andrews | Scotland | R | beach
+Anstruther & the East Neuk | Anstruther | Scotland | R | village
+Falkland Palace | Falkland | Scotland | R | palace
+Galloway Forest Dark Sky Park | Newton Stewart | Scotland | R | park
+## Scottish Highlands & Islands
+Loch Ness | Drumnadrochit | Scotland | W | lake
+Ben Nevis | Fort William | Scotland | W | mountain
+Glenfinnan Viaduct | Glenfinnan | Scotland | W | bridge
+Glencoe | Glencoe | Scotland | W | mountain
+Isle of Skye (Old Man of Storr) | Portree | Scotland | W | island
+Eilean Donan Castle | Dornie | Scotland | W | castle
+Urquhart Castle | Drumnadrochit | Scotland | N | castle
+Culloden Battlefield | Inverness | Scotland | N | heritage
+Jacobite Steam Train | Fort William | Scotland | N | experience
+Quiraing | Staffin | Scotland | N | viewpoint
+Fairy Pools | Glenbrittle | Scotland | N | waterfall
+Neist Point Lighthouse | Glendale | Scotland | N | landmark
+Kilt Rock & Mealt Falls | Staffin | Scotland | N | waterfall
+Dunvegan Castle | Dunvegan | Scotland | N | castle
+Portree Harbour | Portree | Scotland | N | village
+Talisker Distillery | Carbost | Scotland | N | experience
+Applecross Pass (Bealach na Ba) | Applecross | Scotland | N | viewpoint
+North Coast 500 | Inverness | Scotland | N | experience
+Smoo Cave | Durness | Scotland | N | cave
+John o' Groats | John o' Groats | Scotland | N | landmark
+Duncansby Stacks | John o' Groats | Scotland | N | viewpoint
+Dunrobin Castle | Golspie | Scotland | N | castle
+Cairngorms National Park | Aviemore | Scotland | N | national_park
+Balmoral Castle | Ballater | Scotland | N | castle
+Glenfiddich Distillery (Speyside Whisky Trail) | Dufftown | Scotland | N | experience
+Dunnottar Castle | Stonehaven | Scotland | N | castle
+Queen's View | Pitlochry | Scotland | N | viewpoint
+Oban & McCaig's Tower | Oban | Scotland | N | landmark
+Isle of Mull & Tobermory | Tobermory | Scotland | N | island
+Iona Abbey | Iona | Scotland | N | heritage
+Staffa & Fingal's Cave | Staffa | Scotland | N | cave
+Kilchurn Castle | Dalmally | Scotland | N | castle
+Isle of Islay Distilleries | Port Ellen | Scotland | N | island
+Skara Brae | Stromness | Scotland | N | heritage
+Ring of Brodgar | Stenness | Scotland | N | monument
+Old Man of Hoy | Hoy | Scotland | N | landmark
+Up Helly Aa | Lerwick | Scotland | N | festival
+Callanish Standing Stones | Isle of Lewis | Scotland | N | monument
+Luskentyre Beach | Isle of Harris | Scotland | N | beach
+St Kilda | St Kilda | Scotland | N | island
+Clava Cairns | Inverness | Scotland | R | monument
+Cawdor Castle | Nairn | Scotland | R | castle
+Three Sisters of Glen Coe | Glencoe | Scotland | R | viewpoint
+Glen Etive | Glencoe | Scotland | R | viewpoint
+Fairy Glen | Uig | Scotland | R | landmark
+Sligachan Old Bridge | Sligachan | Scotland | R | bridge
+Plockton | Plockton | Scotland | R | village
+Achmelvich Beach | Lochinver | Scotland | R | beach
+Sandwood Bay | Kinlochbervie | Scotland | R | beach
+Corrieshalloch Gorge | Braemore | Scotland | R | gorge
+Ullapool | Ullapool | Scotland | R | village
+Braemar Gathering | Braemar | Scotland | R | festival
+Rannoch Moor | Rannoch | Scotland | R | viewpoint
+Inveraray Castle | Inveraray | Scotland | R | castle
+Silver Sands of Morar | Morar | Scotland | R | beach
+St Magnus Cathedral | Kirkwall | Scotland | R | church
+Italian Chapel | Lamb Holm | Scotland | R | church
+Isle of Barra & Traigh Mhor | Castlebay | Scotland | R | island
+## Northern Ireland
+Giant's Causeway | Bushmills | Northern Ireland | W | landmark
+Titanic Belfast | Belfast | Northern Ireland | W | museum
+Carrick-a-Rede Rope Bridge | Ballintoy | Northern Ireland | W | bridge
+Dark Hedges | Ballymoney | Northern Ireland | W | landmark
+Dunluce Castle | Bushmills | Northern Ireland | N | castle
+Old Bushmills Distillery | Bushmills | Northern Ireland | N | experience
+Causeway Coastal Route | Ballycastle | Northern Ireland | N | experience
+Mussenden Temple & Downhill Demesne | Castlerock | Northern Ireland | N | landmark
+Belfast City Hall | Belfast | Northern Ireland | N | landmark
+Belfast Peace Walls & Murals | Belfast | Northern Ireland | N | experience
+Saint George's Market | Belfast | Northern Ireland | N | market
+Derry City Walls | Derry | Northern Ireland | N | heritage
+Bogside Murals & Free Derry Corner | Derry | Northern Ireland | N | monument
+Mourne Mountains & Slieve Donard | Newcastle | Northern Ireland | N | mountain
+Castle Ward (Winterfell) | Strangford | Northern Ireland | N | castle
+Cuilcagh Boardwalk Trail | Enniskillen | Northern Ireland | N | trail
+Glenariff Forest Park | Glenariff | Northern Ireland | N | park
+The Gobbins Cliff Path | Islandmagee | Northern Ireland | N | trail
+Carrickfergus Castle | Carrickfergus | Northern Ireland | N | castle
+Ballintoy Harbour | Ballintoy | Northern Ireland | R | village
+Whiterocks Beach | Portrush | Northern Ireland | R | beach
+Cathedral Quarter | Belfast | Northern Ireland | R | district
+Crumlin Road Gaol | Belfast | Northern Ireland | R | heritage
+Cave Hill | Belfast | Northern Ireland | R | viewpoint
+Peace Bridge | Derry | Northern Ireland | R | bridge
+Tollymore Forest Park | Newcastle | Northern Ireland | R | park
+Mount Stewart | Newtownards | Northern Ireland | R | garden
+Rathlin Island | Ballycastle | Northern Ireland | R | island
