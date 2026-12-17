@@ -45,6 +45,7 @@ def slug(s):
     return re.sub(r"^-+|-+$", "", re.sub(r"[^a-z0-9]+", "-", s))
 FILLER = {"the", "of", "and", "temple", "shrine", "fort", "fortress", "palace", "park", "national", "beach", "island", "lake", "falls", "garden", "gardens", "museum", "city", "old", "town", "village", "district", "castle", "mount", "mountain", "ji", "jingu", "taisha", "dera", "ruins", "site", "great", "state", "historic", "historical", "memorial"}
 tokens = lambda s: {t for t in slug(s).split("-") if t and t not in FILLER}
+class RateLimited(Exception): pass
 _last_call = [0.0]
 def get(url, tries=4, pace=1.0):
     """One polite request a second to the free services; a 429 means stop for two minutes, then try again."""
@@ -56,7 +57,9 @@ def get(url, tries=4, pace=1.0):
                 _last_call[0] = time.time(); return json.load(r)
         except urllib.error.HTTPError as e:
             _last_call[0] = time.time()
-            if e.code == 429: print("  429 from the map service — pausing two minutes", flush=True); time.sleep(120); continue
+            if e.code == 429:
+                if i == tries - 1: raise RateLimited(url[:60])
+                print("  429 from the map service — pausing two minutes", flush=True); time.sleep(120); continue
             if i == tries - 1: return None
             time.sleep(2 * (i + 1))
         except Exception:
@@ -265,7 +268,9 @@ def pins(folder):
     print(f"{country}: {len(need)} places need a pin · {sum(1 for p in need if p['slug'] in cache)} cached")
     for k, p in enumerate(need, 1):
         if p["slug"] in cache: continue
-        pin = wikidata_pin(p["name"], p["where"], country, cc)
+        try: pin = wikidata_pin(p["name"], p["where"], country, cc)
+        except RateLimited:
+            json.dump(cache, open(pp, "w"), ensure_ascii=False, indent=0); print(f"  the map service is still blocking us after {k - 1} of {len(need)} — saved, try again later", flush=True); sys.exit(3)
         if pin and not inside(pin): pin = None
         if not pin:
             pin = osm_pin(p["name"], p["where"], p["area"], country)
