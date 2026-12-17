@@ -46,9 +46,12 @@ def slug(s):
 FILLER = {"the", "of", "and", "temple", "shrine", "fort", "fortress", "palace", "park", "national", "beach", "island", "lake", "falls", "garden", "gardens", "museum", "city", "old", "town", "village", "district", "castle", "mount", "mountain", "ji", "jingu", "taisha", "dera", "ruins", "site", "great", "state", "historic", "historical", "memorial"}
 tokens = lambda s: {t for t in slug(s).split("-") if t and t not in FILLER}
 class RateLimited(Exception): pass
-_last_call = [0.0]
-def get(url, tries=4, pace=1.0):
-    """One polite request a second to the free services; a 429 means stop for two minutes, then try again."""
+_last_call = [0.0]; _cool = {}   # host → time until which we leave it alone (it answered 429)
+def get(url, tries=3, pace=1.0):
+    """One polite request a second to the free services. A 429 puts that host on a ten-minute rest and the caller moves to
+    the next service; only when every service is resting does a run stop (RateLimited) to resume later."""
+    host = urllib.parse.urlparse(url).netloc
+    if _cool.get(host, 0) > time.time(): return None
     for i in range(tries):
         wait = pace - (time.time() - _last_call[0])
         if wait > 0: time.sleep(wait)
@@ -58,14 +61,16 @@ def get(url, tries=4, pace=1.0):
         except urllib.error.HTTPError as e:
             _last_call[0] = time.time()
             if e.code == 429:
-                if i == tries - 1: raise RateLimited(url[:60])
-                print("  429 from the map service — pausing two minutes", flush=True); time.sleep(120); continue
+                _cool[host] = time.time() + 600; print(f"  429 from {host} — resting it ten minutes", flush=True); return None
             if i == tries - 1: return None
             time.sleep(2 * (i + 1))
         except Exception:
             _last_call[0] = time.time()
             if i == tries - 1: return None
             time.sleep(2 * (i + 1))
+def all_resting():
+    now = time.time(); return all(_cool.get(h, 0) > now for h in ("photon.komoot.io", "www.wikidata.org", "nominatim.openstreetmap.org"))
+
 # ── inputs shared by the commands ────────────────────────────────────────────────────────────────────────────────────
 def db_rows(folder, cc, country):
     """The attractions rows for this country, fetched from D1 once a day into the folder."""
@@ -294,6 +299,7 @@ def pins(folder):
     for k, p in enumerate(need, 1):
         if p["slug"] in cache: continue
         try:
+            if all_resting(): raise RateLimited("every map service is resting")
             pin = photon_pin(p["name"], p["where"], cc)
             if pin and not inside(pin): pin = None
             if not pin: pin = wikidata_pin(p["name"], p["where"], country, cc)
@@ -303,7 +309,8 @@ def pins(folder):
         if not pin:
             pin = osm_pin(p["name"], p["where"], p["area"], country)
             if pin and not inside(pin): pin = None
-        cache[p["slug"]] = pin or {"lat": None, "lng": None, "src": None}
+        if pin or not any(_cool.get(h, 0) > time.time() for h in ("photon.komoot.io", "www.wikidata.org", "nominatim.openstreetmap.org")):
+            cache[p["slug"]] = pin or {"lat": None, "lng": None, "src": None}
         if k % 25 == 0: json.dump(cache, open(pp, "w"), ensure_ascii=False, indent=0); print(f"  {k}/{len(need)}", flush=True)
     json.dump(cache, open(pp, "w"), ensure_ascii=False, indent=0)
     for p in doc["places"]:
