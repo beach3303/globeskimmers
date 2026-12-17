@@ -20,6 +20,8 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]; S = REPO / "scripts/stamp-art"; DESK = Path.home() / "Desktop"
 DAY = datetime.date.today().isoformat(); TIER = {"W": "World-famous", "N": "National favorite", "R": "Regional favorite"}
 STAMPABLE = {"world", "national", "regional"}; UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/130 Safari/537.36"
+PIN_UA = "place-pins-script/1.0 (small travel-list research; one request a second)"   # the free map services ask robots to say so
+COUNTRY_QID = {"US": "Q30", "IN": "Q668", "JP": "Q17", "PH": "Q928", "CN": "Q148", "TH": "Q869", "KR": "Q884", "VN": "Q881", "FR": "Q142", "ES": "Q29", "MX": "Q96", "AE": "Q878", "BR": "Q155", "IT": "Q38", "GB": "Q145", "DE": "Q183", "ID": "Q252", "MY": "Q833", "SG": "Q334", "TW": "Q865", "TR": "Q43", "GR": "Q41", "PT": "Q45", "CH": "Q39", "AT": "Q40", "NL": "Q55", "EG": "Q79", "MA": "Q1028", "AU": "Q408", "NZ": "Q664", "CA": "Q16", "PE": "Q419", "AR": "Q414"}
 REGION = {  # area → region, in display order, for countries whose file lists areas without regions
  "IN": [("Delhi", ["Delhi"]), ("North India", ["Uttar Pradesh", "Uttarakhand", "Himachal Pradesh", "Punjab", "Haryana", "Chandigarh", "Jammu and Kashmir", "Ladakh"]),
         ("Rajasthan", ["Rajasthan"]), ("West India", ["Maharashtra", "Gujarat", "Goa", "Madhya Pradesh", "Chhattisgarh", "Daman and Diu", "Dadra and Nagar Haveli"]),
@@ -31,7 +33,9 @@ REGION = {  # area → region, in display order, for countries whose file lists 
         ("Kyoto", ["Kyoto"]), ("Osaka · Nara · Kansai", ["Osaka", "Nara", "Hyogo", "Wakayama", "Shiga"]), ("Chugoku", ["Hiroshima", "Okayama", "Tottori", "Shimane", "Yamaguchi"]),
         ("Shikoku", ["Kagawa", "Ehime", "Tokushima", "Kochi"]), ("Kyushu", ["Fukuoka", "Nagasaki", "Kumamoto", "Oita", "Miyazaki", "Kagoshima", "Saga"]),
         ("Okinawa", ["Okinawa"]), ("Hokkaido", ["Hokkaido"]), ("Tohoku", ["Aomori", "Iwate", "Miyagi", "Akita", "Yamagata", "Fukushima"])]}
-NOT_DRAWN = {"sand-museum-tottori", "hakone-shrine-torii", "miyajima-island-mount-misen"}   # near a drawn place, but their own stamps
+NOT_DRAWN = {"sand-museum-tottori", "hakone-shrine-torii", "miyajima-island-mount-misen", "lotte-world", "erawan-shrine", "erawan-museum"}   # near a drawn place, but their own stamps (Lotte World ≠ Lotte World Tower)
+TRACKER_ART_IGNORE = {"FR": {"pantheon", "notre-dame"}}   # tracker art that is NOT this country's: pantheon.png is Rome's (IT); notre-dame.png is a loose
+                                                            # duplicate of the Paris cathedral hung on Dijon's "Notre Dame" — its two tokens would mark every Notre-Dame-… drawn
 ALIAS = {"IN": {"city-palace": "city-palace-udaipur", "meenakshi-temple": "meenakshi-amman-temple", "kerala-backwaters": "kerala-backwaters-alleppey", "dal-lake": "dal-lake-shikaras"},
          "JP": {"senso-ji-temple": "senso-ji", "great-buddha-of-kamakura": "kamakura-great-buddha", "hakone-lake-ashi": "lake-ashi", "blue-pond": "biei-blue-pond", "kumano-kodo": "kumano-kodo-trail", "shurijo-castle": "shuri-castle"}}
 COUNTRY_NAMES = {"US": ["US", "United States", "USA"], "IN": ["IN", "India"], "JP": ["JP", "Japan"], "PH": ["PH", "Philippines"], "CN": ["CN", "China"]}
@@ -39,13 +43,24 @@ def slug(s):
     s = "".join(ch for ch in unicodedata.normalize("NFKD", str(s or "")) if not unicodedata.combining(ch))
     s = re.sub(r"\([^)]*\)", " ", s).lower().replace("'", "").replace("’", "")
     return re.sub(r"^-+|-+$", "", re.sub(r"[^a-z0-9]+", "-", s))
-FILLER = {"the", "of", "and", "temple", "shrine", "fort", "fortress", "palace", "park", "national", "beach", "island", "lake", "falls", "garden", "gardens", "museum", "city", "old", "town", "district", "castle", "mount", "mountain", "ji", "jingu", "taisha", "dera", "ruins", "site", "great", "state", "historic", "historical", "memorial"}
+FILLER = {"the", "of", "and", "temple", "shrine", "fort", "fortress", "palace", "park", "national", "beach", "island", "lake", "falls", "garden", "gardens", "museum", "city", "old", "town", "village", "district", "castle", "mount", "mountain", "ji", "jingu", "taisha", "dera", "ruins", "site", "great", "state", "historic", "historical", "memorial"}
 tokens = lambda s: {t for t in slug(s).split("-") if t and t not in FILLER}
-def get(url, tries=3):
+_last_call = [0.0]
+def get(url, tries=4, pace=1.0):
+    """One polite request a second to the free services; a 429 means stop for two minutes, then try again."""
     for i in range(tries):
+        wait = pace - (time.time() - _last_call[0])
+        if wait > 0: time.sleep(wait)
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as r: return json.load(r)
-        except Exception as e:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": PIN_UA, "Accept": "application/json"}), timeout=60) as r:
+                _last_call[0] = time.time(); return json.load(r)
+        except urllib.error.HTTPError as e:
+            _last_call[0] = time.time()
+            if e.code == 429: print("  429 from the map service — pausing two minutes", flush=True); time.sleep(120); continue
+            if i == tries - 1: return None
+            time.sleep(2 * (i + 1))
+        except Exception:
+            _last_call[0] = time.time()
             if i == tries - 1: return None
             time.sleep(2 * (i + 1))
 # ── inputs shared by the commands ────────────────────────────────────────────────────────────────────────────────────
@@ -66,7 +81,7 @@ def world_drawn(cc):
     have = {x["art"] for x in w}
     for r in tracker:   # art the tracker marks under this country that the world list does not carry: trust it only when the file is live
         art = (r.get("art") or "")[:-4]
-        if not art or art in have: continue
+        if not art or art in have or art in TRACKER_ART_IGNORE.get(cc, set()): continue
         try:
             req = urllib.request.Request(f"https://globeskimmers-api.maizasimeon.workers.dev/stamp-art/{art}.png", headers={"User-Agent": UA, "Range": "bytes=0-0"})
             with urllib.request.urlopen(req, timeout=60) as resp: live = resp.status in (200, 206)
@@ -114,7 +129,12 @@ def build(folder, country, cc, src, xlsx):
         cands = by_slug.get(p["slug"]) or []
         if not cands:
             tk = tokens(p["name"])
-            if len(tk) >= 2: cands = [r for r in db if tk <= tokens(r["name"]) or (tokens(r["name"]) and tokens(r["name"]) <= tk and len(tokens(r["name"])) >= 2)]
+            # a longer place name may take a shorter row name; when that row name is generic (several rows share it: "Plaza Mayor", "Cathedral") the extra words must be the row's own town
+            generic = lambda r: len(by_slug.get(slug(r["name"])) or []) > 1
+            town = lambda r: slug(r.get("city") or "") and (slug(r["city"]) in slug(p["where"]) or slug(p["where"]) in slug(r["city"]))
+            if len(tk) >= 2: cands = [r for r in db if tk <= tokens(r["name"]) or (tokens(r["name"]) and tokens(r["name"]) <= tk and len(tokens(r["name"])) >= 2 and (not generic(r) or town(r) or tk <= tokens(r["name"]) | tokens(r.get("city"))))]
+        if not cands and len(tk) >= 2:   # "Alcázar of Segovia" → the row "Alcázar" in Segovia
+            cands = [r for r in db if tokens(r["name"]) and tokens(r["name"]) <= tk <= tokens(r["name"]) | tokens(r.get("city"))]
         if not cands: return None
         cands.sort(key=lambda r: (0 if (r.get("founder_scope") or r.get("scope")) in STAMPABLE else 1, 0 if slug(r.get("city") or "") in slug(p["where"]) or slug(p["where"]) in slug(r.get("city") or "") else 1))
         return cands[0]
@@ -202,22 +222,22 @@ def registry(doc):
 def latest(folder):
     files = sorted((S / folder).glob("list-*.json")); return json.load(open(files[-1])) if files else None
 # ── pins ─────────────────────────────────────────────────────────────────────────────────────────────────────────────
-def wikidata_pin(name, where, country):
-    q = urllib.parse.quote(f"{name} {where}".strip())
-    d = get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&search={q}&language=en&format=json&limit=5") or {}
-    hits = d.get("search") or []
-    if not hits:
-        d = get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&search={urllib.parse.quote(name)}&language=en&format=json&limit=5") or {}; hits = d.get("search") or []
-    ids = [h["id"] for h in hits][:5]
-    if not ids: return None
-    e = get(f"https://www.wikidata.org/w/api.php?action=wbgetentities&ids={'|'.join(ids)}&props=claims|labels&languages=en&format=json") or {}
-    want = tokens(name)
-    for i in ids:
-        ent = (e.get("entities") or {}).get(i) or {}; lab = ((ent.get("labels") or {}).get("en") or {}).get("value", "")
-        lt = tokens(lab)
-        if want and lt and not (want <= lt or lt <= want or len(want & lt) >= max(1, len(want) - 1)): continue
-        c = ((ent.get("claims") or {}).get("P625") or [{}])[0].get("mainsnak", {}).get("datavalue", {}).get("value")
-        if c: return {"lat": round(c["latitude"], 5), "lng": round(c["longitude"], 5), "qid": i, "src": "wikidata", "label": lab}
+def wikidata_pin(name, where, country, cc=None):
+    want = tokens(name); cq = COUNTRY_QID.get(cc or "")
+    for q in (f"{name} {where}".strip(), name):
+        d = get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&search={urllib.parse.quote(q)}&language=en&type=item&format=json&limit=7") or {}
+        ids = [h["id"] for h in d.get("search") or []][:7]
+        if not ids: continue
+        e = get(f"https://www.wikidata.org/w/api.php?action=wbgetentities&ids={'|'.join(ids)}&props=claims|labels&languages=en&format=json") or {}
+        for i in ids:
+            ent = (e.get("entities") or {}).get(i) or {}; cl = ent.get("claims") or {}
+            c = (cl.get("P625") or [{}])[0].get("mainsnak", {}).get("datavalue", {}).get("value")
+            if not c: continue
+            countries = [x.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id") for x in cl.get("P17", [])]
+            if cq and countries and cq not in countries: continue
+            lab = ((ent.get("labels") or {}).get("en") or {}).get("value", ""); lt = tokens(lab)
+            if want and lt and not (want & lt): continue
+            return {"lat": round(c["latitude"], 5), "lng": round(c["longitude"], 5), "qid": i, "src": "wikidata", "label": lab}
     return None
 import fcntl
 def osm_pin(name, where, area, country):
@@ -241,17 +261,17 @@ def pins(folder):
     inside = lambda p: not box or (box[0] <= p["lat"] <= box[1] and box[2] <= p["lng"] <= box[3])
     pp = S / folder / "pins.json"; cache = json.load(open(pp)) if pp.exists() else {}
     need = [p for p in doc["places"] if p["status"] == "Not in the database" and not p["drawn"]]
+    if "--retry" in sys.argv: cache = {k: v for k, v in cache.items() if v.get("lat") is not None}
     print(f"{country}: {len(need)} places need a pin · {sum(1 for p in need if p['slug'] in cache)} cached")
     for k, p in enumerate(need, 1):
         if p["slug"] in cache: continue
-        pin = wikidata_pin(p["name"], p["where"], country)
+        pin = wikidata_pin(p["name"], p["where"], country, cc)
         if pin and not inside(pin): pin = None
         if not pin:
             pin = osm_pin(p["name"], p["where"], p["area"], country)
             if pin and not inside(pin): pin = None
         cache[p["slug"]] = pin or {"lat": None, "lng": None, "src": None}
         if k % 25 == 0: json.dump(cache, open(pp, "w"), ensure_ascii=False, indent=0); print(f"  {k}/{len(need)}", flush=True)
-        time.sleep(0.4)
     json.dump(cache, open(pp, "w"), ensure_ascii=False, indent=0)
     for p in doc["places"]:
         c = cache.get(p["slug"])

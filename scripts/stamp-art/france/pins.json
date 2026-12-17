@@ -1,0 +1,778 @@
+{
+"seine-river-cruise": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"shakespeare-and-company": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"rue-mouffetard": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"galeries-lafayette-haussmann": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"place-du-tertre": {
+"lat": 48.88667,
+"lng": 2.34083,
+"qid": "Q526595",
+"src": "wikidata",
+"label": "place du Tertre"
+},
+"bourse-de-commerce-pinault-collection": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"marche-aux-puces-de-saint-ouen": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"le-mur-des-je-taime": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"galerie-vivienne": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"passage-des-panoramas": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"marche-des-enfants-rouges": {
+"lat": 48.86281,
+"lng": 2.362,
+"qid": "Q3289922",
+"src": "wikidata",
+"label": "Marché des Enfants Rouges"
+},
+"provins-medieval-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"auvers-sur-oise": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"barbizon": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"forest-of-fontainebleau": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-et-parc-de-thoiry": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pointe-du-hoc": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"arromanches-mulberry-harbour": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"honfleur-vieux-bassin": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"deauville-les-planches": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sainte-mere-eglise-airborne-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"christian-dior-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"iles-chausey": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"camembert": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"le-havre-perret-city-centre": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"palais-benedictine": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"veules-les-roses": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"saint-malo-ramparts": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dinan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pointe-du-raz": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pink-granite-coast": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"belle-ile-en-mer": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gulf-of-morbihan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"fort-la-latte": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cap-frehel": {
+"lat": 48.68333,
+"lng": -2.31806,
+"qid": "Q175676",
+"src": "wikidata",
+"label": "Cap Fréhel"
+},
+"concarneau-ville-close": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"parliament-of-brittany": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"festival-interceltique-de-lorient": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vannes-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ile-de-brehat": {
+"lat": 48.84611,
+"lng": -3,
+"qid": "Q272373",
+"src": "wikidata",
+"label": "Île-de-Bréhat"
+},
+"locronan": {
+"lat": 48.09861,
+"lng": -4.20722,
+"qid": "Q272369",
+"src": "wikidata",
+"label": "Locronan"
+},
+"pont-aven": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"broceliande-forest": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"josselin-castle": {
+"lat": 47.95236,
+"lng": -2.5475,
+"qid": "Q1451798",
+"src": "wikidata",
+"label": "Josselin Castle"
+},
+"rochefort-en-terre": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ouessant": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"iles-de-glenan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cote-sauvage-de-quiberon": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"fougeres-castle": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cancale-oyster-beds": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-damboise": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-du-clos-luce": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-de-cheverny": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-dazay-le-rideau": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-de-villandry": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-dusse": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-de-chaumont-sur-loire": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-de-langeais": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"place-plumereau": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-de-valencay": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-de-sully-sur-loire": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sancerre": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-dangers": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"24-hours-of-le-mans": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"passage-du-gois": {
+"lat": 46.93083,
+"lng": -2.12611,
+"qid": "Q1753212",
+"src": "wikidata",
+"label": "passage du Gois"
+},
+"la-baule-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"troglodyte-villages-of-saumur": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"passage-pommeraye": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"les-sables-dolonne": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ile-dyeu": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"guerande-salt-marshes": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"saint-nazaire-submarine-base": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"amiens-cathedral": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lille-grand-place": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"thiepval-memorial": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"baie-de-somme": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cap-blanc-nez": {
+"lat": 50.92504,
+"lng": 1.7094,
+"qid": "Q1034143",
+"src": "wikidata",
+"label": "Cap Blanc Nez"
+},
+"armistice-clearing": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"le-touquet-paris-plage": {
+"lat": 50.52333,
+"lng": 1.58528,
+"qid": "Q323164",
+"src": "wikidata",
+"label": "Le Touquet-Paris-Plage"
+},
+"wellington-quarry": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cap-gris-nez": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"terrils-du-11-19": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gerberoy": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"strasbourg-christmas-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"la-petite-france": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"riquewihr": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"eguisheim": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"alsace-wine-route": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mont-sainte-odile": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"douaumont-ossuary": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"avenue-de-champagne": {
+"lat": 48.70312,
+"lng": 2.34399,
+"qid": "Q120494971",
+"src": "wikidata",
+"label": "avenue de Champagne"
+},
+"moet-chandon-cellars": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kaysersberg": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ribeauville": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"troyes-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"grand-ballon": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lac-de-gerardmer": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"maison-natale-de-jeanne-darc": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-de-fleckenstein": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"fort-de-schoenenbourg": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hartmannswillerkopf-national-monument": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hospices-de-beaune": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"route-des-grands-crus": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-du-clos-de-vougeot": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"rock-of-solutre": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cascades-du-herisson": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"baume-les-messieurs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"saut-du-doubs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dijon-owl-trail": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chablis": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"noyers-sur-serein": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"semur-en-auxois": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"flavigny-sur-ozerain": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-de-joux": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-chalon": {
+"lat": 46.75472,
+"lng": 5.62611,
+"qid": "Q680238",
+"src": "wikidata",
+"label": "Château-Chalon"
+},
+"arbois": {
+"lat": 46.90278,
+"lng": 5.77389,
+"qid": "Q330888",
+"src": "wikidata",
+"label": "Arbois"
+},
+"musee-courbet": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chamonix": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lac-dannecy": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vieux-lyon": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"fete-des-lumieres": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"halles-paul-bocuse": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"perouges": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bastille-de-grenoble": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"puy-de-dome": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"aven-dorgnac": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"yvoire": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"val-disere": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"courchevel": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vichy": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gorges-de-lardeche": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"traboules-of-lyon": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"la-croix-rousse": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"beaujolais-vineyards": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"puy-de-sancy": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"balazuc": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"evian-les-bains": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"megeve": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"alpe-dhuez": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"col-du-galibier": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"salers": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lac-pavin": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-de-murol": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"valensole-lavender-fields": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"la-croisette": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"saint-tropez-harbour": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chateau-dif": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nice-carnival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"eze": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"saint-paul-de-vence": {
+"lat": 43.69639,
+"lng": 7.12222,
+"qid": "Q208260",
+"src": "wikidata",
+"label": "Saint-Paul-de-Vence"
+}
+}

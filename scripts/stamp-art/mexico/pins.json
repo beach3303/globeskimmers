@@ -1,0 +1,770 @@
+{
+"bosque-de-chapultepec": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"paseo-de-la-reforma": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"house-of-tiles": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"polanco": {
+"lat": 8.53194,
+"lng": 123.36306,
+"qid": "Q132574",
+"src": "wikidata",
+"label": "Polanco"
+},
+"roma-norte": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"la-condesa": {
+"lat": 19.4125,
+"lng": -99.1694,
+"qid": "Q1020125",
+"src": "wikidata",
+"label": "Condesa"
+},
+"plaza-garibaldi": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"san-angel": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tlatelolco": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"island-of-the-dolls": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"day-of-the-dead-parade": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"la-merced-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mercado-de-san-juan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ciudadela-craft-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mercado-de-coyoacan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"museo-jumex": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"antiguo-colegio-de-san-ildefonso": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chapultepec-zoo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ajusco": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"san-andres-mixquic": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"popocatepetl": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"valle-de-bravo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nevado-de-toluca": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cosmovitral-botanical-garden": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tepotzotlan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"malinalco": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"piedra-herrada-monarch-butterfly-sanctuary": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"izta-popo-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tula-archaeological-site": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"prismas-basalticos": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"puebla-historic-center": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"fuertes-de-loreto-y-guadalupe": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"santa-maria-tonantzintla-church": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cuetzalan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tepoztlan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tepozteco-pyramid": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"palacio-de-cortes": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"taxco": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"santa-prisca-church": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"grutas-de-cacahuamilpa": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"queretaro-historic-center": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"queretaro-aqueduct": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pena-de-bernal": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"san-miguel-arcangel-parish-church": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"museo-de-las-momias": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"monumento-al-pipila": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"valenciana-mine-and-church": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"festival-internacional-cervantino": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dolores-hidalgo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cerro-del-cubilete": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"iztaccihuatl": {
+"lat": 19.17799,
+"lng": -98.64183,
+"qid": "Q664059",
+"src": "wikidata",
+"label": "Iztaccihuatl"
+},
+"metepec": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ixtapan-de-la-sal": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"grutas-de-la-estrella": {
+"lat": 18.7473,
+"lng": -99.63149,
+"qid": "Q27790010",
+"src": "wikidata",
+"label": "Grutas de la Estrella Tonatico"
+},
+"teotenango": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"acolman-monastery": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"huasca-de-ocampo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"el-chico-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tlaxcala-historic-center": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"huamantla": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"museo-amparo": {
+"lat": 19.0408,
+"lng": -98.1985,
+"qid": "Q3328379",
+"src": "wikidata",
+"label": "Amparo Museum"
+},
+"museo-internacional-del-barroco": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mercado-el-parian": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"san-francisco-acatepec-church": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"zacatlan-de-las-manzanas": {
+"lat": 19.93333,
+"lng": -97.96056,
+"qid": "Q20204353",
+"src": "wikidata",
+"label": "Zacatlán"
+},
+"valle-de-piedras-encimadas": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chignahuapan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tehuacan-cuicatlan-biosphere-reserve": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cuernavaca-cathedral": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jardin-borda": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lagunas-de-zempoala-national-park": {
+"lat": 19.05587,
+"lng": -99.3201,
+"qid": "Q1842907",
+"src": "wikidata",
+"label": "Lagunas de Zempoala National Park"
+},
+"tlayacapan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cristo-monumental-de-taxco": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pozas-azules-de-atzala": {
+"lat": 18.51414,
+"lng": -99.66342,
+"qid": "Q124372895",
+"src": "wikidata",
+"label": "Pozas azules de Atzala"
+},
+"bernal": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jalpan-de-serra": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tequisquiapan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"queretaro-wine-and-cheese-route": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"templo-de-santa-rosa-de-viterbo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"puente-de-dios-pinal-de-amoles": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"diego-rivera-house-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"fabrica-la-aurora": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"canada-de-la-virgen": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mineral-de-pozos": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"arco-de-la-calzada": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"yuriria-convent": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cozumel": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bacalar-lagoon": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"xel-ha-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"akumal-bay": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cancun-underwater-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"whale-shark-swim-isla-mujeres": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"merida-historic-center": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"paseo-de-montejo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"valladolid": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cenote-suytun": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"izamal": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ek-balam": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"rio-lagartos-biosphere-reserve": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"las-coloradas": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"celestun-biosphere-reserve": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"xplor-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cenote-azul-bacalar": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"puerto-morelos": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"isla-contoy": {
+"lat": 21.4962,
+"lng": -86.79663,
+"qid": "Q912409",
+"src": "wikidata",
+"label": "Isla Contoy"
+},
+"punta-mosquito-holbox": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mahahual": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"banco-chinchorro": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"muyil": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cenote-jardin-del-eden": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"rio-secreto": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"merida-cathedral": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mercado-lucas-de-galvez": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cenote-xkeken": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cenote-oxman": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"convent-of-san-antonio-de-padua": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cenotes-of-cuzama": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cenotes-of-homun": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"progreso-beach-and-pier": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"loltun-caves": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"fuerte-de-san-miguel": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"puerta-de-tierra": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"malecon-de-campeche": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chicanna": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"oaxaca-historic-center": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"guelaguetza": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"day-of-the-dead-in-oaxaca": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"oaxaca-cathedral": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"basilica-de-la-soledad": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"san-bartolo-coyotepec": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"san-martin-tilcajete": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cuilapam-monastery": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pueblos-mancomunados": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"san-jose-del-pacifico": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"capulalpam-de-mendez": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"san-cristobal-de-las-casas": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"san-juan-chamula-church": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"misol-ha-waterfall": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cascadas-el-chiflon": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"villahermosa-olmec-park-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"san-cristobal-cathedral": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"el-arcotete": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"zinacantan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lacanja-chansayab": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cascada-roberto-barrios": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"comitan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cristo-de-copoya": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"puerto-arista": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"comalcalco": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pantanos-de-centla-biosphere-reserve": {
+"lat": null,
+"lng": null,
+"src": null
+}
+}

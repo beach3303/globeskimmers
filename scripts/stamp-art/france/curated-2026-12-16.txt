@@ -1,0 +1,612 @@
+## Paris
+Eiffel Tower | Paris | Île-de-France | W | tower
+Louvre Pyramid (Musée du Louvre) | Paris | Île-de-France | W | museum
+Notre-Dame Cathedral | Paris | Île-de-France | W | church
+Arc de Triomphe | Paris | Île-de-France | W | monument
+Champs-Élysées | Paris | Île-de-France | W | landmark
+Sacré-Coeur Basilica | Paris | Île-de-France | W | church
+Montmartre | Paris | Île-de-France | W | district
+Musée d'Orsay | Paris | Île-de-France | W | museum
+Palais Garnier | Paris | Île-de-France | W | palace
+Sainte-Chapelle | Paris | Île-de-France | W | church
+Place de la Concorde | Paris | Île-de-France | W | landmark
+Centre Pompidou | Paris | Île-de-France | W | museum
+Catacombs of Paris | Paris | Île-de-France | W | heritage
+Jardin du Luxembourg | Paris | Île-de-France | W | garden
+Moulin Rouge | Paris | Île-de-France | W | landmark
+Seine River Cruise | Paris | Île-de-France | W | experience
+Panthéon | Paris | Île-de-France | N | monument
+Hôtel des Invalides | Paris | Île-de-France | N | monument
+Musée Rodin | Paris | Île-de-France | N | museum
+Musée de l'Orangerie | Paris | Île-de-France | N | museum
+Musée Picasso | Paris | Île-de-France | N | museum
+Musée Marmottan Monet | Paris | Île-de-France | N | museum
+Musée Carnavalet | Paris | Île-de-France | N | museum
+Musée du quai Branly | Paris | Île-de-France | N | museum
+Musée de Cluny | Paris | Île-de-France | N | museum
+Musée Jacquemart-André | Paris | Île-de-France | N | museum
+Fondation Louis Vuitton | Paris | Île-de-France | N | museum
+Grand Palais | Paris | Île-de-France | N | landmark
+Petit Palais | Paris | Île-de-France | N | museum
+Pont Alexandre III | Paris | Île-de-France | N | bridge
+Pont Neuf | Paris | Île-de-France | N | bridge
+Tuileries Garden | Paris | Île-de-France | N | garden
+Place Vendôme | Paris | Île-de-France | N | landmark
+Place des Vosges | Paris | Île-de-France | N | landmark
+Le Marais | Paris | Île-de-France | N | district
+Île de la Cité | Paris | Île-de-France | N | island
+Île Saint-Louis | Paris | Île-de-France | N | island
+La Conciergerie | Paris | Île-de-France | N | palace
+Palais-Royal | Paris | Île-de-France | N | palace
+Opéra Bastille | Paris | Île-de-France | N | landmark
+Place de la Bastille | Paris | Île-de-France | N | landmark
+Cimetière du Père Lachaise | Paris | Île-de-France | N | monument
+Trocadéro | Paris | Île-de-France | N | viewpoint
+Tour Montparnasse | Paris | Île-de-France | N | tower
+Bois de Boulogne | Paris | Île-de-France | N | park
+Bois de Vincennes | Paris | Île-de-France | N | park
+Château de Vincennes | Paris | Île-de-France | N | castle
+Parc des Buttes Chaumont | Paris | Île-de-France | N | park
+Canal Saint-Martin | Paris | Île-de-France | N | landmark
+Saint-Germain-des-Prés | Paris | Île-de-France | N | district
+Café de Flore | Paris | Île-de-France | N | experience
+Shakespeare and Company | Paris | Île-de-France | N | landmark
+Rue Mouffetard | Paris | Île-de-France | N | market
+Jardin des Plantes | Paris | Île-de-France | N | garden
+Grande Mosquée de Paris | Paris | Île-de-France | N | mosque
+Église de la Madeleine | Paris | Île-de-France | N | church
+Église Saint-Eustache | Paris | Île-de-France | N | church
+Saint-Sulpice | Paris | Île-de-France | N | church
+Pont des Arts | Paris | Île-de-France | N | bridge
+Galeries Lafayette Haussmann | Paris | Île-de-France | N | landmark
+Musée Grévin | Paris | Île-de-France | N | museum
+Cité des Sciences et de l'Industrie | Paris | Île-de-France | N | museum
+Palais de Chaillot | Paris | Île-de-France | N | palace
+Musée des Arts et Métiers | Paris | Île-de-France | N | museum
+Place du Tertre | Paris | Île-de-France | N | landmark
+Bourse de Commerce - Pinault Collection | Paris | Île-de-France | N | museum
+Hôtel de Ville | Paris | Île-de-France | N | landmark
+Guimet Museum | Paris | Île-de-France | N | museum
+Marché aux Puces de Saint-Ouen | Saint-Ouen | Île-de-France | N | market
+Paris Zoological Park | Paris | Île-de-France | R | zoo
+Parc de la Villette | Paris | Île-de-France | R | park
+Palais de Tokyo | Paris | Île-de-France | R | museum
+Place Pigalle | Paris | Île-de-France | R | district
+Vigne du Clos Montmartre | Paris | Île-de-France | R | garden
+Le Mur des Je t'aime | Paris | Île-de-France | R | landmark
+Promenade Plantée | Paris | Île-de-France | R | park
+Parc Monceau | Paris | Île-de-France | R | park
+Jardin d'Acclimatation | Paris | Île-de-France | R | theme_park
+Pont de Bir-Hakeim | Paris | Île-de-France | R | bridge
+Maison de Victor Hugo | Paris | Île-de-France | R | museum
+Musée de Montmartre | Paris | Île-de-France | R | museum
+Arènes de Lutèce | Paris | Île-de-France | R | heritage
+Galerie Vivienne | Paris | Île-de-France | R | landmark
+Passage des Panoramas | Paris | Île-de-France | R | landmark
+Place Dauphine | Paris | Île-de-France | R | landmark
+Marché des Enfants Rouges | Paris | Île-de-France | R | market
+Café des 2 Moulins | Paris | Île-de-France | R | experience
+## Île-de-France
+Palace of Versailles | Versailles | Île-de-France | W | palace
+Disneyland Park (Disneyland Paris) | Marne-la-Vallée | Île-de-France | W | theme_park
+Château de Fontainebleau | Fontainebleau | Île-de-France | W | palace
+The Grand Trianon Castle | Versailles | Île-de-France | N | palace
+Hameau de la Reine | Versailles | Île-de-France | N | heritage
+Walt Disney Studios Park | Marne-la-Vallée | Île-de-France | N | theme_park
+Château de Vaux-le-Vicomte | Maincy | Île-de-France | N | castle
+Basilica of Saint-Denis | Saint-Denis | Île-de-France | N | church
+Provins Medieval Town | Provins | Île-de-France | N | heritage
+Château de Malmaison | Rueil-Malmaison | Île-de-France | N | castle
+Grande Arche de la Defense | Puteaux | Île-de-France | N | landmark
+Auvers-sur-Oise | Auvers-sur-Oise | Île-de-France | N | village
+Villa Savoye | Poissy | Île-de-France | N | heritage
+Château de Saint-Germain-en-Laye | Saint-Germain-en-Laye | Île-de-France | R | castle
+Château de Rambouillet | Rambouillet | Île-de-France | R | castle
+Barbizon | Barbizon | Île-de-France | R | village
+Forest of Fontainebleau | Fontainebleau | Île-de-France | R | park
+France Miniature | Élancourt | Île-de-France | R | theme_park
+National Museum of the Renaissance | Écouen | Île-de-France | R | museum
+Manufacture nationale de Sèvres | Sèvres | Île-de-France | R | museum
+Château et Parc de Thoiry | Thoiry | Île-de-France | R | zoo
+## Normandy
+Mont Saint-Michel | Mont-Saint-Michel | Normandy | W | landmark
+Étretat Cliffs | Étretat | Normandy | W | viewpoint
+D-Day Landing Beaches (Omaha Beach) | Colleville-sur-Mer | Normandy | W | beach
+Monet's House | Giverny | Normandy | W | garden
+Bayeux Tapestry | Bayeux | Normandy | W | museum
+Normandy American Cemetery | Colleville-sur-Mer | Normandy | N | monument
+Pointe du Hoc | Cricqueville-en-Bessin | Normandy | N | monument
+Arromanches Mulberry Harbour | Arromanches-les-Bains | Normandy | N | heritage
+Caen Memorial for Peace | Caen | Normandy | N | museum
+Honfleur Vieux Bassin | Honfleur | Normandy | N | landmark
+Deauville Les Planches | Deauville | Normandy | N | beach
+Rouen Cathedral | Rouen | Normandy | N | church
+Gros-Horloge | Rouen | Normandy | N | landmark
+Bayeux Cathedral | Bayeux | Normandy | N | church
+Basilica of St. Thérèse, Lisieux | Lisieux | Normandy | N | church
+Pont de Normandie | Le Havre | Normandy | N | bridge
+Sainte-Mère-Église Airborne Museum | Sainte-Mère-Église | Normandy | N | museum
+Utah Beach | Sainte-Marie-du-Mont | Normandy | R | beach
+Juno Beach | Courseulles-sur-Mer | Normandy | R | beach
+Pegasus Bridge | Bénouville | Normandy | R | bridge
+Château Gaillard | Les Andelys | Normandy | R | castle
+La Cité de la Mer | Cherbourg-en-Cotentin | Normandy | R | aquarium
+Christian Dior Museum | Granville | Normandy | R | museum
+Îles Chausey | Granville | Normandy | R | island
+Jumièges Abbey | Jumièges | Normandy | R | church
+Château Guillaume-le-Conquérant de Falaise | Falaise | Normandy | R | castle
+Camembert | Camembert | Normandy | R | village
+Le Havre Perret City Centre | Le Havre | Normandy | R | heritage
+Palais Bénédictine | Fécamp | Normandy | R | museum
+Veules-les-Roses | Veules-les-Roses | Normandy | R | village
+## Brittany
+Saint-Malo Ramparts | Saint-Malo | Brittany | W | fortress
+Carnac Stones | Carnac | Brittany | N | heritage
+Dinan | Dinan | Brittany | N | village
+Pointe du Raz | Plogoff | Brittany | N | viewpoint
+Pink Granite Coast | Perros-Guirec | Brittany | N | viewpoint
+Belle-Île-en-Mer | Le Palais | Brittany | N | island
+Gulf of Morbihan | Vannes | Brittany | N | landmark
+Fort La Latte | Plévenon | Brittany | N | castle
+Cap Fréhel | Plévenon | Brittany | N | viewpoint
+Concarneau Ville Close | Concarneau | Brittany | N | fortress
+Océanopolis | Brest | Brittany | N | aquarium
+Parliament of Brittany | Rennes | Brittany | N | heritage
+Festival Interceltique de Lorient | Lorient | Brittany | N | festival
+Quimper Cathedral | Quimper | Brittany | R | church
+Vannes Old Town | Vannes | Brittany | R | district
+Île de Bréhat | Île-de-Bréhat | Brittany | R | island
+Locronan | Locronan | Brittany | R | village
+Pont-Aven | Pont-Aven | Brittany | R | village
+Brocéliande Forest | Paimpont | Brittany | R | park
+Josselin Castle | Josselin | Brittany | R | castle
+Rochefort-en-Terre | Rochefort-en-Terre | Brittany | R | village
+Ouessant | Ouessant | Brittany | R | island
+Îles de Glénan | Fouesnant | Brittany | R | island
+Côte Sauvage de Quiberon | Quiberon | Brittany | R | viewpoint
+Fougères Castle | Fougères | Brittany | R | castle
+Cancale Oyster Beds | Cancale | Brittany | R | market
+## Loire Valley
+Château de Chambord | Chambord | Centre-Val de Loire | W | castle
+Château de Chenonceau | Chenonceaux | Centre-Val de Loire | W | castle
+Chartres Cathedral | Chartres | Centre-Val de Loire | N | church
+Château d'Amboise | Amboise | Centre-Val de Loire | N | castle
+Château du Clos Lucé | Amboise | Centre-Val de Loire | N | museum
+Château Royal de Blois | Blois | Centre-Val de Loire | N | castle
+Château de Cheverny | Cheverny | Centre-Val de Loire | N | castle
+Château d'Azay-le-Rideau | Azay-le-Rideau | Centre-Val de Loire | N | castle
+Château de Villandry | Villandry | Centre-Val de Loire | N | garden
+Château d'Ussé | Rigny-Ussé | Centre-Val de Loire | N | castle
+Château de Chaumont-sur-Loire | Chaumont-sur-Loire | Centre-Val de Loire | N | castle
+Bourges Cathedral | Bourges | Centre-Val de Loire | N | church
+ZooParc de Beauval | Saint-Aignan-sur-Cher | Centre-Val de Loire | N | zoo
+Château de Chinon | Chinon | Centre-Val de Loire | R | castle
+Château de Langeais | Langeais | Centre-Val de Loire | R | castle
+Château de Loches | Loches | Centre-Val de Loire | R | castle
+Place Plumereau | Tours | Centre-Val de Loire | R | district
+La Cathédrale Sainte-Croix | Orléans | Centre-Val de Loire | R | church
+Château de Valençay | Valençay | Centre-Val de Loire | R | castle
+Château de Sully-sur-Loire | Sully-sur-Loire | Centre-Val de Loire | R | castle
+Sancerre | Sancerre | Centre-Val de Loire | R | village
+## Pays de la Loire
+Puy du Fou | Les Epesses | Pays de la Loire | W | theme_park
+Les Machines de l'Île | Nantes | Pays de la Loire | N | experience
+Château des ducs de Bretagne | Nantes | Pays de la Loire | N | castle
+Fontevraud Abbey | Fontevraud-l'Abbaye | Pays de la Loire | N | church
+Château de Saumur | Saumur | Pays de la Loire | N | castle
+Château d'Angers | Angers | Pays de la Loire | N | castle
+Apocalypse Tapestry | Angers | Pays de la Loire | N | museum
+24 Hours of Le Mans | Le Mans | Pays de la Loire | N | festival
+Passage du Gois | Noirmoutier-en-l'Île | Pays de la Loire | N | landmark
+La Baule Beach | La Baule-Escoublac | Pays de la Loire | N | beach
+Castle of Brissac | Brissac Loire Aubance | Pays de la Loire | R | castle
+Château de Montsoreau | Montsoreau | Pays de la Loire | R | castle
+Troglodyte Villages of Saumur | Saumur | Pays de la Loire | R | heritage
+Passage Pommeraye | Nantes | Pays de la Loire | R | landmark
+Les Sables-d'Olonne | Les Sables-d'Olonne | Pays de la Loire | R | beach
+Île d'Yeu | L'Île-d'Yeu | Pays de la Loire | R | island
+Guérande Salt Marshes | Guérande | Pays de la Loire | R | heritage
+Saint-Nazaire Submarine Base | Saint-Nazaire | Pays de la Loire | R | heritage
+## Hauts-de-France
+Amiens Cathedral | Amiens | Hauts-de-France | N | church
+Lille Grand Place | Lille | Hauts-de-France | N | landmark
+La Vieille Bourse | Lille | Hauts-de-France | N | heritage
+Palais des Beaux-Arts | Lille | Hauts-de-France | N | museum
+La Braderie | Lille | Hauts-de-France | N | festival
+Château de Chantilly | Chantilly | Hauts-de-France | N | castle
+Parc Astérix | Plailly | Hauts-de-France | N | theme_park
+Vimy Monument | Givenchy-en-Gohelle | Hauts-de-France | N | monument
+Thiepval Memorial | Thiepval | Hauts-de-France | N | monument
+Baie de Somme | Saint-Valery-sur-Somme | Hauts-de-France | N | landmark
+Cap Blanc-Nez | Escalles | Hauts-de-France | N | viewpoint
+Nausicaá | Boulogne-sur-Mer | Hauts-de-France | N | aquarium
+Louvre-Lens | Lens | Hauts-de-France | N | museum
+Castle of Pierrefonds | Pierrefonds | Hauts-de-France | N | castle
+Armistice Clearing | Compiègne | Hauts-de-France | N | monument
+Cathédrale Notre-Dame de Laon | Laon | Hauts-de-France | N | church
+Le Touquet-Paris-Plage | Le Touquet-Paris-Plage | Hauts-de-France | N | beach
+L'Hôtel de Ville & Le Beffroi d'Arras | Arras | Hauts-de-France | N | heritage
+The Hortillonages | Amiens | Hauts-de-France | R | garden
+Citadelle | Lille | Hauts-de-France | R | fortress
+Lochnagar crater | Ovillers-la-Boisselle | Hauts-de-France | R | monument
+Wellington Quarry | Arras | Hauts-de-France | R | heritage
+Château de Compiègne | Compiègne | Hauts-de-France | R | palace
+Cap Gris-Nez | Audinghen | Hauts-de-France | R | viewpoint
+Les Bourgeois de Calais | Calais | Hauts-de-France | R | monument
+Terrils du 11/19 | Loos-en-Gohelle | Hauts-de-France | R | heritage
+Gerberoy | Gerberoy | Hauts-de-France | R | village
+Historial of the Great War Péronne | Péronne | Hauts-de-France | R | museum
+## Grand Est
+Strasbourg Cathedral | Strasbourg | Grand Est | W | church
+Colmar Old Town | Colmar | Grand Est | W | district
+Reims Cathedral | Reims | Grand Est | W | church
+Strasbourg Christmas Market | Strasbourg | Grand Est | W | festival
+La Petite France | Strasbourg | Grand Est | N | district
+Little Venice | Colmar | Grand Est | N | district
+Riquewihr | Riquewihr | Grand Est | N | village
+Eguisheim | Eguisheim | Grand Est | N | village
+Alsace Wine Route | Ribeauvillé | Grand Est | N | experience
+Château du Haut-Kœnigsbourg | Orschwiller | Grand Est | N | castle
+Mont Sainte-Odile | Ottrott | Grand Est | N | church
+Place Stanislas | Nancy | Grand Est | N | landmark
+Metz Cathedral | Metz | Grand Est | N | church
+Centre Pompidou-Metz | Metz | Grand Est | N | museum
+Douaumont Ossuary | Douaumont-Vaux | Grand Est | N | monument
+Avenue de Champagne | Épernay | Grand Est | N | experience
+Moët & Chandon Cellars | Épernay | Grand Est | N | experience
+Unterlinden Museum | Colmar | Grand Est | N | museum
+Cité de l'Automobile - Collection Schlumpf | Mulhouse | Grand Est | N | museum
+Natzweiler-Struthof concentration camp | Natzwiller | Grand Est | N | monument
+European Parliament | Strasbourg | Grand Est | R | landmark
+Kaysersberg | Kaysersberg | Grand Est | R | village
+Ribeauvillé | Ribeauvillé | Grand Est | R | village
+Cité du Train | Mulhouse | Grand Est | R | museum
+Neuf-Brisach | Neuf-Brisach | Grand Est | R | fortress
+Palace of Tau | Reims | Grand Est | R | palace
+Saint-Remi Basilica | Reims | Grand Est | R | church
+Taittinger | Reims | Grand Est | R | experience
+Troyes Old Town | Troyes | Grand Est | R | district
+Fort Douaumont | Douaumont-Vaux | Grand Est | R | fortress
+Mémorial de Verdun | Fleury-devant-Douaumont | Grand Est | R | museum
+Place Ducale | Charleville-Mézières | Grand Est | R | landmark
+Grand Ballon | Goldbach-Altenbach | Grand Est | R | mountain
+Lac de Gérardmer | Gérardmer | Grand Est | R | lake
+Maison natale de Jeanne d'Arc | Domrémy-la-Pucelle | Grand Est | R | museum
+Château de Fleckenstein | Lembach | Grand Est | R | castle
+Fort de Schoenenbourg | Hunspach | Grand Est | R | fortress
+Hartmannswillerkopf National Monument | Wattwiller | Grand Est | R | monument
+## Burgundy & Franche-Comté
+Hospices de Beaune | Beaune | Burgundy-Franche-Comté | N | heritage
+Route des Grands Crus | Beaune | Burgundy-Franche-Comté | N | experience
+Château du Clos de Vougeot | Vougeot | Burgundy-Franche-Comté | N | castle
+Palace of the Dukes of Burgundy | Dijon | Burgundy-Franche-Comté | N | palace
+The Basilica Sainte-Marie-Madeleine | Vézelay | Burgundy-Franche-Comté | N | church
+Abbey of Fontenay | Marmagne | Burgundy-Franche-Comté | N | church
+Cluny Abbey | Cluny | Burgundy-Franche-Comté | N | church
+Guédelon Castle | Treigny | Burgundy-Franche-Comté | N | castle
+Royal Saltworks at Arc-et-Senans | Arc-et-Senans | Burgundy-Franche-Comté | N | heritage
+The Citadel | Besançon | Burgundy-Franche-Comté | N | fortress
+Chapelle Notre-Dame-du-Haut de Ronchamp | Ronchamp | Burgundy-Franche-Comté | N | church
+Rock of Solutré | Solutré-Pouilly | Burgundy-Franche-Comté | N | mountain
+Cascades du Hérisson | Ménétrux-en-Joux | Burgundy-Franche-Comté | N | waterfall
+Baume-les-Messieurs | Baume-les-Messieurs | Burgundy-Franche-Comté | N | village
+Lion of Belfort | Belfort | Burgundy-Franche-Comté | N | monument
+Saut du Doubs | Villers-le-Lac | Burgundy-Franche-Comté | N | waterfall
+Dijon Owl Trail | Dijon | Burgundy-Franche-Comté | R | trail
+Musée des Beaux-Arts de Dijon | Dijon | Burgundy-Franche-Comté | R | museum
+MuséoParc Alésia | Alise-Sainte-Reine | Burgundy-Franche-Comté | R | museum
+Chablis | Chablis | Burgundy-Franche-Comté | R | village
+Noyers-sur-Serein | Noyers | Burgundy-Franche-Comté | R | village
+Semur-en-Auxois | Semur-en-Auxois | Burgundy-Franche-Comté | R | village
+Flavigny-sur-Ozerain | Flavigny-sur-Ozerain | Burgundy-Franche-Comté | R | village
+Château de Joux | La Cluse-et-Mijoux | Burgundy-Franche-Comté | R | castle
+Château-Chalon | Château-Chalon | Burgundy-Franche-Comté | R | village
+Arbois | Arbois | Burgundy-Franche-Comté | R | village
+Musée Courbet | Ornans | Burgundy-Franche-Comté | R | museum
+## Auvergne-Rhône-Alpes
+Mont Blanc | Chamonix | Auvergne-Rhône-Alpes | W | mountain
+Chamonix | Chamonix | Auvergne-Rhône-Alpes | W | village
+Lac d'Annecy | Annecy | Auvergne-Rhône-Alpes | W | lake
+Annecy Old Town | Annecy | Auvergne-Rhône-Alpes | N | district
+Mer de Glace | Chamonix | Auvergne-Rhône-Alpes | N | experience
+Vieux Lyon | Lyon | Auvergne-Rhône-Alpes | N | district
+Fourvière basilica | Lyon | Auvergne-Rhône-Alpes | N | church
+Place Bellecour | Lyon | Auvergne-Rhône-Alpes | N | landmark
+Parc de la Tête d'or | Lyon | Auvergne-Rhône-Alpes | N | park
+Musée des Confluences | Lyon | Auvergne-Rhône-Alpes | N | museum
+Fête des Lumières | Lyon | Auvergne-Rhône-Alpes | N | festival
+Halles Paul Bocuse | Lyon | Auvergne-Rhône-Alpes | N | market
+Pérouges | Pérouges | Auvergne-Rhône-Alpes | N | village
+Bastille de Grenoble | Grenoble | Auvergne-Rhône-Alpes | N | viewpoint
+Vulcania | Saint-Ours les Roches | Auvergne-Rhône-Alpes | N | theme_park
+Puy de Dôme | Orcines | Auvergne-Rhône-Alpes | N | mountain
+Le Puy Cathedral | Le Puy-en-Velay | Auvergne-Rhône-Alpes | N | church
+Saint Michel d'Aiguilhe | Aiguilhe | Auvergne-Rhône-Alpes | N | church
+Pont d'Arc | Vallon-Pont-d'Arc | Auvergne-Rhône-Alpes | N | landmark
+Caverne du Pont-d'Arc | Vallon-Pont-d'Arc | Auvergne-Rhône-Alpes | N | cave
+Aven d'Orgnac | Orgnac-l'Aven | Auvergne-Rhône-Alpes | N | cave
+Yvoire | Yvoire | Auvergne-Rhône-Alpes | N | village
+Val d'Isère | Val-d'Isère | Auvergne-Rhône-Alpes | N | mountain
+Courchevel | Courchevel | Auvergne-Rhône-Alpes | N | mountain
+Vanoise National Park | Pralognan-la-Vanoise | Auvergne-Rhône-Alpes | N | national_park
+Écrins National Park | Le Bourg-d'Oisans | Auvergne-Rhône-Alpes | N | national_park
+Vichy | Vichy | Auvergne-Rhône-Alpes | N | hot_spring
+Gorges de l'Ardèche | Saint-Remèze | Auvergne-Rhône-Alpes | N | gorge
+Palais de l'Isle | Annecy | Auvergne-Rhône-Alpes | R | heritage
+Château de Menthon-Saint-Bernard | Menthon-Saint-Bernard | Auvergne-Rhône-Alpes | R | castle
+Traboules of Lyon | Lyon | Auvergne-Rhône-Alpes | R | heritage
+Place des Terreaux | Lyon | Auvergne-Rhône-Alpes | R | landmark
+La Croix-Rousse | Lyon | Auvergne-Rhône-Alpes | R | district
+Beaujolais Vineyards | Villefranche-sur-Saône | Auvergne-Rhône-Alpes | R | experience
+Puy de Sancy | Mont-Dore | Auvergne-Rhône-Alpes | R | mountain
+Clermont-Ferrand Cathedral | Clermont-Ferrand | Auvergne-Rhône-Alpes | R | church
+Balazuc | Balazuc | Auvergne-Rhône-Alpes | R | village
+Évian-les-Bains | Évian-les-Bains | Auvergne-Rhône-Alpes | R | hot_spring
+Lac du Bourget | Aix-les-Bains | Auvergne-Rhône-Alpes | R | lake
+Hautecombe | Saint-Pierre-de-Curtille | Auvergne-Rhône-Alpes | R | church
+Megève | Megève | Auvergne-Rhône-Alpes | R | village
+Alpe d'Huez | Huez | Auvergne-Rhône-Alpes | R | mountain
+Col du Galibier | Valloire | Auvergne-Rhône-Alpes | R | mountain
+Grande Chartreuse | Saint-Pierre-de-Chartreuse | Auvergne-Rhône-Alpes | R | church
+Salers | Salers | Auvergne-Rhône-Alpes | R | village
+Lac Pavin | Besse-et-Saint-Anastaise | Auvergne-Rhône-Alpes | R | lake
+Château de Murol | Murol | Auvergne-Rhône-Alpes | R | castle
+Garabit Viaduct | Ruynes-en-Margeride | Auvergne-Rhône-Alpes | R | bridge
+## Provence-Alpes-Côte d'Azur
+Palace of the Popes | Avignon | Provence-Alpes-Côte d'Azur | W | palace
+Promenade des Anglais | Nice | Provence-Alpes-Côte d'Azur | W | landmark
+Verdon Gorge | La Palud-sur-Verdon | Provence-Alpes-Côte d'Azur | W | gorge
+Calanques de Cassis | Cassis | Provence-Alpes-Côte d'Azur | W | national_park
+Valensole Lavender Fields | Valensole | Provence-Alpes-Côte d'Azur | W | experience
+La Croisette | Cannes | Provence-Alpes-Côte d'Azur | W | landmark
+Saint-Tropez Harbour | Saint-Tropez | Provence-Alpes-Côte d'Azur | W | landmark
+Vieux Port | Marseille | Provence-Alpes-Côte d'Azur | N | landmark
+Basilique Notre Dame de la Garde | Marseille | Provence-Alpes-Côte d'Azur | N | church
+Musée des Civilisations de l'Europe et de la Méditerranée | Marseille | Provence-Alpes-Côte d'Azur | N | museum
+Château d'If | Marseille | Provence-Alpes-Côte d'Azur | N | fortress
+Pont Saint-Bénezet | Avignon | Provence-Alpes-Côte d'Azur | N | bridge
+Vieux Nice | Nice | Provence-Alpes-Côte d'Azur | N | district
+Colline du Château | Nice | Provence-Alpes-Côte d'Azur | N | viewpoint
+Nice Carnival | Nice | Provence-Alpes-Côte d'Azur | N | festival
+Èze | Èze | Provence-Alpes-Côte d'Azur | N | village
+Saint-Paul-de-Vence | Saint-Paul-de-Vence | Provence-Alpes-Côte d'Azur | N | village
+Cannes Film Festival | Cannes | Provence-Alpes-Côte d'Azur | N | festival
+Îles de Lérins | Cannes | Provence-Alpes-Côte d'Azur | N | island
+Pampelonne Beach | Ramatuelle | Provence-Alpes-Côte d'Azur | N | beach
+Cours Mirabeau | Aix-en-Provence | Provence-Alpes-Côte d'Azur | N | landmark
+Montagne Sainte-Victoire | Aix-en-Provence | Provence-Alpes-Côte d'Azur | N | mountain
+Lac de Sainte-Croix | Sainte-Croix-du-Verdon | Provence-Alpes-Côte d'Azur | N | lake
+Moustiers-Sainte-Marie | Moustiers-Sainte-Marie | Provence-Alpes-Côte d'Azur | N | village
+Abbaye de Sénanque | Gordes | Provence-Alpes-Côte d'Azur | N | church
+Gordes | Gordes | Provence-Alpes-Côte d'Azur | N | village
+Roussillon Ochre Trail | Roussillon | Provence-Alpes-Côte d'Azur | N | trail
+Mont Ventoux | Bédoin | Provence-Alpes-Côte d'Azur | N | mountain
+Les Baux-de-Provence | Les Baux-de-Provence | Provence-Alpes-Côte d'Azur | N | village
+Carrières de Lumières | Les Baux-de-Provence | Provence-Alpes-Côte d'Azur | N | experience
+Arènes d'Arles | Arles | Provence-Alpes-Côte d'Azur | N | heritage
+Camargue | Arles | Provence-Alpes-Côte d'Azur | N | national_park
+Théâtre Antique | Orange | Provence-Alpes-Côte d'Azur | N | heritage
+Antibes Old Town | Antibes | Provence-Alpes-Côte d'Azur | N | district
+Picasso Museum Antibes | Antibes | Provence-Alpes-Côte d'Azur | N | museum
+Parfumerie Fragonard - The History Factory | Grasse | Provence-Alpes-Côte d'Azur | N | experience
+Menton Old Town | Menton | Provence-Alpes-Côte d'Azur | N | district
+Villa Ephrussi de Rothschild | Saint-Jean-Cap-Ferrat | Provence-Alpes-Côte d'Azur | N | garden
+Porquerolles | Hyères | Provence-Alpes-Côte d'Azur | N | island
+Mercantour National Park | Saint-Martin-Vésubie | Provence-Alpes-Côte d'Azur | N | national_park
+Briançon Vauban Fortifications | Briançon | Provence-Alpes-Côte d'Azur | N | fortress
+Saint-Paul de Mausole | Saint-Rémy-de-Provence | Provence-Alpes-Côte d'Azur | N | heritage
+Glanum | Saint-Rémy-de-Provence | Provence-Alpes-Côte d'Azur | N | heritage
+Le Panier | Marseille | Provence-Alpes-Côte d'Azur | R | district
+Palais Longchamp | Marseille | Provence-Alpes-Côte d'Azur | R | palace
+Cassis | Cassis | Provence-Alpes-Côte d'Azur | R | village
+Atelier Cézanne | Aix-en-Provence | Provence-Alpes-Côte d'Azur | R | museum
+Fontaine-de-Vaucluse | Fontaine-de-Vaucluse | Provence-Alpes-Côte d'Azur | R | landmark
+L'Isle-sur-la-Sorgue Antiques Market | L'Isle-sur-la-Sorgue | Provence-Alpes-Côte d'Azur | R | market
+Lourmarin | Lourmarin | Provence-Alpes-Côte d'Azur | R | village
+Avignon Festival | Avignon | Provence-Alpes-Côte d'Azur | R | festival
+Saintes-Maries-de-la-Mer | Saintes-Maries-de-la-Mer | Provence-Alpes-Côte d'Azur | R | village
+Vaison-la-Romaine | Vaison-la-Romaine | Provence-Alpes-Côte d'Azur | R | heritage
+Châteauneuf-du-Pape | Châteauneuf-du-Pape | Provence-Alpes-Côte d'Azur | R | village
+Cours Saleya Market | Nice | Provence-Alpes-Côte d'Azur | R | market
+Musée Matisse | Nice | Provence-Alpes-Côte d'Azur | R | museum
+Musée Marc Chagall | Nice | Provence-Alpes-Côte d'Azur | R | museum
+Fondation Maeght | Saint-Paul-de-Vence | Provence-Alpes-Côte d'Azur | R | museum
+Cap d'Antibes | Antibes | Provence-Alpes-Côte d'Azur | R | trail
+Port Grimaud | Grimaud | Provence-Alpes-Côte d'Azur | R | village
+Villefranche-sur-Mer | Villefranche-sur-Mer | Provence-Alpes-Côte d'Azur | R | village
+Port-Cros National Park | Hyères | Provence-Alpes-Côte d'Azur | R | national_park
+Bormes-les-Mimosas | Bormes-les-Mimosas | Provence-Alpes-Côte d'Azur | R | village
+Basilica of Saint Mary Magdalene | Saint-Maximin-la-Sainte-Baume | Provence-Alpes-Côte d'Azur | R | church
+Vallée des Merveilles | Tende | Provence-Alpes-Côte d'Azur | R | heritage
+Lac de Serre-Ponçon | Savines-le-Lac | Provence-Alpes-Côte d'Azur | R | lake
+Sisteron Citadel | Sisteron | Provence-Alpes-Côte d'Azur | R | fortress
+Entrevaux | Entrevaux | Provence-Alpes-Côte d'Azur | R | village
+Train des Pignes | Nice | Provence-Alpes-Côte d'Azur | R | experience
+Martigues | Martigues | Provence-Alpes-Côte d'Azur | R | village
+Thoronet Abbey | Le Thoronet | Provence-Alpes-Côte d'Azur | R | church
+## Occitanie
+Carcassonne | Carcassonne | Occitanie | W | fortress
+Pont du Gard | Vers-Pont-du-Gard | Occitanie | W | bridge
+Rocamadour | Rocamadour | Occitanie | W | village
+Millau Viaduct | Millau | Occitanie | W | bridge
+Sanctuary of Lourdes | Lourdes | Occitanie | W | church
+Canal du Midi | Toulouse | Occitanie | N | heritage
+Capitole | Toulouse | Occitanie | N | landmark
+Basilique Saint-Sernin | Toulouse | Occitanie | N | church
+Cité de l'Espace | Toulouse | Occitanie | N | museum
+La Place de la Comédie | Montpellier | Occitanie | N | landmark
+Les Arènes | Nîmes | Occitanie | N | heritage
+Maison Carrée | Nîmes | Occitanie | N | heritage
+Aigues-Mortes | Aigues-Mortes | Occitanie | N | fortress
+Albi Cathedral | Albi | Occitanie | N | church
+Cordes-sur-Ciel Bastide | Cordes-sur-Ciel | Occitanie | N | village
+Gorges du Tarn | Sainte-Enimie | Occitanie | N | gorge
+Saint-Guilhem-le-Désert | Saint-Guilhem-le-Désert | Occitanie | N | village
+Collioure | Collioure | Occitanie | N | village
+Cirque de Gavarnie | Gavarnie | Occitanie | N | viewpoint
+Pic du Midi de Bigorre | Bagnères-de-Bigorre | Occitanie | N | viewpoint
+Col du Tourmalet | Barèges | Occitanie | N | mountain
+Pyrénées National Park | Cauterets | Occitanie | N | national_park
+Château de Foix | Foix | Occitanie | N | castle
+Château de Montségur | Montségur | Occitanie | N | castle
+Château de Peyrepertuse | Duilhac-sous-Peyrepertuse | Occitanie | N | castle
+Cévennes National Park | Florac | Occitanie | N | national_park
+La Bambouseraie en Cévennes | Générargues | Occitanie | N | garden
+Uzès | Uzès | Occitanie | N | village
+Abbey of Sainte-Foy | Conques-en-Rouergue | Occitanie | N | church
+Soulages Museum | Rodez | Occitanie | N | museum
+Roquefort Cheese Caves | Roquefort-sur-Soulzon | Occitanie | N | experience
+Saint-Cirq-Lapopie | Saint-Cirq-Lapopie | Occitanie | N | village
+Pont Valentré | Cahors | Occitanie | N | bridge
+Padirac Cave | Padirac | Occitanie | N | cave
+Pech Merle cave | Cabrerets | Occitanie | N | cave
+Moissac Abbey | Moissac | Occitanie | N | church
+Train Jaune | Villefranche-de-Conflent | Occitanie | N | experience
+Sète Canals | Sète | Occitanie | R | landmark
+The Grotto of Massabielle | Lourdes | Occitanie | R | church
+Couvent des Jacobins | Toulouse | Occitanie | R | church
+Promenade du Peyrou | Montpellier | Occitanie | R | landmark
+Musee Fabre | Montpellier | Occitanie | R | museum
+Jardins de la Fontaine | Nîmes | Occitanie | R | garden
+Musée Toulouse-Lautrec | Albi | Occitanie | R | museum
+Cirque de Navacelles | Saint-Maurice-Navacelles | Occitanie | R | gorge
+Grotte des Demoiselles | Saint-Bauzille-de-Putois | Occitanie | R | cave
+Palais des Rois de Majorque | Perpignan | Occitanie | R | palace
+Forteresse de Salses | Salses-le-Château | Occitanie | R | fortress
+Canigou | Prades | Occitanie | R | mountain
+Villefranche-de-Conflent | Villefranche-de-Conflent | Occitanie | R | fortress
+Pont d'Espagne | Cauterets | Occitanie | R | waterfall
+Cathedral of St. Bertrand de Comminges | Saint-Bertrand-de-Comminges | Occitanie | R | church
+Mirepoix | Mirepoix | Occitanie | R | village
+Château de Quéribus | Cucugnan | Occitanie | R | castle
+Châteaux de Lastours | Lastours | Occitanie | R | castle
+Minerve | Minerve | Occitanie | R | village
+Abbaye de Fontfroide | Narbonne | Occitanie | R | church
+9 Locks of Fonseranes | Béziers | Occitanie | R | heritage
+Pézenas | Pézenas | Occitanie | R | village
+Train à Vapeur des Cévennes | Anduze | Occitanie | R | experience
+Najac | Najac | Occitanie | R | village
+La Couvertoirade | La Couvertoirade | Occitanie | R | village
+Figeac | Figeac | Occitanie | R | village
+Jazz in Marciac | Marciac | Occitanie | R | festival
+Rennes-le-Chateau | Rennes-le-Château | Occitanie | R | village
+Lagrasse | Lagrasse | Occitanie | R | village
+Chaos de Montpellier-le-Vieux | Millau | Occitanie | R | landmark
+## Nouvelle-Aquitaine
+Place de la Bourse | Bordeaux | Nouvelle-Aquitaine | W | landmark
+Dune du Pilat | La Teste-de-Buch | Nouvelle-Aquitaine | W | landmark
+Lascaux | Montignac-Lascaux | Nouvelle-Aquitaine | W | cave
+Saint-Émilion | Saint-Émilion | Nouvelle-Aquitaine | W | village
+Biarritz Grande Plage | Biarritz | Nouvelle-Aquitaine | N | beach
+Rocher de la Vierge | Biarritz | Nouvelle-Aquitaine | N | viewpoint
+La Cité du Vin | Bordeaux | Nouvelle-Aquitaine | N | museum
+Médoc Wine Route | Pauillac | Nouvelle-Aquitaine | N | experience
+Cap-Ferret lighthouse | Lège-Cap-Ferret | Nouvelle-Aquitaine | N | tower
+Sarlat-la-Canéda | Sarlat-la-Canéda | Nouvelle-Aquitaine | N | village
+Chateau de Beynac | Beynac-et-Cazenac | Nouvelle-Aquitaine | N | castle
+Château de Castelnaud-la-Chapelle | Castelnaud-la-Chapelle | Nouvelle-Aquitaine | N | castle
+La Roque-Gageac | La Roque-Gageac | Nouvelle-Aquitaine | N | village
+Jardins de Marqueyssac | Vézac | Nouvelle-Aquitaine | N | garden
+Collonges-la-Rouge | Collonges-la-Rouge | Nouvelle-Aquitaine | N | village
+St-Jean-de-Luz | Saint-Jean-de-Luz | Nouvelle-Aquitaine | N | village
+Fêtes de Bayonne | Bayonne | Nouvelle-Aquitaine | N | festival
+Le Train de la Rhune | Sare | Nouvelle-Aquitaine | N | experience
+St-Jean-Pied-de-Port | Saint-Jean-Pied-de-Port | Nouvelle-Aquitaine | N | village
+La Rochelle Old Port | La Rochelle | Nouvelle-Aquitaine | N | landmark
+Aquarium La Rochelle | La Rochelle | Nouvelle-Aquitaine | N | aquarium
+Île de Ré | Saint-Martin-de-Ré | Nouvelle-Aquitaine | N | island
+Fort Boyard | Île-d'Aix | Nouvelle-Aquitaine | N | fortress
+Futuroscope | Chasseneuil-du-Poitou | Nouvelle-Aquitaine | N | theme_park
+Marais Poitevin | Coulon | Nouvelle-Aquitaine | N | experience
+Oradour-sur-Glane | Oradour-sur-Glane | Nouvelle-Aquitaine | N | monument
+Cognac Houses | Cognac | Nouvelle-Aquitaine | N | experience
+Cordouan Lighthouse | Le Verdon-sur-Mer | Nouvelle-Aquitaine | N | tower
+Boulevard des Pyrénées | Pau | Nouvelle-Aquitaine | N | viewpoint
+Bordeaux Cathedral | Bordeaux | Nouvelle-Aquitaine | R | church
+Grand Théâtre de Bordeaux | Bordeaux | Nouvelle-Aquitaine | R | landmark
+Font-de-Gaume cave | Les Eyzies | Nouvelle-Aquitaine | R | cave
+Musée national de Préhistoire | Les Eyzies | Nouvelle-Aquitaine | R | museum
+Domme | Domme | Nouvelle-Aquitaine | R | village
+Château des Milandes | Castelnaud-la-Chapelle | Nouvelle-Aquitaine | R | castle
+Brantôme | Brantôme en Périgord | Nouvelle-Aquitaine | R | village
+Rouffignac Cave | Rouffignac-Saint-Cernin-de-Reilhac | Nouvelle-Aquitaine | R | cave
+Monpazier | Monpazier | Nouvelle-Aquitaine | R | village
+Espelette | Espelette | Nouvelle-Aquitaine | R | village
+Cathédrale Sainte-Marie | Bayonne | Nouvelle-Aquitaine | R | church
+Hossegor | Soorts-Hossegor | Nouvelle-Aquitaine | R | beach
+Dax Thermal Baths | Dax | Nouvelle-Aquitaine | R | hot_spring
+Île d'Oléron | Saint-Pierre-d'Oléron | Nouvelle-Aquitaine | R | island
+Hermione | Rochefort | Nouvelle-Aquitaine | R | experience
+Church of Notre Dame | Poitiers | Nouvelle-Aquitaine | R | church
+Angoulême Comics Festival | Angoulême | Nouvelle-Aquitaine | R | festival
+Château de Pau | Pau | Nouvelle-Aquitaine | R | castle
+Gorges de Kakuetta | Sainte-Engrâce | Nouvelle-Aquitaine | R | gorge
+Pic du Midi d'Ossau | Laruns | Nouvelle-Aquitaine | R | mountain
+Talmont-sur-Gironde | Talmont-sur-Gironde | Nouvelle-Aquitaine | R | village
+Citadelle de Blaye | Blaye | Nouvelle-Aquitaine | R | fortress
+Abbey Church of Saint-Savin-sur-Gartempe | Saint-Savin | Nouvelle-Aquitaine | R | church
+Abbadia Castle | Hendaye | Nouvelle-Aquitaine | R | castle
+## Corsica
+Calanques de Piana | Piana | Corsica | N | viewpoint
+Scandola Nature Reserve | Galéria | Corsica | N | national_park
+Bonifacio Citadel | Bonifacio | Corsica | N | fortress
+Aiguilles de Bavella | Zonza | Corsica | N | mountain
+Palombaggia Beach | Porto-Vecchio | Corsica | N | beach
+Lavezzi Islands | Bonifacio | Corsica | N | island
+GR20 | Calenzana | Corsica | N | trail
+Calvi Citadel | Calvi | Corsica | N | fortress
+Îles Sanguinaires | Ajaccio | Corsica | N | viewpoint
+Napoleon's house | Ajaccio | Corsica | R | museum
+Corte Citadel | Corte | Corsica | R | fortress
+Restonica Gorge | Corte | Corsica | R | gorge
+Cap Corse | Rogliano | Corsica | R | viewpoint
+Saint-Florent | Saint-Florent | Corsica | R | village
+Porto-Vecchio Old Town | Porto-Vecchio | Corsica | R | district
+Filitosa | Sollacaro | Corsica | R | heritage
+Sartène | Sartène | Corsica | R | village
+Plage de Saleccia | Santo-Pietro-di-Tenda | Corsica | R | beach
+Sant'Antonino | Sant'Antonino | Corsica | R | village
+Désert des Agriates | Santo-Pietro-di-Tenda | Corsica | R | landmark
+Lion de Roccapina | Sartène | Corsica | R | viewpoint
+Escalier du Roi d'Aragon | Bonifacio | Corsica | R | heritage
+Musee Fesch | Ajaccio | Corsica | R | museum
+## Overseas France
+Piton de la Fournaise | Sainte-Rose | Réunion | N | mountain
+Cirque de Mafate | La Possession | Réunion | N | viewpoint
+Piton des Neiges | Cilaos | Réunion | N | mountain
+Réunion National Park | Saint-Denis | Réunion | N | national_park
+Cirque de Cilaos | Cilaos | Réunion | R | village
+Hell-Bourg | Salazie | Réunion | R | village
+Trou de Fer | Salazie | Réunion | R | waterfall
+La Soufrière | Saint-Claude | Guadeloupe | N | mountain
+Carbet Falls | Capesterre-Belle-Eau | Guadeloupe | N | waterfall
+Pointe des Châteaux | Saint-François | Guadeloupe | N | viewpoint
+Les Saintes | Terre-de-Haut | Guadeloupe | N | island
+Mémorial ACTe | Pointe-à-Pitre | Guadeloupe | N | museum
+Plage de Grande-Anse | Deshaies | Guadeloupe | R | beach
+Marie-Galante | Grand-Bourg | Guadeloupe | R | island
+Réserve Cousteau | Bouillante | Guadeloupe | R | experience
+Mont Pelée | Le Morne-Rouge | Martinique | N | mountain
+Les Salines | Sainte-Anne | Martinique | N | beach
+Jardin de Balata | Fort-de-France | Martinique | N | garden
+Rocher du Diamant | Le Diamant | Martinique | N | landmark
+Saint-Pierre Ruins, Martinique | Saint-Pierre | Martinique | R | heritage
+Bibliothèque Schoelcher | Fort-de-France | Martinique | R | heritage
+Bora Bora | Bora-Bora | French Polynesia | W | island
+Mount Otemanu | Bora-Bora | French Polynesia | N | mountain
+Moorea | Moorea-Maiao | French Polynesia | N | island
+Teahupo'o | Taiarapu-Ouest | French Polynesia | N | beach
+Marae Taputapuatea | Taputapuatea | French Polynesia | N | heritage
+Matira Beach | Bora-Bora | French Polynesia | R | beach
+Rangiroa Lagoon | Rangiroa | French Polynesia | R | island
+Fakarava | Fakarava | French Polynesia | R | island
+Marché de Papeete | Papeete | French Polynesia | R | market
+Lagoons of New Caledonia | Nouméa | New Caledonia | N | landmark
+Île des Pins | L'Île-des-Pins | New Caledonia | N | island
+Heart of Voh | Voh | New Caledonia | N | viewpoint
+Tjibaou Cultural Centre | Nouméa | New Caledonia | R | museum
+Amédée Lighthouse | Nouméa | New Caledonia | R | tower
+Ouvéa | Ouvéa | New Caledonia | R | island
+Guiana Space Centre | Kourou | French Guiana | N | landmark
+Îles du Salut | Kourou | French Guiana | N | island
+Guiana Amazonian Park | Saül | French Guiana | R | national_park

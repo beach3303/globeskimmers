@@ -1,0 +1,550 @@
+## Mexico City
+Zócalo & Metropolitan Cathedral | Centro Histórico | Mexico City | W | landmark
+Frida Kahlo Museum | Coyoacán | Mexico City | W | museum
+Palacio de Bellas Artes | Centro Histórico | Mexico City | W | palace
+Chapultepec Castle | Chapultepec | Mexico City | W | castle
+National Museum of Anthropology | Chapultepec | Mexico City | W | museum
+Xochimilco | Xochimilco | Mexico City | W | experience
+Basilica of Guadalupe | La Villa | Mexico City | W | church
+Angel of Independence | Paseo de la Reforma | Mexico City | W | monument
+Templo Mayor | Centro Histórico | Mexico City | N | heritage
+Coyoacán Jardín Centenario | Coyoacán | Mexico City | N | district
+Palacio Nacional | Centro Histórico | Mexico City | N | palace
+Bosque de Chapultepec | Chapultepec | Mexico City | N | park
+Torre Latinoamericana | Centro Histórico | Mexico City | N | tower
+Museo Soumaya | Polanco | Mexico City | N | museum
+Monumento a la Revolución | Tabacalera | Mexico City | N | monument
+Paseo de la Reforma | Cuauhtémoc | Mexico City | N | landmark
+House of Tiles (Casa de los Azulejos) | Centro Histórico | Mexico City | N | heritage
+Palacio Postal | Centro Histórico | Mexico City | N | palace
+Alameda Central | Centro Histórico | Mexico City | N | park
+Museo Nacional de Arte | Centro Histórico | Mexico City | N | museum
+Polanco | Polanco | Mexico City | N | district
+Roma Norte | Roma | Mexico City | N | district
+La Condesa | Condesa | Mexico City | N | district
+Plaza Garibaldi | Centro Histórico | Mexico City | N | district
+San Ángel | San Ángel | Mexico City | N | district
+Luis Barragán House and Studio | Tacubaya | Mexico City | N | heritage
+Tlatelolco (Plaza de las Tres Culturas) | Tlatelolco | Mexico City | N | heritage
+Island of the Dolls | Xochimilco | Mexico City | N | island
+Lucha Libre at Arena México | Doctores | Mexico City | N | experience
+Day of the Dead Parade | Paseo de la Reforma | Mexico City | N | festival
+La Merced Market | Centro Histórico | Mexico City | R | market
+Mercado de San Juan | Centro Histórico | Mexico City | R | market
+Ciudadela Craft Market | Centro Histórico | Mexico City | R | market
+Mercado de Coyoacán | Coyoacán | Mexico City | R | market
+Diego Rivera Mural Museum | Alameda | Mexico City | R | museum
+Museo Tamayo | Chapultepec | Mexico City | R | museum
+Museo de Arte Moderno | Chapultepec | Mexico City | R | museum
+Museo Jumex | Polanco | Mexico City | R | museum
+Leon Trotsky Museum | Coyoacán | Mexico City | R | museum
+Museo Anahuacalli | Coyoacán | Mexico City | R | museum
+Museo Dolores Olmedo | Xochimilco | Mexico City | R | museum
+Casa Estudio Diego Rivera | San Ángel | Mexico City | R | museum
+Antiguo Colegio de San Ildefonso | Centro Histórico | Mexico City | R | museum
+Museo de Arte Popular | Centro Histórico | Mexico City | R | museum
+Plaza de Santo Domingo | Centro Histórico | Mexico City | R | landmark
+Chapultepec Zoo | Chapultepec | Mexico City | R | zoo
+Desierto de los Leones National Park | Cuajimalpa | Mexico City | R | national_park
+Ajusco | Tlalpan | Mexico City | R | mountain
+Biblioteca Vasconcelos | Buenavista | Mexico City | R | landmark
+Parque México | Condesa | Mexico City | R | park
+San Andrés Mixquic | Tláhuac | Mexico City | R | village
+
+## Central Mexico
+Teotihuacán | San Juan Teotihuacán | State of Mexico | W | heritage
+Popocatépetl | Amecameca | State of Mexico | N | mountain
+Valle de Bravo | Valle de Bravo | State of Mexico | N | village
+Nevado de Toluca | Toluca | State of Mexico | N | mountain
+Cosmovitral Botanical Garden | Toluca | State of Mexico | N | garden
+Tepotzotlán | Tepotzotlán | State of Mexico | N | village
+Malinalco | Malinalco | State of Mexico | N | village
+Piedra Herrada Monarch Butterfly Sanctuary | Valle de Bravo | State of Mexico | N | experience
+Izta-Popo National Park | Amecameca | State of Mexico | N | national_park
+Iztaccíhuatl | Amecameca | State of Mexico | R | mountain
+Metepec | Metepec | State of Mexico | R | village
+Ixtapan de la Sal | Ixtapan de la Sal | State of Mexico | R | hot_spring
+Grutas de la Estrella | Tonatico | State of Mexico | R | cave
+Teotenango | Tenango del Valle | State of Mexico | R | heritage
+Acolman Monastery | Acolman | State of Mexico | R | church
+Chalma Sanctuary | Chalma | State of Mexico | R | church
+Grutas de Tolantongo | Cardonal | Hidalgo | N | hot_spring
+Tula Archaeological Site | Tula de Allende | Hidalgo | N | heritage
+Prismas Basálticos | Huasca de Ocampo | Hidalgo | N | waterfall
+Mineral del Monte (Real del Monte) | Mineral del Monte | Hidalgo | N | village
+Huasca de Ocampo | Huasca de Ocampo | Hidalgo | R | village
+Mineral del Chico | Mineral del Chico | Hidalgo | R | village
+El Chico National Park | Mineral del Chico | Hidalgo | R | national_park
+Reloj Monumental de Pachuca | Pachuca | Hidalgo | R | tower
+Macromural de Pachuca | Pachuca | Hidalgo | R | landmark
+Cacaxtla | Nativitas | Tlaxcala | N | heritage
+Basilica of Ocotlán | Tlaxcala | Tlaxcala | R | church
+Tlaxcala Historic Center | Tlaxcala | Tlaxcala | R | district
+Huamantla | Huamantla | Tlaxcala | R | village
+Puebla Historic Center | Puebla | Puebla | N | district
+Great Pyramid of Cholula | San Andrés Cholula | Puebla | N | heritage
+Catedral de Puebla | Puebla | Puebla | N | church
+Capilla del Rosario | Puebla | Puebla | N | church
+Biblioteca Palafoxiana | Puebla | Puebla | N | heritage
+Fuertes de Loreto y Guadalupe | Puebla | Puebla | N | fortress
+Santa María Tonantzintla Church | San Andrés Cholula | Puebla | N | church
+Cuetzalan | Cuetzalan del Progreso | Puebla | N | village
+Atlixco | Atlixco | Puebla | N | village
+Museo Amparo | Puebla | Puebla | R | museum
+Museo Internacional del Barroco | Puebla | Puebla | R | museum
+Callejón de los Sapos | Puebla | Puebla | R | district
+Mercado El Parián | Puebla | Puebla | R | market
+San Francisco Acatepec Church | San Andrés Cholula | Puebla | R | church
+Zacatlán de las Manzanas | Zacatlán | Puebla | R | village
+Valle de Piedras Encimadas | Zacatlán | Puebla | R | park
+Chignahuapan | Chignahuapan | Puebla | R | village
+Tehuacán-Cuicatlán Biosphere Reserve | Tehuacán | Puebla | R | national_park
+Tepoztlán | Tepoztlán | Morelos | N | village
+Tepozteco Pyramid | Tepoztlán | Morelos | N | heritage
+Xochicalco | Miacatlán | Morelos | N | heritage
+Palacio de Cortés | Cuernavaca | Morelos | N | palace
+Cuernavaca Cathedral | Cuernavaca | Morelos | R | church
+Jardín Borda | Cuernavaca | Morelos | R | garden
+Las Estacas | Tlaltizapán | Morelos | R | park
+Lagunas de Zempoala National Park | Huitzilac | Morelos | R | national_park
+Tlayacapan | Tlayacapan | Morelos | R | village
+Taxco | Taxco de Alarcón | Guerrero | N | village
+Santa Prisca Church | Taxco de Alarcón | Guerrero | N | church
+Grutas de Cacahuamilpa | Pilcaya | Guerrero | N | cave
+Cristo Monumental de Taxco | Taxco de Alarcón | Guerrero | R | monument
+Pozas Azules de Atzala | Taxco de Alarcón | Guerrero | R | waterfall
+Querétaro Historic Center | Santiago de Querétaro | Querétaro | N | district
+Querétaro Aqueduct | Santiago de Querétaro | Querétaro | N | monument
+Peña de Bernal | Bernal | Querétaro | N | mountain
+Misión Santiago de Jalpan | Jalpan de Serra | Querétaro | N | church
+Bernal | Bernal | Querétaro | R | village
+Jalpan de Serra | Jalpan de Serra | Querétaro | R | village
+Tequisquiapan | Tequisquiapan | Querétaro | R | village
+Querétaro Wine and Cheese Route | Ezequiel Montes | Querétaro | R | experience
+Templo de Santa Rosa de Viterbo | Santiago de Querétaro | Querétaro | R | church
+Cerro de las Campanas | Santiago de Querétaro | Querétaro | R | monument
+Puente de Dios Pinal de Amoles | Pinal de Amoles | Querétaro | R | waterfall
+Guanajuato | Guanajuato | Guanajuato | W | district
+San Miguel de Allende | San Miguel de Allende | Guanajuato | W | district
+San Miguel Arcángel Parish Church | San Miguel de Allende | Guanajuato | N | church
+Callejón del Beso | Guanajuato | Guanajuato | N | landmark
+Museo de las Momias | Guanajuato | Guanajuato | N | museum
+Teatro Juárez | Guanajuato | Guanajuato | N | landmark
+Alhóndiga de Granaditas | Guanajuato | Guanajuato | N | museum
+Monumento al Pípila | Guanajuato | Guanajuato | N | viewpoint
+Valenciana Mine and Church | Guanajuato | Guanajuato | N | heritage
+Festival Internacional Cervantino | Guanajuato | Guanajuato | N | festival
+Sanctuary of Atotonilco | Atotonilco | Guanajuato | N | church
+Dolores Hidalgo | Dolores Hidalgo | Guanajuato | N | village
+Cerro del Cubilete | Silao | Guanajuato | N | monument
+Basilica of Our Lady of Guanajuato | Guanajuato | Guanajuato | R | church
+Diego Rivera House Museum | Guanajuato | Guanajuato | R | museum
+Jardín de la Unión | Guanajuato | Guanajuato | R | park
+El Charco del Ingenio | San Miguel de Allende | Guanajuato | R | garden
+Fábrica La Aurora | San Miguel de Allende | Guanajuato | R | district
+Cañada de la Virgen | San Miguel de Allende | Guanajuato | R | heritage
+Mineral de Pozos | Mineral de Pozos | Guanajuato | R | village
+Arco de la Calzada | León | Guanajuato | R | monument
+Yuriria Convent | Yuriria | Guanajuato | R | church
+
+## Yucatán Peninsula
+Chichén Itzá | Pisté | Yucatán | W | heritage
+Tulum Ruins | Tulum | Quintana Roo | W | heritage
+Cancún | Cancún | Quintana Roo | W | beach
+Isla Holbox | Holbox | Quintana Roo | W | island
+Uxmal | Santa Elena | Yucatán | W | heritage
+Cozumel | Cozumel | Quintana Roo | W | island
+Isla Mujeres | Isla Mujeres | Quintana Roo | W | island
+Cenote Dos Ojos | Tulum | Quintana Roo | N | cave
+Ik Kil Cenote | Pisté | Yucatán | N | cave
+Bacalar Lagoon | Bacalar | Quintana Roo | N | lake
+Playa del Carmen Quinta Avenida | Playa del Carmen | Quintana Roo | N | district
+Playa Norte | Isla Mujeres | Quintana Roo | N | beach
+Xcaret Park | Playa del Carmen | Quintana Roo | N | theme_park
+Xel-Há Park | Tulum | Quintana Roo | N | theme_park
+Cobá | Cobá | Quintana Roo | N | heritage
+Sian Ka'an Biosphere Reserve | Tulum | Quintana Roo | N | national_park
+Akumal Bay | Akumal | Quintana Roo | N | beach
+Gran Cenote | Tulum | Quintana Roo | N | cave
+Playa Paraíso Tulum | Tulum | Quintana Roo | N | beach
+Playa Delfines | Cancún | Quintana Roo | N | beach
+Cancún Underwater Museum (MUSA) | Cancún | Quintana Roo | N | museum
+Cozumel Reefs (Palancar) | Cozumel | Quintana Roo | N | experience
+Whale Shark Swim Isla Mujeres | Isla Mujeres | Quintana Roo | N | experience
+Xplor Park | Playa del Carmen | Quintana Roo | R | theme_park
+Cenote Calavera | Tulum | Quintana Roo | R | cave
+Laguna Kaan Luum | Tulum | Quintana Roo | R | lake
+Cenote Azul Bacalar | Bacalar | Quintana Roo | R | lake
+Los Rápidos de Bacalar | Bacalar | Quintana Roo | R | experience
+Fuerte de San Felipe Bacalar | Bacalar | Quintana Roo | R | fortress
+Puerto Morelos | Puerto Morelos | Quintana Roo | R | village
+Punta Sur Eco Beach Park | Cozumel | Quintana Roo | R | park
+San Gervasio | Cozumel | Quintana Roo | R | heritage
+Isla Contoy | Isla Mujeres | Quintana Roo | R | island
+El Rey Archaeological Zone | Cancún | Quintana Roo | R | heritage
+Punta Mosquito Holbox | Holbox | Quintana Roo | R | beach
+Mahahual | Mahahual | Quintana Roo | R | beach
+Banco Chinchorro | Mahahual | Quintana Roo | R | island
+Kohunlich | Othón P. Blanco | Quintana Roo | R | heritage
+Muyil | Tulum | Quintana Roo | R | heritage
+Cenote Jardín del Edén | Playa del Carmen | Quintana Roo | R | cave
+Río Secreto | Playa del Carmen | Quintana Roo | R | cave
+Museo de la Cultura Maya | Chetumal | Quintana Roo | R | museum
+Mérida Historic Center | Mérida | Yucatán | N | district
+Paseo de Montejo | Mérida | Yucatán | N | landmark
+Valladolid | Valladolid | Yucatán | N | village
+Cenote Suytun | Valladolid | Yucatán | N | cave
+Izamal | Izamal | Yucatán | N | village
+Ek Balam | Temozón | Yucatán | N | heritage
+Río Lagartos Biosphere Reserve | Río Lagartos | Yucatán | N | national_park
+Las Coloradas | Río Lagartos | Yucatán | N | lake
+Celestún Biosphere Reserve | Celestún | Yucatán | N | national_park
+Mérida Cathedral | Mérida | Yucatán | R | church
+Gran Museo del Mundo Maya | Mérida | Yucatán | R | museum
+Mercado Lucas de Gálvez | Mérida | Yucatán | R | market
+Convent of San Bernardino de Siena | Valladolid | Yucatán | R | church
+Cenote Zací | Valladolid | Yucatán | R | cave
+Cenote Xkeken | Valladolid | Yucatán | R | cave
+Cenote Oxman | Valladolid | Yucatán | R | cave
+Convent of San Antonio de Padua | Izamal | Yucatán | R | church
+Cenotes of Cuzamá | Cuzamá | Yucatán | R | cave
+Cenotes of Homún | Homún | Yucatán | R | cave
+Progreso Beach and Pier | Progreso | Yucatán | R | beach
+Dzibilchaltún | Mérida | Yucatán | R | heritage
+Mayapán | Telchaquillo | Yucatán | R | heritage
+Kabah | Santa Elena | Yucatán | R | heritage
+Labná | Santa Elena | Yucatán | R | heritage
+Loltún Caves | Oxkutzcab | Yucatán | R | cave
+Hacienda Sotuta de Peón | Tecoh | Yucatán | R | experience
+Hacienda Yaxcopoil | Umán | Yucatán | R | heritage
+City Walls of Campeche | San Francisco de Campeche | Campeche | N | district
+Calakmul | Calakmul | Campeche | N | heritage
+Edzná | Campeche | Campeche | N | heritage
+Fuerte de San Miguel | San Francisco de Campeche | Campeche | R | fortress
+Puerta de Tierra | San Francisco de Campeche | Campeche | R | fortress
+Malecón de Campeche | San Francisco de Campeche | Campeche | R | landmark
+Becán | Xpujil | Campeche | R | heritage
+Chicanná | Xpujil | Campeche | R | heritage
+
+## Oaxaca
+Monte Albán | Oaxaca de Juárez | Oaxaca | W | heritage
+Hierve el Agua | San Lorenzo Albarradas | Oaxaca | W | landmark
+Oaxaca Historic Center | Oaxaca de Juárez | Oaxaca | W | district
+Templo de Santo Domingo de Guzmán | Oaxaca de Juárez | Oaxaca | N | church
+Zócalo de Oaxaca | Oaxaca de Juárez | Oaxaca | N | landmark
+Mercado 20 de Noviembre | Oaxaca de Juárez | Oaxaca | N | market
+Mitla | San Pablo Villa de Mitla | Oaxaca | N | heritage
+Árbol del Tule | Santa María del Tule | Oaxaca | N | landmark
+Santiago Matatlán Mezcal Route | Santiago Matatlán | Oaxaca | N | experience
+Guelaguetza | Oaxaca de Juárez | Oaxaca | N | festival
+Day of the Dead in Oaxaca | Oaxaca de Juárez | Oaxaca | N | festival
+Museo de las Culturas de Oaxaca | Oaxaca de Juárez | Oaxaca | R | museum
+Jardín Etnobotánico de Oaxaca | Oaxaca de Juárez | Oaxaca | R | garden
+Oaxaca Cathedral | Oaxaca de Juárez | Oaxaca | R | church
+Basílica de la Soledad | Oaxaca de Juárez | Oaxaca | R | church
+Teotitlán del Valle | Teotitlán del Valle | Oaxaca | R | village
+Yagul | Tlacolula de Matamoros | Oaxaca | R | heritage
+Tlacolula Sunday Market | Tlacolula de Matamoros | Oaxaca | R | market
+San Bartolo Coyotepec | San Bartolo Coyotepec | Oaxaca | R | village
+San Martín Tilcajete | San Martín Tilcajete | Oaxaca | R | village
+Cuilápam Monastery | Cuilápam de Guerrero | Oaxaca | R | church
+Pueblos Mancomunados | Ixtlán de Juárez | Oaxaca | R | trail
+San José del Pacífico | San José del Pacífico | Oaxaca | R | village
+Capulálpam de Méndez | Capulálpam de Méndez | Oaxaca | R | village
+
+## Chiapas & Tabasco
+Palenque | Palenque | Chiapas | W | heritage
+Sumidero Canyon | Chiapa de Corzo | Chiapas | W | gorge
+San Cristóbal de las Casas | San Cristóbal de las Casas | Chiapas | N | district
+Cascadas de Agua Azul | Tumbalá | Chiapas | N | waterfall
+San Juan Chamula Church | San Juan Chamula | Chiapas | N | church
+Misol-Ha Waterfall | Salto de Agua | Chiapas | N | waterfall
+Lagunas de Montebello National Park | La Trinitaria | Chiapas | N | national_park
+Cascadas El Chiflón | Tzimol | Chiapas | N | waterfall
+Bonampak | Ocosingo | Chiapas | N | heritage
+Yaxchilán | Ocosingo | Chiapas | N | heritage
+San Cristóbal Cathedral | San Cristóbal de las Casas | Chiapas | R | church
+Na Bolom | San Cristóbal de las Casas | Chiapas | R | museum
+Museo del Ámbar | San Cristóbal de las Casas | Chiapas | R | museum
+El Arcotete | San Cristóbal de las Casas | Chiapas | R | park
+Zinacantán | Zinacantán | Chiapas | R | village
+Chiapa de Corzo | Chiapa de Corzo | Chiapas | R | village
+Toniná | Ocosingo | Chiapas | R | heritage
+Lacanjá Chansayab | Lacanjá Chansayab | Chiapas | R | trail
+Cascada Roberto Barrios | Palenque | Chiapas | R | waterfall
+Comitán | Comitán de Domínguez | Chiapas | R | village
+ZooMAT | Tuxtla Gutiérrez | Chiapas | R | zoo
+Cristo de Copoya | Tuxtla Gutiérrez | Chiapas | R | monument
+Sima de las Cotorras | Ocozocoautla | Chiapas | R | cave
+Izapa | Tapachula | Chiapas | R | heritage
+Puerto Arista | Tonalá | Chiapas | R | beach
+Villahermosa Olmec Park Museum (Parque-Museo La Venta) | Villahermosa | Tabasco | N | museum
+Comalcalco | Comalcalco | Tabasco | R | heritage
+Pantanos de Centla Biosphere Reserve | Frontera | Tabasco | R | national_park
+Hacienda La Luz | Comalcalco | Tabasco | R | experience
+Tapijulapa | Tapijulapa | Tabasco | R | village
+Cascadas de Villa Luz | Tapijulapa | Tabasco | R | waterfall
+
+## Veracruz & the Gulf
+El Tajín | Papantla | Veracruz | W | heritage
+Pico de Orizaba | Orizaba | Veracruz | N | mountain
+Papantla Voladores | Papantla | Veracruz | N | experience
+San Juan de Ulúa | Veracruz | Veracruz | N | fortress
+Veracruz Malecón | Veracruz | Veracruz | N | landmark
+Xalapa Anthropology Museum | Xalapa | Veracruz | N | museum
+Tlacotalpan | Tlacotalpan | Veracruz | N | village
+Lake Catemaco | Catemaco | Veracruz | N | lake
+Veracruz Carnival | Veracruz | Veracruz | N | festival
+Veracruz Aquarium | Veracruz | Veracruz | R | aquarium
+Coatepec | Coatepec | Veracruz | R | village
+Xico | Xico | Veracruz | R | village
+Cascada de Texolo | Xico | Veracruz | R | waterfall
+Orizaba Historic Center | Orizaba | Veracruz | R | district
+Teleférico de Orizaba | Orizaba | Veracruz | R | viewpoint
+Los Tuxtlas Biosphere Reserve | San Andrés Tuxtla | Veracruz | R | national_park
+Salto de Eyipantla | San Andrés Tuxtla | Veracruz | R | waterfall
+Cempoala | Úrsulo Galván | Veracruz | R | heritage
+Costa Esmeralda | Tecolutla | Veracruz | R | beach
+La Antigua Veracruz (Casa de Cortés) | La Antigua | Veracruz | R | heritage
+Filobobos River Rafting | Tlapacoyan | Veracruz | R | experience
+Chachalacas Dunes | Úrsulo Galván | Veracruz | R | beach
+Playa Miramar | Ciudad Madero | Tamaulipas | R | beach
+Tampico Historic Center | Tampico | Tamaulipas | R | district
+Tula Tamaulipas | Tula | Tamaulipas | R | village
+
+## Pacific Coast
+Puerto Vallarta Malecón | Puerto Vallarta | Jalisco | W | landmark
+Acapulco Bay | Acapulco | Guerrero | W | beach
+La Quebrada Cliff Divers | Acapulco | Guerrero | W | experience
+Marietas Islands | Punta de Mita | Nayarit | N | island
+Sayulita | Sayulita | Nayarit | N | beach
+Puerto Vallarta Zona Romántica | Puerto Vallarta | Jalisco | N | district
+Playa Los Muertos | Puerto Vallarta | Jalisco | N | beach
+Ixtapa | Ixtapa | Guerrero | N | beach
+Zihuatanejo | Zihuatanejo | Guerrero | N | village
+Huatulco Bays | Santa María Huatulco | Oaxaca | N | beach
+Puerto Escondido | Puerto Escondido | Oaxaca | N | beach
+Playa Zicatela | Puerto Escondido | Oaxaca | N | beach
+Mazunte | Mazunte | Oaxaca | N | village
+Mazatlán Malecón | Mazatlán | Sinaloa | N | landmark
+Mazatlán Historic Center | Mazatlán | Sinaloa | N | district
+El Faro de Mazatlán | Mazatlán | Sinaloa | N | viewpoint
+Church of Our Lady of Guadalupe Vallarta | Puerto Vallarta | Jalisco | R | church
+Arcos de Mismaloya Marine Park | Puerto Vallarta | Jalisco | R | island
+Yelapa | Yelapa | Jalisco | R | village
+Mismaloya Beach | Puerto Vallarta | Jalisco | R | beach
+Vallarta Botanical Garden | Puerto Vallarta | Jalisco | R | garden
+Barra de Navidad | Cihuatlán | Jalisco | R | village
+Tenacatita Bay | La Huerta | Jalisco | R | beach
+San Pancho | San Francisco | Nayarit | R | village
+Punta de Mita | Punta de Mita | Nayarit | R | beach
+Bucerías | Bucerías | Nayarit | R | beach
+San Blas | San Blas | Nayarit | R | village
+La Tovara Mangroves | San Blas | Nayarit | R | experience
+Isla Isabel National Park | San Blas | Nayarit | R | island
+Mexcaltitán | Santiago Ixcuintla | Nayarit | R | island
+Manzanillo | Manzanillo | Colima | R | beach
+Fuerte de San Diego | Acapulco | Guerrero | R | fortress
+Isla La Roqueta | Acapulco | Guerrero | R | island
+Pie de la Cuesta | Acapulco | Guerrero | R | beach
+Playa La Ropa | Zihuatanejo | Guerrero | R | beach
+Playa Las Gatas | Zihuatanejo | Guerrero | R | beach
+Isla Ixtapa | Ixtapa | Guerrero | R | island
+Playa Carrizalillo | Puerto Escondido | Oaxaca | R | beach
+Punta Cometa | Mazunte | Oaxaca | R | viewpoint
+Mexican Turtle Center | Mazunte | Oaxaca | R | aquarium
+Zipolite | Zipolite | Oaxaca | R | beach
+Laguna de Manialtepec | Puerto Escondido | Oaxaca | R | lake
+Lagunas de Chacahua National Park | Chacahua | Oaxaca | R | national_park
+Mazatlán Cathedral | Mazatlán | Sinaloa | R | church
+Isla de la Piedra | Mazatlán | Sinaloa | R | island
+Gran Acuario Mazatlán | Mazatlán | Sinaloa | R | aquarium
+
+## Jalisco, Michoacán & the West
+Guadalajara Historic Center | Guadalajara | Jalisco | W | district
+Tequila | Tequila | Jalisco | W | village
+Monarch Butterfly Biosphere Reserve | Angangueo | Michoacán | W | national_park
+Guadalajara Cathedral | Guadalajara | Jalisco | N | church
+Hospicio Cabañas | Guadalajara | Jalisco | N | heritage
+Templo Expiatorio del Santísimo Sacramento | Guadalajara | Jalisco | N | church
+Mercado San Juan de Dios | Guadalajara | Jalisco | N | market
+Tlaquepaque | San Pedro Tlaquepaque | Jalisco | N | village
+Basilica of Zapopan | Zapopan | Jalisco | N | church
+Jose Cuervo La Rojeña Distillery | Tequila | Jalisco | N | experience
+Agave Landscape of Tequila | Tequila | Jalisco | N | heritage
+Lake Chapala | Chapala | Jalisco | N | lake
+Ajijic | Ajijic | Jalisco | N | village
+Guachimontones | Teuchitlán | Jalisco | N | heritage
+Morelia Historic Center | Morelia | Michoacán | N | district
+Morelia Cathedral | Morelia | Michoacán | N | church
+Pátzcuaro | Pátzcuaro | Michoacán | N | village
+Isla de Janitzio | Janitzio | Michoacán | N | island
+Day of the Dead in Pátzcuaro | Pátzcuaro | Michoacán | N | festival
+Paricutín Volcano | Angahuan | Michoacán | N | mountain
+San Juan Parangaricutiro Ruins | Angahuan | Michoacán | N | heritage
+Barranca del Cupatitzio National Park | Uruapan | Michoacán | N | national_park
+Volcán de Colima | Comala | Colima | N | mountain
+Teatro Degollado | Guadalajara | Jalisco | R | landmark
+Plaza de los Mariachis | Guadalajara | Jalisco | R | district
+Palacio de Gobierno de Jalisco | Guadalajara | Jalisco | R | palace
+Bosque Los Colomos | Guadalajara | Jalisco | R | park
+Barranca de Huentitán | Guadalajara | Jalisco | R | gorge
+Tonalá Market | Tonalá | Jalisco | R | market
+Mazamitla | Mazamitla | Jalisco | R | village
+Tapalpa | Tapalpa | Jalisco | R | village
+Las Piedrotas | Tapalpa | Jalisco | R | park
+San Sebastián del Oeste | San Sebastián del Oeste | Jalisco | R | village
+Lagos de Moreno | Lagos de Moreno | Jalisco | R | village
+Morelia Aqueduct | Morelia | Michoacán | R | monument
+Mercado de Dulces de Morelia | Morelia | Michoacán | R | market
+Tzintzuntzan | Tzintzuntzan | Michoacán | R | heritage
+Santa Clara del Cobre | Santa Clara del Cobre | Michoacán | R | village
+Sierra Chincua Monarch Sanctuary | Angangueo | Michoacán | R | national_park
+Angangueo | Angangueo | Michoacán | R | village
+Tlalpujahua | Tlalpujahua | Michoacán | R | village
+Cascada La Tzaráracua | Uruapan | Michoacán | R | waterfall
+Los Azufres | Ciudad Hidalgo | Michoacán | R | hot_spring
+Comala | Comala | Colima | R | village
+
+## Zacatecas, Aguascalientes & San Luis Potosí
+Centro Histórico de Zacatecas | Zacatecas | Zacatecas | N | district
+Zacatecas Cathedral | Zacatecas | Zacatecas | N | church
+Cerro de la Bufa | Zacatecas | Zacatecas | N | viewpoint
+Mina El Edén | Zacatecas | Zacatecas | N | experience
+Museo Rafael Coronel | Zacatecas | Zacatecas | R | museum
+Zacatecas Aqueduct (El Cubo) | Zacatecas | Zacatecas | R | monument
+La Quemada | Villanueva | Zacatecas | R | heritage
+Jerez de García Salinas | Jerez | Zacatecas | R | village
+Sierra de Órganos National Park | Sombrerete | Zacatecas | R | national_park
+Sombrerete | Sombrerete | Zacatecas | R | village
+Feria Nacional de San Marcos | Aguascalientes | Aguascalientes | N | festival
+Aguascalientes Historic Center | Aguascalientes | Aguascalientes | R | district
+Museo Nacional de la Muerte | Aguascalientes | Aguascalientes | R | museum
+Real de Asientos | Asientos | Aguascalientes | R | village
+Calvillo | Calvillo | Aguascalientes | R | village
+Tamul Waterfall | Aquismón | San Luis Potosí | N | waterfall
+Sótano de las Golondrinas | Aquismón | San Luis Potosí | N | cave
+Las Pozas de Xilitla | Xilitla | San Luis Potosí | N | garden
+Puente de Dios Tamasopo | Tamasopo | San Luis Potosí | N | waterfall
+Cascadas de Micos | Ciudad Valles | San Luis Potosí | N | waterfall
+Real de Catorce | Real de Catorce | San Luis Potosí | N | village
+San Luis Potosí Historic Center | San Luis Potosí | San Luis Potosí | N | district
+Xilitla | Xilitla | San Luis Potosí | R | village
+Cascadas de Tamasopo | Tamasopo | San Luis Potosí | R | waterfall
+Cascada de Minas Viejas | El Naranjo | San Luis Potosí | R | waterfall
+Túnel de Ogarrio | Real de Catorce | San Luis Potosí | R | landmark
+Cerro del Quemado | Real de Catorce | San Luis Potosí | R | mountain
+Templo del Carmen | San Luis Potosí | San Luis Potosí | R | church
+Museo Leonora Carrington | San Luis Potosí | San Luis Potosí | R | museum
+Laguna de la Media Luna | Rioverde | San Luis Potosí | R | lake
+Tamtoc | Tamuín | San Luis Potosí | R | heritage
+
+## The North
+Copper Canyon | Urique | Chihuahua | W | gorge
+El Chepe Railway | Creel | Chihuahua | N | experience
+Creel | Creel | Chihuahua | N | village
+Divisadero | Divisadero | Chihuahua | N | viewpoint
+Basaseachi Falls | Ocampo | Chihuahua | N | waterfall
+Paquimé | Casas Grandes | Chihuahua | N | heritage
+Quinta Luz (Pancho Villa Museum) | Chihuahua | Chihuahua | N | museum
+Parque de Aventura Barrancas del Cobre | Divisadero | Chihuahua | R | theme_park
+Lake Arareko | Creel | Chihuahua | R | lake
+Valle de los Monjes | Creel | Chihuahua | R | park
+Cusárare Waterfall | Creel | Chihuahua | R | waterfall
+Batopilas | Batopilas | Chihuahua | R | village
+Chihuahua Cathedral | Chihuahua | Chihuahua | R | church
+Mata Ortiz | Mata Ortiz | Chihuahua | R | village
+Cuarenta Casas | Madera | Chihuahua | R | heritage
+Samalayuca Dunes | Ciudad Juárez | Chihuahua | R | park
+Hidalgo del Parral | Hidalgo del Parral | Chihuahua | R | village
+Macroplaza | Monterrey | Nuevo León | N | landmark
+Santa Lucía Riverwalk (Paseo Santa Lucía) | Monterrey | Nuevo León | N | experience
+Fundidora Park Monterrey | Monterrey | Nuevo León | N | park
+Cerro de la Silla | Monterrey | Nuevo León | N | mountain
+Chipinque | San Pedro Garza García | Nuevo León | N | park
+Grutas de García | García | Nuevo León | N | cave
+Cola de Caballo | Santiago | Nuevo León | N | waterfall
+Cañón de la Huasteca | Santa Catarina | Nuevo León | N | gorge
+Potrero Chico | Hidalgo | Nuevo León | N | mountain
+Barrio Antiguo | Monterrey | Nuevo León | R | district
+Museo MARCO | Monterrey | Nuevo León | R | museum
+Monterrey Cathedral | Monterrey | Nuevo León | R | church
+Palacio del Obispado | Monterrey | Nuevo León | R | museum
+Santiago Nuevo León | Santiago | Nuevo León | R | village
+Cumbres de Monterrey National Park | Monterrey | Nuevo León | R | national_park
+Matacanes Canyon | Santiago | Nuevo León | R | gorge
+Bioparque Estrella | Montemorelos | Nuevo León | R | zoo
+Cuatro Ciénegas | Cuatro Ciénegas | Coahuila | N | national_park
+Parras de la Fuente | Parras de la Fuente | Coahuila | N | village
+Dunas de Yeso | Cuatro Ciénegas | Coahuila | R | park
+Casa Madero Winery | Parras de la Fuente | Coahuila | R | experience
+Saltillo Historic Center | Saltillo | Coahuila | R | district
+Museo del Desierto | Saltillo | Coahuila | R | museum
+Arteaga | Arteaga | Coahuila | R | village
+Cristo de las Noas | Torreón | Coahuila | R | monument
+Boquillas del Carmen | Ocampo | Coahuila | R | village
+Durango Historic Center | Durango | Durango | N | district
+Zona del Silencio | Mapimí | Durango | N | national_park
+Catedral Basílica de Durango | Durango | Durango | R | church
+Paseo del Viejo Oeste | Durango | Durango | R | theme_park
+Teleférico de Durango | Durango | Durango | R | viewpoint
+Puente de Ojuela | Mapimí | Durango | R | bridge
+Mexiquillo | Pueblo Nuevo | Durango | R | park
+Puente Baluarte | Concordia | Sinaloa | R | bridge
+Puerto Peñasco | Puerto Peñasco | Sonora | N | beach
+El Pinacate Biosphere Reserve | Puerto Peñasco | Sonora | N | national_park
+San Carlos Sonora | Guaymas | Sonora | N | beach
+Álamos | Álamos | Sonora | N | village
+Bahía de Kino | Bahía de Kino | Sonora | R | beach
+Isla Tiburón | Bahía de Kino | Sonora | R | island
+El Fuerte | El Fuerte | Sinaloa | N | village
+Cosalá | Cosalá | Sinaloa | R | village
+El Rosario Sinaloa | El Rosario | Sinaloa | R | village
+Las Labradas | San Ignacio | Sinaloa | R | heritage
+
+## Baja California
+Cabo Arch (El Arco) | Cabo San Lucas | Baja California Sur | W | landmark
+Valle de Guadalupe Wine Country | Ensenada | Baja California | N | experience
+La Bufadora | Ensenada | Baja California | N | landmark
+Avenida Revolución | Tijuana | Baja California | N | district
+Rosarito Beach | Rosarito | Baja California | N | beach
+Playa El Médano | Cabo San Lucas | Baja California Sur | N | beach
+Playa del Amor | Cabo San Lucas | Baja California Sur | N | beach
+San José del Cabo Art District | San José del Cabo | Baja California Sur | N | district
+Cabo Pulmo National Park | Cabo Pulmo | Baja California Sur | N | national_park
+Todos Santos | Todos Santos | Baja California Sur | N | village
+La Paz Malecón | La Paz | Baja California Sur | N | landmark
+Balandra Beach | La Paz | Baja California Sur | N | beach
+Espíritu Santo Island | La Paz | Baja California Sur | N | island
+Whale Shark Swim La Paz | La Paz | Baja California Sur | N | experience
+Loreto | Loreto | Baja California Sur | N | village
+Bahía Concepción | Mulegé | Baja California Sur | N | beach
+Laguna San Ignacio Whale Watching | San Ignacio | Baja California Sur | N | experience
+Laguna Ojo de Liebre | Guerrero Negro | Baja California Sur | N | experience
+Sierra de San Francisco Cave Paintings | San Ignacio | Baja California Sur | N | heritage
+Ensenada Malecón | Ensenada | Baja California | R | landmark
+Hussong's Cantina | Ensenada | Baja California | R | landmark
+Tijuana Cultural Center | Tijuana | Baja California | R | museum
+Tijuana Arch | Tijuana | Baja California | R | monument
+Playas de Tijuana Friendship Park | Tijuana | Baja California | R | landmark
+Puerto Nuevo | Rosarito | Baja California | R | village
+Tecate | Tecate | Baja California | R | village
+San Felipe Baja California | San Felipe | Baja California | R | beach
+Valle de los Gigantes | San Felipe | Baja California | R | park
+Sierra de San Pedro Mártir National Park | Ensenada | Baja California | R | national_park
+Bahía de los Ángeles | Bahía de los Ángeles | Baja California | R | beach
+Cataviña Boulder Field | Cataviña | Baja California | R | park
+Playa Santa María | Los Cabos | Baja California Sur | R | beach
+Playa Chileno | Los Cabos | Baja California Sur | R | beach
+Hotel California Todos Santos | Todos Santos | Baja California Sur | R | landmark
+Cerritos Beach Todos Santos | Todos Santos | Baja California Sur | R | beach
+Playa El Tecolote | La Paz | Baja California Sur | R | beach
+Misión San Javier | Loreto | Baja California Sur | R | church
+Loreto Bay National Park | Loreto | Baja California Sur | R | national_park
+Mulegé | Mulegé | Baja California Sur | R | village
+Santa Rosalía | Santa Rosalía | Baja California Sur | R | village
+Misión San Ignacio | San Ignacio | Baja California Sur | R | church
+Los Barriles | Los Barriles | Baja California Sur | R | beach
+El Triunfo | El Triunfo | Baja California Sur | R | village
+Sierra de la Laguna Biosphere Reserve | Todos Santos | Baja California Sur | R | national_park
+Bahía Magdalena Whale Watching | Puerto San Carlos | Baja California Sur | R | experience

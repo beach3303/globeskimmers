@@ -1,0 +1,241 @@
+## Brasília & Federal District
+Brasília Cathedral | Brasília | Federal District | W | church
+National Congress | Brasília | Federal District | W | landmark
+Three Powers Square | Brasília | Federal District | N | landmark
+Palácio do Planalto | Brasília | Federal District | N | palace
+Palácio da Alvorada | Brasília | Federal District | N | palace
+Itamaraty Palace | Brasília | Federal District | N | palace
+Juscelino Kubitschek Bridge | Brasília | Federal District | N | bridge
+JK Memorial | Brasília | Federal District | N | monument
+Brasília TV Tower | Brasília | Federal District | N | tower
+Santuário Dom Bosco | Brasília | Federal District | N | church
+Paranoá Lake | Brasília | Federal District | N | lake
+Monumental Axis | Brasília | Federal District | N | landmark
+Pontão do Lago Sul | Brasília | Federal District | R | experience
+National Museum of the Republic | Brasília | Federal District | R | museum
+National Theater Claudio Santoro | Brasília | Federal District | R | heritage
+Catetinho | Brasília | Federal District | R | museum
+Ermida Dom Bosco | Brasília | Federal District | R | church
+Brasília National Park | Brasília | Federal District | R | national_park
+Parque da Cidade Sarah Kubitschek | Brasília | Federal District | R | park
+Templo da Boa Vontade | Brasília | Federal District | R | temple
+Supreme Federal Court Palace | Brasília | Federal District | R | landmark
+Panteão da Pátria Tancredo Neves | Brasília | Federal District | R | monument
+Digital TV Tower | Brasília | Federal District | R | tower
+Vale do Amanhecer | Planaltina | Federal District | R | temple
+## Rio de Janeiro
+Christ the Redeemer | Rio de Janeiro | Rio de Janeiro | W | monument
+Sugarloaf Mountain | Rio de Janeiro | Rio de Janeiro | W | mountain
+Copacabana Beach | Rio de Janeiro | Rio de Janeiro | W | beach
+Ipanema Beach | Rio de Janeiro | Rio de Janeiro | W | beach
+Selarón Steps | Rio de Janeiro | Rio de Janeiro | W | landmark
+Paraty Historic Center | Paraty | Rio de Janeiro | W | heritage
+Tijuca National Park | Rio de Janeiro | Rio de Janeiro | N | national_park
+Lapa Viaduct (Arcos da Lapa) | Rio de Janeiro | Rio de Janeiro | N | landmark
+Santa Teresa | Rio de Janeiro | Rio de Janeiro | N | district
+Santa Teresa Historic Tramway | Rio de Janeiro | Rio de Janeiro | N | experience
+Rio de Janeiro Botanical Garden | Rio de Janeiro | Rio de Janeiro | N | garden
+Parque Lage | Rio de Janeiro | Rio de Janeiro | N | park
+Rodrigo de Freitas Lagoon | Rio de Janeiro | Rio de Janeiro | N | lake
+Museum of Tomorrow | Rio de Janeiro | Rio de Janeiro | N | museum
+Pedra da Gávea | Rio de Janeiro | Rio de Janeiro | N | mountain
+Arpoador | Rio de Janeiro | Rio de Janeiro | N | viewpoint
+Leblon Beach | Rio de Janeiro | Rio de Janeiro | N | beach
+Barra da Tijuca Beach | Rio de Janeiro | Rio de Janeiro | N | beach
+Forte de Copacabana | Rio de Janeiro | Rio de Janeiro | N | fortress
+Municipal Theatre of Rio de Janeiro | Rio de Janeiro | Rio de Janeiro | N | heritage
+Candelária Church | Rio de Janeiro | Rio de Janeiro | N | church
+Mosteiro de São Bento | Rio de Janeiro | Rio de Janeiro | N | church
+Metropolitan Cathedral of Saint Sebastian | Rio de Janeiro | Rio de Janeiro | N | church
+Real Gabinete Português de Leitura | Rio de Janeiro | Rio de Janeiro | N | heritage
+Sambadrome | Rio de Janeiro | Rio de Janeiro | N | landmark
+Mirante Dona Marta | Rio de Janeiro | Rio de Janeiro | N | viewpoint
+Corcovado Rack Railway | Rio de Janeiro | Rio de Janeiro | N | experience
+Rio–Niterói Bridge | Niterói | Rio de Janeiro | N | bridge
+Museu de Arte Contemporânea de Niterói | Niterói | Rio de Janeiro | N | museum
+Pedra Bonita | Rio de Janeiro | Rio de Janeiro | R | viewpoint
+Morro Dois Irmãos | Rio de Janeiro | Rio de Janeiro | R | mountain
+Vidigal | Rio de Janeiro | Rio de Janeiro | R | district
+Prainha Beach | Rio de Janeiro | Rio de Janeiro | R | beach
+Grumari Beach | Rio de Janeiro | Rio de Janeiro | R | beach
+Vermelha Beach | Rio de Janeiro | Rio de Janeiro | R | beach
+Urca | Rio de Janeiro | Rio de Janeiro | R | district
+Mureta da Urca | Rio de Janeiro | Rio de Janeiro | R | viewpoint
+Rio Art Museum | Rio de Janeiro | Rio de Janeiro | R | museum
+Confeitaria Colombo | Rio de Janeiro | Rio de Janeiro | R | experience
+Paço Imperial | Rio de Janeiro | Rio de Janeiro | R | palace
+Praça XV | Rio de Janeiro | Rio de Janeiro | R | landmark
+National Museum of Fine Arts | Rio de Janeiro | Rio de Janeiro | R | museum
+National History Museum | Rio de Janeiro | Rio de Janeiro | R | museum
+Ilha Fiscal Palace | Rio de Janeiro | Rio de Janeiro | R | palace
+Etnias Mural | Rio de Janeiro | Rio de Janeiro | R | landmark
+AquaRio | Rio de Janeiro | Rio de Janeiro | R | aquarium
+Quinta da Boa Vista | Rio de Janeiro | Rio de Janeiro | R | park
+National Museum of Brazil | Rio de Janeiro | Rio de Janeiro | R | museum
+BioParque do Rio | Rio de Janeiro | Rio de Janeiro | R | zoo
+Pedra do Telégrafo | Rio de Janeiro | Rio de Janeiro | R | viewpoint
+Museum of Modern Art Rio | Rio de Janeiro | Rio de Janeiro | R | museum
+Instituto Moreira Salles | Rio de Janeiro | Rio de Janeiro | R | museum
+Sítio Roberto Burle Marx | Rio de Janeiro | Rio de Janeiro | R | garden
+Flamengo Park | Rio de Janeiro | Rio de Janeiro | R | park
+Feira de São Cristóvão | Rio de Janeiro | Rio de Janeiro | R | market
+Pedra do Sal | Rio de Janeiro | Rio de Janeiro | R | heritage
+Valongo Wharf | Rio de Janeiro | Rio de Janeiro | R | heritage
+Leme Beach | Rio de Janeiro | Rio de Janeiro | R | beach
+Joatinga Beach | Rio de Janeiro | Rio de Janeiro | R | beach
+Ilha de Paquetá | Rio de Janeiro | Rio de Janeiro | R | island
+Ilha Grande | Angra dos Reis | Rio de Janeiro | N | island
+Lopes Mendes Beach | Ilha Grande | Rio de Janeiro | N | beach
+Lagoa Azul Ilha Grande | Ilha Grande | Rio de Janeiro | R | experience
+Angra dos Reis Bay | Angra dos Reis | Rio de Janeiro | R | experience
+Trindade Beach | Paraty | Rio de Janeiro | N | beach
+Saco do Mamanguá | Paraty | Rio de Janeiro | R | experience
+Armação dos Búzios | Búzios | Rio de Janeiro | N | district
+Rua das Pedras | Búzios | Rio de Janeiro | R | district
+Geribá Beach | Búzios | Rio de Janeiro | N | beach
+Ferradura Beach | Búzios | Rio de Janeiro | R | beach
+Orla Bardot | Búzios | Rio de Janeiro | R | viewpoint
+Praia do Forno | Arraial do Cabo | Rio de Janeiro | N | beach
+Pontal do Atalaia | Arraial do Cabo | Rio de Janeiro | N | viewpoint
+Praia do Forte Cabo Frio | Cabo Frio | Rio de Janeiro | N | beach
+Forte São Mateus | Cabo Frio | Rio de Janeiro | R | fortress
+Imperial Museum of Brazil | Petrópolis | Rio de Janeiro | N | museum
+Quitandinha Palace | Petrópolis | Rio de Janeiro | N | palace
+Palácio de Cristal | Petrópolis | Rio de Janeiro | R | palace
+Cathedral of St. Peter of Alcantara | Petrópolis | Rio de Janeiro | R | church
+Casa de Santos Dumont | Petrópolis | Rio de Janeiro | R | museum
+Cervejaria Bohemia | Petrópolis | Rio de Janeiro | R | experience
+Dedo de Deus | Teresópolis | Rio de Janeiro | N | mountain
+Serra dos Órgãos National Park | Teresópolis | Rio de Janeiro | N | national_park
+Pico da Caledônia | Nova Friburgo | Rio de Janeiro | R | mountain
+Itatiaia National Park | Itatiaia | Rio de Janeiro | N | national_park
+Visconde de Mauá | Resende | Rio de Janeiro | R | village
+Penedo Finnish Village | Itatiaia | Rio de Janeiro | R | village
+Itacoatiara Beach | Niterói | Rio de Janeiro | R | beach
+Parque da Cidade de Niterói | Niterói | Rio de Janeiro | R | viewpoint
+Fortaleza de Santa Cruz da Barra | Niterói | Rio de Janeiro | R | fortress
+Itaúna Beach | Saquarema | Rio de Janeiro | R | beach
+Conservatória | Valença | Rio de Janeiro | R | village
+## São Paulo
+Avenida Paulista (MASP) | São Paulo | São Paulo | W | landmark
+Parque Ibirapuera | São Paulo | São Paulo | N | park
+Mercado Municipal de São Paulo | São Paulo | São Paulo | N | market
+Catedral da Sé | São Paulo | São Paulo | N | church
+Pinacoteca do Estado de São Paulo | São Paulo | São Paulo | N | museum
+Beco do Batman | São Paulo | São Paulo | N | district
+Liberdade | São Paulo | São Paulo | N | district
+Museu do Ipiranga | São Paulo | São Paulo | N | museum
+Museu da Língua Portuguesa | São Paulo | São Paulo | N | museum
+Estação da Luz | São Paulo | São Paulo | N | heritage
+Municipal Theater of São Paulo | São Paulo | São Paulo | N | heritage
+Edifício Copan | São Paulo | São Paulo | N | landmark
+Farol Santander | São Paulo | São Paulo | N | tower
+Terraço Itália | São Paulo | São Paulo | N | viewpoint
+Museu do Futebol | São Paulo | São Paulo | N | museum
+Instituto Butantan | São Paulo | São Paulo | N | museum
+Octávio Frias de Oliveira Bridge | São Paulo | São Paulo | N | bridge
+Vila Madalena | São Paulo | São Paulo | N | district
+Basílica de Nossa Senhora Aparecida | Aparecida | São Paulo | N | church
+Campos do Jordão | Campos do Jordão | São Paulo | N | village
+Pedra do Baú | São Bento do Sapucaí | São Paulo | N | mountain
+Ilhabela | Ilhabela | São Paulo | N | island
+Maresias Beach | São Sebastião | São Paulo | N | beach
+Thermas dos Laranjais | Olímpia | São Paulo | N | theme_park
+Hopi Hari | Vinhedo | São Paulo | N | theme_park
+Santos Beachfront Gardens | Santos | São Paulo | N | garden
+Coffee Museum of Santos | Santos | São Paulo | N | museum
+Edifício Martinelli | São Paulo | São Paulo | R | tower
+Mosteiro de São Bento de São Paulo | São Paulo | São Paulo | R | church
+Pátio do Colégio | São Paulo | São Paulo | R | heritage
+Rua 25 de Março | São Paulo | São Paulo | R | market
+Museu de Arte Contemporânea da USP | São Paulo | São Paulo | R | museum
+Museu Catavento | São Paulo | São Paulo | R | museum
+Japan House São Paulo | São Paulo | São Paulo | R | museum
+Museu Afro Brasil | São Paulo | São Paulo | R | museum
+Parque Villa-Lobos | São Paulo | São Paulo | R | park
+Jardim Botânico de São Paulo | São Paulo | São Paulo | R | garden
+Parque Zoológico de São Paulo | São Paulo | São Paulo | R | zoo
+Aquário de São Paulo | São Paulo | São Paulo | R | aquarium
+Memorial da América Latina | São Paulo | São Paulo | R | landmark
+Sala São Paulo | São Paulo | São Paulo | R | experience
+Pico do Jaraguá | São Paulo | São Paulo | R | viewpoint
+Cantareira State Park | São Paulo | São Paulo | R | park
+Templo Zu Lai | Cotia | São Paulo | R | temple
+Embu das Artes | Embu das Artes | São Paulo | R | village
+Paranapiacaba | Santo André | São Paulo | R | village
+Monte Serrat | Santos | São Paulo | R | viewpoint
+Pelé Museum | Santos | São Paulo | R | museum
+Pitangueiras Beach | Guarujá | São Paulo | R | beach
+Bonete Beach | Ilhabela | São Paulo | R | beach
+Castelhanos Beach | Ilhabela | São Paulo | R | beach
+Itamambuca Beach | Ubatuba | São Paulo | R | beach
+Praia do Félix | Ubatuba | São Paulo | R | beach
+Ilha Anchieta | Ubatuba | São Paulo | R | island
+Horto Florestal de Campos do Jordão | Campos do Jordão | São Paulo | R | park
+Morro do Elefante | Campos do Jordão | São Paulo | R | viewpoint
+Felícia Leirner Museum | Campos do Jordão | São Paulo | R | museum
+Holambra | Holambra | São Paulo | R | village
+Brotas | Brotas | São Paulo | R | experience
+Caverna do Diabo | Eldorado | São Paulo | R | cave
+PETAR Caves | Iporanga | São Paulo | R | cave
+Ilha do Cardoso | Cananéia | São Paulo | R | island
+São Luiz do Paraitinga | São Luiz do Paraitinga | São Paulo | R | village
+Santana de Parnaíba | Santana de Parnaíba | São Paulo | R | village
+## Minas Gerais
+Ouro Preto | Ouro Preto | Minas Gerais | W | heritage
+Inhotim | Brumadinho | Minas Gerais | W | museum
+Igreja São Francisco de Assis de Ouro Preto | Ouro Preto | Minas Gerais | N | church
+Praça Tiradentes | Ouro Preto | Minas Gerais | N | landmark
+Museu da Inconfidência | Ouro Preto | Minas Gerais | N | museum
+Igreja de Nossa Senhora do Pilar | Ouro Preto | Minas Gerais | N | church
+Mariana Historic Center | Mariana | Minas Gerais | N | heritage
+Tiradentes | Tiradentes | Minas Gerais | N | village
+Igreja Matriz de Santo Antônio | Tiradentes | Minas Gerais | N | church
+São João del-Rei Historic Center | São João del-Rei | Minas Gerais | N | heritage
+Sanctuary of Bom Jesus de Matosinhos | Congonhas | Minas Gerais | N | heritage
+Diamantina Historic Center | Diamantina | Minas Gerais | N | heritage
+Pampulha Modern Ensemble | Belo Horizonte | Minas Gerais | N | heritage
+Church of Saint Francis of Assisi | Belo Horizonte | Minas Gerais | N | church
+Praça da Liberdade | Belo Horizonte | Minas Gerais | N | landmark
+Mercado Central de Belo Horizonte | Belo Horizonte | Minas Gerais | N | market
+Serra do Cipó National Park | Santana do Riacho | Minas Gerais | N | national_park
+Cânions de Furnas | Capitólio | Minas Gerais | N | gorge
+Serra da Canastra National Park | São Roque de Minas | Minas Gerais | N | national_park
+Casca D'Anta Falls | São Roque de Minas | Minas Gerais | N | waterfall
+Caparaó National Park | Alto Caparaó | Minas Gerais | N | national_park
+Ibitipoca State Park | Lima Duarte | Minas Gerais | N | park
+Mina da Passagem | Mariana | Minas Gerais | R | experience
+Maria Fumaça Tiradentes | Tiradentes | Minas Gerais | R | experience
+Serro | Serro | Minas Gerais | R | village
+Praça do Papa | Belo Horizonte | Minas Gerais | R | viewpoint
+Museu de Artes e Ofícios | Belo Horizonte | Minas Gerais | R | museum
+Savassi | Belo Horizonte | Minas Gerais | R | district
+São Thomé das Letras | São Thomé das Letras | Minas Gerais | R | village
+Monte Verde | Camanducaia | Minas Gerais | R | village
+Santuário do Caraça | Catas Altas | Minas Gerais | R | heritage
+Gruta de Maquiné | Cordisburgo | Minas Gerais | R | cave
+Cavernas do Peruaçu National Park | Januária | Minas Gerais | R | national_park
+Sabará | Sabará | Minas Gerais | R | village
+Araxá Thermal Springs | Araxá | Minas Gerais | R | hot_spring
+Poços de Caldas | Poços de Caldas | Minas Gerais | R | hot_spring
+Parque das Águas de São Lourenço | São Lourenço | Minas Gerais | R | hot_spring
+Parque das Águas de Caxambu | Caxambu | Minas Gerais | R | hot_spring
+Topo do Mundo | Brumadinho | Minas Gerais | R | viewpoint
+Lavras Novas | Ouro Preto | Minas Gerais | R | village
+Museu Mariano Procópio | Juiz de Fora | Minas Gerais | R | museum
+## Espírito Santo
+Convento da Penha | Vila Velha | Espírito Santo | N | church
+Pedra Azul State Park | Domingos Martins | Espírito Santo | N | mountain
+Praia do Morro | Guarapari | Espírito Santo | N | beach
+Itaúnas State Park | Conceição da Barra | Espírito Santo | N | park
+Praia de Camburi | Vitória | Espírito Santo | R | beach
+Palácio Anchieta | Vitória | Espírito Santo | R | palace
+Catedral Metropolitana de Vitória | Vitória | Espírito Santo | R | church
+Praia da Costa | Vila Velha | Espírito Santo | R | beach
+Morro do Moreno | Vila Velha | Espírito Santo | R | viewpoint
+Terceira Ponte | Vitória | Espírito Santo | R | bridge
+Domingos Martins | Domingos Martins | Espírito Santo | R | village
+Venda Nova do Imigrante | Venda Nova do Imigrante | Espírito Santo | R | village
+Santa Teresa Espírito Santo | Santa Teresa | Espírito Santo | R | village
+Santuário Nacional de São José de Anchieta | Anchieta | Espírito Santo | R | church
+TAMAR Project | Vitória | Espírito Santo | R | experience

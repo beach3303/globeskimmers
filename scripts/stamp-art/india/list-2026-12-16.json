@@ -1,7 +1,18 @@
 {
  "country": "India",
  "cc": "IN",
+ "folder": "india",
  "date": "2026-12-16",
+ "regions": [
+  "Delhi",
+  "North India",
+  "Rajasthan",
+  "West India",
+  "South India",
+  "East India",
+  "Northeast India",
+  "Andaman & Nicobar Islands"
+ ],
  "places": [
   {
    "name": "Red Fort",
@@ -17,6 +28,7 @@
    "status": "Stampable today",
    "lat": 28.655833333333334,
    "lng": 77.24027777777778,
+   "qid": "Q45957",
    "drawn": "red-fort",
    "n": 1,
    "file": "red-fort.png"
@@ -35,6 +47,7 @@
    "status": "Stampable today",
    "lat": 28.524355,
    "lng": 77.185248,
+   "qid": "Q187635",
    "drawn": "qutub-minar",
    "n": 2,
    "file": "qutub-minar.png"
@@ -53,6 +66,7 @@
    "status": "Stampable today",
    "lat": 28.612863888889,
    "lng": 77.229305555556,
+   "qid": "Q245347",
    "drawn": "india-gate",
    "n": 3,
    "file": "india-gate.png"
@@ -71,6 +85,7 @@
    "status": "Stampable today",
    "lat": 28.59302,
    "lng": 77.24884,
+   "qid": "Q189648",
    "drawn": null,
    "n": 4,
    "file": "humayuns-tomb.png"
@@ -106,6 +121,7 @@
    "status": "Stampable today",
    "lat": 27.181944,
    "lng": 78.016111,
+   "qid": "Q6127147",
    "drawn": null,
    "n": 6,
    "file": "jama-masjid.png"
@@ -124,6 +140,7 @@
    "status": "Stampable today",
    "lat": 23.229167,
    "lng": 72.674167,
+   "qid": "Q1852046",
    "drawn": null,
    "n": 7,
    "file": "akshardham-temple.png"
@@ -160,6 +177,7 @@
    "status": "Stampable today",
    "lat": 28.64055,
    "lng": 77.249433,
+   "qid": "Q1210083",
    "drawn": null,
    "n": 9,
    "file": "raj-ghat.png"
@@ -178,6 +196,7 @@
    "status": "Stampable today",
    "lat": 28.614342,
    "lng": 77.199804,
+   "qid": "Q677555",
    "drawn": null,
    "n": 10,
    "file": "rashtrapati-bhavan.png"
@@ -211,6 +230,7 @@
    "status": "Stampable today",
    "lat": 28.59444,
    "lng": 77.22,
+   "qid": "Q2985076",
    "drawn": null,
    "n": 12,
    "file": "lodhi-garden.png"
@@ -228,6 +248,7 @@
    "status": "Stampable today",
    "lat": 28.553154,
    "lng": 77.193528,
+   "qid": "Q4496635",
    "drawn": null,
    "n": 13,
    "file": "hauz-khas-village.png"
@@ -246,6 +267,7 @@
    "status": "Stampable today",
    "lat": 28.6267,
    "lng": 77.2089,
+   "qid": "Q2375435",
    "drawn": null,
    "n": 14,
    "file": "gurudwara-bangla-sahib.png"
@@ -264,6 +286,7 @@
    "status": "Stampable today",
    "lat": 28.611811,
    "lng": 77.219262,
+   "qid": "Q1356138",
    "drawn": null,
    "n": 15,
    "file": "national-museum.png"
@@ -281,6 +304,7 @@
    "status": "Stampable today",
    "lat": 28.627108,
    "lng": 77.216478,
+   "qid": "Q2045115",
    "drawn": null,
    "n": 16,
    "file": "jantar-mantar-delhi.png"
@@ -314,6 +338,7 @@
    "status": "Stampable today",
    "lat": 28.60929,
    "lng": 77.2436,
+   "qid": "Q1151529",
    "drawn": null,
    "n": 18,
    "file": "purana-qila.png"
@@ -361,6 +386,7 @@
    "status": "In the database",
    "lat": 28.51782,
    "lng": 77.1998,
+   "qid": "Q5522390",
    "drawn": null,
    "n": 21,
    "file": "garden-of-five-senses.png"
@@ -378,6 +404,7 @@
    "status": "Stampable today",
    "lat": 28.591306,
    "lng": 77.241806,
+   "qid": "Q2983384",
    "drawn": null,
    "n": 22,
    "file": "nizamuddin-dargah.png"
@@ -426,6 +453,7 @@
    "status": "Stampable today",
    "lat": 28.584833,
    "lng": 77.181428,
+   "qid": "Q1138924",
    "drawn": null,
    "n": 25,
    "file": "national-rail-museum.png"
@@ -458,6 +486,7 @@
    "status": "Stampable today",
    "lat": 28.650833,
    "lng": 77.233056,
+   "qid": "Q233678",
    "drawn": null,
    "n": 27,
    "file": "jama-masjid-rooftop-karims-lane.png"
@@ -475,6 +504,7 @@
    "status": "In the database",
    "lat": 28.596874,
    "lng": 77.245339,
+   "qid": "Q15628824",
    "drawn": null,
    "n": 28,
    "file": "sunder-nursery.png"
@@ -493,6 +523,7 @@
    "status": "Stampable today",
    "lat": 27.1751,
    "lng": 78.0421,
+   "qid": "Q9141",
    "drawn": "taj-mahal",
    "n": 29,
    "file": "taj-mahal.png"
@@ -511,6 +542,7 @@
    "status": "Stampable today",
    "lat": 27.179583333333,
    "lng": 78.021297222222,
+   "qid": "Q171857",
    "drawn": null,
    "n": 30,
    "file": "agra-fort.png"
@@ -529,6 +561,7 @@
    "status": "Stampable today",
    "lat": 25.30716889,
    "lng": 83.01033639,
+   "qid": "Q3630402",
    "drawn": "varanasi-ghats",
    "n": 31,
    "file": "varanasi-ghats.png"
@@ -547,6 +580,7 @@
    "status": "Stampable today",
    "lat": 31.62,
    "lng": 74.876667,
+   "qid": "Q180422",
    "drawn": "golden-temple",
    "n": 32,
    "file": "golden-temple.png"
@@ -580,6 +614,7 @@
    "status": "Stampable today",
    "lat": 30.72804,
    "lng": 79.6053,
+   "qid": "Q605897",
    "drawn": "valley-of-flowers",
    "n": 34,
    "file": "valley-of-flowers.png"
@@ -627,6 +662,7 @@
    "status": "Stampable today",
    "lat": 27.09453,
    "lng": 77.66793,
+   "qid": "Q179046",
    "drawn": "fatehpur-sikri",
    "n": 37,
    "file": "fatehpur-sikri.png"
@@ -662,6 +698,7 @@
    "status": "Stampable today",
    "lat": 25.310775,
    "lng": 83.010614,
+   "qid": "Q3675",
    "drawn": null,
    "n": 39,
    "file": "kashi-vishwanath-temple.png"
@@ -679,6 +716,7 @@
    "status": "In the database",
    "lat": 25.371556,
    "lng": 83.025214,
+   "qid": "Q324394",
    "drawn": null,
    "n": 40,
    "file": "sarnath.png"
@@ -696,6 +734,7 @@
    "status": "Stampable today",
    "lat": 25.30818,
    "lng": 83.00993,
+   "qid": "Q3630402",
    "drawn": null,
    "n": 41,
    "file": "dashashwamedh-ghat-ganga-aarti.png"
@@ -714,6 +753,7 @@
    "status": "Stampable today",
    "lat": 26.869104,
    "lng": 80.912885,
+   "qid": "Q3630998",
    "drawn": null,
    "n": 42,
    "file": "bara-imambara.png"
@@ -731,6 +771,7 @@
    "status": "Stampable today",
    "lat": 26.7956,
    "lng": 82.1943,
+   "qid": "Q96401169",
    "drawn": null,
    "n": 43,
    "file": "ram-mandir-ayodhya.png"
@@ -749,6 +790,7 @@
    "status": "Stampable today",
    "lat": 27.50472,
    "lng": 77.67076,
+   "qid": "Q6394892",
    "drawn": null,
    "n": 44,
    "file": "krishna-janmabhoomi.png"
@@ -811,6 +853,7 @@
    "status": "Stampable today",
    "lat": 31.6205,
    "lng": 74.8806,
+   "qid": "Q10904104",
    "drawn": null,
    "n": 48,
    "file": "jallianwala-bagh.png"
@@ -829,6 +872,7 @@
    "status": "Stampable today",
    "lat": 30.752855,
    "lng": 76.80651,
+   "qid": "Q3041915",
    "drawn": null,
    "n": 49,
    "file": "rock-garden-of-chandigarh.png"
@@ -863,6 +907,7 @@
    "status": "Stampable today",
    "lat": 12.33395,
    "lng": 76.65354,
+   "qid": "Q1639512",
    "drawn": null,
    "n": 51,
    "file": "kalka-shimla-toy-train.png"
@@ -896,6 +941,7 @@
    "status": "Stampable today",
    "lat": 32.37164,
    "lng": 77.24662,
+   "qid": "Q633415",
    "drawn": null,
    "n": 53,
    "file": "rohtang-pass.png"
@@ -914,6 +960,7 @@
    "status": "Stampable today",
    "lat": 32.31309,
    "lng": 77.16355,
+   "qid": "Q12069422",
    "drawn": null,
    "n": 54,
    "file": "solang-valley.png"
@@ -1006,6 +1053,7 @@
    "status": "In the database",
    "lat": 30.102861,
    "lng": 78.299716,
+   "qid": "Q18354616",
    "drawn": null,
    "n": 60,
    "file": "triveni-ghat-ganga-aarti.png"
@@ -1039,6 +1087,7 @@
    "status": "Stampable today",
    "lat": 29.956667,
    "lng": 78.170833,
+   "qid": "Q2721704",
    "drawn": null,
    "n": 62,
    "file": "har-ki-pauri.png"
@@ -1088,6 +1137,7 @@
    "status": "Stampable today",
    "lat": 29.53333,
    "lng": 78.93333,
+   "qid": "Q949297",
    "drawn": null,
    "n": 65,
    "file": "jim-corbett-national-park.png"
@@ -1105,6 +1155,7 @@
    "status": "Stampable today",
    "lat": 30.73334,
    "lng": 79.06666,
+   "qid": "Q866014",
    "drawn": null,
    "n": 66,
    "file": "kedarnath-temple.png"
@@ -1122,6 +1173,7 @@
    "status": "Stampable today",
    "lat": 30.7447,
    "lng": 79.49117,
+   "qid": "Q799695",
    "drawn": null,
    "n": 67,
    "file": "badrinath-temple.png"
@@ -1200,6 +1252,7 @@
    "status": "Stampable today",
    "lat": 33.03,
    "lng": 74.948056,
+   "qid": "Q611371",
    "drawn": null,
    "n": 72,
    "file": "vaishno-devi-temple.png"
@@ -1217,6 +1270,7 @@
    "status": "Stampable today",
    "lat": 34.16628,
    "lng": 77.58639,
+   "qid": "Q3043543",
    "drawn": null,
    "n": 73,
    "file": "leh-palace.png"
@@ -1234,6 +1288,7 @@
    "status": "Stampable today",
    "lat": 34.17374,
    "lng": 77.57472,
+   "qid": "Q2090440",
    "drawn": null,
    "n": 74,
    "file": "shanti-stupa-leh.png"
@@ -1297,6 +1352,7 @@
    "status": "Stampable today",
    "lat": 27.179722,
    "lng": 78.041944,
+   "qid": "Q12061618",
    "drawn": null,
    "n": 78,
    "file": "mehtab-bagh.png"
@@ -1315,6 +1371,7 @@
    "status": "Stampable today",
    "lat": 26.871111,
    "lng": 80.912222,
+   "qid": "Q7379279",
    "drawn": null,
    "n": 79,
    "file": "rumi-darwaza.png"
@@ -1362,6 +1419,7 @@
    "status": "Stampable today",
    "lat": 28.47087,
    "lng": 80.69926,
+   "qid": "Q253455",
    "drawn": null,
    "n": 82,
    "file": "dudhwa-national-park.png"
@@ -1379,6 +1437,7 @@
    "status": "In the database",
    "lat": 28.663,
    "lng": 77.233,
+   "qid": "Q120913042",
    "drawn": null,
    "n": 83,
    "file": "partition-museum.png"
@@ -1412,6 +1471,7 @@
    "status": "Stampable today",
    "lat": 30.742324,
    "lng": 76.818711,
+   "qid": "Q7333197",
    "drawn": null,
    "n": 85,
    "file": "sukhna-lake.png"
@@ -1505,6 +1565,7 @@
    "status": "Stampable today",
    "lat": 31.10113,
    "lng": 77.18427,
+   "qid": "Q6125155",
    "drawn": null,
    "n": 91,
    "file": "jakhoo-temple.png"
@@ -1612,6 +1673,7 @@
    "status": "In the database",
    "lat": 32.546233333333,
    "lng": 76.058091666667,
+   "qid": "Q6399144",
    "drawn": null,
    "n": 98,
    "file": "khajjiar.png"
@@ -1765,6 +1827,7 @@
    "status": "Stampable today",
    "lat": 30.083333,
    "lng": 78.033333,
+   "qid": "Q181933",
    "drawn": null,
    "n": 108,
    "file": "rajaji-national-park.png"
@@ -1828,6 +1891,7 @@
    "status": "Stampable today",
    "lat": 33.912475,
    "lng": 77.702833,
+   "qid": "Q4497698",
    "drawn": null,
    "n": 112,
    "file": "hemis-monastery.png"
@@ -1846,6 +1910,7 @@
    "status": "Stampable today",
    "lat": 34.1697,
    "lng": 77.35186,
+   "qid": "Q2086896",
    "drawn": null,
    "n": 113,
    "file": "magnetic-hill.png"
@@ -1893,6 +1958,7 @@
    "status": "In the database",
    "lat": 34.0025,
    "lng": 77.2105,
+   "qid": "Q8066266",
    "drawn": null,
    "n": 116,
    "file": "zanskar-valley-chadar-trek.png"
@@ -1911,6 +1977,7 @@
    "status": "Stampable today",
    "lat": 34.28277778,
    "lng": 76.77444444,
+   "qid": "Q2556336",
    "drawn": null,
    "n": 117,
    "file": "lamayuru-monastery.png"
@@ -1928,6 +1995,7 @@
    "status": "In the database",
    "lat": 34.433237,
    "lng": 75.805809,
+   "qid": "Q16962739",
    "drawn": null,
    "n": 118,
    "file": "kargil-war-memorial.png"
@@ -1960,6 +2028,7 @@
    "status": "In the database",
    "lat": 25.1255,
    "lng": 82.8747,
+   "qid": "Q5116225",
    "drawn": null,
    "n": 120,
    "file": "chunar-fort.png"
@@ -2052,6 +2121,7 @@
    "status": "Stampable today",
    "lat": 33.03,
    "lng": 74.948056,
+   "qid": "Q611371",
    "drawn": null,
    "n": 126,
    "file": "mata-vaishno-devi-bhawan.png"
@@ -2070,6 +2140,7 @@
    "status": "Stampable today",
    "lat": 26.924,
    "lng": 75.82672,
+   "qid": "Q836531",
    "drawn": "hawa-mahal",
    "n": 127,
    "file": "hawa-mahal.png"
@@ -2088,6 +2159,7 @@
    "status": "Stampable today",
    "lat": 26.983333333333,
    "lng": 75.866666666667,
+   "qid": "Q8197166",
    "drawn": "amber-fort",
    "n": 128,
    "file": "amber-fort.png"
@@ -2106,6 +2178,7 @@
    "status": "Stampable today",
    "lat": 26.298056,
    "lng": 73.018889,
+   "qid": "Q1483099",
    "drawn": "mehrangarh-fort",
    "n": 129,
    "file": "mehrangarh-fort.png"
@@ -2154,6 +2227,7 @@
    "status": "Stampable today",
    "lat": 26.9127,
    "lng": 70.9126,
+   "qid": "Q3634368",
    "drawn": "jaisalmer-fort",
    "n": 132,
    "file": "jaisalmer-fort.png"
@@ -2172,6 +2246,7 @@
    "status": "Stampable today",
    "lat": 26.01733,
    "lng": 76.50257,
+   "qid": "Q1466242",
    "drawn": "ranthambore-national-park",
    "n": 133,
    "file": "ranthambore-national-park.png"
@@ -2205,6 +2280,7 @@
    "status": "Stampable today",
    "lat": 26.924722,
    "lng": 75.825,
+   "qid": "Q508634",
    "drawn": null,
    "n": 135,
    "file": "jantar-mantar-jaipur.png"
@@ -2223,6 +2299,7 @@
    "status": "Stampable today",
    "lat": 26.939946,
    "lng": 75.816768,
+   "qid": "Q2723401",
    "drawn": null,
    "n": 136,
    "file": "nahargarh-fort.png"
@@ -2241,6 +2318,7 @@
    "status": "Stampable today",
    "lat": 26.953333,
    "lng": 75.846111,
+   "qid": "Q2757538",
    "drawn": null,
    "n": 137,
    "file": "jal-mahal.png"
@@ -2259,6 +2337,7 @@
    "status": "Stampable today",
    "lat": 26.280833,
    "lng": 73.046944,
+   "qid": "Q2307382",
    "drawn": null,
    "n": 138,
    "file": "umaid-bhawan-palace.png"
@@ -2277,6 +2356,7 @@
    "status": "Stampable today",
    "lat": 26.303889,
    "lng": 73.025278,
+   "qid": "Q2757674",
    "drawn": null,
    "n": 139,
    "file": "jaswant-thada.png"
@@ -2310,6 +2390,7 @@
    "status": "Stampable today",
    "lat": 25.18301,
    "lng": 75.84936,
+   "qid": "Q3160448",
    "drawn": null,
    "n": 141,
    "file": "jag-mandir.png"
@@ -2390,6 +2471,7 @@
    "status": "Stampable today",
    "lat": 26.45624,
    "lng": 74.62817,
+   "qid": "Q5222593",
    "drawn": null,
    "n": 146,
    "file": "ajmer-sharif-dargah.png"
@@ -2423,6 +2505,7 @@
    "status": "Stampable today",
    "lat": 25.15282,
    "lng": 73.587,
+   "qid": "Q1246283",
    "drawn": null,
    "n": 148,
    "file": "kumbhalgarh-fort.png"
@@ -2455,6 +2538,7 @@
    "status": "Stampable today",
    "lat": 24.609306,
    "lng": 72.723056,
+   "qid": "Q2712405",
    "drawn": null,
    "n": 150,
    "file": "dilwara-temples.png"
@@ -2473,6 +2557,7 @@
    "status": "Stampable today",
    "lat": 28.02201,
    "lng": 73.31772,
+   "qid": "Q6311597",
    "drawn": null,
    "n": 151,
    "file": "junagarh-fort.png"
@@ -2491,6 +2576,7 @@
    "status": "Stampable today",
    "lat": 27.79096,
    "lng": 73.34112,
+   "qid": "Q15233884",
    "drawn": null,
    "n": 152,
    "file": "karni-mata-temple.png"
@@ -2524,6 +2610,7 @@
    "status": "Stampable today",
    "lat": 27.0072,
    "lng": 76.6065,
+   "qid": "Q2273412",
    "drawn": null,
    "n": 154,
    "file": "chand-baori.png"
@@ -2542,6 +2629,7 @@
    "status": "Stampable today",
    "lat": 26.9118,
    "lng": 75.8195,
+   "qid": "Q4710411",
    "drawn": null,
    "n": 155,
    "file": "albert-hall-museum.png"
@@ -2560,6 +2648,7 @@
    "status": "Stampable today",
    "lat": 26.986654,
    "lng": 75.845654,
+   "qid": "Q2722759",
    "drawn": null,
    "n": 156,
    "file": "jaigarh-fort.png"
@@ -2594,6 +2683,7 @@
    "status": "Stampable today",
    "lat": 26.892161,
    "lng": 75.81553,
+   "qid": "Q4916529",
    "drawn": null,
    "n": 158,
    "file": "birla-mandir-jaipur.png"
@@ -2658,6 +2748,7 @@
    "status": "In the database",
    "lat": 14.681141,
    "lng": 77.596248,
+   "qid": "Q28170038",
    "drawn": null,
    "n": 162,
    "file": "clock-tower-sardar-market.png"
@@ -2676,6 +2767,7 @@
    "status": "Stampable today",
    "lat": 24.579722,
    "lng": 73.683611,
+   "qid": "Q6122350",
    "drawn": null,
    "n": 163,
    "file": "jagdish-temple.png"
@@ -2709,6 +2801,7 @@
    "status": "Stampable today",
    "lat": 24.6,
    "lng": 73.67,
+   "qid": "Q5437400",
    "drawn": null,
    "n": 165,
    "file": "fateh-sagar-lake.png"
@@ -2742,6 +2835,7 @@
    "status": "Stampable today",
    "lat": 26.90858,
    "lng": 70.9231,
+   "qid": "Q33254216",
    "drawn": null,
    "n": 167,
    "file": "gadisar-lake.png"
@@ -2775,6 +2869,7 @@
    "status": "Stampable today",
    "lat": 24.596139,
    "lng": 72.703067,
+   "qid": "Q7334956",
    "drawn": null,
    "n": 169,
    "file": "nakki-lake.png"
@@ -2823,6 +2918,7 @@
    "status": "Stampable today",
    "lat": 27.094701,
    "lng": 76.290604,
+   "qid": "Q15061692",
    "drawn": null,
    "n": 172,
    "file": "bhangarh-fort.png"
@@ -2840,6 +2936,7 @@
    "status": "Stampable today",
    "lat": 27.3175,
    "lng": 76.43694,
+   "qid": "Q2572177",
    "drawn": null,
    "n": 173,
    "file": "sariska-tiger-reserve.png"
@@ -2858,6 +2955,7 @@
    "status": "Stampable today",
    "lat": 26.94654,
    "lng": 75.0728,
+   "qid": "Q1141317",
    "drawn": null,
    "n": 174,
    "file": "sambhar-salt-lake.png"
@@ -2875,6 +2973,7 @@
    "status": "In the database",
    "lat": 26.885,
    "lng": 75.85,
+   "qid": "Q134895939",
    "drawn": null,
    "n": 175,
    "file": "jhalana-leopard-reserve.png"
@@ -2953,6 +3052,7 @@
    "status": "Stampable today",
    "lat": 18.921836,
    "lng": 72.834705,
+   "qid": "Q864862",
    "drawn": "gateway-of-india",
    "n": 180,
    "file": "gateway-of-india.png"
@@ -2971,6 +3071,7 @@
    "status": "Stampable today",
    "lat": 18.944,
    "lng": 72.823,
+   "qid": "Q985828",
    "drawn": null,
    "n": 181,
    "file": "marine-drive.png"
@@ -2989,6 +3090,7 @@
    "status": "Stampable today",
    "lat": 18.9398,
    "lng": 72.8355,
+   "qid": "Q235884",
    "drawn": null,
    "n": 182,
    "file": "chhatrapati-shivaji-maharaj-terminus.png"
@@ -3007,6 +3109,7 @@
    "status": "Stampable today",
    "lat": 20.552377,
    "lng": 75.700436,
+   "qid": "Q184427",
    "drawn": "ajanta-caves",
    "n": 183,
    "file": "ajanta-caves.png"
@@ -3024,6 +3127,7 @@
    "status": "Stampable today",
    "lat": 20.026389,
    "lng": 75.179167,
+   "qid": "Q189616",
    "drawn": "ellora-caves",
    "n": 184,
    "file": "ellora-caves.png"
@@ -3042,6 +3146,7 @@
    "status": "Stampable today",
    "lat": 21.838,
    "lng": 73.7191,
+   "qid": "Q7604504",
    "drawn": null,
    "n": 185,
    "file": "statue-of-unity.png"
@@ -3060,6 +3165,7 @@
    "status": "Stampable today",
    "lat": 24.04543,
    "lng": 70.14558,
+   "qid": "Q4026866",
    "drawn": "rann-of-kutch",
    "n": 186,
    "file": "rann-of-kutch.png"
@@ -3078,6 +3184,7 @@
    "status": "Stampable today",
    "lat": 15.558888888889,
    "lng": 73.753333333333,
+   "qid": "Q4841379",
    "drawn": null,
    "n": 187,
    "file": "baga-beach.png"
@@ -3095,6 +3202,7 @@
    "status": "Stampable today",
    "lat": 24.853,
    "lng": 79.922,
+   "qid": "Q167298",
    "drawn": "khajuraho-temples",
    "n": 188,
    "file": "khajuraho-temples.png"
@@ -3113,6 +3221,7 @@
    "status": "Stampable today",
    "lat": 18.958333,
    "lng": 72.930556,
+   "qid": "Q649384",
    "drawn": null,
    "n": 189,
    "file": "elephanta-caves.png"
@@ -3131,6 +3240,7 @@
    "status": "Stampable today",
    "lat": 18.9825,
    "lng": 72.8088,
+   "qid": "Q542756",
    "drawn": null,
    "n": 190,
    "file": "haji-ali-dargah.png"
@@ -3164,6 +3274,7 @@
    "status": "Stampable today",
    "lat": 19.1,
    "lng": 72.83,
+   "qid": "Q54859383",
    "drawn": null,
    "n": 192,
    "file": "juhu-beach.png"
@@ -3182,6 +3293,7 @@
    "status": "Stampable today",
    "lat": 19.03648,
    "lng": 72.81725,
+   "qid": "Q314572",
    "drawn": null,
    "n": 193,
    "file": "bandra-worli-sea-link.png"
@@ -3200,6 +3312,7 @@
    "status": "Stampable today",
    "lat": 19.901389,
    "lng": 75.320833,
+   "qid": "Q856259",
    "drawn": null,
    "n": 194,
    "file": "bibi-ka-maqbara.png"
@@ -3217,6 +3330,7 @@
    "status": "In the database",
    "lat": 12.98881,
    "lng": 80.19428,
+   "qid": "Q7498348",
    "drawn": null,
    "n": 195,
    "file": "shirdi-sai-baba-temple.png"
@@ -3234,6 +3348,7 @@
    "status": "Stampable today",
    "lat": 18.51955,
    "lng": 73.85538,
+   "qid": "Q1351060",
    "drawn": null,
    "n": 196,
    "file": "shaniwar-wada.png"
@@ -3311,6 +3426,7 @@
    "status": "Stampable today",
    "lat": 21.13556,
    "lng": 70.79667,
+   "qid": "Q337028",
    "drawn": null,
    "n": 201,
    "file": "gir-national-park.png"
@@ -3328,6 +3444,7 @@
    "status": "Stampable today",
    "lat": 20.88803,
    "lng": 70.40139,
+   "qid": "Q1143887",
    "drawn": null,
    "n": 202,
    "file": "somnath-temple.png"
@@ -3346,6 +3463,7 @@
    "status": "Stampable today",
    "lat": 22.237886,
    "lng": 68.967561,
+   "qid": "Q1268294",
    "drawn": null,
    "n": 203,
    "file": "dwarkadhish-temple.png"
@@ -3394,6 +3512,7 @@
    "status": "Stampable today",
    "lat": 23.85892,
    "lng": 72.10162,
+   "qid": "Q7293002",
    "drawn": null,
    "n": 206,
    "file": "rani-ki-vav.png"
@@ -3426,6 +3545,7 @@
    "status": "Stampable today",
    "lat": 21.483,
    "lng": 71.794,
+   "qid": "Q2800980",
    "drawn": null,
    "n": 208,
    "file": "palitana-jain-temples.png"
@@ -3444,6 +3564,7 @@
    "status": "Stampable today",
    "lat": 22.2938,
    "lng": 73.1916,
+   "qid": "Q3360979",
    "drawn": null,
    "n": 209,
    "file": "laxmi-vilas-palace.png"
@@ -3507,6 +3628,7 @@
    "status": "Stampable today",
    "lat": 15.50091,
    "lng": 73.91158,
+   "qid": "Q391123",
    "drawn": null,
    "n": 213,
    "file": "basilica-of-bom-jesus.png"
@@ -3555,6 +3677,7 @@
    "status": "Stampable today",
    "lat": 15.31447,
    "lng": 74.31407,
+   "qid": "Q37545",
    "drawn": null,
    "n": 216,
    "file": "dudhsagar-falls.png"
@@ -3619,6 +3742,7 @@
    "status": "Stampable today",
    "lat": 22.2275,
    "lng": 80.645,
+   "qid": "Q1480481",
    "drawn": null,
    "n": 220,
    "file": "kanha-national-park.png"
@@ -3636,6 +3760,7 @@
    "status": "Stampable today",
    "lat": 23.69944,
    "lng": 80.96194,
+   "qid": "Q806310",
    "drawn": null,
    "n": 221,
    "file": "bandhavgarh-national-park.png"
@@ -3654,6 +3779,7 @@
    "status": "Stampable today",
    "lat": 26.24,
    "lng": 78.169,
+   "qid": "Q2487545",
    "drawn": null,
    "n": 222,
    "file": "gwalior-fort.png"
@@ -3687,6 +3813,7 @@
    "status": "Stampable today",
    "lat": 23.182778,
    "lng": 75.768333,
+   "qid": "Q2721992",
    "drawn": null,
    "n": 224,
    "file": "mahakaleshwar-temple.png"
@@ -3704,6 +3831,7 @@
    "status": "Stampable today",
    "lat": 23.1312,
    "lng": 79.7965,
+   "qid": "Q2722748",
    "drawn": null,
    "n": 225,
    "file": "marble-rocks-bhedaghat.png"
@@ -3769,6 +3897,7 @@
    "status": "Stampable today",
    "lat": 18.926667,
    "lng": 72.832222,
+   "qid": "Q1071500",
    "drawn": null,
    "n": 229,
    "file": "chhatrapati-shivaji-maharaj-vastu-sangrahalaya.png"
@@ -3786,6 +3915,7 @@
    "status": "Stampable today",
    "lat": 19.25,
    "lng": 72.9167,
+   "qid": "Q648907",
    "drawn": null,
    "n": 230,
    "file": "sanjay-gandhi-national-park-kanheri-caves.png"
@@ -3804,6 +3934,7 @@
    "status": "Stampable today",
    "lat": 18.982922,
    "lng": 72.825408,
+   "qid": "Q5269642",
    "drawn": null,
    "n": 231,
    "file": "dhobi-ghat.png"
@@ -3836,6 +3967,7 @@
    "status": "In the database",
    "lat": 16.694677,
    "lng": 74.222388,
+   "qid": "Q6732910",
    "drawn": null,
    "n": 233,
    "file": "mahalaxmi-temple.png"
@@ -3869,6 +4001,7 @@
    "status": "Stampable today",
    "lat": 19.94271,
    "lng": 75.21315,
+   "qid": "Q88667786",
    "drawn": null,
    "n": 235,
    "file": "daulatabad-fort.png"
@@ -3887,6 +4020,7 @@
    "status": "Stampable today",
    "lat": 18.552403,
    "lng": 73.901522,
+   "qid": "Q2344976",
    "drawn": null,
    "n": 236,
    "file": "aga-khan-palace.png"
@@ -3995,6 +4129,7 @@
    "status": "Stampable today",
    "lat": 18.235352,
    "lng": 73.445463,
+   "qid": "Q3626515",
    "drawn": null,
    "n": 243,
    "file": "raigad-fort.png"
@@ -4013,6 +4148,7 @@
    "status": "Stampable today",
    "lat": 17.720161,
    "lng": 73.822792,
+   "qid": "Q6343582",
    "drawn": null,
    "n": 244,
    "file": "kaas-plateau.png"
@@ -4060,6 +4196,7 @@
    "status": "Stampable today",
    "lat": 22.48333,
    "lng": 73.53333,
+   "qid": "Q844427",
    "drawn": null,
    "n": 247,
    "file": "champaner-pavagadh.png"
@@ -4093,6 +4230,7 @@
    "status": "Stampable today",
    "lat": 23.006355,
    "lng": 72.602541,
+   "qid": "Q16384",
    "drawn": null,
    "n": 249,
    "file": "kankaria-lake.png"
@@ -4111,6 +4249,7 @@
    "status": "Stampable today",
    "lat": 23.026803,
    "lng": 72.581019,
+   "qid": "Q2032778",
    "drawn": null,
    "n": 250,
    "file": "sidi-saiyyed-mosque.png"
@@ -4143,6 +4282,7 @@
    "status": "In the database",
    "lat": 22.821649,
    "lng": 69.344721,
+   "qid": "Q19833887",
    "drawn": null,
    "n": 252,
    "file": "mandvi-beach.png"
@@ -4190,6 +4330,7 @@
    "status": "Stampable today",
    "lat": 15.503889,
    "lng": 73.912222,
+   "qid": "Q2942482",
    "drawn": null,
    "n": 255,
    "file": "se-cathedral.png"
@@ -4297,6 +4438,7 @@
    "status": "In the database",
    "lat": 15.088611111111,
    "lng": 73.921944444444,
+   "qid": "Q5015741",
    "drawn": null,
    "n": 262,
    "file": "cabo-de-rama-fort.png"
@@ -4389,6 +4531,7 @@
    "status": "Stampable today",
    "lat": 21.6716,
    "lng": 79.3033,
+   "qid": "Q2720864",
    "drawn": null,
    "n": 268,
    "file": "pench-national-park.png"
@@ -4406,6 +4549,7 @@
    "status": "Stampable today",
    "lat": 26.20472,
    "lng": 78.16859,
+   "qid": "Q6123487",
    "drawn": null,
    "n": 269,
    "file": "jai-vilas-palace.png"
@@ -4423,6 +4567,7 @@
    "status": "Stampable today",
    "lat": 22.33528,
    "lng": 75.41583,
+   "qid": "Q147886",
    "drawn": null,
    "n": 270,
    "file": "mandu.png"
@@ -4486,6 +4631,7 @@
    "status": "Stampable today",
    "lat": 23.26299,
    "lng": 77.39291,
+   "qid": "Q3514109",
    "drawn": null,
    "n": 274,
    "file": "taj-ul-masajid.png"
@@ -4518,6 +4664,7 @@
    "status": "In the database",
    "lat": 21.337,
    "lng": 82.195,
+   "qid": "Q16339939",
    "drawn": null,
    "n": 276,
    "file": "sirpur.png"
@@ -4612,6 +4759,7 @@
    "status": "Stampable today",
    "lat": 22.52139,
    "lng": 72.24944,
+   "qid": "Q9443",
    "drawn": null,
    "n": 282,
    "file": "lothal.png"
@@ -4675,6 +4823,7 @@
    "status": "Stampable today",
    "lat": 12.303888888889,
    "lng": 76.654444444444,
+   "qid": "Q456575",
    "drawn": "mysore-palace",
    "n": 286,
    "file": "mysore-palace.png"
@@ -4693,6 +4842,7 @@
    "status": "Stampable today",
    "lat": 15.334547,
    "lng": 76.462162,
+   "qid": "Q26732",
    "drawn": "hampi",
    "n": 287,
    "file": "hampi.png"
@@ -4710,6 +4860,7 @@
    "status": "Stampable today",
    "lat": 9.8634805555556,
    "lng": 76.3594,
+   "qid": "Q666519",
    "drawn": "kerala-backwaters",
    "n": 288,
    "file": "kerala-backwaters-alleppey.png"
@@ -4727,6 +4878,7 @@
    "status": "Stampable today",
    "lat": 10.0892,
    "lng": 77.0597,
+   "qid": "Q1025124",
    "drawn": "munnar-tea-gardens",
    "n": 289,
    "file": "munnar-tea-gardens.png"
@@ -4745,6 +4897,7 @@
    "status": "Stampable today",
    "lat": 9.919444,
    "lng": 78.119444,
+   "qid": "Q1424358",
    "drawn": "meenakshi-temple",
    "n": 290,
    "file": "meenakshi-amman-temple.png"
@@ -4777,6 +4930,7 @@
    "status": "Stampable today",
    "lat": 13.68306,
    "lng": 79.34694,
+   "qid": "Q9375937",
    "drawn": null,
    "n": 292,
    "file": "tirumala-venkateswara-temple.png"
@@ -4795,6 +4949,7 @@
    "status": "Stampable today",
    "lat": 17.361607,
    "lng": 78.474657,
+   "qid": "Q1771696",
    "drawn": "charminar",
    "n": 293,
    "file": "charminar.png"
@@ -4813,6 +4968,7 @@
    "status": "Stampable today",
    "lat": 15.33502,
    "lng": 76.460076,
+   "qid": "Q2502406",
    "drawn": null,
    "n": 294,
    "file": "virupaksha-temple.png"
@@ -4846,6 +5002,7 @@
    "status": "Stampable today",
    "lat": 12.95,
    "lng": 77.59,
+   "qid": "Q200711",
    "drawn": null,
    "n": 296,
    "file": "lalbagh-botanical-garden.png"
@@ -4864,6 +5021,7 @@
    "status": "Stampable today",
    "lat": 12.979693,
    "lng": 77.590658,
+   "qid": "Q283257",
    "drawn": null,
    "n": 297,
    "file": "vidhana-soudha.png"
@@ -4882,6 +5040,7 @@
    "status": "Stampable today",
    "lat": 12.998529,
    "lng": 77.592103,
+   "qid": "Q3520057",
    "drawn": null,
    "n": 298,
    "file": "bangalore-palace.png"
@@ -4945,6 +5104,7 @@
    "status": "Stampable today",
    "lat": 14.22842,
    "lng": 74.81022,
+   "qid": "Q672241",
    "drawn": null,
    "n": 302,
    "file": "jog-falls.png"
@@ -5023,6 +5183,7 @@
    "status": "Stampable today",
    "lat": 15.918333,
    "lng": 75.685,
+   "qid": "Q825236",
    "drawn": null,
    "n": 307,
    "file": "badami-cave-temples.png"
@@ -5041,6 +5202,7 @@
    "status": "Stampable today",
    "lat": 16.830236,
    "lng": 75.736103,
+   "qid": "Q192295",
    "drawn": null,
    "n": 308,
    "file": "gol-gumbaz.png"
@@ -5073,6 +5235,7 @@
    "status": "In the database",
    "lat": 9.9684,
    "lng": 76.2422,
+   "qid": "Q26794327",
    "drawn": null,
    "n": 310,
    "file": "fort-kochi-chinese-fishing-nets.png"
@@ -5091,6 +5254,7 @@
    "status": "Stampable today",
    "lat": 8.38875,
    "lng": 76.97593,
+   "qid": "Q1785641",
    "drawn": null,
    "n": 311,
    "file": "kovalam-beach.png"
@@ -5124,6 +5288,7 @@
    "status": "Stampable today",
    "lat": 8.482778,
    "lng": 76.943611,
+   "qid": "Q1473969",
    "drawn": null,
    "n": 313,
    "file": "padmanabhaswamy-temple.png"
@@ -5172,6 +5337,7 @@
    "status": "Stampable today",
    "lat": 10.28464,
    "lng": 76.56901,
+   "qid": "Q37563",
    "drawn": null,
    "n": 316,
    "file": "athirappilly-falls.png"
@@ -5190,6 +5356,7 @@
    "status": "Stampable today",
    "lat": 9.61754,
    "lng": 76.43429,
+   "qid": "Q3521576",
    "drawn": null,
    "n": 317,
    "file": "kumarakom.png"
@@ -5238,6 +5405,7 @@
    "status": "Stampable today",
    "lat": 13.05418,
    "lng": 80.28368,
+   "qid": "Q673659",
    "drawn": null,
    "n": 320,
    "file": "marina-beach.png"
@@ -5255,6 +5423,7 @@
    "status": "Stampable today",
    "lat": 11.344317,
    "lng": 76.791944,
+   "qid": "Q463735",
    "drawn": null,
    "n": 321,
    "file": "ooty-nilgiri-mountain-railway.png"
@@ -5302,6 +5471,7 @@
    "status": "Stampable today",
    "lat": 9.28247,
    "lng": 79.19993,
+   "qid": "Q1854285",
    "drawn": null,
    "n": 324,
    "file": "pamban-bridge.png"
@@ -5335,6 +5505,7 @@
    "status": "Stampable today",
    "lat": 8.078137,
    "lng": 77.555301,
+   "qid": "Q3344887",
    "drawn": null,
    "n": 326,
    "file": "vivekananda-rock-memorial.png"
@@ -5353,6 +5524,7 @@
    "status": "Stampable today",
    "lat": 10.8621,
    "lng": 78.6901,
+   "qid": "Q2671548",
    "drawn": null,
    "n": 327,
    "file": "sri-ranganathaswamy-temple.png"
@@ -5446,6 +5618,7 @@
    "status": "Stampable today",
    "lat": 17.25583,
    "lng": 78.68242,
+   "qid": "Q1786944",
    "drawn": null,
    "n": 333,
    "file": "ramoji-film-city.png"
@@ -5463,6 +5636,7 @@
    "status": "Stampable today",
    "lat": 17.42222,
    "lng": 78.47389,
+   "qid": "Q3275994",
    "drawn": null,
    "n": 334,
    "file": "hussain-sagar-buddha-statue.png"
@@ -5481,6 +5655,7 @@
    "status": "Stampable today",
    "lat": 18.259444,
    "lng": 79.9425,
+   "qid": "Q3380656",
    "drawn": null,
    "n": 335,
    "file": "ramappa-temple.png"
@@ -5514,6 +5689,7 @@
    "status": "Stampable today",
    "lat": 12.975,
    "lng": 77.593333,
+   "qid": "Q3633776",
    "drawn": null,
    "n": 337,
    "file": "cubbon-park.png"
@@ -5547,6 +5723,7 @@
    "status": "Stampable today",
    "lat": 12.42415,
    "lng": 76.57303,
+   "qid": "Q3520916",
    "drawn": null,
    "n": 339,
    "file": "brindavan-gardens.png"
@@ -5565,6 +5742,7 @@
    "status": "Stampable today",
    "lat": 12.45826,
    "lng": 75.71955,
+   "qid": "Q673060",
    "drawn": null,
    "n": 340,
    "file": "abbey-falls.png"
@@ -5629,6 +5807,7 @@
    "status": "Stampable today",
    "lat": 16.01889,
    "lng": 75.88194,
+   "qid": "Q404851",
    "drawn": null,
    "n": 344,
    "file": "aihole.png"
@@ -5661,6 +5840,7 @@
    "status": "Stampable today",
    "lat": 11.66444,
    "lng": 76.62722,
+   "qid": "Q665110",
    "drawn": null,
    "n": 346,
    "file": "bandipur-national-park.png"
@@ -5708,6 +5888,7 @@
    "status": "In the database",
    "lat": 13.3808,
    "lng": 74.6722,
+   "qid": "Q7594500",
    "drawn": null,
    "n": 349,
    "file": "st-marys-island.png"
@@ -5771,6 +5952,7 @@
    "status": "Stampable today",
    "lat": 11.6258,
    "lng": 76.2356,
+   "qid": "Q2372682",
    "drawn": null,
    "n": 353,
    "file": "edakkal-caves.png"
@@ -5788,6 +5970,7 @@
    "status": "Stampable today",
    "lat": 10.2,
    "lng": 77.083,
+   "qid": "Q1194252",
    "drawn": null,
    "n": 354,
    "file": "eravikulam-national-park.png"
@@ -5823,6 +6006,7 @@
    "status": "Stampable today",
    "lat": 10.59539,
    "lng": 76.03937,
+   "qid": "Q2666459",
    "drawn": null,
    "n": 356,
    "file": "guruvayur-temple.png"
@@ -5841,6 +6025,7 @@
    "status": "Stampable today",
    "lat": 12.392592,
    "lng": 75.032989,
+   "qid": "Q3519346",
    "drawn": null,
    "n": 357,
    "file": "bekal-fort.png"
@@ -5890,6 +6075,7 @@
    "status": "In the database",
    "lat": 9.69,
    "lng": 76.907,
+   "qid": "Q7908452",
    "drawn": null,
    "n": 360,
    "file": "vagamon.png"
@@ -5923,6 +6109,7 @@
    "status": "Stampable today",
    "lat": 8.75994,
    "lng": 77.11688,
+   "qid": "Q2724466",
    "drawn": null,
    "n": 362,
    "file": "ponmudi.png"
@@ -5941,6 +6128,7 @@
    "status": "Stampable today",
    "lat": 13.033889,
    "lng": 80.269722,
+   "qid": "Q1587164",
    "drawn": null,
    "n": 363,
    "file": "kapaleeshwarar-temple.png"
@@ -5959,6 +6147,7 @@
    "status": "Stampable today",
    "lat": 13.079722,
    "lng": 80.286944,
+   "qid": "Q1438739",
    "drawn": null,
    "n": 364,
    "file": "fort-st-george.png"
@@ -5977,6 +6166,7 @@
    "status": "Stampable today",
    "lat": 11.40073,
    "lng": 76.73582,
+   "qid": "Q336749",
    "drawn": null,
    "n": 365,
    "file": "doddabetta-peak.png"
@@ -5994,6 +6184,7 @@
    "status": "Stampable today",
    "lat": 11.41888,
    "lng": 76.71139,
+   "qid": "Q976405",
    "drawn": null,
    "n": 366,
    "file": "ooty-botanical-garden.png"
@@ -6012,6 +6203,7 @@
    "status": "Stampable today",
    "lat": 8.077807,
    "lng": 77.554036,
+   "qid": "Q1146547",
    "drawn": null,
    "n": 367,
    "file": "thiruvalluvar-statue.png"
@@ -6210,6 +6402,7 @@
    "status": "Stampable today",
    "lat": 16.575544,
    "lng": 80.356626,
+   "qid": "Q17351111",
    "drawn": null,
    "n": 380,
    "file": "amaravati-stupa.png"
@@ -6243,6 +6436,7 @@
    "status": "Stampable today",
    "lat": 17.371426,
    "lng": 78.480347,
+   "qid": "Q1864572",
    "drawn": null,
    "n": 382,
    "file": "salar-jung-museum.png"
@@ -6261,6 +6455,7 @@
    "status": "Stampable today",
    "lat": 17.35925,
    "lng": 78.4718,
+   "qid": "Q3380670",
    "drawn": null,
    "n": 383,
    "file": "chowmahalla-palace.png"
@@ -6279,6 +6474,7 @@
    "status": "Stampable today",
    "lat": 17.395,
    "lng": 78.396,
+   "qid": "Q7273006",
    "drawn": null,
    "n": 384,
    "file": "qutb-shahi-tombs.png"
@@ -6296,6 +6492,7 @@
    "status": "Stampable today",
    "lat": 17.40618,
    "lng": 78.46904,
+   "qid": "Q4916532",
    "drawn": null,
    "n": 385,
    "file": "birla-mandir-hyderabad.png"
@@ -6359,6 +6556,7 @@
    "status": "Stampable today",
    "lat": 15.10275,
    "lng": 78.11147,
+   "qid": "Q723862",
    "drawn": null,
    "n": 389,
    "file": "belum-caves.png"
@@ -6377,6 +6575,7 @@
    "status": "Stampable today",
    "lat": 12.250833,
    "lng": 79.395833,
+   "qid": "Q3536493",
    "drawn": null,
    "n": 390,
    "file": "gingee-fort.png"
@@ -6395,6 +6594,7 @@
    "status": "Stampable today",
    "lat": 12.5456,
    "lng": 79.8558,
+   "qid": "Q2253205",
    "drawn": null,
    "n": 391,
    "file": "vedanthangal-bird-sanctuary.png"
@@ -6413,6 +6613,7 @@
    "status": "Stampable today",
    "lat": 11.3805,
    "lng": 75.72188,
+   "qid": "Q3289099",
    "drawn": null,
    "n": 392,
    "file": "kappad-beach.png"
@@ -6521,6 +6722,7 @@
    "status": "Stampable today",
    "lat": 22.5449,
    "lng": 88.3425,
+   "qid": "Q1356352",
    "drawn": "victoria-memorial",
    "n": 399,
    "file": "victoria-memorial.png"
@@ -6539,6 +6741,7 @@
    "status": "Stampable today",
    "lat": 22.58527,
    "lng": 88.34694,
+   "qid": "Q739641",
    "drawn": null,
    "n": 400,
    "file": "howrah-bridge.png"
@@ -6556,6 +6759,7 @@
    "status": "Stampable today",
    "lat": 27.045,
    "lng": 88.267222,
+   "qid": "Q463874",
    "drawn": "darjeeling-himalayan-railway",
    "n": 401,
    "file": "darjeeling-himalayan-railway.png"
@@ -6574,6 +6778,7 @@
    "status": "Stampable today",
    "lat": 19.887444,
    "lng": 86.094596,
+   "qid": "Q752091",
    "drawn": "konark-sun-temple",
    "n": 402,
    "file": "konark-sun-temple.png"
@@ -6592,6 +6797,7 @@
    "status": "Stampable today",
    "lat": 24.696004,
    "lng": 84.991358,
+   "qid": "Q4513",
    "drawn": null,
    "n": 403,
    "file": "mahabodhi-temple.png"
@@ -6610,6 +6816,7 @@
    "status": "Stampable today",
    "lat": 22.655,
    "lng": 88.357778,
+   "qid": "Q1157765",
    "drawn": null,
    "n": 404,
    "file": "dakshineswar-kali-temple.png"
@@ -6642,6 +6849,7 @@
    "status": "Stampable today",
    "lat": 26.9948,
    "lng": 88.2854,
+   "qid": "Q16901632",
    "drawn": null,
    "n": 406,
    "file": "tiger-hill-sunrise.png"
@@ -6675,6 +6883,7 @@
    "status": "Stampable today",
    "lat": 21.96501,
    "lng": 88.85923,
+   "qid": "Q532440",
    "drawn": null,
    "n": 408,
    "file": "sundarbans-national-park.png"
@@ -6753,6 +6962,7 @@
    "status": "Stampable today",
    "lat": 24.4925,
    "lng": 86.7,
+   "qid": "Q1089897",
    "drawn": null,
    "n": 413,
    "file": "baidyanath-temple.png"
@@ -6786,6 +6996,7 @@
    "status": "Stampable today",
    "lat": 22.558056,
    "lng": 88.350833,
+   "qid": "Q1364900",
    "drawn": null,
    "n": 415,
    "file": "indian-museum.png"
@@ -6819,6 +7030,7 @@
    "status": "Stampable today",
    "lat": 22.564444,
    "lng": 88.343333,
+   "qid": "Q2035004",
    "drawn": null,
    "n": 417,
    "file": "eden-gardens.png"
@@ -6836,6 +7048,7 @@
    "status": "In the database",
    "lat": 22.55678,
    "lng": 88.3316,
+   "qid": "Q7245233",
    "drawn": null,
    "n": 418,
    "file": "prinsep-ghat.png"
@@ -6883,6 +7096,7 @@
    "status": "In the database",
    "lat": 27.016667,
    "lng": 88.247222,
+   "qid": "Q4868648",
    "drawn": null,
    "n": 421,
    "file": "batasia-loop.png"
@@ -6976,6 +7190,7 @@
    "status": "Stampable today",
    "lat": 19.793567,
    "lng": 85.820313,
+   "qid": "Q7261228",
    "drawn": null,
    "n": 427,
    "file": "puri-beach.png"
@@ -6993,6 +7208,7 @@
    "status": "Stampable today",
    "lat": 20.2625,
    "lng": 85.7854,
+   "qid": "Q3536413",
    "drawn": null,
    "n": 428,
    "file": "udayagiri-khandagiri-caves.png"
@@ -7010,6 +7226,7 @@
    "status": "Stampable today",
    "lat": 34.17374,
    "lng": 77.57472,
+   "qid": "Q2090440",
    "drawn": null,
    "n": 429,
    "file": "dhauli-shanti-stupa.png"
@@ -7057,6 +7274,7 @@
    "status": "Stampable today",
    "lat": 21.75,
    "lng": 86.33,
+   "qid": "Q61529",
    "drawn": null,
    "n": 432,
    "file": "simlipal-national-park.png"
@@ -7074,6 +7292,7 @@
    "status": "In the database",
    "lat": 25.03,
    "lng": 85.42,
+   "qid": "Q863683",
    "drawn": null,
    "n": 433,
    "file": "rajgir.png"
@@ -7091,6 +7310,7 @@
    "status": "Stampable today",
    "lat": 34.17374,
    "lng": 77.57472,
+   "qid": "Q2090440",
    "drawn": null,
    "n": 434,
    "file": "vishwa-shanti-stupa-rajgir.png"
@@ -7109,6 +7329,7 @@
    "status": "Stampable today",
    "lat": 25.620278,
    "lng": 85.139167,
+   "qid": "Q3630493",
    "drawn": null,
    "n": 435,
    "file": "golghar.png"
@@ -7127,6 +7348,7 @@
    "status": "Stampable today",
    "lat": 25.596062,
    "lng": 85.230063,
+   "qid": "Q30924",
    "drawn": null,
    "n": 436,
    "file": "takht-sri-patna-sahib.png"
@@ -7144,6 +7366,7 @@
    "status": "Stampable today",
    "lat": 25.98659,
    "lng": 85.12559,
+   "qid": "Q1509463",
    "drawn": null,
    "n": 437,
    "file": "vaishali.png"
@@ -7161,6 +7384,7 @@
    "status": "Stampable today",
    "lat": 23.45,
    "lng": 85.65,
+   "qid": "Q3694612",
    "drawn": null,
    "n": 438,
    "file": "hundru-falls.png"
@@ -7178,6 +7402,7 @@
    "status": "Stampable today",
    "lat": 23.8878,
    "lng": 84.1901,
+   "qid": "Q2663264",
    "drawn": null,
    "n": 439,
    "file": "betla-national-park.png"
@@ -7225,6 +7450,7 @@
    "status": "Stampable today",
    "lat": 20.6625,
    "lng": 86.9341,
+   "qid": "Q2580141",
    "drawn": null,
    "n": 442,
    "file": "bhitarkanika-national-park.png"
@@ -7272,6 +7498,7 @@
    "status": "Stampable today",
    "lat": 26.62861,
    "lng": 89.3775,
+   "qid": "Q3350362",
    "drawn": null,
    "n": 445,
    "file": "jaldapara-national-park.png"
@@ -7289,6 +7516,7 @@
    "status": "Stampable today",
    "lat": 26.7,
    "lng": 88.8,
+   "qid": "Q2985148",
    "drawn": null,
    "n": 446,
    "file": "gorumara-national-park.png"
@@ -7306,6 +7534,7 @@
    "status": "Stampable today",
    "lat": 26.66667,
    "lng": 93.35,
+   "qid": "Q192764",
    "drawn": null,
    "n": 447,
    "file": "kaziranga-national-park.png"
@@ -7339,6 +7568,7 @@
    "status": "Stampable today",
    "lat": 26.166426,
    "lng": 91.705509,
+   "qid": "Q3629418",
    "drawn": null,
    "n": 449,
    "file": "kamakhya-temple.png"
@@ -7494,6 +7724,7 @@
    "status": "Stampable today",
    "lat": 28.02576,
    "lng": 88.70969,
+   "qid": "Q2264090",
    "drawn": null,
    "n": 459,
    "file": "gurudongmar-lake.png"
@@ -7512,6 +7743,7 @@
    "status": "Stampable today",
    "lat": 27.5855,
    "lng": 91.8572,
+   "qid": "Q3349882",
    "drawn": null,
    "n": 460,
    "file": "tawang-monastery.png"
@@ -7529,6 +7761,7 @@
    "status": "In the database",
    "lat": 25.55658,
    "lng": 94.06724,
+   "qid": "Q5320060",
    "drawn": null,
    "n": 461,
    "file": "dzukou-valley.png"
@@ -7577,6 +7810,7 @@
    "status": "Stampable today",
    "lat": 26.6595,
    "lng": 91.0011,
+   "qid": "Q506511",
    "drawn": null,
    "n": 464,
    "file": "manas-national-park.png"
@@ -7656,6 +7890,7 @@
    "status": "In the database",
    "lat": 25.5361,
    "lng": 91.8225,
+   "qid": "Q85758968",
    "drawn": null,
    "n": 469,
    "file": "elephant-falls.png"
@@ -7673,6 +7908,7 @@
    "status": "In the database",
    "lat": 25.54738,
    "lng": 91.87506,
+   "qid": "Q65328625",
    "drawn": null,
    "n": 470,
    "file": "shillong-peak.png"
@@ -7691,6 +7927,7 @@
    "status": "Stampable today",
    "lat": 25.6532,
    "lng": 91.8843,
+   "qid": "Q4475482",
    "drawn": null,
    "n": 471,
    "file": "umiam-lake.png"
@@ -7738,6 +7975,7 @@
    "status": "In the database",
    "lat": 25.575,
    "lng": 91.887,
+   "qid": "Q104833932",
    "drawn": null,
    "n": 474,
    "file": "wards-lake.png"
@@ -7756,6 +7994,7 @@
    "status": "Stampable today",
    "lat": 27.288611,
    "lng": 88.561389,
+   "qid": "Q1546234",
    "drawn": null,
    "n": 475,
    "file": "rumtek-monastery.png"
@@ -7773,6 +8012,7 @@
    "status": "In the database",
    "lat": 27.3052133,
    "lng": 88.2515618,
+   "qid": "Q7161856",
    "drawn": null,
    "n": 476,
    "file": "pemayangtse-monastery.png"
@@ -7821,6 +8061,7 @@
    "status": "Stampable today",
    "lat": 27.5035347,
    "lng": 92.1044709,
+   "qid": "Q7447387",
    "drawn": null,
    "n": 479,
    "file": "sela-pass.png"
@@ -7853,6 +8094,7 @@
    "status": "Stampable today",
    "lat": 27.64984,
    "lng": 96.11029,
+   "qid": "Q1815612",
    "drawn": null,
    "n": 481,
    "file": "namdapha-national-park.png"
@@ -7885,6 +8127,7 @@
    "status": "In the database",
    "lat": 25.66771,
    "lng": 94.10293,
+   "qid": "Q19841008",
    "drawn": null,
    "n": 483,
    "file": "kohima-war-cemetery.png"
@@ -7903,6 +8146,7 @@
    "status": "Stampable today",
    "lat": 24.808,
    "lng": 93.94,
+   "qid": "Q12060953",
    "drawn": null,
    "n": 484,
    "file": "kangla-fort.png"
@@ -7920,6 +8164,7 @@
    "status": "Stampable today",
    "lat": 24.4856,
    "lng": 93.8402,
+   "qid": "Q1737898",
    "drawn": null,
    "n": 485,
    "file": "keibul-lamjao-national-park.png"
@@ -7968,6 +8213,7 @@
    "status": "Stampable today",
    "lat": 23.8368,
    "lng": 91.28309,
+   "qid": "Q3360963",
    "drawn": null,
    "n": 488,
    "file": "ujjayanta-palace.png"
@@ -7986,6 +8232,7 @@
    "status": "Stampable today",
    "lat": 23.495278,
    "lng": 91.32,
+   "qid": "Q3360985",
    "drawn": null,
    "n": 489,
    "file": "neermahal.png"
@@ -8004,6 +8251,7 @@
    "status": "Stampable today",
    "lat": 24.3166,
    "lng": 92.0666,
+   "qid": "Q7882256",
    "drawn": null,
    "n": 490,
    "file": "unakoti.png"
@@ -8036,6 +8284,7 @@
    "status": "Stampable today",
    "lat": 27.01,
    "lng": 92.79,
+   "qid": "Q2989157",
    "drawn": null,
    "n": 492,
    "file": "nameri-national-park.png"
@@ -8068,6 +8317,7 @@
    "status": "Stampable today",
    "lat": 27.64984,
    "lng": 95.34029,
+   "qid": "Q1209353",
    "drawn": null,
    "n": 494,
    "file": "dibru-saikhowa-national-park.png"
@@ -8085,6 +8335,7 @@
    "status": "In the database",
    "lat": 11.984232,
    "lng": 92.953127,
+   "qid": "Q132189910",
    "drawn": null,
    "n": 495,
    "file": "radhanagar-beach.png"
@@ -8102,6 +8353,7 @@
    "status": "Stampable today",
    "lat": 11.675,
    "lng": 92.748,
+   "qid": "Q3345501",
    "drawn": null,
    "n": 496,
    "file": "cellular-jail.png"
@@ -8212,6 +8464,7 @@
    "status": "Stampable today",
    "lat": 11.58544,
    "lng": 92.61453,
+   "qid": "Q3364527",
    "drawn": null,
    "n": 503,
    "file": "mahatma-gandhi-marine-national-park.png"

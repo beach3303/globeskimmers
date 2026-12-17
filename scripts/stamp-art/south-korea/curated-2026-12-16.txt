@@ -1,0 +1,416 @@
+## Seoul
+Gyeongbokgung Palace | Jongno | Seoul | W | palace
+N Seoul Tower | Namsan | Seoul | W | tower
+Bukchon Hanok Village | Jongno | Seoul | W | village
+Changdeokgung Palace | Jongno | Seoul | W | palace
+Lotte World Tower | Jamsil | Seoul | W | tower
+Myeongdong | Jung | Seoul | W | district
+Gwangjang Market | Jongno | Seoul | W | market
+Dongdaemun Design Plaza | Jung | Seoul | W | landmark
+Hongdae Street | Mapo | Seoul | W | district
+Gangnam | Gangnam | Seoul | W | district
+Cheonggyecheon Stream | Jongno | Seoul | N | park
+Insadong | Jongno | Seoul | N | district
+Jongmyo Shrine | Jongno | Seoul | N | shrine
+Deoksugung | Jung | Seoul | N | palace
+Changgyeonggung | Jongno | Seoul | N | palace
+Jogyesa Temple | Jongno | Seoul | N | temple
+Namdaemun Market | Jung | Seoul | N | market
+Namdaemun Gate (Sungnyemun) | Jung | Seoul | N | monument
+Dongdaemun Gate (Heunginjimun) | Jongno | Seoul | N | monument
+Gwanghwamun Plaza | Jongno | Seoul | N | landmark
+Cheong Wa Dae (Blue House) | Jongno | Seoul | N | palace
+The National Museum of Korea | Yongsan | Seoul | N | museum
+War Memorial of Korea | Yongsan | Seoul | N | museum
+Seoul City Wall (Hanyangdoseong) | Jongno | Seoul | N | fortress
+Namsan Park | Jung | Seoul | N | park
+Itaewon | Yongsan | Seoul | N | district
+Ikseon-dong Hanok Village | Jongno | Seoul | N | district
+Seongsu-dong | Seongdong | Seoul | N | district
+Yeouido Hangang Park | Yeongdeungpo | Seoul | N | park
+Banpo Bridge Moonlight Rainbow Fountain | Seocho | Seoul | N | bridge
+Starfield Library COEX | Gangnam | Seoul | N | landmark
+Seoul Forest | Seongdong | Seoul | N | park
+Olympic Park | Songpa | Seoul | N | park
+Lotte World | Jamsil | Seoul | N | theme_park
+Bukhansan National Park | Gangbuk | Seoul | N | national_park
+Seodaemun Prison History Hall | Seodaemun | Seoul | N | museum
+Leeum Museum of Art | Yongsan | Seoul | N | museum
+MMCA Seoul | Jongno | Seoul | N | museum
+Myeong-dong Cathedral | Jung | Seoul | N | church
+Bongeunsa | Gangnam | Seoul | N | temple
+Seoul Central Mosque | Itaewon | Seoul | R | mosque
+63 Building | Yeouido | Seoul | R | tower
+Seoul Museum of Art | Jung | Seoul | R | museum
+Unhyeongung | Jongno | Seoul | R | palace
+Gyeonghui-gung Palace | Jongno | Seoul | R | palace
+Naksan Park | Jongno | Seoul | R | park
+Ihwa Mural Village | Jongno | Seoul | R | village
+Inwangsan Mountain | Jongno | Seoul | R | mountain
+Namsangol Hanok Village | Jung | Seoul | R | village
+Seochon Hanok Village | Jongno | Seoul | R | village
+Samcheong-dong | Jongno | Seoul | R | district
+Tongin Market | Jongno | Seoul | R | market
+Gyeongui Line Forest Park | Mapo | Seoul | R | park
+Seoullo 7017 | Jung | Seoul | R | bridge
+Culture Station Seoul 284 | Jung | Seoul | R | heritage
+Sinsa-dong Garosu-gil | Gangnam | Seoul | R | district
+Seonjeongneung Royal Tombs | Gangnam | Seoul | R | heritage
+Seokchon Lake | Songpa | Seoul | R | lake
+Children's Grand Park | Gwangjin | Seoul | R | park
+Seoul Botanic Park | Gangseo | Seoul | R | garden
+Haneul Park | Mapo | Seoul | R | park
+Noryangjin Fish Market | Dongjak | Seoul | R | market
+Some Sevit (Sebitseom) | Seocho | Seoul | R | landmark
+Korea Furniture Museum | Seongbuk | Seoul | R | museum
+Eunpyeong Hanok Village | Eunpyeong | Seoul | R | village
+AmorePacific Museum of Art | Yongsan | Seoul | R | museum
+National Folk Museum of Korea | Jongno | Seoul | R | museum
+Namsan Cable Car | Jung | Seoul | R | experience
+
+## Gyeonggi & Incheon
+DMZ & Joint Security Area (Panmunjom) | Paju | Gyeonggi | W | heritage
+Everland | Yongin | Gyeonggi | W | theme_park
+Hwaseong Fortress | Suwon | Gyeonggi | W | fortress
+Korean Folk Village | Yongin | Gyeonggi | N | village
+Third Infiltration Tunnel | Paju | Gyeonggi | N | heritage
+Imjingak | Paju | Gyeonggi | N | park
+Dora Observatory | Paju | Gyeonggi | N | viewpoint
+Hwaseong Haenggung | Suwon | Gyeonggi | N | palace
+Namhansanseong Fortress | Gwangju (Gyeonggi) | Gyeonggi | N | fortress
+Petite France | Gapyeong | Gyeonggi | N | theme_park
+The Garden of Morning Calm | Gapyeong | Gyeonggi | N | garden
+Heyri Art Village | Paju | Gyeonggi | N | village
+Pocheon Art Valley | Pocheon | Gyeonggi | N | gorge
+Seoul Zoo (Seoul Grand Park) | Gwacheon | Gyeonggi | N | zoo
+Chinatown (Incheon) | Incheon | Incheon | N | district
+Songdo Central Park | Incheon | Incheon | N | park
+Wolmido Island | Incheon | Incheon | N | island
+Ganghwa Dolmen Site (Bugeun-ri) | Ganghwa | Incheon | N | heritage
+Incheon Bridge | Incheon | Incheon | R | bridge
+Seoul Land | Gwacheon | Gyeonggi | R | theme_park
+Odusan Unification Observatory | Paju | Gyeonggi | R | viewpoint
+Dorasan Station | Paju | Gyeonggi | R | heritage
+Paldalmun | Suwon | Gyeonggi | R | monument
+Yongin Daejanggeum Park | Yongin | Gyeonggi | R | theme_park
+Ho-Am Art Museum | Yongin | Gyeonggi | R | museum
+Icheon Ceramics Village | Icheon | Gyeonggi | R | village
+Daebu Island | Ansan | Gyeonggi | R | island
+Jebudo | Hwaseong | Gyeonggi | R | island
+Dumulmeori | Yangpyeong | Gyeonggi | R | viewpoint
+Semiwon Garden | Yangpyeong | Gyeonggi | R | garden
+Hwadam Botanic Garden | Gwangju (Gyeonggi) | Gyeonggi | R | garden
+Gwangneung Royal Tomb & National Arboretum | Namyangju | Gyeonggi | R | garden
+Jarasum | Gapyeong | Gyeonggi | R | island
+Gapyeong Rail Park | Gapyeong | Gyeonggi | R | experience
+Sanjeong Lake | Pocheon | Gyeonggi | R | lake
+Soyosan Mountain | Dongducheon | Gyeonggi | R | mountain
+Yeongneung (King Sejong) | Yeoju | Gyeonggi | R | heritage
+Aegibong Peace Eco Park | Gimpo | Gyeonggi | R | viewpoint
+Incheon Grand Park | Incheon | Incheon | R | park
+Incheon Open Port Street | Incheon | Incheon | R | district
+Sorae Port Fish Market | Incheon | Incheon | R | market
+Hanagae Beach (Muuido) | Incheon | Incheon | R | beach
+Eurwangni Beach | Incheon | Incheon | R | beach
+Jeondeungsa Temple | Ganghwa | Incheon | R | temple
+Manisan Mountain | Ganghwa | Incheon | R | mountain
+Ganghwa Peace Observatory | Ganghwa | Incheon | R | viewpoint
+Bomunsa (Seongmodo) | Ganghwa | Incheon | R | temple
+Baengnyeongdo Island | Ongjin | Incheon | R | island
+
+## Gangwon
+Seoraksan National Park | Sokcho | Gangwon | W | national_park
+Nami Island | Chuncheon | Gangwon | W | island
+Ulsanbawi Rock | Sokcho | Gangwon | N | mountain
+Sinheungsa Temple | Sokcho | Gangwon | N | temple
+Naksansa Temple | Yangyang | Gangwon | N | temple
+Gyeongpo Beach | Gangneung | Gangwon | N | beach
+Jeongdongjin Beach | Gangneung | Gangwon | N | beach
+Ojukheon House | Gangneung | Gangwon | N | heritage
+Woljeongsa Temple | Pyeongchang | Gangwon | N | temple
+Odaesan National Park | Pyeongchang | Gangwon | N | national_park
+Daegwallyeong Samyang Ranch | Pyeongchang | Gangwon | N | experience
+Yongpyong Ski Resort | Pyeongchang | Gangwon | N | experience
+Legoland Korea | Chuncheon | Gangwon | N | theme_park
+Hwanseongul Cave | Samcheok | Gangwon | N | cave
+Hwacheon Sancheoneo Ice Festival | Hwacheon | Gangwon | N | festival
+Sogeumsan Suspension Bridge | Wonju | Gangwon | N | bridge
+Museum SAN | Wonju | Gangwon | N | museum
+Gwongeumseong Fortress | Sokcho | Gangwon | R | viewpoint
+Sokcho Tourist & Fishery Market | Sokcho | Gangwon | R | market
+Abai Village | Sokcho | Gangwon | R | village
+Baekdamsa Temple | Inje | Gangwon | R | temple
+Hajodae Scenic Point | Yangyang | Gangwon | R | viewpoint
+Gyeongpodae Pavilion | Gangneung | Gangwon | R | viewpoint
+Gangneung Anmok Coffee Street | Gangneung | Gangwon | R | district
+Seongyojang House | Gangneung | Gangwon | R | heritage
+Jumunjin Beach | Gangneung | Gangwon | R | beach
+Haslla Art World | Gangneung | Gangwon | R | museum
+Alpensia Resort | Pyeongchang | Gangwon | R | experience
+Soyang River Skywalk | Chuncheon | Gangwon | R | bridge
+Gangchon Rail Park | Chuncheon | Gangwon | R | experience
+Chiaksan National Park | Wonju | Gangwon | R | national_park
+Haesindang Park | Samcheok | Gangwon | R | park
+Jangho Beach | Samcheok | Gangwon | R | beach
+Chuam Beach | Donghae | Gangwon | R | beach
+Mureung Valley | Donghae | Gangwon | R | gorge
+Taebaeksan National Park | Taebaek | Gangwon | R | national_park
+Hwaam Cave | Jeongseon | Gangwon | R | cave
+Cheongnyeongpo | Yeongwol | Gangwon | R | heritage
+Seonam Village Korean Peninsula Terrain | Yeongwol | Gangwon | R | viewpoint
+Goseong Unification Observatory | Goseong (Gangwon) | Gangwon | R | viewpoint
+Goseokjeong Pavilion | Cheorwon | Gangwon | R | viewpoint
+Hantangang Jusangjeolli Trail | Cheorwon | Gangwon | R | trail
+
+## Chungcheong
+Gongsanseong Fortress | Gongju | South Chungcheong | N | fortress
+Tomb of King Muryeong | Gongju | South Chungcheong | N | heritage
+Magoksa Temple | Gongju | South Chungcheong | N | temple
+Busosanseong Fortress | Buyeo | South Chungcheong | N | fortress
+Jeongnimsaji Temple and Museum | Buyeo | South Chungcheong | N | heritage
+Baekje Cultural Land | Buyeo | South Chungcheong | N | theme_park
+Beopjusa Temple | Boeun | North Chungcheong | N | temple
+Songnisan National Park | Boeun | North Chungcheong | N | national_park
+Dodamsambong | Danyang | North Chungcheong | N | viewpoint
+Guinsa Temple | Danyang | North Chungcheong | N | temple
+Gosu Cave | Danyang | North Chungcheong | N | cave
+Mancheonha Skywalk | Danyang | North Chungcheong | N | viewpoint
+Expo Park (Hanbit Tower) | Daejeon | Daejeon | N | landmark
+Yuseong Spa (Hot Springs) | Daejeon | Daejeon | N | hot_spring
+Sungsimdang | Daejeon | Daejeon | N | experience
+Daecheon Beach | Boryeong | South Chungcheong | N | beach
+Boryeong Mud Festival | Boryeong | South Chungcheong | N | festival
+Anmyeondo Island | Taean | South Chungcheong | N | island
+Independence Hall of Korea | Cheonan | South Chungcheong | N | museum
+Sudeoksa | Yesan | South Chungcheong | N | temple
+Nakhwaam | Buyeo | South Chungcheong | R | viewpoint
+Gungnamji Pond | Buyeo | South Chungcheong | R | garden
+Sobaeksan National Park | Danyang | North Chungcheong | R | national_park
+Chungjuho (Chungju Lake) | Chungju | North Chungcheong | R | lake
+Cheongpung Lake Cable Car | Jecheon | North Chungcheong | R | experience
+Sangdangsanseong | Cheongju | North Chungcheong | R | fortress
+Cheongju Early Printing Museum | Cheongju | North Chungcheong | R | museum
+Cheongnamdae | Cheongju | North Chungcheong | R | heritage
+Daecheong Lake | Daejeon | Daejeon | R | lake
+O-World | Daejeon | Daejeon | R | theme_park
+Sejong Lake Park | Sejong | Sejong | R | park
+Kkotji Beach | Taean | South Chungcheong | R | beach
+Taeanhaean National Park | Taean | South Chungcheong | R | national_park
+Oeam-ri Folk Village | Asan | South Chungcheong | R | village
+Hyeonchungsa Shrine | Asan | South Chungcheong | R | shrine
+Haemieupseong Castle | Seosan | South Chungcheong | R | fortress
+Seosan Rock-carved Buddha Triad | Seosan | South Chungcheong | R | heritage
+Gwanchoksa | Nonsan | South Chungcheong | R | temple
+
+## Jeolla
+Jeonju Hanok Village | Jeonju | North Jeolla | W | village
+Boseong Tea Fields | Boseong | South Jeolla | W | garden
+Suncheon Bay (Suncheonman Wetland) | Suncheon | South Jeolla | N | park
+Suncheonman National Garden | Suncheon | South Jeolla | N | garden
+Naganeupseong Castle (Folk Village) | Suncheon | South Jeolla | N | village
+Songgwangsa Temple | Suncheon | South Jeolla | N | temple
+Juknokwon Bamboo Garden | Damyang | South Jeolla | N | garden
+Metasequoia-lined Road | Damyang | South Jeolla | N | trail
+Mudeungsan National Park | Gwangju | Gwangju | N | national_park
+May 18th National Cemetery | Gwangju | Gwangju | N | monument
+Odongdo Island | Yeosu | South Jeolla | N | island
+Hyangiram Hermitage | Yeosu | South Jeolla | N | temple
+Yeosu Maritime Cable Car | Yeosu | South Jeolla | N | experience
+Yudalsan Park | Mokpo | South Jeolla | N | mountain
+Mokpo Marine Cable Car | Mokpo | South Jeolla | N | experience
+Jindo Sea-Parting Festival | Jindo | South Jeolla | N | festival
+Hongdo Island | Sinan | South Jeolla | N | island
+Purple Island (Banwoldo) | Sinan | South Jeolla | N | island
+Ttangkkeut Village (Land's End) | Haenam | South Jeolla | N | viewpoint
+Jirisan National Park | Gurye | South Jeolla | N | national_park
+Hwaeomsa | Gurye | South Jeolla | N | temple
+Gyeonggijeon Shrine | Jeonju | North Jeolla | N | shrine
+Jeondong Cathedral | Jeonju | North Jeolla | N | church
+Mireuksa Temple Site | Iksan | North Jeolla | N | heritage
+Naejangsan National Park | Jeongeup | North Jeolla | N | national_park
+Byeonsan-bando National Park | Buan | North Jeolla | N | national_park
+Gwanghalluwon Garden | Namwon | North Jeolla | N | garden
+Deogyusan National Park | Muju | North Jeolla | N | national_park
+Maisan Mountain (Tapsa Temple) | Jinan | North Jeolla | N | mountain
+Gochang Jungnim-ri Dolmens | Gochang | North Jeolla | N | heritage
+Seonamsa Temple | Suncheon | South Jeolla | R | temple
+Soswaewon Garden | Damyang | South Jeolla | R | garden
+Asia Culture Center | Gwangju | Gwangju | R | landmark
+Yangnim-dong Penguin Village | Gwangju | Gwangju | R | village
+1913 Songjeong Station Market | Gwangju | Gwangju | R | market
+Gwangju National Museum | Gwangju | Gwangju | R | museum
+Jinnamgwan Hall | Yeosu | South Jeolla | R | heritage
+Geomundo & Baekdo Islands | Yeosu | South Jeolla | R | island
+Gatbawi (Mokpo) | Mokpo | South Jeolla | R | landmark
+Mokpo Modern History Museum | Mokpo | South Jeolla | R | museum
+Cheongsando Island | Wando | South Jeolla | R | island
+Heuksando Island | Sinan | South Jeolla | R | island
+Dasan Chodang | Gangjin | South Jeolla | R | heritage
+Daeheungsa Temple | Haenam | South Jeolla | R | temple
+Omokdae Pavilion | Jeonju | North Jeolla | R | viewpoint
+Jeonju Nambu Market | Jeonju | North Jeolla | R | market
+Gunsan Modern History Museum | Gunsan | North Jeolla | R | museum
+Seonyudo Island (Gunsan) | Gunsan | North Jeolla | R | island
+Chaeseokgang Cliffs | Buan | North Jeolla | R | viewpoint
+Naesosa Temple | Buan | North Jeolla | R | temple
+Gochang-eupseong Fortress | Gochang | North Jeolla | R | fortress
+Seonunsa Temple | Gochang | North Jeolla | R | temple
+Daedunsan Mountain | Wanju | North Jeolla | R | mountain
+
+## Busan
+Haeundae Beach | Haeundae | Busan | W | beach
+Gamcheon Culture Village | Saha | Busan | W | village
+Gwangalli Beach | Suyeong | Busan | N | beach
+Haedong Yonggungsa Temple | Gijang | Busan | N | temple
+Jagalchi Fish Market | Jung | Busan | N | market
+Taejongdae Park | Yeongdo | Busan | N | park
+Yongdusan Park and Busan Tower | Jung | Busan | N | tower
+Gukje Market | Jung | Busan | N | market
+Beomeosa Temple | Geumjeong | Busan | N | temple
+Gwangan Bridge (Diamond Bridge) | Suyeong | Busan | N | bridge
+Songdo Beach (Busan) | Seo | Busan | N | beach
+Blueline Park (Haeundae) | Haeundae | Busan | N | experience
+Dongbaek Island (Dongbaekseom) | Haeundae | Busan | N | island
+Huinnyeoul Culture Village | Yeongdo | Busan | N | village
+United Nations Memorial Cemetery | Nam | Busan | N | monument
+Busan X the Sky | Haeundae | Busan | N | viewpoint
+BIFF Square | Jung | Busan | R | district
+Songdo Marine Cable Car | Seo | Busan | R | experience
+Nurimaru APEC House | Haeundae | Busan | R | landmark
+Oryukdo Skywalk | Nam | Busan | R | viewpoint
+Igidae Coastal Walk | Nam | Busan | R | trail
+Songjeong Beach | Haeundae | Busan | R | beach
+Dalmaji Hill | Haeundae | Busan | R | viewpoint
+Spa Land Centum City | Haeundae | Busan | R | hot_spring
+Busan Cinema Center | Haeundae | Busan | R | landmark
+Dadaepo Beach | Saha | Busan | R | beach
+Ahopsan Forest | Gijang | Busan | R | park
+National Maritime Museum | Yeongdo | Busan | R | museum
+Ibagu-gil (168 Steps) | Dong | Busan | R | trail
+Geumjeongsanseong Fortress | Geumjeong | Busan | R | fortress
+Samgwangsa Temple | Busanjin | Busan | R | temple
+
+## Gyeongju & North Gyeongsang
+Bulguksa Temple | Gyeongju | North Gyeongsang | W | temple
+Seokguram Grotto | Gyeongju | North Gyeongsang | W | heritage
+Cheomseongdae Observatory | Gyeongju | North Gyeongsang | N | monument
+Donggung Palace and Wolji Pond | Gyeongju | North Gyeongsang | N | palace
+Daereungwon Tomb Complex | Gyeongju | North Gyeongsang | N | heritage
+Hwangnidan-gil | Gyeongju | North Gyeongsang | N | district
+Woljeonggyo Bridge | Gyeongju | North Gyeongsang | N | bridge
+National Museum of Gyeongju | Gyeongju | North Gyeongsang | N | museum
+Yangdong Folk Village | Gyeongju | North Gyeongsang | N | village
+Hahoe Folk Village | Andong | North Gyeongsang | N | village
+Byeongsanseowon Confucian Academy | Andong | North Gyeongsang | N | heritage
+Dosan Seowon Confucian Academy | Andong | North Gyeongsang | N | heritage
+Buseoksa Temple | Yeongju | North Gyeongsang | N | temple
+Juwangsan National Park | Cheongsong | North Gyeongsang | N | national_park
+Ulleungdo Island | Ulleung | North Gyeongsang | N | island
+Homigot Sunrise Square | Pohang | North Gyeongsang | N | landmark
+Mungyeongsaejae Pass | Mungyeong | North Gyeongsang | N | trail
+Gaya Tumuli (Goryeong Jisan-dong) | Goryeong | North Gyeongsang | N | heritage
+Gyochon Traditional Village | Gyeongju | North Gyeongsang | R | village
+Bunhwangsa Temple | Gyeongju | North Gyeongsang | R | temple
+Hwangnyongsa | Gyeongju | North Gyeongsang | R | heritage
+Gyerim Forest | Gyeongju | North Gyeongsang | R | park
+Namsan Mountain (Gyeongju) | Gyeongju | North Gyeongsang | R | mountain
+Golgulsa Temple | Gyeongju | North Gyeongsang | R | temple
+Tomb of King Munmu | Gyeongju | North Gyeongsang | R | heritage
+Oksan Seowon | Gyeongju | North Gyeongsang | R | heritage
+Woryeonggyo Bridge | Andong | North Gyeongsang | R | bridge
+Bongjeongsa Temple | Andong | North Gyeongsang | R | temple
+Andong Mask Dance Festival | Andong | North Gyeongsang | R | festival
+Sosu Seowon Confucian Academy | Yeongju | North Gyeongsang | R | heritage
+Jusanji Pond | Cheongsong | North Gyeongsang | R | lake
+Pohang Space Walk | Pohang | North Gyeongsang | R | viewpoint
+Guryongpo Japanese House Street | Pohang | North Gyeongsang | R | district
+Seongnyugul Cave | Uljin | North Gyeongsang | R | cave
+Jikjisa Temple | Gimcheon | North Gyeongsang | R | temple
+Hoeryongpo Village | Yecheon | North Gyeongsang | R | viewpoint
+
+## Daegu · Ulsan · South Gyeongsang
+Haeinsa Temple | Hapcheon | South Gyeongsang | W | temple
+Seomun Market | Daegu | Daegu | N | market
+Mt. Palgong (Palgongsan) | Daegu | Daegu | N | mountain
+Donghwasa Temple | Daegu | Daegu | N | temple
+Gatbawi (Daegu) | Daegu | Daegu | N | heritage
+E-World (83 Tower) | Daegu | Daegu | N | theme_park
+Daewangam Park | Ulsan | Ulsan | N | park
+Ganjeolgot Cape | Ulsan | Ulsan | N | viewpoint
+Taehwagang National Garden | Ulsan | Ulsan | N | garden
+Bangudae Petroglyphs | Ulsan | Ulsan | N | heritage
+Hallyeosudo Viewing Ropeway | Tongyeong | South Gyeongsang | N | experience
+Dongpirang Mural Village | Tongyeong | South Gyeongsang | N | village
+Hallyeohaesang National Park | Tongyeong | South Gyeongsang | N | national_park
+Oedo Island (Oedo Botania) | Geoje | South Gyeongsang | N | garden
+Windy Hill | Geoje | South Gyeongsang | N | viewpoint
+German Village | Namhae | South Gyeongsang | N | village
+Gacheon Daraengi Village | Namhae | South Gyeongsang | N | village
+Boriam Hermitage | Namhae | South Gyeongsang | N | temple
+Jinhae Gunhangje Cherry Blossom Festival | Changwon | South Gyeongsang | N | festival
+Jinju Fortress (Jinjuseong) | Jinju | South Gyeongsang | N | fortress
+Jinju Namgang Yudeung Lantern Festival | Jinju | South Gyeongsang | N | festival
+Tongdosa Temple | Yangsan | South Gyeongsang | N | temple
+Upo Wetland | Changnyeong | South Gyeongsang | N | park
+Suseong Lake | Daegu | Daegu | R | lake
+Apsan Park | Daegu | Daegu | R | viewpoint
+Yangnyeongsi Herbal Medicine Market | Daegu | Daegu | R | market
+The Arc (Daegu) | Daegu | Daegu | R | landmark
+Jangsaengpo Whale Culture Village | Ulsan | Ulsan | R | museum
+Yeongnam Alps (Sinbulsan) | Ulsan | Ulsan | R | mountain
+Somaemuldo Island | Tongyeong | South Gyeongsang | R | island
+Haegeumgang | Geoje | South Gyeongsang | R | island
+Geoje POW Camp Historic Park | Geoje | South Gyeongsang | R | museum
+Gyeonghwa Station Cherry Blossom Road | Changwon | South Gyeongsang | R | landmark
+Jeodo Skywalk | Changwon | South Gyeongsang | R | bridge
+Gayasan National Park | Hapcheon | South Gyeongsang | R | national_park
+Hwangmaesan | Hapcheon | South Gyeongsang | R | mountain
+Ssanggyesa Temple | Hadong | South Gyeongsang | R | temple
+Hwagae Cherry Blossom Road | Hadong | South Gyeongsang | R | trail
+Yeongnamnu Pavilion | Miryang | South Gyeongsang | R | heritage
+Tomb of King Suro | Gimhae | South Gyeongsang | R | heritage
+Sacheon Sea Cable Car | Sacheon | South Gyeongsang | R | experience
+
+## Jeju
+Seongsan Ilchulbong (Sunrise Peak) | Seogwipo | Jeju | W | mountain
+Hallasan National Park | Jeju City | Jeju | W | national_park
+Manjanggul Cave | Jeju City | Jeju | N | cave
+Cheonjiyeon Waterfall | Seogwipo | Jeju | N | waterfall
+Jeongbang Waterfall | Seogwipo | Jeju | N | waterfall
+Cheonjeyeon Waterfall | Seogwipo | Jeju | N | waterfall
+Jusangjeolli Cliff | Seogwipo | Jeju | N | viewpoint
+Seopjikoji | Seogwipo | Jeju | N | viewpoint
+Udo Island | Jeju City | Jeju | N | island
+Hyeopjae Beach | Jeju City | Jeju | N | beach
+Hamdeok Beach | Jeju City | Jeju | N | beach
+Hallim Park | Jeju City | Jeju | N | garden
+Sanbang Mountain (Sanbangsan) | Seogwipo | Jeju | N | mountain
+Yongmeori Coast | Seogwipo | Jeju | N | viewpoint
+Jeju Olle Trail | Jeju | Jeju | N | trail
+Seongeup Folklore Village | Seogwipo | Jeju | N | village
+Camellia Hill | Seogwipo | Jeju | N | garden
+Osulloc Tea Museum | Seogwipo | Jeju | N | museum
+Dongmun Traditional Market | Jeju City | Jeju | N | market
+Yongduam Rock | Jeju City | Jeju | N | landmark
+Aqua Planet Jeju | Seogwipo | Jeju | N | aquarium
+Woljeongri Beach | Jeju City | Jeju | R | beach
+Jungmun Saekdal Beach | Seogwipo | Jeju | R | beach
+Iho Tewoo Beach | Jeju City | Jeju | R | beach
+Spirited Garden | Jeju City | Jeju | R | garden
+Love Land (Jeju Loveland) | Jeju City | Jeju | R | museum
+Saryeoni Forest Path | Jeju City | Jeju | R | trail
+Bijarim Forest | Jeju City | Jeju | R | park
+Oedolgae Rock | Seogwipo | Jeju | R | viewpoint
+Jeju Stone Park | Jeju City | Jeju | R | park
+Eco Land Theme Park | Jeju City | Jeju | R | theme_park
+Geomunoreum | Jeju City | Jeju | R | heritage
+Darangshi Oreum | Jeju City | Jeju | R | mountain
+Jeju April 3rd Peace Park | Jeju City | Jeju | R | monument
+Arte Museum Jeju | Jeju City | Jeju | R | museum
+Bunker de Lumières | Seogwipo | Jeju | R | museum
+Snoopy Garden | Jeju City | Jeju | R | garden
+Seogwipo Maeil Olle Market | Seogwipo | Jeju | R | market
+Lee Jung-seop Street | Seogwipo | Jeju | R | district
+Soesokkak Estuary | Seogwipo | Jeju | R | gorge
+Marado Island | Seogwipo | Jeju | R | island
+Jeju Mokgwana | Jeju City | Jeju | R | heritage

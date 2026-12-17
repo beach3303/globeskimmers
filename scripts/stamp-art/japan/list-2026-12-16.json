@@ -1,7 +1,21 @@
 {
  "country": "Japan",
  "cc": "JP",
+ "folder": "japan",
  "date": "2026-12-16",
+ "regions": [
+  "Tokyo",
+  "Kanto",
+  "Mount Fuji & Chubu",
+  "Kyoto",
+  "Osaka · Nara · Kansai",
+  "Chugoku",
+  "Shikoku",
+  "Kyushu",
+  "Okinawa",
+  "Hokkaido",
+  "Tohoku"
+ ],
  "places": [
   {
    "name": "Senso-ji",
@@ -16,6 +30,7 @@
    "status": "Stampable today",
    "lat": 35.714556,
    "lng": 139.796639,
+   "qid": "Q615183",
    "drawn": "senso-ji-temple",
    "n": 1,
    "file": "senso-ji.png"
@@ -34,6 +49,7 @@
    "status": "Stampable today",
    "lat": 35.659502777778,
    "lng": 139.70054444444,
+   "qid": "Q21083961",
    "drawn": "shibuya-crossing",
    "n": 2,
    "file": "shibuya-crossing.png"
@@ -52,6 +68,7 @@
    "status": "Stampable today",
    "lat": 35.658611,
    "lng": 139.745556,
+   "qid": "Q183536",
    "drawn": "tokyo-tower",
    "n": 3,
    "file": "tokyo-tower.png"
@@ -70,6 +87,7 @@
    "status": "Stampable today",
    "lat": 35.710139,
    "lng": 139.810833,
+   "qid": "Q57965",
    "drawn": "tokyo-skytree",
    "n": 4,
    "file": "tokyo-skytree.png"
@@ -88,6 +106,7 @@
    "status": "Stampable today",
    "lat": 35.6764,
    "lng": 139.6993,
+   "qid": "Q287165",
    "drawn": null,
    "n": 5,
    "file": "meiji-jingu.png"
@@ -121,6 +140,7 @@
    "status": "Stampable today",
    "lat": 35.661389,
    "lng": 139.769722,
+   "qid": "Q859471",
    "drawn": null,
    "n": 7,
    "file": "tsukiji-outer-market.png"
@@ -172,6 +192,7 @@
    "status": "Stampable today",
    "lat": 35.687258,
    "lng": 139.713791,
+   "qid": "Q776863",
    "drawn": null,
    "n": 10,
    "file": "shinjuku-gyoen.png"
@@ -190,6 +211,7 @@
    "status": "Stampable today",
    "lat": 35.712336,
    "lng": 139.773206,
+   "qid": "Q746216",
    "drawn": null,
    "n": 11,
    "file": "ueno-park.png"
@@ -208,6 +230,7 @@
    "status": "Stampable today",
    "lat": 35.718997,
    "lng": 139.776333,
+   "qid": "Q653433",
    "drawn": null,
    "n": 12,
    "file": "tokyo-national-museum.png"
@@ -225,6 +248,7 @@
    "status": "Stampable today",
    "lat": 35.6492,
    "lng": 139.7903,
+   "qid": "Q97613610",
    "drawn": null,
    "n": 13,
    "file": "teamlab-planets.png"
@@ -242,6 +266,7 @@
    "status": "Stampable today",
    "lat": 35.636389,
    "lng": 139.763611,
+   "qid": "Q1046736",
    "drawn": null,
    "n": 14,
    "file": "odaiba-rainbow-bridge.png"
@@ -260,6 +285,7 @@
    "status": "Stampable today",
    "lat": 35.696233,
    "lng": 139.570431,
+   "qid": "Q947907",
    "drawn": null,
    "n": 15,
    "file": "ghibli-museum.png"
@@ -278,6 +304,7 @@
    "status": "Stampable today",
    "lat": 35.660556,
    "lng": 139.729167,
+   "qid": "Q1771772",
    "drawn": null,
    "n": 16,
    "file": "roppongi-hills-mori-tower.png"
@@ -295,6 +322,7 @@
    "status": "Stampable today",
    "lat": 35.681082,
    "lng": 139.767401,
+   "qid": "Q283196",
    "drawn": null,
    "n": 17,
    "file": "tokyo-station-marunouchi.png"
@@ -313,6 +341,7 @@
    "status": "Stampable today",
    "lat": 35.6717,
    "lng": 139.765,
+   "qid": "Q746052",
    "drawn": null,
    "n": 18,
    "file": "ginza.png"
@@ -345,6 +374,7 @@
    "status": "In the database",
    "lat": 35.689509,
    "lng": 139.691813,
+   "qid": "Q111973",
    "drawn": null,
    "n": 20,
    "file": "tokyo-metropolitan-government-building.png"
@@ -362,7 +392,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "shibuya-sky.png"
+   "file": "shibuya-sky.png",
+   "lat": 35.65846,
+   "lng": 139.70226,
+   "pin": "wikidata",
+   "qid": "Q116281743"
   },
   {
    "name": "Mount Takao",
@@ -437,6 +471,7 @@
    "status": "In the database",
    "lat": 35.657479,
    "lng": 139.748376,
+   "qid": "Q249139",
    "drawn": null,
    "n": 26,
    "file": "zojo-ji.png"
@@ -500,6 +535,7 @@
    "status": "Stampable today",
    "lat": 35.648772,
    "lng": 139.647417,
+   "qid": "Q11634381",
    "drawn": null,
    "n": 30,
    "file": "gotokuji-temple.png"
@@ -534,6 +570,7 @@
    "status": "Stampable today",
    "lat": 35.696944,
    "lng": 139.793333,
+   "qid": "Q176821",
    "drawn": null,
    "n": 32,
    "file": "ryogoku-kokugikan-sumo-hall.png"
@@ -552,6 +589,7 @@
    "status": "Stampable today",
    "lat": 35.705555555555556,
    "lng": 139.75194444444443,
+   "qid": "Q733748",
    "drawn": null,
    "n": 33,
    "file": "tokyo-dome.png"
@@ -569,7 +607,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 34,
-   "file": "nakamise-shopping-street.png"
+   "file": "nakamise-shopping-street.png",
+   "lat": 35.71205,
+   "lng": 139.7965,
+   "pin": "wikidata",
+   "qid": "Q107583845"
   },
   {
    "name": "Sumida River Cruise",
@@ -600,6 +642,7 @@
    "status": "Stampable today",
    "lat": 35.644167,
    "lng": 139.783611,
+   "qid": "Q11633916",
    "drawn": null,
    "n": 36,
    "file": "toyosu-market.png"
@@ -618,6 +661,7 @@
    "status": "Stampable today",
    "lat": 35.71,
    "lng": 139.395,
+   "qid": "Q3915473",
    "drawn": null,
    "n": 37,
    "file": "showa-kinen-park.png"
@@ -636,6 +680,7 @@
    "status": "Stampable today",
    "lat": 35.6246622,
    "lng": 139.4291758,
+   "qid": "Q1133851",
    "drawn": null,
    "n": 38,
    "file": "sanrio-puroland.png"
@@ -669,6 +714,7 @@
    "status": "Stampable today",
    "lat": 35.694167,
    "lng": 139.743056,
+   "qid": "Q242803",
    "drawn": null,
    "n": 40,
    "file": "yasukuni-shrine.png"
@@ -701,7 +747,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "nakano-broadway.png"
+   "file": "nakano-broadway.png",
+   "lat": 35.70917,
+   "lng": 139.66556,
+   "pin": "wikidata",
+   "qid": "Q10856007"
   },
   {
    "name": "Koishikawa Korakuen",
@@ -717,6 +767,7 @@
    "status": "Stampable today",
    "lat": 35.705556,
    "lng": 139.749167,
+   "qid": "Q1778881",
    "drawn": null,
    "n": 43,
    "file": "koishikawa-korakuen.png"
@@ -780,6 +831,7 @@
    "status": "Stampable today",
    "lat": 35.715278,
    "lng": 139.775833,
+   "qid": "Q1362629",
    "drawn": null,
    "n": 47,
    "file": "national-museum-of-western-art.png"
@@ -797,6 +849,7 @@
    "status": "Stampable today",
    "lat": 35.71582,
    "lng": 139.51261,
+   "qid": "Q1051229",
    "drawn": null,
    "n": 48,
    "file": "edo-tokyo-open-air-architectural-museum.png"
@@ -815,6 +868,7 @@
    "status": "Stampable today",
    "lat": 35.666472,
    "lng": 139.772317,
+   "qid": "Q943255",
    "drawn": null,
    "n": 49,
    "file": "tsukiji-hongwanji.png"
@@ -833,6 +887,7 @@
    "status": "Stampable today",
    "lat": 35.693333,
    "lng": 139.75,
+   "qid": "Q386246",
    "drawn": null,
    "n": 50,
    "file": "nippon-budokan.png"
@@ -851,6 +906,7 @@
    "status": "Stampable today",
    "lat": 35.679944,
    "lng": 139.797722,
+   "qid": "Q4388146",
    "drawn": null,
    "n": 51,
    "file": "kiyosumi-garden.png"
@@ -869,6 +925,7 @@
    "status": "Stampable today",
    "lat": 35.578889,
    "lng": 139.705167,
+   "qid": "Q1537312",
    "drawn": null,
    "n": 52,
    "file": "ikegami-honmon-ji.png"
@@ -901,6 +958,7 @@
    "status": "Stampable today",
    "lat": 35.635331,
    "lng": 139.879025,
+   "qid": "Q843997",
    "drawn": null,
    "n": 54,
    "file": "tokyo-disneyland.png"
@@ -950,6 +1008,7 @@
    "status": "Stampable today",
    "lat": 35.626667,
    "lng": 139.888056,
+   "qid": "Q1202341",
    "drawn": null,
    "n": 57,
    "file": "tokyo-disneysea.png"
@@ -967,7 +1026,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "hase-dera.png"
+   "file": "hase-dera.png",
+   "lat": 34.53583,
+   "lng": 135.90694,
+   "pin": "wikidata",
+   "qid": "Q1457787"
   },
   {
    "name": "Tsurugaoka Hachimangu",
@@ -1000,6 +1063,7 @@
    "status": "Stampable today",
    "lat": 35.3006,
    "lng": 139.4797,
+   "qid": "Q11259219",
    "drawn": null,
    "n": 60,
    "file": "enoshima.png"
@@ -1017,7 +1081,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "yokohama-chinatown.png"
+   "file": "yokohama-chinatown.png",
+   "lat": 35.4428,
+   "lng": 139.646,
+   "pin": "wikidata",
+   "qid": "Q1141498"
   },
   {
    "name": "Minato Mirai & Cosmo Clock",
@@ -1099,6 +1167,7 @@
    "status": "Stampable today",
    "lat": 36.737889,
    "lng": 139.502,
+   "qid": "Q37580",
    "drawn": null,
    "n": 66,
    "file": "kegon-falls.png"
@@ -1131,6 +1200,7 @@
    "status": "In the database",
    "lat": 36.75336,
    "lng": 139.60399,
+   "qid": "Q28040588",
    "drawn": null,
    "n": 68,
    "file": "shinkyo-bridge.png"
@@ -1148,6 +1218,7 @@
    "status": "In the database",
    "lat": 36.315,
    "lng": 139.522028,
+   "qid": "Q11257294",
    "drawn": null,
    "n": 69,
    "file": "ashikaga-flower-park.png"
@@ -1210,7 +1281,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 73,
-   "file": "narita-san-shinsho-ji.png"
+   "file": "narita-san-shinsho-ji.png",
+   "lat": 35.78608,
+   "lng": 140.31831,
+   "pin": "wikidata",
+   "qid": "Q3083875"
   },
   {
    "name": "Cup Noodles Museum",
@@ -1258,6 +1333,7 @@
    "status": "Stampable today",
    "lat": 35.250833,
    "lng": 139.153611,
+   "qid": "Q1013437",
    "drawn": null,
    "n": 76,
    "file": "odawara-castle.png"
@@ -1305,7 +1381,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "nasu-highlands.png"
+   "file": "nasu-highlands.png",
+   "lat": 37.10968,
+   "lng": 140.00118,
+   "pin": "wikidata",
+   "qid": "Q7570341"
   },
   {
    "name": "Edo Wonderland",
@@ -1320,6 +1400,7 @@
    "status": "In the database",
    "lat": 36.792222,
    "lng": 139.696306,
+   "qid": "Q11504885",
    "drawn": null,
    "n": 80,
    "file": "edo-wonderland.png"
@@ -1338,6 +1419,7 @@
    "status": "Stampable today",
    "lat": 36.255794,
    "lng": 138.887692,
+   "qid": "Q7818931",
    "drawn": null,
    "n": 81,
    "file": "tomioka-silk-mill.png"
@@ -1370,6 +1452,7 @@
    "status": "Stampable today",
    "lat": 36.92722,
    "lng": 139.31611,
+   "qid": "Q1204729",
    "drawn": null,
    "n": 83,
    "file": "oze-national-park.png"
@@ -1420,6 +1503,7 @@
    "status": "Stampable today",
    "lat": 35.982645,
    "lng": 140.220248,
+   "qid": "Q542324",
    "drawn": null,
    "n": 86,
    "file": "ushiku-daibutsu.png"
@@ -1483,6 +1567,7 @@
    "status": "Stampable today",
    "lat": 35.1625,
    "lng": 139.8231,
+   "qid": "Q5120896",
    "drawn": null,
    "n": 90,
    "file": "nokogiriyama.png"
@@ -1500,6 +1585,7 @@
    "status": "In the database",
    "lat": 35.24613,
    "lng": 139.93475,
+   "qid": "Q575499",
    "drawn": null,
    "n": 91,
    "file": "mother-farm.png"
@@ -1518,6 +1604,7 @@
    "status": "Stampable today",
    "lat": 35.11651,
    "lng": 140.12075,
+   "qid": "Q553044",
    "drawn": null,
    "n": 92,
    "file": "kamogawa-sea-world.png"
@@ -1536,6 +1623,7 @@
    "status": "Stampable today",
    "lat": 35.445778,
    "lng": 139.64975,
+   "qid": "Q5372158",
    "drawn": null,
    "n": 93,
    "file": "yamashita-park.png"
@@ -1553,6 +1641,7 @@
    "status": "Stampable today",
    "lat": 35.454722,
    "lng": 139.631667,
+   "qid": "Q587108",
    "drawn": null,
    "n": 94,
    "file": "yokohama-landmark-tower.png"
@@ -1571,6 +1660,7 @@
    "status": "Stampable today",
    "lat": 35.446682,
    "lng": 139.651252,
+   "qid": "Q1186344",
    "drawn": null,
    "n": 95,
    "file": "hikawa-maru.png"
@@ -1664,6 +1754,7 @@
    "status": "Stampable today",
    "lat": 35.91741,
    "lng": 139.48899,
+   "qid": "Q3080561",
    "drawn": null,
    "n": 101,
    "file": "kitain-temple.png"
@@ -1713,6 +1804,7 @@
    "status": "Stampable today",
    "lat": 36.73262,
    "lng": 138.46199,
+   "qid": "Q5302436",
    "drawn": null,
    "n": 104,
    "file": "jigokudani-snow-monkey-park.png"
@@ -1761,6 +1853,7 @@
    "status": "Stampable today",
    "lat": 35.185555,
    "lng": 136.898611,
+   "qid": "Q648629",
    "drawn": null,
    "n": 107,
    "file": "nagoya-castle.png"
@@ -1796,6 +1889,7 @@
    "status": "Stampable today",
    "lat": 35.486906,
    "lng": 138.780551,
+   "qid": "Q1192174",
    "drawn": null,
    "n": 109,
    "file": "fuji-q-highland.png"
@@ -1814,6 +1908,7 @@
    "status": "Stampable today",
    "lat": 34.995,
    "lng": 138.52278,
+   "qid": "Q869275",
    "drawn": null,
    "n": 110,
    "file": "miho-no-matsubara.png"
@@ -1831,6 +1926,7 @@
    "status": "In the database",
    "lat": 36.410172,
    "lng": 138.592677,
+   "qid": "Q11580293",
    "drawn": null,
    "n": 111,
    "file": "shiraito-falls.png"
@@ -1878,7 +1974,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "hakuba.png"
+   "file": "hakuba.png",
+   "lat": 36.69806,
+   "lng": 137.86192,
+   "pin": "wikidata",
+   "qid": "Q1011157"
   },
   {
    "name": "Karuizawa",
@@ -1893,7 +1993,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "karuizawa.png"
+   "file": "karuizawa.png",
+   "lat": 36.34842,
+   "lng": 138.59703,
+   "pin": "wikidata",
+   "qid": "Q1012064"
   },
   {
    "name": "Tsumago-juku & Magome",
@@ -1924,6 +2028,7 @@
    "status": "Stampable today",
    "lat": 36.5658,
    "lng": 136.6596,
+   "qid": "Q511412",
    "drawn": null,
    "n": 117,
    "file": "kanazawa-castle.png"
@@ -1941,7 +2046,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "higashi-chaya-district.png"
+   "file": "higashi-chaya-district.png",
+   "lat": 36.57245,
+   "lng": 136.66716,
+   "pin": "wikidata",
+   "qid": "Q5897562"
   },
   {
    "name": "21st Century Museum of Contemporary Art",
@@ -1956,6 +2065,7 @@
    "status": "Stampable today",
    "lat": 36.561104,
    "lng": 136.658568,
+   "qid": "Q3242206",
    "drawn": null,
    "n": 119,
    "file": "21st-century-museum-of-contemporary-art.png"
@@ -2003,7 +2113,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "eihei-ji.png"
+   "file": "eihei-ji.png",
+   "lat": 36.05659,
+   "lng": 136.35688,
+   "pin": "wikidata",
+   "qid": "Q1303633"
   },
   {
    "name": "Tojinbo Cliffs",
@@ -2049,6 +2163,7 @@
    "status": "Stampable today",
    "lat": 35.1275,
    "lng": 136.908333,
+   "qid": "Q482065",
    "drawn": null,
    "n": 125,
    "file": "atsuta-shrine.png"
@@ -2067,6 +2182,7 @@
    "status": "Stampable today",
    "lat": 35.1726,
    "lng": 137.089,
+   "qid": "Q97125735",
    "drawn": null,
    "n": 126,
    "file": "ghibli-park.png"
@@ -2085,6 +2201,7 @@
    "status": "Stampable today",
    "lat": 35.3883,
    "lng": 136.9393,
+   "qid": "Q1155484",
    "drawn": null,
    "n": 127,
    "file": "inuyama-castle.png"
@@ -2102,6 +2219,7 @@
    "status": "Stampable today",
    "lat": 34.509444,
    "lng": 136.788333,
+   "qid": "Q333875",
    "drawn": null,
    "n": 128,
    "file": "meoto-iwa-wedded-rocks.png"
@@ -2164,6 +2282,7 @@
    "status": "In the database",
    "lat": 35.7452655,
    "lng": 138.5671768,
+   "qid": "Q9336171",
    "drawn": null,
    "n": 132,
    "file": "shosenkyo-gorge.png"
@@ -2181,7 +2300,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "fujisan-hongu-sengen-taisha.png"
+   "file": "fujisan-hongu-sengen-taisha.png",
+   "lat": 35.2274,
+   "lng": 138.61017,
+   "pin": "wikidata",
+   "qid": "Q653180"
   },
   {
    "name": "Jogasaki Coast",
@@ -2196,7 +2319,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "jogasaki-coast.png"
+   "file": "jogasaki-coast.png",
+   "lat": 34.876,
+   "lng": 139.12571,
+   "pin": "wikidata",
+   "qid": "Q11425937"
   },
   {
    "name": "Atami",
@@ -2301,7 +2428,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "narai-juku.png"
+   "file": "narai-juku.png",
+   "lat": 35.96528,
+   "lng": 137.81139,
+   "pin": "wikidata",
+   "qid": "Q3336018"
   },
   {
    "name": "Nozawa Onsen",
@@ -2316,7 +2447,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "nozawa-onsen.png"
+   "file": "nozawa-onsen.png",
+   "lat": 36.92225,
+   "lng": 138.44794,
+   "pin": "wikidata",
+   "qid": "Q11645764"
   },
   {
    "name": "Lake Suwa",
@@ -2395,6 +2530,7 @@
    "status": "In the database",
    "lat": 36.13266,
    "lng": 137.235168,
+   "qid": "Q5751493",
    "drawn": null,
    "n": 147,
    "file": "hida-folk-village.png"
@@ -2474,6 +2610,7 @@
    "status": "Stampable today",
    "lat": 36.082768,
    "lng": 136.506469,
+   "qid": "Q3247157",
    "drawn": null,
    "n": 152,
    "file": "fukui-dinosaur-museum.png"
@@ -2536,6 +2673,7 @@
    "status": "In the database",
    "lat": 35.1832,
    "lng": 136.876,
+   "qid": "Q7830774",
    "drawn": null,
    "n": 156,
    "file": "toyota-commemorative-museum.png"
@@ -2553,6 +2691,7 @@
    "status": "Stampable today",
    "lat": 35.34191,
    "lng": 136.98927,
+   "qid": "Q985290",
    "drawn": null,
    "n": 157,
    "file": "meiji-mura.png"
@@ -2571,6 +2710,7 @@
    "status": "Stampable today",
    "lat": 35.0505,
    "lng": 136.843611,
+   "qid": "Q29168099",
    "drawn": null,
    "n": 158,
    "file": "legoland-japan.png"
@@ -2588,6 +2728,7 @@
    "status": "Stampable today",
    "lat": 35.0906,
    "lng": 136.8782,
+   "qid": "Q7231211",
    "drawn": null,
    "n": 159,
    "file": "nagoya-port-aquarium.png"
@@ -2605,6 +2746,7 @@
    "status": "In the database",
    "lat": 34.483333,
    "lng": 136.846944,
+   "qid": "Q6849883",
    "drawn": null,
    "n": 160,
    "file": "toba-mikimoto-pearl-island.png"
@@ -2637,6 +2779,7 @@
    "status": "Stampable today",
    "lat": 34.36181,
    "lng": 136.84428,
+   "qid": "Q16669013",
    "drawn": null,
    "n": 162,
    "file": "shima-spain-village.png"
@@ -2655,6 +2798,7 @@
    "status": "Stampable today",
    "lat": 35.463889,
    "lng": 138.585556,
+   "qid": "Q1262329",
    "drawn": null,
    "n": 163,
    "file": "lake-motosu.png"
@@ -2673,6 +2817,7 @@
    "status": "Stampable today",
    "lat": 35.61573,
    "lng": 138.980221,
+   "qid": "Q4329112",
    "drawn": null,
    "n": 164,
    "file": "saruhashi-bridge.png"
@@ -2691,6 +2836,7 @@
    "status": "Stampable today",
    "lat": 34.98379,
    "lng": 138.375642,
+   "qid": "Q500368",
    "drawn": null,
    "n": 165,
    "file": "shizuoka-sengen-shrine.png"
@@ -2709,6 +2855,7 @@
    "status": "Stampable today",
    "lat": 35.183692,
    "lng": 136.933189,
+   "qid": "Q3077236",
    "drawn": null,
    "n": 166,
    "file": "tokugawa-art-museum.png"
@@ -2727,6 +2874,7 @@
    "status": "Stampable today",
    "lat": 36.152362,
    "lng": 136.272146,
+   "qid": "Q1143892",
    "drawn": null,
    "n": 167,
    "file": "maruoka-castle.png"
@@ -2762,6 +2910,7 @@
    "status": "Stampable today",
    "lat": 36.566073,
    "lng": 136.655425,
+   "qid": "Q998709",
    "drawn": null,
    "n": 169,
    "file": "oyama-shrine.png"
@@ -2780,6 +2929,7 @@
    "status": "Stampable today",
    "lat": 34.845,
    "lng": 136.538,
+   "qid": "Q174170",
    "drawn": null,
    "n": 170,
    "file": "suzuka-circuit.png"
@@ -2813,6 +2963,7 @@
    "status": "Stampable today",
    "lat": 33.593807,
    "lng": 130.413587,
+   "qid": "Q926312",
    "drawn": null,
    "n": 172,
    "file": "gion.png"
@@ -2831,6 +2982,7 @@
    "status": "Stampable today",
    "lat": 35.014167,
    "lng": 135.7475,
+   "qid": "Q1013399",
    "drawn": null,
    "n": 173,
    "file": "nijo-castle.png"
@@ -2896,6 +3048,7 @@
    "status": "Stampable today",
    "lat": 34.987885,
    "lng": 135.771713,
+   "qid": "Q653319",
    "drawn": null,
    "n": 177,
    "file": "sanjusangen-do.png"
@@ -2914,6 +3067,7 @@
    "status": "Stampable today",
    "lat": 35.015833,
    "lng": 135.673693,
+   "qid": "Q1759226",
    "drawn": null,
    "n": 178,
    "file": "tenryu-ji.png"
@@ -2948,6 +3102,7 @@
    "status": "Stampable today",
    "lat": 35.016509,
    "lng": 135.782454,
+   "qid": "Q385141",
    "drawn": null,
    "n": 180,
    "file": "heian-shrine.png"
@@ -2966,6 +3121,7 @@
    "status": "Stampable today",
    "lat": 35.003645,
    "lng": 135.778529,
+   "qid": "Q692714",
    "drawn": null,
    "n": 181,
    "file": "yasaka-shrine.png"
@@ -2999,6 +3155,7 @@
    "status": "Stampable today",
    "lat": 34.975707,
    "lng": 135.773676,
+   "qid": "Q2166743",
    "drawn": null,
    "n": 183,
    "file": "tofuku-ji.png"
@@ -3016,6 +3173,7 @@
    "status": "Stampable today",
    "lat": 34.88944,
    "lng": 135.80778,
+   "qid": "Q61094",
    "drawn": null,
    "n": 184,
    "file": "byodo-in.png"
@@ -3033,7 +3191,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "kyoto-imperial-palace.png"
+   "file": "kyoto-imperial-palace.png",
+   "lat": 35.02528,
+   "lng": 135.76222,
+   "pin": "wikidata",
+   "qid": "Q1202239"
   },
   {
    "name": "Nanzen-ji",
@@ -3048,7 +3210,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 186,
-   "file": "nanzen-ji.png"
+   "file": "nanzen-ji.png",
+   "lat": 35.01111,
+   "lng": 135.79417,
+   "pin": "wikidata",
+   "qid": "Q1089767"
   },
   {
    "name": "Amanohashidate",
@@ -3079,6 +3245,7 @@
    "status": "Stampable today",
    "lat": 35.006168,
    "lng": 135.78328,
+   "qid": "Q873645",
    "drawn": null,
    "n": 188,
    "file": "chion-in.png"
@@ -3097,6 +3264,7 @@
    "status": "Stampable today",
    "lat": 34.951111,
    "lng": 135.819444,
+   "qid": "Q1157535",
    "drawn": null,
    "n": 189,
    "file": "daigo-ji.png"
@@ -3115,6 +3283,7 @@
    "status": "Stampable today",
    "lat": 35.038759,
    "lng": 135.773419,
+   "qid": "Q701620",
    "drawn": null,
    "n": 190,
    "file": "shimogamo-shrine.png"
@@ -3163,6 +3332,7 @@
    "status": "Stampable today",
    "lat": 34.9875,
    "lng": 135.759167,
+   "qid": "Q1201304",
    "drawn": null,
    "n": 193,
    "file": "kyoto-tower.png"
@@ -3211,6 +3381,7 @@
    "status": "Stampable today",
    "lat": 35.121667,
    "lng": 135.762778,
+   "qid": "Q276779",
    "drawn": null,
    "n": 196,
    "file": "kifune-shrine.png"
@@ -3228,6 +3399,7 @@
    "status": "Stampable today",
    "lat": 35.119722,
    "lng": 135.834444,
+   "qid": "Q1072538",
    "drawn": null,
    "n": 197,
    "file": "sanzen-in-ohara.png"
@@ -3278,6 +3450,7 @@
    "status": "Stampable today",
    "lat": 35.011061,
    "lng": 135.676626,
+   "qid": "Q15229013",
    "drawn": null,
    "n": 200,
    "file": "iwatayama-monkey-park.png"
@@ -3296,6 +3469,7 @@
    "status": "Stampable today",
    "lat": 34.987222,
    "lng": 135.7425,
+   "qid": "Q24014029",
    "drawn": null,
    "n": 201,
    "file": "kyoto-railway-museum.png"
@@ -3374,6 +3548,7 @@
    "status": "Stampable today",
    "lat": 35.059281,
    "lng": 135.75253,
+   "qid": "Q700448",
    "drawn": null,
    "n": 206,
    "file": "kamigamo-shrine.png"
@@ -3422,6 +3597,7 @@
    "status": "Stampable today",
    "lat": 35.007311,
    "lng": 135.783197,
+   "qid": "Q377386",
    "drawn": null,
    "n": 209,
    "file": "shoren-in.png"
@@ -3500,6 +3676,7 @@
    "status": "Stampable today",
    "lat": 34.66861111,
    "lng": 135.50138889,
+   "qid": "Q964876",
    "drawn": null,
    "n": 214,
    "file": "dotonbori.png"
@@ -3518,6 +3695,7 @@
    "status": "Stampable today",
    "lat": 34.6647,
    "lng": 135.433,
+   "qid": "Q1375103",
    "drawn": null,
    "n": 215,
    "file": "universal-studios-japan.png"
@@ -3536,6 +3714,7 @@
    "status": "Stampable today",
    "lat": 34.7053,
    "lng": 135.4904,
+   "qid": "Q1151808",
    "drawn": null,
    "n": 216,
    "file": "umeda-sky-building.png"
@@ -3586,6 +3765,7 @@
    "status": "Stampable today",
    "lat": 34.6545,
    "lng": 135.429,
+   "qid": "Q1191885",
    "drawn": null,
    "n": 219,
    "file": "osaka-aquarium-kaiyukan.png"
@@ -3604,6 +3784,7 @@
    "status": "Stampable today",
    "lat": 34.68138,
    "lng": 135.848386,
+   "qid": "Q714559",
    "drawn": null,
    "n": 220,
    "file": "kasuga-taisha.png"
@@ -3651,7 +3832,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "kobe-harborland.png"
+   "file": "kobe-harborland.png",
+   "lat": 34.67906,
+   "lng": 135.18181,
+   "pin": "wikidata",
+   "qid": "Q5364704"
   },
   {
    "name": "Arima Onsen",
@@ -3682,6 +3867,7 @@
    "status": "Stampable today",
    "lat": 34.617473,
    "lng": 135.019486,
+   "qid": "Q184213",
    "drawn": null,
    "n": 225,
    "file": "akashi-kaikyo-bridge.png"
@@ -3700,6 +3886,7 @@
    "status": "Stampable today",
    "lat": 35.3005,
    "lng": 134.8294,
+   "qid": "Q8013060",
    "drawn": null,
    "n": 226,
    "file": "takeda-castle-ruins.png"
@@ -3733,6 +3920,7 @@
    "status": "Stampable today",
    "lat": 33.840476,
    "lng": 135.77305,
+   "qid": "Q705035",
    "drawn": null,
    "n": 228,
    "file": "kumano-hongu-taisha.png"
@@ -3765,6 +3953,7 @@
    "status": "In the database",
    "lat": 34.21817,
    "lng": 135.60467,
+   "qid": "Q4333366",
    "drawn": null,
    "n": 230,
    "file": "okunoin-cemetery-koyasan.png"
@@ -3782,6 +3971,7 @@
    "status": "Stampable today",
    "lat": 33.84,
    "lng": 135.7739,
+   "qid": "Q17050475",
    "drawn": "kumano-kodo",
    "n": 231,
    "file": "kumano-kodo-trail.png"
@@ -3815,6 +4005,7 @@
    "status": "Stampable today",
    "lat": 35.27639,
    "lng": 136.25167,
+   "qid": "Q1012374",
    "drawn": null,
    "n": 233,
    "file": "hikone-castle.png"
@@ -3848,6 +4039,7 @@
    "status": "Stampable today",
    "lat": 34.6125,
    "lng": 135.4931,
+   "qid": "Q705949",
    "drawn": null,
    "n": 235,
    "file": "sumiyoshi-taisha.png"
@@ -3880,6 +4072,7 @@
    "status": "Stampable today",
    "lat": 34.645947,
    "lng": 135.514267,
+   "qid": "Q16318627",
    "drawn": null,
    "n": 237,
    "file": "abeno-harukas.png"
@@ -3944,7 +4137,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "mount-wakakusa.png"
+   "file": "mount-wakakusa.png",
+   "lat": 34.69111,
+   "lng": 135.85444,
+   "pin": "wikidata",
+   "qid": "Q2428328"
   },
   {
    "name": "Naramachi",
@@ -3959,7 +4156,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "naramachi.png"
+   "file": "naramachi.png",
+   "lat": 34.67584,
+   "lng": 135.82998,
+   "pin": "wikidata",
+   "qid": "Q11274524"
   },
   {
    "name": "Kofuku-ji",
@@ -3975,6 +4176,7 @@
    "status": "Stampable today",
    "lat": 34.683207,
    "lng": 135.831302,
+   "qid": "Q1070863",
    "drawn": null,
    "n": 243,
    "file": "kofuku-ji.png"
@@ -4008,6 +4210,7 @@
    "status": "Stampable today",
    "lat": 34.698839,
    "lng": 135.189245,
+   "qid": "Q5363751",
    "drawn": null,
    "n": 245,
    "file": "kitano-ijinkan.png"
@@ -4055,6 +4258,7 @@
    "status": "Stampable today",
    "lat": 34.7171,
    "lng": 135.1908,
+   "qid": "Q7069905",
    "drawn": null,
    "n": 248,
    "file": "kobe-nunobiki-herb-gardens.png"
@@ -4073,6 +4277,7 @@
    "status": "Stampable today",
    "lat": 34.227628,
    "lng": 135.171622,
+   "qid": "Q1151269",
    "drawn": null,
    "n": 249,
    "file": "wakayama-castle.png"
@@ -4136,6 +4341,7 @@
    "status": "Stampable today",
    "lat": 34.48843,
    "lng": 135.78648,
+   "qid": "Q710333",
    "drawn": null,
    "n": 253,
    "file": "kashihara-shrine.png"
@@ -4154,6 +4360,7 @@
    "status": "Stampable today",
    "lat": 35.073444,
    "lng": 135.864972,
+   "qid": "Q656451",
    "drawn": null,
    "n": 254,
    "file": "hiyoshi-taisha.png"
@@ -4172,6 +4379,7 @@
    "status": "Stampable today",
    "lat": 34.960419,
    "lng": 135.905625,
+   "qid": "Q1082791",
    "drawn": null,
    "n": 255,
    "file": "ishiyama-dera.png"
@@ -4220,6 +4428,7 @@
    "status": "Stampable today",
    "lat": 34.337704,
    "lng": 134.900683,
+   "qid": "Q5369846",
    "drawn": null,
    "n": 258,
    "file": "sumoto-castle.png"
@@ -4252,6 +4461,7 @@
    "status": "Stampable today",
    "lat": 34.395555555556,
    "lng": 132.45361111111,
+   "qid": "Q231140",
    "drawn": null,
    "n": 260,
    "file": "hiroshima-peace-memorial-park-atomic-bomb-dome.png"
@@ -4362,6 +4572,7 @@
    "status": "Stampable today",
    "lat": 35.401693,
    "lng": 132.685358,
+   "qid": "Q696362",
    "drawn": null,
    "n": 267,
    "file": "izumo-taisha.png"
@@ -4379,7 +4590,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 268,
-   "file": "adachi-museum-of-art.png"
+   "file": "adachi-museum-of-art.png",
+   "lat": 35.38001,
+   "lng": 133.19417,
+   "pin": "wikidata",
+   "qid": "Q3329561"
   },
   {
    "name": "Matsue Castle",
@@ -4395,6 +4610,7 @@
    "status": "Stampable today",
    "lat": 35.474978,
    "lng": 133.050556,
+   "qid": "Q151776",
    "drawn": null,
    "n": 269,
    "file": "matsue-castle.png"
@@ -4412,7 +4628,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 270,
-   "file": "motonosumi-inari-shrine.png"
+   "file": "motonosumi-inari-shrine.png",
+   "lat": 34.41989,
+   "lng": 131.06278,
+   "pin": "wikidata",
+   "qid": "Q22120637"
   },
   {
    "name": "Akiyoshido Cave",
@@ -4473,6 +4693,7 @@
    "status": "Stampable today",
    "lat": 34.809089,
    "lng": 133.622325,
+   "qid": "Q577273",
    "drawn": null,
    "n": 274,
    "file": "bitchu-matsuyama-castle.png"
@@ -4491,6 +4712,7 @@
    "status": "Stampable today",
    "lat": 34.402728,
    "lng": 132.459047,
+   "qid": "Q41977",
    "drawn": null,
    "n": 275,
    "file": "hiroshima-castle.png"
@@ -4524,6 +4746,7 @@
    "status": "Stampable today",
    "lat": 34.382463,
    "lng": 133.380811,
+   "qid": "Q8194022",
    "drawn": null,
    "n": 277,
    "file": "tomonoura.png"
@@ -4542,6 +4765,7 @@
    "status": "Stampable today",
    "lat": 34.665278,
    "lng": 133.936111,
+   "qid": "Q1013448",
    "drawn": null,
    "n": 278,
    "file": "okayama-castle.png"
@@ -4559,6 +4783,7 @@
    "status": "In the database",
    "lat": 34.670725,
    "lng": 133.850629,
+   "qid": "Q6404043",
    "drawn": null,
    "n": 279,
    "file": "kibitsu-shrine.png"
@@ -4591,6 +4816,7 @@
    "status": "Stampable today",
    "lat": 35.54,
    "lng": 134.2275,
+   "qid": "Q780905",
    "drawn": null,
    "n": 281,
    "file": "sand-museum-tottori.png"
@@ -4623,6 +4849,7 @@
    "status": "Stampable today",
    "lat": 35.10722,
    "lng": 132.4375,
+   "qid": "Q174139",
    "drawn": null,
    "n": 283,
    "file": "iwami-ginzan-silver-mine.png"
@@ -4688,6 +4915,7 @@
    "status": "Stampable today",
    "lat": 34.491039,
    "lng": 133.361122,
+   "qid": "Q1071869",
    "drawn": null,
    "n": 287,
    "file": "fukuyama-castle.png"
@@ -4705,7 +4933,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 288,
-   "file": "hofu-tenmangu.png"
+   "file": "hofu-tenmangu.png",
+   "lat": 34.06328,
+   "lng": 131.57406,
+   "pin": "wikidata",
+   "qid": "Q704898"
   },
   {
    "name": "Tsuwano",
@@ -4751,6 +4983,7 @@
    "status": "Stampable today",
    "lat": 34.727694,
    "lng": 133.767778,
+   "qid": "Q1064626",
    "drawn": null,
    "n": 291,
    "file": "kinojo-castle.png"
@@ -4784,6 +5017,7 @@
    "status": "Stampable today",
    "lat": 33.852037,
    "lng": 132.786409,
+   "qid": "Q1037748",
    "drawn": null,
    "n": 293,
    "file": "dogo-onsen.png"
@@ -4816,7 +5050,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 295,
-   "file": "kotohira-gu.png"
+   "file": "kotohira-gu.png",
+   "lat": 34.18426,
+   "lng": 133.80961,
+   "pin": "wikidata",
+   "qid": "Q94760"
   },
   {
    "name": "Matsuyama Castle",
@@ -4832,6 +5070,7 @@
    "status": "Stampable today",
    "lat": 33.845577,
    "lng": 132.765535,
+   "qid": "Q981357",
    "drawn": null,
    "n": 296,
    "file": "matsuyama-castle.png"
@@ -4897,6 +5136,7 @@
    "status": "Stampable today",
    "lat": 33.560732,
    "lng": 133.531463,
+   "qid": "Q1012815",
    "drawn": null,
    "n": 300,
    "file": "kochi-castle.png"
@@ -4944,7 +5184,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 303,
-   "file": "uchiko.png"
+   "file": "uchiko.png",
+   "lat": 33.53303,
+   "lng": 132.65828,
+   "pin": "wikidata",
+   "qid": "Q1018717"
   },
   {
    "name": "Otsuka Museum of Art",
@@ -5067,6 +5311,7 @@
    "status": "Stampable today",
    "lat": 33.5094,
    "lng": 132.541,
+   "qid": "Q1036874",
    "drawn": null,
    "n": 311,
    "file": "ozu-castle.png"
@@ -5084,6 +5329,7 @@
    "status": "Stampable today",
    "lat": 34.28619,
    "lng": 133.80019,
+   "qid": "Q250658",
    "drawn": null,
    "n": 312,
    "file": "marugame-castle.png"
@@ -5117,6 +5363,7 @@
    "status": "Stampable today",
    "lat": 32.77558,
    "lng": 129.86312,
+   "qid": "Q93490",
    "drawn": null,
    "n": 314,
    "file": "nagasaki-peace-park.png"
@@ -5135,6 +5382,7 @@
    "status": "Stampable today",
    "lat": 32.806064,
    "lng": 130.705972,
+   "qid": "Q613355",
    "drawn": null,
    "n": 315,
    "file": "kumamoto-castle.png"
@@ -5168,6 +5416,7 @@
    "status": "Stampable today",
    "lat": 32.701929,
    "lng": 131.300576,
+   "qid": "Q2027215",
    "drawn": null,
    "n": 317,
    "file": "takachiho-gorge.png"
@@ -5186,6 +5435,7 @@
    "status": "Stampable today",
    "lat": 31.580556,
    "lng": 130.658056,
+   "qid": "Q128841",
    "drawn": null,
    "n": 318,
    "file": "sakurajima.png"
@@ -5236,6 +5486,7 @@
    "status": "Stampable today",
    "lat": 33.59325,
    "lng": 130.351472,
+   "qid": "Q847033",
    "drawn": null,
    "n": 321,
    "file": "fukuoka-tower.png"
@@ -5283,6 +5534,7 @@
    "status": "Stampable today",
    "lat": 32.772813,
    "lng": 129.864488,
+   "qid": "Q1099077",
    "drawn": null,
    "n": 324,
    "file": "nagasaki-atomic-bomb-museum.png"
@@ -5301,6 +5553,7 @@
    "status": "Stampable today",
    "lat": 32.733398,
    "lng": 129.869387,
+   "qid": "Q63465",
    "drawn": null,
    "n": 325,
    "file": "glover-garden.png"
@@ -5319,6 +5572,7 @@
    "status": "Stampable today",
    "lat": 32.7375,
    "lng": 129.8703,
+   "qid": "Q285468",
    "drawn": null,
    "n": 326,
    "file": "gunkanjima.png"
@@ -5337,6 +5591,7 @@
    "status": "Stampable today",
    "lat": 33.08402,
    "lng": 129.78754,
+   "qid": "Q1191845",
    "drawn": null,
    "n": 327,
    "file": "huis-ten-bosch.png"
@@ -5460,6 +5715,7 @@
    "status": "Stampable today",
    "lat": 31.617222,
    "lng": 130.576944,
+   "qid": "Q10884282",
    "drawn": null,
    "n": 335,
    "file": "sengan-en-garden.png"
@@ -5493,6 +5749,7 @@
    "status": "Stampable today",
    "lat": 33.07348,
    "lng": 130.108253,
+   "qid": "Q251682",
    "drawn": null,
    "n": 337,
    "file": "yutoku-inari-shrine.png"
@@ -5526,6 +5783,7 @@
    "status": "Stampable today",
    "lat": 33.585861,
    "lng": 130.37625,
+   "qid": "Q846710",
    "drawn": null,
    "n": 339,
    "file": "ohori-park.png"
@@ -5589,6 +5847,7 @@
    "status": "Stampable today",
    "lat": 33.883,
    "lng": 130.883,
+   "qid": "Q581644",
    "drawn": null,
    "n": 343,
    "file": "kokura-castle.png"
@@ -5622,6 +5881,7 @@
    "status": "Stampable today",
    "lat": 32.742173,
    "lng": 129.872929,
+   "qid": "Q640267",
    "drawn": null,
    "n": 345,
    "file": "dejima.png"
@@ -5744,6 +6004,7 @@
    "status": "In the database",
    "lat": 33.258385,
    "lng": 131.530798,
+   "qid": "Q11669751",
    "drawn": null,
    "n": 353,
    "file": "takasakiyama-monkey-park.png"
@@ -5794,6 +6055,7 @@
    "status": "Stampable today",
    "lat": 30.4,
    "lng": 130.97,
+   "qid": "Q742683",
    "drawn": null,
    "n": 356,
    "file": "tanegashima-space-center.png"
@@ -5807,10 +6069,8 @@
    "category": "heritage",
    "slug": "yoshinogari-historical-park",
    "source": "curated",
-   "row": "wikidata:Q1049645",
-   "status": "Stampable today",
-   "lat": 33.3252252,
-   "lng": 130.3843614,
+   "row": null,
+   "status": "Not in the database",
    "drawn": null,
    "n": 357,
    "file": "yoshinogari-historical-park.png"
@@ -5828,6 +6088,7 @@
    "status": "In the database",
    "lat": 33.164377,
    "lng": 129.908119,
+   "qid": "Q3364242",
    "drawn": null,
    "n": 358,
    "file": "arita-porcelain-town.png"
@@ -5846,6 +6107,7 @@
    "status": "Stampable today",
    "lat": 33.453543,
    "lng": 129.978193,
+   "qid": "Q1073585",
    "drawn": null,
    "n": 359,
    "file": "karatsu-castle.png"
@@ -5863,6 +6125,7 @@
    "status": "In the database",
    "lat": 33.1823214,
    "lng": 130.0173795,
+   "qid": "Q30096249",
    "drawn": null,
    "n": 360,
    "file": "mifuneyama-rakuen.png"
@@ -5881,6 +6144,7 @@
    "status": "Stampable today",
    "lat": 33.245744,
    "lng": 130.302153,
+   "qid": "Q1071095",
    "drawn": null,
    "n": 361,
    "file": "saga-castle.png"
@@ -5899,6 +6163,7 @@
    "status": "Stampable today",
    "lat": 31.9386,
    "lng": 131.42333,
+   "qid": "Q704686",
    "drawn": null,
    "n": 362,
    "file": "miyazaki-jingu.png"
@@ -5961,6 +6226,7 @@
    "status": "Stampable today",
    "lat": 26.69375,
    "lng": 127.87761,
+   "qid": "Q1445750",
    "drawn": null,
    "n": 366,
    "file": "churaumi-aquarium.png"
@@ -5994,6 +6260,7 @@
    "status": "Stampable today",
    "lat": 24.4499059,
    "lng": 124.1430239,
+   "qid": "Q2654598",
    "drawn": null,
    "n": 368,
    "file": "kabira-bay.png"
@@ -6148,6 +6415,7 @@
    "status": "In the database",
    "lat": 26.14,
    "lng": 127.75,
+   "qid": "Q25113094",
    "drawn": null,
    "n": 378,
    "file": "okinawa-world-gyokusendo-cave.png"
@@ -6180,6 +6448,7 @@
    "status": "In the database",
    "lat": 26.69918,
    "lng": 127.87759,
+   "qid": "Q1335414",
    "drawn": null,
    "n": 380,
    "file": "emerald-beach.png"
@@ -6198,6 +6467,7 @@
    "status": "Stampable today",
    "lat": 26.8721,
    "lng": 128.26471,
+   "qid": "Q4521065",
    "drawn": null,
    "n": 381,
    "file": "cape-hedo.png"
@@ -6419,6 +6689,7 @@
    "status": "Stampable today",
    "lat": 43.7687,
    "lng": 142.47646,
+   "qid": "Q993926",
    "drawn": null,
    "n": 395,
    "file": "asahiyama-zoo.png"
@@ -6436,6 +6707,7 @@
    "status": "Stampable today",
    "lat": 44.16194,
    "lng": 145.23556,
+   "qid": "Q739391",
    "drawn": null,
    "n": 396,
    "file": "shiretoko-national-park.png"
@@ -6468,6 +6740,7 @@
    "status": "In the database",
    "lat": 42.497528,
    "lng": 141.148667,
+   "qid": "Q5355795",
    "drawn": null,
    "n": 398,
    "file": "noboribetsu-hell-valley.png"
@@ -6546,6 +6819,7 @@
    "status": "Stampable today",
    "lat": 43.071666,
    "lng": 141.368836,
+   "qid": "Q1055944",
    "drawn": null,
    "n": 403,
    "file": "sapporo-beer-museum.png"
@@ -6581,6 +6855,7 @@
    "status": "Stampable today",
    "lat": 43.054235,
    "lng": 141.307705,
+   "qid": "Q710826",
    "drawn": null,
    "n": 405,
    "file": "hokkaido-shrine.png"
@@ -6613,6 +6888,7 @@
    "status": "Stampable today",
    "lat": 43.66028,
    "lng": 142.85806,
+   "qid": "Q1157659",
    "drawn": null,
    "n": 407,
    "file": "daisetsuzan-national-park.png"
@@ -6631,6 +6907,7 @@
    "status": "Stampable today",
    "lat": 43.583333,
    "lng": 144.516667,
+   "qid": "Q1194619",
    "drawn": null,
    "n": 408,
    "file": "lake-mashu.png"
@@ -6649,6 +6926,7 @@
    "status": "Stampable today",
    "lat": 43.451667,
    "lng": 144.098611,
+   "qid": "Q429402",
    "drawn": null,
    "n": 409,
    "file": "lake-akan.png"
@@ -6726,7 +7004,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 414,
-   "file": "lake-shikotsu.png"
+   "file": "lake-shikotsu.png",
+   "lat": 42.75,
+   "lng": 141.33333,
+   "pin": "wikidata",
+   "qid": "Q1196295"
   },
   {
    "name": "Jozankei Onsen",
@@ -6757,6 +7039,7 @@
    "status": "Stampable today",
    "lat": 43.333294,
    "lng": 140.347209,
+   "qid": "Q5034886",
    "drawn": null,
    "n": 416,
    "file": "cape-kamui.png"
@@ -6804,6 +7087,7 @@
    "status": "Stampable today",
    "lat": 38.5697,
    "lng": 140.5311,
+   "qid": "Q5563313",
    "drawn": "ginzan-onsen",
    "n": 419,
    "file": "ginzan-onsen.png"
@@ -6821,6 +7105,7 @@
    "status": "In the database",
    "lat": 40.82957,
    "lng": 140.73595,
+   "qid": "Q11275091",
    "drawn": null,
    "n": 420,
    "file": "nebuta-museum-wa-rasse.png"
@@ -6839,6 +7124,7 @@
    "status": "Stampable today",
    "lat": 40.60744,
    "lng": 140.464191,
+   "qid": "Q328582",
    "drawn": null,
    "n": 421,
    "file": "hirosaki-castle.png"
@@ -6872,6 +7158,7 @@
    "status": "Stampable today",
    "lat": 40.45432,
    "lng": 140.89284,
+   "qid": "Q1196132",
    "drawn": null,
    "n": 423,
    "file": "lake-towada.png"
@@ -6904,6 +7191,7 @@
    "status": "Stampable today",
    "lat": 38.040804,
    "lng": 140.5303,
+   "qid": "Q11454001",
    "drawn": null,
    "n": 425,
    "file": "zao-fox-village.png"
@@ -6952,6 +7240,7 @@
    "status": "Stampable today",
    "lat": 38.311849,
    "lng": 140.434794,
+   "qid": "Q1760419",
    "drawn": null,
    "n": 428,
    "file": "yamadera.png"
@@ -7045,6 +7334,7 @@
    "status": "Stampable today",
    "lat": 40.80922,
    "lng": 140.69667,
+   "qid": "Q911970",
    "drawn": null,
    "n": 434,
    "file": "sannai-maruyama.png"
@@ -7197,6 +7487,7 @@
    "status": "In the database",
    "lat": 37.74,
    "lng": 140.495,
+   "qid": "Q11615667",
    "drawn": null,
    "n": 444,
    "file": "hanamiyama-park.png"
@@ -7244,6 +7535,7 @@
    "status": "Stampable today",
    "lat": 37.40778,
    "lng": 140.50029,
+   "qid": "Q3132219",
    "drawn": null,
    "n": 447,
    "file": "takizakura-miharu.png"
@@ -7261,7 +7553,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 448,
-   "file": "osaki-hachimangu.png"
+   "file": "osaki-hachimangu.png",
+   "lat": 38.2722,
+   "lng": 140.845,
+   "pin": "wikidata",
+   "qid": "Q874428"
   },
   {
    "name": "Iwakiyama Shrine",
@@ -7277,6 +7573,7 @@
    "status": "Stampable today",
    "lat": 40.621846,
    "lng": 140.340732,
+   "qid": "Q871375",
    "drawn": null,
    "n": 449,
    "file": "iwakiyama-shrine.png"

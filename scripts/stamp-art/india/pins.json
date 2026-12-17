@@ -1,0 +1,1167 @@
+{
+"connaught-place": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"safdarjung-tomb": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"agrasen-ki-baoli": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dilli-haat": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"iskcon-temple-delhi": {
+"lat": 28.55806,
+"lng": 77.24333,
+"qid": "Q4500907",
+"src": "wikidata",
+"label": "ISKCON Temple Delhi"
+},
+"chhatarpur-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tughlaqabad-fort": {
+"lat": 28.51461,
+"lng": 77.25997,
+"qid": "Q2511605",
+"src": "wikidata",
+"label": "Tughlaqabad Fort"
+},
+"rishikesh-laxman-jhula": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"prem-mandir": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"triveni-sangam": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"wagah-border-ceremony": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"manali-old-town-hadimba-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dharamshala-mcleod-ganj": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tsuglagkhang": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"spiti-valley": {
+"lat": 32.24694,
+"lng": 78.05222,
+"qid": "Q2682249",
+"src": "wikidata",
+"label": "Spiti Valley"
+},
+"key-monastery": {
+"lat": 32.29778,
+"lng": 78.01194,
+"qid": "Q1341262",
+"src": "wikidata",
+"label": "Key Monastery"
+},
+"kasol-parvati-valley": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"rishikesh-river-rafting": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nainital-naini-lake": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mughal-gardens-srinagar": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gulmarg-gondola": {
+"lat": 34.04527,
+"lng": 74.38435,
+"qid": "Q1554360",
+"src": "wikidata",
+"label": "Gulmarg Gondola"
+},
+"pahalgam-betaab-valley": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sonamarg": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nubra-valley-hunder-dunes": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"khardung-la": {
+"lat": 34.27833,
+"lng": 77.60417,
+"qid": "Q866388",
+"src": "wikidata",
+"label": "Khardung La"
+},
+"thiksey-monastery": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hazratganj": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"banke-bihari-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"virasat-e-khalsa": {
+"lat": 31.2329,
+"lng": 76.5075,
+"qid": "Q7933650",
+"src": "wikidata",
+"label": "Virasat-e-Khalsa"
+},
+"rose-garden-chandigarh": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kurukshetra-brahma-sarovar": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sultanpur-bird-sanctuary": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kingdom-of-dreams": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kufri": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"atal-tunnel": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"triund-trek": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bir-billing": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chandratal-lake": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kheerganga-trek": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dalhousie": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kinnaur-kalpa": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chitkul": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"beatles-ashram": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kempty-falls": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"auli": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hemkund-sahib": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tungnath-chopta": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ranikhet": {
+"lat": 29.64306,
+"lng": 79.43333,
+"qid": "Q1923840",
+"src": "wikidata",
+"label": "Ranikhet"
+},
+"almora-binsar": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"shankaracharya-temple": {
+"lat": 34.07889,
+"lng": 74.84361,
+"qid": "Q7488715",
+"src": "wikidata",
+"label": "Shankaracharya Temple, Srinagar"
+},
+"patnitop": {
+"lat": 33.09028,
+"lng": 75.32639,
+"qid": "Q7145131",
+"src": "wikidata",
+"label": "Patnitop"
+},
+"tulip-garden-srinagar": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"diskit-monastery": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tso-moriri": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tomb-of-akbar-sikandra": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"munsiyari": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chakrata": {
+"lat": 30.69,
+"lng": 77.86,
+"qid": "Q858555",
+"src": "wikidata",
+"label": "Chakrata"
+},
+"tirthan-valley": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"turtuk-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"betaab-valley": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lake-pichola": {
+"lat": 24.572,
+"lng": 73.679,
+"qid": "Q2723483",
+"src": "wikidata",
+"label": "Lake Pichola"
+},
+"city-palace-jaipur": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"blue-city-jodhpur": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"patwon-ki-haveli": {
+"lat": 26.91631,
+"lng": 70.91458,
+"qid": "Q110831260",
+"src": "wikidata",
+"label": "Patwon ki Haveli"
+},
+"pushkar-lake-brahma-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pushkar-camel-fair": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chittorgarh-fort": {
+"lat": 24.88722,
+"lng": 74.64694,
+"qid": "Q3695769",
+"src": "wikidata",
+"label": "Chittorgarh Fort"
+},
+"ranakpur-jain-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"keoladeo-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"galtaji-monkey-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mandore-gardens": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"saheliyon-ki-bari": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sajjangarh-monsoon-palace": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kuldhara-abandoned-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bundi-palace-stepwells": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mandawa-havelis": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nathdwara-shrinathji-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"osian-temples": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jhalawar-gagron-fort": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ranakpur-to-kumbhalgarh-hills": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"siddhivinayak-temple": {
+"lat": 19.01692,
+"lng": 72.83041,
+"qid": "Q13115097",
+"src": "wikidata",
+"label": "Siddhivinayak Temple, Mumbai"
+},
+"lonavala-khandala": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mahabaleshwar": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"trimbakeshwar-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tadoba-tiger-reserve": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sabarmati-ashram": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"adalaj-stepwell": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"modhera-sun-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"calangute-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"palolem-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"anjuna-beach-flea-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"fort-aguada": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chapora-fort": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"fontainhas-latin-quarter": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sanchi-stupa": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"orchha-fort-temples": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chitrakote-falls": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dholavira": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"global-vipassana-pagoda": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bandstand-promenade": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sinhagad-fort": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dagdusheth-halwai-ganpati": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pratapgad-fort": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"matheran": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sula-vineyards": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"alibaug-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ganpatipule-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tarkarli-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"diu-fort-beaches": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"akshardham-gandhinagar": {
+"lat": 23.22917,
+"lng": 72.67417,
+"qid": "Q1852046",
+"src": "wikidata",
+"label": "Akshardham (Gandhinagar)"
+},
+"saputara": {
+"lat": 20.57972,
+"lng": 73.74667,
+"qid": "Q2723578",
+"src": "wikidata",
+"label": "Saputara"
+},
+"velavadar-blackbuck-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vagator-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"arambol-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"candolim-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"morjim-beach": {
+"lat": 15.63984,
+"lng": 73.72344,
+"qid": "Q111052474",
+"src": "wikidata",
+"label": "Capital O 84485 Morjim Beach Grand"
+},
+"agonda-beach": {
+"lat": 15.04328,
+"lng": 73.98524,
+"qid": "Q142642346",
+"src": "wikidata",
+"label": "Agonda Beach"
+},
+"colva-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"divar-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sinquerim-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"butterfly-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"shri-mangeshi-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"grand-island-scuba": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"omkareshwar": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pachmarhi": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"upper-lake-bhopal": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tirathgarh-falls": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bhoramdeo-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bhandardara": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"worli-sea-face": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kolhapur-mahalaxmi-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"polo-forest": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chanderi": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pachmarhi-bee-falls": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mahabalipuram-shore-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vittala-temple-stone-chariot": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nandi-hills": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chamundi-hills": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"coorg": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gokarna-beaches": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"murudeshwar-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"belur-chennakeshava-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"halebidu-hoysaleswara-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"shravanabelagola": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"varkala-cliff": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"periyar-tiger-reserve": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"wayanad": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sabarimala": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"brihadeeswarar-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kodaikanal-lake": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"rameswaram-ramanathaswamy-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dhanushkodi": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"auroville-matrimandir": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"promenade-beach-white-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"araku-valley": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"rk-beach-kailasagiri": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"golconda-fort": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bangaram-agatti-islands": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"iskcon-temple-bangalore": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"namdroling-golden-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pattadakal": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chikmagalur-mullayanagiri": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nagarhole-kabini": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"udupi-sri-krishna-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dandeli": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mattancherry-palace-jew-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kathakali-performance": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"thrissur-pooram": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jatayu-earths-center": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"rockfort-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chettinad-mansions": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"velankanni-basilica": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"yercaud": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"coonoor": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hogenakkal-falls": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"arunachaleswarar-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pichavaram-mangroves": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"paradise-beach-pondicherry": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"borra-caves": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lepakshi-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gandikota-canyon": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"srisailam-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"laad-bazaar": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"warangal-fort-thousand-pillar-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kavaratti": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nelliyampathy": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"belgaum-fort": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"karwar-beaches": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kudremukh": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"papikondalu": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"minicoy-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"belur-math": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"darjeeling-tea-gardens": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jagannath-temple-puri": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lingaraj-temple": {
+"lat": 20.23495,
+"lng": 85.81587,
+"qid": "Q6553781",
+"src": "wikidata",
+"label": "Lingaraj Temple Road railway station"
+},
+"chilika-lake": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nalanda-ruins": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kalighat-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"park-street-new-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kumartuli": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"science-city-kolkata": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"peace-pagoda-darjeeling": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kalimpong": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"digha-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"shantiniketan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mandarmani-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mukteshwar-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chandipur-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dassam-falls": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"netarhat": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vikramshila-ruins": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dalma-wildlife-sanctuary": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"living-root-bridges": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nohkalikai-falls": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mawlynnong-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dawki-river": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tsomgo-lake": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nathu-la-pass": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mg-marg-gangtok": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pelling-kanchenjunga-viewpoint": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"yumthang-valley": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hornbill-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"loktak-lake": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"umananda-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sivasagar-ahom-monuments": {
+"lat": null,
+"lng": null,
+"src": null
+}
+}

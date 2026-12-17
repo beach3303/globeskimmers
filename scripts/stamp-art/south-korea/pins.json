@@ -1,0 +1,768 @@
+{
+"gangnam": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"namdaemun-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"itaewon": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ikseon-dong-hanok-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"seongsu-dong": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"yeouido-hangang-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"starfield-library-coex": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mmca-seoul": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ihwa-mural-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"namsangol-hanok-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"seochon-hanok-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"samcheong-dong": {
+"lat": 37.58509,
+"lng": 126.98035,
+"qid": "Q2681229",
+"src": "wikidata",
+"label": "Samcheong-dong"
+},
+"tongin-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gyeongui-line-forest-park": {
+"lat": 37.5594,
+"lng": 126.92487,
+"qid": "Q24861751",
+"src": "wikidata",
+"label": "Gyeongui Line Forest Park"
+},
+"sinsa-dong-garosu-gil": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"haneul-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"noryangjin-fish-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"some-sevit": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"national-folk-museum-of-korea": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"namsan-cable-car": {
+"lat": 37.55659,
+"lng": 126.98179,
+"qid": "Q483222",
+"src": "wikidata",
+"label": "Namsan cable car"
+},
+"hwaseong-fortress": {
+"lat": 37.28073,
+"lng": 127.0102,
+"qid": "Q482423",
+"src": "wikidata",
+"label": "Hwaseong Fortress"
+},
+"namhansanseong-fortress": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"petite-france": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"the-garden-of-morning-calm": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"seoul-zoo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"icheon-ceramics-village": {
+"lat": 37.2951,
+"lng": 127.4138,
+"qid": "Q136947704",
+"src": "wikidata",
+"label": "Sagimakgol Ceramics Village"
+},
+"dumulmeori": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"semiwon-garden": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hwadam-botanic-garden": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"incheon-open-port-street": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"eurwangni-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jeondeungsa-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"manisan-mountain": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"baengnyeongdo-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ulsanbawi-rock": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jeongdongjin-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hwanseongul-cave": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hwacheon-sancheoneo-ice-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sogeumsan-suspension-bridge": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"museum-san": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sokcho-tourist-fishery-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"abai-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"baekdamsa-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jumunjin-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gangchon-rail-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chiaksan-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"taebaeksan-national-park": {
+"lat": 37.1181,
+"lng": 128.9156,
+"qid": "Q27306451",
+"src": "wikidata",
+"label": "Taebaeksan National Park"
+},
+"cheongnyeongpo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"seonam-village-korean-peninsula-terrain": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hantangang-jusangjeolli-trail": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gongsanseong-fortress": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"busosanseong-fortress": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"baekje-cultural-land": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"songnisan-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dodamsambong": {
+"lat": 37,
+"lng": 128.34389,
+"qid": "Q27267238",
+"src": "wikidata",
+"label": "Dodamsambong"
+},
+"guinsa-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gosu-cave": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mancheonha-skywalk": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"boryeong-mud-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"anmyeondo-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gungnamji-pond": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cheongju-early-printing-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sejong-lake-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kkotji-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"taeanhaean-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"seosan-rock-carved-buddha-triad": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"suncheonman-national-garden": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"juknokwon-bamboo-garden": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"metasequoia-lined-road": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"may-18th-national-cemetery": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"odongdo-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"yeosu-maritime-cable-car": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jindo-sea-parting-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hongdo-island": {
+"lat": 34.53111,
+"lng": 128.73139,
+"qid": "Q12625354",
+"src": "wikidata",
+"label": "Hongdo Island"
+},
+"purple-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ttangkkeut-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gyeonggijeon-shrine": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gwanghalluwon-garden": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"deogyusan-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"maisan-mountain": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gochang-jungnim-ri-dolmens": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"soswaewon-garden": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"yangnim-dong-penguin-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"1913-songjeong-station-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jinnamgwan-hall": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"geomundo-baekdo-islands": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cheongsando-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"heuksando-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dasan-chodang": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"daeheungsa-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"omokdae-pavilion": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jeonju-nambu-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chaeseokgang-cliffs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"naesosa-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gochang-eupseong-fortress": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"seonunsa-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"daedunsan-mountain": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"huinnyeoul-culture-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"busan-x-the-sky": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"songdo-marine-cable-car": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nurimaru-apec-house": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"oryukdo-skywalk": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"igidae-coastal-walk": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"spa-land-centum-city": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ahopsan-forest": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"geumjeongsanseong-fortress": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"samgwangsa-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"daereungwon-tomb-complex": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hahoe-folk-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"byeongsanseowon-confucian-academy": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"buseoksa-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"juwangsan-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ulleungdo-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"homigot-sunrise-square": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mungyeongsaejae-pass": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"namsan-mountain": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tomb-of-king-munmu": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"woryeonggyo-bridge": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bongjeongsa-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"andong-mask-dance-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sosu-seowon-confucian-academy": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jusanji-pond": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pohang-space-walk": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"guryongpo-japanese-house-street": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"seongnyugul-cave": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hoeryongpo-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"seomun-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"donghwasa-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"daewangam-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ganjeolgot-cape": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"taehwagang-national-garden": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bangudae-petroglyphs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hallyeosudo-viewing-ropeway": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hallyeohaesang-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"windy-hill": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"german-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gacheon-daraengi-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"boriam-hermitage": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jinju-namgang-yudeung-lantern-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"upo-wetland": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"yangnyeongsi-herbal-medicine-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jangsaengpo-whale-culture-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"yeongnam-alps": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"somaemuldo-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"geoje-pow-camp-historic-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gyeonghwa-station-cherry-blossom-road": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hwagae-cherry-blossom-road": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"yeongnamnu-pavilion": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cheonjeyeon-waterfall": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"udo-island": {
+"lat": null,
+"lng": null,
+"src": null
+}
+}

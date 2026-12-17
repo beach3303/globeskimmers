@@ -1,4 +1,40 @@
 {
+ "AE": {
+  "country": "United Arab Emirates",
+  "folder": "uae",
+  "list": "list-2026-12-16.json",
+  "date": "2026-12-16",
+  "places": 132,
+  "to_draw": 125,
+  "stampable_today": 33,
+  "to_promote": 15,
+  "to_insert": 77,
+  "pinned": 9
+ },
+ "BR": {
+  "country": "Brazil",
+  "folder": "brazil",
+  "list": "list-2026-12-16.json",
+  "date": "2026-12-16",
+  "places": 236,
+  "to_draw": 224,
+  "stampable_today": 65,
+  "to_promote": 41,
+  "to_insert": 118,
+  "pinned": 0
+ },
+ "FR": {
+  "country": "France",
+  "folder": "france",
+  "list": "list-2026-12-16.json",
+  "date": "2026-12-16",
+  "places": 597,
+  "to_draw": 574,
+  "stampable_today": 250,
+  "to_promote": 25,
+  "to_insert": 299,
+  "pinned": 0
+ },
  "IN": {
   "country": "India",
   "folder": "india",
@@ -21,6 +57,42 @@
   "stampable_today": 160,
   "to_promote": 39,
   "to_insert": 239,
+  "pinned": 27
+ },
+ "KR": {
+  "country": "South Korea",
+  "folder": "south-korea",
+  "list": "list-2026-12-16.json",
+  "date": "2026-12-16",
+  "places": 399,
+  "to_draw": 388,
+  "stampable_today": 103,
+  "to_promote": 111,
+  "to_insert": 174,
+  "pinned": 0
+ },
+ "MX": {
+  "country": "Mexico",
+  "folder": "mexico",
+  "list": "list-2026-12-16.json",
+  "date": "2026-12-16",
+  "places": 529,
+  "to_draw": 506,
+  "stampable_today": 86,
+  "to_promote": 71,
+  "to_insert": 349,
+  "pinned": 0
+ },
+ "TH": {
+  "country": "Thailand",
+  "folder": "thailand",
+  "list": "list-2026-12-16.json",
+  "date": "2026-12-16",
+  "places": 441,
+  "to_draw": 430,
+  "stampable_today": 107,
+  "to_promote": 116,
+  "to_insert": 207,
   "pinned": 0
  },
  "US": {
@@ -33,6 +105,18 @@
   "stampable_today": 727,
   "to_promote": 656,
   "to_insert": 1322,
+  "pinned": 0
+ },
+ "VN": {
+  "country": "Vietnam",
+  "folder": "vietnam",
+  "list": "list-2026-12-16.json",
+  "date": "2026-12-16",
+  "places": 398,
+  "to_draw": 384,
+  "stampable_today": 61,
+  "to_promote": 62,
+  "to_insert": 261,
   "pinned": 0
  }
 }

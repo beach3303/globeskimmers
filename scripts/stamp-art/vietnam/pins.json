@@ -1,0 +1,760 @@
+{
+"dong-xuan-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ta-hien-beer-street": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ba-dinh-square": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bat-trang-ceramic-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"perfume-pagoda": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vietnam-national-fine-arts-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hanoi-flag-tower": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lotte-observation-deck": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"phung-hung-mural-street": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"duong-lam-ancient-village": {
+"lat": 21.14806,
+"lng": 105.47611,
+"qid": "Q139328975",
+"src": "wikidata",
+"label": "Đường Lâm Ancient Village"
+},
+"thay-pagoda": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tay-phuong-pagoda": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"co-loa-citadel": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bai-tu-long-bay": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"yen-tu-mountain": {
+"lat": 21.16556,
+"lng": 106.71536,
+"qid": "Q10802059",
+"src": "wikidata",
+"label": "Yên Tử Mountain"
+},
+"sun-world-ha-long": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lan-ha-bay": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pac-bo-cave": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"thien-cung-cave": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cua-van-floating-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vung-vieng-fishing-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"quan-lan-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"co-to-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"quang-ninh-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ba-vang-pagoda": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"binh-lieu-reed-hills": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"monkey-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cannon-fort": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hospital-cave": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"phong-nam-valley": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mau-son-mountain": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tam-thanh-cave": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bac-son-valley": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dinh-bang-communal-house": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"but-thap-pagoda": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dong-ho-painting-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"con-son-kiep-bac": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ha-giang-loop": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cat-cat-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"muong-hoa-valley": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"o-quy-ho-pass": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bac-ha-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sa-pa-town-centre": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mu-cang-chai-rice-terraces": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"moc-chau-plateau": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mai-chau-valley": {
+"lat": 20.65492,
+"lng": 105.07928,
+"qid": "Q111862720",
+"src": "wikidata",
+"label": "Mai Chau Valley View Hotel"
+},
+"pu-luong-nature-reserve": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dien-bien-phu-battlefield": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hung-kings-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tam-dao": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dong-van-old-quarter": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ta-van-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"silver-waterfall": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sa-pa-stone-church": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hoang-a-tuong-palace": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"y-ty": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nho-que-river-tu-san-canyon": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"meo-vac-sunday-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hoang-su-phi-rice-terraces": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"du-gia-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"moc-chau-tea-hills": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ta-xua": {
+"lat": 21.32694,
+"lng": 104.49028,
+"qid": "Q10830265",
+"src": "wikidata",
+"label": "Tà Xùa"
+},
+"dien-bien-phu-victory-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hoa-binh-lake": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tan-trao-historical-site": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"na-hang-lake": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"long-coc-tea-hills": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tay-thien-pagoda": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mua-cave-viewpoint": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bai-dinh-pagoda": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tam-chuc-pagoda": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"thai-vi-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"am-tien-cave": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tran-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bui-chu-cathedral": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"xuan-thuy-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hai-ly-ruined-church": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"keo-pagoda": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pho-hien-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"phong-nha-cave": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hien-luong-bridge": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sam-son-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hang-en-cave": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tu-lan-cave-system": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nhat-le-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vung-chua-yen-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mooc-spring": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bong-lai-valley": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"quang-tri-ancient-citadel": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"la-vang-holy-land": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lam-kinh-historical-site": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hon-trong-mai-rock": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cua-lo-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"thien-cam-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"huong-tich-pagoda-ha-tinh": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dong-loc-t-junction": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"perfume-river": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"trang-tien-bridge": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dong-ba-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lang-co-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hue-flag-tower": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hue-royal-antiquities-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ho-quyen-tiger-arena": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tu-hieu-pagoda": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"thanh-toan-tile-roofed-bridge": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hon-chen-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nam-giao-esplanade": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"an-dinh-palace": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tam-giang-lagoon": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"elephant-springs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vong-canh-hill": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"phuoc-tich-ancient-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sun-world-ba-na-hills": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"thu-bon-river-lantern-boats": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nguyen-hoang-lantern-night-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bay-mau-coconut-forest": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cham-islands": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ly-son-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"my-lai-memorial": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"son-tra-peninsula": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"han-river-bridge": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"han-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"asia-park-sun-wheel": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"da-nang-cathedral": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nui-than-tai-hot-springs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cua-dai-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tra-que-vegetable-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"thanh-ha-pottery-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"precious-heritage-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tam-thanh-mural-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"to-vo-gate": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"thoi-loi-volcano-crater": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ky-co-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"eo-gio": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ganh-da-dia": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"po-klong-garai-towers": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vinh-hy-bay": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ham-tien-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"red-sand-dunes": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hon-chong-promontory": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hon-mun-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bai-dai-beach-cam-ranh": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"binh-ba-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"thap-doi-cham-towers": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"banh-it-towers": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bai-xep-quy-nhon": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ghenh-rang-tien-sa": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mui-dien-lighthouse": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"o-loan-lagoon": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bai-xep-phu-yen": {
+"lat": null,
+"lng": null,
+"src": null
+}
+}
