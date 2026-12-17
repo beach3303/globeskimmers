@@ -268,7 +268,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 14,
-   "file": "zayed-national-museum.png"
+   "file": "zayed-national-museum.png",
+   "lat": 24.53349,
+   "lng": 54.4067,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Founder's Memorial",
@@ -283,7 +287,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 15,
-   "file": "founders-memorial.png"
+   "file": "founders-memorial.png",
+   "lat": 24.46313,
+   "lng": 54.32236,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jubail Mangrove Park",
@@ -298,7 +306,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 16,
-   "file": "jubail-mangrove-park.png"
+   "file": "jubail-mangrove-park.png",
+   "lat": 24.54599,
+   "lng": 54.48673,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Al Wathba Fossil Dunes",
@@ -313,7 +325,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "al-wathba-fossil-dunes.png"
+   "file": "al-wathba-fossil-dunes.png",
+   "lat": 24.17127,
+   "lng": 54.57957,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "teamLab Phenomena Abu Dhabi",
@@ -328,7 +344,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 18,
-   "file": "teamlab-phenomena-abu-dhabi.png"
+   "file": "teamlab-phenomena-abu-dhabi.png",
+   "lat": 24.52747,
+   "lng": 54.40503,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Observation Deck at 300",
@@ -343,7 +363,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 19,
-   "file": "observation-deck-at-300.png"
+   "file": "observation-deck-at-300.png",
+   "lat": 24.45832,
+   "lng": 54.32166,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wahat Al Karama",
@@ -358,7 +382,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 20,
-   "file": "wahat-al-karama.png"
+   "file": "wahat-al-karama.png",
+   "lat": 24.41429,
+   "lng": 54.4779,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Heritage Village Abu Dhabi",
@@ -373,7 +401,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "heritage-village-abu-dhabi.png"
+   "file": "heritage-village-abu-dhabi.png",
+   "lat": 24.47643,
+   "lng": 54.33142,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Emirates Park Zoo",
@@ -388,7 +420,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 22,
-   "file": "emirates-park-zoo.png"
+   "file": "emirates-park-zoo.png",
+   "lat": 24.54649,
+   "lng": 54.67374,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The National Aquarium Abu Dhabi",
@@ -421,7 +457,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "al-wathba-wetland-reserve.png"
+   "file": "al-wathba-wetland-reserve.png",
+   "lat": 24.25576,
+   "lng": 54.60511,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Capital Gate",
@@ -568,7 +608,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 32,
-   "file": "zayed-palace-museum.png"
+   "file": "zayed-palace-museum.png",
+   "lat": 24.21497,
+   "lng": 55.76091,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Qasr Al Muwaiji",
@@ -583,7 +627,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 33,
-   "file": "qasr-al-muwaiji.png"
+   "file": "qasr-al-muwaiji.png",
+   "lat": 24.22592,
+   "lng": 55.72826,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Green Mubazzarah",
@@ -617,7 +665,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 35,
-   "file": "camel-market.png"
+   "file": "camel-market.png",
+   "lat": 24.22863,
+   "lng": 55.77429,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Liwa Oasis",
@@ -650,7 +702,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "tal-moreeb.png"
+   "file": "tal-moreeb.png",
+   "lat": 22.9805,
+   "lng": 53.78659,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sir Bani Yas Island",
@@ -665,7 +721,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 38,
-   "file": "sir-bani-yas-island.png"
+   "file": "sir-bani-yas-island.png",
+   "lat": 24.32574,
+   "lng": 52.57178,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Qasr Al Sarab",
@@ -680,7 +740,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "qasr-al-sarab.png"
+   "file": "qasr-al-sarab.png",
+   "lat": 22.90035,
+   "lng": 54.33633,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arabian Wildlife Park",
@@ -710,7 +774,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "delma-island.png"
+   "file": "delma-island.png",
+   "lat": 24.21351,
+   "lng": 52.59031,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Burj Khalifa",
@@ -819,7 +887,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "atlantis-the-palm.png"
+   "file": "atlantis-the-palm.png",
+   "lat": 25.1278,
+   "lng": 55.15352,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museum of the Future",
@@ -965,7 +1037,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "madinat-jumeirah.png"
+   "file": "madinat-jumeirah.png",
+   "lat": 25.13338,
+   "lng": 55.1874,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "JBR Beach",
@@ -980,7 +1056,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 56,
-   "file": "jbr-beach.png"
+   "file": "jbr-beach.png",
+   "lat": 25.07865,
+   "lng": 55.13448,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ain Dubai",
@@ -995,7 +1075,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "ain-dubai.png"
+   "file": "ain-dubai.png",
+   "lat": 25.08005,
+   "lng": 55.12379,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kite Beach",
@@ -1011,7 +1095,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "kite-beach.png"
+   "file": "kite-beach.png",
+   "lat": 25.163,
+   "lng": 55.20672,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dubai Miracle Garden",
@@ -1138,7 +1226,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "ras-al-khor-wildlife-sanctuary.png"
+   "file": "ras-al-khor-wildlife-sanctuary.png",
+   "lat": 25.1918,
+   "lng": 55.32208,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Al Qudra Lakes",
@@ -1153,7 +1245,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "al-qudra-lakes.png"
+   "file": "al-qudra-lakes.png",
+   "lat": 24.83667,
+   "lng": 55.36984,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dubai Desert Conservation Reserve",
@@ -1187,7 +1283,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "spice-souk.png"
+   "file": "spice-souk.png",
+   "lat": 25.26749,
+   "lng": 55.29708,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dubai Museum",
@@ -1222,7 +1322,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "al-seef.png"
+   "file": "al-seef.png",
+   "lat": 25.26483,
+   "lng": 55.30117,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jumeirah Beach",
@@ -1257,7 +1361,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "la-mer.png"
+   "file": "la-mer.png",
+   "lat": 25.22709,
+   "lng": 55.25632,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wild Wadi Waterpark",
@@ -1347,7 +1455,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "al-shindagha-museum.png"
+   "file": "al-shindagha-museum.png",
+   "lat": 25.26643,
+   "lng": 55.28945,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Etihad Museum",
@@ -1452,7 +1564,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "hatta-wadi-hub.png"
+   "file": "hatta-wadi-hub.png",
+   "lat": 24.81398,
+   "lng": 56.15986,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sharjah Museum of Islamic Civilization",
@@ -1467,7 +1583,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "sharjah-museum-of-islamic-civilization.png"
+   "file": "sharjah-museum-of-islamic-civilization.png",
+   "lat": 25.36489,
+   "lng": 55.38926,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Al Noor Mosque",
@@ -1482,7 +1602,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "al-noor-mosque.png"
+   "file": "al-noor-mosque.png",
+   "lat": 25.33482,
+   "lng": 55.38715,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Heart of Sharjah",
@@ -1497,7 +1621,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "heart-of-sharjah.png"
+   "file": "heart-of-sharjah.png",
+   "lat": 25.35962,
+   "lng": 55.3848,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Al Noor Island",
@@ -1531,7 +1659,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 88,
-   "file": "blue-souk.png"
+   "file": "blue-souk.png",
+   "lat": 25.34683,
+   "lng": 55.38385,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mleiha Archaeological Centre",
@@ -1546,7 +1678,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "mleiha-archaeological-centre.png"
+   "file": "mleiha-archaeological-centre.png",
+   "lat": 25.12637,
+   "lng": 55.85755,
+   "pin": "wikidata",
+   "qid": "Q24964896"
   },
   {
    "name": "Khor Fakkan Beach",
@@ -1561,7 +1697,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "khor-fakkan-beach.png"
+   "file": "khor-fakkan-beach.png",
+   "lat": 25.40543,
+   "lng": 56.36636,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Big Red Dune",
@@ -1576,7 +1716,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "big-red-dune.png"
+   "file": "big-red-dune.png",
+   "lat": 24.95962,
+   "lng": 55.70059,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rain Room Sharjah",
@@ -1591,7 +1735,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "rain-room-sharjah.png"
+   "file": "rain-room-sharjah.png",
+   "lat": 25.36556,
+   "lng": 55.39313,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sharjah Aquarium",
@@ -1642,7 +1790,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 95,
-   "file": "sharjah-fort.png"
+   "file": "sharjah-fort.png",
+   "lat": 25.35862,
+   "lng": 55.38659,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arabia's Wildlife Centre",
@@ -1657,7 +1809,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "arabias-wildlife-centre.png"
+   "file": "arabias-wildlife-centre.png",
+   "lat": 25.28325,
+   "lng": 55.69711,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sharjah Safari",
@@ -1672,7 +1828,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "sharjah-safari.png"
+   "file": "sharjah-safari.png",
+   "lat": 25.23385,
+   "lng": 55.9535,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fossil Rock",
@@ -1687,7 +1847,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "fossil-rock.png"
+   "file": "fossil-rock.png",
+   "lat": 25.1428,
+   "lng": 55.83387,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Khor Fakkan Amphitheatre",
@@ -1702,7 +1866,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "khor-fakkan-amphitheatre.png"
+   "file": "khor-fakkan-amphitheatre.png",
+   "lat": 25.36801,
+   "lng": 56.34733,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Al Rafisah Dam",
@@ -1717,7 +1885,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "al-rafisah-dam.png"
+   "file": "al-rafisah-dam.png",
+   "lat": 25.34885,
+   "lng": 56.31126,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Al Suhub Rest House",
@@ -1732,7 +1904,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "al-suhub-rest-house.png"
+   "file": "al-suhub-rest-house.png",
+   "lat": 25.36046,
+   "lng": 56.32394,
+   "pin": "wikidata",
+   "qid": "Q117253044"
   },
   {
    "name": "Khor Kalba Mangrove Centre",
@@ -1747,7 +1923,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "khor-kalba-mangrove-centre.png"
+   "file": "khor-kalba-mangrove-centre.png",
+   "lat": 25.01502,
+   "lng": 56.36044,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ajman Museum",
@@ -1780,7 +1960,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "ajman-corniche.png"
+   "file": "ajman-corniche.png",
+   "lat": 25.41933,
+   "lng": 55.44277,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Al Zorah Nature Reserve",
@@ -1795,7 +1979,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "al-zorah-nature-reserve.png"
+   "file": "al-zorah-nature-reserve.png",
+   "lat": 25.4328,
+   "lng": 55.48781,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ajman Dhow Yard",
@@ -1844,7 +2032,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "umm-al-quwain-fort.png"
+   "file": "umm-al-quwain-fort.png",
+   "lat": 25.35197,
+   "lng": 55.85018,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dreamland Aqua Park",
@@ -1859,7 +2051,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "dreamland-aqua-park.png"
+   "file": "dreamland-aqua-park.png",
+   "lat": 25.58927,
+   "lng": 55.65976,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Al Sinniyah Island",
@@ -1874,7 +2070,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "al-sinniyah-island.png"
+   "file": "al-sinniyah-island.png",
+   "lat": 25.60572,
+   "lng": 55.6083,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ed-Dur Archaeological Site",
@@ -1889,7 +2089,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "ed-dur-archaeological-site.png"
+   "file": "ed-dur-archaeological-site.png",
+   "lat": 25.1966,
+   "lng": 55.24159,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jebel Jais",
@@ -1923,7 +2127,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "jais-flight-zipline.png"
+   "file": "jais-flight-zipline.png",
+   "lat": 25.93696,
+   "lng": 56.14059,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dhayah Fort",
@@ -1992,7 +2200,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "suwaidi-pearl-farm.png"
+   "file": "suwaidi-pearl-farm.png",
+   "lat": 24.44134,
+   "lng": 54.41771,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sheba's Palace",
@@ -2007,7 +2219,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "shebas-palace.png"
+   "file": "shebas-palace.png",
+   "lat": 25.81853,
+   "lng": 56.03359,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wadi Shawka",
@@ -2022,7 +2238,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "wadi-shawka.png"
+   "file": "wadi-shawka.png",
+   "lat": 25.10547,
+   "lng": 56.04294,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Khatt Hot Springs",
@@ -2037,7 +2257,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "khatt-hot-springs.png"
+   "file": "khatt-hot-springs.png",
+   "lat": 25.61771,
+   "lng": 56.01167,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Al Marjan Island",
@@ -2052,7 +2276,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "al-marjan-island.png"
+   "file": "al-marjan-island.png",
+   "lat": 25.68106,
+   "lng": 55.74326,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Al Bidya Mosque",
@@ -2086,7 +2314,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "fujairah-fort.png"
+   "file": "fujairah-fort.png",
+   "lat": 25.13858,
+   "lng": 56.33714,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Snoopy Island",
@@ -2101,7 +2333,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "snoopy-island.png"
+   "file": "snoopy-island.png",
+   "lat": 25.4926,
+   "lng": 56.36352,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Al Aqah Beach",
@@ -2116,7 +2352,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 125,
-   "file": "al-aqah-beach.png"
+   "file": "al-aqah-beach.png",
+   "lat": 25.51376,
+   "lng": 56.36622,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fujairah Museum",
@@ -2131,7 +2371,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "fujairah-museum.png"
+   "file": "fujairah-museum.png",
+   "lat": 25.13486,
+   "lng": 56.33958,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sheikh Zayed Mosque Fujairah",
@@ -2146,7 +2390,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "sheikh-zayed-mosque-fujairah.png"
+   "file": "sheikh-zayed-mosque-fujairah.png",
+   "lat": 25.12631,
+   "lng": 56.32744,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wadi Wurayah National Park",
@@ -2179,7 +2427,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "al-hayl-castle.png"
+   "file": "al-hayl-castle.png",
+   "lat": 25.08528,
+   "lng": 56.22389,
+   "pin": "wikidata",
+   "qid": "Q21737892"
   },
   {
    "name": "Fujairah Heritage Village",
@@ -2194,7 +2446,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "fujairah-heritage-village.png"
+   "file": "fujairah-heritage-village.png",
+   "lat": 25.13701,
+   "lng": 56.33714,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Masafi Friday Market",
@@ -2209,7 +2465,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "masafi-friday-market.png"
+   "file": "masafi-friday-market.png",
+   "lat": 25.57757,
+   "lng": 56.26127,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bithnah Fort",
@@ -2224,7 +2484,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "bithnah-fort.png"
+   "file": "bithnah-fort.png",
+   "lat": 25.18676,
+   "lng": 56.23772,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

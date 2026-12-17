@@ -241,7 +241,9 @@ def photon_pin(name, where, cc):
             if pr.get("countrycode") != cc: continue
             lab = pr.get("name") or ""; lt = tokens(lab); kind = pr.get("osm_value") or ""
             overlap = len(want & lt) if want and lt else 0
-            score = overlap * 2 + (1 if kind in PLACEY else 0) - (2 if kind in ("footway", "path", "steps", "bus_stop", "platform", "yes") else 0)
+            locality = " ".join(str(pr.get(k) or "") for k in ("city", "county", "state", "district", "locality", "name")).lower()
+            near = 1 if where and (slug(where).replace("-", " ") in locality or any(t in locality for t in tokens(where) if len(t) > 3)) else 0
+            score = overlap * 2 + near * 2 + (1 if kind in PLACEY else 0) - (2 if kind in ("footway", "path", "steps", "bus_stop", "platform", "yes") else 0)
             if overlap == 0 and kind not in PLACEY: continue
             if best is None or score > best[0]: best = (score, pr, f["geometry"]["coordinates"])
         if best and best[0] >= 1:

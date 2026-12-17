@@ -48,257 +48,12 @@
 "src": "wikidata",
 "label": "Al majaz waterfront"
 },
-"zayed-national-museum": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"founders-memorial": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"jubail-mangrove-park": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"al-wathba-fossil-dunes": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"teamlab-phenomena-abu-dhabi": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"observation-deck-at-300": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"wahat-al-karama": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"heritage-village-abu-dhabi": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"emirates-park-zoo": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"al-wathba-wetland-reserve": {
-"lat": null,
-"lng": null,
-"src": null
-},
 "capital-gate": {
 "lat": 24.41864,
 "lng": 54.43469,
 "qid": "Q1034660",
 "src": "wikidata",
 "label": "Capital Gate"
-},
-"zayed-palace-museum": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"qasr-al-muwaiji": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"camel-market": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"tal-moreeb": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"sir-bani-yas-island": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"qasr-al-sarab": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"arabian-wildlife-park": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"delma-island": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"atlantis-the-palm": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"madinat-jumeirah": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"jbr-beach": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"ain-dubai": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"kite-beach": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"ras-al-khor-wildlife-sanctuary": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"al-qudra-lakes": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"spice-souk": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"al-seef": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"la-mer": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"al-shindagha-museum": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"hatta-wadi-hub": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"sharjah-museum-of-islamic-civilization": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"al-noor-mosque": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"heart-of-sharjah": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"blue-souk": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"mleiha-archaeological-centre": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"khor-fakkan-beach": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"big-red-dune": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"rain-room-sharjah": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"sharjah-fort": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"arabias-wildlife-centre": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"sharjah-safari": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"fossil-rock": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"khor-fakkan-amphitheatre": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"al-rafisah-dam": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"al-suhub-rest-house": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"khor-kalba-mangrove-centre": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"ajman-corniche": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"al-zorah-nature-reserve": {
-"lat": null,
-"lng": null,
-"src": null
-},
-"ajman-dhow-yard": {
-"lat": null,
-"lng": null,
-"src": null
 },
 "masfout": {
 "lat": 24.815,
@@ -307,99 +62,476 @@
 "src": "wikidata",
 "label": "Masfout"
 },
-"umm-al-quwain-fort": {
+"zayed-national-museum": {
+"lat": 24.53349,
+"lng": 54.4067,
+"qid": null,
+"src": "photon",
+"label": "Zayed National Museum"
+},
+"founders-memorial": {
+"lat": 24.46313,
+"lng": 54.32236,
+"qid": null,
+"src": "photon",
+"label": "Founders Memorial"
+},
+"jubail-mangrove-park": {
+"lat": 24.54599,
+"lng": 54.48673,
+"qid": null,
+"src": "photon",
+"label": "Jubail Mangrove Park"
+},
+"al-wathba-fossil-dunes": {
+"lat": 24.17127,
+"lng": 54.57957,
+"qid": null,
+"src": "photon",
+"label": "Fossil Dunes"
+},
+"teamlab-phenomena-abu-dhabi": {
+"lat": 24.52747,
+"lng": 54.40503,
+"qid": null,
+"src": "photon",
+"label": "teamLab Phenomena Abu Dhabi"
+},
+"observation-deck-at-300": {
+"lat": 24.45832,
+"lng": 54.32166,
+"qid": null,
+"src": "photon",
+"label": "Observation Deck at 300"
+},
+"wahat-al-karama": {
+"lat": 24.41429,
+"lng": 54.4779,
+"qid": null,
+"src": "photon",
+"label": "Wahat Al Karama Street"
+},
+"heritage-village-abu-dhabi": {
+"lat": 24.47643,
+"lng": 54.33142,
+"qid": null,
+"src": "photon",
+"label": "Heritage Village"
+},
+"emirates-park-zoo": {
+"lat": 24.54649,
+"lng": 54.67374,
+"qid": null,
+"src": "photon",
+"label": "Emirates Park Zoo"
+},
+"al-wathba-wetland-reserve": {
+"lat": 24.25576,
+"lng": 54.60511,
+"qid": null,
+"src": "photon",
+"label": "Al Wathba Wetland Reserve"
+},
+"zayed-palace-museum": {
+"lat": 24.21497,
+"lng": 55.76091,
+"qid": null,
+"src": "photon",
+"label": "Al Ain Sheikh Zayed Palace Museum"
+},
+"qasr-al-muwaiji": {
+"lat": 24.22592,
+"lng": 55.72826,
+"qid": null,
+"src": "photon",
+"label": "Qasr Al Muwaiji Al Ain"
+},
+"camel-market": {
+"lat": 24.22863,
+"lng": 55.77429,
+"qid": null,
+"src": "photon",
+"label": "Camel Market Al Ain"
+},
+"tal-moreeb": {
+"lat": 22.9805,
+"lng": 53.78659,
+"qid": null,
+"src": "photon",
+"label": "Moreeb Dune"
+},
+"sir-bani-yas-island": {
+"lat": 24.32574,
+"lng": 52.57178,
+"qid": null,
+"src": "photon",
+"label": "Anantara Sir Bani Yas Island Al Sahel Villa Resort"
+},
+"qasr-al-sarab": {
+"lat": 22.90035,
+"lng": 54.33633,
+"qid": null,
+"src": "photon",
+"label": "Qasr Al Sarab"
+},
+"arabian-wildlife-park": {
 "lat": null,
 "lng": null,
 "src": null
+},
+"delma-island": {
+"lat": 24.21351,
+"lng": 52.59031,
+"qid": null,
+"src": "photon",
+"label": "Delma Island Ferry Terminal"
+},
+"atlantis-the-palm": {
+"lat": 25.1278,
+"lng": 55.15352,
+"qid": null,
+"src": "photon",
+"label": "Palm Jumeirah - The Crescent"
+},
+"madinat-jumeirah": {
+"lat": 25.13338,
+"lng": 55.1874,
+"qid": null,
+"src": "photon",
+"label": "Madinat Jumeirah"
+},
+"jbr-beach": {
+"lat": 25.07865,
+"lng": 55.13448,
+"qid": null,
+"src": "photon",
+"label": "McGettigan's JBR"
+},
+"ain-dubai": {
+"lat": 25.08005,
+"lng": 55.12379,
+"qid": null,
+"src": "photon",
+"label": "Ain Dubai"
+},
+"kite-beach": {
+"lat": 25.163,
+"lng": 55.20672,
+"qid": null,
+"src": "photon",
+"label": "Kite Beach"
+},
+"ras-al-khor-wildlife-sanctuary": {
+"lat": 25.1918,
+"lng": 55.32208,
+"qid": null,
+"src": "photon",
+"label": "Ras al Khor Wildlife Sanctuary"
+},
+"al-qudra-lakes": {
+"lat": 24.83667,
+"lng": 55.36984,
+"qid": null,
+"src": "photon",
+"label": "Al Qudra Lakes"
+},
+"spice-souk": {
+"lat": 25.26749,
+"lng": 55.29708,
+"qid": null,
+"src": "photon",
+"label": "Spice Souk"
+},
+"al-seef": {
+"lat": 25.26483,
+"lng": 55.30117,
+"qid": null,
+"src": "photon",
+"label": "Al Seef Street"
+},
+"la-mer": {
+"lat": 25.22709,
+"lng": 55.25632,
+"qid": null,
+"src": "photon",
+"label": "La Mer"
+},
+"al-shindagha-museum": {
+"lat": 25.26643,
+"lng": 55.28945,
+"qid": null,
+"src": "photon",
+"label": "Al Shindagha Museum"
+},
+"hatta-wadi-hub": {
+"lat": 24.81398,
+"lng": 56.15986,
+"qid": null,
+"src": "photon",
+"label": "Wadi Hatta - Hub"
+},
+"sharjah-museum-of-islamic-civilization": {
+"lat": 25.36489,
+"lng": 55.38926,
+"qid": null,
+"src": "photon",
+"label": "Sharjah Museum of Islamic Civilization"
+},
+"al-noor-mosque": {
+"lat": 25.33482,
+"lng": 55.38715,
+"qid": null,
+"src": "photon",
+"label": "Al Noor Mosque"
+},
+"heart-of-sharjah": {
+"lat": 25.35962,
+"lng": 55.3848,
+"qid": null,
+"src": "photon",
+"label": "Heart Of Sharjah"
+},
+"blue-souk": {
+"lat": 25.34683,
+"lng": 55.38385,
+"qid": null,
+"src": "photon",
+"label": "Sharjah Central Souk"
+},
+"mleiha-archaeological-centre": {
+"lat": 25.12637,
+"lng": 55.85755,
+"qid": "Q24964896",
+"src": "wikidata",
+"label": "Mleiha Archaeological Centre"
+},
+"khor-fakkan-beach": {
+"lat": 25.40543,
+"lng": 56.36636,
+"qid": null,
+"src": "photon",
+"label": "Zubarah Beach"
+},
+"big-red-dune": {
+"lat": 24.95962,
+"lng": 55.70059,
+"qid": null,
+"src": "photon",
+"label": "Big Red Adventure Dune Buggy Tours"
+},
+"rain-room-sharjah": {
+"lat": 25.36556,
+"lng": 55.39313,
+"qid": null,
+"src": "photon",
+"label": "Rain Room"
+},
+"sharjah-fort": {
+"lat": 25.35862,
+"lng": 55.38659,
+"qid": null,
+"src": "photon",
+"label": "Sharjah Fort"
+},
+"arabias-wildlife-centre": {
+"lat": 25.28325,
+"lng": 55.69711,
+"qid": null,
+"src": "photon",
+"label": "Arabia's Wildlife Centre"
+},
+"sharjah-safari": {
+"lat": 25.23385,
+"lng": 55.9535,
+"qid": null,
+"src": "photon",
+"label": "Sharjah Safari Park"
+},
+"fossil-rock": {
+"lat": 25.1428,
+"lng": 55.83387,
+"qid": null,
+"src": "photon",
+"label": "Fossil Rock"
+},
+"khor-fakkan-amphitheatre": {
+"lat": 25.36801,
+"lng": 56.34733,
+"qid": null,
+"src": "photon",
+"label": "Khorfakkan Amphitheatre"
+},
+"al-rafisah-dam": {
+"lat": 25.34885,
+"lng": 56.31126,
+"qid": null,
+"src": "photon",
+"label": "Al Rafisah Dam"
+},
+"al-suhub-rest-house": {
+"lat": 25.36046,
+"lng": 56.32394,
+"qid": "Q117253044",
+"src": "wikidata",
+"label": "Al Suhub Rest House"
+},
+"khor-kalba-mangrove-centre": {
+"lat": 25.01502,
+"lng": 56.36044,
+"qid": null,
+"src": "photon",
+"label": "Khor Kalba Mangrove Centre"
+},
+"ajman-corniche": {
+"lat": 25.41933,
+"lng": 55.44277,
+"qid": null,
+"src": "photon",
+"label": "Ajman corniche"
+},
+"al-zorah-nature-reserve": {
+"lat": 25.4328,
+"lng": 55.48781,
+"qid": null,
+"src": "photon",
+"label": "Al Zorah Natural Reserve"
+},
+"ajman-dhow-yard": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"umm-al-quwain-fort": {
+"lat": 25.35197,
+"lng": 55.85018,
+"qid": null,
+"src": "photon",
+"label": "Falaj Al Mualla Fort"
 },
 "dreamland-aqua-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.58927,
+"lng": 55.65976,
+"qid": null,
+"src": "photon",
+"label": "Dreamland Aqua Park"
 },
 "al-sinniyah-island": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.60572,
+"lng": 55.6083,
+"qid": null,
+"src": "photon",
+"label": "Jazirat Al Sinniyah"
 },
 "ed-dur-archaeological-site": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.1966,
+"lng": 55.24159,
+"qid": null,
+"src": "photon",
+"label": "Jumeirah Archaeological Site"
 },
 "jais-flight-zipline": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.93696,
+"lng": 56.14059,
+"qid": null,
+"src": "photon",
+"label": "Ras Al Khaimah Jebel Jais Zipline"
 },
 "suwaidi-pearl-farm": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 24.44134,
+"lng": 54.41771,
+"qid": null,
+"src": "photon",
+"label": "Mohammed Bin Gabran Al Suwaidi Street"
 },
 "shebas-palace": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.81853,
+"lng": 56.03359,
+"qid": null,
+"src": "photon",
+"label": "Sheba's Palace/Qasr al Zabba (Queen Zenobia)"
 },
 "wadi-shawka": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.10547,
+"lng": 56.04294,
+"qid": null,
+"src": "photon",
+"label": "Wadi Shawka Dam"
 },
 "khatt-hot-springs": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.61771,
+"lng": 56.01167,
+"qid": null,
+"src": "photon",
+"label": "Khatt Hot Springs"
 },
 "al-marjan-island": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.68106,
+"lng": 55.74326,
+"qid": null,
+"src": "photon",
+"label": "Al Marjan Island"
 },
 "fujairah-fort": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.13858,
+"lng": 56.33714,
+"qid": null,
+"src": "photon",
+"label": "Fujairah Fort"
 },
 "snoopy-island": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.4926,
+"lng": 56.36352,
+"qid": null,
+"src": "photon",
+"label": "Snoopy Island"
 },
 "al-aqah-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.51376,
+"lng": 56.36622,
+"qid": null,
+"src": "photon",
+"label": "Al Aqah Beach"
 },
 "fujairah-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.13486,
+"lng": 56.33958,
+"qid": null,
+"src": "photon",
+"label": "Fujairah Museum"
 },
 "sheikh-zayed-mosque-fujairah": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.12631,
+"lng": 56.32744,
+"qid": null,
+"src": "photon",
+"label": "Sheikh Zayed Mosque"
 },
 "al-hayl-castle": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.08528,
+"lng": 56.22389,
+"qid": "Q21737892",
+"src": "wikidata",
+"label": "Al Hayl Castle"
 },
 "fujairah-heritage-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.13701,
+"lng": 56.33714,
+"qid": null,
+"src": "photon",
+"label": "Fujairah Heritage Village"
 },
 "masafi-friday-market": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.57757,
+"lng": 56.26127,
+"qid": null,
+"src": "photon",
+"label": "Dibba China Market"
 },
 "bithnah-fort": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.18676,
+"lng": 56.23772,
+"qid": null,
+"src": "photon",
+"label": "Al Bithnah Fort"
 }
 }
