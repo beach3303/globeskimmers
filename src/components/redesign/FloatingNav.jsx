@@ -1,10 +1,12 @@
 import React, { useEffect, useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
-import { BookOpen, CircleUserRound, Stamp, Users } from 'lucide-react';
+import { BookOpen, CircleUserRound, Globe, Stamp, Users } from 'lucide-react';
 import { createPageUrl } from '@/utils';
 import { NEUTRAL, rgba } from '@/components/redesign/constants';
 import { logEvent } from '@/lib/analytics';
 import { refreshUnread, useUnread, wireUnread } from '@/lib/unreadStore';
+import { useAuth } from '@/lib/AuthContext';
+import { isAdminEmail } from '@/lib/admins';
 
 // Floating pill nav — fixed, centred, 22px above the bottom safe area. FOUR items (founder decision
 // 6B, 2026-11-20): Passport · Stamp (raised) · Friends · Profile. Passport is what you've
@@ -46,6 +48,9 @@ const STAMP_ART_3X = 'https://globeskimmers-api.maizasimeon.workers.dev/stamp-ar
 
 const ITEMS = [
   { id: 'passport', label: 'Passport', route: 'Passport', Icon: BookOpen },
+  // Explore — the globe (founder 2026-12-16: "put it in a bottom dashboard so that we get ready to act like it would be
+  // on other people's phones"). admin: shown to admins only until it opens to members; drop the flag then.
+  { id: 'explore',  label: 'Explore',  route: 'Explore',  Icon: Globe, admin: true },
   { id: 'stamp',    label: 'Stamp',    route: 'Passport', Icon: Stamp, raised: true },
   { id: 'friends',  label: 'Friends',  route: 'Mailbox',  Icon: Users },
   { id: 'profile',  label: 'Profile',  route: 'Profile',  Icon: CircleUserRound },
@@ -72,6 +77,9 @@ export default function FloatingNav({ active, dark = false, onStamp = undefined 
   const location = useLocation();
   const art = useStampArt();
   const { news, requests, mail } = useUnread();
+  const { user } = useAuth();
+  const items = ITEMS.filter((it) => !it.admin || isAdminEmail(user?.email));
+  const tabW = items.length > 4 ? 58 : 62;   // five tabs still fit a 375 px phone
   const friendsDot = news > 0 || requests > 0 || mail > 0;   // Friends is where all of it lives now (2026-11-21)
 
   const path = location.pathname.toLowerCase();
@@ -81,6 +89,7 @@ export default function FloatingNav({ active, dark = false, onStamp = undefined 
   const detectActive = () => {
     if (active) return active;
     if (path === '/' || path.includes('passport')) return 'passport';
+    if (path.includes('explore')) return 'explore';
     if (path.includes('mailbox') || path.includes('postcards') || path.includes('sent') || path.includes('circle') || path.includes('friendsnews') || path.includes('traveler') || path.includes('boards') || path.includes('cityboard')) return 'friends';
     if (path.includes('profile') || path.includes('settings')) return 'profile';
     return null;
@@ -123,7 +132,7 @@ export default function FloatingNav({ active, dark = false, onStamp = undefined 
         zIndex: 40,
       })}
     >
-      {ITEMS.map((it) => {
+      {items.map((it) => {
         const { Icon } = it;
         if (it.raised) {
           // The stamp rising out of the pill, "Stamp" under it: the render by itself once it loads,
@@ -184,7 +193,7 @@ export default function FloatingNav({ active, dark = false, onStamp = undefined 
             aria-label={dot ? 'Friends, something new' : it.label}
             aria-current={isActive ? 'page' : undefined}
             style={{
-              width: 62,
+              width: tabW,
               minHeight: 52,
               display: 'flex',
               flexDirection: 'column',
