@@ -53,7 +53,7 @@ def get(url, tries=4, pace=1.0):
         wait = pace - (time.time() - _last_call[0])
         if wait > 0: time.sleep(wait)
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": PIN_UA, "Accept": "application/json"}), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": PIN_UA, "Accept": "application/json"}), timeout=25) as r:
                 _last_call[0] = time.time(); return json.load(r)
         except urllib.error.HTTPError as e:
             _last_call[0] = time.time()
@@ -225,6 +225,29 @@ def registry(doc):
 def latest(folder):
     files = sorted((S / folder).glob("list-*.json")); return json.load(open(files[-1])) if files else None
 # ── pins ─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+PLACEY = {"attraction", "park", "museum", "castle", "temple", "beach", "peak", "island", "viewpoint", "place_of_worship", "garden", "zoo", "theme_park", "ruins",
+          "monument", "memorial", "fort", "waterfall", "lake", "bay", "cave_entrance", "volcano", "archaeological_site", "palace", "shrine", "monastery", "church",
+          "mosque", "cathedral", "national_park", "nature_reserve", "protected_area", "aquarium", "gallery", "artwork", "tower", "bridge", "lighthouse", "square",
+          "pedestrian", "marketplace", "hot_spring", "spring", "glacier", "reef", "cliff", "canyon", "valley", "dune", "wetland", "forest", "wood", "water", "river",
+          "stadium", "city", "town", "village", "suburb", "neighbourhood", "quarter", "locality", "islet", "cape", "strait", "mountain_range", "saddle", "resort", "pier", "marina", "harbour"}
+def photon_pin(name, where, cc):
+    """komoot's Photon geocoder (OpenStreetMap data): fast, one call. The hit must be in the country and look like a place, not a path to one."""
+    want = tokens(name)
+    for q in (f"{name} {where}".strip(), name):
+        d = get(f"https://photon.komoot.io/api/?q={urllib.parse.quote(q)}&limit=6&lang=en", pace=0.5) or {}
+        best = None
+        for f in d.get("features") or []:
+            pr = f.get("properties") or {}
+            if pr.get("countrycode") != cc: continue
+            lab = pr.get("name") or ""; lt = tokens(lab); kind = pr.get("osm_value") or ""
+            overlap = len(want & lt) if want and lt else 0
+            score = overlap * 2 + (1 if kind in PLACEY else 0) - (2 if kind in ("footway", "path", "steps", "bus_stop", "platform", "yes") else 0)
+            if overlap == 0 and kind not in PLACEY: continue
+            if best is None or score > best[0]: best = (score, pr, f["geometry"]["coordinates"])
+        if best and best[0] >= 1:
+            _, pr, (lng, lat) = best
+            return {"lat": round(lat, 5), "lng": round(lng, 5), "qid": None, "src": "photon", "label": (pr.get("name") or "")[:60]}
+    return None
 def wikidata_pin(name, where, country, cc=None):
     want = tokens(name); cq = COUNTRY_QID.get(cc or "")
     for q in (f"{name} {where}".strip(), name):
@@ -268,7 +291,10 @@ def pins(folder):
     print(f"{country}: {len(need)} places need a pin · {sum(1 for p in need if p['slug'] in cache)} cached")
     for k, p in enumerate(need, 1):
         if p["slug"] in cache: continue
-        try: pin = wikidata_pin(p["name"], p["where"], country, cc)
+        try:
+            pin = photon_pin(p["name"], p["where"], cc)
+            if pin and not inside(pin): pin = None
+            if not pin: pin = wikidata_pin(p["name"], p["where"], country, cc)
         except RateLimited:
             json.dump(cache, open(pp, "w"), ensure_ascii=False, indent=0); print(f"  the map service is still blocking us after {k - 1} of {len(need)} — saved, try again later", flush=True); sys.exit(3)
         if pin and not inside(pin): pin = None
