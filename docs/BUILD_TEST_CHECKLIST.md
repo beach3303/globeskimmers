@@ -5667,3 +5667,12 @@ To open it to members later: drop `admin: true` on the tab and the gate in Explo
 (Balangiga 11.1096,125.3855 · icon:Q907894 "Old Summer Palace (Yuanmingyuan)" · wikidata:Q47672 → local · icon:changbai-mountain),
 d1-vintage-new-8 (People's Square, Danxia Mountain, Wuzhen … present). Nothing of today's D1 work is pending any more.
 
+### 2026-12-16 (evening) — China fixes 101–200: 27 redraws LIVE on R2 — COMMITTED, push + OTA pending
+
+Founder: Grok "swears" the seven `china_vintage_fixes_*` folders in Downloads are the preferred art. Squared and compared byte
+for byte with the Dec 1 uploads: 102 of 129 identical (December's batches sent again), **27 true redraws, all from
+`china_vintage_fixes_101-200`** (Suzhou/Nanjing/Hangzhou/Ningbo/Anhui/Xi'an/Shanxi/Henan). Reviewed on sheets (clean), live
+files backed up to `~/Desktop/Stamp inbox/_replaced/china-2026-12-16/`, uploaded (27/27 + thumbs), REDRAWN "2026-12-16" carries
+them, manifest rebuilt and verified (6 live spot checks). Orange Isle was among the identical files — the hold stands.
+**Activate:** "push" (manifest + REDRAWN) → "run the OTA" (phones drop the cached 27).
+

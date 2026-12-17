@@ -133,8 +133,13 @@ const REDRAWN = { "2026-10-05": [
   "2026-11-29": ["mount-kailash", "chocolate-hills", "kawasan-falls", "el-nido", "sagada", "siargao", "mount-pinatubo-crater-lake"],
   // 2026-11-30: the vintage pass begins — the founder is redrawing China and the Philippines in an older engraved look.
   "2026-11-30": ["boracay", "coron"],
-  // 2026-12-16: the founder's second Philippine vintage pass — 136–186 redrawn (50 files); the same slugs, new URLs.
+  // 2026-12-16: the founder's second Philippine vintage pass — 136–186 redrawn (50 files) + China 101–200 fixes the same evening (27 files); the same slugs, new URLs.
   "2026-12-16": [
+    "baohe-park", "dongqian-lake", "great-mosque-of-xian", "han-yangling-mausoleum", "hefang-street",
+    "huizhou-ancient-city", "jinji-lake", "laojun-mountain", "master-of-the-nets-garden", "mount-wutai",
+    "muslim-quarter", "niushou-mountain", "purple-mountain", "qiao-family-compound", "shenxianju", "shuanglin-temple",
+    "tang-paradise", "tang-west-market", "tangyue-memorial-archways", "tiantai-mountain", "tianyi-pavilion",
+    "tongli", "wuzhen", "xian-beilin-museum", "xian-city-wall", "xitang", "yandang-mountain",
     "anguib-beach", "baguio-botanical-garden", "baguio-cathedral", "banaue-rice-terraces", "basco-lighthouse",
     "batad-rice-terraces", "bencab-museum", "bomod-ok-falls", "burnham-park", "buscalan-village", "cagsawa-ruins",
     "callao-cave", "camp-john-hay", "camsur-watersports-complex", "cape-engano-lighthouse", "caramoan-islands",
