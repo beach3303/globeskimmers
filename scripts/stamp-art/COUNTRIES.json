@@ -9,7 +9,7 @@
   "stampable_today": 33,
   "to_promote": 15,
   "to_insert": 77,
-  "pinned": 9
+  "pinned": 75
  },
  "BR": {
   "country": "Brazil",
@@ -57,6 +57,18 @@
   "stampable_today": 293,
   "to_promote": 39,
   "to_insert": 200,
+  "pinned": 0
+ },
+ "ID": {
+  "country": "Indonesia",
+  "folder": "indonesia",
+  "list": "list-2026-12-17.json",
+  "date": "2026-12-17",
+  "places": 447,
+  "to_draw": 430,
+  "stampable_today": 103,
+  "to_promote": 51,
+  "to_insert": 276,
   "pinned": 0
  },
  "IN": {
@@ -141,7 +153,7 @@
   "stampable_today": 107,
   "to_promote": 116,
   "to_insert": 207,
-  "pinned": 0
+  "pinned": 200
  },
  "TR": {
   "country": "Türkiye",

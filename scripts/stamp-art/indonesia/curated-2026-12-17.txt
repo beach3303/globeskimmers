@@ -1,0 +1,458 @@
+## Jakarta
+National Monument (Monas) | Central Jakarta | Jakarta | W | monument
+Kota Tua (Jakarta Old Town) | West Jakarta | Jakarta | W | district
+Istiqlal Mosque | Central Jakarta | Jakarta | W | mosque
+Jakarta Cathedral | Central Jakarta | Jakarta | N | church
+Fatahillah Square | West Jakarta | Jakarta | N | landmark
+Jakarta History Museum (Fatahillah Museum) | West Jakarta | Jakarta | N | museum
+Sunda Kelapa Harbour | North Jakarta | Jakarta | N | heritage
+National Museum of Indonesia (Museum Gajah) | Central Jakarta | Jakarta | N | museum
+Taman Mini Indonesia Indah | East Jakarta | Jakarta | N | theme_park
+Ancol Dreamland | North Jakarta | Jakarta | N | theme_park
+Dunia Fantasi (Dufan) | North Jakarta | Jakarta | N | theme_park
+Ragunan Zoo | South Jakarta | Jakarta | N | zoo
+Thousand Islands (Kepulauan Seribu) | North Jakarta | Jakarta | N | island
+Selamat Datang Monument (Bundaran HI) | Central Jakarta | Jakarta | N | monument
+Merdeka Palace | Central Jakarta | Jakarta | N | palace
+Glodok (Jakarta Chinatown) | West Jakarta | Jakarta | N | district
+Jin De Yuan Temple (Vihara Dharma Bhakti) | West Jakarta | Jakarta | R | temple
+Museum Bank Indonesia | West Jakarta | Jakarta | R | museum
+Wayang Museum | West Jakarta | Jakarta | R | museum
+Museum MACAN | West Jakarta | Jakarta | R | museum
+Taman Ismail Marzuki | Central Jakarta | Jakarta | R | landmark
+Menteng | Central Jakarta | Jakarta | R | district
+Setu Babakan Betawi Cultural Village | South Jakarta | Jakarta | R | village
+Pasar Baru | Central Jakarta | Jakarta | R | market
+Sea World Ancol | North Jakarta | Jakarta | R | aquarium
+## Banten & West Java
+Kebun Raya Bogor (Bogor Botanical Gardens) | Bogor | West Java | W | garden
+Gedung Sate | Bandung | West Java | W | landmark
+Tangkuban Perahu | Lembang | West Java | W | mountain
+Kawah Putih (White Crater) | Ciwidey | West Java | W | lake
+Ujung Kulon National Park | Pandeglang | Banten | N | national_park
+Great Mosque of Banten (Masjid Agung Banten) | Serang | Banten | N | mosque
+Baduy Villages (Kanekes) | Lebak | Banten | N | village
+Tanjung Lesung | Pandeglang | Banten | R | beach
+Anyer Beach | Serang | Banten | R | beach
+Sawarna Beach | Lebak | Banten | R | beach
+Bogor Presidential Palace | Bogor | West Java | N | palace
+Taman Safari Indonesia | Cisarua | West Java | N | zoo
+Puncak Pass | Cisarua | West Java | N | viewpoint
+Mount Gede Pangrango National Park | Cianjur | West Java | N | national_park
+Gunung Padang Megalithic Site | Cianjur | West Java | N | heritage
+Braga Street | Bandung | West Java | N | district
+Asia-Africa Conference Museum (Gedung Merdeka) | Bandung | West Java | N | museum
+Saung Angklung Udjo | Bandung | West Java | N | experience
+Mount Papandayan | Garut | West Java | N | mountain
+Kampung Naga | Tasikmalaya | West Java | N | village
+Green Canyon (Cukang Taneuh) | Pangandaran | West Java | N | gorge
+Pangandaran Beach | Pangandaran | West Java | N | beach
+Ciletuh-Palabuhanratu Geopark | Sukabumi | West Java | N | park
+Kasepuhan Palace (Keraton Kasepuhan) | Cirebon | West Java | N | palace
+Cibodas Botanical Garden | Cianjur | West Java | R | garden
+Gunung Mas Tea Plantation | Puncak | West Java | R | experience
+Situ Patenggang | Ciwidey | West Java | R | lake
+Floating Market Lembang | Lembang | West Java | R | market
+Dusun Bambu | Lembang | West Java | R | park
+Bosscha Observatory | Lembang | West Java | R | landmark
+Ciater Hot Springs | Subang | West Java | R | hot_spring
+Trans Studio Bandung | Bandung | West Java | R | theme_park
+Bandung Grand Mosque (Masjid Raya Bandung) | Bandung | West Java | R | mosque
+Bandung Geological Museum | Bandung | West Java | R | museum
+Villa Isola | Bandung | West Java | R | landmark
+Tebing Keraton | Bandung | West Java | R | viewpoint
+Cipanas Garut Hot Springs | Garut | West Java | R | hot_spring
+Mount Galunggung | Tasikmalaya | West Java | R | mountain
+Batu Karas Beach | Pangandaran | West Java | R | beach
+Palabuhanratu Beach | Sukabumi | West Java | R | beach
+Kanoman Palace (Keraton Kanoman) | Cirebon | West Java | R | palace
+Sunyaragi Cave (Gua Sunyaragi) | Cirebon | West Java | R | heritage
+Trusmi Batik Village | Cirebon | West Java | R | village
+Mount Ciremai | Kuningan | West Java | R | mountain
+Golden Dome Mosque (Masjid Kubah Emas) | Depok | West Java | R | mosque
+## Central Java & Yogyakarta
+Borobudur | Magelang | Central Java | W | temple
+Prambanan | Sleman | Yogyakarta | W | temple
+Kraton Yogyakarta (Sultan's Palace) | Yogyakarta | Yogyakarta | W | palace
+Malioboro Street | Yogyakarta | Yogyakarta | W | district
+Mount Merapi | Sleman | Yogyakarta | W | mountain
+Jomblang Cave | Gunungkidul | Yogyakarta | W | cave
+Dieng Plateau | Wonosobo | Central Java | W | heritage
+Lawang Sewu | Semarang | Central Java | W | landmark
+Taman Sari Water Castle | Yogyakarta | Yogyakarta | N | palace
+Ratu Boko | Sleman | Yogyakarta | N | heritage
+Candi Sewu | Klaten | Central Java | N | temple
+Candi Mendut | Magelang | Central Java | N | temple
+Punthuk Setumbu | Magelang | Central Java | N | viewpoint
+Gereja Ayam (Chicken Church) | Magelang | Central Java | N | church
+Ullen Sentalu Museum | Kaliurang | Yogyakarta | N | museum
+Tugu Yogyakarta | Yogyakarta | Yogyakarta | N | monument
+Prambanan Ramayana Ballet | Sleman | Yogyakarta | N | experience
+Parangtritis Beach | Bantul | Yogyakarta | N | beach
+Pindul Cave | Gunungkidul | Yogyakarta | N | cave
+Timang Beach | Gunungkidul | Yogyakarta | N | beach
+Arjuna Temple Complex | Dieng | Central Java | N | temple
+Sikidang Crater | Dieng | Central Java | N | landmark
+Dieng Coloured Lake (Telaga Warna) | Dieng | Central Java | N | lake
+Sikunir Hill | Dieng | Central Java | N | viewpoint
+Sam Poo Kong Temple | Semarang | Central Java | N | temple
+Semarang Old Town (Kota Lama) | Semarang | Central Java | N | district
+Karimunjawa Islands | Jepara | Central Java | N | island
+Kasunanan Palace (Keraton Surakarta) | Surakarta (Solo) | Central Java | N | palace
+Mangkunegaran Palace | Surakarta (Solo) | Central Java | N | palace
+Sukuh Temple | Karanganyar | Central Java | N | temple
+Sangiran Early Man Site | Sragen | Central Java | N | heritage
+Great Mosque of Demak | Demak | Central Java | N | mosque
+Menara Kudus Mosque | Kudus | Central Java | N | mosque
+Candi Plaosan | Klaten | Central Java | R | temple
+Candi Kalasan | Sleman | Yogyakarta | R | temple
+Candi Ijo | Sleman | Yogyakarta | R | temple
+Candi Pawon | Magelang | Central Java | R | temple
+Merapi Lava Tour (Kaliadem) | Sleman | Yogyakarta | R | experience
+Alun-Alun Kidul | Yogyakarta | Yogyakarta | R | landmark
+Kotagede | Yogyakarta | Yogyakarta | R | district
+Beringharjo Market | Yogyakarta | Yogyakarta | R | market
+Fort Vredeburg | Yogyakarta | Yogyakarta | R | fortress
+Sonobudoyo Museum | Yogyakarta | Yogyakarta | R | museum
+Affandi Museum | Yogyakarta | Yogyakarta | R | museum
+Parangkusumo Sand Dunes (Gumuk Pasir) | Bantul | Yogyakarta | R | landmark
+Imogiri Royal Cemetery | Bantul | Yogyakarta | R | heritage
+Hutan Pinus Mangunan | Bantul | Yogyakarta | R | park
+Indrayanti Beach | Gunungkidul | Yogyakarta | R | beach
+Sri Gethuk Waterfall | Gunungkidul | Yogyakarta | R | waterfall
+Kalibiru | Kulon Progo | Yogyakarta | R | viewpoint
+Breksi Cliff (Tebing Breksi) | Sleman | Yogyakarta | R | landmark
+Mount Prau | Wonosobo | Central Java | R | mountain
+Mount Sindoro | Temanggung | Central Java | R | mountain
+Mount Sumbing | Magelang | Central Java | R | mountain
+Dieng Culture Festival | Dieng | Central Java | R | festival
+Blenduk Church | Semarang | Central Java | R | church
+Great Mosque of Central Java | Semarang | Central Java | R | mosque
+Gedong Songo Temples | Bandungan | Central Java | R | temple
+Ambarawa Railway Museum | Ambarawa | Central Java | R | museum
+Rawa Pening | Ambarawa | Central Java | R | lake
+Klewer Market | Surakarta (Solo) | Central Java | R | market
+Kampung Batik Laweyan | Surakarta (Solo) | Central Java | R | district
+Cetho Temple | Karanganyar | Central Java | R | temple
+Grojogan Sewu Waterfall | Tawangmangu | Central Java | R | waterfall
+Mount Lawu | Karanganyar | Central Java | R | mountain
+Mount Merbabu | Boyolali | Central Java | R | mountain
+Pekalongan Batik Museum | Pekalongan | Central Java | R | museum
+Baturaden | Purwokerto | Central Java | R | park
+Mount Slamet | Purbalingga | Central Java | R | mountain
+Menganti Beach | Kebumen | Central Java | R | beach
+## East Java
+Mount Bromo | Probolinggo | East Java | W | mountain
+Kawah Ijen (Ijen Crater) | Banyuwangi | East Java | W | mountain
+Tumpak Sewu Waterfall | Lumajang | East Java | W | waterfall
+Penanjakan Viewpoint | Probolinggo | East Java | N | viewpoint
+Tengger Sand Sea (Pasir Berbisik) | Probolinggo | East Java | N | landmark
+Mount Semeru | Lumajang | East Java | N | mountain
+Ranu Kumbolo | Lumajang | East Java | N | lake
+Madakaripura Waterfall | Probolinggo | East Java | N | waterfall
+Baluran National Park | Situbondo | East Java | N | national_park
+Red Island (Pulau Merah) | Banyuwangi | East Java | N | beach
+G-Land (Plengkung Beach) | Banyuwangi | East Java | N | beach
+Heroes Monument (Tugu Pahlawan) | Surabaya | East Java | N | monument
+House of Sampoerna | Surabaya | East Java | N | museum
+Suramadu Bridge | Surabaya | East Java | N | bridge
+Jatim Park | Batu | East Java | N | theme_park
+Museum Angkut | Batu | East Java | N | museum
+Jodipan Rainbow Village (Kampung Warna-Warni) | Malang | East Java | N | village
+Penataran Temple | Blitar | East Java | N | temple
+Bung Karno's Grave (Makam Bung Karno) | Blitar | East Java | N | monument
+Trowulan (Majapahit Capital) | Mojokerto | East Java | N | heritage
+Karapan Sapi (Madura Bull Racing) | Pamekasan | East Java | N | festival
+Alas Purwo National Park | Banyuwangi | East Java | R | national_park
+Meru Betiri National Park (Sukamade Turtle Beach) | Banyuwangi | East Java | R | national_park
+Bangsring Underwater | Banyuwangi | East Java | R | experience
+Submarine Monument (Monkasel) | Surabaya | East Java | R | museum
+Ampel Mosque | Surabaya | East Java | R | mosque
+Al-Akbar Mosque | Surabaya | East Java | R | mosque
+Sanggar Agung Temple (Kenjeran) | Surabaya | East Java | R | temple
+Tunjungan Street | Surabaya | East Java | R | district
+Batu Secret Zoo | Batu | East Java | R | zoo
+Selecta | Batu | East Java | R | park
+Coban Rondo Waterfall | Batu | East Java | R | waterfall
+Paralayang Hill (Gunung Banyak) | Batu | East Java | R | viewpoint
+Ijen Boulevard (Jalan Ijen) | Malang | East Java | R | district
+Singosari Temple | Malang | East Java | R | temple
+Kidal Temple | Malang | East Java | R | temple
+Balekambang Beach | Malang | East Java | R | beach
+Tiga Warna Beach | Malang | East Java | R | beach
+Sempu Island | Malang | East Java | R | island
+Mount Arjuno-Welirang | Malang | East Java | R | mountain
+Bajang Ratu Gate | Trowulan | East Java | R | heritage
+Mount Kelud | Kediri | East Java | R | mountain
+Simpang Lima Gumul Monument | Kediri | East Java | R | monument
+Papuma Beach | Jember | East Java | R | beach
+Jember Fashion Carnaval | Jember | East Java | R | festival
+Klayar Beach | Pacitan | East Java | R | beach
+Gong Cave (Goa Gong) | Pacitan | East Java | R | cave
+Lombang Beach | Sumenep | East Java | R | beach
+Sumenep Palace (Keraton Sumenep) | Sumenep | East Java | R | palace
+## Bali
+Tanah Lot | Tabanan | Bali | W | temple
+Uluwatu Temple | Badung | Bali | W | temple
+Tegallalang Rice Terraces | Gianyar | Bali | W | heritage
+Ubud Monkey Forest | Ubud | Bali | W | park
+Tirta Empul | Tampaksiring | Bali | W | temple
+Pura Ulun Danu Bratan | Bedugul | Bali | W | temple
+Jatiluwih Rice Terraces | Tabanan | Bali | W | heritage
+Mount Batur | Kintamani | Bali | W | mountain
+Besakih Temple (Pura Besakih) | Karangasem | Bali | W | temple
+Lempuyang Temple (Gates of Heaven) | Karangasem | Bali | W | temple
+Tirta Gangga | Karangasem | Bali | W | palace
+Kuta Beach | Badung | Bali | W | beach
+Seminyak | Badung | Bali | W | district
+Canggu | Badung | Bali | W | district
+Garuda Wisnu Kencana (GWK Cultural Park) | Ungasan | Bali | W | monument
+Nusa Penida | Klungkung | Bali | W | island
+Kelingking Beach | Nusa Penida | Bali | W | beach
+Kecak Dance at Uluwatu | Badung | Bali | N | experience
+Ubud Palace (Puri Saren Agung) | Ubud | Bali | N | palace
+Ubud Art Market | Ubud | Bali | N | market
+Campuhan Ridge Walk | Ubud | Bali | N | trail
+Saraswati Temple (Pura Taman Saraswati) | Ubud | Bali | N | temple
+Goa Gajah (Elephant Cave) | Gianyar | Bali | N | heritage
+Gunung Kawi | Tampaksiring | Bali | N | heritage
+Tegenungan Waterfall | Gianyar | Bali | N | waterfall
+Bali Safari & Marine Park | Gianyar | Bali | N | zoo
+Handara Gate | Bedugul | Bali | N | landmark
+Sekumpul Waterfall | Buleleng | Bali | N | waterfall
+Lovina Beach | Buleleng | Bali | N | beach
+Menjangan Island | West Bali National Park | Bali | N | island
+Lake Batur | Kintamani | Bali | N | lake
+Penglipuran Village | Bangli | Bali | N | village
+Mount Agung | Karangasem | Bali | N | mountain
+Taman Ujung Water Palace | Karangasem | Bali | N | palace
+Amed | Karangasem | Bali | N | beach
+USAT Liberty Shipwreck | Tulamben | Bali | N | experience
+Batu Bolong Beach | Canggu | Bali | N | beach
+Echo Beach | Canggu | Bali | N | beach
+Pura Taman Ayun | Mengwi | Bali | N | temple
+Padang Padang Beach | Pecatu | Bali | N | beach
+Bingin Beach | Pecatu | Bali | N | beach
+Melasti Beach | Ungasan | Bali | N | beach
+Pandawa Beach | Kutuh | Bali | N | beach
+Jimbaran Bay | Jimbaran | Bali | N | beach
+Geger Beach, Nusa Dua | Badung | Bali | N | beach
+Sanur Beach | Denpasar | Bali | N | beach
+Waterbom Bali | Kuta | Bali | N | theme_park
+Angel's Billabong | Nusa Penida | Bali | N | landmark
+Broken Beach (Pasih Uug) | Nusa Penida | Bali | N | landmark
+Crystal Bay | Nusa Penida | Bali | N | beach
+Diamond Beach | Nusa Penida | Bali | N | beach
+Manta Point | Nusa Penida | Bali | N | experience
+Nusa Lembongan | Klungkung | Bali | N | island
+Devil's Tear | Nusa Lembongan | Bali | N | landmark
+Tukad Cepung Waterfall | Bangli | Bali | N | waterfall
+Neka Art Museum | Ubud | Bali | R | museum
+ARMA Museum (Agung Rai Museum of Art) | Ubud | Bali | R | museum
+Bali Bird Park | Gianyar | Bali | R | zoo
+Bali Zoo | Gianyar | Bali | R | zoo
+Sukawati Art Market | Gianyar | Bali | R | market
+Bali Swing | Bongkasa | Bali | R | experience
+Kanto Lampo Waterfall | Gianyar | Bali | R | waterfall
+Bali Botanic Garden | Bedugul | Bali | R | garden
+Lake Buyan & Lake Tamblingan | Buleleng | Bali | R | lake
+Wanagiri Hidden Hills | Buleleng | Bali | R | viewpoint
+Banyumala Twin Waterfalls | Buleleng | Bali | R | waterfall
+Gitgit Waterfall | Buleleng | Bali | R | waterfall
+Munduk | Buleleng | Bali | R | village
+Brahmavihara-Arama | Banjar | Bali | R | temple
+Banjar Hot Springs | Buleleng | Bali | R | hot_spring
+West Bali National Park | Jembrana | Bali | R | national_park
+Pemuteran | Buleleng | Bali | R | beach
+Pura Ulun Danu Batur | Kintamani | Bali | R | temple
+Toya Devasya Hot Springs | Kintamani | Bali | R | hot_spring
+Trunyan Village | Kintamani | Bali | R | village
+Pura Kehen | Bangli | Bali | R | temple
+Virgin Beach (Pantai Pasir Putih) | Karangasem | Bali | R | beach
+Candidasa | Karangasem | Bali | R | beach
+Tenganan Village | Karangasem | Bali | R | village
+Sidemen Valley | Karangasem | Bali | R | viewpoint
+Goa Lawah (Bat Cave Temple) | Klungkung | Bali | R | temple
+Kerta Gosa | Klungkung | Bali | R | heritage
+Sangeh Monkey Forest | Badung | Bali | R | park
+Suluban Beach (Blue Point) | Pecatu | Bali | R | beach
+Dreamland Beach | Pecatu | Bali | R | beach
+Balangan Beach | Pecatu | Bali | R | beach
+Bajra Sandhi Monument | Denpasar | Bali | R | monument
+Bali Museum | Denpasar | Bali | R | museum
+Atuh Beach | Nusa Penida | Bali | R | beach
+Yellow Bridge | Nusa Ceningan | Bali | R | bridge
+Pura Luhur Batukaru | Tabanan | Bali | R | temple
+Medewi Beach | Jembrana | Bali | R | beach
+## Lombok, Komodo & Nusa Tenggara
+Mount Rinjani | Lombok | West Nusa Tenggara | W | mountain
+Gili Islands | North Lombok | West Nusa Tenggara | W | island
+Gili Trawangan | North Lombok | West Nusa Tenggara | W | island
+Kuta Lombok (Kuta Mandalika) | Central Lombok | West Nusa Tenggara | W | beach
+Komodo Island | Komodo National Park | East Nusa Tenggara | W | island
+Padar Island | Komodo National Park | East Nusa Tenggara | W | viewpoint
+Pink Beach Komodo | Komodo National Park | East Nusa Tenggara | W | beach
+Labuan Bajo | West Manggarai | East Nusa Tenggara | W | district
+Kelimutu | Ende | East Nusa Tenggara | W | lake
+Wae Rebo Village | Manggarai | East Nusa Tenggara | W | village
+Segara Anak Lake | Rinjani | West Nusa Tenggara | N | lake
+Gili Air, Lombok | North Lombok | West Nusa Tenggara | N | island
+Gili Meno, Lombok | North Lombok | West Nusa Tenggara | N | island
+Senggigi Beach | West Lombok | West Nusa Tenggara | N | beach
+Tanjung Aan Beach | Central Lombok | West Nusa Tenggara | N | beach
+Selong Belanak Beach | Central Lombok | West Nusa Tenggara | N | beach
+Merese Hill (Bukit Merese) | Central Lombok | West Nusa Tenggara | N | viewpoint
+Sade Village (Sasak Village) | Central Lombok | West Nusa Tenggara | N | village
+Sendang Gile & Tiu Kelep Waterfalls | Senaru | West Nusa Tenggara | N | waterfall
+Mount Tambora | Sumbawa | West Nusa Tenggara | N | mountain
+Moyo Island | Sumbawa | West Nusa Tenggara | N | island
+Rinca Island | Komodo National Park | East Nusa Tenggara | N | island
+Manta Point Komodo | Komodo National Park | East Nusa Tenggara | N | experience
+Spider Web Rice Fields (Lingko Cancar) | Ruteng | East Nusa Tenggara | N | heritage
+Liang Bua Cave | Ruteng | East Nusa Tenggara | N | cave
+Bena Traditional Village | Bajawa | East Nusa Tenggara | N | village
+Alor Archipelago | Kalabahi | East Nusa Tenggara | N | island
+Weekuri Lagoon | Southwest Sumba | East Nusa Tenggara | N | lake
+Walakiri Beach | East Sumba | East Nusa Tenggara | N | beach
+Wairinding Hill | East Sumba | East Nusa Tenggara | N | viewpoint
+Ratenggaro Village | Southwest Sumba | East Nusa Tenggara | N | village
+Nihiwatu Beach | West Sumba | East Nusa Tenggara | N | beach
+Pasola Festival | West Sumba | East Nusa Tenggara | N | festival
+Nemberala Beach (Rote Island) | Rote Ndao | East Nusa Tenggara | N | beach
+Mawun Beach | Central Lombok | West Nusa Tenggara | R | beach
+Benang Stokel & Benang Kelambu Waterfalls | Central Lombok | West Nusa Tenggara | R | waterfall
+Pink Beach Lombok (Tangsi Beach) | East Lombok | West Nusa Tenggara | R | beach
+Pura Lingsar | West Lombok | West Nusa Tenggara | R | temple
+Narmada Park (Taman Narmada) | West Lombok | West Nusa Tenggara | R | park
+Mayura Water Palace | Mataram | West Nusa Tenggara | R | palace
+Gili Nanggu | West Lombok | West Nusa Tenggara | R | island
+Lakey Peak | Dompu | West Nusa Tenggara | R | beach
+Kenawa Island | West Sumbawa | West Nusa Tenggara | R | island
+Kanawa Island | Komodo National Park | East Nusa Tenggara | R | island
+Kelor Island | Komodo National Park | East Nusa Tenggara | R | island
+Taka Makassar | Komodo National Park | East Nusa Tenggara | R | beach
+Gili Lawa Darat | Komodo National Park | East Nusa Tenggara | R | viewpoint
+Batu Cermin Cave | Labuan Bajo | East Nusa Tenggara | R | cave
+Cunca Wulang Waterfall | Labuan Bajo | East Nusa Tenggara | R | waterfall
+Mount Inerie | Bajawa | East Nusa Tenggara | R | mountain
+Riung 17 Islands Marine Park | Ngada | East Nusa Tenggara | R | island
+Blue Stone Beach (Penggajawa) | Ende | East Nusa Tenggara | R | beach
+Koka Beach | Maumere | East Nusa Tenggara | R | beach
+Larantuka Semana Santa | Larantuka | East Nusa Tenggara | R | festival
+Lamalera Whaling Village | Lembata | East Nusa Tenggara | R | village
+Tanggedu Waterfall | East Sumba | East Nusa Tenggara | R | waterfall
+Praijing Village | West Sumba | East Nusa Tenggara | R | village
+Lapopu Waterfall | West Sumba | East Nusa Tenggara | R | waterfall
+Mandorak Beach | Southwest Sumba | East Nusa Tenggara | R | beach
+Kolbano Beach | South Central Timor | East Nusa Tenggara | R | beach
+Boti Village | South Central Timor | East Nusa Tenggara | R | village
+## Sumatra
+Lake Toba | Samosir | North Sumatra | W | lake
+Samosir Island | Lake Toba | North Sumatra | W | island
+Bukit Lawang (Orangutan Sanctuary) | Langkat | North Sumatra | W | experience
+Weh Island (Sabang) | Sabang | Aceh | W | island
+Baiturrahman Grand Mosque | Banda Aceh | Aceh | W | mosque
+Jam Gadang (Bukittinggi Clock Tower) | Bukittinggi | West Sumatra | W | tower
+Pagaruyung Palace | Batusangkar | West Sumatra | W | palace
+Mentawai Islands | Mentawai | West Sumatra | W | island
+Ampera Bridge | Palembang | South Sumatra | W | bridge
+Tanjung Tinggi Beach | Belitung | Bangka Belitung Islands | W | beach
+Krakatau (Anak Krakatau) | Sunda Strait | Lampung | W | mountain
+Aceh Tsunami Museum | Banda Aceh | Aceh | N | museum
+Kilometre Zero Monument | Sabang | Aceh | N | monument
+Iboih Beach | Sabang | Aceh | N | beach
+Gunung Leuser National Park | Southeast Aceh | Aceh | N | national_park
+Tuktuk | Samosir | North Sumatra | N | village
+Tomok (King Sidabutar's Tomb) | Samosir | North Sumatra | N | heritage
+Sipiso-piso Waterfall | Karo | North Sumatra | N | waterfall
+Berastagi | Karo | North Sumatra | N | village
+Maimun Palace (Istana Maimun) | Medan | North Sumatra | N | palace
+Great Mosque of Medan (Masjid Raya Al-Mashun) | Medan | North Sumatra | N | mosque
+Lagundri Bay & Sorake Beach (Nias) | South Nias | North Sumatra | N | beach
+Bawomataluo Village (Stone Jumping) | South Nias | North Sumatra | N | village
+Sianok Canyon (Ngarai Sianok) | Bukittinggi | West Sumatra | N | gorge
+Harau Valley | Payakumbuh | West Sumatra | N | gorge
+Lake Maninjau | Agam | West Sumatra | N | lake
+Grand Mosque of West Sumatra | Padang | West Sumatra | N | mosque
+Sawahlunto Old Coal Mining Town | Sawahlunto | West Sumatra | N | heritage
+Mandeh Islands | Pesisir Selatan | West Sumatra | N | island
+Mount Kerinci | Kerinci | Jambi | N | mountain
+Muaro Jambi Temple Compounds | Muaro Jambi | Jambi | N | heritage
+Siak Sri Indrapura Palace | Siak | Riau | N | palace
+Penyengat Island | Tanjung Pinang | Riau Islands | N | island
+Bintan Island (Lagoi Bay) | Bintan | Riau Islands | N | beach
+Barelang Bridge | Batam | Riau Islands | N | bridge
+Fort Marlborough | Bengkulu | Bengkulu | N | fortress
+Musi River | Palembang | South Sumatra | N | landmark
+Lengkuas Island Lighthouse | Belitung | Bangka Belitung Islands | N | island
+Way Kambas National Park | East Lampung | Lampung | N | national_park
+Pahawang Island | Pesawaran | Lampung | N | island
+Mount Sibayak | Berastagi | North Sumatra | R | mountain
+Tjong A Fie Mansion | Medan | North Sumatra | R | heritage
+Lake Laut Tawar | Takengon | Aceh | R | lake
+Kelok 44 (44 Hairpin Bends) | Agam | West Sumatra | R | viewpoint
+Kaolin Lake | Belitung | Bangka Belitung Islands | R | lake
+Laskar Pelangi Museum (Museum Kata Andrea Hirata) | Belitung | Bangka Belitung Islands | R | museum
+Kemaro Island | Palembang | South Sumatra | R | island
+Kiluan Bay | Tanggamus | Lampung | R | beach
+## Kalimantan
+Tanjung Puting National Park | Kumai | Central Kalimantan | W | national_park
+Derawan Islands | Berau | East Kalimantan | W | island
+Lok Baintan Floating Market | Banjar | South Kalimantan | W | market
+Camp Leakey | Tanjung Puting | Central Kalimantan | N | experience
+Kakaban Island (Jellyfish Lake) | Berau | East Kalimantan | N | lake
+Maratua Island | Berau | East Kalimantan | N | island
+Labuan Cermin Lake | Berau | East Kalimantan | N | lake
+Equator Monument (Tugu Khatulistiwa) | Pontianak | West Kalimantan | N | monument
+Singkawang Cap Go Meh Festival | Singkawang | West Kalimantan | N | festival
+Nusantara Capital City (IKN) | Sepaku | East Kalimantan | N | landmark
+Mahakam River | Samarinda | East Kalimantan | R | landmark
+Loksado (Bamboo Rafting) | Hulu Sungai Selatan | South Kalimantan | R | experience
+Martapura Diamond Market | Martapura | South Kalimantan | R | market
+## Sulawesi
+Tana Toraja | Rantepao | South Sulawesi | W | heritage
+Bunaken National Marine Park | Manado | North Sulawesi | W | national_park
+Wakatobi National Park | Wakatobi | Southeast Sulawesi | W | national_park
+Kete Kesu | Toraja | South Sulawesi | N | village
+Londa Burial Caves | Toraja | South Sulawesi | N | cave
+Lemo Cliff Graves | Toraja | South Sulawesi | N | heritage
+Lolai (Negeri di Atas Awan) | North Toraja | South Sulawesi | N | viewpoint
+Fort Rotterdam | Makassar | South Sulawesi | N | fortress
+Losari Beach | Makassar | South Sulawesi | N | beach
+99 Domes Mosque (Masjid 99 Kubah) | Makassar | South Sulawesi | N | mosque
+Bantimurung-Bulusaraung National Park | Maros | South Sulawesi | N | national_park
+Rammang-Rammang Karst | Maros | South Sulawesi | N | landmark
+Leang-Leang Prehistoric Cave Paintings | Maros | South Sulawesi | N | cave
+Bira Beach (Tanjung Bira) | Bulukumba | South Sulawesi | N | beach
+Lembeh Strait | Bitung | North Sulawesi | N | experience
+Tangkoko Nature Reserve | Bitung | North Sulawesi | N | park
+Togean Islands | Tojo Una-Una | Central Sulawesi | N | island
+Buton Palace Fortress (Benteng Keraton Buton) | Baubau | Southeast Sulawesi | N | fortress
+Lake Linow | Tomohon | North Sulawesi | R | lake
+Labengki Island | North Konawe | Southeast Sulawesi | R | island
+## Maluku
+Banda Islands | Banda Neira | Maluku | W | island
+Ora Beach | Seram | Maluku | W | beach
+Fort Belgica | Banda Neira | Maluku | N | fortress
+Banda Api Volcano | Banda Islands | Maluku | N | mountain
+Run Island (Pulau Run) | Banda Islands | Maluku | N | island
+Ngurbloat Beach (Pasir Panjang, Kei Islands) | Kei Kecil | Maluku | N | beach
+Fort Oranje | Ternate | North Maluku | N | fortress
+Tidore Island | Tidore | North Maluku | N | island
+Dodola Island | Morotai | North Maluku | N | island
+Lake Tolire | Ternate | North Maluku | R | lake
+## Papua
+Raja Ampat | Waisai | Southwest Papua | W | island
+Piaynemo Viewpoint | Raja Ampat | Southwest Papua | W | viewpoint
+Wayag Islands | Raja Ampat | Southwest Papua | W | viewpoint
+Baliem Valley | Wamena | Highland Papua | W | heritage
+Puncak Jaya (Carstensz Pyramid) | Mimika | Central Papua | W | mountain
+Misool | Raja Ampat | Southwest Papua | N | island
+Arborek Village | Raja Ampat | Southwest Papua | N | village
+Cenderawasih Bay National Park (Whale Sharks) | Nabire | Central Papua | N | national_park
+Triton Bay | Kaimana | West Papua | N | landmark
+Baliem Valley Festival | Wamena | Highland Papua | N | festival
+Lake Sentani | Jayapura | Papua | N | lake
+Lorentz National Park | Asmat | South Papua | N | national_park
+Asmat Villages (Agats) | Agats | South Papua | N | village
+Sota (Easternmost Point of Indonesia) | Merauke | South Papua | R | monument
