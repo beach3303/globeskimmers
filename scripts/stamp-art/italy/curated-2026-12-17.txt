@@ -1,0 +1,572 @@
+## Rome & Lazio
+Colosseum | Rome | Lazio | W | landmark
+Roman Forum | Rome | Lazio | W | heritage
+Palatine Hill | Rome | Lazio | W | heritage
+Pantheon | Rome | Lazio | W | temple
+Trevi Fountain | Rome | Lazio | W | monument
+Spanish Steps | Rome | Lazio | W | landmark
+Piazza Navona | Rome | Lazio | W | landmark
+St. Peter's Basilica | Rome | Lazio | W | church
+St. Peter's Square | Rome | Lazio | N | landmark
+Vatican Museums | Rome | Lazio | W | museum
+Sistine Chapel | Rome | Lazio | W | church
+Castel Sant'Angelo | Rome | Lazio | W | castle
+Trastevere | Rome | Lazio | W | district
+Galleria Borghese | Rome | Lazio | N | museum
+Mouth of Truth (Bocca della Verità) | Rome | Lazio | N | landmark
+Villa d'Este | Tivoli | Lazio | N | garden
+Villa Borghese Gardens | Rome | Lazio | N | park
+Piazza del Popolo | Rome | Lazio | N | landmark
+Campo de' Fiori | Rome | Lazio | N | market
+Vittorio Emanuele Monument (Vittoriano, Altare della Patria) | Rome | Lazio | N | monument
+Piazza del Campidoglio | Rome | Lazio | N | landmark
+Musei Capitolini (Capitoline Museums) | Rome | Lazio | N | museum
+Circus Maximus | Rome | Lazio | N | heritage
+Terme di Caracalla (Baths of Caracalla) | Rome | Lazio | N | heritage
+San Giovanni in Laterano (Basilica of St. John Lateran) | Rome | Lazio | N | church
+Basilica of Santa Maria Maggiore | Rome | Lazio | N | church
+San Paolo fuori le Mura (St. Paul Outside the Walls) | Rome | Lazio | N | church
+Santa Maria in Trastevere | Rome | Lazio | N | church
+San Luigi dei Francesi | Rome | Lazio | N | church
+San Pietro in Vincoli | Rome | Lazio | N | church
+Basilica of San Clemente | Rome | Lazio | N | church
+Capuchin Monastery (Capuchin Crypt) | Rome | Lazio | N | heritage
+Catacombs of San Callisto | Rome | Lazio | N | heritage
+Appian Way (Via Appia Antica) | Rome | Lazio | N | trail
+Ara Pacis | Rome | Lazio | N | museum
+Colonna Traiana (Trajan's Column) | Rome | Lazio | N | monument
+Trajan's Markets | Rome | Lazio | N | heritage
+Imperial Fora | Rome | Lazio | N | heritage
+Theatre of Marcellus | Rome | Lazio | N | heritage
+Tiber Island | Rome | Lazio | N | island
+Ponte Sant'Angelo | Rome | Lazio | N | bridge
+Il Gianicolo (Janiculum Hill) | Rome | Lazio | N | viewpoint
+Pincian Hill (Pincio Terrace) | Rome | Lazio | N | viewpoint
+Aventine Keyhole | Rome | Lazio | N | viewpoint
+Parco Savello (Orange Garden) | Rome | Lazio | N | garden
+Palazzo del Quirinale (Quirinal Palace) | Rome | Lazio | N | palace
+Palazzo Barberini | Rome | Lazio | N | museum
+Palazzo Doria Pamphilj | Rome | Lazio | N | museum
+Palazzo Massimo alle Terme | Rome | Lazio | N | museum
+MAXXI | Rome | Lazio | N | museum
+The Ghetto (Jewish Ghetto of Rome) | Rome | Lazio | N | district
+Square Colosseum (Palazzo della Civiltà Italiana) | Rome | Lazio | N | landmark
+Domus Aurea | Rome | Lazio | N | heritage
+Ostia Antica | Rome | Lazio | N | heritage
+Vatican Gardens | Rome | Lazio | N | garden
+Papal Palace of Castel Gandolfo | Castel Gandolfo | Lazio | N | palace
+Villa Adriana (Hadrian's Villa) | Tivoli | Lazio | N | heritage
+Civita di Bagnoregio | Bagnoregio | Lazio | N | village
+Sacro Bosco (Monster Park of Bomarzo) | Bomarzo | Lazio | N | park
+Monte Cassino Abbey | Cassino | Lazio | N | church
+Sperlonga | Sperlonga | Lazio | N | village
+Ponza | Ponza | Lazio | N | island
+Garden of Ninfa | Cisterna di Latina | Lazio | N | garden
+Necropolis of Monterozzi (Tarquinia) | Tarquinia | Lazio | N | heritage
+Banditaccia Necropolis of Cerveteri | Cerveteri | Lazio | N | heritage
+Santa Maria del Popolo | Rome | Lazio | R | church
+Sant'Ignazio (Church of St. Ignatius of Loyola) | Rome | Lazio | R | church
+Chiesa del Gesù (Church of the Gesù) | Rome | Lazio | R | church
+Santa Maria della Vittoria | Rome | Lazio | R | church
+Santa Maria sopra Minerva | Rome | Lazio | R | church
+Tomb of Cecilia Metella | Rome | Lazio | R | monument
+Parco degli Acquedotti (Aqueduct Park) | Rome | Lazio | R | park
+Ponte Milvio | Rome | Lazio | R | bridge
+Galleria Nazionale d'Arte Moderna (GNAM) | Rome | Lazio | R | museum
+Villa Farnesina | Rome | Lazio | R | museum
+Piazza Barberini (Triton Fountain) | Rome | Lazio | R | landmark
+Fontana delle Tartarughe (Turtle Fountain) | Rome | Lazio | R | monument
+Lago Albano (Lake Albano) | Castel Gandolfo | Lazio | R | lake
+Frascati | Frascati | Lazio | R | village
+Villa Gregoriana | Tivoli | Lazio | R | park
+Lake Bracciano (Odescalchi Castle) | Bracciano | Lazio | R | castle
+Villa Lante | Bagnaia | Lazio | R | garden
+Palazzo dei Papi | Viterbo | Lazio | R | palace
+Circeo National Park | San Felice Circeo | Lazio | R | national_park
+Sacro Speco of Subiaco | Subiaco | Lazio | R | church
+## Tuscany
+Florence Cathedral (Duomo) | Florence | Tuscany | W | church
+Uffizi Gallery | Florence | Tuscany | W | museum
+Accademia Gallery (Michelangelo's David) | Florence | Tuscany | W | museum
+Ponte Vecchio | Florence | Tuscany | W | bridge
+Piazza della Signoria | Florence | Tuscany | N | landmark
+Piazzale Michelangelo | Florence | Tuscany | N | viewpoint
+Leaning Tower of Pisa | Pisa | Tuscany | W | tower
+Piazza del Campo | Siena | Tuscany | W | landmark
+Duomo di Siena (Siena Cathedral) | Siena | Tuscany | N | church
+San Gimignano | San Gimignano | Tuscany | W | village
+Val d'Orcia | Pienza | Tuscany | W | landmark
+Chianti Wine Country | Greve in Chianti | Tuscany | N | experience
+Saturnia Hot Springs (Cascate del Mulino) | Saturnia | Tuscany | N | hot_spring
+Campanile di Giotto (Giotto's Bell Tower) | Florence | Tuscany | N | tower
+Florence Baptistery | Florence | Tuscany | N | church
+Palazzo Vecchio | Florence | Tuscany | N | palace
+Palazzo Pitti (Pitti Palace) | Florence | Tuscany | N | palace
+Boboli Gardens | Florence | Tuscany | N | garden
+Basilica of Santa Croce | Florence | Tuscany | N | church
+Basilica of Santa Maria Novella | Florence | Tuscany | N | church
+Medici Chapels | Florence | Tuscany | N | museum
+Bargello (Bargello Museum) | Florence | Tuscany | N | museum
+San Miniato al Monte | Florence | Tuscany | N | church
+Mercato Centrale | Florence | Tuscany | N | market
+Piazza dei Miracoli | Pisa | Tuscany | N | landmark
+Duomo di Pisa (Pisa Cathedral) | Pisa | Tuscany | N | church
+Battistero di San Giovanni (Pisa Baptistery) | Pisa | Tuscany | N | church
+Torre del Mangia | Siena | Tuscany | N | tower
+Palazzo Pubblico | Siena | Tuscany | N | palace
+Palio di Siena | Siena | Tuscany | N | festival
+Pienza | Pienza | Tuscany | N | village
+Montalcino | Montalcino | Tuscany | N | village
+Montepulciano | Montepulciano | Tuscany | N | village
+Bagno Vignoni | San Quirico d'Orcia | Tuscany | N | hot_spring
+Monteriggioni | Monteriggioni | Tuscany | N | village
+Volterra | Volterra | Tuscany | N | village
+Cortona | Cortona | Tuscany | N | village
+Arezzo Old Town (Piazza Grande) | Arezzo | Tuscany | N | landmark
+Lucca City Walls | Lucca | Tuscany | N | heritage
+Piazza dell'Anfiteatro | Lucca | Tuscany | N | landmark
+Torre Guinigi (Guinigi Tower) | Lucca | Tuscany | N | tower
+Elba Island | Portoferraio | Tuscany | N | island
+Viareggio Carnival | Viareggio | Tuscany | N | festival
+Forte dei Marmi | Forte dei Marmi | Tuscany | N | beach
+Carrara Marble Quarries | Carrara | Tuscany | N | experience
+Pitigliano | Pitigliano | Tuscany | N | village
+Abbey of San Galgano | Chiusdino | Tuscany | N | church
+Oltrarno | Florence | Tuscany | R | district
+Brancacci Chapel | Florence | Tuscany | R | church
+Museo Galileo | Florence | Tuscany | R | museum
+Palazzo Medici Riccardi | Florence | Tuscany | R | palace
+San Marco Convent (Museo di San Marco) | Florence | Tuscany | R | museum
+Fiesole | Fiesole | Tuscany | R | village
+Abbey of Sant'Antimo | Montalcino | Tuscany | R | church
+Church of San Francesco (Piero della Francesca frescoes) | Arezzo | Tuscany | R | church
+Duomo di San Martino (Lucca Cathedral) | Lucca | Tuscany | R | church
+Maremma Regional Park | Alberese | Tuscany | R | national_park
+Giglio Island | Isola del Giglio | Tuscany | R | island
+Pinocchio Park | Collodi | Tuscany | R | theme_park
+Abbazia di Monte Oliveto Maggiore | Asciano | Tuscany | R | church
+## Umbria
+Basilica of San Francesco d'Assisi | Assisi | Umbria | W | church
+Assisi | Assisi | Umbria | N | village
+Basilica of Santa Maria degli Angeli (Porziuncola) | Assisi | Umbria | N | church
+Fontana Maggiore | Perugia | Umbria | N | monument
+Palazzo dei Priori | Perugia | Umbria | N | palace
+Orvieto Cathedral | Orvieto | Umbria | N | church
+Saint Patrick's Well | Orvieto | Umbria | N | landmark
+Ponte delle Torri | Spoleto | Umbria | N | bridge
+Palazzo dei Consoli | Gubbio | Umbria | N | palace
+Cascate delle Marmore (Marmore Falls) | Terni | Umbria | N | waterfall
+Lake Trasimeno | Castiglione del Lago | Umbria | N | lake
+Castelluccio di Norcia | Norcia | Umbria | N | landmark
+Spello | Spello | Umbria | N | village
+Rocca Maggiore | Assisi | Umbria | R | castle
+Eremo delle Carceri | Assisi | Umbria | R | church
+Corsa dei Ceri | Gubbio | Umbria | R | festival
+Norcia | Norcia | Umbria | R | village
+Todi | Todi | Umbria | R | village
+Basilica of Santa Rita | Cascia | Umbria | R | church
+## Marche
+Ducal Palace of Urbino | Urbino | Marche | N | palace
+Frasassi Caves | Genga | Marche | N | cave
+Spiaggia delle Due Sorelle | Sirolo | Marche | N | beach
+Ascoli Piceno Old Town (Piazza del Popolo) | Ascoli Piceno | Marche | N | landmark
+Basilica of the Holy House | Loreto | Marche | N | church
+Gradara Castle | Gradara | Marche | N | castle
+Recanati | Recanati | Marche | R | village
+Velvet Beach of Senigallia | Senigallia | Marche | R | beach
+## Veneto & Venice
+St. Mark's Basilica | Venice | Veneto | W | church
+Doge's Palace | Venice | Veneto | W | palace
+Rialto Bridge | Venice | Veneto | W | bridge
+Grand Canal | Venice | Veneto | W | landmark
+Bridge of Sighs | Venice | Veneto | W | bridge
+Burano | Venice | Veneto | W | island
+Murano | Venice | Veneto | N | island
+Venice Carnival | Venice | Veneto | W | festival
+Gondola Ride | Venice | Veneto | N | experience
+Verona Arena | Verona | Veneto | W | monument
+Casa di Giulietta (Juliet's House) | Verona | Veneto | N | landmark
+Lake Garda | Garda | Veneto | W | lake
+Scaliger Castle of Sirmione | Sirmione | Lombardy | N | castle
+Campanile di San Marco (St. Mark's Campanile) | Venice | Veneto | N | tower
+Gallerie dell'Accademia | Venice | Veneto | N | museum
+Peggy Guggenheim Collection | Venice | Veneto | N | museum
+S. Maria della Salute (Basilica of Santa Maria della Salute) | Venice | Veneto | N | church
+La Fenice Theatre (Teatro La Fenice) | Venice | Veneto | N | experience
+Rialto Market | Venice | Veneto | N | market
+San Giorgio Maggiore | Venice | Veneto | N | church
+Libreria Acqua Alta | Venice | Veneto | N | landmark
+Venice Biennale | Venice | Veneto | N | festival
+Piazza delle Erbe, Verona | Verona | Veneto | N | landmark
+Lamberti Tower (Torre dei Lamberti) | Verona | Veneto | N | tower
+Castelvecchio | Verona | Veneto | N | castle
+Ponte Pietra | Verona | Veneto | N | bridge
+Castel San Pietro | Verona | Veneto | N | viewpoint
+Scrovegni Chapel | Padua | Veneto | N | church
+Basilica of St. Anthony | Padua | Veneto | N | church
+Prato della Valle | Padua | Veneto | N | landmark
+Teatro Olimpico | Vicenza | Veneto | N | landmark
+Basilica Palladiana | Vicenza | Veneto | N | landmark
+Villa Capra (La Rotonda) | Vicenza | Veneto | N | heritage
+Gardaland | Castelnuovo del Garda | Veneto | N | theme_park
+Funivia Malcesine Monte Baldo (Monte Baldo Cable Car) | Malcesine | Veneto | N | viewpoint
+Grotte di Catullo | Sirmione | Lombardy | N | heritage
+Riva del Garda | Riva del Garda | Trentino-Alto Adige | N | village
+Limone sul Garda | Limone sul Garda | Lombardy | N | village
+Prosecco Hills | Valdobbiadene | Veneto | N | experience
+Ponte degli Alpini | Bassano del Grappa | Veneto | N | bridge
+Cortina d'Ampezzo | Cortina d'Ampezzo | Veneto | N | village
+Sorapiss Lake (Lago di Sorapis) | Cortina d'Ampezzo | Veneto | N | lake
+Tre Cime di Lavaredo | Auronzo di Cadore | Veneto | N | mountain
+Cadini di Misurina | Auronzo di Cadore | Veneto | N | viewpoint
+Marmolada | Rocca Pietore | Veneto | N | mountain
+Santa Maria Gloriosa dei Frari | Venice | Veneto | R | church
+Scuola Grande di San Rocco | Venice | Veneto | R | heritage
+Ca' d'Oro | Venice | Veneto | R | palace
+Scala Contarini del Bovolo | Venice | Veneto | R | landmark
+Torcello | Venice | Veneto | R | island
+Punta della Dogana | Venice | Veneto | R | museum
+Jewish Ghetto of Venice | Venice | Veneto | R | district
+Basilica of St Zeno | Verona | Veneto | R | church
+Giardino Giusti | Verona | Veneto | R | garden
+Orto Botanico di Padova | Padua | Veneto | R | garden
+Bardolino | Bardolino | Veneto | R | village
+Asolo | Asolo | Veneto | R | village
+Marostica Chess Square | Marostica | Veneto | R | landmark
+Cinque Torri | Cortina d'Ampezzo | Veneto | R | mountain
+## Dolomites & Trentino-Alto Adige
+Lago di Braies (Pragser Wildsee) | Braies | Trentino-Alto Adige | W | lake
+Seceda | Ortisei | Trentino-Alto Adige | N | mountain
+Alpe di Siusi (Seiser Alm) | Castelrotto | Trentino-Alto Adige | N | mountain
+Val Gardena | Ortisei | Trentino-Alto Adige | N | mountain
+Val di Funes (Santa Maddalena) | Funes | Trentino-Alto Adige | N | viewpoint
+Lago di Carezza | Nova Levante | Trentino-Alto Adige | N | lake
+Sella Pass | Selva di Val Gardena | Trentino-Alto Adige | N | mountain
+Lago di Resia (Submerged Bell Tower) | Curon Venosta | Trentino-Alto Adige | N | lake
+Merano Thermal Baths | Merano | Trentino-Alto Adige | N | hot_spring
+Trauttmansdorff Castle Gardens | Merano | Trentino-Alto Adige | N | garden
+South Tyrol Museum of Archaeology (Ötzi) | Bolzano | Trentino-Alto Adige | N | museum
+Lake Molveno | Molveno | Trentino-Alto Adige | N | lake
+Madonna di Campiglio | Madonna di Campiglio | Trentino-Alto Adige | N | village
+Castello del Buonconsiglio | Trento | Trentino-Alto Adige | N | castle
+MUSE Science Museum | Trento | Trentino-Alto Adige | N | museum
+Plan de Corones (Kronplatz) | Brunico | Trentino-Alto Adige | N | mountain
+Messner Mountain Museum Firmian | Bolzano | Trentino-Alto Adige | R | museum
+Renon Earth Pyramids | Renon | Trentino-Alto Adige | R | landmark
+MART | Rovereto | Trentino-Alto Adige | R | museum
+Sass Pordoi | Canazei | Trentino-Alto Adige | R | viewpoint
+## Friuli-Venezia Giulia
+Miramare Castle | Trieste | Friuli-Venezia Giulia | N | castle
+Piazza Unità d'Italia | Trieste | Friuli-Venezia Giulia | N | landmark
+Basilica of Aquileia | Aquileia | Friuli-Venezia Giulia | N | church
+Grotta Gigante | Sgonico | Friuli-Venezia Giulia | R | cave
+Grado | Grado | Friuli-Venezia Giulia | R | beach
+Devil's Bridge | Cividale del Friuli | Friuli-Venezia Giulia | R | bridge
+Piazza della Libertà | Udine | Friuli-Venezia Giulia | R | landmark
+San Giusto Castle | Trieste | Friuli-Venezia Giulia | R | castle
+## Lombardy & the Lakes
+Milan Cathedral (Duomo di Milano) | Milan | Lombardy | W | church
+Galleria Vittorio Emanuele II | Milan | Lombardy | W | landmark
+The Last Supper (Santa Maria delle Grazie) | Milan | Lombardy | W | church
+Teatro alla Scala | Milan | Lombardy | W | experience
+Castello Sforzesco (Sforza Castle) | Milan | Lombardy | N | castle
+Lake Como | Como | Lombardy | W | lake
+Bellagio | Bellagio | Lombardy | N | village
+Pinacoteca di Brera | Milan | Lombardy | N | museum
+Navigli District | Milan | Lombardy | N | district
+Parco Sempione | Milan | Lombardy | N | park
+Bosco Verticale | Milan | Lombardy | N | landmark
+Basilica di Sant'Ambrogio | Milan | Lombardy | N | church
+Quadrilatero della Moda | Milan | Lombardy | N | district
+Leonardo da Vinci Museum of Science and Technology | Milan | Lombardy | N | museum
+Varenna | Varenna | Lombardy | N | village
+Villa del Balbianello | Lenno | Lombardy | N | heritage
+Villa Carlotta | Tremezzo | Lombardy | N | garden
+Monte Isola | Monte Isola | Lombardy | N | island
+Bergamo Città Alta | Bergamo | Lombardy | N | district
+Santa Giulia Museum | Brescia | Lombardy | N | museum
+Palazzo Ducale di Mantova | Mantova (Mantua) | Lombardy | N | palace
+Palazzo Te | Mantova (Mantua) | Lombardy | N | palace
+Torrazzo di Cremona | Cremona | Lombardy | N | tower
+Certosa di Pavia | Certosa di Pavia | Lombardy | N | church
+Bormio Thermal Baths | Bormio | Lombardy | N | hot_spring
+Livigno | Livigno | Lombardy | N | village
+Stelvio Pass | Bormio | Lombardy | N | mountain
+Bernina Express | Tirano | Lombardy | N | experience
+Arco della Pace | Milan | Lombardy | R | monument
+Cimitero Monumentale | Milan | Lombardy | R | heritage
+Fondazione Prada | Milan | Lombardy | R | museum
+Villa Monastero | Varenna | Lombardy | R | garden
+Cattedrale di Santa Maria Assunta (Como Cathedral) | Como | Lombardy | R | church
+Villa Melzi Gardens | Bellagio | Lombardy | R | garden
+Piazza Vecchia | Bergamo | Lombardy | R | landmark
+Colleoni Chapel (Cappella Colleoni) | Bergamo | Lombardy | R | church
+Sabbioneta | Sabbioneta | Lombardy | R | village
+Museo del Violino | Cremona | Lombardy | R | museum
+Ponte Coperto | Pavia | Lombardy | R | bridge
+## Piedmont & Aosta Valley
+Mole Antonelliana | Turin | Piedmont | N | tower
+Turin Egyptian Museum (Museo Egizio) | Turin | Piedmont | N | museum
+Borromean Islands (Isola Bella and Isola Madre) | Stresa | Piedmont | N | island
+Skyway Monte Bianco | Courmayeur | Aosta Valley | N | viewpoint
+Palazzo Madama, Turin | Turin | Piedmont | N | palace
+Piazza San Carlo | Turin | Piedmont | N | landmark
+Royal Palace of Turin | Turin | Piedmont | N | palace
+Cathedral of Saint John the Baptist (Turin Cathedral, Shroud of Turin) | Turin | Piedmont | N | church
+Basilica of Superga | Turin | Piedmont | N | church
+La Venaria Reale (Reggia di Venaria) | Venaria Reale | Piedmont | N | palace
+Museo Nazionale dell'Automobile | Turin | Piedmont | N | museum
+Sacra di San Michele | Sant'Ambrogio di Torino | Piedmont | N | church
+Langhe and Barolo Wine Country | Barolo | Piedmont | N | experience
+Alba White Truffle Fair | Alba | Piedmont | N | festival
+Lake Orta (Orta San Giulio) | Orta San Giulio | Piedmont | N | lake
+Lake Maggiore | Stresa | Piedmont | N | lake
+Gran Paradiso National Park | Cogne | Aosta Valley | N | national_park
+Courmayeur | Courmayeur | Aosta Valley | N | village
+Fort Bard | Bard | Aosta Valley | N | fortress
+Breuil-Cervinia (Matterhorn) | Breuil-Cervinia | Aosta Valley | N | mountain
+Palazzina di Caccia di Stupinigi (Stupinigi Hunting Lodge) | Nichelino | Piedmont | R | palace
+Porta Palazzo Market | Turin | Piedmont | R | market
+Isola dei Pescatori | Stresa | Piedmont | R | island
+Fénis Castle | Fénis | Aosta Valley | R | castle
+## Liguria
+Cinque Terre | Riomaggiore | Liguria | W | village
+Portofino | Portofino | Liguria | W | village
+Manarola | Riomaggiore | Liguria | N | village
+Vernazza | Vernazza | Liguria | N | village
+Portovenere | Portovenere | Liguria | N | village
+San Fruttuoso Abbey | Camogli | Liguria | N | church
+Aquarium (Acquario di Genova) | Genoa | Liguria | N | aquarium
+Via Garibaldi (Palazzi dei Rolli) | Genoa | Liguria | N | heritage
+Boccadasse | Genoa | Liguria | N | village
+Monterosso al Mare | Monterosso al Mare | Liguria | R | beach
+Camogli | Camogli | Liguria | R | village
+Santa Margherita Ligure | Santa Margherita Ligure | Liguria | R | village
+Piazza De Ferrari | Genoa | Liguria | R | landmark
+Cathedral of San Lorenzo (Genoa Cathedral) | Genoa | Liguria | R | church
+Lerici Castle | Lerici | Liguria | R | castle
+Dolceacqua | Dolceacqua | Liguria | R | bridge
+Baia del Silenzio | Sestri Levante | Liguria | R | beach
+## Emilia-Romagna
+Torre degli Asinelli (Two Towers of Bologna) | Bologna | Emilia-Romagna | N | tower
+Museo Ferrari (Ferrari Museum) | Maranello | Emilia-Romagna | W | museum
+Basilica of San Vitale | Ravenna | Emilia-Romagna | N | church
+Piazza Maggiore | Bologna | Emilia-Romagna | N | landmark
+Basilica di San Petronio | Bologna | Emilia-Romagna | N | church
+Fontana di Nettuno (Fountain of Neptune) | Bologna | Emilia-Romagna | N | monument
+Palazzo dell'Archiginnasio (Anatomical Theatre) | Bologna | Emilia-Romagna | N | heritage
+Sanctuary of the Madonna di San Luca | Bologna | Emilia-Romagna | N | church
+Quadrilatero Market of Bologna | Bologna | Emilia-Romagna | N | market
+Enzo Ferrari Home Museum (Museo Enzo Ferrari) | Modena | Emilia-Romagna | N | museum
+Modena Cathedral | Modena | Emilia-Romagna | N | church
+Lamborghini Museum | Sant'Agata Bolognese | Emilia-Romagna | N | museum
+Parma Cathedral | Parma | Emilia-Romagna | N | church
+Teatro Farnese | Parma | Emilia-Romagna | N | heritage
+Mausoleum of Galla Placidia | Ravenna | Emilia-Romagna | N | heritage
+Basilica of Sant'Apollinare Nuovo | Ravenna | Emilia-Romagna | N | church
+Dante's Tomb | Ravenna | Emilia-Romagna | N | monument
+Rimini Beach | Rimini | Emilia-Romagna | N | beach
+Mirabilandia | Ravenna | Emilia-Romagna | N | theme_park
+Castello Estense | Ferrara | Emilia-Romagna | N | castle
+San Leo Fortress | San Leo | Emilia-Romagna | N | fortress
+Seven Churches (Basilica di Santo Stefano) | Bologna | Emilia-Romagna | R | church
+Finestrella di Via Piella | Bologna | Emilia-Romagna | R | viewpoint
+Museo Ducati (Ducati Museum) | Bologna | Emilia-Romagna | R | museum
+Castello di Torrechiara | Langhirano | Emilia-Romagna | R | castle
+Basilica of Sant'Apollinare in Classe | Ravenna | Emilia-Romagna | R | church
+Tiberius Bridge | Rimini | Emilia-Romagna | R | bridge
+Tempio Malatestiano | Rimini | Emilia-Romagna | R | church
+Comacchio | Comacchio | Emilia-Romagna | R | village
+Castell'Arquato | Castell'Arquato | Emilia-Romagna | R | village
+Brisighella | Brisighella | Emilia-Romagna | R | village
+## Abruzzo & Molise
+Rocca Calascio | Calascio | Abruzzo | N | fortress
+Campo Imperatore (Gran Sasso) | L'Aquila | Abruzzo | N | mountain
+Lago di Scanno (Lake Scanno) | Scanno | Abruzzo | N | lake
+Abruzzo National Park | Pescasseroli | Abruzzo | N | national_park
+Trabocchi Coast | Fossacesia | Abruzzo | N | landmark
+Sulmona | Sulmona | Abruzzo | R | village
+Basilica of Santa Maria di Collemaggio | L'Aquila | Abruzzo | R | church
+Fortress of Civitella del Tronto | Civitella del Tronto | Abruzzo | R | fortress
+Termoli Old Town | Termoli | Molise | R | village
+Samnite Theatre of Pietrabbondante | Pietrabbondante | Molise | R | heritage
+## Campania
+Pompeii | Pompei | Campania | W | heritage
+Herculaneum | Ercolano | Campania | W | heritage
+Mount Vesuvius | Naples | Campania | W | mountain
+Amalfi Coast | Positano | Campania | W | landmark
+Positano | Positano | Campania | W | village
+Capri | Capri | Campania | W | island
+Blue Grotto | Capri | Campania | W | cave
+Faraglioni of Capri | Capri | Campania | N | landmark
+Spaccanapoli | Naples | Campania | N | district
+Naples National Archeological Museum | Naples | Campania | N | museum
+Royal Palace of Caserta (Reggia di Caserta) | Caserta | Campania | N | palace
+Paestum | Capaccio Paestum | Campania | N | heritage
+Amalfi Cathedral | Amalfi | Campania | N | church
+Ravello | Ravello | Campania | N | village
+Villa Rufolo | Ravello | Campania | N | garden
+Villa Cimbrone (Terrace of Infinity) | Ravello | Campania | N | viewpoint
+Path of the Gods (Sentiero degli Dei) | Agerola | Campania | N | trail
+Gardens of Augustus | Capri | Campania | N | garden
+Monte Solaro Chairlift | Anacapri | Campania | N | viewpoint
+Castello Aragonese | Ischia | Campania | N | castle
+Procida | Procida | Campania | N | island
+Sorrento | Sorrento | Campania | N | village
+Castel dell'Ovo | Naples | Campania | N | castle
+Castel Nuovo (Maschio Angioino) | Naples | Campania | N | castle
+Castel Sant'Elmo | Naples | Campania | N | fortress
+Piazza del Plebiscito | Naples | Campania | N | landmark
+Galleria Umberto I | Naples | Campania | N | landmark
+Cappella Sansevero (Veiled Christ) | Naples | Campania | N | museum
+Naples Cathedral | Naples | Campania | N | church
+Cloister of Santa Chiara | Naples | Campania | N | church
+San Gregorio Armeno | Naples | Campania | N | market
+Napoli Sotterranea | Naples | Campania | N | heritage
+Certosa e Museo di San Martino | Naples | Campania | N | museum
+Museo di Capodimonte (Capodimonte Museum) | Naples | Campania | N | museum
+Teatro San Carlo | Naples | Campania | N | experience
+Certosa di Padula | Padula | Campania | N | church
+Capo Palinuro | Centola | Campania | N | beach
+Furore Fjord | Furore | Campania | R | beach
+Atrani | Atrani | Campania | R | village
+Villa San Michele | Anacapri | Campania | R | garden
+Poseidon Thermal Gardens | Forio | Campania | R | hot_spring
+Catacombe di San Gennaro (Catacombs of San Gennaro) | Naples | Campania | R | heritage
+Quartieri Spagnoli | Naples | Campania | R | district
+Flavian Amphitheater (Pozzuoli) | Pozzuoli | Campania | R | heritage
+Arechi Castle | Salerno | Campania | R | castle
+## Puglia
+Trulli of Alberobello | Alberobello | Puglia | W | village
+Polignano a Mare (Lama Monachile) | Polignano a Mare | Puglia | N | beach
+Ostuni | Ostuni | Puglia | N | village
+Castel del Monte | Andria | Puglia | N | castle
+Grotte di Castellana | Castellana Grotte | Puglia | N | cave
+Church of the Holy Cross (Basilica di Santa Croce) | Lecce | Puglia | N | church
+Otranto | Otranto | Puglia | N | village
+Gallipoli | Gallipoli | Puglia | N | village
+Capo di Leuca (Santa Maria di Leuca) | Castrignano del Capo | Puglia | N | landmark
+Grotta della Poesia | Melendugno | Puglia | N | landmark
+Locorotondo | Locorotondo | Puglia | N | village
+Monopoli | Monopoli | Puglia | N | village
+Basilica of Saint Nicholas (San Nicola) | Bari | Puglia | N | church
+Bari Vecchia | Bari | Puglia | N | district
+Trani Cathedral | Trani | Puglia | N | church
+Vieste | Vieste | Puglia | N | village
+Baia delle Zagare | Mattinata | Puglia | N | beach
+Sanctuary of Saint Michael the Archangel (Monte Sant'Angelo) | Monte Sant'Angelo | Puglia | N | church
+Isole Tremiti (Tremiti Islands) | Isole Tremiti | Puglia | N | island
+San Giovanni Rotondo (Padre Pio) | San Giovanni Rotondo | Puglia | N | church
+Lecce Cathedral Square (Piazza del Duomo) | Lecce | Puglia | R | landmark
+Roman Amphitheatre of Lecce | Lecce | Puglia | R | heritage
+Otranto Cathedral | Otranto | Puglia | R | church
+Pescoluse (Maldives of Salento) | Salve | Puglia | R | beach
+Cisternino | Cisternino | Puglia | R | village
+Peschici | Peschici | Puglia | R | village
+Foresta Umbra | Vico del Gargano | Puglia | R | national_park
+## Basilicata & Calabria
+Sassi di Matera | Matera | Basilicata | W | district
+Tropea | Tropea | Calabria | N | village
+Murgia Materana Park (Rock Churches) | Matera | Basilicata | N | national_park
+Castelmezzano | Castelmezzano | Basilicata | N | village
+Volo dell'Angelo | Pietrapertosa | Basilicata | N | experience
+Christ the Redeemer of Maratea | Maratea | Basilicata | N | monument
+Craco | Craco | Basilicata | N | village
+Santa Maria dell'Isola | Tropea | Calabria | N | church
+Capo Vaticano | Ricadi | Calabria | N | beach
+Scilla (Chianalea) | Scilla | Calabria | N | village
+Museo Nazionale della Magna Grecia (Riace Bronzes) | Reggio Calabria | Calabria | N | museum
+Le Castella | Isola di Capo Rizzuto | Calabria | N | castle
+Arcomagno | San Nicola Arcella | Calabria | N | beach
+Matera Cathedral | Matera | Basilicata | R | church
+Crypt of the Original Sin | Matera | Basilicata | R | church
+Castle of Melfi | Melfi | Basilicata | R | castle
+Pentedattilo | Melito di Porto Salvo | Calabria | R | village
+Gerace | Gerace | Calabria | R | village
+Sila National Park | Camigliatello Silano | Calabria | R | national_park
+## Sicily
+Mount Etna | Catania | Sicily | W | mountain
+Valley of the Temples | Agrigento | Sicily | W | heritage
+Teatro Antico di Taormina (Ancient Theatre) | Taormina | Sicily | W | heritage
+Isola Bella | Taormina | Sicily | N | beach
+Scala dei Turchi | Realmonte | Sicily | W | landmark
+Cefalù | Cefalù | Sicily | W | village
+Palatine Chapel | Palermo | Sicily | N | church
+Monreale Cathedral | Monreale | Sicily | N | church
+Syracuse (Ortigia) | Syracuse | Sicily | N | island
+Villa Romana del Casale | Piazza Armerina | Sicily | N | heritage
+Aeolian Islands | Lipari | Sicily | N | island
+Stromboli | Stromboli | Sicily | N | mountain
+Rabbit Beach (Spiaggia dei Conigli) | Lampedusa | Sicily | N | beach
+Taormina (Corso Umberto) | Taormina | Sicily | N | village
+Cefalù Cathedral | Cefalù | Sicily | N | church
+Palermo Cathedral | Palermo | Sicily | N | church
+Quattro Canti | Palermo | Sicily | N | landmark
+Teatro Massimo | Palermo | Sicily | N | experience
+Ballarò Market | Palermo | Sicily | N | market
+Catacombe dei Cappuccini (Capuchin Catacombs) | Palermo | Sicily | N | heritage
+Mondello Beach | Palermo | Sicily | N | beach
+Parco Archeologico della Neapolis (Greek Theatre of Syracuse) | Syracuse | Sicily | N | heritage
+Cattedrale della Natività di Maria Santissima (Syracuse Cathedral) | Syracuse | Sicily | N | church
+Ear of Dionysius | Syracuse | Sicily | N | cave
+Noto | Noto | Sicily | N | village
+Noto Cathedral | Noto | Sicily | N | church
+Modica | Modica | Sicily | N | village
+Ragusa Ibla | Ragusa | Sicily | N | district
+Segesta (Doric Temple and Theatre) | Calatafimi-Segesta | Sicily | N | heritage
+Selinunte (Archaeological Park) | Castelvetrano | Sicily | N | heritage
+Erice | Erice | Sicily | N | village
+Trapani Salt Pans | Trapani | Sicily | N | landmark
+San Vito Lo Capo | San Vito Lo Capo | Sicily | N | beach
+Zingaro Nature Reserve | San Vito Lo Capo | Sicily | N | national_park
+Favignana (Egadi Islands) | Favignana | Sicily | N | island
+Vulcano | Vulcano | Sicily | N | island
+Panarea | Panarea | Sicily | N | island
+Pantelleria | Pantelleria | Sicily | N | island
+Piazza del Duomo (Elephant Fountain) | Catania | Sicily | N | landmark
+La Pescheria Fish Market | Catania | Sicily | N | market
+Alcantara Gorges | Motta Camastra | Sicily | N | gorge
+Savoca | Savoca | Sicily | N | village
+Caltagirone Staircase (Scala di Santa Maria del Monte) | Caltagirone | Sicily | N | landmark
+Fontana Pretoria | Palermo | Sicily | R | monument
+Martorana (Santa Maria dell'Ammiraglio) | Palermo | Sicily | R | church
+Fonte Aretusa | Syracuse | Sicily | R | landmark
+Scicli | Scicli | Sicily | R | village
+Marzamemi | Marzamemi | Sicily | R | village
+Vendicari Nature Reserve | Noto | Sicily | R | beach
+Mozia | Marsala | Sicily | R | island
+Salina | Salina | Sicily | R | island
+Castello Ursino | Catania | Sicily | R | castle
+Castelmola | Castelmola | Sicily | R | village
+Necropolis of Pantalica | Sortino | Sicily | R | heritage
+Cavagrande del Cassibile | Avola | Sicily | R | gorge
+Tindari (Sanctuary of the Black Madonna) | Patti | Sicily | R | church
+## Sardinia
+La Pelosa Beach | Stintino | Sardinia | N | beach
+Costa Smeralda | Porto Cervo | Sardinia | W | beach
+Arcipelago di La Maddalena National Park (La Maddalena Archipelago) | La Maddalena | Sardinia | N | island
+Cala Goloritzé | Baunei | Sardinia | N | beach
+Cala Mariolu | Baunei | Sardinia | N | beach
+Cala Luna | Dorgali | Sardinia | N | beach
+Gulf of Orosei | Cala Gonone | Sardinia | N | landmark
+Neptune's Grotto | Alghero | Sardinia | N | cave
+Alghero Old Town | Alghero | Sardinia | N | district
+Su Nuraxi di Barumini | Barumini | Sardinia | N | heritage
+Bastione di Saint Remy | Cagliari | Sardinia | N | landmark
+Chia Beaches (Su Giudeu) | Domus de Maria | Sardinia | N | beach
+Tavolara Island | Olbia | Sardinia | N | island
+Castelsardo | Castelsardo | Sardinia | N | village
+Bosa | Bosa | Sardinia | N | village
+Gorropu Gorge | Urzulei | Sardinia | N | gorge
+Capo Testa (Valle della Luna) | Santa Teresa Gallura | Sardinia | N | landmark
+Capo Caccia | Alghero | Sardinia | R | viewpoint
+Poetto Beach | Cagliari | Sardinia | R | beach
+Cattedrale di Santa Maria di Castello (Cagliari Cathedral) | Cagliari | Sardinia | R | church
+Tharros | Cabras | Sardinia | R | heritage
+Nora | Pula | Sardinia | R | heritage
+Tiscali | Dorgali | Sardinia | R | heritage
+Orgosolo Murals | Orgosolo | Sardinia | R | village
+Mamuthones of Mamoiada | Mamoiada | Sardinia | R | festival
+Spiaggia Rosa (Budelli) | La Maddalena | Sardinia | R | beach
+Is Arutas | Cabras | Sardinia | R | beach
+Elephant Rock | Castelsardo | Sardinia | R | landmark
