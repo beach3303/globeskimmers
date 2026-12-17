@@ -203,6 +203,18 @@
   "to_insert": 324,
   "pinned": 253
  },
+ "TW": {
+  "country": "Taiwan",
+  "folder": "taiwan",
+  "list": "list-2026-12-17.json",
+  "date": "2026-12-17",
+  "places": 350,
+  "to_draw": 343,
+  "stampable_today": 53,
+  "to_promote": 95,
+  "to_insert": 195,
+  "pinned": 0
+ },
  "US": {
   "country": "United States",
   "folder": "united-states",

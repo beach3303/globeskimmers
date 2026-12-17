@@ -1,0 +1,369 @@
+## Taipei
+Taipei 101 | Xinyi | Taipei | W | tower
+National Palace Museum | Shilin | Taipei | W | museum
+Chiang Kai-shek Memorial Hall | Zhongzheng | Taipei | W | monument
+Longshan Temple | Wanhua | Taipei | W | temple
+Shilin Night Market | Shilin | Taipei | W | market
+Elephant Mountain | Xinyi | Taipei | N | viewpoint
+Ximending | Wanhua | Taipei | N | district
+Raohe Street Night Market | Songshan | Taipei | N | market
+Beitou Hot Springs | Beitou | Taipei | N | hot_spring
+Yangmingshan National Park | Beitou | Taipei | N | national_park
+Maokong Gondola | Wenshan | Taipei | N | experience
+Taipei Zoo | Wenshan | Taipei | N | zoo
+Sun Yat-sen Memorial Hall | Xinyi | Taipei | N | monument
+Grand Hotel Taipei | Zhongshan | Taipei | N | landmark
+Xingtian Temple | Zhongshan | Taipei | N | temple
+Dihua Street | Datong | Taipei | N | district
+Taipei Confucius Temple | Datong | Taipei | N | temple
+Dalongdong Baoan Temple | Datong | Taipei | N | temple
+Xiahai City God Temple | Datong | Taipei | N | temple
+Huashan 1914 Creative Park | Zhongzheng | Taipei | N | district
+Songshan Cultural and Creative Park | Xinyi | Taipei | N | district
+Daan Forest Park | Daan | Taipei | N | park
+228 Peace Memorial Park | Zhongzheng | Taipei | N | park
+Presidential Office Building | Zhongzheng | Taipei | N | landmark
+Ningxia Night Market | Datong | Taipei | N | market
+Beitou Geothermal Valley | Beitou | Taipei | N | hot_spring
+Taipei Fine Arts Museum | Zhongshan | Taipei | N | museum
+Songshan Ciyou Temple | Songshan | Taipei | N | temple
+Martyrs' Shrine | Zhongshan | Taipei | N | shrine
+Yongkang Street | Daan | Taipei | N | district
+Ximen Red House | Wanhua | Taipei | N | heritage
+National Taiwan Museum | Zhongzheng | Taipei | N | museum
+Qixing Mountain | Beitou | Taipei | N | mountain
+Bopiliao Old Street | Wanhua | Taipei | R | heritage
+Taipei Botanical Garden | Zhongzheng | Taipei | R | garden
+Beitou Hot Springs Museum | Beitou | Taipei | R | museum
+Qingtiangang Grassland | Shilin | Taipei | R | viewpoint
+Zhinan Temple | Wenshan | Taipei | R | temple
+Guandu Temple | Beitou | Taipei | R | temple
+Treasure Hill Artist Village | Zhongzheng | Taipei | R | village
+## New Taipei
+Jiufen Old Street | Ruifang | New Taipei | W | district
+Shifen Waterfall | Pingxi | New Taipei | W | waterfall
+Shifen Old Street | Pingxi | New Taipei | W | district
+Yehliu Geopark | Wanli | New Taipei | W | landmark
+Tamsui Old Street | Tamsui | New Taipei | N | district
+Fort San Domingo | Tamsui | New Taipei | N | fortress
+Tamsui Fisherman's Wharf | Tamsui | New Taipei | N | landmark
+Pingxi Sky Lantern Festival | Pingxi | New Taipei | N | festival
+Gold Museum Jinguashi | Ruifang | New Taipei | N | museum
+Golden Waterfall | Ruifang | New Taipei | N | waterfall
+Yin Yang Sea | Ruifang | New Taipei | N | viewpoint
+Remains of the Thirteen Levels | Ruifang | New Taipei | N | heritage
+Houtong Cat Village | Ruifang | New Taipei | N | village
+Bitou Cape | Ruifang | New Taipei | N | viewpoint
+Fulong Beach | Gongliao | New Taipei | N | beach
+Yingge Ceramics Old Street | Yingge | New Taipei | N | district
+Sanxia Old Street | Sanxia | New Taipei | N | district
+Sanxia Zushi Temple | Sanxia | New Taipei | N | temple
+Wulai Hot Springs | Wulai | New Taipei | N | hot_spring
+Wulai Waterfall | Wulai | New Taipei | N | waterfall
+Bitan | Xindian | New Taipei | N | lake
+Juming Museum | Jinshan | New Taipei | N | museum
+Dharma Drum Mountain | Jinshan | New Taipei | N | temple
+Laomei Green Reef | Shimen | New Taipei | N | beach
+Lin Family Mansion and Garden | Banqiao | New Taipei | N | garden
+Shenkeng Old Street | Shenkeng | New Taipei | N | district
+Pingxi Old Street | Pingxi | New Taipei | R | district
+Longdong Cape | Gongliao | New Taipei | R | viewpoint
+Yingge Ceramics Museum | Yingge | New Taipei | R | museum
+Wanli Futuro House UFO Village | Wanli | New Taipei | R | landmark
+Jinshan Candlestick Islets | Jinshan | New Taipei | R | viewpoint
+Fuguijiao Lighthouse | Shimen | New Taipei | R | landmark
+Bali Left Bank | Bali | New Taipei | R | district
+Shihsanhang Museum of Archaeology | Bali | New Taipei | R | museum
+Keelung Mountain | Ruifang | New Taipei | R | mountain
+Teapot Mountain Trail | Ruifang | New Taipei | R | mountain
+## Keelung
+Keelung Miaokou Night Market | Ren'ai | Keelung | N | market
+Heping Island | Zhongzheng | Keelung | N | park
+Zhengbin Fishing Port | Zhongzheng | Keelung | N | landmark
+Keelung Mid-Summer Ghost Festival | Ren'ai | Keelung | N | festival
+Keelung Zhongzheng Park | Zhongzheng | Keelung | R | park
+National Museum of Marine Science and Technology | Zhongzheng | Keelung | R | museum
+Keelung Islet | Zhongzheng | Keelung | R | island
+Ershawan Fort | Zhongzheng | Keelung | R | fortress
+Keelung Dianji Temple | Ren'ai | Keelung | R | temple
+Wangyou Valley | Zhongzheng | Keelung | R | viewpoint
+## Taoyuan
+Daxi Old Street | Daxi | Taoyuan | N | district
+Cihu Mausoleum | Daxi | Taoyuan | N | monument
+Shimen Reservoir | Daxi | Taoyuan | N | lake
+Xiao Wulai Waterfall | Fuxing | Taoyuan | N | waterfall
+Lalashan Giant Trees | Fuxing | Taoyuan | N | mountain
+Xpark Aquarium | Zhongli | Taoyuan | N | aquarium
+Window on China Theme Park | Longtan | Taoyuan | N | theme_park
+Taoyuan Martyrs' Shrine | Taoyuan | Taoyuan | N | shrine
+Jiaobanshan Park | Fuxing | Taoyuan | R | park
+Daxi Wood Art Ecomuseum | Daxi | Taoyuan | R | museum
+Zhongli Night Market | Zhongli | Taoyuan | R | market
+Zhuwei Fishing Harbor | Dayuan | Taoyuan | R | landmark
+Longtan Lake | Longtan | Taoyuan | R | lake
+Dongyanshan Forest Recreation Area | Fuxing | Taoyuan | R | park
+## Hsinchu & Miaoli
+Hsinchu City God Temple | Hsinchu City | Hsinchu | N | temple
+Neiwan Old Street | Hengshan | Hsinchu | N | district
+Beipu Old Street | Beipu | Hsinchu | N | district
+Leofoo Village Theme Park | Guanxi | Hsinchu | N | theme_park
+Shei-Pa National Park | Wufeng | Hsinchu | N | national_park
+Dabajian Mountain | Wufeng | Hsinchu | N | mountain
+Smangus | Jianshi | Hsinchu | N | village
+Hsinchu East Gate | Hsinchu City | Hsinchu | R | heritage
+Nanliao Fishing Harbor | Hsinchu City | Hsinchu | R | landmark
+Hsinchu Glass Museum | Hsinchu City | Hsinchu | R | museum
+Emei Lake | Emei | Hsinchu | R | lake
+Nanzhuang Old Street | Nanzhuang | Miaoli | N | district
+Longteng Broken Bridge | Sanyi | Miaoli | N | bridge
+Flying Cow Ranch | Tongxiao | Miaoli | N | experience
+Lion's Head Mountain | Nanzhuang | Miaoli | N | mountain
+Shengxing Old Street | Sanyi | Miaoli | R | district
+Sanyi Wood Sculpture Museum | Sanyi | Miaoli | R | museum
+Tai'an Hot Springs | Tai'an | Miaoli | R | hot_spring
+Guanwu Forest Recreation Area | Tai'an | Miaoli | R | park
+Dahu Strawberry Farms | Dahu | Miaoli | R | experience
+## Taichung
+Fengjia Night Market | Xitun | Taichung | N | market
+Rainbow Village | Nantun | Taichung | N | village
+National Taichung Theater | Xitun | Taichung | N | landmark
+Gaomei Wetlands | Qingshui | Taichung | N | viewpoint
+Miyahara | Central | Taichung | N | heritage
+Taichung Park | North | Taichung | N | park
+Luce Memorial Chapel | Xitun | Taichung | N | church
+Dajia Jenn Lann Temple | Dajia | Taichung | N | temple
+Dajia Mazu Pilgrimage | Dajia | Taichung | N | festival
+Wufeng Lin Family Mansion and Garden | Wufeng | Taichung | N | heritage
+921 Earthquake Museum of Taiwan | Wufeng | Taichung | N | museum
+Lihpao Land | Houli | Taichung | N | theme_park
+National Museum of Natural Science | North | Taichung | N | museum
+Guguan Hot Springs | Heping | Taichung | N | hot_spring
+Dasyueshan National Forest Recreational Area | Heping | Taichung | N | park
+Wuling Farm | Heping | Taichung | N | park
+Xueshan | Heping | Taichung | N | mountain
+Calligraphy Greenway | West | Taichung | R | park
+Shen Ji New Village | West | Taichung | R | district
+Zhongshe Flower Market | Houli | Taichung | R | garden
+National Taiwan Museum of Fine Arts | West | Taichung | R | museum
+Fushoushan Farm | Heping | Taichung | R | park
+Xinshe Castle | Xinshe | Taichung | R | castle
+## Nantou · Sun Moon Lake
+Sun Moon Lake | Yuchi | Nantou | W | lake
+Wenwu Temple | Yuchi | Nantou | N | temple
+Ci'en Pagoda | Yuchi | Nantou | N | tower
+Ita Thao Village | Yuchi | Nantou | N | village
+Formosan Aboriginal Culture Village | Yuchi | Nantou | N | theme_park
+Cingjing Farm | Ren'ai | Nantou | N | park
+Hehuanshan | Ren'ai | Nantou | N | mountain
+Xitou Nature Education Area | Lugu | Nantou | N | park
+Xitou Monster Village | Lugu | Nantou | N | village
+Chung-tai Shan Monastery | Puli | Nantou | N | temple
+Yushan | Xinyi | Nantou | N | mountain
+Yushan National Park | Xinyi | Nantou | N | national_park
+Aowanda Forest Recreation Area | Ren'ai | Nantou | N | park
+Xuanzang Temple | Yuchi | Nantou | R | temple
+Shuishe Pier | Yuchi | Nantou | R | viewpoint
+Xiangshan Visitor Center | Yuchi | Nantou | R | landmark
+Shanlinxi Forest Recreation Area | Zhushan | Nantou | R | park
+Jiji Green Tunnel | Jiji | Nantou | R | trail
+Checheng Timber Village | Shuili | Nantou | R | village
+Paper Dome | Puli | Nantou | R | church
+Taiwan Geographic Center Monument | Puli | Nantou | R | monument
+Dongpu Hot Springs | Xinyi | Nantou | R | hot_spring
+Tataka | Xinyi | Nantou | R | viewpoint
+## Changhua & Yunlin
+Lukang Old Street | Lukang | Changhua | N | district
+Lukang Lungshan Temple | Lukang | Changhua | N | temple
+Lukang Tianhou Temple | Lukang | Changhua | N | temple
+Changhua Great Buddha | Changhua City | Changhua | N | monument
+Changhua Roundhouse | Changhua City | Changhua | R | heritage
+Lukang Folk Arts Museum | Lukang | Changhua | R | museum
+Tianwei Highway Garden | Tianwei | Changhua | R | garden
+Beigang Chaotian Temple | Beigang | Yunlin | N | temple
+Janfusun Fancyworld | Gukeng | Yunlin | N | theme_park
+Xiluo Bridge | Xiluo | Yunlin | N | bridge
+Xiluo Yanping Old Street | Xiluo | Yunlin | R | district
+Caoling Scenic Area | Gukeng | Yunlin | R | gorge
+Huwei Sugar Factory | Huwei | Yunlin | R | heritage
+## Chiayi · Alishan
+Alishan | Alishan | Chiayi | W | mountain
+Alishan Forest Railway | Alishan | Chiayi | N | experience
+Zhushan Sunrise Viewpoint | Alishan | Chiayi | N | viewpoint
+Fenqihu Old Street | Zhuqi | Chiayi | N | district
+Chiayi Hinoki Village | Chiayi City | Chiayi | N | heritage
+Southern Branch of the National Palace Museum | Taibao | Chiayi | N | museum
+Taiping Suspension Bridge | Meishan | Chiayi | N | bridge
+Xingang Fengtian Temple | Xingang | Chiayi | N | temple
+Chiayi Wenhua Road Night Market | Chiayi City | Chiayi | R | market
+Chiayi Sun-Shooting Tower | Chiayi City | Chiayi | R | tower
+Chiayi Old Prison | Chiayi City | Chiayi | R | museum
+Budai High-Heel Wedding Church | Budai | Chiayi | R | landmark
+Shizhuo Trails | Zhuqi | Chiayi | R | trail
+## Tainan
+Anping Fort | Anping | Tainan | N | fortress
+Anping Tree House | Anping | Tainan | N | heritage
+Chihkan Tower | West Central | Tainan | N | heritage
+Confucius Temple | Tainan | Tainan | N | temple
+Shennong Street | West Central | Tainan | N | district
+Anping Old Street | Anping | Tainan | N | district
+Eternal Golden Fortress | Anping | Tainan | N | fortress
+Chimei Museum | Rende | Tainan | N | museum
+Hayashi Department Store | West Central | Tainan | N | heritage
+Grand Mazu Temple | West Central | Tainan | N | temple
+Koxinga Shrine | West Central | Tainan | N | shrine
+Garden Night Market | North | Tainan | N | market
+Sicao Lushe Green Tunnel | Annan | Tainan | N | experience
+Taijiang National Park | Annan | Tainan | N | national_park
+Qigu Salt Mountain | Qigu | Tainan | N | landmark
+Jingzaijiao Tile-paved Salt Fields | Beimen | Tainan | N | heritage
+Guanziling Hot Springs | Baihe | Tainan | N | hot_spring
+Yanshui Beehive Fireworks Festival | Yanshui | Tainan | N | festival
+Nankunshen Daitian Temple | Beimen | Tainan | N | temple
+Tainan Art Museum Building 2 | West Central | Tainan | R | museum
+Water and Fire Cave | Baihe | Tainan | R | landmark
+National Museum of Taiwan History | Annan | Tainan | R | museum
+Caoshan Moon World | Zuozhen | Tainan | R | landmark
+## Kaohsiung
+Lotus Pond Dragon and Tiger Pagodas | Zuoying | Kaohsiung | W | temple
+Fo Guang Shan Buddha Museum | Dashu | Kaohsiung | N | museum
+Fo Guang Shan Monastery | Dashu | Kaohsiung | N | temple
+Pier-2 Art Center | Yancheng | Kaohsiung | N | district
+Liuhe Night Market | Xinxing | Kaohsiung | N | market
+Ruifeng Night Market | Zuoying | Kaohsiung | N | market
+Love River | Qianjin | Kaohsiung | N | experience
+Cijin Island | Cijin | Kaohsiung | N | island
+Dome of Light | Xinxing | Kaohsiung | N | landmark
+85 Sky Tower | Lingya | Kaohsiung | N | tower
+Shoushan | Gushan | Kaohsiung | N | mountain
+Former British Consulate at Takao | Gushan | Kaohsiung | N | heritage
+Sizihwan Bay | Gushan | Kaohsiung | N | beach
+Meinong Hakka Village | Meinong | Kaohsiung | N | village
+Maolin Purple Butterfly Valley | Maolin | Kaohsiung | N | park
+Tianliao Moon World | Tianliao | Kaohsiung | N | landmark
+Weiwuying National Kaohsiung Center for the Arts | Fengshan | Kaohsiung | N | landmark
+Chengcing Lake | Niaosong | Kaohsiung | N | lake
+E-DA Theme Park | Dashu | Kaohsiung | N | theme_park
+Lotus Lake | Zuoying | Kaohsiung | N | lake
+Cihou Fort | Cijin | Kaohsiung | R | fortress
+Spring and Autumn Pavilions | Zuoying | Kaohsiung | R | temple
+Kaohsiung Museum of Fine Arts | Gushan | Kaohsiung | R | museum
+## Pingtung · Kenting
+Kenting National Park | Hengchun | Pingtung | W | national_park
+Eluanbi Lighthouse | Hengchun | Pingtung | N | landmark
+Kenting Street Night Market | Hengchun | Pingtung | N | market
+Longpan Park | Hengchun | Pingtung | N | viewpoint
+Maobitou | Hengchun | Pingtung | N | viewpoint
+Kenting White Sand Bay | Hengchun | Pingtung | N | beach
+South Bay | Hengchun | Pingtung | N | beach
+Chuanfan Rock | Hengchun | Pingtung | N | landmark
+Hengchun Old Town | Hengchun | Pingtung | N | heritage
+National Museum of Marine Biology and Aquarium | Checheng | Pingtung | N | aquarium
+Dapeng Bay | Donggang | Pingtung | N | lake
+Donggang King Boat Festival | Donggang | Pingtung | N | festival
+Little Liuqiu | Liuqiu | Pingtung | N | island
+Wanchin Basilica of the Immaculate Conception | Wanluan | Pingtung | N | church
+Hengchun Chuhuo Eternal Fire | Hengchun | Pingtung | R | landmark
+Jialeshui | Manzhou | Pingtung | R | viewpoint
+Sichongxi Hot Spring | Checheng | Pingtung | R | hot_spring
+Vase Rock | Liuqiu | Pingtung | R | landmark
+Wutai Rukai Village | Wutai | Pingtung | R | village
+## Yilan
+Jiaoxi Hot Springs | Jiaoxi | Yilan | N | hot_spring
+Luodong Night Market | Luodong | Yilan | N | market
+National Center for Traditional Arts | Wujie | Yilan | N | museum
+Lanyang Museum | Toucheng | Yilan | N | museum
+Guishan Island | Toucheng | Yilan | N | island
+Taipingshan Forest Recreation Area | Datong | Yilan | N | park
+Wufengqi Waterfall | Jiaoxi | Yilan | N | waterfall
+Kavalan Distillery | Yuanshan | Yilan | N | experience
+Su'ao Cold Spring | Su'ao | Yilan | N | hot_spring
+Nanfang'ao Fishing Harbor | Su'ao | Yilan | N | landmark
+Wai'ao Beach | Toucheng | Yilan | N | beach
+Yilan International Children's Folklore and Folkgame Festival | Wujie | Yilan | N | festival
+Jiuzhize Hot Springs | Datong | Yilan | R | hot_spring
+Mingchi Forest Recreation Area | Datong | Yilan | R | park
+Dongshan River Water Park | Wujie | Yilan | R | park
+Da-xi Honeymoon Bay | Toucheng | Yilan | R | beach
+## Hualien · Taroko
+Taroko Gorge | Xiulin | Hualien | W | gorge
+Qingshui Cliff | Xiulin | Hualien | N | viewpoint
+Eternal Spring Shrine | Xiulin | Hualien | N | shrine
+Swallow Grotto | Xiulin | Hualien | N | gorge
+Tunnel of Nine Turns | Xiulin | Hualien | N | trail
+Shakadang Trail | Xiulin | Hualien | N | trail
+Baiyang Waterfall | Xiulin | Hualien | N | waterfall
+Zhuilu Old Trail | Xiulin | Hualien | N | trail
+Qixingtan Beach | Xincheng | Hualien | N | beach
+Dongdamen Night Market | Hualien City | Hualien | N | market
+Liyu Lake | Shoufeng | Hualien | N | lake
+Farglory Ocean Park | Shoufeng | Hualien | N | theme_park
+Shitiping | Fengbin | Hualien | N | landmark
+Sixty Stone Mountain | Fuli | Hualien | N | viewpoint
+Tianxiang | Xiulin | Hualien | R | village
+Buluowan | Xiulin | Hualien | R | viewpoint
+Pine Garden | Hualien City | Hualien | R | heritage
+Mugumuyu | Xiulin | Hualien | R | gorge
+Jici Beach | Fengbin | Hualien | R | beach
+Ruisui Hot Springs | Ruisui | Hualien | R | hot_spring
+## Taitung
+Sanxiantai | Chenggong | Taitung | N | bridge
+Luye Highlands | Luye | Taitung | N | viewpoint
+Taiwan International Balloon Festival | Luye | Taitung | N | festival
+Brown Avenue | Chishang | Taitung | N | trail
+Zhiben Hot Springs | Beinan | Taitung | N | hot_spring
+Tiehua Music Village | Taitung City | Taitung | N | district
+Jiaming Lake | Haiduan | Taitung | N | lake
+Taitung Forest Park | Taitung City | Taitung | R | park
+National Museum of Prehistory | Taitung City | Taitung | R | museum
+Jialulan | Taitung City | Taitung | R | viewpoint
+Xiaoyeliu | Taitung City | Taitung | R | landmark
+Water Running Up | Donghe | Taitung | R | landmark
+Taimali Jinzhen Mountain | Taimali | Taitung | R | viewpoint
+Baxian Caves | Changbin | Taitung | R | cave
+## Penghu
+Penghu Great Bridge | Baisha | Penghu | N | bridge
+Magong Tianhou Temple | Magong | Penghu | N | temple
+Xiyu Western Fort | Xiyu | Penghu | N | fortress
+Erkan Village | Xiyu | Penghu | N | village
+Jibei Island | Baisha | Penghu | N | island
+Qimei Twin Hearts Stone Weir | Qimei | Penghu | N | landmark
+Daguoye Columnar Basalt | Xiyu | Penghu | N | landmark
+Penghu Fireworks Festival | Magong | Penghu | N | festival
+Magong Central Street | Magong | Penghu | R | district
+Yuwengdao Lighthouse | Xiyu | Penghu | R | landmark
+Tongpan Island | Magong | Penghu | R | island
+Kuibishan Geopark | Huxi | Penghu | R | landmark
+## Kinmen
+Juguang Tower | Jincheng | Kinmen | N | tower
+Kinmen Kaoliang Liquor Factory | Jinning | Kinmen | N | experience
+Shuitou Village | Jincheng | Kinmen | N | village
+Zhaishan Tunnel | Jincheng | Kinmen | N | heritage
+Shanhou Folk Culture Village | Jinsha | Kinmen | N | village
+Kinmen National Park | Jinning | Kinmen | N | national_park
+Deyue Tower | Jincheng | Kinmen | R | tower
+Mashan Observation Post | Jinsha | Kinmen | R | viewpoint
+Beishan Broadcasting Wall | Jinning | Kinmen | R | monument
+Guningtou Battle Museum | Jinning | Kinmen | R | museum
+Jiugong Tunnel | Lieyu | Kinmen | R | heritage
+## Matsu
+Beihai Tunnel | Nangan | Lienchiang | N | heritage
+Matsu Blue Tears | Nangan | Lienchiang | N | experience
+Qinbi Village | Beigan | Lienchiang | N | village
+Mazu Giant Statue | Nangan | Lienchiang | N | monument
+Dahan Stronghold | Nangan | Lienchiang | R | heritage
+Iron Fort | Nangan | Lienchiang | R | fortress
+Dongyong Lighthouse | Dongyin | Lienchiang | R | landmark
+Andong Tunnel | Dongyin | Lienchiang | R | heritage
+Daqiu Island | Beigan | Lienchiang | R | island
+## Green Island & Orchid Island
+Green Island | Lüdao | Taitung | N | island
+Zhaori Saltwater Hot Springs | Lüdao | Taitung | N | hot_spring
+Green Island Human Rights Memorial Park | Lüdao | Taitung | R | museum
+Green Island Lighthouse | Lüdao | Taitung | R | landmark
+Pekingese Dog and Sleeping Beauty Rock | Lüdao | Taitung | R | landmark
+Green Island Little Great Wall | Lüdao | Taitung | R | viewpoint
+Orchid Island | Lanyu | Taitung | N | island
+Lanyu Flying Fish Festival | Lanyu | Taitung | N | festival
+Lanyu Lighthouse | Lanyu | Taitung | R | landmark
+Yeyin Tao Underground Houses | Lanyu | Taitung | R | heritage
+Dongqing Bay | Lanyu | Taitung | R | beach
