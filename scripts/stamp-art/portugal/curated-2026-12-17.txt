@@ -1,0 +1,391 @@
+## Lisbon
+Belém Tower | Lisbon | Lisbon | W | tower
+Jerónimos Monastery | Lisbon | Lisbon | W | church
+São Jorge Castle | Lisbon | Lisbon | W | castle
+Praça do Comércio | Lisbon | Lisbon | W | landmark
+Alfama | Lisbon | Lisbon | W | district
+Tram 28 | Lisbon | Lisbon | W | experience
+Santa Justa Lift | Lisbon | Lisbon | W | landmark
+Monument to the Discoveries | Lisbon | Lisbon | W | monument
+Pastéis de Belém | Lisbon | Lisbon | W | experience
+Ponte 25 de Abril | Lisbon | Lisbon | W | bridge
+Oceanário de Lisboa | Lisbon | Lisbon | W | aquarium
+Cristo Rei | Almada | Lisbon | W | monument
+Lisbon Cathedral | Lisbon | Lisbon | N | church
+Rossio Square | Lisbon | Lisbon | N | landmark
+Bairro Alto | Lisbon | Lisbon | N | district
+Chiado | Lisbon | Lisbon | N | district
+LX Factory | Lisbon | Lisbon | N | district
+Mercado da Ribeira (Time Out Market) | Lisbon | Lisbon | N | market
+Carmo Convent | Lisbon | Lisbon | N | church
+Miradouro da Senhora do Monte | Lisbon | Lisbon | N | viewpoint
+Miradouro de Sta. Luzia | Lisbon | Lisbon | N | viewpoint
+Miradouro das Portas do Sol | Lisbon | Lisbon | N | viewpoint
+Miradouro de São Pedro de Alcântara | Lisbon | Lisbon | N | viewpoint
+Panteão Nacional | Lisbon | Lisbon | N | monument
+Museu Nacional do Azulejo | Lisbon | Lisbon | N | museum
+Museu Nacional dos Coches | Lisbon | Lisbon | N | museum
+MAAT | Lisbon | Lisbon | N | museum
+Calouste Gulbenkian Museum | Lisbon | Lisbon | N | museum
+Museu Nacional de Arte Antiga | Lisbon | Lisbon | N | museum
+Parque das Nações | Lisbon | Lisbon | N | district
+Vasco da Gama Bridge | Lisbon | Lisbon | N | bridge
+Aqueduto das Águas Livres | Lisbon | Lisbon | N | monument
+Jardim Zoológico de Lisboa | Lisbon | Lisbon | N | zoo
+Parque Eduardo VII | Lisbon | Lisbon | N | park
+Praça Marquês de Pombal | Lisbon | Lisbon | N | landmark
+Avenida da Liberdade | Lisbon | Lisbon | N | district
+Elevador da Bica | Lisbon | Lisbon | N | experience
+Igreja de São Roque | Lisbon | Lisbon | N | church
+Basílica da Estrela | Lisbon | Lisbon | N | church
+Igreja de São Vicente de Fora | Lisbon | Lisbon | N | church
+Palácio Nacional da Ajuda | Lisbon | Lisbon | N | palace
+Museu do Fado | Lisbon | Lisbon | N | museum
+Rua Augusta Arch | Lisbon | Lisbon | N | monument
+Palácio Fronteira | Lisbon | Lisbon | N | palace
+Miradouro da Graça | Lisbon | Lisbon | R | viewpoint
+Mouraria | Lisbon | Lisbon | R | district
+Feira da Ladra | Lisbon | Lisbon | R | market
+Jardim da Estrela | Lisbon | Lisbon | R | garden
+Lisbon Botanical Gardens | Lisbon | Lisbon | R | garden
+Rossio Station | Lisbon | Lisbon | R | heritage
+## Sintra, Cascais & the Lisbon Coast
+Pena Palace | Sintra | Lisbon | W | palace
+Quinta da Regaleira | Sintra | Lisbon | W | palace
+Cabo da Roca | Sintra | Lisbon | W | viewpoint
+Moorish Castle | Sintra | Lisbon | N | castle
+Sintra National Palace | Sintra | Lisbon | N | palace
+Palácio de Monserrate | Sintra | Lisbon | N | palace
+Sintra Old Town | Sintra | Lisbon | N | district
+Azenhas do Mar | Sintra | Lisbon | N | village
+Palace of Queluz | Sintra | Lisbon | N | palace
+Cascais | Cascais | Lisbon | N | district
+Boca do Inferno | Cascais | Lisbon | N | viewpoint
+Praia do Guincho | Cascais | Lisbon | N | beach
+Estoril Casino | Estoril | Lisbon | N | landmark
+Mafra National Palace | Mafra | Lisbon | N | palace
+Ericeira | Ericeira | Lisbon | N | village
+Praia de Ribeira d'Ilhas | Ericeira | Lisbon | N | beach
+Arrábida Nature Park | Setúbal | Lisbon | N | national_park
+Praia de Galapinhos | Setúbal | Lisbon | N | beach
+Portinho da Arrábida | Setúbal | Lisbon | N | beach
+Mercado do Livramento | Setúbal | Lisbon | N | market
+Sado Estuary Dolphins | Setúbal | Lisbon | N | experience
+Sesimbra | Sesimbra | Lisbon | N | village
+Cabo Espichel | Sesimbra | Lisbon | N | viewpoint
+Praia da Costa da Caparica | Almada | Lisbon | N | beach
+Convento dos Capuchos | Sintra | Lisbon | R | church
+Palácio de Seteais | Sintra | Lisbon | R | palace
+Praia da Ursa | Sintra | Lisbon | R | beach
+Cidadela de Cascais | Cascais | Lisbon | R | fortress
+Casa das Histórias Paula Rego | Cascais | Lisbon | R | museum
+Praia de Carcavelos | Carcavelos | Lisbon | R | beach
+Convento da Arrábida | Setúbal | Lisbon | R | church
+Castelo de Sesimbra | Sesimbra | Lisbon | R | castle
+Praia do Meco | Sesimbra | Lisbon | R | beach
+Castelo de Palmela | Palmela | Lisbon | R | castle
+José Maria da Fonseca Winery | Azeitão | Lisbon | R | experience
+## Porto
+Dom Luís I Bridge | Porto | North | W | bridge
+Ribeira | Porto | North | W | district
+Livraria Lello | Porto | North | W | landmark
+Clérigos Tower | Porto | North | W | tower
+São Bento Railway Station | Porto | North | W | landmark
+Port Wine Cellars of Gaia | Vila Nova de Gaia | North | W | experience
+Sé do Porto | Porto | North | N | church
+Palácio da Bolsa | Porto | North | N | palace
+Igreja de São Francisco | Porto | North | N | church
+Cais de Gaia | Vila Nova de Gaia | North | N | district
+Mosteiro da Serra do Pilar | Vila Nova de Gaia | North | N | viewpoint
+Carmo Church | Porto | North | N | church
+Casa da Música | Porto | North | N | landmark
+Fundação de Serralves | Porto | North | N | museum
+Jardins do Palácio de Cristal | Porto | North | N | garden
+Mercado do Bolhão | Porto | North | N | market
+Avenida dos Aliados | Porto | North | N | landmark
+Capela das Almas | Porto | North | N | church
+Majestic Café | Porto | North | N | experience
+Foz do Douro | Porto | North | N | district
+Jardim do Morro | Vila Nova de Gaia | North | N | viewpoint
+Douro Six Bridges Cruise | Porto | North | N | experience
+Igreja de Santo Ildefonso | Porto | North | N | church
+WOW Porto | Vila Nova de Gaia | North | N | museum
+Rua das Flores | Porto | North | N | district
+Castelo de Santa Maria da Feira | Santa Maria da Feira | North | N | castle
+Passadiços do Paiva | Arouca | North | N | trail
+516 Arouca Bridge | Arouca | North | N | bridge
+Castelo do Queijo | Porto | North | R | fortress
+Miradouro da Vitória | Porto | North | R | viewpoint
+Teleférico de Gaia | Vila Nova de Gaia | North | R | experience
+Museu Nacional Soares dos Reis | Porto | North | R | museum
+Praia de Matosinhos | Matosinhos | North | R | beach
+Piscina das Marés | Leça da Palmeira | North | R | landmark
+Porto Tram Line 1 | Porto | North | R | experience
+## The North: Minho, Douro & Trás-os-Montes
+Douro Valley | Peso da Régua | North | W | heritage
+Bom Jesus do Monte | Braga | North | W | church
+Peneda-Gerês National Park | Terras de Bouro | North | W | national_park
+Guimarães Castle | Guimarães | North | N | castle
+Paço dos Duques de Bragança | Guimarães | North | N | palace
+Guimarães Historic Centre | Guimarães | North | N | heritage
+Braga Cathedral | Braga | North | N | church
+Santuário do Sameiro | Braga | North | N | church
+Cascata do Arado | Terras de Bouro | North | N | waterfall
+Cascata do Tahiti | Terras de Bouro | North | N | waterfall
+Miradouro da Pedra Bela | Terras de Bouro | North | N | viewpoint
+Soajo | Arcos de Valdevez | North | N | village
+Santuário da Senhora da Peneda | Melgaço | North | N | church
+Santuário de Sta. Luzia | Viana do Castelo | North | N | church
+Ponte de Lima Roman Bridge | Ponte de Lima | North | N | bridge
+Fortaleza de Valença | Valença | North | N | fortress
+Barcelos Market | Barcelos | North | N | market
+Ponte de São Gonçalo | Amarante | North | N | bridge
+Pinhão | Alijó | North | N | village
+Miradouro de São Leonardo de Galafura | Peso da Régua | North | N | viewpoint
+Miradouro de Casal de Loivos | Alijó | North | N | viewpoint
+Santuário dos Remédios | Lamego | North | N | church
+Casa de Mateus | Vila Real | North | N | palace
+Côa Valley Rock Art | Vila Nova de Foz Côa | North | N | heritage
+Castelo de Bragança | Bragança | North | N | castle
+Douro International Natural Park | Miranda do Douro | North | N | national_park
+Chaves Roman Bridge | Chaves | North | N | bridge
+Fisgas de Ermelo | Mondim de Basto | North | N | waterfall
+Santuário da Penha | Guimarães | North | R | viewpoint
+Vila do Gerês | Terras de Bouro | North | R | village
+Castelo de Lindoso | Ponte da Barca | North | R | castle
+Quinta do Seixo | Tabuaço | North | R | experience
+Quinta da Pacheca | Lamego | North | R | experience
+Museu do Douro | Peso da Régua | North | R | museum
+Montesinho Natural Park | Bragança | North | R | national_park
+Rio de Onor | Bragança | North | R | village
+Concatedral de Miranda do Douro | Miranda do Douro | North | R | church
+Castelo de Chaves | Chaves | North | R | castle
+## Centre
+University of Coimbra | Coimbra | Centre | W | heritage
+Joanina Library | Coimbra | Centre | W | landmark
+Castelo de Óbidos | Óbidos | Centre | W | castle
+Nazaré Big Waves (Praia do Norte) | Nazaré | Centre | W | beach
+Sanctuary of Fátima | Fátima | Centre | W | church
+Mosteiro da Batalha | Batalha | Centre | W | church
+Monastery of Alcobaça | Alcobaça | Centre | W | church
+Convent of Christ | Tomar | Centre | W | church
+Sé Velha de Coimbra | Coimbra | Centre | N | church
+Mosteiro de Sta. Cruz | Coimbra | Centre | N | church
+Portugal dos Pequenitos | Coimbra | Centre | N | theme_park
+Conímbriga Roman Ruins | Condeixa-a-Nova | Centre | N | heritage
+Ria de Aveiro | Aveiro | Centre | N | experience
+Aveiro Moliceiro Boats | Aveiro | Centre | N | experience
+Costa Nova Striped Houses | Ílhavo | Centre | N | village
+Óbidos Medieval Town | Óbidos | Centre | N | village
+Sítio da Nazaré | Nazaré | Centre | N | viewpoint
+Nazaré Funicular | Nazaré | Centre | N | experience
+Praia da Nazaré | Nazaré | Centre | N | beach
+Forte de São Miguel Arcanjo | Nazaré | Centre | N | fortress
+Santuário de Nossa Senhora da Nazaré | Nazaré | Centre | N | church
+Chapel of the Apparitions | Fátima | Centre | N | church
+Basilica of the Most Holy Trinity | Fátima | Centre | N | church
+Basilica of Our Lady of the Rosary | Fátima | Centre | N | church
+Grutas de Mira de Aire | Mira de Aire | Centre | N | cave
+Castelo de Almourol | Vila Nova da Barquinha | Centre | N | castle
+Festa dos Tabuleiros | Tomar | Centre | N | festival
+Castelo de Leiria | Leiria | Centre | N | castle
+Berlengas Islands | Peniche | Centre | N | island
+Serra da Estrela Natural Park | Seia | Centre | N | national_park
+Torre, Serra da Estrela | Seia | Centre | N | mountain
+Covão dos Conchos | Seia | Centre | N | lake
+Poço do Inferno | Manteigas | Centre | N | waterfall
+Monsanto | Idanha-a-Nova | Centre | N | village
+Piódão | Arganil | Centre | N | village
+Sortelha | Sabugal | Centre | N | village
+Almeida Star Fortress | Almeida | Centre | N | fortress
+Castelo Rodrigo | Figueira de Castelo Rodrigo | Centre | N | village
+Guarda Cathedral | Guarda | Centre | N | church
+Sé de Viseu | Viseu | Centre | N | church
+Palácio do Buçaco | Luso | Centre | N | palace
+São Martinho do Porto Bay | São Martinho do Porto | Centre | N | beach
+Portas de Ródão | Vila Velha de Ródão | Centre | N | gorge
+Coimbra Botanical Garden | Coimbra | Centre | R | garden
+Quinta das Lágrimas | Coimbra | Centre | R | garden
+Farol da Barra | Ílhavo | Centre | R | landmark
+Lagoa de Óbidos | Óbidos | Centre | R | lake
+Synagogue of Tomar | Tomar | Centre | R | heritage
+Fortaleza de Peniche | Peniche | Centre | R | fortress
+Praia dos Supertubos | Peniche | Centre | R | beach
+Talasnal | Lousã | Centre | R | village
+Castelo de Belmonte | Belmonte | Centre | R | castle
+Mata do Buçaco | Luso | Centre | R | park
+Foz do Arelho | Caldas da Rainha | Centre | R | beach
+Dornes | Ferreira do Zêzere | Centre | R | village
+## Alentejo
+Roman Temple of Évora | Évora | Alentejo | W | monument
+Capela dos Ossos | Évora | Alentejo | W | church
+Monsaraz | Reguengos de Monsaraz | Alentejo | N | village
+Cathedral of Évora | Évora | Alentejo | N | church
+Praça do Giraldo | Évora | Alentejo | N | landmark
+Almendres Cromlech | Évora | Alentejo | N | heritage
+Évora Historic Centre | Évora | Alentejo | N | heritage
+Alqueva Great Lake | Reguengos de Monsaraz | Alentejo | N | lake
+Marvão | Marvão | Alentejo | N | village
+Vila de Castelo de Vide | Castelo de Vide | Alentejo | N | village
+Amoreira Aqueduct | Elvas | Alentejo | N | monument
+Forte de Nossa Senhora da Graça | Elvas | Alentejo | N | fortress
+Castelo de Estremoz | Estremoz | Alentejo | N | castle
+Paço Ducal de Vila Viçosa | Vila Viçosa | Alentejo | N | palace
+Beja Castle | Beja | Alentejo | N | castle
+Mértola | Mértola | Alentejo | N | village
+Praia da Comporta | Grândola | Alentejo | N | beach
+Tróia Peninsula | Grândola | Alentejo | N | beach
+Porto Covo | Sines | Alentejo | N | village
+Vila Nova de Milfontes | Odemira | Alentejo | N | village
+Praia da Zambujeira do Mar | Odemira | Alentejo | N | beach
+Fishermen's Trail (Rota Vicentina) | Odemira | Alentejo | N | trail
+Dark Sky Alqueva | Reguengos de Monsaraz | Alentejo | R | experience
+Herdade do Esporão | Reguengos de Monsaraz | Alentejo | R | experience
+Sinagoga de Castelo de Vide | Castelo de Vide | Alentejo | R | heritage
+Castle of Elvas | Elvas | Alentejo | R | castle
+Castelo de Arraiolos | Arraiolos | Alentejo | R | castle
+Serpa | Serpa | Alentejo | R | village
+Praia do Pego, Comporta | Grândola | Alentejo | R | beach
+Roman Ruins of Tróia | Grândola | Alentejo | R | heritage
+Miróbriga Ruins | Santiago do Cacém | Alentejo | R | heritage
+Ilha do Pessegueiro | Sines | Alentejo | R | island
+Cabo Sardão | Odemira | Alentejo | R | viewpoint
+## Algarve
+Benagil Cave | Lagoa | Algarve | W | cave
+Praia da Marinha | Lagoa | Algarve | W | beach
+Ponta da Piedade | Lagos | Algarve | W | viewpoint
+Cabo de São Vicente | Vila do Bispo | Algarve | W | viewpoint
+Ria Formosa Natural Park | Faro | Algarve | W | national_park
+Fortaleza de Sagres | Vila do Bispo | Algarve | N | fortress
+Lagos Old Town | Lagos | Algarve | N | district
+Praia Dona Ana | Lagos | Algarve | N | beach
+Praia do Camilo | Lagos | Algarve | N | beach
+Praia do Amado | Aljezur | Algarve | N | beach
+Praia de Odeceixe | Aljezur | Algarve | N | beach
+Carvoeiro | Lagoa | Algarve | N | village
+Algar Seco | Lagoa | Algarve | N | viewpoint
+Seven Hanging Valleys Trail | Lagoa | Algarve | N | trail
+Praia da Falésia | Albufeira | Algarve | N | beach
+Albufeira Old Town | Albufeira | Algarve | N | district
+Zoomarine | Guia | Algarve | N | theme_park
+Praia da Rocha | Portimão | Algarve | N | beach
+Alvor | Portimão | Algarve | N | village
+Castelo de Silves | Silves | Algarve | N | castle
+Fóia | Monchique | Algarve | N | viewpoint
+Vilamoura Marina | Vilamoura | Algarve | N | district
+Loulé Market | Loulé | Algarve | N | market
+Faro Old Town | Faro | Algarve | N | district
+Faro Cathedral | Faro | Algarve | N | church
+Faro Bone Chapel | Faro | Algarve | N | church
+Ilha Deserta | Faro | Algarve | N | island
+Ilha de Tavira | Tavira | Algarve | N | island
+Praia do Barril | Tavira | Algarve | N | beach
+Tavira Old Town | Tavira | Algarve | N | district
+Cacela Velha | Vila Real de Santo António | Algarve | N | village
+Olhão Market | Olhão | Algarve | N | market
+Ferragudo | Lagoa | Algarve | N | village
+Meia Praia | Lagos | Algarve | R | beach
+Mercado de Escravos | Lagos | Algarve | R | museum
+Praia da Luz | Lagos | Algarve | R | beach
+Praia da Bordeira | Aljezur | Algarve | R | beach
+Praia da Arrifana | Aljezur | Algarve | R | beach
+Castelo de Paderne | Albufeira | Algarve | R | castle
+Caldas de Monchique | Monchique | Algarve | R | hot_spring
+Monchique | Monchique | Algarve | R | village
+Alte | Loulé | Algarve | R | village
+Palácio de Estoi | Faro | Algarve | R | palace
+Roman Ruins of Milreu | Faro | Algarve | R | heritage
+Ilha da Culatra | Faro | Algarve | R | island
+Tavira Roman Bridge | Tavira | Algarve | R | bridge
+Castelo de Castro Marim | Castro Marim | Algarve | R | castle
+## Madeira
+Pico do Arieiro | Funchal | Madeira | W | viewpoint
+Cabo Girão | Câmara de Lobos | Madeira | W | viewpoint
+Monte Toboggan | Funchal | Madeira | W | experience
+Levada das 25 Fontes | Calheta | Madeira | W | trail
+Pico Ruivo | Santana | Madeira | N | mountain
+Vereda do Areeiro | Santana | Madeira | N | trail
+Monte Palace Tropical Garden | Funchal | Madeira | N | garden
+Funchal Cable Car | Funchal | Madeira | N | experience
+Mercado dos Lavradores | Funchal | Madeira | N | market
+Rua de Santa Maria Painted Doors | Funchal | Madeira | N | district
+Madeira Botanical Garden | Funchal | Madeira | N | garden
+Blandy's Wine Lodge | Funchal | Madeira | N | experience
+Câmara de Lobos | Câmara de Lobos | Madeira | N | village
+Curral das Freiras | Câmara de Lobos | Madeira | N | village
+Eira do Serrado | Câmara de Lobos | Madeira | N | viewpoint
+Levada do Caldeirão Verde | Santana | Madeira | N | trail
+Vereda dos Balcões | Santana | Madeira | N | viewpoint
+Fanal | Porto Moniz | Madeira | N | park
+Piscinas Naturais do Porto Moniz | Porto Moniz | Madeira | N | experience
+Véu da Noiva | Seixal | Madeira | N | waterfall
+Casas Típicas de Santana | Santana | Madeira | N | village
+Ponta de S. Lourenço | Machico | Madeira | N | viewpoint
+Grutas de São Vicente | São Vicente | Madeira | N | cave
+Madeira Whale Watching | Funchal | Madeira | N | experience
+Festa da Flor | Funchal | Madeira | N | festival
+Funchal New Year's Eve Fireworks | Funchal | Madeira | N | festival
+Praia do Porto Santo | Vila Baleira | Porto Santo | N | beach
+Sé do Funchal | Funchal | Madeira | R | church
+CR7 Museum | Funchal | Madeira | R | museum
+Cascata do Risco | Calheta | Madeira | R | waterfall
+Paul da Serra | Calheta | Madeira | R | viewpoint
+Piscinas Naturais do Seixal | Seixal | Madeira | R | experience
+Ponta do Sol | Ponta do Sol | Madeira | R | village
+Farol da Ponta do Pargo | Calheta | Madeira | R | landmark
+Teleférico das Achadas da Cruz | Porto Moniz | Madeira | R | experience
+Garajau Christ Statue | Caniço | Madeira | R | monument
+Pico de Ana Ferreira | Vila Baleira | Porto Santo | R | viewpoint
+Casa Colombo Museum | Vila Baleira | Porto Santo | R | museum
+## Azores
+Sete Cidades | Ponta Delgada | São Miguel | W | lake
+Miradouro da Vista do Rei | Ponta Delgada | São Miguel | W | viewpoint
+Lagoa do Fogo | Ribeira Grande | São Miguel | W | lake
+Furnas | Povoação | São Miguel | W | village
+Mount Pico | Madalena | Pico | W | mountain
+Angra do Heroísmo Historic Centre | Angra do Heroísmo | Terceira | W | heritage
+Lagoa das Furnas | Povoação | São Miguel | N | lake
+Parque Terra Nostra | Povoação | São Miguel | N | garden
+Caldeiras das Furnas | Povoação | São Miguel | N | hot_spring
+Poça da Dona Beija | Povoação | São Miguel | N | hot_spring
+Cozido das Furnas | Povoação | São Miguel | N | experience
+Portas da Cidade | Ponta Delgada | São Miguel | N | landmark
+Ponta da Ferraria | Ponta Delgada | São Miguel | N | hot_spring
+Miradouro da Grota do Inferno | Ponta Delgada | São Miguel | N | viewpoint
+Chá Gorreana | Ribeira Grande | São Miguel | N | experience
+Miradouro da Ponta do Sossego | Nordeste | São Miguel | N | viewpoint
+Ilhéu de Vila Franca do Campo | Vila Franca do Campo | São Miguel | N | island
+Azores Whale Watching | Ponta Delgada | São Miguel | N | experience
+Monte Brasil | Angra do Heroísmo | Terceira | N | viewpoint
+Fortress of São João Baptista | Angra do Heroísmo | Terceira | N | fortress
+Algar do Carvão | Angra do Heroísmo | Terceira | N | cave
+Piscinas Naturais dos Biscoitos | Praia da Vitória | Terceira | N | beach
+Miradouro da Serra do Cume | Praia da Vitória | Terceira | N | viewpoint
+Pico Island Vineyard Culture | Madalena | Pico | N | heritage
+Gruta das Torres | Madalena | Pico | N | cave
+Marina da Horta | Horta | Faial | N | landmark
+Peter Café Sport | Horta | Faial | N | experience
+Capelinhos volcano | Horta | Faial | N | mountain
+Caldeira do Faial | Horta | Faial | N | viewpoint
+Fajã dos Cubres | Calheta | São Jorge | N | village
+Fajã da Caldeira de Santo Cristo | Calheta | São Jorge | N | village
+Poço da Alagoinha | Lajes das Flores | Flores | N | waterfall
+Rocha dos Bordões | Lajes das Flores | Flores | N | landmark
+Caldeirão do Corvo | Vila do Corvo | Corvo | N | viewpoint
+Furna do Enxofre | Santa Cruz da Graciosa | Graciosa | N | cave
+Barreiro da Faneca | Vila do Porto | Santa Maria | N | viewpoint
+Baía de S. Lourenço | Vila do Porto | Santa Maria | N | viewpoint
+Praia dos Mosteiros | Ponta Delgada | São Miguel | R | beach
+Salto do Prego | Povoação | São Miguel | R | waterfall
+Praia de Santa Bárbara | Ribeira Grande | São Miguel | R | beach
+Cathedral of Angra do Heroísmo | Angra do Heroísmo | Terceira | R | church
+Museu dos Baleeiros | Lajes do Pico | Pico | R | museum
+Arcos do Cachorro | Madalena | Pico | R | landmark
+Monte da Guia | Horta | Faial | R | viewpoint
+Praia de Porto Pim | Horta | Faial | R | beach
+Velas | Velas | São Jorge | R | village
+Poça Simão Dias | Velas | São Jorge | R | beach
+Fajã Grande | Lajes das Flores | Flores | R | village
+Cascata do Poço do Bacalhau | Lajes das Flores | Flores | R | waterfall
+Vila do Corvo | Vila do Corvo | Corvo | R | village
+Termas do Carapacho | Santa Cruz da Graciosa | Graciosa | R | hot_spring
