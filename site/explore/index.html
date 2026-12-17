@@ -91,7 +91,7 @@ button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px so
 .ocean{font-family:var(--serif);font-style:italic;fill:#5E7A8A;opacity:.75;letter-spacing:.18em;pointer-events:none}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .ocean{fill:#8FA6B5} }
 :root[data-theme="dark"] .ocean{fill:#8FA6B5}
-.compass{position:absolute;right:max(12px,env(safe-area-inset-right,0px));top:calc(env(safe-area-inset-top,0px) + 200px);width:46px;height:46px;opacity:.75;pointer-events:none;color:var(--label)}
+.compass{position:absolute;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(var(--sheet-h,46vh) + 14px);transition:bottom .35s ease;width:46px;height:46px;opacity:.75;pointer-events:none;color:var(--label)}
 /* top chrome */
 .top{position:absolute;left:0;right:0;top:0;padding:calc(env(safe-area-inset-top,0px) + 10px) max(12px,env(safe-area-inset-right,0px)) 0 max(12px,env(safe-area-inset-left,0px));display:flex;gap:8px;align-items:center;z-index:5}
 .search{flex:1;min-width:0;overflow:hidden;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 12px;box-shadow:var(--shadow)}
@@ -252,7 +252,7 @@ a.btn{text-decoration:none}
   .top{right:440px}
   .chips{right:440px}
   .fabs{right:calc(440px + 14px)}
-  .compass{right:calc(440px + 14px)}
+  .compass{bottom:24px!important}
   .gallery figure{height:280px}
 }
 @media (prefers-reduced-motion: reduce){ *{animation:none!important;transition:none!important} }
@@ -431,8 +431,8 @@ const toXY=p=>transform.apply(flat([p.lo,p.la]));
 function setTransform(t){ guard=true; svg.call(zoom.transform,t); guard=false; transform=t; lastT=t; }
 const TOP=()=>wide()?118:120;
 function sizeGlobe(){ const vw=W, vh=H-sheetH(), top=TOP(); const room=vh-top; gScale0=Math.min(vw*0.46,room*0.46); globe.translate([vw/2-(wide()?0:14),top+room/2]).scale(gScale0*transform.k); }
-function showGlobe(center){ gBase.style('display','none'); gGlobe.style('display',null); mapEl.classList.add('space'); $('#compass').hidden=true; zoom.scaleExtent([.7,6]); setTransform(d3.zoomIdentity); sizeGlobe(); if(center) globe.rotate([-center[0],-center[1]]); drawGlobe(); drawSky(); labelGlobe(); renderOverlay(); }
-function showFlat(){ gGlobe.style('display','none'); gBase.style('display',null); mapEl.classList.remove('space'); $('#compass').hidden=false; zoom.scaleExtent([1,120]); drawSky(); labelGlobe(); if(state.look==='earth') drawEarthFlat(); }
+function showGlobe(center){ gBase.style('display','none'); gGlobe.style('display',null); mapEl.classList.add('space'); $('#compass').style.display='none'; zoom.scaleExtent([.7,6]); setTransform(d3.zoomIdentity); sizeGlobe(); if(center) globe.rotate([-center[0],-center[1]]); drawGlobe(); drawSky(); labelGlobe(); renderOverlay(); }
+function showFlat(){ gGlobe.style('display','none'); gBase.style('display',null); mapEl.classList.remove('space'); $('#compass').style.display=''; zoom.scaleExtent([1,120]); drawSky(); labelGlobe(); if(state.look==='earth') drawEarthFlat(); }
 function flyBounds(b,pad,maxK){ const [[x0,y0],[x1,y1]]=b; const vw=W, vh=H-sheetH(); const k=Math.max(1,Math.min(maxK||60,(pad||.8)/Math.max((x1-x0)/vw,(y1-y0)/vh))); const tx=vw/2-k*(x0+x1)/2, ty=vh/2-k*(y0+y1)/2; svg.transition().duration(1100).ease(d3.easeCubicInOut).call(zoom.transform,d3.zoomIdentity.translate(tx,ty).scale(k)); }
 function flyPoint(lo,la,k){ const [x,y]=flat([lo,la]); const vw=W, vh=H-sheetH(); svg.transition().duration(1000).ease(d3.easeCubicInOut).call(zoom.transform,d3.zoomIdentity.translate(vw/2-k*x,vh/2-k*y).scale(k)); }
 function boundsOf(points){ const xs=points.map(p=>flat([p.lo,p.la])); return [[d3.min(xs,d=>d[0]),d3.min(xs,d=>d[1])],[d3.max(xs,d=>d[0]),d3.max(xs,d=>d[1])]]; }

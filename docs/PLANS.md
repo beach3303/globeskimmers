@@ -1910,3 +1910,11 @@ JSON in `scripts/stamp-art/<country>/` (tool: `scripts/stamp-art/country-list.py
 to draw** (190 stampable today, 42 to promote, 243 to insert) and **Japan 450 places, 439 to draw** (162 / 39 / 238). When
 her art lands: SQL for rows + pins, the art index, thumbs, the globe rebuild — the Philippine recipe.
 
+## 2026-12-16 (night) — the globe, from her phone: adore mode, speeds, oceans, Earth from space
+
+Founder: "I love that the globe is spinning here… the icons are covering each other… I want there to be a time where users can
+just adore the globe spinning… three speeds… the ocean to also be labeled… one that looks like earth from space as another type
+of view… build the most impressive out there." BUILT (site/explore, commit e627edf +): one button column, the panel tucked by
+default and rising on a tap, 1×/2×/3× spin, oceans + 45 seas, the Earth look (NASA Blue Marble reprojected under the lines).
+Ships with the site on "push"; no OTA needed (the app frames the site page).
+
