@@ -5650,3 +5650,8 @@ Verify: open Admin → Analytics on a phone → Explore the globe → the globe 
 the batch). Live: globeskimmers.io/explore/ (200, data 1.0 MB), /philippines/ rebuilt, the worker with fsCheck (Founding stamp),
 the Seal gift page + reservation. OTA NOT yet run — the phones still carry 1.0.2611301903 until she says "run the OTA".
 
+**OTA 1.0.2612170138 LIVE 2026-12-16** (founder: "run the ota"; Claude ran `npm run ota`, Capgo production channel checked). Phones now carry: the
+Philippine redraws 136–186 + the three new places, the Founding stamp on page one, the admin-only Explore page, the Seal gift page +
+email reservation, the smaller collectibles, the first-stamps tour, the social poster. Verify on her phone: Mayon Volcano shows the 12-16
+drawing; Admin → Analytics → Explore the globe opens; a first-thousand account with 5 places + 1 ✓ sees the Founding stamp.
+
