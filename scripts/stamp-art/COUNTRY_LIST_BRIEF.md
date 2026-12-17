@@ -27,14 +27,15 @@ placed there… tell me which ones we don't have information of… ensure they a
 2. **Build**: `python3 scripts/stamp-art/country-list.py build <folder> "<Country>" <CC> scripts/stamp-art/<folder>/curated-<date>.txt`
    → `list-<date>.json` (the saved list), the PDF on the Desktop, and a line in `scripts/stamp-art/COUNTRIES.json`. Read the
    printout: fix bad lines, look at what matched as "drawn" (the first thousand) and make sure those are the right places.
-3. **Pins**: `python3 scripts/stamp-art/country-list.py pins <folder>` → coordinates for every place without a database row
+3. **Pins — do NOT run this step yourself.** The coordinator runs `country-list.py pins` for every country in one queue (the
+   free map services allow one request a second from this Mac, and parallel runs got us blocked on 2026-12-16). Skip to 4.
+   For reference: `python3 scripts/stamp-art/country-list.py pins <folder>` → coordinates for every place without a database row
    (Wikidata, then OpenStreetMap, always inside the country's box), `d1-<folder>-stamps.sql` for the founder, and lat/lng in the
    list so the globe can place every dot. Read the "no pin" line and pin those by hand in `pins.json` when you know the place
    (`{"lat":…, "lng":…, "src":"hand"}`), then run `pins` again.
-4. **Globe**: `python3 scripts/explore/build-places.py` (every list with coordinates becomes dots) and
-   `python3 scripts/stamp-art/manifest.py verify philippines` + `… verify china` still pass.
-5. **Report back** (this is what the founder reads): places / to draw / drawn already / stampable today / to promote / to insert /
-   without a pin (named) — and the honest list of places with no card information yet (every place without an entry in
+4. **Globe**: skip too — the coordinator rebuilds it after the pins. Run only `python3 scripts/stamp-art/manifest.py verify philippines`
+   and `… verify china` to be sure nothing of theirs moved.
+5. **Report back** (this is what the founder reads): places / to draw / drawn already / stampable today / to promote / to insert — and the honest list of places with no card information yet (every place without an entry in
    `site/explore/data/feat.json`; today that is almost all of them, so say the count and name the world-famous ones).
 6. **Commit** `scripts/stamp-art/<folder>/` with the subject `Stamp lists: <Country> (<N>, <M> to draw)`. Never push.
 
