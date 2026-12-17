@@ -1,0 +1,147 @@
+## Marina Bay & Civic District
+Marina Bay Sands | Marina Bay | Downtown Core | W | landmark
+Gardens by the Bay | Marina Bay | Marina South | W | garden
+Merlion Park | Marina Bay | Downtown Core | W | monument
+Supertree Grove | Marina Bay | Marina South | W | garden
+Cloud Forest | Marina Bay | Marina South | W | garden
+Singapore Flyer | Marina Bay | Downtown Core | W | landmark
+ArtScience Museum | Marina Bay | Downtown Core | W | museum
+Raffles Hotel | Civic District | Downtown Core | W | heritage
+Flower Dome | Marina Bay | Marina South | N | garden
+Marina Bay Sands SkyPark Observation Deck | Marina Bay | Downtown Core | N | viewpoint
+Helix Bridge | Marina Bay | Downtown Core | N | bridge
+Esplanade Theatres on the Bay | Marina Bay | Downtown Core | N | landmark
+Marina Barrage | Marina South | Marina South | N | park
+Spectra Light and Water Show | Marina Bay | Downtown Core | N | experience
+National Art Gallery (National Gallery Singapore) | Civic District | Downtown Core | N | museum
+National Museum of Singapore | Bras Basah | Museum | N | museum
+Asian Civilisations Museum | Civic District | Downtown Core | N | museum
+Fort Canning Park | Civic District | Museum | N | park
+St Andrew's Cathedral | Civic District | Downtown Core | N | church
+Raffles Landing Site | Civic District | Downtown Core | N | monument
+The Fullerton Hotel | Civic District | Downtown Core | N | heritage
+Lau Pa Sat | Raffles Place | Downtown Core | N | market
+Peranakan Museum | Bras Basah | Museum | N | museum
+CHIJMES | Bras Basah | Museum | N | heritage
+Cavenagh Bridge | Civic District | Downtown Core | R | bridge
+Victoria Theatre and Concert Hall | Civic District | Downtown Core | R | heritage
+Civilian War Memorial | Civic District | Downtown Core | R | monument
+Armenian Church | Civic District | Museum | R | church
+Cathedral of the Good Shepherd | Bras Basah | Museum | R | church
+Old Hill Street Police Station | Civic District | Museum | R | heritage
+## Chinatown
+Chinatown Singapore | Chinatown | Outram | W | district
+Buddha Tooth Relic Temple | Chinatown | Outram | W | temple
+Sri Mariamman Temple | Chinatown | Outram | N | temple
+Thian Hock Keng Temple | Telok Ayer | Downtown Core | N | temple
+Maxwell Food Centre | Chinatown | Outram | N | market
+Chinatown Complex Food Centre | Chinatown | Outram | N | market
+Ann Siang Hill | Chinatown | Outram | N | district
+Pinnacle@Duxton Skybridge | Tanjong Pagar | Outram | N | viewpoint
+Tiong Bahru | Tiong Bahru | Bukit Merah | N | district
+Tanjong Pagar Railway Station | Tanjong Pagar | Bukit Merah | N | heritage
+Chinatown Chinese New Year Light-Up | Chinatown | Outram | N | festival
+Jamae Mosque | Chinatown | Outram | R | mosque
+Keong Saik Road | Chinatown | Outram | R | district
+Baba House | Blair Plain | Outram | R | museum
+Yueh Hai Ching Temple | Raffles Place | Downtown Core | R | temple
+## Little India & Kampong Glam
+Little India | Little India | Rochor | W | district
+Sultan Mosque | Kampong Glam | Rochor | W | mosque
+Sri Veeramakaliamman Temple | Little India | Rochor | N | temple
+Tekka Centre | Little India | Rochor | N | market
+House of Tan Teng Niah | Little India | Rochor | N | heritage
+Mustafa Centre | Little India | Rochor | N | landmark
+Deepavali Light-Up | Little India | Rochor | N | festival
+Kampong Glam | Kampong Glam | Rochor | N | district
+Haji Lane | Kampong Glam | Rochor | N | district
+Arab Street | Kampong Glam | Rochor | N | district
+Bugis Street | Bugis | Rochor | N | market
+Kwan Im Thong Hood Cho Temple | Bugis | Rochor | N | temple
+Sakya Muni Buddha Gaya Temple | Little India | Rochor | R | temple
+Malay Heritage Centre | Kampong Glam | Rochor | R | museum
+Hajjah Fatimah Mosque | Kampong Glam | Kallang | R | mosque
+## Orchard
+Orchard Road | Orchard | Orchard | W | district
+Singapore Botanic Gardens | Tanglin | Tanglin | W | garden
+National Orchid Garden | Tanglin | Tanglin | N | garden
+Istana | Orchard | Newton | N | palace
+Emerald Hill | Orchard | Newton | N | heritage
+Christmas on A Great Street (Orchard Road Light-Up) | Orchard | Orchard | N | festival
+Newton Food Centre | Newton | Newton | N | market
+Dempsey Hill | Tanglin | Tanglin | R | district
+## The River & Clarke Quay
+Clarke Quay | Clarke Quay | Singapore River | W | district
+Singapore River | Singapore River | Singapore River | N | landmark
+Boat Quay | Boat Quay | Singapore River | N | district
+Singapore River Bumboat Cruise | Clarke Quay | Singapore River | N | experience
+Robertson Quay | Robertson Quay | Singapore River | R | district
+Sri Thendayuthapani Temple | Tank Road | River Valley | R | temple
+## Sentosa
+Sentosa Island | Sentosa | Southern Islands | W | island
+Universal Studios Singapore | Sentosa | Southern Islands | W | theme_park
+Singapore Oceanarium (formerly S.E.A. Aquarium) | Sentosa | Southern Islands | N | aquarium
+Siloso Beach | Sentosa | Southern Islands | N | beach
+Palawan Beach | Sentosa | Southern Islands | N | beach
+Fort Siloso | Sentosa | Southern Islands | N | fortress
+Wings of Time | Sentosa | Southern Islands | N | experience
+Adventure Cove Waterpark | Sentosa | Southern Islands | N | theme_park
+Skyline Luge Singapore | Sentosa | Southern Islands | N | experience
+Singapore Cable Car | HarbourFront | Bukit Merah | N | experience
+Resorts World Sentosa | Sentosa | Southern Islands | N | landmark
+Southernmost Point of Continental Asia | Sentosa | Southern Islands | N | viewpoint
+Fort Siloso Skywalk | Sentosa | Southern Islands | R | viewpoint
+## The East
+Jewel Changi Rain Vortex | Changi | Changi | W | landmark
+East Coast Park | East Coast | Marine Parade | N | park
+Katong | Katong | Marine Parade | N | district
+Joo Chiat Road | Joo Chiat | Marine Parade | N | heritage
+Koon Seng Road Shophouses | Joo Chiat | Marine Parade | N | heritage
+Changi Chapel and Museum | Changi | Changi | N | museum
+Geylang Serai Market | Geylang Serai | Geylang | N | market
+Hari Raya Light-Up | Geylang Serai | Geylang | N | festival
+Old Airport Road Food Centre | Old Airport Road | Kallang | N | market
+Changi Beach | Changi | Changi | R | beach
+Changi Village | Changi | Changi | R | village
+Pasir Ris Park | Pasir Ris | Pasir Ris | R | park
+## The North & Mandai
+Singapore Zoo | Mandai | Mandai | W | zoo
+Night Safari | Mandai | Mandai | W | zoo
+River Wonders | Mandai | Mandai | N | zoo
+Bird Paradise | Mandai | Mandai | N | zoo
+MacRitchie Reservoir Park | MacRitchie | Central Water Catchment | N | park
+TreeTop Walk | MacRitchie | Central Water Catchment | N | bridge
+Kong Meng San Phor Kark See Monastery | Bishan | Bishan | N | temple
+Sungei Buloh Wetland Reserve | Kranji | Lim Chu Kang | N | park
+Kranji War Memorial | Kranji | Sungei Kadut | N | monument
+Johor-Singapore Causeway | Woodlands | Woodlands | N | bridge
+Sembawang Hot Spring Park | Sembawang | Sembawang | N | hot_spring
+Lian Shan Shuang Lin Monastery | Toa Payoh | Toa Payoh | N | temple
+Toa Payoh Dragon Playground | Toa Payoh | Toa Payoh | N | landmark
+Kampong Lorong Buangkok | Buangkok | Hougang | N | village
+Rainforest Wild Asia | Mandai | Mandai | R | zoo
+Punggol Waterway Park | Punggol | Punggol | R | park
+Bishan-Ang Mo Kio Park | Bishan | Bishan | R | park
+Sun Yat Sen Nanyang Memorial Hall | Balestier | Novena | R | museum
+## The West
+Haw Par Villa | Pasir Panjang | Queenstown | N | theme_park
+Jurong Lake Gardens | Jurong | Jurong East | N | garden
+Chinese Garden and Japanese Garden | Jurong | Jurong East | N | garden
+Science Centre Singapore | Jurong East | Jurong East | N | museum
+Bukit Timah Nature Reserve | Bukit Timah | Bukit Timah | N | national_park
+Mount Faber Park | Mount Faber | Bukit Merah | N | viewpoint
+Henderson Waves | Telok Blangah | Bukit Merah | N | bridge
+Southern Ridges | Telok Blangah | Bukit Merah | N | trail
+Holland Village | Holland Village | Bukit Timah | N | district
+Rail Corridor | Bukit Timah | Bukit Timah | N | trail
+Little Guilin | Bukit Batok | Bukit Batok | N | lake
+Labrador Nature Reserve | Labrador | Bukit Merah | R | park
+Reflections at Bukit Chandu | Pasir Panjang | Queenstown | R | museum
+## The Islands
+Pulau Ubin | Pulau Ubin | North-Eastern Islands | N | island
+Chek Jawa Wetlands | Pulau Ubin | North-Eastern Islands | N | park
+St John's Island | Southern Islands | Southern Islands | N | island
+Lazarus Island | Southern Islands | Southern Islands | N | island
+Kusu Island | Southern Islands | Southern Islands | N | island
+Coney Island Park | Punggol | Punggol | R | island
+Sisters' Islands Marine Park | Southern Islands | Southern Islands | R | island

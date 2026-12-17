@@ -167,6 +167,18 @@
   "to_insert": 191,
   "pinned": 163
  },
+ "SG": {
+  "country": "Singapore",
+  "folder": "singapore",
+  "list": "list-2026-12-17.json",
+  "date": "2026-12-17",
+  "places": 137,
+  "to_draw": 130,
+  "stampable_today": 51,
+  "to_promote": 21,
+  "to_insert": 58,
+  "pinned": 0
+ },
  "TH": {
   "country": "Thailand",
   "folder": "thailand",
