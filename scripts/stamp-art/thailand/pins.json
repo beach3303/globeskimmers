@@ -1,0 +1,1437 @@
+{
+"iconsiam": {
+"lat": 13.72682,
+"lng": 100.51029,
+"qid": null,
+"src": "photon",
+"label": "ICONSIAM"
+},
+"pak-khlong-talat-flower-market": {
+"lat": 13.74171,
+"lng": 100.49633,
+"qid": null,
+"src": "photon",
+"label": "Pak Khlong Talat"
+},
+"siam-square": {
+"lat": 13.74442,
+"lng": 100.53348,
+"qid": null,
+"src": "photon",
+"label": "Siam Square Walking Street"
+},
+"national-museum-bangkok": {
+"lat": 13.75818,
+"lng": 100.49148,
+"qid": null,
+"src": "photon",
+"label": "Bangkok National Museum"
+},
+"wat-paknam-phasi-charoen": {
+"lat": 13.72174,
+"lng": 100.47045,
+"qid": null,
+"src": "photon",
+"label": "Wat Paknam Bhasicharoen"
+},
+"bangkok-city-pillar-shrine": {
+"lat": 13.75256,
+"lng": 100.49403,
+"qid": null,
+"src": "photon",
+"label": "Bangkok City Pillar Shrine"
+},
+"talat-noi": {
+"lat": 13.73345,
+"lng": 100.51297,
+"qid": null,
+"src": "photon",
+"label": "Talat Noi"
+},
+"jodd-fairs-night-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"khlong-lat-mayom-floating-market": {
+"lat": 13.76108,
+"lng": 100.4157,
+"qid": null,
+"src": "photon",
+"label": "Khlong Lat Mayom Floating Market"
+},
+"bang-krachao": {
+"lat": 13.68805,
+"lng": 100.55714,
+"qid": null,
+"src": "photon",
+"label": "Wat Bang Krachao Klang"
+},
+"ko-kret-island": {
+"lat": 13.90893,
+"lng": 100.47957,
+"qid": null,
+"src": "photon",
+"label": "Ko Kret"
+},
+"wat-phra-dhammakaya": {
+"lat": 14.08151,
+"lng": 100.6474,
+"qid": null,
+"src": "photon",
+"label": "Wat Phra Dhammakaya"
+},
+"maeklong-railway-market": {
+"lat": 13.40773,
+"lng": 100.0009,
+"qid": null,
+"src": "photon",
+"label": "Maeklong Railway Market"
+},
+"damnoen-saduak-floating-market": {
+"lat": 13.51976,
+"lng": 99.95936,
+"qid": null,
+"src": "photon",
+"label": "Damnoen Saduak Floating Market"
+},
+"hellfire-pass-memorial": {
+"lat": 14.35642,
+"lng": 98.9523,
+"qid": null,
+"src": "photon",
+"label": "Australian Memorial"
+},
+"tham-krasae-railway-bridge": {
+"lat": 14.10012,
+"lng": 99.16953,
+"qid": null,
+"src": "photon",
+"label": "Tham Krasae Bridge"
+},
+"sangkhlaburi-mon-bridge": {
+"lat": 15.01455,
+"lng": 100.14458,
+"qid": null,
+"src": "photon",
+"label": "Luang Phophra Bridge"
+},
+"huay-mae-khamin-waterfall": {
+"lat": 14.63851,
+"lng": 98.98992,
+"qid": null,
+"src": "photon",
+"label": "Huai Mae Khamin Waterfall Tier 1"
+},
+"wat-tham-suea-kanchanaburi": {
+"lat": 13.95395,
+"lng": 99.60506,
+"qid": null,
+"src": "photon",
+"label": "Wat Tham Suea"
+},
+"amphawa-floating-market": {
+"lat": 13.42487,
+"lng": 99.95546,
+"qid": null,
+"src": "photon",
+"label": "Amphawa Floating Market"
+},
+"wat-sothon-wararam": {
+"lat": 13.67372,
+"lng": 101.06724,
+"qid": null,
+"src": "photon",
+"label": "Wat Sothon Wararam Worawihan"
+},
+"wat-saman-rattanaram": {
+"lat": 13.70192,
+"lng": 101.14074,
+"qid": null,
+"src": "photon",
+"label": "Wat Saman Rattanaram"
+},
+"prasat-mueang-sing-historical-park": {
+"lat": 14.03876,
+"lng": 99.24211,
+"qid": null,
+"src": "photon",
+"label": "Prasat Mueang Sing Historical Park"
+},
+"three-pagodas-pass": {
+"lat": 15.30153,
+"lng": 98.38654,
+"qid": null,
+"src": "photon",
+"label": "Three Pagodas Pass"
+},
+"wat-wang-wiwekaram": {
+"lat": 15.13264,
+"lng": 98.44494,
+"qid": null,
+"src": "photon",
+"label": "Wat Wang Wiwekaram"
+},
+"sampran-riverside": {
+"lat": 13.73488,
+"lng": 100.2407,
+"qid": null,
+"src": "photon",
+"label": "Sampran Riverside"
+},
+"wat-bang-kung": {
+"lat": 13.44611,
+"lng": 99.94108,
+"qid": null,
+"src": "photon",
+"label": "Wat Bang Kung"
+},
+"suan-phueng": {
+"lat": 13.54115,
+"lng": 99.33915,
+"qid": null,
+"src": "photon",
+"label": "Suan Phueng"
+},
+"don-chedi-monument": {
+"lat": 14.05935,
+"lng": 99.67977,
+"qid": null,
+"src": "photon",
+"label": "King Naresuan Monument, Don Chedi, Kanchanaburi"
+},
+"khun-dan-prakan-chon-dam": {
+"lat": 14.30768,
+"lng": 101.32058,
+"qid": null,
+"src": "photon",
+"label": "Khun Dan Prakan Chon Dam"
+},
+"sarika-waterfall": {
+"lat": 14.31149,
+"lng": 101.25468,
+"qid": null,
+"src": "photon",
+"label": "Sarika Waterfall"
+},
+"wat-si-chum": {
+"lat": 17.02686,
+"lng": 99.69321,
+"qid": null,
+"src": "photon",
+"label": "Wat Si Chum"
+},
+"si-satchanalai-historical-park": {
+"lat": 17.43717,
+"lng": 99.78193,
+"qid": null,
+"src": "photon",
+"label": "Si Satchanalai Historical Park"
+},
+"loy-krathong-festival-sukhothai": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"phu-thap-boek": {
+"lat": 16.87856,
+"lng": 101.10439,
+"qid": null,
+"src": "photon",
+"label": "Phu Thap Boek viewpoint"
+},
+"si-thep-historical-park": {
+"lat": 15.46668,
+"lng": 101.15114,
+"qid": null,
+"src": "photon",
+"label": "Si Thep Historical Park"
+},
+"thi-lo-su-waterfall": {
+"lat": 15.92654,
+"lng": 98.75306,
+"qid": null,
+"src": "photon",
+"label": "Thi Lo Su Waterfall"
+},
+"wat-tha-sung": {
+"lat": 15.33094,
+"lng": 100.07012,
+"qid": null,
+"src": "photon",
+"label": "Wat Tha Sung"
+},
+"nam-nao-national-park": {
+"lat": 16.73043,
+"lng": 101.54033,
+"qid": null,
+"src": "photon",
+"label": "Nam Nao National Park"
+},
+"huai-kha-khaeng-wildlife-sanctuary": {
+"lat": 15.40304,
+"lng": 99.24258,
+"qid": null,
+"src": "photon",
+"label": "Huai Kha Khaeng Wildlife Sanctuary"
+},
+"bueng-boraphet": {
+"lat": 15.69594,
+"lng": 100.25305,
+"qid": null,
+"src": "photon",
+"label": "Bueng Boraphet"
+},
+"yi-peng-lantern-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sunday-walking-street-market": {
+"lat": 18.78821,
+"lng": 98.98799,
+"qid": null,
+"src": "photon",
+"label": "Sunday Market (Walking Street)"
+},
+"doi-ang-khang": {
+"lat": 19.90147,
+"lng": 99.0447,
+"qid": null,
+"src": "photon",
+"label": "Wat Phra That Doi Ang Khang"
+},
+"mae-kampong-village": {
+"lat": 18.86237,
+"lng": 99.35635,
+"qid": null,
+"src": "photon",
+"label": "Mae Kampong Waterfall"
+},
+"wat-phra-that-doi-kham": {
+"lat": 18.75944,
+"lng": 98.91909,
+"qid": null,
+"src": "photon",
+"label": "Wat Phra That Doi Kham"
+},
+"wat-ban-den": {
+"lat": 19.15764,
+"lng": 98.97812,
+"qid": null,
+"src": "photon",
+"label": "Wat Den Sa Li Sumueng Kaen"
+},
+"wat-phra-that-lampang-luang": {
+"lat": 18.21683,
+"lng": 99.38868,
+"qid": null,
+"src": "photon",
+"label": "Wat Phra That Lampang Luang"
+},
+"wat-chaloem-phra-kiat-phrachomklao-rachanusorn": {
+"lat": 18.7413,
+"lng": 99.54372,
+"qid": null,
+"src": "photon",
+"label": "Wat Chaloem Phra Kiat Phrachomklao Rachanusorn"
+},
+"pai-town": {
+"lat": 19.35795,
+"lng": 98.44106,
+"qid": null,
+"src": "photon",
+"label": "Revolution Pai In Town"
+},
+"tham-lod-cave": {
+"lat": 19.56098,
+"lng": 98.27767,
+"qid": null,
+"src": "photon",
+"label": "Tham Lod Cave"
+},
+"wat-phra-that-doi-kong-mu": {
+"lat": 19.30004,
+"lng": 97.96033,
+"qid": null,
+"src": "photon",
+"label": "Wat Phra That Doi Kong Mu"
+},
+"ban-rak-thai": {
+"lat": 19.58614,
+"lng": 97.94576,
+"qid": null,
+"src": "photon",
+"label": "Ban Rak Thai"
+},
+"pang-ung": {
+"lat": 19.5116,
+"lng": 97.92024,
+"qid": null,
+"src": "photon",
+"label": "Pang Ung"
+},
+"thung-bua-tong-doi-mae-u-kho": {
+"lat": 18.89464,
+"lng": 98.09089,
+"qid": null,
+"src": "photon",
+"label": "Thung Bua Tong Fields at Doi Mae U Kho"
+},
+"wat-phumin": {
+"lat": 18.77424,
+"lng": 100.77164,
+"qid": null,
+"src": "photon",
+"label": "Wat Phumin"
+},
+"wat-sri-suphan": {
+"lat": 18.77854,
+"lng": 98.98332,
+"qid": null,
+"src": "photon",
+"label": "Wat Sri Suphan"
+},
+"nimmanhaemin-road": {
+"lat": 18.7979,
+"lng": 98.96527,
+"qid": null,
+"src": "photon",
+"label": "Nimmanhaemin Road Soi 6"
+},
+"warorot-market": {
+"lat": 18.79024,
+"lng": 99.00053,
+"qid": null,
+"src": "photon",
+"label": "Warorot Market"
+},
+"three-kings-monument": {
+"lat": 18.79023,
+"lng": 98.98735,
+"qid": null,
+"src": "photon",
+"label": "Three Kings Monument"
+},
+"mon-jam": {
+"lat": 18.94842,
+"lng": 98.79449,
+"qid": null,
+"src": "photon",
+"label": "Mon Jam"
+},
+"san-kamphaeng-hot-springs": {
+"lat": 18.81603,
+"lng": 99.22715,
+"qid": null,
+"src": "photon",
+"label": "San Kamphaeng Hot Springs Camping"
+},
+"thai-elephant-conservation-center": {
+"lat": 18.35775,
+"lng": 99.24321,
+"qid": null,
+"src": "photon",
+"label": "Thai Elephant Conservation Center"
+},
+"chae-son-national-park": {
+"lat": 18.83689,
+"lng": 99.43636,
+"qid": null,
+"src": "photon",
+"label": "Chae Son National Park"
+},
+"santichon-chinese-village": {
+"lat": 19.37099,
+"lng": 98.40263,
+"qid": null,
+"src": "photon",
+"label": "Santichon Village"
+},
+"yun-lai-viewpoint": {
+"lat": 19.36893,
+"lng": 98.39555,
+"qid": null,
+"src": "photon",
+"label": "Hyun Lai View Point (Yum Lai Viewpoint)"
+},
+"wat-chong-kham": {
+"lat": 19.29794,
+"lng": 97.96796,
+"qid": null,
+"src": "photon",
+"label": "Wat Chong Kham"
+},
+"su-tong-pae-bamboo-bridge": {
+"lat": 19.38898,
+"lng": 97.95411,
+"qid": null,
+"src": "photon",
+"label": "Bamboo bridge"
+},
+"doi-phu-kha-national-park": {
+"lat": 19.10762,
+"lng": 101.05362,
+"qid": null,
+"src": "photon",
+"label": "Doi Phu Kha National Park"
+},
+"bo-kluea-salt-wells": {
+"lat": 19.1472,
+"lng": 101.15376,
+"qid": null,
+"src": "photon",
+"label": "Salt Well"
+},
+"doi-samer-dao": {
+"lat": 18.37561,
+"lng": 100.82599,
+"qid": null,
+"src": "photon",
+"label": "Doi Samer Dao Viewpoint"
+},
+"wat-phra-that-cho-hae": {
+"lat": 18.08638,
+"lng": 100.20455,
+"qid": null,
+"src": "photon",
+"label": "Wat Phra That Cho Hae"
+},
+"phae-mueang-phi-forest-park": {
+"lat": 18.18306,
+"lng": 100.20796,
+"qid": null,
+"src": "photon",
+"label": "Phae Mueang Phi Forest Park"
+},
+"kwan-phayao": {
+"lat": 19.16064,
+"lng": 99.91522,
+"qid": null,
+"src": "photon",
+"label": "Phratamnak Kwan Phayao Aquarium"
+},
+"golden-triangle-sop-ruak": {
+"lat": 20.34484,
+"lng": 100.08378,
+"qid": null,
+"src": "photon",
+"label": "Golden Triangle Permanent Border Checkpoint (Ban Sop Ruak)"
+},
+"tham-luang-nang-non-cave": {
+"lat": 20.37457,
+"lng": 99.86097,
+"qid": null,
+"src": "photon",
+"label": "Tham Luang-Khun Nam Nang Non Forest Park"
+},
+"wat-rong-suea-ten": {
+"lat": 19.92336,
+"lng": 99.84176,
+"qid": null,
+"src": "photon",
+"label": "Wat Rong Suea Ten"
+},
+"mae-fah-luang-garden-doi-tung": {
+"lat": 20.28728,
+"lng": 99.80934,
+"qid": null,
+"src": "photon",
+"label": "Doi Tung Royal Villa"
+},
+"doi-mae-salong": {
+"lat": 20.16604,
+"lng": 99.626,
+"qid": null,
+"src": "photon",
+"label": "Doi Mae Salong Morning Market"
+},
+"phu-chi-fa": {
+"lat": 19.854,
+"lng": 100.44786,
+"qid": null,
+"src": "photon",
+"label": "Phu Chi Fa Forest Park"
+},
+"singha-park": {
+"lat": 19.86021,
+"lng": 99.73138,
+"qid": null,
+"src": "photon",
+"label": "Singha Park"
+},
+"chiang-saen-old-city": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"doi-tung-royal-villa": {
+"lat": 20.28728,
+"lng": 99.80934,
+"qid": null,
+"src": "photon",
+"label": "Doi Tung Royal Villa"
+},
+"wat-phra-that-doi-tung": {
+"lat": 20.32784,
+"lng": 99.82559,
+"qid": null,
+"src": "photon",
+"label": "Wat Phra That Doi Tung"
+},
+"choui-fong-tea-plantation": {
+"lat": 20.20024,
+"lng": 99.81853,
+"qid": null,
+"src": "photon",
+"label": "choui fong tea plantation"
+},
+"doi-pha-tang": {
+"lat": 19.93583,
+"lng": 100.51662,
+"qid": null,
+"src": "photon",
+"label": "Doi Pha Tang"
+},
+"mae-sai-border-market": {
+"lat": 20.44368,
+"lng": 99.88082,
+"qid": null,
+"src": "photon",
+"label": "Mae Sai Border Crossing Point"
+},
+"thao-suranari-monument": {
+"lat": 14.97473,
+"lng": 102.09812,
+"qid": null,
+"src": "photon",
+"label": "Thao Suranari Monument"
+},
+"wat-ban-rai": {
+"lat": 15.30013,
+"lng": 101.73714,
+"qid": null,
+"src": "photon",
+"label": "Wat Ban Rai Luang Phor Koon"
+},
+"phanom-rung-historical-park": {
+"lat": 14.53237,
+"lng": 102.94504,
+"qid": null,
+"src": "photon",
+"label": "Phanom Rung Historical Park"
+},
+"sam-phan-bok": {
+"lat": 15.77978,
+"lng": 105.38379,
+"qid": null,
+"src": "photon",
+"label": "Sam Phan Bok"
+},
+"wat-sirindhorn-wararam-phu-prao": {
+"lat": 15.13669,
+"lng": 105.42892,
+"qid": null,
+"src": "photon",
+"label": "Sirindhorn Wararam Phu Prao Temple (Wat Phu Prao)"
+},
+"ubon-ratchathani-candle-festival": {
+"lat": 15.23027,
+"lng": 104.85729,
+"qid": "Q3306394",
+"src": "wikidata",
+"label": "Candle festival"
+},
+"sala-kaeo-ku": {
+"lat": 17.88737,
+"lng": 102.78254,
+"qid": null,
+"src": "photon",
+"label": "Sala Kaeo Kou (Wat Kaek) Buddha Park"
+},
+"naga-fireball-festival": {
+"lat": 18.02451,
+"lng": 103.07596,
+"qid": null,
+"src": "photon",
+"label": "Naga fireballs viewing point"
+},
+"phu-kradueng-national-park": {
+"lat": 16.8885,
+"lng": 101.76167,
+"qid": null,
+"src": "photon",
+"label": "Phu Kradueng National Park"
+},
+"chiang-khan": {
+"lat": 17.89453,
+"lng": 101.65596,
+"qid": null,
+"src": "photon",
+"label": "Chiang Khan"
+},
+"phi-ta-khon-festival": {
+"lat": 17.27999,
+"lng": 101.14637,
+"qid": null,
+"src": "photon",
+"label": "Phi Ta Khon Festival"
+},
+"hin-sam-wan": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"phra-that-phanom": {
+"lat": 16.94265,
+"lng": 104.72384,
+"qid": null,
+"src": "photon",
+"label": "Phra That Phanom"
+},
+"mo-hin-khao": {
+"lat": 12.57212,
+"lng": 99.95062,
+"qid": null,
+"src": "photon",
+"label": "Hua Hin - Huay Mongkol 2"
+},
+"pa-hin-ngam-national-park": {
+"lat": 15.6318,
+"lng": 101.47993,
+"qid": null,
+"src": "photon",
+"label": "Pa Hin Ngam National Park"
+},
+"bun-bang-fai-rocket-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"haew-narok-waterfall": {
+"lat": 8.13346,
+"lng": 98.62167,
+"qid": null,
+"src": "photon",
+"label": "Thakow Waterfall"
+},
+"haew-suwat-waterfall": {
+"lat": 8.13346,
+"lng": 98.62167,
+"qid": null,
+"src": "photon",
+"label": "Thakow Waterfall"
+},
+"sai-ngam-banyan-grove": {
+"lat": 10.09912,
+"lng": 99.83165,
+"qid": null,
+"src": "photon",
+"label": "Banyan Bar"
+},
+"wang-nam-khiao": {
+"lat": 14.39445,
+"lng": 101.79687,
+"qid": null,
+"src": "photon",
+"label": "Flora Park Wang Nam Khiao"
+},
+"surin-elephant-round-up": {
+"lat": 14.87269,
+"lng": 103.49493,
+"qid": "Q7646298",
+"src": "wikidata",
+"label": "Surin Elephant Round-up"
+},
+"wat-lan-khuat": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"wat-thung-si-muang": {
+"lat": 15.2303,
+"lng": 104.86091,
+"qid": null,
+"src": "photon",
+"label": "Wat Thung Si Muang"
+},
+"wat-nong-pa-phong": {
+"lat": 15.15978,
+"lng": 104.83057,
+"qid": null,
+"src": "photon",
+"label": "Wat Nong Pah Pong"
+},
+"phra-that-nong-bua": {
+"lat": 15.26371,
+"lng": 104.83937,
+"qid": null,
+"src": "photon",
+"label": "Wat Phra That Nong Bua"
+},
+"kham-chanot": {
+"lat": 17.74505,
+"lng": 103.36114,
+"qid": null,
+"src": "photon",
+"label": "Wat Khamchanod"
+},
+"thai-lao-friendship-bridge": {
+"lat": 17.88013,
+"lng": 102.71514,
+"qid": null,
+"src": "photon",
+"label": "1st Thai–Lao Friendship Bridge (Nong Khai-Vientiane)"
+},
+"phu-tok-chiang-khan": {
+"lat": 17.89536,
+"lng": 101.65427,
+"qid": null,
+"src": "photon",
+"label": "Phu Chiang Khan"
+},
+"phu-ruea-national-park": {
+"lat": 17.49367,
+"lng": 101.34967,
+"qid": null,
+"src": "photon",
+"label": "Phu Ruea National Park"
+},
+"phra-that-si-song-rak": {
+"lat": 17.27011,
+"lng": 101.14152,
+"qid": null,
+"src": "photon",
+"label": "Phra That Sri Song Rak"
+},
+"phu-wiang-national-park": {
+"lat": 16.73493,
+"lng": 102.28556,
+"qid": null,
+"src": "photon",
+"label": "Phu wiang national park"
+},
+"phu-pha-thoep-national-park": {
+"lat": 16.45425,
+"lng": 104.74967,
+"qid": null,
+"src": "photon",
+"label": "Phu Pha Thoep National Park"
+},
+"wat-burapha-phiram": {
+"lat": 16.06285,
+"lng": 103.65862,
+"qid": null,
+"src": "photon",
+"label": "Wat Burapha Phiram"
+},
+"sirindhorn-museum": {
+"lat": 16.69315,
+"lng": 103.52432,
+"qid": null,
+"src": "photon",
+"label": "Sirindhorn Museum"
+},
+"pattaya-walking-street": {
+"lat": 12.91265,
+"lng": 100.87573,
+"qid": null,
+"src": "photon",
+"label": "TUCHELAND Luxury Pool Villa Pattaya Walking Street"
+},
+"pattaya-beach": {
+"lat": 12.93953,
+"lng": 100.88352,
+"qid": null,
+"src": "photon",
+"label": "Pattaya Beach"
+},
+"koh-larn": {
+"lat": 12.91745,
+"lng": 100.7782,
+"qid": null,
+"src": "osm",
+"label": "เกาะล้าน, เมืองพัทยา, อำเภอบางละมุง, จังหวัดชลบุรี, ประเทศไทย"
+},
+"khao-chi-chan-buddha-mountain": {
+"lat": 12.76439,
+"lng": 100.95592,
+"qid": null,
+"src": "photon",
+"label": "Buddha Mountain - Khao Chi Chan"
+},
+"bang-saen-beach": {
+"lat": 13.28835,
+"lng": 100.91108,
+"qid": null,
+"src": "photon",
+"label": "Bang Saen Beach"
+},
+"koh-chang": {
+"lat": 12.05648,
+"lng": 102.29001,
+"qid": null,
+"src": "photon",
+"label": "Private Beach: Annika Koh Chang (Shuttle)"
+},
+"koh-kood": {
+"lat": 11.62222,
+"lng": 102.54659,
+"qid": null,
+"src": "photon",
+"label": "Good Day Koh Kood"
+},
+"pattaya-floating-market": {
+"lat": 12.86788,
+"lng": 100.90481,
+"qid": null,
+"src": "photon",
+"label": "Pattaya Floating Market"
+},
+"pratumnak-hill-viewpoint": {
+"lat": 12.91255,
+"lng": 100.86344,
+"qid": null,
+"src": "photon",
+"label": "Pratamnak Night Market"
+},
+"koh-sichang": {
+"lat": 13.17534,
+"lng": 100.91967,
+"qid": null,
+"src": "photon",
+"label": "Ferry for Koh Sichang"
+},
+"chanthaboon-waterfront": {
+"lat": 12.61271,
+"lng": 102.11371,
+"qid": null,
+"src": "photon",
+"label": "Chanthaboon Waterfront Community"
+},
+"namtok-phlio-national-park": {
+"lat": 12.52807,
+"lng": 102.17979,
+"qid": null,
+"src": "photon",
+"label": "Namtok Phlio National Park"
+},
+"bang-bao-fishing-village": {
+"lat": 13.20923,
+"lng": 101.05885,
+"qid": null,
+"src": "photon",
+"label": "Fishing Cat"
+},
+"koh-mak": {
+"lat": 11.81809,
+"lng": 102.46525,
+"qid": null,
+"src": "photon",
+"label": "Koh Mak Supermart"
+},
+"hat-hua-hin": {
+"lat": 12.55552,
+"lng": 99.96393,
+"qid": null,
+"src": "photon",
+"label": "Hua Hin Beach"
+},
+"phra-nakhon-khiri": {
+"lat": 15.57796,
+"lng": 100.12569,
+"qid": null,
+"src": "photon",
+"label": "Kiat Somphong Krok Phra 1 Branch (Khao Thong)"
+},
+"khao-luang-cave": {
+"lat": 13.13609,
+"lng": 99.93303,
+"qid": null,
+"src": "photon",
+"label": "Tham Khao Luang Cave"
+},
+"hat-cha-am": {
+"lat": 12.81255,
+"lng": 99.99364,
+"qid": null,
+"src": "photon",
+"label": "Cha-am Beach"
+},
+"cicada-market": {
+"lat": 12.53435,
+"lng": 99.96621,
+"qid": null,
+"src": "photon",
+"label": "Cicada Market"
+},
+"hua-hin-night-market": {
+"lat": 12.57102,
+"lng": 99.95525,
+"qid": null,
+"src": "photon",
+"label": "Hua Hin Night Market"
+},
+"khao-chong-krachok": {
+"lat": 11.81551,
+"lng": 99.7982,
+"qid": null,
+"src": "photon",
+"label": "Khao Chong Krachok"
+},
+"phra-ram-ratchaniwet": {
+"lat": 13.09443,
+"lng": 99.94472,
+"qid": null,
+"src": "photon",
+"label": "Khai Ram Ratchaniwet Hospital"
+},
+"koh-samui": {
+"lat": 9.52088,
+"lng": 99.94281,
+"qid": null,
+"src": "photon",
+"label": "Koh Samui Hospital Roundabout"
+},
+"koh-phangan": {
+"lat": 9.76974,
+"lng": 99.9616,
+"qid": null,
+"src": "photon",
+"label": "Haad Son Beach Koh Phangan"
+},
+"ko-tao": {
+"lat": 10.09218,
+"lng": 99.83954,
+"qid": null,
+"src": "photon",
+"label": "Ko Tao"
+},
+"chaweng-beach": {
+"lat": 9.50535,
+"lng": 100.05599,
+"qid": null,
+"src": "photon",
+"label": "Chaweng Noi Beach"
+},
+"haad-rin": {
+"lat": 9.67562,
+"lng": 100.06559,
+"qid": null,
+"src": "photon",
+"label": "Ban Haad Rin"
+},
+"koh-nang-yuan": {
+"lat": 10.11488,
+"lng": 99.81411,
+"qid": null,
+"src": "photon",
+"label": "Koh nang yuan island"
+},
+"wat-chedi-ai-khai": {
+"lat": 8.91141,
+"lng": 99.84537,
+"qid": null,
+"src": "photon",
+"label": "Wat Chedi (Ai Khai)"
+},
+"lamai-beach": {
+"lat": 9.46255,
+"lng": 100.04503,
+"qid": null,
+"src": "photon",
+"label": "Lamai Beach"
+},
+"wat-plai-laem": {
+"lat": 9.57115,
+"lng": 100.06703,
+"qid": null,
+"src": "photon",
+"label": "Wat Plai Laem"
+},
+"fishermans-village-bophut": {
+"lat": 9.55898,
+"lng": 100.03151,
+"qid": null,
+"src": "photon",
+"label": "Fisherman's Village Bophut Walking Street"
+},
+"bottle-beach": {
+"lat": 9.78872,
+"lng": 100.04058,
+"qid": null,
+"src": "photon",
+"label": "Viewpoint to Bottle Beach"
+},
+"than-sadet-waterfall": {
+"lat": 9.7456,
+"lng": 100.05926,
+"qid": null,
+"src": "photon",
+"label": "Than Sadet Waterfall"
+},
+"sairee-beach": {
+"lat": 10.08932,
+"lng": 99.83825,
+"qid": null,
+"src": "photon",
+"label": "View point on Sairee beach and Koh Nang Yuan"
+},
+"thung-wua-laen-beach": {
+"lat": 10.56651,
+"lng": 99.27453,
+"qid": null,
+"src": "photon",
+"label": "Thung Wua Laen Beach"
+},
+"khiri-wong-village": {
+"lat": 11.46716,
+"lng": 99.62176,
+"qid": null,
+"src": "photon",
+"label": "Fishing Village"
+},
+"khao-luang-national-park": {
+"lat": 11.59736,
+"lng": 99.55848,
+"qid": null,
+"src": "photon",
+"label": "Khao Lan Waterfall (Hua Yang Waterfall National Park) Touris"
+},
+"karon-beach": {
+"lat": 7.84396,
+"lng": 98.29342,
+"qid": null,
+"src": "photon",
+"label": "Karon Beach"
+},
+"nai-harn-beach": {
+"lat": 7.77571,
+"lng": 98.30582,
+"qid": null,
+"src": "photon",
+"label": "Nai Harn Beach"
+},
+"phuket-elephant-sanctuary": {
+"lat": 8.02216,
+"lng": 98.38801,
+"qid": null,
+"src": "photon",
+"label": "Phuket Elephant Sanctuary"
+},
+"kamala-beach": {
+"lat": 7.95001,
+"lng": 98.27555,
+"qid": null,
+"src": "photon",
+"label": "Kamala Beach Estate Apartments"
+},
+"surin-beach": {
+"lat": 7.97604,
+"lng": 98.27836,
+"qid": null,
+"src": "photon",
+"label": "Surin Beach"
+},
+"bang-tao-beach": {
+"lat": 7.99191,
+"lng": 98.29793,
+"qid": null,
+"src": "photon",
+"label": "Les Palm bang tao beach"
+},
+"mai-khao-beach-phuket": {
+"lat": 8.15795,
+"lng": 98.29673,
+"qid": null,
+"src": "photon",
+"label": "SALA Phuket Mai Khao Beach Resort"
+},
+"rawai-beach": {
+"lat": 7.77028,
+"lng": 98.3193,
+"qid": null,
+"src": "photon",
+"label": "Rawai Beach"
+},
+"khao-rang-viewpoint": {
+"lat": 7.89238,
+"lng": 98.38019,
+"qid": null,
+"src": "photon",
+"label": "Khao Rang Viewpoint"
+},
+"phuket-fantasea": {
+"lat": 7.95674,
+"lng": 98.28608,
+"qid": null,
+"src": "photon",
+"label": "Phuket FantaSea"
+},
+"jui-tui-shrine": {
+"lat": 7.88318,
+"lng": 98.38338,
+"qid": null,
+"src": "photon",
+"label": "Jui Tui Shrine"
+},
+"heroines-monument": {
+"lat": 7.99012,
+"lng": 98.35871,
+"qid": null,
+"src": "photon",
+"label": "Supalai Primo Thep Kasatri & Sri Sunthon Heroines Monument P"
+},
+"ko-he": {
+"lat": 7.74137,
+"lng": 98.36547,
+"qid": null,
+"src": "osm",
+"label": "เกาะเฮ, ราไวย์, อำเภอเมืองภูเก็ต, จังหวัดภูเก็ต, ประเทศไทย"
+},
+"koh-racha-yai": {
+"lat": 7.56236,
+"lng": 100.29789,
+"qid": null,
+"src": "photon",
+"label": "Koh Yai Grand Canyon"
+},
+"phra-nang-cave-beach": {
+"lat": 8.00366,
+"lng": 98.84017,
+"qid": null,
+"src": "photon",
+"label": "Phra Nang Yai Cave"
+},
+"emerald-pool": {
+"lat": 7.9251,
+"lng": 99.26819,
+"qid": null,
+"src": "photon",
+"label": "Emerald Pool"
+},
+"ko-hong": {
+"lat": 7.21282,
+"lng": 99.06932,
+"qid": null,
+"src": "photon",
+"label": "Mu Ko Lanta National Park"
+},
+"pileh-lagoon": {
+"lat": 7.6831,
+"lng": 98.76768,
+"qid": null,
+"src": "photon",
+"label": "Pileh Lagoon"
+},
+"ko-panyi": {
+"lat": 8.33586,
+"lng": 98.5029,
+"qid": null,
+"src": "photon",
+"label": "Ko Panyi"
+},
+"surin-islands": {
+"lat": 9.40016,
+"lng": 97.86577,
+"qid": null,
+"src": "photon",
+"label": "Mu Ko Surin National Park"
+},
+"nang-thong-beach": {
+"lat": 8.64899,
+"lng": 98.24629,
+"qid": null,
+"src": "photon",
+"label": "Nang Thong Beach"
+},
+"koh-yao-noi": {
+"lat": 8.1149,
+"lng": 98.62308,
+"qid": null,
+"src": "photon",
+"label": "Similan Scuba Koh Yao Noi"
+},
+"samet-nangshe-viewpoint": {
+"lat": 8.23929,
+"lng": 98.43864,
+"qid": null,
+"src": "photon",
+"label": "Samet Nang She Viewpoint"
+},
+"koh-kradan": {
+"lat": 7.3089,
+"lng": 99.25918,
+"qid": null,
+"src": "photon",
+"label": "Koh Kradan"
+},
+"koh-mook": {
+"lat": 7.37299,
+"lng": 99.30862,
+"qid": null,
+"src": "photon",
+"label": "Koh Mook Supermarket"
+},
+"emerald-cave": {
+"lat": 7.36922,
+"lng": 99.28377,
+"qid": null,
+"src": "photon",
+"label": "Emerald Cave"
+},
+"koh-lipe": {
+"lat": 8.52604,
+"lng": 98.26009,
+"qid": null,
+"src": "photon",
+"label": "Ban Koh Nok"
+},
+"koh-phayam": {
+"lat": 9.74051,
+"lng": 98.40368,
+"qid": null,
+"src": "photon",
+"label": "Koh Phayam"
+},
+"koh-poda": {
+"lat": 7.97179,
+"lng": 98.8125,
+"qid": null,
+"src": "photon",
+"label": "Beach Poda Ao Nang"
+},
+"ko-mai-phai": {
+"lat": 6.83137,
+"lng": 99.58771,
+"qid": null,
+"src": "photon",
+"label": "Ko Bulon Mai Phai"
+},
+"wat-suwan-khuha": {
+"lat": 8.42854,
+"lng": 98.47134,
+"qid": null,
+"src": "photon",
+"label": "Wat Suwan Khuha"
+},
+"koh-ngai": {
+"lat": 7.40528,
+"lng": 99.21611,
+"qid": null,
+"src": "photon",
+"label": "Koh Ngai Resort"
+},
+"koh-libong": {
+"lat": 7.37387,
+"lng": 99.31185,
+"qid": null,
+"src": "photon",
+"label": "Koh Mook Sivalai Beach Resort"
+},
+"koh-adang": {
+"lat": 8.52604,
+"lng": 98.26009,
+"qid": null,
+"src": "photon",
+"label": "Ban Koh Nok"
+},
+"raksawarin-hot-springs": {
+"lat": 9.95814,
+"lng": 98.65112,
+"qid": null,
+"src": "photon",
+"label": "Hot Springs and Raksa Warin Arboretum"
+},
+"songkhla-old-town": {
+"lat": 7.19536,
+"lng": 100.58987,
+"qid": null,
+"src": "photon",
+"label": "Songkhla Old Town"
+},
+"samila-beach": {
+"lat": 7.21541,
+"lng": 100.59543,
+"qid": null,
+"src": "photon",
+"label": "Samila Beach"
+},
+"betong": {
+"lat": 5.77182,
+"lng": 101.07152,
+"qid": null,
+"src": "photon",
+"label": "Betong"
+},
+"aiyoeweng-skywalk": {
+"lat": 5.97751,
+"lng": 101.18176,
+"qid": null,
+"src": "photon",
+"label": "Skywalk Aiyerweng"
+},
+"khao-tang-kuan": {
+"lat": 7.2108,
+"lng": 100.58923,
+"qid": null,
+"src": "photon",
+"label": "Khao Tang Kuan"
+},
+"songkhla-lake": {
+"lat": 7.19492,
+"lng": 100.48717,
+"qid": null,
+"src": "photon",
+"label": "Songkhla Lake"
+},
+"ko-yo": {
+"lat": 7.16555,
+"lng": 100.54429,
+"qid": null,
+"src": "photon",
+"label": "Ko Yo Island"
+},
+"kim-yong-market": {
+"lat": 7.00844,
+"lng": 100.46999,
+"qid": null,
+"src": "photon",
+"label": "Kim Yong Market"
+},
+"khao-ok-thalu": {
+"lat": 7.62535,
+"lng": 100.09105,
+"qid": null,
+"src": "photon",
+"label": "Khao Ok Thalu"
+},
+"pattani-central-mosque": {
+"lat": 6.86201,
+"lng": 101.2555,
+"qid": null,
+"src": "photon",
+"label": "Pattani Central Mosque"
+},
+"krue-se-mosque": {
+"lat": 6.873,
+"lng": 101.3028,
+"qid": null,
+"src": "photon",
+"label": "Krue-se Mosque"
+},
+"piyamit-tunnel": {
+"lat": 5.88976,
+"lng": 101.04802,
+"qid": null,
+"src": "photon",
+"label": "Piyamit Tunnel"
+},
+"wat-chonthara-sing-he": {
+"lat": 6.26311,
+"lng": 102.0498,
+"qid": null,
+"src": "photon",
+"label": "Wat Chon Thara Singhe"
+}
+}

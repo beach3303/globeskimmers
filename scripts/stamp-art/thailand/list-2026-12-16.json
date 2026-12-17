@@ -308,7 +308,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 16,
-   "file": "iconsiam.png"
+   "file": "iconsiam.png",
+   "lat": 13.72682,
+   "lng": 100.51029,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chao Phraya River",
@@ -398,7 +402,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "pak-khlong-talat-flower-market.png"
+   "file": "pak-khlong-talat-flower-market.png",
+   "lat": 13.74171,
+   "lng": 100.49633,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Siam Square",
@@ -413,7 +421,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 22,
-   "file": "siam-square.png"
+   "file": "siam-square.png",
+   "lat": 13.74442,
+   "lng": 100.53348,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Museum Bangkok",
@@ -428,7 +440,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 23,
-   "file": "national-museum-bangkok.png"
+   "file": "national-museum-bangkok.png",
+   "lat": 13.75818,
+   "lng": 100.49148,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Paknam Phasi Charoen",
@@ -443,7 +459,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "wat-paknam-phasi-charoen.png"
+   "file": "wat-paknam-phasi-charoen.png",
+   "lat": 13.72174,
+   "lng": 100.47045,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ancient City",
@@ -959,7 +979,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 52,
-   "file": "bangkok-city-pillar-shrine.png"
+   "file": "bangkok-city-pillar-shrine.png",
+   "lat": 13.75256,
+   "lng": 100.49403,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phra Sumen Fort",
@@ -992,7 +1016,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 54,
-   "file": "talat-noi.png"
+   "file": "talat-noi.png",
+   "lat": 13.73345,
+   "lng": 100.51297,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jodd Fairs Night Market",
@@ -1022,7 +1050,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 56,
-   "file": "khlong-lat-mayom-floating-market.png"
+   "file": "khlong-lat-mayom-floating-market.png",
+   "lat": 13.76108,
+   "lng": 100.4157,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Queen Saovabha Snake Farm",
@@ -1127,7 +1159,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "bang-krachao.png"
+   "file": "bang-krachao.png",
+   "lat": 13.68805,
+   "lng": 100.55714,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ko Kret Island",
@@ -1142,7 +1178,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "ko-kret-island.png"
+   "file": "ko-kret-island.png",
+   "lat": 13.90893,
+   "lng": 100.47957,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Phra Dhammakaya",
@@ -1157,7 +1197,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 64,
-   "file": "wat-phra-dhammakaya.png"
+   "file": "wat-phra-dhammakaya.png",
+   "lat": 14.08151,
+   "lng": 100.6474,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dream World",
@@ -1247,7 +1291,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 69,
-   "file": "maeklong-railway-market.png"
+   "file": "maeklong-railway-market.png",
+   "lat": 13.40773,
+   "lng": 100.0009,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Damnoen Saduak Floating Market",
@@ -1263,7 +1311,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "damnoen-saduak-floating-market.png"
+   "file": "damnoen-saduak-floating-market.png",
+   "lat": 13.51976,
+   "lng": 99.95936,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Chaiwatthanaram",
@@ -1427,7 +1479,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "hellfire-pass-memorial.png"
+   "file": "hellfire-pass-memorial.png",
+   "lat": 14.35642,
+   "lng": 98.9523,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tham Krasae Railway Bridge",
@@ -1442,7 +1498,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "tham-krasae-railway-bridge.png"
+   "file": "tham-krasae-railway-bridge.png",
+   "lat": 14.10012,
+   "lng": 99.16953,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kanchanaburi War Cemetery",
@@ -1475,7 +1535,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "sangkhlaburi-mon-bridge.png"
+   "file": "sangkhlaburi-mon-bridge.png",
+   "lat": 15.01455,
+   "lng": 100.14458,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Huay Mae Khamin Waterfall",
@@ -1490,7 +1554,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "huay-mae-khamin-waterfall.png"
+   "file": "huay-mae-khamin-waterfall.png",
+   "lat": 14.63851,
+   "lng": 98.98992,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Tham Suea Kanchanaburi",
@@ -1505,7 +1573,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "wat-tham-suea-kanchanaburi.png"
+   "file": "wat-tham-suea-kanchanaburi.png",
+   "lat": 13.95395,
+   "lng": 99.60506,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phra Prang Sam Yot",
@@ -1595,7 +1667,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "amphawa-floating-market.png"
+   "file": "amphawa-floating-market.png",
+   "lat": 13.42487,
+   "lng": 99.95546,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phra Phutthabat Temple",
@@ -1647,7 +1723,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "wat-sothon-wararam.png"
+   "file": "wat-sothon-wararam.png",
+   "lat": 13.67372,
+   "lng": 101.06724,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Saman Rattanaram",
@@ -1662,7 +1742,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "wat-saman-rattanaram.png"
+   "file": "wat-saman-rattanaram.png",
+   "lat": 13.70192,
+   "lng": 101.14074,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Viharn Phra Mongkol Bopit",
@@ -1820,7 +1904,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "prasat-mueang-sing-historical-park.png"
+   "file": "prasat-mueang-sing-historical-park.png",
+   "lat": 14.03876,
+   "lng": 99.24211,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Three Pagodas Pass",
@@ -1835,7 +1923,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "three-pagodas-pass.png"
+   "file": "three-pagodas-pass.png",
+   "lat": 15.30153,
+   "lng": 98.38654,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Wang Wiwekaram",
@@ -1850,7 +1942,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "wat-wang-wiwekaram.png"
+   "file": "wat-wang-wiwekaram.png",
+   "lat": 15.13264,
+   "lng": 98.44494,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Ban Tham",
@@ -1970,7 +2066,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "sampran-riverside.png"
+   "file": "sampran-riverside.png",
+   "lat": 13.73488,
+   "lng": 100.2407,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Bang Kung",
@@ -1985,7 +2085,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "wat-bang-kung.png"
+   "file": "wat-bang-kung.png",
+   "lat": 13.44611,
+   "lng": 99.94108,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Suan Phueng",
@@ -2000,7 +2104,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "suan-phueng.png"
+   "file": "suan-phueng.png",
+   "lat": 13.54115,
+   "lng": 99.33915,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Pa Lelai",
@@ -2050,7 +2158,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "don-chedi-monument.png"
+   "file": "don-chedi-monument.png",
+   "lat": 14.05935,
+   "lng": 99.67977,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Namtok Chet Sao Noi National Park",
@@ -2084,7 +2196,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "khun-dan-prakan-chon-dam.png"
+   "file": "khun-dan-prakan-chon-dam.png",
+   "lat": 14.30768,
+   "lng": 101.32058,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sarika Waterfall",
@@ -2099,7 +2215,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "sarika-waterfall.png"
+   "file": "sarika-waterfall.png",
+   "lat": 14.31149,
+   "lng": 101.25468,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Khai Bang Rachan Park",
@@ -2150,7 +2270,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "wat-si-chum.png"
+   "file": "wat-si-chum.png",
+   "lat": 17.02686,
+   "lng": 99.69321,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Si Satchanalai Historical Park",
@@ -2165,7 +2289,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "si-satchanalai-historical-park.png"
+   "file": "si-satchanalai-historical-park.png",
+   "lat": 17.43717,
+   "lng": 99.78193,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Loy Krathong Festival Sukhothai",
@@ -2265,7 +2393,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "phu-thap-boek.png"
+   "file": "phu-thap-boek.png",
+   "lat": 16.87856,
+   "lng": 101.10439,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Si Thep Historical Park",
@@ -2280,7 +2412,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "si-thep-historical-park.png"
+   "file": "si-thep-historical-park.png",
+   "lat": 15.46668,
+   "lng": 101.15114,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thi Lo Su Waterfall",
@@ -2295,7 +2431,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "thi-lo-su-waterfall.png"
+   "file": "thi-lo-su-waterfall.png",
+   "lat": 15.92654,
+   "lng": 98.75306,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Tha Sung",
@@ -2310,7 +2450,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "wat-tha-sung.png"
+   "file": "wat-tha-sung.png",
+   "lat": 15.33094,
+   "lng": 100.07012,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Sa Si",
@@ -2397,7 +2541,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "nam-nao-national-park.png"
+   "file": "nam-nao-national-park.png",
+   "lat": 16.73043,
+   "lng": 101.54033,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bhumibol Dam",
@@ -2430,7 +2578,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "huai-kha-khaeng-wildlife-sanctuary.png"
+   "file": "huai-kha-khaeng-wildlife-sanctuary.png",
+   "lat": 15.40304,
+   "lng": 99.24258,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bueng Boraphet",
@@ -2445,7 +2597,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "bueng-boraphet.png"
+   "file": "bueng-boraphet.png",
+   "lat": 15.69594,
+   "lng": 100.25305,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Phra That Doi Suthep",
@@ -2603,7 +2759,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "sunday-walking-street-market.png"
+   "file": "sunday-walking-street-market.png",
+   "lat": 18.78821,
+   "lng": 98.98799,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Doi Inthanon National Park",
@@ -2689,7 +2849,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "doi-ang-khang.png"
+   "file": "doi-ang-khang.png",
+   "lat": 19.90147,
+   "lng": 99.0447,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bo Sang Umbrella Village",
@@ -2721,7 +2885,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "mae-kampong-village.png"
+   "file": "mae-kampong-village.png",
+   "lat": 18.86237,
+   "lng": 99.35635,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ratchaphruek Park (Royal Park Rajapruek)",
@@ -2753,7 +2921,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "wat-phra-that-doi-kham.png"
+   "file": "wat-phra-that-doi-kham.png",
+   "lat": 18.75944,
+   "lng": 98.91909,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Ban Den",
@@ -2768,7 +2940,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "wat-ban-den.png"
+   "file": "wat-ban-den.png",
+   "lat": 19.15764,
+   "lng": 98.97812,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Phra That Hariphunchai",
@@ -2802,7 +2978,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "wat-phra-that-lampang-luang.png"
+   "file": "wat-phra-that-lampang-luang.png",
+   "lat": 18.21683,
+   "lng": 99.38868,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Chaloem Phra Kiat Phrachomklao Rachanusorn",
@@ -2817,7 +2997,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "wat-chaloem-phra-kiat-phrachomklao-rachanusorn.png"
+   "file": "wat-chaloem-phra-kiat-phrachomklao-rachanusorn.png",
+   "lat": 18.7413,
+   "lng": 99.54372,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pai Town",
@@ -2832,7 +3016,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 163,
-   "file": "pai-town.png"
+   "file": "pai-town.png",
+   "lat": 19.35795,
+   "lng": 98.44106,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pai Canyon",
@@ -2864,7 +3052,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "tham-lod-cave.png"
+   "file": "tham-lod-cave.png",
+   "lat": 19.56098,
+   "lng": 98.27767,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Phra That Doi Kong Mu",
@@ -2879,7 +3071,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "wat-phra-that-doi-kong-mu.png"
+   "file": "wat-phra-that-doi-kong-mu.png",
+   "lat": 19.30004,
+   "lng": 97.96033,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ban Rak Thai",
@@ -2894,7 +3090,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "ban-rak-thai.png"
+   "file": "ban-rak-thai.png",
+   "lat": 19.58614,
+   "lng": 97.94576,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pang Ung",
@@ -2909,7 +3109,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "pang-ung.png"
+   "file": "pang-ung.png",
+   "lat": 19.5116,
+   "lng": 97.92024,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thung Bua Tong Doi Mae U Kho",
@@ -2924,7 +3128,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "thung-bua-tong-doi-mae-u-kho.png"
+   "file": "thung-bua-tong-doi-mae-u-kho.png",
+   "lat": 18.89464,
+   "lng": 98.09089,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Phumin",
@@ -2939,7 +3147,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 170,
-   "file": "wat-phumin.png"
+   "file": "wat-phumin.png",
+   "lat": 18.77424,
+   "lng": 100.77164,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Phra That Chae Haeng",
@@ -3067,7 +3279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "wat-sri-suphan.png"
+   "file": "wat-sri-suphan.png",
+   "lat": 18.77854,
+   "lng": 98.98332,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nimmanhaemin Road",
@@ -3082,7 +3298,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "nimmanhaemin-road.png"
+   "file": "nimmanhaemin-road.png",
+   "lat": 18.7979,
+   "lng": 98.96527,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Warorot Market",
@@ -3097,7 +3317,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "warorot-market.png"
+   "file": "warorot-market.png",
+   "lat": 18.79024,
+   "lng": 99.00053,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Three Kings Monument",
@@ -3112,7 +3336,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "three-kings-monument.png"
+   "file": "three-kings-monument.png",
+   "lat": 18.79023,
+   "lng": 98.98735,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Namtok Wachirathan",
@@ -3181,7 +3409,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 184,
-   "file": "mon-jam.png"
+   "file": "mon-jam.png",
+   "lat": 18.94842,
+   "lng": 98.79449,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Huai Tueng Thao Reservoir",
@@ -3247,7 +3479,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "san-kamphaeng-hot-springs.png"
+   "file": "san-kamphaeng-hot-springs.png",
+   "lat": 18.81603,
+   "lng": 99.22715,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wiang Kum Kam",
@@ -3316,7 +3552,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "thai-elephant-conservation-center.png"
+   "file": "thai-elephant-conservation-center.png",
+   "lat": 18.35775,
+   "lng": 99.24321,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chae Son National Park",
@@ -3331,7 +3571,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "chae-son-national-park.png"
+   "file": "chae-son-national-park.png",
+   "lat": 18.83689,
+   "lng": 99.43636,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "WWII Memorial Bridge",
@@ -3363,7 +3607,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 195,
-   "file": "santichon-chinese-village.png"
+   "file": "santichon-chinese-village.png",
+   "lat": 19.37099,
+   "lng": 98.40263,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Phra That Mae Yen",
@@ -3430,7 +3678,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "yun-lai-viewpoint.png"
+   "file": "yun-lai-viewpoint.png",
+   "lat": 19.36893,
+   "lng": 98.39555,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Chong Kham",
@@ -3445,7 +3697,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "wat-chong-kham.png"
+   "file": "wat-chong-kham.png",
+   "lat": 19.29794,
+   "lng": 97.96796,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Su Tong Pae Bamboo Bridge",
@@ -3460,7 +3716,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 201,
-   "file": "su-tong-pae-bamboo-bridge.png"
+   "file": "su-tong-pae-bamboo-bridge.png",
+   "lat": 19.38898,
+   "lng": 97.95411,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Phra That Khao Noi",
@@ -3493,7 +3753,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "doi-phu-kha-national-park.png"
+   "file": "doi-phu-kha-national-park.png",
+   "lat": 19.10762,
+   "lng": 101.05362,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bo Kluea Salt Wells",
@@ -3508,7 +3772,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "bo-kluea-salt-wells.png"
+   "file": "bo-kluea-salt-wells.png",
+   "lat": 19.1472,
+   "lng": 101.15376,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Doi Samer Dao",
@@ -3523,7 +3791,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "doi-samer-dao.png"
+   "file": "doi-samer-dao.png",
+   "lat": 18.37561,
+   "lng": 100.82599,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Phra That Cho Hae",
@@ -3538,7 +3810,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "wat-phra-that-cho-hae.png"
+   "file": "wat-phra-that-cho-hae.png",
+   "lat": 18.08638,
+   "lng": 100.20455,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phae Mueang Phi Forest Park",
@@ -3553,7 +3829,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "phae-mueang-phi-forest-park.png"
+   "file": "phae-mueang-phi-forest-park.png",
+   "lat": 18.18306,
+   "lng": 100.20796,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kwan Phayao",
@@ -3568,7 +3848,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 208,
-   "file": "kwan-phayao.png"
+   "file": "kwan-phayao.png",
+   "lat": 19.16064,
+   "lng": 99.91522,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phu Langka Forest Park",
@@ -3620,7 +3904,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 211,
-   "file": "golden-triangle-sop-ruak.png"
+   "file": "golden-triangle-sop-ruak.png",
+   "lat": 20.34484,
+   "lng": 100.08378,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tham Luang Nang Non Cave",
@@ -3635,7 +3923,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "tham-luang-nang-non-cave.png"
+   "file": "tham-luang-nang-non-cave.png",
+   "lat": 20.37457,
+   "lng": 99.86097,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Rong Suea Ten (Blue Temple)",
@@ -3650,7 +3942,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "wat-rong-suea-ten.png"
+   "file": "wat-rong-suea-ten.png",
+   "lat": 19.92336,
+   "lng": 99.84176,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baan Dam Black House Museum",
@@ -3701,7 +3997,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 216,
-   "file": "mae-fah-luang-garden-doi-tung.png"
+   "file": "mae-fah-luang-garden-doi-tung.png",
+   "lat": 20.28728,
+   "lng": 99.80934,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Doi Mae Salong",
@@ -3716,7 +4016,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "doi-mae-salong.png"
+   "file": "doi-mae-salong.png",
+   "lat": 20.16604,
+   "lng": 99.626,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phu Chi Fa",
@@ -3731,7 +4035,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "phu-chi-fa.png"
+   "file": "phu-chi-fa.png",
+   "lat": 19.854,
+   "lng": 100.44786,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Singha Park",
@@ -3746,7 +4054,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 219,
-   "file": "singha-park.png"
+   "file": "singha-park.png",
+   "lat": 19.86021,
+   "lng": 99.73138,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Phra Kaew Chiang Rai",
@@ -3811,7 +4123,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "doi-tung-royal-villa.png"
+   "file": "doi-tung-royal-villa.png",
+   "lat": 20.28728,
+   "lng": 99.80934,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Phra That Doi Tung",
@@ -3826,7 +4142,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 224,
-   "file": "wat-phra-that-doi-tung.png"
+   "file": "wat-phra-that-doi-tung.png",
+   "lat": 20.32784,
+   "lng": 99.82559,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Choui Fong Tea Plantation",
@@ -3841,7 +4161,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "choui-fong-tea-plantation.png"
+   "file": "choui-fong-tea-plantation.png",
+   "lat": 20.20024,
+   "lng": 99.81853,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chiang Rai Clock Tower",
@@ -3890,7 +4214,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "doi-pha-tang.png"
+   "file": "doi-pha-tang.png",
+   "lat": 19.93583,
+   "lng": 100.51662,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Namtok Khun Kon Forest Park",
@@ -3922,7 +4250,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "mae-sai-border-market.png"
+   "file": "mae-sai-border-market.png",
+   "lat": 20.44368,
+   "lng": 99.88082,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Khao Yai National Park",
@@ -3975,7 +4307,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 233,
-   "file": "thao-suranari-monument.png"
+   "file": "thao-suranari-monument.png",
+   "lat": 14.97473,
+   "lng": 102.09812,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Ban Rai",
@@ -3990,7 +4326,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "wat-ban-rai.png"
+   "file": "wat-ban-rai.png",
+   "lat": 15.30013,
+   "lng": 101.73714,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phanom Rung Historical Park",
@@ -4005,7 +4345,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "phanom-rung-historical-park.png"
+   "file": "phanom-rung-historical-park.png",
+   "lat": 14.53237,
+   "lng": 102.94504,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Prasat Sikhoraphum",
@@ -4058,7 +4402,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "sam-phan-bok.png"
+   "file": "sam-phan-bok.png",
+   "lat": 15.77978,
+   "lng": 105.38379,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Sirindhorn Wararam Phu Prao",
@@ -4073,7 +4421,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "wat-sirindhorn-wararam-phu-prao.png"
+   "file": "wat-sirindhorn-wararam-phu-prao.png",
+   "lat": 15.13669,
+   "lng": 105.42892,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ubon Ratchathani Candle Festival",
@@ -4088,7 +4440,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "ubon-ratchathani-candle-festival.png"
+   "file": "ubon-ratchathani-candle-festival.png",
+   "lat": 15.23027,
+   "lng": 104.85729,
+   "pin": "wikidata",
+   "qid": "Q3306394"
   },
   {
    "name": "Ban Chiang",
@@ -4157,7 +4513,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 244,
-   "file": "sala-kaeo-ku.png"
+   "file": "sala-kaeo-ku.png",
+   "lat": 17.88737,
+   "lng": 102.78254,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Naga Fireball Festival",
@@ -4172,7 +4532,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 245,
-   "file": "naga-fireball-festival.png"
+   "file": "naga-fireball-festival.png",
+   "lat": 18.02451,
+   "lng": 103.07596,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phu Kradueng National Park",
@@ -4187,7 +4551,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 246,
-   "file": "phu-kradueng-national-park.png"
+   "file": "phu-kradueng-national-park.png",
+   "lat": 16.8885,
+   "lng": 101.76167,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chiang Khan",
@@ -4202,7 +4570,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "chiang-khan.png"
+   "file": "chiang-khan.png",
+   "lat": 17.89453,
+   "lng": 101.65596,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phi Ta Khon Festival",
@@ -4217,7 +4589,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 248,
-   "file": "phi-ta-khon-festival.png"
+   "file": "phi-ta-khon-festival.png",
+   "lat": 17.27999,
+   "lng": 101.14637,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phu Thok (Wat Phu Tok)",
@@ -4283,7 +4659,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 252,
-   "file": "phra-that-phanom.png"
+   "file": "phra-that-phanom.png",
+   "lat": 16.94265,
+   "lng": 104.72384,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mo Hin Khao",
@@ -4298,7 +4678,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 253,
-   "file": "mo-hin-khao.png"
+   "file": "mo-hin-khao.png",
+   "lat": 12.57212,
+   "lng": 99.95062,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pa Hin Ngam National Park",
@@ -4313,7 +4697,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 254,
-   "file": "pa-hin-ngam-national-park.png"
+   "file": "pa-hin-ngam-national-park.png",
+   "lat": 15.6318,
+   "lng": 101.47993,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bun Bang Fai Rocket Festival",
@@ -4343,7 +4731,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "haew-narok-waterfall.png"
+   "file": "haew-narok-waterfall.png",
+   "lat": 8.13346,
+   "lng": 98.62167,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Haew Suwat Waterfall",
@@ -4358,7 +4750,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "haew-suwat-waterfall.png"
+   "file": "haew-suwat-waterfall.png",
+   "lat": 8.13346,
+   "lng": 98.62167,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sai Ngam Banyan Grove",
@@ -4373,7 +4769,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 258,
-   "file": "sai-ngam-banyan-grove.png"
+   "file": "sai-ngam-banyan-grove.png",
+   "lat": 10.09912,
+   "lng": 99.83165,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wang Nam Khiao",
@@ -4388,7 +4788,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "wang-nam-khiao.png"
+   "file": "wang-nam-khiao.png",
+   "lat": 14.39445,
+   "lng": 101.79687,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Prasat Hin Mueang Tam",
@@ -4420,7 +4824,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 261,
-   "file": "surin-elephant-round-up.png"
+   "file": "surin-elephant-round-up.png",
+   "lat": 14.87269,
+   "lng": 103.49493,
+   "pin": "wikidata",
+   "qid": "Q7646298"
   },
   {
    "name": "Khao Phra Wihan National Park",
@@ -4468,7 +4876,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 264,
-   "file": "wat-thung-si-muang.png"
+   "file": "wat-thung-si-muang.png",
+   "lat": 15.2303,
+   "lng": 104.86091,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Nong Pa Phong",
@@ -4483,7 +4895,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 265,
-   "file": "wat-nong-pa-phong.png"
+   "file": "wat-nong-pa-phong.png",
+   "lat": 15.15978,
+   "lng": 104.83057,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phra That Nong Bua",
@@ -4498,7 +4914,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "phra-that-nong-bua.png"
+   "file": "phra-that-nong-bua.png",
+   "lat": 15.26371,
+   "lng": 104.83937,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phu Phra Bat Historical Park",
@@ -4532,7 +4952,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 268,
-   "file": "kham-chanot.png"
+   "file": "kham-chanot.png",
+   "lat": 17.74505,
+   "lng": 103.36114,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Luang Por Phra Sai (Wat Pho Chai)",
@@ -4564,7 +4988,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 270,
-   "file": "thai-lao-friendship-bridge.png"
+   "file": "thai-lao-friendship-bridge.png",
+   "lat": 17.88013,
+   "lng": 102.71514,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phu Tok Chiang Khan",
@@ -4579,7 +5007,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 271,
-   "file": "phu-tok-chiang-khan.png"
+   "file": "phu-tok-chiang-khan.png",
+   "lat": 17.89536,
+   "lng": 101.65427,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phu Ruea National Park",
@@ -4594,7 +5026,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "phu-ruea-national-park.png"
+   "file": "phu-ruea-national-park.png",
+   "lat": 17.49367,
+   "lng": 101.34967,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phra That Si Song Rak",
@@ -4609,7 +5045,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "phra-that-si-song-rak.png"
+   "file": "phra-that-si-song-rak.png",
+   "lat": 17.27011,
+   "lng": 101.14152,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Naka Cave",
@@ -4641,7 +5081,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "phu-wiang-national-park.png"
+   "file": "phu-wiang-national-park.png",
+   "lat": 16.73493,
+   "lng": 102.28556,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phra That Choeng Chum",
@@ -4692,7 +5136,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 278,
-   "file": "phu-pha-thoep-national-park.png"
+   "file": "phu-pha-thoep-national-park.png",
+   "lat": 16.45425,
+   "lng": 104.74967,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Burapha Phiram",
@@ -4707,7 +5155,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 279,
-   "file": "wat-burapha-phiram.png"
+   "file": "wat-burapha-phiram.png",
+   "lat": 16.06285,
+   "lng": 103.65862,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sirindhorn Museum",
@@ -4722,7 +5174,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 280,
-   "file": "sirindhorn-museum.png"
+   "file": "sirindhorn-museum.png",
+   "lat": 16.69315,
+   "lng": 103.52432,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pattaya Walking Street",
@@ -4738,7 +5194,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 281,
-   "file": "pattaya-walking-street.png"
+   "file": "pattaya-walking-street.png",
+   "lat": 12.91265,
+   "lng": 100.87573,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sanctuary of Truth",
@@ -4772,7 +5232,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 283,
-   "file": "pattaya-beach.png"
+   "file": "pattaya-beach.png",
+   "lat": 12.93953,
+   "lng": 100.88352,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jomtien",
@@ -4842,7 +5306,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 287,
-   "file": "koh-larn.png"
+   "file": "koh-larn.png",
+   "lat": 12.91745,
+   "lng": 100.7782,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Khao Chi Chan Buddha Mountain",
@@ -4857,7 +5325,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 288,
-   "file": "khao-chi-chan-buddha-mountain.png"
+   "file": "khao-chi-chan-buddha-mountain.png",
+   "lat": 12.76439,
+   "lng": 100.95592,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bang Saen Beach",
@@ -4872,7 +5344,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 289,
-   "file": "bang-saen-beach.png"
+   "file": "bang-saen-beach.png",
+   "lat": 13.28835,
+   "lng": 100.91108,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ko Samet",
@@ -4906,7 +5382,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 291,
-   "file": "koh-chang.png"
+   "file": "koh-chang.png",
+   "lat": 12.05648,
+   "lng": 102.29001,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "White Sand Beach",
@@ -4938,7 +5418,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 293,
-   "file": "koh-kood.png"
+   "file": "koh-kood.png",
+   "lat": 11.62222,
+   "lng": 102.54659,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Yanasangwararam",
@@ -4970,7 +5454,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 295,
-   "file": "pattaya-floating-market.png"
+   "file": "pattaya-floating-market.png",
+   "lat": 12.86788,
+   "lng": 100.90481,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tiffany's Show",
@@ -5021,7 +5509,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 298,
-   "file": "pratumnak-hill-viewpoint.png"
+   "file": "pratumnak-hill-viewpoint.png",
+   "lat": 12.91255,
+   "lng": 100.86344,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mini Siam",
@@ -5091,7 +5583,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 302,
-   "file": "koh-sichang.png"
+   "file": "koh-sichang.png",
+   "lat": 13.17534,
+   "lng": 100.91967,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hat Sai Kaew",
@@ -5140,7 +5636,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 305,
-   "file": "chanthaboon-waterfront.png"
+   "file": "chanthaboon-waterfront.png",
+   "lat": 12.61271,
+   "lng": 102.11371,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cathedral of the Immaculate Conception",
@@ -5173,7 +5673,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "namtok-phlio-national-park.png"
+   "file": "namtok-phlio-national-park.png",
+   "lat": 12.52807,
+   "lng": 102.17979,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lonely Beach",
@@ -5239,7 +5743,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 311,
-   "file": "bang-bao-fishing-village.png"
+   "file": "bang-bao-fishing-village.png",
+   "lat": 13.20923,
+   "lng": 101.05885,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Klong Chao Waterfall",
@@ -5271,7 +5779,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 313,
-   "file": "koh-mak.png"
+   "file": "koh-mak.png",
+   "lat": 11.81809,
+   "lng": 102.46525,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hat Hua Hin (Hua Hin Beach)",
@@ -5286,7 +5798,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 314,
-   "file": "hat-hua-hin.png"
+   "file": "hat-hua-hin.png",
+   "lat": 12.55552,
+   "lng": 99.96393,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hua Hin Railway Station",
@@ -5374,7 +5890,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 319,
-   "file": "phra-nakhon-khiri.png"
+   "file": "phra-nakhon-khiri.png",
+   "lat": 15.57796,
+   "lng": 100.12569,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Khao Luang Cave",
@@ -5389,7 +5909,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 320,
-   "file": "khao-luang-cave.png"
+   "file": "khao-luang-cave.png",
+   "lat": 13.13609,
+   "lng": 99.93303,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kaeng Krachan National Park",
@@ -5422,7 +5946,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 322,
-   "file": "hat-cha-am.png"
+   "file": "hat-cha-am.png",
+   "lat": 12.81255,
+   "lng": 99.99364,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Klai Kangwon Palace",
@@ -5455,7 +5983,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 324,
-   "file": "cicada-market.png"
+   "file": "cicada-market.png",
+   "lat": 12.53435,
+   "lng": 99.96621,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hua Hin Night Market",
@@ -5470,7 +6002,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 325,
-   "file": "hua-hin-night-market.png"
+   "file": "hua-hin-night-market.png",
+   "lat": 12.57102,
+   "lng": 99.95525,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Huay Mongkol",
@@ -5554,7 +6090,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 330,
-   "file": "khao-chong-krachok.png"
+   "file": "khao-chong-krachok.png",
+   "lat": 11.81551,
+   "lng": 99.7982,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kui Buri National Park",
@@ -5587,7 +6127,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 332,
-   "file": "phra-ram-ratchaniwet.png"
+   "file": "phra-ram-ratchaniwet.png",
+   "lat": 13.09443,
+   "lng": 99.94472,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Samui",
@@ -5602,7 +6146,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 333,
-   "file": "koh-samui.png"
+   "file": "koh-samui.png",
+   "lat": 9.52088,
+   "lng": 99.94281,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Phangan",
@@ -5617,7 +6165,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 334,
-   "file": "koh-phangan.png"
+   "file": "koh-phangan.png",
+   "lat": 9.76974,
+   "lng": 99.9616,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ko Tao",
@@ -5632,7 +6184,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 335,
-   "file": "ko-tao.png"
+   "file": "ko-tao.png",
+   "lat": 10.09218,
+   "lng": 99.83954,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chaweng Beach",
@@ -5647,7 +6203,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 336,
-   "file": "chaweng-beach.png"
+   "file": "chaweng-beach.png",
+   "lat": 9.50535,
+   "lng": 100.05599,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Phra Yai (Big Buddha Samui)",
@@ -5698,7 +6258,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 339,
-   "file": "haad-rin.png"
+   "file": "haad-rin.png",
+   "lat": 9.67562,
+   "lng": 100.06559,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Nang Yuan",
@@ -5713,7 +6277,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 340,
-   "file": "koh-nang-yuan.png"
+   "file": "koh-nang-yuan.png",
+   "lat": 10.11488,
+   "lng": 99.81411,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Khao Sok National Park",
@@ -5783,7 +6351,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 344,
-   "file": "wat-chedi-ai-khai.png"
+   "file": "wat-chedi-ai-khai.png",
+   "lat": 8.91141,
+   "lng": 99.84537,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lamai Beach",
@@ -5798,7 +6370,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 345,
-   "file": "lamai-beach.png"
+   "file": "lamai-beach.png",
+   "lat": 9.46255,
+   "lng": 100.04503,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Plai Laem",
@@ -5813,7 +6389,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 346,
-   "file": "wat-plai-laem.png"
+   "file": "wat-plai-laem.png",
+   "lat": 9.57115,
+   "lng": 100.06703,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hin Ta and Hin Yai",
@@ -5862,7 +6442,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 349,
-   "file": "fishermans-village-bophut.png"
+   "file": "fishermans-village-bophut.png",
+   "lat": 9.55898,
+   "lng": 100.03151,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Khunaram",
@@ -5895,7 +6479,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 351,
-   "file": "bottle-beach.png"
+   "file": "bottle-beach.png",
+   "lat": 9.78872,
+   "lng": 100.04058,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Than Sadet Waterfall",
@@ -5910,7 +6498,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 352,
-   "file": "than-sadet-waterfall.png"
+   "file": "than-sadet-waterfall.png",
+   "lat": 9.7456,
+   "lng": 100.05926,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sairee Beach",
@@ -5925,7 +6517,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 353,
-   "file": "sairee-beach.png"
+   "file": "sairee-beach.png",
+   "lat": 10.08932,
+   "lng": 99.83825,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Phra Borommathat Chaiya",
@@ -5976,7 +6572,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 356,
-   "file": "thung-wua-laen-beach.png"
+   "file": "thung-wua-laen-beach.png",
+   "lat": 10.56651,
+   "lng": 99.27453,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Khiri Wong Village",
@@ -5991,7 +6591,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 357,
-   "file": "khiri-wong-village.png"
+   "file": "khiri-wong-village.png",
+   "lat": 11.46716,
+   "lng": 99.62176,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Khao Luang National Park",
@@ -6006,7 +6610,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 358,
-   "file": "khao-luang-national-park.png"
+   "file": "khao-luang-national-park.png",
+   "lat": 11.59736,
+   "lng": 99.55848,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Patong Beach",
@@ -6130,7 +6738,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 365,
-   "file": "karon-beach.png"
+   "file": "karon-beach.png",
+   "lat": 7.84396,
+   "lng": 98.29342,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nai Harn Beach",
@@ -6145,7 +6757,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 366,
-   "file": "nai-harn-beach.png"
+   "file": "nai-harn-beach.png",
+   "lat": 7.77571,
+   "lng": 98.30582,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bangla Road",
@@ -6178,7 +6794,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 368,
-   "file": "phuket-elephant-sanctuary.png"
+   "file": "phuket-elephant-sanctuary.png",
+   "lat": 8.02216,
+   "lng": 98.38801,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karon Viewpoint",
@@ -6210,7 +6830,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 370,
-   "file": "kamala-beach.png"
+   "file": "kamala-beach.png",
+   "lat": 7.95001,
+   "lng": 98.27555,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Surin Beach",
@@ -6225,7 +6849,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 371,
-   "file": "surin-beach.png"
+   "file": "surin-beach.png",
+   "lat": 7.97604,
+   "lng": 98.27836,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bang Tao Beach",
@@ -6240,7 +6868,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 372,
-   "file": "bang-tao-beach.png"
+   "file": "bang-tao-beach.png",
+   "lat": 7.99191,
+   "lng": 98.29793,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mai Khao Beach Phuket",
@@ -6255,7 +6887,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 373,
-   "file": "mai-khao-beach-phuket.png"
+   "file": "mai-khao-beach-phuket.png",
+   "lat": 8.15795,
+   "lng": 98.29673,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Freedom Beach",
@@ -6287,7 +6923,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 375,
-   "file": "rawai-beach.png"
+   "file": "rawai-beach.png",
+   "lat": 7.77028,
+   "lng": 98.3193,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phuket Weekend Night Market",
@@ -6319,7 +6959,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 377,
-   "file": "khao-rang-viewpoint.png"
+   "file": "khao-rang-viewpoint.png",
+   "lat": 7.89238,
+   "lng": 98.38019,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phuket FantaSea",
@@ -6334,7 +6978,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 378,
-   "file": "phuket-fantasea.png"
+   "file": "phuket-fantasea.png",
+   "lat": 7.95674,
+   "lng": 98.28608,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Phra Thong",
@@ -6367,7 +7015,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 380,
-   "file": "jui-tui-shrine.png"
+   "file": "jui-tui-shrine.png",
+   "lat": 7.88318,
+   "lng": 98.38338,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Heroines Monument",
@@ -6382,7 +7034,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 381,
-   "file": "heroines-monument.png"
+   "file": "heroines-monument.png",
+   "lat": 7.99012,
+   "lng": 98.35871,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ko He (Coral Island)",
@@ -6397,7 +7053,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 382,
-   "file": "ko-he.png"
+   "file": "ko-he.png",
+   "lat": 7.74137,
+   "lng": 98.36547,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Koh Racha Yai",
@@ -6412,7 +7072,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 383,
-   "file": "koh-racha-yai.png"
+   "file": "koh-racha-yai.png",
+   "lat": 7.56236,
+   "lng": 100.29789,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phi Phi Islands",
@@ -6556,7 +7220,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 391,
-   "file": "phra-nang-cave-beach.png"
+   "file": "phra-nang-cave-beach.png",
+   "lat": 8.00366,
+   "lng": 98.84017,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ao Nang Beach",
@@ -6606,7 +7274,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 394,
-   "file": "emerald-pool.png"
+   "file": "emerald-pool.png",
+   "lat": 7.9251,
+   "lng": 99.26819,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ko Lanta",
@@ -6639,7 +7311,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 396,
-   "file": "ko-hong.png"
+   "file": "ko-hong.png",
+   "lat": 7.21282,
+   "lng": 99.06932,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pileh Lagoon",
@@ -6654,7 +7330,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 397,
-   "file": "pileh-lagoon.png"
+   "file": "pileh-lagoon.png",
+   "lat": 7.6831,
+   "lng": 98.76768,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ko Panyi",
@@ -6669,7 +7349,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 398,
-   "file": "ko-panyi.png"
+   "file": "ko-panyi.png",
+   "lat": 8.33586,
+   "lng": 98.5029,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Surin Islands",
@@ -6684,7 +7368,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 399,
-   "file": "surin-islands.png"
+   "file": "surin-islands.png",
+   "lat": 9.40016,
+   "lng": 97.86577,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nang Thong Beach",
@@ -6699,7 +7387,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 400,
-   "file": "nang-thong-beach.png"
+   "file": "nang-thong-beach.png",
+   "lat": 8.64899,
+   "lng": 98.24629,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Yao Noi",
@@ -6714,7 +7406,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 401,
-   "file": "koh-yao-noi.png"
+   "file": "koh-yao-noi.png",
+   "lat": 8.1149,
+   "lng": 98.62308,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Samet Nangshe Viewpoint",
@@ -6729,7 +7425,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 402,
-   "file": "samet-nangshe-viewpoint.png"
+   "file": "samet-nangshe-viewpoint.png",
+   "lat": 8.23929,
+   "lng": 98.43864,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Kradan",
@@ -6744,7 +7444,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 403,
-   "file": "koh-kradan.png"
+   "file": "koh-kradan.png",
+   "lat": 7.3089,
+   "lng": 99.25918,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Mook",
@@ -6759,7 +7463,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 404,
-   "file": "koh-mook.png"
+   "file": "koh-mook.png",
+   "lat": 7.37299,
+   "lng": 99.30862,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Emerald Cave (Tham Morakot)",
@@ -6774,7 +7482,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 405,
-   "file": "emerald-cave.png"
+   "file": "emerald-cave.png",
+   "lat": 7.36922,
+   "lng": 99.28377,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Lipe",
@@ -6789,7 +7501,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 406,
-   "file": "koh-lipe.png"
+   "file": "koh-lipe.png",
+   "lat": 8.52604,
+   "lng": 98.26009,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tarutao National Park",
@@ -6822,7 +7538,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 408,
-   "file": "koh-phayam.png"
+   "file": "koh-phayam.png",
+   "lat": 9.74051,
+   "lng": 98.40368,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Poda",
@@ -6837,7 +7557,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 409,
-   "file": "koh-poda.png"
+   "file": "koh-poda.png",
+   "lat": 7.97179,
+   "lng": 98.8125,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ko Mai Phai (Bamboo Island)",
@@ -6852,7 +7576,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 410,
-   "file": "ko-mai-phai.png"
+   "file": "ko-mai-phai.png",
+   "lat": 6.83137,
+   "lng": 99.58771,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lanta Old Town",
@@ -6989,7 +7717,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 418,
-   "file": "wat-suwan-khuha.png"
+   "file": "wat-suwan-khuha.png",
+   "lat": 8.42854,
+   "lng": 98.47134,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Ngai",
@@ -7004,7 +7736,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 419,
-   "file": "koh-ngai.png"
+   "file": "koh-ngai.png",
+   "lat": 7.40528,
+   "lng": 99.21611,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Libong",
@@ -7019,7 +7755,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 420,
-   "file": "koh-libong.png"
+   "file": "koh-libong.png",
+   "lat": 7.37387,
+   "lng": 99.31185,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Adang",
@@ -7034,7 +7774,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 421,
-   "file": "koh-adang.png"
+   "file": "koh-adang.png",
+   "lat": 8.52604,
+   "lng": 98.26009,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Raksawarin Hot Springs",
@@ -7049,7 +7793,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 422,
-   "file": "raksawarin-hot-springs.png"
+   "file": "raksawarin-hot-springs.png",
+   "lat": 9.95814,
+   "lng": 98.65112,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Songkhla Old Town",
@@ -7064,7 +7812,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 423,
-   "file": "songkhla-old-town.png"
+   "file": "songkhla-old-town.png",
+   "lat": 7.19536,
+   "lng": 100.58987,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Samila Beach",
@@ -7079,7 +7831,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 424,
-   "file": "samila-beach.png"
+   "file": "samila-beach.png",
+   "lat": 7.21541,
+   "lng": 100.59543,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thale Noi",
@@ -7111,7 +7867,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 426,
-   "file": "betong.png"
+   "file": "betong.png",
+   "lat": 5.77182,
+   "lng": 101.07152,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aiyoeweng Skywalk",
@@ -7126,7 +7886,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 427,
-   "file": "aiyoeweng-skywalk.png"
+   "file": "aiyoeweng-skywalk.png",
+   "lat": 5.97751,
+   "lng": 101.18176,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Khao Tang Kuan",
@@ -7141,7 +7905,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 428,
-   "file": "khao-tang-kuan.png"
+   "file": "khao-tang-kuan.png",
+   "lat": 7.2108,
+   "lng": 100.58923,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Songkhla Lake",
@@ -7156,7 +7924,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 429,
-   "file": "songkhla-lake.png"
+   "file": "songkhla-lake.png",
+   "lat": 7.19492,
+   "lng": 100.48717,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ko Yo",
@@ -7171,7 +7943,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 430,
-   "file": "ko-yo.png"
+   "file": "ko-yo.png",
+   "lat": 7.16555,
+   "lng": 100.54429,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Songkhla Central Mosque",
@@ -7255,7 +8031,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 435,
-   "file": "kim-yong-market.png"
+   "file": "kim-yong-market.png",
+   "lat": 7.00844,
+   "lng": 100.46999,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ton Nga Chang Waterfall",
@@ -7287,7 +8067,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 437,
-   "file": "khao-ok-thalu.png"
+   "file": "khao-ok-thalu.png",
+   "lat": 7.62535,
+   "lng": 100.09105,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pattani Central Mosque",
@@ -7302,7 +8086,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 438,
-   "file": "pattani-central-mosque.png"
+   "file": "pattani-central-mosque.png",
+   "lat": 6.86201,
+   "lng": 101.2555,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Krue Se Mosque",
@@ -7317,7 +8105,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 439,
-   "file": "krue-se-mosque.png"
+   "file": "krue-se-mosque.png",
+   "lat": 6.873,
+   "lng": 101.3028,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Piyamit Tunnel",
@@ -7332,7 +8124,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 440,
-   "file": "piyamit-tunnel.png"
+   "file": "piyamit-tunnel.png",
+   "lat": 5.88976,
+   "lng": 101.04802,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Chonthara Sing He",
@@ -7347,7 +8143,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 441,
-   "file": "wat-chonthara-sing-he.png"
+   "file": "wat-chonthara-sing-he.png",
+   "lat": 6.26311,
+   "lng": 102.0498,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }
