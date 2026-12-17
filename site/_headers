@@ -33,4 +33,5 @@
 /explore/*
   ! X-Frame-Options
   Content-Security-Policy: frame-ancestors 'self' capacitor://localhost ionic://localhost https://localhost http://localhost
+  Permissions-Policy: geolocation=(self), camera=(), microphone=()
 
