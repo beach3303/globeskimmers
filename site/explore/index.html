@@ -120,6 +120,7 @@ button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px so
 .look.txt{width:auto;min-width:38px;padding:0 11px;border-radius:999px;font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.08em}
 /* floating buttons */
 .fabs{position:absolute;right:max(10px,env(safe-area-inset-right,0px));top:calc(var(--sat) + 102px);display:flex;flex-direction:column;gap:6px;align-items:flex-end;z-index:5}
+.fabs.low{top:auto;bottom:calc(var(--sheet-h,46vh) + 12px);transition:bottom .35s ease}   /* founder 2026-12-16: half the buttons go bottom-right so the globe's right side shows */
 .fab{width:38px;height:38px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;box-shadow:var(--shadow);color:var(--ink)}
 .fab svg{width:18px;height:18px}
 .fab.txt{width:auto;min-width:38px;padding:0 10px;border-radius:999px;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.06em}
@@ -254,6 +255,7 @@ a.btn{text-decoration:none}
   .top{right:440px}
   .chips{right:440px}
   .fabs{right:calc(440px + 14px)}
+  .fabs.low{bottom:24px!important}
   .compass{bottom:24px!important}
   .gallery figure{height:280px}
 }
@@ -273,6 +275,8 @@ a.btn{text-decoration:none}
     <button class="fab txt" id="look-globe" title="3D globe or flat atlas" aria-label="3D globe or flat atlas">3D</button>
     <button class="fab txt" id="look-mode" title="Paper, night or Earth from space" aria-label="Paper, night or Earth from space">Auto</button>
     <button class="fab txt" id="fab-speed" title="Spin speed" aria-label="Spin speed">1×</button>
+  </div>
+  <div class="fabs low" id="fabs-low">
     <button class="fab" id="fab-fit" title="Zoom out to everything" aria-label="Zoom out to everything"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg></button>
     <button class="fab" id="fab-near" title="What's near me" aria-label="What's near me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg></button>
     <button class="fab" id="fab-surprise" title="Surprise me" aria-label="Surprise me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l2.5 5.5L20 9.3l-4.2 3.9 1.1 5.8L12 16.2 7.1 19l1.1-5.8L4 9.3l5.5-.8z"/></svg></button>
