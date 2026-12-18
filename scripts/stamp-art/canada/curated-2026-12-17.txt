@@ -309,3 +309,535 @@ Parc National du Bic | Rimouski | Quebec | R | park
 Rivière-du-Loup Falls | Rivière-du-Loup | Quebec | R | waterfall
 Grosse Île Irish Memorial | Grosse-Île | Quebec | R | heritage
 Dune du Sud Beach | Havre-aux-Maisons | Quebec | R | beach
+
+## Vancouver
+Stanley Park | Vancouver | British Columbia | W | park
+Capilano Suspension Bridge | North Vancouver | British Columbia | W | bridge
+Granville Island | Vancouver | British Columbia | W | district
+Gastown Steam Clock | Vancouver | British Columbia | W | landmark
+Stanley Park Seawall | Vancouver | British Columbia | N | trail
+Brockton Point Totem Poles | Vancouver | British Columbia | N | monument
+Grouse Mountain | North Vancouver | British Columbia | N | mountain
+Vancouver Aquarium | Vancouver | British Columbia | N | aquarium
+Canada Place | Vancouver | British Columbia | N | landmark
+Vancouver Lookout | Vancouver | British Columbia | N | viewpoint
+Museum of Anthropology at UBC | Vancouver | British Columbia | N | museum
+Queen Elizabeth Park | Vancouver | British Columbia | N | garden
+VanDusen Botanical Garden | Vancouver | British Columbia | N | garden
+English Bay Beach | Vancouver | British Columbia | N | beach
+Kitsilano Beach | Vancouver | British Columbia | N | beach
+Science World | Vancouver | British Columbia | N | museum
+Vancouver Art Gallery | Vancouver | British Columbia | N | museum
+Dr. Sun Yat-Sen Classical Chinese Garden | Vancouver | British Columbia | N | garden
+Lions Gate Bridge | Vancouver | British Columbia | N | bridge
+Lynn Canyon Suspension Bridge | North Vancouver | British Columbia | N | bridge
+Richmond Night Market | Richmond | British Columbia | N | market
+Granville Island Public Market | Vancouver | British Columbia | N | market
+Celebration of Light Fireworks | Vancouver | British Columbia | R | festival
+Vancouver Chinatown Millennium Gate | Vancouver | British Columbia | R | landmark
+Olympic Cauldron | Vancouver | British Columbia | R | monument
+Gastown | Vancouver | British Columbia | R | district
+Yaletown | Vancouver | British Columbia | R | district
+Commercial Drive | Vancouver | British Columbia | R | district
+Spanish Banks Beach | Vancouver | British Columbia | R | beach
+Wreck Beach | Vancouver | British Columbia | R | beach
+Jericho Beach | Vancouver | British Columbia | R | beach
+Bloedel Conservatory | Vancouver | British Columbia | R | garden
+Nitobe Memorial Garden | Vancouver | British Columbia | R | garden
+Vancouver Maritime Museum | Vancouver | British Columbia | R | museum
+Museum of Vancouver | Vancouver | British Columbia | R | museum
+Lonsdale Quay Market | North Vancouver | British Columbia | R | market
+Cypress Mountain Lookout | West Vancouver | British Columbia | R | viewpoint
+Lighthouse Park | West Vancouver | British Columbia | R | park
+Deep Cove Quarry Rock | North Vancouver | British Columbia | R | viewpoint
+Burnaby Mountain Kamui Mintara | Burnaby | British Columbia | R | viewpoint
+Steveston Village | Richmond | British Columbia | R | village
+International Buddhist Temple Richmond | Richmond | British Columbia | R | temple
+Fort Langley National Historic Site | Langley | British Columbia | R | heritage
+Golden Ears Provincial Park | Maple Ridge | British Columbia | R | park
+Bridal Veil Falls Chilliwack | Chilliwack | British Columbia | R | waterfall
+Harrison Hot Springs | Harrison Hot Springs | British Columbia | R | hot_spring
+Othello Tunnels | Hope | British Columbia | R | heritage
+
+## Victoria and Vancouver Island
+Butchart Gardens | Brentwood Bay | British Columbia | W | garden
+Victoria Inner Harbour | Victoria | British Columbia | W | district
+Tofino | Tofino | British Columbia | W | village
+Pacific Rim National Park Reserve | Tofino | British Columbia | N | national_park
+Long Beach Tofino | Tofino | British Columbia | N | beach
+British Columbia Parliament Buildings | Victoria | British Columbia | N | landmark
+Fairmont Empress | Victoria | British Columbia | N | landmark
+Royal BC Museum | Victoria | British Columbia | N | museum
+Craigdarroch Castle | Victoria | British Columbia | N | castle
+Fisherman's Wharf Victoria | Victoria | British Columbia | N | district
+Cathedral Grove | Port Alberni | British Columbia | N | park
+Victoria Whale Watching | Victoria | British Columbia | N | experience
+Beacon Hill Park | Victoria | British Columbia | R | park
+Mile Zero Trans-Canada Highway | Victoria | British Columbia | R | monument
+Fisgard Lighthouse | Colwood | British Columbia | R | landmark
+Hatley Castle | Colwood | British Columbia | R | castle
+Chinatown Victoria Gate of Harmonious Interest | Victoria | British Columbia | R | landmark
+Sooke Potholes | Sooke | British Columbia | R | park
+Botanical Beach | Port Renfrew | British Columbia | R | beach
+Avatar Grove | Port Renfrew | British Columbia | R | park
+Juan de Fuca Marine Trail | Sooke | British Columbia | R | trail
+Chemainus Murals | Chemainus | British Columbia | R | district
+Nanaimo Bastion | Nanaimo | British Columbia | R | heritage
+Hot Springs Cove | Tofino | British Columbia | R | hot_spring
+Chesterman Beach | Tofino | British Columbia | R | beach
+Cox Bay Beach | Tofino | British Columbia | R | beach
+Ucluelet Wild Pacific Trail | Ucluelet | British Columbia | R | trail
+Rathtrevor Beach | Parksville | British Columbia | R | beach
+Englishman River Falls | Parksville | British Columbia | R | waterfall
+Little Qualicum Falls | Qualicum Beach | British Columbia | R | waterfall
+Horne Lake Caves | Qualicum Beach | British Columbia | R | cave
+Mount Washington Alpine Resort | Courtenay | British Columbia | R | mountain
+Elk Falls Suspension Bridge | Campbell River | British Columbia | R | bridge
+Telegraph Cove | Telegraph Cove | British Columbia | R | village
+Alert Bay U'mista Cultural Centre | Alert Bay | British Columbia | R | museum
+Salt Spring Island Saturday Market | Salt Spring Island | British Columbia | R | market
+Gulf Islands National Park Reserve | Sidney | British Columbia | R | national_park
+Cape Scott Provincial Park | Port Hardy | British Columbia | R | park
+
+## Whistler and the Sea-to-Sky
+Whistler Blackcomb | Whistler | British Columbia | W | mountain
+Peak 2 Peak Gondola | Whistler | British Columbia | N | experience
+Whistler Village | Whistler | British Columbia | N | district
+Sea to Sky Gondola | Squamish | British Columbia | N | experience
+Shannon Falls | Squamish | British Columbia | N | waterfall
+Joffre Lakes Provincial Park | Pemberton | British Columbia | N | lake
+Garibaldi Lake | Whistler | British Columbia | N | lake
+Stawamus Chief | Squamish | British Columbia | R | mountain
+Brandywine Falls | Whistler | British Columbia | R | waterfall
+Whistler Olympic Plaza | Whistler | British Columbia | R | landmark
+Whistler Sliding Centre | Whistler | British Columbia | R | experience
+Scandinave Spa Whistler | Whistler | British Columbia | R | hot_spring
+Lost Lake Whistler | Whistler | British Columbia | R | lake
+Audain Art Museum | Whistler | British Columbia | R | museum
+Squamish Lil'wat Cultural Centre | Whistler | British Columbia | R | museum
+Nairn Falls | Pemberton | British Columbia | R | waterfall
+Porteau Cove | Lions Bay | British Columbia | R | park
+Horseshoe Bay | West Vancouver | British Columbia | R | village
+Bowen Island | Bowen Island | British Columbia | R | island
+Sunshine Coast Skookumchuck Narrows | Egmont | British Columbia | R | experience
+
+## Okanagan, Kootenays and the Interior
+Okanagan Lake | Kelowna | British Columbia | N | lake
+Kelowna Waterfront | Kelowna | British Columbia | N | district
+Okanagan Wine Country | Kelowna | British Columbia | N | experience
+Penticton Beaches | Penticton | British Columbia | N | beach
+Spotted Lake | Osoyoos | British Columbia | N | lake
+Mission Hill Family Estate | West Kelowna | British Columbia | N | experience
+Myra Canyon Trestles | Kelowna | British Columbia | N | trail
+Kettle Valley Rail Trail | Penticton | British Columbia | R | trail
+Knox Mountain Park | Kelowna | British Columbia | R | viewpoint
+Naramata Bench | Naramata | British Columbia | R | experience
+Osoyoos Lake | Osoyoos | British Columbia | R | lake
+Nk'Mip Desert Cultural Centre | Osoyoos | British Columbia | R | museum
+Skaha Bluffs | Penticton | British Columbia | R | park
+Big White Ski Resort | Kelowna | British Columbia | R | mountain
+Silver Star Mountain Resort | Vernon | British Columbia | R | mountain
+Kalamalka Lake | Vernon | British Columbia | R | lake
+Davison Orchards | Vernon | British Columbia | R | experience
+Shuswap Lake Houseboats | Sicamous | British Columbia | R | experience
+Sun Peaks Resort | Sun Peaks | British Columbia | R | mountain
+Kamloops Riverside Park | Kamloops | British Columbia | R | park
+Wells Gray Provincial Park | Clearwater | British Columbia | N | park
+Helmcken Falls | Clearwater | British Columbia | N | waterfall
+Mount Robson | Valemount | British Columbia | N | mountain
+Berg Lake Trail | Valemount | British Columbia | R | trail
+Yoho National Park | Field | British Columbia | N | national_park
+Emerald Lake | Field | British Columbia | N | lake
+Takakkaw Falls | Field | British Columbia | N | waterfall
+Lake O'Hara | Field | British Columbia | R | lake
+Natural Bridge Yoho | Field | British Columbia | R | landmark
+Burgess Shale Fossil Beds | Field | British Columbia | R | heritage
+Spiral Tunnels Lookout | Field | British Columbia | R | viewpoint
+Kootenay National Park | Radium Hot Springs | British Columbia | N | national_park
+Radium Hot Springs | Radium Hot Springs | British Columbia | N | hot_spring
+Marble Canyon Kootenay | Radium Hot Springs | British Columbia | R | gorge
+Paint Pots | Radium Hot Springs | British Columbia | R | landmark
+Glacier National Park of Canada | Revelstoke | British Columbia | N | national_park
+Rogers Pass | Revelstoke | British Columbia | R | heritage
+Mount Revelstoke National Park | Revelstoke | British Columbia | R | national_park
+Revelstoke Mountain Resort | Revelstoke | British Columbia | R | mountain
+Kicking Horse Mountain Resort | Golden | British Columbia | R | mountain
+Golden Skybridge | Golden | British Columbia | R | bridge
+Nelson Baker Street | Nelson | British Columbia | R | district
+Kokanee Glacier Provincial Park | Nelson | British Columbia | R | park
+Fernie Alpine Resort | Fernie | British Columbia | R | mountain
+Ainsworth Hot Springs | Ainsworth Hot Springs | British Columbia | R | hot_spring
+Fort Steele Heritage Town | Fort Steele | British Columbia | R | village
+Panorama Mountain Resort | Panorama | British Columbia | R | mountain
+Hell's Gate Airtram | Boston Bar | British Columbia | R | experience
+Barkerville Historic Town | Barkerville | British Columbia | N | village
+Mount Edziza Provincial Park | Telegraph Creek | British Columbia | R | park
+Great Bear Rainforest | Bella Coola | British Columbia | N | national_park
+Khutzeymateen Grizzly Bear Sanctuary | Prince Rupert | British Columbia | R | experience
+Haida Gwaii | Daajing Giids | British Columbia | N | island
+SGang Gwaay | Haida Gwaii | British Columbia | N | heritage
+Gwaii Haanas National Park Reserve | Haida Gwaii | British Columbia | R | national_park
+Haida Heritage Centre | Skidegate | British Columbia | R | museum
+Liard River Hot Springs | Liard River | British Columbia | R | hot_spring
+Ancient Forest Chun T'oh Whudujut | Prince George | British Columbia | R | park
+Northern Lights Wolf Centre | Golden | British Columbia | R | zoo
+
+## Banff and Lake Louise
+Banff National Park | Banff | Alberta | W | national_park
+Lake Louise | Lake Louise | Alberta | W | lake
+Moraine Lake | Lake Louise | Alberta | W | lake
+Peyto Lake | Lake Louise | Alberta | W | lake
+Banff Gondola | Banff | Alberta | N | experience
+Sulphur Mountain | Banff | Alberta | N | mountain
+Banff Avenue | Banff | Alberta | N | district
+Fairmont Banff Springs | Banff | Alberta | N | castle
+Banff Upper Hot Springs | Banff | Alberta | N | hot_spring
+Johnston Canyon | Banff | Alberta | N | gorge
+Lake Minnewanka | Banff | Alberta | N | lake
+Bow Falls | Banff | Alberta | N | waterfall
+Cave and Basin National Historic Site | Banff | Alberta | N | heritage
+Vermilion Lakes | Banff | Alberta | N | lake
+Fairmont Chateau Lake Louise | Lake Louise | Alberta | N | landmark
+Lake Agnes Tea House | Lake Louise | Alberta | N | trail
+Lake Louise Gondola | Lake Louise | Alberta | N | experience
+Bow Lake | Lake Louise | Alberta | N | lake
+Two Jack Lake | Banff | Alberta | R | lake
+Tunnel Mountain | Banff | Alberta | R | mountain
+Surprise Corner Viewpoint | Banff | Alberta | R | viewpoint
+Mount Norquay | Banff | Alberta | R | mountain
+Sunshine Village | Banff | Alberta | R | mountain
+Sunshine Meadows | Banff | Alberta | R | trail
+Hoodoos Viewpoint Banff | Banff | Alberta | R | viewpoint
+Bow Valley Parkway | Banff | Alberta | R | trail
+Castle Mountain | Banff | Alberta | R | mountain
+Plain of Six Glaciers Tea House | Lake Louise | Alberta | R | trail
+Lake Louise Ski Resort | Lake Louise | Alberta | R | mountain
+Mistaya Canyon | Banff National Park | Alberta | R | gorge
+Whyte Museum of the Canadian Rockies | Banff | Alberta | R | museum
+Mount Rundle | Banff | Alberta | R | mountain
+Canmore Three Sisters | Canmore | Alberta | N | mountain
+Grassi Lakes | Canmore | Alberta | R | lake
+Ha Ling Peak | Canmore | Alberta | R | mountain
+Grotto Canyon | Canmore | Alberta | R | gorge
+Kananaskis Country | Kananaskis | Alberta | N | park
+Kananaskis Nordic Spa | Kananaskis | Alberta | R | hot_spring
+Upper Kananaskis Lake | Kananaskis | Alberta | R | lake
+Rawson Lake | Kananaskis | Alberta | R | lake
+Highwood Pass | Kananaskis | Alberta | R | viewpoint
+
+## Jasper and the Icefields Parkway
+Icefields Parkway | Jasper | Alberta | W | trail
+Columbia Icefield | Jasper | Alberta | W | landmark
+Jasper National Park | Jasper | Alberta | W | national_park
+Athabasca Glacier Ice Explorer | Jasper | Alberta | N | experience
+Columbia Icefield Skywalk | Jasper | Alberta | N | viewpoint
+Maligne Lake and Spirit Island | Jasper | Alberta | N | lake
+Athabasca Falls | Jasper | Alberta | N | waterfall
+Jasper SkyTram | Jasper | Alberta | N | experience
+Maligne Canyon | Jasper | Alberta | N | gorge
+Sunwapta Falls | Jasper | Alberta | N | waterfall
+Pyramid Lake | Jasper | Alberta | N | lake
+Jasper Dark Sky Preserve | Jasper | Alberta | N | experience
+Medicine Lake | Jasper | Alberta | R | lake
+Miette Hot Springs | Jasper | Alberta | R | hot_spring
+Mount Edith Cavell | Jasper | Alberta | R | mountain
+Cavell Pond and Angel Glacier | Jasper | Alberta | R | viewpoint
+Patricia Lake | Jasper | Alberta | R | lake
+Jasper Townsite | Jasper | Alberta | R | village
+Fairmont Jasper Park Lodge | Jasper | Alberta | R | landmark
+Valley of the Five Lakes | Jasper | Alberta | R | trail
+Weeping Wall | Jasper National Park | Alberta | R | landmark
+Big Hill and Big Bend Viewpoint | Jasper National Park | Alberta | R | viewpoint
+Tangle Creek Falls | Jasper National Park | Alberta | R | waterfall
+Waterfowl Lakes | Banff National Park | Alberta | R | lake
+Saskatchewan River Crossing | Banff National Park | Alberta | R | viewpoint
+Herbert Lake | Lake Louise | Alberta | R | lake
+
+## Calgary, Drumheller and Southern Alberta
+Calgary Tower | Calgary | Alberta | N | tower
+Calgary Stampede | Calgary | Alberta | W | festival
+Royal Tyrrell Museum | Drumheller | Alberta | W | museum
+Drumheller Badlands | Drumheller | Alberta | N | landmark
+Dinosaur Provincial Park | Patricia | Alberta | N | heritage
+Head-Smashed-In Buffalo Jump | Fort Macleod | Alberta | N | heritage
+Waterton Lakes National Park | Waterton Park | Alberta | N | national_park
+Prince of Wales Hotel | Waterton Park | Alberta | N | landmark
+Stephen Avenue | Calgary | Alberta | N | district
+Studio Bell National Music Centre | Calgary | Alberta | N | museum
+Heritage Park Historical Village | Calgary | Alberta | N | village
+Calgary Zoo | Calgary | Alberta | N | zoo
+Peace Bridge Calgary | Calgary | Alberta | N | bridge
+Glenbow Museum | Calgary | Alberta | R | museum
+Prince's Island Park | Calgary | Alberta | R | park
+Calgary Olympic Park WinSport | Calgary | Alberta | R | experience
+Inglewood Calgary | Calgary | Alberta | R | district
+Kensington Calgary | Calgary | Alberta | R | district
+TELUS Spark Science Centre | Calgary | Alberta | R | museum
+Fish Creek Provincial Park | Calgary | Alberta | R | park
+Nose Hill Park | Calgary | Alberta | R | viewpoint
+Wonderland Sculpture | Calgary | Alberta | R | monument
+Calgary Chinatown | Calgary | Alberta | R | district
+Fort Calgary | Calgary | Alberta | R | heritage
+World's Largest Dinosaur | Drumheller | Alberta | N | monument
+Hoodoos Trail Drumheller | Drumheller | Alberta | N | landmark
+Horseshoe Canyon Drumheller | Drumheller | Alberta | R | gorge
+Horsethief Canyon | Drumheller | Alberta | R | viewpoint
+Atlas Coal Mine | East Coulee | Alberta | R | heritage
+Rosedale Suspension Bridge | Drumheller | Alberta | R | bridge
+Last Chance Saloon Wayne | Wayne | Alberta | R | experience
+Red Rock Canyon Waterton | Waterton Park | Alberta | R | gorge
+Cameron Falls Waterton | Waterton Park | Alberta | R | waterfall
+Bear's Hump | Waterton Park | Alberta | R | viewpoint
+Writing-on-Stone Provincial Park | Milk River | Alberta | R | heritage
+Frank Slide Interpretive Centre | Blairmore | Alberta | R | museum
+Lethbridge High Level Bridge | Lethbridge | Alberta | R | bridge
+Nikka Yuko Japanese Garden | Lethbridge | Alberta | R | garden
+Medicine Hat Saamis Teepee | Medicine Hat | Alberta | R | monument
+Cypress Hills Interprovincial Park | Elkwater | Alberta | R | park
+Vulcan Starship Enterprise | Vulcan | Alberta | R | monument
+Bar U Ranch National Historic Site | Longview | Alberta | R | heritage
+Big Rock Okotoks Erratic | Okotoks | Alberta | R | landmark
+Cardston Remington Carriage Museum | Cardston | Alberta | R | museum
+
+## Edmonton and Northern Alberta
+West Edmonton Mall | Edmonton | Alberta | N | landmark
+Galaxyland | Edmonton | Alberta | N | theme_park
+Fort Edmonton Park | Edmonton | Alberta | N | village
+Alberta Legislature Building | Edmonton | Alberta | N | landmark
+Muttart Conservatory | Edmonton | Alberta | N | garden
+Royal Alberta Museum | Edmonton | Alberta | N | museum
+Old Strathcona Whyte Avenue | Edmonton | Alberta | N | district
+Edmonton River Valley | Edmonton | Alberta | R | park
+Art Gallery of Alberta | Edmonton | Alberta | R | museum
+Edmonton Fringe Festival | Edmonton | Alberta | R | festival
+Elk Island National Park | Fort Saskatchewan | Alberta | N | national_park
+Ukrainian Cultural Heritage Village | Lamont County | Alberta | R | village
+Vegreville Pysanka | Vegreville | Alberta | R | monument
+Wood Buffalo National Park | Fort Chipewyan | Alberta | R | national_park
+Fort McMurray Oil Sands Discovery Centre | Fort McMurray | Alberta | R | museum
+Grande Prairie Dinosaur Museum | Wembley | Alberta | R | museum
+Sylvan Lake | Sylvan Lake | Alberta | R | lake
+Abraham Lake Ice Bubbles | Nordegg | Alberta | N | lake
+
+## Saskatchewan and Manitoba
+Wanuskewin Heritage Park | Saskatoon | Saskatchewan | N | heritage
+Saskatoon Meewasin Trail | Saskatoon | Saskatchewan | R | trail
+Remai Modern | Saskatoon | Saskatchewan | R | museum
+Delta Bessborough | Saskatoon | Saskatchewan | R | landmark
+Saskatchewan Legislative Building | Regina | Saskatchewan | N | landmark
+Wascana Centre | Regina | Saskatchewan | R | park
+RCMP Heritage Centre | Regina | Saskatchewan | N | museum
+Royal Saskatchewan Museum | Regina | Saskatchewan | R | museum
+Tunnels of Moose Jaw | Moose Jaw | Saskatchewan | N | experience
+Grasslands National Park | Val Marie | Saskatchewan | N | national_park
+Prince Albert National Park | Waskesiu Lake | Saskatchewan | R | national_park
+Grey Owl's Cabin | Waskesiu Lake | Saskatchewan | R | heritage
+Little Manitou Lake | Watrous | Saskatchewan | R | lake
+Fort Walsh National Historic Site | Maple Creek | Saskatchewan | R | fortress
+Great Sandhills | Sceptre | Saskatchewan | R | landmark
+Batoche National Historic Site | Batoche | Saskatchewan | R | heritage
+Churchill Polar Bears | Churchill | Manitoba | W | experience
+Churchill Beluga Whales | Churchill | Manitoba | N | experience
+Churchill Northern Lights | Churchill | Manitoba | N | experience
+Wapusk National Park | Churchill | Manitoba | R | national_park
+Prince of Wales Fort | Churchill | Manitoba | R | fortress
+Canadian Museum for Human Rights | Winnipeg | Manitoba | N | museum
+The Forks | Winnipeg | Manitoba | N | district
+Manitoba Legislative Building | Winnipeg | Manitoba | N | landmark
+Golden Boy | Winnipeg | Manitoba | R | monument
+Assiniboine Park Zoo Journey to Churchill | Winnipeg | Manitoba | N | zoo
+Saint Boniface Cathedral | Winnipeg | Manitoba | R | church
+Winnipeg Exchange District | Winnipeg | Manitoba | R | district
+Esplanade Riel | Winnipeg | Manitoba | R | bridge
+Winnipeg Art Gallery Qaumajuq | Winnipeg | Manitoba | R | museum
+Festival du Voyageur | Winnipeg | Manitoba | R | festival
+Royal Canadian Mint Winnipeg | Winnipeg | Manitoba | R | experience
+Riding Mountain National Park | Wasagaming | Manitoba | N | national_park
+Lower Fort Garry | Selkirk | Manitoba | R | fortress
+Grand Beach | Grand Marais | Manitoba | R | beach
+Gimli Viking Statue | Gimli | Manitoba | R | monument
+Narcisse Snake Dens | Narcisse | Manitoba | R | experience
+Spirit Sands Spruce Woods | Glenboro | Manitoba | R | landmark
+Pisew Falls | Thompson | Manitoba | R | waterfall
+
+## Nova Scotia
+Peggy's Cove Lighthouse | Peggy's Cove | Nova Scotia | W | landmark
+Cabot Trail | Cape Breton | Nova Scotia | W | trail
+Halifax Waterfront Boardwalk | Halifax | Nova Scotia | N | district
+Halifax Citadel National Historic Site | Halifax | Nova Scotia | N | fortress
+Lunenburg Old Town | Lunenburg | Nova Scotia | N | heritage
+Bluenose II | Lunenburg | Nova Scotia | N | experience
+Cape Breton Highlands National Park | Ingonish | Nova Scotia | N | national_park
+Fortress of Louisbourg | Louisbourg | Nova Scotia | N | fortress
+Halifax Public Gardens | Halifax | Nova Scotia | N | garden
+Maritime Museum of the Atlantic | Halifax | Nova Scotia | N | museum
+Canadian Museum of Immigration at Pier 21 | Halifax | Nova Scotia | N | museum
+Skyline Trail | Cape Breton | Nova Scotia | N | trail
+Grand-Pré National Historic Site | Grand-Pré | Nova Scotia | N | heritage
+Kejimkujik National Park | Maitland Bridge | Nova Scotia | R | national_park
+Mahone Bay Three Churches | Mahone Bay | Nova Scotia | R | village
+Old Town Clock Halifax | Halifax | Nova Scotia | R | landmark
+Halifax Farmers' Market | Halifax | Nova Scotia | R | market
+Alexander Keith's Brewery | Halifax | Nova Scotia | R | experience
+Point Pleasant Park | Halifax | Nova Scotia | R | park
+Fairview Lawn Cemetery Titanic Graves | Halifax | Nova Scotia | R | heritage
+Georges Island | Halifax | Nova Scotia | R | island
+Art Gallery of Nova Scotia Maud Lewis House | Halifax | Nova Scotia | R | museum
+Fisheries Museum of the Atlantic | Lunenburg | Nova Scotia | R | museum
+Blue Rocks | Lunenburg | Nova Scotia | R | village
+Chester Village | Chester | Nova Scotia | R | village
+Kejimkujik Seaside | Port Joli | Nova Scotia | R | beach
+Annapolis Royal Historic Gardens | Annapolis Royal | Nova Scotia | R | garden
+Fort Anne National Historic Site | Annapolis Royal | Nova Scotia | R | fortress
+Cape Split | Scots Bay | Nova Scotia | R | trail
+Blomidon Lookoff | Canning | Nova Scotia | R | viewpoint
+Hall's Harbour | Hall's Harbour | Nova Scotia | R | village
+Burntcoat Head Park | Noel | Nova Scotia | N | landmark
+Shubenacadie Tidal Bore Rafting | Maitland | Nova Scotia | R | experience
+Joggins Fossil Cliffs | Joggins | Nova Scotia | R | heritage
+Cape d'Or Lighthouse | Advocate Harbour | Nova Scotia | R | landmark
+Baddeck Alexander Graham Bell Site | Baddeck | Nova Scotia | R | museum
+Bras d'Or Lake | Baddeck | Nova Scotia | R | lake
+Celtic Colours International Festival | Cape Breton | Nova Scotia | R | festival
+Ingonish Beach | Ingonish | Nova Scotia | R | beach
+Meat Cove | Meat Cove | Nova Scotia | R | village
+Cape Forchu Lighthouse | Yarmouth | Nova Scotia | R | landmark
+Sable Island Wild Horses | Sable Island | Nova Scotia | R | island
+
+## New Brunswick
+Bay of Fundy | Alma | New Brunswick | W | landmark
+Hopewell Rocks | Hopewell Cape | New Brunswick | W | landmark
+Fundy National Park | Alma | New Brunswick | N | national_park
+Reversing Falls Rapids | Saint John | New Brunswick | N | landmark
+Hartland Covered Bridge | Hartland | New Brunswick | N | bridge
+Fundy Trail Parkway | St. Martins | New Brunswick | N | trail
+Magnetic Hill | Moncton | New Brunswick | N | experience
+St. Andrews by-the-Sea | St. Andrews | New Brunswick | N | village
+Kouchibouguac National Park | Kouchibouguac | New Brunswick | R | national_park
+Dickson Falls | Alma | New Brunswick | R | waterfall
+St. Martins Sea Caves | St. Martins | New Brunswick | R | cave
+Cape Enrage Lighthouse | Waterside | New Brunswick | R | landmark
+Saint John City Market | Saint John | New Brunswick | R | market
+Irving Nature Park | Saint John | New Brunswick | R | park
+Kingsbrae Garden | St. Andrews | New Brunswick | R | garden
+Algonquin Resort | St. Andrews | New Brunswick | R | landmark
+Ministers Island | St. Andrews | New Brunswick | R | island
+Grand Manan Island Swallowtail Lighthouse | Grand Manan | New Brunswick | R | landmark
+Campobello Roosevelt Cottage | Campobello Island | New Brunswick | R | heritage
+Fredericton Garrison District | Fredericton | New Brunswick | R | district
+Beaverbrook Art Gallery | Fredericton | New Brunswick | R | museum
+Kings Landing Historical Settlement | Prince William | New Brunswick | R | village
+Parlee Beach | Shediac | New Brunswick | R | beach
+World's Largest Lobster | Shediac | New Brunswick | R | monument
+Magnetic Hill Zoo | Moncton | New Brunswick | R | zoo
+Tidal Bore Park Moncton | Moncton | New Brunswick | R | experience
+Mount Carleton Provincial Park | Saint-Quentin | New Brunswick | R | park
+Village Historique Acadien | Bertrand | New Brunswick | R | village
+Grand Falls Gorge | Grand Falls | New Brunswick | R | gorge
+Nackawic World's Largest Axe | Nackawic | New Brunswick | R | monument
+
+## Prince Edward Island
+Green Gables Heritage Place | Cavendish | Prince Edward Island | W | heritage
+Confederation Bridge | Borden-Carleton | Prince Edward Island | N | bridge
+Cavendish Beach | Cavendish | Prince Edward Island | N | beach
+Prince Edward Island National Park | Cavendish | Prince Edward Island | N | national_park
+Charlottetown Province House | Charlottetown | Prince Edward Island | N | landmark
+Victoria Row Charlottetown | Charlottetown | Prince Edward Island | R | district
+Anne of Green Gables The Musical | Charlottetown | Prince Edward Island | R | experience
+Peake's Wharf | Charlottetown | Prince Edward Island | R | district
+St. Dunstan's Basilica | Charlottetown | Prince Edward Island | R | church
+Greenwich Dunes | Greenwich | Prince Edward Island | N | beach
+Brackley Beach | Brackley Beach | Prince Edward Island | R | beach
+Basin Head Singing Sands | Souris | Prince Edward Island | R | beach
+North Cape Wind Energy Lighthouse | Tignish | Prince Edward Island | R | landmark
+East Point Lighthouse | Elmira | Prince Edward Island | R | landmark
+Cape Tryon Lighthouse | French River | Prince Edward Island | R | landmark
+Thunder Cove Teacup Rock | Darnley | Prince Edward Island | R | beach
+Victoria-by-the-Sea | Victoria | Prince Edward Island | R | village
+Point Prim Lighthouse | Belfast | Prince Edward Island | R | landmark
+Island Walk Trail | Charlottetown | Prince Edward Island | R | trail
+COWS Creamery | Charlottetown | Prince Edward Island | R | experience
+PEI Shellfish Festival | Charlottetown | Prince Edward Island | R | festival
+
+## Newfoundland and Labrador
+Gros Morne National Park | Rocky Harbour | Newfoundland and Labrador | W | national_park
+Signal Hill | St. John's | Newfoundland and Labrador | W | landmark
+Cabot Tower | St. John's | Newfoundland and Labrador | N | tower
+Jellybean Row | St. John's | Newfoundland and Labrador | N | district
+Cape Spear Lighthouse | St. John's | Newfoundland and Labrador | N | landmark
+Western Brook Pond | Rocky Harbour | Newfoundland and Labrador | N | lake
+L'Anse aux Meadows | L'Anse aux Meadows | Newfoundland and Labrador | N | heritage
+Iceberg Alley Twillingate | Twillingate | Newfoundland and Labrador | N | experience
+Bonavista Puffin Viewing | Elliston | Newfoundland and Labrador | N | experience
+The Rooms | St. John's | Newfoundland and Labrador | N | museum
+George Street | St. John's | Newfoundland and Labrador | N | district
+Quidi Vidi Village | St. John's | Newfoundland and Labrador | N | village
+Gros Morne Tablelands | Woody Point | Newfoundland and Labrador | N | landmark
+Witless Bay Ecological Reserve | Bay Bulls | Newfoundland and Labrador | N | experience
+Fogo Island Inn | Fogo Island | Newfoundland and Labrador | N | landmark
+Basilica of St. John the Baptist | St. John's | Newfoundland and Labrador | R | church
+Water Street St. John's | St. John's | Newfoundland and Labrador | R | district
+Fort Amherst | St. John's | Newfoundland and Labrador | R | fortress
+Johnson Geo Centre | St. John's | Newfoundland and Labrador | R | museum
+Screech-In Ceremony | St. John's | Newfoundland and Labrador | R | experience
+East Coast Trail | St. John's | Newfoundland and Labrador | R | trail
+Ferryland Lighthouse Picnics | Ferryland | Newfoundland and Labrador | R | experience
+Colony of Avalon | Ferryland | Newfoundland and Labrador | R | heritage
+Mistaken Point Ecological Reserve | Portugal Cove South | Newfoundland and Labrador | R | heritage
+Cape St. Mary's Ecological Reserve | St. Bride's | Newfoundland and Labrador | R | experience
+Brigus | Brigus | Newfoundland and Labrador | R | village
+Trinity | Trinity | Newfoundland and Labrador | R | village
+Skerwink Trail | Trinity | Newfoundland and Labrador | R | trail
+Cape Bonavista Lighthouse | Bonavista | Newfoundland and Labrador | R | landmark
+Dungeon Provincial Park | Bonavista | Newfoundland and Labrador | R | landmark
+Long Point Lighthouse Twillingate | Twillingate | Newfoundland and Labrador | R | landmark
+Fogo Island Brimstone Head | Fogo Island | Newfoundland and Labrador | R | viewpoint
+Terra Nova National Park | Glovertown | Newfoundland and Labrador | R | national_park
+Gros Morne Mountain | Rocky Harbour | Newfoundland and Labrador | R | mountain
+Lobster Cove Head Lighthouse | Rocky Harbour | Newfoundland and Labrador | R | landmark
+Norris Point | Norris Point | Newfoundland and Labrador | R | village
+Arches Provincial Park | Portland Creek | Newfoundland and Labrador | R | landmark
+Port au Choix National Historic Site | Port au Choix | Newfoundland and Labrador | R | heritage
+Red Bay Basque Whaling Station | Red Bay | Newfoundland and Labrador | R | heritage
+Battle Harbour | Battle Harbour | Newfoundland and Labrador | R | village
+Torngat Mountains National Park | Nain | Newfoundland and Labrador | R | national_park
+Corner Brook Captain James Cook Monument | Corner Brook | Newfoundland and Labrador | R | monument
+Marble Mountain | Steady Brook | Newfoundland and Labrador | R | mountain
+
+## Yukon, Northwest Territories and Nunavut
+Yellowknife Northern Lights | Yellowknife | Northwest Territories | W | experience
+Kluane National Park and Reserve | Haines Junction | Yukon | N | national_park
+Dawson City | Dawson City | Yukon | N | village
+Whitehorse SS Klondike | Whitehorse | Yukon | N | heritage
+Nahanni National Park Reserve | Fort Simpson | Northwest Territories | N | national_park
+Virginia Falls | Fort Simpson | Northwest Territories | N | waterfall
+Tombstone Territorial Park | Dawson City | Yukon | N | park
+Yukon Northern Lights | Whitehorse | Yukon | N | experience
+Miles Canyon | Whitehorse | Yukon | R | gorge
+Takhini Hot Springs | Whitehorse | Yukon | R | hot_spring
+Yukon Wildlife Preserve | Whitehorse | Yukon | R | zoo
+Carcross Desert | Carcross | Yukon | R | landmark
+Emerald Lake Yukon | Carcross | Yukon | R | lake
+White Pass and Yukon Route | Carcross | Yukon | R | experience
+Midnight Dome | Dawson City | Yukon | R | viewpoint
+Dredge No. 4 | Dawson City | Yukon | R | heritage
+Diamond Tooth Gerties | Dawson City | Yukon | R | experience
+Sourtoe Cocktail | Dawson City | Yukon | R | experience
+Dempster Highway | Dawson City | Yukon | R | trail
+Sign Post Forest | Watson Lake | Yukon | R | landmark
+Kathleen Lake | Haines Junction | Yukon | R | lake
+Mount Logan | Kluane National Park | Yukon | R | mountain
+Yellowknife Old Town | Yellowknife | Northwest Territories | R | district
+Bush Pilots Monument | Yellowknife | Northwest Territories | R | viewpoint
+Snowking Winter Festival | Yellowknife | Northwest Territories | R | festival
+Great Slave Lake | Yellowknife | Northwest Territories | R | lake
+Cameron Falls Yellowknife | Yellowknife | Northwest Territories | R | waterfall
+Prince of Wales Northern Heritage Centre | Yellowknife | Northwest Territories | R | museum
+Alexandra Falls | Enterprise | Northwest Territories | R | waterfall
+Tuktoyaktuk Arctic Ocean | Tuktoyaktuk | Northwest Territories | R | experience
+Inuvik Igloo Church | Inuvik | Northwest Territories | R | church
+Iqaluit Sylvia Grinnell Territorial Park | Iqaluit | Nunavut | R | park
+Auyuittuq National Park | Pangnirtung | Nunavut | R | national_park
+Mount Thor | Pangnirtung | Nunavut | R | mountain
+Sirmilik National Park | Pond Inlet | Nunavut | R | national_park
+Quttinirpaaq National Park | Grise Fiord | Nunavut | R | national_park

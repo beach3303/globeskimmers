@@ -1,0 +1,2516 @@
+{
+"peace-tower": {
+"lat": 45.42479,
+"lng": -75.69964,
+"qid": null,
+"src": "photon",
+"label": "Peace Tower"
+},
+"centennial-flame": {
+"lat": 45.42373,
+"lng": -75.6987,
+"qid": null,
+"src": "photon",
+"label": "Centennial Flame"
+},
+"maman-spider-sculpture": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"notre-dame-cathedral-basilica-of-ottawa": {
+"lat": 45.42979,
+"lng": -75.69639,
+"qid": null,
+"src": "photon",
+"label": "Notre-Dame Cathedral Basilica"
+},
+"chateau-laurier": {
+"lat": 45.42558,
+"lng": -75.69521,
+"qid": null,
+"src": "photon",
+"label": "Fairmont Château Laurier"
+},
+"canadian-tulip-festival": {
+"lat": 45.32208,
+"lng": -75.66739,
+"qid": null,
+"src": "photon",
+"label": "Tulip"
+},
+"mackenzie-king-estate": {
+"lat": 45.48458,
+"lng": -75.8469,
+"qid": null,
+"src": "photon",
+"label": "Mackenzie-King Estate"
+},
+"nordik-spa-nature": {
+"lat": 45.50487,
+"lng": -75.80223,
+"qid": null,
+"src": "photon",
+"label": "Nordik Spa-Nature"
+},
+"yonge-dundas-square": {
+"lat": 43.65582,
+"lng": -79.3802,
+"qid": null,
+"src": "photon",
+"label": "Dundas Square"
+},
+"centre-island": {
+"lat": 43.62288,
+"lng": -79.3943,
+"qid": null,
+"src": "photon",
+"label": "Centre Island"
+},
+"ontario-science-centre": {
+"lat": 43.71684,
+"lng": -79.33878,
+"qid": null,
+"src": "photon",
+"label": "Ontario Science Centre"
+},
+"scarborough-bluffs": {
+"lat": 43.71831,
+"lng": -79.22471,
+"qid": null,
+"src": "photon",
+"label": "Scarborough Bluffs"
+},
+"toronto-christmas-market": {
+"lat": 43.65008,
+"lng": -79.37155,
+"qid": null,
+"src": "photon",
+"label": "Flatiron’s Christmas Market"
+},
+"gardiner-museum": {
+"lat": 43.66816,
+"lng": -79.39306,
+"qid": null,
+"src": "photon",
+"label": "Gardiner Museum"
+},
+"allan-gardens-conservatory": {
+"lat": 43.66165,
+"lng": -79.37463,
+"qid": null,
+"src": "photon",
+"label": "Allan Gardens Conservatory"
+},
+"sugar-beach": {
+"lat": 43.64333,
+"lng": -79.36754,
+"qid": null,
+"src": "photon",
+"label": "Sugar Beach"
+},
+"queen-street-west": {
+"lat": 43.64303,
+"lng": -79.41864,
+"qid": null,
+"src": "photon",
+"label": "Centre For Addiction and Mental Health - Queen Street Site"
+},
+"the-beaches-boardwalk": {
+"lat": 43.66669,
+"lng": -79.30616,
+"qid": null,
+"src": "photon",
+"label": "Boardwalk Drive"
+},
+"mcmichael-canadian-art-collection": {
+"lat": 43.84348,
+"lng": -79.61662,
+"qid": null,
+"src": "photon",
+"label": "McMichael Canadian Art Collection"
+},
+"toronto-international-film-festival": {
+"lat": 43.64667,
+"lng": -79.39028,
+"qid": "Q390018",
+"src": "wikidata",
+"label": "Toronto International Film Festival"
+},
+"table-rock-welcome-centre": {
+"lat": 43.07896,
+"lng": -79.07816,
+"qid": null,
+"src": "photon",
+"label": "Table Rock Welcome Centre"
+},
+"niagara-parkway": {
+"lat": 43.08756,
+"lng": -79.07569,
+"qid": null,
+"src": "photon",
+"label": "Niagara Parkway"
+},
+"niagara-wine-country": {
+"lat": 43.15625,
+"lng": -79.17052,
+"qid": null,
+"src": "photon",
+"label": "Wine Country Vintners"
+},
+"niagara-glen-nature-reserve": {
+"lat": 43.13164,
+"lng": -79.05551,
+"qid": null,
+"src": "photon",
+"label": "Niagara Glen Nature Reserve"
+},
+"fort-george-national-historic-site": {
+"lat": 43.2494,
+"lng": -79.06157,
+"qid": null,
+"src": "photon",
+"label": "Fort George National Historic Site"
+},
+"blue-mountain-village": {
+"lat": 44.5023,
+"lng": -80.31033,
+"qid": null,
+"src": "photon",
+"label": "Blue Montain Village"
+},
+"fathom-five-national-marine-park": {
+"lat": 45.29053,
+"lng": -81.67747,
+"qid": null,
+"src": "photon",
+"label": "Fathom Five National Marine Park"
+},
+"kingston-waterfront": {
+"lat": 44.2205,
+"lng": -76.52773,
+"qid": null,
+"src": "photon",
+"label": "Waterfront Trail"
+},
+"fort-henry-national-historic-site": {
+"lat": 49.16786,
+"lng": -122.57217,
+"qid": null,
+"src": "photon",
+"label": "Fort Langley National Historic Site"
+},
+"boldt-castle-cruise": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"stratford-festival": {
+"lat": 43.37433,
+"lng": -80.96854,
+"qid": null,
+"src": "photon",
+"label": "Stratford Festival Theatre"
+},
+"royal-botanical-gardens": {
+"lat": 43.27808,
+"lng": -79.91844,
+"qid": null,
+"src": "photon",
+"label": "Royal Botanical Gardens"
+},
+"st-jacobs-farmers-market": {
+"lat": 43.51158,
+"lng": -80.55457,
+"qid": null,
+"src": "photon",
+"label": "St. Jacobs Farmers' Market"
+},
+"wasaga-beach": {
+"lat": 44.49507,
+"lng": -80.01959,
+"qid": null,
+"src": "photon",
+"label": "Wasaga Beach Provincial Park"
+},
+"niagara-escarpment-bruce-trail": {
+"lat": 45.11729,
+"lng": -81.29417,
+"qid": null,
+"src": "photon",
+"label": "Niagara Escarpment"
+},
+"crawford-lake-longhouse-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"elora-quarry": {
+"lat": 43.69046,
+"lng": -80.41382,
+"qid": null,
+"src": "photon",
+"label": "Elora Quarry"
+},
+"kitchener-waterloo-oktoberfest": {
+"lat": 43.45023,
+"lng": -80.48912,
+"qid": null,
+"src": "photon",
+"label": "Kitchener Waterloo Oktoberfest"
+},
+"pelee-island": {
+"lat": 41.77832,
+"lng": -82.65928,
+"qid": null,
+"src": "photon",
+"label": "Pelee Island"
+},
+"sauble-beach": {
+"lat": 44.62985,
+"lng": -81.26486,
+"qid": null,
+"src": "photon",
+"label": "Sauble Beach"
+},
+"mazinaw-rock": {
+"lat": 44.82026,
+"lng": -77.18683,
+"qid": null,
+"src": "photon",
+"label": "The Mazinaw Residence Inn"
+},
+"muskoka-lakes": {
+"lat": 45.06498,
+"lng": -79.31826,
+"qid": null,
+"src": "photon",
+"label": "Bracebridge and Muskoka Lakes Secondary School"
+},
+"agawa-canyon-tour-train": {
+"lat": 46.51675,
+"lng": -84.34979,
+"qid": null,
+"src": "photon",
+"label": "Agawa Canyon Tour Train"
+},
+"manitoulin-island": {
+"lat": 45.98005,
+"lng": -81.9268,
+"qid": null,
+"src": "photon",
+"label": "Little Current"
+},
+"lake-of-bays": {
+"lat": 45.33099,
+"lng": -79.0115,
+"qid": null,
+"src": "photon",
+"label": "Dwight"
+},
+"arrowhead-provincial-park": {
+"lat": 45.39159,
+"lng": -79.20044,
+"qid": null,
+"src": "photon",
+"label": "Arrowhead Provincial Park"
+},
+"gravenhurst-muskoka-wharf": {
+"lat": 44.92039,
+"lng": -79.38916,
+"qid": null,
+"src": "photon",
+"label": "Muskoka Wharf Boardwalk"
+},
+"rms-segwun-steamship": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bala-falls": {
+"lat": 45.01227,
+"lng": -79.6137,
+"qid": null,
+"src": "photon",
+"label": "Bala Falls"
+},
+"oxtongue-river-ragged-falls": {
+"lat": 45.40337,
+"lng": -78.90003,
+"qid": null,
+"src": "photon",
+"label": "Oxtongue River-Ragged Falls Provincial Park"
+},
+"killbear-provincial-park": {
+"lat": 45.35356,
+"lng": -80.19684,
+"qid": null,
+"src": "photon",
+"label": "Killbear Provincial Park"
+},
+"parry-sound-30-000-islands-cruise": {
+"lat": 45.33898,
+"lng": -80.03579,
+"qid": null,
+"src": "photon",
+"label": "Island Queen Cruise"
+},
+"sainte-marie-among-the-hurons": {
+"lat": 44.73386,
+"lng": -79.8445,
+"qid": null,
+"src": "photon",
+"label": "Sainte Marie among the Hurons"
+},
+"martyrs-shrine": {
+"lat": 44.73669,
+"lng": -79.84191,
+"qid": null,
+"src": "photon",
+"label": "Martyrs' Shrine"
+},
+"french-river-provincial-park": {
+"lat": 46.00885,
+"lng": -80.75128,
+"qid": null,
+"src": "photon",
+"label": "French River Provincial Park"
+},
+"big-nickel": {
+"lat": 46.47351,
+"lng": -81.03382,
+"qid": null,
+"src": "photon",
+"label": "The Big Nickel"
+},
+"cup-and-saucer-trail": {
+"lat": 45.85133,
+"lng": -82.10476,
+"qid": null,
+"src": "photon",
+"label": "Cup & Saucer Red Trail"
+},
+"chi-cheemaun-ferry": {
+"lat": 45.25719,
+"lng": -81.66399,
+"qid": null,
+"src": "photon",
+"label": "Chi Cheemaun Ferry Terminal"
+},
+"the-crack-trail": {
+"lat": 46.04392,
+"lng": -81.32476,
+"qid": null,
+"src": "photon",
+"label": "The Crack Trail"
+},
+"lake-superior-provincial-park": {
+"lat": 47.56403,
+"lng": -84.71192,
+"qid": null,
+"src": "photon",
+"label": "Lake Superior Provincial Park"
+},
+"kakabeka-falls": {
+"lat": 48.40276,
+"lng": -89.62589,
+"qid": null,
+"src": "photon",
+"label": "Kakabeka Falls"
+},
+"terry-fox-monument": {
+"lat": 48.48677,
+"lng": -89.16248,
+"qid": null,
+"src": "photon",
+"label": "Terry Fox Monument & Tourist Information Centre"
+},
+"polar-bear-express-train": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lake-of-the-woods": {
+"lat": 49.76778,
+"lng": -94.49174,
+"qid": null,
+"src": "photon",
+"label": "Lake of the Woods Scenic Cruises"
+},
+"saint-josephs-oratory": {
+"lat": 45.49205,
+"lng": -73.6167,
+"qid": null,
+"src": "photon",
+"label": "Saint Joseph's Oratory"
+},
+"old-port-of-montreal": {
+"lat": 45.50423,
+"lng": -73.55299,
+"qid": null,
+"src": "photon",
+"label": "Old Port"
+},
+"montreal-botanical-garden": {
+"lat": 45.55954,
+"lng": -73.56124,
+"qid": null,
+"src": "photon",
+"label": "Montreal Botanical Garden"
+},
+"olympic-stadium-tower": {
+"lat": 45.5578,
+"lng": -73.55165,
+"qid": null,
+"src": "photon",
+"label": "Olympic Stadium"
+},
+"jean-talon-market": {
+"lat": 45.53591,
+"lng": -73.61506,
+"qid": null,
+"src": "photon",
+"label": "Jean Talon Market"
+},
+"montreal-underground-city": {
+"lat": 45.49954,
+"lng": -73.56587,
+"qid": null,
+"src": "photon",
+"label": "Underground City"
+},
+"la-grande-roue-de-montreal": {
+"lat": 45.50848,
+"lng": -73.54866,
+"qid": null,
+"src": "photon",
+"label": "La Grande Roue de Montréal"
+},
+"montreal-international-jazz-festival": {
+"lat": 45.5,
+"lng": -73.56667,
+"qid": "Q614639",
+"src": "wikidata",
+"label": "Montreal International Jazz Festival"
+},
+"schwartzs-deli": {
+"lat": 45.51633,
+"lng": -73.57765,
+"qid": null,
+"src": "photon",
+"label": "Schwartz's"
+},
+"st-viateur-bagel": {
+"lat": 45.50322,
+"lng": -73.67659,
+"qid": null,
+"src": "photon",
+"label": "St-Viateur Bagel"
+},
+"parc-jean-drapeau": {
+"lat": 45.51857,
+"lng": -73.53822,
+"qid": null,
+"src": "photon",
+"label": "Phare du Parc Jean-Drapeau"
+},
+"atwater-market": {
+"lat": 45.47964,
+"lng": -73.57678,
+"qid": null,
+"src": "photon",
+"label": "Atwater Market"
+},
+"lachine-canal": {
+"lat": 45.46076,
+"lng": -73.60439,
+"qid": null,
+"src": "photon",
+"label": "Lachine Canal"
+},
+"place-des-arts": {
+"lat": 45.5084,
+"lng": -73.56654,
+"qid": null,
+"src": "photon",
+"label": "Place des arts"
+},
+"mile-end": {
+"lat": 45.52348,
+"lng": -73.59123,
+"qid": null,
+"src": "photon",
+"label": "Église Saint-Enfant-Jésus du Mile-End"
+},
+"montreal-chinatown": {
+"lat": 45.50794,
+"lng": -73.56019,
+"qid": null,
+"src": "photon",
+"label": "Chinatown"
+},
+"mcgill-university-roddick-gates": {
+"lat": 45.50385,
+"lng": -73.57492,
+"qid": null,
+"src": "photon",
+"label": "Roddick Gates"
+},
+"osheaga-festival": {
+"lat": 45.55812,
+"lng": -73.564,
+"qid": null,
+"src": "photon",
+"label": "Summer Festival"
+},
+"just-for-laughs-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"igloofest": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"parc-omega": {
+"lat": 45.6934,
+"lng": -74.96033,
+"qid": null,
+"src": "photon",
+"label": "Parc Oméga"
+},
+"fairmont-le-chateau-montebello": {
+"lat": 45.64586,
+"lng": -74.94973,
+"qid": null,
+"src": "photon",
+"label": "Fairmont Le Château Montebello"
+},
+"oka-national-park": {
+"lat": 45.46806,
+"lng": -74.03056,
+"qid": "Q2052005",
+"src": "wikidata",
+"label": "Oka National Park"
+},
+"plains-of-abraham": {
+"lat": 46.79766,
+"lng": -71.22883,
+"qid": null,
+"src": "photon",
+"label": "Plains of Abraham"
+},
+"notre-dame-de-quebec-basilica-cathedral": {
+"lat": 46.8138,
+"lng": -71.20609,
+"qid": null,
+"src": "photon",
+"label": "Cathedral Basilica of Our Lady of Quebec City"
+},
+"old-quebec-funicular": {
+"lat": 46.81255,
+"lng": -71.20369,
+"qid": null,
+"src": "photon",
+"label": "Funicular"
+},
+"fortifications-of-quebec": {
+"lat": 46.81048,
+"lng": -71.21197,
+"qid": null,
+"src": "photon",
+"label": "Fortifications de Québec"
+},
+"quebec-winter-carnival": {
+"lat": 46.83147,
+"lng": -71.25202,
+"qid": null,
+"src": "photon",
+"label": "Carnaval De Québec"
+},
+"hotel-de-glace": {
+"lat": 46.8155,
+"lng": -71.21083,
+"qid": null,
+"src": "photon",
+"label": "Hôtel-Dieu de Québec"
+},
+"ile-dorleans": {
+"lat": 46.93521,
+"lng": -70.94525,
+"qid": null,
+"src": "photon",
+"label": "Île d'Orléans"
+},
+"basilica-of-sainte-anne-de-beaupre": {
+"lat": 47.02408,
+"lng": -70.92832,
+"qid": null,
+"src": "photon",
+"label": "Basilique Sainte Anne de Beaupré"
+},
+"quebec-city-old-port-market": {
+"lat": 46.89756,
+"lng": -71.77824,
+"qid": null,
+"src": "photon",
+"label": "Quebec City Glider Club"
+},
+"fresque-des-quebecois": {
+"lat": 46.83729,
+"lng": -71.2442,
+"qid": null,
+"src": "photon",
+"label": "Organisation québécoise des personnes atteintes du cancer"
+},
+"aquarium-du-quebec": {
+"lat": 46.75152,
+"lng": -71.28822,
+"qid": null,
+"src": "photon",
+"label": "Aquarium of Quebec"
+},
+"wendake-huron-wendat-village": {
+"lat": 46.85701,
+"lng": -71.35799,
+"qid": null,
+"src": "photon",
+"label": "Musée Huron-Wendat"
+},
+"valcartier-vacation-village": {
+"lat": 46.93573,
+"lng": -71.46847,
+"qid": null,
+"src": "photon",
+"label": "Saint-Gabriel-de-Valcartier"
+},
+"village-vacances-valcartier-winter-playground": {
+"lat": 46.94255,
+"lng": -71.4732,
+"qid": null,
+"src": "photon",
+"label": "Village Vacances Valcartier"
+},
+"mont-tremblant": {
+"lat": 46.11588,
+"lng": -74.58914,
+"qid": null,
+"src": "photon",
+"label": "Mont-Tremblant"
+},
+"mont-tremblant-pedestrian-village": {
+"lat": 46.19228,
+"lng": -74.63123,
+"qid": null,
+"src": "photon",
+"label": "Église du Village Mont-Tremblant"
+},
+"mont-tremblant-national-park": {
+"lat": 46.41519,
+"lng": -74.44005,
+"qid": null,
+"src": "photon",
+"label": "Mont-Tremblant National Park"
+},
+"magog-lake-memphremagog": {
+"lat": 45.19226,
+"lng": -72.17141,
+"qid": null,
+"src": "osm",
+"label": "Scouts Canada - Lake Lovering Scouts Reserve, Magog, Memphrémagog, Estrie, Québe"
+},
+"abbaye-de-saint-benoit-du-lac": {
+"lat": 45.16636,
+"lng": -72.27082,
+"qid": null,
+"src": "photon",
+"label": "Abbaye de Saint Benoît du Lac"
+},
+"lac-tremblant": {
+"lat": 46.21928,
+"lng": -74.61512,
+"qid": null,
+"src": "photon",
+"label": "Chemin de Lac-Tremblant-Nord"
+},
+"mont-tremblant-panoramic-gondola": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"saint-sauveur-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"parc-omega-wolf-walk": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mont-orford-national-park": {
+"lat": 45.34875,
+"lng": -72.20861,
+"qid": null,
+"src": "photon",
+"label": "Parc national du Mont-Orford"
+},
+"north-hatley": {
+"lat": 45.27561,
+"lng": -71.97212,
+"qid": null,
+"src": "photon",
+"label": "North Hatley"
+},
+"knowlton-lac-brome": {
+"lat": 45.22605,
+"lng": -72.5027,
+"qid": null,
+"src": "photon",
+"label": "Club Nautique du Lac Brome"
+},
+"bromont-mountain": {
+"lat": 45.31873,
+"lng": -72.64631,
+"qid": null,
+"src": "photon",
+"label": "Bromont"
+},
+"sutton-mountain": {
+"lat": 45.08528,
+"lng": -72.53861,
+"qid": "Q3323105",
+"src": "wikidata",
+"label": "Sutton Mountains"
+},
+"foresta-lumina": {
+"lat": 45.1469,
+"lng": -71.80706,
+"qid": null,
+"src": "photon",
+"label": "Foresta Lumina"
+},
+"wapizagonke-lake": {
+"lat": 46.70665,
+"lng": -73.02084,
+"qid": null,
+"src": "photon",
+"label": "Lac Wapizagonke"
+},
+"shawinigan-cite-de-lenergie": {
+"lat": 46.53627,
+"lng": -72.75708,
+"qid": null,
+"src": "photon",
+"label": "Cité de l'Énergie"
+},
+"tadoussac-whale-watching": {
+"lat": 48.42276,
+"lng": -123.36899,
+"qid": null,
+"src": "photon",
+"label": "Prince of Whales Whale Watching Tours"
+},
+"hautes-gorges-de-la-riviere-malbaie-national-park": {
+"lat": 47.92153,
+"lng": -70.49068,
+"qid": null,
+"src": "photon",
+"label": "Parc national des Hautes-Gorges-de-la-Rivière-Malbaie"
+},
+"train-de-charlevoix": {
+"lat": 47.40979,
+"lng": -70.62531,
+"qid": null,
+"src": "photon",
+"label": "Saint-Placide-de-Charlevoix"
+},
+"grands-jardins-national-park": {
+"lat": 47.62911,
+"lng": -70.58399,
+"qid": null,
+"src": "photon",
+"label": "Chemin du Parc-des-Grands-Jardins"
+},
+"saint-simeon-ferry-crossing": {
+"lat": 47.84773,
+"lng": -69.56936,
+"qid": null,
+"src": "photon",
+"label": "La Traverse Rivière-du-Loup-Saint-Siméon"
+},
+"tadoussac-dunes": {
+"lat": 48.15612,
+"lng": -69.665,
+"qid": null,
+"src": "photon",
+"label": "Les Dunes"
+},
+"hotel-tadoussac": {
+"lat": 48.14214,
+"lng": -69.71623,
+"qid": null,
+"src": "photon",
+"label": "Hôtel Tadoussac"
+},
+"cap-trinite-statue": {
+"lat": 48.29997,
+"lng": -70.33792,
+"qid": null,
+"src": "osm",
+"label": "P 1, Rue Notre-Dame, Rivière-Éternité, Le Fjord-du-Saguenay, Saguenay–Lac-Saint-"
+},
+"village-historique-de-val-jalbert": {
+"lat": 48.43546,
+"lng": -72.16523,
+"qid": null,
+"src": "photon",
+"label": "Village Historique de Val-Jalbert"
+},
+"zoo-sauvage-de-saint-felicien": {
+"lat": 48.69099,
+"lng": -72.53498,
+"qid": null,
+"src": "photon",
+"label": "Zoo sauvage Saint-Félicien"
+},
+"pointe-des-monts-lighthouse": {
+"lat": 49.31643,
+"lng": -67.38201,
+"qid": null,
+"src": "photon",
+"label": "Pointe des Monts"
+},
+"anticosti-island": {
+"lat": 49.81896,
+"lng": -64.3482,
+"qid": null,
+"src": "photon",
+"label": "SÉPAQ Anticosti"
+},
+"manic-5-daniel-johnson-dam": {
+"lat": 50.63986,
+"lng": -68.73208,
+"qid": null,
+"src": "photon",
+"label": "Le barrage Daniel-Johnson et la centrale Manic-5"
+},
+"gaspesie-national-park": {
+"lat": 49.09472,
+"lng": -66.52314,
+"qid": null,
+"src": "photon",
+"label": "Centre de plein air de la Haute-Gaspésie"
+},
+"iles-de-la-madeleine": {
+"lat": 47.37371,
+"lng": -61.87404,
+"qid": null,
+"src": "photon",
+"label": "Caserne 58 des îles-de-la-madeleine"
+},
+"cap-bon-ami": {
+"lat": 48.80884,
+"lng": -64.22009,
+"qid": null,
+"src": "photon",
+"label": "Cap Bon Ami"
+},
+"mont-albert": {
+"lat": 49.09704,
+"lng": -66.24054,
+"qid": null,
+"src": "photon",
+"label": "Mont Médaille"
+},
+"mont-jacques-cartier": {
+"lat": 49.02449,
+"lng": -65.88185,
+"qid": null,
+"src": "photon",
+"label": "Stationnement Mont-Jacques-Cartier"
+},
+"reford-gardens": {
+"lat": 48.62925,
+"lng": -68.12656,
+"qid": null,
+"src": "photon",
+"label": "Reford Gardens"
+},
+"miguasha-national-park": {
+"lat": 48.1071,
+"lng": -66.35416,
+"qid": null,
+"src": "photon",
+"label": "Parc national de Miguasha"
+},
+"chic-chocs-mountains": {
+"lat": 48.83883,
+"lng": -66.70763,
+"qid": null,
+"src": "photon",
+"label": "Chic-Chocs Mountain Lodge"
+},
+"pointe-au-pere-lighthouse": {
+"lat": 48.51752,
+"lng": -68.46897,
+"qid": null,
+"src": "photon",
+"label": "Phare de Pointe-au-Père"
+},
+"kamouraska": {
+"lat": 47.5668,
+"lng": -69.86663,
+"qid": null,
+"src": "photon",
+"label": "Kamouraska"
+},
+"parc-national-du-bic": {
+"lat": 48.34536,
+"lng": -68.80566,
+"qid": null,
+"src": "photon",
+"label": "Parc national du Bic"
+},
+"riviere-du-loup-falls": {
+"lat": 47.83582,
+"lng": -69.5368,
+"qid": null,
+"src": "photon",
+"label": "Rivière-du-Loup"
+},
+"dune-du-sud-beach": {
+"lat": 47.41172,
+"lng": -61.77247,
+"qid": null,
+"src": "photon",
+"label": "Chemin de la Dune-du-Sud"
+},
+"granville-island": {
+"lat": 49.27071,
+"lng": -123.13429,
+"qid": null,
+"src": "photon",
+"label": "Granville Island"
+},
+"stanley-park-seawall": {
+"lat": 49.30073,
+"lng": -123.11707,
+"qid": null,
+"src": "photon",
+"label": "Stanley Park Seawall Bike Path"
+},
+"richmond-night-market": {
+"lat": 49.19378,
+"lng": -123.13358,
+"qid": null,
+"src": "photon",
+"label": "Richmond Night Market"
+},
+"yaletown": {
+"lat": 49.27632,
+"lng": -123.12096,
+"qid": null,
+"src": "photon",
+"label": "Yaletown"
+},
+"commercial-drive": {
+"lat": 49.28028,
+"lng": -123.07036,
+"qid": null,
+"src": "photon",
+"label": "Commercial Drive"
+},
+"cypress-mountain-lookout": {
+"lat": 49.35296,
+"lng": -123.17811,
+"qid": null,
+"src": "photon",
+"label": "High View Lookout"
+},
+"deep-cove-quarry-rock": {
+"lat": 49.33512,
+"lng": -122.93617,
+"qid": null,
+"src": "photon",
+"label": "Quarry Rock Access Road"
+},
+"burnaby-mountain-kamui-mintara": {
+"lat": 49.2833,
+"lng": -122.93567,
+"qid": null,
+"src": "photon",
+"label": "Playground of the Gods"
+},
+"steveston-village": {
+"lat": 49.12522,
+"lng": -123.18364,
+"qid": null,
+"src": "photon",
+"label": "Steveston Village"
+},
+"bridal-veil-falls-chilliwack": {
+"lat": 49.14498,
+"lng": -121.74631,
+"qid": null,
+"src": "photon",
+"label": "Upper Bridal Falls Launch Site"
+},
+"othello-tunnels": {
+"lat": 49.37773,
+"lng": -121.36874,
+"qid": null,
+"src": "photon",
+"label": "Othello / Quintette Tunnels"
+},
+"victoria-inner-harbour": {
+"lat": 48.42551,
+"lng": -123.37367,
+"qid": null,
+"src": "photon",
+"label": "Victoria Inner Harbour"
+},
+"tofino": {
+"lat": 49.15285,
+"lng": -125.90483,
+"qid": null,
+"src": "photon",
+"label": "Tofino"
+},
+"long-beach-tofino": {
+"lat": 49.08226,
+"lng": -125.78061,
+"qid": null,
+"src": "photon",
+"label": "Tofino-Long Beach Airport"
+},
+"craigdarroch-castle": {
+"lat": 48.42261,
+"lng": -123.34383,
+"qid": null,
+"src": "photon",
+"label": "Craigdarroch Castle"
+},
+"cathedral-grove": {
+"lat": 49.28702,
+"lng": -124.6664,
+"qid": null,
+"src": "photon",
+"label": "Cathedral Grove"
+},
+"victoria-whale-watching": {
+"lat": 48.42604,
+"lng": -123.37112,
+"qid": null,
+"src": "photon",
+"label": "BC Whale Watching Tours"
+},
+"hatley-castle": {
+"lat": 48.43449,
+"lng": -123.47258,
+"qid": null,
+"src": "photon",
+"label": "Hatley Castle"
+},
+"botanical-beach": {
+"lat": 45.71803,
+"lng": -76.82755,
+"qid": null,
+"src": "photon",
+"label": "Porter Lake"
+},
+"juan-de-fuca-marine-trail": {
+"lat": 48.51261,
+"lng": -124.3714,
+"qid": null,
+"src": "photon",
+"label": "Juan de Fuca Marine Trail"
+},
+"chemainus-murals": {
+"lat": 48.84141,
+"lng": -123.8254,
+"qid": null,
+"src": "photon",
+"label": "Chemainus River Park"
+},
+"cox-bay-beach": {
+"lat": 49.10204,
+"lng": -125.87372,
+"qid": null,
+"src": "photon",
+"label": "Cox Bay Beach"
+},
+"ucluelet-wild-pacific-trail": {
+"lat": 48.94515,
+"lng": -125.57634,
+"qid": null,
+"src": "photon",
+"label": "Wild Pacific Trail"
+},
+"rathtrevor-beach": {
+"lat": 49.32482,
+"lng": -124.2617,
+"qid": null,
+"src": "photon",
+"label": "Rathtrevor Beach Provincial Park"
+},
+"mount-washington-alpine-resort": {
+"lat": 49.7505,
+"lng": -125.30219,
+"qid": null,
+"src": "photon",
+"label": "Mount Washington Alpine Resort"
+},
+"telegraph-cove": {
+"lat": 50.5474,
+"lng": -126.83588,
+"qid": null,
+"src": "photon",
+"label": "Telegraph Cove"
+},
+"alert-bay-umista-cultural-centre": {
+"lat": 53.50694,
+"lng": -113.50988,
+"qid": null,
+"src": "photon",
+"label": "St. Basil's Cultural Centre"
+},
+"salt-spring-island-saturday-market": {
+"lat": 48.85233,
+"lng": -123.49899,
+"qid": null,
+"src": "photon",
+"label": "Salt Spring Saturday Market"
+},
+"cape-scott-provincial-park": {
+"lat": 50.76131,
+"lng": -128.37842,
+"qid": null,
+"src": "photon",
+"label": "Cape Scott Provincial Park"
+},
+"peak-2-peak-gondola": {
+"lat": 50.08257,
+"lng": -122.92323,
+"qid": null,
+"src": "photon",
+"label": "Peak 2 Peak Gondola"
+},
+"shannon-falls": {
+"lat": 49.6665,
+"lng": -123.16258,
+"qid": null,
+"src": "photon",
+"label": "Shannon Falls Provincial Park"
+},
+"brandywine-falls": {
+"lat": 50.04688,
+"lng": -123.11781,
+"qid": null,
+"src": "photon",
+"label": "Brandywine Falls Provincial Park"
+},
+"nairn-falls": {
+"lat": 50.29253,
+"lng": -122.81812,
+"qid": null,
+"src": "photon",
+"label": "Nairn Falls Provincial Park"
+},
+"horseshoe-bay": {
+"lat": 49.37444,
+"lng": -123.27392,
+"qid": null,
+"src": "photon",
+"label": "Horseshoe Bay"
+},
+"bowen-island": {
+"lat": 49.37682,
+"lng": -123.36946,
+"qid": null,
+"src": "photon",
+"label": "Bowen Island"
+},
+"sunshine-coast-skookumchuck-narrows": {
+"lat": 49.74063,
+"lng": -123.91279,
+"qid": null,
+"src": "photon",
+"label": "Skookumchuck Narrows Provincial Park"
+},
+"okanagan-lake": {
+"lat": 49.92519,
+"lng": -119.49435,
+"qid": null,
+"src": "photon",
+"label": "Okanagan Lake"
+},
+"kelowna-waterfront": {
+"lat": 49.88697,
+"lng": -119.5,
+"qid": null,
+"src": "photon",
+"label": "Kelowna Downtown Marina"
+},
+"okanagan-wine-country": {
+"lat": 49.8671,
+"lng": -119.48388,
+"qid": null,
+"src": "photon",
+"label": "Kelowna Wine Tours"
+},
+"penticton-beaches": {
+"lat": 49.50033,
+"lng": -119.59325,
+"qid": null,
+"src": "photon",
+"label": "Penticton"
+},
+"mission-hill-family-estate": {
+"lat": 49.8356,
+"lng": -119.58751,
+"qid": null,
+"src": "photon",
+"label": "Mission Hill Family Estate Winery"
+},
+"myra-canyon-trestles": {
+"lat": 49.80255,
+"lng": -119.31234,
+"qid": null,
+"src": "photon",
+"label": "Myra Canyon Bike Rental"
+},
+"wells-gray-provincial-park": {
+"lat": 52.26791,
+"lng": -119.9813,
+"qid": null,
+"src": "photon",
+"label": "Wells Gray Provincial Park"
+},
+"helmcken-falls": {
+"lat": 51.93749,
+"lng": -120.05753,
+"qid": null,
+"src": "photon",
+"label": "Helmcken Falls Lodge"
+},
+"barkerville-historic-town": {
+"lat": 53.06847,
+"lng": -121.5153,
+"qid": null,
+"src": "photon",
+"label": "Barkerville Historic Town & Park"
+},
+"great-bear-rainforest": {
+"lat": 65.91404,
+"lng": -120.36159,
+"qid": null,
+"src": "photon",
+"label": "Great Bear Lake"
+},
+"naramata-bench": {
+"lat": 49.60057,
+"lng": -119.57524,
+"qid": null,
+"src": "photon",
+"label": "Bench"
+},
+"kalamalka-lake": {
+"lat": 50.25546,
+"lng": -119.26239,
+"qid": null,
+"src": "photon",
+"label": "Kalamalka Lake Road"
+},
+"shuswap-lake-houseboats": {
+"lat": 50.81045,
+"lng": -118.97327,
+"qid": null,
+"src": "photon",
+"label": "Sicamous Houseboats"
+},
+"kamloops-riverside-park": {
+"lat": 50.67851,
+"lng": -120.33894,
+"qid": null,
+"src": "photon",
+"label": "Riverside Park"
+},
+"berg-lake-trail": {
+"lat": 53.05081,
+"lng": -119.2144,
+"qid": null,
+"src": "photon",
+"label": "Berg Lake Trail"
+},
+"spiral-tunnels-lookout": {
+"lat": 51.43141,
+"lng": -116.40218,
+"qid": null,
+"src": "photon",
+"label": "Spiral Tunnels Viewpoint"
+},
+"marble-canyon-kootenay": {
+"lat": 50.32936,
+"lng": -115.85083,
+"qid": null,
+"src": "photon",
+"label": "Marble Canyon Town Homes"
+},
+"golden-skybridge": {
+"lat": 51.31499,
+"lng": -116.95739,
+"qid": null,
+"src": "photon",
+"label": "Golden Skybridge"
+},
+"nelson-baker-street": {
+"lat": 49.49429,
+"lng": -117.28874,
+"qid": null,
+"src": "photon",
+"label": "Baker Street"
+},
+"fort-steele-heritage-town": {
+"lat": 49.6221,
+"lng": -115.62802,
+"qid": null,
+"src": "photon",
+"label": "Fort Steele"
+},
+"hells-gate-airtram": {
+"lat": 49.78202,
+"lng": -121.44669,
+"qid": null,
+"src": "photon",
+"label": "Hell's Gate Airtram Parking"
+},
+"mount-edziza-provincial-park": {
+"lat": 57.65936,
+"lng": -130.77833,
+"qid": null,
+"src": "photon",
+"label": "Mount Edziza Provincial Park"
+},
+"haida-heritage-centre": {
+"lat": 53.24837,
+"lng": -131.99753,
+"qid": null,
+"src": "photon",
+"label": "Haida Heritage Centre at Kay Llnagaay"
+},
+"ancient-forest-chun-toh-whudujut": {
+"lat": 53.77144,
+"lng": -121.27282,
+"qid": null,
+"src": "photon",
+"label": "Ancient Forest/Chun T’oh Whudujut Provincial Park"
+},
+"sulphur-mountain": {
+"lat": 51.12362,
+"lng": -115.55503,
+"qid": null,
+"src": "photon",
+"label": "Sulphur Mountain"
+},
+"fairmont-chateau-lake-louise": {
+"lat": 51.41768,
+"lng": -116.21705,
+"qid": null,
+"src": "photon",
+"label": "The Fairmont Chateau Lake Louise"
+},
+"lake-agnes-tea-house": {
+"lat": 51.41642,
+"lng": -116.24422,
+"qid": null,
+"src": "photon",
+"label": "Lake Agnes Tea House"
+},
+"bow-lake": {
+"lat": 51.42517,
+"lng": -116.18466,
+"qid": null,
+"src": "photon",
+"label": "Bow River"
+},
+"canmore-three-sisters": {
+"lat": 51.05174,
+"lng": -115.31806,
+"qid": null,
+"src": "photon",
+"label": "Three Sisters Mountain Village"
+},
+"two-jack-lake": {
+"lat": 51.23053,
+"lng": -115.49839,
+"qid": null,
+"src": "photon",
+"label": "Two Jack Day Use Banff Bound"
+},
+"tunnel-mountain": {
+"lat": 51.18432,
+"lng": -115.55009,
+"qid": null,
+"src": "photon",
+"label": "Tunnel Mountain District"
+},
+"mount-norquay": {
+"lat": 51.18149,
+"lng": -115.57926,
+"qid": null,
+"src": "photon",
+"label": "Mount Norquay Road"
+},
+"castle-mountain": {
+"lat": 51.26966,
+"lng": -115.92021,
+"qid": null,
+"src": "photon",
+"label": "Castle Mountain Chalets"
+},
+"plain-of-six-glaciers-tea-house": {
+"lat": 51.39353,
+"lng": -116.27286,
+"qid": null,
+"src": "photon",
+"label": "Plain of Six Glaciers Tea House"
+},
+"mistaya-canyon": {
+"lat": 51.94231,
+"lng": -116.7213,
+"qid": null,
+"src": "photon",
+"label": "Mistaya Canyon"
+},
+"mount-rundle": {
+"lat": 51.12458,
+"lng": -115.46919,
+"qid": null,
+"src": "photon",
+"label": "Mount Rundle"
+},
+"ha-ling-peak": {
+"lat": 51.06428,
+"lng": -115.39949,
+"qid": null,
+"src": "photon",
+"label": "Ha Ling Peak"
+},
+"grotto-canyon": {
+"lat": 51.08192,
+"lng": -115.32952,
+"qid": null,
+"src": "photon",
+"label": "Grotto Place"
+},
+"kananaskis-nordic-spa": {
+"lat": 50.91755,
+"lng": -115.1458,
+"qid": null,
+"src": "photon",
+"label": "Kananaskis Nordic Spa"
+},
+"upper-kananaskis-lake": {
+"lat": 50.62016,
+"lng": -115.15813,
+"qid": null,
+"src": "photon",
+"label": "Upper Kananaskis Lake"
+},
+"rawson-lake": {
+"lat": 50.59224,
+"lng": -115.15354,
+"qid": null,
+"src": "photon",
+"label": "Rawson Lake"
+},
+"icefields-parkway": {
+"lat": 52.81484,
+"lng": -118.05075,
+"qid": null,
+"src": "photon",
+"label": "Icefields Parkway"
+},
+"athabasca-glacier-ice-explorer": {
+"lat": 52.19541,
+"lng": -117.24522,
+"qid": null,
+"src": "photon",
+"label": "Athabasca Glacier"
+},
+"jasper-dark-sky-preserve": {
+"lat": 44.91825,
+"lng": -76.93958,
+"qid": null,
+"src": "photon",
+"label": "North Frontenac Dark Sky Preserve"
+},
+"mount-edith-cavell": {
+"lat": 52.77352,
+"lng": -118.03015,
+"qid": null,
+"src": "photon",
+"label": "Edith Cavell Trailer Parking"
+},
+"patricia-lake": {
+"lat": 52.90511,
+"lng": -118.09857,
+"qid": null,
+"src": "photon",
+"label": "Patricia Lake"
+},
+"fairmont-jasper-park-lodge": {
+"lat": 52.88606,
+"lng": -118.05743,
+"qid": null,
+"src": "photon",
+"label": "The Spa at Fairmont Jasper Park Lodge"
+},
+"valley-of-the-five-lakes": {
+"lat": 52.80805,
+"lng": -118.0222,
+"qid": null,
+"src": "photon",
+"label": "Valley of the five lakes"
+},
+"tangle-creek-falls": {
+"lat": 52.2678,
+"lng": -117.2853,
+"qid": null,
+"src": "photon",
+"label": "Tangle Creek Falls"
+},
+"waterfowl-lakes": {
+"lat": 51.84357,
+"lng": -116.62044,
+"qid": null,
+"src": "photon",
+"label": "Waterfowl Lakes Campground"
+},
+"saskatchewan-river-crossing": {
+"lat": 51.97356,
+"lng": -116.74256,
+"qid": null,
+"src": "photon",
+"label": "Saskatchewan River Crossing"
+},
+"herbert-lake": {
+"lat": 51.41149,
+"lng": -116.22899,
+"qid": null,
+"src": "photon",
+"label": "Lake Louise"
+},
+"calgary-stampede": {
+"lat": 51.02971,
+"lng": -114.0472,
+"qid": null,
+"src": "photon",
+"label": "Calgary Stampede Lot 25a"
+},
+"heritage-park-historical-village": {
+"lat": 50.9852,
+"lng": -114.10718,
+"qid": null,
+"src": "photon",
+"label": "Heritage Park"
+},
+"worlds-largest-dinosaur": {
+"lat": 51.46725,
+"lng": -112.70883,
+"qid": null,
+"src": "photon",
+"label": "World's Largest Dinosaur"
+},
+"hoodoos-trail-drumheller": {
+"lat": 51.38078,
+"lng": -112.53413,
+"qid": null,
+"src": "photon",
+"label": "Willow Creek Hoodoos"
+},
+"calgary-olympic-park-winsport": {
+"lat": 51.08238,
+"lng": -114.21525,
+"qid": null,
+"src": "photon",
+"label": "WinSport Tube Park"
+},
+"inglewood-calgary": {
+"lat": 51.03806,
+"lng": -114.02482,
+"qid": null,
+"src": "photon",
+"label": "Inglewood"
+},
+"kensington-calgary": {
+"lat": 51.05278,
+"lng": -114.08944,
+"qid": null,
+"src": "photon",
+"label": "Calgary Parking Lot 57"
+},
+"telus-spark-science-centre": {
+"lat": 51.05387,
+"lng": -114.02444,
+"qid": null,
+"src": "photon",
+"label": "TELUS Spark Science Centre"
+},
+"fish-creek-provincial-park": {
+"lat": 50.92946,
+"lng": -114.12937,
+"qid": null,
+"src": "photon",
+"label": "Fish Creek Provincial Park"
+},
+"calgary-chinatown": {
+"lat": 51.05193,
+"lng": -114.06299,
+"qid": null,
+"src": "photon",
+"label": "The Calgary Chinatown Seniors' Centre"
+},
+"horseshoe-canyon-drumheller": {
+"lat": 51.42173,
+"lng": -112.88811,
+"qid": null,
+"src": "photon",
+"label": "Horseshoe Canyon"
+},
+"last-chance-saloon-wayne": {
+"lat": 51.38211,
+"lng": -112.66109,
+"qid": null,
+"src": "photon",
+"label": "Last Chance Saloon"
+},
+"cameron-falls-waterton": {
+"lat": 49.05076,
+"lng": -113.90888,
+"qid": null,
+"src": "photon",
+"label": "Waterton Lakes National Park Visitor Center"
+},
+"bears-hump": {
+"lat": 49.05968,
+"lng": -113.91332,
+"qid": null,
+"src": "photon",
+"label": "Bear's Hump Trail"
+},
+"lethbridge-high-level-bridge": {
+"lat": 53.52962,
+"lng": -113.51135,
+"qid": null,
+"src": "photon",
+"label": "High Level Bridge"
+},
+"medicine-hat-saamis-teepee": {
+"lat": 50.01522,
+"lng": -110.6918,
+"qid": null,
+"src": "photon",
+"label": "Saamis Teepee"
+},
+"cypress-hills-interprovincial-park": {
+"lat": 49.66659,
+"lng": -109.52435,
+"qid": null,
+"src": "photon",
+"label": "Cypress Hills Interprovincial Park (Centre Block)"
+},
+"vulcan-starship-enterprise": {
+"lat": 50.40601,
+"lng": -113.25607,
+"qid": null,
+"src": "photon",
+"label": "Starship FX6-1995-A"
+},
+"cardston-remington-carriage-museum": {
+"lat": 49.19358,
+"lng": -113.30573,
+"qid": null,
+"src": "photon",
+"label": "Remington Carriage Museum"
+},
+"west-edmonton-mall": {
+"lat": 53.52312,
+"lng": -113.62272,
+"qid": null,
+"src": "photon",
+"label": "West Edmonton Mall"
+},
+"alberta-legislature-building": {
+"lat": 53.53355,
+"lng": -113.50663,
+"qid": null,
+"src": "photon",
+"label": "Alberta Legislature Building"
+},
+"royal-alberta-museum": {
+"lat": 53.54715,
+"lng": -113.48908,
+"qid": null,
+"src": "photon",
+"label": "Royal Alberta Museum"
+},
+"old-strathcona-whyte-avenue": {
+"lat": 53.51811,
+"lng": -113.49096,
+"qid": null,
+"src": "photon",
+"label": "Whyte Avenue NW"
+},
+"edmonton-river-valley": {
+"lat": 53.50075,
+"lng": -113.58136,
+"qid": null,
+"src": "photon",
+"label": "River Valley Fort Edmonton"
+},
+"edmonton-fringe-festival": {
+"lat": 53.51834,
+"lng": -113.48189,
+"qid": null,
+"src": "photon",
+"label": "Whyte Fringe"
+},
+"grande-prairie-dinosaur-museum": {
+"lat": 55.17144,
+"lng": -118.80741,
+"qid": null,
+"src": "photon",
+"label": "Grande Prairie Museum"
+},
+"sylvan-lake": {
+"lat": 52.31021,
+"lng": -114.09742,
+"qid": null,
+"src": "photon",
+"label": "Sylvan Lake"
+},
+"churchill-polar-bears": {
+"lat": 58.75325,
+"lng": -94.07573,
+"qid": null,
+"src": "photon",
+"label": "Polar Bear Holding Facility"
+},
+"saskatchewan-legislative-building": {
+"lat": 50.43247,
+"lng": -104.61516,
+"qid": null,
+"src": "photon",
+"label": "Saskatchewan Legislative Building"
+},
+"rcmp-heritage-centre": {
+"lat": 50.45421,
+"lng": -104.66643,
+"qid": null,
+"src": "photon",
+"label": "RCMP Heritage Centre"
+},
+"grasslands-national-park": {
+"lat": 49.11262,
+"lng": -107.3701,
+"qid": null,
+"src": "photon",
+"label": "Grasslands National Park"
+},
+"churchill-beluga-whales": {
+"lat": 43.60418,
+"lng": -79.79276,
+"qid": null,
+"src": "photon",
+"label": "Winston Churchill Boulevard"
+},
+"churchill-northern-lights": {
+"lat": 53.52293,
+"lng": -64.01975,
+"qid": null,
+"src": "photon",
+"label": "Northern Lights Ski Club"
+},
+"delta-bessborough": {
+"lat": 52.12609,
+"lng": -106.65897,
+"qid": null,
+"src": "photon",
+"label": "Delta Hotels by Marriott Bessborough"
+},
+"wascana-centre": {
+"lat": 50.42202,
+"lng": -104.58526,
+"qid": null,
+"src": "photon",
+"label": "Wascana Centre"
+},
+"fort-walsh-national-historic-site": {
+"lat": 49.56753,
+"lng": -109.87857,
+"qid": null,
+"src": "photon",
+"label": "Fort Walsh National Historic Site"
+},
+"great-sandhills": {
+"lat": 50.8639,
+"lng": -109.26823,
+"qid": null,
+"src": "photon",
+"label": "Great Sandhills Museum & Interpretive Centre"
+},
+"batoche-national-historic-site": {
+"lat": 52.74928,
+"lng": -106.12771,
+"qid": null,
+"src": "photon",
+"label": "Batoche National Historic Site"
+},
+"golden-boy": {
+"lat": 49.88445,
+"lng": -97.14684,
+"qid": null,
+"src": "photon",
+"label": "Golden Boy"
+},
+"saint-boniface-cathedral": {
+"lat": 49.88932,
+"lng": -97.12171,
+"qid": null,
+"src": "photon",
+"label": "Cathedral Basilica of Saint Boniface"
+},
+"winnipeg-exchange-district": {
+"lat": 49.89757,
+"lng": -97.13823,
+"qid": null,
+"src": "photon",
+"label": "Exchange District"
+},
+"esplanade-riel": {
+"lat": 49.89076,
+"lng": -97.12685,
+"qid": null,
+"src": "photon",
+"label": "Esplanade Riel"
+},
+"festival-du-voyageur": {
+"lat": 49.89302,
+"lng": -97.11971,
+"qid": null,
+"src": "photon",
+"label": "Festival du Voyageur"
+},
+"grand-beach": {
+"lat": 50.55002,
+"lng": -96.63334,
+"qid": null,
+"src": "photon",
+"label": "Grand Marais Boulevard"
+},
+"narcisse-snake-dens": {
+"lat": 50.73558,
+"lng": -97.52597,
+"qid": null,
+"src": "photon",
+"label": "Narcisse Snake Dens"
+},
+"pisew-falls": {
+"lat": 55.1967,
+"lng": -98.39665,
+"qid": null,
+"src": "photon",
+"label": "Pisew Falls"
+},
+"halifax-waterfront-boardwalk": {
+"lat": 44.65233,
+"lng": -63.57444,
+"qid": null,
+"src": "photon",
+"label": "Halifax Waterfront Boardwalk"
+},
+"lunenburg-old-town": {
+"lat": 44.37709,
+"lng": -64.30972,
+"qid": null,
+"src": "photon",
+"label": "Old Town Lunenburg"
+},
+"bluenose-ii": {
+"lat": 44.37613,
+"lng": -64.31049,
+"qid": null,
+"src": "photon",
+"label": "Bluenose Drive"
+},
+"skyline-trail": {
+"lat": 46.74379,
+"lng": -60.88061,
+"qid": null,
+"src": "photon",
+"label": "Skyline Trail"
+},
+"burntcoat-head-park": {
+"lat": 45.3109,
+"lng": -63.80747,
+"qid": null,
+"src": "photon",
+"label": "Burntcoat Head"
+},
+"old-town-clock-halifax": {
+"lat": 44.64746,
+"lng": -63.57762,
+"qid": null,
+"src": "photon",
+"label": "Halifax Town Clock"
+},
+"halifax-farmers-market": {
+"lat": 44.64437,
+"lng": -63.57027,
+"qid": null,
+"src": "photon",
+"label": "Halifax Brewery Farmers Market"
+},
+"georges-island": {
+"lat": 44.64118,
+"lng": -63.55946,
+"qid": null,
+"src": "photon",
+"label": "Georges Island"
+},
+"blue-rocks": {
+"lat": 44.35822,
+"lng": -64.2556,
+"qid": null,
+"src": "photon",
+"label": "Blue Rocks"
+},
+"kejimkujik-seaside": {
+"lat": 43.83782,
+"lng": -64.85603,
+"qid": null,
+"src": "photon",
+"label": "Kejimkujik Seaside Trails"
+},
+"fort-anne-national-historic-site": {
+"lat": 44.74162,
+"lng": -65.51889,
+"qid": null,
+"src": "photon",
+"label": "Former fort of Port-Royal / Fort Anne"
+},
+"cape-split": {
+"lat": 45.33458,
+"lng": -64.49679,
+"qid": null,
+"src": "photon",
+"label": "Cape Split"
+},
+"blomidon-lookoff": {
+"lat": 45.19977,
+"lng": -64.40778,
+"qid": null,
+"src": "photon",
+"label": "Blomidon Lookoff"
+},
+"halls-harbour": {
+"lat": 43.44742,
+"lng": -65.63792,
+"qid": null,
+"src": "photon",
+"label": "Clark's Harbour Town Hall"
+},
+"cape-dor-lighthouse": {
+"lat": 45.29089,
+"lng": -64.77432,
+"qid": null,
+"src": "photon",
+"label": "Cape D'Or Lighthouse"
+},
+"bras-dor-lake": {
+"lat": 46.07836,
+"lng": -60.81961,
+"qid": null,
+"src": "photon",
+"label": "Bras d'Or Lakes Campground"
+},
+"meat-cove": {
+"lat": 47.02778,
+"lng": -60.55228,
+"qid": null,
+"src": "photon",
+"label": "Meat Cove"
+},
+"cape-forchu-lighthouse": {
+"lat": 43.79412,
+"lng": -66.15531,
+"qid": null,
+"src": "photon",
+"label": "Cape Forchu Lighthouse"
+},
+"reversing-falls-rapids": {
+"lat": 45.25998,
+"lng": -66.0866,
+"qid": null,
+"src": "photon",
+"label": "Reversing Falls Railway Bridge"
+},
+"hartland-covered-bridge": {
+"lat": 46.29672,
+"lng": -67.53016,
+"qid": null,
+"src": "photon",
+"label": "Hartland Covered Bridge"
+},
+"fundy-trail-parkway": {
+"lat": 45.50184,
+"lng": -65.32044,
+"qid": null,
+"src": "photon",
+"label": "Fundy Trail Parkway"
+},
+"st-andrews-by-the-sea": {
+"lat": 48.08309,
+"lng": -53.00396,
+"qid": null,
+"src": "photon",
+"label": "St. Andrews by the Sea"
+},
+"dickson-falls": {
+"lat": 45.58539,
+"lng": -64.97262,
+"qid": null,
+"src": "photon",
+"label": "Dickson Falls"
+},
+"st-martins-sea-caves": {
+"lat": 45.35715,
+"lng": -65.5231,
+"qid": null,
+"src": "photon",
+"label": "St. Martins Sea Caves"
+},
+"cape-enrage-lighthouse": {
+"lat": 45.59465,
+"lng": -64.78084,
+"qid": null,
+"src": "photon",
+"label": "Cape Enrage"
+},
+"irving-nature-park": {
+"lat": 45.21911,
+"lng": -66.13094,
+"qid": null,
+"src": "photon",
+"label": "Irving Nature Park"
+},
+"kingsbrae-garden": {
+"lat": 45.07975,
+"lng": -67.04773,
+"qid": null,
+"src": "photon",
+"label": "Kingsbrae Gardens"
+},
+"algonquin-resort": {
+"lat": 45.08071,
+"lng": -67.05523,
+"qid": null,
+"src": "photon",
+"label": "The Algonquin Resort"
+},
+"ministers-island": {
+"lat": 45.10766,
+"lng": -67.04213,
+"qid": null,
+"src": "photon",
+"label": "Ministers Island"
+},
+"campobello-roosevelt-cottage": {
+"lat": 44.87599,
+"lng": -66.95921,
+"qid": null,
+"src": "photon",
+"label": "Roosevelt Cottage"
+},
+"fredericton-garrison-district": {
+"lat": 45.96254,
+"lng": -66.64053,
+"qid": null,
+"src": "photon",
+"label": "Garrison District"
+},
+"beaverbrook-art-gallery": {
+"lat": 45.95989,
+"lng": -66.63565,
+"qid": null,
+"src": "photon",
+"label": "Beaverbrook Art Gallery"
+},
+"parlee-beach": {
+"lat": 46.23951,
+"lng": -64.50531,
+"qid": null,
+"src": "photon",
+"label": "Parlee Beach"
+},
+"mount-carleton-provincial-park": {
+"lat": 47.40653,
+"lng": -66.81851,
+"qid": null,
+"src": "photon",
+"label": "Mount Carleton Provincial Park"
+},
+"village-historique-acadien": {
+"lat": 47.78909,
+"lng": -65.09758,
+"qid": null,
+"src": "photon",
+"label": "Village Historique Acadien"
+},
+"greenwich-dunes": {
+"lat": 46.45127,
+"lng": -62.68074,
+"qid": null,
+"src": "photon",
+"label": "Greenwich Dunes Estates"
+},
+"victoria-row-charlottetown": {
+"lat": 46.23412,
+"lng": -63.1264,
+"qid": null,
+"src": "osm",
+"label": "Richmond Street, Downtown, Charlottetown, City of Charlottetown, Queens County, "
+},
+"peakes-wharf": {
+"lat": 46.23185,
+"lng": -63.12287,
+"qid": null,
+"src": "photon",
+"label": "Mrs. Peake’s Fancy Goods"
+},
+"cape-tryon-lighthouse": {
+"lat": 46.53402,
+"lng": -63.50613,
+"qid": null,
+"src": "photon",
+"label": "Cape Tryon Lighthouse"
+},
+"thunder-cove-teacup-rock": {
+"lat": 48.13421,
+"lng": -89.23934,
+"qid": null,
+"src": "photon",
+"label": "Cohen Rock"
+},
+"victoria-by-the-sea": {
+"lat": 46.21252,
+"lng": -63.48918,
+"qid": null,
+"src": "photon",
+"label": "Casa Mia by the Sea"
+},
+"point-prim-lighthouse": {
+"lat": 46.0502,
+"lng": -63.039,
+"qid": null,
+"src": "photon",
+"label": "Point Prim Lighthouse"
+},
+"island-walk-trail": {
+"lat": 48.84881,
+"lng": -123.50478,
+"qid": null,
+"src": "photon",
+"label": "Bishop's Walk Trail"
+},
+"cows-creamery": {
+"lat": 46.25958,
+"lng": -63.17976,
+"qid": null,
+"src": "photon",
+"label": "COWS Creamery"
+},
+"pei-shellfish-festival": {
+"lat": 46.6166,
+"lng": -63.91593,
+"qid": null,
+"src": "photon",
+"label": "PEI Shellfish Museum"
+},
+"cabot-tower": {
+"lat": 47.57011,
+"lng": -52.68205,
+"qid": null,
+"src": "photon",
+"label": "Cabot Tower"
+},
+"western-brook-pond": {
+"lat": 49.75105,
+"lng": -57.79154,
+"qid": null,
+"src": "photon",
+"label": "Western Brook Pond"
+},
+"iceberg-alley-twillingate": {
+"lat": 49.65328,
+"lng": -54.76114,
+"qid": null,
+"src": "photon",
+"label": "Iceberg Man Tours"
+},
+"bonavista-puffin-viewing": {
+"lat": 48.62947,
+"lng": -53.01899,
+"qid": null,
+"src": "photon",
+"label": "Puffin Viewing Point"
+},
+"quidi-vidi-village": {
+"lat": 47.58106,
+"lng": -52.67549,
+"qid": null,
+"src": "photon",
+"label": "Quidi Vidi Village Residents Memorial Park"
+},
+"fogo-island-inn": {
+"lat": 49.73052,
+"lng": -54.17833,
+"qid": null,
+"src": "photon",
+"label": "Fogo Island Inn"
+},
+"water-street-st-johns": {
+"lat": 47.56063,
+"lng": -52.71106,
+"qid": null,
+"src": "photon",
+"label": "Visitor Information Centre St. John´s"
+},
+"johnson-geo-centre": {
+"lat": 47.57295,
+"lng": -52.68972,
+"qid": null,
+"src": "photon",
+"label": "Johnson Geo Centre"
+},
+"ferryland-lighthouse-picnics": {
+"lat": 47.02385,
+"lng": -52.88502,
+"qid": null,
+"src": "photon",
+"label": "Lighthouse Picnics"
+},
+"colony-of-avalon": {
+"lat": 47.02274,
+"lng": -52.87918,
+"qid": null,
+"src": "photon",
+"label": "Colony of Avalon"
+},
+"brigus": {
+"lat": 47.53605,
+"lng": -53.20965,
+"qid": null,
+"src": "photon",
+"label": "Brigus"
+},
+"trinity": {
+"lat": 48.36883,
+"lng": -53.35762,
+"qid": null,
+"src": "photon",
+"label": "Trinity"
+},
+"skerwink-trail": {
+"lat": 48.36987,
+"lng": -53.33553,
+"qid": null,
+"src": "photon",
+"label": "Skerwink Trail Lookout"
+},
+"fogo-island-brimstone-head": {
+"lat": 49.61718,
+"lng": -54.3189,
+"qid": null,
+"src": "photon",
+"label": "Island Harbour Head"
+},
+"lobster-cove-head-lighthouse": {
+"lat": 49.6029,
+"lng": -57.95568,
+"qid": null,
+"src": "photon",
+"label": "Lobster Cove Head Lighthouse"
+},
+"norris-point": {
+"lat": 49.51926,
+"lng": -57.87813,
+"qid": null,
+"src": "photon",
+"label": "Norris Point"
+},
+"arches-provincial-park": {
+"lat": 50.11609,
+"lng": -57.66334,
+"qid": null,
+"src": "photon",
+"label": "The Arches Provincial Park"
+},
+"port-au-choix-national-historic-site": {
+"lat": 50.71128,
+"lng": -57.37281,
+"qid": null,
+"src": "photon",
+"label": "Lieu historique national de Port au Choix"
+},
+"battle-harbour": {
+"lat": 52.27454,
+"lng": -55.58715,
+"qid": null,
+"src": "photon",
+"label": "Battle Harbour"
+},
+"corner-brook-captain-james-cook-monument": {
+"lat": 48.95412,
+"lng": -57.96304,
+"qid": null,
+"src": "photon",
+"label": "Captain James Cook Memorial"
+},
+"yellowknife-northern-lights": {
+"lat": 62.42543,
+"lng": -114.42223,
+"qid": null,
+"src": "photon",
+"label": "Northern Lights Tours"
+},
+"whitehorse-ss-klondike": {
+"lat": 60.7136,
+"lng": -135.04765,
+"qid": null,
+"src": "photon",
+"label": "SS Klondike"
+},
+"yukon-northern-lights": {
+"lat": 60.70333,
+"lng": -135.02862,
+"qid": null,
+"src": "photon",
+"label": "Northern Lights Bowling"
+},
+"yukon-wildlife-preserve": {
+"lat": 60.87163,
+"lng": -135.33836,
+"qid": null,
+"src": "photon",
+"label": "Yukon Wildlife Preserve"
+},
+"carcross-desert": {
+"lat": 60.18651,
+"lng": -134.69584,
+"qid": null,
+"src": "photon",
+"label": "Carcross Desert"
+},
+"emerald-lake-yukon": {
+"lat": 60.19313,
+"lng": -134.71858,
+"qid": null,
+"src": "photon",
+"label": "Emerald Crescent"
+},
+"white-pass-and-yukon-route": {
+"lat": 60.16458,
+"lng": -134.70601,
+"qid": null,
+"src": "photon",
+"label": "White Pass & Yukon Route Complex"
+},
+"dredge-no-4": {
+"lat": 63.94359,
+"lng": -139.33555,
+"qid": null,
+"src": "photon",
+"label": "Dredge No.4"
+},
+"dempster-highway": {
+"lat": 64.04162,
+"lng": -139.39935,
+"qid": null,
+"src": "photon",
+"label": "Klondike Highway"
+},
+"sign-post-forest": {
+"lat": 60.06343,
+"lng": -128.71385,
+"qid": null,
+"src": "photon",
+"label": "Sign Post Forest"
+},
+"kathleen-lake": {
+"lat": 60.75249,
+"lng": -137.51204,
+"qid": null,
+"src": "photon",
+"label": "Kathleen Street"
+},
+"mount-logan": {
+"lat": 60.56785,
+"lng": -140.40569,
+"qid": null,
+"src": "photon",
+"label": "Mount Logan"
+},
+"yellowknife-old-town": {
+"lat": 62.46568,
+"lng": -114.35223,
+"qid": null,
+"src": "photon",
+"label": "Yellowknife Yacht Club"
+},
+"snowking-winter-festival": {
+"lat": 62.46014,
+"lng": -114.34858,
+"qid": null,
+"src": "photon",
+"label": "Snowking's Winter Festival"
+},
+"great-slave-lake": {
+"lat": 62.48588,
+"lng": -114.3603,
+"qid": null,
+"src": "photon",
+"label": "Great Slave Sailing Club"
+},
+"cameron-falls-yellowknife": {
+"lat": 62.57927,
+"lng": -114.08234,
+"qid": null,
+"src": "photon",
+"label": "Cameron River - Yellowknife 25km"
+},
+"tuktoyaktuk-arctic-ocean": {
+"lat": 69.44479,
+"lng": -133.04071,
+"qid": null,
+"src": "photon",
+"label": "RCMP Tuktoyaktuk"
+},
+"inuvik-igloo-church": {
+"lat": 68.35646,
+"lng": -133.71746,
+"qid": null,
+"src": "photon",
+"label": "Anglican Church of the Acension"
+},
+"mount-thor": {
+"lat": 66.15379,
+"lng": -65.63714,
+"qid": null,
+"src": "photon",
+"label": "Mount Duval"
+}
+}

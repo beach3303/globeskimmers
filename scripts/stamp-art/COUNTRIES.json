@@ -35,6 +35,18 @@
   "to_insert": 118,
   "pinned": 116
  },
+ "CA": {
+  "country": "Canada",
+  "folder": "canada",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 796,
+  "to_draw": 765,
+  "stampable_today": 216,
+  "to_promote": 164,
+  "to_insert": 385,
+  "pinned": 352
+ },
  "DE": {
   "country": "Germany",
   "folder": "germany",
