@@ -1,0 +1,353 @@
+## Bern, the capital
+Zytglogge | Bern | Bern | W | landmark
+Bern Old Town | Bern | Bern | W | heritage
+Bundeshaus (Federal Palace) | Bern | Bern | W | landmark
+Bern Minster | Bern | Bern | W | church
+Bear Pit (BärenPark) | Bern | Bern | W | park
+Zentrum Paul Klee | Bern | Bern | W | museum
+Rosengarten | Bern | Bern | N | garden
+Einsteinhaus (Einstein House) | Bern | Bern | N | museum
+Kramgasse | Bern | Bern | N | district
+Bundesplatz | Bern | Bern | N | landmark
+Kunstmuseum Bern | Bern | Bern | N | museum
+Bern Historical Museum | Bern | Bern | N | museum
+Gurten | Bern | Bern | N | viewpoint
+Marzilibad & Aare river swim | Bern | Bern | N | experience
+Nydegg Bridge | Bern | Bern | N | bridge
+Swiss Alpine Museum | Bern | Bern | N | museum
+Bern Onion Market (Zibelemärit) | Bern | Bern | N | festival
+Emmentaler Show Dairy | Affoltern im Emmental | Bern | N | experience
+## Zurich
+Bahnhofstrasse | Zurich | Zurich | W | district
+Grossmünster | Zurich | Zurich | W | church
+Fraumünster | Zurich | Zurich | W | church
+Lake Zurich | Zurich | Zurich | W | lake
+Zurich Old Town (Niederdorf) | Zurich | Zurich | W | district
+Swiss National Museum (Landesmuseum) | Zurich | Zurich | W | museum
+Kunsthaus Zürich | Zurich | Zurich | W | museum
+Uetliberg | Zurich | Zurich | W | mountain
+Lindt Home of Chocolate | Kilchberg | Zurich | W | experience
+Lindenhof | Zurich | Zurich | N | viewpoint
+Zurich Zoo | Zurich | Zurich | N | zoo
+St. Peter Church (Zurich) | Zurich | Zurich | N | church
+Paradeplatz | Zurich | Zurich | N | landmark
+Opernhaus (Zurich Opera House) | Zurich | Zurich | N | landmark
+Lake Zurich Promenade | Zurich | Zurich | N | experience
+FIFA Museum | Zurich | Zurich | N | museum
+Zürich West & Im Viadukt | Zurich | Zurich | N | district
+Rietberg Museum | Zurich | Zurich | N | museum
+Polybahn | Zurich | Zurich | N | viewpoint
+Street Parade | Zurich | Zurich | N | festival
+Sechseläuten & the Böögg | Zurich | Zurich | N | festival
+Technorama Swiss Science Center | Winterthur | Zurich | N | museum
+Rapperswil Castle | Rapperswil-Jona | St. Gallen | N | castle
+## Bernese Oberland
+Jungfraujoch | Grindelwald | Bern | W | mountain
+Interlaken | Interlaken | Bern | W | village
+Lauterbrunnen Valley | Lauterbrunnen | Bern | W | village
+Grindelwald | Grindelwald | Bern | W | village
+Schilthorn (Piz Gloria) | Mürren | Bern | W | mountain
+Eiger North Face | Grindelwald | Bern | W | mountain
+Harder Kulm | Interlaken | Bern | W | viewpoint
+Staubbach Falls | Lauterbrunnen | Bern | W | waterfall
+Trümmelbach Falls | Lauterbrunnen | Bern | W | waterfall
+Lake Thun | Thun | Bern | W | lake
+Lake Brienz | Brienz | Bern | W | lake
+Oeschinen Lake | Kandersteg | Bern | W | lake
+Blausee | Kandergrund | Bern | W | lake
+Mürren | Mürren | Bern | W | village
+Wengen | Wengen | Bern | W | village
+Grindelwald First & Cliff Walk | Grindelwald | Bern | W | viewpoint
+Gstaad | Gstaad | Bern | W | village
+Gimmelwald | Gimmelwald | Bern | N | village
+Bachalpsee | Grindelwald | Bern | N | lake
+Kleine Scheidegg | Grindelwald | Bern | N | viewpoint
+Männlichen | Wengen | Bern | N | viewpoint
+Eiger Express | Grindelwald | Bern | N | experience
+Schynige Platte | Wilderswil | Bern | N | viewpoint
+Giessbach Falls | Brienz | Bern | N | waterfall
+Iseltwald | Iseltwald | Bern | N | village
+Brienz Rothorn Bahn | Brienz | Bern | N | experience
+Ballenberg Open-Air Museum | Hofstetten bei Brienz | Bern | N | museum
+Aare Gorge | Meiringen | Bern | N | gorge
+Reichenbach Falls | Meiringen | Bern | N | waterfall
+Thun Castle | Thun | Bern | N | castle
+Thun Old Town | Thun | Bern | N | district
+Oberhofen Castle | Oberhofen am Thunersee | Bern | N | castle
+Spiez Castle | Spiez | Bern | N | castle
+St. Beatus Caves | Beatenberg | Bern | N | cave
+Mountain Niesen | Mülenen | Bern | N | mountain
+Kandersteg | Kandersteg | Bern | N | village
+Adelboden | Adelboden | Bern | N | village
+Grimsel Pass | Guttannen | Bern | N | viewpoint
+## Lucerne & Central Switzerland
+Chapel Bridge | Lucerne | Lucerne | W | bridge
+Lion Monument | Lucerne | Lucerne | W | monument
+Lake Lucerne | Lucerne | Lucerne | W | lake
+Mount Pilatus | Lucerne | Lucerne | W | mountain
+Mount Rigi | Arth | Schwyz | W | mountain
+Titlis | Engelberg | Obwalden | W | mountain
+Lucerne Old Town | Lucerne | Lucerne | W | district
+Swiss Museum of Transport | Lucerne | Lucerne | W | museum
+Musegg Wall | Lucerne | Lucerne | N | fortress
+Spreuer Bridge | Lucerne | Lucerne | N | bridge
+Jesuit Church | Lucerne | Lucerne | N | church
+Hofkirche St. Leodegar | Lucerne | Lucerne | N | church
+KKL Luzern | Lucerne | Lucerne | N | landmark
+Bourbaki Panorama | Lucerne | Lucerne | N | museum
+Glacier Garden | Lucerne | Lucerne | N | museum
+Lucerne Carnival (Fasnacht) | Lucerne | Lucerne | N | festival
+Lake Lucerne paddle steamers | Lucerne | Lucerne | N | experience
+Vitznau–Rigi Railway | Vitznau | Lucerne | N | experience
+Pilatus Cogwheel Railway | Alpnachstad | Obwalden | N | experience
+Titlis Cliff Walk | Engelberg | Obwalden | N | bridge
+Engelberg Abbey | Engelberg | Obwalden | N | church
+Stanserhorn CabriO | Stans | Nidwalden | N | mountain
+Bürgenstock | Bürgenstock | Nidwalden | N | viewpoint
+Hammetschwand Lift | Bürgenstock | Nidwalden | N | experience
+Rütli | Seelisberg | Uri | N | heritage
+Tell Chapel | Sisikon | Uri | N | church
+Tell Monument | Altdorf | Uri | N | monument
+Andermatt | Andermatt | Uri | N | village
+Devil's Bridge (Teufelsbrücke) | Andermatt | Uri | N | bridge
+Einsiedeln Abbey | Einsiedeln | Schwyz | N | church
+Stoos Funicular | Stoos | Schwyz | N | experience
+Flüeli-Ranft | Sachseln | Obwalden | N | heritage
+Zug Old Town & Zytturm | Zug | Zug | N | district
+Lake Zug | Zug | Zug | N | lake
+Schöllenen Gorge | Andermatt | Uri | R | gorge
+## Valais
+Matterhorn | Zermatt | Valais | W | mountain
+Zermatt Village | Zermatt | Valais | W | village
+Gornergrat | Zermatt | Valais | W | viewpoint
+Matterhorn Glacier Paradise | Zermatt | Valais | W | mountain
+Aletsch Glacier | Bettmeralp | Valais | W | heritage
+Riffelsee | Zermatt | Valais | W | lake
+Saas-Fee | Saas-Fee | Valais | W | village
+Verbier | Verbier | Valais | W | village
+Stellisee | Zermatt | Valais | N | lake
+Sunnegga | Zermatt | Valais | N | viewpoint
+Five Lakes Walk (5-Seenweg) | Zermatt | Valais | N | trail
+Gornergrat Railway | Zermatt | Valais | N | experience
+Charles Kuonen Suspension Bridge | Randa | Valais | N | bridge
+Mittelallalin & Ice Pavilion | Saas-Fee | Valais | N | mountain
+Eggishorn | Fiesch | Valais | N | viewpoint
+Rhone Glacier Ice Grotto | Obergoms | Valais | N | experience
+Furka Pass | Obergoms | Valais | N | viewpoint
+Mont Fort | Verbier | Valais | N | mountain
+Crans-Montana | Crans-Montana | Valais | N | village
+Leukerbad Therme | Leukerbad | Valais | N | hot_spring
+Basilique de Valère | Sion | Valais | N | church
+Château de Tourbillon | Sion | Valais | N | castle
+Stockalper Palace | Brig | Valais | N | palace
+Col du Grand-Saint-Bernard (Great St Bernard Pass) | Bourg-Saint-Pierre | Valais | N | heritage
+Barryland St Bernard Dogs | Martigny | Valais | N | museum
+Fondation Pierre Gianadda | Martigny | Valais | N | museum
+Grimentz | Grimentz | Valais | N | village
+Grande Dixence Dam | Hérémence | Valais | N | landmark
+Lötschental | Kippel | Valais | N | village
+Lac Souterrain de Saint-Léonard | Saint-Léonard | Valais | N | cave
+Abbey of St-Maurice (Abbaye de Saint-Maurice) | Saint-Maurice | Valais | N | church
+Gorner Gorge | Zermatt | Valais | R | gorge
+Gemmi Pass | Leukerbad | Valais | R | viewpoint
+## Geneva
+Jet d'Eau | Geneva | Geneva | W | landmark
+Palais des Nations | Geneva | Geneva | W | landmark
+St. Pierre Cathedral | Geneva | Geneva | W | church
+Geneva Old Town | Geneva | Geneva | W | district
+Flower Clock | Geneva | Geneva | W | landmark
+Reformation Wall | Geneva | Geneva | N | monument
+Broken Chair | Geneva | Geneva | N | monument
+Bains des Pâquis | Geneva | Geneva | N | experience
+Jardin Anglais | Geneva | Geneva | N | garden
+Patek Philippe Museum | Geneva | Geneva | N | museum
+Museum of the International Committee of the Red Cross | Geneva | Geneva | N | museum
+CERN Science Gateway | Meyrin | Geneva | N | museum
+Parc des Bastions | Geneva | Geneva | N | park
+Carouge | Carouge | Geneva | N | district
+Place du Bourg-de-Four | Geneva | Geneva | N | landmark
+Escalade Festival | Geneva | Geneva | N | festival
+Rousseau Island | Geneva | Geneva | R | island
+Plainpalais Flea Market | Geneva | Geneva | R | market
+## Lake Geneva & Vaud
+Chillon Castle | Veytaux | Vaud | W | castle
+Lavaux Vineyard Terraces | Lavaux | Vaud | W | heritage
+Montreux Riviera Promenade | Montreux | Vaud | W | experience
+Montreux Jazz Festival | Montreux | Vaud | W | festival
+Lausanne Cathedral | Lausanne | Vaud | W | church
+The Olympic Museum | Lausanne | Vaud | W | museum
+Freddie Mercury Statue | Montreux | Vaud | N | monument
+Ouchy | Lausanne | Vaud | N | district
+Rochers-de-Naye Summit | Montreux | Vaud | N | mountain
+GoldenPass Line | Montreux | Vaud | N | experience
+The Fork of Vevey | Vevey | Vaud | N | monument
+Chaplin's World | Corsier-sur-Vevey | Vaud | N | museum
+Lausanne Old Town & Place de la Palud | Lausanne | Vaud | N | district
+Collection de l'Art Brut | Lausanne | Vaud | N | museum
+Plateforme 10 | Lausanne | Vaud | N | museum
+Saint-Saphorin | Saint-Saphorin | Vaud | N | village
+Glacier 3000 & Peak Walk | Les Diablerets | Vaud | N | mountain
+Château-d'Œx Hot-Air Balloon Festival | Château-d'Œx | Vaud | N | festival
+Nyon Castle | Nyon | Vaud | N | castle
+Aigle Castle | Aigle | Vaud | N | castle
+Bex Salt Mines | Bex | Vaud | N | experience
+Lac de Joux | Le Sentier | Vaud | N | lake
+Vallorbe Caves | Vallorbe | Vaud | N | cave
+Avenches Roman Amphitheatre | Avenches | Vaud | N | heritage
+Montreux Christmas Market | Montreux | Vaud | N | market
+Lutry | Lutry | Vaud | R | village
+Villa Le Lac Le Corbusier | Corseaux | Vaud | R | museum
+## Fribourg & Neuchâtel
+Gruyères | Gruyères | Fribourg | W | village
+Maison Cailler | Broc | Fribourg | W | experience
+Creux du Van | Val-de-Travers | Neuchâtel | W | viewpoint
+Gruyères Castle | Gruyères | Fribourg | N | castle
+La Maison du Gruyère | Pringy-Gruyères | Fribourg | N | experience
+HR Giger Museum | Gruyères | Fribourg | N | museum
+Fribourg Old Town | Fribourg | Fribourg | N | district
+St. Nicholas Cathedral | Fribourg | Fribourg | N | church
+Murten | Murten | Fribourg | N | village
+Moléson | Moléson-sur-Gruyères | Fribourg | N | mountain
+Papiliorama | Kerzers | Fribourg | N | zoo
+Neuchâtel Old Town & Castle | Neuchâtel | Neuchâtel | N | district
+Lake Neuchâtel | Neuchâtel | Neuchâtel | N | lake
+Le Laténium | Hauterive | Neuchâtel | N | museum
+La Chaux-de-Fonds Watchmaking Town | La Chaux-de-Fonds | Neuchâtel | N | heritage
+International Watchmaking Museum | La Chaux-de-Fonds | Neuchâtel | N | museum
+Maison de l'Absinthe | Môtiers | Neuchâtel | N | museum
+Saut du Doubs | Les Brenets | Neuchâtel | N | waterfall
+Maison Blanche Le Corbusier | La Chaux-de-Fonds | Neuchâtel | R | museum
+## Graubünden
+St. Moritz | St. Moritz | Graubünden | W | village
+Bernina Express | Chur | Graubünden | W | experience
+Landwasser Viaduct | Filisur | Graubünden | W | bridge
+Glacier Express | Chur | Graubünden | W | experience
+Davos | Davos | Graubünden | W | village
+Swiss National Park | Zernez | Graubünden | W | national_park
+Lake St. Moritz | St. Moritz | Graubünden | N | lake
+Lake Sils | Sils im Engadin | Graubünden | N | lake
+Lake Silvaplana | Silvaplana | Graubünden | N | lake
+Lago Bianco & Bernina Pass | Poschiavo | Graubünden | N | lake
+Brusio Spiral Viaduct | Brusio | Graubünden | N | bridge
+Morteratsch Glacier | Pontresina | Graubünden | N | trail
+Diavolezza | Pontresina | Graubünden | N | viewpoint
+Piz Bernina | Pontresina | Graubünden | N | mountain
+Corviglia | St. Moritz | Graubünden | N | mountain
+Corvatsch | Silvaplana | Graubünden | N | mountain
+Muottas Muragl | Samedan | Graubünden | N | viewpoint
+Saint John Abbey Müstair | Müstair | Graubünden | N | church
+Scuol & Bogn Engiadina | Scuol | Graubünden | N | hot_spring
+Tarasp Castle | Scuol | Graubünden | N | castle
+Guarda | Guarda | Graubünden | N | village
+Soglio | Soglio | Graubünden | N | village
+Chur Old Town | Chur | Graubünden | N | district
+Arosa | Arosa | Graubünden | N | village
+Lenzerheide | Lenzerheide | Graubünden | N | village
+Flims-Laax | Laax | Graubünden | N | village
+Caumasee | Flims | Graubünden | N | lake
+Rhine Gorge (Ruinaulta) | Flims | Graubünden | N | gorge
+Viamala | Thusis | Graubünden | N | gorge
+Heididorf | Maienfeld | Graubünden | N | village
+Klosters | Klosters | Graubünden | N | village
+Lake Toma (source of the Rhine) | Oberalp Pass | Graubünden | N | lake
+Therme Vals | Vals | Graubünden | N | hot_spring
+Zuoz | Zuoz | Graubünden | R | village
+Poschiavo | Poschiavo | Graubünden | R | village
+Lago di Saoseo | Poschiavo | Graubünden | R | lake
+Lai da Palpuogna | Bergün | Graubünden | R | lake
+## Ticino
+Lugano Lakefront | Lugano | Ticino | W | experience
+Lake Lugano | Lugano | Ticino | W | lake
+Castelgrande | Bellinzona | Ticino | W | castle
+Piazza Grande Locarno | Locarno | Ticino | W | landmark
+Madonna del Sasso | Orselina | Ticino | W | church
+Lake Maggiore | Locarno | Ticino | W | lake
+Ascona | Ascona | Ticino | W | village
+Lavertezzo | Lavertezzo | Ticino | W | village
+Ponte dei Salti | Lavertezzo | Ticino | W | bridge
+Lugano Old Town | Lugano | Ticino | N | district
+Monte Brè | Lugano | Ticino | N | mountain
+Monte San Salvatore | Lugano | Ticino | N | mountain
+Gandria | Lugano | Ticino | N | village
+Morcote | Morcote | Ticino | N | village
+Swissminiatur | Melide | Ticino | N | theme_park
+Monte Generoso & Fiore di Pietra | Capolago | Ticino | N | mountain
+Castello di Montebello | Bellinzona | Ticino | N | castle
+Sasso Corbaro Castle | Bellinzona | Ticino | N | castle
+Locarno Film Festival | Locarno | Ticino | N | festival
+Cardada-Cimetta | Locarno | Ticino | N | viewpoint
+Brissago Islands | Brissago | Ticino | N | island
+Verzasca Dam | Gordola | Ticino | N | landmark
+Foroglio Waterfall | Cevio | Ticino | N | waterfall
+Centovalli Railway | Locarno | Ticino | N | experience
+Monte Tamaro & Botta Chapel | Rivera | Ticino | N | church
+Gotthard Pass & Sasso San Gottardo | Airolo | Ticino | N | viewpoint
+Ponte Tibetano Carasc | Monte Carasso | Ticino | N | bridge
+## Basel
+Basler Münster (Basel Minster) | Basel | Basel-Stadt | W | church
+Basel Old Town & Marktplatz | Basel | Basel-Stadt | W | district
+Basel Town Hall | Basel | Basel-Stadt | W | landmark
+Fondation Beyeler | Riehen | Basel-Stadt | W | museum
+Kunstmuseum Basel | Basel | Basel-Stadt | W | museum
+Basel Carnival (Fasnacht) | Basel | Basel-Stadt | W | festival
+Rhine Swim with a Wickelfisch | Basel | Basel-Stadt | N | experience
+Mittlere Brücke | Basel | Basel-Stadt | N | bridge
+Basel Zoo | Basel | Basel-Stadt | N | zoo
+Museum Jean Tinguely | Basel | Basel-Stadt | N | museum
+Tinguely Fountain | Basel | Basel-Stadt | N | landmark
+Spalentor | Basel | Basel-Stadt | N | tower
+Dreiländereck | Basel | Basel-Stadt | N | monument
+Basel Christmas Market | Basel | Basel-Stadt | N | market
+Art Basel | Basel | Basel-Stadt | N | festival
+Augusta Raurica | Augst | Basel-Landschaft | N | heritage
+Goetheanum | Dornach | Solothurn | N | landmark
+## The Jura, Solothurn & Aargau
+Saint-Ursanne | Saint-Ursanne | Jura | N | village
+Étang de la Gruère | Saignelégier | Jura | N | lake
+Solothurn Old Town | Solothurn | Solothurn | N | district
+St. Ursus Cathedral | Solothurn | Solothurn | N | church
+Weissenstein | Solothurn | Solothurn | N | viewpoint
+Aarau Old Town | Aarau | Aargau | N | district
+Lenzburg Castle | Lenzburg | Aargau | N | castle
+Habsburg Castle | Habsburg | Aargau | N | castle
+Baden Thermal Baths | Baden | Aargau | N | hot_spring
+Hallwyl Castle | Seengen | Aargau | N | castle
+Chasseral | Nods | Bern | N | mountain
+Biel/Bienne Old Town | Biel/Bienne | Bern | N | district
+St. Peter's Island | Lake Biel | Bern | N | island
+Verenaschlucht | Solothurn | Solothurn | R | gorge
+Rheinfelden Old Town | Rheinfelden | Aargau | R | district
+Laufenburg | Laufenburg | Aargau | R | village
+## Eastern Switzerland & Appenzell
+Rhine Falls | Neuhausen am Rheinfall | Schaffhausen | W | waterfall
+Stein am Rhein | Stein am Rhein | Schaffhausen | W | village
+Abbey of Saint Gall | St. Gallen | St. Gallen | W | heritage
+St. Gallen Stiftsbibliothek (Abbey Library) | St. Gallen | St. Gallen | W | museum
+Säntis | Schwägalp | Appenzell Ausserrhoden | W | mountain
+Appenzell | Appenzell | Appenzell Innerrhoden | W | village
+Aescher Mountain Inn | Wasserauen | Appenzell Innerrhoden | W | landmark
+Seealpsee | Wasserauen | Appenzell Innerrhoden | W | lake
+Lake Constance | Rorschach | St. Gallen | W | lake
+Schloss Laufen | Laufen-Uhwiesen | Zurich | N | castle
+Munot Fortress | Schaffhausen | Schaffhausen | N | fortress
+Schaffhausen Old Town | Schaffhausen | Schaffhausen | N | district
+St. Gallen Cathedral | St. Gallen | St. Gallen | N | church
+St. Gallen Old Town & Oriel Windows | St. Gallen | St. Gallen | N | district
+Ebenalp & Wildkirchli Caves | Wasserauen | Appenzell Innerrhoden | N | cave
+Hoher Kasten | Brülisau | Appenzell Innerrhoden | N | viewpoint
+Schaukäserei Appenzell (Appenzeller Show Dairy) | Stein | Appenzell Ausserrhoden | N | experience
+Landsgemeinde Appenzell | Appenzell | Appenzell Innerrhoden | N | festival
+Silvesterchlausen Urnäsch | Urnäsch | Appenzell Ausserrhoden | N | festival
+Churfirsten | Walenstadt | St. Gallen | N | mountain
+Walensee | Walenstadt | St. Gallen | N | lake
+Seerenbach Falls & Quinten | Quinten | St. Gallen | N | waterfall
+Tamina Therme Bad Ragaz | Bad Ragaz | St. Gallen | N | hot_spring
+Tamina Gorge | Bad Ragaz | St. Gallen | N | gorge
+Arenenberg Castle Napoleon Museum | Salenstein | Thurgau | N | castle
+Kartause Ittingen | Warth | Thurgau | N | church
+Klöntalersee | Glarus | Glarus | N | lake
+Tectonic Arena Sardona | Elm | Glarus | N | heritage
+Hohenklingen Castle | Stein am Rhein | Schaffhausen | R | castle
+Kronberg | Jakobsbad | Appenzell Innerrhoden | R | mountain
+Gottlieben | Gottlieben | Thurgau | R | village
+Braunwald | Braunwald | Glarus | R | village
