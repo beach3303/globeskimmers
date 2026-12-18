@@ -399,7 +399,8 @@ const countCC=new Map(); const countAll=new Map(); for(const [cc,arr] of byCC) c
 const colorOf=f=>{ const l=LAB[String(+f.id)]; return l&&l.c?l.c:((+f.id)%7)+1; };
 function labelName(f){ const cc=NUM2CC[+f.id]; const l=LAB[String(+f.id)]; return cc?ccName(cc):(l&&l.n)||f.properties.name; }
 function countryClass(d){ const cc=NUM2CC[+d.id]; const n=countCC.get(cc)||0; let c='country c'+colorOf(d); if(!n) c+=' none'; if(state.cc&&cc!==state.cc) c+=' dim'; if(state.cc&&cc===state.cc) c+=' sel'; return c; }
-const onCountry=(e,d)=>{ const cc=NUM2CC[+d.id]; if(cc&&byCC.has(cc)) selectCountry(cc); else toast(`${labelName(d)}: nothing drawn here yet`); };
+function dotAt(e){ if(!inGlobe()) return null; const [x,y]=d3.pointer(e,svg.node()); const rot=globe.rotate(); const eye=[-rot[0],-rot[1]]; let best=null, bd=14*14; for(const p of P){ if(!pass(p)||d3.geoDistance([p.lo,p.la],eye)>=1.52) continue; const q=globe([p.lo,p.la]); if(!q) continue; const d=(q[0]-x)**2+(q[1]-y)**2; if(d<bd){ bd=d; best=p; } } return best; }
+const onCountry=(e,d)=>{ const hit=dotAt(e); if(hit){ e.stopPropagation(); openPlace(hit.s,true); return; } const cc=NUM2CC[+d.id]; if(cc&&byCC.has(cc)) selectCountry(cc); else toast(`${labelName(d)}: nothing drawn here yet`); };
 let cSel=gCountries.selectAll('path').data(countries).join('path').attr('class','country').attr('d',path).on('click',onCountry);
 cSel.append('title').text(d=>labelName(d));
 const bSel=gBorders.append('path').datum(borders).attr('class','country').style('fill','none').attr('d',path).style('pointer-events','none');
@@ -512,7 +513,7 @@ function renderOverlay(){
 function drawDots(){
   ctx.clearRect(0,0,W,H); const night=isNight();
   const k=transform.k; let r0; let proj; let keep;
-  if(inGlobe()){ const rot=globe.rotate(); const eye=[-rot[0],-rot[1]]; proj=p=>d3.geoDistance([p.lo,p.la],eye)<1.52?globe([p.lo,p.la]):null; r0=Math.max(1.3,Math.min(2.6,globe.scale()/260)); keep=()=>true; }
+  if(inGlobe()){ const rot=globe.rotate(); const eye=[-rot[0],-rot[1]]; proj=p=>d3.geoDistance([p.lo,p.la],eye)<1.52?globe([p.lo,p.la]):null; r0=Math.max(0.75,Math.min(2.6,globe.scale()/420)); keep=()=>true; }
   else { proj=p=>{ const [x,y]=toXY(p); return (x<-6||y<-6||x>W+6||y>H+6)?null:[x,y]; }; r0=Math.max(1.4,Math.min(3.2,1+k*.35)); keep=p=>!state.cc||p.cc!==state.cc||state.mode==='country'; }
   const red=getComputedStyle(document.documentElement).getPropertyValue('--red').trim()||'#B0472F', gold=getComputedStyle(document.documentElement).getPropertyValue('--gold').trim()||'#C9A24B', faint=night?'rgba(200,210,225,.5)':'rgba(66,84,104,.45)';
   const later=[];
@@ -675,7 +676,7 @@ $('#look-mode').addEventListener('click',()=>{ state.look=state.look==='auto'?'n
 const SPEEDS={1:.045,2:.13,3:.3}; const labelSpeed=()=>{ $('#fab-speed').textContent=state.speed+'×'; $('#fab-speed').classList.toggle('on',state.speed>1); }; labelSpeed();
 $('#fab-speed').addEventListener('click',()=>{ state.speed=state.speed%3+1; save(); labelSpeed(); if(inGlobe()) spinning=true; toast(['','Slow spin','Faster','Fastest'][state.speed]); });
 $('#handle').addEventListener('click',()=>{ setSheet(sheetSize==='tuck'?'half':sheetSize==='half'?'full':'tuck'); });
-svg.on('click',()=>{ if(state.place){ state.place=null; state.route=null; setSheet('half'); render(); renderOverlay(); } else if(state.mode==='world'&&sheetSize!=='tuck') setSheet('tuck'); });
+svg.on('click',(e)=>{ const hit=dotAt(e); if(hit){ openPlace(hit.s,true); return; } if(state.place){ state.place=null; state.route=null; setSheet('half'); render(); renderOverlay(); } else if(state.mode==='world'&&sheetSize!=='tuck') setSheet('tuck'); });
 window.addEventListener('resize',()=>{ fit(); });
 // ---------- go ----------
 recount(); render(); setSheet('tuck');
