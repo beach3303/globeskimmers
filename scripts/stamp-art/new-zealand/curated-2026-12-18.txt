@@ -1,0 +1,396 @@
+## Wellington
+Te Papa Tongarewa | Wellington | Wellington | W | museum
+Wellington Cable Car | Wellington | Wellington | W | experience
+Weta Workshop | Wellington | Wellington | W | experience
+Zealandia Ecosanctuary | Wellington | Wellington | N | park
+Mount Victoria Lookout | Wellington | Wellington | N | viewpoint
+Cuba Street | Wellington | Wellington | N | district
+Oriental Bay | Wellington | Wellington | N | beach
+Parliament Buildings and the Beehive | Wellington | Wellington | N | landmark
+Wellington Botanic Garden | Wellington | Wellington | N | garden
+Wellington Waterfront | Wellington | Wellington | N | district
+Old St Paul's | Wellington | Wellington | N | church
+Wellington Museum | Wellington | Wellington | N | museum
+World of WearableArt Show | Wellington | Wellington | N | festival
+Kapiti Island | Paraparaumu | Wellington | N | island
+Old Government Buildings | Wellington | Wellington | R | landmark
+Matiu/Somes Island | Wellington | Wellington | R | island
+
+## Wairarapa
+Martinborough Wine Village | Martinborough | Wellington | N | village
+Cape Palliser Lighthouse | Cape Palliser | Wellington | N | landmark
+Putangirua Pinnacles | Cape Palliser | Wellington | N | landmark
+Castlepoint Lighthouse | Castlepoint | Wellington | R | landmark
+Pūkaha National Wildlife Centre | Mount Bruce | Wellington | R | zoo
+
+## Auckland
+Sky Tower | Auckland | Auckland | W | tower
+Waiheke Island | Waiheke Island | Auckland | W | island
+Auckland War Memorial Museum | Auckland | Auckland | W | museum
+Rangitoto Island | Auckland | Auckland | W | island
+Viaduct Harbour | Auckland | Auckland | N | district
+Auckland Domain | Auckland | Auckland | N | park
+Mount Eden / Maungawhau | Auckland | Auckland | N | viewpoint
+One Tree Hill / Maungakiekie | Auckland | Auckland | N | viewpoint
+Piha Beach | Piha | Auckland | N | beach
+Mission Bay | Auckland | Auckland | N | beach
+Devonport | Auckland | Auckland | N | village
+Auckland Harbour Bridge | Auckland | Auckland | N | bridge
+Auckland Zoo | Auckland | Auckland | N | zoo
+Kelly Tarlton's SEA LIFE Aquarium | Auckland | Auckland | N | aquarium
+Auckland Art Gallery Toi o Tāmaki | Auckland | Auckland | N | museum
+Britomart | Auckland | Auckland | N | district
+Ponsonby Road | Auckland | Auckland | N | district
+Karangahape Road | Auckland | Auckland | N | district
+Tiritiri Matangi Island | Auckland | Auckland | N | island
+Muriwai Gannet Colony | Muriwai | Auckland | N | experience
+Waitākere Ranges | Auckland | Auckland | N | park
+Kitekite Falls | Piha | Auckland | N | waterfall
+Rainbow's End | Manukau | Auckland | N | theme_park
+Great Barrier Island | Aotea | Auckland | N | island
+Auckland Lantern Festival | Auckland | Auckland | N | festival
+North Head / Maungauika | Devonport | Auckland | R | fortress
+MOTAT | Auckland | Auckland | R | museum
+New Zealand Maritime Museum | Auckland | Auckland | R | museum
+Matakana Village | Matakana | Auckland | R | village
+
+## Northland
+Bay of Islands | Paihia | Northland | W | island
+Cape Reinga | Cape Reinga | Northland | W | landmark
+Waitangi Treaty Grounds | Paihia | Northland | W | heritage
+Tāne Mahuta | Waipoua Forest | Northland | N | landmark
+Hole in the Rock | Bay of Islands | Northland | N | landmark
+Ninety Mile Beach | Ahipara | Northland | N | beach
+Te Paki Sand Dunes | Cape Reinga | Northland | N | landmark
+Russell | Russell | Northland | N | village
+Paihia | Paihia | Northland | N | village
+Kerikeri Stone Store | Kerikeri | Northland | N | heritage
+Rainbow Falls | Kerikeri | Northland | N | waterfall
+Whangārei Falls | Whangārei | Northland | N | waterfall
+Poor Knights Islands | Tutukaka | Northland | N | island
+Hundertwasser Art Centre | Whangārei | Northland | N | museum
+Urupukapuka Island | Bay of Islands | Northland | N | island
+Waitangi Day | Paihia | Northland | N | festival
+Waipoua Forest | Dargaville | Northland | R | park
+Hundertwasser Toilets | Kawakawa | Northland | R | landmark
+Kauri Museum | Matakohe | Northland | R | museum
+
+## Coromandel
+Cathedral Cove | Hahei | Waikato | W | beach
+Hot Water Beach | Hot Water Beach | Waikato | N | beach
+New Chums Beach | Whangapoua | Waikato | N | beach
+Driving Creek Railway | Coromandel Town | Waikato | N | experience
+The Pinnacles Kauaeranga Valley | Thames | Waikato | N | trail
+Karangahake Gorge | Paeroa | Waikato | N | gorge
+Whitianga | Whitianga | Waikato | N | village
+Hahei Beach | Hahei | Waikato | N | beach
+L&P Bottle | Paeroa | Waikato | N | landmark
+Coromandel Town | Coromandel Town | Waikato | R | village
+Waihi Beach | Waihi Beach | Waikato | R | beach
+
+## Waikato
+Hobbiton Movie Set | Matamata | Waikato | W | experience
+Waitomo Glowworm Caves | Waitomo | Waikato | W | cave
+Hamilton Gardens | Hamilton | Waikato | N | garden
+Ruakuri Cave | Waitomo | Waikato | N | cave
+Raglan | Raglan | Waikato | N | village
+Manu Bay | Raglan | Waikato | N | beach
+Bridal Veil Falls | Raglan | Waikato | N | waterfall
+Wairere Falls | Matamata | Waikato | N | waterfall
+Te Waihou Walkway Blue Spring | Putāruru | Waikato | N | trail
+Mangapohue Natural Bridge | Waitomo | Waikato | R | bridge
+Te Aroha Mineral Spas | Te Aroha | Waikato | R | hot_spring
+Sanctuary Mountain Maungatautari | Pukeatua | Waikato | R | park
+
+## Bay of Plenty & Rotorua
+Wai-O-Tapu Thermal Wonderland | Rotorua | Bay of Plenty | W | hot_spring
+Te Puia Pōhutu Geyser | Rotorua | Bay of Plenty | W | hot_spring
+Mount Maunganui | Tauranga | Bay of Plenty | W | mountain
+Whakaari / White Island | Whakatāne | Bay of Plenty | W | island
+Redwoods Treewalk | Rotorua | Bay of Plenty | N | trail
+Polynesian Spa | Rotorua | Bay of Plenty | N | hot_spring
+Skyline Rotorua | Rotorua | Bay of Plenty | N | experience
+Whakarewarewa Living Māori Village | Rotorua | Bay of Plenty | N | village
+Tamaki Māori Village | Rotorua | Bay of Plenty | N | experience
+Government Gardens | Rotorua | Bay of Plenty | N | garden
+Rotorua Museum | Rotorua | Bay of Plenty | N | museum
+Lake Rotorua | Rotorua | Bay of Plenty | N | lake
+Hell's Gate Geothermal Park | Tikitere | Bay of Plenty | N | hot_spring
+Waimangu Volcanic Valley | Rotorua | Bay of Plenty | N | hot_spring
+Kerosene Creek | Rotorua | Bay of Plenty | N | hot_spring
+Lake Tarawera | Rotorua | Bay of Plenty | N | lake
+Mount Tarawera | Rotorua | Bay of Plenty | N | mountain
+Buried Village of Te Wairoa | Rotorua | Bay of Plenty | N | heritage
+Kaituna River Rafting | Okere Falls | Bay of Plenty | N | experience
+Papamoa Beach | Papamoa | Bay of Plenty | N | beach
+Ōhope Beach | Ōhope | Bay of Plenty | N | beach
+ZORB Rotorua | Rotorua | Bay of Plenty | R | experience
+
+## Taupō & Tongariro
+Lake Taupō | Taupō | Waikato | W | lake
+Huka Falls | Taupō | Waikato | W | waterfall
+Tongariro Alpine Crossing | Tongariro National Park | Manawatū-Whanganui | W | trail
+Tongariro National Park | Whakapapa Village | Manawatū-Whanganui | W | national_park
+Mount Ruapehu | Whakapapa Village | Manawatū-Whanganui | N | mountain
+Mount Ngāuruhoe | Tongariro National Park | Manawatū-Whanganui | N | mountain
+Orakei Korako | Taupō | Waikato | N | hot_spring
+Craters of the Moon | Taupō | Waikato | N | hot_spring
+Mine Bay Māori Rock Carvings | Lake Taupō | Waikato | N | landmark
+Taupō Bungy | Taupō | Waikato | N | experience
+Aratiatia Rapids | Taupō | Waikato | N | experience
+Spa Thermal Park | Taupō | Waikato | N | hot_spring
+Skydive Taupō | Taupō | Waikato | N | experience
+Chateau Tongariro | Whakapapa Village | Manawatū-Whanganui | N | landmark
+Ohakune Carrot | Ohakune | Manawatū-Whanganui | R | landmark
+
+## Gisborne & Hawke's Bay
+Napier Art Deco | Napier | Hawke's Bay | W | district
+Te Mata Peak | Havelock North | Hawke's Bay | N | viewpoint
+Cape Kidnappers Gannet Colony | Te Awanga | Hawke's Bay | N | experience
+Napier Marine Parade | Napier | Hawke's Bay | N | district
+Pania of the Reef | Napier | Hawke's Bay | N | monument
+National Aquarium of New Zealand | Napier | Hawke's Bay | N | aquarium
+Mission Estate Winery | Taradale | Hawke's Bay | N | experience
+Art Deco Festival | Napier | Hawke's Bay | N | festival
+Lake Waikaremoana | Wairoa | Hawke's Bay | N | lake
+East Cape Lighthouse | Te Araroa | Gisborne | N | landmark
+Tolaga Bay Wharf | Tolaga Bay | Gisborne | N | landmark
+Rere Rockslide | Gisborne | Gisborne | N | experience
+Mount Hikurangi | Ruatoria | Gisborne | N | mountain
+Rhythm and Vines | Gisborne | Gisborne | N | festival
+Mahia Peninsula | Mahia | Hawke's Bay | R | beach
+Tītīrangi / Kaiti Hill | Gisborne | Gisborne | R | viewpoint
+Tairāwhiti Museum | Gisborne | Gisborne | R | museum
+
+## Taranaki, Whanganui & Manawatū
+Mount Taranaki | Egmont National Park | Taranaki | W | mountain
+Egmont National Park | Stratford | Taranaki | N | national_park
+Pouakai Tarns | Egmont National Park | Taranaki | N | trail
+Len Lye Centre | New Plymouth | Taranaki | N | museum
+Te Rewa Rewa Bridge | New Plymouth | Taranaki | N | bridge
+Pukekura Park | New Plymouth | Taranaki | N | park
+New Plymouth Coastal Walkway | New Plymouth | Taranaki | N | trail
+Forgotten World Highway | Stratford | Taranaki | N | experience
+Whangamōmona | Whangamōmona | Taranaki | N | village
+Three Sisters and Elephant Rock | Tongaporutu | Taranaki | N | landmark
+Tawhiti Museum | Hāwera | Taranaki | N | museum
+WOMAD New Zealand | New Plymouth | Taranaki | N | festival
+Whanganui River Journey | Whanganui | Manawatū-Whanganui | N | experience
+Bridge to Nowhere | Whanganui National Park | Manawatū-Whanganui | N | bridge
+Durie Hill Elevator | Whanganui | Manawatū-Whanganui | R | tower
+Te Āpiti Manawatū Gorge | Woodville | Manawatū-Whanganui | R | gorge
+New Zealand Rugby Museum | Palmerston North | Manawatū-Whanganui | R | museum
+Tui Brewery | Mangatainoka | Manawatū-Whanganui | R | experience
+Taihape Gumboot | Taihape | Manawatū-Whanganui | R | landmark
+
+## Marlborough
+Marlborough Sounds | Picton | Marlborough | W | landmark
+Queen Charlotte Track | Picton | Marlborough | N | trail
+Picton | Picton | Marlborough | N | village
+Marlborough Wine Region | Blenheim | Marlborough | N | experience
+Cloudy Bay Vineyards | Blenheim | Marlborough | N | experience
+Omaka Aviation Heritage Centre | Blenheim | Marlborough | N | museum
+Pelorus Bridge | Rai Valley | Marlborough | N | bridge
+
+## Nelson & Tasman
+Abel Tasman National Park | Mārahau | Tasman | W | national_park
+Te Waikoropupū Springs | Tākaka | Tasman | N | landmark
+Wharariki Beach | Pūponga | Tasman | N | beach
+Farewell Spit | Pūponga | Tasman | N | landmark
+Split Apple Rock | Kaiteriteri | Tasman | N | landmark
+Kaiteriteri Beach | Kaiteriteri | Tasman | N | beach
+Nelson Lakes National Park | St Arnaud | Tasman | N | national_park
+Lake Rotoiti | St Arnaud | Tasman | N | lake
+Kahurangi National Park | Tākaka | Tasman | N | national_park
+Heaphy Track | Collingwood | Tasman | N | trail
+Centre of New Zealand Monument | Nelson | Nelson | N | monument
+Tāhunanui Beach | Nelson | Nelson | N | beach
+Māpua Wharf | Māpua | Tasman | R | district
+Rotomairewhenua Blue Lake | Nelson Lakes National Park | Tasman | R | lake
+
+## Kaikōura & Hanmer Springs
+Kaikōura Whale Watching | Kaikōura | Canterbury | W | experience
+Kaikōura Peninsula Walkway | Kaikōura | Canterbury | N | trail
+Point Kean Seal Colony | Kaikōura | Canterbury | N | experience
+Kaikōura Dolphin Encounter | Kaikōura | Canterbury | N | experience
+Hanmer Springs Thermal Pools | Hanmer Springs | Canterbury | N | hot_spring
+Coastal Pacific Train | Kaikōura | Canterbury | N | experience
+Nins Bin | Kaikōura | Canterbury | R | landmark
+
+## Christchurch & Canterbury
+Christchurch Botanic Gardens | Christchurch | Canterbury | W | garden
+TranzAlpine Train | Christchurch | Canterbury | W | experience
+Hagley Park | Christchurch | Canterbury | N | park
+Punting on the Avon River | Christchurch | Canterbury | N | experience
+Christchurch Tram | Christchurch | Canterbury | N | experience
+ChristChurch Cathedral | Christchurch | Canterbury | N | church
+Cardboard Cathedral | Christchurch | Canterbury | N | church
+International Antarctic Centre | Christchurch | Canterbury | N | experience
+Canterbury Museum | Christchurch | Canterbury | N | museum
+Christchurch Art Gallery | Christchurch | Canterbury | N | museum
+The Arts Centre | Christchurch | Canterbury | N | heritage
+Riverside Market | Christchurch | Canterbury | N | market
+New Regent Street | Christchurch | Canterbury | N | district
+Willowbank Wildlife Reserve | Christchurch | Canterbury | N | zoo
+Lyttelton | Lyttelton | Canterbury | N | village
+Port Hills | Christchurch | Canterbury | N | viewpoint
+Castle Hill Kura Tāwhiti | Castle Hill | Canterbury | N | landmark
+Arthur's Pass National Park | Arthur's Pass | Canterbury | N | national_park
+Devils Punchbowl Falls | Arthur's Pass | Canterbury | N | waterfall
+Akaroa | Akaroa | Canterbury | N | village
+Akaroa Harbour Dolphin Cruise | Akaroa | Canterbury | N | experience
+Mount Hutt | Methven | Canterbury | N | mountain
+Mount Sunday | Ashburton Lakes | Canterbury | N | landmark
+185 Empty Chairs | Christchurch | Canterbury | R | monument
+
+## Aoraki / Mount Cook & Mackenzie
+Aoraki / Mount Cook | Mount Cook Village | Canterbury | W | mountain
+Lake Tekapo | Tekapo | Canterbury | W | lake
+Lake Pukaki | Twizel | Canterbury | W | lake
+Church of the Good Shepherd | Tekapo | Canterbury | W | church
+Hooker Valley Track | Mount Cook Village | Canterbury | N | trail
+Tasman Glacier | Mount Cook Village | Canterbury | N | landmark
+Mount John Observatory | Tekapo | Canterbury | N | experience
+Tekapo Springs | Tekapo | Canterbury | N | hot_spring
+Clay Cliffs | Omarama | Canterbury | N | landmark
+Alps 2 Ocean Cycle Trail | Mount Cook Village | Canterbury | N | trail
+Mueller Hut Route | Mount Cook Village | Canterbury | R | trail
+Kea Point | Mount Cook Village | Canterbury | R | viewpoint
+Sir Edmund Hillary Alpine Centre | Mount Cook Village | Canterbury | R | museum
+
+## West Coast
+Franz Josef Glacier | Franz Josef | West Coast | W | landmark
+Fox Glacier | Fox Glacier | West Coast | W | landmark
+Pancake Rocks | Punakaiki | West Coast | W | landmark
+Lake Matheson | Fox Glacier | West Coast | N | lake
+Hokitika Gorge | Hokitika | West Coast | N | gorge
+Hokitika Beach | Hokitika | West Coast | N | beach
+Paparoa National Park | Punakaiki | West Coast | N | national_park
+Ōparara Basin Arches | Karamea | West Coast | N | landmark
+Westland Tai Poutini National Park | Franz Josef | West Coast | N | national_park
+Glacier Heli-Hike | Franz Josef | West Coast | N | experience
+Haast Pass | Haast | West Coast | N | viewpoint
+Shantytown Heritage Park | Greymouth | West Coast | N | heritage
+Cape Foulwind Seal Colony | Westport | West Coast | N | experience
+Hokitika Wildfoods Festival | Hokitika | West Coast | N | festival
+Hokitika Glowworm Dell | Hokitika | West Coast | R | experience
+Ōkārito Lagoon | Ōkārito | West Coast | R | lake
+Thunder Creek Falls | Haast Pass | West Coast | R | waterfall
+
+## Queenstown & Central Otago
+Queenstown | Queenstown | Otago | W | district
+Skyline Queenstown Gondola | Queenstown | Otago | W | experience
+Lake Wakatipu | Queenstown | Otago | W | lake
+Kawarau Bridge Bungy | Queenstown | Otago | W | experience
+The Remarkables | Queenstown | Otago | W | mountain
+Shotover Jet | Queenstown | Otago | W | experience
+Routeburn Track | Glenorchy | Otago | W | trail
+Arrowtown | Arrowtown | Otago | N | village
+Glenorchy | Glenorchy | Otago | N | village
+Fergburger | Queenstown | Otago | N | experience
+Queenstown Hill | Queenstown | Otago | N | trail
+Ben Lomond Track | Queenstown | Otago | N | trail
+Coronet Peak | Queenstown | Otago | N | mountain
+Nevis Bungy | Nevis Valley | Otago | N | experience
+TSS Earnslaw | Queenstown | Otago | N | experience
+Lake Hayes | Arrowtown | Otago | N | lake
+Gibbston Valley Wineries | Gibbston | Otago | N | experience
+Onsen Hot Pools | Queenstown | Otago | N | hot_spring
+Glenorchy Wharf | Glenorchy | Otago | N | landmark
+Cardrona Alpine Resort | Cardrona | Otago | N | mountain
+Cardrona Hotel | Cardrona | Otago | N | landmark
+Crown Range Road | Queenstown | Otago | N | viewpoint
+Otago Central Rail Trail | Clyde | Otago | N | trail
+Arrowtown Chinese Settlement | Arrowtown | Otago | R | heritage
+Cromwell Heritage Precinct | Cromwell | Otago | R | heritage
+Clyde | Clyde | Otago | R | village
+
+## Wānaka
+That Wānaka Tree | Wānaka | Otago | W | landmark
+Lake Wānaka | Wānaka | Otago | W | lake
+Roys Peak | Wānaka | Otago | W | trail
+Mount Aspiring National Park | Wānaka | Otago | N | national_park
+Rob Roy Glacier Track | Mount Aspiring National Park | Otago | N | trail
+Puzzling World | Wānaka | Otago | N | theme_park
+Blue Pools | Makarora | Otago | N | lake
+Lake Hāwea | Hāwea | Otago | N | lake
+Treble Cone | Wānaka | Otago | N | mountain
+Warbirds over Wanaka | Wānaka | Otago | N | festival
+Isthmus Peak | Lake Hāwea | Otago | R | trail
+Rippon Vineyard | Wānaka | Otago | R | experience
+
+## Dunedin & Coastal Otago
+Moeraki Boulders | Hampden | Otago | W | landmark
+Baldwin Street | Dunedin | Otago | W | landmark
+Dunedin Railway Station | Dunedin | Otago | W | landmark
+Larnach Castle | Dunedin | Otago | N | castle
+Otago Peninsula | Dunedin | Otago | N | landmark
+Royal Albatross Centre | Dunedin | Otago | N | experience
+Sandfly Bay | Otago Peninsula | Otago | N | beach
+Tunnel Beach | Dunedin | Otago | N | beach
+St Clair Hot Salt Water Pool | Dunedin | Otago | N | hot_spring
+Toitū Otago Settlers Museum | Dunedin | Otago | N | museum
+Tūhura Otago Museum | Dunedin | Otago | N | museum
+Speight's Brewery | Dunedin | Otago | N | experience
+Olveston Historic Home | Dunedin | Otago | N | heritage
+The Octagon | Dunedin | Otago | N | district
+Dunedin Botanic Garden | Dunedin | Otago | N | garden
+Taieri Gorge Railway | Dunedin | Otago | N | experience
+Ōamaru Victorian Precinct | Ōamaru | Otago | N | heritage
+Steampunk HQ | Ōamaru | Otago | N | museum
+Ōamaru Blue Penguin Colony | Ōamaru | Otago | N | experience
+Elephant Rocks | Duntroon | Otago | N | landmark
+St Paul's Cathedral Dunedin | Dunedin | Otago | R | church
+Penguin Place | Otago Peninsula | Otago | R | experience
+
+## The Catlins
+Nugget Point Lighthouse | Kaka Point | Otago | W | landmark
+Purakaunui Falls | Owaka | Otago | N | waterfall
+McLean Falls | Papatowai | Southland | N | waterfall
+Cathedral Caves | Waipati Beach | Southland | N | cave
+Curio Bay Petrified Forest | Curio Bay | Southland | N | landmark
+Slope Point | Haldane | Southland | N | landmark
+Porpoise Bay | Curio Bay | Southland | R | beach
+Waipapa Point Lighthouse | Otara | Southland | R | landmark
+Lost Gypsy Gallery | Papatowai | Otago | R | museum
+
+## Fiordland
+Milford Sound | Milford Sound | Southland | W | landmark
+Doubtful Sound | Manapouri | Southland | W | landmark
+Milford Track | Te Anau | Southland | W | trail
+Fiordland National Park | Te Anau | Southland | W | national_park
+Mitre Peak | Milford Sound | Southland | W | mountain
+Kepler Track | Te Anau | Southland | N | trail
+Te Anau-au Glowworm Caves | Te Anau | Southland | N | cave
+Key Summit | Routeburn Track | Southland | N | trail
+Lake Manapouri | Manapouri | Southland | N | lake
+Homer Tunnel | Milford Road | Southland | N | landmark
+Milford Road | Te Anau | Southland | N | experience
+The Chasm | Milford Road | Southland | N | gorge
+Mirror Lakes | Eglinton Valley | Southland | N | lake
+Lake Marian Track | Hollyford Valley | Southland | N | trail
+Stirling Falls | Milford Sound | Southland | N | waterfall
+Lady Bowen Falls | Milford Sound | Southland | N | waterfall
+Sutherland Falls | Milford Track | Southland | N | waterfall
+
+## Southland & Stewart Island
+Stewart Island | Oban | Southland | W | island
+Rakiura National Park | Oban | Southland | N | national_park
+Ulva Island | Stewart Island | Southland | N | island
+Stirling Point Signpost | Bluff | Southland | N | landmark
+Bluff Oyster Festival | Bluff | Southland | N | festival
+Queens Park Invercargill | Invercargill | Southland | N | park
+Bill Richardson Transport World | Invercargill | Southland | N | museum
+E Hayes Motorworks Collection | Invercargill | Southland | N | experience
+Oreti Beach | Invercargill | Southland | N | beach
+Hump Ridge Track | Tuatapere | Southland | N | trail
+Mavora Lakes | Mossburn | Southland | N | lake
+Oban | Stewart Island | Southland | R | village
+Rakiura Track | Stewart Island | Southland | R | trail
+Riverton | Riverton | Southland | R | village
+
+## Chatham Islands
+Chatham Islands | Waitangi | Chatham Islands | R | island
+Basalt Columns Ōhira Bay | Chatham Islands | Chatham Islands | R | landmark
+Te Whanga Lagoon | Chatham Islands | Chatham Islands | R | lake
+
