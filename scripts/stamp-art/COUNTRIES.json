@@ -263,6 +263,18 @@
   "to_insert": 150,
   "pinned": 0
  },
+ "PE": {
+  "country": "Peru",
+  "folder": "peru",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 339,
+  "to_draw": 321,
+  "stampable_today": 63,
+  "to_promote": 39,
+  "to_insert": 219,
+  "pinned": 0
+ },
  "PT": {
   "country": "Portugal",
   "folder": "portugal",

@@ -1,0 +1,350 @@
+## Lima & Callao
+Plaza Mayor of Lima | Lima | Lima | W | landmark
+Miraflores Malecón | Lima | Lima | N | viewpoint
+Larco Museum | Lima | Lima | W | museum
+Huaca Pucllana | Lima | Lima | N | heritage
+Barranco | Lima | Lima | N | district
+Convento de San Francisco (Catacombs) | Lima | Lima | N | church
+Parque del Amor | Lima | Lima | N | park
+Parque de la Reserva (Magic Water Circuit) | Lima | Lima | N | park
+Ciudad Sagrada de Caral | Supe | Lima | N | heritage
+Lima Cathedral | Lima | Lima | N | church
+Palacio de Gobierno | Lima | Lima | N | palace
+Torre Tagle Palace | Lima | Lima | N | palace
+Convento de Santo Domingo | Lima | Lima | N | church
+Basilica of La Merced | Lima | Lima | N | church
+Church of San Pedro | Lima | Lima | N | church
+Sanctuary of Las Nazarenas | Lima | Lima | N | church
+Lord of Miracles Procession | Lima | Lima | N | festival
+Plaza San Martín | Lima | Lima | N | landmark
+Jirón de la Unión | Lima | Lima | N | district
+Casa de Aliaga | Lima | Lima | N | palace
+Casa de la Literatura Peruana | Lima | Lima | N | museum
+Museo de Arte de Lima (MALI) | Lima | Lima | N | museum
+National Museum of Archaeology, Anthropology and History | Lima | Lima | N | museum
+Museo de la Nación | Lima | Lima | N | museum
+Museo de Oro del Perú | Lima | Lima | N | museum
+Pedro de Osma Museum | Lima | Lima | N | museum
+MATE Mario Testino Museum | Lima | Lima | N | museum
+Museo Amano | Lima | Lima | N | museum
+Lugar de la Memoria | Lima | Lima | N | museum
+Puente de los Suspiros | Lima | Lima | N | bridge
+Bajada de los Baños | Lima | Lima | N | district
+Parque Kennedy | Lima | Lima | N | park
+Larcomar | Lima | Lima | N | landmark
+Huaca Huallamarca | Lima | Lima | N | heritage
+Pachacámac | Lurín | Lima | N | heritage
+Parque de las Leyendas | Lima | Lima | N | zoo
+Chinatown of Lima | Lima | Lima | N | district
+Central Market of Lima | Lima | Lima | N | market
+Cerro San Cristóbal | Lima | Lima | N | viewpoint
+Plaza de Acho | Lima | Lima | N | monument
+El Olivar Park | Lima | Lima | N | park
+Costa Verde | Lima | Lima | N | beach
+Los Pantanos de Villa | Lima | Lima | N | park
+Punta Hermosa | Punta Hermosa | Lima | N | beach
+Boulevard de Asia Beaches | Asia | Lima | N | beach
+Lunahuaná | Lunahuaná | Lima | N | experience
+Lomas de Lachay National Reserve | Huacho | Lima | N | national_park
+Marcahuasi | San Pedro de Casta | Lima | N | landmark
+Churín Hot Springs | Churín | Lima | N | hot_spring
+Nor Yauyos-Cochas Landscape Reserve | Huancaya | Lima | N | national_park
+Real Felipe Fortress | Callao | Callao | N | fortress
+La Punta | Callao | Callao | N | district
+Palomino Islands | Callao | Callao | N | island
+Alameda de los Descalzos | Lima | Lima | R | landmark
+Chorrillos Fishermen's Pier | Lima | Lima | R | landmark
+Morro Solar | Lima | Lima | R | viewpoint
+San Bartolo | San Bartolo | Lima | R | beach
+Cerro Azul | Cerro Azul | Lima | R | beach
+Antioquía | Antioquía | Lima | R | village
+Rúpac | Huaral | Lima | R | heritage
+Monumental Callao | Callao | Callao | R | district
+## Cusco & the Sacred Valley
+Machu Picchu | Aguas Calientes | Cusco | W | heritage
+Huayna Picchu | Aguas Calientes | Cusco | W | mountain
+Plaza de Armas Cusco | Cusco | Cusco | W | landmark
+Sacsayhuamán | Cusco | Cusco | W | fortress
+Qorikancha | Cusco | Cusco | W | temple
+Cusco Cathedral | Cusco | Cusco | N | church
+San Blas | Cusco | Cusco | N | district
+Piedra de los Doce Ángulos | Cusco | Cusco | N | landmark
+Rainbow Mountain | Pitumarca | Cusco | W | mountain
+Humantay Lake | Mollepata | Cusco | W | lake
+Fortaleza de Ollantaytambo | Ollantaytambo | Cusco | W | fortress
+Parque Arqueológico de Pisac | Pisac | Cusco | W | heritage
+Mercado de Pisac | Pisac | Cusco | N | market
+Moray | Maras | Cusco | W | heritage
+Salineras de Maras | Maras | Cusco | W | landmark
+Inca Trail | Cusco | Cusco | W | trail
+Sacred Valley of the Incas | Urubamba | Cusco | W | heritage
+Inti Raymi | Cusco | Cusco | N | festival
+Aguas Calientes | Aguas Calientes | Cusco | N | village
+Sun Gate Inti Punku | Aguas Calientes | Cusco | N | viewpoint
+Chinchero | Chinchero | Cusco | N | village
+Salkantay Trek | Mollepata | Cusco | N | trail
+Choquequirao | Santa Teresa | Cusco | N | heritage
+Ausangate | Ocongate | Cusco | N | mountain
+Palccoyo | Checacupe | Cusco | N | mountain
+Qenko (Q'enqo) | Cusco | Cusco | N | heritage
+Tambomachay | Cusco | Cusco | N | heritage
+Puka Pukara | Cusco | Cusco | N | fortress
+Cristo Blanco | Cusco | Cusco | N | monument
+Mercado San Pedro | Cusco | Cusco | N | market
+Church of La Compañía de Jesús | Cusco | Cusco | N | church
+Museo Inka | Cusco | Cusco | N | museum
+Museum of Pre-Columbian Art | Cusco | Cusco | N | museum
+Tipón | Oropesa | Cusco | N | heritage
+Pikillacta | Lucre | Cusco | N | heritage
+Church of Andahuaylillas | Andahuaylillas | Cusco | N | church
+Cocalmayo Hot Springs | Santa Teresa | Cusco | N | hot_spring
+Waqrapukara | Acomayo | Cusco | N | fortress
+Q'eswachaka Rope Bridge | Quehue | Cusco | N | bridge
+Raqchi | San Pedro | Cusco | N | temple
+Qoyllur Rit'i Pilgrimage | Ocongate | Cusco | N | festival
+Virgen del Carmen Festival of Paucartambo | Paucartambo | Cusco | N | festival
+Rail Journey to Aguas Calientes | Ollantaytambo | Cusco | N | experience
+Corpus Christi of Cusco | Cusco | Cusco | N | festival
+Huchuy Qosqo | Lamay | Cusco | R | heritage
+Pinkullyuna | Ollantaytambo | Cusco | R | heritage
+Urubamba | Urubamba | Cusco | R | village
+Lares Hot Springs | Lares | Cusco | R | hot_spring
+Gardens of Mandor | Aguas Calientes | Cusco | R | garden
+Vilcabamba (Espíritu Pampa) | Vilcabamba | Cusco | R | heritage
+Seven Lakes of Ausangate | Ocongate | Cusco | R | lake
+Tres Cruces Viewpoint | Paucartambo | Cusco | R | viewpoint
+## Arequipa & the Colca Canyon
+Colca Canyon | Chivay | Arequipa | W | gorge
+Cruz del Cóndor | Cabanaconde | Arequipa | W | viewpoint
+Santa Catalina Monastery | Arequipa | Arequipa | W | church
+Plaza de Armas of Arequipa | Arequipa | Arequipa | N | landmark
+Basilica Cathedral of Arequipa | Arequipa | Arequipa | N | church
+El Misti | Arequipa | Arequipa | N | mountain
+Iglesia de la Compañía de Jesús de Arequipa | Arequipa | Arequipa | N | church
+Yanahuara Viewpoint | Arequipa | Arequipa | N | viewpoint
+Museo Santuarios Andinos | Arequipa | Arequipa | N | museum
+San Camilo Market | Arequipa | Arequipa | N | market
+Chivay | Chivay | Arequipa | N | village
+La Calera Thermals | Chivay | Arequipa | N | hot_spring
+Cabanaconde | Cabanaconde | Arequipa | N | village
+Sangalle Oasis | Cabanaconde | Arequipa | N | landmark
+Salinas y Aguada Blanca National Reserve | Arequipa | Arequipa | N | national_park
+Toro Muerto Petroglyphs | Corire | Arequipa | N | heritage
+Cotahuasi Canyon | Cotahuasi | Arequipa | N | gorge
+Sillar Route | Arequipa | Arequipa | N | experience
+Molino de Sabandía | Arequipa | Arequipa | R | landmark
+Casa del Moral | Arequipa | Arequipa | R | palace
+Mansión del Fundador | Arequipa | Arequipa | R | palace
+Yanque | Yanque | Arequipa | R | village
+Patapampa Viewpoint | Chivay | Arequipa | R | viewpoint
+Sipia Falls | Cotahuasi | Arequipa | R | waterfall
+Valley of the Volcanoes | Andagua | Arequipa | R | landmark
+Mollendo | Mollendo | Arequipa | R | beach
+## Puno & Lake Titicaca
+Lake Titicaca | Puno | Puno | W | lake
+Uros Floating Islands | Puno | Puno | W | island
+Taquile Island | Puno | Puno | N | island
+Amantaní Island | Puno | Puno | N | island
+Sillustani | Atuncolla | Puno | N | heritage
+Puno Cathedral | Puno | Puno | N | church
+Virgen de la Candelaria Festival | Puno | Puno | N | festival
+Pucará | Pucará | Puno | N | village
+Aramu Muru | Juli | Puno | N | landmark
+Yavari Ship | Puno | Puno | R | museum
+Llachón | Capachica | Puno | R | village
+Chucuito | Chucuito | Puno | R | heritage
+Churches of Juli | Juli | Puno | R | church
+Santiago Apóstol Church of Pomata | Pomata | Puno | R | church
+Lampa | Lampa | Puno | R | village
+Titicaca National Reserve | Puno | Puno | R | national_park
+## Ica, Paracas & Nazca
+Huacachina Oasis | Ica | Ica | W | landmark
+Nazca Lines | Nazca | Ica | W | heritage
+Paracas National Reserve | Paracas | Ica | W | national_park
+Ballestas Islands | Paracas | Ica | W | island
+Sandboarding at Huacachina | Ica | Ica | N | experience
+Cahuachi | Nazca | Ica | N | heritage
+Cantalloc Aqueducts | Nazca | Ica | N | heritage
+Chauchilla Cemetery | Nazca | Ica | N | heritage
+Cerro Blanco | Nazca | Ica | N | mountain
+Palpa Lines | Palpa | Ica | N | heritage
+Red Beach of Paracas | Paracas | Ica | N | beach
+Paracas Candelabra | Paracas | Ica | N | heritage
+El Chaco | Paracas | Ica | N | village
+Tacama Winery | Ica | Ica | N | experience
+Señor de Luren Sanctuary | Ica | Ica | N | church
+Vendimia Festival of Ica | Ica | Ica | N | festival
+El Carmen | El Carmen | Ica | N | village
+Tambo Colorado | Humay | Ica | N | heritage
+Maria Reiche Museum | Nazca | Ica | R | museum
+Julio C. Tello Museum | Paracas | Ica | R | museum
+Hacienda San José | El Carmen | Ica | R | palace
+## The North Coast
+Chan Chan | Trujillo | La Libertad | W | heritage
+Huaca de la Luna | Moche | La Libertad | N | heritage
+Huanchaco | Huanchaco | La Libertad | N | beach
+Royal Tombs of Sipán Museum | Lambayeque | Lambayeque | N | museum
+Máncora Beach | Máncora | Piura | W | beach
+Huaca del Sol | Moche | La Libertad | N | heritage
+Caballitos de Totora | Huanchaco | La Libertad | N | experience
+Trujillo's Colonial Center (Plaza de Armas) | Trujillo | La Libertad | N | landmark
+Trujillo Cathedral | Trujillo | La Libertad | N | church
+Marinera Festival of Trujillo | Trujillo | La Libertad | N | festival
+El Brujo Archaeological Complex | Magdalena de Cao | La Libertad | N | heritage
+Chicama Wave | Puerto Malabrigo | La Libertad | N | beach
+Huaca Rajada Sipán | Zaña | Lambayeque | N | heritage
+Túcume | Túcume | Lambayeque | N | heritage
+Brüning Museum | Lambayeque | Lambayeque | N | museum
+Pómac Forest Historical Sanctuary | Pítipo | Lambayeque | N | national_park
+Beach of Pimentel (Pier) | Pimentel | Lambayeque | N | beach
+Mercado Modelo of Chiclayo | Chiclayo | Lambayeque | N | market
+Vichayito | Los Órganos | Piura | N | beach
+Los Órganos | Los Órganos | Piura | N | beach
+Cabo Blanco | El Alto | Piura | N | beach
+Catacaos | Catacaos | Piura | N | village
+Las Huaringas | Huancabamba | Piura | N | lake
+Sea Turtles of El Ñuro | El Ñuro | Piura | N | experience
+Las Pocitas Beach | Máncora | Piura | N | beach
+Whale Watching at Los Órganos | Los Órganos | Piura | N | experience
+Punta Sal | Canoas de Punta Sal | Tumbes | N | beach
+Zorritos | Zorritos | Tumbes | N | beach
+Tumbes Mangroves National Sanctuary | Puerto Pizarro | Tumbes | N | national_park
+Huaca El Dragón (Arco Iris) | Trujillo | La Libertad | R | heritage
+Pacasmayo | Pacasmayo | La Libertad | R | beach
+Marcahuamachuco | Huamachuco | La Libertad | R | heritage
+Sanctuary of the Virgen de la Puerta | Otuzco | La Libertad | R | church
+Sicán National Museum | Ferreñafe | Lambayeque | R | museum
+St. Mary's Cathedral of Chiclayo | Chiclayo | Lambayeque | R | church
+Monsefú | Monsefú | Lambayeque | R | village
+Chaparrí Ecological Reserve | Chongoyape | Lambayeque | R | park
+Colán | Paita | Piura | R | beach
+Chulucanas | Chulucanas | Piura | R | village
+Sanctuary of the Señor Cautivo de Ayabaca | Ayabaca | Piura | R | church
+Puerto Pizarro | Puerto Pizarro | Tumbes | R | village
+Amotape Hills National Park | Tumbes | Tumbes | R | national_park
+## The Northern Highlands & Chachapoyas
+Kuélap | Tingo | Amazonas | W | fortress
+Gocta Falls | Cocachimba | Amazonas | W | waterfall
+Kuélap Cable Car | Nuevo Tingo | Amazonas | N | experience
+Sarcophagi of Karajía | Luya | Amazonas | N | heritage
+Chachapoyas | Chachapoyas | Amazonas | N | district
+Leymebamba Museum | Leymebamba | Amazonas | N | museum
+Revash Mausoleums | Santo Tomás | Amazonas | N | heritage
+Yumbilla Falls | Cuispes | Amazonas | N | waterfall
+Sonche Canyon | Huancas | Amazonas | N | gorge
+Ransom Room | Cajamarca | Cajamarca | N | heritage
+Cajamarca Main Square (Plaza de Armas) | Cajamarca | Cajamarca | N | landmark
+The Inca's Baths (Baños del Inca) | Baños del Inca | Cajamarca | N | hot_spring
+Cumbe Mayo | Cajamarca | Cajamarca | N | heritage
+Ventanillas de Otuzco | Cajamarca | Cajamarca | N | heritage
+Santa Apolonia Viewpoint | Cajamarca | Cajamarca | N | viewpoint
+Museum Belen (Conjunto Monumental de Belén) | Cajamarca | Cajamarca | N | church
+Cajamarca Carnival | Cajamarca | Cajamarca | N | festival
+Quiocta Cavern | Lamud | Amazonas | R | cave
+Laguna de los Cóndores | Leymebamba | Amazonas | R | lake
+Pomacochas Lake | Florida | Amazonas | R | lake
+Granja Porcón | Cajamarca | Cajamarca | R | experience
+Kuntur Wasi | San Pablo | Cajamarca | R | heritage
+Cutervo National Park | Cutervo | Cajamarca | R | national_park
+## Huaraz & the Cordillera Blanca
+Huascarán National Park | Huaraz | Ancash | W | national_park
+Laguna 69 | Yungay | Ancash | W | lake
+Chavín de Huántar | Chavín de Huántar | Ancash | N | heritage
+Llanganuco Lakes | Yungay | Ancash | N | lake
+Laguna Parón | Caraz | Ancash | N | lake
+Pastoruri Glacier | Catac | Ancash | N | mountain
+Santa Cruz Trek | Caraz | Ancash | N | trail
+Huayhuash Circuit | Chiquián | Ancash | N | trail
+Alpamayo | Caraz | Ancash | N | mountain
+Yungay Campo Santo | Yungay | Ancash | N | monument
+Puya Raimondi Forest of Carpa | Catac | Ancash | N | landmark
+Sechín | Casma | Ancash | N | heritage
+Chankillo | Casma | Ancash | N | heritage
+Monterrey Hot Springs | Huaraz | Ancash | R | hot_spring
+Wilcahuaín | Huaraz | Ancash | R | heritage
+Laguna Churup | Huaraz | Ancash | R | lake
+Laguna Wilcacocha | Huaraz | Ancash | R | lake
+Tortugas Beach | Casma | Ancash | R | beach
+Caraz | Caraz | Ancash | R | village
+Cañón del Pato | Huallanca | Ancash | R | gorge
+## The Amazon
+Amazon Rainforest (Iquitos Gateway) | Iquitos | Loreto | W | landmark
+Belén Market | Iquitos | Loreto | N | market
+Pacaya-Samiria National Reserve | Nauta | Loreto | N | national_park
+Manú National Park | Manu | Madre de Dios | W | national_park
+Tambopata National Reserve | Puerto Maldonado | Madre de Dios | W | national_park
+Lake Sandoval | Puerto Maldonado | Madre de Dios | N | lake
+Casa de Fierro | Iquitos | Loreto | N | landmark
+Malecón Tarapacá | Iquitos | Loreto | N | landmark
+Pilpintuwasi Butterfly Farm | Padre Cocha | Loreto | N | zoo
+Amazon Rescue Center | Iquitos | Loreto | N | zoo
+Quistococha | Iquitos | Loreto | N | park
+La Isla de los Monos (Monkey Island) | Iquitos | Loreto | N | island
+Birthplace of the Amazon at Nauta | Nauta | Loreto | N | landmark
+Amazon River Cruise from Iquitos | Iquitos | Loreto | N | experience
+Puerto Maldonado | Puerto Maldonado | Madre de Dios | N | district
+Chuncho Macaw Clay Lick | Tambopata | Madre de Dios | N | experience
+Bahuaja-Sonene National Park | Tambopata | Madre de Dios | N | national_park
+Tarapoto | Tarapoto | San Martín | N | district
+Ahuashiyacu Waterfall | Tarapoto | San Martín | N | waterfall
+Laguna Azul of Sauce | Sauce | San Martín | N | lake
+Lamas | Lamas | San Martín | N | village
+Río Abiseo National Park (Gran Pajatén) | Juanjuí | San Martín | N | heritage
+Yarinacocha Lagoon | Pucallpa | Ucayali | N | lake
+Shipibo-Konibo Village (San Francisco de Yarinacocha) | Yarinacocha | Ucayali | N | village
+Tingo María National Park | Tingo María | Huánuco | N | national_park
+Cueva de las Lechuzas | Tingo María | Huánuco | N | cave
+Kotosh | Huánuco | Huánuco | N | heritage
+Allpahuayo-Mishana National Reserve | Iquitos | Loreto | R | national_park
+Lake Valencia | Puerto Maldonado | Madre de Dios | R | lake
+Castillo de Lamas | Lamas | San Martín | R | castle
+Moyobamba | Moyobamba | San Martín | R | village
+San Mateo Hot Springs | Moyobamba | San Martín | R | hot_spring
+Huacamaillo Waterfall | San Antonio de Cumbaza | San Martín | R | waterfall
+Boquerón del Padre Abad (Velo de la Novia) | Aguaytía | Ucayali | R | waterfall
+Huánuco Pampa | La Unión | Huánuco | R | heritage
+## The Central Andes
+Ayacucho Holy Week | Ayacucho | Ayacucho | N | festival
+Ayacucho Main Square (Plaza Mayor) | Ayacucho | Ayacucho | N | landmark
+Ayacucho Cathedral | Ayacucho | Ayacucho | N | church
+Santa Ana Quarter | Ayacucho | Ayacucho | N | district
+Pampa de Ayacucho Obelisk | Quinua | Ayacucho | N | monument
+Wari Archaeological Complex | Quinua | Ayacucho | N | heritage
+Vilcashuamán | Vilcashuamán | Ayacucho | N | heritage
+Millpu Turquoise Pools | Circamarca | Ayacucho | N | lake
+Huancayo Sunday Market | Huancayo | Junín | N | market
+Torre Torre | Huancayo | Junín | N | landmark
+Convent of Santa Rosa de Ocopa | Concepción | Junín | N | church
+Lake Paca | Jauja | Junín | N | lake
+Tarma | Tarma | Junín | N | village
+Chanchamayo Valley | La Merced | Junín | N | experience
+Oxapampa | Oxapampa | Pasco | N | village
+Pozuzo | Pozuzo | Pasco | N | village
+Huayllay Stone Forest | Huayllay | Pasco | N | national_park
+Saywite (the Saywite Stone) | Curahuasi | Apurímac | N | heritage
+Quinua | Quinua | Ayacucho | R | village
+Church of Santo Domingo of Ayacucho | Ayacucho | Ayacucho | R | church
+Pampa Galeras National Reserve | Lucanas | Ayacucho | R | national_park
+Jauja | Jauja | Junín | R | village
+Gruta de Huagapo | Palcamayo | Junín | R | cave
+Tirol Waterfall | San Ramón | Junín | R | waterfall
+Huaytapallana | Huancayo | Junín | R | mountain
+Yanachaga-Chemillén National Park | Oxapampa | Pasco | R | national_park
+Villa Rica Coffee Route | Villa Rica | Pasco | R | experience
+Huancavelica | Huancavelica | Huancavelica | R | district
+Santa Bárbara Mine | Huancavelica | Huancavelica | R | heritage
+Tren Macho | Huancavelica | Huancavelica | R | experience
+Pachachaca Bridge | Abancay | Apurímac | R | bridge
+Ampay National Sanctuary | Abancay | Apurímac | R | national_park
+Pacucha Lagoon | Andahuaylas | Apurímac | R | lake
+## The Far South
+Paseo Cívico of Tacna | Tacna | Tacna | N | landmark
+Arco Parabólico | Tacna | Tacna | N | monument
+Tacna Cathedral | Tacna | Tacna | R | church
+Alto de la Alianza | Tacna | Tacna | R | monument
+Miculla Petroglyphs | Pachía | Tacna | R | heritage
+Toquepala Caves | Ilabaya | Tacna | R | cave
+Moquegua Main Square (Plaza de Armas) | Moquegua | Moquegua | R | landmark
+Cerro Baúl | Torata | Moquegua | R | heritage
+Ilo | Ilo | Moquegua | R | beach
+Ubinas Volcano | Ubinas | Moquegua | R | mountain
