@@ -193,3 +193,9 @@ Hogwarts-shaped castle — trademark/trade dress, redraw without), 060 Shanghai 
 redraw without), 429 Orange Isle (the Young Mao sculpture — PRC freedom of panorama allows it; the hold is political, redraw
 with the island, groves, pagoda, fireworks), 602 Discoveryland (a generic castle — release), Potala/Jokhang (no IP question;
 swap to hers). Grok prompts given. Her decision pending.
+
+**12-01 late — direction mock-ups for the three redraws** (founder: "show me in mock up"): no xAI key on this Mac, so the
+mock-ups are line sketches drawn into her own frames (`Claude outputs/held-stamps-review/*-before-after.jpg`; the sketch tool
+`mock.mjs` + `*.spec.mjs` sit beside them). 017: hotel + lantern promenade + coaster + one-jet fountain, no globe/castle.
+060: fireworks over the lake, low pavilion, lantern promenade, no castle. 429: the island's tip with orange groves, a small
+pagoda, fireworks, her pavilion kept, no statue. The finished art is Grok's, from the prompts in the 12-01 entry.
