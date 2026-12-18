@@ -1,0 +1,1135 @@
+{
+"kramgasse": {
+"lat": 46.94797,
+"lng": 7.45021,
+"qid": null,
+"src": "photon",
+"label": "Kramgasse"
+},
+"bundesplatz": {
+"lat": 46.94701,
+"lng": 7.44416,
+"qid": null,
+"src": "photon",
+"label": "Bundesplatz"
+},
+"marzilibad-aare-river-swim": {
+"lat": 47.24538,
+"lng": 7.76288,
+"qid": null,
+"src": "photon",
+"label": "River Pub"
+},
+"nydegg-bridge": {
+"lat": 46.94887,
+"lng": 7.45749,
+"qid": null,
+"src": "photon",
+"label": "Burg Nydegg"
+},
+"bern-onion-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bahnhofstrasse": {
+"lat": 47.36809,
+"lng": 8.53989,
+"qid": null,
+"src": "photon",
+"label": "Bahnhofstrasse"
+},
+"lake-zurich": {
+"lat": 47.2791,
+"lng": 8.59787,
+"qid": null,
+"src": "photon",
+"label": "Lake Zurich"
+},
+"zurich-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lindt-home-of-chocolate": {
+"lat": 47.31847,
+"lng": 8.5509,
+"qid": null,
+"src": "photon",
+"label": "Lindt Home of Chocolate"
+},
+"street-parade": {
+"lat": 47.36966,
+"lng": 8.53883,
+"qid": null,
+"src": "photon",
+"label": "Paradeplatz"
+},
+"sechselauten-the-boogg": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"technorama-swiss-science-center": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"interlaken": {
+"lat": 46.68552,
+"lng": 7.85851,
+"qid": null,
+"src": "photon",
+"label": "Interlaken"
+},
+"grindelwald": {
+"lat": 46.62427,
+"lng": 8.03675,
+"qid": null,
+"src": "photon",
+"label": "Grindelwald"
+},
+"lake-thun": {
+"lat": 46.70029,
+"lng": 7.69864,
+"qid": null,
+"src": "photon",
+"label": "Lake Thun"
+},
+"lake-brienz": {
+"lat": 46.72298,
+"lng": 7.96504,
+"qid": null,
+"src": "photon",
+"label": "Lake Brienz"
+},
+"murren": {
+"lat": 46.55914,
+"lng": 7.89288,
+"qid": null,
+"src": "photon",
+"label": "Mürren"
+},
+"wengen": {
+"lat": 46.60544,
+"lng": 7.92172,
+"qid": null,
+"src": "photon",
+"label": "Wengen"
+},
+"gstaad": {
+"lat": 46.47216,
+"lng": 7.28875,
+"qid": null,
+"src": "photon",
+"label": "Gstaad"
+},
+"gimmelwald": {
+"lat": 46.54686,
+"lng": 7.894,
+"qid": null,
+"src": "photon",
+"label": "Gimmelwald"
+},
+"bachalpsee": {
+"lat": 46.66958,
+"lng": 8.02095,
+"qid": null,
+"src": "photon",
+"label": "Bachalpsee"
+},
+"kleine-scheidegg": {
+"lat": 46.58644,
+"lng": 7.96167,
+"qid": null,
+"src": "photon",
+"label": "Kleine Scheidegg"
+},
+"mannlichen": {
+"lat": 46.61291,
+"lng": 7.94242,
+"qid": null,
+"src": "photon",
+"label": "Photopoint Männlichen Grindelwald - Wengen"
+},
+"eiger-express": {
+"lat": 46.5999,
+"lng": 7.99754,
+"qid": null,
+"src": "photon",
+"label": "Eiger Express"
+},
+"schynige-platte": {
+"lat": 46.65107,
+"lng": 7.90955,
+"qid": null,
+"src": "photon",
+"label": "Schynige Platte"
+},
+"giessbach-falls": {
+"lat": 46.70736,
+"lng": 8.02618,
+"qid": null,
+"src": "photon",
+"label": "Giessbach"
+},
+"iseltwald": {
+"lat": 46.71046,
+"lng": 7.96346,
+"qid": null,
+"src": "photon",
+"label": "Iseltwald"
+},
+"thun-castle": {
+"lat": 46.75992,
+"lng": 7.62972,
+"qid": null,
+"src": "osm",
+"label": "Schloss Thun, Hohle Messe, Thun, Verwaltungskreis Thun, Verwaltungsregion Oberla"
+},
+"oberhofen-castle": {
+"lat": 46.73027,
+"lng": 7.6673,
+"qid": null,
+"src": "photon",
+"label": "Oberhofen am Thunersee"
+},
+"st-beatus-caves": {
+"lat": 46.68467,
+"lng": 7.78231,
+"qid": null,
+"src": "photon",
+"label": "St.Beatus-Höhlen"
+},
+"kandersteg": {
+"lat": 46.49759,
+"lng": 7.67566,
+"qid": null,
+"src": "photon",
+"label": "Kandersteg"
+},
+"adelboden": {
+"lat": 46.49272,
+"lng": 7.55876,
+"qid": null,
+"src": "photon",
+"label": "Adelboden"
+},
+"grimsel-pass": {
+"lat": 46.57547,
+"lng": 8.33475,
+"qid": null,
+"src": "photon",
+"label": "Kraftwerk Grimsel 1"
+},
+"lake-lucerne": {
+"lat": 46.98543,
+"lng": 8.49884,
+"qid": null,
+"src": "photon",
+"label": "Lake Lucerne"
+},
+"hofkirche-st-leodegar": {
+"lat": 47.0556,
+"lng": 8.31408,
+"qid": null,
+"src": "photon",
+"label": "St. Leodegar im Hof (Hofkirche)"
+},
+"kkl-luzern": {
+"lat": 47.0503,
+"lng": 8.31211,
+"qid": null,
+"src": "photon",
+"label": "KKL Kultur- und Kongresszentrum Luzern"
+},
+"lucerne-carnival": {
+"lat": 47.05568,
+"lng": 8.31362,
+"qid": null,
+"src": "photon",
+"label": "Hans Urs Cardinal von Balthasar Resting Place"
+},
+"vitznau-rigi-railway": {
+"lat": 47.00977,
+"lng": 8.48324,
+"qid": null,
+"src": "photon",
+"label": "Vitznau Rigi Bahn"
+},
+"titlis-cliff-walk": {
+"lat": 46.77038,
+"lng": 8.42616,
+"qid": null,
+"src": "photon",
+"label": "Titlis Cliff Walk"
+},
+"stanserhorn-cabrio": {
+"lat": 46.94759,
+"lng": 8.35133,
+"qid": null,
+"src": "photon",
+"label": "Talstation Luftseilbahn Kälti-Stanserhorn (CabriO)"
+},
+"burgenstock": {
+"lat": 47.00031,
+"lng": 8.39833,
+"qid": null,
+"src": "photon",
+"label": "Bürgenstock"
+},
+"tell-chapel": {
+"lat": 46.93265,
+"lng": 8.61183,
+"qid": null,
+"src": "photon",
+"label": "Tellskapelle"
+},
+"tell-monument": {
+"lat": 46.88177,
+"lng": 8.64396,
+"qid": null,
+"src": "osm",
+"label": "Telldenkmal, Rathausplatz, Plätzli, Vogelsang, Altdorf (UR), Uri, 6460, Schweiz "
+},
+"andermatt": {
+"lat": 46.63405,
+"lng": 8.59481,
+"qid": null,
+"src": "photon",
+"label": "Andermatt"
+},
+"stoos-funicular": {
+"lat": 46.97736,
+"lng": 8.66664,
+"qid": null,
+"src": "photon",
+"label": "Stoos"
+},
+"flueli-ranft": {
+"lat": 46.87103,
+"lng": 8.26931,
+"qid": null,
+"src": "photon",
+"label": "Flüeli-Ranft"
+},
+"lake-zug": {
+"lat": 47.16578,
+"lng": 8.51512,
+"qid": null,
+"src": "osm",
+"label": "Lake Store, Ober Altstadt, Zurlaubenhof, Altstadt, Oberwil, Zug, 6317, Schweiz /"
+},
+"schollenen-gorge": {
+"lat": 46.64844,
+"lng": 8.58965,
+"qid": null,
+"src": "photon",
+"label": "Schöllenen"
+},
+"verbier": {
+"lat": 46.0961,
+"lng": 7.22868,
+"qid": null,
+"src": "photon",
+"label": "Verbier"
+},
+"stellisee": {
+"lat": 46.01344,
+"lng": 7.80038,
+"qid": null,
+"src": "photon",
+"label": "Stellisee"
+},
+"gornergrat-railway": {
+"lat": 45.98334,
+"lng": 7.78499,
+"qid": null,
+"src": "photon",
+"label": "Gornergrat"
+},
+"eggishorn": {
+"lat": 46.43135,
+"lng": 8.09423,
+"qid": null,
+"src": "photon",
+"label": "Eggishorn"
+},
+"crans-montana": {
+"lat": 46.34026,
+"lng": 7.50348,
+"qid": null,
+"src": "photon",
+"label": "Crans-Montana"
+},
+"col-du-grand-saint-bernard": {
+"lat": 45.86905,
+"lng": 7.17041,
+"qid": null,
+"src": "photon",
+"label": "Great St Bernard Pass"
+},
+"grimentz": {
+"lat": 46.18029,
+"lng": 7.57383,
+"qid": null,
+"src": "photon",
+"label": "Grimentz"
+},
+"grande-dixence-dam": {
+"lat": 46.08433,
+"lng": 7.40364,
+"qid": null,
+"src": "photon",
+"label": "Pavillon d'information Grande Dixence"
+},
+"lotschental": {
+"lat": 46.39935,
+"lng": 7.77305,
+"qid": null,
+"src": "photon",
+"label": "Lötschentaler Museum"
+},
+"lac-souterrain-de-saint-leonard": {
+"lat": 46.25543,
+"lng": 7.42552,
+"qid": null,
+"src": "photon",
+"label": "Lac Souterrain"
+},
+"abbey-of-st-maurice": {
+"lat": 46.21938,
+"lng": 7.00337,
+"qid": null,
+"src": "photon",
+"label": "Trésor de l'Abbaye de St-Maurice"
+},
+"gemmi-pass": {
+"lat": 46.38311,
+"lng": 7.62508,
+"qid": null,
+"src": "photon",
+"label": "Leukerbad Gemmi-Bahnen"
+},
+"st-pierre-cathedral": {
+"lat": 46.20109,
+"lng": 6.1485,
+"qid": null,
+"src": "photon",
+"label": "St. Pierre Cathedral"
+},
+"geneva-old-town": {
+"lat": 46.2019,
+"lng": 6.14562,
+"qid": null,
+"src": "photon",
+"label": "Old Town of Geneva"
+},
+"flower-clock": {
+"lat": 46.20418,
+"lng": 6.15098,
+"qid": null,
+"src": "photon",
+"label": "Flower clock"
+},
+"broken-chair": {
+"lat": 46.2228,
+"lng": 6.13885,
+"qid": null,
+"src": "photon",
+"label": "Broken Chair"
+},
+"bains-des-paquis": {
+"lat": 46.2101,
+"lng": 6.1537,
+"qid": null,
+"src": "photon",
+"label": "Bains des Pâquis"
+},
+"place-du-bourg-de-four": {
+"lat": 46.20032,
+"lng": 6.14914,
+"qid": null,
+"src": "photon",
+"label": "Place du Bourg-de-Four"
+},
+"escalade-festival": {
+"lat": 46.20647,
+"lng": 6.14123,
+"qid": null,
+"src": "photon",
+"label": "Escalade"
+},
+"rousseau-island": {
+"lat": 46.20598,
+"lng": 6.14777,
+"qid": null,
+"src": "photon",
+"label": "Île Jean-Jacques-Rousseau"
+},
+"plainpalais-flea-market": {
+"lat": 46.19512,
+"lng": 6.14463,
+"qid": null,
+"src": "photon",
+"label": "Sangu Exo Market"
+},
+"montreux-riviera-promenade": {
+"lat": 46.44039,
+"lng": 6.90381,
+"qid": null,
+"src": "photon",
+"label": "Centre social régional (CSR) Riviera - site de Montreux"
+},
+"montreux-jazz-festival": {
+"lat": 46.43849,
+"lng": 6.90671,
+"qid": null,
+"src": "photon",
+"label": "Montreux Jazz Cafe"
+},
+"lausanne-cathedral": {
+"lat": 46.52252,
+"lng": 6.6343,
+"qid": null,
+"src": "photon",
+"label": "Lausanne Cathédral"
+},
+"ouchy": {
+"lat": 46.50512,
+"lng": 6.62694,
+"qid": null,
+"src": "photon",
+"label": "Lausanne-Ouchy"
+},
+"rochers-de-naye-summit": {
+"lat": 46.43184,
+"lng": 6.97882,
+"qid": null,
+"src": "photon",
+"label": "Rochers de Naye"
+},
+"lausanne-old-town-place-de-la-palud": {
+"lat": 46.52201,
+"lng": 6.63278,
+"qid": null,
+"src": "photon",
+"label": "Place de la Palud"
+},
+"plateforme-10": {
+"lat": 46.5184,
+"lng": 6.62443,
+"qid": null,
+"src": "photon",
+"label": "Plateforme 10 (3 musées)"
+},
+"saint-saphorin": {
+"lat": 46.47318,
+"lng": 6.79596,
+"qid": null,
+"src": "photon",
+"label": "Saint-Saphorin"
+},
+"aigle-castle": {
+"lat": 46.24253,
+"lng": 7.02113,
+"qid": null,
+"src": "photon",
+"label": "Castle tunnel"
+},
+"lac-de-joux": {
+"lat": 46.62614,
+"lng": 6.25253,
+"qid": null,
+"src": "photon",
+"label": "Camping du Lac de Joux"
+},
+"vallorbe-caves": {
+"lat": 46.71201,
+"lng": 6.37923,
+"qid": null,
+"src": "photon",
+"label": "Vallorbe"
+},
+"avenches-roman-amphitheatre": {
+"lat": 46.88103,
+"lng": 7.04256,
+"qid": null,
+"src": "photon",
+"label": "Amphithéâtre romain"
+},
+"lutry": {
+"lat": 46.50328,
+"lng": 6.68679,
+"qid": null,
+"src": "photon",
+"label": "Lutry"
+},
+"gruyeres": {
+"lat": 46.5848,
+"lng": 7.08405,
+"qid": null,
+"src": "photon",
+"label": "Château de Gruyères"
+},
+"creux-du-van": {
+"lat": 46.93862,
+"lng": 6.71886,
+"qid": null,
+"src": "photon",
+"label": "Creux-du-Van"
+},
+"murten": {
+"lat": 46.92886,
+"lng": 7.11639,
+"qid": null,
+"src": "photon",
+"label": "Murten"
+},
+"moleson": {
+"lat": 46.5642,
+"lng": 7.03711,
+"qid": null,
+"src": "photon",
+"label": "Moléson-sur-Gruyères"
+},
+"la-chaux-de-fonds-watchmaking-town": {
+"lat": 47.10313,
+"lng": 6.83258,
+"qid": null,
+"src": "photon",
+"label": "La Chaux-de-Fonds"
+},
+"international-watchmaking-museum": {
+"lat": 47.10035,
+"lng": 6.83089,
+"qid": null,
+"src": "photon",
+"label": "Musée international de l'horlogerie"
+},
+"maison-de-labsinthe": {
+"lat": 46.91005,
+"lng": 6.61165,
+"qid": null,
+"src": "photon",
+"label": "Maison de l'Absinthe"
+},
+"saut-du-doubs": {
+"lat": 47.08707,
+"lng": 6.71397,
+"qid": null,
+"src": "photon",
+"label": "Saut-du-Doubs"
+},
+"maison-blanche-le-corbusier": {
+"lat": 47.10623,
+"lng": 6.81567,
+"qid": null,
+"src": "photon",
+"label": "La Maison Blanche"
+},
+"st-moritz": {
+"lat": 46.4979,
+"lng": 9.83924,
+"qid": null,
+"src": "photon",
+"label": "St. Moritz"
+},
+"bernina-express": {
+"lat": 46.79197,
+"lng": 9.82126,
+"qid": null,
+"src": "photon",
+"label": "Bernina Express"
+},
+"davos": {
+"lat": 46.7962,
+"lng": 9.82369,
+"qid": null,
+"src": "photon",
+"label": "Davos"
+},
+"lake-st-moritz": {
+"lat": 46.49332,
+"lng": 9.84636,
+"qid": null,
+"src": "photon",
+"label": "Lake St. Moritz"
+},
+"lake-sils": {
+"lat": 46.42868,
+"lng": 9.76375,
+"qid": null,
+"src": "photon",
+"label": "Sils im Engadin"
+},
+"lake-silvaplana": {
+"lat": 46.44828,
+"lng": 9.79447,
+"qid": null,
+"src": "photon",
+"label": "Lake Silvaplana"
+},
+"lago-bianco-bernina-pass": {
+"lat": 46.40369,
+"lng": 10.02113,
+"qid": null,
+"src": "photon",
+"label": "Lago Bianco"
+},
+"morteratsch-glacier": {
+"lat": 46.3922,
+"lng": 9.92673,
+"qid": null,
+"src": "photon",
+"label": "Morteratsch Glacier"
+},
+"piz-bernina": {
+"lat": 46.38243,
+"lng": 9.90805,
+"qid": null,
+"src": "photon",
+"label": "Piz Bernina"
+},
+"guarda": {
+"lat": 46.77538,
+"lng": 10.15189,
+"qid": null,
+"src": "photon",
+"label": "Guarda"
+},
+"soglio": {
+"lat": 46.34207,
+"lng": 9.53988,
+"qid": null,
+"src": "photon",
+"label": "Soglio"
+},
+"arosa": {
+"lat": 46.77972,
+"lng": 9.67814,
+"qid": null,
+"src": "photon",
+"label": "Arosa"
+},
+"lenzerheide": {
+"lat": 46.72803,
+"lng": 9.55844,
+"qid": null,
+"src": "photon",
+"label": "Lenzerheide"
+},
+"flims-laax": {
+"lat": 46.84962,
+"lng": 9.21718,
+"qid": null,
+"src": "photon",
+"label": "Laax-Flims-Falera"
+},
+"caumasee": {
+"lat": 46.8214,
+"lng": 9.29636,
+"qid": null,
+"src": "photon",
+"label": "Caumasee"
+},
+"heididorf": {
+"lat": 47.01324,
+"lng": 9.54511,
+"qid": null,
+"src": "photon",
+"label": "Heididorf"
+},
+"klosters": {
+"lat": 46.88291,
+"lng": 9.87507,
+"qid": null,
+"src": "photon",
+"label": "Klosters Dorf"
+},
+"therme-vals": {
+"lat": 46.622,
+"lng": 9.18127,
+"qid": null,
+"src": "photon",
+"label": "Therme Vals"
+},
+"poschiavo": {
+"lat": 46.2838,
+"lng": 10.08927,
+"qid": null,
+"src": "photon",
+"label": "Lago di Poschiavo"
+},
+"lago-di-saoseo": {
+"lat": 46.2838,
+"lng": 10.08927,
+"qid": null,
+"src": "photon",
+"label": "Lago di Poschiavo"
+},
+"lai-da-palpuogna": {
+"lat": 46.58169,
+"lng": 9.78611,
+"qid": null,
+"src": "photon",
+"label": "Lai da Palpuogna"
+},
+"lugano-lakefront": {
+"lat": 45.96966,
+"lng": 8.95978,
+"qid": null,
+"src": "photon",
+"label": "Lago di Lugano"
+},
+"lake-lugano": {
+"lat": 45.99601,
+"lng": 8.90685,
+"qid": null,
+"src": "photon",
+"label": "Camping Lugano Lake"
+},
+"lake-maggiore": {
+"lat": 46.17086,
+"lng": 8.77919,
+"qid": null,
+"src": "photon",
+"label": "Contrada Maggiore"
+},
+"ascona": {
+"lat": 46.15542,
+"lng": 8.77079,
+"qid": null,
+"src": "photon",
+"label": "Ascona"
+},
+"lavertezzo": {
+"lat": 46.2592,
+"lng": 8.83858,
+"qid": null,
+"src": "photon",
+"label": "Lavertezzo"
+},
+"morcote": {
+"lat": 45.92268,
+"lng": 8.91505,
+"qid": null,
+"src": "photon",
+"label": "Morcote"
+},
+"monte-generoso-fiore-di-pietra": {
+"lat": 45.89335,
+"lng": 9.01385,
+"qid": null,
+"src": "photon",
+"label": "Monte Generoso"
+},
+"locarno-film-festival": {
+"lat": 46.16963,
+"lng": 8.79549,
+"qid": null,
+"src": "photon",
+"label": "Locarno Film Festival"
+},
+"cardada-cimetta": {
+"lat": 46.19719,
+"lng": 8.78695,
+"qid": null,
+"src": "photon",
+"label": "Seggiovia Cardada - Cimetta"
+},
+"foroglio-waterfall": {
+"lat": 46.37096,
+"lng": 8.54455,
+"qid": null,
+"src": "photon",
+"label": "Cascata di Foroglio"
+},
+"centovalli-railway": {
+"lat": 46.1717,
+"lng": 8.67848,
+"qid": null,
+"src": "photon",
+"label": "Centovalli"
+},
+"gotthard-pass-sasso-san-gottardo": {
+"lat": 46.5587,
+"lng": 8.56631,
+"qid": null,
+"src": "photon",
+"label": "Sasso San Gottardo"
+},
+"ponte-tibetano-carasc": {
+"lat": 46.1935,
+"lng": 8.97442,
+"qid": null,
+"src": "photon",
+"label": "Ponte Tibetano Carasc"
+},
+"basel-town-hall": {
+"lat": 47.5574,
+"lng": 7.5867,
+"qid": null,
+"src": "photon",
+"label": "Limehome Basel Town Hall"
+},
+"basel-carnival": {
+"lat": 47.55431,
+"lng": 7.59055,
+"qid": null,
+"src": "photon",
+"label": "Fasnachtsgasse"
+},
+"mittlere-brucke": {
+"lat": 47.56015,
+"lng": 7.58973,
+"qid": null,
+"src": "photon",
+"label": "Mittlere Brücke"
+},
+"tinguely-fountain": {
+"lat": 47.55367,
+"lng": 7.59063,
+"qid": null,
+"src": "photon",
+"label": "Tinguely Fountain"
+},
+"spalentor": {
+"lat": 47.55795,
+"lng": 7.58145,
+"qid": null,
+"src": "photon",
+"label": "Spalentor"
+},
+"dreilandereck": {
+"lat": 47.58853,
+"lng": 7.58977,
+"qid": null,
+"src": "photon",
+"label": "Dreiländereck"
+},
+"basel-christmas-market": {
+"lat": 47.55703,
+"lng": 7.57499,
+"qid": null,
+"src": "photon",
+"label": "Sonne Market"
+},
+"art-basel": {
+"lat": 47.5524,
+"lng": 7.58802,
+"qid": null,
+"src": "photon",
+"label": "ART HOUSE Basel"
+},
+"goetheanum": {
+"lat": 47.48599,
+"lng": 7.62059,
+"qid": null,
+"src": "photon",
+"label": "Goetheanum"
+},
+"saint-ursanne": {
+"lat": 47.36499,
+"lng": 7.15602,
+"qid": null,
+"src": "photon",
+"label": "Courtil de Saint-Ursanne"
+},
+"etang-de-la-gruere": {
+"lat": 47.23895,
+"lng": 7.04573,
+"qid": null,
+"src": "photon",
+"label": "Étang de la Gruère"
+},
+"solothurn-old-town": {
+"lat": 47.48576,
+"lng": 7.44766,
+"qid": null,
+"src": "photon",
+"label": "Öli"
+},
+"st-ursus-cathedral": {
+"lat": 47.20872,
+"lng": 7.61757,
+"qid": null,
+"src": "photon",
+"label": "St. Ursulaweg"
+},
+"weissenstein": {
+"lat": 47.25316,
+"lng": 7.50802,
+"qid": null,
+"src": "photon",
+"label": "Weissenstein"
+},
+"baden-thermal-baths": {
+"lat": 47.58932,
+"lng": 8.28979,
+"qid": null,
+"src": "photon",
+"label": "Thermal Baths Bad Zurzach"
+},
+"hallwyl-castle": {
+"lat": 47.32325,
+"lng": 8.19381,
+"qid": null,
+"src": "photon",
+"label": "Schloss Hallwyl"
+},
+"chasseral": {
+"lat": 47.13299,
+"lng": 7.0593,
+"qid": null,
+"src": "photon",
+"label": "Chasseral"
+},
+"verenaschlucht": {
+"lat": 47.22449,
+"lng": 7.5338,
+"qid": null,
+"src": "photon",
+"label": "Verenaschlucht"
+},
+"laufenburg": {
+"lat": 47.56046,
+"lng": 8.06017,
+"qid": null,
+"src": "photon",
+"label": "Laufenburg"
+},
+"stein-am-rhein": {
+"lat": 47.65973,
+"lng": 8.85968,
+"qid": null,
+"src": "photon",
+"label": "Stein am Rhein"
+},
+"santis": {
+"lat": 47.25287,
+"lng": 9.32983,
+"qid": null,
+"src": "photon",
+"label": "Luftseilbahn Schwägalp-Säntis"
+},
+"appenzell": {
+"lat": 47.32995,
+"lng": 9.40993,
+"qid": null,
+"src": "photon",
+"label": "Appenzell"
+},
+"seealpsee": {
+"lat": 47.26963,
+"lng": 9.40126,
+"qid": null,
+"src": "photon",
+"label": "Seealpsee"
+},
+"schloss-laufen": {
+"lat": 47.6768,
+"lng": 8.61485,
+"qid": null,
+"src": "photon",
+"label": "Schloss Laufen"
+},
+"st-gallen-cathedral": {
+"lat": 47.42314,
+"lng": 9.37668,
+"qid": null,
+"src": "photon",
+"label": "Cathedral"
+},
+"hoher-kasten": {
+"lat": 47.28382,
+"lng": 9.48498,
+"qid": null,
+"src": "photon",
+"label": "Hoher Kasten"
+},
+"landsgemeinde-appenzell": {
+"lat": 47.3313,
+"lng": 9.40778,
+"qid": null,
+"src": "photon",
+"label": "Appenzell"
+},
+"silvesterchlausen-urnasch": {
+"lat": 47.31786,
+"lng": 9.28345,
+"qid": null,
+"src": "photon",
+"label": "Urnäsch"
+},
+"churfirsten": {
+"lat": 47.12031,
+"lng": 9.31278,
+"qid": null,
+"src": "photon",
+"label": "Hotel Churfirsten"
+},
+"walensee": {
+"lat": 47.11864,
+"lng": 9.30554,
+"qid": null,
+"src": "photon",
+"label": "Walensee-Strandweg"
+},
+"tamina-therme-bad-ragaz": {
+"lat": 46.99933,
+"lng": 9.50423,
+"qid": null,
+"src": "photon",
+"label": "Tamina Therme"
+},
+"tamina-gorge": {
+"lat": 46.99933,
+"lng": 9.50423,
+"qid": null,
+"src": "photon",
+"label": "Tamina Therme"
+},
+"kartause-ittingen": {
+"lat": 47.58338,
+"lng": 8.86647,
+"qid": null,
+"src": "photon",
+"label": "Kartause Ittingen"
+},
+"klontalersee": {
+"lat": 47.02784,
+"lng": 8.98649,
+"qid": null,
+"src": "photon",
+"label": "Klöntalersee"
+},
+"tectonic-arena-sardona": {
+"lat": 47.1277,
+"lng": 9.30226,
+"qid": null,
+"src": "photon",
+"label": "Unesco Welterbe Tektonikarena Sardona"
+},
+"kronberg": {
+"lat": 47.29161,
+"lng": 9.32787,
+"qid": null,
+"src": "photon",
+"label": "Kronberg"
+},
+"gottlieben": {
+"lat": 47.66393,
+"lng": 9.13622,
+"qid": null,
+"src": "photon",
+"label": "Wasserburg und Schloss Gottlieben"
+},
+"braunwald": {
+"lat": 46.93926,
+"lng": 8.9985,
+"qid": null,
+"src": "photon",
+"label": "Braunwald"
+}
+}

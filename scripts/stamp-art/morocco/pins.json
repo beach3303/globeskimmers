@@ -1,0 +1,1233 @@
+{
+"mausoleum-of-mohammed-v": {
+"lat": 34.02253,
+"lng": -6.82134,
+"qid": null,
+"src": "photon",
+"label": "Mausoleum of Mohammed V"
+},
+"andalusian-gardens-of-the-udayas": {
+"lat": 34.03006,
+"lng": -6.83537,
+"qid": null,
+"src": "photon",
+"label": "Andalusian Gardens"
+},
+"mohammed-vi-museum": {
+"lat": 34.01523,
+"lng": -6.83288,
+"qid": null,
+"src": "photon",
+"label": "Mohammed VI Museum of Modern and Contemporary Art"
+},
+"royal-palace-of-rabat": {
+"lat": 33.86685,
+"lng": -7.04343,
+"qid": null,
+"src": "photon",
+"label": "Royal Palace"
+},
+"grand-theatre-of-rabat": {
+"lat": 34.02533,
+"lng": -6.81495,
+"qid": null,
+"src": "photon",
+"label": "Grand Theatre of Rabat"
+},
+"exotic-gardens-of-bouknadel": {
+"lat": 34.09532,
+"lng": -6.76723,
+"qid": null,
+"src": "photon",
+"label": "Jardins exotiques de Bouknadel"
+},
+"moulay-bousselham-lagoon": {
+"lat": 34.87801,
+"lng": -6.29408,
+"qid": null,
+"src": "photon",
+"label": "Moulay Bousselham ⵎⵓⵍⴰⵢ ⴱⵓⵙⵍⵀⴰⵎ مولاي بو سلهام"
+},
+"rabat-beach": {
+"lat": 34.03374,
+"lng": -6.83762,
+"qid": null,
+"src": "photon",
+"label": "Rabat Beach"
+},
+"bou-regreg-riverfront": {
+"lat": 33.83251,
+"lng": -6.48213,
+"qid": null,
+"src": "photon",
+"label": "Bouregreg"
+},
+"mohammed-vi-tower": {
+"lat": 34.01523,
+"lng": -6.83288,
+"qid": null,
+"src": "photon",
+"label": "Mohammed VI Museum of Modern and Contemporary Art"
+},
+"abu-al-hasan-madrasa": {
+"lat": 34.03986,
+"lng": -6.82725,
+"qid": "Q3332493",
+"src": "wikidata",
+"label": "Marinid Madrasa of Salé"
+},
+"bab-mrisa": {
+"lat": 34.24549,
+"lng": -5.66259,
+"qid": null,
+"src": "photon",
+"label": "Bab Tiouka"
+},
+"plage-des-nations": {
+"lat": 33.595,
+"lng": -7.61866,
+"qid": null,
+"src": "photon",
+"label": "United Nations Square"
+},
+"kasbah-of-mehdya": {
+"lat": 34.26465,
+"lng": -6.66039,
+"qid": null,
+"src": "photon",
+"label": "Kasbah of Mehdia ruins"
+},
+"ricks-cafe": {
+"lat": 33.605,
+"lng": -7.62041,
+"qid": null,
+"src": "photon",
+"label": "Rick's Cafe"
+},
+"ain-diab-corniche": {
+"lat": 33.57279,
+"lng": -7.68683,
+"qid": null,
+"src": "photon",
+"label": "La Corniche"
+},
+"habous-quarter": {
+"lat": 33.57746,
+"lng": -7.60639,
+"qid": null,
+"src": "photon",
+"label": "Habous"
+},
+"mohammed-v-square": {
+"lat": 33.58282,
+"lng": -7.64683,
+"qid": null,
+"src": "photon",
+"label": "Mohammed V Stadium"
+},
+"sacre-c-ur-cathedral-of-casablanca": {
+"lat": 33.59118,
+"lng": -7.6245,
+"qid": null,
+"src": "photon",
+"label": "Cathédrale du Sacré-Coeur"
+},
+"mahkama-du-pacha": {
+"lat": 33.57895,
+"lng": -7.60632,
+"qid": null,
+"src": "photon",
+"label": "Mahkama du Pacha"
+},
+"morocco-mall": {
+"lat": 33.5757,
+"lng": -7.70703,
+"qid": null,
+"src": "photon",
+"label": "Morocco Mall"
+},
+"oualidia-lagoon": {
+"lat": 32.73144,
+"lng": -9.03403,
+"qid": null,
+"src": "photon",
+"label": "Oualidia"
+},
+"art-deco-downtown-of-casablanca": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"abderrahman-slaoui-museum": {
+"lat": 33.5924,
+"lng": -7.62262,
+"qid": null,
+"src": "photon",
+"label": "Musée de la Fondation Abderrahman slaoui"
+},
+"mohammedia-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"azemmour-medina": {
+"lat": 33.28599,
+"lng": -8.34144,
+"qid": null,
+"src": "photon",
+"label": "Café la Medina"
+},
+"kasbah-boulaouane": {
+"lat": 32.85689,
+"lng": -8.02003,
+"qid": null,
+"src": "photon",
+"label": "Kasbah Boulaouane"
+},
+"souks-of-the-marrakech-medina": {
+"lat": 31.63037,
+"lng": -7.98858,
+"qid": null,
+"src": "photon",
+"label": "Souk of the dyers"
+},
+"le-jardin-secret": {
+"lat": 31.63087,
+"lng": -7.99005,
+"qid": null,
+"src": "photon",
+"label": "Le Jardin Secret"
+},
+"mellah-of-marrakech": {
+"lat": 31.63371,
+"lng": -7.97887,
+"qid": null,
+"src": "photon",
+"label": "The Tanneries of Marrakech"
+},
+"ramparts-of-marrakech": {
+"lat": 31.63371,
+"lng": -7.97887,
+"qid": null,
+"src": "photon",
+"label": "The Tanneries of Marrakech"
+},
+"dar-el-bacha-museum-of-confluences": {
+"lat": 31.63139,
+"lng": -7.99235,
+"qid": null,
+"src": "photon",
+"label": "Dar El Bacha Museum"
+},
+"gueliz": {
+"lat": 31.63219,
+"lng": -8.01081,
+"qid": null,
+"src": "photon",
+"label": "Guéliz ⴳⵉⵍⵉⵣ گليز"
+},
+"la-mamounia": {
+"lat": 31.61984,
+"lng": -7.99663,
+"qid": null,
+"src": "photon",
+"label": "Jardins de La Mamounia"
+},
+"palmeraie-of-marrakech": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"anima-garden": {
+"lat": 31.40276,
+"lng": -7.82793,
+"qid": null,
+"src": "photon",
+"label": "Anima Heller's Garden"
+},
+"hot-air-balloon-over-marrakech": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"traditional-hammam-in-marrakech": {
+"lat": 31.51251,
+"lng": -9.76589,
+"qid": null,
+"src": "photon",
+"label": "Arab Spa, Hammam Beldi Traditionnel, Massages, Soin esthetiq"
+},
+"mouassine-museum": {
+"lat": 31.63157,
+"lng": -7.98597,
+"qid": null,
+"src": "photon",
+"label": "Marrakech Museum"
+},
+"rahba-kedima-spice-square": {
+"lat": 31.62887,
+"lng": -7.98721,
+"qid": null,
+"src": "photon",
+"label": "Rahba Kedima Square"
+},
+"zaouia-of-sidi-bel-abbes": {
+"lat": 31.6391,
+"lng": -7.99082,
+"qid": null,
+"src": "photon",
+"label": "Zaouia de Sidi Bel Abbès زاوية أبو العباس السبتي"
+},
+"imlil": {
+"lat": 31.75543,
+"lng": -7.01211,
+"qid": null,
+"src": "photon",
+"label": "Imlil"
+},
+"ourika-valley": {
+"lat": 31.30436,
+"lng": -7.72744,
+"qid": null,
+"src": "photon",
+"label": "Ourika Valley"
+},
+"setti-fatma-waterfalls": {
+"lat": 33.62865,
+"lng": -7.50959,
+"qid": null,
+"src": "photon",
+"label": "Rue Fatma Bent M'Barek"
+},
+"oukaimeden": {
+"lat": 31.18218,
+"lng": -7.86214,
+"qid": null,
+"src": "photon",
+"label": "Mount Oukaimeden"
+},
+"tizi-ntichka-pass": {
+"lat": 31.28606,
+"lng": -7.38109,
+"qid": null,
+"src": "photon",
+"label": "Tizi n'Tichka Pass"
+},
+"agafay-desert": {
+"lat": 31.43737,
+"lng": -8.14359,
+"qid": null,
+"src": "photon",
+"label": "Dunes & Desert"
+},
+"tin-mal-mosque": {
+"lat": 30.98483,
+"lng": -8.22814,
+"qid": null,
+"src": "photon",
+"label": "Mosquée Tinmel ⵜⵉⵏⵎⴻⵍ مسجد تنمل"
+},
+"kasbah-telouet": {
+"lat": 31.28695,
+"lng": -7.23675,
+"qid": null,
+"src": "photon",
+"label": "Telouet Kasbah"
+},
+"ait-bougmez-valley": {
+"lat": 31.63847,
+"lng": -6.48365,
+"qid": null,
+"src": "photon",
+"label": "Ait Bouguemez"
+},
+"imi-nifri-natural-bridge": {
+"lat": 31.72435,
+"lng": -6.97137,
+"qid": null,
+"src": "photon",
+"label": "Natural bridge Imi n'Ifri"
+},
+"tizi-ntest-pass": {
+"lat": 30.8681,
+"lng": -8.37907,
+"qid": null,
+"src": "photon",
+"label": "Tizi n'Test pass"
+},
+"ouirgane": {
+"lat": 31.17573,
+"lng": -8.0789,
+"qid": null,
+"src": "photon",
+"label": "Ouirgane"
+},
+"lalla-takerkoust-lake": {
+"lat": 31.35207,
+"lng": -8.13094,
+"qid": null,
+"src": "photon",
+"label": "Casa  Lalla Takerkoust"
+},
+"aroumd": {
+"lat": 31.12572,
+"lng": -7.91679,
+"qid": null,
+"src": "photon",
+"label": "Aroumd"
+},
+"sidi-chamharouch-shrine": {
+"lat": 31.0978,
+"lng": -7.91277,
+"qid": null,
+"src": "photon",
+"label": "Cafe Chamharouch"
+},
+"moulay-brahim-gorge": {
+"lat": 31.28585,
+"lng": -7.96546,
+"qid": null,
+"src": "photon",
+"label": "Moulay Brahim"
+},
+"ounila-valley": {
+"lat": 31.19641,
+"lng": -7.78006,
+"qid": null,
+"src": "photon",
+"label": "Ourika Valley"
+},
+"mgoun-massif": {
+"lat": 31.6545,
+"lng": -6.43884,
+"qid": null,
+"src": "photon",
+"label": "La Kasbah du M'Goun"
+},
+"zaouiat-ahansal": {
+"lat": 31.83338,
+"lng": -6.10663,
+"qid": null,
+"src": "photon",
+"label": "Zaouiat Ahansal ⵣⴰⵡⵉⵜ ⴰⵃⵏⵚⴰⵍ زاوية أحنصال"
+},
+"taghia-gorge": {
+"lat": 31.78808,
+"lng": -6.07441,
+"qid": null,
+"src": "photon",
+"label": "Taghia"
+},
+"skoura-palm-grove": {
+"lat": 31.10097,
+"lng": -6.59769,
+"qid": null,
+"src": "photon",
+"label": "Skoura Palm grove"
+},
+"kasbah-amridil": {
+"lat": 31.04629,
+"lng": -6.5813,
+"qid": null,
+"src": "photon",
+"label": "Kasbah Amridil"
+},
+"rose-festival-of-kelaat-mgouna": {
+"lat": 31.24991,
+"lng": -6.11949,
+"qid": null,
+"src": "photon",
+"label": "Hôpital kelaat m'gouna"
+},
+"kasbah-tifoultoute": {
+"lat": 30.9266,
+"lng": -6.99042,
+"qid": null,
+"src": "photon",
+"label": "Kasbah de Tifoultoute"
+},
+"lake-el-mansour-eddahbi": {
+"lat": 30.91248,
+"lng": -6.75994,
+"qid": null,
+"src": "photon",
+"label": "Barrage d'El Mansour-Eddahbi"
+},
+"kasbah-tamdaght": {
+"lat": 31.08545,
+"lng": -7.14601,
+"qid": null,
+"src": "photon",
+"label": "Kasbah de Tamdaght"
+},
+"dades-gorge": {
+"lat": 31.37492,
+"lng": -5.9925,
+"qid": null,
+"src": "photon",
+"label": "Gorges du Dades"
+},
+"dades-valley": {
+"lat": 31.37266,
+"lng": -5.98664,
+"qid": null,
+"src": "photon",
+"label": "Boumalne Dadès"
+},
+"monkey-fingers-rocks": {
+"lat": 31.44924,
+"lng": -5.97012,
+"qid": null,
+"src": "photon",
+"label": "Monkey Fingers Viewpoint"
+},
+"tinghir-oasis": {
+"lat": 31.52076,
+"lng": -5.53291,
+"qid": null,
+"src": "photon",
+"label": "Oasis"
+},
+"ait-arbi-kasbahs": {
+"lat": 31.45291,
+"lng": -5.96969,
+"qid": null,
+"src": "photon",
+"label": "Kasbah Ait Arbi"
+},
+"agoudal": {
+"lat": 32.01242,
+"lng": -5.48924,
+"qid": null,
+"src": "photon",
+"label": "Agoudal"
+},
+"ksar-of-goulmima": {
+"lat": 33.60082,
+"lng": -7.6343,
+"qid": null,
+"src": "photon",
+"label": "Rue de Goulmima"
+},
+"draa-valley": {
+"lat": 30.67659,
+"lng": -6.29108,
+"qid": null,
+"src": "photon",
+"label": "The valley road"
+},
+"erg-chigaga-dunes": {
+"lat": 29.8278,
+"lng": -5.72828,
+"qid": null,
+"src": "photon",
+"label": "Erg Chigaga Safaris"
+},
+"kasbah-tamnougalt": {
+"lat": 30.67515,
+"lng": -6.38808,
+"qid": null,
+"src": "photon",
+"label": "Kasbah Tamnougalt"
+},
+"tamegroute-zaouia-library": {
+"lat": 30.17908,
+"lng": -5.54154,
+"qid": null,
+"src": "photon",
+"label": "Zaouiat Sidi El Mokhtar"
+},
+"mhamid-el-ghizlane": {
+"lat": 29.82733,
+"lng": -5.72388,
+"qid": null,
+"src": "photon",
+"label": "M'Hamid El Ghizlane"
+},
+"agdz": {
+"lat": 30.69379,
+"lng": -6.44523,
+"qid": null,
+"src": "photon",
+"label": "Agdz"
+},
+"jbel-zagora-viewpoint": {
+"lat": 30.79189,
+"lng": -6.38527,
+"qid": null,
+"src": "photon",
+"label": "Jbel La'fiyr"
+},
+"ksar-tissergate-museum": {
+"lat": 31.07202,
+"lng": -4.01212,
+"qid": null,
+"src": "photon",
+"label": "Morocco National 4x4 Auto Museum"
+},
+"tinfou-dunes": {
+"lat": 30.24093,
+"lng": -5.60114,
+"qid": null,
+"src": "photon",
+"label": "Dune de Tinfou"
+},
+"erg-lihoudi-dunes": {
+"lat": 29.91276,
+"lng": -5.6799,
+"qid": null,
+"src": "photon",
+"label": "Erg Lihoudi"
+},
+"nekob-kasbahs": {
+"lat": 30.75613,
+"lng": -5.87479,
+"qid": null,
+"src": "photon",
+"label": "Old Nekob track (waahed out)"
+},
+"merzouga": {
+"lat": 31.09992,
+"lng": -4.01409,
+"qid": null,
+"src": "photon",
+"label": "Merzouga"
+},
+"khamlia-gnaoua-village": {
+"lat": 31.03131,
+"lng": -4.0049,
+"qid": null,
+"src": "photon",
+"label": "Restaurant Gnaoua Chez Zaid"
+},
+"rissani-souk": {
+"lat": 31.281,
+"lng": -4.26617,
+"qid": null,
+"src": "photon",
+"label": "Rissani Souk"
+},
+"mausoleum-of-moulay-ali-cherif": {
+"lat": 31.27965,
+"lng": -4.25306,
+"qid": null,
+"src": "photon",
+"label": "Mausolée Moulay Ali Cherif"
+},
+"ziz-gorges": {
+"lat": 31.93341,
+"lng": -4.42349,
+"qid": null,
+"src": "photon",
+"label": "Mosquée Pont Oued Ziz"
+},
+"ziz-valley": {
+"lat": 31.76381,
+"lng": -4.20368,
+"qid": null,
+"src": "photon",
+"label": "la vallée du ZIZ"
+},
+"dayet-srji-lake": {
+"lat": 31.09583,
+"lng": -4.05397,
+"qid": null,
+"src": "photon",
+"label": "Lake Dayet Srij"
+},
+"taouz-rock-engravings": {
+"lat": 25.84537,
+"lng": -12.251,
+"qid": null,
+"src": "photon",
+"label": "Rock Engravings of Laghchiwat"
+},
+"royal-palace-of-fes": {
+"lat": 34.0553,
+"lng": -4.99393,
+"qid": null,
+"src": "photon",
+"label": "Royal Palace"
+},
+"mellah-of-fes": {
+"lat": 34.05455,
+"lng": -4.98767,
+"qid": null,
+"src": "photon",
+"label": "Zaouia of Moulay Idriss II"
+},
+"fes-el-jdid": {
+"lat": 34.05751,
+"lng": -4.99151,
+"qid": null,
+"src": "photon",
+"label": "Grand Mosque of Fes el-Jdid"
+},
+"place-seffarine": {
+"lat": 34.0642,
+"lng": -4.9728,
+"qid": null,
+"src": "photon",
+"label": "Seffarine Square"
+},
+"moulay-yacoub-thermal-baths": {
+"lat": 34.08953,
+"lng": -5.18355,
+"qid": null,
+"src": "photon",
+"label": "VICHY Thermalia HÔTEL de moulay yacoub"
+},
+"moulay-idriss-zerhoun": {
+"lat": 34.05519,
+"lng": -5.52552,
+"qid": null,
+"src": "photon",
+"label": "Moulay Idriss Zerhoun"
+},
+"mausoleum-of-moulay-ismail": {
+"lat": 33.89106,
+"lng": -5.56271,
+"qid": null,
+"src": "photon",
+"label": "Mausoleum of Moulay Ismail"
+},
+"place-el-hedim": {
+"lat": 33.89315,
+"lng": -5.56571,
+"qid": null,
+"src": "photon",
+"label": "Al Hadim Square"
+},
+"meknes-medina": {
+"lat": 33.89476,
+"lng": -5.56248,
+"qid": null,
+"src": "photon",
+"label": "Meknes Medina"
+},
+"dar-jamai-museum": {
+"lat": 33.89366,
+"lng": -5.56658,
+"qid": null,
+"src": "photon",
+"label": "Dar Jamai Museum"
+},
+"ifrane": {
+"lat": 33.44728,
+"lng": -5.10554,
+"qid": null,
+"src": "photon",
+"label": "Ifrane National Park"
+},
+"ifrane-stone-lion": {
+"lat": 33.52842,
+"lng": -5.10589,
+"qid": null,
+"src": "photon",
+"label": "Lion Statue"
+},
+"dayet-aoua": {
+"lat": 33.65336,
+"lng": -5.01124,
+"qid": null,
+"src": "photon",
+"label": "Farmhouse - Gîte Dayet Aoua"
+},
+"michlifen-ski-resort": {
+"lat": 33.41142,
+"lng": -5.07841,
+"qid": null,
+"src": "photon",
+"label": "Michlifen ski resort"
+},
+"sefrou-medina": {
+"lat": 35.56108,
+"lng": -5.36493,
+"qid": null,
+"src": "photon",
+"label": "Avenue Sefrou"
+},
+"aguelmame-sidi-ali": {
+"lat": 33.08473,
+"lng": -4.99601,
+"qid": null,
+"src": "photon",
+"label": "Volcan Aguelmame Sidi Ali"
+},
+"friouato-caves": {
+"lat": 34.10465,
+"lng": -4.07248,
+"qid": null,
+"src": "photon",
+"label": "Gouffre du Friouato"
+},
+"oum-er-rbia-springs": {
+"lat": 33.02324,
+"lng": -5.32616,
+"qid": null,
+"src": "photon",
+"label": "Oum Er-Rbia River"
+},
+"aguelmame-azigza": {
+"lat": 32.96801,
+"lng": -5.42837,
+"qid": null,
+"src": "photon",
+"label": "Aguelma Azigza National Park"
+},
+"ain-asserdoun-springs": {
+"lat": 32.32445,
+"lng": -6.33745,
+"qid": null,
+"src": "photon",
+"label": "Ksar El Aïn Asserdoun ⵜⴰⴳⴰⴷⵉⵔⵜ ⵏ ⵟⵉⵟⵟ ⴰⵙⵔⴷⵓⵏ"
+},
+"kasbah-ras-el-ain": {
+"lat": 31.98802,
+"lng": -8.52436,
+"qid": null,
+"src": "photon",
+"label": "Caïdat de Ras El Ain"
+},
+"chefchaouen-kasbah": {
+"lat": 35.16862,
+"lng": -5.2618,
+"qid": null,
+"src": "photon",
+"label": "Kasbah"
+},
+"akchour-waterfalls": {
+"lat": 35.24264,
+"lng": -5.18186,
+"qid": null,
+"src": "photon",
+"label": "Akchour أقشور"
+},
+"gods-bridge": {
+"lat": 35.22823,
+"lng": -5.17551,
+"qid": null,
+"src": "photon",
+"label": "God's Bridge"
+},
+"quemado-beach": {
+"lat": 35.24378,
+"lng": -3.92647,
+"qid": null,
+"src": "photon",
+"label": "Playa Quemado"
+},
+"cala-iris": {
+"lat": 35.14913,
+"lng": -4.36847,
+"qid": null,
+"src": "photon",
+"label": "Cala Iris"
+},
+"cap-spartel-lighthouse": {
+"lat": 35.79104,
+"lng": -5.92368,
+"qid": null,
+"src": "photon",
+"label": "Cap Spartel"
+},
+"tangier-medina": {
+"lat": 35.78386,
+"lng": -5.81088,
+"qid": null,
+"src": "photon",
+"label": "Tangier American Legation Institute"
+},
+"tangier-kasbah": {
+"lat": 35.78786,
+"lng": -5.81237,
+"qid": null,
+"src": "photon",
+"label": "Tangier Kasbah Hostel"
+},
+"grand-socco": {
+"lat": 35.7843,
+"lng": -5.81309,
+"qid": null,
+"src": "photon",
+"label": "Place du Grand 9 Avril 1947"
+},
+"petit-socco": {
+"lat": 35.78549,
+"lng": -5.81059,
+"qid": null,
+"src": "photon",
+"label": "Place Petit Socco"
+},
+"cafe-hafa": {
+"lat": 35.7914,
+"lng": -5.82198,
+"qid": null,
+"src": "photon",
+"label": "Café Hafa"
+},
+"perdicaris-park": {
+"lat": 35.78558,
+"lng": -5.89462,
+"qid": null,
+"src": "photon",
+"label": "Parc Perdicaris"
+},
+"asilah-medina": {
+"lat": 35.46553,
+"lng": -6.03817,
+"qid": null,
+"src": "photon",
+"label": "Médina"
+},
+"asilah-arts-festival": {
+"lat": 35.7836,
+"lng": -5.76551,
+"qid": null,
+"src": "photon",
+"label": "Palais des Arts et de la Culture"
+},
+"tetouan-medina": {
+"lat": 35.57111,
+"lng": -5.36755,
+"qid": null,
+"src": "photon",
+"label": "Médina de Tétouan (ancienne Titawin) المدينة التوأم"
+},
+"martil-beach": {
+"lat": 35.62273,
+"lng": -5.27146,
+"qid": null,
+"src": "osm",
+"label": "Plage Martil, Martil ⵎⴰⵔⵜⵉⵍ مرتيل, Pachalik de Martil, Préfecture de M'diq-Fnide"
+},
+"jbel-musa": {
+"lat": 35.89895,
+"lng": -5.41296,
+"qid": null,
+"src": "photon",
+"label": "Jebel Musa"
+},
+"cap-malabata-lighthouse": {
+"lat": 35.81677,
+"lng": -5.74968,
+"qid": null,
+"src": "photon",
+"label": "Faro du cap Malabata"
+},
+"achakkar-beach": {
+"lat": 35.76674,
+"lng": -5.92827,
+"qid": null,
+"src": "photon",
+"label": "Achakkar اشقار"
+},
+"paradise-beach-of-asilah": {
+"lat": 35.41553,
+"lng": -6.06587,
+"qid": null,
+"src": "photon",
+"label": "Paradise beach"
+},
+"hassan-ii-square-of-tetouan": {
+"lat": 35.16849,
+"lng": -5.26995,
+"qid": null,
+"src": "photon",
+"label": "Hassan II Mosque"
+},
+"cabo-negro-beach": {
+"lat": 35.65865,
+"lng": -5.29413,
+"qid": null,
+"src": "photon",
+"label": "Maha Beach Resort"
+},
+"larache-medina": {
+"lat": 35.19728,
+"lng": -6.15157,
+"qid": null,
+"src": "photon",
+"label": "le souk de la medina"
+},
+"saidia-beach": {
+"lat": 35.11063,
+"lng": -2.30375,
+"qid": null,
+"src": "photon",
+"label": "Radisson Blu Resort, Saidia Beach"
+},
+"oujda-medina": {
+"lat": 34.67859,
+"lng": -1.91199,
+"qid": null,
+"src": "photon",
+"label": "Oujda Medina"
+},
+"zegzel-gorges": {
+"lat": 34.93751,
+"lng": -2.33245,
+"qid": null,
+"src": "photon",
+"label": "Rue Zegzel"
+},
+"grotte-du-chameau": {
+"lat": 34.83828,
+"lng": -2.35602,
+"qid": null,
+"src": "photon",
+"label": "Grotte Du Chameau مغارة الجمل"
+},
+"marchica-lagoon": {
+"lat": 35.20701,
+"lng": -2.91255,
+"qid": null,
+"src": "photon",
+"label": "Hotel Marchica Lagoon Resort, Nador Morocco"
+},
+"cap-des-trois-fourches": {
+"lat": 35.43928,
+"lng": -2.95902,
+"qid": null,
+"src": "photon",
+"label": "Cap des Trois Fourches"
+},
+"figuig-oasis": {
+"lat": 32.53545,
+"lng": -3.44205,
+"qid": null,
+"src": "photon",
+"label": "OASIS COFFE"
+},
+"bab-sidi-abdelwahab": {
+"lat": 34.67992,
+"lng": -1.91006,
+"qid": null,
+"src": "photon",
+"label": "Bab Sidi Abdelwahab"
+},
+"sidi-yahya-oasis": {
+"lat": 34.66594,
+"lng": -1.86277,
+"qid": null,
+"src": "photon",
+"label": "Oasis Sidi Yahya واحة سيدي يحيى"
+},
+"beni-snassen-mountains": {
+"lat": 34.93411,
+"lng": -2.32549,
+"qid": null,
+"src": "photon",
+"label": "Polyclinique Beni Snassen مستشفى بني يزناسن"
+},
+"skala-de-la-ville": {
+"lat": 31.5142,
+"lng": -9.7724,
+"qid": null,
+"src": "photon",
+"label": "Skala De La Ville"
+},
+"essaouira-beach": {
+"lat": 31.49645,
+"lng": -9.76373,
+"qid": null,
+"src": "photon",
+"label": "Essaouira Beach Horse Riding"
+},
+"sidi-kaouki-beach": {
+"lat": 31.35087,
+"lng": -9.79466,
+"qid": null,
+"src": "photon",
+"label": "Camp Sidi Kaouki Beach"
+},
+"safi-pottery-hill": {
+"lat": 31.62546,
+"lng": -8.07782,
+"qid": null,
+"src": "photon",
+"label": "Ceramic Pottery Village"
+},
+"bayt-dakira": {
+"lat": 31.62933,
+"lng": -8.06012,
+"qid": null,
+"src": "photon",
+"label": "Bayt ana9a"
+},
+"kechla-of-safi": {
+"lat": 31.62936,
+"lng": -7.98878,
+"qid": null,
+"src": "photon",
+"label": "Museum of Music"
+},
+"anchor-point": {
+"lat": 30.54528,
+"lng": -9.72679,
+"qid": null,
+"src": "photon",
+"label": "Anchor Point"
+},
+"agadir-oufella-kasbah": {
+"lat": 30.42974,
+"lng": -9.62476,
+"qid": null,
+"src": "photon",
+"label": "Kasbah Agadir Oufellah"
+},
+"imsouane-bay": {
+"lat": 30.84026,
+"lng": -9.81978,
+"qid": null,
+"src": "photon",
+"label": "Ô Happy Bay"
+},
+"taroudant-medina": {
+"lat": 30.46998,
+"lng": -8.88399,
+"qid": null,
+"src": "photon",
+"label": "Taroudant Medina"
+},
+"ramparts-of-taroudant": {
+"lat": 35.75207,
+"lng": -5.80784,
+"qid": null,
+"src": "photon",
+"label": "Rue Taroudant"
+},
+"tiznit-medina": {
+"lat": 31.62712,
+"lng": -7.98797,
+"qid": null,
+"src": "photon",
+"label": "Tiznit"
+},
+"mirleft": {
+"lat": 29.57971,
+"lng": -10.03173,
+"qid": null,
+"src": "photon",
+"label": "Mirleft"
+},
+"sidi-ifni": {
+"lat": 29.37913,
+"lng": -10.17156,
+"qid": null,
+"src": "photon",
+"label": "Sidi Ifni"
+},
+"tafraoute": {
+"lat": 35.11462,
+"lng": -4.92086,
+"qid": null,
+"src": "photon",
+"label": "Tafraoute تافروات"
+},
+"ameln-valley": {
+"lat": 29.75359,
+"lng": -8.96667,
+"qid": null,
+"src": "photon",
+"label": "Piscine Ameln"
+},
+"crocoparc": {
+"lat": 30.38938,
+"lng": -9.48403,
+"qid": null,
+"src": "photon",
+"label": "CrocoParc"
+},
+"amazigh-heritage-museum": {
+"lat": 30.41604,
+"lng": -9.59711,
+"qid": null,
+"src": "photon",
+"label": "Museum of Amazigh Culture"
+},
+"tiout-oasis": {
+"lat": 30.39072,
+"lng": -8.6918,
+"qid": null,
+"src": "osm",
+"label": "Oasis de TIOUT Hôtel, RP1721, Tiout تيوت, caïdat de Freija, Cercle de Taroudant "
+},
+"ait-mansour-gorge": {
+"lat": 29.54203,
+"lng": -8.86743,
+"qid": null,
+"src": "photon",
+"label": "Gorges of Ait Mansour"
+},
+"tata-oasis": {
+"lat": 29.74412,
+"lng": -7.97316,
+"qid": null,
+"src": "photon",
+"label": "Snack Restaurant Oasis De Rêve"
+},
+"rock-engravings-of-akka": {
+"lat": 25.84537,
+"lng": -12.251,
+"qid": null,
+"src": "photon",
+"label": "Rock Engravings of Laghchiwat"
+},
+"white-dune-of-dakhla": {
+"lat": 23.80715,
+"lng": -15.73439,
+"qid": null,
+"src": "photon",
+"label": "White Dune Canyon"
+},
+"guelmim-camel-market": {
+"lat": 28.98198,
+"lng": -10.07443,
+"qid": null,
+"src": "photon",
+"label": "Market Dromedare"
+},
+"plage-blanche": {
+"lat": 28.99609,
+"lng": -10.55931,
+"qid": null,
+"src": "photon",
+"label": "Plage Blanche"
+},
+"casa-del-mar": {
+"lat": 27.94621,
+"lng": -12.93096,
+"qid": null,
+"src": "photon",
+"label": "casa del mar"
+},
+"boujdour-lighthouse": {
+"lat": 26.12634,
+"lng": -14.48365,
+"qid": null,
+"src": "photon",
+"label": "Boujdour"
+},
+"zaouia-of-ma-el-ainin": {
+"lat": 26.74238,
+"lng": -11.68012,
+"qid": null,
+"src": "photon",
+"label": "Zaouia de Cheikh Ma El Aïnin زاوية الشيخ مع العينين"
+},
+"tighmert-oasis": {
+"lat": 28.94525,
+"lng": -9.94491,
+"qid": null,
+"src": "photon",
+"label": "Tighmert"
+},
+"fort-bou-jerif": {
+"lat": 29.09196,
+"lng": -10.33332,
+"qid": null,
+"src": "photon",
+"label": "Fortress Bou Jerif"
+}
+}

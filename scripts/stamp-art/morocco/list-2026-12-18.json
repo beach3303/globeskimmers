@@ -92,7 +92,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 4,
-   "file": "mausoleum-of-mohammed-v.png"
+   "file": "mausoleum-of-mohammed-v.png",
+   "lat": 34.02253,
+   "lng": -6.82134,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rabat Medina",
@@ -124,7 +128,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 6,
-   "file": "andalusian-gardens-of-the-udayas.png"
+   "file": "andalusian-gardens-of-the-udayas.png",
+   "lat": 34.03006,
+   "lng": -6.83537,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mohammed VI Museum (MMVI)",
@@ -139,7 +147,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 7,
-   "file": "mohammed-vi-museum.png"
+   "file": "mohammed-vi-museum.png",
+   "lat": 34.01523,
+   "lng": -6.83288,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Archaeological Museum",
@@ -173,7 +185,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "royal-palace-of-rabat.png"
+   "file": "royal-palace-of-rabat.png",
+   "lat": 33.86685,
+   "lng": -7.04343,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bab er-Rouah",
@@ -207,7 +223,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 11,
-   "file": "grand-theatre-of-rabat.png"
+   "file": "grand-theatre-of-rabat.png",
+   "lat": 34.02533,
+   "lng": -6.81495,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rabat Zoo",
@@ -259,7 +279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 14,
-   "file": "exotic-gardens-of-bouknadel.png"
+   "file": "exotic-gardens-of-bouknadel.png",
+   "lat": 34.09532,
+   "lng": -6.76723,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Moulay Bousselham Lagoon",
@@ -274,7 +298,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 15,
-   "file": "moulay-bousselham-lagoon.png"
+   "file": "moulay-bousselham-lagoon.png",
+   "lat": 34.87801,
+   "lng": -6.29408,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St. Peter's Cathedral",
@@ -308,7 +336,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "rabat-beach.png"
+   "file": "rabat-beach.png",
+   "lat": 34.03374,
+   "lng": -6.83762,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bou Regreg Riverfront",
@@ -323,7 +355,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 18,
-   "file": "bou-regreg-riverfront.png"
+   "file": "bou-regreg-riverfront.png",
+   "lat": 33.83251,
+   "lng": -6.48213,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mohammed VI Tower",
@@ -338,7 +374,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 19,
-   "file": "mohammed-vi-tower.png"
+   "file": "mohammed-vi-tower.png",
+   "lat": 34.01523,
+   "lng": -6.83288,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Great Mosque of Salé",
@@ -371,7 +411,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "abu-al-hasan-madrasa.png"
+   "file": "abu-al-hasan-madrasa.png",
+   "lat": 34.03986,
+   "lng": -6.82725,
+   "pin": "wikidata",
+   "qid": "Q3332493"
   },
   {
    "name": "Bab Mrisa",
@@ -386,7 +430,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 22,
-   "file": "bab-mrisa.png"
+   "file": "bab-mrisa.png",
+   "lat": 34.24549,
+   "lng": -5.66259,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plage des Nations",
@@ -401,7 +449,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 23,
-   "file": "plage-des-nations.png"
+   "file": "plage-des-nations.png",
+   "lat": 33.595,
+   "lng": -7.61866,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kasbah of Mehdya",
@@ -416,7 +468,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "kasbah-of-mehdya.png"
+   "file": "kasbah-of-mehdya.png",
+   "lat": 34.26465,
+   "lng": -6.66039,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hassan II Mosque",
@@ -450,7 +506,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 26,
-   "file": "ricks-cafe.png"
+   "file": "ricks-cafe.png",
+   "lat": 33.605,
+   "lng": -7.62041,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ain Diab Corniche",
@@ -465,7 +525,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 27,
-   "file": "ain-diab-corniche.png"
+   "file": "ain-diab-corniche.png",
+   "lat": 33.57279,
+   "lng": -7.68683,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Old Medina of Casablanca",
@@ -497,7 +561,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 29,
-   "file": "habous-quarter.png"
+   "file": "habous-quarter.png",
+   "lat": 33.57746,
+   "lng": -7.60639,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mohammed V Square",
@@ -512,7 +580,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 30,
-   "file": "mohammed-v-square.png"
+   "file": "mohammed-v-square.png",
+   "lat": 33.58282,
+   "lng": -7.64683,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sacré-Cœur Cathedral of Casablanca",
@@ -527,7 +599,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 31,
-   "file": "sacre-c-ur-cathedral-of-casablanca.png"
+   "file": "sacre-c-ur-cathedral-of-casablanca.png",
+   "lat": 33.59118,
+   "lng": -7.6245,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mahkama du Pacha",
@@ -542,7 +618,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 32,
-   "file": "mahkama-du-pacha.png"
+   "file": "mahkama-du-pacha.png",
+   "lat": 33.57895,
+   "lng": -7.60632,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museum of Moroccan Judaism",
@@ -576,7 +656,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 34,
-   "file": "morocco-mall.png"
+   "file": "morocco-mall.png",
+   "lat": 33.5757,
+   "lng": -7.70703,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Portuguese Cistern",
@@ -628,7 +712,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "oualidia-lagoon.png"
+   "file": "oualidia-lagoon.png",
+   "lat": 32.73144,
+   "lng": -9.03403,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Art Deco Downtown of Casablanca",
@@ -675,7 +763,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 40,
-   "file": "abderrahman-slaoui-museum.png"
+   "file": "abderrahman-slaoui-museum.png",
+   "lat": 33.5924,
+   "lng": -7.62262,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sidi Abderrahman Islet",
@@ -739,7 +831,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 44,
-   "file": "azemmour-medina.png"
+   "file": "azemmour-medina.png",
+   "lat": 33.28599,
+   "lng": -8.34144,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kasbah Boulaouane",
@@ -754,7 +850,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "kasbah-boulaouane.png"
+   "file": "kasbah-boulaouane.png",
+   "lat": 32.85689,
+   "lng": -8.02003,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jemaa el-Fnaa",
@@ -901,7 +1001,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "souks-of-the-marrakech-medina.png"
+   "file": "souks-of-the-marrakech-medina.png",
+   "lat": 31.63037,
+   "lng": -7.98858,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yves Saint Laurent Museum",
@@ -973,7 +1077,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "le-jardin-secret.png"
+   "file": "le-jardin-secret.png",
+   "lat": 31.63087,
+   "lng": -7.99005,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dar Si Said Museum",
@@ -1043,7 +1151,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "mellah-of-marrakech.png"
+   "file": "mellah-of-marrakech.png",
+   "lat": 31.63371,
+   "lng": -7.97887,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bab Agnaou",
@@ -1076,7 +1188,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "ramparts-of-marrakech.png"
+   "file": "ramparts-of-marrakech.png",
+   "lat": 31.63371,
+   "lng": -7.97887,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maison de la Photographie",
@@ -1108,7 +1224,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "dar-el-bacha-museum-of-confluences.png"
+   "file": "dar-el-bacha-museum-of-confluences.png",
+   "lat": 31.63139,
+   "lng": -7.99235,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gueliz",
@@ -1123,7 +1243,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "gueliz.png"
+   "file": "gueliz.png",
+   "lat": 31.63219,
+   "lng": -8.01081,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "La Mamounia",
@@ -1138,7 +1262,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "la-mamounia.png"
+   "file": "la-mamounia.png",
+   "lat": 31.61984,
+   "lng": -7.99663,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palmeraie of Marrakech",
@@ -1168,7 +1296,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 69,
-   "file": "anima-garden.png"
+   "file": "anima-garden.png",
+   "lat": 31.40276,
+   "lng": -7.82793,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hot-air balloon over Marrakech",
@@ -1198,7 +1330,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "traditional-hammam-in-marrakech.png"
+   "file": "traditional-hammam-in-marrakech.png",
+   "lat": 31.51251,
+   "lng": -9.76589,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marrakech International Film Festival",
@@ -1266,7 +1402,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "mouassine-museum.png"
+   "file": "mouassine-museum.png",
+   "lat": 31.63157,
+   "lng": -7.98597,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rahba Kedima Spice Square",
@@ -1281,7 +1421,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "rahba-kedima-spice-square.png"
+   "file": "rahba-kedima-spice-square.png",
+   "lat": 31.62887,
+   "lng": -7.98721,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zaouia of Sidi Bel Abbès",
@@ -1296,7 +1440,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "zaouia-of-sidi-bel-abbes.png"
+   "file": "zaouia-of-sidi-bel-abbes.png",
+   "lat": 31.6391,
+   "lng": -7.99082,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Toubkal",
@@ -1330,7 +1478,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "imlil.png"
+   "file": "imlil.png",
+   "lat": 31.75543,
+   "lng": -7.01211,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Toubkal National Park",
@@ -1363,7 +1515,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 81,
-   "file": "ourika-valley.png"
+   "file": "ourika-valley.png",
+   "lat": 31.30436,
+   "lng": -7.72744,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Setti Fatma Waterfalls",
@@ -1378,7 +1534,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "setti-fatma-waterfalls.png"
+   "file": "setti-fatma-waterfalls.png",
+   "lat": 33.62865,
+   "lng": -7.50959,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oukaïmeden",
@@ -1393,7 +1553,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "oukaimeden.png"
+   "file": "oukaimeden.png",
+   "lat": 31.18218,
+   "lng": -7.86214,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tizi n'Tichka Pass",
@@ -1408,7 +1572,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "tizi-ntichka-pass.png"
+   "file": "tizi-ntichka-pass.png",
+   "lat": 31.28606,
+   "lng": -7.38109,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Agafay Desert",
@@ -1423,7 +1591,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "agafay-desert.png"
+   "file": "agafay-desert.png",
+   "lat": 31.43737,
+   "lng": -8.14359,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tin Mal Mosque",
@@ -1438,7 +1610,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "tin-mal-mosque.png"
+   "file": "tin-mal-mosque.png",
+   "lat": 30.98483,
+   "lng": -8.22814,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kasbah Telouet",
@@ -1453,7 +1629,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "kasbah-telouet.png"
+   "file": "kasbah-telouet.png",
+   "lat": 31.28695,
+   "lng": -7.23675,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aït Bougmez Valley",
@@ -1468,7 +1648,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 88,
-   "file": "ait-bougmez-valley.png"
+   "file": "ait-bougmez-valley.png",
+   "lat": 31.63847,
+   "lng": -6.48365,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Imi n'Ifri Natural Bridge",
@@ -1483,7 +1667,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "imi-nifri-natural-bridge.png"
+   "file": "imi-nifri-natural-bridge.png",
+   "lat": 31.72435,
+   "lng": -6.97137,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tizi n'Test Pass",
@@ -1498,7 +1686,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "tizi-ntest-pass.png"
+   "file": "tizi-ntest-pass.png",
+   "lat": 30.8681,
+   "lng": -8.37907,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ouirgane",
@@ -1513,7 +1705,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "ouirgane.png"
+   "file": "ouirgane.png",
+   "lat": 31.17573,
+   "lng": -8.0789,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lalla Takerkoust Lake",
@@ -1528,7 +1724,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "lalla-takerkoust-lake.png"
+   "file": "lalla-takerkoust-lake.png",
+   "lat": 31.35207,
+   "lng": -8.13094,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aroumd",
@@ -1543,7 +1743,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "aroumd.png"
+   "file": "aroumd.png",
+   "lat": 31.12572,
+   "lng": -7.91679,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sidi Chamharouch Shrine",
@@ -1558,7 +1762,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 94,
-   "file": "sidi-chamharouch-shrine.png"
+   "file": "sidi-chamharouch-shrine.png",
+   "lat": 31.0978,
+   "lng": -7.91277,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Moulay Brahim Gorge",
@@ -1573,7 +1781,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 95,
-   "file": "moulay-brahim-gorge.png"
+   "file": "moulay-brahim-gorge.png",
+   "lat": 31.28585,
+   "lng": -7.96546,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ounila Valley",
@@ -1588,7 +1800,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "ounila-valley.png"
+   "file": "ounila-valley.png",
+   "lat": 31.19641,
+   "lng": -7.78006,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "M'Goun Massif",
@@ -1603,7 +1819,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "mgoun-massif.png"
+   "file": "mgoun-massif.png",
+   "lat": 31.6545,
+   "lng": -6.43884,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zaouiat Ahansal",
@@ -1618,7 +1838,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "zaouiat-ahansal.png"
+   "file": "zaouiat-ahansal.png",
+   "lat": 31.83338,
+   "lng": -6.10663,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taghia Gorge",
@@ -1633,7 +1857,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "taghia-gorge.png"
+   "file": "taghia-gorge.png",
+   "lat": 31.78808,
+   "lng": -6.07441,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Iouaridene Dinosaur Footprints",
@@ -1737,7 +1965,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "skoura-palm-grove.png"
+   "file": "skoura-palm-grove.png",
+   "lat": 31.10097,
+   "lng": -6.59769,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kasbah Amridil",
@@ -1752,7 +1984,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "kasbah-amridil.png"
+   "file": "kasbah-amridil.png",
+   "lat": 31.04629,
+   "lng": -6.5813,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valley of the Roses",
@@ -1782,7 +2018,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "rose-festival-of-kelaat-mgouna.png"
+   "file": "rose-festival-of-kelaat-mgouna.png",
+   "lat": 31.24991,
+   "lng": -6.11949,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kasbah Tifoultoute",
@@ -1797,7 +2037,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "kasbah-tifoultoute.png"
+   "file": "kasbah-tifoultoute.png",
+   "lat": 30.9266,
+   "lng": -6.99042,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cinema Museum of Ouarzazate",
@@ -1827,7 +2071,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "lake-el-mansour-eddahbi.png"
+   "file": "lake-el-mansour-eddahbi.png",
+   "lat": 30.91248,
+   "lng": -6.75994,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kasbah Tamdaght",
@@ -1842,7 +2090,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "kasbah-tamdaght.png"
+   "file": "kasbah-tamdaght.png",
+   "lat": 31.08545,
+   "lng": -7.14601,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Todgha Gorge",
@@ -1876,7 +2128,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "dades-gorge.png"
+   "file": "dades-gorge.png",
+   "lat": 31.37492,
+   "lng": -5.9925,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dadès Valley",
@@ -1891,7 +2147,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "dades-valley.png"
+   "file": "dades-valley.png",
+   "lat": 31.37266,
+   "lng": -5.98664,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monkey Fingers Rocks",
@@ -1906,7 +2166,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "monkey-fingers-rocks.png"
+   "file": "monkey-fingers-rocks.png",
+   "lat": 31.44924,
+   "lng": -5.97012,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tinghir Oasis",
@@ -1921,7 +2185,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "tinghir-oasis.png"
+   "file": "tinghir-oasis.png",
+   "lat": 31.52076,
+   "lng": -5.53291,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lakes Isli and Tislit",
@@ -1981,7 +2249,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "ait-arbi-kasbahs.png"
+   "file": "ait-arbi-kasbahs.png",
+   "lat": 31.45291,
+   "lng": -5.96969,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Agoudal",
@@ -1996,7 +2268,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "agoudal.png"
+   "file": "agoudal.png",
+   "lat": 32.01242,
+   "lng": -5.48924,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ksar of Goulmima",
@@ -2011,7 +2287,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "ksar-of-goulmima.png"
+   "file": "ksar-of-goulmima.png",
+   "lat": 33.60082,
+   "lng": -7.6343,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ksar El Khorbat Oasis Museum",
@@ -2041,7 +2321,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 125,
-   "file": "draa-valley.png"
+   "file": "draa-valley.png",
+   "lat": 30.67659,
+   "lng": -6.29108,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Erg Chigaga Dunes",
@@ -2056,7 +2340,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "erg-chigaga-dunes.png"
+   "file": "erg-chigaga-dunes.png",
+   "lat": 29.8278,
+   "lng": -5.72828,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kasbah Tamnougalt",
@@ -2071,7 +2359,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "kasbah-tamnougalt.png"
+   "file": "kasbah-tamnougalt.png",
+   "lat": 30.67515,
+   "lng": -6.38808,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tamegroute Zaouia Library",
@@ -2086,7 +2378,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "tamegroute-zaouia-library.png"
+   "file": "tamegroute-zaouia-library.png",
+   "lat": 30.17908,
+   "lng": -5.54154,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tamegroute Green Pottery Workshops",
@@ -2116,7 +2412,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "mhamid-el-ghizlane.png"
+   "file": "mhamid-el-ghizlane.png",
+   "lat": 29.82733,
+   "lng": -5.72388,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Agdz",
@@ -2131,7 +2431,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "agdz.png"
+   "file": "agdz.png",
+   "lat": 30.69379,
+   "lng": -6.44523,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jbel Zagora Viewpoint",
@@ -2146,7 +2450,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "jbel-zagora-viewpoint.png"
+   "file": "jbel-zagora-viewpoint.png",
+   "lat": 30.79189,
+   "lng": -6.38527,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ksar Tissergate Museum",
@@ -2161,7 +2469,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "ksar-tissergate-museum.png"
+   "file": "ksar-tissergate-museum.png",
+   "lat": 31.07202,
+   "lng": -4.01212,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tinfou Dunes",
@@ -2176,7 +2488,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "tinfou-dunes.png"
+   "file": "tinfou-dunes.png",
+   "lat": 30.24093,
+   "lng": -5.60114,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Erg Lihoudi Dunes",
@@ -2191,7 +2507,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "erg-lihoudi-dunes.png"
+   "file": "erg-lihoudi-dunes.png",
+   "lat": 29.91276,
+   "lng": -5.6799,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Iriqui National Park",
@@ -2224,7 +2544,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "nekob-kasbahs.png"
+   "file": "nekob-kasbahs.png",
+   "lat": 30.75613,
+   "lng": -5.87479,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aït Ouazik Rock Engravings",
@@ -2273,7 +2597,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "merzouga.png"
+   "file": "merzouga.png",
+   "lat": 31.09992,
+   "lng": -4.01409,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Merzouga camel trek and desert camp",
@@ -2303,7 +2631,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "khamlia-gnaoua-village.png"
+   "file": "khamlia-gnaoua-village.png",
+   "lat": 31.03131,
+   "lng": -4.0049,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rissani Souk",
@@ -2318,7 +2650,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "rissani-souk.png"
+   "file": "rissani-souk.png",
+   "lat": 31.281,
+   "lng": -4.26617,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mausoleum of Moulay Ali Cherif",
@@ -2333,7 +2669,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "mausoleum-of-moulay-ali-cherif.png"
+   "file": "mausoleum-of-moulay-ali-cherif.png",
+   "lat": 31.27965,
+   "lng": -4.25306,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sijilmasa",
@@ -2366,7 +2706,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "ziz-gorges.png"
+   "file": "ziz-gorges.png",
+   "lat": 31.93341,
+   "lng": -4.42349,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ziz Valley",
@@ -2381,7 +2725,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "ziz-valley.png"
+   "file": "ziz-valley.png",
+   "lat": 31.76381,
+   "lng": -4.20368,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Blue Spring of Meski",
@@ -2411,7 +2759,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "dayet-srji-lake.png"
+   "file": "dayet-srji-lake.png",
+   "lat": 31.09583,
+   "lng": -4.05397,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Erfoud Date Festival",
@@ -2456,7 +2808,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 152,
-   "file": "taouz-rock-engravings.png"
+   "file": "taouz-rock-engravings.png",
+   "lat": 25.84537,
+   "lng": -12.251,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ksar El Fida Museum",
@@ -2688,7 +3044,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "royal-palace-of-fes.png"
+   "file": "royal-palace-of-fes.png",
+   "lat": 34.0553,
+   "lng": -4.99393,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mellah of Fes",
@@ -2703,7 +3063,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "mellah-of-fes.png"
+   "file": "mellah-of-fes.png",
+   "lat": 34.05455,
+   "lng": -4.98767,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ibn Danan Synagogue",
@@ -2754,7 +3118,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "fes-el-jdid.png"
+   "file": "fes-el-jdid.png",
+   "lat": 34.05751,
+   "lng": -4.99151,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Place Seffarine",
@@ -2769,7 +3137,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 170,
-   "file": "place-seffarine.png"
+   "file": "place-seffarine.png",
+   "lat": 34.0642,
+   "lng": -4.9728,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fes Festival of World Sacred Music",
@@ -2818,7 +3190,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "moulay-yacoub-thermal-baths.png"
+   "file": "moulay-yacoub-thermal-baths.png",
+   "lat": 34.08953,
+   "lng": -5.18355,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sidi Harazem Thermal Springs",
@@ -2885,7 +3261,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "moulay-idriss-zerhoun.png"
+   "file": "moulay-idriss-zerhoun.png",
+   "lat": 34.05519,
+   "lng": -5.52552,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mausoleum of Moulay Ismail",
@@ -2900,7 +3280,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "mausoleum-of-moulay-ismail.png"
+   "file": "mausoleum-of-moulay-ismail.png",
+   "lat": 33.89106,
+   "lng": -5.56271,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Heri es-Souani Royal Granaries",
@@ -2930,7 +3314,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "place-el-hedim.png"
+   "file": "place-el-hedim.png",
+   "lat": 33.89315,
+   "lng": -5.56571,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Meknes Medina",
@@ -2945,7 +3333,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 181,
-   "file": "meknes-medina.png"
+   "file": "meknes-medina.png",
+   "lat": 33.89476,
+   "lng": -5.56248,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dar Jamaï Museum",
@@ -2960,7 +3352,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "dar-jamai-museum.png"
+   "file": "dar-jamai-museum.png",
+   "lat": 33.89366,
+   "lng": -5.56658,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Agdal Basin of Meknes",
@@ -3012,7 +3408,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "ifrane.png"
+   "file": "ifrane.png",
+   "lat": 33.44728,
+   "lng": -5.10554,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ifrane Stone Lion",
@@ -3027,7 +3427,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 186,
-   "file": "ifrane-stone-lion.png"
+   "file": "ifrane-stone-lion.png",
+   "lat": 33.52842,
+   "lng": -5.10589,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ifrane National Park",
@@ -3090,7 +3494,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 190,
-   "file": "dayet-aoua.png"
+   "file": "dayet-aoua.png",
+   "lat": 33.65336,
+   "lng": -5.01124,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Michlifen Ski Resort",
@@ -3105,7 +3513,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "michlifen-ski-resort.png"
+   "file": "michlifen-ski-resort.png",
+   "lat": 33.41142,
+   "lng": -5.07841,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sefrou Medina",
@@ -3120,7 +3532,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "sefrou-medina.png"
+   "file": "sefrou-medina.png",
+   "lat": 35.56108,
+   "lng": -5.36493,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sefrou Cherry Festival",
@@ -3165,7 +3581,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 195,
-   "file": "aguelmame-sidi-ali.png"
+   "file": "aguelmame-sidi-ali.png",
+   "lat": 33.08473,
+   "lng": -4.99601,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Friouato Caves",
@@ -3180,7 +3600,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 196,
-   "file": "friouato-caves.png"
+   "file": "friouato-caves.png",
+   "lat": 34.10465,
+   "lng": -4.07248,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tazekka National Park",
@@ -3228,7 +3652,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "oum-er-rbia-springs.png"
+   "file": "oum-er-rbia-springs.png",
+   "lat": 33.02324,
+   "lng": -5.32616,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aguelmame Azigza",
@@ -3243,7 +3671,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "aguelmame-azigza.png"
+   "file": "aguelmame-azigza.png",
+   "lat": 32.96801,
+   "lng": -5.42837,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ain Asserdoun Springs",
@@ -3258,7 +3690,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 201,
-   "file": "ain-asserdoun-springs.png"
+   "file": "ain-asserdoun-springs.png",
+   "lat": 32.32445,
+   "lng": -6.33745,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ito Panorama",
@@ -3288,7 +3724,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "kasbah-ras-el-ain.png"
+   "file": "kasbah-ras-el-ain.png",
+   "lat": 31.98802,
+   "lng": -8.52436,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chefchaouen Medina",
@@ -3336,7 +3776,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "chefchaouen-kasbah.png"
+   "file": "chefchaouen-kasbah.png",
+   "lat": 35.16862,
+   "lng": -5.2618,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ras El Maa Waterfall",
@@ -3385,7 +3829,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "akchour-waterfalls.png"
+   "file": "akchour-waterfalls.png",
+   "lat": 35.24264,
+   "lng": -5.18186,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "God's Bridge",
@@ -3400,7 +3848,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "gods-bridge.png"
+   "file": "gods-bridge.png",
+   "lat": 35.22823,
+   "lng": -5.17551,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Talassemtane National Park",
@@ -3451,7 +3903,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "quemado-beach.png"
+   "file": "quemado-beach.png",
+   "lat": 35.24378,
+   "lng": -3.92647,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cala Iris",
@@ -3466,7 +3922,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "cala-iris.png"
+   "file": "cala-iris.png",
+   "lat": 35.14913,
+   "lng": -4.36847,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grand Mosque of Chefchaouen",
@@ -3518,7 +3978,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "cap-spartel-lighthouse.png"
+   "file": "cap-spartel-lighthouse.png",
+   "lat": 35.79104,
+   "lng": -5.92368,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tangier Medina",
@@ -3533,7 +3997,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "tangier-medina.png"
+   "file": "tangier-medina.png",
+   "lat": 35.78386,
+   "lng": -5.81088,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tangier Kasbah",
@@ -3548,7 +4016,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 219,
-   "file": "tangier-kasbah.png"
+   "file": "tangier-kasbah.png",
+   "lat": 35.78786,
+   "lng": -5.81237,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grand Socco",
@@ -3563,7 +4035,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "grand-socco.png"
+   "file": "grand-socco.png",
+   "lat": 35.7843,
+   "lng": -5.81309,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Petit Socco",
@@ -3578,7 +4054,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 221,
-   "file": "petit-socco.png"
+   "file": "petit-socco.png",
+   "lat": 35.78549,
+   "lng": -5.81059,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "American Legation Museum",
@@ -3611,7 +4091,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "cafe-hafa.png"
+   "file": "cafe-hafa.png",
+   "lat": 35.7914,
+   "lng": -5.82198,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Perdicaris Park",
@@ -3626,7 +4110,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 224,
-   "file": "perdicaris-park.png"
+   "file": "perdicaris-park.png",
+   "lat": 35.78558,
+   "lng": -5.89462,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Asilah Medina",
@@ -3641,7 +4129,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "asilah-medina.png"
+   "file": "asilah-medina.png",
+   "lat": 35.46553,
+   "lng": -6.03817,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Asilah Arts Festival",
@@ -3656,7 +4148,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "asilah-arts-festival.png"
+   "file": "asilah-arts-festival.png",
+   "lat": 35.7836,
+   "lng": -5.76551,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tetouan Medina",
@@ -3671,7 +4167,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "tetouan-medina.png"
+   "file": "tetouan-medina.png",
+   "lat": 35.57111,
+   "lng": -5.36755,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Martil Beach",
@@ -3686,7 +4186,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "martil-beach.png"
+   "file": "martil-beach.png",
+   "lat": 35.62273,
+   "lng": -5.27146,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "The Ruins of Lixus",
@@ -3720,7 +4224,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "jbel-musa.png"
+   "file": "jbel-musa.png",
+   "lat": 35.89895,
+   "lng": -5.41296,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gran Teatro Cervantes",
@@ -3773,7 +4281,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 233,
-   "file": "cap-malabata-lighthouse.png"
+   "file": "cap-malabata-lighthouse.png",
+   "lat": 35.81677,
+   "lng": -5.74968,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Achakkar Beach",
@@ -3788,7 +4300,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "achakkar-beach.png"
+   "file": "achakkar-beach.png",
+   "lat": 35.76674,
+   "lng": -5.92827,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paradise Beach of Asilah",
@@ -3803,7 +4319,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "paradise-beach-of-asilah.png"
+   "file": "paradise-beach-of-asilah.png",
+   "lat": 35.41553,
+   "lng": -6.06587,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hassan II Square of Tetouan",
@@ -3818,7 +4338,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "hassan-ii-square-of-tetouan.png"
+   "file": "hassan-ii-square-of-tetouan.png",
+   "lat": 35.16849,
+   "lng": -5.26995,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cabo Negro Beach",
@@ -3833,7 +4357,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 237,
-   "file": "cabo-negro-beach.png"
+   "file": "cabo-negro-beach.png",
+   "lat": 35.65865,
+   "lng": -5.29413,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Larache Medina",
@@ -3848,7 +4376,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "larache-medina.png"
+   "file": "larache-medina.png",
+   "lat": 35.19728,
+   "lng": -6.15157,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saïdia Beach",
@@ -3863,7 +4395,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "saidia-beach.png"
+   "file": "saidia-beach.png",
+   "lat": 35.11063,
+   "lng": -2.30375,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oujda Medina",
@@ -3878,7 +4414,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "oujda-medina.png"
+   "file": "oujda-medina.png",
+   "lat": 34.67859,
+   "lng": -1.91199,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zegzel Gorges",
@@ -3893,7 +4433,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "zegzel-gorges.png"
+   "file": "zegzel-gorges.png",
+   "lat": 34.93751,
+   "lng": -2.33245,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grotte du Chameau",
@@ -3908,7 +4452,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "grotte-du-chameau.png"
+   "file": "grotte-du-chameau.png",
+   "lat": 34.83828,
+   "lng": -2.35602,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marchica Lagoon",
@@ -3923,7 +4471,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 243,
-   "file": "marchica-lagoon.png"
+   "file": "marchica-lagoon.png",
+   "lat": 35.20701,
+   "lng": -2.91255,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cap des Trois Fourches",
@@ -3938,7 +4490,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 244,
-   "file": "cap-des-trois-fourches.png"
+   "file": "cap-des-trois-fourches.png",
+   "lat": 35.43928,
+   "lng": -2.95902,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Figuig Oasis",
@@ -3953,7 +4509,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 245,
-   "file": "figuig-oasis.png"
+   "file": "figuig-oasis.png",
+   "lat": 32.53545,
+   "lng": -3.44205,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bab Sidi Abdelwahab",
@@ -3968,7 +4528,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 246,
-   "file": "bab-sidi-abdelwahab.png"
+   "file": "bab-sidi-abdelwahab.png",
+   "lat": 34.67992,
+   "lng": -1.91006,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sidi Yahya Oasis",
@@ -3983,7 +4547,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "sidi-yahya-oasis.png"
+   "file": "sidi-yahya-oasis.png",
+   "lat": 34.66594,
+   "lng": -1.86277,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Beni Snassen Mountains",
@@ -3998,7 +4566,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 248,
-   "file": "beni-snassen-mountains.png"
+   "file": "beni-snassen-mountains.png",
+   "lat": 34.93411,
+   "lng": -2.32549,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taforalt Cave",
@@ -4050,7 +4622,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 251,
-   "file": "skala-de-la-ville.png"
+   "file": "skala-de-la-ville.png",
+   "lat": 31.5142,
+   "lng": -9.7724,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Skala du Port of Essaouira",
@@ -4083,7 +4659,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 253,
-   "file": "essaouira-beach.png"
+   "file": "essaouira-beach.png",
+   "lat": 31.49645,
+   "lng": -9.76373,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mogador Island",
@@ -4132,7 +4712,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "sidi-kaouki-beach.png"
+   "file": "sidi-kaouki-beach.png",
+   "lat": 31.35087,
+   "lng": -9.79466,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Safi Pottery Hill",
@@ -4147,7 +4731,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "safi-pottery-hill.png"
+   "file": "safi-pottery-hill.png",
+   "lat": 31.62546,
+   "lng": -8.07782,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tree-climbing goats of the Essaouira road",
@@ -4177,7 +4765,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "bayt-dakira.png"
+   "file": "bayt-dakira.png",
+   "lat": 31.62933,
+   "lng": -8.06012,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kechla of Safi",
@@ -4192,7 +4784,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 260,
-   "file": "kechla-of-safi.png"
+   "file": "kechla-of-safi.png",
+   "lat": 31.62936,
+   "lng": -7.98878,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Legzira Beach",
@@ -4278,7 +4874,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 265,
-   "file": "anchor-point.png"
+   "file": "anchor-point.png",
+   "lat": 30.54528,
+   "lng": -9.72679,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Agadir Oufella Kasbah",
@@ -4293,7 +4893,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "agadir-oufella-kasbah.png"
+   "file": "agadir-oufella-kasbah.png",
+   "lat": 30.42974,
+   "lng": -9.62476,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Souk El Had",
@@ -4327,7 +4931,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 268,
-   "file": "imsouane-bay.png"
+   "file": "imsouane-bay.png",
+   "lat": 30.84026,
+   "lng": -9.81978,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Souss-Massa National Park",
@@ -4360,7 +4968,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 270,
-   "file": "taroudant-medina.png"
+   "file": "taroudant-medina.png",
+   "lat": 30.46998,
+   "lng": -8.88399,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ramparts of Taroudant",
@@ -4375,7 +4987,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 271,
-   "file": "ramparts-of-taroudant.png"
+   "file": "ramparts-of-taroudant.png",
+   "lat": 35.75207,
+   "lng": -5.80784,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tiznit Medina",
@@ -4390,7 +5006,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "tiznit-medina.png"
+   "file": "tiznit-medina.png",
+   "lat": 31.62712,
+   "lng": -7.98797,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mirleft",
@@ -4405,7 +5025,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "mirleft.png"
+   "file": "mirleft.png",
+   "lat": 29.57971,
+   "lng": -10.03173,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sidi Ifni",
@@ -4420,7 +5044,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 274,
-   "file": "sidi-ifni.png"
+   "file": "sidi-ifni.png",
+   "lat": 29.37913,
+   "lng": -10.17156,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tafraoute",
@@ -4435,7 +5063,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "tafraoute.png"
+   "file": "tafraoute.png",
+   "lat": 35.11462,
+   "lng": -4.92086,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Painted Rocks of Tafraoute",
@@ -4465,7 +5097,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 277,
-   "file": "ameln-valley.png"
+   "file": "ameln-valley.png",
+   "lat": 29.75359,
+   "lng": -8.96667,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Crocoparc",
@@ -4480,7 +5116,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 278,
-   "file": "crocoparc.png"
+   "file": "crocoparc.png",
+   "lat": 30.38938,
+   "lng": -9.48403,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Amazigh Heritage Museum",
@@ -4495,7 +5135,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 279,
-   "file": "amazigh-heritage-museum.png"
+   "file": "amazigh-heritage-museum.png",
+   "lat": 30.41604,
+   "lng": -9.59711,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tiout Oasis",
@@ -4510,7 +5154,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 280,
-   "file": "tiout-oasis.png"
+   "file": "tiout-oasis.png",
+   "lat": 30.39072,
+   "lng": -8.6918,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Saffron fields of Taliouine",
@@ -4540,7 +5188,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 282,
-   "file": "ait-mansour-gorge.png"
+   "file": "ait-mansour-gorge.png",
+   "lat": 29.54203,
+   "lng": -8.86743,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tata Oasis",
@@ -4555,7 +5207,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 283,
-   "file": "tata-oasis.png"
+   "file": "tata-oasis.png",
+   "lat": 29.74412,
+   "lng": -7.97316,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rock Engravings of Akka",
@@ -4570,7 +5226,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 284,
-   "file": "rock-engravings-of-akka.png"
+   "file": "rock-engravings-of-akka.png",
+   "lat": 25.84537,
+   "lng": -12.251,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dakhla Lagoon",
@@ -4618,7 +5278,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 287,
-   "file": "white-dune-of-dakhla.png"
+   "file": "white-dune-of-dakhla.png",
+   "lat": 23.80715,
+   "lng": -15.73439,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Khenifiss National Park",
@@ -4670,7 +5334,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 290,
-   "file": "guelmim-camel-market.png"
+   "file": "guelmim-camel-market.png",
+   "lat": 28.98198,
+   "lng": -10.07443,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plage Blanche",
@@ -4685,7 +5353,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 291,
-   "file": "plage-blanche.png"
+   "file": "plage-blanche.png",
+   "lat": 28.99609,
+   "lng": -10.55931,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tan-Tan Moussem",
@@ -4745,7 +5417,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 295,
-   "file": "casa-del-mar.png"
+   "file": "casa-del-mar.png",
+   "lat": 27.94621,
+   "lng": -12.93096,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Spanish Cathedral of Laâyoune",
@@ -4775,7 +5451,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 297,
-   "file": "boujdour-lighthouse.png"
+   "file": "boujdour-lighthouse.png",
+   "lat": 26.12634,
+   "lng": -14.48365,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zaouia of Ma el-Aïnin",
@@ -4790,7 +5470,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 298,
-   "file": "zaouia-of-ma-el-ainin.png"
+   "file": "zaouia-of-ma-el-ainin.png",
+   "lat": 26.74238,
+   "lng": -11.68012,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tighmert Oasis",
@@ -4805,7 +5489,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 299,
-   "file": "tighmert-oasis.png"
+   "file": "tighmert-oasis.png",
+   "lat": 28.94525,
+   "lng": -9.94491,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort Bou Jerif",
@@ -4820,7 +5508,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 300,
-   "file": "fort-bou-jerif.png"
+   "file": "fort-bou-jerif.png",
+   "lat": 29.09196,
+   "lng": -10.33332,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

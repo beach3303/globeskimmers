@@ -69,7 +69,7 @@
   "stampable_today": 106,
   "to_promote": 28,
   "to_insert": 199,
-  "pinned": 0
+  "pinned": 159
  },
  "DE": {
   "country": "Germany",
@@ -225,7 +225,7 @@
   "stampable_today": 62,
   "to_promote": 17,
   "to_insert": 211,
-  "pinned": 0
+  "pinned": 173
  },
  "MO": {
   "country": "Macau",
@@ -273,7 +273,19 @@
   "stampable_today": 122,
   "to_promote": 17,
   "to_insert": 150,
-  "pinned": 0
+  "pinned": 136
+ },
+ "NZ": {
+  "country": "New Zealand",
+  "folder": "new-zealand",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 350,
+  "to_draw": 330,
+  "stampable_today": 71,
+  "to_promote": 62,
+  "to_insert": 197,
+  "pinned": 188
  },
  "PE": {
   "country": "Peru",

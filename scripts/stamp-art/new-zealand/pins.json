@@ -1,0 +1,1363 @@
+{
+"zealandia-ecosanctuary": {
+"lat": -41.2907,
+"lng": 174.75282,
+"qid": null,
+"src": "photon",
+"label": "Zealandia Ecosanctuary"
+},
+"mount-victoria-lookout": {
+"lat": -41.29604,
+"lng": 174.79432,
+"qid": null,
+"src": "photon",
+"label": "Mount Victoria Lookout"
+},
+"cuba-street": {
+"lat": -41.29428,
+"lng": 174.77516,
+"qid": null,
+"src": "photon",
+"label": "Cuba Street"
+},
+"oriental-bay": {
+"lat": -41.29184,
+"lng": 174.79392,
+"qid": null,
+"src": "photon",
+"label": "Oriental Bay"
+},
+"wellington-botanic-garden": {
+"lat": -41.28254,
+"lng": 174.76686,
+"qid": null,
+"src": "photon",
+"label": "Wellington Botanic Garden"
+},
+"wellington-waterfront": {
+"lat": -41.2911,
+"lng": 174.79478,
+"qid": null,
+"src": "photon",
+"label": "Waterfront Shared Path"
+},
+"world-of-wearableart-show": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kapiti-island": {
+"lat": -40.89113,
+"lng": 174.98067,
+"qid": null,
+"src": "photon",
+"label": "Kapiti Island Ferry Departure Point"
+},
+"martinborough-wine-village": {
+"lat": -41.21828,
+"lng": 175.46027,
+"qid": null,
+"src": "photon",
+"label": "karahui wine bar & eatery"
+},
+"castlepoint-lighthouse": {
+"lat": -40.90045,
+"lng": 176.23146,
+"qid": null,
+"src": "photon",
+"label": "Castlepoint Lighthouse"
+},
+"waiheke-island": {
+"lat": -36.79311,
+"lng": 175.08839,
+"qid": null,
+"src": "photon",
+"label": "Waiheke Island"
+},
+"piha-beach": {
+"lat": -36.94427,
+"lng": 174.4634,
+"qid": null,
+"src": "photon",
+"label": "North Piha Beach"
+},
+"devonport": {
+"lat": -36.82973,
+"lng": 174.79754,
+"qid": null,
+"src": "photon",
+"label": "Devonport"
+},
+"britomart": {
+"lat": -36.84443,
+"lng": 174.76864,
+"qid": null,
+"src": "photon",
+"label": "Britomart"
+},
+"ponsonby-road": {
+"lat": -36.85903,
+"lng": 174.75151,
+"qid": null,
+"src": "photon",
+"label": "Ponsonby Road"
+},
+"karangahape-road": {
+"lat": -36.85798,
+"lng": 174.76231,
+"qid": null,
+"src": "photon",
+"label": "Karangahape Road"
+},
+"muriwai-gannet-colony": {
+"lat": -36.8333,
+"lng": 174.42429,
+"qid": null,
+"src": "photon",
+"label": "Gannet colony"
+},
+"waitakere-ranges": {
+"lat": -36.98294,
+"lng": 174.44924,
+"qid": null,
+"src": "photon",
+"label": "Waitākere Ranges"
+},
+"kitekite-falls": {
+"lat": -36.96091,
+"lng": 174.4887,
+"qid": null,
+"src": "photon",
+"label": "Kitekite Falls"
+},
+"great-barrier-island": {
+"lat": -36.19865,
+"lng": 175.07959,
+"qid": null,
+"src": "photon",
+"label": "Little Barrier Island"
+},
+"auckland-lantern-festival": {
+"lat": -36.87162,
+"lng": 174.61067,
+"qid": null,
+"src": "photon",
+"label": "Lantern Court"
+},
+"north-head-maungauika": {
+"lat": -36.82771,
+"lng": 174.81236,
+"qid": null,
+"src": "photon",
+"label": "North Head"
+},
+"new-zealand-maritime-museum": {
+"lat": -36.84153,
+"lng": 174.7634,
+"qid": null,
+"src": "photon",
+"label": "New Zealand Maritime Museum"
+},
+"matakana-village": {
+"lat": -36.3517,
+"lng": 174.71787,
+"qid": null,
+"src": "photon",
+"label": "Matakana Village Farmers Market"
+},
+"hole-in-the-rock": {
+"lat": -35.16566,
+"lng": 174.33906,
+"qid": null,
+"src": "photon",
+"label": "Hole in the Rock"
+},
+"te-paki-sand-dunes": {
+"lat": -34.54,
+"lng": 172.77,
+"qid": "Q97024124",
+"src": "wikidata",
+"label": "Te Paki Sand Dunes"
+},
+"russell": {
+"lat": -35.26183,
+"lng": 174.12088,
+"qid": null,
+"src": "osm",
+"label": "Russell Wharf, Kororāreka / Russell, Bay of Islands, Far North District, Northla"
+},
+"paihia": {
+"lat": -35.28124,
+"lng": 174.09209,
+"qid": null,
+"src": "photon",
+"label": "Paihia"
+},
+"kerikeri-stone-store": {
+"lat": -35.21778,
+"lng": 173.96268,
+"qid": null,
+"src": "photon",
+"label": "Stone Store"
+},
+"rainbow-falls": {
+"lat": -35.21422,
+"lng": 173.9421,
+"qid": null,
+"src": "photon",
+"label": "Rainbow Falls"
+},
+"poor-knights-islands": {
+"lat": -35.56674,
+"lng": 174.706,
+"qid": null,
+"src": "photon",
+"label": "Poor Knights Islands Marine Reserve"
+},
+"urupukapuka-island": {
+"lat": -35.21561,
+"lng": 174.23421,
+"qid": null,
+"src": "photon",
+"label": "Urupukapuka Island"
+},
+"waitangi-day": {
+"lat": -35.27741,
+"lng": 174.08279,
+"qid": null,
+"src": "photon",
+"label": "Waitangi Roundabout"
+},
+"hundertwasser-toilets": {
+"lat": -35.37993,
+"lng": 174.06702,
+"qid": null,
+"src": "photon",
+"label": "Hundertwasser Toilets"
+},
+"new-chums-beach": {
+"lat": -36.69716,
+"lng": 175.60576,
+"qid": null,
+"src": "photon",
+"label": "Wainuiototo / New Chums Beach"
+},
+"the-pinnacles-kauaeranga-valley": {
+"lat": -37.15877,
+"lng": 175.58666,
+"qid": null,
+"src": "photon",
+"label": "Kauaeranga Valley Road"
+},
+"karangahake-gorge": {
+"lat": -37.42319,
+"lng": 175.7251,
+"qid": null,
+"src": "photon",
+"label": "Karangahake Gorge"
+},
+"whitianga": {
+"lat": -36.8419,
+"lng": 175.7068,
+"qid": null,
+"src": "photon",
+"label": "Whitianga Harbour"
+},
+"hahei-beach": {
+"lat": -36.83866,
+"lng": 175.80742,
+"qid": null,
+"src": "photon",
+"label": "Hahei Beach"
+},
+"l-p-bottle": {
+"lat": -37.38318,
+"lng": 175.67432,
+"qid": null,
+"src": "photon",
+"label": "Big Lemon & Paeroa Bottle"
+},
+"coromandel-town": {
+"lat": -36.75964,
+"lng": 175.49754,
+"qid": null,
+"src": "photon",
+"label": "Coromandel Town Supply"
+},
+"waihi-beach": {
+"lat": -37.42901,
+"lng": 175.96075,
+"qid": null,
+"src": "photon",
+"label": "Waihi Beach"
+},
+"raglan": {
+"lat": -37.79977,
+"lng": 174.86825,
+"qid": null,
+"src": "photon",
+"label": "Raglan"
+},
+"manu-bay": {
+"lat": -37.82123,
+"lng": 174.81744,
+"qid": null,
+"src": "photon",
+"label": "Manu Bay"
+},
+"wairere-falls": {
+"lat": -37.73419,
+"lng": 175.87957,
+"qid": null,
+"src": "photon",
+"label": "Wairere Falls"
+},
+"te-waihou-walkway-blue-spring": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mangapohue-natural-bridge": {
+"lat": -38.25962,
+"lng": 174.90125,
+"qid": null,
+"src": "photon",
+"label": "Mangapohue Natural Bridge"
+},
+"te-aroha-mineral-spas": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sanctuary-mountain-maungatautari": {
+"lat": -38.05601,
+"lng": 175.56035,
+"qid": null,
+"src": "photon",
+"label": "Sanctuary Mountain Maungatautari Visitor Centre"
+},
+"mount-maunganui": {
+"lat": -37.63802,
+"lng": 176.18388,
+"qid": null,
+"src": "photon",
+"label": "Mount Maunganui"
+},
+"whakaari-white-island": {
+"lat": -37.52006,
+"lng": 177.18141,
+"qid": null,
+"src": "photon",
+"label": "White Island"
+},
+"whakarewarewa-living-maori-village": {
+"lat": -38.16105,
+"lng": 176.25646,
+"qid": null,
+"src": "photon",
+"label": "Whakarewarewa Living village"
+},
+"tamaki-maori-village": {
+"lat": -38.13692,
+"lng": 176.25605,
+"qid": null,
+"src": "photon",
+"label": "Te Pā Tū"
+},
+"government-gardens": {
+"lat": -38.13473,
+"lng": 176.25792,
+"qid": null,
+"src": "photon",
+"label": "Government Gardens"
+},
+"rotorua-museum": {
+"lat": -38.1356,
+"lng": 176.2591,
+"qid": null,
+"src": "photon",
+"label": "Rotorua Museum"
+},
+"lake-rotorua": {
+"lat": -38.08669,
+"lng": 176.27159,
+"qid": null,
+"src": "photon",
+"label": "Lake Rotorua"
+},
+"hells-gate-geothermal-park": {
+"lat": -38.06532,
+"lng": 176.3606,
+"qid": null,
+"src": "photon",
+"label": "Hells Gate Thermal Park"
+},
+"kerosene-creek": {
+"lat": -38.33424,
+"lng": 176.38171,
+"qid": null,
+"src": "photon",
+"label": "Kerosene Creek"
+},
+"lake-tarawera": {
+"lat": -38.20537,
+"lng": 176.41816,
+"qid": null,
+"src": "photon",
+"label": "Lake Tarawera"
+},
+"mount-tarawera": {
+"lat": -38.22465,
+"lng": 176.51159,
+"qid": null,
+"src": "photon",
+"label": "Mount Tarawera"
+},
+"buried-village-of-te-wairoa": {
+"lat": -38.21298,
+"lng": 176.36321,
+"qid": null,
+"src": "osm",
+"label": "Buried Village, 1180, Tarawera Road, Punaromia, Lake Tarawera, Rotorua Lakes Dis"
+},
+"kaituna-river-rafting": {
+"lat": -38.01539,
+"lng": 176.34506,
+"qid": null,
+"src": "photon",
+"label": "Kaituna Cascades Rafting Company"
+},
+"papamoa-beach": {
+"lat": -37.69312,
+"lng": 176.27505,
+"qid": null,
+"src": "photon",
+"label": "Papamoa Beach Road"
+},
+"zorb-rotorua": {
+"lat": -38.08214,
+"lng": 176.18811,
+"qid": null,
+"src": "photon",
+"label": "ZORB"
+},
+"lake-taupo": {
+"lat": -38.70061,
+"lng": 176.1101,
+"qid": null,
+"src": "photon",
+"label": "Lake Taupo Industrial Park"
+},
+"mine-bay-maori-rock-carvings": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"aratiatia-rapids": {
+"lat": -38.61846,
+"lng": 176.13443,
+"qid": null,
+"src": "photon",
+"label": "Aratiatia Rapids Scenic Reserve"
+},
+"skydive-taupo": {
+"lat": -38.74036,
+"lng": 176.07688,
+"qid": null,
+"src": "photon",
+"label": "Taupo Skydive"
+},
+"chateau-tongariro": {
+"lat": -39.19994,
+"lng": 175.53958,
+"qid": null,
+"src": "photon",
+"label": "Chateau Tongariro"
+},
+"ohakune-carrot": {
+"lat": -39.42004,
+"lng": 175.40372,
+"qid": null,
+"src": "photon",
+"label": "Ohakune Carrot"
+},
+"napier-art-deco": {
+"lat": -39.48887,
+"lng": 176.91772,
+"qid": null,
+"src": "photon",
+"label": "Art Deco Napier (3)"
+},
+"te-mata-peak": {
+"lat": -39.69619,
+"lng": 176.90759,
+"qid": null,
+"src": "photon",
+"label": "Te Mata Peak Road"
+},
+"napier-marine-parade": {
+"lat": -39.50969,
+"lng": 176.91807,
+"qid": null,
+"src": "photon",
+"label": "Marine Parade Napier PDS"
+},
+"art-deco-festival": {
+"lat": -39.48887,
+"lng": 176.91772,
+"qid": null,
+"src": "photon",
+"label": "Art Deco Napier (3)"
+},
+"lake-waikaremoana": {
+"lat": -38.76191,
+"lng": 177.10208,
+"qid": null,
+"src": "photon",
+"label": "Lake Waikaremoana"
+},
+"east-cape-lighthouse": {
+"lat": -37.63616,
+"lng": 178.36125,
+"qid": null,
+"src": "photon",
+"label": "Te Araroa NZMCA Park East Cape"
+},
+"tolaga-bay-wharf": {
+"lat": -38.38045,
+"lng": 178.32076,
+"qid": null,
+"src": "photon",
+"label": "Tolaga Bay Wharf"
+},
+"rere-rockslide": {
+"lat": -38.53908,
+"lng": 177.59066,
+"qid": null,
+"src": "photon",
+"label": "Rere Falls & Rockslides"
+},
+"mount-hikurangi": {
+"lat": -37.90348,
+"lng": 178.0605,
+"qid": null,
+"src": "photon",
+"label": "Mount Hikurangi Whakairo"
+},
+"rhythm-and-vines": {
+"lat": -38.59082,
+"lng": 177.96243,
+"qid": null,
+"src": "photon",
+"label": "Rhythm and Vines Music Festival"
+},
+"mahia-peninsula": {
+"lat": -39.13361,
+"lng": 177.87834,
+"qid": null,
+"src": "photon",
+"label": "Mahia Peninsula Scenic Reserve"
+},
+"titirangi-kaiti-hill": {
+"lat": -38.67943,
+"lng": 178.03151,
+"qid": null,
+"src": "photon",
+"label": "Kaiti Hill Battery"
+},
+"pouakai-tarns": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"len-lye-centre": {
+"lat": -39.05865,
+"lng": 174.07002,
+"qid": null,
+"src": "photon",
+"label": "Govett-Brewster Art Gallery and Len Lye Centre"
+},
+"te-rewa-rewa-bridge": {
+"lat": -39.03778,
+"lng": 174.11228,
+"qid": null,
+"src": "photon",
+"label": "Te Rewa Rewa Bridge"
+},
+"new-plymouth-coastal-walkway": {
+"lat": -39.03837,
+"lng": 174.11061,
+"qid": null,
+"src": "photon",
+"label": "Coastal Walkway"
+},
+"forgotten-world-highway": {
+"lat": -39.10174,
+"lng": 174.76024,
+"qid": "Q1239300",
+"src": "wikidata",
+"label": "New Zealand State Highway 43"
+},
+"whangamomona": {
+"lat": -39.14481,
+"lng": 174.73585,
+"qid": null,
+"src": "photon",
+"label": "Republic of Whangamomona"
+},
+"three-sisters-and-elephant-rock": {
+"lat": -38.81735,
+"lng": 174.59125,
+"qid": null,
+"src": "photon",
+"label": "Three Sisters and Elephant Rock Parking"
+},
+"womad-new-zealand": {
+"lat": -39.05799,
+"lng": 174.08065,
+"qid": null,
+"src": "photon",
+"label": "New Plymouth"
+},
+"bridge-to-nowhere": {
+"lat": -39.33677,
+"lng": 174.99019,
+"qid": null,
+"src": "photon",
+"label": "Bridge to Nowhere Lodge"
+},
+"durie-hill-elevator": {
+"lat": -39.93666,
+"lng": 175.06081,
+"qid": null,
+"src": "photon",
+"label": "Durie Hill Elevator"
+},
+"te-apiti-manawatu-gorge": {
+"lat": -40.31782,
+"lng": 175.80003,
+"qid": null,
+"src": "photon",
+"label": "Te Āpiti / Manawatū Gorge"
+},
+"tui-brewery": {
+"lat": -40.42321,
+"lng": 175.86464,
+"qid": null,
+"src": "photon",
+"label": "Tui Brewery Museum"
+},
+"marlborough-sounds": {
+"lat": -41.28894,
+"lng": 174.00888,
+"qid": null,
+"src": "photon",
+"label": "Marlborough Sounds Adventure Company"
+},
+"queen-charlotte-track": {
+"lat": -41.27275,
+"lng": 174.00476,
+"qid": null,
+"src": "photon",
+"label": "Queen Charlotte Sound Viewpoint"
+},
+"picton": {
+"lat": -41.29092,
+"lng": 174.00691,
+"qid": null,
+"src": "photon",
+"label": "Picton"
+},
+"marlborough-wine-region": {
+"lat": -41.50896,
+"lng": 173.95984,
+"qid": null,
+"src": "photon",
+"label": "Fidelio Cafe and Wine Bar"
+},
+"cloudy-bay-vineyards": {
+"lat": -41.45329,
+"lng": 174.09149,
+"qid": null,
+"src": "photon",
+"label": "Cloudy Bay"
+},
+"pelorus-bridge": {
+"lat": -41.29657,
+"lng": 173.57527,
+"qid": null,
+"src": "photon",
+"label": "Rai River"
+},
+"farewell-spit": {
+"lat": -40.53114,
+"lng": 172.97047,
+"qid": null,
+"src": "photon",
+"label": "Onetahua / Farewell Spit"
+},
+"split-apple-rock": {
+"lat": -41.01832,
+"lng": 173.02022,
+"qid": null,
+"src": "photon",
+"label": "Split Apple Rock"
+},
+"kaiteriteri-beach": {
+"lat": -41.03602,
+"lng": 173.01574,
+"qid": null,
+"src": "photon",
+"label": "Kaiteriteri Beach Motor Camp"
+},
+"lake-rotoiti": {
+"lat": -41.83483,
+"lng": 172.84171,
+"qid": null,
+"src": "photon",
+"label": "Lake Rotoiti"
+},
+"heaphy-track": {
+"lat": -41.28277,
+"lng": 173.2866,
+"qid": null,
+"src": "photon",
+"label": "Collingwood Track"
+},
+"mapua-wharf": {
+"lat": -41.25651,
+"lng": 173.10194,
+"qid": null,
+"src": "photon",
+"label": "Mapua Wharf"
+},
+"rotomairewhenua-blue-lake": {
+"lat": -42.04162,
+"lng": 172.62866,
+"qid": null,
+"src": "photon",
+"label": "Nelson Lakes National Park"
+},
+"kaikoura-peninsula-walkway": {
+"lat": -42.42926,
+"lng": 173.70942,
+"qid": null,
+"src": "photon",
+"label": "Kaikoura Seal Colony"
+},
+"point-kean-seal-colony": {
+"lat": -44.33023,
+"lng": 167.99713,
+"qid": null,
+"src": "photon",
+"label": "Long Reef Point Seal Colony"
+},
+"coastal-pacific-train": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nins-bin": {
+"lat": -42.26461,
+"lng": 173.80769,
+"qid": null,
+"src": "photon",
+"label": "Nins Bin Crayfish"
+},
+"tranzalpine-train": {
+"lat": -43.53373,
+"lng": 172.63404,
+"qid": null,
+"src": "photon",
+"label": "Hikari Sushi Train"
+},
+"hagley-park": {
+"lat": -43.52762,
+"lng": 172.62025,
+"qid": null,
+"src": "photon",
+"label": "Hagley Park"
+},
+"christchurch-tram": {
+"lat": -43.53088,
+"lng": 172.63568,
+"qid": null,
+"src": "photon",
+"label": "Christchurch Tram"
+},
+"riverside-market": {
+"lat": -43.53391,
+"lng": 172.634,
+"qid": null,
+"src": "photon",
+"label": "Riverside Market"
+},
+"new-regent-street": {
+"lat": -43.52931,
+"lng": 172.6387,
+"qid": null,
+"src": "photon",
+"label": "New Regent Street"
+},
+"lyttelton": {
+"lat": -43.60247,
+"lng": 172.72057,
+"qid": null,
+"src": "photon",
+"label": "Lyttelton"
+},
+"port-hills": {
+"lat": -43.5714,
+"lng": 172.69391,
+"qid": null,
+"src": "photon",
+"label": "Port Hills Road"
+},
+"castle-hill-kura-tawhiti": {
+"lat": -43.2255,
+"lng": 171.71481,
+"qid": null,
+"src": "photon",
+"label": "Kura Tāwhiti Scenic Reserve"
+},
+"devils-punchbowl-falls": {
+"lat": -42.9328,
+"lng": 171.56825,
+"qid": null,
+"src": "photon",
+"label": "Devils Punchbowl Falls"
+},
+"akaroa": {
+"lat": -43.80432,
+"lng": 172.96783,
+"qid": null,
+"src": "photon",
+"label": "Akaroa"
+},
+"akaroa-harbour-dolphin-cruise": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mount-hutt": {
+"lat": -43.59558,
+"lng": 171.53362,
+"qid": null,
+"src": "photon",
+"label": "Mount Hutt Methven Airfield"
+},
+"mount-sunday": {
+"lat": -43.54782,
+"lng": 170.89289,
+"qid": null,
+"src": "photon",
+"label": "Mount Sunday"
+},
+"185-empty-chairs": {
+"lat": -43.53329,
+"lng": 172.64298,
+"qid": "Q31825029",
+"src": "wikidata",
+"label": "185 chairs"
+},
+"lake-pukaki": {
+"lat": -44.1901,
+"lng": 170.1398,
+"qid": null,
+"src": "photon",
+"label": "Lake Pukaki Information Centre"
+},
+"hooker-valley-track": {
+"lat": -43.71837,
+"lng": 170.09836,
+"qid": null,
+"src": "photon",
+"label": "Hooker Valley Track"
+},
+"clay-cliffs": {
+"lat": -44.49138,
+"lng": 169.97297,
+"qid": null,
+"src": "photon",
+"label": "Clay Cliffs Lane"
+},
+"alps-2-ocean-cycle-trail": {
+"lat": -44.20193,
+"lng": 170.14626,
+"qid": null,
+"src": "photon",
+"label": "Alps 2 Ocean Track - Te Araroa Trail"
+},
+"mueller-hut-route": {
+"lat": -43.714,
+"lng": 170.0744,
+"qid": null,
+"src": "photon",
+"label": "Mueller Hut Route"
+},
+"kea-point": {
+"lat": -43.72564,
+"lng": 170.09135,
+"qid": null,
+"src": "photon",
+"label": "Kea Point Track"
+},
+"hokitika-beach": {
+"lat": -42.69246,
+"lng": 170.98995,
+"qid": null,
+"src": "photon",
+"label": "Hokitika Beach"
+},
+"oparara-basin-arches": {
+"lat": -41.15141,
+"lng": 172.19064,
+"qid": null,
+"src": "photon",
+"label": "Oparara Basin"
+},
+"glacier-heli-hike": {
+"lat": -43.47574,
+"lng": 170.19814,
+"qid": null,
+"src": "photon",
+"label": "Franz Josef Glacier"
+},
+"shantytown-heritage-park": {
+"lat": -42.53549,
+"lng": 171.18207,
+"qid": null,
+"src": "photon",
+"label": "Shantytown Heritage Park"
+},
+"cape-foulwind-seal-colony": {
+"lat": -41.76358,
+"lng": 171.45661,
+"qid": null,
+"src": "photon",
+"label": "Seal Colony"
+},
+"hokitika-wildfoods-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"okarito-lagoon": {
+"lat": -43.19483,
+"lng": 170.20858,
+"qid": null,
+"src": "photon",
+"label": "Okarito Lagoon Wildlife Management Reserve"
+},
+"lake-wakatipu": {
+"lat": -45.0888,
+"lng": 168.52111,
+"qid": null,
+"src": "photon",
+"label": "Lake Wakatipu"
+},
+"the-remarkables": {
+"lat": -45.08201,
+"lng": 168.79733,
+"qid": null,
+"src": "photon",
+"label": "The Remarkables"
+},
+"routeburn-track": {
+"lat": -44.77377,
+"lng": 168.32579,
+"qid": null,
+"src": "photon",
+"label": "Glenorchy Routeburn Road"
+},
+"arrowtown": {
+"lat": -44.94056,
+"lng": 168.83508,
+"qid": null,
+"src": "photon",
+"label": "Arrowtown"
+},
+"glenorchy": {
+"lat": -44.84975,
+"lng": 168.3852,
+"qid": null,
+"src": "photon",
+"label": "Glenorchy"
+},
+"fergburger": {
+"lat": -45.03174,
+"lng": 168.65946,
+"qid": null,
+"src": "photon",
+"label": "Fergburger"
+},
+"queenstown-hill": {
+"lat": -45.00867,
+"lng": 168.69242,
+"qid": null,
+"src": "photon",
+"label": "Queenstown Hill"
+},
+"ben-lomond-track": {
+"lat": -44.98253,
+"lng": 168.62771,
+"qid": null,
+"src": "photon",
+"label": "Ben Lomond Saddle Track"
+},
+"coronet-peak": {
+"lat": -44.91589,
+"lng": 168.73957,
+"qid": null,
+"src": "photon",
+"label": "Coronet Peak"
+},
+"nevis-bungy": {
+"lat": -45.06493,
+"lng": 169.0285,
+"qid": null,
+"src": "photon",
+"label": "Nevis Bungy"
+},
+"tss-earnslaw": {
+"lat": -45.03371,
+"lng": 168.65765,
+"qid": null,
+"src": "photon",
+"label": "TSS Earnslaw"
+},
+"lake-hayes": {
+"lat": -44.98109,
+"lng": 168.80843,
+"qid": null,
+"src": "photon",
+"label": "Lake Hayes"
+},
+"gibbston-valley-wineries": {
+"lat": -45.01228,
+"lng": 168.91515,
+"qid": null,
+"src": "photon",
+"label": "Gibbston Valley Wines"
+},
+"onsen-hot-pools": {
+"lat": -44.981,
+"lng": 168.68543,
+"qid": null,
+"src": "photon",
+"label": "Onsen Hot Pools"
+},
+"cardrona-alpine-resort": {
+"lat": -44.8657,
+"lng": 168.94979,
+"qid": null,
+"src": "photon",
+"label": "Cardrona Alpine Resort"
+},
+"cardrona-hotel": {
+"lat": -44.88152,
+"lng": 169.00338,
+"qid": null,
+"src": "photon",
+"label": "Cardrona Hotel"
+},
+"crown-range-road": {
+"lat": -44.98077,
+"lng": 168.89921,
+"qid": null,
+"src": "photon",
+"label": "Crown Range Road"
+},
+"otago-central-rail-trail": {
+"lat": -45.19485,
+"lng": 169.3356,
+"qid": null,
+"src": "photon",
+"label": "Otago Central Rail Trail - Clyde Trailhead"
+},
+"cromwell-heritage-precinct": {
+"lat": -45.04913,
+"lng": 169.2066,
+"qid": null,
+"src": "photon",
+"label": "Cromwell Heritage Precinct"
+},
+"lake-wanaka": {
+"lat": -44.72254,
+"lng": 169.24545,
+"qid": null,
+"src": "photon",
+"label": "Wanaka Airport"
+},
+"roys-peak": {
+"lat": -44.694,
+"lng": 169.04873,
+"qid": null,
+"src": "photon",
+"label": "Roys Peak"
+},
+"rob-roy-glacier-track": {
+"lat": -44.49744,
+"lng": 168.72376,
+"qid": null,
+"src": "photon",
+"label": "Rob Roy (Glacier) Track"
+},
+"lake-hawea": {
+"lat": -44.43922,
+"lng": 169.32567,
+"qid": null,
+"src": "photon",
+"label": "Lake Hāwea"
+},
+"warbirds-over-wanaka": {
+"lat": -44.72429,
+"lng": 169.24383,
+"qid": null,
+"src": "photon",
+"label": "Warbirds & Wheels"
+},
+"isthmus-peak": {
+"lat": -44.46271,
+"lng": 169.20022,
+"qid": null,
+"src": "photon",
+"label": "Isthmus Peak"
+},
+"rippon-vineyard": {
+"lat": -44.6949,
+"lng": 169.10468,
+"qid": null,
+"src": "photon",
+"label": "Rippon"
+},
+"otago-peninsula": {
+"lat": -45.84119,
+"lng": 170.66415,
+"qid": null,
+"src": "photon",
+"label": "Muaupoko / Otago Peninsula"
+},
+"royal-albatross-centre": {
+"lat": -45.77613,
+"lng": 170.72854,
+"qid": null,
+"src": "photon",
+"label": "Royal Albatross Centre"
+},
+"sandfly-bay": {
+"lat": -45.89819,
+"lng": 170.64503,
+"qid": null,
+"src": "photon",
+"label": "Ōrau / Sandfly Bay"
+},
+"olveston-historic-home": {
+"lat": -45.86611,
+"lng": 170.50252,
+"qid": null,
+"src": "photon",
+"label": "Olveston Historic Home"
+},
+"taieri-gorge-railway": {
+"lat": -45.81984,
+"lng": 170.26733,
+"qid": null,
+"src": "photon",
+"label": "Taieri Gorge / Outram Glen Scenic Reserve"
+},
+"oamaru-victorian-precinct": {
+"lat": -45.10356,
+"lng": 170.97041,
+"qid": null,
+"src": "photon",
+"label": "Ōamaru Victorian Precinct"
+},
+"elephant-rocks": {
+"lat": -44.89325,
+"lng": 170.65813,
+"qid": null,
+"src": "photon",
+"label": "Elephant Rocks"
+},
+"penguin-place": {
+"lat": -45.79666,
+"lng": 170.73009,
+"qid": null,
+"src": "photon",
+"label": "Penguin Place"
+},
+"mclean-falls": {
+"lat": -46.56945,
+"lng": 169.35257,
+"qid": null,
+"src": "photon",
+"label": "McLean Falls"
+},
+"curio-bay-petrified-forest": {
+"lat": -46.662,
+"lng": 169.09824,
+"qid": null,
+"src": "photon",
+"label": "Curio Bay Fossil Forest"
+},
+"slope-point": {
+"lat": -46.67429,
+"lng": 169.0016,
+"qid": null,
+"src": "photon",
+"label": "Slope Point"
+},
+"lost-gypsy-gallery": {
+"lat": -46.56069,
+"lng": 169.46825,
+"qid": null,
+"src": "photon",
+"label": "The Lost Gypsy Gallery"
+},
+"milford-track": {
+"lat": -44.85139,
+"lng": 167.8163,
+"qid": null,
+"src": "photon",
+"label": "Milford Track"
+},
+"kepler-track": {
+"lat": -45.44467,
+"lng": 167.68469,
+"qid": null,
+"src": "photon",
+"label": "Old Kepler Track Car Park Road"
+},
+"key-summit": {
+"lat": -44.81713,
+"lng": 168.12678,
+"qid": null,
+"src": "photon",
+"label": "Key Summit Track"
+},
+"lake-manapouri": {
+"lat": -45.52699,
+"lng": 167.52861,
+"qid": null,
+"src": "photon",
+"label": "Lake Manapouri"
+},
+"homer-tunnel": {
+"lat": -44.76422,
+"lng": 167.98136,
+"qid": null,
+"src": "photon",
+"label": "Homer Tunnel"
+},
+"milford-road": {
+"lat": -45.41366,
+"lng": 167.71878,
+"qid": null,
+"src": "photon",
+"label": "Milford Road"
+},
+"the-chasm": {
+"lat": -44.72149,
+"lng": 167.9509,
+"qid": null,
+"src": "photon",
+"label": "The Chasm Car Park"
+},
+"mirror-lakes": {
+"lat": -45.02841,
+"lng": 168.01096,
+"qid": null,
+"src": "photon",
+"label": "Mirror Lakes"
+},
+"lake-marian-track": {
+"lat": -44.81906,
+"lng": 168.12663,
+"qid": null,
+"src": "photon",
+"label": "View of Lake Marian"
+},
+"stewart-island": {
+"lat": -46.89046,
+"lng": 168.12737,
+"qid": null,
+"src": "photon",
+"label": "Stewart Island Power Station"
+},
+"ulva-island": {
+"lat": -46.98672,
+"lng": 167.88214,
+"qid": null,
+"src": "photon",
+"label": "Stewart Island"
+},
+"bluff-oyster-festival": {
+"lat": -46.59965,
+"lng": 168.34308,
+"qid": null,
+"src": "photon",
+"label": "Bluff Oyster Festival Site"
+},
+"bill-richardson-transport-world": {
+"lat": -46.40962,
+"lng": 168.38045,
+"qid": null,
+"src": "photon",
+"label": "Bill Richardson Transport World"
+},
+"e-hayes-motorworks-collection": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"oreti-beach": {
+"lat": -46.43928,
+"lng": 168.2343,
+"qid": null,
+"src": "photon",
+"label": "Oreti Surf Life Saving Club"
+},
+"hump-ridge-track": {
+"lat": -46.16173,
+"lng": 167.31169,
+"qid": null,
+"src": "photon",
+"label": "Hump Ridge track"
+},
+"mavora-lakes": {
+"lat": -45.13855,
+"lng": 168.09783,
+"qid": null,
+"src": "photon",
+"label": "Mavora Lakes Conservation Park (Manawapōpōre/Hikuraki)"
+},
+"oban": {
+"lat": -46.89799,
+"lng": 168.12838,
+"qid": null,
+"src": "photon",
+"label": "Oban"
+},
+"rakiura-track": {
+"lat": -46.88358,
+"lng": 168.01884,
+"qid": null,
+"src": "photon",
+"label": "Rakiura Track"
+},
+"riverton": {
+"lat": -46.35,
+"lng": 168.01667,
+"qid": "Q152152",
+"src": "wikidata",
+"label": "Riverton / Aparima"
+},
+"chatham-islands": {
+"lat": -43.95207,
+"lng": -176.56098,
+"qid": null,
+"src": "photon",
+"label": "Chatham Islands Museum"
+}
+}

@@ -182,7 +182,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "kramgasse.png"
+   "file": "kramgasse.png",
+   "lat": 46.94797,
+   "lng": 7.45021,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bundesplatz",
@@ -197,7 +201,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 10,
-   "file": "bundesplatz.png"
+   "file": "bundesplatz.png",
+   "lat": 46.94701,
+   "lng": 7.44416,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kunstmuseum Bern",
@@ -268,7 +276,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 14,
-   "file": "marzilibad-aare-river-swim.png"
+   "file": "marzilibad-aare-river-swim.png",
+   "lat": 47.24538,
+   "lng": 7.76288,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nydegg Bridge",
@@ -283,7 +295,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 15,
-   "file": "nydegg-bridge.png"
+   "file": "nydegg-bridge.png",
+   "lat": 46.94887,
+   "lng": 7.45749,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Swiss Alpine Museum",
@@ -350,7 +366,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 19,
-   "file": "bahnhofstrasse.png"
+   "file": "bahnhofstrasse.png",
+   "lat": 47.36809,
+   "lng": 8.53989,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grossmünster",
@@ -403,7 +423,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 22,
-   "file": "lake-zurich.png"
+   "file": "lake-zurich.png",
+   "lat": 47.2791,
+   "lng": 8.59787,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zurich Old Town (Niederdorf)",
@@ -488,7 +512,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 27,
-   "file": "lindt-home-of-chocolate.png"
+   "file": "lindt-home-of-chocolate.png",
+   "lat": 47.31847,
+   "lng": 8.5509,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lindenhof",
@@ -686,7 +714,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 38,
-   "file": "street-parade.png"
+   "file": "street-parade.png",
+   "lat": 47.36966,
+   "lng": 8.53883,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sechseläuten & the Böögg",
@@ -770,7 +802,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 43,
-   "file": "interlaken.png"
+   "file": "interlaken.png",
+   "lat": 46.68552,
+   "lng": 7.85851,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lauterbrunnen Valley",
@@ -804,7 +840,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "grindelwald.png"
+   "file": "grindelwald.png",
+   "lat": 46.62427,
+   "lng": 8.03675,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schilthorn (Piz Gloria)",
@@ -905,7 +945,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "lake-thun.png"
+   "file": "lake-thun.png",
+   "lat": 46.70029,
+   "lng": 7.69864,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Brienz",
@@ -920,7 +964,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 52,
-   "file": "lake-brienz.png"
+   "file": "lake-brienz.png",
+   "lat": 46.72298,
+   "lng": 7.96504,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oeschinen Lake",
@@ -973,7 +1021,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "murren.png"
+   "file": "murren.png",
+   "lat": 46.55914,
+   "lng": 7.89288,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wengen",
@@ -988,7 +1040,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 56,
-   "file": "wengen.png"
+   "file": "wengen.png",
+   "lat": 46.60544,
+   "lng": 7.92172,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grindelwald First & Cliff Walk",
@@ -1020,7 +1076,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "gstaad.png"
+   "file": "gstaad.png",
+   "lat": 46.47216,
+   "lng": 7.28875,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gimmelwald",
@@ -1035,7 +1095,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 59,
-   "file": "gimmelwald.png"
+   "file": "gimmelwald.png",
+   "lat": 46.54686,
+   "lng": 7.894,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bachalpsee",
@@ -1050,7 +1114,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "bachalpsee.png"
+   "file": "bachalpsee.png",
+   "lat": 46.66958,
+   "lng": 8.02095,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kleine Scheidegg",
@@ -1065,7 +1133,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "kleine-scheidegg.png"
+   "file": "kleine-scheidegg.png",
+   "lat": 46.58644,
+   "lng": 7.96167,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Männlichen",
@@ -1080,7 +1152,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "mannlichen.png"
+   "file": "mannlichen.png",
+   "lat": 46.61291,
+   "lng": 7.94242,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eiger Express",
@@ -1095,7 +1171,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "eiger-express.png"
+   "file": "eiger-express.png",
+   "lat": 46.5999,
+   "lng": 7.99754,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schynige Platte",
@@ -1110,7 +1190,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 64,
-   "file": "schynige-platte.png"
+   "file": "schynige-platte.png",
+   "lat": 46.65107,
+   "lng": 7.90955,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Giessbach Falls",
@@ -1125,7 +1209,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "giessbach-falls.png"
+   "file": "giessbach-falls.png",
+   "lat": 46.70736,
+   "lng": 8.02618,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Iseltwald",
@@ -1140,7 +1228,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "iseltwald.png"
+   "file": "iseltwald.png",
+   "lat": 46.71046,
+   "lng": 7.96346,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Brienz Rothorn Bahn",
@@ -1228,7 +1320,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "thun-castle.png"
+   "file": "thun-castle.png",
+   "lat": 46.75992,
+   "lng": 7.62972,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Thun Old Town",
@@ -1258,7 +1354,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 73,
-   "file": "oberhofen-castle.png"
+   "file": "oberhofen-castle.png",
+   "lat": 46.73027,
+   "lng": 7.6673,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Spiez Castle",
@@ -1292,7 +1392,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "st-beatus-caves.png"
+   "file": "st-beatus-caves.png",
+   "lat": 46.68467,
+   "lng": 7.78231,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mountain Niesen",
@@ -1326,7 +1430,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "kandersteg.png"
+   "file": "kandersteg.png",
+   "lat": 46.49759,
+   "lng": 7.67566,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Adelboden",
@@ -1341,7 +1449,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 78,
-   "file": "adelboden.png"
+   "file": "adelboden.png",
+   "lat": 46.49272,
+   "lng": 7.55876,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grimsel Pass",
@@ -1356,7 +1468,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "grimsel-pass.png"
+   "file": "grimsel-pass.png",
+   "lat": 46.57547,
+   "lng": 8.33475,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chapel Bridge",
@@ -1408,7 +1524,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "lake-lucerne.png"
+   "file": "lake-lucerne.png",
+   "lat": 46.98543,
+   "lng": 8.49884,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Pilatus",
@@ -1566,7 +1686,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "hofkirche-st-leodegar.png"
+   "file": "hofkirche-st-leodegar.png",
+   "lat": 47.0556,
+   "lng": 8.31408,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "KKL Luzern",
@@ -1581,7 +1705,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "kkl-luzern.png"
+   "file": "kkl-luzern.png",
+   "lat": 47.0503,
+   "lng": 8.31211,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bourbaki Panorama",
@@ -1633,7 +1761,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 95,
-   "file": "lucerne-carnival.png"
+   "file": "lucerne-carnival.png",
+   "lat": 47.05568,
+   "lng": 8.31362,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Lucerne paddle steamers",
@@ -1663,7 +1795,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "vitznau-rigi-railway.png"
+   "file": "vitznau-rigi-railway.png",
+   "lat": 47.00977,
+   "lng": 8.48324,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pilatus Cogwheel Railway",
@@ -1693,7 +1829,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "titlis-cliff-walk.png"
+   "file": "titlis-cliff-walk.png",
+   "lat": 46.77038,
+   "lng": 8.42616,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Engelberg Abbey",
@@ -1727,7 +1867,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "stanserhorn-cabrio.png"
+   "file": "stanserhorn-cabrio.png",
+   "lat": 46.94759,
+   "lng": 8.35133,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bürgenstock",
@@ -1742,7 +1886,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "burgenstock.png"
+   "file": "burgenstock.png",
+   "lat": 47.00031,
+   "lng": 8.39833,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hammetschwand Lift",
@@ -1795,7 +1943,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "tell-chapel.png"
+   "file": "tell-chapel.png",
+   "lat": 46.93265,
+   "lng": 8.61183,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tell Monument",
@@ -1810,7 +1962,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "tell-monument.png"
+   "file": "tell-monument.png",
+   "lat": 46.88177,
+   "lng": 8.64396,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Andermatt",
@@ -1825,7 +1981,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "andermatt.png"
+   "file": "andermatt.png",
+   "lat": 46.63405,
+   "lng": 8.59481,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Devil's Bridge (Teufelsbrücke)",
@@ -1873,7 +2033,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "stoos-funicular.png"
+   "file": "stoos-funicular.png",
+   "lat": 46.97736,
+   "lng": 8.66664,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Flüeli-Ranft",
@@ -1888,7 +2052,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "flueli-ranft.png"
+   "file": "flueli-ranft.png",
+   "lat": 46.87103,
+   "lng": 8.26931,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zug Old Town & Zytturm",
@@ -1918,7 +2086,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "lake-zug.png"
+   "file": "lake-zug.png",
+   "lat": 47.16578,
+   "lng": 8.51512,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Schöllenen Gorge",
@@ -1933,7 +2105,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "schollenen-gorge.png"
+   "file": "schollenen-gorge.png",
+   "lat": 46.64844,
+   "lng": 8.58965,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Matterhorn",
@@ -2073,7 +2249,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "verbier.png"
+   "file": "verbier.png",
+   "lat": 46.0961,
+   "lng": 7.22868,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stellisee",
@@ -2088,7 +2268,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "stellisee.png"
+   "file": "stellisee.png",
+   "lat": 46.01344,
+   "lng": 7.80038,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sunnegga",
@@ -2135,7 +2319,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "gornergrat-railway.png"
+   "file": "gornergrat-railway.png",
+   "lat": 45.98334,
+   "lng": 7.78499,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Charles Kuonen Suspension Bridge",
@@ -2183,7 +2371,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "eggishorn.png"
+   "file": "eggishorn.png",
+   "lat": 46.43135,
+   "lng": 8.09423,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rhone Glacier Ice Grotto",
@@ -2250,7 +2442,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "crans-montana.png"
+   "file": "crans-montana.png",
+   "lat": 46.34026,
+   "lng": 7.50348,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Leukerbad Therme",
@@ -2339,7 +2535,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "col-du-grand-saint-bernard.png"
+   "file": "col-du-grand-saint-bernard.png",
+   "lat": 45.86905,
+   "lng": 7.17041,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Barryland St Bernard Dogs",
@@ -2390,7 +2590,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "grimentz.png"
+   "file": "grimentz.png",
+   "lat": 46.18029,
+   "lng": 7.57383,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grande Dixence Dam",
@@ -2405,7 +2609,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "grande-dixence-dam.png"
+   "file": "grande-dixence-dam.png",
+   "lat": 46.08433,
+   "lng": 7.40364,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lötschental",
@@ -2420,7 +2628,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "lotschental.png"
+   "file": "lotschental.png",
+   "lat": 46.39935,
+   "lng": 7.77305,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lac Souterrain de Saint-Léonard",
@@ -2435,7 +2647,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "lac-souterrain-de-saint-leonard.png"
+   "file": "lac-souterrain-de-saint-leonard.png",
+   "lat": 46.25543,
+   "lng": 7.42552,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Abbey of St-Maurice (Abbaye de Saint-Maurice)",
@@ -2450,7 +2666,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "abbey-of-st-maurice.png"
+   "file": "abbey-of-st-maurice.png",
+   "lat": 46.21938,
+   "lng": 7.00337,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gorner Gorge",
@@ -2482,7 +2702,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "gemmi-pass.png"
+   "file": "gemmi-pass.png",
+   "lat": 46.38311,
+   "lng": 7.62508,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jet d'Eau",
@@ -2535,7 +2759,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "st-pierre-cathedral.png"
+   "file": "st-pierre-cathedral.png",
+   "lat": 46.20109,
+   "lng": 6.1485,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Geneva Old Town",
@@ -2550,7 +2778,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "geneva-old-town.png"
+   "file": "geneva-old-town.png",
+   "lat": 46.2019,
+   "lng": 6.14562,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Flower Clock",
@@ -2565,7 +2797,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 152,
-   "file": "flower-clock.png"
+   "file": "flower-clock.png",
+   "lat": 46.20418,
+   "lng": 6.15098,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Reformation Wall",
@@ -2598,7 +2834,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "broken-chair.png"
+   "file": "broken-chair.png",
+   "lat": 46.2228,
+   "lng": 6.13885,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bains des Pâquis",
@@ -2614,7 +2854,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "bains-des-paquis.png"
+   "file": "bains-des-paquis.png",
+   "lat": 46.2101,
+   "lng": 6.1537,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jardin Anglais",
@@ -2738,7 +2982,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "place-du-bourg-de-four.png"
+   "file": "place-du-bourg-de-four.png",
+   "lat": 46.20032,
+   "lng": 6.14914,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Escalade Festival",
@@ -2753,7 +3001,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 163,
-   "file": "escalade-festival.png"
+   "file": "escalade-festival.png",
+   "lat": 46.20647,
+   "lng": 6.14123,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rousseau Island",
@@ -2768,7 +3020,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "rousseau-island.png"
+   "file": "rousseau-island.png",
+   "lat": 46.20598,
+   "lng": 6.14777,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plainpalais Flea Market",
@@ -2783,7 +3039,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "plainpalais-flea-market.png"
+   "file": "plainpalais-flea-market.png",
+   "lat": 46.19512,
+   "lng": 6.14463,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chillon Castle",
@@ -2832,7 +3092,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "montreux-riviera-promenade.png"
+   "file": "montreux-riviera-promenade.png",
+   "lat": 46.44039,
+   "lng": 6.90381,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Montreux Jazz Festival",
@@ -2847,7 +3111,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "montreux-jazz-festival.png"
+   "file": "montreux-jazz-festival.png",
+   "lat": 46.43849,
+   "lng": 6.90671,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lausanne Cathedral",
@@ -2862,7 +3130,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 170,
-   "file": "lausanne-cathedral.png"
+   "file": "lausanne-cathedral.png",
+   "lat": 46.52252,
+   "lng": 6.6343,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The Olympic Museum",
@@ -2913,7 +3185,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "ouchy.png"
+   "file": "ouchy.png",
+   "lat": 46.50512,
+   "lng": 6.62694,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rochers-de-Naye Summit",
@@ -2928,7 +3204,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "rochers-de-naye-summit.png"
+   "file": "rochers-de-naye-summit.png",
+   "lat": 46.43184,
+   "lng": 6.97882,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "GoldenPass Line",
@@ -2991,7 +3271,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "lausanne-old-town-place-de-la-palud.png"
+   "file": "lausanne-old-town-place-de-la-palud.png",
+   "lat": 46.52201,
+   "lng": 6.63278,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Collection de l'Art Brut",
@@ -3025,7 +3309,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "plateforme-10.png"
+   "file": "plateforme-10.png",
+   "lat": 46.5184,
+   "lng": 6.62443,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saint-Saphorin",
@@ -3040,7 +3328,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 181,
-   "file": "saint-saphorin.png"
+   "file": "saint-saphorin.png",
+   "lat": 46.47318,
+   "lng": 6.79596,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Glacier 3000 & Peak Walk",
@@ -3107,7 +3399,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "aigle-castle.png"
+   "file": "aigle-castle.png",
+   "lat": 46.24253,
+   "lng": 7.02113,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bex Salt Mines",
@@ -3139,7 +3435,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 187,
-   "file": "lac-de-joux.png"
+   "file": "lac-de-joux.png",
+   "lat": 46.62614,
+   "lng": 6.25253,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vallorbe Caves",
@@ -3154,7 +3454,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "vallorbe-caves.png"
+   "file": "vallorbe-caves.png",
+   "lat": 46.71201,
+   "lng": 6.37923,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Avenches Roman Amphitheatre",
@@ -3169,7 +3473,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "avenches-roman-amphitheatre.png"
+   "file": "avenches-roman-amphitheatre.png",
+   "lat": 46.88103,
+   "lng": 7.04256,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Montreux Christmas Market",
@@ -3199,7 +3507,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "lutry.png"
+   "file": "lutry.png",
+   "lat": 46.50328,
+   "lng": 6.68679,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Villa Le Lac Le Corbusier",
@@ -3232,7 +3544,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "gruyeres.png"
+   "file": "gruyeres.png",
+   "lat": 46.5848,
+   "lng": 7.08405,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maison Cailler",
@@ -3266,7 +3582,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 195,
-   "file": "creux-du-van.png"
+   "file": "creux-du-van.png",
+   "lat": 46.93862,
+   "lng": 6.71886,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gruyères Castle",
@@ -3368,7 +3688,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 201,
-   "file": "murten.png"
+   "file": "murten.png",
+   "lat": 46.92886,
+   "lng": 7.11639,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Moléson",
@@ -3383,7 +3707,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "moleson.png"
+   "file": "moleson.png",
+   "lat": 46.5642,
+   "lng": 7.03711,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Papiliorama",
@@ -3467,7 +3795,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "la-chaux-de-fonds-watchmaking-town.png"
+   "file": "la-chaux-de-fonds-watchmaking-town.png",
+   "lat": 47.10313,
+   "lng": 6.83258,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "International Watchmaking Museum",
@@ -3482,7 +3814,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 208,
-   "file": "international-watchmaking-museum.png"
+   "file": "international-watchmaking-museum.png",
+   "lat": 47.10035,
+   "lng": 6.83089,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maison de l'Absinthe",
@@ -3497,7 +3833,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "maison-de-labsinthe.png"
+   "file": "maison-de-labsinthe.png",
+   "lat": 46.91005,
+   "lng": 6.61165,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saut du Doubs",
@@ -3512,7 +3852,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "saut-du-doubs.png"
+   "file": "saut-du-doubs.png",
+   "lat": 47.08707,
+   "lng": 6.71397,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maison Blanche Le Corbusier",
@@ -3527,7 +3871,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 211,
-   "file": "maison-blanche-le-corbusier.png"
+   "file": "maison-blanche-le-corbusier.png",
+   "lat": 47.10623,
+   "lng": 6.81567,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St. Moritz",
@@ -3542,7 +3890,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "st-moritz.png"
+   "file": "st-moritz.png",
+   "lat": 46.4979,
+   "lng": 9.83924,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bernina Express",
@@ -3557,7 +3909,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "bernina-express.png"
+   "file": "bernina-express.png",
+   "lat": 46.79197,
+   "lng": 9.82126,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Landwasser Viaduct",
@@ -3605,7 +3961,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 216,
-   "file": "davos.png"
+   "file": "davos.png",
+   "lat": 46.7962,
+   "lng": 9.82369,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Swiss National Park",
@@ -3638,7 +3998,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "lake-st-moritz.png"
+   "file": "lake-st-moritz.png",
+   "lat": 46.49332,
+   "lng": 9.84636,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Sils",
@@ -3653,7 +4017,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 219,
-   "file": "lake-sils.png"
+   "file": "lake-sils.png",
+   "lat": 46.42868,
+   "lng": 9.76375,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Silvaplana",
@@ -3668,7 +4036,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "lake-silvaplana.png"
+   "file": "lake-silvaplana.png",
+   "lat": 46.44828,
+   "lng": 9.79447,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lago Bianco & Bernina Pass",
@@ -3683,7 +4055,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 221,
-   "file": "lago-bianco-bernina-pass.png"
+   "file": "lago-bianco-bernina-pass.png",
+   "lat": 46.40369,
+   "lng": 10.02113,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Brusio Spiral Viaduct",
@@ -3716,7 +4092,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "morteratsch-glacier.png"
+   "file": "morteratsch-glacier.png",
+   "lat": 46.3922,
+   "lng": 9.92673,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Diavolezza",
@@ -3750,7 +4130,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "piz-bernina.png"
+   "file": "piz-bernina.png",
+   "lat": 46.38243,
+   "lng": 9.90805,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Corviglia",
@@ -3876,7 +4260,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 232,
-   "file": "guarda.png"
+   "file": "guarda.png",
+   "lat": 46.77538,
+   "lng": 10.15189,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Soglio",
@@ -3891,7 +4279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 233,
-   "file": "soglio.png"
+   "file": "soglio.png",
+   "lat": 46.34207,
+   "lng": 9.53988,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chur Old Town",
@@ -3921,7 +4313,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "arosa.png"
+   "file": "arosa.png",
+   "lat": 46.77972,
+   "lng": 9.67814,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lenzerheide",
@@ -3936,7 +4332,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "lenzerheide.png"
+   "file": "lenzerheide.png",
+   "lat": 46.72803,
+   "lng": 9.55844,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Flims-Laax",
@@ -3951,7 +4351,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 237,
-   "file": "flims-laax.png"
+   "file": "flims-laax.png",
+   "lat": 46.84962,
+   "lng": 9.21718,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Caumasee",
@@ -3966,7 +4370,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "caumasee.png"
+   "file": "caumasee.png",
+   "lat": 46.8214,
+   "lng": 9.29636,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rhine Gorge (Ruinaulta)",
@@ -4014,7 +4422,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "heididorf.png"
+   "file": "heididorf.png",
+   "lat": 47.01324,
+   "lng": 9.54511,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Klosters",
@@ -4029,7 +4441,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "klosters.png"
+   "file": "klosters.png",
+   "lat": 46.88291,
+   "lng": 9.87507,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Toma (source of the Rhine)",
@@ -4059,7 +4475,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 244,
-   "file": "therme-vals.png"
+   "file": "therme-vals.png",
+   "lat": 46.622,
+   "lng": 9.18127,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zuoz",
@@ -4093,7 +4513,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 246,
-   "file": "poschiavo.png"
+   "file": "poschiavo.png",
+   "lat": 46.2838,
+   "lng": 10.08927,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lago di Saoseo",
@@ -4108,7 +4532,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "lago-di-saoseo.png"
+   "file": "lago-di-saoseo.png",
+   "lat": 46.2838,
+   "lng": 10.08927,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lai da Palpuogna",
@@ -4123,7 +4551,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 248,
-   "file": "lai-da-palpuogna.png"
+   "file": "lai-da-palpuogna.png",
+   "lat": 46.58169,
+   "lng": 9.78611,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lugano Lakefront",
@@ -4138,7 +4570,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 249,
-   "file": "lugano-lakefront.png"
+   "file": "lugano-lakefront.png",
+   "lat": 45.96966,
+   "lng": 8.95978,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Lugano",
@@ -4153,7 +4589,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 250,
-   "file": "lake-lugano.png"
+   "file": "lake-lugano.png",
+   "lat": 45.99601,
+   "lng": 8.90685,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelgrande",
@@ -4223,7 +4663,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 254,
-   "file": "lake-maggiore.png"
+   "file": "lake-maggiore.png",
+   "lat": 46.17086,
+   "lng": 8.77919,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ascona",
@@ -4238,7 +4682,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 255,
-   "file": "ascona.png"
+   "file": "ascona.png",
+   "lat": 46.15542,
+   "lng": 8.77079,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lavertezzo",
@@ -4253,7 +4701,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "lavertezzo.png"
+   "file": "lavertezzo.png",
+   "lat": 46.2592,
+   "lng": 8.83858,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ponte dei Salti",
@@ -4357,7 +4809,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 262,
-   "file": "morcote.png"
+   "file": "morcote.png",
+   "lat": 45.92268,
+   "lng": 8.91505,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Swissminiatur",
@@ -4391,7 +4847,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 264,
-   "file": "monte-generoso-fiore-di-pietra.png"
+   "file": "monte-generoso-fiore-di-pietra.png",
+   "lat": 45.89335,
+   "lng": 9.01385,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castello di Montebello",
@@ -4443,7 +4903,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 267,
-   "file": "locarno-film-festival.png"
+   "file": "locarno-film-festival.png",
+   "lat": 46.16963,
+   "lng": 8.79549,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cardada-Cimetta",
@@ -4458,7 +4922,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 268,
-   "file": "cardada-cimetta.png"
+   "file": "cardada-cimetta.png",
+   "lat": 46.19719,
+   "lng": 8.78695,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Brissago Islands",
@@ -4511,7 +4979,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 271,
-   "file": "foroglio-waterfall.png"
+   "file": "foroglio-waterfall.png",
+   "lat": 46.37096,
+   "lng": 8.54455,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Centovalli Railway",
@@ -4526,7 +4998,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "centovalli-railway.png"
+   "file": "centovalli-railway.png",
+   "lat": 46.1717,
+   "lng": 8.67848,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monte Tamaro & Botta Chapel",
@@ -4556,7 +5032,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 274,
-   "file": "gotthard-pass-sasso-san-gottardo.png"
+   "file": "gotthard-pass-sasso-san-gottardo.png",
+   "lat": 46.5587,
+   "lng": 8.56631,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ponte Tibetano Carasc",
@@ -4571,7 +5051,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "ponte-tibetano-carasc.png"
+   "file": "ponte-tibetano-carasc.png",
+   "lat": 46.1935,
+   "lng": 8.97442,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basler Münster (Basel Minster)",
@@ -4620,7 +5104,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 278,
-   "file": "basel-town-hall.png"
+   "file": "basel-town-hall.png",
+   "lat": 47.5574,
+   "lng": 7.5867,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fondation Beyeler",
@@ -4673,7 +5161,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 281,
-   "file": "basel-carnival.png"
+   "file": "basel-carnival.png",
+   "lat": 47.55431,
+   "lng": 7.59055,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rhine Swim with a Wickelfisch",
@@ -4703,7 +5195,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 283,
-   "file": "mittlere-brucke.png"
+   "file": "mittlere-brucke.png",
+   "lat": 47.56015,
+   "lng": 7.58973,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basel Zoo",
@@ -4756,7 +5252,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 286,
-   "file": "tinguely-fountain.png"
+   "file": "tinguely-fountain.png",
+   "lat": 47.55367,
+   "lng": 7.59063,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Spalentor",
@@ -4771,7 +5271,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 287,
-   "file": "spalentor.png"
+   "file": "spalentor.png",
+   "lat": 47.55795,
+   "lng": 7.58145,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dreiländereck",
@@ -4786,7 +5290,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 288,
-   "file": "dreilandereck.png"
+   "file": "dreilandereck.png",
+   "lat": 47.58853,
+   "lng": 7.58977,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basel Christmas Market",
@@ -4801,7 +5309,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 289,
-   "file": "basel-christmas-market.png"
+   "file": "basel-christmas-market.png",
+   "lat": 47.55703,
+   "lng": 7.57499,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Art Basel",
@@ -4816,7 +5328,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 290,
-   "file": "art-basel.png"
+   "file": "art-basel.png",
+   "lat": 47.5524,
+   "lng": 7.58802,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Augusta Raurica",
@@ -4849,7 +5365,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 292,
-   "file": "goetheanum.png"
+   "file": "goetheanum.png",
+   "lat": 47.48599,
+   "lng": 7.62059,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saint-Ursanne",
@@ -4864,7 +5384,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 293,
-   "file": "saint-ursanne.png"
+   "file": "saint-ursanne.png",
+   "lat": 47.36499,
+   "lng": 7.15602,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Étang de la Gruère",
@@ -4879,7 +5403,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 294,
-   "file": "etang-de-la-gruere.png"
+   "file": "etang-de-la-gruere.png",
+   "lat": 47.23895,
+   "lng": 7.04573,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Solothurn Old Town",
@@ -4894,7 +5422,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 295,
-   "file": "solothurn-old-town.png"
+   "file": "solothurn-old-town.png",
+   "lat": 47.48576,
+   "lng": 7.44766,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St. Ursus Cathedral",
@@ -4909,7 +5441,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 296,
-   "file": "st-ursus-cathedral.png"
+   "file": "st-ursus-cathedral.png",
+   "lat": 47.20872,
+   "lng": 7.61757,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Weissenstein",
@@ -4924,7 +5460,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 297,
-   "file": "weissenstein.png"
+   "file": "weissenstein.png",
+   "lat": 47.25316,
+   "lng": 7.50802,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aarau Old Town",
@@ -4990,7 +5530,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 301,
-   "file": "baden-thermal-baths.png"
+   "file": "baden-thermal-baths.png",
+   "lat": 47.58932,
+   "lng": 8.28979,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hallwyl Castle",
@@ -5005,7 +5549,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 302,
-   "file": "hallwyl-castle.png"
+   "file": "hallwyl-castle.png",
+   "lat": 47.32325,
+   "lng": 8.19381,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chasseral",
@@ -5020,7 +5568,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 303,
-   "file": "chasseral.png"
+   "file": "chasseral.png",
+   "lat": 47.13299,
+   "lng": 7.0593,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Biel/Bienne Old Town",
@@ -5065,7 +5617,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 306,
-   "file": "verenaschlucht.png"
+   "file": "verenaschlucht.png",
+   "lat": 47.22449,
+   "lng": 7.5338,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rheinfelden Old Town",
@@ -5095,7 +5651,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 308,
-   "file": "laufenburg.png"
+   "file": "laufenburg.png",
+   "lat": 47.56046,
+   "lng": 8.06017,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rhine Falls",
@@ -5129,7 +5689,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 310,
-   "file": "stein-am-rhein.png"
+   "file": "stein-am-rhein.png",
+   "lat": 47.65973,
+   "lng": 8.85968,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Abbey of Saint Gall",
@@ -5181,7 +5745,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 313,
-   "file": "santis.png"
+   "file": "santis.png",
+   "lat": 47.25287,
+   "lng": 9.32983,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Appenzell",
@@ -5196,7 +5764,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 314,
-   "file": "appenzell.png"
+   "file": "appenzell.png",
+   "lat": 47.32995,
+   "lng": 9.40993,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aescher Mountain Inn",
@@ -5226,7 +5798,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 316,
-   "file": "seealpsee.png"
+   "file": "seealpsee.png",
+   "lat": 47.26963,
+   "lng": 9.40126,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Constance",
@@ -5256,7 +5832,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 318,
-   "file": "schloss-laufen.png"
+   "file": "schloss-laufen.png",
+   "lat": 47.6768,
+   "lng": 8.61485,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Munot Fortress",
@@ -5305,7 +5885,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 321,
-   "file": "st-gallen-cathedral.png"
+   "file": "st-gallen-cathedral.png",
+   "lat": 47.42314,
+   "lng": 9.37668,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St. Gallen Old Town & Oriel Windows",
@@ -5350,7 +5934,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 324,
-   "file": "hoher-kasten.png"
+   "file": "hoher-kasten.png",
+   "lat": 47.28382,
+   "lng": 9.48498,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schaukäserei Appenzell (Appenzeller Show Dairy)",
@@ -5382,7 +5970,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 326,
-   "file": "landsgemeinde-appenzell.png"
+   "file": "landsgemeinde-appenzell.png",
+   "lat": 47.3313,
+   "lng": 9.40778,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Silvesterchlausen Urnäsch",
@@ -5397,7 +5989,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 327,
-   "file": "silvesterchlausen-urnasch.png"
+   "file": "silvesterchlausen-urnasch.png",
+   "lat": 47.31786,
+   "lng": 9.28345,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Churfirsten",
@@ -5412,7 +6008,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 328,
-   "file": "churfirsten.png"
+   "file": "churfirsten.png",
+   "lat": 47.12031,
+   "lng": 9.31278,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Walensee",
@@ -5427,7 +6027,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 329,
-   "file": "walensee.png"
+   "file": "walensee.png",
+   "lat": 47.11864,
+   "lng": 9.30554,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seerenbach Falls & Quinten",
@@ -5457,7 +6061,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 331,
-   "file": "tamina-therme-bad-ragaz.png"
+   "file": "tamina-therme-bad-ragaz.png",
+   "lat": 46.99933,
+   "lng": 9.50423,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tamina Gorge",
@@ -5472,7 +6080,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 332,
-   "file": "tamina-gorge.png"
+   "file": "tamina-gorge.png",
+   "lat": 46.99933,
+   "lng": 9.50423,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arenenberg Castle Napoleon Museum",
@@ -5502,7 +6114,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 334,
-   "file": "kartause-ittingen.png"
+   "file": "kartause-ittingen.png",
+   "lat": 47.58338,
+   "lng": 8.86647,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Klöntalersee",
@@ -5517,7 +6133,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 335,
-   "file": "klontalersee.png"
+   "file": "klontalersee.png",
+   "lat": 47.02784,
+   "lng": 8.98649,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tectonic Arena Sardona",
@@ -5532,7 +6152,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 336,
-   "file": "tectonic-arena-sardona.png"
+   "file": "tectonic-arena-sardona.png",
+   "lat": 47.1277,
+   "lng": 9.30226,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hohenklingen Castle",
@@ -5566,7 +6190,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 338,
-   "file": "kronberg.png"
+   "file": "kronberg.png",
+   "lat": 47.29161,
+   "lng": 9.32787,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gottlieben",
@@ -5581,7 +6209,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 339,
-   "file": "gottlieben.png"
+   "file": "gottlieben.png",
+   "lat": 47.66393,
+   "lng": 9.13622,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Braunwald",
@@ -5596,7 +6228,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 340,
-   "file": "braunwald.png"
+   "file": "braunwald.png",
+   "lat": 46.93926,
+   "lng": 8.9985,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

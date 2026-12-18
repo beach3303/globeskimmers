@@ -98,7 +98,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 4,
-   "file": "zealandia-ecosanctuary.png"
+   "file": "zealandia-ecosanctuary.png",
+   "lat": -41.2907,
+   "lng": 174.75282,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Victoria Lookout",
@@ -113,7 +117,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 5,
-   "file": "mount-victoria-lookout.png"
+   "file": "mount-victoria-lookout.png",
+   "lat": -41.29604,
+   "lng": 174.79432,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cuba Street",
@@ -129,7 +137,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 6,
-   "file": "cuba-street.png"
+   "file": "cuba-street.png",
+   "lat": -41.29428,
+   "lng": 174.77516,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oriental Bay",
@@ -145,7 +157,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 7,
-   "file": "oriental-bay.png"
+   "file": "oriental-bay.png",
+   "lat": -41.29184,
+   "lng": 174.79392,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parliament Buildings and the Beehive",
@@ -178,7 +194,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "wellington-botanic-garden.png"
+   "file": "wellington-botanic-garden.png",
+   "lat": -41.28254,
+   "lng": 174.76686,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wellington Waterfront",
@@ -193,7 +213,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 10,
-   "file": "wellington-waterfront.png"
+   "file": "wellington-waterfront.png",
+   "lat": -41.2911,
+   "lng": 174.79478,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Old St Paul's",
@@ -260,7 +284,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 14,
-   "file": "kapiti-island.png"
+   "file": "kapiti-island.png",
+   "lat": -40.89113,
+   "lng": 174.98067,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Old Government Buildings",
@@ -313,7 +341,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "martinborough-wine-village.png"
+   "file": "martinborough-wine-village.png",
+   "lat": -41.21828,
+   "lng": 175.46027,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Palliser Lighthouse",
@@ -364,7 +396,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 20,
-   "file": "castlepoint-lighthouse.png"
+   "file": "castlepoint-lighthouse.png",
+   "lat": -40.90045,
+   "lng": 176.23146,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pūkaha National Wildlife Centre",
@@ -416,7 +452,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 23,
-   "file": "waiheke-island.png"
+   "file": "waiheke-island.png",
+   "lat": -36.79311,
+   "lng": 175.08839,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Auckland War Memorial Museum",
@@ -544,7 +584,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 30,
-   "file": "piha-beach.png"
+   "file": "piha-beach.png",
+   "lat": -36.94427,
+   "lng": 174.4634,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mission Bay",
@@ -578,7 +622,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 32,
-   "file": "devonport.png"
+   "file": "devonport.png",
+   "lat": -36.82973,
+   "lng": 174.79754,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Auckland Harbour Bridge",
@@ -667,7 +715,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "britomart.png"
+   "file": "britomart.png",
+   "lat": -36.84443,
+   "lng": 174.76864,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ponsonby Road",
@@ -682,7 +734,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 38,
-   "file": "ponsonby-road.png"
+   "file": "ponsonby-road.png",
+   "lat": -36.85903,
+   "lng": 174.75151,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karangahape Road",
@@ -697,7 +753,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "karangahape-road.png"
+   "file": "karangahape-road.png",
+   "lat": -36.85798,
+   "lng": 174.76231,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tiritiri Matangi Island",
@@ -730,7 +790,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "muriwai-gannet-colony.png"
+   "file": "muriwai-gannet-colony.png",
+   "lat": -36.8333,
+   "lng": 174.42429,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Waitākere Ranges",
@@ -745,7 +809,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "waitakere-ranges.png"
+   "file": "waitakere-ranges.png",
+   "lat": -36.98294,
+   "lng": 174.44924,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kitekite Falls",
@@ -760,7 +828,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 43,
-   "file": "kitekite-falls.png"
+   "file": "kitekite-falls.png",
+   "lat": -36.96091,
+   "lng": 174.4887,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rainbow's End",
@@ -793,7 +865,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "great-barrier-island.png"
+   "file": "great-barrier-island.png",
+   "lat": -36.19865,
+   "lng": 175.07959,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Auckland Lantern Festival",
@@ -808,7 +884,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 46,
-   "file": "auckland-lantern-festival.png"
+   "file": "auckland-lantern-festival.png",
+   "lat": -36.87162,
+   "lng": 174.61067,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "North Head / Maungauika",
@@ -823,7 +903,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "north-head-maungauika.png"
+   "file": "north-head-maungauika.png",
+   "lat": -36.82771,
+   "lng": 174.81236,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "MOTAT",
@@ -857,7 +941,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 49,
-   "file": "new-zealand-maritime-museum.png"
+   "file": "new-zealand-maritime-museum.png",
+   "lat": -36.84153,
+   "lng": 174.7634,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Matakana Village",
@@ -872,7 +960,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "matakana-village.png"
+   "file": "matakana-village.png",
+   "lat": -36.3517,
+   "lng": 174.71787,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bay of Islands",
@@ -962,7 +1054,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "hole-in-the-rock.png"
+   "file": "hole-in-the-rock.png",
+   "lat": -35.16566,
+   "lng": 174.33906,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ninety Mile Beach",
@@ -995,7 +1091,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "te-paki-sand-dunes.png"
+   "file": "te-paki-sand-dunes.png",
+   "lat": -34.54,
+   "lng": 172.77,
+   "pin": "wikidata",
+   "qid": "Q97024124"
   },
   {
    "name": "Russell",
@@ -1010,7 +1110,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "russell.png"
+   "file": "russell.png",
+   "lat": -35.26183,
+   "lng": 174.12088,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Paihia",
@@ -1025,7 +1129,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 59,
-   "file": "paihia.png"
+   "file": "paihia.png",
+   "lat": -35.28124,
+   "lng": 174.09209,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kerikeri Stone Store",
@@ -1040,7 +1148,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "kerikeri-stone-store.png"
+   "file": "kerikeri-stone-store.png",
+   "lat": -35.21778,
+   "lng": 173.96268,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rainbow Falls",
@@ -1055,7 +1167,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "rainbow-falls.png"
+   "file": "rainbow-falls.png",
+   "lat": -35.21422,
+   "lng": 173.9421,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Whangārei Falls",
@@ -1088,7 +1204,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "poor-knights-islands.png"
+   "file": "poor-knights-islands.png",
+   "lat": -35.56674,
+   "lng": 174.706,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hundertwasser Art Centre",
@@ -1121,7 +1241,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "urupukapuka-island.png"
+   "file": "urupukapuka-island.png",
+   "lat": -35.21561,
+   "lng": 174.23421,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Waitangi Day",
@@ -1136,7 +1260,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "waitangi-day.png"
+   "file": "waitangi-day.png",
+   "lat": -35.27741,
+   "lng": 174.08279,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Waipoua Forest",
@@ -1168,7 +1296,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "hundertwasser-toilets.png"
+   "file": "hundertwasser-toilets.png",
+   "lat": -35.37993,
+   "lng": 174.06702,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kauri Museum",
@@ -1239,7 +1371,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "new-chums-beach.png"
+   "file": "new-chums-beach.png",
+   "lat": -36.69716,
+   "lng": 175.60576,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Driving Creek Railway",
@@ -1272,7 +1408,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "the-pinnacles-kauaeranga-valley.png"
+   "file": "the-pinnacles-kauaeranga-valley.png",
+   "lat": -37.15877,
+   "lng": 175.58666,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karangahake Gorge",
@@ -1287,7 +1427,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "karangahake-gorge.png"
+   "file": "karangahake-gorge.png",
+   "lat": -37.42319,
+   "lng": 175.7251,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Whitianga",
@@ -1302,7 +1446,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "whitianga.png"
+   "file": "whitianga.png",
+   "lat": -36.8419,
+   "lng": 175.7068,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hahei Beach",
@@ -1317,7 +1465,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "hahei-beach.png"
+   "file": "hahei-beach.png",
+   "lat": -36.83866,
+   "lng": 175.80742,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "L&P Bottle",
@@ -1332,7 +1484,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 78,
-   "file": "l-p-bottle.png"
+   "file": "l-p-bottle.png",
+   "lat": -37.38318,
+   "lng": 175.67432,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Coromandel Town",
@@ -1347,7 +1503,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "coromandel-town.png"
+   "file": "coromandel-town.png",
+   "lat": -36.75964,
+   "lng": 175.49754,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Waihi Beach",
@@ -1362,7 +1522,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "waihi-beach.png"
+   "file": "waihi-beach.png",
+   "lat": -37.42901,
+   "lng": 175.96075,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hobbiton Movie Set",
@@ -1451,7 +1615,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "raglan.png"
+   "file": "raglan.png",
+   "lat": -37.79977,
+   "lng": 174.86825,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Manu Bay",
@@ -1466,7 +1634,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "manu-bay.png"
+   "file": "manu-bay.png",
+   "lat": -37.82123,
+   "lng": 174.81744,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bridal Veil Falls",
@@ -1498,7 +1670,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 88,
-   "file": "wairere-falls.png"
+   "file": "wairere-falls.png",
+   "lat": -37.73419,
+   "lng": 175.87957,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Te Waihou Walkway Blue Spring",
@@ -1528,7 +1704,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "mangapohue-natural-bridge.png"
+   "file": "mangapohue-natural-bridge.png",
+   "lat": -38.25962,
+   "lng": 174.90125,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Te Aroha Mineral Spas",
@@ -1558,7 +1738,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "sanctuary-mountain-maungatautari.png"
+   "file": "sanctuary-mountain-maungatautari.png",
+   "lat": -38.05601,
+   "lng": 175.56035,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wai-O-Tapu Thermal Wonderland",
@@ -1610,7 +1794,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 95,
-   "file": "mount-maunganui.png"
+   "file": "mount-maunganui.png",
+   "lat": -37.63802,
+   "lng": 176.18388,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Whakaari / White Island",
@@ -1625,7 +1813,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "whakaari-white-island.png"
+   "file": "whakaari-white-island.png",
+   "lat": -37.52006,
+   "lng": 177.18141,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Redwoods Treewalk",
@@ -1692,7 +1884,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "whakarewarewa-living-maori-village.png"
+   "file": "whakarewarewa-living-maori-village.png",
+   "lat": -38.16105,
+   "lng": 176.25646,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tamaki Māori Village",
@@ -1707,7 +1903,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "tamaki-maori-village.png"
+   "file": "tamaki-maori-village.png",
+   "lat": -38.13692,
+   "lng": 176.25605,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Government Gardens",
@@ -1722,7 +1922,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "government-gardens.png"
+   "file": "government-gardens.png",
+   "lat": -38.13473,
+   "lng": 176.25792,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rotorua Museum",
@@ -1737,7 +1941,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "rotorua-museum.png"
+   "file": "rotorua-museum.png",
+   "lat": -38.1356,
+   "lng": 176.2591,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Rotorua",
@@ -1752,7 +1960,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "lake-rotorua.png"
+   "file": "lake-rotorua.png",
+   "lat": -38.08669,
+   "lng": 176.27159,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hell's Gate Geothermal Park",
@@ -1767,7 +1979,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "hells-gate-geothermal-park.png"
+   "file": "hells-gate-geothermal-park.png",
+   "lat": -38.06532,
+   "lng": 176.3606,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Waimangu Volcanic Valley",
@@ -1799,7 +2015,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "kerosene-creek.png"
+   "file": "kerosene-creek.png",
+   "lat": -38.33424,
+   "lng": 176.38171,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Tarawera",
@@ -1814,7 +2034,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "lake-tarawera.png"
+   "file": "lake-tarawera.png",
+   "lat": -38.20537,
+   "lng": 176.41816,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Tarawera",
@@ -1829,7 +2053,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "mount-tarawera.png"
+   "file": "mount-tarawera.png",
+   "lat": -38.22465,
+   "lng": 176.51159,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Buried Village of Te Wairoa",
@@ -1844,7 +2072,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "buried-village-of-te-wairoa.png"
+   "file": "buried-village-of-te-wairoa.png",
+   "lat": -38.21298,
+   "lng": 176.36321,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Kaituna River Rafting",
@@ -1859,7 +2091,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "kaituna-river-rafting.png"
+   "file": "kaituna-river-rafting.png",
+   "lat": -38.01539,
+   "lng": 176.34506,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Papamoa Beach",
@@ -1874,7 +2110,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "papamoa-beach.png"
+   "file": "papamoa-beach.png",
+   "lat": -37.69312,
+   "lng": 176.27505,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ōhope Beach",
@@ -1908,7 +2148,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "zorb-rotorua.png"
+   "file": "zorb-rotorua.png",
+   "lat": -38.08214,
+   "lng": 176.18811,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Taupō",
@@ -1923,7 +2167,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "lake-taupo.png"
+   "file": "lake-taupo.png",
+   "lat": -38.70061,
+   "lng": 176.1101,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Huka Falls",
@@ -2101,7 +2349,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 125,
-   "file": "aratiatia-rapids.png"
+   "file": "aratiatia-rapids.png",
+   "lat": -38.61846,
+   "lng": 176.13443,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Spa Thermal Park",
@@ -2133,7 +2385,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "skydive-taupo.png"
+   "file": "skydive-taupo.png",
+   "lat": -38.74036,
+   "lng": 176.07688,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chateau Tongariro",
@@ -2148,7 +2404,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "chateau-tongariro.png"
+   "file": "chateau-tongariro.png",
+   "lat": -39.19994,
+   "lng": 175.53958,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ohakune Carrot",
@@ -2163,7 +2423,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "ohakune-carrot.png"
+   "file": "ohakune-carrot.png",
+   "lat": -39.42004,
+   "lng": 175.40372,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Napier Art Deco",
@@ -2178,7 +2442,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "napier-art-deco.png"
+   "file": "napier-art-deco.png",
+   "lat": -39.48887,
+   "lng": 176.91772,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Te Mata Peak",
@@ -2193,7 +2461,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "te-mata-peak.png"
+   "file": "te-mata-peak.png",
+   "lat": -39.69619,
+   "lng": 176.90759,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Kidnappers Gannet Colony",
@@ -2226,7 +2498,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "napier-marine-parade.png"
+   "file": "napier-marine-parade.png",
+   "lat": -39.50969,
+   "lng": 176.91807,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pania of the Reef",
@@ -2296,7 +2572,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "art-deco-festival.png"
+   "file": "art-deco-festival.png",
+   "lat": -39.48887,
+   "lng": 176.91772,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Waikaremoana",
@@ -2311,7 +2591,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "lake-waikaremoana.png"
+   "file": "lake-waikaremoana.png",
+   "lat": -38.76191,
+   "lng": 177.10208,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "East Cape Lighthouse",
@@ -2326,7 +2610,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "east-cape-lighthouse.png"
+   "file": "east-cape-lighthouse.png",
+   "lat": -37.63616,
+   "lng": 178.36125,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tolaga Bay Wharf",
@@ -2341,7 +2629,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "tolaga-bay-wharf.png"
+   "file": "tolaga-bay-wharf.png",
+   "lat": -38.38045,
+   "lng": 178.32076,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rere Rockslide",
@@ -2356,7 +2648,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "rere-rockslide.png"
+   "file": "rere-rockslide.png",
+   "lat": -38.53908,
+   "lng": 177.59066,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Hikurangi",
@@ -2371,7 +2667,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "mount-hikurangi.png"
+   "file": "mount-hikurangi.png",
+   "lat": -37.90348,
+   "lng": 178.0605,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rhythm and Vines",
@@ -2386,7 +2686,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "rhythm-and-vines.png"
+   "file": "rhythm-and-vines.png",
+   "lat": -38.59082,
+   "lng": 177.96243,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mahia Peninsula",
@@ -2401,7 +2705,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "mahia-peninsula.png"
+   "file": "mahia-peninsula.png",
+   "lat": -39.13361,
+   "lng": 177.87834,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tītīrangi / Kaiti Hill",
@@ -2416,7 +2724,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "titirangi-kaiti-hill.png"
+   "file": "titirangi-kaiti-hill.png",
+   "lat": -38.67943,
+   "lng": 178.03151,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tairāwhiti Museum",
@@ -2500,7 +2812,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "len-lye-centre.png"
+   "file": "len-lye-centre.png",
+   "lat": -39.05865,
+   "lng": 174.07002,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Te Rewa Rewa Bridge",
@@ -2515,7 +2831,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "te-rewa-rewa-bridge.png"
+   "file": "te-rewa-rewa-bridge.png",
+   "lat": -39.03778,
+   "lng": 174.11228,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pukekura Park",
@@ -2549,7 +2869,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "new-plymouth-coastal-walkway.png"
+   "file": "new-plymouth-coastal-walkway.png",
+   "lat": -39.03837,
+   "lng": 174.11061,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Forgotten World Highway",
@@ -2564,7 +2888,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "forgotten-world-highway.png"
+   "file": "forgotten-world-highway.png",
+   "lat": -39.10174,
+   "lng": 174.76024,
+   "pin": "wikidata",
+   "qid": "Q1239300"
   },
   {
    "name": "Whangamōmona",
@@ -2579,7 +2907,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "whangamomona.png"
+   "file": "whangamomona.png",
+   "lat": -39.14481,
+   "lng": 174.73585,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Three Sisters and Elephant Rock",
@@ -2594,7 +2926,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "three-sisters-and-elephant-rock.png"
+   "file": "three-sisters-and-elephant-rock.png",
+   "lat": -38.81735,
+   "lng": 174.59125,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tawhiti Museum",
@@ -2626,7 +2962,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "womad-new-zealand.png"
+   "file": "womad-new-zealand.png",
+   "lat": -39.05799,
+   "lng": 174.08065,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Whanganui River Journey",
@@ -2659,7 +2999,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "bridge-to-nowhere.png"
+   "file": "bridge-to-nowhere.png",
+   "lat": -39.33677,
+   "lng": 174.99019,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Durie Hill Elevator",
@@ -2674,7 +3018,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "durie-hill-elevator.png"
+   "file": "durie-hill-elevator.png",
+   "lat": -39.93666,
+   "lng": 175.06081,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Te Āpiti Manawatū Gorge",
@@ -2689,7 +3037,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "te-apiti-manawatu-gorge.png"
+   "file": "te-apiti-manawatu-gorge.png",
+   "lat": -40.31782,
+   "lng": 175.80003,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "New Zealand Rugby Museum",
@@ -2722,7 +3074,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "tui-brewery.png"
+   "file": "tui-brewery.png",
+   "lat": -40.42321,
+   "lng": 175.86464,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taihape Gumboot",
@@ -2754,7 +3110,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "marlborough-sounds.png"
+   "file": "marlborough-sounds.png",
+   "lat": -41.28894,
+   "lng": 174.00888,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Queen Charlotte Track",
@@ -2769,7 +3129,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "queen-charlotte-track.png"
+   "file": "queen-charlotte-track.png",
+   "lat": -41.27275,
+   "lng": 174.00476,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Picton",
@@ -2784,7 +3148,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "picton.png"
+   "file": "picton.png",
+   "lat": -41.29092,
+   "lng": 174.00691,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marlborough Wine Region",
@@ -2799,7 +3167,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "marlborough-wine-region.png"
+   "file": "marlborough-wine-region.png",
+   "lat": -41.50896,
+   "lng": 173.95984,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cloudy Bay Vineyards",
@@ -2814,7 +3186,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 170,
-   "file": "cloudy-bay-vineyards.png"
+   "file": "cloudy-bay-vineyards.png",
+   "lat": -41.45329,
+   "lng": 174.09149,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Omaka Aviation Heritage Centre",
@@ -2847,7 +3223,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 172,
-   "file": "pelorus-bridge.png"
+   "file": "pelorus-bridge.png",
+   "lat": -41.29657,
+   "lng": 173.57527,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Abel Tasman National Park",
@@ -2916,7 +3296,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "farewell-spit.png"
+   "file": "farewell-spit.png",
+   "lat": -40.53114,
+   "lng": 172.97047,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Split Apple Rock",
@@ -2931,7 +3315,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "split-apple-rock.png"
+   "file": "split-apple-rock.png",
+   "lat": -41.01832,
+   "lng": 173.02022,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kaiteriteri Beach",
@@ -2946,7 +3334,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "kaiteriteri-beach.png"
+   "file": "kaiteriteri-beach.png",
+   "lat": -41.03602,
+   "lng": 173.01574,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nelson Lakes National Park",
@@ -2979,7 +3371,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "lake-rotoiti.png"
+   "file": "lake-rotoiti.png",
+   "lat": -41.83483,
+   "lng": 172.84171,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kahurangi National Park",
@@ -3012,7 +3408,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "heaphy-track.png"
+   "file": "heaphy-track.png",
+   "lat": -41.28277,
+   "lng": 173.2866,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Centre of New Zealand Monument",
@@ -3062,7 +3462,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "mapua-wharf.png"
+   "file": "mapua-wharf.png",
+   "lat": -41.25651,
+   "lng": 173.10194,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rotomairewhenua Blue Lake",
@@ -3077,7 +3481,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 186,
-   "file": "rotomairewhenua-blue-lake.png"
+   "file": "rotomairewhenua-blue-lake.png",
+   "lat": -42.04162,
+   "lng": 172.62866,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kaikōura Whale Watching",
@@ -3111,7 +3519,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "kaikoura-peninsula-walkway.png"
+   "file": "kaikoura-peninsula-walkway.png",
+   "lat": -42.42926,
+   "lng": 173.70942,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Point Kean Seal Colony",
@@ -3126,7 +3538,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "point-kean-seal-colony.png"
+   "file": "point-kean-seal-colony.png",
+   "lat": -44.33023,
+   "lng": 167.99713,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kaikōura Dolphin Encounter",
@@ -3191,7 +3607,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "nins-bin.png"
+   "file": "nins-bin.png",
+   "lat": -42.26461,
+   "lng": 173.80769,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Christchurch Botanic Gardens",
@@ -3225,7 +3645,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 195,
-   "file": "tranzalpine-train.png"
+   "file": "tranzalpine-train.png",
+   "lat": -43.53373,
+   "lng": 172.63404,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hagley Park",
@@ -3241,7 +3665,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 196,
-   "file": "hagley-park.png"
+   "file": "hagley-park.png",
+   "lat": -43.52762,
+   "lng": 172.62025,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Punting on the Avon River",
@@ -3273,7 +3701,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "christchurch-tram.png"
+   "file": "christchurch-tram.png",
+   "lat": -43.53088,
+   "lng": 172.63568,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "ChristChurch Cathedral",
@@ -3400,7 +3832,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "riverside-market.png"
+   "file": "riverside-market.png",
+   "lat": -43.53391,
+   "lng": 172.634,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "New Regent Street",
@@ -3415,7 +3851,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "new-regent-street.png"
+   "file": "new-regent-street.png",
+   "lat": -43.52931,
+   "lng": 172.6387,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Willowbank Wildlife Reserve",
@@ -3448,7 +3888,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 208,
-   "file": "lyttelton.png"
+   "file": "lyttelton.png",
+   "lat": -43.60247,
+   "lng": 172.72057,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Port Hills",
@@ -3463,7 +3907,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "port-hills.png"
+   "file": "port-hills.png",
+   "lat": -43.5714,
+   "lng": 172.69391,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castle Hill Kura Tāwhiti",
@@ -3478,7 +3926,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "castle-hill-kura-tawhiti.png"
+   "file": "castle-hill-kura-tawhiti.png",
+   "lat": -43.2255,
+   "lng": 171.71481,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arthur's Pass National Park",
@@ -3511,7 +3963,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "devils-punchbowl-falls.png"
+   "file": "devils-punchbowl-falls.png",
+   "lat": -42.9328,
+   "lng": 171.56825,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Akaroa",
@@ -3526,7 +3982,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "akaroa.png"
+   "file": "akaroa.png",
+   "lat": -43.80432,
+   "lng": 172.96783,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Akaroa Harbour Dolphin Cruise",
@@ -3556,7 +4016,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "mount-hutt.png"
+   "file": "mount-hutt.png",
+   "lat": -43.59558,
+   "lng": 171.53362,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Sunday",
@@ -3571,7 +4035,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 216,
-   "file": "mount-sunday.png"
+   "file": "mount-sunday.png",
+   "lat": -43.54782,
+   "lng": 170.89289,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "185 Empty Chairs",
@@ -3586,7 +4054,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "185-empty-chairs.png"
+   "file": "185-empty-chairs.png",
+   "lat": -43.53329,
+   "lng": 172.64298,
+   "pin": "wikidata",
+   "qid": "Q31825029"
   },
   {
    "name": "Aoraki / Mount Cook",
@@ -3638,7 +4110,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "lake-pukaki.png"
+   "file": "lake-pukaki.png",
+   "lat": -44.1901,
+   "lng": 170.1398,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Church of the Good Shepherd",
@@ -3672,7 +4148,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 222,
-   "file": "hooker-valley-track.png"
+   "file": "hooker-valley-track.png",
+   "lat": -43.71837,
+   "lng": 170.09836,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tasman Glacier",
@@ -3741,7 +4221,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "clay-cliffs.png"
+   "file": "clay-cliffs.png",
+   "lat": -44.49138,
+   "lng": 169.97297,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alps 2 Ocean Cycle Trail",
@@ -3756,7 +4240,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "alps-2-ocean-cycle-trail.png"
+   "file": "alps-2-ocean-cycle-trail.png",
+   "lat": -44.20193,
+   "lng": 170.14626,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mueller Hut Route",
@@ -3771,7 +4259,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "mueller-hut-route.png"
+   "file": "mueller-hut-route.png",
+   "lat": -43.714,
+   "lng": 170.0744,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kea Point",
@@ -3786,7 +4278,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 229,
-   "file": "kea-point.png"
+   "file": "kea-point.png",
+   "lat": -43.72564,
+   "lng": 170.09135,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sir Edmund Hillary Alpine Centre",
@@ -3909,7 +4405,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "hokitika-beach.png"
+   "file": "hokitika-beach.png",
+   "lat": -42.69246,
+   "lng": 170.98995,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paparoa National Park",
@@ -3942,7 +4442,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "oparara-basin-arches.png"
+   "file": "oparara-basin-arches.png",
+   "lat": -41.15141,
+   "lng": 172.19064,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Westland Tai Poutini National Park",
@@ -3975,7 +4479,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "glacier-heli-hike.png"
+   "file": "glacier-heli-hike.png",
+   "lat": -43.47574,
+   "lng": 170.19814,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Haast Pass",
@@ -4008,7 +4516,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "shantytown-heritage-park.png"
+   "file": "shantytown-heritage-park.png",
+   "lat": -42.53549,
+   "lng": 171.18207,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Foulwind Seal Colony",
@@ -4023,7 +4535,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 243,
-   "file": "cape-foulwind-seal-colony.png"
+   "file": "cape-foulwind-seal-colony.png",
+   "lat": -41.76358,
+   "lng": 171.45661,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hokitika Wildfoods Festival",
@@ -4070,7 +4586,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 246,
-   "file": "okarito-lagoon.png"
+   "file": "okarito-lagoon.png",
+   "lat": -43.19483,
+   "lng": 170.20858,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thunder Creek Falls",
@@ -4140,7 +4660,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 250,
-   "file": "lake-wakatipu.png"
+   "file": "lake-wakatipu.png",
+   "lat": -45.0888,
+   "lng": 168.52111,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kawarau Bridge Bungy",
@@ -4172,7 +4696,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 252,
-   "file": "the-remarkables.png"
+   "file": "the-remarkables.png",
+   "lat": -45.08201,
+   "lng": 168.79733,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shotover Jet",
@@ -4204,7 +4732,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 254,
-   "file": "routeburn-track.png"
+   "file": "routeburn-track.png",
+   "lat": -44.77377,
+   "lng": 168.32579,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arrowtown",
@@ -4219,7 +4751,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 255,
-   "file": "arrowtown.png"
+   "file": "arrowtown.png",
+   "lat": -44.94056,
+   "lng": 168.83508,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Glenorchy",
@@ -4234,7 +4770,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "glenorchy.png"
+   "file": "glenorchy.png",
+   "lat": -44.84975,
+   "lng": 168.3852,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fergburger",
@@ -4249,7 +4789,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "fergburger.png"
+   "file": "fergburger.png",
+   "lat": -45.03174,
+   "lng": 168.65946,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Queenstown Hill",
@@ -4264,7 +4808,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 258,
-   "file": "queenstown-hill.png"
+   "file": "queenstown-hill.png",
+   "lat": -45.00867,
+   "lng": 168.69242,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ben Lomond Track",
@@ -4279,7 +4827,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "ben-lomond-track.png"
+   "file": "ben-lomond-track.png",
+   "lat": -44.98253,
+   "lng": 168.62771,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Coronet Peak",
@@ -4294,7 +4846,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 260,
-   "file": "coronet-peak.png"
+   "file": "coronet-peak.png",
+   "lat": -44.91589,
+   "lng": 168.73957,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nevis Bungy",
@@ -4309,7 +4865,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 261,
-   "file": "nevis-bungy.png"
+   "file": "nevis-bungy.png",
+   "lat": -45.06493,
+   "lng": 169.0285,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "TSS Earnslaw",
@@ -4324,7 +4884,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 262,
-   "file": "tss-earnslaw.png"
+   "file": "tss-earnslaw.png",
+   "lat": -45.03371,
+   "lng": 168.65765,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Hayes",
@@ -4339,7 +4903,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 263,
-   "file": "lake-hayes.png"
+   "file": "lake-hayes.png",
+   "lat": -44.98109,
+   "lng": 168.80843,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gibbston Valley Wineries",
@@ -4354,7 +4922,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 264,
-   "file": "gibbston-valley-wineries.png"
+   "file": "gibbston-valley-wineries.png",
+   "lat": -45.01228,
+   "lng": 168.91515,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Onsen Hot Pools",
@@ -4369,7 +4941,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 265,
-   "file": "onsen-hot-pools.png"
+   "file": "onsen-hot-pools.png",
+   "lat": -44.981,
+   "lng": 168.68543,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Glenorchy Wharf",
@@ -4401,7 +4977,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 267,
-   "file": "cardrona-alpine-resort.png"
+   "file": "cardrona-alpine-resort.png",
+   "lat": -44.8657,
+   "lng": 168.94979,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cardrona Hotel",
@@ -4416,7 +4996,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 268,
-   "file": "cardrona-hotel.png"
+   "file": "cardrona-hotel.png",
+   "lat": -44.88152,
+   "lng": 169.00338,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Crown Range Road",
@@ -4431,7 +5015,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 269,
-   "file": "crown-range-road.png"
+   "file": "crown-range-road.png",
+   "lat": -44.98077,
+   "lng": 168.89921,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Otago Central Rail Trail",
@@ -4446,7 +5034,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 270,
-   "file": "otago-central-rail-trail.png"
+   "file": "otago-central-rail-trail.png",
+   "lat": -45.19485,
+   "lng": 169.3356,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arrowtown Chinese Settlement",
@@ -4479,7 +5071,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "cromwell-heritage-precinct.png"
+   "file": "cromwell-heritage-precinct.png",
+   "lat": -45.04913,
+   "lng": 169.2066,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Clyde",
@@ -4532,7 +5128,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "lake-wanaka.png"
+   "file": "lake-wanaka.png",
+   "lat": -44.72254,
+   "lng": 169.24545,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Roys Peak",
@@ -4547,7 +5147,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 276,
-   "file": "roys-peak.png"
+   "file": "roys-peak.png",
+   "lat": -44.694,
+   "lng": 169.04873,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Aspiring National Park",
@@ -4580,7 +5184,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 278,
-   "file": "rob-roy-glacier-track.png"
+   "file": "rob-roy-glacier-track.png",
+   "lat": -44.49744,
+   "lng": 168.72376,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Puzzling World",
@@ -4630,7 +5238,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 281,
-   "file": "lake-hawea.png"
+   "file": "lake-hawea.png",
+   "lat": -44.43922,
+   "lng": 169.32567,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Treble Cone",
@@ -4663,7 +5275,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 283,
-   "file": "warbirds-over-wanaka.png"
+   "file": "warbirds-over-wanaka.png",
+   "lat": -44.72429,
+   "lng": 169.24383,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Isthmus Peak",
@@ -4678,7 +5294,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 284,
-   "file": "isthmus-peak.png"
+   "file": "isthmus-peak.png",
+   "lat": -44.46271,
+   "lng": 169.20022,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rippon Vineyard",
@@ -4693,7 +5313,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 285,
-   "file": "rippon-vineyard.png"
+   "file": "rippon-vineyard.png",
+   "lat": -44.6949,
+   "lng": 169.10468,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Moeraki Boulders",
@@ -4784,7 +5408,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 290,
-   "file": "otago-peninsula.png"
+   "file": "otago-peninsula.png",
+   "lat": -45.84119,
+   "lng": 170.66415,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Royal Albatross Centre",
@@ -4799,7 +5427,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 291,
-   "file": "royal-albatross-centre.png"
+   "file": "royal-albatross-centre.png",
+   "lat": -45.77613,
+   "lng": 170.72854,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sandfly Bay",
@@ -4814,7 +5446,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 292,
-   "file": "sandfly-bay.png"
+   "file": "sandfly-bay.png",
+   "lat": -45.89819,
+   "lng": 170.64503,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tunnel Beach",
@@ -4919,7 +5555,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 298,
-   "file": "olveston-historic-home.png"
+   "file": "olveston-historic-home.png",
+   "lat": -45.86611,
+   "lng": 170.50252,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The Octagon",
@@ -4970,7 +5610,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 301,
-   "file": "taieri-gorge-railway.png"
+   "file": "taieri-gorge-railway.png",
+   "lat": -45.81984,
+   "lng": 170.26733,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ōamaru Victorian Precinct",
@@ -4985,7 +5629,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 302,
-   "file": "oamaru-victorian-precinct.png"
+   "file": "oamaru-victorian-precinct.png",
+   "lat": -45.10356,
+   "lng": 170.97041,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Steampunk HQ",
@@ -5036,7 +5684,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 305,
-   "file": "elephant-rocks.png"
+   "file": "elephant-rocks.png",
+   "lat": -44.89325,
+   "lng": 170.65813,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St Paul's Cathedral Dunedin",
@@ -5069,7 +5721,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "penguin-place.png"
+   "file": "penguin-place.png",
+   "lat": -45.79666,
+   "lng": 170.73009,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nugget Point Lighthouse",
@@ -5120,7 +5776,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 310,
-   "file": "mclean-falls.png"
+   "file": "mclean-falls.png",
+   "lat": -46.56945,
+   "lng": 169.35257,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cathedral Caves",
@@ -5152,7 +5812,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 312,
-   "file": "curio-bay-petrified-forest.png"
+   "file": "curio-bay-petrified-forest.png",
+   "lat": -46.662,
+   "lng": 169.09824,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Slope Point",
@@ -5167,7 +5831,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 313,
-   "file": "slope-point.png"
+   "file": "slope-point.png",
+   "lat": -46.67429,
+   "lng": 169.0016,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Porpoise Bay",
@@ -5217,7 +5885,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 316,
-   "file": "lost-gypsy-gallery.png"
+   "file": "lost-gypsy-gallery.png",
+   "lat": -46.56069,
+   "lng": 169.46825,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Milford Sound",
@@ -5270,7 +5942,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 319,
-   "file": "milford-track.png"
+   "file": "milford-track.png",
+   "lat": -44.85139,
+   "lng": 167.8163,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fiordland National Park",
@@ -5322,7 +5998,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 322,
-   "file": "kepler-track.png"
+   "file": "kepler-track.png",
+   "lat": -45.44467,
+   "lng": 167.68469,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Te Anau-au Glowworm Caves",
@@ -5355,7 +6035,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 324,
-   "file": "key-summit.png"
+   "file": "key-summit.png",
+   "lat": -44.81713,
+   "lng": 168.12678,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Manapouri",
@@ -5370,7 +6054,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 325,
-   "file": "lake-manapouri.png"
+   "file": "lake-manapouri.png",
+   "lat": -45.52699,
+   "lng": 167.52861,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Homer Tunnel",
@@ -5385,7 +6073,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 326,
-   "file": "homer-tunnel.png"
+   "file": "homer-tunnel.png",
+   "lat": -44.76422,
+   "lng": 167.98136,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Milford Road",
@@ -5400,7 +6092,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 327,
-   "file": "milford-road.png"
+   "file": "milford-road.png",
+   "lat": -45.41366,
+   "lng": 167.71878,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The Chasm",
@@ -5415,7 +6111,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 328,
-   "file": "the-chasm.png"
+   "file": "the-chasm.png",
+   "lat": -44.72149,
+   "lng": 167.9509,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mirror Lakes",
@@ -5430,7 +6130,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 329,
-   "file": "mirror-lakes.png"
+   "file": "mirror-lakes.png",
+   "lat": -45.02841,
+   "lng": 168.01096,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Marian Track",
@@ -5445,7 +6149,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 330,
-   "file": "lake-marian-track.png"
+   "file": "lake-marian-track.png",
+   "lat": -44.81906,
+   "lng": 168.12663,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stirling Falls",
@@ -5516,7 +6224,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 334,
-   "file": "stewart-island.png"
+   "file": "stewart-island.png",
+   "lat": -46.89046,
+   "lng": 168.12737,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rakiura National Park",
@@ -5549,7 +6261,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 336,
-   "file": "ulva-island.png"
+   "file": "ulva-island.png",
+   "lat": -46.98672,
+   "lng": 167.88214,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stirling Point Signpost",
@@ -5582,7 +6298,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 338,
-   "file": "bluff-oyster-festival.png"
+   "file": "bluff-oyster-festival.png",
+   "lat": -46.59965,
+   "lng": 168.34308,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Queens Park Invercargill",
@@ -5615,7 +6335,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 340,
-   "file": "bill-richardson-transport-world.png"
+   "file": "bill-richardson-transport-world.png",
+   "lat": -46.40962,
+   "lng": 168.38045,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "E Hayes Motorworks Collection",
@@ -5645,7 +6369,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 342,
-   "file": "oreti-beach.png"
+   "file": "oreti-beach.png",
+   "lat": -46.43928,
+   "lng": 168.2343,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hump Ridge Track",
@@ -5660,7 +6388,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 343,
-   "file": "hump-ridge-track.png"
+   "file": "hump-ridge-track.png",
+   "lat": -46.16173,
+   "lng": 167.31169,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mavora Lakes",
@@ -5675,7 +6407,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 344,
-   "file": "mavora-lakes.png"
+   "file": "mavora-lakes.png",
+   "lat": -45.13855,
+   "lng": 168.09783,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oban",
@@ -5690,7 +6426,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 345,
-   "file": "oban.png"
+   "file": "oban.png",
+   "lat": -46.89799,
+   "lng": 168.12838,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rakiura Track",
@@ -5705,7 +6445,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 346,
-   "file": "rakiura-track.png"
+   "file": "rakiura-track.png",
+   "lat": -46.88358,
+   "lng": 168.01884,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Riverton",
@@ -5720,7 +6464,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 347,
-   "file": "riverton.png"
+   "file": "riverton.png",
+   "lat": -46.35,
+   "lng": 168.01667,
+   "pin": "wikidata",
+   "qid": "Q152152"
   },
   {
    "name": "Chatham Islands",
@@ -5735,7 +6483,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 348,
-   "file": "chatham-islands.png"
+   "file": "chatham-islands.png",
+   "lat": -43.95207,
+   "lng": -176.56098,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basalt Columns Ōhira Bay",

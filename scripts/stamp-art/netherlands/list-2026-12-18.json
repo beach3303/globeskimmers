@@ -498,7 +498,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 26,
-   "file": "leidseplein.png"
+   "file": "leidseplein.png",
+   "lat": 52.364,
+   "lng": 4.88314,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nationaal Monument op de Dam",
@@ -665,7 +669,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 35,
-   "file": "portuguese-synagogue.png"
+   "file": "portuguese-synagogue.png",
+   "lat": 52.35706,
+   "lng": 4.89786,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jewish Museum Amsterdam",
@@ -717,7 +725,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 38,
-   "file": "de-negen-straatjes.png"
+   "file": "de-negen-straatjes.png",
+   "lat": 52.36885,
+   "lng": 4.88499,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Amsterdam Light Festival",
@@ -732,7 +744,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "amsterdam-light-festival.png"
+   "file": "amsterdam-light-festival.png",
+   "lat": 52.37341,
+   "lng": 4.89828,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "King's Day in Amsterdam",
@@ -781,7 +797,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "ndsm-wharf.png"
+   "file": "ndsm-wharf.png",
+   "lat": 52.40037,
+   "lng": 4.89295,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "De Gooyer Windmill",
@@ -851,7 +871,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 46,
-   "file": "volendam.png"
+   "file": "volendam.png",
+   "lat": 52.49638,
+   "lng": 5.06827,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alkmaar Cheese Market",
@@ -866,7 +890,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "alkmaar-cheese-market.png"
+   "file": "alkmaar-cheese-market.png",
+   "lat": 52.63156,
+   "lng": 4.75028,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Texel",
@@ -881,7 +909,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 48,
-   "file": "texel.png"
+   "file": "texel.png",
+   "lat": 53.08937,
+   "lng": 4.82135,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marken",
@@ -896,7 +928,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 49,
-   "file": "marken.png"
+   "file": "marken.png",
+   "lat": 52.45787,
+   "lng": 5.10683,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Edam",
@@ -911,7 +947,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "edam.png"
+   "file": "edam.png",
+   "lat": 52.51191,
+   "lng": 5.05628,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Edam Cheese Market",
@@ -926,7 +966,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "edam-cheese-market.png"
+   "file": "edam-cheese-market.png",
+   "lat": 52.51255,
+   "lng": 5.04807,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Haarlem Market Square",
@@ -941,7 +985,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 52,
-   "file": "haarlem-market-square.png"
+   "file": "haarlem-market-square.png",
+   "lat": 52.38121,
+   "lng": 4.6353,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grote Kerk Haarlem",
@@ -1069,7 +1117,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 59,
-   "file": "naarden-vesting.png"
+   "file": "naarden-vesting.png",
+   "lat": 52.30568,
+   "lng": 5.13862,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zandvoort Beach",
@@ -1085,7 +1137,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "zandvoort-beach.png"
+   "file": "zandvoort-beach.png",
+   "lat": 52.34927,
+   "lng": 4.50855,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Beemster Polder",
@@ -1117,7 +1173,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "afsluitdijk.png"
+   "file": "afsluitdijk.png",
+   "lat": 52.98892,
+   "lng": 5.13707,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Texel Lighthouse",
@@ -1187,7 +1247,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "ecomare.png"
+   "file": "ecomare.png",
+   "lat": 53.07764,
+   "lng": 4.74487,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "De Slufter",
@@ -1202,7 +1266,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "de-slufter.png"
+   "file": "de-slufter.png",
+   "lat": 52.31372,
+   "lng": 4.64267,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hoofdtoren",
@@ -1254,7 +1322,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "museum-stoomtram-hoorn-medemblik.png"
+   "file": "museum-stoomtram-hoorn-medemblik.png",
+   "lat": 52.64563,
+   "lng": 5.05451,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pampus",
@@ -1269,7 +1341,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "pampus.png"
+   "file": "pampus.png",
+   "lat": 52.3647,
+   "lng": 5.06899,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zuid-Kennemerland National Park",
@@ -1284,7 +1360,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "zuid-kennemerland-national-park.png"
+   "file": "zuid-kennemerland-national-park.png",
+   "lat": 52.39603,
+   "lng": 4.59218,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Broek in Waterland",
@@ -1299,7 +1379,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 73,
-   "file": "broek-in-waterland.png"
+   "file": "broek-in-waterland.png",
+   "lat": 52.4332,
+   "lng": 4.99772,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paard van Marken",
@@ -1314,7 +1398,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "paard-van-marken.png"
+   "file": "paard-van-marken.png",
+   "lat": 52.45979,
+   "lng": 5.13914,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Erasmusbrug",
@@ -1349,7 +1437,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "markthal.png"
+   "file": "markthal.png",
+   "lat": 51.92011,
+   "lng": 4.48696,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kubuswoningen",
@@ -1421,7 +1513,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "depot-boijmans.png"
+   "file": "depot-boijmans.png",
+   "lat": 51.91395,
+   "lng": 4.47113,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Laurenskerk",
@@ -1436,7 +1532,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 81,
-   "file": "laurenskerk.png"
+   "file": "laurenskerk.png",
+   "lat": 51.92155,
+   "lng": 4.48545,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Diergaarde Blijdorp",
@@ -1504,7 +1604,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "ss-rotterdam.png"
+   "file": "ss-rotterdam.png",
+   "lat": 51.8978,
+   "lng": 4.47328,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Delfshaven",
@@ -1519,7 +1623,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "delfshaven.png"
+   "file": "delfshaven.png",
+   "lat": 51.9081,
+   "lng": 4.44837,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fenix Museum",
@@ -1534,7 +1642,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "fenix-museum.png"
+   "file": "fenix-museum.png",
+   "lat": 51.94474,
+   "lng": 4.48406,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maeslant Barrier",
@@ -1586,7 +1698,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "maritime-museum-rotterdam.png"
+   "file": "maritime-museum-rotterdam.png",
+   "lat": 51.91763,
+   "lng": 4.48189,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hotel New York",
@@ -1601,7 +1717,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "hotel-new-york.png"
+   "file": "hotel-new-york.png",
+   "lat": 51.90409,
+   "lng": 4.48451,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Witte Huis",
@@ -1635,7 +1755,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "kop-van-zuid.png"
+   "file": "kop-van-zuid.png",
+   "lat": 51.90655,
+   "lng": 4.49219,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hoek van Holland Beach",
@@ -1650,7 +1774,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 94,
-   "file": "hoek-van-holland-beach.png"
+   "file": "hoek-van-holland-beach.png",
+   "lat": 51.99924,
+   "lng": 4.12187,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schiedam Windmills",
@@ -1665,7 +1793,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 95,
-   "file": "schiedam-windmills.png"
+   "file": "schiedam-windmills.png",
+   "lat": 51.93005,
+   "lng": 4.38645,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mauritshuis",
@@ -1757,7 +1889,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "scheveningen-beach.png"
+   "file": "scheveningen-beach.png",
+   "lat": 52.11186,
+   "lng": 4.28152,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Royal Delft",
@@ -1772,7 +1908,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "royal-delft.png"
+   "file": "royal-delft.png",
+   "lat": 52.00149,
+   "lng": 4.36687,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Scheveningen Pier",
@@ -1805,7 +1945,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "kunstmuseum-den-haag.png"
+   "file": "kunstmuseum-den-haag.png",
+   "lat": 52.08972,
+   "lng": 4.28073,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Escher in Het Paleis",
@@ -1896,7 +2040,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "hofvijver.png"
+   "file": "hofvijver.png",
+   "lat": 52.08025,
+   "lng": 4.31162,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Voorlinden",
@@ -1911,7 +2059,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "voorlinden.png"
+   "file": "voorlinden.png",
+   "lat": 52.11929,
+   "lng": 4.34722,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nieuwe Kerk Delft",
@@ -1962,7 +2114,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "delft-market-square.png"
+   "file": "delft-market-square.png",
+   "lat": 52.01033,
+   "lng": 4.36035,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Het Prinsenhof",
@@ -1996,7 +2152,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "kurhaus.png"
+   "file": "kurhaus.png",
+   "lat": 52.11322,
+   "lng": 4.28165,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Huis ten Bosch",
@@ -2083,7 +2243,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "vermeer-centrum-delft.png"
+   "file": "vermeer-centrum-delft.png",
+   "lat": 52.01238,
+   "lng": 4.35944,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Keukenhof",
@@ -2151,7 +2315,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "gouda-cheese-market.png"
+   "file": "gouda-cheese-market.png",
+   "lat": 52.01476,
+   "lng": 4.71059,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gouda City Hall",
@@ -2166,7 +2334,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "gouda-city-hall.png"
+   "file": "gouda-city-hall.png",
+   "lat": 52.01139,
+   "lng": 4.70415,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St. Janskerk",
@@ -2200,7 +2372,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "bloemencorso-bollenstreek.png"
+   "file": "bloemencorso-bollenstreek.png",
+   "lat": 52.30672,
+   "lng": 4.55227,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rijksmuseum van Oudheden",
@@ -2234,7 +2410,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "naturalis-biodiversity-center.png"
+   "file": "naturalis-biodiversity-center.png",
+   "lat": 52.16492,
+   "lng": 4.47289,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hortus Botanicus Leiden",
@@ -2358,7 +2538,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "molen-de-valk.png"
+   "file": "molen-de-valk.png",
+   "lat": 52.16447,
+   "lng": 4.48643,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wereldmuseum Leiden",
@@ -2411,7 +2595,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "gouda-cheese-experience.png"
+   "file": "gouda-cheese-experience.png",
+   "lat": 52.01476,
+   "lng": 4.71059,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zilvermuseum Schoonhoven",
@@ -2426,7 +2614,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "zilvermuseum-schoonhoven.png"
+   "file": "zilvermuseum-schoonhoven.png",
+   "lat": 51.94716,
+   "lng": 4.85231,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Noordwijk Beach",
@@ -2441,7 +2633,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "noordwijk-beach.png"
+   "file": "noordwijk-beach.png",
+   "lat": 52.24498,
+   "lng": 4.43052,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Archeon",
@@ -2475,7 +2671,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "brielle.png"
+   "file": "brielle.png",
+   "lat": 51.90166,
+   "lng": 4.16263,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Domtoren",
@@ -2509,7 +2709,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "castle-de-haar.png"
+   "file": "castle-de-haar.png",
+   "lat": 52.12144,
+   "lng": 4.98622,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dom van Utrecht",
@@ -2544,7 +2748,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "oudegracht.png"
+   "file": "oudegracht.png",
+   "lat": 52.0895,
+   "lng": 5.12122,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rietveld Schröder House",
@@ -2616,7 +2824,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "miffy-museum.png"
+   "file": "miffy-museum.png",
+   "lat": 52.08393,
+   "lng": 5.12578,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Soestdijk Palace",
@@ -2631,7 +2843,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "soestdijk-palace.png"
+   "file": "soestdijk-palace.png",
+   "lat": 52.19352,
+   "lng": 5.27911,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ouwehands Dierenpark",
@@ -2740,7 +2956,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "domunder.png"
+   "file": "domunder.png",
+   "lat": 52.09073,
+   "lng": 5.12176,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Slot Zuylen",
@@ -2846,7 +3066,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 163,
-   "file": "waterliniemuseum-fort-bij-vechten.png"
+   "file": "waterliniemuseum-fort-bij-vechten.png",
+   "lat": 52.06119,
+   "lng": 5.1713,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Utrechtse Heuvelrug National Park",
@@ -2861,7 +3085,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "utrechtse-heuvelrug-national-park.png"
+   "file": "utrechtse-heuvelrug-national-park.png",
+   "lat": 52.03267,
+   "lng": 5.30974,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Walibi Holland",
@@ -2895,7 +3123,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "schokland.png"
+   "file": "schokland.png",
+   "lat": 52.65619,
+   "lng": 5.77956,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Urk",
@@ -2910,7 +3142,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "urk.png"
+   "file": "urk.png",
+   "lat": 52.66545,
+   "lng": 5.59879,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oostvaardersplassen",
@@ -2925,7 +3161,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "oostvaardersplassen.png"
+   "file": "oostvaardersplassen.png",
+   "lat": 52.45213,
+   "lng": 5.356,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aviodrome Aviation Theme Park",
@@ -2973,7 +3213,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "marker-wadden.png"
+   "file": "marker-wadden.png",
+   "lat": 52.58754,
+   "lng": 5.38324,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Giethoorn",
@@ -3007,7 +3251,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "weerribben-wieden-national-park.png"
+   "file": "weerribben-wieden-national-park.png",
+   "lat": 52.78156,
+   "lng": 5.98206,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sassenpoort",
@@ -3060,7 +3308,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "deventer-brink.png"
+   "file": "deventer-brink.png",
+   "lat": 52.25251,
+   "lng": 6.16053,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kampen Old Town",
@@ -3075,7 +3327,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "kampen-old-town.png"
+   "file": "kampen-old-town.png",
+   "lat": 53.31697,
+   "lng": 6.39791,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Attractiepark Slagharen",
@@ -3090,7 +3346,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "attractiepark-slagharen.png"
+   "file": "attractiepark-slagharen.png",
+   "lat": 52.62318,
+   "lng": 6.56201,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saint Lebuïnus Church",
@@ -3124,7 +3384,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "dickens-festijn.png"
+   "file": "dickens-festijn.png",
+   "lat": 52.25336,
+   "lng": 6.16106,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Blokzijl",
@@ -3139,7 +3403,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 181,
-   "file": "blokzijl.png"
+   "file": "blokzijl.png",
+   "lat": 52.72615,
+   "lng": 5.96142,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ootmarsum",
@@ -3154,7 +3422,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "ootmarsum.png"
+   "file": "ootmarsum.png",
+   "lat": 52.40758,
+   "lng": 6.89689,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sallandse Heuvelrug National Park",
@@ -3169,7 +3441,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "sallandse-heuvelrug-national-park.png"
+   "file": "sallandse-heuvelrug-national-park.png",
+   "lat": 52.33333,
+   "lng": 6.41667,
+   "pin": "wikidata",
+   "qid": "Q1702823"
   },
   {
    "name": "Kasteel Twickel",
@@ -3184,7 +3460,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 184,
-   "file": "kasteel-twickel.png"
+   "file": "kasteel-twickel.png",
+   "lat": 52.27223,
+   "lng": 6.72881,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hoge Veluwe National Park",
@@ -3350,7 +3630,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "veluwezoom-national-park.png"
+   "file": "veluwezoom-national-park.png",
+   "lat": 52.02384,
+   "lng": 6.05774,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valkhof Park",
@@ -3365,7 +3649,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "valkhof-park.png"
+   "file": "valkhof-park.png",
+   "lat": 51.84779,
+   "lng": 5.87026,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nijmegen Four Days Marches",
@@ -3395,7 +3683,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 196,
-   "file": "slot-loevestein.png"
+   "file": "slot-loevestein.png",
+   "lat": 51.81641,
+   "lng": 5.0214,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dolfinarium",
@@ -3427,7 +3719,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "posbank.png"
+   "file": "posbank.png",
+   "lat": 52.02848,
+   "lng": 6.02126,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Freedom Museum",
@@ -3442,7 +3738,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "freedom-museum.png"
+   "file": "freedom-museum.png",
+   "lat": 51.78547,
+   "lng": 5.93712,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kasteel Doorwerth",
@@ -3510,7 +3810,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "elburg.png"
+   "file": "elburg.png",
+   "lat": 52.44498,
+   "lng": 5.84039,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Betuwe Blossom Route",
@@ -3525,7 +3829,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "betuwe-blossom-route.png"
+   "file": "betuwe-blossom-route.png",
+   "lat": 51.84106,
+   "lng": 4.70854,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Efteling",
@@ -3613,7 +3921,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "strijp-s.png"
+   "file": "strijp-s.png",
+   "lat": 51.44663,
+   "lng": 5.45766,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "GLOW Eindhoven",
@@ -3628,7 +3940,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "glow-eindhoven.png"
+   "file": "glow-eindhoven.png",
+   "lat": 51.43737,
+   "lng": 5.47724,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saint John's Cathedral",
@@ -3662,7 +3978,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "binnendieze.png"
+   "file": "binnendieze.png",
+   "lat": 51.68659,
+   "lng": 5.30127,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grote Kerk Breda",
@@ -3710,7 +4030,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "safaripark-beekse-bergen.png"
+   "file": "safaripark-beekse-bergen.png",
+   "lat": 51.51848,
+   "lng": 5.10871,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Van Abbemuseum",
@@ -3744,7 +4068,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "het-noordbrabants-museum.png"
+   "file": "het-noordbrabants-museum.png",
+   "lat": 51.68658,
+   "lng": 5.30468,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Breda Castle",
@@ -3759,7 +4087,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "breda-castle.png"
+   "file": "breda-castle.png",
+   "lat": 51.58802,
+   "lng": 4.77785,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Heusden",
@@ -3774,7 +4106,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 219,
-   "file": "heusden.png"
+   "file": "heusden.png",
+   "lat": 51.73388,
+   "lng": 5.13801,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Willemstad",
@@ -3789,7 +4125,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "willemstad.png"
+   "file": "willemstad.png",
+   "lat": 51.69294,
+   "lng": 4.43872,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "TextielMuseum",
@@ -3804,7 +4144,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 221,
-   "file": "textielmuseum.png"
+   "file": "textielmuseum.png",
+   "lat": 51.57089,
+   "lng": 5.07991,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "De Pont Museum",
@@ -3819,7 +4163,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 222,
-   "file": "de-pont-museum.png"
+   "file": "de-pont-museum.png",
+   "lat": 51.5673,
+   "lng": 5.07452,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oisterwijkse Vennen",
@@ -3834,7 +4182,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "oisterwijkse-vennen.png"
+   "file": "oisterwijkse-vennen.png",
+   "lat": 51.56055,
+   "lng": 5.2061,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vrijthof",
@@ -3867,7 +4219,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "basilica-of-saint-servatius.png"
+   "file": "basilica-of-saint-servatius.png",
+   "lat": 50.84936,
+   "lng": 5.68675,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Onze Lieve Vrouwebasiliek",
@@ -3901,7 +4257,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "boekhandel-dominicanen.png"
+   "file": "boekhandel-dominicanen.png",
+   "lat": 50.85012,
+   "lng": 5.68964,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Caves of Sint-Pietersberg",
@@ -3931,7 +4291,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 229,
-   "file": "sint-servaasbrug.png"
+   "file": "sint-servaasbrug.png",
+   "lat": 50.84945,
+   "lng": 5.69696,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maastricht Carnival",
@@ -3946,7 +4310,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "maastricht-carnival.png"
+   "file": "maastricht-carnival.png",
+   "lat": 50.85124,
+   "lng": 5.69098,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "André Rieu Vrijthof Concerts",
@@ -3976,7 +4344,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 232,
-   "file": "valkenburg-castle-ruins.png"
+   "file": "valkenburg-castle-ruins.png",
+   "lat": 50.86475,
+   "lng": 5.83125,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valkenburg Caves",
@@ -3991,7 +4363,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 233,
-   "file": "valkenburg-caves.png"
+   "file": "valkenburg-caves.png",
+   "lat": 50.86475,
+   "lng": 5.83125,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valkenburg Christmas Market",
@@ -4006,7 +4382,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "valkenburg-christmas-market.png"
+   "file": "valkenburg-christmas-market.png",
+   "lat": 50.86475,
+   "lng": 5.83125,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Drielandenpunt",
@@ -4021,7 +4401,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "drielandenpunt.png"
+   "file": "drielandenpunt.png",
+   "lat": 50.75541,
+   "lng": 6.01885,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thorn",
@@ -4036,7 +4420,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "thorn.png"
+   "file": "thorn.png",
+   "lat": 51.16112,
+   "lng": 5.8403,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Toverland",
@@ -4051,7 +4439,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 237,
-   "file": "toverland.png"
+   "file": "toverland.png",
+   "lat": 51.39821,
+   "lng": 5.98383,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Netherlands American Cemetery",
@@ -4066,7 +4458,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "netherlands-american-cemetery.png"
+   "file": "netherlands-american-cemetery.png",
+   "lat": 50.8179,
+   "lng": 5.8036,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort Sint Pieter",
@@ -4081,7 +4477,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "fort-sint-pieter.png"
+   "file": "fort-sint-pieter.png",
+   "lat": 50.836,
+   "lng": 5.68402,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bonnefantenmuseum",
@@ -4132,7 +4532,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "heuvelland.png"
+   "file": "heuvelland.png",
+   "lat": 50.81504,
+   "lng": 5.89208,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oosterscheldekering",
@@ -4203,7 +4607,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 246,
-   "file": "lange-jan.png"
+   "file": "lange-jan.png",
+   "lat": 51.49957,
+   "lng": 3.61477,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Middelburg Town Hall",
@@ -4218,7 +4626,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "middelburg-town-hall.png"
+   "file": "middelburg-town-hall.png",
+   "lat": 51.49761,
+   "lng": 3.62436,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Veere",
@@ -4233,7 +4645,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 248,
-   "file": "veere.png"
+   "file": "veere.png",
+   "lat": 51.54752,
+   "lng": 3.66609,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zierikzee",
@@ -4248,7 +4664,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 249,
-   "file": "zierikzee.png"
+   "file": "zierikzee.png",
+   "lat": 51.64977,
+   "lng": 3.92084,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Domburg Beach",
@@ -4263,7 +4683,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 250,
-   "file": "domburg-beach.png"
+   "file": "domburg-beach.png",
+   "lat": 51.55935,
+   "lng": 3.47836,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Zeelandbrug",
@@ -4278,7 +4702,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 251,
-   "file": "zeelandbrug.png"
+   "file": "zeelandbrug.png",
+   "lat": 51.62923,
+   "lng": 3.91329,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Westkapelle Dike",
@@ -4327,7 +4755,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 254,
-   "file": "hulst.png"
+   "file": "hulst.png",
+   "lat": 51.28229,
+   "lng": 4.0532,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oosterschelde National Park",
@@ -4342,7 +4774,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 255,
-   "file": "oosterschelde-national-park.png"
+   "file": "oosterschelde-national-park.png",
+   "lat": 51.65027,
+   "lng": 3.91637,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yerseke Oyster Pits",
@@ -4357,7 +4793,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "yerseke-oyster-pits.png"
+   "file": "yerseke-oyster-pits.png",
+   "lat": 51.49983,
+   "lng": 4.05195,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plompe Toren",
@@ -4372,7 +4812,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "plompe-toren.png"
+   "file": "plompe-toren.png",
+   "lat": 51.6834,
+   "lng": 3.77521,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wadden Sea",
@@ -4404,7 +4848,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "terschelling.png"
+   "file": "terschelling.png",
+   "lat": 53.3613,
+   "lng": 5.21604,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vlieland",
@@ -4419,7 +4867,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 260,
-   "file": "vlieland.png"
+   "file": "vlieland.png",
+   "lat": 53.25566,
+   "lng": 4.95489,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ameland",
@@ -4434,7 +4886,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 261,
-   "file": "ameland.png"
+   "file": "ameland.png",
+   "lat": 53.44833,
+   "lng": 5.73996,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schiermonnikoog",
@@ -4449,7 +4905,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 262,
-   "file": "schiermonnikoog.png"
+   "file": "schiermonnikoog.png",
+   "lat": 53.48515,
+   "lng": 6.16832,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oldehove",
@@ -4464,7 +4924,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 263,
-   "file": "oldehove.png"
+   "file": "oldehove.png",
+   "lat": 53.20297,
+   "lng": 5.7897,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fries Museum",
@@ -4479,7 +4943,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 264,
-   "file": "fries-museum.png"
+   "file": "fries-museum.png",
+   "lat": 53.19945,
+   "lng": 5.79435,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hindeloopen",
@@ -4494,7 +4962,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 265,
-   "file": "hindeloopen.png"
+   "file": "hindeloopen.png",
+   "lat": 52.94262,
+   "lng": 5.40048,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Waterpoort Sneek",
@@ -4509,7 +4981,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "waterpoort-sneek.png"
+   "file": "waterpoort-sneek.png",
+   "lat": 53.02946,
+   "lng": 5.66089,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eise Eisinga Planetarium",
@@ -4524,7 +5000,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 267,
-   "file": "eise-eisinga-planetarium.png"
+   "file": "eise-eisinga-planetarium.png",
+   "lat": 53.18747,
+   "lng": 5.54381,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "D.F. Wouda Steam Pumping Station",
@@ -4592,7 +5072,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 271,
-   "file": "bornrif-lighthouse.png"
+   "file": "bornrif-lighthouse.png",
+   "lat": 53.44728,
+   "lng": 5.62743,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Princessehof",
@@ -4607,7 +5091,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "princessehof.png"
+   "file": "princessehof.png",
+   "lat": 53.20315,
+   "lng": 5.7921,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Afsluitdijk Wadden Center",
@@ -4622,7 +5110,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "afsluitdijk-wadden-center.png"
+   "file": "afsluitdijk-wadden-center.png",
+   "lat": 53.07346,
+   "lng": 5.34007,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alde Feanen National Park",
@@ -4637,7 +5129,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 274,
-   "file": "alde-feanen-national-park.png"
+   "file": "alde-feanen-national-park.png",
+   "lat": 53.12964,
+   "lng": 5.93813,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Martini Tower and Church",
@@ -4726,7 +5222,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 279,
-   "file": "wadlopen.png"
+   "file": "wadlopen.png",
+   "lat": 53.40967,
+   "lng": 6.21031,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Groningen Market Square",
@@ -4741,7 +5241,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 280,
-   "file": "groningen-market-square.png"
+   "file": "groningen-market-square.png",
+   "lat": 53.21879,
+   "lng": 6.5686,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lauwersmeer National Park",
@@ -4756,7 +5260,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 281,
-   "file": "lauwersmeer-national-park.png"
+   "file": "lauwersmeer-national-park.png",
+   "lat": 53.36659,
+   "lng": 6.19955,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Menkemaborg",
@@ -4808,7 +5316,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 284,
-   "file": "hanging-kitchens-of-appingedam.png"
+   "file": "hanging-kitchens-of-appingedam.png",
+   "lat": 53.32098,
+   "lng": 6.85642,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hunebedcentrum",
@@ -4823,7 +5335,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 285,
-   "file": "hunebedcentrum.png"
+   "file": "hunebedcentrum.png",
+   "lat": 52.93125,
+   "lng": 6.79896,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hunebed D27",
@@ -4838,7 +5354,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 286,
-   "file": "hunebed-d27.png"
+   "file": "hunebed-d27.png",
+   "lat": 52.93025,
+   "lng": 6.79769,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Drents Museum",
@@ -4887,7 +5407,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 289,
-   "file": "dwingelderveld-national-park.png"
+   "file": "dwingelderveld-national-park.png",
+   "lat": 52.81358,
+   "lng": 6.41095,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wildlands Adventure Zoo",
@@ -4902,7 +5426,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 290,
-   "file": "wildlands-adventure-zoo.png"
+   "file": "wildlands-adventure-zoo.png",
+   "lat": 52.78029,
+   "lng": 6.88656,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gevangenismuseum Veenhuizen",
@@ -4917,7 +5445,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 291,
-   "file": "gevangenismuseum-veenhuizen.png"
+   "file": "gevangenismuseum-veenhuizen.png",
+   "lat": 53.04126,
+   "lng": 6.39034,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Drentsche Aa National Park",
@@ -4932,7 +5464,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 292,
-   "file": "drentsche-aa-national-park.png"
+   "file": "drentsche-aa-national-park.png",
+   "lat": 53.04953,
+   "lng": 6.70247,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Drents-Friese Wold National Park",
@@ -4947,7 +5483,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 293,
-   "file": "drents-friese-wold-national-park.png"
+   "file": "drents-friese-wold-national-park.png",
+   "lat": 52.95119,
+   "lng": 6.34142,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Orvelte",
@@ -4962,7 +5502,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 294,
-   "file": "orvelte.png"
+   "file": "orvelte.png",
+   "lat": 52.84296,
+   "lng": 6.65895,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }
