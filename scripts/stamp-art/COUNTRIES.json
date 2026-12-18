@@ -11,6 +11,18 @@
   "to_insert": 77,
   "pinned": 75
  },
+ "AT": {
+  "country": "Austria",
+  "folder": "austria",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 348,
+  "to_draw": 343,
+  "stampable_today": 135,
+  "to_promote": 14,
+  "to_insert": 194,
+  "pinned": 0
+ },
  "AU": {
   "country": "Australia",
   "folder": "australia",
