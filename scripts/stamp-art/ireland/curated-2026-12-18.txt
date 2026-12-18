@@ -1,0 +1,314 @@
+## Dublin
+Trinity College | Dublin | Dublin | W | heritage
+Guinness Storehouse | Dublin | Dublin | W | experience
+Temple Bar District | Dublin | Dublin | W | district
+Ha'penny Bridge | Dublin | Dublin | W | bridge
+Dublin Castle | Dublin | Dublin | W | castle
+St Patrick's Cathedral | Dublin | Dublin | W | church
+Kilmainham Gaol | Dublin | Dublin | W | heritage
+Phoenix Park | Dublin | Dublin | W | park
+Grafton Street | Dublin | Dublin | W | district
+Howth Cliff Walk | Howth | Dublin | W | trail
+Christ Church Cathedral | Dublin | Dublin | W | church
+St. Stephen's Green | Dublin | Dublin | W | park
+Spire of Dublin | Dublin | Dublin | W | landmark
+EPIC The Irish Emigration Museum | Dublin | Dublin | N | museum
+National Museum of Ireland - Archaeology | Dublin | Dublin | N | museum
+National Gallery of Ireland | Dublin | Dublin | N | museum
+Jameson Distillery | Dublin | Dublin | N | experience
+Dublin Zoo | Dublin | Dublin | N | zoo
+National Botanic Gardens | Dublin | Dublin | N | garden
+Glasnevin Cemetery | Dublin | Dublin | N | heritage
+GPO Museum | Dublin | Dublin | N | museum
+Chester Beatty Library | Dublin | Dublin | N | museum
+Little Museum of Dublin | Dublin | Dublin | N | museum
+Merrion Square | Dublin | Dublin | N | park
+Dublinia | Dublin | Dublin | N | museum
+Irish Museum of Modern Art | Dublin | Dublin | N | museum
+Hugh Lane Gallery | Dublin | Dublin | N | museum
+Samuel Beckett Bridge | Dublin | Dublin | N | bridge
+Marsh's Library | Dublin | Dublin | N | heritage
+Abbey Theatre | Dublin | Dublin | N | landmark
+Molly Malone Statue | Dublin | Dublin | N | monument
+Famine Memorial | Dublin | Dublin | N | monument
+Poolbeg Lighthouse | Dublin | Dublin | N | landmark
+Dún Laoghaire Pier | Dún Laoghaire | Dublin | N | landmark
+Forty Foot | Sandycove | Dublin | N | experience
+Malahide Castle | Malahide | Dublin | N | castle
+St Michan's Church | Dublin | Dublin | R | church
+St Mary's Pro-Cathedral | Dublin | Dublin | R | church
+14 Henrietta Street | Dublin | Dublin | R | museum
+National Museum of Ireland - Natural History | Dublin | Dublin | R | museum
+National Museum of Ireland - Decorative Arts & History | Dublin | Dublin | R | museum
+The Brazen Head | Dublin | Dublin | R | landmark
+Teeling Distillery | Dublin | Dublin | R | experience
+Casino at Marino | Dublin | Dublin | R | heritage
+Rathfarnham Castle | Dublin | Dublin | R | castle
+James Joyce Tower and Museum | Sandycove | Dublin | R | museum
+Dalkey Castle | Dalkey | Dublin | R | castle
+Ardgillan Castle and Demesne | Balbriggan | Dublin | R | castle
+Swords Castle | Swords | Dublin | R | castle
+## Dublin's surroundings and the Ancient East
+Newgrange (Brú na Bóinne) | Donore | Meath | W | heritage
+Hill of Tara | Navan | Meath | W | heritage
+Glendalough | Glendalough | Wicklow | W | heritage
+Powerscourt Gardens | Enniskerry | Wicklow | W | garden
+Kilkenny Castle | Kilkenny | Kilkenny | W | castle
+Rock of Cashel | Cashel | Tipperary | W | heritage
+Wicklow Mountains National Park | Laragh | Wicklow | W | national_park
+Trim Castle | Trim | Meath | W | castle
+House of Waterford Crystal | Waterford | Waterford | W | experience
+Knowth | Donore | Meath | N | heritage
+Monasterboice | Drogheda | Louth | N | heritage
+Old Mellifont Abbey | Drogheda | Louth | N | heritage
+Battle of the Boyne Visitor Centre | Drogheda | Meath | N | heritage
+Slane Castle | Slane | Meath | N | castle
+Loughcrew Cairns | Oldcastle | Meath | N | heritage
+Carlingford | Carlingford | Louth | N | village
+Powerscourt Waterfall | Enniskerry | Wicklow | N | waterfall
+Sally Gap | Roundwood | Wicklow | N | viewpoint
+Lough Tay | Roundwood | Wicklow | N | lake
+Bray to Greystones Cliff Walk | Bray | Wicklow | N | trail
+Russborough House | Blessington | Wicklow | N | heritage
+Wicklow Way | Laragh | Wicklow | N | trail
+Irish National Stud & Gardens | Kildare | Kildare | N | garden
+Castletown House | Celbridge | Kildare | N | palace
+St Canice's Cathedral & Round Tower | Kilkenny | Kilkenny | N | church
+Smithwick's Experience | Kilkenny | Kilkenny | N | experience
+Jerpoint Abbey | Thomastown | Kilkenny | N | heritage
+Hook Lighthouse | Hook Head | Wexford | N | landmark
+Irish National Heritage Park | Wexford | Wexford | N | heritage
+Dunbrody Famine Ship | New Ross | Wexford | N | museum
+Curracloe Beach | Curracloe | Wexford | N | beach
+Waterford Viking Triangle | Waterford | Waterford | N | district
+Reginald's Tower | Waterford | Waterford | N | tower
+Waterford Greenway | Dungarvan | Waterford | N | trail
+Cahir Castle | Cahir | Tipperary | N | castle
+Rock of Dunamase | Portlaoise | Laois | N | heritage
+Abbey of Kells | Kells | Meath | R | heritage
+St Peter's Church, Drogheda | Drogheda | Louth | R | church
+Emerald Park | Ashbourne | Meath | R | theme_park
+Great Sugar Loaf | Kilmacanogue | Wicklow | R | mountain
+Avondale Forest Park | Rathdrum | Wicklow | R | park
+Mount Usher Gardens | Ashford | Wicklow | R | garden
+Wicklow Gaol | Wicklow | Wicklow | R | heritage
+Brittas Bay | Brittas Bay | Wicklow | R | beach
+Kilruddery House | Bray | Wicklow | R | garden
+Maynooth Castle | Maynooth | Kildare | R | castle
+St Brigid's Cathedral | Kildare | Kildare | R | church
+Medieval Mile Museum | Kilkenny | Kilkenny | R | museum
+Dunmore Cave | Ballyfoyle | Kilkenny | R | cave
+Woodstock Gardens | Inistioge | Kilkenny | R | garden
+Inistioge | Inistioge | Kilkenny | R | village
+Duiske Abbey | Graiguenamanagh | Kilkenny | R | heritage
+Huntington Castle | Clonegal | Carlow | R | castle
+Altamont Gardens | Tullow | Carlow | R | garden
+Duckett's Grove | Carlow | Carlow | R | castle
+Johnstown Castle | Wexford | Wexford | R | castle
+Tintern Abbey | Saltmills | Wexford | R | heritage
+Saltee Islands | Kilmore Quay | Wexford | R | island
+National 1798 Rebellion Centre | Enniscorthy | Wexford | R | heritage
+Kennedy Homestead | New Ross | Wexford | R | heritage
+John F Kennedy Arboretum | New Ross | Wexford | R | garden
+Dunmore East | Dunmore East | Waterford | R | village
+Lismore Castle Gardens | Lismore | Waterford | R | garden
+Ardmore Cliff Walk | Ardmore | Waterford | R | trail
+Mount Congreve Gardens | Kilmeaden | Waterford | R | garden
+Tramore Beach | Tramore | Waterford | R | beach
+Hore Abbey | Cashel | Tipperary | R | heritage
+Swiss Cottage | Cahir | Tipperary | R | heritage
+Holy Cross Abbey | Thurles | Tipperary | R | church
+Mitchelstown Cave | Burncourt | Tipperary | R | cave
+Glen of Aherlow | Aherlow | Tipperary | R | viewpoint
+Emo Court | Emo | Laois | R | palace
+## The South-West and Kerry
+Ring of Kerry | Killarney | Kerry | W | experience
+Killarney National Park | Killarney | Kerry | W | national_park
+Gap of Dunloe | Beaufort | Kerry | W | gorge
+Skellig Michael | Portmagee | Kerry | W | heritage
+Dingle Peninsula | Dingle | Kerry | W | experience
+Slea Head Drive | Dingle | Kerry | W | viewpoint
+Blarney Castle | Blarney | Cork | W | castle
+English Market | Cork | Cork | W | market
+Kinsale | Kinsale | Cork | W | village
+Cobh | Cobh | Cork | W | village
+Mizen Head | Goleen | Cork | W | viewpoint
+Kenmare | Kenmare | Kerry | N | village
+Muckross House & Gardens | Killarney | Kerry | N | heritage
+Muckross Abbey | Killarney | Kerry | N | heritage
+Ross Castle | Killarney | Kerry | N | castle
+Torc Waterfall | Killarney | Kerry | N | waterfall
+Ladies View | Killarney | Kerry | N | viewpoint
+Lakes of Killarney | Killarney | Kerry | N | lake
+Carrauntoohil | Killarney | Kerry | N | mountain
+Inch Beach | Inch | Kerry | N | beach
+Conor Pass | Dingle | Kerry | N | viewpoint
+Dunquin Pier | Dunquin | Kerry | N | landmark
+Gallarus Oratory | Ballyferriter | Kerry | N | heritage
+Great Blasket Island | Dunquin | Kerry | N | island
+Valentia Island | Knightstown | Kerry | N | island
+Kerry Cliffs | Portmagee | Kerry | N | viewpoint
+Derrynane Beach | Caherdaniel | Kerry | N | beach
+Rose of Tralee Festival | Tralee | Kerry | N | festival
+Healy Pass | Adrigole | Cork | N | viewpoint
+Beara Peninsula | Castletownbere | Cork | N | experience
+Dursey Island Cable Car | Dursey Island | Cork | N | experience
+Garinish Island | Glengarriff | Cork | N | garden
+Gougane Barra | Ballingeary | Cork | N | lake
+Drombeg Stone Circle | Glandore | Cork | N | heritage
+Inchydoney Beach | Clonakilty | Cork | N | beach
+Charles Fort | Kinsale | Cork | N | fortress
+Titanic Experience Cobh | Cobh | Cork | N | museum
+St Colman's Cathedral | Cobh | Cork | N | church
+Spike Island | Cobh | Cork | N | heritage
+Church of St Anne, Shandon | Cork | Cork | N | church
+St Fin Barre's Cathedral | Cork | Cork | N | church
+Cork City Gaol | Cork | Cork | N | heritage
+Fota Wildlife Park | Carrigtwohill | Cork | N | zoo
+Midleton Distillery (Jameson) | Midleton | Cork | N | experience
+Skellig Ring | Portmagee | Kerry | R | viewpoint
+Kell's Bay House and Gardens | Caherciveen | Kerry | R | garden
+Sneem | Sneem | Kerry | R | village
+Puck Fair | Killorglin | Kerry | R | festival
+Ballybunion Beach | Ballybunion | Kerry | R | beach
+Bantry House | Bantry | Cork | R | heritage
+Baltimore Beacon | Baltimore | Cork | R | landmark
+Cape Clear Island | Baltimore | Cork | R | island
+Old Head of Kinsale | Kinsale | Cork | R | viewpoint
+Desmond Castle | Kinsale | Cork | R | castle
+Cobh Heritage Centre | Cobh | Cork | R | museum
+Crawford Art Gallery | Cork | Cork | R | museum
+Elizabeth Fort | Cork | Cork | R | fortress
+Blackrock Castle Observatory | Cork | Cork | R | castle
+Clock Gate | Youghal | Cork | R | landmark
+Doneraile Court | Doneraile | Cork | R | park
+Barleycove Beach | Goleen | Cork | R | beach
+Lough Hyne | Skibbereen | Cork | R | lake
+## The Wild Atlantic Way mid-west
+Cliffs of Moher | Liscannor | Clare | W | viewpoint
+Burren National Park | Ballyvaughan | Clare | W | national_park
+Doolin | Doolin | Clare | W | village
+Inis Mór | Kilronan | Galway | W | island
+Dún Aonghasa | Inis Mór | Galway | W | heritage
+Galway Latin Quarter | Galway | Galway | W | district
+Connemara National Park | Letterfrack | Galway | W | national_park
+Kylemore Abbey & Victorian Walled Gardens | Letterfrack | Galway | W | heritage
+Bunratty Castle and Folk Park | Bunratty | Clare | W | castle
+King John's Castle | Limerick | Limerick | N | castle
+Loop Head Lighthouse | Kilbaha | Clare | N | landmark
+Inis Oírr | Inis Oírr | Galway | N | island
+Eyre Square | Galway | Galway | N | landmark
+Spanish Arch | Galway | Galway | N | landmark
+Galway Cathedral | Galway | Galway | N | church
+Salthill Promenade | Galway | Galway | N | experience
+Galway International Arts Festival | Galway | Galway | N | festival
+Sky Road | Clifden | Galway | N | viewpoint
+Clifden | Clifden | Galway | N | village
+Twelve Bens | Connemara | Galway | N | mountain
+Dog's Bay | Roundstone | Galway | N | beach
+Killary Fjord | Leenane | Galway | N | viewpoint
+Dunguaire Castle | Kinvara | Galway | N | castle
+Doolin Cave | Doolin | Clare | N | cave
+Aillwee Caves | Ballyvaughan | Clare | N | cave
+Poulnabrone Dolmen | Carran | Clare | N | heritage
+Kilkee Cliffs | Kilkee | Clare | N | viewpoint
+Lahinch Beach | Lahinch | Clare | N | beach
+Lisdoonvarna Matchmaking Festival | Lisdoonvarna | Clare | N | festival
+Adare | Adare | Limerick | N | village
+Inis Meáin | Inis Meáin | Galway | R | island
+Dún Dúchathair | Inis Mór | Galway | R | heritage
+Wormhole | Inis Mór | Galway | R | landmark
+Plassey Shipwreck | Inis Oírr | Galway | R | landmark
+Galway City Museum | Galway | Galway | R | museum
+Saint Nicholas Collegiate Church | Galway | Galway | R | church
+The Claddagh | Galway | Galway | R | district
+Roundstone | Roundstone | Galway | R | village
+Inishbofin | Inishbofin | Galway | R | island
+Aughnanure Castle | Oughterard | Galway | R | castle
+Athenry Castle | Athenry | Galway | R | castle
+Thoor Ballylee | Gort | Galway | R | heritage
+Spanish Point | Spanish Point | Clare | R | beach
+Ennis Friary | Ennis | Clare | R | heritage
+Craggaunowen | Quin | Clare | R | heritage
+Knappogue Castle | Quin | Clare | R | castle
+Quin Abbey | Quin | Clare | R | heritage
+Caherconnell Stone Fort | Carran | Clare | R | heritage
+Doonagore Castle | Doolin | Clare | R | castle
+Hunt Museum | Limerick | Limerick | R | museum
+St Mary's Cathedral | Limerick | Limerick | R | church
+Foynes Flying Boat & Maritime Museum | Foynes | Limerick | R | museum
+## The North-West
+Sliabh Liag (Slieve League) | Teelin | Donegal | W | viewpoint
+Glenveagh National Park | Churchill | Donegal | W | national_park
+Fanad Head Lighthouse | Fanad | Donegal | W | landmark
+Malin Head | Malin | Donegal | W | viewpoint
+Benbulben | Sligo | Sligo | W | mountain
+Achill Island | Achill | Mayo | W | island
+Keem Bay | Achill | Mayo | W | beach
+Croagh Patrick | Westport | Mayo | W | mountain
+Westport | Westport | Mayo | N | village
+Donegal Castle | Donegal | Donegal | N | castle
+Grianan of Aileach | Burt | Donegal | N | heritage
+Mount Errigal | Dunlewey | Donegal | N | mountain
+Ballymastocker Bay | Portsalon | Donegal | N | beach
+Bundoran | Bundoran | Donegal | N | beach
+Inishowen Peninsula | Buncrana | Donegal | N | experience
+Drumcliffe & Yeats' Grave | Drumcliffe | Sligo | N | heritage
+Knocknarea | Strandhill | Sligo | N | mountain
+Carrowmore Megalithic Cemetery | Sligo | Sligo | N | heritage
+Strandhill | Strandhill | Sligo | N | beach
+Mullaghmore Head | Mullaghmore | Sligo | N | viewpoint
+Glencar Waterfall | Glencar | Leitrim | N | waterfall
+Great Western Greenway | Westport | Mayo | N | trail
+Ashford Castle, County Mayo | Cong | Mayo | N | castle
+Cong | Cong | Mayo | N | village
+Céide Fields | Ballycastle | Mayo | N | heritage
+Downpatrick Head | Ballycastle | Mayo | N | viewpoint
+Knock Shrine | Knock | Mayo | N | shrine
+Glencolmcille Folk Village | Glencolmcille | Donegal | R | heritage
+Doe Castle | Creeslough | Donegal | R | castle
+Horn Head | Dunfanaghy | Donegal | R | viewpoint
+Tory Island | Tory Island | Donegal | R | island
+Doagh Famine Village | Doagh Island | Donegal | R | museum
+Murder Hole Beach | Downings | Donegal | R | beach
+Fort Dunree | Buncrana | Donegal | R | fortress
+Lough Derg (St Patrick's Purgatory) | Pettigo | Donegal | R | shrine
+Parke's Castle | Fivemilebourne | Leitrim | R | castle
+Sligo Abbey | Sligo | Sligo | R | heritage
+Lissadell House | Ballinfull | Sligo | R | heritage
+Gleniff Horseshoe | Cliffoney | Sligo | R | viewpoint
+Carrick-on-Shannon | Carrick-on-Shannon | Leitrim | R | village
+Westport House | Westport | Mayo | R | heritage
+Cong Abbey | Cong | Mayo | R | heritage
+Wild Nephin National Park | Ballycroy | Mayo | R | national_park
+Deserted Village of Slievemore | Achill | Mayo | R | heritage
+Ballintubber Abbey | Ballintubber | Mayo | R | heritage
+Doolough Valley | Louisburgh | Mayo | R | viewpoint
+## The Midlands and Shannon
+Clonmacnoise | Shannonbridge | Offaly | W | heritage
+Athlone Castle | Athlone | Westmeath | N | castle
+Sean's Bar | Athlone | Westmeath | N | landmark
+Birr Castle | Birr | Offaly | N | castle
+Lough Derg (Shannon) | Killaloe | Tipperary | N | lake
+Tullamore D.E.W. Heritage Centre | Tullamore | Offaly | N | experience
+Belvedere House and Gardens | Mullingar | Westmeath | N | garden
+Hill of Uisneach | Ballymore | Westmeath | N | heritage
+Lough Key Forest Park | Boyle | Roscommon | N | park
+National Famine Museum | Strokestown | Roscommon | N | museum
+Killaloe | Killaloe | Clare | R | village
+Portumna Castle | Portumna | Galway | R | castle
+Nenagh Castle | Nenagh | Tipperary | R | castle
+Holy Island (Inis Cealtra) | Mountshannon | Clare | R | heritage
+Lough Boora Discovery Park | Boora | Offaly | R | park
+Charleville Castle | Tullamore | Offaly | R | castle
+Leap Castle | Coolderry | Offaly | R | castle
+Kilbeggan Distillery | Kilbeggan | Westmeath | R | experience
+Fore Abbey | Fore | Westmeath | R | heritage
+Corlea Trackway | Keenagh | Longford | R | heritage
+St Mel's Cathedral | Longford | Longford | R | church
+Boyle Abbey | Boyle | Roscommon | R | heritage
+Rathcroghan | Tulsk | Roscommon | R | heritage
+Arigna Mining Experience | Arigna | Roscommon | R | museum
+Cavan Burren Park | Blacklion | Cavan | R | park
+Shannon Pot | Glangevlin | Cavan | R | landmark
+Castle Leslie | Glaslough | Monaghan | R | castle
