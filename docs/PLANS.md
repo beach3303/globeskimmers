@@ -6,7 +6,7 @@ changes; keep dates absolute. Item-level to-dos live in the pinned Launch Ledger
 (https://claude.ai/code/artifact/c1a784c9-8694-46df-b0e0-f4bffeb00843); IDs like G11 or N7
 point there.
 
-Last updated: 2026-12-16 (PH 136–186 vintage + 3 new LIVE on R2; stamp audit + protected lists; the Founding stamp built; 12-13 course change played back; YC W27 declined 12-11; earlier: 2026-10-30 night (stores: 1.0.6 (17) + 1.0.10 (13) in review; luggage retired; onboarding country+keyboard fixes; follow pills undo; City Boards shelf upload-first; Virtual Passport tab → page)
+Last updated: 2026-12-18 (partnership money plan delivered; 34 country lists; earlier: 2026-12-16 PH 136–186 vintage + 3 new LIVE on R2; stamp audit + protected lists; the Founding stamp built; 12-13 course change played back; YC W27 declined 12-11; earlier: 2026-10-30 night (stores: 1.0.6 (17) + 1.0.10 (13) in review; luggage retired; onboarding country+keyboard fixes; follow pills undo; City Boards shelf upload-first; Virtual Passport tab → page)
 
 ## Course change — founder, 2026-12-13 late night (played back for her yes; nothing below is built yet)
 
@@ -26,6 +26,19 @@ of the product is that people like her, well travelled, still don't know those p
   offices (official stamps, counts-only reports), never at members. "Prove the concept, then find our people": the
   first 100,000 may take a while; the audience is true travellers of the world (her brother: Philippine Airlines +
   Boeing ambassador, flies weekly, would love airport stamps).
+  **Partnership money plan DELIVERED 2026-12-18** (six researchers, 228 sources):
+  `docs/research/reports/Tourism partnership money plan.md`. Verdict: **barter at ~100, pilot at ~1,000, license at
+  ~10,000.** Now: a free official series + a monthly counts report (Japanese rally-report format) + sponsor-funded prizes;
+  doors = Philippine DOT (campaign partner, not grant), airasia rewards (then Go Rewards, then Mabuhay Miles), Singapore
+  Tourism Accelerator Cohort 9 (closes 2027-01-22), Abu Dhabi DCT–Hub71 (April 2027). At 1,000: paid campaigns
+  US$2,000–15,000 under direct-award ceilings (PH ₱200K / ₱2M), 3–6-month pilots with a conversion trigger. At 10,000:
+  white-label series licences (Bandwango band US$9,500–14,500/yr), aggregated destination reports (US$5,000–25,000),
+  airline bonus-mile pools. Disney/Universal/LA28/landmarks = listing-only lanes, never partners (LA28 floor ≈ US$50M).
+  Rules: never sell records or location (Apple 5.1.2, Play, FTC); never sell a verified badge; sponsored layer labelled
+  and separate; write "want to go" consent now so aggregated demand can be sold in 2028. **Eight contract decisions are
+  hers alone**; the one edit every contract needs: carve the stamp art out of the partner's perpetual "Logos/media/IP"
+  licence. Relaying partner requests to members: labelled Mailbox News cards, opt-in, 1–2 per partner per month, never
+  under-13, never gated on location permission, counts-only back to the partner.
 
 **Starts, in order**
 1. Intake China 600+ and the rest of PH from the bot (hers: the zips; mine: intake, index, SQL for her to run).
