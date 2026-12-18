@@ -42,9 +42,9 @@
 "label": "Waterfront Shared Path"
 },
 "world-of-wearableart-show": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -41.2855,
+"lng": 174.7793,
+"src": "hand"
 },
 "kapiti-island": {
 "lat": -40.89113,
@@ -313,9 +313,9 @@
 "label": "Wairere Falls"
 },
 "te-waihou-walkway-blue-spring": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -38.022,
+"lng": 175.814,
+"src": "hand"
 },
 "mangapohue-natural-bridge": {
 "lat": -38.25962,
@@ -325,9 +325,9 @@
 "label": "Mangapohue Natural Bridge"
 },
 "te-aroha-mineral-spas": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -37.5433,
+"lng": 175.7119,
+"src": "hand"
 },
 "sanctuary-mountain-maungatautari": {
 "lat": -38.05601,
@@ -449,9 +449,9 @@
 "label": "Lake Taupo Industrial Park"
 },
 "mine-bay-maori-rock-carvings": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -38.7225,
+"lng": 175.991,
+"src": "hand"
 },
 "aratiatia-rapids": {
 "lat": -38.61846,
@@ -566,9 +566,9 @@
 "label": "Kaiti Hill Battery"
 },
 "pouakai-tarns": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -39.26,
+"lng": 174.028,
+"src": "hand"
 },
 "len-lye-centre": {
 "lat": -39.05865,
@@ -753,9 +753,9 @@
 "label": "Long Reef Point Seal Colony"
 },
 "coastal-pacific-train": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -42.3996,
+"lng": 173.6797,
+"src": "hand"
 },
 "nins-bin": {
 "lat": -42.26461,
@@ -835,9 +835,9 @@
 "label": "Akaroa"
 },
 "akaroa-harbour-dolphin-cruise": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -43.805,
+"lng": 172.968,
+"src": "hand"
 },
 "mount-hutt": {
 "lat": -43.59558,
@@ -938,9 +938,9 @@
 "label": "Seal Colony"
 },
 "hokitika-wildfoods-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -42.7175,
+"lng": 170.9655,
+"src": "hand"
 },
 "okarito-lagoon": {
 "lat": -43.19483,
@@ -1307,9 +1307,9 @@
 "label": "Bill Richardson Transport World"
 },
 "e-hayes-motorworks-collection": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -46.4106,
+"lng": 168.348,
+"src": "hand"
 },
 "oreti-beach": {
 "lat": -46.43928,

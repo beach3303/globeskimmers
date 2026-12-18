@@ -509,7 +509,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 27,
-   "file": "mate-mario-testino-museum.png"
+   "file": "mate-mario-testino-museum.png",
+   "lat": -12.1495,
+   "lng": -77.022,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Museo Amano",
@@ -1026,7 +1030,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "chorrillos-fishermens-pier.png"
+   "file": "chorrillos-fishermens-pier.png",
+   "lat": -12.171,
+   "lng": -77.0295,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Morro Solar",
@@ -1892,7 +1900,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "qoyllur-riti-pilgrimage.png"
+   "file": "qoyllur-riti-pilgrimage.png",
+   "lat": -13.683,
+   "lng": -71.183,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Virgen del Carmen Festival of Paucartambo",
@@ -1945,7 +1957,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "corpus-christi-of-cusco.png"
+   "file": "corpus-christi-of-cusco.png",
+   "lat": -13.5167,
+   "lng": -71.9786,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Huchuy Qosqo",
@@ -2071,7 +2087,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "seven-lakes-of-ausangate.png"
+   "file": "seven-lakes-of-ausangate.png",
+   "lat": -13.735,
+   "lng": -71.22,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tres Cruces Viewpoint",
@@ -2511,7 +2531,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "patapampa-viewpoint.png"
+   "file": "patapampa-viewpoint.png",
+   "lat": -15.7591,
+   "lng": -71.616,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sipia Falls",
@@ -2679,7 +2703,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "puno-cathedral.png"
+   "file": "puno-cathedral.png",
+   "lat": -15.84111,
+   "lng": -70.02917,
+   "pin": "wikidata",
+   "qid": "Q2942317"
   },
   {
    "name": "Virgen de la Candelaria Festival",

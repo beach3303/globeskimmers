@@ -333,7 +333,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "bern-onion-market.png"
+   "file": "bern-onion-market.png",
+   "lat": 46.9466,
+   "lng": 7.4443,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Emmentaler Show Dairy",
@@ -442,7 +446,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 23,
-   "file": "zurich-old-town.png"
+   "file": "zurich-old-town.png",
+   "lat": 47.3736,
+   "lng": 8.544,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Swiss National Museum (Landesmuseum)",
@@ -733,7 +741,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "sechselauten-the-boogg.png"
+   "file": "sechselauten-the-boogg.png",
+   "lat": 47.3656,
+   "lng": 8.5451,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Technorama Swiss Science Center",
@@ -748,7 +760,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 40,
-   "file": "technorama-swiss-science-center.png"
+   "file": "technorama-swiss-science-center.png",
+   "lat": 47.5054,
+   "lng": 8.764,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Rapperswil Castle",

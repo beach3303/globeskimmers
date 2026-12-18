@@ -763,7 +763,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 40,
-   "file": "kings-day-in-amsterdam.png"
+   "file": "kings-day-in-amsterdam.png",
+   "lat": 52.3731,
+   "lng": 4.8926,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Museum Van Loon",
@@ -1589,7 +1593,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "spido-harbour-tour.png"
+   "file": "spido-harbour-tour.png",
+   "lat": 51.9087,
+   "lng": 4.4848,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "SS Rotterdam",
@@ -2209,7 +2217,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "japanese-garden-clingendael.png"
+   "file": "japanese-garden-clingendael.png",
+   "lat": 52.1019,
+   "lng": 4.327,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Duinrell",
@@ -2281,7 +2293,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "tulip-fields-of-the-bollenstreek.png"
+   "file": "tulip-fields-of-the-bollenstreek.png",
+   "lat": 52.2708,
+   "lng": 4.5467,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kinderdijk Windmills",
@@ -2994,7 +3010,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "mondriaan-house.png"
+   "file": "mondriaan-house.png",
+   "lat": 52.1565,
+   "lng": 5.3875,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Pyramid of Austerlitz",
@@ -3198,7 +3218,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 170,
-   "file": "tulip-fields-of-the-noordoostpolder.png"
+   "file": "tulip-fields-of-the-noordoostpolder.png",
+   "lat": 52.71,
+   "lng": 5.75,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Marker Wadden",
@@ -3668,7 +3692,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 195,
-   "file": "nijmegen-four-days-marches.png"
+   "file": "nijmegen-four-days-marches.png",
+   "lat": 51.8426,
+   "lng": 5.8546,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Slot Loevestein",
@@ -4015,7 +4043,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "loonse-en-drunense-duinen-national-park.png"
+   "file": "loonse-en-drunense-duinen-national-park.png",
+   "lat": 51.64778,
+   "lng": 5.11472,
+   "pin": "wikidata",
+   "qid": "Q1702995"
   },
   {
    "name": "Safaripark Beekse Bergen",

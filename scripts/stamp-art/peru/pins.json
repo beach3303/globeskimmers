@@ -63,9 +63,9 @@
 "label": "Casa de la Literatura Peruana"
 },
 "mate-mario-testino-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -12.1495,
+"lng": -77.022,
+"src": "hand"
 },
 "lugar-de-la-memoria": {
 "lat": -12.11005,
@@ -180,9 +180,9 @@
 "label": "Palomino Islands"
 },
 "chorrillos-fishermens-pier": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -12.171,
+"lng": -77.0295,
+"src": "hand"
 },
 "morro-solar": {
 "lat": -12.17024,
@@ -353,9 +353,9 @@
 "label": "Raqchi Anansaya"
 },
 "qoyllur-riti-pilgrimage": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -13.683,
+"lng": -71.183,
+"src": "hand"
 },
 "virgen-del-carmen-festival-of-paucartambo": {
 "lat": -13.25653,
@@ -372,9 +372,9 @@
 "label": "Inca Rail"
 },
 "corpus-christi-of-cusco": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -13.5167,
+"lng": -71.9786,
+"src": "hand"
 },
 "huchuy-qosqo": {
 "lat": -13.36644,
@@ -398,9 +398,9 @@
 "label": "Jirón Lares"
 },
 "seven-lakes-of-ausangate": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -13.735,
+"lng": -71.22,
+"src": "hand"
 },
 "tres-cruces-viewpoint": {
 "lat": -13.12049,
@@ -480,9 +480,9 @@
 "label": "Yanque"
 },
 "patapampa-viewpoint": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -15.7591,
+"lng": -71.616,
+"src": "hand"
 },
 "sipia-falls": {
 "lat": -15.2092,
@@ -1407,5 +1407,27 @@
 "qid": null,
 "src": "photon",
 "label": "Volcán Ubinas"
+},
+"puno-cathedral": {
+"lat": -15.84111,
+"lng": -70.02917,
+"qid": "Q2942317",
+"src": "wikidata",
+"label": "Puno Cathedral"
+},
+"churches-of-juli": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sandboarding-at-huacachina": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vendimia-festival-of-ica": {
+"lat": null,
+"lng": null,
+"src": null
 }
 }

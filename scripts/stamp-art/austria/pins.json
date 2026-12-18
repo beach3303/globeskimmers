@@ -1,13 +1,13 @@
 {
 "ringstrasse": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.204,
+"lng": 16.365,
+"src": "hand"
 },
 "vienna-christmas-market-at-rathausplatz": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.2108,
+"lng": 16.358,
+"src": "hand"
 },
 "cafe-sacher": {
 "lat": 48.20394,
@@ -52,9 +52,9 @@
 "label": "Holocaust-Mahnmal"
 },
 "donauinselfest": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.226,
+"lng": 16.408,
+"src": "hand"
 },
 "demel": {
 "lat": 48.20861,
@@ -71,9 +71,9 @@
 "label": "Café Landtmann"
 },
 "figlmuller": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.2088,
+"lng": 16.3755,
+"src": "hand"
 },
 "third-man-museum": {
 "lat": 48.19633,
@@ -1061,5 +1061,30 @@
 "qid": null,
 "src": "photon",
 "label": "Lurgrotte"
+},
+"wachau-apricot-blossom": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mayerling-hunting-lodge": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"baden-bei-wien-kurpark-casino": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"wienerwald": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"rax": {
+"lat": null,
+"lng": null,
+"src": null
 }
 }

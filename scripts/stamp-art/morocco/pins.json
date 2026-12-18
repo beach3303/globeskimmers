@@ -154,9 +154,9 @@
 "label": "Oualidia"
 },
 "art-deco-downtown-of-casablanca": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 33.592,
+"lng": -7.618,
+"src": "hand"
 },
 "abderrahman-slaoui-museum": {
 "lat": 33.5924,
@@ -166,9 +166,9 @@
 "label": "Musée de la Fondation Abderrahman slaoui"
 },
 "mohammedia-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 33.705,
+"lng": -7.39,
+"src": "hand"
 },
 "azemmour-medina": {
 "lat": 33.28599,
@@ -234,9 +234,9 @@
 "label": "Jardins de La Mamounia"
 },
 "palmeraie-of-marrakech": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 31.68,
+"lng": -7.96,
+"src": "hand"
 },
 "anima-garden": {
 "lat": 31.40276,
@@ -246,9 +246,9 @@
 "label": "Anima Heller's Garden"
 },
 "hot-air-balloon-over-marrakech": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 31.72,
+"lng": -7.98,
+"src": "hand"
 },
 "traditional-hammam-in-marrakech": {
 "lat": 31.51251,
@@ -1229,5 +1229,39 @@
 "qid": null,
 "src": "photon",
 "label": "Fortress Bou Jerif"
+},
+"marrakech-international-film-festival": {
+"lat": 31.62947,
+"lng": -7.98108,
+"qid": "Q3070717",
+"src": "wikidata",
+"label": "International Film Festival of Marrakech"
+},
+"iouaridene-dinosaur-footprints": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"valley-of-the-roses": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cinema-museum-of-ouarzazate": {
+"lat": 30.9213,
+"lng": -6.8996,
+"qid": "Q131578309",
+"src": "wikidata",
+"label": "Cinema Museum of Ouarzazate"
+},
+"lakes-isli-and-tislit": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"imilchil-marriage-festival": {
+"lat": null,
+"lng": null,
+"src": null
 }
 }

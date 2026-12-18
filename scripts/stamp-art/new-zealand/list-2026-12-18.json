@@ -269,7 +269,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 13,
-   "file": "world-of-wearableart-show.png"
+   "file": "world-of-wearableart-show.png",
+   "lat": -41.2855,
+   "lng": 174.7793,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kapiti Island",
@@ -1689,7 +1693,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "te-waihou-walkway-blue-spring.png"
+   "file": "te-waihou-walkway-blue-spring.png",
+   "lat": -38.022,
+   "lng": 175.814,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mangapohue Natural Bridge",
@@ -1723,7 +1731,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "te-aroha-mineral-spas.png"
+   "file": "te-aroha-mineral-spas.png",
+   "lat": -37.5433,
+   "lng": 175.7119,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sanctuary Mountain Maungatautari",
@@ -2317,7 +2329,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "mine-bay-maori-rock-carvings.png"
+   "file": "mine-bay-maori-rock-carvings.png",
+   "lat": -38.7225,
+   "lng": 175.991,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Taupō Bungy",
@@ -2797,7 +2813,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "pouakai-tarns.png"
+   "file": "pouakai-tarns.png",
+   "lat": -39.26,
+   "lng": 174.028,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Len Lye Centre",
@@ -3592,7 +3612,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "coastal-pacific-train.png"
+   "file": "coastal-pacific-train.png",
+   "lat": -42.3996,
+   "lng": 173.6797,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Nins Bin",
@@ -4001,7 +4025,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "akaroa-harbour-dolphin-cruise.png"
+   "file": "akaroa-harbour-dolphin-cruise.png",
+   "lat": -43.805,
+   "lng": 172.968,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mount Hutt",
@@ -4554,7 +4582,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 244,
-   "file": "hokitika-wildfoods-festival.png"
+   "file": "hokitika-wildfoods-festival.png",
+   "lat": -42.7175,
+   "lng": 170.9655,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hokitika Glowworm Dell",
@@ -6354,7 +6386,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 341,
-   "file": "e-hayes-motorworks-collection.png"
+   "file": "e-hayes-motorworks-collection.png",
+   "lat": -46.4106,
+   "lng": 168.348,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Oreti Beach",

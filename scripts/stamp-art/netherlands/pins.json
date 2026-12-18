@@ -28,9 +28,9 @@
 "label": "Red Light District"
 },
 "kings-day-in-amsterdam": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.3731,
+"lng": 4.8926,
+"src": "hand"
 },
 "ndsm-wharf": {
 "lat": 52.40037,
@@ -180,9 +180,9 @@
 "label": "Grote of Sint-Laurenskerk"
 },
 "spido-harbour-tour": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 51.9087,
+"lng": 4.4848,
+"src": "hand"
 },
 "ss-rotterdam": {
 "lat": 51.8978,
@@ -290,9 +290,9 @@
 "label": "Kurhaus"
 },
 "japanese-garden-clingendael": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.1019,
+"lng": 4.327,
+"src": "hand"
 },
 "vermeer-centrum-delft": {
 "lat": 52.01238,
@@ -302,9 +302,9 @@
 "label": "Vermeer Centrum"
 },
 "tulip-fields-of-the-bollenstreek": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.2708,
+"lng": 4.5467,
+"src": "hand"
 },
 "gouda-cheese-market": {
 "lat": 52.01476,
@@ -405,9 +405,9 @@
 "label": "DOMunder"
 },
 "mondriaan-house": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.1565,
+"lng": 5.3875,
+"src": "hand"
 },
 "waterliniemuseum-fort-bij-vechten": {
 "lat": 52.06119,
@@ -445,9 +445,9 @@
 "label": "Oostvaardersplassen"
 },
 "tulip-fields-of-the-noordoostpolder": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.71,
+"lng": 5.75,
+"src": "hand"
 },
 "marker-wadden": {
 "lat": 52.58754,
@@ -534,9 +534,9 @@
 "label": "Valkhof"
 },
 "nijmegen-four-days-marches": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 51.8426,
+"lng": 5.8546,
+"src": "hand"
 },
 "slot-loevestein": {
 "lat": 51.81641,
@@ -985,5 +985,27 @@
 "qid": null,
 "src": "photon",
 "label": "Orvelte"
+},
+"walburgiskerk-and-librije": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"loonse-en-drunense-duinen-national-park": {
+"lat": 51.64778,
+"lng": 5.11472,
+"qid": "Q1702995",
+"src": "wikidata",
+"label": "Loonse en Drunense Duinen"
+},
+"caves-of-sint-pietersberg": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"andre-rieu-vrijthof-concerts": {
+"lat": null,
+"lng": null,
+"src": null
 }
 }

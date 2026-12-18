@@ -218,7 +218,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 11,
-   "file": "ringstrasse.png"
+   "file": "ringstrasse.png",
+   "lat": 48.204,
+   "lng": 16.365,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Naschmarkt",
@@ -328,7 +332,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "vienna-christmas-market-at-rathausplatz.png"
+   "file": "vienna-christmas-market-at-rathausplatz.png",
+   "lat": 48.2108,
+   "lng": 16.358,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Café Sacher",
@@ -965,7 +973,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "donauinselfest.png"
+   "file": "donauinselfest.png",
+   "lat": 48.226,
+   "lng": 16.408,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Demel",
@@ -1018,7 +1030,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 54,
-   "file": "figlmuller.png"
+   "file": "figlmuller.png",
+   "lat": 48.2088,
+   "lng": 16.3755,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "MUMOK",

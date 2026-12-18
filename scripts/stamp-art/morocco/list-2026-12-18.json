@@ -731,7 +731,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 38,
-   "file": "art-deco-downtown-of-casablanca.png"
+   "file": "art-deco-downtown-of-casablanca.png",
+   "lat": 33.592,
+   "lng": -7.618,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Villa des Arts",
@@ -799,7 +803,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "mohammedia-beach.png"
+   "file": "mohammedia-beach.png",
+   "lat": 33.705,
+   "lng": -7.39,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sidi Bouzid Beach",
@@ -1281,7 +1289,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "palmeraie-of-marrakech.png"
+   "file": "palmeraie-of-marrakech.png",
+   "lat": 31.68,
+   "lng": -7.96,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Anima Garden",
@@ -1315,7 +1327,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "hot-air-balloon-over-marrakech.png"
+   "file": "hot-air-balloon-over-marrakech.png",
+   "lat": 31.72,
+   "lng": -7.98,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Traditional hammam in Marrakech",
@@ -1349,7 +1365,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "marrakech-international-film-festival.png"
+   "file": "marrakech-international-film-festival.png",
+   "lat": 31.62947,
+   "lng": -7.98108,
+   "pin": "wikidata",
+   "qid": "Q3070717"
   },
   {
    "name": "Ali Ben Youssef Mosque",
@@ -2056,7 +2076,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "cinema-museum-of-ouarzazate.png"
+   "file": "cinema-museum-of-ouarzazate.png",
+   "lat": 30.9213,
+   "lng": -6.8996,
+   "pin": "wikidata",
+   "qid": "Q131578309"
   },
   {
    "name": "Lake El Mansour Eddahbi",

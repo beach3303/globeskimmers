@@ -28,9 +28,9 @@
 "label": "Burg Nydegg"
 },
 "bern-onion-market": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 46.9466,
+"lng": 7.4443,
+"src": "hand"
 },
 "bahnhofstrasse": {
 "lat": 47.36809,
@@ -47,9 +47,9 @@
 "label": "Lake Zurich"
 },
 "zurich-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.3736,
+"lng": 8.544,
+"src": "hand"
 },
 "lindt-home-of-chocolate": {
 "lat": 47.31847,
@@ -66,14 +66,14 @@
 "label": "Paradeplatz"
 },
 "sechselauten-the-boogg": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.3656,
+"lng": 8.5451,
+"src": "hand"
 },
 "technorama-swiss-science-center": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.5054,
+"lng": 8.764,
+"src": "hand"
 },
 "interlaken": {
 "lat": 46.68552,
