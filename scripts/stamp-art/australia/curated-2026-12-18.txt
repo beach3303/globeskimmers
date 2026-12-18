@@ -2,7 +2,7 @@
 Parliament House | Canberra | Australian Capital Territory | N | landmark
 Australian War Memorial | Canberra | Australian Capital Territory | N | monument
 National Gallery of Australia | Canberra | Australian Capital Territory | N | museum
-Lake Burley Griffin | Canberra | Australian Capital Territory | N | lake
+Lake Burley Griffin, Canberra | Canberra | Australian Capital Territory | N | lake
 National Museum of Australia | Canberra | Australian Capital Territory | N | museum
 Questacon | Canberra | Australian Capital Territory | N | museum
 Old Parliament House (Museum of Australian Democracy) | Canberra | Australian Capital Territory | N | heritage
@@ -67,7 +67,7 @@ Old Government House | Parramatta | New South Wales | R | heritage
 ## Blue Mountains
 Blue Mountains (Three Sisters) | Katoomba | New South Wales | W | mountain
 Scenic World | Katoomba | New South Wales | N | experience
-Echo Point Lookout | Katoomba | New South Wales | N | viewpoint
+Echo Point | Katoomba | New South Wales | N | viewpoint
 Wentworth Falls | Wentworth Falls | New South Wales | N | waterfall
 Jenolan Caves | Jenolan | New South Wales | N | cave
 Leura | Leura | New South Wales | N | village
@@ -80,7 +80,7 @@ Hydro Majestic Hotel | Medlow Bath | New South Wales | R | landmark
 Zig Zag Railway | Lithgow | New South Wales | R | experience
 
 ## Hunter Valley and the Central Coast
-Hunter Valley Wine Country | Pokolbin | New South Wales | N | experience
+Pokolbin Wine Country (Hunter Valley) | Pokolbin | New South Wales | N | experience
 Hunter Valley Gardens | Pokolbin | New South Wales | N | garden
 Australian Reptile Park | Somersby | New South Wales | N | zoo
 Nobbys Head Lighthouse | Newcastle | New South Wales | N | landmark
@@ -94,7 +94,7 @@ Bouddi National Park | Killcare | New South Wales | R | national_park
 Barrington Tops National Park | Gloucester | New South Wales | R | national_park
 
 ## North Coast New South Wales
-Byron Bay Lighthouse | Byron Bay | New South Wales | N | landmark
+Cape Byron (Lighthouse) | Byron Bay | New South Wales | N | landmark
 Byron Bay Main Beach | Byron Bay | New South Wales | N | beach
 Wategos Beach | Byron Bay | New South Wales | N | beach
 Nimbin | Nimbin | New South Wales | N | village
@@ -102,7 +102,7 @@ The Big Banana | Coffs Harbour | New South Wales | N | landmark
 Dorrigo National Park Skywalk | Dorrigo | New South Wales | N | national_park
 Port Macquarie Koala Hospital | Port Macquarie | New South Wales | N | experience
 Stockton Sand Dunes | Anna Bay | New South Wales | N | experience
-Cape Byron Walking Track | Byron Bay | New South Wales | R | trail
+Brunswick Heads | Brunswick Heads | New South Wales | R | village
 Minyon Falls | Whian Whian | New South Wales | R | waterfall
 Crystal Castle and Shambhala Gardens | Mullumbimby | New South Wales | R | garden
 Bangalow | Bangalow | New South Wales | R | village
@@ -193,14 +193,14 @@ ACMI (Australian Centre for the Moving Image) | Melbourne | Victoria | R | museu
 Twelve Apostles | Port Campbell | Victoria | W | landmark
 Great Ocean Road | Torquay | Victoria | W | experience
 Loch Ard Gorge | Port Campbell | Victoria | N | gorge
-London Bridge (London Arch) | Port Campbell | Victoria | N | landmark
+London Arch (London Bridge) | Port Campbell | Victoria | N | landmark
 Gibson Steps | Port Campbell | Victoria | N | beach
 Bells Beach | Torquay | Victoria | N | beach
 Great Ocean Road Memorial Arch | Eastern View | Victoria | N | monument
 Great Otway National Park | Apollo Bay | Victoria | N | national_park
 Cape Otway Lightstation | Cape Otway | Victoria | N | landmark
 Split Point Lighthouse | Aireys Inlet | Victoria | N | landmark
-Port Fairy | Port Fairy | Victoria | N | village
+Port Fairy Historic Wharf | Port Fairy | Victoria | N | village
 Bay of Islands Coastal Park | Peterborough | Victoria | R | viewpoint
 Lorne | Lorne | Victoria | R | village
 Apollo Bay | Apollo Bay | Victoria | R | village
@@ -243,8 +243,8 @@ Big Ned Kelly | Glenrowan | Victoria | R | landmark
 The Grampians (Gariwerd) | Halls Gap | Victoria | N | national_park
 Sovereign Hill | Ballarat | Victoria | N | heritage
 MacKenzie Falls | Halls Gap | Victoria | N | waterfall
-The Pinnacle Lookout | Halls Gap | Victoria | N | viewpoint
-Hanging Rock | Woodend | Victoria | N | landmark
+The Pinnacle (Grampians) | Halls Gap | Victoria | N | viewpoint
+Hanging Rock Reserve | Woodend | Victoria | N | landmark
 Hepburn Bathhouse and Spa | Hepburn Springs | Victoria | N | hot_spring
 Silo Art Trail | Brim | Victoria | N | experience
 Central Deborah Gold Mine | Bendigo | Victoria | N | heritage
@@ -265,7 +265,7 @@ Mount Oberon Summit | Tidal River | Victoria | R | viewpoint
 
 ## Brisbane
 South Bank Parklands and Streets Beach | Brisbane | Queensland | N | park
-Story Bridge | Brisbane | Queensland | N | bridge
+Story Bridge, Brisbane | Brisbane | Queensland | N | bridge
 Lone Pine Koala Sanctuary | Fig Tree Pocket | Queensland | N | zoo
 Mount Coot-tha Lookout | Brisbane | Queensland | N | viewpoint
 Queensland Art Gallery and Gallery of Modern Art | South Brisbane | Queensland | N | museum
@@ -275,11 +275,11 @@ Howard Smith Wharves | Brisbane | Queensland | N | district
 Eat Street Northshore | Hamilton | Queensland | N | market
 Moreton Island (Tangalooma Wrecks) | Moreton Island | Queensland | N | island
 North Stradbroke Island (Minjerribah) | Point Lookout | Queensland | N | island
-Brisbane Botanic Gardens Mount Coot-tha | Toowong | Queensland | R | garden
+Brisbane Botanic Gardens | Toowong | Queensland | R | garden
 City Botanic Gardens | Brisbane | Queensland | R | garden
 Queensland Museum | South Brisbane | Queensland | R | museum
 Tangalooma Wild Dolphin Feeding | Moreton Island | Queensland | R | experience
-St John's Cathedral | Brisbane | Queensland | R | church
+St John's Cathedral Brisbane | Brisbane | Queensland | R | church
 
 ## Gold Coast and Hinterland
 Surfers Paradise | Surfers Paradise | Queensland | N | beach
@@ -325,9 +325,9 @@ Kondalilla Falls | Montville | Queensland | R | waterfall
 Town of 1770 | Seventeen Seventy | Queensland | R | village
 
 ## Whitsundays and Central Queensland
-Whitsunday Islands | Airlie Beach | Queensland | W | island
+Airlie Beach Lagoon | Airlie Beach | Queensland | R | landmark
 Whitehaven Beach | Whitsunday Island | Queensland | W | beach
-Hill Inlet Lookout | Whitsunday Island | Queensland | N | viewpoint
+Hill Inlet (Tongue Point Lookout) | Whitsunday Island | Queensland | N | viewpoint
 Heart Reef | Whitsundays | Queensland | N | landmark
 Hamilton Island | Hamilton Island | Queensland | N | island
 Airlie Beach | Airlie Beach | Queensland | N | village
@@ -343,7 +343,7 @@ Great Keppel Island | Yeppoon | Queensland | R | island
 
 ## Townsville and the Cassowary Coast
 Magnetic Island | Townsville | Queensland | N | island
-Castle Hill Lookout | Townsville | Queensland | N | viewpoint
+Castle Hill Summit | Townsville | Queensland | N | viewpoint
 Wallaman Falls | Ingham | Queensland | N | waterfall
 Paronella Park | Mena Creek | Queensland | N | heritage
 Mission Beach | Mission Beach | Queensland | N | beach
@@ -366,7 +366,7 @@ Cairns Esplanade Lagoon | Cairns | Queensland | N | landmark
 Green Island | Cairns | Queensland | N | island
 Fitzroy Island | Cairns | Queensland | N | island
 Palm Cove | Palm Cove | Queensland | N | beach
-Four Mile Beach | Port Douglas | Queensland | N | beach
+Four Mile Beach, Port Douglas | Port Douglas | Queensland | N | beach
 Daintree River Crocodile Cruise | Daintree | Queensland | N | experience
 Millaa Millaa Falls | Millaa Millaa | Queensland | N | waterfall
 Josephine Falls | Bartle Frere | Queensland | N | waterfall
@@ -428,7 +428,7 @@ Vivonne Bay | Kangaroo Island | South Australia | R | beach
 
 ## Flinders Ranges and Outback South Australia
 Flinders Ranges | Hawker | South Australia | N | mountain
-Wilpena Pound | Wilpena | South Australia | N | landmark
+Ikara / Wilpena Pound | Wilpena | South Australia | N | landmark
 Coober Pedy | Coober Pedy | South Australia | N | village
 Kati Thanda-Lake Eyre | Marree | South Australia | N | lake
 The Breakaways | Coober Pedy | South Australia | N | viewpoint
@@ -486,7 +486,7 @@ Injidup Natural Spa | Yallingup | Western Australia | N | landmark
 Jewel Cave | Augusta | Western Australia | N | cave
 Cape Leeuwin Lighthouse | Augusta | Western Australia | N | landmark
 Hamelin Bay Stingrays | Hamelin Bay | Western Australia | N | beach
-Cape to Cape Track | Margaret River | Western Australia | N | trail
+Cape to Cape Track, Margaret River | Margaret River | Western Australia | N | trail
 Gloucester Tree | Pemberton | Western Australia | N | landmark
 Valley of the Giants Tree Top Walk | Walpole | Western Australia | N | experience
 Sugarloaf Rock | Dunsborough | Western Australia | R | landmark
@@ -497,7 +497,7 @@ Lucky Bay | Esperance | Western Australia | N | beach
 Lake Hillier | Middle Island | Western Australia | N | lake
 Wave Rock | Hyden | Western Australia | N | landmark
 Greens Pool and Elephant Rocks | Denmark | Western Australia | N | beach
-The Gap and Natural Bridge | Albany | Western Australia | N | landmark
+The Gap, Albany (Torndirrup National Park) | Albany | Western Australia | N | landmark
 National Anzac Centre | Albany | Western Australia | N | museum
 Bluff Knoll | Stirling Range | Western Australia | N | mountain
 Kalgoorlie Super Pit | Kalgoorlie | Western Australia | N | landmark
@@ -541,7 +541,7 @@ Murujuga Rock Art | Dampier | Western Australia | R | heritage
 ## Hobart and the South
 MONA (Museum of Old and New Art) | Hobart | Tasmania | N | museum
 Salamanca Market | Hobart | Tasmania | N | market
-kunanyi / Mount Wellington | Hobart | Tasmania | N | mountain
+Mount Wellington (kunanyi) | Hobart | Tasmania | N | mountain
 Battery Point | Hobart | Tasmania | N | district
 Cascade Brewery | Hobart | Tasmania | N | experience
 Cascades Female Factory | Hobart | Tasmania | N | heritage
@@ -555,7 +555,7 @@ Dark Mofo | Hobart | Tasmania | N | festival
 
 ## Tasman Peninsula and the East Coast
 Port Arthur Historic Site | Port Arthur | Tasmania | N | heritage
-Wineglass Bay | Coles Bay | Tasmania | N | beach
+Freycinet National Park (Wineglass Bay) | Coles Bay | Tasmania | N | national_park
 Bay of Fires | Binalong Bay | Tasmania | N | beach
 Tasman Arch and Devils Kitchen | Eaglehawk Neck | Tasmania | N | landmark
 Tessellated Pavement | Eaglehawk Neck | Tasmania | N | landmark
@@ -573,7 +573,7 @@ Cataract Gorge | Launceston | Tasmania | N | gorge
 Bridestowe Lavender Estate | Nabowla | Tasmania | N | garden
 The Nut | Stanley | Tasmania | N | landmark
 Ross | Ross | Tasmania | N | village
-Lake St Clair | Derwent Bridge | Tasmania | R | lake
+Lake St Clair, Derwent Bridge | Derwent Bridge | Tasmania | R | lake
 Table Cape Tulip Farm | Wynyard | Tasmania | R | viewpoint
 
 ## West Coast

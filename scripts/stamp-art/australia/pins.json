@@ -1,0 +1,1818 @@
+{
+"national-arboretum-canberra": {
+"lat": -35.29306,
+"lng": 149.0654,
+"qid": null,
+"src": "photon",
+"label": "National Arboretum Canberra"
+},
+"mount-ainslie-lookout": {
+"lat": -35.27029,
+"lng": 149.1579,
+"qid": null,
+"src": "photon",
+"label": "Mount Ainslie Lookout"
+},
+"floriade": {
+"lat": -35.29,
+"lng": 149.137,
+"qid": "Q496020",
+"src": "wikidata",
+"label": "Floriade"
+},
+"captain-cook-memorial-jet": {
+"lat": -35.29189,
+"lng": 149.12962,
+"qid": null,
+"src": "photon",
+"label": "Captain Cook Memorial Jet"
+},
+"tidbinbilla-nature-reserve": {
+"lat": -35.44019,
+"lng": 148.94281,
+"qid": null,
+"src": "photon",
+"label": "Tidbinbilla Nature Reserve"
+},
+"bondi-to-coogee-coastal-walk": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"museum-of-contemporary-art-australia": {
+"lat": -33.85996,
+"lng": 151.20895,
+"qid": null,
+"src": "photon",
+"label": "Museum of Contemporary Art"
+},
+"sea-life-sydney-aquarium": {
+"lat": -33.86961,
+"lng": 151.20191,
+"qid": null,
+"src": "photon",
+"label": "SEA LIFE Sydney Aquarium"
+},
+"sydney-fish-market": {
+"lat": -33.87303,
+"lng": 151.19131,
+"qid": null,
+"src": "photon",
+"label": "Old Fish Market Wharf"
+},
+"manly-ferry": {
+"lat": -33.82223,
+"lng": 151.07911,
+"qid": null,
+"src": "photon",
+"label": "Sydney Olympic Park Ferry Wharf"
+},
+"watsons-bay-and-the-gap": {
+"lat": -33.84327,
+"lng": 151.28257,
+"qid": null,
+"src": "photon",
+"label": "Watsons Bay"
+},
+"palm-beach": {
+"lat": -33.60111,
+"lng": 151.32167,
+"qid": "Q4347194",
+"src": "wikidata",
+"label": "Palm Beach"
+},
+"coogee-beach": {
+"lat": -32.11938,
+"lng": 115.76137,
+"qid": null,
+"src": "photon",
+"label": "Coogee Beach"
+},
+"vivid-sydney": {
+"lat": -33.92953,
+"lng": 151.15282,
+"qid": null,
+"src": "photon",
+"label": "VIVID"
+},
+"sydney-gay-and-lesbian-mardi-gras": {
+"lat": -33.88084,
+"lng": 151.21683,
+"qid": null,
+"src": "photon",
+"label": "Sydney Gay and Lesbian Mardi Gras"
+},
+"newtown": {
+"lat": -33.89305,
+"lng": 151.185,
+"qid": null,
+"src": "photon",
+"label": "Day & Night Chemist @ Newtown"
+},
+"leura": {
+"lat": -33.71569,
+"lng": 150.33177,
+"qid": null,
+"src": "photon",
+"label": "Leura"
+},
+"grand-canyon-walk": {
+"lat": -33.65215,
+"lng": 150.31608,
+"qid": null,
+"src": "photon",
+"label": "Grand Canyon Track"
+},
+"everglades-house-and-gardens": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lincolns-rock": {
+"lat": -33.74058,
+"lng": 150.37179,
+"qid": null,
+"src": "photon",
+"label": "Lincoln's Rock"
+},
+"zig-zag-railway": {
+"lat": -33.47149,
+"lng": 150.19435,
+"qid": null,
+"src": "photon",
+"label": "Zig Zag Railway"
+},
+"australian-reptile-park": {
+"lat": -33.41803,
+"lng": 151.27724,
+"qid": null,
+"src": "photon",
+"label": "Australian Reptile Park"
+},
+"merewether-beach": {
+"lat": -32.94929,
+"lng": 151.75691,
+"qid": null,
+"src": "photon",
+"label": "Merewether Beach"
+},
+"byron-bay-main-beach": {
+"lat": -28.64077,
+"lng": 153.61494,
+"qid": null,
+"src": "photon",
+"label": "Main Beach"
+},
+"wategos-beach": {
+"lat": -28.63551,
+"lng": 153.63493,
+"qid": null,
+"src": "photon",
+"label": "Wategos Beach"
+},
+"nimbin": {
+"lat": -28.59405,
+"lng": 153.22298,
+"qid": null,
+"src": "photon",
+"label": "Nimbin"
+},
+"port-macquarie-koala-hospital": {
+"lat": -31.44306,
+"lng": 152.91952,
+"qid": null,
+"src": "photon",
+"label": "Koala Hospital"
+},
+"bangalow": {
+"lat": -28.68167,
+"lng": 153.51778,
+"qid": null,
+"src": "photon",
+"label": "Bangalow"
+},
+"yamba": {
+"lat": -29.44,
+"lng": 153.35944,
+"qid": null,
+"src": "photon",
+"label": "Yamba"
+},
+"muttonbird-island": {
+"lat": -30.30502,
+"lng": 153.15168,
+"qid": null,
+"src": "photon",
+"label": "Muttonbird Island Nature Reserve"
+},
+"bellingen": {
+"lat": -30.45105,
+"lng": 152.89708,
+"qid": null,
+"src": "photon",
+"label": "Bellingen"
+},
+"trial-bay-gaol": {
+"lat": -30.88329,
+"lng": 153.04144,
+"qid": null,
+"src": "photon",
+"label": "Marine Rescue Trial Bay"
+},
+"smoky-cape-lighthouse": {
+"lat": -30.92239,
+"lng": 153.08653,
+"qid": null,
+"src": "photon",
+"label": "Smoky Cape Lighthouse Bed & Breakfast"
+},
+"crescent-head": {
+"lat": -31.19088,
+"lng": 152.98265,
+"qid": null,
+"src": "photon",
+"label": "Crescent Head"
+},
+"tacking-point-lighthouse": {
+"lat": -31.47561,
+"lng": 152.93726,
+"qid": null,
+"src": "photon",
+"label": "Tacking Point Lighthouse"
+},
+"myall-lakes-national-park": {
+"lat": -32.50909,
+"lng": 152.30055,
+"qid": null,
+"src": "photon",
+"label": "Myall Lakes National Park"
+},
+"nelson-bay": {
+"lat": -32.72181,
+"lng": 152.14409,
+"qid": null,
+"src": "photon",
+"label": "Nelson Bay"
+},
+"sea-cliff-bridge": {
+"lat": -34.25359,
+"lng": 150.97395,
+"qid": null,
+"src": "photon",
+"label": "Sea Cliff Bridge"
+},
+"thredbo": {
+"lat": -36.50478,
+"lng": 148.30571,
+"qid": null,
+"src": "photon",
+"label": "Thredbo"
+},
+"perisher": {
+"lat": -36.40565,
+"lng": 148.41066,
+"qid": null,
+"src": "photon",
+"label": "Perisher Valley"
+},
+"pebbly-beach": {
+"lat": -35.60844,
+"lng": 150.32826,
+"qid": null,
+"src": "photon",
+"label": "Pebbly Beach"
+},
+"berry": {
+"lat": -34.77532,
+"lng": 150.69772,
+"qid": null,
+"src": "photon",
+"label": "Berry"
+},
+"bowral": {
+"lat": -34.48166,
+"lng": 150.41779,
+"qid": null,
+"src": "photon",
+"label": "Bowral"
+},
+"mollymook-beach": {
+"lat": -35.33297,
+"lng": 150.47526,
+"qid": null,
+"src": "photon",
+"label": "Mollymook Beach"
+},
+"montague-island": {
+"lat": -36.20866,
+"lng": 150.1238,
+"qid": null,
+"src": "photon",
+"label": "Montague Island Adventures & Charter Fish Narooma"
+},
+"australia-rock": {
+"lat": -36.21141,
+"lng": 150.13414,
+"qid": null,
+"src": "photon",
+"label": "Australia Rock"
+},
+"central-tilba": {
+"lat": -36.31269,
+"lng": 150.07454,
+"qid": null,
+"src": "photon",
+"label": "Central Tilba"
+},
+"living-desert-sculptures": {
+"lat": -31.89936,
+"lng": 141.44994,
+"qid": null,
+"src": "photon",
+"label": "Living Desert Sculptures"
+},
+"tamworth-country-music-festival": {
+"lat": -31.09896,
+"lng": 150.93668,
+"qid": null,
+"src": "photon",
+"label": "Australian Country Music Hall of Fame"
+},
+"dog-on-the-tuckerbox": {
+"lat": -35.00105,
+"lng": 148.11053,
+"qid": null,
+"src": "photon",
+"label": "Dog on the Tuckerbox"
+},
+"silverton": {
+"lat": -31.88748,
+"lng": 141.23973,
+"qid": null,
+"src": "osm",
+"label": "Silverton, Silverton Road, Silverton, New South Wales, 2880, Australia"
+},
+"line-of-lode-miners-memorial": {
+"lat": -31.96215,
+"lng": 141.46729,
+"qid": null,
+"src": "photon",
+"label": "Line of Lode Miners Memorial"
+},
+"lightning-ridge": {
+"lat": -29.42855,
+"lng": 147.97793,
+"qid": null,
+"src": "photon",
+"label": "Lightning Ridge"
+},
+"white-cliffs": {
+"lat": -30.85038,
+"lng": 143.09002,
+"qid": null,
+"src": "photon",
+"label": "White Cliffs"
+},
+"mudgee-wine-region": {
+"lat": -32.95803,
+"lng": 149.85785,
+"qid": null,
+"src": "photon",
+"label": "Mudgee Wine Growing"
+},
+"hill-end": {
+"lat": -38.00318,
+"lng": 146.14465,
+"qid": null,
+"src": "photon",
+"label": "Hill End"
+},
+"wollomombi-falls": {
+"lat": -30.53146,
+"lng": 152.03997,
+"qid": null,
+"src": "photon",
+"label": "Wollomombi Falls"
+},
+"royal-botanic-gardens-victoria": {
+"lat": -37.82946,
+"lng": 144.98132,
+"qid": null,
+"src": "photon",
+"label": "Royal Botanic Gardens"
+},
+"melbourne-skydeck": {
+"lat": -37.82169,
+"lng": 144.96452,
+"qid": null,
+"src": "photon",
+"label": "Melbourne Skydeck"
+},
+"block-arcade": {
+"lat": -37.81558,
+"lng": 144.96433,
+"qid": null,
+"src": "photon",
+"label": "Block Arcade"
+},
+"fitzroy": {
+"lat": -37.79425,
+"lng": 144.97949,
+"qid": null,
+"src": "photon",
+"label": "Fitzroy IGA"
+},
+"acmi": {
+"lat": -37.81744,
+"lng": 144.96907,
+"qid": null,
+"src": "photon",
+"label": "ACMI"
+},
+"great-ocean-road": {
+"lat": -38.33733,
+"lng": 144.31747,
+"qid": null,
+"src": "photon",
+"label": "Great Ocean Road official start"
+},
+"gibson-steps": {
+"lat": -38.66863,
+"lng": 143.1121,
+"qid": null,
+"src": "photon",
+"label": "Gibson Steps"
+},
+"bells-beach": {
+"lat": -38.32743,
+"lng": 144.3143,
+"qid": null,
+"src": "photon",
+"label": "Bells Beach Brewing"
+},
+"great-ocean-road-memorial-arch": {
+"lat": -38.472,
+"lng": 144.04469,
+"qid": null,
+"src": "photon",
+"label": "Memorial Arch - Eastern View"
+},
+"bay-of-islands-coastal-park": {
+"lat": -38.51922,
+"lng": 142.71978,
+"qid": null,
+"src": "photon",
+"label": "Bay of Islands Coastal Park"
+},
+"lorne": {
+"lat": -38.54117,
+"lng": 143.97482,
+"qid": null,
+"src": "photon",
+"label": "Lorne"
+},
+"apollo-bay": {
+"lat": -38.75474,
+"lng": 143.66915,
+"qid": null,
+"src": "photon",
+"label": "Apollo Bay"
+},
+"the-nobbies": {
+"lat": -19.78583,
+"lng": 140.45306,
+"qid": null,
+"src": "photon",
+"label": "The Nobbies"
+},
+"peninsula-hot-springs": {
+"lat": -38.4075,
+"lng": 144.84083,
+"qid": null,
+"src": "photon",
+"label": "Peninsula Hot Springs"
+},
+"cape-woolamai": {
+"lat": -38.52104,
+"lng": 145.3349,
+"qid": null,
+"src": "photon",
+"label": "Cape Woolamai/Phillip Island Rd"
+},
+"koala-conservation-reserve": {
+"lat": -38.48427,
+"lng": 145.26354,
+"qid": null,
+"src": "photon",
+"label": "Koala Conservation Reserve"
+},
+"sorrento": {
+"lat": -38.34473,
+"lng": 144.74209,
+"qid": null,
+"src": "photon",
+"label": "Sorrento"
+},
+"mornington-peninsula-wineries": {
+"lat": -38.36866,
+"lng": 144.99927,
+"qid": null,
+"src": "photon",
+"label": "Mornington Peninsula"
+},
+"queenscliff": {
+"lat": -33.78239,
+"lng": 151.2854,
+"qid": null,
+"src": "photon",
+"label": "Queenscliff"
+},
+"barwon-heads": {
+"lat": -38.27477,
+"lng": 144.48814,
+"qid": null,
+"src": "photon",
+"label": "Barwon Heads"
+},
+"yarra-valley-wineries": {
+"lat": -37.66079,
+"lng": 145.37394,
+"qid": null,
+"src": "photon",
+"label": "Yarra Valley Trail Yarra Glen Southern Loop"
+},
+"skyhigh-mount-dandenong": {
+"lat": -37.82719,
+"lng": 145.35282,
+"qid": null,
+"src": "photon",
+"label": "SkyHigh Mount Dandenong"
+},
+"bright": {
+"lat": -36.72853,
+"lng": 146.96077,
+"qid": null,
+"src": "photon",
+"label": "Bright"
+},
+"mount-buffalo-national-park": {
+"lat": -36.69295,
+"lng": 146.89897,
+"qid": null,
+"src": "photon",
+"label": "Mount Buffalo Caravan Park"
+},
+"mount-buller": {
+"lat": -37.14463,
+"lng": 146.42586,
+"qid": null,
+"src": "photon",
+"label": "Mount Buller (Marnong)"
+},
+"beechworth": {
+"lat": -36.35949,
+"lng": 146.68701,
+"qid": null,
+"src": "photon",
+"label": "Beechworth"
+},
+"port-of-echuca": {
+"lat": -36.12083,
+"lng": 144.74703,
+"qid": null,
+"src": "photon",
+"label": "Port of Echuca"
+},
+"william-ricketts-sanctuary": {
+"lat": -37.83268,
+"lng": 145.35544,
+"qid": null,
+"src": "photon",
+"label": "William Ricketts Sanctuary"
+},
+"steavenson-falls": {
+"lat": -37.53283,
+"lng": 145.774,
+"qid": null,
+"src": "photon",
+"label": "Steavenson Falls"
+},
+"mackenzie-falls": {
+"lat": -37.15518,
+"lng": 142.50081,
+"qid": null,
+"src": "photon",
+"label": "Pansy Falls"
+},
+"silo-art-trail": {
+"lat": -36.07857,
+"lng": 142.42172,
+"qid": null,
+"src": "photon",
+"label": "Yarriambiack Shire Silo Art Trail"
+},
+"maldon": {
+"lat": -36.99631,
+"lng": 144.06895,
+"qid": null,
+"src": "photon",
+"label": "Maldon"
+},
+"halls-gap": {
+"lat": -37.14779,
+"lng": 142.56234,
+"qid": null,
+"src": "photon",
+"label": "Halls Gap Zoo"
+},
+"the-balconies": {
+"lat": -34.09602,
+"lng": 151.16229,
+"qid": null,
+"src": "photon",
+"label": "The Balconies"
+},
+"daylesford": {
+"lat": -37.34148,
+"lng": 144.14659,
+"qid": null,
+"src": "photon",
+"label": "Daylesford"
+},
+"squeaky-beach": {
+"lat": -39.03513,
+"lng": 146.32038,
+"qid": null,
+"src": "photon",
+"label": "Norman Beach"
+},
+"walhalla": {
+"lat": -37.93837,
+"lng": 146.47035,
+"qid": null,
+"src": "photon",
+"label": "Walhalla"
+},
+"ninety-mile-beach": {
+"lat": -37.88364,
+"lng": 147.99446,
+"qid": null,
+"src": "photon",
+"label": "Ninety Mile Beach"
+},
+"lakes-entrance": {
+"lat": -37.8778,
+"lng": 148.00239,
+"qid": null,
+"src": "photon",
+"label": "Lakes Entrance"
+},
+"mount-oberon-summit": {
+"lat": -39.04031,
+"lng": 146.34486,
+"qid": null,
+"src": "photon",
+"label": "Mount Oberon"
+},
+"south-bank-parklands-and-streets-beach": {
+"lat": -27.47826,
+"lng": 153.0236,
+"qid": null,
+"src": "photon",
+"label": "Streets Beach"
+},
+"howard-smith-wharves": {
+"lat": -27.4632,
+"lng": 153.03752,
+"qid": null,
+"src": "photon",
+"label": "Howard Smith Wharves"
+},
+"eat-street-northshore": {
+"lat": -27.44415,
+"lng": 153.08025,
+"qid": null,
+"src": "photon",
+"label": "Eat Street Markets"
+},
+"moreton-island": {
+"lat": -27.16304,
+"lng": 153.36826,
+"qid": null,
+"src": "photon",
+"label": "Tangalooma Wrecks"
+},
+"tangalooma-wild-dolphin-feeding": {
+"lat": -27.18094,
+"lng": 153.37172,
+"qid": null,
+"src": "photon",
+"label": "Dolphin Feeding Viewing"
+},
+"snapper-rocks-and-coolangatta-beach": {
+"lat": -28.16274,
+"lng": 153.549,
+"qid": null,
+"src": "photon",
+"label": "Snapper Rocks Beach"
+},
+"oreillys-tree-top-walk": {
+"lat": -28.23273,
+"lng": 153.1375,
+"qid": null,
+"src": "photon",
+"label": "Tree Top Walk Ladder"
+},
+"tamborine-mountain": {
+"lat": -27.9572,
+"lng": 153.18467,
+"qid": null,
+"src": "photon",
+"label": "Tamborine Mountain Showgrounds"
+},
+"curtis-falls": {
+"lat": -27.92514,
+"lng": 153.19292,
+"qid": null,
+"src": "photon",
+"label": "Curtis Falls"
+},
+"queen-mary-falls": {
+"lat": -28.33967,
+"lng": 152.37323,
+"qid": null,
+"src": "photon",
+"label": "Queen Mary Falls"
+},
+"noosa-main-beach": {
+"lat": -26.38373,
+"lng": 153.08469,
+"qid": null,
+"src": "photon",
+"label": "Noosa Main Beach"
+},
+"noosa-national-park": {
+"lat": -26.39563,
+"lng": 153.11534,
+"qid": null,
+"src": "photon",
+"label": "Noosa National Park - Headland Section"
+},
+"eumundi-markets": {
+"lat": -26.47679,
+"lng": 152.95269,
+"qid": null,
+"src": "photon",
+"label": "Eumundi Markets"
+},
+"mooloolaba-beach": {
+"lat": -26.68113,
+"lng": 153.1219,
+"qid": null,
+"src": "photon",
+"label": "Mooloolaba Beach"
+},
+"montville": {
+"lat": -26.6971,
+"lng": 152.89404,
+"qid": null,
+"src": "photon",
+"label": "Montville"
+},
+"lake-mckenzie": {
+"lat": -25.44807,
+"lng": 153.05963,
+"qid": null,
+"src": "photon",
+"label": "Lake McKenzie"
+},
+"hervey-bay-whale-watching": {
+"lat": -25.29326,
+"lng": 152.91122,
+"qid": null,
+"src": "photon",
+"label": "Blue Dolphin Whale Watching"
+},
+"mon-repos-turtle-centre": {
+"lat": -24.79613,
+"lng": 152.44023,
+"qid": null,
+"src": "photon",
+"label": "Mon Repos Turtle Centre"
+},
+"lady-elliot-island": {
+"lat": -24.11315,
+"lng": 152.71502,
+"qid": null,
+"src": "photon",
+"label": "Lady Elliot Island"
+},
+"rainbow-beach-and-carlo-sand-blow": {
+"lat": -25.91527,
+"lng": 153.09913,
+"qid": null,
+"src": "photon",
+"label": "Carlo Sandblow"
+},
+"kondalilla-falls": {
+"lat": -26.67292,
+"lng": 152.86517,
+"qid": null,
+"src": "photon",
+"label": "Kondalilla Falls"
+},
+"75-mile-beach": {
+"lat": -25.66346,
+"lng": 153.07954,
+"qid": null,
+"src": "photon",
+"label": "75 Mile Beach Road"
+},
+"town-of-1770": {
+"lat": -24.17129,
+"lng": 151.88314,
+"qid": null,
+"src": "photon",
+"label": "Town of 1770"
+},
+"heart-reef": {
+"lat": -20.08836,
+"lng": 148.87943,
+"qid": null,
+"src": "photon",
+"label": "Langford Island Reef"
+},
+"hamilton-island": {
+"lat": -20.35463,
+"lng": 148.95605,
+"qid": null,
+"src": "photon",
+"label": "Hamilton Island"
+},
+"airlie-beach": {
+"lat": -20.26941,
+"lng": 148.71816,
+"qid": null,
+"src": "photon",
+"label": "Airlie Beach"
+},
+"eungella-national-park": {
+"lat": -21.00299,
+"lng": 148.57666,
+"qid": null,
+"src": "photon",
+"label": "Eungella National Park"
+},
+"cape-hillsborough": {
+"lat": -20.91374,
+"lng": 149.02954,
+"qid": null,
+"src": "photon",
+"label": "Cape Hillsborough"
+},
+"carnarvon-gorge": {
+"lat": -25.07067,
+"lng": 148.25604,
+"qid": null,
+"src": "photon",
+"label": "Carnarvon Gorge Road"
+},
+"heron-island": {
+"lat": -23.83388,
+"lng": 151.24699,
+"qid": null,
+"src": "photon",
+"label": "Heron Island Ferry Terminal/Check-in"
+},
+"daydream-island": {
+"lat": -20.2558,
+"lng": 148.81387,
+"qid": null,
+"src": "photon",
+"label": "Daydream Island"
+},
+"finch-hatton-gorge": {
+"lat": -21.05641,
+"lng": 148.63909,
+"qid": null,
+"src": "photon",
+"label": "Finch Hatton Gorge"
+},
+"capricorn-caves": {
+"lat": -23.16507,
+"lng": 150.49045,
+"qid": null,
+"src": "photon",
+"label": "Capricorn Caves"
+},
+"great-keppel-island": {
+"lat": -23.17339,
+"lng": 150.95708,
+"qid": null,
+"src": "photon",
+"label": "Great Keppel Island"
+},
+"magnetic-island": {
+"lat": -19.14214,
+"lng": 146.83355,
+"qid": null,
+"src": "photon",
+"label": "Magnetic Island"
+},
+"mission-beach": {
+"lat": -17.86723,
+"lng": 146.10718,
+"qid": null,
+"src": "photon",
+"label": "Mission Beach"
+},
+"hinchinbrook-island": {
+"lat": -18.28172,
+"lng": 146.02878,
+"qid": null,
+"src": "photon",
+"label": "Hinchinbrook Island Lookout"
+},
+"dunk-island": {
+"lat": -17.93584,
+"lng": 146.13634,
+"qid": null,
+"src": "photon",
+"label": "Dunk Island Jetty"
+},
+"charters-towers": {
+"lat": -20.07141,
+"lng": 146.27098,
+"qid": null,
+"src": "photon",
+"label": "Charters Towers"
+},
+"cape-tribulation": {
+"lat": -16.07743,
+"lng": 145.47476,
+"qid": null,
+"src": "photon",
+"label": "Cape Tribulation"
+},
+"mossman-gorge": {
+"lat": -16.4675,
+"lng": 145.35194,
+"qid": null,
+"src": "photon",
+"label": "Mossman Gorge"
+},
+"kuranda": {
+"lat": -16.82093,
+"lng": 145.63328,
+"qid": null,
+"src": "photon",
+"label": "Kuranda"
+},
+"green-island": {
+"lat": -16.75916,
+"lng": 145.9735,
+"qid": null,
+"src": "photon",
+"label": "Green Island"
+},
+"fitzroy-island": {
+"lat": -16.93289,
+"lng": 145.99418,
+"qid": null,
+"src": "photon",
+"label": "Fitzroy Island"
+},
+"daintree-river-crocodile-cruise": {
+"lat": -16.26193,
+"lng": 145.3929,
+"qid": null,
+"src": "photon",
+"label": "Crocodile Express Daintree River Cruises"
+},
+"josephine-falls": {
+"lat": -17.4399,
+"lng": 145.86053,
+"qid": null,
+"src": "photon",
+"label": "Josephine Falls Road"
+},
+"babinda-boulders": {
+"lat": -17.34712,
+"lng": 145.91216,
+"qid": null,
+"src": "photon",
+"label": "Babinda State School"
+},
+"hartleys-crocodile-adventures": {
+"lat": -16.6651,
+"lng": 145.56389,
+"qid": null,
+"src": "photon",
+"label": "Hartley's Crocodile Adventures"
+},
+"undara-lava-tubes": {
+"lat": -18.22411,
+"lng": 144.64146,
+"qid": null,
+"src": "photon",
+"label": "Active Lava Tube Tour"
+},
+"cooktown-and-grassy-hill": {
+"lat": -15.46091,
+"lng": 145.2552,
+"qid": null,
+"src": "photon",
+"label": "Grassy Hill"
+},
+"thursday-island": {
+"lat": -10.57865,
+"lng": 142.21892,
+"qid": null,
+"src": "photon",
+"label": "Thursday Island"
+},
+"big-red": {
+"lat": -35.45354,
+"lng": 141.91414,
+"qid": null,
+"src": "photon",
+"label": "Red Hill Dam"
+},
+"boodjamulla-national-park": {
+"lat": -18.2535,
+"lng": 138.11422,
+"qid": null,
+"src": "photon",
+"label": "Boodjamulla (Lawn Hill) National Park"
+},
+"birdsville-hotel": {
+"lat": -25.8989,
+"lng": 139.35161,
+"qid": null,
+"src": "photon",
+"label": "Birdsville Hotel"
+},
+"waltzing-matilda-centre": {
+"lat": -22.39074,
+"lng": 143.03991,
+"qid": null,
+"src": "photon",
+"label": "Waltzing Matilda Centre"
+},
+"adelaide-central-market": {
+"lat": -34.92949,
+"lng": 138.59782,
+"qid": null,
+"src": "photon",
+"label": "Adelaide Central Markets"
+},
+"rundle-mall": {
+"lat": -34.92284,
+"lng": 138.6026,
+"qid": null,
+"src": "photon",
+"label": "Rundle Mall"
+},
+"mount-lofty-summit": {
+"lat": -34.98883,
+"lng": 138.70806,
+"qid": null,
+"src": "photon",
+"label": "Mount Lofty Summit Road"
+},
+"cleland-wildlife-park": {
+"lat": -34.9675,
+"lng": 138.69636,
+"qid": null,
+"src": "photon",
+"label": "Cleland Wildlife Park"
+},
+"adelaide-fringe": {
+"lat": -34.93575,
+"lng": 138.5948,
+"qid": null,
+"src": "photon",
+"label": "Citi Fringe"
+},
+"penfolds-magill-estate": {
+"lat": -34.92158,
+"lng": 138.67926,
+"qid": null,
+"src": "photon",
+"label": "Penfolds Magill Estate Restaurant"
+},
+"st-peters-cathedral": {
+"lat": -34.91288,
+"lng": 138.59823,
+"qid": null,
+"src": "photon",
+"label": "St Peter’s Cathedral"
+},
+"barossa-valley": {
+"lat": -34.58171,
+"lng": 138.99879,
+"qid": null,
+"src": "photon",
+"label": "Barossa Valley District"
+},
+"seppeltsfield": {
+"lat": -34.49563,
+"lng": 138.90638,
+"qid": null,
+"src": "photon",
+"label": "Seppeltsfield"
+},
+"clare-valley-riesling-trail": {
+"lat": -33.83521,
+"lng": 138.61846,
+"qid": null,
+"src": "photon",
+"label": "Clare Valley Rocks"
+},
+"maggie-beers-farm-shop": {
+"lat": -34.48435,
+"lng": 138.97674,
+"qid": null,
+"src": "photon",
+"label": "Maggie Beer Farm Shop"
+},
+"burra": {
+"lat": -33.67136,
+"lng": 138.93007,
+"qid": null,
+"src": "photon",
+"label": "Burra"
+},
+"flinders-chase-national-park": {
+"lat": -35.97536,
+"lng": 136.72278,
+"qid": null,
+"src": "photon",
+"label": "Flinders Chase National Park"
+},
+"granite-island": {
+"lat": -35.55746,
+"lng": 138.62539,
+"qid": null,
+"src": "photon",
+"label": "Granite Island Road"
+},
+"mclaren-vale": {
+"lat": -35.21726,
+"lng": 138.5417,
+"qid": null,
+"src": "photon",
+"label": "McLaren Vale"
+},
+"vivonne-bay": {
+"lat": -35.9234,
+"lng": 137.30478,
+"qid": null,
+"src": "photon",
+"label": "Kangaroo Island Wildlife Park"
+},
+"the-breakaways": {
+"lat": -28.84871,
+"lng": 134.72759,
+"qid": null,
+"src": "photon",
+"label": "Salt and Pepper/The Castle"
+},
+"arkaroola-wilderness-sanctuary": {
+"lat": -30.31162,
+"lng": 139.33621,
+"qid": null,
+"src": "photon",
+"label": "Arkaroola Wilderness Sanctuary"
+},
+"head-of-bight-whale-watching": {
+"lat": -31.47372,
+"lng": 131.1133,
+"qid": null,
+"src": "photon",
+"label": "Head of Bight Whale Centre"
+},
+"brachina-gorge": {
+"lat": -31.3445,
+"lng": 138.55756,
+"qid": null,
+"src": "photon",
+"label": "Brachina Gorge Road"
+},
+"umoona-opal-mine-and-museum": {
+"lat": -29.00958,
+"lng": 134.75442,
+"qid": null,
+"src": "photon",
+"label": "Umoona Opal Mine & Museum"
+},
+"naracoorte-caves-national-park": {
+"lat": -37.05987,
+"lng": 140.80919,
+"qid": null,
+"src": "photon",
+"label": "Naracoorte Caves National Park"
+},
+"coonawarra-wine-region": {
+"lat": -37.29589,
+"lng": 140.8365,
+"qid": null,
+"src": "photon",
+"label": "Zema Estate Wines | Coonawarra Winery"
+},
+"coffin-bay": {
+"lat": -34.58032,
+"lng": 135.32021,
+"qid": null,
+"src": "photon",
+"label": "Coffin Bay National Park"
+},
+"robe": {
+"lat": -37.21121,
+"lng": 139.80038,
+"qid": null,
+"src": "photon",
+"label": "Lake Robe Game Reserve"
+},
+"elizabeth-quay": {
+"lat": -31.9578,
+"lng": 115.85693,
+"qid": null,
+"src": "photon",
+"label": "Elizabeth Quay"
+},
+"wa-museum-boola-bardip": {
+"lat": -31.94951,
+"lng": 115.8618,
+"qid": null,
+"src": "photon",
+"label": "Western Australian Museum Boola Bardip"
+},
+"swan-valley-wineries": {
+"lat": -31.79434,
+"lng": 115.98552,
+"qid": null,
+"src": "photon",
+"label": "Swan Valley Anglican Community School"
+},
+"caversham-wildlife-park": {
+"lat": -31.8339,
+"lng": 115.94991,
+"qid": null,
+"src": "photon",
+"label": "Caversham Wildlife Park"
+},
+"lancelin-sand-dunes": {
+"lat": -31.01169,
+"lng": 115.34676,
+"qid": null,
+"src": "photon",
+"label": "Sand Dunes"
+},
+"crawley-edge-boatshed": {
+"lat": -31.97316,
+"lng": 115.82632,
+"qid": null,
+"src": "photon",
+"label": "Crawley Edge Boatshed"
+},
+"yanchep-national-park": {
+"lat": -31.54589,
+"lng": 115.68036,
+"qid": null,
+"src": "photon",
+"label": "Yanchep National Park"
+},
+"mandurah": {
+"lat": -32.53025,
+"lng": 115.72088,
+"qid": null,
+"src": "photon",
+"label": "Mandurah"
+},
+"fremantle-markets": {
+"lat": -32.05597,
+"lng": 115.74958,
+"qid": null,
+"src": "photon",
+"label": "Fremantle Markets"
+},
+"the-basin": {
+"lat": -31.98944,
+"lng": 115.5356,
+"qid": null,
+"src": "photon",
+"label": "The Basin"
+},
+"fremantle-fishing-boat-harbour": {
+"lat": -32.06255,
+"lng": 115.74297,
+"qid": null,
+"src": "photon",
+"label": "Fremantle Fishing Boat Harbour"
+},
+"wa-shipwrecks-museum": {
+"lat": -32.05709,
+"lng": 115.74253,
+"qid": null,
+"src": "photon",
+"label": "Western Australian Museum Shipwrecks"
+},
+"bathers-beach": {
+"lat": -32.05696,
+"lng": 115.74109,
+"qid": null,
+"src": "photon",
+"label": "Bathers Beach"
+},
+"margaret-river-wine-region": {
+"lat": -33.99507,
+"lng": 115.05392,
+"qid": null,
+"src": "photon",
+"label": "Voyager Estate Winery"
+},
+"busselton-jetty": {
+"lat": -33.63733,
+"lng": 115.34075,
+"qid": null,
+"src": "photon",
+"label": "Busselton Jetty"
+},
+"cape-naturaliste-lighthouse": {
+"lat": -33.53736,
+"lng": 115.01874,
+"qid": null,
+"src": "photon",
+"label": "Cape Naturaliste Lighthouse"
+},
+"canal-rocks": {
+"lat": -33.66923,
+"lng": 114.99455,
+"qid": null,
+"src": "photon",
+"label": "Canal Rocks"
+},
+"ngilgi-cave": {
+"lat": -33.64242,
+"lng": 115.03445,
+"qid": null,
+"src": "photon",
+"label": "Ngilgi Cave"
+},
+"injidup-natural-spa": {
+"lat": -33.68016,
+"lng": 114.99241,
+"qid": null,
+"src": "photon",
+"label": "Inhidup Natural Spa"
+},
+"cape-leeuwin-lighthouse": {
+"lat": -34.37499,
+"lng": 115.13633,
+"qid": null,
+"src": "photon",
+"label": "Cape Leeuwin Lighthouse"
+},
+"hamelin-bay-stingrays": {
+"lat": -34.1985,
+"lng": 115.01834,
+"qid": null,
+"src": "photon",
+"label": "Hamelin Bay"
+},
+"valley-of-the-giants-tree-top-walk": {
+"lat": -34.97664,
+"lng": 116.89482,
+"qid": null,
+"src": "photon",
+"label": "Valley of the Giants - Tree Top Walk"
+},
+"sugarloaf-rock": {
+"lat": -43.42042,
+"lng": 145.9329,
+"qid": null,
+"src": "photon",
+"label": "Sugarloaf Rock"
+},
+"bunbury-dolphin-discovery-centre": {
+"lat": -33.32076,
+"lng": 115.64967,
+"qid": null,
+"src": "photon",
+"label": "Dolphin Discovery Centre"
+},
+"lucky-bay": {
+"lat": -33.84848,
+"lng": 121.91836,
+"qid": null,
+"src": "photon",
+"label": "Esperance Bay"
+},
+"greens-pool-and-elephant-rocks": {
+"lat": -35.02432,
+"lng": 117.23571,
+"qid": null,
+"src": "photon",
+"label": "Greens Pool to Elephant Rocks Trail"
+},
+"bluff-knoll": {
+"lat": -34.37461,
+"lng": 118.2561,
+"qid": null,
+"src": "photon",
+"label": "Bluff Knoll"
+},
+"granite-skywalk": {
+"lat": -34.69558,
+"lng": 117.91988,
+"qid": null,
+"src": "photon",
+"label": "Castle Rock Skywalk"
+},
+"hutt-lagoon": {
+"lat": -28.15515,
+"lng": 114.24114,
+"qid": null,
+"src": "photon",
+"label": "Hutt Lagoon"
+},
+"natures-window": {
+"lat": -27.55302,
+"lng": 114.44606,
+"qid": null,
+"src": "photon",
+"label": "Nature's Window"
+},
+"shell-beach": {
+"lat": -26.21322,
+"lng": 113.75999,
+"qid": null,
+"src": "photon",
+"label": "Shell Beach Lookout"
+},
+"hamelin-pool-stromatolites": {
+"lat": -26.42357,
+"lng": 114.20961,
+"qid": null,
+"src": "photon",
+"label": "Hamelin Airstrip"
+},
+"coral-bay": {
+"lat": -23.14368,
+"lng": 113.77017,
+"qid": null,
+"src": "photon",
+"label": "Coral Bay"
+},
+"turquoise-bay": {
+"lat": -22.09602,
+"lng": 113.88762,
+"qid": null,
+"src": "photon",
+"label": "Turquoise Bay"
+},
+"whale-shark-swim": {
+"lat": -21.93026,
+"lng": 114.12226,
+"qid": null,
+"src": "photon",
+"label": "Ningaloo Whale Shark Swim"
+},
+"cable-beach": {
+"lat": -17.95123,
+"lng": 122.21555,
+"qid": null,
+"src": "photon",
+"label": "Cable Beach"
+},
+"horizontal-falls": {
+"lat": -16.37893,
+"lng": 123.95952,
+"qid": null,
+"src": "photon",
+"label": "Horizontal Falls"
+},
+"staircase-to-the-moon": {
+"lat": -17.97158,
+"lng": 122.23828,
+"qid": null,
+"src": "photon",
+"label": "Staircase to the Moon"
+},
+"gantheaume-point": {
+"lat": -17.97336,
+"lng": 122.17628,
+"qid": null,
+"src": "photon",
+"label": "Gantheaume Point"
+},
+"gibb-river-road": {
+"lat": -17.34679,
+"lng": 123.68294,
+"qid": null,
+"src": "photon",
+"label": "Gibb River Road"
+},
+"cape-leveque": {
+"lat": -16.38894,
+"lng": 122.92533,
+"qid": null,
+"src": "photon",
+"label": "Cape Leveque"
+},
+"lake-argyle": {
+"lat": -16.63033,
+"lng": 128.45249,
+"qid": null,
+"src": "photon",
+"label": "Argyle Airport"
+},
+"mitchell-falls": {
+"lat": -14.82314,
+"lng": 125.69527,
+"qid": null,
+"src": "photon",
+"label": "Mitchell Falls"
+},
+"windjana-gorge": {
+"lat": -17.40711,
+"lng": 124.94785,
+"qid": null,
+"src": "photon",
+"label": "Windjana Gorge"
+},
+"geikie-gorge": {
+"lat": -18.12003,
+"lng": 125.63465,
+"qid": null,
+"src": "photon",
+"label": "Geikie Gorge Road"
+},
+"murujuga-rock-art": {
+"lat": -20.4993,
+"lng": 116.50733,
+"qid": null,
+"src": "photon",
+"label": "Roly Rock"
+},
+"salamanca-market": {
+"lat": -42.88591,
+"lng": 147.33004,
+"qid": null,
+"src": "photon",
+"label": "Salamanca Market"
+},
+"bruny-island": {
+"lat": -43.28989,
+"lng": 147.28907,
+"qid": null,
+"src": "photon",
+"label": "Bruny Island"
+},
+"the-neck-lookout": {
+"lat": -43.26999,
+"lng": 147.34796,
+"qid": null,
+"src": "photon",
+"label": "The Neck"
+},
+"tahune-airwalk": {
+"lat": -43.09501,
+"lng": 146.72969,
+"qid": null,
+"src": "photon",
+"label": "Tahune Airwalk Cafe"
+},
+"bay-of-fires": {
+"lat": -41.15758,
+"lng": 148.27699,
+"qid": null,
+"src": "photon",
+"label": "Bay of Fires Conservation Area"
+},
+"three-capes-track": {
+"lat": -43.1469,
+"lng": 147.85344,
+"qid": null,
+"src": "photon",
+"label": "Three Capes Track Ferry"
+},
+"maria-island": {
+"lat": -42.50981,
+"lng": 147.91535,
+"qid": null,
+"src": "photon",
+"label": "East Coast Cruises and Maria Island Taxi"
+},
+"coles-bay": {
+"lat": -42.12522,
+"lng": 148.28854,
+"qid": null,
+"src": "photon",
+"label": "Coles Bay"
+},
+"cape-tourville-lighthouse": {
+"lat": -42.12271,
+"lng": 148.34264,
+"qid": null,
+"src": "photon",
+"label": "Cape Tourville Lighthouse"
+},
+"bicheno-blowhole": {
+"lat": -41.88019,
+"lng": 148.30889,
+"qid": null,
+"src": "photon",
+"label": "Bicheno Blowhole"
+},
+"dove-lake": {
+"lat": -41.66041,
+"lng": 145.96141,
+"qid": null,
+"src": "photon",
+"label": "Dove Lake"
+},
+"overland-track": {
+"lat": -41.75586,
+"lng": 145.94819,
+"qid": null,
+"src": "photon",
+"label": "Overland Track"
+},
+"cataract-gorge": {
+"lat": -41.44862,
+"lng": 147.11603,
+"qid": null,
+"src": "photon",
+"label": "Cataract Gorge Reserve"
+},
+"bridestowe-lavender-estate": {
+"lat": -41.13372,
+"lng": 147.3428,
+"qid": null,
+"src": "photon",
+"label": "Bridestowe Lavender Estate"
+},
+"the-nut": {
+"lat": -40.7637,
+"lng": 145.30319,
+"qid": null,
+"src": "photon",
+"label": "The Nut"
+},
+"ross": {
+"lat": -42.02892,
+"lng": 147.49421,
+"qid": null,
+"src": "osm",
+"label": "Ross Exchange, 13A, High Street, Ross, Tasmania, 7209, Australia"
+},
+"gordon-river-cruise": {
+"lat": -42.15352,
+"lng": 145.3291,
+"qid": null,
+"src": "photon",
+"label": "Gordon River Cruises"
+},
+"west-coast-wilderness-railway": {
+"lat": -42.08918,
+"lng": 145.54722,
+"qid": null,
+"src": "photon",
+"label": "West Coast Wilderness Railway"
+},
+"karlu-karlu-devils-marbles": {
+"lat": -20.56619,
+"lng": 134.29173,
+"qid": null,
+"src": "photon",
+"label": "Karlu Karlu / Devils Marbles Conservation Reserve"
+},
+"simpsons-gap": {
+"lat": -23.70561,
+"lng": 133.87972,
+"qid": null,
+"src": "photon",
+"label": "Gap Road"
+},
+"standley-chasm": {
+"lat": -23.71613,
+"lng": 133.47015,
+"qid": null,
+"src": "photon",
+"label": "Standley Chasm"
+},
+"ellery-creek-big-hole": {
+"lat": -23.77684,
+"lng": 133.07341,
+"qid": null,
+"src": "photon",
+"label": "Ellery Creek Big Hole"
+},
+"ormiston-gorge": {
+"lat": -23.62675,
+"lng": 132.72838,
+"qid": null,
+"src": "photon",
+"label": "Ormiston Gorge"
+},
+"larapinta-trail": {
+"lat": -23.70813,
+"lng": 133.83389,
+"qid": null,
+"src": "photon",
+"label": "Alice Springs Desert Park"
+},
+"rainbow-valley": {
+"lat": -24.34197,
+"lng": 133.66017,
+"qid": null,
+"src": "photon",
+"label": "Rainbow Valley Conservation Reserve"
+},
+"mindil-beach-sunset-market": {
+"lat": -12.44459,
+"lng": 130.83168,
+"qid": null,
+"src": "photon",
+"label": "Mindil Beach Sunset Market"
+},
+"darwin-waterfront-precinct": {
+"lat": -12.46785,
+"lng": 130.84855,
+"qid": null,
+"src": "photon",
+"label": "Darwin Waterfront Precinct Municipality"
+},
+"adelaide-river-jumping-crocodile-cruise": {
+"lat": -12.6604,
+"lng": 131.33658,
+"qid": null,
+"src": "photon",
+"label": "Adelaide River Queen Cruises (Jumping Crocodiles)"
+},
+"tiwi-islands": {
+"lat": -11.76063,
+"lng": 130.63846,
+"qid": null,
+"src": "photon",
+"label": "Tiwi Islands Regional Council"
+},
+"nitmiluk-gorge": {
+"lat": -14.31847,
+"lng": 132.42055,
+"qid": null,
+"src": "photon",
+"label": "Katherine Gorge Campground - Nitmiluk NP"
+},
+"nourlangie": {
+"lat": -12.86385,
+"lng": 132.81139,
+"qid": null,
+"src": "photon",
+"label": "Burrungkuy (Nourlangie Rock)"
+},
+"yellow-water-billabong": {
+"lat": -12.89429,
+"lng": 132.51838,
+"qid": null,
+"src": "photon",
+"label": "Yellow Water Billabong"
+},
+"mataranka-thermal-pool": {
+"lat": -14.92295,
+"lng": 133.13563,
+"qid": null,
+"src": "photon",
+"label": "Mataranka Thermal Pool"
+},
+"daly-waters-pub": {
+"lat": -16.25382,
+"lng": 133.36965,
+"qid": null,
+"src": "photon",
+"label": "The Daly Waters Pub"
+},
+"christmas-island-red-crab-migration": {
+"lat": -10.41764,
+"lng": 105.67437,
+"qid": null,
+"src": "photon",
+"label": "Red Crab Surf & Moped Rental"
+},
+"emily-bay": {
+"lat": -29.06085,
+"lng": 167.9622,
+"qid": null,
+"src": "photon",
+"label": "Emily Bay"
+},
+"direction-island": {
+"lat": -12.09075,
+"lng": 96.88606,
+"qid": null,
+"src": "photon",
+"label": "Direction Island"
+}
+}
