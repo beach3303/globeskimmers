@@ -1,0 +1,287 @@
+## Riyadh, the capital
+Kingdom Centre | Riyadh | Riyadh | W | tower
+Diriyah (At-Turaif) | Diriyah | Riyadh | W | heritage
+Edge of the World (Jebel Fihrayn) | Riyadh | Riyadh | W | viewpoint
+Boulevard Riyadh City | Riyadh | Riyadh | W | district
+Masmak Fortress | Riyadh | Riyadh | W | fortress
+National Museum (Saudi Arabia) | Riyadh | Riyadh | N | museum
+Murabba Palace | Riyadh | Riyadh | N | palace
+Al Faisaliah Tower | Riyadh | Riyadh | N | tower
+Al Bujairi Terrace | Diriyah | Riyadh | N | district
+Souq Al Zal | Riyadh | Riyadh | N | market
+Al Rajhi Grand Mosque | Riyadh | Riyadh | N | mosque
+KAFD (King Abdullah Financial District) | Riyadh | Riyadh | N | district
+King Abdulaziz Historical Center | Riyadh | Riyadh | N | heritage
+Wadi Hanifah | Riyadh | Riyadh | N | park
+Red Sand Dunes (Thumamah) | Thumamah | Riyadh | N | landmark
+Al Thumamah National Park | Thumamah | Riyadh | N | park
+Rawdat Khuraim | Rumah | Riyadh | N | park
+Ushaiqer Heritage Village | Ushaiqer | Riyadh | N | village
+Riyadh Season | Riyadh | Riyadh | N | festival
+King Abdulaziz Camel Festival | Rumah | Riyadh | N | festival
+Qaryat al-Faw (Al-Faw Archaeological Area) | Wadi Al Dawasir | Riyadh | N | heritage
+Jabal Tuwaiq | Riyadh | Riyadh | N | mountain
+As-Sufaat (Deera Square) | Riyadh | Riyadh | R | landmark
+Imam Turki bin Abdullah Grand Mosque | Riyadh | Riyadh | R | mosque
+King Khalid Grand Mosque | Riyadh | Riyadh | R | mosque
+Qasr Al Hukm District | Riyadh | Riyadh | R | heritage
+Wadi Namar | Riyadh | Riyadh | R | lake
+Riyadh Zoo | Riyadh | Riyadh | R | zoo
+King Fahd National Library | Riyadh | Riyadh | R | landmark
+Riyadh TV Tower | Riyadh | Riyadh | R | tower
+Riyadh Water Tower | Riyadh | Riyadh | R | tower
+Tuwaiq Palace | Riyadh | Riyadh | R | landmark
+Diplomatic Quarter (Al Safarat) | Riyadh | Riyadh | R | district
+Tahlia Street | Riyadh | Riyadh | R | district
+Boulevard World | Riyadh | Riyadh | R | theme_park
+Al Hokair Land | Riyadh | Riyadh | R | theme_park
+Nofa Wildlife Park | Nofa | Riyadh | R | zoo
+JAX District | Diriyah | Riyadh | R | district
+Wadi Laban Bridge | Riyadh | Riyadh | R | bridge
+Riyadh Camel Market | Riyadh | Riyadh | R | market
+Ain Heet Cave | Al Kharj | Riyadh | R | cave
+Al Hair Lakes | Al Hair | Riyadh | R | lake
+Layla Lakes | Layla | Riyadh | R | lake
+Rawdat Al Tanhat | Rumah | Riyadh | R | park
+Al Ghat Heritage Village | Al Ghat | Riyadh | R | village
+Shaqra Old Town | Shaqra | Riyadh | R | heritage
+Huraymila National Park | Huraymila | Riyadh | R | park
+Thadiq National Park | Thadiq | Riyadh | R | park
+## Makkah, the holy city
+Masjid al-Haram | Makkah (haram area) | Makkah | W | mosque
+Abraj Al Bait (Makkah Royal Clock Tower) | Makkah (haram area) | Makkah | W | tower
+Hill of Arafat (Mount Arafat) | Makkah | Makkah | W | mountain
+Jabal al-Nour (Cave of Hira) | Makkah (haram area) | Makkah | N | mountain
+Jabal Thawr | Makkah (haram area) | Makkah | N | mountain
+Mina | Makkah (haram area) | Makkah | N | district
+Muzdalifah | Makkah (haram area) | Makkah | N | landmark
+Al-Safa and Al-Marwah | Makkah (haram area) | Makkah | N | heritage
+Jannat al-Mu'alla | Makkah (haram area) | Makkah | N | heritage
+Masjid Aisha (Taneem Mosque) | Makkah | Makkah | N | mosque
+Hira Cultural District | Makkah (haram area) | Makkah | N | district
+Jamaraat Bridge | Makkah (haram area) | Makkah | R | bridge
+Clock Tower Museum | Makkah (haram area) | Makkah | R | museum
+Makkah Museum (Al-Zaher Palace) | Makkah (haram area) | Makkah | R | museum
+The Two Holy Mosques Architecture Exhibition | Makkah (haram area) | Makkah | R | museum
+Kiswa Factory of the Holy Kaaba | Makkah (haram area) | Makkah | R | experience
+Mecca Gate (Quran Gate) | Makkah | Makkah | R | landmark
+Masjid al-Ji'ranah | Al Ji'ranah | Makkah | R | mosque
+Al-Hudaybiyah | Makkah | Makkah | R | heritage
+Masjid Namirah | Arafat | Makkah | R | mosque
+Masjid al-Khayf | Makkah (haram area) | Makkah | R | mosque
+Masjid al-Jinn | Makkah (haram area) | Makkah | R | mosque
+Masjid al-Bay'ah | Makkah (haram area) | Makkah | R | mosque
+## Jeddah & the Red Sea gateway
+Al-Balad Old Jeddah (Historic Jeddah) | Jeddah | Makkah | W | heritage
+Jeddah Corniche | Jeddah | Makkah | W | landmark
+King Fahd's Fountain | Jeddah | Makkah | W | landmark
+Al Rahma Floating Mosque | Jeddah | Makkah | N | mosque
+Naseef House | Jeddah | Makkah | N | heritage
+Souq al-Alawi | Jeddah | Makkah | N | market
+Abdul Raouf Khalil Museum (Tayebat City) | Jeddah | Makkah | N | museum
+Al Shafi'i Mosque | Jeddah | Makkah | N | mosque
+Bab Makkah | Jeddah | Makkah | N | landmark
+Jeddah Sculpture Museum | Jeddah | Makkah | R | museum
+Fakieh Aquarium | Jeddah | Makkah | R | aquarium
+Jeddah Flagpole | Jeddah | Makkah | R | landmark
+Jeddah Light (Lighthouse) | Jeddah | Makkah | R | landmark
+Tomb of Eve | Jeddah | Makkah | R | heritage
+House of Islamic Arts | Jeddah | Makkah | R | museum
+teamLab Borderless Jeddah | Jeddah | Makkah | R | museum
+Hayy Jameel | Jeddah | Makkah | R | museum
+Khuzam Palace Museum | Jeddah | Makkah | R | museum
+Al-Shalal Theme Park | Jeddah | Makkah | R | theme_park
+Al Matbouli House Museum | Jeddah | Makkah | R | museum
+Sharbatly House | Jeddah | Makkah | R | heritage
+Al-Mimar Mosque | Jeddah | Makkah | R | mosque
+Bicycle Square | Jeddah | Makkah | R | monument
+Jeddah Fish Market | Jeddah | Makkah | R | market
+Obhur Creek | Jeddah | Makkah | R | beach
+Ain Al Harrah Hot Spring | Al Lith | Makkah | R | hot_spring
+Umm Al Qamari Island | Al Qunfudhah | Makkah | R | island
+## Taif & the Hejaz mountains
+Al Hada Mountain Road | Taif | Makkah | N | mountain
+Al Shafa Mountain Park | Taif | Makkah | N | mountain
+Shubra Palace | Taif | Makkah | N | palace
+Souk Okaz | Taif | Makkah | N | festival
+Taif Cable Car (Al Hada Telecabin) | Al Hada | Makkah | N | experience
+Al Wahbah Crater | Umm Al Doom | Makkah | N | landmark
+Al Gadhi Rose Factory | Taif | Makkah | R | experience
+Al Rudaf Park | Taif | Makkah | R | park
+Al Kar Tourist Village | Al Hada | Makkah | R | theme_park
+Saiysad National Park | Taif | Makkah | R | park
+Sharif Museum | Taif | Makkah | R | museum
+Abdullah ibn Abbas Mosque | Taif | Makkah | R | mosque
+Taif Old Town (Al Balad) | Taif | Makkah | R | heritage
+Abdullah Al-Suleiman Palace | Taif | Makkah | R | palace
+Al-Kateb House | Taif | Makkah | R | heritage
+Jabal Daka | Taif | Makkah | R | mountain
+## Madinah
+Al-Masjid an-Nabawi (Prophet's Mosque) | Madinah | Madinah | W | mosque
+Masjid Quba | Madinah | Madinah | N | mosque
+Mount Uhud | Madinah | Madinah | N | mountain
+Masjid al-Qiblatayn | Madinah | Madinah | N | mosque
+Al-Baqi' | Madinah | Madinah | N | heritage
+Seven Mosques (Sab'u Masajid) | Madinah | Madinah | N | mosque
+Al-Madinah Museum (Hejaz Railway Station) | Madinah | Madinah | N | museum
+Wadi Al Baida (Wadi Al Jinn) | Madinah | Madinah | N | landmark
+Madinah Dates Market (Souq Al Tamr) | Madinah | Madinah | N | market
+Masjid Dhul Hulaifah (Miqat Mosque) | Madinah | Madinah | N | mosque
+Khaybar Oasis & Al Qamus Fort | Khaybar | Madinah | N | fortress
+Masjid Al Ghamamah | Madinah | Madinah | R | mosque
+Masjid Jumua | Madinah | Madinah | R | mosque
+Dar Al Madinah Museum | Madinah | Madinah | R | museum
+International Fair and Museum of the Prophet's Biography | Madinah | Madinah | R | museum
+Quba Walkway | Madinah | Madinah | R | district
+Masjid Al Ijabah | Madinah | Madinah | R | mosque
+King Fahd Glorious Quran Printing Complex | Madinah | Madinah | R | experience
+Castle of Urwah bin Zubair | Madinah | Madinah | R | heritage
+Wadi Al Aqiq | Madinah | Madinah | R | landmark
+Harrat Khaybar (Jabal Abyad) | Khaybar | Madinah | R | mountain
+Yanbu Historic Town (Yanbu Al Bahr) | Yanbu | Madinah | R | heritage
+Yanbu Corniche | Yanbu | Madinah | R | beach
+Yanbu Lake Park | Yanbu | Madinah | R | park
+Yanbu Al Nakhl Oasis | Yanbu Al Nakhl | Madinah | R | village
+Badr Historic Site | Badr | Madinah | R | heritage
+## AlUla & the north-west
+Hegra (Mada'in Salih) | AlUla | Madinah | W | heritage
+Elephant Rock | AlUla | Madinah | W | landmark
+Maraya | AlUla | Madinah | W | landmark
+Old Town of Al-Ula | AlUla | Madinah | N | heritage
+Old City of Dadan | AlUla | Madinah | N | heritage
+Rock Carvings of Jabal Ikhmal (Jabal Ikmah) | AlUla | Madinah | N | heritage
+Harrat Viewpoint | AlUla | Madinah | N | viewpoint
+AlUla Oasis (Oasis Heritage Trail) | AlUla | Madinah | N | trail
+Sharaan Nature Reserve | AlUla | Madinah | N | national_park
+Gharameel | AlUla | Madinah | N | landmark
+Rainbow Arch (Rainbow Rock) | AlUla | Madinah | R | landmark
+Restored Hejaz Railway Station | AlUla | Madinah | R | heritage
+Al Jadidah Arts District | AlUla | Madinah | R | district
+Wadi Ashar (Madakhil) | AlUla | Madinah | R | gorge
+## Tabuk, the NEOM coast & the Red Sea
+Tabuk Castle | Tabuk | Tabuk | N | castle
+Al Tawbah Mosque | Tabuk | Tabuk | N | mosque
+Wadi Disah | Disah | Tabuk | N | gorge
+Jabal al-Lawz | Tabuk | Tabuk | N | mountain
+Tayma (Bir Haddaj) | Tayma | Tabuk | N | heritage
+Al Naslaa Rock | Tayma | Tabuk | N | landmark
+Umluj Red Sea Islands | Umluj | Tabuk | N | island
+Georgios G Shipwreck | Haql | Tabuk | N | landmark
+Maghaer Shuaib (Al Bad') | Al Bad' | Tabuk | N | heritage
+Wadi Tayyib Al Ism | Maqna | Tabuk | N | gorge
+Ummahat Islands (The Red Sea) | Al Wajh | Tabuk | N | island
+Tabuk Hejaz Railway Station | Tabuk | Tabuk | R | heritage
+Al Wajh Old Town | Al Wajh | Tabuk | R | heritage
+Al Azlam Castle | Duba | Tabuk | R | castle
+Ain Musa (Springs of Moses) | Maqna | Tabuk | R | landmark
+Catalina Seaplane Wreck | Ras Al Sheikh Hameed | Tabuk | R | landmark
+Al Shaq Canyon | Tabuk | Tabuk | R | gorge
+Hisma Desert | Tabuk | Tabuk | R | landmark
+## The Eastern coast & Al-Ahsa
+Al-Ahsa Oasis | Al Hofuf | Eastern | W | heritage
+King Fahd Causeway | Al Khobar | Eastern | N | bridge
+Ithra (King Abdulaziz Center for World Culture) | Dhahran | Eastern | N | museum
+Qasr Ibrahim | Al Hofuf | Eastern | N | castle
+Al Qaisariah Souq | Al Hofuf | Eastern | N | market
+Jabal Al Qarah (Al Qarah Caves) | Al Hofuf | Eastern | N | cave
+Jawatha Mosque | Al Hofuf | Eastern | N | mosque
+Al Asfar Lake (Yellow Lake) | Al Hofuf | Eastern | N | lake
+Al Khobar Corniche | Al Khobar | Eastern | N | landmark
+Half Moon Bay | Al Khobar | Eastern | N | beach
+Dammam Corniche | Dammam | Eastern | N | landmark
+Tarout Island | Qatif | Eastern | N | island
+Khobar Water Tower | Al Khobar | Eastern | N | tower
+Al Uqair Port | Al Uqair | Eastern | R | heritage
+Al Morjan island | Dammam | Eastern | R | island
+Dammam Heritage Village | Dammam | Eastern | R | museum
+Dammam Regional Museum | Dammam | Eastern | R | museum
+SciTech Technology Center | Al Khobar | Eastern | R | museum
+Saudi Aramco Energy Exhibit | Dhahran | Eastern | R | museum
+Jubail Corniche & Fanateer Beach | Jubail | Eastern | R | beach
+Jubail Mangrove Park | Jubail | Eastern | R | park
+Ain Najm Hot Spring | Al Hofuf | Eastern | R | hot_spring
+Umm Sab'ah Springs | Al Hofuf | Eastern | R | hot_spring
+Al Ahsa National Park | Al Hofuf | Eastern | R | national_park
+Al Ahsa Regional Museum | Al Hofuf | Eastern | R | museum
+Sahood Fort | Al Mubarraz | Eastern | R | fortress
+Qatif Al Qalaa Heritage District | Qatif | Eastern | R | heritage
+Darin Castle | Tarout Island | Eastern | R | castle
+## Asir: Abha & the Sarawat highlands
+Rijal Almaa Heritage Village | Rijal Almaa | Asir | W | village
+Jabal Sawda (Al Soudah) | Abha | Asir | N | mountain
+Al Habala Hanging Village | Al Habala | Asir | N | village
+Abha High City | Abha | Asir | N | viewpoint
+Al Muftaha Village | Abha | Asir | N | district
+Shada Palace | Abha | Asir | N | palace
+Green Mountain (Jabal Thera) | Abha | Asir | N | viewpoint
+Asir National Park | Abha | Asir | N | national_park
+Abha Dam Lake | Abha | Asir | R | lake
+Abha Art Street | Abha | Asir | R | district
+Abha Tuesday Market | Abha | Asir | R | market
+Shamsan Castle | Abha | Asir | R | castle
+Al Basta Heritage District | Abha | Asir | R | heritage
+Abu Khayal Park | Abha | Asir | R | park
+Al Sahab Park | Al Soudah | Asir | R | park
+Al Dalaghan Park | Abha | Asir | R | park
+Tanomah Waterfalls | Tanomah | Asir | R | waterfall
+Al Namas Highlands | Al Namas | Asir | R | mountain
+Dhahran Al Janoub Heritage Village | Dhahran Al Janoub | Asir | R | village
+## Jazan & the Farasan Islands
+Farasan Islands | Farasan | Jazan | N | island
+Jabal Fayfa | Fayfa | Jazan | N | mountain
+Wadi Lajab | Al Rayth | Jazan | N | gorge
+Heritage Village (Jazan) | Jazan | Jazan | R | heritage
+Dosariya Castle "Turks Castle" | Jazan | Jazan | R | castle
+Jazan Corniche | Jazan | Jazan | R | landmark
+Al Qassar Heritage Village | Farasan | Jazan | R | village
+Beit Al Rifai | Farasan | Jazan | R | heritage
+Farasan Ottoman Fort | Farasan | Jazan | R | fortress
+Al Khoubah Hot Springs | Al Khoubah | Jazan | R | hot_spring
+Jabal Al Qahar | Al Rayth | Jazan | R | mountain
+## Najran & the Hima cultural area
+Bir Hima Rock Petroglyphs (Hima Cultural Area) | Najran | Najran | N | heritage
+Al Ukhdood Archaeological Site | Najran | Najran | N | heritage
+Al Aan Palace | Najran | Najran | N | palace
+Emarah Palace (Qasr Al Imara) | Najran | Najran | N | palace
+Najran Museum | Najran | Najran | R | museum
+Najran Dam | Najran | Najran | R | lake
+Raum Castle | Najran | Najran | R | castle
+Sharurah Sand Dunes | Sharurah | Najran | R | landmark
+## Al Bahah
+Dhee Ayn Marble Village | Al Bahah | Al Bahah | N | village
+Raghadan Forest Park | Al Bahah | Al Bahah | N | park
+Shada Al A'la Mountain | Al Mikhwah | Al Bahah | R | mountain
+Al Atawlah Heritage Village | Al Atawlah | Al Bahah | R | village
+Baljurashi Saturday Souq | Baljurashi | Al Bahah | R | market
+## Hail: Nafud & the rock art
+Jubbah Rock Art | Jubbah | Hail | N | heritage
+Shuwaymis Rock Art | Shuwaymis | Hail | N | heritage
+A'arif Fort | Hail | Hail | N | fortress
+Al Qishlah Palace | Hail | Hail | N | palace
+Nafud Al Kabir Desert | Hail | Hail | N | landmark
+Jabal Aja | Hail | Hail | R | mountain
+Jabal Salma | Hail | Hail | R | mountain
+Barzan Palace Ruins | Hail | Hail | R | heritage
+Faid Historic Site | Faid | Hail | R | heritage
+Yatib Rock Art | Hail | Hail | R | heritage
+## Qassim: Buraidah & Unaizah
+Buraidah Dates Market | Buraidah | Qassim | N | market
+Al Shinanah Tower | Al Rass | Qassim | N | tower
+Al Bassam Heritage House | Unaizah | Qassim | R | museum
+Al Musawkaf Market | Unaizah | Qassim | R | market
+Riyadh Al Khabra Heritage Town | Riyadh Al Khabra | Qassim | R | heritage
+Buraidah Water Tower | Buraidah | Qassim | R | tower
+Al Ghadha National Park | Unaizah | Qassim | R | park
+## Al-Jouf & the Northern Borders
+Marid Castle | Dumat al-Jandal | Al-Jouf | N | castle
+Omar ibn al-Khattab Mosque | Dumat al-Jandal | Al-Jouf | N | mosque
+Columns of Rajajil (Al-Rajajil Standing Stones) | Sakaka | Al-Jouf | N | heritage
+Za'abal Castle | Sakaka | Al-Jouf | N | castle
+Al-Dar'i Quarter | Dumat al-Jandal | Al-Jouf | R | heritage
+Sisra Well | Sakaka | Al-Jouf | R | heritage
+Dumat al-Jandal Lake | Dumat al-Jandal | Al-Jouf | R | lake
+Qasr Kaf | Qurayyat | Al-Jouf | R | castle
+Linah Historic Wells | Rafha | Northern Borders | R | heritage
+## The deserts: Empty Quarter & Uruq Bani Ma'arid
+Empty Quarter (Rub' al Khali) | Al Ahsa | Eastern | W | landmark
+'Uruq Bani Ma'arid Reserve | Wadi Al Dawasir | Riyadh | N | national_park
