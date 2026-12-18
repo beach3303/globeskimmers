@@ -1,0 +1,311 @@
+## Ottawa
+Parliament Hill | Ottawa | Ontario | W | landmark
+Rideau Canal | Ottawa | Ontario | W | heritage
+Peace Tower | Ottawa | Ontario | N | tower
+Centennial Flame | Ottawa | Ontario | N | monument
+Changing the Guard on Parliament Hill | Ottawa | Ontario | N | experience
+National Gallery of Canada | Ottawa | Ontario | N | museum
+Maman Spider Sculpture | Ottawa | Ontario | N | monument
+ByWard Market | Ottawa | Ontario | N | market
+Canadian War Museum | Ottawa | Ontario | N | museum
+Canadian Museum of History | Gatineau | Quebec | N | museum
+Canadian Museum of Nature | Ottawa | Ontario | N | museum
+Canada Aviation and Space Museum | Ottawa | Ontario | N | museum
+Rideau Hall | Ottawa | Ontario | N | palace
+National War Memorial | Ottawa | Ontario | N | monument
+Notre-Dame Cathedral Basilica of Ottawa | Ottawa | Ontario | N | church
+Rideau Canal Skateway | Ottawa | Ontario | N | experience
+Château Laurier | Ottawa | Ontario | N | landmark
+Canadian Tulip Festival | Ottawa | Ontario | N | festival
+Royal Canadian Mint | Ottawa | Ontario | R | experience
+Supreme Court of Canada | Ottawa | Ontario | R | landmark
+Canada Science and Technology Museum | Ottawa | Ontario | R | museum
+Diefenbunker Cold War Museum | Carp | Ontario | R | museum
+Gatineau Park | Chelsea | Quebec | N | park
+Pink Lake | Gatineau | Quebec | R | lake
+Champlain Lookout | Chelsea | Quebec | R | viewpoint
+Mackenzie King Estate | Chelsea | Quebec | R | heritage
+Nordik Spa-Nature | Chelsea | Quebec | R | hot_spring
+
+## Toronto
+CN Tower | Toronto | Ontario | W | tower
+Royal Ontario Museum | Toronto | Ontario | W | museum
+Distillery District | Toronto | Ontario | W | district
+Casa Loma | Toronto | Ontario | W | castle
+St. Lawrence Market | Toronto | Ontario | W | market
+Toronto Islands | Toronto | Ontario | W | island
+Ripley's Aquarium of Canada | Toronto | Ontario | N | aquarium
+Art Gallery of Ontario | Toronto | Ontario | N | museum
+Hockey Hall of Fame | Toronto | Ontario | N | museum
+Nathan Phillips Square | Toronto | Ontario | N | landmark
+Kensington Market | Toronto | Ontario | N | market
+High Park | Toronto | Ontario | N | park
+Toronto Zoo | Toronto | Ontario | N | zoo
+Harbourfront Centre | Toronto | Ontario | N | district
+Graffiti Alley | Toronto | Ontario | N | district
+Yonge-Dundas Square | Toronto | Ontario | N | landmark
+Centre Island | Toronto | Ontario | N | island
+Ontario Science Centre | Toronto | Ontario | N | museum
+Aga Khan Museum | Toronto | Ontario | N | museum
+Canada's Wonderland | Vaughan | Ontario | N | theme_park
+Ontario Legislative Building | Toronto | Ontario | N | landmark
+Gooderham Flatiron Building | Toronto | Ontario | N | landmark
+Scarborough Bluffs | Toronto | Ontario | N | viewpoint
+Toronto Christmas Market | Toronto | Ontario | N | festival
+Bata Shoe Museum | Toronto | Ontario | R | museum
+Gardiner Museum | Toronto | Ontario | R | museum
+Allan Gardens Conservatory | Toronto | Ontario | R | garden
+Evergreen Brick Works | Toronto | Ontario | R | park
+Sugar Beach | Toronto | Ontario | R | beach
+Queen Street West | Toronto | Ontario | R | district
+Fort York National Historic Site | Toronto | Ontario | R | fortress
+The Beaches Boardwalk | Toronto | Ontario | R | beach
+Rouge National Urban Park | Toronto | Ontario | R | park
+Black Creek Pioneer Village | Toronto | Ontario | R | village
+McMichael Canadian Art Collection | Kleinburg | Ontario | R | museum
+Toronto International Film Festival | Toronto | Ontario | R | festival
+
+## Niagara
+Niagara Falls | Niagara Falls | Ontario | W | waterfall
+Horseshoe Falls | Niagara Falls | Ontario | W | waterfall
+Journey Behind the Falls | Niagara Falls | Ontario | W | experience
+Niagara-on-the-Lake | Niagara-on-the-Lake | Ontario | W | village
+Niagara City Cruises | Niagara Falls | Ontario | N | experience
+Skylon Tower | Niagara Falls | Ontario | N | tower
+Clifton Hill | Niagara Falls | Ontario | N | district
+Table Rock Welcome Centre | Niagara Falls | Ontario | N | viewpoint
+Whirlpool Aero Car | Niagara Falls | Ontario | N | experience
+Niagara Parkway | Niagara Falls | Ontario | N | trail
+Niagara Wine Country | Niagara-on-the-Lake | Ontario | N | experience
+Niagara Glen Nature Reserve | Niagara Falls | Ontario | R | gorge
+Butterfly Conservatory | Niagara Falls | Ontario | R | garden
+Fort George National Historic Site | Niagara-on-the-Lake | Ontario | R | fortress
+Queenston Heights and Brock's Monument | Queenston | Ontario | R | monument
+Old Fort Erie | Fort Erie | Ontario | R | fortress
+Shaw Festival | Niagara-on-the-Lake | Ontario | R | festival
+
+## Southern Ontario
+Thousand Islands | Gananoque | Ontario | W | island
+Blue Mountain Village | The Blue Mountains | Ontario | N | district
+Bruce Peninsula National Park | Tobermory | Ontario | N | national_park
+Grotto at Bruce Peninsula | Tobermory | Ontario | N | cave
+Flowerpot Island | Tobermory | Ontario | N | island
+Fathom Five National Marine Park | Tobermory | Ontario | N | national_park
+Kingston Waterfront | Kingston | Ontario | N | district
+Fort Henry National Historic Site | Kingston | Ontario | N | fortress
+Boldt Castle Cruise | Gananoque | Ontario | N | experience
+Sandbanks Provincial Park | Picton | Ontario | N | beach
+Prince Edward County Wineries | Picton | Ontario | N | experience
+Stratford Festival | Stratford | Ontario | N | festival
+Elora Gorge | Elora | Ontario | N | gorge
+Webster's Falls | Hamilton | Ontario | N | waterfall
+Royal Botanical Gardens | Burlington | Ontario | N | garden
+African Lion Safari | Cambridge | Ontario | N | zoo
+St. Jacobs Farmers' Market | St. Jacobs | Ontario | N | market
+Point Pelee National Park | Leamington | Ontario | N | national_park
+Wasaga Beach | Wasaga Beach | Ontario | N | beach
+Upper Canada Village | Morrisburg | Ontario | R | village
+Dundurn Castle | Hamilton | Ontario | R | castle
+Albion Falls | Hamilton | Ontario | R | waterfall
+Niagara Escarpment Bruce Trail | Milton | Ontario | R | trail
+Crawford Lake Longhouse Village | Milton | Ontario | R | heritage
+Elora Quarry | Elora | Ontario | R | lake
+Kitchener-Waterloo Oktoberfest | Kitchener | Ontario | R | festival
+Pinery Provincial Park | Grand Bend | Ontario | R | beach
+Pelee Island | Pelee Island | Ontario | R | island
+Sauble Beach | South Bruce Peninsula | Ontario | R | beach
+Scenic Caves Nature Adventures | The Blue Mountains | Ontario | R | cave
+Bon Echo Provincial Park | Cloyne | Ontario | R | park
+Mazinaw Rock | Cloyne | Ontario | R | landmark
+Petroglyphs Provincial Park | Woodview | Ontario | R | heritage
+Peterborough Lift Lock | Peterborough | Ontario | R | landmark
+Canadian Canoe Museum | Peterborough | Ontario | R | museum
+HMCS Haida | Hamilton | Ontario | R | museum
+
+## Muskoka, Algonquin and Northern Ontario
+Algonquin Provincial Park | Huntsville | Ontario | W | park
+Muskoka Lakes | Bracebridge | Ontario | N | lake
+Agawa Canyon Tour Train | Sault Ste. Marie | Ontario | N | experience
+Manitoulin Island | Little Current | Ontario | N | island
+Killarney Provincial Park | Killarney | Ontario | N | park
+Lake of Bays | Dwight | Ontario | R | lake
+Arrowhead Provincial Park | Huntsville | Ontario | R | park
+Bracebridge Falls | Bracebridge | Ontario | R | waterfall
+Gravenhurst Muskoka Wharf | Gravenhurst | Ontario | R | district
+RMS Segwun Steamship | Gravenhurst | Ontario | R | experience
+Bala Falls | Bala | Ontario | R | waterfall
+Algonquin Lookout Trail | Algonquin Park | Ontario | R | viewpoint
+Canoe Lake | Algonquin Park | Ontario | R | lake
+Barron Canyon | Algonquin Park | Ontario | R | gorge
+Oxtongue River Ragged Falls | Dwight | Ontario | R | waterfall
+Georgian Bay Islands National Park | Honey Harbour | Ontario | R | national_park
+Killbear Provincial Park | Nobel | Ontario | R | park
+Parry Sound 30,000 Islands Cruise | Parry Sound | Ontario | R | experience
+Sainte-Marie among the Hurons | Midland | Ontario | R | heritage
+Martyrs' Shrine | Midland | Ontario | R | church
+French River Provincial Park | Alban | Ontario | R | park
+Science North | Sudbury | Ontario | R | museum
+Big Nickel | Sudbury | Ontario | R | monument
+Cup and Saucer Trail | Manitoulin Island | Ontario | R | trail
+Chi-Cheemaun Ferry | Tobermory | Ontario | R | experience
+The Crack Trail | Killarney | Ontario | R | trail
+Sault Ste. Marie Canal | Sault Ste. Marie | Ontario | R | heritage
+Lake Superior Provincial Park | Wawa | Ontario | R | park
+Agawa Rock Pictographs | Wawa | Ontario | R | heritage
+Wawa Goose | Wawa | Ontario | R | monument
+Pukaskwa National Park | Marathon | Ontario | R | national_park
+Sleeping Giant Provincial Park | Pass Lake | Ontario | R | park
+Kakabeka Falls | Kakabeka Falls | Ontario | R | waterfall
+Fort William Historical Park | Thunder Bay | Ontario | R | heritage
+Terry Fox Monument | Thunder Bay | Ontario | R | monument
+Ouimet Canyon | Dorion | Ontario | R | gorge
+Polar Bear Express Train | Cochrane | Ontario | R | experience
+Lake of the Woods | Kenora | Ontario | R | lake
+
+## Montreal
+Old Montreal | Montreal | Quebec | W | district
+Notre-Dame Basilica of Montreal | Montreal | Quebec | W | church
+Mount Royal Park | Montreal | Quebec | W | park
+Saint Joseph's Oratory | Montreal | Quebec | W | church
+Old Port of Montreal | Montreal | Quebec | N | district
+Kondiaronk Belvedere | Montreal | Quebec | N | viewpoint
+Montreal Botanical Garden | Montreal | Quebec | N | garden
+Montreal Biodome | Montreal | Quebec | N | zoo
+Olympic Stadium Tower | Montreal | Quebec | N | tower
+Jean-Talon Market | Montreal | Quebec | N | market
+Place Jacques-Cartier | Montreal | Quebec | N | landmark
+Bonsecours Market | Montreal | Quebec | N | landmark
+Notre-Dame-de-Bon-Secours Chapel | Montreal | Quebec | N | church
+Montreal Museum of Fine Arts | Montreal | Quebec | N | museum
+Pointe-à-Callière Museum | Montreal | Quebec | N | museum
+Montreal Underground City | Montreal | Quebec | N | district
+Plateau Mont-Royal | Montreal | Quebec | N | district
+Montreal Clock Tower | Montreal | Quebec | N | tower
+La Grande Roue de Montréal | Montreal | Quebec | N | experience
+Montreal International Jazz Festival | Montreal | Quebec | N | festival
+Schwartz's Deli | Montreal | Quebec | N | experience
+St-Viateur Bagel | Montreal | Quebec | R | experience
+Montreal Biosphere | Montreal | Quebec | R | museum
+Parc Jean-Drapeau | Montreal | Quebec | R | park
+La Ronde | Montreal | Quebec | R | theme_park
+Habitat 67 | Montreal | Quebec | R | landmark
+Atwater Market | Montreal | Quebec | R | market
+Lachine Canal | Montreal | Quebec | R | heritage
+Mary Queen of the World Cathedral | Montreal | Quebec | R | church
+Place des Arts | Montreal | Quebec | R | landmark
+Mile End | Montreal | Quebec | R | district
+Montreal Chinatown | Montreal | Quebec | R | district
+Montreal Insectarium | Montreal | Quebec | R | museum
+Château Ramezay | Montreal | Quebec | R | museum
+McGill University Roddick Gates | Montreal | Quebec | R | landmark
+Beaver Lake | Montreal | Quebec | R | lake
+Osheaga Festival | Montreal | Quebec | R | festival
+Just for Laughs Festival | Montreal | Quebec | R | festival
+Igloofest | Montreal | Quebec | R | festival
+Parc Omega | Montebello | Quebec | R | zoo
+Fairmont Le Château Montebello | Montebello | Quebec | R | landmark
+Cosmodome | Laval | Quebec | R | museum
+Fort Chambly | Chambly | Quebec | R | fortress
+Mont Saint-Hilaire | Mont-Saint-Hilaire | Quebec | R | mountain
+Oka National Park | Oka | Quebec | R | park
+
+## Quebec City
+Old Quebec | Quebec City | Quebec | W | heritage
+Château Frontenac | Quebec City | Quebec | W | castle
+Montmorency Falls | Quebec City | Quebec | W | waterfall
+Dufferin Terrace | Quebec City | Quebec | N | viewpoint
+Petit-Champlain | Quebec City | Quebec | N | district
+Place Royale | Quebec City | Quebec | N | landmark
+Citadelle of Quebec | Quebec City | Quebec | N | fortress
+Plains of Abraham | Quebec City | Quebec | N | park
+Notre-Dame de Québec Basilica-Cathedral | Quebec City | Quebec | N | church
+Old Quebec Funicular | Quebec City | Quebec | N | experience
+Fortifications of Quebec | Quebec City | Quebec | N | heritage
+Quebec Parliament Building | Quebec City | Quebec | N | landmark
+Musée de la Civilisation | Quebec City | Quebec | N | museum
+Musée National des Beaux-Arts du Québec | Quebec City | Quebec | N | museum
+Quebec Winter Carnival | Quebec City | Quebec | N | festival
+Hôtel de Glace | Quebec City | Quebec | N | experience
+Île d'Orléans | Quebec City | Quebec | N | island
+Basilica of Sainte-Anne-de-Beaupré | Sainte-Anne-de-Beaupré | Quebec | N | church
+Rue Saint-Jean | Quebec City | Quebec | R | district
+Porte Saint-Louis | Quebec City | Quebec | R | heritage
+Quebec City Old Port Market | Quebec City | Quebec | R | market
+Observatoire de la Capitale | Quebec City | Quebec | R | viewpoint
+Fresque des Québécois | Quebec City | Quebec | R | landmark
+Morrin Centre | Quebec City | Quebec | R | heritage
+Aquarium du Québec | Quebec City | Quebec | R | aquarium
+Mont-Sainte-Anne | Beaupré | Quebec | R | mountain
+Canyon Sainte-Anne | Saint-Joachim | Quebec | R | gorge
+Jacques-Cartier National Park | Stoneham | Quebec | R | park
+Wendake Huron-Wendat Village | Wendake | Quebec | R | heritage
+Valcartier Vacation Village | Saint-Gabriel-de-Valcartier | Quebec | R | theme_park
+Village Vacances Valcartier Winter Playground | Saint-Gabriel-de-Valcartier | Quebec | R | experience
+
+## Laurentians, Eastern Townships and Mauricie
+Mont-Tremblant | Mont-Tremblant | Quebec | W | mountain
+Mont-Tremblant Pedestrian Village | Mont-Tremblant | Quebec | N | district
+Mont-Tremblant National Park | Mont-Tremblant | Quebec | N | park
+Lac Tremblant | Mont-Tremblant | Quebec | R | lake
+Mont-Tremblant Panoramic Gondola | Mont-Tremblant | Quebec | R | experience
+Saint-Sauveur Village | Saint-Sauveur | Quebec | R | village
+Parc Omega Wolf Walk | Montebello | Quebec | R | experience
+Magog Lake Memphremagog | Magog | Quebec | N | lake
+Abbaye de Saint-Benoît-du-Lac | Saint-Benoît-du-Lac | Quebec | N | church
+Mont-Orford National Park | Orford | Quebec | R | park
+North Hatley | North Hatley | Quebec | R | village
+Knowlton Lac-Brome | Lac-Brome | Quebec | R | village
+Bromont Mountain | Bromont | Quebec | R | mountain
+Sutton Mountain | Sutton | Quebec | R | mountain
+Foresta Lumina | Coaticook | Quebec | R | experience
+Coaticook Gorge Suspension Bridge | Coaticook | Quebec | R | bridge
+Mont-Mégantic Observatory | Notre-Dame-des-Bois | Quebec | R | viewpoint
+Trois-Rivières Old Town | Trois-Rivières | Quebec | R | district
+La Mauricie National Park | Shawinigan | Quebec | N | national_park
+Wapizagonke Lake | Shawinigan | Quebec | R | lake
+Shawinigan Cité de l'Énergie | Shawinigan | Quebec | R | museum
+
+## Charlevoix, Saguenay and Côte-Nord
+Baie-Saint-Paul | Baie-Saint-Paul | Quebec | N | village
+Tadoussac Whale Watching | Tadoussac | Quebec | N | experience
+Saguenay Fjord | Saguenay | Quebec | N | gorge
+Le Massif de Charlevoix | Petite-Rivière-Saint-François | Quebec | N | mountain
+Hautes-Gorges-de-la-Rivière-Malbaie National Park | Saint-Aimé-des-Lacs | Quebec | N | park
+Train de Charlevoix | Baie-Saint-Paul | Quebec | R | experience
+La Malbaie | La Malbaie | Quebec | R | village
+Fairmont Le Manoir Richelieu | La Malbaie | Quebec | R | landmark
+Isle-aux-Coudres | L'Isle-aux-Coudres | Quebec | R | island
+Grands-Jardins National Park | Saint-Urbain | Quebec | R | park
+Saint-Siméon Ferry Crossing | Saint-Siméon | Quebec | R | experience
+Tadoussac Dunes | Tadoussac | Quebec | R | landmark
+Hôtel Tadoussac | Tadoussac | Quebec | R | landmark
+Cap Trinité Statue | Rivière-Éternité | Quebec | R | monument
+Saguenay Fjord National Park | Rivière-Éternité | Quebec | R | park
+Village Historique de Val-Jalbert | Chambord | Quebec | R | village
+Zoo Sauvage de Saint-Félicien | Saint-Félicien | Quebec | R | zoo
+Lac Saint-Jean Véloroute des Bleuets | Alma | Quebec | R | trail
+Pointe-des-Monts Lighthouse | Baie-Trinité | Quebec | R | landmark
+Mingan Archipelago National Park Reserve | Havre-Saint-Pierre | Quebec | R | national_park
+Anticosti Island | Port-Menier | Quebec | R | island
+Manic-5 Daniel-Johnson Dam | Baie-Comeau | Quebec | R | landmark
+
+## Gaspésie and the Islands
+Percé Rock | Percé | Quebec | W | landmark
+Bonaventure Island Gannet Colony | Percé | Quebec | N | island
+Forillon National Park | Gaspé | Quebec | N | national_park
+Gaspésie National Park | Sainte-Anne-des-Monts | Quebec | N | park
+Îles de la Madeleine | Cap-aux-Meules | Quebec | N | island
+Cap-des-Rosiers Lighthouse | Gaspé | Quebec | R | landmark
+Cap-Bon-Ami | Gaspé | Quebec | R | viewpoint
+Mont Albert | Sainte-Anne-des-Monts | Quebec | R | mountain
+Mont Jacques-Cartier | Sainte-Anne-des-Monts | Quebec | R | mountain
+Reford Gardens | Grand-Métis | Quebec | R | garden
+Miguasha National Park | Nouvelle | Quebec | R | heritage
+Percé Geopark Suspended Glass Platform | Percé | Quebec | R | viewpoint
+Chic-Chocs Mountains | Sainte-Anne-des-Monts | Quebec | R | mountain
+Pointe-au-Père Lighthouse | Rimouski | Quebec | R | landmark
+Kamouraska | Kamouraska | Quebec | R | village
+Parc National du Bic | Rimouski | Quebec | R | park
+Rivière-du-Loup Falls | Rivière-du-Loup | Quebec | R | waterfall
+Grosse Île Irish Memorial | Grosse-Île | Quebec | R | heritage
+Dune du Sud Beach | Havre-aux-Maisons | Quebec | R | beach

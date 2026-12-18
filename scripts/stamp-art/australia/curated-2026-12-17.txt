@@ -1,0 +1,629 @@
+## Canberra
+Parliament House | Canberra | Australian Capital Territory | N | landmark
+Australian War Memorial | Canberra | Australian Capital Territory | N | monument
+National Gallery of Australia | Canberra | Australian Capital Territory | N | museum
+Lake Burley Griffin | Canberra | Australian Capital Territory | N | lake
+National Museum of Australia | Canberra | Australian Capital Territory | N | museum
+Questacon | Canberra | Australian Capital Territory | N | museum
+Old Parliament House (Museum of Australian Democracy) | Canberra | Australian Capital Territory | N | heritage
+National Portrait Gallery | Canberra | Australian Capital Territory | N | museum
+Australian National Botanic Gardens | Canberra | Australian Capital Territory | N | garden
+National Arboretum Canberra | Canberra | Australian Capital Territory | N | garden
+Mount Ainslie Lookout | Canberra | Australian Capital Territory | N | viewpoint
+Floriade | Canberra | Australian Capital Territory | N | festival
+Captain Cook Memorial Jet | Canberra | Australian Capital Territory | R | landmark
+National Carillon | Canberra | Australian Capital Territory | R | tower
+Anzac Parade | Canberra | Australian Capital Territory | R | monument
+High Court of Australia | Canberra | Australian Capital Territory | R | landmark
+National Library of Australia | Canberra | Australian Capital Territory | R | landmark
+Royal Australian Mint | Canberra | Australian Capital Territory | R | museum
+National Zoo and Aquarium | Canberra | Australian Capital Territory | R | zoo
+Cockington Green Gardens | Nicholls | Australian Capital Territory | R | garden
+Canberra Deep Space Communication Complex | Tidbinbilla | Australian Capital Territory | R | experience
+Tidbinbilla Nature Reserve | Tidbinbilla | Australian Capital Territory | R | park
+Namadgi National Park | Tharwa | Australian Capital Territory | R | national_park
+
+## Sydney
+Sydney Opera House | Sydney | New South Wales | W | landmark
+Sydney Harbour Bridge | Sydney | New South Wales | W | bridge
+Bondi Beach | Sydney | New South Wales | W | beach
+Royal Botanic Garden Sydney | Sydney | New South Wales | N | garden
+Circular Quay | Sydney | New South Wales | N | landmark
+The Rocks | Sydney | New South Wales | N | district
+Taronga Zoo | Mosman | New South Wales | N | zoo
+Darling Harbour | Sydney | New South Wales | N | district
+Manly Beach | Manly | New South Wales | N | beach
+Bondi to Coogee Coastal Walk | Sydney | New South Wales | N | trail
+Bondi Icebergs Pool | Bondi | New South Wales | N | landmark
+Mrs Macquarie's Chair | Sydney | New South Wales | N | viewpoint
+Sydney Tower Eye | Sydney | New South Wales | N | tower
+Queen Victoria Building | Sydney | New South Wales | N | landmark
+Art Gallery of New South Wales | Sydney | New South Wales | N | museum
+Australian Museum | Sydney | New South Wales | N | museum
+Museum of Contemporary Art Australia | Sydney | New South Wales | N | museum
+St Mary's Cathedral | Sydney | New South Wales | N | church
+Hyde Park Barracks | Sydney | New South Wales | N | heritage
+Luna Park Sydney | Milsons Point | New South Wales | N | theme_park
+SEA LIFE Sydney Aquarium | Sydney | New South Wales | N | aquarium
+Sydney Fish Market | Pyrmont | New South Wales | N | market
+Manly Ferry | Sydney | New South Wales | N | experience
+Cockatoo Island | Sydney | New South Wales | N | heritage
+Watsons Bay and The Gap | Watsons Bay | New South Wales | N | viewpoint
+Palm Beach | Palm Beach | New South Wales | N | beach
+Barrenjoey Lighthouse | Palm Beach | New South Wales | N | landmark
+Coogee Beach | Coogee | New South Wales | N | beach
+Chinese Garden of Friendship | Sydney | New South Wales | N | garden
+Vivid Sydney | Sydney | New South Wales | N | festival
+Sydney Gay and Lesbian Mardi Gras | Sydney | New South Wales | N | festival
+Royal National Park | Sutherland | New South Wales | N | national_park
+Ku-ring-gai Chase National Park | Sydney | New South Wales | N | national_park
+Newtown (King Street) | Newtown | New South Wales | R | district
+Wendy Whiteley's Secret Garden | Lavender Bay | New South Wales | R | garden
+Wedding Cake Rock | Royal National Park | New South Wales | R | landmark
+Bare Island Fort | La Perouse | New South Wales | R | fortress
+Kamay Botany Bay National Park (Captain Cook's Landing Place) | Kurnell | New South Wales | R | heritage
+Old Government House | Parramatta | New South Wales | R | heritage
+
+## Blue Mountains
+Blue Mountains (Three Sisters) | Katoomba | New South Wales | W | mountain
+Scenic World | Katoomba | New South Wales | N | experience
+Echo Point Lookout | Katoomba | New South Wales | N | viewpoint
+Wentworth Falls | Wentworth Falls | New South Wales | N | waterfall
+Jenolan Caves | Jenolan | New South Wales | N | cave
+Leura | Leura | New South Wales | N | village
+Govetts Leap Lookout | Blackheath | New South Wales | R | viewpoint
+Grand Canyon Walk | Blackheath | New South Wales | R | trail
+Mount Tomah Botanic Garden | Mount Tomah | New South Wales | R | garden
+Everglades House and Gardens | Leura | New South Wales | R | garden
+Lincoln's Rock | Wentworth Falls | New South Wales | R | viewpoint
+Hydro Majestic Hotel | Medlow Bath | New South Wales | R | landmark
+Zig Zag Railway | Lithgow | New South Wales | R | experience
+
+## Hunter Valley and the Central Coast
+Hunter Valley Wine Country | Pokolbin | New South Wales | N | experience
+Hunter Valley Gardens | Pokolbin | New South Wales | N | garden
+Australian Reptile Park | Somersby | New South Wales | N | zoo
+Nobbys Head Lighthouse | Newcastle | New South Wales | N | landmark
+Newcastle Ocean Baths | Newcastle | New South Wales | R | landmark
+Bogey Hole | Newcastle | New South Wales | R | landmark
+Merewether Beach | Newcastle | New South Wales | R | beach
+Fort Scratchley | Newcastle | New South Wales | R | fortress
+Terrigal Beach and The Skillion | Terrigal | New South Wales | R | beach
+The Entrance Pelican Feeding | The Entrance | New South Wales | R | experience
+Bouddi National Park | Killcare | New South Wales | R | national_park
+Barrington Tops National Park | Gloucester | New South Wales | R | national_park
+
+## North Coast New South Wales
+Byron Bay Lighthouse | Byron Bay | New South Wales | N | landmark
+Byron Bay Main Beach | Byron Bay | New South Wales | N | beach
+Wategos Beach | Byron Bay | New South Wales | N | beach
+Nimbin | Nimbin | New South Wales | N | village
+The Big Banana | Coffs Harbour | New South Wales | N | landmark
+Dorrigo National Park Skywalk | Dorrigo | New South Wales | N | national_park
+Port Macquarie Koala Hospital | Port Macquarie | New South Wales | N | experience
+Stockton Sand Dunes | Anna Bay | New South Wales | N | experience
+Cape Byron Walking Track | Byron Bay | New South Wales | R | trail
+Minyon Falls | Whian Whian | New South Wales | R | waterfall
+Crystal Castle and Shambhala Gardens | Mullumbimby | New South Wales | R | garden
+Bangalow | Bangalow | New South Wales | R | village
+The Big Prawn | Ballina | New South Wales | R | landmark
+Yamba | Yamba | New South Wales | R | village
+Muttonbird Island | Coffs Harbour | New South Wales | R | viewpoint
+Dangar Falls | Dorrigo | New South Wales | R | waterfall
+Bellingen | Bellingen | New South Wales | R | village
+Trial Bay Gaol | South West Rocks | New South Wales | R | heritage
+Smoky Cape Lighthouse | South West Rocks | New South Wales | R | landmark
+Crescent Head | Crescent Head | New South Wales | R | beach
+Tacking Point Lighthouse | Port Macquarie | New South Wales | R | landmark
+Seal Rocks and Sugarloaf Point Lighthouse | Seal Rocks | New South Wales | R | landmark
+Myall Lakes National Park | Hawks Nest | New South Wales | R | lake
+Nelson Bay | Nelson Bay | New South Wales | R | village
+
+## South Coast and the Snowy Mountains
+Hyams Beach | Jervis Bay | New South Wales | N | beach
+Booderee National Park | Jervis Bay | Jervis Bay Territory | N | national_park
+Sea Cliff Bridge | Clifton | New South Wales | N | bridge
+Kiama Blowhole | Kiama | New South Wales | N | landmark
+Nan Tien Temple | Wollongong | New South Wales | N | temple
+Fitzroy Falls | Fitzroy Falls | New South Wales | N | waterfall
+Mount Kosciuszko | Thredbo | New South Wales | N | mountain
+Thredbo | Thredbo | New South Wales | N | experience
+Perisher | Perisher Valley | New South Wales | N | experience
+Pebbly Beach | Murramarang National Park | New South Wales | N | beach
+Bald Hill Lookout | Stanwell Tops | New South Wales | R | viewpoint
+Kangaroo Valley and Hampden Bridge | Kangaroo Valley | New South Wales | R | village
+Berry | Berry | New South Wales | R | village
+Bowral | Bowral | New South Wales | R | village
+Mollymook Beach | Mollymook | New South Wales | R | beach
+Mogo Wildlife Park | Mogo | New South Wales | R | zoo
+Montague Island | Narooma | New South Wales | R | island
+Australia Rock | Narooma | New South Wales | R | landmark
+Central Tilba | Central Tilba | New South Wales | R | village
+Eden Killer Whale Museum | Eden | New South Wales | R | museum
+Yarrangobilly Caves | Kosciuszko National Park | New South Wales | R | cave
+
+## Country and Outback New South Wales
+Lord Howe Island | Lord Howe Island | New South Wales | N | island
+Living Desert Sculptures | Broken Hill | New South Wales | N | landmark
+Mungo National Park | Mungo | New South Wales | N | national_park
+Taronga Western Plains Zoo | Dubbo | New South Wales | N | zoo
+Warrumbungle National Park | Coonabarabran | New South Wales | N | national_park
+The Golden Guitar | Tamworth | New South Wales | N | landmark
+Tamworth Country Music Festival | Tamworth | New South Wales | N | festival
+Dog on the Tuckerbox | Gundagai | New South Wales | N | landmark
+Silverton | Silverton | New South Wales | R | village
+Mundi Mundi Lookout | Silverton | New South Wales | R | viewpoint
+Line of Lode Miners Memorial | Broken Hill | New South Wales | R | monument
+Lightning Ridge | Lightning Ridge | New South Wales | R | village
+White Cliffs | White Cliffs | New South Wales | R | village
+Mudgee Wine Region | Mudgee | New South Wales | R | experience
+Orange Wine Region | Orange | New South Wales | R | experience
+Hill End | Hill End | New South Wales | R | village
+Cowra Japanese Garden | Cowra | New South Wales | R | garden
+Wollomombi Falls | Armidale | New South Wales | R | waterfall
+
+## Melbourne
+Federation Square | Melbourne | Victoria | N | landmark
+Flinders Street Station | Melbourne | Victoria | N | landmark
+Hosier Lane | Melbourne | Victoria | N | landmark
+Queen Victoria Market | Melbourne | Victoria | N | market
+Royal Botanic Gardens Victoria | Melbourne | Victoria | N | garden
+Shrine of Remembrance | Melbourne | Victoria | N | monument
+National Gallery of Victoria | Melbourne | Victoria | N | museum
+Melbourne Museum | Carlton | Victoria | N | museum
+Royal Exhibition Building | Carlton | Victoria | N | heritage
+Melbourne Skydeck | Southbank | Victoria | N | tower
+St Paul's Cathedral | Melbourne | Victoria | N | church
+Melbourne Laneways (Degraves Street and Centre Place) | Melbourne | Victoria | N | district
+Block Arcade | Melbourne | Victoria | N | landmark
+Fitzroy (Brunswick Street) | Fitzroy | Victoria | N | district
+St Kilda Beach | St Kilda | Victoria | N | beach
+St Kilda Pier Penguins | St Kilda | Victoria | N | experience
+Luna Park Melbourne | St Kilda | Victoria | N | theme_park
+Brighton Bathing Boxes | Brighton | Victoria | N | landmark
+Melbourne Zoo | Parkville | Victoria | N | zoo
+Old Melbourne Gaol | Melbourne | Victoria | N | heritage
+State Library Victoria | Melbourne | Victoria | N | landmark
+Fitzroy Gardens and Captain Cook's Cottage | East Melbourne | Victoria | N | garden
+Werribee Open Range Zoo | Werribee | Victoria | N | zoo
+SEA LIFE Melbourne Aquarium | Melbourne | Victoria | R | aquarium
+ACMI (Australian Centre for the Moving Image) | Melbourne | Victoria | R | museum
+
+## Great Ocean Road
+Twelve Apostles | Port Campbell | Victoria | W | landmark
+Great Ocean Road | Torquay | Victoria | W | experience
+Loch Ard Gorge | Port Campbell | Victoria | N | gorge
+London Bridge (London Arch) | Port Campbell | Victoria | N | landmark
+Gibson Steps | Port Campbell | Victoria | N | beach
+Bells Beach | Torquay | Victoria | N | beach
+Great Ocean Road Memorial Arch | Eastern View | Victoria | N | monument
+Great Otway National Park | Apollo Bay | Victoria | N | national_park
+Cape Otway Lightstation | Cape Otway | Victoria | N | landmark
+Split Point Lighthouse | Aireys Inlet | Victoria | N | landmark
+Port Fairy | Port Fairy | Victoria | N | village
+Bay of Islands Coastal Park | Peterborough | Victoria | R | viewpoint
+Lorne | Lorne | Victoria | R | village
+Apollo Bay | Apollo Bay | Victoria | R | village
+Otway Fly Treetop Adventures | Beech Forest | Victoria | R | experience
+Tower Hill Wildlife Reserve | Koroit | Victoria | R | park
+
+## Phillip Island and the Mornington Peninsula
+Phillip Island Penguin Parade | Summerlands | Victoria | N | experience
+The Nobbies | Phillip Island | Victoria | N | viewpoint
+Peninsula Hot Springs | Fingal | Victoria | N | hot_spring
+Arthurs Seat Eagle | Arthurs Seat | Victoria | N | viewpoint
+Point Nepean National Park | Portsea | Victoria | N | national_park
+Cape Schanck Lighthouse | Cape Schanck | Victoria | N | landmark
+Geelong Waterfront Bollards | Geelong | Victoria | N | landmark
+Cape Woolamai | Phillip Island | Victoria | R | beach
+Koala Conservation Reserve | Phillip Island | Victoria | R | zoo
+Sorrento | Sorrento | Victoria | R | village
+Mornington Peninsula Wineries (Red Hill) | Red Hill | Victoria | R | experience
+Moonlit Sanctuary Wildlife Conservation Park | Pearcedale | Victoria | R | zoo
+Queenscliff | Queenscliff | Victoria | R | village
+Barwon Heads | Barwon Heads | Victoria | R | village
+
+## Yarra Valley, the Dandenongs and the High Country
+Puffing Billy Railway | Belgrave | Victoria | N | experience
+Healesville Sanctuary | Healesville | Victoria | N | zoo
+Yarra Valley Wineries | Yarra Glen | Victoria | N | experience
+Dandenong Ranges National Park (1000 Steps) | Upper Ferntree Gully | Victoria | N | national_park
+SkyHigh Mount Dandenong | Mount Dandenong | Victoria | N | viewpoint
+Bright | Bright | Victoria | N | village
+Mount Buffalo National Park | Porepunkah | Victoria | N | national_park
+Mount Buller | Mount Buller | Victoria | N | experience
+Beechworth | Beechworth | Victoria | N | village
+Port of Echuca | Echuca | Victoria | N | heritage
+TarraWarra Museum of Art | Healesville | Victoria | R | museum
+William Ricketts Sanctuary | Mount Dandenong | Victoria | R | garden
+Steavenson Falls | Marysville | Victoria | R | waterfall
+Big Ned Kelly | Glenrowan | Victoria | R | landmark
+
+## The Grampians, Goldfields and Western Victoria
+The Grampians (Gariwerd) | Halls Gap | Victoria | N | national_park
+Sovereign Hill | Ballarat | Victoria | N | heritage
+MacKenzie Falls | Halls Gap | Victoria | N | waterfall
+The Pinnacle Lookout | Halls Gap | Victoria | N | viewpoint
+Hanging Rock | Woodend | Victoria | N | landmark
+Hepburn Bathhouse and Spa | Hepburn Springs | Victoria | N | hot_spring
+Silo Art Trail | Brim | Victoria | N | experience
+Central Deborah Gold Mine | Bendigo | Victoria | N | heritage
+Maldon | Maldon | Victoria | N | village
+Halls Gap | Halls Gap | Victoria | R | village
+The Balconies | Halls Gap | Victoria | R | viewpoint
+Art Gallery of Ballarat | Ballarat | Victoria | R | museum
+Daylesford | Daylesford | Victoria | R | village
+
+## Gippsland
+Wilsons Promontory National Park | Tidal River | Victoria | N | national_park
+Squeaky Beach | Tidal River | Victoria | N | beach
+Walhalla | Walhalla | Victoria | N | village
+Ninety Mile Beach | Lakes Entrance | Victoria | R | beach
+Lakes Entrance | Lakes Entrance | Victoria | R | village
+Buchan Caves | Buchan | Victoria | R | cave
+Mount Oberon Summit | Tidal River | Victoria | R | viewpoint
+
+## Brisbane
+South Bank Parklands and Streets Beach | Brisbane | Queensland | N | park
+Story Bridge | Brisbane | Queensland | N | bridge
+Lone Pine Koala Sanctuary | Fig Tree Pocket | Queensland | N | zoo
+Mount Coot-tha Lookout | Brisbane | Queensland | N | viewpoint
+Queensland Art Gallery and Gallery of Modern Art | South Brisbane | Queensland | N | museum
+Brisbane City Hall and Museum of Brisbane | Brisbane | Queensland | N | landmark
+Kangaroo Point Cliffs | Kangaroo Point | Queensland | N | viewpoint
+Howard Smith Wharves | Brisbane | Queensland | N | district
+Eat Street Northshore | Hamilton | Queensland | N | market
+Moreton Island (Tangalooma Wrecks) | Moreton Island | Queensland | N | island
+North Stradbroke Island (Minjerribah) | Point Lookout | Queensland | N | island
+Brisbane Botanic Gardens Mount Coot-tha | Toowong | Queensland | R | garden
+City Botanic Gardens | Brisbane | Queensland | R | garden
+Queensland Museum | South Brisbane | Queensland | R | museum
+Tangalooma Wild Dolphin Feeding | Moreton Island | Queensland | R | experience
+St John's Cathedral | Brisbane | Queensland | R | church
+
+## Gold Coast and Hinterland
+Surfers Paradise | Surfers Paradise | Queensland | N | beach
+SkyPoint Observation Deck | Surfers Paradise | Queensland | N | tower
+Burleigh Heads | Burleigh Heads | Queensland | N | beach
+Currumbin Wildlife Sanctuary | Currumbin | Queensland | N | zoo
+Dreamworld | Coomera | Queensland | N | theme_park
+Warner Bros. Movie World | Oxenford | Queensland | N | theme_park
+Sea World | Main Beach | Queensland | N | theme_park
+Snapper Rocks and Coolangatta Beach | Coolangatta | Queensland | N | beach
+Natural Bridge (Springbrook) | Springbrook | Queensland | N | cave
+Purling Brook Falls | Springbrook | Queensland | N | waterfall
+Lamington National Park | Canungra | Queensland | N | national_park
+O'Reilly's Tree Top Walk | Lamington National Park | Queensland | N | experience
+Tamborine Mountain | Tamborine Mountain | Queensland | N | village
+Toowoomba Carnival of Flowers | Toowoomba | Queensland | N | festival
+Curtis Falls | Tamborine Mountain | Queensland | R | waterfall
+Tamborine Rainforest Skywalk | Tamborine Mountain | Queensland | R | experience
+Queen Mary Falls | Killarney | Queensland | R | waterfall
+Girraween National Park | Stanthorpe | Queensland | R | national_park
+
+## Sunshine Coast and K'gari
+K'gari (Fraser Island) | Hervey Bay | Queensland | W | island
+Australia Zoo | Beerwah | Queensland | N | zoo
+Noosa Main Beach | Noosa Heads | Queensland | N | beach
+Noosa National Park | Noosa Heads | Queensland | N | national_park
+Glass House Mountains | Glass House Mountains | Queensland | N | mountain
+Eumundi Markets | Eumundi | Queensland | N | market
+Mooloolaba Beach | Mooloolaba | Queensland | N | beach
+Montville | Montville | Queensland | N | village
+The Big Pineapple | Woombye | Queensland | N | landmark
+Lake McKenzie (Boorangoora) | K'gari | Queensland | N | lake
+Maheno Shipwreck | K'gari | Queensland | N | landmark
+Hervey Bay Whale Watching | Hervey Bay | Queensland | N | experience
+Mon Repos Turtle Centre | Bargara | Queensland | N | experience
+Bundaberg Rum Distillery | Bundaberg | Queensland | N | experience
+Lady Elliot Island | Lady Elliot Island | Queensland | N | island
+Rainbow Beach and Carlo Sand Blow | Rainbow Beach | Queensland | N | viewpoint
+Noosa Everglades | Boreen Point | Queensland | R | experience
+Maleny and Mary Cairncross Scenic Reserve | Maleny | Queensland | R | viewpoint
+Kondalilla Falls | Montville | Queensland | R | waterfall
+75 Mile Beach | K'gari | Queensland | R | beach
+Town of 1770 | Seventeen Seventy | Queensland | R | village
+
+## Whitsundays and Central Queensland
+Whitsunday Islands | Airlie Beach | Queensland | W | island
+Whitehaven Beach | Whitsunday Island | Queensland | W | beach
+Hill Inlet Lookout | Whitsunday Island | Queensland | N | viewpoint
+Heart Reef | Whitsundays | Queensland | N | landmark
+Hamilton Island | Hamilton Island | Queensland | N | island
+Airlie Beach | Airlie Beach | Queensland | N | village
+Eungella National Park | Eungella | Queensland | N | national_park
+Cape Hillsborough | Cape Hillsborough | Queensland | N | beach
+Carnarvon Gorge | Carnarvon Gorge | Queensland | N | gorge
+Heron Island | Gladstone | Queensland | N | island
+Daydream Island | Daydream Island | Queensland | R | island
+The Big Mango | Bowen | Queensland | R | landmark
+Finch Hatton Gorge | Finch Hatton | Queensland | R | gorge
+Capricorn Caves | The Caves | Queensland | R | cave
+Great Keppel Island | Yeppoon | Queensland | R | island
+
+## Townsville and the Cassowary Coast
+Magnetic Island | Townsville | Queensland | N | island
+Castle Hill Lookout | Townsville | Queensland | N | viewpoint
+Wallaman Falls | Ingham | Queensland | N | waterfall
+Paronella Park | Mena Creek | Queensland | N | heritage
+Mission Beach | Mission Beach | Queensland | N | beach
+Hinchinbrook Island | Cardwell | Queensland | N | island
+Horseshoe Bay Magnetic Island | Magnetic Island | Queensland | R | beach
+The Forts Walk | Magnetic Island | Queensland | R | trail
+Dunk Island | Mission Beach | Queensland | R | island
+Charters Towers | Charters Towers | Queensland | R | village
+
+## Cairns, the Great Barrier Reef and the Daintree
+Great Barrier Reef | Cairns | Queensland | W | landmark
+Daintree Rainforest | Cape Tribulation | Queensland | W | national_park
+Cape Tribulation | Cape Tribulation | Queensland | N | beach
+Mossman Gorge | Mossman | Queensland | N | gorge
+Kuranda Scenic Railway | Kuranda | Queensland | N | experience
+Skyrail Rainforest Cableway | Smithfield | Queensland | N | experience
+Kuranda | Kuranda | Queensland | N | village
+Barron Falls | Kuranda | Queensland | N | waterfall
+Cairns Esplanade Lagoon | Cairns | Queensland | N | landmark
+Green Island | Cairns | Queensland | N | island
+Fitzroy Island | Cairns | Queensland | N | island
+Palm Cove | Palm Cove | Queensland | N | beach
+Four Mile Beach | Port Douglas | Queensland | N | beach
+Daintree River Crocodile Cruise | Daintree | Queensland | N | experience
+Millaa Millaa Falls | Millaa Millaa | Queensland | N | waterfall
+Josephine Falls | Bartle Frere | Queensland | N | waterfall
+Babinda Boulders | Babinda | Queensland | N | landmark
+Curtain Fig Tree | Yungaburra | Queensland | N | landmark
+Hartley's Crocodile Adventures | Wangetti | Queensland | N | zoo
+Undara Lava Tubes | Mount Surprise | Queensland | N | cave
+Tip of Cape York (Pajinka) | Bamaga | Queensland | N | viewpoint
+Cooktown and Grassy Hill | Cooktown | Queensland | R | village
+Lake Eacham | Yungaburra | Queensland | R | lake
+Thursday Island | Thursday Island | Queensland | R | island
+
+## Outback Queensland
+Qantas Founders Museum | Longreach | Queensland | N | museum
+Australian Stockman's Hall of Fame | Longreach | Queensland | N | museum
+Australian Age of Dinosaurs | Winton | Queensland | N | museum
+Big Red (Simpson Desert) | Birdsville | Queensland | N | landmark
+Boodjamulla (Lawn Hill) National Park | Lawn Hill | Queensland | N | gorge
+Birdsville Hotel | Birdsville | Queensland | R | landmark
+Waltzing Matilda Centre | Winton | Queensland | R | museum
+Lark Quarry Dinosaur Trackways | Winton | Queensland | R | heritage
+
+## Adelaide
+Adelaide Central Market | Adelaide | South Australia | N | market
+Adelaide Botanic Garden | Adelaide | South Australia | N | garden
+Art Gallery of South Australia | Adelaide | South Australia | N | museum
+South Australian Museum | Adelaide | South Australia | N | museum
+Adelaide Zoo | Adelaide | South Australia | N | zoo
+Rundle Mall | Adelaide | South Australia | N | district
+Glenelg Beach | Glenelg | South Australia | N | beach
+Mount Lofty Summit | Crafers | South Australia | N | viewpoint
+Cleland Wildlife Park | Crafers | South Australia | N | zoo
+Adelaide Fringe | Adelaide | South Australia | N | festival
+Penfolds Magill Estate | Magill | South Australia | N | experience
+Port Adelaide | Port Adelaide | South Australia | R | district
+St Peter's Cathedral | North Adelaide | South Australia | R | church
+
+## Barossa, Clare and the Adelaide Hills
+Barossa Valley | Tanunda | South Australia | N | experience
+Hahndorf | Hahndorf | South Australia | N | village
+Seppeltsfield | Seppeltsfield | South Australia | N | experience
+Clare Valley Riesling Trail | Clare | South Australia | N | experience
+Maggie Beer's Farm Shop | Nuriootpa | South Australia | R | experience
+The Cedars (Hans Heysen) | Hahndorf | South Australia | R | museum
+National Motor Museum | Birdwood | South Australia | R | museum
+Burra | Burra | South Australia | R | village
+
+## Fleurieu Peninsula and Kangaroo Island
+Kangaroo Island | Kingscote | South Australia | N | island
+Remarkable Rocks | Kangaroo Island | South Australia | N | landmark
+Admirals Arch | Kangaroo Island | South Australia | N | landmark
+Seal Bay Conservation Park | Kangaroo Island | South Australia | N | experience
+Flinders Chase National Park | Kangaroo Island | South Australia | N | national_park
+Granite Island | Victor Harbor | South Australia | N | island
+McLaren Vale | McLaren Vale | South Australia | N | experience
+d'Arenberg Cube | McLaren Vale | South Australia | N | landmark
+Coorong National Park | Goolwa | South Australia | N | national_park
+Vivonne Bay | Kangaroo Island | South Australia | R | beach
+
+## Flinders Ranges and Outback South Australia
+Flinders Ranges | Hawker | South Australia | N | mountain
+Wilpena Pound | Wilpena | South Australia | N | landmark
+Coober Pedy | Coober Pedy | South Australia | N | village
+Kati Thanda-Lake Eyre | Marree | South Australia | N | lake
+The Breakaways | Coober Pedy | South Australia | N | viewpoint
+Arkaroola Wilderness Sanctuary | Arkaroola | South Australia | N | experience
+Head of Bight Whale Watching | Nullarbor | South Australia | N | viewpoint
+Brachina Gorge | Flinders Ranges | South Australia | R | gorge
+Umoona Opal Mine and Museum | Coober Pedy | South Australia | R | museum
+
+## Limestone Coast and the Eyre Peninsula
+Blue Lake | Mount Gambier | South Australia | N | lake
+Umpherston Sinkhole | Mount Gambier | South Australia | N | garden
+Naracoorte Caves National Park | Naracoorte | South Australia | N | cave
+Coonawarra Wine Region | Coonawarra | South Australia | N | experience
+Port Lincoln Shark Cage Diving | Port Lincoln | South Australia | N | experience
+Coffin Bay | Coffin Bay | South Australia | N | experience
+The Big Lobster | Kingston SE | South Australia | R | landmark
+Robe | Robe | South Australia | R | village
+
+## Perth
+Kings Park and Botanic Garden | Perth | Western Australia | N | park
+Elizabeth Quay | Perth | Western Australia | N | district
+Cottesloe Beach | Cottesloe | Western Australia | N | beach
+The Perth Mint | Perth | Western Australia | N | museum
+Swan Bells (Bell Tower) | Perth | Western Australia | N | tower
+Perth Zoo | South Perth | Western Australia | N | zoo
+WA Museum Boola Bardip | Perth | Western Australia | N | museum
+Swan Valley Wineries | Swan Valley | Western Australia | N | experience
+Caversham Wildlife Park | Whiteman | Western Australia | N | zoo
+Penguin Island | Rockingham | Western Australia | N | island
+Lancelin Sand Dunes | Lancelin | Western Australia | N | experience
+Crawley Edge Boatshed (Blue Boat House) | Crawley | Western Australia | N | landmark
+Art Gallery of Western Australia | Perth | Western Australia | R | museum
+AQWA Aquarium of Western Australia | Hillarys | Western Australia | R | aquarium
+Yanchep National Park | Yanchep | Western Australia | R | national_park
+Mandurah | Mandurah | Western Australia | R | village
+
+## Fremantle and Rottnest Island
+Rottnest Island | Rottnest Island | Western Australia | N | island
+Fremantle Prison | Fremantle | Western Australia | N | heritage
+Fremantle Markets | Fremantle | Western Australia | N | market
+Cappuccino Strip | Fremantle | Western Australia | N | district
+The Basin | Rottnest Island | Western Australia | R | beach
+Fremantle Fishing Boat Harbour | Fremantle | Western Australia | R | district
+WA Shipwrecks Museum | Fremantle | Western Australia | R | museum
+Round House | Fremantle | Western Australia | R | heritage
+Bathers Beach | Fremantle | Western Australia | R | beach
+
+## Margaret River and the South West
+Margaret River Wine Region | Margaret River | Western Australia | N | experience
+Busselton Jetty | Busselton | Western Australia | N | landmark
+Cape Naturaliste Lighthouse | Dunsborough | Western Australia | N | landmark
+Canal Rocks | Yallingup | Western Australia | N | landmark
+Ngilgi Cave | Yallingup | Western Australia | N | cave
+Injidup Natural Spa | Yallingup | Western Australia | N | landmark
+Jewel Cave | Augusta | Western Australia | N | cave
+Cape Leeuwin Lighthouse | Augusta | Western Australia | N | landmark
+Hamelin Bay Stingrays | Hamelin Bay | Western Australia | N | beach
+Cape to Cape Track | Margaret River | Western Australia | N | trail
+Gloucester Tree | Pemberton | Western Australia | N | landmark
+Valley of the Giants Tree Top Walk | Walpole | Western Australia | N | experience
+Sugarloaf Rock | Dunsborough | Western Australia | R | landmark
+Bunbury Dolphin Discovery Centre | Bunbury | Western Australia | R | experience
+
+## Albany, Esperance and the Golden Outback
+Lucky Bay | Esperance | Western Australia | N | beach
+Lake Hillier | Middle Island | Western Australia | N | lake
+Wave Rock | Hyden | Western Australia | N | landmark
+Greens Pool and Elephant Rocks | Denmark | Western Australia | N | beach
+The Gap and Natural Bridge | Albany | Western Australia | N | landmark
+National Anzac Centre | Albany | Western Australia | N | museum
+Bluff Knoll | Stirling Range | Western Australia | N | mountain
+Kalgoorlie Super Pit | Kalgoorlie | Western Australia | N | landmark
+Cape Le Grand National Park | Esperance | Western Australia | N | national_park
+Granite Skywalk | Porongurup | Western Australia | R | viewpoint
+Lake Ballard | Menzies | Western Australia | R | landmark
+
+## Coral Coast, from the Pinnacles to Ningaloo
+Ningaloo Reef | Exmouth | Western Australia | W | landmark
+Pinnacles Desert | Cervantes | Western Australia | N | landmark
+Monkey Mia Dolphins | Monkey Mia | Western Australia | N | experience
+Hutt Lagoon (Pink Lake) | Port Gregory | Western Australia | N | lake
+Nature's Window | Kalbarri | Western Australia | N | landmark
+Kalbarri Skywalk | Kalbarri | Western Australia | N | viewpoint
+Shell Beach | Shark Bay | Western Australia | N | beach
+Hamelin Pool Stromatolites | Shark Bay | Western Australia | N | heritage
+Coral Bay | Coral Bay | Western Australia | N | beach
+Turquoise Bay | Exmouth | Western Australia | N | beach
+Whale Shark Swim | Exmouth | Western Australia | N | experience
+
+## Broome and the Kimberley
+Cable Beach | Broome | Western Australia | N | beach
+Horizontal Falls | Talbot Bay | Western Australia | N | landmark
+Bungle Bungles (Purnululu National Park) | Purnululu | Western Australia | N | landmark
+Staircase to the Moon | Broome | Western Australia | N | experience
+Gantheaume Point | Broome | Western Australia | N | landmark
+Gibb River Road | Derby | Western Australia | N | experience
+Cape Leveque | Dampier Peninsula | Western Australia | N | beach
+El Questro Wilderness Park | Kununurra | Western Australia | N | experience
+Lake Argyle | Kununurra | Western Australia | N | lake
+Mitchell Falls | Mitchell Plateau | Western Australia | N | waterfall
+Windjana Gorge | Derby | Western Australia | R | gorge
+Geikie Gorge (Danggu) | Fitzroy Crossing | Western Australia | R | gorge
+
+## Pilbara
+Karijini National Park | Tom Price | Western Australia | N | national_park
+Dales Gorge and Fortescue Falls | Karijini | Western Australia | N | gorge
+Hamersley Gorge | Karijini | Western Australia | R | gorge
+Murujuga Rock Art | Dampier | Western Australia | R | heritage
+
+## Hobart and the South
+MONA (Museum of Old and New Art) | Hobart | Tasmania | N | museum
+Salamanca Market | Hobart | Tasmania | N | market
+kunanyi / Mount Wellington | Hobart | Tasmania | N | mountain
+Battery Point | Hobart | Tasmania | N | district
+Cascade Brewery | Hobart | Tasmania | N | experience
+Cascades Female Factory | Hobart | Tasmania | N | heritage
+Richmond Bridge | Richmond | Tasmania | N | bridge
+Bonorong Wildlife Sanctuary | Brighton | Tasmania | N | zoo
+Russell Falls | Mount Field National Park | Tasmania | N | waterfall
+Bruny Island | Bruny Island | Tasmania | N | island
+The Neck Lookout | Bruny Island | Tasmania | N | viewpoint
+Tahune Airwalk | Geeveston | Tasmania | N | experience
+Dark Mofo | Hobart | Tasmania | N | festival
+
+## Tasman Peninsula and the East Coast
+Port Arthur Historic Site | Port Arthur | Tasmania | N | heritage
+Wineglass Bay | Coles Bay | Tasmania | N | beach
+Bay of Fires | Binalong Bay | Tasmania | N | beach
+Tasman Arch and Devils Kitchen | Eaglehawk Neck | Tasmania | N | landmark
+Tessellated Pavement | Eaglehawk Neck | Tasmania | N | landmark
+Three Capes Track | Port Arthur | Tasmania | N | trail
+Maria Island | Triabunna | Tasmania | N | island
+Coles Bay | Coles Bay | Tasmania | R | village
+Cape Tourville Lighthouse | Coles Bay | Tasmania | R | viewpoint
+Bicheno Blowhole | Bicheno | Tasmania | R | landmark
+
+## Cradle Mountain, Launceston and the North
+Cradle Mountain | Cradle Mountain | Tasmania | N | mountain
+Dove Lake | Cradle Mountain | Tasmania | N | lake
+Overland Track | Cradle Mountain | Tasmania | N | trail
+Cataract Gorge | Launceston | Tasmania | N | gorge
+Bridestowe Lavender Estate | Nabowla | Tasmania | N | garden
+The Nut | Stanley | Tasmania | N | landmark
+Ross | Ross | Tasmania | N | village
+Lake St Clair | Derwent Bridge | Tasmania | R | lake
+Table Cape Tulip Farm | Wynyard | Tasmania | R | viewpoint
+
+## West Coast
+Gordon River Cruise | Strahan | Tasmania | N | experience
+West Coast Wilderness Railway | Queenstown | Tasmania | N | experience
+
+## Uluru and the Red Centre
+Uluru | Yulara | Northern Territory | W | landmark
+Kata Tjuta | Yulara | Northern Territory | W | landmark
+Kings Canyon | Watarrka National Park | Northern Territory | N | gorge
+Field of Light Uluru | Yulara | Northern Territory | N | experience
+Karlu Karlu / Devils Marbles | Tennant Creek | Northern Territory | N | landmark
+Alice Springs Desert Park | Alice Springs | Northern Territory | N | zoo
+Alice Springs Telegraph Station | Alice Springs | Northern Territory | N | heritage
+Simpsons Gap | Alice Springs | Northern Territory | N | gorge
+Standley Chasm | Alice Springs | Northern Territory | N | gorge
+Ellery Creek Big Hole | Alice Springs | Northern Territory | N | lake
+Ormiston Gorge | Alice Springs | Northern Territory | N | gorge
+Larapinta Trail | Alice Springs | Northern Territory | N | trail
+Rainbow Valley | Alice Springs | Northern Territory | N | landmark
+Palm Valley | Hermannsburg | Northern Territory | R | gorge
+Royal Flying Doctor Service Tourist Facility | Alice Springs | Northern Territory | R | museum
+
+## Darwin
+Mindil Beach Sunset Market | Darwin | Northern Territory | N | market
+Darwin Waterfront Precinct | Darwin | Northern Territory | N | district
+Crocosaurus Cove | Darwin | Northern Territory | N | zoo
+Adelaide River Jumping Crocodile Cruise | Adelaide River | Northern Territory | N | experience
+Tiwi Islands | Wurrumiyanga | Northern Territory | N | island
+Museum and Art Gallery of the Northern Territory | Darwin | Northern Territory | R | museum
+Deckchair Cinema | Darwin | Northern Territory | R | experience
+WWII Oil Storage Tunnels | Darwin | Northern Territory | R | heritage
+
+## Kakadu, Litchfield and the Top End
+Kakadu National Park | Jabiru | Northern Territory | W | national_park
+Litchfield National Park | Batchelor | Northern Territory | N | national_park
+Nitmiluk (Katherine) Gorge | Katherine | Northern Territory | N | gorge
+Ubirr | Kakadu | Northern Territory | N | heritage
+Nourlangie (Burrungkuy) | Kakadu | Northern Territory | N | heritage
+Jim Jim Falls | Kakadu | Northern Territory | N | waterfall
+Yellow Water Billabong | Cooinda | Northern Territory | N | experience
+Gunlom Falls | Kakadu | Northern Territory | N | waterfall
+Florence Falls | Litchfield | Northern Territory | N | waterfall
+Wangi Falls | Litchfield | Northern Territory | N | waterfall
+Magnetic Termite Mounds | Litchfield | Northern Territory | N | landmark
+Mataranka Thermal Pool | Mataranka | Northern Territory | N | hot_spring
+Daly Waters Pub | Daly Waters | Northern Territory | R | landmark
+
+## Island Territories
+Kingston and Arthur's Vale Historic Area | Kingston | Norfolk Island | N | heritage
+Emily Bay | Kingston | Norfolk Island | R | beach
+Christmas Island Red Crab Migration | Flying Fish Cove | Christmas Island | N | experience
+Direction Island (Cossies Beach) | Cocos (Keeling) Islands | Cocos (Keeling) Islands | R | beach

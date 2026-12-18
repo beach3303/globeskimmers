@@ -171,7 +171,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 8,
-   "file": "raohe-street-night-market.png"
+   "file": "raohe-street-night-market.png",
+   "lat": 25.05068,
+   "lng": 121.57598,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Beitou Hot Springs",
@@ -480,7 +484,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 25,
-   "file": "ningxia-night-market.png"
+   "file": "ningxia-night-market.png",
+   "lat": 25.05619,
+   "lng": 121.51522,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Beitou Geothermal Valley",
@@ -531,7 +539,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 28,
-   "file": "songshan-ciyou-temple.png"
+   "file": "songshan-ciyou-temple.png",
+   "lat": 25.05129,
+   "lng": 121.57764,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Martyrs' Shrine",
@@ -618,7 +630,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 33,
-   "file": "qixing-mountain.png"
+   "file": "qixing-mountain.png",
+   "lat": 25.1707,
+   "lng": 121.55344,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bopiliao Old Street",
@@ -722,7 +738,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "guandu-temple.png"
+   "file": "guandu-temple.png",
+   "lat": 25.11755,
+   "lng": 121.46393,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Treasure Hill Artist Village",
@@ -827,7 +847,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "tamsui-old-street.png"
+   "file": "tamsui-old-street.png",
+   "lat": 25.16891,
+   "lng": 121.44428,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort San Domingo",
@@ -842,7 +866,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 46,
-   "file": "fort-san-domingo.png"
+   "file": "fort-san-domingo.png",
+   "lat": 25.17539,
+   "lng": 121.43293,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tamsui Fisherman's Wharf",
@@ -890,7 +918,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 49,
-   "file": "gold-museum-jinguashi.png"
+   "file": "gold-museum-jinguashi.png",
+   "lat": 25.10738,
+   "lng": 121.85771,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Golden Waterfall",
@@ -905,7 +937,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "golden-waterfall.png"
+   "file": "golden-waterfall.png",
+   "lat": 25.06153,
+   "lng": 121.81212,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yin Yang Sea",
@@ -920,7 +956,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "yin-yang-sea.png"
+   "file": "yin-yang-sea.png",
+   "lat": 25.10779,
+   "lng": 121.86295,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Remains of the Thirteen Levels",
@@ -950,7 +990,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "houtong-cat-village.png"
+   "file": "houtong-cat-village.png",
+   "lat": 25.0868,
+   "lng": 121.82687,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bitou Cape",
@@ -965,7 +1009,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 54,
-   "file": "bitou-cape.png"
+   "file": "bitou-cape.png",
+   "lat": 25.12357,
+   "lng": 121.91564,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fulong Beach",
@@ -980,7 +1028,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "fulong-beach.png"
+   "file": "fulong-beach.png",
+   "lat": 25.02225,
+   "lng": 121.94275,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yingge Ceramics Old Street",
@@ -995,7 +1047,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 56,
-   "file": "yingge-ceramics-old-street.png"
+   "file": "yingge-ceramics-old-street.png",
+   "lat": 24.95257,
+   "lng": 121.34952,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sanxia Old Street",
@@ -1010,7 +1066,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "sanxia-old-street.png"
+   "file": "sanxia-old-street.png",
+   "lat": 24.93373,
+   "lng": 121.3698,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sanxia Zushi Temple",
@@ -1025,7 +1085,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "sanxia-zushi-temple.png"
+   "file": "sanxia-zushi-temple.png",
+   "lat": 24.93392,
+   "lng": 121.37018,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wulai Hot Springs",
@@ -1093,7 +1157,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "juming-museum.png"
+   "file": "juming-museum.png",
+   "lat": 25.24422,
+   "lng": 121.61123,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dharma Drum Mountain",
@@ -1108,7 +1176,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "dharma-drum-mountain.png"
+   "file": "dharma-drum-mountain.png",
+   "lat": 25.24095,
+   "lng": 121.61481,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Laomei Green Reef",
@@ -1158,7 +1230,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "shenkeng-old-street.png"
+   "file": "shenkeng-old-street.png",
+   "lat": 25.00169,
+   "lng": 121.61475,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pingxi Old Street",
@@ -1190,7 +1266,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "longdong-cape.png"
+   "file": "longdong-cape.png",
+   "lat": 25.11804,
+   "lng": 121.92055,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yingge Ceramics Museum",
@@ -1205,7 +1285,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 69,
-   "file": "yingge-ceramics-museum.png"
+   "file": "yingge-ceramics-museum.png",
+   "lat": 24.94923,
+   "lng": 121.3521,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wanli Futuro House UFO Village",
@@ -1253,7 +1337,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "fuguijiao-lighthouse.png"
+   "file": "fuguijiao-lighthouse.png",
+   "lat": 25.29853,
+   "lng": 121.53672,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bali Left Bank",
@@ -1303,7 +1391,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "keelung-mountain.png"
+   "file": "keelung-mountain.png",
+   "lat": 25.11874,
+   "lng": 121.8491,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Teapot Mountain Trail",
@@ -1335,7 +1427,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "keelung-miaokou-night-market.png"
+   "file": "keelung-miaokou-night-market.png",
+   "lat": 25.12906,
+   "lng": 121.74391,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Heping Island",
@@ -1474,7 +1570,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "keelung-dianji-temple.png"
+   "file": "keelung-dianji-temple.png",
+   "lat": 25.12937,
+   "lng": 121.74055,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wangyou Valley",
@@ -1489,7 +1589,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "wangyou-valley.png"
+   "file": "wangyou-valley.png",
+   "lat": 25.14583,
+   "lng": 121.79831,
+   "pin": "wikidata",
+   "qid": "Q101449862"
   },
   {
    "name": "Daxi Old Street",
@@ -1504,7 +1608,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "daxi-old-street.png"
+   "file": "daxi-old-street.png",
+   "lat": 24.88399,
+   "lng": 121.28933,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cihu Mausoleum",
@@ -1538,7 +1646,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "shimen-reservoir.png"
+   "file": "shimen-reservoir.png",
+   "lat": 24.81414,
+   "lng": 121.28447,
+   "pin": "wikidata",
+   "qid": "Q101230894"
   },
   {
    "name": "Xiao Wulai Waterfall",
@@ -1571,7 +1683,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "lalashan-giant-trees.png"
+   "file": "lalashan-giant-trees.png",
+   "lat": 23.51912,
+   "lng": 120.80957,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Xpark Aquarium",
@@ -1586,7 +1702,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "xpark-aquarium.png"
+   "file": "xpark-aquarium.png",
+   "lat": 24.99145,
+   "lng": 121.28822,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Window on China Theme Park",
@@ -1637,7 +1757,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 95,
-   "file": "jiaobanshan-park.png"
+   "file": "jiaobanshan-park.png",
+   "lat": 24.99107,
+   "lng": 121.50252,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Daxi Wood Art Ecomuseum",
@@ -1652,7 +1776,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "daxi-wood-art-ecomuseum.png"
+   "file": "daxi-wood-art-ecomuseum.png",
+   "lat": 24.88348,
+   "lng": 121.28556,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zhongli Night Market",
@@ -1667,7 +1795,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "zhongli-night-market.png"
+   "file": "zhongli-night-market.png",
+   "lat": 24.96003,
+   "lng": 121.21515,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zhuwei Fishing Harbor",
@@ -1682,7 +1814,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "zhuwei-fishing-harbor.png"
+   "file": "zhuwei-fishing-harbor.png",
+   "lat": 25.11745,
+   "lng": 121.24201,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Longtan Lake",
@@ -1715,7 +1851,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "dongyanshan-forest-recreation-area.png"
+   "file": "dongyanshan-forest-recreation-area.png",
+   "lat": 24.81875,
+   "lng": 121.41612,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hsinchu City God Temple",
@@ -1833,7 +1973,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "smangus.png"
+   "file": "smangus.png",
+   "lat": 24.5764,
+   "lng": 121.36781,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nanzhuang Old Street",
@@ -1848,7 +1992,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "nanzhuang-old-street.png"
+   "file": "nanzhuang-old-street.png",
+   "lat": 24.59908,
+   "lng": 120.99929,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Longteng Broken Bridge",
@@ -1863,7 +2011,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "longteng-broken-bridge.png"
+   "file": "longteng-broken-bridge.png",
+   "lat": 25.02104,
+   "lng": 121.41689,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Flying Cow Ranch",
@@ -1878,7 +2030,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "flying-cow-ranch.png"
+   "file": "flying-cow-ranch.png",
+   "lat": 24.44029,
+   "lng": 120.74196,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lion's Head Mountain",
@@ -1893,7 +2049,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "lions-head-mountain.png"
+   "file": "lions-head-mountain.png",
+   "lat": 24.50447,
+   "lng": 118.43643,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hsinchu East Gate",
@@ -1926,7 +2086,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "nanliao-fishing-harbor.png"
+   "file": "nanliao-fishing-harbor.png",
+   "lat": 24.98913,
+   "lng": 121.01257,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hsinchu Glass Museum",
@@ -1941,7 +2105,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "hsinchu-glass-museum.png"
+   "file": "hsinchu-glass-museum.png",
+   "lat": 24.81407,
+   "lng": 120.96677,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Emei Lake",
@@ -1956,7 +2124,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "emei-lake.png"
+   "file": "emei-lake.png",
+   "lat": 24.68715,
+   "lng": 120.99424,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Shengxing Old Street",
@@ -1971,7 +2143,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "shengxing-old-street.png"
+   "file": "shengxing-old-street.png",
+   "lat": 25.00169,
+   "lng": 121.61475,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sanyi Wood Sculpture Museum",
@@ -2001,7 +2177,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "taian-hot-springs.png"
+   "file": "taian-hot-springs.png",
+   "lat": 24.59709,
+   "lng": 121.84777,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Guanwu Forest Recreation Area",
@@ -2016,7 +2196,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "guanwu-forest-recreation-area.png"
+   "file": "guanwu-forest-recreation-area.png",
+   "lat": 24.25298,
+   "lng": 120.9933,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dahu Strawberry Farms",
@@ -2047,7 +2231,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "fengjia-night-market.png"
+   "file": "fengjia-night-market.png",
+   "lat": 24.17735,
+   "lng": 120.6466,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rainbow Village",
@@ -2118,7 +2306,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 125,
-   "file": "miyahara.png"
+   "file": "miyahara.png",
+   "lat": 24.13785,
+   "lng": 120.68357,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taichung Park",
@@ -2171,7 +2363,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "dajia-jenn-lann-temple.png"
+   "file": "dajia-jenn-lann-temple.png",
+   "lat": 24.34463,
+   "lng": 120.6237,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dajia Mazu Pilgrimage",
@@ -2186,7 +2382,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "dajia-mazu-pilgrimage.png"
+   "file": "dajia-mazu-pilgrimage.png",
+   "lat": 24.40865,
+   "lng": 120.63807,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wufeng Lin Family Mansion and Garden",
@@ -2237,7 +2437,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "lihpao-land.png"
+   "file": "lihpao-land.png",
+   "lat": 24.32295,
+   "lng": 120.69763,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Museum of Natural Science",
@@ -2252,7 +2456,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "national-museum-of-natural-science.png"
+   "file": "national-museum-of-natural-science.png",
+   "lat": 24.15732,
+   "lng": 120.66676,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Guguan Hot Springs",
@@ -2267,7 +2475,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "guguan-hot-springs.png"
+   "file": "guguan-hot-springs.png",
+   "lat": 24.204,
+   "lng": 121.00985,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dasyueshan National Forest Recreational Area",
@@ -2299,7 +2511,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "wuling-farm.png"
+   "file": "wuling-farm.png",
+   "lat": 24.35357,
+   "lng": 121.31053,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Xueshan",
@@ -2314,7 +2530,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "xueshan.png"
+   "file": "xueshan.png",
+   "lat": 24.24889,
+   "lng": 120.9179,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Calligraphy Greenway",
@@ -2329,7 +2549,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "calligraphy-greenway.png"
+   "file": "calligraphy-greenway.png",
+   "lat": 24.15395,
+   "lng": 120.66357,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shen Ji New Village",
@@ -2344,7 +2568,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "shen-ji-new-village.png"
+   "file": "shen-ji-new-village.png",
+   "lat": 24.14498,
+   "lng": 120.66309,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Zhongshe Flower Market",
@@ -2359,7 +2587,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "zhongshe-flower-market.png"
+   "file": "zhongshe-flower-market.png",
+   "lat": 24.3351,
+   "lng": 120.72848,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Taiwan Museum of Fine Arts",
@@ -2374,7 +2606,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "national-taiwan-museum-of-fine-arts.png"
+   "file": "national-taiwan-museum-of-fine-arts.png",
+   "lat": 24.14149,
+   "lng": 120.66327,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fushoushan Farm",
@@ -2389,7 +2625,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "fushoushan-farm.png"
+   "file": "fushoushan-farm.png",
+   "lat": 24.24469,
+   "lng": 121.24534,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Xinshe Castle",
@@ -2404,7 +2644,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "xinshe-castle.png"
+   "file": "xinshe-castle.png",
+   "lat": 24.23414,
+   "lng": 120.8095,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sun Moon Lake",
@@ -2455,7 +2699,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "cien-pagoda.png"
+   "file": "cien-pagoda.png",
+   "lat": 23.84197,
+   "lng": 120.9208,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ita Thao Village",
@@ -2505,7 +2753,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "cingjing-farm.png"
+   "file": "cingjing-farm.png",
+   "lat": 24.0457,
+   "lng": 121.15645,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hehuanshan",
@@ -2520,7 +2772,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "hehuanshan.png"
+   "file": "hehuanshan.png",
+   "lat": 24.14261,
+   "lng": 121.2712,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Xitou Nature Education Area",
@@ -2535,7 +2791,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "xitou-nature-education-area.png"
+   "file": "xitou-nature-education-area.png",
+   "lat": 23.67322,
+   "lng": 120.80468,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Xitou Monster Village",
@@ -2550,7 +2810,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 152,
-   "file": "xitou-monster-village.png"
+   "file": "xitou-monster-village.png",
+   "lat": 23.67426,
+   "lng": 120.79641,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chung-tai Shan Monastery",
@@ -2582,7 +2846,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "yushan.png"
+   "file": "yushan.png",
+   "lat": 23.46999,
+   "lng": 120.95727,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yushan National Park",
@@ -2633,7 +2901,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "xuanzang-temple.png"
+   "file": "xuanzang-temple.png",
+   "lat": 23.8473,
+   "lng": 120.9171,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shuishe Pier",
@@ -2648,7 +2920,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "shuishe-pier.png"
+   "file": "shuishe-pier.png",
+   "lat": 23.86228,
+   "lng": 120.90857,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Xiangshan Visitor Center",
@@ -2663,7 +2939,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "xiangshan-visitor-center.png"
+   "file": "xiangshan-visitor-center.png",
+   "lat": 23.85205,
+   "lng": 120.90212,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shanlinxi Forest Recreation Area",
@@ -2678,7 +2958,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "shanlinxi-forest-recreation-area.png"
+   "file": "shanlinxi-forest-recreation-area.png",
+   "lat": 24.81658,
+   "lng": 121.54782,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jiji Green Tunnel",
@@ -2693,7 +2977,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "jiji-green-tunnel.png"
+   "file": "jiji-green-tunnel.png",
+   "lat": 23.83522,
+   "lng": 120.72296,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Checheng Timber Village",
@@ -2708,7 +2996,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "checheng-timber-village.png"
+   "file": "checheng-timber-village.png",
+   "lat": 23.84566,
+   "lng": 120.86158,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paper Dome",
@@ -2758,7 +3050,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "dongpu-hot-springs.png"
+   "file": "dongpu-hot-springs.png",
+   "lat": 23.56318,
+   "lng": 120.93144,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tataka",
@@ -2773,7 +3069,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "tataka.png"
+   "file": "tataka.png",
+   "lat": 23.4877,
+   "lng": 120.89042,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lukang Old Street",
@@ -2788,7 +3088,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "lukang-old-street.png"
+   "file": "lukang-old-street.png",
+   "lat": 24.05634,
+   "lng": 120.43261,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lukang Lungshan Temple",
@@ -2803,7 +3107,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "lukang-lungshan-temple.png"
+   "file": "lukang-lungshan-temple.png",
+   "lat": 24.05935,
+   "lng": 120.43139,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lukang Tianhou Temple",
@@ -2818,7 +3126,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "lukang-tianhou-temple.png"
+   "file": "lukang-tianhou-temple.png",
+   "lat": 24.05935,
+   "lng": 120.43139,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Changhua Great Buddha",
@@ -2886,7 +3198,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "xiluo-bridge.png"
+   "file": "xiluo-bridge.png",
+   "lat": 23.81243,
+   "lng": 120.46087,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Changhua Roundhouse",
@@ -2919,7 +3235,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "lukang-folk-arts-museum.png"
+   "file": "lukang-folk-arts-museum.png",
+   "lat": 24.05417,
+   "lng": 120.43617,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tianwei Highway Garden",
@@ -2949,7 +3269,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "xiluo-yanping-old-street.png"
+   "file": "xiluo-yanping-old-street.png",
+   "lat": 23.00067,
+   "lng": 120.16269,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Caoling Scenic Area",
@@ -2979,7 +3303,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "huwei-sugar-factory.png"
+   "file": "huwei-sugar-factory.png",
+   "lat": 23.48012,
+   "lng": 120.29853,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alishan",
@@ -3013,7 +3341,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 181,
-   "file": "alishan-forest-railway.png"
+   "file": "alishan-forest-railway.png",
+   "lat": 23.48606,
+   "lng": 120.45179,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zhushan Sunrise Viewpoint",
@@ -3028,7 +3360,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "zhushan-sunrise-viewpoint.png"
+   "file": "zhushan-sunrise-viewpoint.png",
+   "lat": 23.51036,
+   "lng": 120.82366,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fenqihu Old Street",
@@ -3096,7 +3432,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 186,
-   "file": "taiping-suspension-bridge.png"
+   "file": "taiping-suspension-bridge.png",
+   "lat": 23.27774,
+   "lng": 120.82712,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Xingang Fengtian Temple",
@@ -3111,7 +3451,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 187,
-   "file": "xingang-fengtian-temple.png"
+   "file": "xingang-fengtian-temple.png",
+   "lat": 23.55819,
+   "lng": 120.34868,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chiayi Wenhua Road Night Market",
@@ -3126,7 +3470,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "chiayi-wenhua-road-night-market.png"
+   "file": "chiayi-wenhua-road-night-market.png",
+   "lat": 23.47771,
+   "lng": 120.44984,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chiayi Sun-Shooting Tower",
@@ -3177,7 +3525,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "budai-high-heel-wedding-church.png"
+   "file": "budai-high-heel-wedding-church.png",
+   "lat": 23.37778,
+   "lng": 120.14877,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shizhuo Trails",
@@ -3192,7 +3544,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "shizhuo-trails.png"
+   "file": "shizhuo-trails.png",
+   "lat": 23.47468,
+   "lng": 120.70021,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Anping Fort",
@@ -3282,7 +3638,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 197,
-   "file": "shennong-street.png"
+   "file": "shennong-street.png",
+   "lat": 22.9978,
+   "lng": 120.19601,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Anping Old Street",
@@ -3297,7 +3657,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "anping-old-street.png"
+   "file": "anping-old-street.png",
+   "lat": 23.00067,
+   "lng": 120.16269,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eternal Golden Fortress",
@@ -3350,7 +3714,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 201,
-   "file": "hayashi-department-store.png"
+   "file": "hayashi-department-store.png",
+   "lat": 22.99171,
+   "lng": 120.20253,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grand Mazu Temple",
@@ -3365,7 +3733,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "grand-mazu-temple.png"
+   "file": "grand-mazu-temple.png",
+   "lat": 22.99652,
+   "lng": 120.20171,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koxinga Shrine",
@@ -3516,7 +3888,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 211,
-   "file": "nankunshen-daitian-temple.png"
+   "file": "nankunshen-daitian-temple.png",
+   "lat": 23.28691,
+   "lng": 120.14088,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tainan Art Museum Building 2",
@@ -3531,7 +3907,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "tainan-art-museum-building-2.png"
+   "file": "tainan-art-museum-building-2.png",
+   "lat": 22.99013,
+   "lng": 120.20049,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Water and Fire Cave",
@@ -3546,7 +3926,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "water-and-fire-cave.png"
+   "file": "water-and-fire-cave.png",
+   "lat": 23.3222,
+   "lng": 120.48518,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Museum of Taiwan History",
@@ -3597,7 +3981,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 216,
-   "file": "lotus-pond-dragon-and-tiger-pagodas.png"
+   "file": "lotus-pond-dragon-and-tiger-pagodas.png",
+   "lat": 22.68051,
+   "lng": 120.29238,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fo Guang Shan Buddha Museum",
@@ -3630,7 +4018,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "fo-guang-shan-monastery.png"
+   "file": "fo-guang-shan-monastery.png",
+   "lat": 22.75151,
+   "lng": 120.44581,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pier-2 Art Center",
@@ -3663,7 +4055,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "liuhe-night-market.png"
+   "file": "liuhe-night-market.png",
+   "lat": 25.00681,
+   "lng": 121.45563,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ruifeng Night Market",
@@ -3678,7 +4074,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 221,
-   "file": "ruifeng-night-market.png"
+   "file": "ruifeng-night-market.png",
+   "lat": 22.66625,
+   "lng": 120.29937,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Love River",
@@ -3693,7 +4093,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 222,
-   "file": "love-river.png"
+   "file": "love-river.png",
+   "lat": 22.65158,
+   "lng": 120.29978,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cijin Island",
@@ -3741,7 +4145,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "85-sky-tower.png"
+   "file": "85-sky-tower.png",
+   "lat": 22.61162,
+   "lng": 120.30016,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shoushan",
@@ -3792,7 +4200,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "sizihwan-bay.png"
+   "file": "sizihwan-bay.png",
+   "lat": 22.61967,
+   "lng": 120.26651,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Meinong Hakka Village",
@@ -3807,7 +4219,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 229,
-   "file": "meinong-hakka-village.png"
+   "file": "meinong-hakka-village.png",
+   "lat": 22.9113,
+   "lng": 120.55744,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maolin Purple Butterfly Valley",
@@ -3837,7 +4253,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 231,
-   "file": "tianliao-moon-world.png"
+   "file": "tianliao-moon-world.png",
+   "lat": 22.88506,
+   "lng": 120.39014,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Weiwuying National Kaohsiung Center for the Arts",
@@ -3852,7 +4272,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 232,
-   "file": "weiwuying-national-kaohsiung-center-for-the-arts.png"
+   "file": "weiwuying-national-kaohsiung-center-for-the-arts.png",
+   "lat": 22.62292,
+   "lng": 120.3424,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chengcing Lake",
@@ -3867,7 +4291,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 233,
-   "file": "chengcing-lake.png"
+   "file": "chengcing-lake.png",
+   "lat": 22.65452,
+   "lng": 120.35892,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "E-DA Theme Park",
@@ -3882,7 +4310,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "e-da-theme-park.png"
+   "file": "e-da-theme-park.png",
+   "lat": 22.73087,
+   "lng": 120.40899,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lotus Lake",
@@ -3916,7 +4348,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "cihou-fort.png"
+   "file": "cihou-fort.png",
+   "lat": 22.61316,
+   "lng": 120.26417,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Spring and Autumn Pavilions",
@@ -4003,7 +4439,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "kenting-street-night-market.png"
+   "file": "kenting-street-night-market.png",
+   "lat": 25.02983,
+   "lng": 121.55567,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Longpan Park",
@@ -4178,7 +4618,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 251,
-   "file": "little-liuqiu.png"
+   "file": "little-liuqiu.png",
+   "lat": 22.61237,
+   "lng": 120.42174,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wanchin Basilica of the Immaculate Conception",
@@ -4229,7 +4673,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 254,
-   "file": "jialeshui.png"
+   "file": "jialeshui.png",
+   "lat": 21.99389,
+   "lng": 120.86361,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sichongxi Hot Spring",
@@ -4262,7 +4710,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "vase-rock.png"
+   "file": "vase-rock.png",
+   "lat": 22.35566,
+   "lng": 120.38074,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wutai Rukai Village",
@@ -4277,7 +4729,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "wutai-rukai-village.png"
+   "file": "wutai-rukai-village.png",
+   "lat": 22.74456,
+   "lng": 120.73175,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jiaoxi Hot Springs",
@@ -4292,7 +4748,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 258,
-   "file": "jiaoxi-hot-springs.png"
+   "file": "jiaoxi-hot-springs.png",
+   "lat": 24.83107,
+   "lng": 121.77631,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Luodong Night Market",
@@ -4307,7 +4767,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "luodong-night-market.png"
+   "file": "luodong-night-market.png",
+   "lat": 24.67661,
+   "lng": 121.76962,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Center for Traditional Arts",
@@ -4322,7 +4786,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 260,
-   "file": "national-center-for-traditional-arts.png"
+   "file": "national-center-for-traditional-arts.png",
+   "lat": 24.68546,
+   "lng": 121.82375,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lanyang Museum",
@@ -4355,7 +4823,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 262,
-   "file": "guishan-island.png"
+   "file": "guishan-island.png",
+   "lat": 24.84313,
+   "lng": 121.95161,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taipingshan Forest Recreation Area",
@@ -4370,7 +4842,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 263,
-   "file": "taipingshan-forest-recreation-area.png"
+   "file": "taipingshan-forest-recreation-area.png",
+   "lat": 24.52424,
+   "lng": 121.62289,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wufengqi Waterfall",
@@ -4385,7 +4861,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 264,
-   "file": "wufengqi-waterfall.png"
+   "file": "wufengqi-waterfall.png",
+   "lat": 24.82877,
+   "lng": 121.75562,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kavalan Distillery",
@@ -4419,7 +4899,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "suao-cold-spring.png"
+   "file": "suao-cold-spring.png",
+   "lat": 24.5968,
+   "lng": 121.851,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nanfang'ao Fishing Harbor",
@@ -4449,7 +4933,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 268,
-   "file": "waiao-beach.png"
+   "file": "waiao-beach.png",
+   "lat": 24.87785,
+   "lng": 121.84298,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Yilan International Children's Folklore and Folkgame Festival",
@@ -4514,7 +5002,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "dongshan-river-water-park.png"
+   "file": "dongshan-river-water-park.png",
+   "lat": 24.67358,
+   "lng": 121.81529,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Da-xi Honeymoon Bay",
@@ -4567,7 +5059,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "qingshui-cliff.png"
+   "file": "qingshui-cliff.png",
+   "lat": 24.21859,
+   "lng": 121.69291,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eternal Spring Shrine",
@@ -4651,7 +5147,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 280,
-   "file": "baiyang-waterfall.png"
+   "file": "baiyang-waterfall.png",
+   "lat": 24.17789,
+   "lng": 121.47553,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zhuilu Old Trail",
@@ -4702,7 +5202,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 283,
-   "file": "dongdamen-night-market.png"
+   "file": "dongdamen-night-market.png",
+   "lat": 23.97254,
+   "lng": 121.61131,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Liyu Lake",
@@ -4717,7 +5221,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 284,
-   "file": "liyu-lake.png"
+   "file": "liyu-lake.png",
+   "lat": 23.92977,
+   "lng": 121.51037,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Farglory Ocean Park",
@@ -4750,7 +5258,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 286,
-   "file": "shitiping.png"
+   "file": "shitiping.png",
+   "lat": 23.48266,
+   "lng": 121.50956,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sixty Stone Mountain",
@@ -4780,7 +5292,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 288,
-   "file": "tianxiang.png"
+   "file": "tianxiang.png",
+   "lat": 24.18292,
+   "lng": 121.49472,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Buluowan",
@@ -4845,7 +5361,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 292,
-   "file": "jici-beach.png"
+   "file": "jici-beach.png",
+   "lat": 23.7074,
+   "lng": 121.54739,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ruisui Hot Springs",
@@ -4860,7 +5380,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 293,
-   "file": "ruisui-hot-springs.png"
+   "file": "ruisui-hot-springs.png",
+   "lat": 23.49392,
+   "lng": 121.3511,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sanxiantai",
@@ -4893,7 +5417,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 295,
-   "file": "luye-highlands.png"
+   "file": "luye-highlands.png",
+   "lat": 22.91395,
+   "lng": 121.13598,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taiwan International Balloon Festival",
@@ -4923,7 +5451,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 297,
-   "file": "brown-avenue.png"
+   "file": "brown-avenue.png",
+   "lat": 23.09997,
+   "lng": 121.21868,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zhiben Hot Springs",
@@ -4938,7 +5470,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 298,
-   "file": "zhiben-hot-springs.png"
+   "file": "zhiben-hot-springs.png",
+   "lat": 22.69654,
+   "lng": 121.01962,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tiehua Music Village",
@@ -4953,7 +5489,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 299,
-   "file": "tiehua-music-village.png"
+   "file": "tiehua-music-village.png",
+   "lat": 22.75343,
+   "lng": 121.14582,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jiaming Lake",
@@ -4968,7 +5508,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 300,
-   "file": "jiaming-lake.png"
+   "file": "jiaming-lake.png",
+   "lat": 23.29343,
+   "lng": 121.03413,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taitung Forest Park",
@@ -4983,7 +5527,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 301,
-   "file": "taitung-forest-park.png"
+   "file": "taitung-forest-park.png",
+   "lat": 22.76631,
+   "lng": 121.15875,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Museum of Prehistory",
@@ -5017,7 +5565,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 303,
-   "file": "jialulan.png"
+   "file": "jialulan.png",
+   "lat": 22.80725,
+   "lng": 121.197,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Xiaoyeliu",
@@ -5032,7 +5584,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 304,
-   "file": "xiaoyeliu.png"
+   "file": "xiaoyeliu.png",
+   "lat": 22.79483,
+   "lng": 121.19727,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Water Running Up",
@@ -5047,7 +5603,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 305,
-   "file": "water-running-up.png"
+   "file": "water-running-up.png",
+   "lat": 22.86802,
+   "lng": 121.22105,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taimali Jinzhen Mountain",
@@ -5092,7 +5652,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 308,
-   "file": "penghu-great-bridge.png"
+   "file": "penghu-great-bridge.png",
+   "lat": 23.65598,
+   "lng": 119.55287,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Magong Tianhou Temple",
@@ -5107,7 +5671,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 309,
-   "file": "magong-tianhou-temple.png"
+   "file": "magong-tianhou-temple.png",
+   "lat": 23.56471,
+   "lng": 119.56402,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Xiyu Western Fort",
@@ -5140,7 +5708,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 311,
-   "file": "erkan-village.png"
+   "file": "erkan-village.png",
+   "lat": 23.60694,
+   "lng": 119.51954,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jibei Island",
@@ -5174,7 +5746,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 313,
-   "file": "qimei-twin-hearts-stone-weir.png"
+   "file": "qimei-twin-hearts-stone-weir.png",
+   "lat": 23.22021,
+   "lng": 119.44698,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Daguoye Columnar Basalt",
@@ -5222,7 +5798,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 316,
-   "file": "magong-central-street.png"
+   "file": "magong-central-street.png",
+   "lat": 23.55983,
+   "lng": 119.58189,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yuwengdao Lighthouse",
@@ -5255,7 +5835,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 318,
-   "file": "tongpan-island.png"
+   "file": "tongpan-island.png",
+   "lat": 23.51176,
+   "lng": 119.51857,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kuibishan Geopark",
@@ -5320,7 +5904,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 322,
-   "file": "shuitou-village.png"
+   "file": "shuitou-village.png",
+   "lat": 24.41574,
+   "lng": 118.28707,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zhaishan Tunnel",
@@ -5335,7 +5923,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 323,
-   "file": "zhaishan-tunnel.png"
+   "file": "zhaishan-tunnel.png",
+   "lat": 24.3908,
+   "lng": 118.32096,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shanhou Folk Culture Village",
@@ -5350,7 +5942,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 324,
-   "file": "shanhou-folk-culture-village.png"
+   "file": "shanhou-folk-culture-village.png",
+   "lat": 24.50413,
+   "lng": 118.44048,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kinmen National Park",
@@ -5400,7 +5996,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 327,
-   "file": "mashan-observation-post.png"
+   "file": "mashan-observation-post.png",
+   "lat": 24.52914,
+   "lng": 118.40872,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Beishan Broadcasting Wall",
@@ -5415,7 +6015,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 328,
-   "file": "beishan-broadcasting-wall.png"
+   "file": "beishan-broadcasting-wall.png",
+   "lat": 24.48892,
+   "lng": 118.31311,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Guningtou Battle Museum",
@@ -5430,7 +6034,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 329,
-   "file": "guningtou-battle-museum.png"
+   "file": "guningtou-battle-museum.png",
+   "lat": 24.48309,
+   "lng": 118.32111,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jiugong Tunnel",
@@ -5445,7 +6053,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 330,
-   "file": "jiugong-tunnel.png"
+   "file": "jiugong-tunnel.png",
+   "lat": 24.42387,
+   "lng": 118.26246,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Beihai Tunnel",
@@ -5478,7 +6090,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 332,
-   "file": "matsu-blue-tears.png"
+   "file": "matsu-blue-tears.png",
+   "lat": 26.16788,
+   "lng": 119.91923,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Qinbi Village",
@@ -5493,7 +6109,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 333,
-   "file": "qinbi-village.png"
+   "file": "qinbi-village.png",
+   "lat": 26.22437,
+   "lng": 119.98271,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mazu Giant Statue",
@@ -5508,7 +6128,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 334,
-   "file": "mazu-giant-statue.png"
+   "file": "mazu-giant-statue.png",
+   "lat": 26.16179,
+   "lng": 119.91822,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dahan Stronghold",
@@ -5523,7 +6147,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 335,
-   "file": "dahan-stronghold.png"
+   "file": "dahan-stronghold.png",
+   "lat": 26.14574,
+   "lng": 119.94057,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Iron Fort",
@@ -5538,7 +6166,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 336,
-   "file": "iron-fort.png"
+   "file": "iron-fort.png",
+   "lat": 26.14187,
+   "lng": 119.92092,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dongyong Lighthouse",
@@ -5553,7 +6185,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 337,
-   "file": "dongyong-lighthouse.png"
+   "file": "dongyong-lighthouse.png",
+   "lat": 26.36576,
+   "lng": 120.51034,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Andong Tunnel",
@@ -5568,7 +6204,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 338,
-   "file": "andong-tunnel.png"
+   "file": "andong-tunnel.png",
+   "lat": 26.36508,
+   "lng": 120.49618,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Daqiu Island",
@@ -5583,7 +6223,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 339,
-   "file": "daqiu-island.png"
+   "file": "daqiu-island.png",
+   "lat": 26.24669,
+   "lng": 120.00004,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Green Island",
@@ -5598,7 +6242,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 340,
-   "file": "green-island.png"
+   "file": "green-island.png",
+   "lat": 22.65628,
+   "lng": 121.49084,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zhaori Saltwater Hot Springs",
@@ -5628,7 +6276,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 342,
-   "file": "orchid-island.png"
+   "file": "orchid-island.png",
+   "lat": 22.08089,
+   "lng": 121.50303,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lanyu Flying Fish Festival",
@@ -5688,7 +6340,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 346,
-   "file": "pekingese-dog-and-sleeping-beauty-rock.png"
+   "file": "pekingese-dog-and-sleeping-beauty-rock.png",
+   "lat": 22.66111,
+   "lng": 121.50517,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Green Island Little Great Wall",
@@ -5718,7 +6374,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 348,
-   "file": "lanyu-lighthouse.png"
+   "file": "lanyu-lighthouse.png",
+   "lat": 22.08089,
+   "lng": 121.50303,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yeyin Tao Underground Houses",
@@ -5733,7 +6393,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 349,
-   "file": "yeyin-tao-underground-houses.png"
+   "file": "yeyin-tao-underground-houses.png",
+   "lat": 22.07868,
+   "lng": 121.52837,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dongqing Bay",

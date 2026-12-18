@@ -1,0 +1,1184 @@
+{
+"raohe-street-night-market": {
+"lat": 25.05068,
+"lng": 121.57598,
+"qid": null,
+"src": "photon",
+"label": "Raohe Night Market"
+},
+"ningxia-night-market": {
+"lat": 25.05619,
+"lng": 121.51522,
+"qid": null,
+"src": "photon",
+"label": "Ningxia Night Market"
+},
+"songshan-ciyou-temple": {
+"lat": 25.05129,
+"lng": 121.57764,
+"qid": null,
+"src": "photon",
+"label": "Songshan Ciyou Temple"
+},
+"qixing-mountain": {
+"lat": 25.1707,
+"lng": 121.55344,
+"qid": null,
+"src": "photon",
+"label": "Mt. Qixing"
+},
+"guandu-temple": {
+"lat": 25.11755,
+"lng": 121.46393,
+"qid": null,
+"src": "photon",
+"label": "Guandu Temple"
+},
+"tamsui-old-street": {
+"lat": 25.16891,
+"lng": 121.44428,
+"qid": null,
+"src": "photon",
+"label": "Tamsui Old Street Square"
+},
+"fort-san-domingo": {
+"lat": 25.17539,
+"lng": 121.43293,
+"qid": null,
+"src": "photon",
+"label": "Fort Santo Domingo"
+},
+"pingxi-sky-lantern-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gold-museum-jinguashi": {
+"lat": 25.10738,
+"lng": 121.85771,
+"qid": null,
+"src": "photon",
+"label": "Gold Museum"
+},
+"golden-waterfall": {
+"lat": 25.06153,
+"lng": 121.81212,
+"qid": null,
+"src": "photon",
+"label": "viewpoint towards Hegu waterfall"
+},
+"yin-yang-sea": {
+"lat": 25.10779,
+"lng": 121.86295,
+"qid": null,
+"src": "photon",
+"label": "Overlooking the Ying Yang Sea"
+},
+"remains-of-the-thirteen-levels": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"houtong-cat-village": {
+"lat": 25.0868,
+"lng": 121.82687,
+"qid": null,
+"src": "photon",
+"label": "Houtong"
+},
+"bitou-cape": {
+"lat": 25.12357,
+"lng": 121.91564,
+"qid": null,
+"src": "photon",
+"label": "Bitou Fishing Port"
+},
+"fulong-beach": {
+"lat": 25.02225,
+"lng": 121.94275,
+"qid": null,
+"src": "photon",
+"label": "Fulong Beach"
+},
+"yingge-ceramics-old-street": {
+"lat": 24.95257,
+"lng": 121.34952,
+"qid": null,
+"src": "photon",
+"label": "Ceramics Old Street"
+},
+"sanxia-old-street": {
+"lat": 24.93373,
+"lng": 121.3698,
+"qid": null,
+"src": "photon",
+"label": "Three Gorges Old Street"
+},
+"sanxia-zushi-temple": {
+"lat": 24.93392,
+"lng": 121.37018,
+"qid": null,
+"src": "photon",
+"label": "Three Gorges (Sanxia) Shimizu Ancestral Temple"
+},
+"juming-museum": {
+"lat": 25.24422,
+"lng": 121.61123,
+"qid": null,
+"src": "photon",
+"label": "Juming Museum"
+},
+"dharma-drum-mountain": {
+"lat": 25.24095,
+"lng": 121.61481,
+"qid": null,
+"src": "photon",
+"label": "Dharma Drum Mountain"
+},
+"shenkeng-old-street": {
+"lat": 25.00169,
+"lng": 121.61475,
+"qid": null,
+"src": "photon",
+"label": "Shengkeng Old Street"
+},
+"longdong-cape": {
+"lat": 25.11804,
+"lng": 121.92055,
+"qid": null,
+"src": "photon",
+"label": "Longdong Bay"
+},
+"yingge-ceramics-museum": {
+"lat": 24.94923,
+"lng": 121.3521,
+"qid": null,
+"src": "photon",
+"label": "Yingge Ceramics Museum"
+},
+"jinshan-candlestick-islets": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"fuguijiao-lighthouse": {
+"lat": 25.29853,
+"lng": 121.53672,
+"qid": null,
+"src": "photon",
+"label": "Fu-kuei Chiao Lighthouse"
+},
+"keelung-mountain": {
+"lat": 25.11874,
+"lng": 121.8491,
+"qid": null,
+"src": "photon",
+"label": "keelung mountain"
+},
+"keelung-miaokou-night-market": {
+"lat": 25.12906,
+"lng": 121.74391,
+"qid": null,
+"src": "photon",
+"label": "MiaoKow Night Market"
+},
+"keelung-mid-summer-ghost-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"keelung-dianji-temple": {
+"lat": 25.12937,
+"lng": 121.74055,
+"qid": null,
+"src": "photon",
+"label": "Qing An Temple"
+},
+"wangyou-valley": {
+"lat": 25.14583,
+"lng": 121.79831,
+"qid": "Q101449862",
+"src": "wikidata",
+"label": "Wangyou Valley"
+},
+"daxi-old-street": {
+"lat": 24.88399,
+"lng": 121.28933,
+"qid": null,
+"src": "photon",
+"label": "Daxi Old Street"
+},
+"shimen-reservoir": {
+"lat": 24.81414,
+"lng": 121.28447,
+"qid": "Q101230894",
+"src": "wikidata",
+"label": "Shimen Reservoir"
+},
+"lalashan-giant-trees": {
+"lat": 23.51912,
+"lng": 120.80957,
+"qid": null,
+"src": "photon",
+"label": "Giant Trees Plank Trail (2)"
+},
+"xpark-aquarium": {
+"lat": 24.99145,
+"lng": 121.28822,
+"qid": null,
+"src": "photon",
+"label": "Rainbow Fish Pet and Aquarium"
+},
+"jiaobanshan-park": {
+"lat": 24.99107,
+"lng": 121.50252,
+"qid": null,
+"src": "photon",
+"label": "Fuxing Park"
+},
+"daxi-wood-art-ecomuseum": {
+"lat": 24.88348,
+"lng": 121.28556,
+"qid": null,
+"src": "photon",
+"label": "Daxi Woodart Ecomuseum Building 1"
+},
+"zhongli-night-market": {
+"lat": 24.96003,
+"lng": 121.21515,
+"qid": null,
+"src": "photon",
+"label": "Zhongli Night Market"
+},
+"zhuwei-fishing-harbor": {
+"lat": 25.11745,
+"lng": 121.24201,
+"qid": null,
+"src": "photon",
+"label": "Zhuwei Fish Harbor"
+},
+"dongyanshan-forest-recreation-area": {
+"lat": 24.81875,
+"lng": 121.41612,
+"qid": null,
+"src": "photon",
+"label": "Dongyanshan Forest Recreation Area"
+},
+"smangus": {
+"lat": 24.5764,
+"lng": 121.36781,
+"qid": null,
+"src": "photon",
+"label": "Smangus Giant Yaya Qparung Tree"
+},
+"nanzhuang-old-street": {
+"lat": 24.59908,
+"lng": 120.99929,
+"qid": null,
+"src": "photon",
+"label": "NanZhuang Old Street"
+},
+"longteng-broken-bridge": {
+"lat": 25.02104,
+"lng": 121.41689,
+"qid": null,
+"src": "photon",
+"label": "Long'an Bridge"
+},
+"flying-cow-ranch": {
+"lat": 24.44029,
+"lng": 120.74196,
+"qid": null,
+"src": "photon",
+"label": "Flying Cow Ranch"
+},
+"lions-head-mountain": {
+"lat": 24.50447,
+"lng": 118.43643,
+"qid": null,
+"src": "photon",
+"label": "Lion's head Mountain Howitzer Park"
+},
+"nanliao-fishing-harbor": {
+"lat": 24.98913,
+"lng": 121.01257,
+"qid": null,
+"src": "photon",
+"label": "Yong'an Fishing Harbor"
+},
+"hsinchu-glass-museum": {
+"lat": 24.81407,
+"lng": 120.96677,
+"qid": null,
+"src": "photon",
+"label": "Hsinchu Museum of Military Dependents Village"
+},
+"emei-lake": {
+"lat": 24.68715,
+"lng": 120.99424,
+"qid": null,
+"src": "osm",
+"label": "峨眉湖, 富興, 富興村, 峨眉鄉, 新竹縣, 臺灣"
+},
+"shengxing-old-street": {
+"lat": 25.00169,
+"lng": 121.61475,
+"qid": null,
+"src": "photon",
+"label": "Shengkeng Old Street"
+},
+"taian-hot-springs": {
+"lat": 24.59709,
+"lng": 121.84777,
+"qid": null,
+"src": "photon",
+"label": "RSL Cold and Hot Springs Resort"
+},
+"guanwu-forest-recreation-area": {
+"lat": 24.25298,
+"lng": 120.9933,
+"qid": null,
+"src": "photon",
+"label": "Dasyueshan National Forest Recreation Area"
+},
+"fengjia-night-market": {
+"lat": 24.17735,
+"lng": 120.6466,
+"qid": null,
+"src": "photon",
+"label": "Fengjia Night Market"
+},
+"miyahara": {
+"lat": 24.13785,
+"lng": 120.68357,
+"qid": null,
+"src": "photon",
+"label": "Miyahara"
+},
+"dajia-jenn-lann-temple": {
+"lat": 24.34463,
+"lng": 120.6237,
+"qid": null,
+"src": "photon",
+"label": "Dajia Jenn Lann Temple"
+},
+"dajia-mazu-pilgrimage": {
+"lat": 24.40865,
+"lng": 120.63807,
+"qid": null,
+"src": "photon",
+"label": "Giant Manufacturing Co., Ltd. Dajia Branch"
+},
+"lihpao-land": {
+"lat": 24.32295,
+"lng": 120.69763,
+"qid": null,
+"src": "photon",
+"label": "LihPao Land"
+},
+"national-museum-of-natural-science": {
+"lat": 24.15732,
+"lng": 120.66676,
+"qid": null,
+"src": "photon",
+"label": "National Museum of Natural Science"
+},
+"guguan-hot-springs": {
+"lat": 24.204,
+"lng": 121.00985,
+"qid": null,
+"src": "photon",
+"label": "ming zhi hot spring hotel"
+},
+"wuling-farm": {
+"lat": 24.35357,
+"lng": 121.31053,
+"qid": null,
+"src": "photon",
+"label": "Wuling Farm"
+},
+"xueshan": {
+"lat": 24.24889,
+"lng": 120.9179,
+"qid": null,
+"src": "photon",
+"label": "Xueshan Road"
+},
+"calligraphy-greenway": {
+"lat": 24.15395,
+"lng": 120.66357,
+"qid": null,
+"src": "photon",
+"label": "Calligraphy Greenway"
+},
+"shen-ji-new-village": {
+"lat": 24.14498,
+"lng": 120.66309,
+"qid": null,
+"src": "osm",
+"label": "審計新村, 中興街, 昇平里, 西區, 田心, 臺中市, 403, 臺灣"
+},
+"zhongshe-flower-market": {
+"lat": 24.3351,
+"lng": 120.72848,
+"qid": null,
+"src": "photon",
+"label": "Zhongshe Flower Market, Taichung"
+},
+"national-taiwan-museum-of-fine-arts": {
+"lat": 24.14149,
+"lng": 120.66327,
+"qid": null,
+"src": "photon",
+"label": "National Taiwan Museum of Fine Arts"
+},
+"fushoushan-farm": {
+"lat": 24.24469,
+"lng": 121.24534,
+"qid": null,
+"src": "photon",
+"label": "Fushoushan Farm"
+},
+"xinshe-castle": {
+"lat": 24.23414,
+"lng": 120.8095,
+"qid": null,
+"src": "photon",
+"label": "Xinshe District"
+},
+"cien-pagoda": {
+"lat": 23.84197,
+"lng": 120.9208,
+"qid": null,
+"src": "photon",
+"label": "Ci En Pagoda"
+},
+"cingjing-farm": {
+"lat": 24.0457,
+"lng": 121.15645,
+"qid": null,
+"src": "photon",
+"label": "Cingjing Small Swiss Garden"
+},
+"hehuanshan": {
+"lat": 24.14261,
+"lng": 121.2712,
+"qid": null,
+"src": "photon",
+"label": "Hehuanshan"
+},
+"xitou-nature-education-area": {
+"lat": 23.67322,
+"lng": 120.80468,
+"qid": null,
+"src": "photon",
+"label": "Xitou Nature Education Area"
+},
+"xitou-monster-village": {
+"lat": 23.67426,
+"lng": 120.79641,
+"qid": null,
+"src": "photon",
+"label": "Monster Village"
+},
+"yushan": {
+"lat": 23.46999,
+"lng": 120.95727,
+"qid": null,
+"src": "photon",
+"label": "Yushan"
+},
+"xuanzang-temple": {
+"lat": 23.8473,
+"lng": 120.9171,
+"qid": null,
+"src": "photon",
+"label": "Xuanzang Temple"
+},
+"shuishe-pier": {
+"lat": 23.86228,
+"lng": 120.90857,
+"qid": null,
+"src": "photon",
+"label": "Chiang Kai-shek Pier"
+},
+"xiangshan-visitor-center": {
+"lat": 23.85205,
+"lng": 120.90212,
+"qid": null,
+"src": "photon",
+"label": "Xiangshan Visitor Center"
+},
+"shanlinxi-forest-recreation-area": {
+"lat": 24.81658,
+"lng": 121.54782,
+"qid": null,
+"src": "photon",
+"label": "Inner Cave Forest Recreation Area"
+},
+"jiji-green-tunnel": {
+"lat": 23.83522,
+"lng": 120.72296,
+"qid": null,
+"src": "photon",
+"label": "Jiji Green Tunnel West Entrance"
+},
+"checheng-timber-village": {
+"lat": 23.84566,
+"lng": 120.86158,
+"qid": null,
+"src": "photon",
+"label": "Checheng Village"
+},
+"dongpu-hot-springs": {
+"lat": 23.56318,
+"lng": 120.93144,
+"qid": null,
+"src": "photon",
+"label": "Dongpu Hot spring"
+},
+"tataka": {
+"lat": 23.4877,
+"lng": 120.89042,
+"qid": null,
+"src": "photon",
+"label": "Tataka"
+},
+"lukang-old-street": {
+"lat": 24.05634,
+"lng": 120.43261,
+"qid": null,
+"src": "photon",
+"label": "Lukang Old street"
+},
+"lukang-lungshan-temple": {
+"lat": 24.05935,
+"lng": 120.43139,
+"qid": null,
+"src": "photon",
+"label": "Lukang Tianhou Temple"
+},
+"lukang-tianhou-temple": {
+"lat": 24.05935,
+"lng": 120.43139,
+"qid": null,
+"src": "photon",
+"label": "Lukang Tianhou Temple"
+},
+"xiluo-bridge": {
+"lat": 23.81243,
+"lng": 120.46087,
+"qid": null,
+"src": "photon",
+"label": "Siluo Bridge"
+},
+"lukang-folk-arts-museum": {
+"lat": 24.05417,
+"lng": 120.43617,
+"qid": null,
+"src": "photon",
+"label": "Lukang Folk Arts Museum"
+},
+"xiluo-yanping-old-street": {
+"lat": 23.00067,
+"lng": 120.16269,
+"qid": null,
+"src": "photon",
+"label": "Anping Old St"
+},
+"huwei-sugar-factory": {
+"lat": 23.48012,
+"lng": 120.29853,
+"qid": null,
+"src": "photon",
+"label": "Suantou Sugar Factory Cultural Park"
+},
+"alishan-forest-railway": {
+"lat": 23.48606,
+"lng": 120.45179,
+"qid": null,
+"src": "photon",
+"label": "Alishan Forest Railway Garage Park"
+},
+"zhushan-sunrise-viewpoint": {
+"lat": 23.51036,
+"lng": 120.82366,
+"qid": null,
+"src": "photon",
+"label": "Zhushan Sunrise Viewing Platform"
+},
+"taiping-suspension-bridge": {
+"lat": 23.27774,
+"lng": 120.82712,
+"qid": null,
+"src": "photon",
+"label": "Meishan Suspension Bridge"
+},
+"xingang-fengtian-temple": {
+"lat": 23.55819,
+"lng": 120.34868,
+"qid": null,
+"src": "photon",
+"label": "Fengtian Road"
+},
+"chiayi-wenhua-road-night-market": {
+"lat": 23.47771,
+"lng": 120.44984,
+"qid": null,
+"src": "photon",
+"label": "Wenhua Night Market"
+},
+"budai-high-heel-wedding-church": {
+"lat": 23.37778,
+"lng": 120.14877,
+"qid": null,
+"src": "photon",
+"label": "High-Heel Wedding Church"
+},
+"shizhuo-trails": {
+"lat": 23.47468,
+"lng": 120.70021,
+"qid": null,
+"src": "photon",
+"label": "Shizhuo"
+},
+"shennong-street": {
+"lat": 22.9978,
+"lng": 120.19601,
+"qid": null,
+"src": "photon",
+"label": "Shennong Street"
+},
+"anping-old-street": {
+"lat": 23.00067,
+"lng": 120.16269,
+"qid": null,
+"src": "photon",
+"label": "Anping Old St"
+},
+"hayashi-department-store": {
+"lat": 22.99171,
+"lng": 120.20253,
+"qid": null,
+"src": "photon",
+"label": "Hayashi Department Store"
+},
+"grand-mazu-temple": {
+"lat": 22.99652,
+"lng": 120.20171,
+"qid": null,
+"src": "photon",
+"label": "The Grand Matsu Temple"
+},
+"nankunshen-daitian-temple": {
+"lat": 23.28691,
+"lng": 120.14088,
+"qid": null,
+"src": "photon",
+"label": "Nankunshen Daitian Temple"
+},
+"tainan-art-museum-building-2": {
+"lat": 22.99013,
+"lng": 120.20049,
+"qid": null,
+"src": "photon",
+"label": "Tainan Art Museum (Building 2) (Yongfu)"
+},
+"water-and-fire-cave": {
+"lat": 23.3222,
+"lng": 120.48518,
+"qid": null,
+"src": "photon",
+"label": "Fire and Water Spring"
+},
+"lotus-pond-dragon-and-tiger-pagodas": {
+"lat": 22.68051,
+"lng": 120.29238,
+"qid": null,
+"src": "photon",
+"label": "Dragon and Tiger Pagodas"
+},
+"fo-guang-shan-monastery": {
+"lat": 22.75151,
+"lng": 120.44581,
+"qid": null,
+"src": "photon",
+"label": "Fo Guang Shan"
+},
+"liuhe-night-market": {
+"lat": 25.00681,
+"lng": 121.45563,
+"qid": null,
+"src": "photon",
+"label": "Nanya Night Market"
+},
+"ruifeng-night-market": {
+"lat": 22.66625,
+"lng": 120.29937,
+"qid": null,
+"src": "photon",
+"label": "Ruifeng Night Market"
+},
+"love-river": {
+"lat": 22.65158,
+"lng": 120.29978,
+"qid": null,
+"src": "photon",
+"label": "Love River"
+},
+"85-sky-tower": {
+"lat": 22.61162,
+"lng": 120.30016,
+"qid": null,
+"src": "photon",
+"label": "85 Sky Tower"
+},
+"sizihwan-bay": {
+"lat": 22.61967,
+"lng": 120.26651,
+"qid": null,
+"src": "photon",
+"label": "Sizihwan Bay (The British Consulate at Takow)"
+},
+"meinong-hakka-village": {
+"lat": 22.9113,
+"lng": 120.55744,
+"qid": null,
+"src": "photon",
+"label": "Meinong Hakka Cultural Museum"
+},
+"tianliao-moon-world": {
+"lat": 22.88506,
+"lng": 120.39014,
+"qid": null,
+"src": "photon",
+"label": "Tianliao Moon World"
+},
+"weiwuying-national-kaohsiung-center-for-the-arts": {
+"lat": 22.62292,
+"lng": 120.3424,
+"qid": null,
+"src": "photon",
+"label": "National Kaohsiung Center for the Arts (Weiwuying)"
+},
+"chengcing-lake": {
+"lat": 22.65452,
+"lng": 120.35892,
+"qid": null,
+"src": "photon",
+"label": "Chengcing Lake Baseball Stadium"
+},
+"e-da-theme-park": {
+"lat": 22.73087,
+"lng": 120.40899,
+"qid": null,
+"src": "photon",
+"label": "E-da World Theme Park"
+},
+"cihou-fort": {
+"lat": 22.61316,
+"lng": 120.26417,
+"qid": null,
+"src": "photon",
+"label": "Cihou Fort"
+},
+"kenting-street-night-market": {
+"lat": 25.02983,
+"lng": 121.55567,
+"qid": null,
+"src": "photon",
+"label": "Linjiang Street Night Market"
+},
+"little-liuqiu": {
+"lat": 22.61237,
+"lng": 120.42174,
+"qid": null,
+"src": "photon",
+"label": "Liuqiu Village"
+},
+"jialeshui": {
+"lat": 21.99389,
+"lng": 120.86361,
+"qid": null,
+"src": "photon",
+"label": "Jialeshui"
+},
+"vase-rock": {
+"lat": 22.35566,
+"lng": 120.38074,
+"qid": null,
+"src": "photon",
+"label": "Flower Vase Rock"
+},
+"wutai-rukai-village": {
+"lat": 22.74456,
+"lng": 120.73175,
+"qid": null,
+"src": "photon",
+"label": "Rukai Museum"
+},
+"jiaoxi-hot-springs": {
+"lat": 24.83107,
+"lng": 121.77631,
+"qid": null,
+"src": "photon",
+"label": "Jiaoxi Hot Springs Park"
+},
+"luodong-night-market": {
+"lat": 24.67661,
+"lng": 121.76962,
+"qid": null,
+"src": "photon",
+"label": "Luodong Night Market"
+},
+"national-center-for-traditional-arts": {
+"lat": 24.68546,
+"lng": 121.82375,
+"qid": null,
+"src": "photon",
+"label": "National Center for Traditional Arts"
+},
+"guishan-island": {
+"lat": 24.84313,
+"lng": 121.95161,
+"qid": null,
+"src": "photon",
+"label": "Guishan Island"
+},
+"taipingshan-forest-recreation-area": {
+"lat": 24.52424,
+"lng": 121.62289,
+"qid": null,
+"src": "photon",
+"label": "Taipingshan National Forest Recreation Area"
+},
+"wufengqi-waterfall": {
+"lat": 24.82877,
+"lng": 121.75562,
+"qid": null,
+"src": "photon",
+"label": "Wufengqi"
+},
+"suao-cold-spring": {
+"lat": 24.5968,
+"lng": 121.851,
+"qid": null,
+"src": "photon",
+"label": "Su-ao Cold Spring"
+},
+"waiao-beach": {
+"lat": 24.87785,
+"lng": 121.84298,
+"qid": null,
+"src": "osm",
+"label": "外澳海灘, 大澳, 外澳里, 頭城鎮, 宜蘭縣, 臺灣"
+},
+"dongshan-river-water-park": {
+"lat": 24.67358,
+"lng": 121.81529,
+"qid": null,
+"src": "photon",
+"label": "Dongshan River Water Park"
+},
+"qingshui-cliff": {
+"lat": 24.21859,
+"lng": 121.69291,
+"qid": null,
+"src": "photon",
+"label": "Qingshui Cliff"
+},
+"baiyang-waterfall": {
+"lat": 24.17789,
+"lng": 121.47553,
+"qid": null,
+"src": "photon",
+"label": "Baiyang Pubu"
+},
+"dongdamen-night-market": {
+"lat": 23.97254,
+"lng": 121.61131,
+"qid": null,
+"src": "photon",
+"label": "Dongdamen Tourist Night Market"
+},
+"liyu-lake": {
+"lat": 23.92977,
+"lng": 121.51037,
+"qid": null,
+"src": "photon",
+"label": "Liyu Lake"
+},
+"shitiping": {
+"lat": 23.48266,
+"lng": 121.50956,
+"qid": null,
+"src": "photon",
+"label": "Shitiping"
+},
+"tianxiang": {
+"lat": 24.18292,
+"lng": 121.49472,
+"qid": null,
+"src": "photon",
+"label": "Xiulin Tianxiang Post Office"
+},
+"jici-beach": {
+"lat": 23.7074,
+"lng": 121.54739,
+"qid": null,
+"src": "photon",
+"label": "Jiqi"
+},
+"ruisui-hot-springs": {
+"lat": 23.49392,
+"lng": 121.3511,
+"qid": null,
+"src": "photon",
+"label": "Hot Spring Foot Bath"
+},
+"luye-highlands": {
+"lat": 22.91395,
+"lng": 121.13598,
+"qid": null,
+"src": "photon",
+"label": "Luye"
+},
+"brown-avenue": {
+"lat": 23.09997,
+"lng": 121.21868,
+"qid": null,
+"src": "photon",
+"label": "Brown Avenue Entrance Landmarks"
+},
+"zhiben-hot-springs": {
+"lat": 22.69654,
+"lng": 121.01962,
+"qid": null,
+"src": "photon",
+"label": "Toyugi Hot Springs"
+},
+"tiehua-music-village": {
+"lat": 22.75343,
+"lng": 121.14582,
+"qid": null,
+"src": "photon",
+"label": "Tiehua Road"
+},
+"jiaming-lake": {
+"lat": 23.29343,
+"lng": 121.03413,
+"qid": null,
+"src": "photon",
+"label": "Jiaming Lake"
+},
+"taitung-forest-park": {
+"lat": 22.76631,
+"lng": 121.15875,
+"qid": null,
+"src": "photon",
+"label": "Taitung Forest Park"
+},
+"jialulan": {
+"lat": 22.80725,
+"lng": 121.197,
+"qid": null,
+"src": "photon",
+"label": "Jialulan Recreation Area"
+},
+"xiaoyeliu": {
+"lat": 22.79483,
+"lng": 121.19727,
+"qid": null,
+"src": "photon",
+"label": "Xiaoyeliu"
+},
+"water-running-up": {
+"lat": 22.86802,
+"lng": 121.22105,
+"qid": null,
+"src": "photon",
+"label": "Water Running Upward"
+},
+"penghu-great-bridge": {
+"lat": 23.65598,
+"lng": 119.55287,
+"qid": null,
+"src": "photon",
+"label": "Penghu Great Bridge"
+},
+"magong-tianhou-temple": {
+"lat": 23.56471,
+"lng": 119.56402,
+"qid": null,
+"src": "photon",
+"label": "Penghu Tianhou Temple"
+},
+"erkan-village": {
+"lat": 23.60694,
+"lng": 119.51954,
+"qid": null,
+"src": "photon",
+"label": "Erkan Village"
+},
+"qimei-twin-hearts-stone-weir": {
+"lat": 23.22021,
+"lng": 119.44698,
+"qid": null,
+"src": "photon",
+"label": "Twin Hearts Stone Weir"
+},
+"magong-central-street": {
+"lat": 23.55983,
+"lng": 119.58189,
+"qid": null,
+"src": "photon",
+"label": "Minyu Street"
+},
+"tongpan-island": {
+"lat": 23.51176,
+"lng": 119.51857,
+"qid": null,
+"src": "photon",
+"label": "Tongpan Island"
+},
+"shuitou-village": {
+"lat": 24.41574,
+"lng": 118.28707,
+"qid": null,
+"src": "photon",
+"label": "Shuitou Pier"
+},
+"zhaishan-tunnel": {
+"lat": 24.3908,
+"lng": 118.32096,
+"qid": null,
+"src": "photon",
+"label": "Zhaishan Tunnel"
+},
+"shanhou-folk-culture-village": {
+"lat": 24.50413,
+"lng": 118.44048,
+"qid": null,
+"src": "photon",
+"label": "Shanhou Folk Culture Village"
+},
+"mashan-observation-post": {
+"lat": 24.52914,
+"lng": 118.40872,
+"qid": null,
+"src": "photon",
+"label": "Mashan Broadcasting and Observation Station"
+},
+"beishan-broadcasting-wall": {
+"lat": 24.48892,
+"lng": 118.31311,
+"qid": null,
+"src": "photon",
+"label": "Beishan Broadcasting Wall"
+},
+"guningtou-battle-museum": {
+"lat": 24.48309,
+"lng": 118.32111,
+"qid": null,
+"src": "photon",
+"label": "Guningtou Battle Museum"
+},
+"jiugong-tunnel": {
+"lat": 24.42387,
+"lng": 118.26246,
+"qid": null,
+"src": "photon",
+"label": "Jiugong Tunnel"
+},
+"matsu-blue-tears": {
+"lat": 26.16788,
+"lng": 119.91923,
+"qid": null,
+"src": "photon",
+"label": "Blue Tears Ecological Museum"
+},
+"qinbi-village": {
+"lat": 26.22437,
+"lng": 119.98271,
+"qid": null,
+"src": "photon",
+"label": "Qinbi Village"
+},
+"mazu-giant-statue": {
+"lat": 26.16179,
+"lng": 119.91822,
+"qid": null,
+"src": "photon",
+"label": "Statue of Mazu"
+},
+"dahan-stronghold": {
+"lat": 26.14574,
+"lng": 119.94057,
+"qid": null,
+"src": "photon",
+"label": "Dahan Stronghold + Beihai Tunnel + Visitor Center"
+},
+"iron-fort": {
+"lat": 26.14187,
+"lng": 119.92092,
+"qid": null,
+"src": "photon",
+"label": "Iron Fort"
+},
+"dongyong-lighthouse": {
+"lat": 26.36576,
+"lng": 120.51034,
+"qid": null,
+"src": "photon",
+"label": "Dongyong Lighthouse"
+},
+"andong-tunnel": {
+"lat": 26.36508,
+"lng": 120.49618,
+"qid": null,
+"src": "photon",
+"label": "Andong Tunnel"
+},
+"daqiu-island": {
+"lat": 26.24669,
+"lng": 120.00004,
+"qid": null,
+"src": "photon",
+"label": "Daqiu Island"
+},
+"green-island": {
+"lat": 22.65628,
+"lng": 121.49084,
+"qid": null,
+"src": "photon",
+"label": "Green Island"
+},
+"orchid-island": {
+"lat": 22.08089,
+"lng": 121.50303,
+"qid": null,
+"src": "photon",
+"label": "Lanyu Lighthouse"
+},
+"pekingese-dog-and-sleeping-beauty-rock": {
+"lat": 22.66111,
+"lng": 121.50517,
+"qid": null,
+"src": "photon",
+"label": "Pekingese Dog & Sleeping Beauty Rock"
+},
+"lanyu-lighthouse": {
+"lat": 22.08089,
+"lng": 121.50303,
+"qid": null,
+"src": "photon",
+"label": "Lanyu Lighthouse"
+},
+"yeyin-tao-underground-houses": {
+"lat": 22.07868,
+"lng": 121.52837,
+"qid": null,
+"src": "photon",
+"label": "Traditional underground houses"
+}
+}

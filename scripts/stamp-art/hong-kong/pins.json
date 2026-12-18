@@ -1,0 +1,422 @@
+{
+"peak-tram": {
+"lat": 22.27204,
+"lng": 114.15487,
+"qid": "Q1652985",
+"src": "wikidata",
+"label": "Peak Tram"
+},
+"soho-hong-kong": {
+"lat": 22.28189,
+"lng": 114.1594,
+"qid": null,
+"src": "osm",
+"label": "香港文華東方酒店 Mandarin Oriental, Hong Kong, 5, 林士街天橋 Rumsey Street Flyover, 蘇豪 SoHo, "
+},
+"hong-kong-observation-wheel": {
+"lat": 22.2853,
+"lng": 114.1617,
+"qid": "Q18119458",
+"src": "wikidata",
+"label": "Hong Kong Observation Wheel"
+},
+"bank-of-china-tower": {
+"lat": 22.27917,
+"lng": 114.16139,
+"qid": "Q214855",
+"src": "wikidata",
+"label": "Bank of China Tower"
+},
+"happy-valley-racecourse": {
+"lat": 22.2728,
+"lng": 114.182,
+"qid": "Q837662",
+"src": "wikidata",
+"label": "Happy Valley Racecourse"
+},
+"causeway-bay": {
+"lat": 22.28066,
+"lng": 114.18096,
+"qid": "Q564732",
+"src": "wikidata",
+"label": "Causeway Bay"
+},
+"pmq": {
+"lat": 22.28335,
+"lng": 114.15186,
+"qid": "Q16922815",
+"src": "wikidata",
+"label": "PMQ"
+},
+"st-johns-cathedral": {
+"lat": 22.27885,
+"lng": 114.15956,
+"qid": "Q2942473",
+"src": "wikidata",
+"label": "St John's Cathedral"
+},
+"sai-wan-swimming-shed": {
+"lat": 22.27995,
+"lng": 114.11739,
+"qid": null,
+"src": "osm",
+"label": "西環鐘聲泳棚 Sai Wan Swimming Shed, 域多利道 Victoria Road, 摩星嶺 Mount Davis, 中西區 Central a"
+},
+"blue-house": {
+"lat": 22.2739,
+"lng": 114.17415,
+"qid": null,
+"src": "osm",
+"label": "藍屋 Blue House, 72-74, 慶雲街 Hing Wan Street, 灣仔南 Wan Chai South, 灣仔區 Wan Chai Dist"
+},
+"pak-tai-temple-wan-chai": {
+"lat": 22.27295,
+"lng": 114.17383,
+"qid": null,
+"src": "osm",
+"label": "灣仔北帝廟 Pak Tai Temple, Wan Chai, 2, 隆安街 Lung On Street, 灣仔南 Wan Chai South, 灣仔區 W"
+},
+"braemar-hill-lookout": {
+"lat": 22.28547,
+"lng": 114.20715,
+"qid": null,
+"src": "osm",
+"label": "寶馬山觀景台 Braemar Hill Lookout, 寶聯徑 Po Luen Path, 寶馬山 Braemar Hill, 東區 Eastern Dist"
+},
+"pokfulam-village": {
+"lat": 22.26311,
+"lng": 114.14129,
+"qid": null,
+"src": "osm",
+"label": "港島徑第2段 Hong Kong Trail Section 2, 薄扶林 Pok Fu Lam, 南區 Southern District, 香港島 Hong"
+},
+"cape-daguilar": {
+"lat": 22.2214,
+"lng": 114.24351,
+"qid": null,
+"src": "osm",
+"label": "鶴咀 Cape D'Aguilar, 鶴咀道 Cape D'Aguilar Road, 土地灣村 To Tei Wan Village, 南區 Southern"
+},
+"a-symphony-of-lights": {
+"lat": 22.28775,
+"lng": 114.17362,
+"qid": "Q1068874",
+"src": "wikidata",
+"label": "A Symphony of Lights"
+},
+"ladies-market": {
+"lat": 22.31752,
+"lng": 114.17093,
+"qid": null,
+"src": "osm",
+"label": "女人街 Ladies Market, 豉油街 Soy Street, 旺角 Mong Kok, 油尖旺區 Yau Tsim Mong District, 九龍 "
+},
+"clock-tower-tsim-sha-tsui": {
+"lat": 22.29359,
+"lng": 114.16954,
+"qid": null,
+"src": "osm",
+"label": "尖沙咀鐘樓 Tsim Sha Tsui Clock Tower, 梳士巴利道 Salisbury Road, 尖沙咀 Tsim Sha Tsui, 油尖旺區 Y"
+},
+"mong-kok": {
+"lat": 22.3225,
+"lng": 114.17056,
+"qid": "Q1207691",
+"src": "wikidata",
+"label": "Mong Kok"
+},
+"west-kowloon-cultural-district": {
+"lat": 22.3051,
+"lng": 114.162,
+"qid": "Q7985661",
+"src": "wikidata",
+"label": "West Kowloon Cultural District"
+},
+"m-museum": {
+"lat": 22.301,
+"lng": 114.15914,
+"qid": null,
+"src": "osm",
+"label": "M+, 38, 文化道 Cultural Drive, 西九龍 West Kowloon, 油麻地 Yau Ma Tei, 油尖旺區 Yau Tsim Mong"
+},
+"chi-lin-nunnery": {
+"lat": 22.3407,
+"lng": 114.205,
+"qid": "Q2180716",
+"src": "wikidata",
+"label": "Chi Lin Nunnery"
+},
+"lion-rock": {
+"lat": 22.35289,
+"lng": 114.18685,
+"qid": null,
+"src": "osm",
+"label": "獅子山 Lion Rock, 沙田區 Sha Tin District, 新界 New Territories, 香港 Hong Kong, 中国"
+},
+"1881-heritage": {
+"lat": 22.29535,
+"lng": 114.16995,
+"qid": null,
+"src": "osm",
+"label": "1881 Heritage, 2A, 九龍公園徑 Kowloon Park Drive, 尖沙咀 Tsim Sha Tsui, 油尖旺區 Yau Tsim Mo"
+},
+"yau-ma-tei-wholesale-fruit-market": {
+"lat": 22.3122,
+"lng": 114.168,
+"qid": "Q8050312",
+"src": "wikidata",
+"label": "Yau Ma Tei Fruit Market"
+},
+"flower-market-road": {
+"lat": 22.3252,
+"lng": 114.17199,
+"qid": "Q7212592",
+"src": "wikidata",
+"label": "Flower Market Road"
+},
+"yuen-po-street-bird-garden": {
+"lat": 22.32598,
+"lng": 114.17389,
+"qid": "Q10927471",
+"src": "wikidata",
+"label": "Yuen Po Street Bird Garden"
+},
+"mei-ho-house": {
+"lat": 22.33405,
+"lng": 114.16368,
+"qid": "Q6809925",
+"src": "wikidata",
+"label": "Mei Ho House"
+},
+"choi-hung-estate": {
+"lat": 22.335,
+"lng": 114.207,
+"qid": "Q5103895",
+"src": "wikidata",
+"label": "Choi Hung Estate"
+},
+"kowloon-peak": {
+"lat": 22.35308,
+"lng": 114.221,
+"qid": null,
+"src": "osm",
+"label": "飛鵝山觀景台 Kowloon Peak Viewing Point, 飛鵝山道 Fei Ngo Shan Road, 鑽石山 Diamond Hill, 黃大仙"
+},
+"devils-peak": {
+"lat": 22.2939,
+"lng": 114.244,
+"qid": "Q5267200",
+"src": "wikidata",
+"label": "Devil's Peak"
+},
+"ten-thousand-buddhas-monastery": {
+"lat": 22.3875,
+"lng": 114.18472,
+"qid": "Q2976197",
+"src": "wikidata",
+"label": "Ten Thousand Buddhas Monastery"
+},
+"tsing-ma-bridge": {
+"lat": 22.35139,
+"lng": 114.07417,
+"qid": "Q16396",
+"src": "wikidata",
+"label": "Tsing Ma Bridge"
+},
+"lam-tsuen-wishing-trees": {
+"lat": 22.4562,
+"lng": 114.143,
+"qid": "Q839956",
+"src": "wikidata",
+"label": "Lam Tsuen wishing trees"
+},
+"plover-cove-reservoir": {
+"lat": 22.47083,
+"lng": 114.25278,
+"qid": "Q3135349",
+"src": "wikidata",
+"label": "Plover Cove Reservoir"
+},
+"tai-kwun-centre-for-heritage-and-arts": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hollywood-road-and-cat-street-antiques": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tai-hang-fire-dragon-dance": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"stanley-market-and-waterfront": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"aberdeen-harbour-sampan-ride": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"peak-circle-walk": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sheung-wan-dried-seafood-street": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mai-po-nature-reserve": {
+"lat": 22.48784,
+"lng": 114.04188,
+"qid": null,
+"src": "osm",
+"label": "米埔自然保護區教育中心 Mai Po Nature Reserve Education Centre, 荔枝西路 Lychee Road West, 錦綉花園 "
+},
+"sai-kung-town": {
+"lat": 22.3825,
+"lng": 114.2719,
+"qid": null,
+"src": "osm",
+"label": "中國銀行（香港） Bank of China (Hong Kong), 親民街 Chan Man Street, 西貢市中心 Sai Kung Town Cen"
+},
+"tai-long-wan-sai-kung": {
+"lat": 22.3919,
+"lng": 114.27368,
+"qid": null,
+"src": "osm",
+"label": "香港神慈秀明會 The Hong Kong Shumei Church of Divine Guidance LTD, 龍尾村路 Lung Mei Tsuen "
+},
+"ma-on-shan": {
+"lat": 22.42478,
+"lng": 114.23157,
+"qid": null,
+"src": "osm",
+"label": "馬鞍山 Ma On Shan, 西沙路 Sai Sha Road, 馬鞍山市中心 Ma On Shan Town Centre, 沙田區 Sha Tin Dis"
+},
+"shing-mun-reservoir": {
+"lat": 22.38699,
+"lng": 114.15007,
+"qid": null,
+"src": "osm",
+"label": "城門水塘 Shing Mun Reservoir, 荃灣區 Tsuen Wan District, 新界 New Territories, 香港 Hong Ko"
+},
+"noahs-ark-hong-kong": {
+"lat": 22.34813,
+"lng": 114.06146,
+"qid": null,
+"src": "osm",
+"label": "挪亞方舟 Noah's Ark, 青嶼幹線 Lantau Link, 馬灣大街村東 Ma Wan Main Street Village East, 馬灣 Ma"
+},
+"tai-po-market": {
+"lat": 22.44476,
+"lng": 114.17079,
+"qid": null,
+"src": "osm",
+"label": "大埔墟 Tai Po Market, 雅運路 Nga Wan Road, 運頭角 Wan Tau Kok, 大埔 Tai Po, 大埔區 Tai Po Dist"
+},
+"brides-pool": {
+"lat": 22.48215,
+"lng": 114.24229,
+"qid": null,
+"src": "osm",
+"label": "新娘潭路 Bride's Pool Road, 大美督 Tai Mei Tuk, 大埔 Tai Po, 大埔區 Tai Po District, 新界 New "
+},
+"pat-sin-leng": {
+"lat": 22.48614,
+"lng": 114.22837,
+"qid": null,
+"src": "osm",
+"label": "八仙嶺 Pak Sin Leng, 大埔 Tai Po, 大埔區 Tai Po District, 新界 New Territories, 香港 Hong Ko"
+},
+"fung-ying-seen-koon": {
+"lat": 22.49053,
+"lng": 114.13905,
+"qid": null,
+"src": "osm",
+"label": "蓬瀛仙館 Fung Ying Seen Koon, 百和路 Pak Wo Road, 田心 Tin Sam, 蝴蝶山村 Wu Tip Shan Village,"
+},
+"nam-sang-wai": {
+"lat": 22.4624,
+"lng": 114.03797,
+"qid": null,
+"src": "osm",
+"label": "南生圍 Nam Sang Wai, 元朗區 Yuen Long District, 新界 New Territories, 香港 Hong Kong, 中国"
+},
+"tsing-shan-monastery": {
+"lat": 22.39177,
+"lng": 113.95935,
+"qid": null,
+"src": "osm",
+"label": "青山寺 Tsing Shan Monastery, 青山村散石灣北 Tsing Shan Tsuen San Shek Wan North, 屯門區 Tuen "
+},
+"yim-tin-tsai": {
+"lat": 22.37714,
+"lng": 114.30375,
+"qid": null,
+"src": "osm",
+"label": "鹽田梓 Yim Tin Tsai, 西貢區 Sai Kung District, 新界 New Territories, 香港 Hong Kong, 中国"
+},
+"clear-water-bay": {
+"lat": 22.28714,
+"lng": 114.287,
+"qid": null,
+"src": "osm",
+"label": "清水灣 Clear Water Bay, 大坳門道 Tai Au Mun Road, 大環頭 Tai Wan Tau, 西貢區 Sai Kung Distric"
+},
+"cheung-sha-beach": {
+"lat": 22.23353,
+"lng": 113.95691,
+"qid": null,
+"src": "osm",
+"label": "下長沙泳灘 Lower Cheung Sha Beach, 大嶼山 Lantau, 離島區 Islands District, 新界 New Territori"
+},
+"wisdom-path": {
+"lat": 22.25241,
+"lng": 113.91175,
+"qid": null,
+"src": "osm",
+"label": "心經簡林 Wisdom Path, 鳳凰徑第3段 Lantau Trail Section 3, 大嶼山 Lantau, 離島區 Islands Distric"
+},
+"sunset-peak": {
+"lat": 22.25896,
+"lng": 113.93931,
+"qid": null,
+"src": "osm",
+"label": "大東山配水庫 Sunset Peak Service Reservoir, 東涌道 Tung Chung Road, 東涌谷 Tung Chung Valley"
+},
+"pui-o-beach": {
+"lat": 22.23888,
+"lng": 113.97866,
+"qid": null,
+"src": "osm",
+"label": "貝澳泳灘 Pui O Beach, 大嶼山 Lantau, 離島區 Islands District, 新界 New Territories, 香港 Hong "
+},
+"tung-chung-fort": {
+"lat": 22.27789,
+"lng": 113.93616,
+"qid": null,
+"src": "osm",
+"label": "東涌炮台 Tung Chung Fort, 東涌道 Tung Chung Road, 東涌西 Tung Chung West, 大嶼山 Lantau, 離島區 "
+},
+"pak-tai-temple": {
+"lat": 22.21235,
+"lng": 114.02786,
+"qid": null,
+"src": "osm",
+"label": "北帝廟 Pak Tai Temple, 北社四里 Pak She Fourth Lane, 長洲 Cheung Chau, 離島區 Islands Distri"
+},
+"yung-shue-wan": {
+"lat": 22.22557,
+"lng": 114.11171,
+"qid": null,
+"src": "osm",
+"label": "榕樹灣 Yung Shue Wan, 離島區 Islands District, 新界 New Territories, 香港 Hong Kong, 中国"
+}
+}

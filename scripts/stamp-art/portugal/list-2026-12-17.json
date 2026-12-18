@@ -105,7 +105,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 5,
-   "file": "alfama.png"
+   "file": "alfama.png",
+   "lat": 38.71177,
+   "lng": -9.12838,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tram 28",
@@ -120,7 +124,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 6,
-   "file": "tram-28.png"
+   "file": "tram-28.png",
+   "lat": 38.712,
+   "lng": -9.139,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Santa Justa Lift",
@@ -171,7 +179,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "pasteis-de-belem.png"
+   "file": "pasteis-de-belem.png",
+   "lat": 38.69748,
+   "lng": -9.20332,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ponte 25 de Abril",
@@ -278,7 +290,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 15,
-   "file": "bairro-alto.png"
+   "file": "bairro-alto.png",
+   "lat": 38.71339,
+   "lng": -9.14555,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chiado",
@@ -293,7 +309,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 16,
-   "file": "chiado.png"
+   "file": "chiado.png",
+   "lat": 38.71033,
+   "lng": -9.14052,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "LX Factory",
@@ -308,7 +328,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "lx-factory.png"
+   "file": "lx-factory.png",
+   "lat": 38.7026,
+   "lng": -9.17866,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mercado da Ribeira (Time Out Market)",
@@ -339,7 +363,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 19,
-   "file": "carmo-convent.png"
+   "file": "carmo-convent.png",
+   "lat": 38.71201,
+   "lng": -9.14059,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Miradouro da Senhora do Monte",
@@ -407,7 +435,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 23,
-   "file": "miradouro-de-sao-pedro-de-alcantara.png"
+   "file": "miradouro-de-sao-pedro-de-alcantara.png",
+   "lat": 38.71546,
+   "lng": -9.14404,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Panteão Nacional",
@@ -441,7 +473,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 25,
-   "file": "museu-nacional-do-azulejo.png"
+   "file": "museu-nacional-do-azulejo.png",
+   "lat": 38.72472,
+   "lng": -9.11391,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museu Nacional dos Coches",
@@ -475,7 +511,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 27,
-   "file": "maat.png"
+   "file": "maat.png",
+   "lat": 38.69574,
+   "lng": -9.1954,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Calouste Gulbenkian Museum",
@@ -527,7 +567,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 30,
-   "file": "parque-das-nacoes.png"
+   "file": "parque-das-nacoes.png",
+   "lat": 38.76387,
+   "lng": -9.09537,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vasco da Gama Bridge",
@@ -597,7 +641,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 34,
-   "file": "parque-eduardo-vii.png"
+   "file": "parque-eduardo-vii.png",
+   "lat": 38.72821,
+   "lng": -9.15301,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praça Marquês de Pombal",
@@ -631,7 +679,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 36,
-   "file": "avenida-da-liberdade.png"
+   "file": "avenida-da-liberdade.png",
+   "lat": 38.72035,
+   "lng": -9.14572,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Elevador da Bica",
@@ -646,7 +698,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "elevador-da-bica.png"
+   "file": "elevador-da-bica.png",
+   "lat": 38.70869,
+   "lng": -9.14674,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Igreja de São Roque",
@@ -661,7 +717,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 38,
-   "file": "igreja-de-sao-roque.png"
+   "file": "igreja-de-sao-roque.png",
+   "lat": 38.71362,
+   "lng": -9.14343,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basílica da Estrela",
@@ -694,7 +754,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 40,
-   "file": "igreja-de-sao-vicente-de-fora.png"
+   "file": "igreja-de-sao-vicente-de-fora.png",
+   "lat": 38.71473,
+   "lng": -9.12749,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palácio Nacional da Ajuda",
@@ -709,7 +773,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "palacio-nacional-da-ajuda.png"
+   "file": "palacio-nacional-da-ajuda.png",
+   "lat": 38.70763,
+   "lng": -9.19783,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museu do Fado",
@@ -724,7 +792,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "museu-do-fado.png"
+   "file": "museu-do-fado.png",
+   "lat": 38.71103,
+   "lng": -9.12766,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rua Augusta Arch",
@@ -757,7 +829,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 44,
-   "file": "palacio-fronteira.png"
+   "file": "palacio-fronteira.png",
+   "lat": 38.73907,
+   "lng": -9.18021,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Miradouro da Graça",
@@ -772,7 +848,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "miradouro-da-graca.png"
+   "file": "miradouro-da-graca.png",
+   "lat": 38.71908,
+   "lng": -9.13291,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mouraria",
@@ -787,7 +867,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 46,
-   "file": "mouraria.png"
+   "file": "mouraria.png",
+   "lat": 38.71499,
+   "lng": -9.13484,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Feira da Ladra",
@@ -802,7 +886,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "feira-da-ladra.png"
+   "file": "feira-da-ladra.png",
+   "lat": 38.71539,
+   "lng": -9.12593,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jardim da Estrela",
@@ -817,7 +905,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 48,
-   "file": "jardim-da-estrela.png"
+   "file": "jardim-da-estrela.png",
+   "lat": 38.71469,
+   "lng": -9.15905,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lisbon Botanical Gardens",
@@ -965,7 +1057,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 56,
-   "file": "palacio-de-monserrate.png"
+   "file": "palacio-de-monserrate.png",
+   "lat": 38.79423,
+   "lng": -9.42065,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sintra Old Town",
@@ -980,7 +1076,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "sintra-old-town.png"
+   "file": "sintra-old-town.png",
+   "lat": 38.79019,
+   "lng": -9.3785,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Azenhas do Mar",
@@ -995,7 +1095,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "azenhas-do-mar.png"
+   "file": "azenhas-do-mar.png",
+   "lat": 38.84096,
+   "lng": -9.46191,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palace of Queluz",
@@ -1030,7 +1134,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "cascais.png"
+   "file": "cascais.png",
+   "lat": 38.69689,
+   "lng": -9.42045,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Boca do Inferno",
@@ -1064,7 +1172,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "praia-do-guincho.png"
+   "file": "praia-do-guincho.png",
+   "lat": 38.73316,
+   "lng": -9.47278,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Estoril Casino",
@@ -1079,7 +1191,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "estoril-casino.png"
+   "file": "estoril-casino.png",
+   "lat": 38.70505,
+   "lng": -9.39804,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mafra National Palace",
@@ -1094,7 +1210,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 64,
-   "file": "mafra-national-palace.png"
+   "file": "mafra-national-palace.png",
+   "lat": 38.93689,
+   "lng": -9.32577,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ericeira",
@@ -1109,7 +1229,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "ericeira.png"
+   "file": "ericeira.png",
+   "lat": 38.96324,
+   "lng": -9.41708,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia de Ribeira d'Ilhas",
@@ -1161,7 +1285,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "praia-de-galapinhos.png"
+   "file": "praia-de-galapinhos.png",
+   "lat": 38.4834,
+   "lng": -8.96907,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Portinho da Arrábida",
@@ -1194,7 +1322,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "mercado-do-livramento.png"
+   "file": "mercado-do-livramento.png",
+   "lat": 38.52232,
+   "lng": -8.89426,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sado Estuary Dolphins",
@@ -1209,7 +1341,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "sado-estuary-dolphins.png"
+   "file": "sado-estuary-dolphins.png",
+   "lat": 38.47567,
+   "lng": -8.83982,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sesimbra",
@@ -1224,7 +1360,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "sesimbra.png"
+   "file": "sesimbra.png",
+   "lat": 38.44369,
+   "lng": -9.09963,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cabo Espichel",
@@ -1239,7 +1379,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 73,
-   "file": "cabo-espichel.png"
+   "file": "cabo-espichel.png",
+   "lat": 38.41397,
+   "lng": -9.22217,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia da Costa da Caparica",
@@ -1254,7 +1398,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "praia-da-costa-da-caparica.png"
+   "file": "praia-da-costa-da-caparica.png",
+   "lat": 38.64736,
+   "lng": -9.24355,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Convento dos Capuchos",
@@ -1288,7 +1436,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "palacio-de-seteais.png"
+   "file": "palacio-de-seteais.png",
+   "lat": 38.79671,
+   "lng": -9.39987,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia da Ursa",
@@ -1303,7 +1455,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "praia-da-ursa.png"
+   "file": "praia-da-ursa.png",
+   "lat": 38.79082,
+   "lng": -9.49175,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cidadela de Cascais",
@@ -1318,7 +1474,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 78,
-   "file": "cidadela-de-cascais.png"
+   "file": "cidadela-de-cascais.png",
+   "lat": 38.69401,
+   "lng": -9.41912,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Casa das Histórias Paula Rego",
@@ -1351,7 +1511,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "praia-de-carcavelos.png"
+   "file": "praia-de-carcavelos.png",
+   "lat": 38.67922,
+   "lng": -9.33524,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Convento da Arrábida",
@@ -1366,7 +1530,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 81,
-   "file": "convento-da-arrabida.png"
+   "file": "convento-da-arrabida.png",
+   "lat": 38.47465,
+   "lng": -8.99345,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelo de Sesimbra",
@@ -1381,7 +1549,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "castelo-de-sesimbra.png"
+   "file": "castelo-de-sesimbra.png",
+   "lat": 38.45142,
+   "lng": -9.10791,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia do Meco",
@@ -1396,7 +1568,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "praia-do-meco.png"
+   "file": "praia-do-meco.png",
+   "lat": 38.48844,
+   "lng": -9.18383,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelo de Palmela",
@@ -1411,7 +1587,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "castelo-de-palmela.png"
+   "file": "castelo-de-palmela.png",
+   "lat": 38.56597,
+   "lng": -8.90037,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "José Maria da Fonseca Winery",
@@ -1534,7 +1714,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "port-wine-cellars-of-gaia.png"
+   "file": "port-wine-cellars-of-gaia.png",
+   "lat": 41.13575,
+   "lng": -8.615,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sé do Porto",
@@ -1623,7 +1807,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "mosteiro-da-serra-do-pilar.png"
+   "file": "mosteiro-da-serra-do-pilar.png",
+   "lat": 41.13835,
+   "lng": -8.60806,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Carmo Church",
@@ -1638,7 +1826,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "carmo-church.png"
+   "file": "carmo-church.png",
+   "lat": 41.14746,
+   "lng": -8.61625,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Casa da Música",
@@ -1691,7 +1883,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "jardins-do-palacio-de-cristal.png"
+   "file": "jardins-do-palacio-de-cristal.png",
+   "lat": 41.14703,
+   "lng": -8.62628,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mercado do Bolhão",
@@ -1724,7 +1920,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "avenida-dos-aliados.png"
+   "file": "avenida-dos-aliados.png",
+   "lat": 41.14787,
+   "lng": -8.61129,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Capela das Almas",
@@ -1756,7 +1956,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "majestic-cafe.png"
+   "file": "majestic-cafe.png",
+   "lat": 41.14717,
+   "lng": -8.60664,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Foz do Douro",
@@ -1772,7 +1976,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "foz-do-douro.png"
+   "file": "foz-do-douro.png",
+   "lat": 41.15085,
+   "lng": -8.66911,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jardim do Morro",
@@ -1820,7 +2028,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "igreja-de-santo-ildefonso.png"
+   "file": "igreja-de-santo-ildefonso.png",
+   "lat": 41.1462,
+   "lng": -8.60658,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "WOW Porto",
@@ -1835,7 +2047,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "wow-porto.png"
+   "file": "wow-porto.png",
+   "lat": 41.13517,
+   "lng": -8.6134,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rua das Flores",
@@ -1850,7 +2066,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "rua-das-flores.png"
+   "file": "rua-das-flores.png",
+   "lat": 41.1437,
+   "lng": -8.6147,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelo de Santa Maria da Feira",
@@ -1884,7 +2104,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "passadicos-do-paiva.png"
+   "file": "passadicos-do-paiva.png",
+   "lat": 40.97094,
+   "lng": -8.2029,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "516 Arouca Bridge",
@@ -1936,7 +2160,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "miradouro-da-vitoria.png"
+   "file": "miradouro-da-vitoria.png",
+   "lat": 41.14312,
+   "lng": -8.61577,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Teleférico de Gaia",
@@ -1951,7 +2179,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "teleferico-de-gaia.png"
+   "file": "teleferico-de-gaia.png",
+   "lat": 41.13762,
+   "lng": -8.61291,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museu Nacional Soares dos Reis",
@@ -1984,7 +2216,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "praia-de-matosinhos.png"
+   "file": "praia-de-matosinhos.png",
+   "lat": 41.17648,
+   "lng": -8.69301,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Piscina das Marés",
@@ -1999,7 +2235,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "piscina-das-mares.png"
+   "file": "piscina-das-mares.png",
+   "lat": 41.19328,
+   "lng": -8.7075,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Porto Tram Line 1",
@@ -2014,7 +2254,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "porto-tram-line-1.png"
+   "file": "porto-tram-line-1.png",
+   "lat": 41.16872,
+   "lng": -8.68746,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Douro Valley",
@@ -2103,7 +2347,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 125,
-   "file": "paco-dos-duques-de-braganca.png"
+   "file": "paco-dos-duques-de-braganca.png",
+   "lat": 41.44648,
+   "lng": -8.29081,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Guimarães Historic Centre",
@@ -2118,7 +2366,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "guimaraes-historic-centre.png"
+   "file": "guimaraes-historic-centre.png",
+   "lat": 41.15025,
+   "lng": -8.60915,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Braga Cathedral",
@@ -2152,7 +2404,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "santuario-do-sameiro.png"
+   "file": "santuario-do-sameiro.png",
+   "lat": 41.54182,
+   "lng": -8.36954,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cascata do Arado",
@@ -2167,7 +2423,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "cascata-do-arado.png"
+   "file": "cascata-do-arado.png",
+   "lat": 41.72379,
+   "lng": -8.12987,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cascata do Tahiti",
@@ -2182,7 +2442,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "cascata-do-tahiti.png"
+   "file": "cascata-do-tahiti.png",
+   "lat": 41.7039,
+   "lng": -8.10957,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Miradouro da Pedra Bela",
@@ -2197,7 +2461,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "miradouro-da-pedra-bela.png"
+   "file": "miradouro-da-pedra-bela.png",
+   "lat": 41.71576,
+   "lng": -8.1532,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Soajo",
@@ -2267,7 +2535,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "ponte-de-lima-roman-bridge.png"
+   "file": "ponte-de-lima-roman-bridge.png",
+   "lat": 41.7675,
+   "lng": -8.5831,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fortaleza de Valença",
@@ -2282,7 +2554,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "fortaleza-de-valenca.png"
+   "file": "fortaleza-de-valenca.png",
+   "lat": 42.03043,
+   "lng": -8.63884,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Barcelos Market",
@@ -2312,7 +2588,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "ponte-de-sao-goncalo.png"
+   "file": "ponte-de-sao-goncalo.png",
+   "lat": 41.26885,
+   "lng": -8.07807,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pinhão",
@@ -2327,7 +2607,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "pinhao.png"
+   "file": "pinhao.png",
+   "lat": 41.19105,
+   "lng": -7.546,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Miradouro de São Leonardo de Galafura",
@@ -2342,7 +2626,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "miradouro-de-sao-leonardo-de-galafura.png"
+   "file": "miradouro-de-sao-leonardo-de-galafura.png",
+   "lat": 41.17264,
+   "lng": -7.67234,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Miradouro de Casal de Loivos",
@@ -2357,7 +2645,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "miradouro-de-casal-de-loivos.png"
+   "file": "miradouro-de-casal-de-loivos.png",
+   "lat": 41.19853,
+   "lng": -7.53214,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Santuário dos Remédios",
@@ -2372,7 +2664,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "santuario-dos-remedios.png"
+   "file": "santuario-dos-remedios.png",
+   "lat": 41.09167,
+   "lng": -7.81663,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Casa de Mateus",
@@ -2443,7 +2739,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "douro-international-natural-park.png"
+   "file": "douro-international-natural-park.png",
+   "lat": 41.20637,
+   "lng": -6.73835,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chaves Roman Bridge",
@@ -2458,7 +2758,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "chaves-roman-bridge.png"
+   "file": "chaves-roman-bridge.png",
+   "lat": 41.73933,
+   "lng": -7.46806,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fisgas de Ermelo",
@@ -2473,7 +2777,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "fisgas-de-ermelo.png"
+   "file": "fisgas-de-ermelo.png",
+   "lat": 41.37638,
+   "lng": -7.87034,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Santuário da Penha",
@@ -2488,7 +2796,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "santuario-da-penha.png"
+   "file": "santuario-da-penha.png",
+   "lat": 41.4318,
+   "lng": -8.26983,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vila do Gerês",
@@ -2503,7 +2815,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "vila-do-geres.png"
+   "file": "vila-do-geres.png",
+   "lat": 41.72894,
+   "lng": -8.16281,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelo de Lindoso",
@@ -2518,7 +2834,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "castelo-de-lindoso.png"
+   "file": "castelo-de-lindoso.png",
+   "lat": 41.8671,
+   "lng": -8.1993,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Quinta do Seixo",
@@ -2533,7 +2853,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 152,
-   "file": "quinta-do-seixo.png"
+   "file": "quinta-do-seixo.png",
+   "lat": 41.16807,
+   "lng": -7.55524,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Quinta da Pacheca",
@@ -2548,7 +2872,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "quinta-da-pacheca.png"
+   "file": "quinta-da-pacheca.png",
+   "lat": 41.15439,
+   "lng": -7.79706,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museu do Douro",
@@ -2580,7 +2908,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "montesinho-natural-park.png"
+   "file": "montesinho-natural-park.png",
+   "lat": 41.8624,
+   "lng": -6.76424,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rio de Onor",
@@ -2595,7 +2927,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "rio-de-onor.png"
+   "file": "rio-de-onor.png",
+   "lat": 41.9404,
+   "lng": -6.61651,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Concatedral de Miranda do Douro",
@@ -2627,7 +2963,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "castelo-de-chaves.png"
+   "file": "castelo-de-chaves.png",
+   "lat": 41.75914,
+   "lng": -7.41904,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "University of Coimbra",
@@ -2660,7 +3000,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "joanina-library.png"
+   "file": "joanina-library.png",
+   "lat": 40.20712,
+   "lng": -8.42652,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelo de Óbidos",
@@ -2694,7 +3038,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "nazare-big-waves.png"
+   "file": "nazare-big-waves.png",
+   "lat": 39.61243,
+   "lng": -9.07897,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sanctuary of Fátima",
@@ -2784,7 +3132,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "se-velha-de-coimbra.png"
+   "file": "se-velha-de-coimbra.png",
+   "lat": 40.20878,
+   "lng": -8.427,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mosteiro de Sta. Cruz",
@@ -2835,7 +3187,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 170,
-   "file": "conimbriga-roman-ruins.png"
+   "file": "conimbriga-roman-ruins.png",
+   "lat": 40.09874,
+   "lng": -8.4953,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ria de Aveiro",
@@ -2869,7 +3225,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 172,
-   "file": "aveiro-moliceiro-boats.png"
+   "file": "aveiro-moliceiro-boats.png",
+   "lat": 40.64229,
+   "lng": -8.65612,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Costa Nova Striped Houses",
@@ -2899,7 +3259,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "obidos-medieval-town.png"
+   "file": "obidos-medieval-town.png",
+   "lat": 39.36365,
+   "lng": -9.15834,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sítio da Nazaré",
@@ -2914,7 +3278,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "sitio-da-nazare.png"
+   "file": "sitio-da-nazare.png",
+   "lat": 39.60636,
+   "lng": -9.07565,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nazaré Funicular",
@@ -2929,7 +3297,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "nazare-funicular.png"
+   "file": "nazare-funicular.png",
+   "lat": 39.60288,
+   "lng": -9.07348,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia da Nazaré",
@@ -3057,7 +3429,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "grutas-de-mira-de-aire.png"
+   "file": "grutas-de-mira-de-aire.png",
+   "lat": 39.54049,
+   "lng": -8.70392,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelo de Almourol",
@@ -3072,7 +3448,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 184,
-   "file": "castelo-de-almourol.png"
+   "file": "castelo-de-almourol.png",
+   "lat": 39.46194,
+   "lng": -8.38399,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Festa dos Tabuleiros",
@@ -3087,7 +3467,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "festa-dos-tabuleiros.png"
+   "file": "festa-dos-tabuleiros.png",
+   "lat": 39.60256,
+   "lng": -8.4119,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelo de Leiria",
@@ -3102,7 +3486,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 186,
-   "file": "castelo-de-leiria.png"
+   "file": "castelo-de-leiria.png",
+   "lat": 39.91395,
+   "lng": -8.62481,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Berlengas Islands",
@@ -3117,7 +3505,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 187,
-   "file": "berlengas-islands.png"
+   "file": "berlengas-islands.png",
+   "lat": 39.41436,
+   "lng": -9.51112,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Serra da Estrela Natural Park",
@@ -3132,7 +3524,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "serra-da-estrela-natural-park.png"
+   "file": "serra-da-estrela-natural-park.png",
+   "lat": 40.4198,
+   "lng": -7.70202,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Torre, Serra da Estrela",
@@ -3147,7 +3543,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "torre-serra-da-estrela.png"
+   "file": "torre-serra-da-estrela.png",
+   "lat": 40.32188,
+   "lng": -7.61293,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Covão dos Conchos",
@@ -3162,7 +3562,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 190,
-   "file": "covao-dos-conchos.png"
+   "file": "covao-dos-conchos.png",
+   "lat": 40.36392,
+   "lng": -7.61089,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Poço do Inferno",
@@ -3177,7 +3581,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "poco-do-inferno.png"
+   "file": "poco-do-inferno.png",
+   "lat": 40.37254,
+   "lng": -7.51653,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monsanto",
@@ -3192,7 +3600,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "monsanto.png"
+   "file": "monsanto.png",
+   "lat": 40.03591,
+   "lng": -7.11389,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Piódão",
@@ -3207,7 +3619,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "piodao.png"
+   "file": "piodao.png",
+   "lat": 40.22955,
+   "lng": -7.82476,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sortelha",
@@ -3222,7 +3638,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "sortelha.png"
+   "file": "sortelha.png",
+   "lat": 40.33152,
+   "lng": -7.21188,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Almeida Star Fortress",
@@ -3237,7 +3657,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 195,
-   "file": "almeida-star-fortress.png"
+   "file": "almeida-star-fortress.png",
+   "lat": 40.72511,
+   "lng": -6.90588,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelo Rodrigo",
@@ -3252,7 +3676,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 196,
-   "file": "castelo-rodrigo.png"
+   "file": "castelo-rodrigo.png",
+   "lat": 40.89751,
+   "lng": -6.96279,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Guarda Cathedral",
@@ -3320,7 +3748,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "sao-martinho-do-porto-bay.png"
+   "file": "sao-martinho-do-porto-bay.png",
+   "lat": 32.63796,
+   "lng": -16.93289,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Portas de Ródão",
@@ -3335,7 +3767,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 201,
-   "file": "portas-de-rodao.png"
+   "file": "portas-de-rodao.png",
+   "lat": 39.64547,
+   "lng": -7.69008,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Coimbra Botanical Garden",
@@ -3368,7 +3804,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "quinta-das-lagrimas.png"
+   "file": "quinta-das-lagrimas.png",
+   "lat": 40.19764,
+   "lng": -8.4356,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Farol da Barra",
@@ -3437,7 +3877,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "fortaleza-de-peniche.png"
+   "file": "fortaleza-de-peniche.png",
+   "lat": 39.35319,
+   "lng": -9.3813,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia dos Supertubos",
@@ -3452,7 +3896,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 208,
-   "file": "praia-dos-supertubos.png"
+   "file": "praia-dos-supertubos.png",
+   "lat": 39.37677,
+   "lng": -9.34047,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Talasnal",
@@ -3467,7 +3915,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "talasnal.png"
+   "file": "talasnal.png",
+   "lat": 40.09082,
+   "lng": -8.22969,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelo de Belmonte",
@@ -3482,7 +3934,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "castelo-de-belmonte.png"
+   "file": "castelo-de-belmonte.png",
+   "lat": 40.35933,
+   "lng": -7.34802,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mata do Buçaco",
@@ -3497,7 +3953,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 211,
-   "file": "mata-do-bucaco.png"
+   "file": "mata-do-bucaco.png",
+   "lat": 40.37558,
+   "lng": -8.36195,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Foz do Arelho",
@@ -3529,7 +3989,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "dornes.png"
+   "file": "dornes.png",
+   "lat": 39.77145,
+   "lng": -8.26939,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Roman Temple of Évora",
@@ -3582,7 +4046,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 216,
-   "file": "monsaraz.png"
+   "file": "monsaraz.png",
+   "lat": 38.4244,
+   "lng": -7.53471,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cathedral of Évora",
@@ -3616,7 +4084,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "praca-do-giraldo.png"
+   "file": "praca-do-giraldo.png",
+   "lat": 38.57105,
+   "lng": -7.90968,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Almendres Cromlech",
@@ -3665,7 +4137,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 221,
-   "file": "alqueva-great-lake.png"
+   "file": "alqueva-great-lake.png",
+   "lat": 38.44821,
+   "lng": -7.48208,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marvão",
@@ -3680,7 +4156,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 222,
-   "file": "marvao.png"
+   "file": "marvao.png",
+   "lat": 39.39711,
+   "lng": -7.38,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vila de Castelo de Vide",
@@ -3750,7 +4230,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "castelo-de-estremoz.png"
+   "file": "castelo-de-estremoz.png",
+   "lat": 38.7068,
+   "lng": -9.34249,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paço Ducal de Vila Viçosa",
@@ -3803,7 +4287,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 229,
-   "file": "mertola.png"
+   "file": "mertola.png",
+   "lat": 37.64204,
+   "lng": -7.66064,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia da Comporta",
@@ -3818,7 +4306,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "praia-da-comporta.png"
+   "file": "praia-da-comporta.png",
+   "lat": 38.38112,
+   "lng": -8.80357,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tróia Peninsula",
@@ -3833,7 +4325,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 231,
-   "file": "troia-peninsula.png"
+   "file": "troia-peninsula.png",
+   "lat": 38.43674,
+   "lng": -8.83564,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Porto Covo",
@@ -3848,7 +4344,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 232,
-   "file": "porto-covo.png"
+   "file": "porto-covo.png",
+   "lat": 37.85173,
+   "lng": -8.79184,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vila Nova de Milfontes",
@@ -3863,7 +4363,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 233,
-   "file": "vila-nova-de-milfontes.png"
+   "file": "vila-nova-de-milfontes.png",
+   "lat": 37.72528,
+   "lng": -8.78229,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia da Zambujeira do Mar",
@@ -3878,7 +4382,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "praia-da-zambujeira-do-mar.png"
+   "file": "praia-da-zambujeira-do-mar.png",
+   "lat": 37.52553,
+   "lng": -8.78535,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fishermen's Trail (Rota Vicentina)",
@@ -3908,7 +4416,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "dark-sky-alqueva.png"
+   "file": "dark-sky-alqueva.png",
+   "lat": 38.36695,
+   "lng": -7.51382,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Herdade do Esporão",
@@ -3923,7 +4435,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 237,
-   "file": "herdade-do-esporao.png"
+   "file": "herdade-do-esporao.png",
+   "lat": 38.38104,
+   "lng": -7.55992,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sinagoga de Castelo de Vide",
@@ -3995,7 +4511,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "serpa.png"
+   "file": "serpa.png",
+   "lat": 37.94365,
+   "lng": -7.59669,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia do Pego, Comporta",
@@ -4010,7 +4530,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "praia-do-pego-comporta.png"
+   "file": "praia-do-pego-comporta.png",
+   "lat": 38.29225,
+   "lng": -8.77873,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Roman Ruins of Tróia",
@@ -4063,7 +4587,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 245,
-   "file": "ilha-do-pessegueiro.png"
+   "file": "ilha-do-pessegueiro.png",
+   "lat": 37.83236,
+   "lng": -8.7927,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cabo Sardão",
@@ -4078,7 +4606,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 246,
-   "file": "cabo-sardao.png"
+   "file": "cabo-sardao.png",
+   "lat": 37.59863,
+   "lng": -8.81614,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Benagil Cave",
@@ -4130,7 +4662,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 249,
-   "file": "ponta-da-piedade.png"
+   "file": "ponta-da-piedade.png",
+   "lat": 37.07919,
+   "lng": -8.66778,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cabo de São Vicente",
@@ -4145,7 +4681,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 250,
-   "file": "cabo-de-sao-vicente.png"
+   "file": "cabo-de-sao-vicente.png",
+   "lat": 37.02291,
+   "lng": -8.99652,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ria Formosa Natural Park",
@@ -4160,7 +4700,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 251,
-   "file": "ria-formosa-natural-park.png"
+   "file": "ria-formosa-natural-park.png",
+   "lat": 37.06853,
+   "lng": -7.71551,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fortaleza de Sagres",
@@ -4209,7 +4753,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 254,
-   "file": "praia-dona-ana.png"
+   "file": "praia-dona-ana.png",
+   "lat": 37.09209,
+   "lng": -8.66888,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia do Camilo",
@@ -4224,7 +4772,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 255,
-   "file": "praia-do-camilo.png"
+   "file": "praia-do-camilo.png",
+   "lat": 37.08737,
+   "lng": -8.66845,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia do Amado",
@@ -4239,7 +4791,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "praia-do-amado.png"
+   "file": "praia-do-amado.png",
+   "lat": 37.16436,
+   "lng": -8.9033,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia de Odeceixe",
@@ -4254,7 +4810,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "praia-de-odeceixe.png"
+   "file": "praia-de-odeceixe.png",
+   "lat": 37.44212,
+   "lng": -8.79739,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Carvoeiro",
@@ -4269,7 +4829,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 258,
-   "file": "carvoeiro.png"
+   "file": "carvoeiro.png",
+   "lat": 37.09706,
+   "lng": -8.47111,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Algar Seco",
@@ -4284,7 +4848,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "algar-seco.png"
+   "file": "algar-seco.png",
+   "lat": 37.09413,
+   "lng": -8.46368,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seven Hanging Valleys Trail",
@@ -4314,7 +4882,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 261,
-   "file": "praia-da-falesia.png"
+   "file": "praia-da-falesia.png",
+   "lat": 37.0805,
+   "lng": -8.14946,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Albufeira Old Town",
@@ -4329,7 +4901,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 262,
-   "file": "albufeira-old-town.png"
+   "file": "albufeira-old-town.png",
+   "lat": 37.09166,
+   "lng": -8.25503,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zoomarine",
@@ -4380,7 +4956,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 265,
-   "file": "alvor.png"
+   "file": "alvor.png",
+   "lat": 37.12911,
+   "lng": -8.59294,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelo de Silves",
@@ -4395,7 +4975,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "castelo-de-silves.png"
+   "file": "castelo-de-silves.png",
+   "lat": 37.19106,
+   "lng": -8.43836,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fóia",
@@ -4410,7 +4994,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 267,
-   "file": "foia.png"
+   "file": "foia.png",
+   "lat": 37.3156,
+   "lng": -8.59644,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vilamoura Marina",
@@ -4425,7 +5013,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 268,
-   "file": "vilamoura-marina.png"
+   "file": "vilamoura-marina.png",
+   "lat": 37.07667,
+   "lng": -8.12143,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Loulé Market",
@@ -4440,7 +5032,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 269,
-   "file": "loule-market.png"
+   "file": "loule-market.png",
+   "lat": 37.13995,
+   "lng": -8.02332,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Faro Old Town",
@@ -4506,7 +5102,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "ilha-deserta.png"
+   "file": "ilha-deserta.png",
+   "lat": 36.96302,
+   "lng": -7.87965,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ilha de Tavira",
@@ -4521,7 +5121,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 274,
-   "file": "ilha-de-tavira.png"
+   "file": "ilha-de-tavira.png",
+   "lat": 37.08459,
+   "lng": -7.67054,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia do Barril",
@@ -4536,7 +5140,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "praia-do-barril.png"
+   "file": "praia-do-barril.png",
+   "lat": 37.08529,
+   "lng": -7.66298,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tavira Old Town",
@@ -4551,7 +5159,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 276,
-   "file": "tavira-old-town.png"
+   "file": "tavira-old-town.png",
+   "lat": 37.0432,
+   "lng": -7.86623,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cacela Velha",
@@ -4566,7 +5178,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 277,
-   "file": "cacela-velha.png"
+   "file": "cacela-velha.png",
+   "lat": 37.15739,
+   "lng": -7.54622,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Olhão Market",
@@ -4581,7 +5197,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 278,
-   "file": "olhao-market.png"
+   "file": "olhao-market.png",
+   "lat": 37.02704,
+   "lng": -7.84113,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ferragudo",
@@ -4596,7 +5216,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 279,
-   "file": "ferragudo.png"
+   "file": "ferragudo.png",
+   "lat": 37.12359,
+   "lng": -8.51989,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Meia Praia",
@@ -4611,7 +5235,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 280,
-   "file": "meia-praia.png"
+   "file": "meia-praia.png",
+   "lat": 37.11915,
+   "lng": -8.63867,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mercado de Escravos",
@@ -4644,7 +5272,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 282,
-   "file": "praia-da-luz.png"
+   "file": "praia-da-luz.png",
+   "lat": 37.08676,
+   "lng": -8.72551,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia da Bordeira",
@@ -4659,7 +5291,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 283,
-   "file": "praia-da-bordeira.png"
+   "file": "praia-da-bordeira.png",
+   "lat": 37.19944,
+   "lng": -8.90039,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia da Arrifana",
@@ -4674,7 +5310,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 284,
-   "file": "praia-da-arrifana.png"
+   "file": "praia-da-arrifana.png",
+   "lat": 37.29237,
+   "lng": -8.86484,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelo de Paderne",
@@ -4708,7 +5348,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 286,
-   "file": "caldas-de-monchique.png"
+   "file": "caldas-de-monchique.png",
+   "lat": 37.28637,
+   "lng": -8.5525,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monchique",
@@ -4723,7 +5367,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 287,
-   "file": "monchique.png"
+   "file": "monchique.png",
+   "lat": 37.31797,
+   "lng": -8.55587,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alte",
@@ -4738,7 +5386,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 288,
-   "file": "alte.png"
+   "file": "alte.png",
+   "lat": 37.23606,
+   "lng": -8.17539,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palácio de Estoi",
@@ -4753,7 +5405,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 289,
-   "file": "palacio-de-estoi.png"
+   "file": "palacio-de-estoi.png",
+   "lat": 37.09569,
+   "lng": -7.89619,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Roman Ruins of Milreu",
@@ -4787,7 +5443,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 291,
-   "file": "ilha-da-culatra.png"
+   "file": "ilha-da-culatra.png",
+   "lat": 36.98597,
+   "lng": -7.84744,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tavira Roman Bridge",
@@ -4802,7 +5462,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 292,
-   "file": "tavira-roman-bridge.png"
+   "file": "tavira-roman-bridge.png",
+   "lat": 37.12688,
+   "lng": -7.64982,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castelo de Castro Marim",
@@ -4817,7 +5481,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 293,
-   "file": "castelo-de-castro-marim.png"
+   "file": "castelo-de-castro-marim.png",
+   "lat": 37.21876,
+   "lng": -7.44172,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pico do Arieiro",
@@ -4889,7 +5557,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 297,
-   "file": "levada-das-25-fontes.png"
+   "file": "levada-das-25-fontes.png",
+   "lat": 32.76162,
+   "lng": -17.13442,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pico Ruivo",
@@ -4904,7 +5576,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 298,
-   "file": "pico-ruivo.png"
+   "file": "pico-ruivo.png",
+   "lat": 32.7633,
+   "lng": -16.93394,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vereda do Areeiro",
@@ -4919,7 +5595,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 299,
-   "file": "vereda-do-areeiro.png"
+   "file": "vereda-do-areeiro.png",
+   "lat": 32.73837,
+   "lng": -16.93362,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monte Palace Tropical Garden",
@@ -4934,7 +5614,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 300,
-   "file": "monte-palace-tropical-garden.png"
+   "file": "monte-palace-tropical-garden.png",
+   "lat": 32.67419,
+   "lng": -16.90288,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Funchal Cable Car",
@@ -4985,7 +5669,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 303,
-   "file": "rua-de-santa-maria-painted-doors.png"
+   "file": "rua-de-santa-maria-painted-doors.png",
+   "lat": 32.64789,
+   "lng": -16.90076,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Madeira Botanical Garden",
@@ -5019,7 +5707,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 305,
-   "file": "blandys-wine-lodge.png"
+   "file": "blandys-wine-lodge.png",
+   "lat": 32.64783,
+   "lng": -16.91058,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Câmara de Lobos",
@@ -5034,7 +5726,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 306,
-   "file": "camara-de-lobos.png"
+   "file": "camara-de-lobos.png",
+   "lat": 32.64855,
+   "lng": -16.97524,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Curral das Freiras",
@@ -5049,7 +5745,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "curral-das-freiras.png"
+   "file": "curral-das-freiras.png",
+   "lat": 32.72036,
+   "lng": -16.96642,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eira do Serrado",
@@ -5064,7 +5764,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 308,
-   "file": "eira-do-serrado.png"
+   "file": "eira-do-serrado.png",
+   "lat": 32.71035,
+   "lng": -16.96576,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Levada do Caldeirão Verde",
@@ -5079,7 +5783,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 309,
-   "file": "levada-do-caldeirao-verde.png"
+   "file": "levada-do-caldeirao-verde.png",
+   "lat": 32.78079,
+   "lng": -16.91693,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vereda dos Balcões",
@@ -5094,7 +5802,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 310,
-   "file": "vereda-dos-balcoes.png"
+   "file": "vereda-dos-balcoes.png",
+   "lat": 32.73709,
+   "lng": -16.88796,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fanal",
@@ -5109,7 +5821,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 311,
-   "file": "fanal.png"
+   "file": "fanal.png",
+   "lat": 32.8094,
+   "lng": -17.14073,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Piscinas Naturais do Porto Moniz",
@@ -5124,7 +5840,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 312,
-   "file": "piscinas-naturais-do-porto-moniz.png"
+   "file": "piscinas-naturais-do-porto-moniz.png",
+   "lat": 32.86866,
+   "lng": -17.17019,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Véu da Noiva",
@@ -5139,7 +5859,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 313,
-   "file": "veu-da-noiva.png"
+   "file": "veu-da-noiva.png",
+   "lat": 32.81523,
+   "lng": -17.08999,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Casas Típicas de Santana",
@@ -5154,7 +5878,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 314,
-   "file": "casas-tipicas-de-santana.png"
+   "file": "casas-tipicas-de-santana.png",
+   "lat": 32.80526,
+   "lng": -16.88241,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ponta de S. Lourenço",
@@ -5187,7 +5915,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 316,
-   "file": "grutas-de-sao-vicente.png"
+   "file": "grutas-de-sao-vicente.png",
+   "lat": 32.79755,
+   "lng": -17.04239,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Madeira Whale Watching",
@@ -5202,7 +5934,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 317,
-   "file": "madeira-whale-watching.png"
+   "file": "madeira-whale-watching.png",
+   "lat": 32.71726,
+   "lng": -16.75994,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Festa da Flor",
@@ -5217,7 +5953,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 318,
-   "file": "festa-da-flor.png"
+   "file": "festa-da-flor.png",
+   "lat": 32.64991,
+   "lng": -16.93766,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Funchal New Year's Eve Fireworks",
@@ -5247,7 +5987,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 320,
-   "file": "praia-do-porto-santo.png"
+   "file": "praia-do-porto-santo.png",
+   "lat": 33.07316,
+   "lng": -16.29578,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sé do Funchal",
@@ -5262,7 +6006,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 321,
-   "file": "se-do-funchal.png"
+   "file": "se-do-funchal.png",
+   "lat": 32.64821,
+   "lng": -16.90822,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "CR7 Museum",
@@ -5277,7 +6025,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 322,
-   "file": "cr7-museum.png"
+   "file": "cr7-museum.png",
+   "lat": 32.64412,
+   "lng": -16.91385,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cascata do Risco",
@@ -5292,7 +6044,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 323,
-   "file": "cascata-do-risco.png"
+   "file": "cascata-do-risco.png",
+   "lat": 37.85319,
+   "lng": -25.28905,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paul da Serra",
@@ -5307,7 +6063,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 324,
-   "file": "paul-da-serra.png"
+   "file": "paul-da-serra.png",
+   "lat": 32.74922,
+   "lng": -17.14369,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Piscinas Naturais do Seixal",
@@ -5322,7 +6082,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 325,
-   "file": "piscinas-naturais-do-seixal.png"
+   "file": "piscinas-naturais-do-seixal.png",
+   "lat": 32.82706,
+   "lng": -17.11051,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ponta do Sol",
@@ -5337,7 +6101,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 326,
-   "file": "ponta-do-sol.png"
+   "file": "ponta-do-sol.png",
+   "lat": 32.68124,
+   "lng": -17.10408,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Farol da Ponta do Pargo",
@@ -5352,7 +6120,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 327,
-   "file": "farol-da-ponta-do-pargo.png"
+   "file": "farol-da-ponta-do-pargo.png",
+   "lat": 32.81393,
+   "lng": -17.26307,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Teleférico das Achadas da Cruz",
@@ -5367,7 +6139,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 328,
-   "file": "teleferico-das-achadas-da-cruz.png"
+   "file": "teleferico-das-achadas-da-cruz.png",
+   "lat": 32.843,
+   "lng": -17.20221,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Garajau Christ Statue",
@@ -5382,7 +6158,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 329,
-   "file": "garajau-christ-statue.png"
+   "file": "garajau-christ-statue.png",
+   "lat": 32.63856,
+   "lng": -16.85068,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pico de Ana Ferreira",
@@ -5397,7 +6177,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 330,
-   "file": "pico-de-ana-ferreira.png"
+   "file": "pico-de-ana-ferreira.png",
+   "lat": 33.04904,
+   "lng": -16.36779,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Casa Colombo Museum",
@@ -5412,7 +6196,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 331,
-   "file": "casa-colombo-museum.png"
+   "file": "casa-colombo-museum.png",
+   "lat": 33.05942,
+   "lng": -16.33569,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sete Cidades",
@@ -5462,7 +6250,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 334,
-   "file": "lagoa-do-fogo.png"
+   "file": "lagoa-do-fogo.png",
+   "lat": 37.76687,
+   "lng": -25.48179,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Furnas",
@@ -5477,7 +6269,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 335,
-   "file": "furnas.png"
+   "file": "furnas.png",
+   "lat": 37.77247,
+   "lng": -25.31331,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Pico",
@@ -5511,7 +6307,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 337,
-   "file": "angra-do-heroismo-historic-centre.png"
+   "file": "angra-do-heroismo-historic-centre.png",
+   "lat": 38.65932,
+   "lng": -27.21956,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lagoa das Furnas",
@@ -5545,7 +6345,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 339,
-   "file": "parque-terra-nostra.png"
+   "file": "parque-terra-nostra.png",
+   "lat": 37.77222,
+   "lng": -25.31525,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Caldeiras das Furnas",
@@ -5560,7 +6364,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 340,
-   "file": "caldeiras-das-furnas.png"
+   "file": "caldeiras-das-furnas.png",
+   "lat": 37.76855,
+   "lng": -25.33155,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Poça da Dona Beija",
@@ -5592,7 +6400,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 342,
-   "file": "cozido-das-furnas.png"
+   "file": "cozido-das-furnas.png",
+   "lat": 37.77893,
+   "lng": -25.31435,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Portas da Cidade",
@@ -5607,7 +6419,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 343,
-   "file": "portas-da-cidade.png"
+   "file": "portas-da-cidade.png",
+   "lat": 37.73986,
+   "lng": -25.66787,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ponta da Ferraria",
@@ -5640,7 +6456,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 345,
-   "file": "miradouro-da-grota-do-inferno.png"
+   "file": "miradouro-da-grota-do-inferno.png",
+   "lat": 37.84293,
+   "lng": -25.76361,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chá Gorreana",
@@ -5655,7 +6475,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 346,
-   "file": "cha-gorreana.png"
+   "file": "cha-gorreana.png",
+   "lat": 37.81848,
+   "lng": -25.40261,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Miradouro da Ponta do Sossego",
@@ -5670,7 +6494,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 347,
-   "file": "miradouro-da-ponta-do-sossego.png"
+   "file": "miradouro-da-ponta-do-sossego.png",
+   "lat": 37.79919,
+   "lng": -25.14575,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ilhéu de Vila Franca do Campo",
@@ -5685,7 +6513,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 348,
-   "file": "ilheu-de-vila-franca-do-campo.png"
+   "file": "ilheu-de-vila-franca-do-campo.png",
+   "lat": 37.70565,
+   "lng": -25.44449,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Azores Whale Watching",
@@ -5755,7 +6587,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 352,
-   "file": "algar-do-carvao.png"
+   "file": "algar-do-carvao.png",
+   "lat": 38.72814,
+   "lng": -27.2159,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Piscinas Naturais dos Biscoitos",
@@ -5770,7 +6606,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 353,
-   "file": "piscinas-naturais-dos-biscoitos.png"
+   "file": "piscinas-naturais-dos-biscoitos.png",
+   "lat": 38.80249,
+   "lng": -27.25728,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Miradouro da Serra do Cume",
@@ -5785,7 +6625,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 354,
-   "file": "miradouro-da-serra-do-cume.png"
+   "file": "miradouro-da-serra-do-cume.png",
+   "lat": 38.7126,
+   "lng": -27.11405,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pico Island Vineyard Culture",
@@ -5836,7 +6680,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 357,
-   "file": "marina-da-horta.png"
+   "file": "marina-da-horta.png",
+   "lat": 38.53111,
+   "lng": -28.62611,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Peter Café Sport",
@@ -5851,7 +6699,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 358,
-   "file": "peter-cafe-sport.png"
+   "file": "peter-cafe-sport.png",
+   "lat": 38.52961,
+   "lng": -28.62676,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Capelinhos volcano",
@@ -5885,7 +6737,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 360,
-   "file": "caldeira-do-faial.png"
+   "file": "caldeira-do-faial.png",
+   "lat": 38.5854,
+   "lng": -28.7135,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fajã dos Cubres",
@@ -5900,7 +6756,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 361,
-   "file": "faja-dos-cubres.png"
+   "file": "faja-dos-cubres.png",
+   "lat": 38.6475,
+   "lng": -27.98817,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fajã da Caldeira de Santo Cristo",
@@ -5915,7 +6775,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 362,
-   "file": "faja-da-caldeira-de-santo-cristo.png"
+   "file": "faja-da-caldeira-de-santo-cristo.png",
+   "lat": 38.62471,
+   "lng": -27.9287,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Poço da Alagoinha",
@@ -5930,7 +6794,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 363,
-   "file": "poco-da-alagoinha.png"
+   "file": "poco-da-alagoinha.png",
+   "lat": 39.4369,
+   "lng": -31.23861,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rocha dos Bordões",
@@ -5963,7 +6831,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 365,
-   "file": "caldeirao-do-corvo.png"
+   "file": "caldeirao-do-corvo.png",
+   "lat": 39.69971,
+   "lng": -31.1123,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Furna do Enxofre",
@@ -5978,7 +6850,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 366,
-   "file": "furna-do-enxofre.png"
+   "file": "furna-do-enxofre.png",
+   "lat": 39.02447,
+   "lng": -27.97242,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Barreiro da Faneca",
@@ -5993,7 +6869,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 367,
-   "file": "barreiro-da-faneca.png"
+   "file": "barreiro-da-faneca.png",
+   "lat": 37.0001,
+   "lng": -25.1221,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baía de S. Lourenço",
@@ -6026,7 +6906,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 369,
-   "file": "praia-dos-mosteiros.png"
+   "file": "praia-dos-mosteiros.png",
+   "lat": 37.88772,
+   "lng": -25.82377,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Salto do Prego",
@@ -6041,7 +6925,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 370,
-   "file": "salto-do-prego.png"
+   "file": "salto-do-prego.png",
+   "lat": 37.76059,
+   "lng": -25.19683,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia de Santa Bárbara",
@@ -6056,7 +6944,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 371,
-   "file": "praia-de-santa-barbara.png"
+   "file": "praia-de-santa-barbara.png",
+   "lat": 37.81665,
+   "lng": -25.54878,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cathedral of Angra do Heroísmo",
@@ -6090,7 +6982,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 373,
-   "file": "museu-dos-baleeiros.png"
+   "file": "museu-dos-baleeiros.png",
+   "lat": 38.39631,
+   "lng": -28.25342,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arcos do Cachorro",
@@ -6105,7 +7001,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 374,
-   "file": "arcos-do-cachorro.png"
+   "file": "arcos-do-cachorro.png",
+   "lat": 38.55601,
+   "lng": -28.44681,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monte da Guia",
@@ -6120,7 +7020,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 375,
-   "file": "monte-da-guia.png"
+   "file": "monte-da-guia.png",
+   "lat": 38.51996,
+   "lng": -28.62405,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praia de Porto Pim",
@@ -6135,7 +7039,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 376,
-   "file": "praia-de-porto-pim.png"
+   "file": "praia-de-porto-pim.png",
+   "lat": 38.52483,
+   "lng": -28.62576,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Velas",
@@ -6150,7 +7058,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 377,
-   "file": "velas.png"
+   "file": "velas.png",
+   "lat": 38.67975,
+   "lng": -28.2053,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Poça Simão Dias",
@@ -6165,7 +7077,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 378,
-   "file": "poca-simao-dias.png"
+   "file": "poca-simao-dias.png",
+   "lat": 38.67898,
+   "lng": -28.05354,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fajã Grande",
@@ -6180,7 +7096,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 379,
-   "file": "faja-grande.png"
+   "file": "faja-grande.png",
+   "lat": 39.45405,
+   "lng": -31.26232,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cascata do Poço do Bacalhau",
@@ -6195,7 +7115,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 380,
-   "file": "cascata-do-poco-do-bacalhau.png"
+   "file": "cascata-do-poco-do-bacalhau.png",
+   "lat": 39.45836,
+   "lng": -31.25571,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vila do Corvo",
@@ -6210,7 +7134,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 381,
-   "file": "vila-do-corvo.png"
+   "file": "vila-do-corvo.png",
+   "lat": 39.67324,
+   "lng": -31.11371,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Termas do Carapacho",
@@ -6225,7 +7153,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 382,
-   "file": "termas-do-carapacho.png"
+   "file": "termas-do-carapacho.png",
+   "lat": 39.01281,
+   "lng": -27.95943,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

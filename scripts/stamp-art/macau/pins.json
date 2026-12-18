@@ -1,0 +1,103 @@
+{
+"guia-fortress-and-lighthouse": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"leal-senado-building": {
+"lat": 22.19333,
+"lng": 113.53944,
+"qid": "Q3181816",
+"src": "wikidata",
+"label": "Leal Senado Building"
+},
+"mandarins-house": {
+"lat": 22.18856,
+"lng": 113.53436,
+"qid": "Q6757684",
+"src": "wikidata",
+"label": "Mandarin's House"
+},
+"lou-lim-ieoc-garden": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"st-lawrences-church": {
+"lat": 22.19067,
+"lng": 113.53676,
+"qid": null,
+"src": "osm",
+"label": "聖老楞佐堂 Igreja de S. Lourenço, 意那韶白的士打巷(鵝眉橫街) Travessa de Inacio Baptista, 下環 Prai"
+},
+"nam-van-lake": {
+"lat": 22.18634,
+"lng": 113.54208,
+"qid": null,
+"src": "osm",
+"label": "南灣湖 Lago Nam Van, 大堂區 Sé, 澳門 Macau, 中国"
+},
+"rua-do-cunha": {
+"lat": 22.15359,
+"lng": 113.55697,
+"qid": null,
+"src": "osm",
+"label": "官也街 Rua do Cunha, 氹仔舊城區 Vila de Taipa, 松樹尾 Chun Su Mei, 嘉模堂區 Nossa Senhora do Ca"
+},
+"our-lady-of-carmel-church": {
+"lat": 22.1535,
+"lng": 113.55878,
+"qid": null,
+"src": "osm",
+"label": "嘉模聖母堂 Igreja de Nossa Senhora do Carmo, 嘉路士米耶馬路 Avenida de Carlos da Maia, 氹仔舊城區"
+},
+"pak-tai-temple-taipa": {
+"lat": 22.15266,
+"lng": 113.55568,
+"qid": null,
+"src": "osm",
+"label": "北帝廟 Templo Pak Tai, S/N, 客商街 Rua dos Negociantes, 氹仔舊城區 Vila de Taipa, 松樹尾 Chun "
+},
+"taipa-grande-trail": {
+"lat": 22.15581,
+"lng": 113.5655,
+"qid": null,
+"src": "osm",
+"label": "大潭山環山徑 Trilho da Taipa Grande, 氹仔舊城區 Vila de Taipa, 松樹尾 Chun Su Mei, 嘉模堂區 Nossa "
+},
+"the-parisian-macao": {
+"lat": 22.14363,
+"lng": 113.56168,
+"qid": null,
+"src": "osm",
+"label": "澳門巴黎人 The Parisian Macau, 路氹城大馬路 Avenida de Cotai, 聖母灣 Baía de Nossa Senhora da "
+},
+"the-londoner-macao": {
+"lat": 22.14581,
+"lng": 113.56534,
+"qid": null,
+"src": "osm",
+"label": "澳門倫敦人 The Londoner Macao, 永進大馬路 Avenida do Progresso, 聖母灣 Baía de Nossa Senhora "
+},
+"chapel-of-st-francis-xavier": {
+"lat": 22.11692,
+"lng": 113.55146,
+"qid": null,
+"src": "osm",
+"label": "路環聖方濟各聖堂 Igreja de São Francisco Xavier, 計單奴街 Rua do Caetano, 竹灣 Cheoc Van, 田畔村 "
+},
+"lord-stows-bakery": {
+"lat": 22.1182,
+"lng": 113.55133,
+"qid": null,
+"src": "osm",
+"label": "安德魯餅店 Padaria de Lord Stow, 戴紳禮街 Rua do Tássara, 聯生工業邨 Plano de Concórdia, 田畔村 P"
+},
+"coloane-trail": {
+"lat": 22.11672,
+"lng": 113.56416,
+"qid": null,
+"src": "osm",
+"label": "路環步行徑 Trilho de Coloane, 竹灣 Cheoc Van, 平民村 Bairro das Missões, 黑沙村 Povoação Hác "
+}
+}

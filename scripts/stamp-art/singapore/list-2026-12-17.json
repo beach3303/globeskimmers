@@ -86,7 +86,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 4,
-   "file": "supertree-grove.png"
+   "file": "supertree-grove.png",
+   "lat": 1.282,
+   "lng": 103.86394,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cloud Forest",
@@ -101,7 +105,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 5,
-   "file": "cloud-forest.png"
+   "file": "cloud-forest.png",
+   "lat": 1.28384,
+   "lng": 103.86543,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Singapore Flyer",
@@ -172,7 +180,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "flower-dome.png"
+   "file": "flower-dome.png",
+   "lat": 1.28384,
+   "lng": 103.86543,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marina Bay Sands SkyPark Observation Deck",
@@ -391,7 +403,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "the-fullerton-hotel.png"
+   "file": "the-fullerton-hotel.png",
+   "lat": 1.2862,
+   "lng": 103.85307,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lau Pa Sat",
@@ -406,7 +422,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 22,
-   "file": "lau-pa-sat.png"
+   "file": "lau-pa-sat.png",
+   "lat": 1.28062,
+   "lng": 103.85048,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Peranakan Museum",
@@ -648,7 +668,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 35,
-   "file": "maxwell-food-centre.png"
+   "file": "maxwell-food-centre.png",
+   "lat": 1.2806,
+   "lng": 103.84404,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chinatown Complex Food Centre",
@@ -663,7 +687,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 36,
-   "file": "chinatown-complex-food-centre.png"
+   "file": "chinatown-complex-food-centre.png",
+   "lat": 1.27662,
+   "lng": 103.84316,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ann Siang Hill",
@@ -714,7 +742,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "tiong-bahru.png"
+   "file": "tiong-bahru.png",
+   "lat": 1.28388,
+   "lng": 103.83139,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tanjong Pagar Railway Station",
@@ -782,7 +814,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 43,
-   "file": "keong-saik-road.png"
+   "file": "keong-saik-road.png",
+   "lat": 1.2811,
+   "lng": 103.84182,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baba House",
@@ -891,7 +927,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 49,
-   "file": "tekka-centre.png"
+   "file": "tekka-centre.png",
+   "lat": 1.30619,
+   "lng": 103.85061,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "House of Tan Teng Niah",
@@ -906,7 +946,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "house-of-tan-teng-niah.png"
+   "file": "house-of-tan-teng-niah.png",
+   "lat": 1.30706,
+   "lng": 103.85093,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mustafa Centre",
@@ -921,7 +965,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "mustafa-centre.png"
+   "file": "mustafa-centre.png",
+   "lat": 1.31012,
+   "lng": 103.85532,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Deepavali Light-Up",
@@ -951,7 +999,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "kampong-glam.png"
+   "file": "kampong-glam.png",
+   "lat": 1.30226,
+   "lng": 103.85969,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Haji Lane",
@@ -967,7 +1019,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 54,
-   "file": "haji-lane.png"
+   "file": "haji-lane.png",
+   "lat": 1.30155,
+   "lng": 103.85847,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arab Street",
@@ -982,7 +1038,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "arab-street.png"
+   "file": "arab-street.png",
+   "lat": 1.30146,
+   "lng": 103.85896,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bugis Street",
@@ -997,7 +1057,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 56,
-   "file": "bugis-street.png"
+   "file": "bugis-street.png",
+   "lat": 1.29963,
+   "lng": 103.85556,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kwan Im Thong Hood Cho Temple",
@@ -1030,7 +1094,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "sakya-muni-buddha-gaya-temple.png"
+   "file": "sakya-muni-buddha-gaya-temple.png",
+   "lat": 1.31504,
+   "lng": 103.85697,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Malay Heritage Centre",
@@ -1158,7 +1226,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "emerald-hill.png"
+   "file": "emerald-hill.png",
+   "lat": 1.30161,
+   "lng": 103.83915,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Christmas on A Great Street (Orchard Road Light-Up)",
@@ -1188,7 +1260,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "newton-food-centre.png"
+   "file": "newton-food-centre.png",
+   "lat": 1.31208,
+   "lng": 103.83929,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dempsey Hill",
@@ -1203,7 +1279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "dempsey-hill.png"
+   "file": "dempsey-hill.png",
+   "lat": 1.3045,
+   "lng": 103.81006,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Clarke Quay",
@@ -1235,7 +1315,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "singapore-river.png"
+   "file": "singapore-river.png",
+   "lat": 1.29011,
+   "lng": 103.84121,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Boat Quay",
@@ -1250,7 +1334,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "boat-quay.png"
+   "file": "boat-quay.png",
+   "lat": 1.28617,
+   "lng": 103.84996,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Singapore River Bumboat Cruise",
@@ -1265,7 +1353,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "singapore-river-bumboat-cruise.png"
+   "file": "singapore-river-bumboat-cruise.png",
+   "lat": 1.28649,
+   "lng": 103.84968,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Robertson Quay",
@@ -1280,7 +1372,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 73,
-   "file": "robertson-quay.png"
+   "file": "robertson-quay.png",
+   "lat": 1.29129,
+   "lng": 103.83706,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sri Thendayuthapani Temple",
@@ -1295,7 +1391,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "sri-thendayuthapani-temple.png"
+   "file": "sri-thendayuthapani-temple.png",
+   "lat": 1.29436,
+   "lng": 103.84309,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sentosa Island",
@@ -1385,7 +1485,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "palawan-beach.png"
+   "file": "palawan-beach.png",
+   "lat": 1.24595,
+   "lng": 103.82536,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort Siloso",
@@ -1474,7 +1578,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "singapore-cable-car.png"
+   "file": "singapore-cable-car.png",
+   "lat": 1.26337,
+   "lng": 103.81854,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Resorts World Sentosa",
@@ -1489,7 +1597,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "resorts-world-sentosa.png"
+   "file": "resorts-world-sentosa.png",
+   "lat": 1.25575,
+   "lng": 103.82123,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Southernmost Point of Continental Asia",
@@ -1504,7 +1616,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "southernmost-point-of-continental-asia.png"
+   "file": "southernmost-point-of-continental-asia.png",
+   "lat": 1.24796,
+   "lng": 103.82143,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort Siloso Skywalk",
@@ -1519,7 +1635,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "fort-siloso-skywalk.png"
+   "file": "fort-siloso-skywalk.png",
+   "lat": 1.25852,
+   "lng": 103.8098,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jewel Changi Rain Vortex",
@@ -1571,7 +1691,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "katong.png"
+   "file": "katong.png",
+   "lat": 1.30726,
+   "lng": 103.90233,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Joo Chiat Road",
@@ -1586,7 +1710,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "joo-chiat-road.png"
+   "file": "joo-chiat-road.png",
+   "lat": 1.30466,
+   "lng": 103.90592,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koon Seng Road Shophouses",
@@ -1601,7 +1729,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "koon-seng-road-shophouses.png"
+   "file": "koon-seng-road-shophouses.png",
+   "lat": 1.31,
+   "lng": 103.90215,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Changi Chapel and Museum",
@@ -1634,7 +1766,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 94,
-   "file": "geylang-serai-market.png"
+   "file": "geylang-serai-market.png",
+   "lat": 1.31675,
+   "lng": 103.89822,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hari Raya Light-Up",
@@ -1649,7 +1785,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 95,
-   "file": "hari-raya-light-up.png"
+   "file": "hari-raya-light-up.png",
+   "lat": 1.35402,
+   "lng": 103.83816,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Old Airport Road Food Centre",
@@ -1664,7 +1804,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "old-airport-road-food-centre.png"
+   "file": "old-airport-road-food-centre.png",
+   "lat": 1.30827,
+   "lng": 103.88586,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Changi Beach",
@@ -1698,7 +1842,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "changi-village.png"
+   "file": "changi-village.png",
+   "lat": 1.38966,
+   "lng": 103.98808,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pasir Ris Park",
@@ -1822,7 +1970,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "treetop-walk.png"
+   "file": "treetop-walk.png",
+   "lat": 1.36089,
+   "lng": 103.80917,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kong Meng San Phor Kark See Monastery",
@@ -1930,7 +2082,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "lian-shan-shuang-lin-monastery.png"
+   "file": "lian-shan-shuang-lin-monastery.png",
+   "lat": 1.33023,
+   "lng": 103.85744,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Toa Payoh Dragon Playground",
@@ -1945,7 +2101,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "toa-payoh-dragon-playground.png"
+   "file": "toa-payoh-dragon-playground.png",
+   "lat": 1.33199,
+   "lng": 103.85433,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kampong Lorong Buangkok",
@@ -1978,7 +2138,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "rainforest-wild-asia.png"
+   "file": "rainforest-wild-asia.png",
+   "lat": 1.40444,
+   "lng": 103.78522,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Punggol Waterway Park",
@@ -1993,7 +2157,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "punggol-waterway-park.png"
+   "file": "punggol-waterway-park.png",
+   "lat": 1.40941,
+   "lng": 103.90746,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bishan-Ang Mo Kio Park",
@@ -2008,7 +2176,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "bishan-ang-mo-kio-park.png"
+   "file": "bishan-ang-mo-kio-park.png",
+   "lat": 1.36525,
+   "lng": 103.83637,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sun Yat Sen Nanyang Memorial Hall",
@@ -2060,7 +2232,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "jurong-lake-gardens.png"
+   "file": "jurong-lake-gardens.png",
+   "lat": 1.33456,
+   "lng": 103.72727,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chinese Garden and Japanese Garden",
@@ -2151,7 +2327,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "henderson-waves.png"
+   "file": "henderson-waves.png",
+   "lat": 1.27605,
+   "lng": 103.81541,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Southern Ridges",
@@ -2183,7 +2363,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "holland-village.png"
+   "file": "holland-village.png",
+   "lat": 1.3126,
+   "lng": 103.79713,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rail Corridor",
@@ -2198,7 +2382,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "rail-corridor.png"
+   "file": "rail-corridor.png",
+   "lat": 1.34048,
+   "lng": 103.7794,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Little Guilin",
@@ -2213,7 +2401,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "little-guilin.png"
+   "file": "little-guilin.png",
+   "lat": 1.35606,
+   "lng": 103.75408,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Labrador Nature Reserve",
@@ -2228,7 +2420,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "labrador-nature-reserve.png"
+   "file": "labrador-nature-reserve.png",
+   "lat": 1.26615,
+   "lng": 103.80274,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Reflections at Bukit Chandu",
@@ -2280,7 +2476,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "chek-jawa-wetlands.png"
+   "file": "chek-jawa-wetlands.png",
+   "lat": 1.40869,
+   "lng": 103.99077,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St John's Island",
@@ -2295,7 +2495,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "st-johns-island.png"
+   "file": "st-johns-island.png",
+   "lat": 1.22231,
+   "lng": 103.84869,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lazarus Island",
@@ -2310,7 +2514,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "lazarus-island.png"
+   "file": "lazarus-island.png",
+   "lat": 1.22824,
+   "lng": 103.85175,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kusu Island",
@@ -2325,7 +2533,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "kusu-island.png"
+   "file": "kusu-island.png",
+   "lat": 1.22311,
+   "lng": 103.8612,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Coney Island Park",
@@ -2340,7 +2552,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "coney-island-park.png"
+   "file": "coney-island-park.png",
+   "lat": 1.41621,
+   "lng": 103.91521,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sisters' Islands Marine Park",
@@ -2355,7 +2571,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "sisters-islands-marine-park.png"
+   "file": "sisters-islands-marine-park.png",
+   "lat": 1.21497,
+   "lng": 103.83374,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

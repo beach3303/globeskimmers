@@ -1,0 +1,1039 @@
+{
+"al-muizz-street": {
+"lat": 30.04931,
+"lng": 31.26117,
+"qid": null,
+"src": "photon",
+"label": "Monuments of al-Muizz li-Din Allah Street"
+},
+"coptic-quarter-of-old-cairo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tahrir-square": {
+"lat": 30.04439,
+"lng": 31.23575,
+"qid": null,
+"src": "photon",
+"label": "El Tahrir Square"
+},
+"bab-zuwayla": {
+"lat": 30.04583,
+"lng": 31.23959,
+"qid": null,
+"src": "photon",
+"label": "Bab al Luq"
+},
+"bayt-al-suhaymi": {
+"lat": 30.05236,
+"lng": 31.26247,
+"qid": null,
+"src": "photon",
+"label": "Bayt Al-Suhaymi"
+},
+"manial-palace": {
+"lat": 30.02742,
+"lng": 31.22905,
+"qid": null,
+"src": "photon",
+"label": "Manial Palace and Museum"
+},
+"zamalek": {
+"lat": 30.06299,
+"lng": 31.21963,
+"qid": null,
+"src": "photon",
+"label": "Zamalek"
+},
+"nile-corniche": {
+"lat": 30.04369,
+"lng": 31.22983,
+"qid": null,
+"src": "photon",
+"label": "Qasr El-Nile Bridge (The Nile Castle Bridge)"
+},
+"felucca-ride-on-the-nile-at-cairo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nilometer-of-roda-island": {
+"lat": 30.00693,
+"lng": 31.225,
+"qid": null,
+"src": "photon",
+"label": "Nilometer in Rhoda Island"
+},
+"wekalet-el-ghouri": {
+"lat": 30.04566,
+"lng": 31.26087,
+"qid": null,
+"src": "photon",
+"label": "Wekalat El Sultan Al-Ghoury"
+},
+"cave-church-of-st-simon-the-tanner": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"st-marks-coptic-orthodox-cathedral": {
+"lat": 30.05706,
+"lng": 31.24874,
+"qid": null,
+"src": "photon",
+"label": "Saint Mark's Coptic Orthodox Cathedral in Azbakeya"
+},
+"sayyida-zeinab-mosque": {
+"lat": 30.0316,
+"lng": 31.2421,
+"qid": null,
+"src": "photon",
+"label": "El-Sayeda Zeinab Mosque"
+},
+"iconic-tower": {
+"lat": 30.01271,
+"lng": 31.69385,
+"qid": null,
+"src": "photon",
+"label": "The Iconic Tower"
+},
+"grand-mosque-of-egypt": {
+"lat": 29.99877,
+"lng": 31.75591,
+"qid": null,
+"src": "photon",
+"label": "The Grand Misr Mosque"
+},
+"bab-al-futuh": {
+"lat": 30.04583,
+"lng": 31.23959,
+"qid": null,
+"src": "photon",
+"label": "Bab al Luq"
+},
+"qaitbay-mosque-and-mausoleum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"umm-kulthum-museum": {
+"lat": 30.06409,
+"lng": 31.21572,
+"qid": null,
+"src": "photon",
+"label": "Umm Kulthum"
+},
+"wadi-degla-protectorate": {
+"lat": 29.9394,
+"lng": 31.394,
+"qid": null,
+"src": "photon",
+"label": "Wadi Degla Protectorate Area"
+},
+"great-pyramid-of-khufu": {
+"lat": 29.97916,
+"lng": 31.13421,
+"qid": null,
+"src": "photon",
+"label": "Great Pyramid of Giza"
+},
+"memphis-open-air-museum": {
+"lat": 29.84954,
+"lng": 31.25512,
+"qid": null,
+"src": "photon",
+"label": "Mit Rahina Museum"
+},
+"serapeum-of-saqqara": {
+"lat": 29.86819,
+"lng": 31.21494,
+"qid": null,
+"src": "photon",
+"label": "Pyramid of Unas"
+},
+"imhotep-museum": {
+"lat": 29.86925,
+"lng": 31.2173,
+"qid": null,
+"src": "photon",
+"label": "Imhotep Temple"
+},
+"mastaba-of-ti": {
+"lat": 29.87759,
+"lng": 31.21192,
+"qid": null,
+"src": "photon",
+"label": "Mastaba of Ti"
+},
+"mastaba-of-mereruka": {
+"lat": 29.88331,
+"lng": 31.21666,
+"qid": null,
+"src": "photon",
+"label": "Mastaba of Meruduka"
+},
+"abusir-pyramids": {
+"lat": 29.89861,
+"lng": 31.20167,
+"qid": null,
+"src": "photon",
+"label": "Unfinished Pyramid of Abusir"
+},
+"dream-park": {
+"lat": 29.95355,
+"lng": 31.04352,
+"qid": null,
+"src": "photon",
+"label": "Al Fardous City For Armed Forces Officers"
+},
+"alexandria-corniche": {
+"lat": 31.26163,
+"lng": 29.98374,
+"qid": null,
+"src": "photon",
+"label": "Hilton Alexandria Corniche"
+},
+"stanley-bridge": {
+"lat": 31.23505,
+"lng": 29.94856,
+"qid": null,
+"src": "photon",
+"label": "Stanley Bridge"
+},
+"el-alamein-war-cemetery": {
+"lat": 30.8376,
+"lng": 28.94674,
+"qid": null,
+"src": "photon",
+"label": "El-Alamein War Cemetery"
+},
+"marsa-matruh": {
+"lat": 31.35286,
+"lng": 27.23953,
+"qid": null,
+"src": "photon",
+"label": "Marsa Matruh"
+},
+"cleopatras-beach": {
+"lat": 31.37381,
+"lng": 27.1906,
+"qid": null,
+"src": "photon",
+"label": "Cleopatra Beach"
+},
+"agiba-beach": {
+"lat": 31.41429,
+"lng": 27.00624,
+"qid": null,
+"src": "photon",
+"label": "Agiba Beach"
+},
+"st-marks-cathedral-of-alexandria": {
+"lat": 31.19841,
+"lng": 29.89963,
+"qid": null,
+"src": "photon",
+"label": "Saint Mark's Cathedral"
+},
+"mamoura-beach": {
+"lat": 31.27014,
+"lng": 30.02571,
+"qid": null,
+"src": "photon",
+"label": "Al Mamoura Psychiatric Hospital"
+},
+"abu-qir": {
+"lat": 31.3203,
+"lng": 30.0642,
+"qid": null,
+"src": "photon",
+"label": "Abu Qir"
+},
+"rommels-cave-museum": {
+"lat": 31.36562,
+"lng": 27.24843,
+"qid": null,
+"src": "photon",
+"label": "Rommel Cave Museum"
+},
+"marina-el-alamein-archaeological-site": {
+"lat": 30.82434,
+"lng": 29.01103,
+"qid": null,
+"src": "photon",
+"label": "Marina el-Alamein"
+},
+"sidi-abdel-rahman-beach": {
+"lat": 30.95178,
+"lng": 28.80175,
+"qid": null,
+"src": "photon",
+"label": "Marseilia Beach 4"
+},
+"rosetta-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"fort-qaitbay-of-rosetta": {
+"lat": 31.21368,
+"lng": 29.88541,
+"qid": null,
+"src": "photon",
+"label": "Citadel of Qaitbay"
+},
+"wadi-el-natrun-monasteries": {
+"lat": 30.33777,
+"lng": 30.3093,
+"qid": null,
+"src": "photon",
+"label": "Wadi El Natroun Monestaries Road"
+},
+"nile-barrages-at-el-qanater": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sayyid-ahmad-al-badawi-mosque": {
+"lat": 30.78394,
+"lng": 30.99837,
+"qid": null,
+"src": "photon",
+"label": "Al Ahmadi Mosque Street"
+},
+"ras-el-bar": {
+"lat": 31.52732,
+"lng": 31.84374,
+"qid": null,
+"src": "photon",
+"label": "Ras El Bar"
+},
+"lake-burullus": {
+"lat": 31.48,
+"lng": 30.82439,
+"qid": null,
+"src": "photon",
+"label": "Lake Burullus"
+},
+"baltim-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"suez-canal-at-ismailia": {
+"lat": 30.59261,
+"lng": 32.2925,
+"qid": null,
+"src": "photon",
+"label": "Suez Canal Authority Stadium"
+},
+"ain-sokhna": {
+"lat": 29.63961,
+"lng": 32.30574,
+"qid": null,
+"src": "photon",
+"label": "Ain Sokhna"
+},
+"port-said-old-quarter": {
+"lat": 31.24817,
+"lng": 32.28633,
+"qid": null,
+"src": "photon",
+"label": "Old Industrial Housing"
+},
+"port-said-military-museum": {
+"lat": 31.27012,
+"lng": 32.3,
+"qid": null,
+"src": "photon",
+"label": "Port Saïd Military Museum"
+},
+"port-fouad-ferry": {
+"lat": 31.15713,
+"lng": 32.31592,
+"qid": null,
+"src": "photon",
+"label": "Second Port Fouad"
+},
+"ismailia-museum": {
+"lat": 30.59013,
+"lng": 32.27327,
+"qid": null,
+"src": "photon",
+"label": "Suez Canal Museum"
+},
+"lake-timsah": {
+"lat": 30.56964,
+"lng": 32.29314,
+"qid": null,
+"src": "photon",
+"label": "Lake Timsah"
+},
+"great-bitter-lake": {
+"lat": 30.32317,
+"lng": 32.38157,
+"qid": null,
+"src": "photon",
+"label": "Great Bitter Lake"
+},
+"mount-sinai": {
+"lat": 28.53881,
+"lng": 33.97518,
+"qid": null,
+"src": "photon",
+"label": "Mount Sinai"
+},
+"naama-bay": {
+"lat": 27.91326,
+"lng": 34.32666,
+"qid": null,
+"src": "photon",
+"label": "Naama Bay"
+},
+"dahab": {
+"lat": 28.49636,
+"lng": 34.51457,
+"qid": null,
+"src": "photon",
+"label": "Dahab"
+},
+"colored-canyon": {
+"lat": 29.13798,
+"lng": 34.59496,
+"qid": null,
+"src": "photon",
+"label": "Colored Canyon trail end"
+},
+"sharm-old-market": {
+"lat": 27.86334,
+"lng": 34.3104,
+"qid": null,
+"src": "photon",
+"label": "El Market"
+},
+"ss-thistlegorm-wreck": {
+"lat": 27.81409,
+"lng": 33.92005,
+"qid": null,
+"src": "photon",
+"label": "SS Thistlegorm"
+},
+"abu-galum-protected-area": {
+"lat": 29.02624,
+"lng": 34.67963,
+"qid": null,
+"src": "photon",
+"label": "Abu Galum Protectorate"
+},
+"sharks-bay": {
+"lat": 27.95115,
+"lng": 34.38116,
+"qid": null,
+"src": "photon",
+"label": "Shark's Bay"
+},
+"ras-um-sid": {
+"lat": 27.84823,
+"lng": 34.3104,
+"qid": null,
+"src": "photon",
+"label": "Ras Um Sid"
+},
+"sharm-el-sheikh-museum": {
+"lat": 27.90748,
+"lng": 34.31881,
+"qid": null,
+"src": "photon",
+"label": "King Tut Museum"
+},
+"nabq-protected-area": {
+"lat": 27.96419,
+"lng": 34.39915,
+"qid": null,
+"src": "photon",
+"label": "Concorde el Salam. Front area"
+},
+"blue-lagoon-of-dahab": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nuweiba": {
+"lat": 28.9675,
+"lng": 34.64972,
+"qid": null,
+"src": "photon",
+"label": "Nuweiba al Muzeinah"
+},
+"ras-shaitan": {
+"lat": 29.13227,
+"lng": 34.68411,
+"qid": null,
+"src": "photon",
+"label": "Ras el Shatten"
+},
+"taba": {
+"lat": 29.49282,
+"lng": 34.89237,
+"qid": null,
+"src": "photon",
+"label": "Taba"
+},
+"fjord-bay": {
+"lat": 29.43315,
+"lng": 34.82904,
+"qid": null,
+"src": "photon",
+"label": "Egupt fjord"
+},
+"mount-catherine": {
+"lat": 28.50943,
+"lng": 33.95536,
+"qid": null,
+"src": "photon",
+"label": "Mount Catherine"
+},
+"sinai-trail": {
+"lat": 28.55684,
+"lng": 33.94393,
+"qid": null,
+"src": "photon",
+"label": "Hiking in Sinai trails"
+},
+"hammam-pharaon": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ras-sudr": {
+"lat": 29.59607,
+"lng": 32.72928,
+"qid": null,
+"src": "photon",
+"label": "Ras Sudr"
+},
+"springs-of-moses": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"el-arish-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hurghada": {
+"lat": 27.22256,
+"lng": 33.83071,
+"qid": null,
+"src": "photon",
+"label": "Hurghada"
+},
+"downtown-el-gouna": {
+"lat": 27.39695,
+"lng": 33.67494,
+"qid": null,
+"src": "photon",
+"label": "El Gouna Pharmacy"
+},
+"marsa-alam": {
+"lat": 25.06999,
+"lng": 34.89382,
+"qid": null,
+"src": "photon",
+"label": "Marsa Alam"
+},
+"hurghada-marina": {
+"lat": 27.22611,
+"lng": 33.84254,
+"qid": null,
+"src": "photon",
+"label": "Marina Hurghada"
+},
+"hurghada-grand-aquarium": {
+"lat": 27.13399,
+"lng": 33.82178,
+"qid": null,
+"src": "photon",
+"label": "Hurghada Grand Aquarium"
+},
+"orange-bay": {
+"lat": 27.20909,
+"lng": 33.92504,
+"qid": null,
+"src": "photon",
+"label": "Orange Bay"
+},
+"abu-dabbab-beach": {
+"lat": 25.33861,
+"lng": 34.73969,
+"qid": null,
+"src": "photon",
+"label": "Mersa Abu Dabbab"
+},
+"sharm-el-luli": {
+"lat": 24.55423,
+"lng": 35.14554,
+"qid": null,
+"src": "photon",
+"label": "Sharm El Luli"
+},
+"wadi-el-gemal-national-park": {
+"lat": 24.58944,
+"lng": 35.12004,
+"qid": null,
+"src": "photon",
+"label": "Wadi El-Gemal - Hamata National Park"
+},
+"sataya-dolphin-house": {
+"lat": 24.97889,
+"lng": 34.99424,
+"qid": null,
+"src": "photon",
+"label": "Shaab Samadai, Dolphin House (Dive Spot)"
+},
+"elphinstone-reef": {
+"lat": 24.87638,
+"lng": 34.98383,
+"qid": null,
+"src": "photon",
+"label": "Sentido Reef Oasis Suakin"
+},
+"monastery-of-saint-paul-the-anchorite": {
+"lat": 28.84722,
+"lng": 32.55056,
+"qid": "Q488773",
+"src": "wikidata",
+"label": "Monastery of Saint Paul the Anchorite"
+},
+"el-dahar": {
+"lat": 27.22583,
+"lng": 33.84749,
+"qid": null,
+"src": "photon",
+"label": "El Mina (wreck)"
+},
+"sahl-hasheesh": {
+"lat": 27.031,
+"lng": 33.883,
+"qid": null,
+"src": "photon",
+"label": "SUBEX Sahl Hasheesh"
+},
+"makadi-bay": {
+"lat": 26.99254,
+"lng": 33.84892,
+"qid": null,
+"src": "photon",
+"label": "Green Village Resort Makadi Bay"
+},
+"soma-bay": {
+"lat": 26.83537,
+"lng": 33.94206,
+"qid": null,
+"src": "photon",
+"label": "Soma Bay"
+},
+"mahmya-beach": {
+"lat": 27.18264,
+"lng": 33.95989,
+"qid": null,
+"src": "photon",
+"label": "Mahmya"
+},
+"hurghada-sand-city": {
+"lat": 27.09954,
+"lng": 33.82302,
+"qid": null,
+"src": "photon",
+"label": "Sand City Museum"
+},
+"abu-tig-marina": {
+"lat": 27.40802,
+"lng": 33.67667,
+"qid": null,
+"src": "photon",
+"label": "Abu Tig Marina"
+},
+"quseir-ottoman-fort": {
+"lat": 30.03823,
+"lng": 31.20863,
+"qid": null,
+"src": "photon",
+"label": "Asad Ebn el foraat"
+},
+"brothers-islands": {
+"lat": 26.302,
+"lng": 34.86307,
+"qid": null,
+"src": "photon",
+"label": "Brothers Islands Reserve"
+},
+"hamata-islands": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"shalateen-camel-market": {
+"lat": 30.1495,
+"lng": 30.99562,
+"qid": null,
+"src": "photon",
+"label": "Camel Market"
+},
+"wadi-al-hitan": {
+"lat": 29.24192,
+"lng": 30.19336,
+"qid": null,
+"src": "photon",
+"label": "Wadi Al Hitan Trail"
+},
+"wadi-el-rayan-waterfalls": {
+"lat": 29.2338,
+"lng": 30.42677,
+"qid": null,
+"src": "photon",
+"label": "Wadi al Rayan"
+},
+"lake-qarun": {
+"lat": 29.60708,
+"lng": 30.60629,
+"qid": null,
+"src": "photon",
+"label": "Lake Qarun Protectorate"
+},
+"tunis-village": {
+"lat": 29.39997,
+"lng": 30.48938,
+"qid": null,
+"src": "photon",
+"label": "Tunis Village"
+},
+"magic-lake": {
+"lat": 29.16617,
+"lng": 30.35115,
+"qid": null,
+"src": "photon",
+"label": "Magic Lake"
+},
+"fayoum-waterwheels": {
+"lat": 29.31854,
+"lng": 30.84024,
+"qid": null,
+"src": "photon",
+"label": "Al-Fayoum Stadium"
+},
+"tell-el-amarna": {
+"lat": 27.6621,
+"lng": 30.90541,
+"qid": null,
+"src": "photon",
+"label": "Tell El-Amarna Tombs"
+},
+"tuna-el-gebel": {
+"lat": 27.74171,
+"lng": 30.7044,
+"qid": null,
+"src": "photon",
+"label": "Tuna el-Gebel necropolis"
+},
+"monastery-of-the-virgin-mary-at-gabal-al-tayr": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"monastery-of-the-virgin-mary-at-durunka": {
+"lat": 28.55832,
+"lng": 33.95099,
+"qid": null,
+"src": "photon",
+"label": "Monastery of the Virgin Mary"
+},
+"al-muharraq-monastery": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lahun-pyramid": {
+"lat": 29.23623,
+"lng": 30.97093,
+"qid": null,
+"src": "photon",
+"label": "Pyramid of al Lahun"
+},
+"qasr-qarun-temple": {
+"lat": 29.40582,
+"lng": 30.41827,
+"qid": null,
+"src": "photon",
+"label": "Qasr Qarun Temple"
+},
+"hermopolis-magna": {
+"lat": 27.78146,
+"lng": 30.80415,
+"qid": null,
+"src": "photon",
+"label": "Hermopolis Magna"
+},
+"mallawi-museum": {
+"lat": 27.73194,
+"lng": 30.84111,
+"qid": null,
+"src": "photon",
+"label": "Mallawi"
+},
+"meir-tombs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"temple-of-ramesses-ii-at-abydos": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sohag-national-museum": {
+"lat": 26.56127,
+"lng": 31.70635,
+"qid": "Q56115644",
+"src": "wikidata",
+"label": "Sohag National Museum"
+},
+"statue-of-meritamen-at-akhmim": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hot-air-balloon-over-luxor": {
+"lat": 25.73156,
+"lng": 32.61889,
+"qid": null,
+"src": "photon",
+"label": "hot-air balloon"
+},
+"avenue-of-sphinxes": {
+"lat": 25.70862,
+"lng": 32.64886,
+"qid": null,
+"src": "photon",
+"label": "Avenue of Sphinxes"
+},
+"luxor-corniche": {
+"lat": 25.71389,
+"lng": 32.64845,
+"qid": null,
+"src": "photon",
+"label": "Luxor Armed Forces Hotel"
+},
+"mummification-museum": {
+"lat": 25.70253,
+"lng": 32.63988,
+"qid": null,
+"src": "photon",
+"label": "Mummification Museum"
+},
+"tomb-of-ramesses-iii": {
+"lat": 25.7199,
+"lng": 32.60068,
+"qid": null,
+"src": "photon",
+"label": "Mortuary Temple of Ramesses III"
+},
+"tomb-of-sennedjem": {
+"lat": 25.73789,
+"lng": 32.60102,
+"qid": null,
+"src": "photon",
+"label": "Tomb of Tuthmosis III"
+},
+"al-assasif-tombs": {
+"lat": 25.73333,
+"lng": 32.61667,
+"qid": null,
+"src": "photon",
+"label": "al-Asāsīf"
+},
+"howard-carter-house": {
+"lat": 25.68866,
+"lng": 32.62169,
+"qid": null,
+"src": "photon",
+"label": "Jewel of the valley - Howard Carter Hotel"
+},
+"luxor-souq": {
+"lat": 25.69804,
+"lng": 32.64655,
+"qid": null,
+"src": "photon",
+"label": "Al Souq Street"
+},
+"aswan-high-dam": {
+"lat": 23.97041,
+"lng": 32.8749,
+"qid": null,
+"src": "photon",
+"label": "Aswan High Dam"
+},
+"elephantine-island": {
+"lat": 24.09106,
+"lng": 32.89011,
+"qid": null,
+"src": "photon",
+"label": "Elephantine Island"
+},
+"felucca-ride-at-aswan": {
+"lat": 24.08474,
+"lng": 32.88995,
+"qid": null,
+"src": "photon",
+"label": "Aladeen’s Nile Felucca Ride"
+},
+"lake-nasser": {
+"lat": 22.98831,
+"lng": 32.69063,
+"qid": null,
+"src": "photon",
+"label": "Lake Nasser / Lake Nubia"
+},
+"crocodile-museum": {
+"lat": 24.45305,
+"lng": 32.92769,
+"qid": null,
+"src": "photon",
+"label": "Crocodile Museum"
+},
+"aswan-souq": {
+"lat": 30.3581,
+"lng": 31.38265,
+"qid": null,
+"src": "photon",
+"label": "Aswan Street"
+},
+"wadi-el-seboua": {
+"lat": 22.78527,
+"lng": 32.55185,
+"qid": null,
+"src": "photon",
+"label": "Wadi El Seboua"
+},
+"amada-temple": {
+"lat": 22.73114,
+"lng": 32.2626,
+"qid": null,
+"src": "photon",
+"label": "Temple of Amada"
+},
+"daraw-camel-market": {
+"lat": 24.41204,
+"lng": 32.94215,
+"qid": null,
+"src": "photon",
+"label": "Daraw camel market"
+},
+"shali-fortress": {
+"lat": 29.20107,
+"lng": 25.51838,
+"qid": null,
+"src": "photon",
+"label": "Fort of Shali"
+},
+"cleopatras-spring": {
+"lat": 29.19699,
+"lng": 25.5502,
+"qid": null,
+"src": "photon",
+"label": "Cleopatra spring and coffee shops"
+},
+"siwa-salt-lakes": {
+"lat": 29.18451,
+"lng": 25.58522,
+"qid": null,
+"src": "photon",
+"label": "Siwa Salt Lake Lodge"
+},
+"great-sand-sea": {
+"lat": 28.29038,
+"lng": 25.00983,
+"qid": null,
+"src": "photon",
+"label": "Great Sand Sea"
+},
+"bahariya-oasis": {
+"lat": 28.37727,
+"lng": 28.8923,
+"qid": null,
+"src": "photon",
+"label": "Bawiti Oasis Resort"
+},
+"agabat-valley": {
+"lat": 27.06417,
+"lng": 27.96839,
+"qid": null,
+"src": "photon",
+"label": "El Farafra Oasis"
+},
+"dakhla-oasis": {
+"lat": 25.49768,
+"lng": 29.02229,
+"qid": null,
+"src": "photon",
+"label": "Dakhla Oasis"
+},
+"al-qasr-islamic-village": {
+"lat": 25.6921,
+"lng": 28.87245,
+"qid": null,
+"src": "photon",
+"label": "Al Qasr Islamic"
+},
+"kharga-oasis": {
+"lat": 25.45226,
+"lng": 30.5416,
+"qid": null,
+"src": "photon",
+"label": "Al Kharja Oases"
+},
+"bir-wahed-hot-spring": {
+"lat": 29.12221,
+"lng": 25.4336,
+"qid": null,
+"src": "photon",
+"label": "Bir Wahed Hot Spring"
+},
+"temple-of-alexander-the-great-at-bahariya": {
+"lat": 28.3421,
+"lng": 28.82233,
+"qid": null,
+"src": "photon",
+"label": "Temple to Alexander the Great"
+},
+"farafra-oasis": {
+"lat": 27.06417,
+"lng": 27.96839,
+"qid": null,
+"src": "photon",
+"label": "El Farafra Oasis"
+},
+"badr-museum": {
+"lat": 27.06192,
+"lng": 27.96843,
+"qid": null,
+"src": "photon",
+"label": "Badr Museum"
+},
+"al-muzawaka-tombs": {
+"lat": 25.68108,
+"lng": 28.83824,
+"qid": null,
+"src": "photon",
+"label": "Gebel el-Muzawaka"
+},
+"qasr-al-ghueita": {
+"lat": 25.38212,
+"lng": 30.54626,
+"qid": null,
+"src": "photon",
+"label": "Qasr el-Nasima"
+}
+}

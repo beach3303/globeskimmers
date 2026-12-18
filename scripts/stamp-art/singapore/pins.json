@@ -1,0 +1,402 @@
+{
+"supertree-grove": {
+"lat": 1.282,
+"lng": 103.86394,
+"qid": null,
+"src": "photon",
+"label": "Supertree Grove"
+},
+"cloud-forest": {
+"lat": 1.28384,
+"lng": 103.86543,
+"qid": null,
+"src": "photon",
+"label": "Cloud Forest, Flower Dome, OCBC Skywalk"
+},
+"flower-dome": {
+"lat": 1.28384,
+"lng": 103.86543,
+"qid": null,
+"src": "photon",
+"label": "Cloud Forest, Flower Dome, OCBC Skywalk"
+},
+"the-fullerton-hotel": {
+"lat": 1.2862,
+"lng": 103.85307,
+"qid": null,
+"src": "photon",
+"label": "The Fullerton Hotel"
+},
+"lau-pa-sat": {
+"lat": 1.28062,
+"lng": 103.85048,
+"qid": null,
+"src": "photon",
+"label": "Lau Pa Sat"
+},
+"maxwell-food-centre": {
+"lat": 1.2806,
+"lng": 103.84404,
+"qid": null,
+"src": "photon",
+"label": "Maxwell"
+},
+"chinatown-complex-food-centre": {
+"lat": 1.27662,
+"lng": 103.84316,
+"qid": null,
+"src": "photon",
+"label": "Tanjong Pagar Market And Food Centre"
+},
+"tiong-bahru": {
+"lat": 1.28388,
+"lng": 103.83139,
+"qid": null,
+"src": "photon",
+"label": "Tiong Bahru"
+},
+"chinatown-chinese-new-year-light-up": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"keong-saik-road": {
+"lat": 1.2811,
+"lng": 103.84182,
+"qid": null,
+"src": "photon",
+"label": "Keong Saik Road"
+},
+"tekka-centre": {
+"lat": 1.30619,
+"lng": 103.85061,
+"qid": null,
+"src": "photon",
+"label": "Tekka Centre"
+},
+"house-of-tan-teng-niah": {
+"lat": 1.30706,
+"lng": 103.85093,
+"qid": null,
+"src": "photon",
+"label": "House of Tan Teng Niah"
+},
+"mustafa-centre": {
+"lat": 1.31012,
+"lng": 103.85532,
+"qid": null,
+"src": "photon",
+"label": "Mustafa Centre"
+},
+"deepavali-light-up": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kampong-glam": {
+"lat": 1.30226,
+"lng": 103.85969,
+"qid": null,
+"src": "photon",
+"label": "Kampong Glam"
+},
+"haji-lane": {
+"lat": 1.30155,
+"lng": 103.85847,
+"qid": null,
+"src": "photon",
+"label": "Haji lane"
+},
+"arab-street": {
+"lat": 1.30146,
+"lng": 103.85896,
+"qid": null,
+"src": "photon",
+"label": "Arab Street"
+},
+"bugis-street": {
+"lat": 1.29963,
+"lng": 103.85556,
+"qid": null,
+"src": "photon",
+"label": "Bugis Street"
+},
+"sakya-muni-buddha-gaya-temple": {
+"lat": 1.31504,
+"lng": 103.85697,
+"qid": null,
+"src": "photon",
+"label": "Sakya Muni Buddha Gaya Temple"
+},
+"emerald-hill": {
+"lat": 1.30161,
+"lng": 103.83915,
+"qid": null,
+"src": "photon",
+"label": "Emerald Hill Road"
+},
+"christmas-on-a-great-street": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"newton-food-centre": {
+"lat": 1.31208,
+"lng": 103.83929,
+"qid": null,
+"src": "photon",
+"label": "Newton Food Centre"
+},
+"dempsey-hill": {
+"lat": 1.3045,
+"lng": 103.81006,
+"qid": null,
+"src": "photon",
+"label": "Dempsey Hill"
+},
+"singapore-river": {
+"lat": 1.29011,
+"lng": 103.84121,
+"qid": null,
+"src": "photon",
+"label": "Singapore River"
+},
+"boat-quay": {
+"lat": 1.28617,
+"lng": 103.84996,
+"qid": null,
+"src": "photon",
+"label": "Boat Quay"
+},
+"singapore-river-bumboat-cruise": {
+"lat": 1.28649,
+"lng": 103.84968,
+"qid": null,
+"src": "photon",
+"label": "Singapore River Cruise"
+},
+"robertson-quay": {
+"lat": 1.29129,
+"lng": 103.83706,
+"qid": null,
+"src": "photon",
+"label": "Robertson Quay"
+},
+"sri-thendayuthapani-temple": {
+"lat": 1.29436,
+"lng": 103.84309,
+"qid": null,
+"src": "photon",
+"label": "Sri Thendayuthapani Temple"
+},
+"palawan-beach": {
+"lat": 1.24595,
+"lng": 103.82536,
+"qid": null,
+"src": "photon",
+"label": "Palawan Beach"
+},
+"singapore-cable-car": {
+"lat": 1.26337,
+"lng": 103.81854,
+"qid": null,
+"src": "photon",
+"label": "Singapore-Sentosa Cable Car"
+},
+"resorts-world-sentosa": {
+"lat": 1.25575,
+"lng": 103.82123,
+"qid": null,
+"src": "photon",
+"label": "Resorts World Sentosa"
+},
+"southernmost-point-of-continental-asia": {
+"lat": 1.24796,
+"lng": 103.82143,
+"qid": null,
+"src": "photon",
+"label": "Southernmost Point of Continental Asia"
+},
+"fort-siloso-skywalk": {
+"lat": 1.25852,
+"lng": 103.8098,
+"qid": null,
+"src": "photon",
+"label": "Fort Siloso Skywalk"
+},
+"katong": {
+"lat": 1.30726,
+"lng": 103.90233,
+"qid": null,
+"src": "photon",
+"label": "Katong"
+},
+"joo-chiat-road": {
+"lat": 1.30466,
+"lng": 103.90592,
+"qid": null,
+"src": "photon",
+"label": "Joo Chiat Road"
+},
+"koon-seng-road-shophouses": {
+"lat": 1.31,
+"lng": 103.90215,
+"qid": null,
+"src": "photon",
+"label": "Koon Seng Road"
+},
+"geylang-serai-market": {
+"lat": 1.31675,
+"lng": 103.89822,
+"qid": null,
+"src": "photon",
+"label": "Geylang Serai Food Market"
+},
+"hari-raya-light-up": {
+"lat": 1.35402,
+"lng": 103.83816,
+"qid": null,
+"src": "photon",
+"label": "Jalan Hari Raya"
+},
+"old-airport-road-food-centre": {
+"lat": 1.30827,
+"lng": 103.88586,
+"qid": null,
+"src": "photon",
+"label": "Old Airport Road Food Centre"
+},
+"changi-village": {
+"lat": 1.38966,
+"lng": 103.98808,
+"qid": null,
+"src": "photon",
+"label": "Changi Village"
+},
+"treetop-walk": {
+"lat": 1.36089,
+"lng": 103.80917,
+"qid": null,
+"src": "photon",
+"label": "HSBC Treetop Walk"
+},
+"lian-shan-shuang-lin-monastery": {
+"lat": 1.33023,
+"lng": 103.85744,
+"qid": null,
+"src": "photon",
+"label": "Lian Shan Shuang Lin Monastery"
+},
+"toa-payoh-dragon-playground": {
+"lat": 1.33199,
+"lng": 103.85433,
+"qid": null,
+"src": "photon",
+"label": "Dragon Playground"
+},
+"rainforest-wild-asia": {
+"lat": 1.40444,
+"lng": 103.78522,
+"qid": null,
+"src": "photon",
+"label": "Rainforest Wild Adventure East"
+},
+"punggol-waterway-park": {
+"lat": 1.40941,
+"lng": 103.90746,
+"qid": null,
+"src": "photon",
+"label": "Punggol Waterway Park"
+},
+"bishan-ang-mo-kio-park": {
+"lat": 1.36525,
+"lng": 103.83637,
+"qid": null,
+"src": "photon",
+"label": "Bishan-Ang Mo Kio Park"
+},
+"jurong-lake-gardens": {
+"lat": 1.33456,
+"lng": 103.72727,
+"qid": null,
+"src": "photon",
+"label": "Jurong Lake Gardens"
+},
+"henderson-waves": {
+"lat": 1.27605,
+"lng": 103.81541,
+"qid": null,
+"src": "photon",
+"label": "Henderson Waves"
+},
+"holland-village": {
+"lat": 1.3126,
+"lng": 103.79713,
+"qid": null,
+"src": "photon",
+"label": "Holland Village"
+},
+"rail-corridor": {
+"lat": 1.34048,
+"lng": 103.7794,
+"qid": null,
+"src": "photon",
+"label": "Rail Corridor"
+},
+"little-guilin": {
+"lat": 1.35606,
+"lng": 103.75408,
+"qid": null,
+"src": "photon",
+"label": "Little Guilin"
+},
+"labrador-nature-reserve": {
+"lat": 1.26615,
+"lng": 103.80274,
+"qid": null,
+"src": "photon",
+"label": "Labrador Nature Reserve"
+},
+"chek-jawa-wetlands": {
+"lat": 1.40869,
+"lng": 103.99077,
+"qid": null,
+"src": "photon",
+"label": "Chek Jawa Wetlands"
+},
+"st-johns-island": {
+"lat": 1.22231,
+"lng": 103.84869,
+"qid": null,
+"src": "photon",
+"label": "St John's Island"
+},
+"lazarus-island": {
+"lat": 1.22824,
+"lng": 103.85175,
+"qid": null,
+"src": "photon",
+"label": "Tiny Away Escape @ Lazarus Island"
+},
+"kusu-island": {
+"lat": 1.22311,
+"lng": 103.8612,
+"qid": null,
+"src": "photon",
+"label": "Kusu Island"
+},
+"coney-island-park": {
+"lat": 1.41621,
+"lng": 103.91521,
+"qid": null,
+"src": "photon",
+"label": "Coney Island Park"
+},
+"sisters-islands-marine-park": {
+"lat": 1.21497,
+"lng": 103.83374,
+"qid": null,
+"src": "photon",
+"label": "Sisters' Island Marine Park"
+}
+}

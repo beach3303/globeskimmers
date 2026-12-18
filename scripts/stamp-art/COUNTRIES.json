@@ -11,6 +11,18 @@
   "to_insert": 77,
   "pinned": 75
  },
+ "AU": {
+  "country": "Australia",
+  "folder": "australia",
+  "list": "list-2026-12-17.json",
+  "date": "2026-12-17",
+  "places": 550,
+  "to_draw": 516,
+  "stampable_today": 118,
+  "to_promote": 122,
+  "to_insert": 276,
+  "pinned": 0
+ },
  "BR": {
   "country": "Brazil",
   "folder": "brazil",
@@ -33,7 +45,7 @@
   "stampable_today": 213,
   "to_promote": 16,
   "to_insert": 275,
-  "pinned": 0
+  "pinned": 232
  },
  "EG": {
   "country": "Egypt",
@@ -45,7 +57,7 @@
   "stampable_today": 109,
   "to_promote": 17,
   "to_insert": 159,
-  "pinned": 0
+  "pinned": 136
  },
  "ES": {
   "country": "Spain",
@@ -93,7 +105,7 @@
   "stampable_today": 97,
   "to_promote": 26,
   "to_insert": 312,
-  "pinned": 0
+  "pinned": 297
  },
  "HK": {
   "country": "Hong Kong",
@@ -177,7 +189,7 @@
   "stampable_today": 26,
   "to_promote": 9,
   "to_insert": 32,
-  "pinned": 0
+  "pinned": 13
  },
  "MX": {
   "country": "Mexico",
@@ -213,7 +225,7 @@
   "stampable_today": 100,
   "to_promote": 24,
   "to_insert": 249,
-  "pinned": 5
+  "pinned": 238
  },
  "SG": {
   "country": "Singapore",
@@ -261,7 +273,7 @@
   "stampable_today": 53,
   "to_promote": 95,
   "to_insert": 195,
-  "pinned": 0
+  "pinned": 166
  },
  "US": {
   "country": "United States",

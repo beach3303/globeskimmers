@@ -167,7 +167,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "leal-senado-building.png"
+   "file": "leal-senado-building.png",
+   "lat": 22.19333,
+   "lng": 113.53944,
+   "pin": "wikidata",
+   "qid": "Q3181816"
   },
   {
    "name": "Sé Cathedral",
@@ -220,7 +224,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 12,
-   "file": "mandarins-house.png"
+   "file": "mandarins-house.png",
+   "lat": 22.18856,
+   "lng": 113.53436,
+   "pin": "wikidata",
+   "qid": "Q6757684"
   },
   {
    "name": "Penha Hill and Chapel of Our Lady of Penha",
@@ -508,7 +516,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 28,
-   "file": "st-lawrences-church.png"
+   "file": "st-lawrences-church.png",
+   "lat": 22.19067,
+   "lng": 113.53676,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Lilau Square",
@@ -669,7 +681,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 38,
-   "file": "nam-van-lake.png"
+   "file": "nam-van-lake.png",
+   "lat": 22.18634,
+   "lng": 113.54208,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Pawnshop Museum (Tak Seng On)",
@@ -798,7 +814,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 46,
-   "file": "rua-do-cunha.png"
+   "file": "rua-do-cunha.png",
+   "lat": 22.15359,
+   "lng": 113.55697,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Taipa Houses-Museum",
@@ -831,7 +851,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 48,
-   "file": "our-lady-of-carmel-church.png"
+   "file": "our-lady-of-carmel-church.png",
+   "lat": 22.1535,
+   "lng": 113.55878,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Pak Tai Temple Taipa",
@@ -846,7 +870,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 49,
-   "file": "pak-tai-temple-taipa.png"
+   "file": "pak-tai-temple-taipa.png",
+   "lat": 22.15266,
+   "lng": 113.55568,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Taipa Grande Trail",
@@ -861,7 +889,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "taipa-grande-trail.png"
+   "file": "taipa-grande-trail.png",
+   "lat": 22.15581,
+   "lng": 113.5655,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "The Venetian Macao",
@@ -911,7 +943,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "the-parisian-macao.png"
+   "file": "the-parisian-macao.png",
+   "lat": 22.14363,
+   "lng": 113.56168,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "City of Dreams and Morpheus",
@@ -975,7 +1011,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "the-londoner-macao.png"
+   "file": "the-londoner-macao.png",
+   "lat": 22.14581,
+   "lng": 113.56534,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Wynn Palace SkyCab",
@@ -1024,7 +1064,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "chapel-of-st-francis-xavier.png"
+   "file": "chapel-of-st-francis-xavier.png",
+   "lat": 22.11692,
+   "lng": 113.55146,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Lord Stow's Bakery",
@@ -1039,7 +1083,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "lord-stows-bakery.png"
+   "file": "lord-stows-bakery.png",
+   "lat": 22.1182,
+   "lng": 113.55133,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Hac Sa Beach",
@@ -1134,7 +1182,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "coloane-trail.png"
+   "file": "coloane-trail.png",
+   "lat": 22.11672,
+   "lng": 113.56416,
+   "pin": "osm",
+   "qid": null
   }
  ]
 }

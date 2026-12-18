@@ -106,7 +106,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 5,
-   "file": "panathenaic-stadium.png"
+   "file": "panathenaic-stadium.png",
+   "lat": 37.96844,
+   "lng": 23.74095,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Temple of Olympian Zeus",
@@ -307,7 +311,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 16,
-   "file": "hadrians-arch.png"
+   "file": "hadrians-arch.png",
+   "lat": 37.97019,
+   "lng": 23.73208,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Roman Agora and Tower of the Winds",
@@ -359,7 +367,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 19,
-   "file": "national-archaeological-museum.png"
+   "file": "national-archaeological-museum.png",
+   "lat": 37.98901,
+   "lng": 23.73296,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Anafiotika",
@@ -374,7 +386,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 20,
-   "file": "anafiotika.png"
+   "file": "anafiotika.png",
+   "lat": 37.97241,
+   "lng": 23.72813,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Philopappos Hill",
@@ -389,7 +405,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "philopappos-hill.png"
+   "file": "philopappos-hill.png",
+   "lat": 37.96756,
+   "lng": 23.72212,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Garden of Athens",
@@ -404,7 +424,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 22,
-   "file": "national-garden-of-athens.png"
+   "file": "national-garden-of-athens.png",
+   "lat": 37.97358,
+   "lng": 23.73779,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stavros Niarchos Foundation Cultural Center",
@@ -419,7 +443,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 23,
-   "file": "stavros-niarchos-foundation-cultural-center.png"
+   "file": "stavros-niarchos-foundation-cultural-center.png",
+   "lat": 37.94104,
+   "lng": 23.69331,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Varvakios Central Market",
@@ -434,7 +462,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "varvakios-central-market.png"
+   "file": "varvakios-central-market.png",
+   "lat": 37.98037,
+   "lng": 23.72762,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museum of Cycladic Art",
@@ -468,7 +500,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 26,
-   "file": "benaki-museum.png"
+   "file": "benaki-museum.png",
+   "lat": 37.97603,
+   "lng": 23.74034,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Metropolitan Cathedral of Athens",
@@ -519,7 +555,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 29,
-   "file": "temple-of-poseidon-at-cape-sounion.png"
+   "file": "temple-of-poseidon-at-cape-sounion.png",
+   "lat": 37.65011,
+   "lng": 24.02628,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hydra Town",
@@ -549,7 +589,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 31,
-   "file": "aegina-town.png"
+   "file": "aegina-town.png",
+   "lat": 37.74538,
+   "lng": 23.42968,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Temple of Aphaea",
@@ -583,7 +627,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 33,
-   "file": "spetses-town.png"
+   "file": "spetses-town.png",
+   "lat": 37.2587,
+   "lng": 23.13972,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Poros Town",
@@ -598,7 +646,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 34,
-   "file": "poros-town.png"
+   "file": "poros-town.png",
+   "lat": 37.49851,
+   "lng": 23.4537,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marathon Tomb",
@@ -613,7 +665,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 35,
-   "file": "marathon-tomb.png"
+   "file": "marathon-tomb.png",
+   "lat": 38.12133,
+   "lng": 23.95463,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sanctuary of Eleusis",
@@ -628,7 +684,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 36,
-   "file": "sanctuary-of-eleusis.png"
+   "file": "sanctuary-of-eleusis.png",
+   "lat": 38.04761,
+   "lng": 23.53487,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Athens Riviera",
@@ -643,7 +703,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "athens-riviera.png"
+   "file": "athens-riviera.png",
+   "lat": 37.85324,
+   "lng": 23.75083,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Agios Nektarios Monastery",
@@ -658,7 +722,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 38,
-   "file": "agios-nektarios-monastery.png"
+   "file": "agios-nektarios-monastery.png",
+   "lat": 37.52271,
+   "lng": 23.46986,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bourtzi of Spetses",
@@ -673,7 +741,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "bourtzi-of-spetses.png"
+   "file": "bourtzi-of-spetses.png",
+   "lat": 37.2587,
+   "lng": 23.13972,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Corinth Canal",
@@ -778,7 +850,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "monemvasia.png"
+   "file": "monemvasia.png",
+   "lat": 36.68724,
+   "lng": 23.05542,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mystras",
@@ -812,7 +888,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "palamidi-fortress.png"
+   "file": "palamidi-fortress.png",
+   "lat": 37.5611,
+   "lng": 22.80375,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bourtzi",
@@ -956,7 +1036,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "diros-caves.png"
+   "file": "diros-caves.png",
+   "lat": 36.63804,
+   "lng": 22.3801,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Voidokilia Beach",
@@ -989,7 +1073,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "simos-beach.png"
+   "file": "simos-beach.png",
+   "lat": 36.46747,
+   "lng": 22.98062,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Methoni Castle",
@@ -1023,7 +1111,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 59,
-   "file": "koroni-castle.png"
+   "file": "koroni-castle.png",
+   "lat": 36.79451,
+   "lng": 21.96327,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ancient Messene",
@@ -1074,7 +1166,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "ancient-nemea.png"
+   "file": "ancient-nemea.png",
+   "lat": 37.80744,
+   "lng": 22.70546,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Odontotos Rack Railway",
@@ -1089,7 +1185,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "odontotos-rack-railway.png"
+   "file": "odontotos-rack-railway.png",
+   "lat": 38.1919,
+   "lng": 22.19757,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mega Spileo Monastery",
@@ -1161,7 +1261,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "rio-antirrio-bridge.png"
+   "file": "rio-antirrio-bridge.png",
+   "lat": 38.32002,
+   "lng": 21.77355,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vathia Tower Village",
@@ -1191,7 +1295,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 69,
-   "file": "areopoli.png"
+   "file": "areopoli.png",
+   "lat": 36.66554,
+   "lng": 22.38291,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Tainaron",
@@ -1206,7 +1314,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "cape-tainaron.png"
+   "file": "cape-tainaron.png",
+   "lat": 36.40131,
+   "lng": 22.48675,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gythio",
@@ -1221,7 +1333,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "gythio.png"
+   "file": "gythio.png",
+   "lat": 36.76158,
+   "lng": 22.56595,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kardamyli",
@@ -1236,7 +1352,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "kardamyli.png"
+   "file": "kardamyli.png",
+   "lat": 36.88838,
+   "lng": 22.23238,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dimitsana",
@@ -1251,7 +1371,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 73,
-   "file": "dimitsana.png"
+   "file": "dimitsana.png",
+   "lat": 37.59562,
+   "lng": 22.03947,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lousios Gorge",
@@ -1266,7 +1390,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "lousios-gorge.png"
+   "file": "lousios-gorge.png",
+   "lat": 37.6402,
+   "lng": 22.08118,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stemnitsa",
@@ -1281,7 +1409,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "stemnitsa.png"
+   "file": "stemnitsa.png",
+   "lat": 37.55609,
+   "lng": 22.08312,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pylos Castle (Niokastro)",
@@ -1296,7 +1428,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "pylos-castle.png"
+   "file": "pylos-castle.png",
+   "lat": 36.95829,
+   "lng": 21.65728,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palace of Nestor",
@@ -1329,7 +1465,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 78,
-   "file": "church-of-saint-andrew-of-patras.png"
+   "file": "church-of-saint-andrew-of-patras.png",
+   "lat": 38.24241,
+   "lng": 21.7273,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kalamata Old Town",
@@ -1344,7 +1484,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "kalamata-old-town.png"
+   "file": "kalamata-old-town.png",
+   "lat": 37.04474,
+   "lng": 22.11396,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sparta Statue of Leonidas",
@@ -1359,7 +1503,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "sparta-statue-of-leonidas.png"
+   "file": "sparta-statue-of-leonidas.png",
+   "lat": 37.07911,
+   "lng": 22.42838,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Limeni",
@@ -1374,7 +1522,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 81,
-   "file": "limeni.png"
+   "file": "limeni.png",
+   "lat": 37.02452,
+   "lng": 22.1057,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karytaina Castle",
@@ -1407,7 +1559,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "polylimnio-waterfalls.png"
+   "file": "polylimnio-waterfalls.png",
+   "lat": 36.98355,
+   "lng": 21.85382,
+   "pin": "wikidata",
+   "qid": "Q16329450"
   },
   {
    "name": "Nemea Wine Region",
@@ -1422,7 +1578,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "nemea-wine-region.png"
+   "file": "nemea-wine-region.png",
+   "lat": 37.82029,
+   "lng": 22.66316,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Delphi",
@@ -1456,7 +1616,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "temple-of-apollo-at-delphi.png"
+   "file": "temple-of-apollo-at-delphi.png",
+   "lat": 37.96857,
+   "lng": 23.73299,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tholos of Athena Pronaia",
@@ -1471,7 +1635,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "tholos-of-athena-pronaia.png"
+   "file": "tholos-of-athena-pronaia.png",
+   "lat": 38.48016,
+   "lng": 22.50787,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Delphi Archaeological Museum",
@@ -1486,7 +1654,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 88,
-   "file": "delphi-archaeological-museum.png"
+   "file": "delphi-archaeological-museum.png",
+   "lat": 38.52967,
+   "lng": 22.3753,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arachova",
@@ -1501,7 +1673,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "arachova.png"
+   "file": "arachova.png",
+   "lat": 38.48007,
+   "lng": 22.5842,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hosios Loukas Monastery",
@@ -1534,7 +1710,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "thermopylae-and-the-leonidas-monument.png"
+   "file": "thermopylae-and-the-leonidas-monument.png",
+   "lat": 38.7968,
+   "lng": 22.53656,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Galaxidi",
@@ -1549,7 +1729,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "galaxidi.png"
+   "file": "galaxidi.png",
+   "lat": 38.37753,
+   "lng": 22.38299,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nafpaktos Venetian Harbour",
@@ -1581,7 +1765,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 94,
-   "file": "mount-parnassus.png"
+   "file": "mount-parnassus.png",
+   "lat": 38.53486,
+   "lng": 22.62225,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castalian Spring",
@@ -1614,7 +1802,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "ancient-theatre-of-delphi.png"
+   "file": "ancient-theatre-of-delphi.png",
+   "lat": 38.4825,
+   "lng": 22.50048,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karpenisi",
@@ -1629,7 +1821,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "karpenisi.png"
+   "file": "karpenisi.png",
+   "lat": 38.91524,
+   "lng": 21.79435,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Missolonghi Lagoon",
@@ -1644,7 +1840,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "missolonghi-lagoon.png"
+   "file": "missolonghi-lagoon.png",
+   "lat": 38.39275,
+   "lng": 21.39283,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nafpaktos Castle",
@@ -1659,7 +1859,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "nafpaktos-castle.png"
+   "file": "nafpaktos-castle.png",
+   "lat": 38.39626,
+   "lng": 21.82497,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Meteora",
@@ -1708,7 +1912,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "great-meteoron-monastery.png"
+   "file": "great-meteoron-monastery.png",
+   "lat": 39.72675,
+   "lng": 21.62531,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Varlaam Monastery",
@@ -1723,7 +1931,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "varlaam-monastery.png"
+   "file": "varlaam-monastery.png",
+   "lat": 39.72507,
+   "lng": 21.6298,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Roussanou Monastery",
@@ -1738,7 +1950,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "roussanou-monastery.png"
+   "file": "roussanou-monastery.png",
+   "lat": 39.72165,
+   "lng": 21.63222,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Holy Trinity Monastery of Meteora",
@@ -1807,7 +2023,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "kastraki.png"
+   "file": "kastraki.png",
+   "lat": 39.71684,
+   "lng": 21.62061,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Makrinitsa",
@@ -1822,7 +2042,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "makrinitsa.png"
+   "file": "makrinitsa.png",
+   "lat": 39.40182,
+   "lng": 22.9863,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Portaria",
@@ -1837,7 +2061,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "portaria.png"
+   "file": "portaria.png",
+   "lat": 39.38885,
+   "lng": 22.99896,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tsagarada",
@@ -1852,7 +2080,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "tsagarada.png"
+   "file": "tsagarada.png",
+   "lat": 39.38389,
+   "lng": 23.17533,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Milies",
@@ -1867,7 +2099,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "milies.png"
+   "file": "milies.png",
+   "lat": 37.73483,
+   "lng": 21.69436,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pelion Steam Train",
@@ -1897,7 +2133,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "mylopotamos-beach.png"
+   "file": "mylopotamos-beach.png",
+   "lat": 39.37534,
+   "lng": 23.20284,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Damouchari",
@@ -1912,7 +2152,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "damouchari.png"
+   "file": "damouchari.png",
+   "lat": 39.40397,
+   "lng": 23.18018,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Plastiras",
@@ -1927,7 +2171,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "lake-plastiras.png"
+   "file": "lake-plastiras.png",
+   "lat": 39.35136,
+   "lng": 21.7528,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Volos Waterfront",
@@ -1942,7 +2190,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "volos-waterfront.png"
+   "file": "volos-waterfront.png",
+   "lat": 39.36248,
+   "lng": 22.94019,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vizitsa",
@@ -1957,7 +2209,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "vizitsa.png"
+   "file": "vizitsa.png",
+   "lat": 39.33391,
+   "lng": 23.13179,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ancient Theatre of Larissa",
@@ -1972,7 +2228,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "ancient-theatre-of-larissa.png"
+   "file": "ancient-theatre-of-larissa.png",
+   "lat": 39.64016,
+   "lng": 22.41523,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "White Tower of Thessaloniki",
@@ -2024,7 +2284,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "rotunda-of-thessaloniki.png"
+   "file": "rotunda-of-thessaloniki.png",
+   "lat": 40.63331,
+   "lng": 22.95287,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arch of Galerius",
@@ -2093,7 +2357,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "ano-poli.png"
+   "file": "ano-poli.png",
+   "lat": 40.68146,
+   "lng": 22.91585,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Heptapyrgion",
@@ -2108,7 +2376,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "heptapyrgion.png"
+   "file": "heptapyrgion.png",
+   "lat": 40.64391,
+   "lng": 22.96168,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trigonion Tower",
@@ -2123,7 +2395,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "trigonion-tower.png"
+   "file": "trigonion-tower.png",
+   "lat": 40.64143,
+   "lng": 22.9595,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ladadika",
@@ -2138,7 +2414,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "ladadika.png"
+   "file": "ladadika.png",
+   "lat": 40.63544,
+   "lng": 22.9368,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thessaloniki Archaeological Museum",
@@ -2191,7 +2471,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "nea-paralia-and-the-umbrellas.png"
+   "file": "nea-paralia-and-the-umbrellas.png",
+   "lat": 40.69033,
+   "lng": 23.69406,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Modiano Market",
@@ -2206,7 +2490,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "modiano-market.png"
+   "file": "modiano-market.png",
+   "lat": 40.63497,
+   "lng": 22.94188,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kapani Market",
@@ -2221,7 +2509,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "kapani-market.png"
+   "file": "kapani-market.png",
+   "lat": 40.63593,
+   "lng": 22.94263,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Roman Forum of Thessaloniki",
@@ -2254,7 +2546,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "statue-of-alexander-the-great.png"
+   "file": "statue-of-alexander-the-great.png",
+   "lat": 40.6241,
+   "lng": 22.94998,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Athos",
@@ -2269,7 +2565,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "mount-athos.png"
+   "file": "mount-athos.png",
+   "lat": 40.23215,
+   "lng": 24.26704,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Royal Tombs of Aigai",
@@ -2356,7 +2656,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "ouranoupoli.png"
+   "file": "ouranoupoli.png",
+   "lat": 40.32927,
+   "lng": 23.97821,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ancient Pella",
@@ -2371,7 +2675,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "ancient-pella.png"
+   "file": "ancient-pella.png",
+   "lat": 40.762,
+   "lng": 22.51924,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dion Archaeological Park",
@@ -2386,7 +2694,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "dion-archaeological-park.png"
+   "file": "dion-archaeological-park.png",
+   "lat": 40.1758,
+   "lng": 22.49131,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Edessa Waterfalls",
@@ -2401,7 +2713,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "edessa-waterfalls.png"
+   "file": "edessa-waterfalls.png",
+   "lat": 40.80381,
+   "lng": 22.05522,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pozar Thermal Baths",
@@ -2431,7 +2747,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "kastoria-lake-orestiada.png"
+   "file": "kastoria-lake-orestiada.png",
+   "lat": 40.51837,
+   "lng": 21.29877,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Prespa Lakes",
@@ -2446,7 +2766,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "prespa-lakes.png"
+   "file": "prespa-lakes.png",
+   "lat": 40.75105,
+   "lng": 21.0999,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Agios Achilleios Island",
@@ -2461,7 +2785,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "agios-achilleios-island.png"
+   "file": "agios-achilleios-island.png",
+   "lat": 40.77959,
+   "lng": 21.08896,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nymfaio",
@@ -2476,7 +2804,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "nymfaio.png"
+   "file": "nymfaio.png",
+   "lat": 40.64026,
+   "lng": 21.49685,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Kerkini",
@@ -2566,7 +2898,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "kavala-old-town-panagia.png"
+   "file": "kavala-old-town-panagia.png",
+   "lat": 35.36752,
+   "lng": 24.47615,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kamares Aqueduct of Kavala",
@@ -2581,7 +2917,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "kamares-aqueduct-of-kavala.png"
+   "file": "kamares-aqueduct-of-kavala.png",
+   "lat": 40.93703,
+   "lng": 24.41549,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kavala Castle",
@@ -2596,7 +2936,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "kavala-castle.png"
+   "file": "kavala-castle.png",
+   "lat": 40.77225,
+   "lng": 23.95045,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alistrati Cave",
@@ -2646,7 +2990,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "platamon-castle.png"
+   "file": "platamon-castle.png",
+   "lat": 40.00617,
+   "lng": 22.59851,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Old Panteleimonas",
@@ -2661,7 +3009,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "old-panteleimonas.png"
+   "file": "old-panteleimonas.png",
+   "lat": 40.00617,
+   "lng": 22.59851,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Enipeas Gorge",
@@ -2676,7 +3028,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "enipeas-gorge.png"
+   "file": "enipeas-gorge.png",
+   "lat": 40.10438,
+   "lng": 22.48959,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Litochoro",
@@ -2691,7 +3047,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 163,
-   "file": "litochoro.png"
+   "file": "litochoro.png",
+   "lat": 40.10245,
+   "lng": 22.50182,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sani Beach of Halkidiki",
@@ -2706,7 +3066,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "sani-beach-of-halkidiki.png"
+   "file": "sani-beach-of-halkidiki.png",
+   "lat": 40.10051,
+   "lng": 23.30694,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Afitos",
@@ -2721,7 +3085,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "afitos.png"
+   "file": "afitos.png",
+   "lat": 40.09957,
+   "lng": 23.43317,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kavourotripes Beach",
@@ -2736,7 +3104,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "kavourotripes-beach.png"
+   "file": "kavourotripes-beach.png",
+   "lat": 40.12678,
+   "lng": 23.97135,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vourvourou",
@@ -2751,7 +3123,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "vourvourou.png"
+   "file": "vourvourou.png",
+   "lat": 40.19067,
+   "lng": 23.80349,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Porto Koufo",
@@ -2766,7 +3142,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "porto-koufo.png"
+   "file": "porto-koufo.png",
+   "lat": 39.96531,
+   "lng": 23.9253,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sarti",
@@ -2781,7 +3161,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "sarti.png"
+   "file": "sarti.png",
+   "lat": 40.09505,
+   "lng": 23.97836,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Golden Beach of Thasos",
@@ -2796,7 +3180,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 170,
-   "file": "golden-beach-of-thasos.png"
+   "file": "golden-beach-of-thasos.png",
+   "lat": 40.70815,
+   "lng": 24.76258,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Giola Lagoon",
@@ -2811,7 +3199,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "giola-lagoon.png"
+   "file": "giola-lagoon.png",
+   "lat": 40.58643,
+   "lng": 24.67859,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sanctuary of the Great Gods of Samothrace",
@@ -2844,7 +3236,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "xanthi-old-town.png"
+   "file": "xanthi-old-town.png",
+   "lat": 41.14408,
+   "lng": 24.8876,
+   "pin": "wikidata",
+   "qid": "Q12875291"
   },
   {
    "name": "Dadia Forest National Park",
@@ -2877,7 +3273,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "evros-delta.png"
+   "file": "evros-delta.png",
+   "lat": 40.84567,
+   "lng": 25.87788,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alexandroupoli Lighthouse",
@@ -2892,7 +3292,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "alexandroupoli-lighthouse.png"
+   "file": "alexandroupoli-lighthouse.png",
+   "lat": 40.84365,
+   "lng": 25.87504,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fonias Waterfalls",
@@ -2907,7 +3311,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "fonias-waterfalls.png"
+   "file": "fonias-waterfalls.png",
+   "lat": 40.49275,
+   "lng": 25.65727,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nestos River Gorge",
@@ -3026,7 +3434,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 184,
-   "file": "ioannina-castle.png"
+   "file": "ioannina-castle.png",
+   "lat": 39.67128,
+   "lng": 20.86023,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Pamvotida",
@@ -3041,7 +3453,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "lake-pamvotida.png"
+   "file": "lake-pamvotida.png",
+   "lat": 39.66074,
+   "lng": 20.89335,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ioannina Island",
@@ -3056,7 +3472,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 186,
-   "file": "ioannina-island.png"
+   "file": "ioannina-island.png",
+   "lat": 39.67751,
+   "lng": 20.87532,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Perama Cave",
@@ -3108,7 +3528,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "papingo.png"
+   "file": "papingo.png",
+   "lat": 39.98759,
+   "lng": 20.75395,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monodendri",
@@ -3123,7 +3547,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 190,
-   "file": "monodendri.png"
+   "file": "monodendri.png",
+   "lat": 39.88317,
+   "lng": 20.74667,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oxya Viewpoint",
@@ -3138,7 +3566,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "oxya-viewpoint.png"
+   "file": "oxya-viewpoint.png",
+   "lat": 39.90715,
+   "lng": 20.75262,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Beloi Viewpoint",
@@ -3153,7 +3585,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "beloi-viewpoint.png"
+   "file": "beloi-viewpoint.png",
+   "lat": 39.90715,
+   "lng": 20.75262,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Drakolimni of Tymfi",
@@ -3168,7 +3604,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "drakolimni-of-tymfi.png"
+   "file": "drakolimni-of-tymfi.png",
+   "lat": 38.94387,
+   "lng": 21.82415,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Voidomatis River",
@@ -3183,7 +3623,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "voidomatis-river.png"
+   "file": "voidomatis-river.png",
+   "lat": 39.96781,
+   "lng": 20.66338,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kokkori Bridge",
@@ -3198,7 +3642,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 195,
-   "file": "kokkori-bridge.png"
+   "file": "kokkori-bridge.png",
+   "lat": 39.86217,
+   "lng": 20.77535,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plakidas Bridge",
@@ -3213,7 +3661,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 196,
-   "file": "plakidas-bridge.png"
+   "file": "plakidas-bridge.png",
+   "lat": 39.8617,
+   "lng": 20.78634,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Konitsa Bridge",
@@ -3245,7 +3697,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "metsovo.png"
+   "file": "metsovo.png",
+   "lat": 39.7693,
+   "lng": 21.18305,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parga",
@@ -3260,7 +3716,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "parga.png"
+   "file": "parga.png",
+   "lat": 39.28526,
+   "lng": 20.39982,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Acheron Springs",
@@ -3275,7 +3735,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "acheron-springs.png"
+   "file": "acheron-springs.png",
+   "lat": 39.32898,
+   "lng": 20.62163,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bridge of Arta",
@@ -3309,7 +3773,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "sivota.png"
+   "file": "sivota.png",
+   "lat": 39.40067,
+   "lng": 20.22863,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nikopolis",
@@ -3343,7 +3811,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "syrrako.png"
+   "file": "syrrako.png",
+   "lat": 39.59189,
+   "lng": 21.10839,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Its Kale",
@@ -3358,7 +3830,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "its-kale.png"
+   "file": "its-kale.png",
+   "lat": 39.67071,
+   "lng": 20.86222,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aslan Pasha Mosque",
@@ -3373,7 +3849,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "aslan-pasha-mosque.png"
+   "file": "aslan-pasha-mosque.png",
+   "lat": 39.6736,
+   "lng": 20.8603,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aoos Gorge",
@@ -3388,7 +3868,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "aoos-gorge.png"
+   "file": "aoos-gorge.png",
+   "lat": 40.04456,
+   "lng": 20.74046,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valia Calda National Park",
@@ -3418,7 +3902,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "parga-castle.png"
+   "file": "parga-castle.png",
+   "lat": 39.28318,
+   "lng": 20.39803,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nekromanteion of Acheron",
@@ -3433,7 +3921,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "nekromanteion-of-acheron.png"
+   "file": "nekromanteion-of-acheron.png",
+   "lat": 39.2412,
+   "lng": 20.53124,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plaka Bridge",
@@ -3448,7 +3940,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 211,
-   "file": "plaka-bridge.png"
+   "file": "plaka-bridge.png",
+   "lat": 39.46056,
+   "lng": 21.03005,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koukounaries Beach",
@@ -3480,7 +3976,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "lalaria-beach.png"
+   "file": "lalaria-beach.png",
+   "lat": 39.20659,
+   "lng": 23.47859,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Skiathos Town",
@@ -3495,7 +3995,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "skiathos-town.png"
+   "file": "skiathos-town.png",
+   "lat": 39.1627,
+   "lng": 23.49101,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bourtzi of Skiathos",
@@ -3510,7 +4014,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "bourtzi-of-skiathos.png"
+   "file": "bourtzi-of-skiathos.png",
+   "lat": 39.1612,
+   "lng": 23.49087,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chapel of Kastri (Agios Ioannis)",
@@ -3525,7 +4033,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 216,
-   "file": "chapel-of-kastri.png"
+   "file": "chapel-of-kastri.png",
+   "lat": 35.42766,
+   "lng": 24.19437,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Skopelos Town",
@@ -3540,7 +4052,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "skopelos-town.png"
+   "file": "skopelos-town.png",
+   "lat": 39.14017,
+   "lng": 23.68138,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alonissos Marine Park",
@@ -3555,7 +4071,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "alonissos-marine-park.png"
+   "file": "alonissos-marine-park.png",
+   "lat": 39.28189,
+   "lng": 24.10138,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Edipsos Thermal Springs",
@@ -3570,7 +4090,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 219,
-   "file": "edipsos-thermal-springs.png"
+   "file": "edipsos-thermal-springs.png",
+   "lat": 38.89771,
+   "lng": 22.27831,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chalkida Waterfront and the Euripus Strait",
@@ -3585,7 +4109,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "chalkida-waterfront-and-the-euripus-strait.png"
+   "file": "chalkida-waterfront-and-the-euripus-strait.png",
+   "lat": 38.46283,
+   "lng": 23.58937,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Skyros Chora",
@@ -3600,7 +4128,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 221,
-   "file": "skyros-chora.png"
+   "file": "skyros-chora.png",
+   "lat": 38.87304,
+   "lng": 24.52448,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Panormos Beach of Skopelos",
@@ -3615,7 +4147,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 222,
-   "file": "panormos-beach-of-skopelos.png"
+   "file": "panormos-beach-of-skopelos.png",
+   "lat": 39.11063,
+   "lng": 23.66359,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Glossa",
@@ -3630,7 +4166,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "glossa.png"
+   "file": "glossa.png",
+   "lat": 39.17556,
+   "lng": 23.61557,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kastani Beach",
@@ -3645,7 +4185,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 224,
-   "file": "kastani-beach.png"
+   "file": "kastani-beach.png",
+   "lat": 39.12147,
+   "lng": 23.65579,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Old Town of Alonissos",
@@ -3660,7 +4204,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "old-town-of-alonissos.png"
+   "file": "old-town-of-alonissos.png",
+   "lat": 38.10921,
+   "lng": 21.58192,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ancient Eretria",
@@ -3693,7 +4241,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "castello-rosso.png"
+   "file": "castello-rosso.png",
+   "lat": 38.03484,
+   "lng": 24.43139,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dragon Houses of Mount Ochi",
@@ -3779,7 +4331,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 232,
-   "file": "melissani-cave.png"
+   "file": "melissani-cave.png",
+   "lat": 38.25705,
+   "lng": 20.62404,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Porto Katsiki Beach",
@@ -3829,7 +4385,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "old-fortress-of-corfu.png"
+   "file": "old-fortress-of-corfu.png",
+   "lat": 39.62341,
+   "lng": 19.92951,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Achilleion Palace",
@@ -3844,7 +4404,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "achilleion-palace.png"
+   "file": "achilleion-palace.png",
+   "lat": 39.56278,
+   "lng": 19.90415,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paleokastritsa",
@@ -3859,7 +4423,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 237,
-   "file": "paleokastritsa.png"
+   "file": "paleokastritsa.png",
+   "lat": 39.67253,
+   "lng": 19.71064,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pontikonisi and Vlacherna Monastery",
@@ -3874,7 +4442,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "pontikonisi-and-vlacherna-monastery.png"
+   "file": "pontikonisi-and-vlacherna-monastery.png",
+   "lat": 39.27896,
+   "lng": 20.38779,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Liston and Spianada Square",
@@ -3904,7 +4476,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "church-of-saint-spyridon.png"
+   "file": "church-of-saint-spyridon.png",
+   "lat": 39.61976,
+   "lng": 19.91118,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Canal d'Amour",
@@ -3919,7 +4495,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "canal-damour.png"
+   "file": "canal-damour.png",
+   "lat": 39.79747,
+   "lng": 19.69808,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Angelokastro",
@@ -3934,7 +4514,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "angelokastro.png"
+   "file": "angelokastro.png",
+   "lat": 39.67827,
+   "lng": 19.68658,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Egremni Beach",
@@ -3949,7 +4533,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 243,
-   "file": "egremni-beach.png"
+   "file": "egremni-beach.png",
+   "lat": 38.63622,
+   "lng": 20.55838,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kathisma Beach",
@@ -3964,7 +4552,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 244,
-   "file": "kathisma-beach.png"
+   "file": "kathisma-beach.png",
+   "lat": 38.77615,
+   "lng": 20.60007,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nydri Waterfalls",
@@ -3979,7 +4571,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 245,
-   "file": "nydri-waterfalls.png"
+   "file": "nydri-waterfalls.png",
+   "lat": 38.75421,
+   "lng": 20.71852,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Assos",
@@ -3994,7 +4590,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 246,
-   "file": "assos.png"
+   "file": "assos.png",
+   "lat": 38.38199,
+   "lng": 20.53307,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fiskardo",
@@ -4009,7 +4609,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "fiskardo.png"
+   "file": "fiskardo.png",
+   "lat": 38.46093,
+   "lng": 20.57524,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Drogarati Cave",
@@ -4024,7 +4628,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 248,
-   "file": "drogarati-cave.png"
+   "file": "drogarati-cave.png",
+   "lat": 38.22703,
+   "lng": 20.62843,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marathonisi Turtle Island",
@@ -4039,7 +4647,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 249,
-   "file": "marathonisi-turtle-island.png"
+   "file": "marathonisi-turtle-island.png",
+   "lat": 37.68486,
+   "lng": 20.87032,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bochali Castle",
@@ -4054,7 +4666,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 250,
-   "file": "bochali-castle.png"
+   "file": "bochali-castle.png",
+   "lat": 37.79075,
+   "lng": 20.89382,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Church of Saint Dionysios",
@@ -4069,7 +4685,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 251,
-   "file": "church-of-saint-dionysios.png"
+   "file": "church-of-saint-dionysios.png",
+   "lat": 37.78859,
+   "lng": 20.89872,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kioni",
@@ -4084,7 +4704,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 252,
-   "file": "kioni.png"
+   "file": "kioni.png",
+   "lat": 38.44918,
+   "lng": 20.68939,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vathy of Ithaca",
@@ -4099,7 +4723,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 253,
-   "file": "vathy-of-ithaca.png"
+   "file": "vathy-of-ithaca.png",
+   "lat": 38.36391,
+   "lng": 20.72342,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gaios",
@@ -4114,7 +4742,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 254,
-   "file": "gaios.png"
+   "file": "gaios.png",
+   "lat": 39.19624,
+   "lng": 20.18682,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Voutoumi Beach",
@@ -4129,7 +4761,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 255,
-   "file": "voutoumi-beach.png"
+   "file": "voutoumi-beach.png",
+   "lat": 39.15773,
+   "lng": 20.22747,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chora of Kythira",
@@ -4161,7 +4797,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "kaladi-beach.png"
+   "file": "kaladi-beach.png",
+   "lat": 36.20977,
+   "lng": 23.05248,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Porto Timoni",
@@ -4176,7 +4816,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 258,
-   "file": "porto-timoni.png"
+   "file": "porto-timoni.png",
+   "lat": 39.71509,
+   "lng": 19.65775,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Drastis",
@@ -4191,7 +4835,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "cape-drastis.png"
+   "file": "cape-drastis.png",
+   "lat": 39.79863,
+   "lng": 19.67381,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kaiser's Throne",
@@ -4206,7 +4854,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 260,
-   "file": "kaisers-throne.png"
+   "file": "kaisers-throne.png",
+   "lat": 39.59478,
+   "lng": 19.82138,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Lefkatas Lighthouse",
@@ -4221,7 +4873,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 261,
-   "file": "cape-lefkatas-lighthouse.png"
+   "file": "cape-lefkatas-lighthouse.png",
+   "lat": 38.56359,
+   "lng": 20.5426,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Antisamos Beach",
@@ -4236,7 +4892,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 262,
-   "file": "antisamos-beach.png"
+   "file": "antisamos-beach.png",
+   "lat": 38.26038,
+   "lng": 20.67439,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Ainos National Park",
@@ -4251,7 +4911,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 263,
-   "file": "mount-ainos-national-park.png"
+   "file": "mount-ainos-national-park.png",
+   "lat": 38.16065,
+   "lng": 20.63962,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monastery of Saint Gerasimos",
@@ -4281,7 +4945,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 265,
-   "file": "cave-of-the-nymphs.png"
+   "file": "cave-of-the-nymphs.png",
+   "lat": 38.36105,
+   "lng": 20.70651,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Porto Limnionas",
@@ -4367,7 +5035,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 270,
-   "file": "santorini-caldera.png"
+   "file": "santorini-caldera.png",
+   "lat": 36.40711,
+   "lng": 25.45666,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mykonos Windmills",
@@ -4398,7 +5070,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "little-venice.png"
+   "file": "little-venice.png",
+   "lat": 37.44586,
+   "lng": 25.32643,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Delos",
@@ -4413,7 +5089,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "delos.png"
+   "file": "delos.png",
+   "lat": 37.39089,
+   "lng": 25.27174,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Red Beach",
@@ -4446,7 +5126,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "akrotiri-archaeological-site.png"
+   "file": "akrotiri-archaeological-site.png",
+   "lat": 36.35179,
+   "lng": 25.40349,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Imerovigli and Skaros Rock",
@@ -4479,7 +5163,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 277,
-   "file": "pyrgos-kallistis.png"
+   "file": "pyrgos-kallistis.png",
+   "lat": 36.3826,
+   "lng": 25.45015,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nea Kameni Volcano",
@@ -4531,7 +5219,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 280,
-   "file": "ancient-thera.png"
+   "file": "ancient-thera.png",
+   "lat": 36.37468,
+   "lng": 25.47764,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kamari Beach",
@@ -4580,7 +5272,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 283,
-   "file": "santo-wines-winery.png"
+   "file": "santo-wines-winery.png",
+   "lat": 35.21605,
+   "lng": 25.19453,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Panagia Paraportiani",
@@ -4614,7 +5310,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 285,
-   "file": "super-paradise-beach.png"
+   "file": "super-paradise-beach.png",
+   "lat": 37.41477,
+   "lng": 25.36854,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Psarou Beach of Mykonos",
@@ -4629,7 +5329,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 286,
-   "file": "psarou-beach-of-mykonos.png"
+   "file": "psarou-beach-of-mykonos.png",
+   "lat": 37.42547,
+   "lng": 25.33175,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Portara",
@@ -4644,7 +5348,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 287,
-   "file": "portara.png"
+   "file": "portara.png",
+   "lat": 37.10746,
+   "lng": 25.37459,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Naxos Chora Kastro",
@@ -4659,7 +5367,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 288,
-   "file": "naxos-chora-kastro.png"
+   "file": "naxos-chora-kastro.png",
+   "lat": 36.72171,
+   "lng": 25.26603,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plaka Beach of Naxos",
@@ -4674,7 +5386,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 289,
-   "file": "plaka-beach-of-naxos.png"
+   "file": "plaka-beach-of-naxos.png",
+   "lat": 37.05025,
+   "lng": 25.37019,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Apeiranthos",
@@ -4689,7 +5405,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 290,
-   "file": "apeiranthos.png"
+   "file": "apeiranthos.png",
+   "lat": 37.07179,
+   "lng": 25.51962,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Panagia Ekatontapiliani",
@@ -4722,7 +5442,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 292,
-   "file": "naoussa-of-paros.png"
+   "file": "naoussa-of-paros.png",
+   "lat": 37.12213,
+   "lng": 25.23721,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kolymbithres Beach",
@@ -4737,7 +5461,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 293,
-   "file": "kolymbithres-beach.png"
+   "file": "kolymbithres-beach.png",
+   "lat": 36.98229,
+   "lng": 25.18942,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lefkes",
@@ -4752,7 +5480,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 294,
-   "file": "lefkes.png"
+   "file": "lefkes.png",
+   "lat": 37.05583,
+   "lng": 25.20778,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cave of Antiparos",
@@ -4767,7 +5499,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 295,
-   "file": "cave-of-antiparos.png"
+   "file": "cave-of-antiparos.png",
+   "lat": 37.04051,
+   "lng": 25.07919,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sarakiniko Beach",
@@ -4801,7 +5537,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 297,
-   "file": "kleftiko.png"
+   "file": "kleftiko.png",
+   "lat": 36.65222,
+   "lng": 24.33303,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Klima of Milos",
@@ -4816,7 +5556,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 298,
-   "file": "klima-of-milos.png"
+   "file": "klima-of-milos.png",
+   "lat": 36.74385,
+   "lng": 24.42362,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plaka of Milos",
@@ -4831,7 +5575,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 299,
-   "file": "plaka-of-milos.png"
+   "file": "plaka-of-milos.png",
+   "lat": 36.74385,
+   "lng": 24.42362,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Catacombs of Milos",
@@ -4846,7 +5594,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 300,
-   "file": "catacombs-of-milos.png"
+   "file": "catacombs-of-milos.png",
+   "lat": 36.73731,
+   "lng": 24.42369,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hozoviotissa Monastery",
@@ -4861,7 +5613,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 301,
-   "file": "hozoviotissa-monastery.png"
+   "file": "hozoviotissa-monastery.png",
+   "lat": 36.83471,
+   "lng": 25.9095,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chora of Amorgos",
@@ -4876,7 +5632,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 302,
-   "file": "chora-of-amorgos.png"
+   "file": "chora-of-amorgos.png",
+   "lat": 36.83172,
+   "lng": 25.89816,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chora of Ios",
@@ -4891,7 +5651,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 303,
-   "file": "chora-of-ios.png"
+   "file": "chora-of-ios.png",
+   "lat": 36.72176,
+   "lng": 25.28097,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mylopotas Beach",
@@ -4921,7 +5685,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 305,
-   "file": "chora-of-folegandros.png"
+   "file": "chora-of-folegandros.png",
+   "lat": 36.6143,
+   "lng": 24.92136,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Panagia of Folegandros",
@@ -4936,7 +5704,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 306,
-   "file": "panagia-of-folegandros.png"
+   "file": "panagia-of-folegandros.png",
+   "lat": 36.63022,
+   "lng": 24.92558,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ermoupoli",
@@ -4951,7 +5723,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "ermoupoli.png"
+   "file": "ermoupoli.png",
+   "lat": 37.44457,
+   "lng": 24.94232,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ano Syros",
@@ -4966,7 +5742,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 308,
-   "file": "ano-syros.png"
+   "file": "ano-syros.png",
+   "lat": 37.4502,
+   "lng": 24.93577,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Panagia Evangelistria of Tinos",
@@ -4981,7 +5761,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 309,
-   "file": "panagia-evangelistria-of-tinos.png"
+   "file": "panagia-evangelistria-of-tinos.png",
+   "lat": 37.63879,
+   "lng": 25.04292,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pyrgos of Tinos",
@@ -5032,7 +5816,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 312,
-   "file": "kastro-of-sifnos.png"
+   "file": "kastro-of-sifnos.png",
+   "lat": 36.97551,
+   "lng": 24.74476,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chrysopigi Monastery",
@@ -5047,7 +5835,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 313,
-   "file": "chrysopigi-monastery.png"
+   "file": "chrysopigi-monastery.png",
+   "lat": 36.6984,
+   "lng": 25.12412,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chora of Serifos",
@@ -5062,7 +5854,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 314,
-   "file": "chora-of-serifos.png"
+   "file": "chora-of-serifos.png",
+   "lat": 37.15456,
+   "lng": 24.50717,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chora of Andros",
@@ -5077,7 +5873,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 315,
-   "file": "chora-of-andros.png"
+   "file": "chora-of-andros.png",
+   "lat": 37.83675,
+   "lng": 24.93666,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pori Beach",
@@ -5092,7 +5892,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 316,
-   "file": "pori-beach.png"
+   "file": "pori-beach.png",
+   "lat": 36.8648,
+   "lng": 25.53849,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kolona Beach of Kythnos",
@@ -5107,7 +5911,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 317,
-   "file": "kolona-beach-of-kythnos.png"
+   "file": "kolona-beach-of-kythnos.png",
+   "lat": 37.41551,
+   "lng": 24.37932,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thirassia",
@@ -5122,7 +5930,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 318,
-   "file": "thirassia.png"
+   "file": "thirassia.png",
+   "lat": 36.43698,
+   "lng": 25.34487,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Halki of Naxos",
@@ -5137,7 +5949,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 319,
-   "file": "halki-of-naxos.png"
+   "file": "halki-of-naxos.png",
+   "lat": 37.0639,
+   "lng": 25.48399,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kouros of Apollonas",
@@ -5170,7 +5986,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 321,
-   "file": "papafragas-cave.png"
+   "file": "papafragas-cave.png",
+   "lat": 36.67398,
+   "lng": 24.51329,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ancient Theatre of Milos",
@@ -5185,7 +6005,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 322,
-   "file": "ancient-theatre-of-milos.png"
+   "file": "ancient-theatre-of-milos.png",
+   "lat": 36.97574,
+   "lng": 24.69003,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Olympia Shipwreck",
@@ -5200,7 +6024,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 323,
-   "file": "olympia-shipwreck.png"
+   "file": "olympia-shipwreck.png",
+   "lat": 36.78874,
+   "lng": 25.7567,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Apollo Theatre of Syros",
@@ -5233,7 +6061,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 325,
-   "file": "dovecotes-of-tarabados.png"
+   "file": "dovecotes-of-tarabados.png",
+   "lat": 37.57939,
+   "lng": 25.1443,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tourlitis Lighthouse",
@@ -5285,7 +6117,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 328,
-   "file": "lion-of-kea.png"
+   "file": "lion-of-kea.png",
+   "lat": 37.64084,
+   "lng": 24.34802,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chora of Koufonisia",
@@ -5300,7 +6136,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 329,
-   "file": "chora-of-koufonisia.png"
+   "file": "chora-of-koufonisia.png",
+   "lat": 36.93351,
+   "lng": 25.60163,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rhodes Old Town",
@@ -5370,7 +6210,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 333,
-   "file": "street-of-the-knights.png"
+   "file": "street-of-the-knights.png",
+   "lat": 36.44505,
+   "lng": 28.22624,
+   "pin": "wikidata",
+   "qid": "Q1159415"
   },
   {
    "name": "Lindos",
@@ -5385,7 +6229,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 334,
-   "file": "lindos.png"
+   "file": "lindos.png",
+   "lat": 36.09116,
+   "lng": 28.0885,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mandraki Harbour",
@@ -5400,7 +6248,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 335,
-   "file": "mandraki-harbour.png"
+   "file": "mandraki-harbour.png",
+   "lat": 36.1484,
+   "lng": 29.5978,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St. Paul's Bay",
@@ -5415,7 +6267,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 336,
-   "file": "st-pauls-bay.png"
+   "file": "st-pauls-bay.png",
+   "lat": 36.08646,
+   "lng": 28.08816,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Anthony Quinn Bay",
@@ -5430,7 +6286,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 337,
-   "file": "anthony-quinn-bay.png"
+   "file": "anthony-quinn-bay.png",
+   "lat": 36.32237,
+   "lng": 28.21021,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valley of the Butterflies",
@@ -5445,7 +6305,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 338,
-   "file": "valley-of-the-butterflies.png"
+   "file": "valley-of-the-butterflies.png",
+   "lat": 36.33774,
+   "lng": 28.06181,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kallithea Springs",
@@ -5460,7 +6324,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 339,
-   "file": "kallithea-springs.png"
+   "file": "kallithea-springs.png",
+   "lat": 36.37829,
+   "lng": 28.23866,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tsambika Beach",
@@ -5475,7 +6343,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 340,
-   "file": "tsambika-beach.png"
+   "file": "tsambika-beach.png",
+   "lat": 36.22821,
+   "lng": 28.14719,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Prasonisi",
@@ -5490,7 +6362,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 341,
-   "file": "prasonisi.png"
+   "file": "prasonisi.png",
+   "lat": 35.87762,
+   "lng": 27.7497,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monolithos Castle",
@@ -5505,7 +6381,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 342,
-   "file": "monolithos-castle.png"
+   "file": "monolithos-castle.png",
+   "lat": 36.12442,
+   "lng": 27.72597,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ancient Kamiros",
@@ -5520,7 +6400,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 343,
-   "file": "ancient-kamiros.png"
+   "file": "ancient-kamiros.png",
+   "lat": 36.33615,
+   "lng": 27.92143,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cave of the Apocalypse",
@@ -5573,7 +6457,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 346,
-   "file": "chora-of-patmos.png"
+   "file": "chora-of-patmos.png",
+   "lat": 37.30964,
+   "lng": 26.54869,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Asklepieion of Kos",
@@ -5588,7 +6476,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 347,
-   "file": "asklepieion-of-kos.png"
+   "file": "asklepieion-of-kos.png",
+   "lat": 36.87567,
+   "lng": 27.25716,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plane Tree of Hippocrates",
@@ -5621,7 +6513,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 349,
-   "file": "neratzia-castle.png"
+   "file": "neratzia-castle.png",
+   "lat": 36.8963,
+   "lng": 27.29001,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zia",
@@ -5636,7 +6532,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 350,
-   "file": "zia.png"
+   "file": "zia.png",
+   "lat": 36.84715,
+   "lng": 27.2076,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Symi Harbour",
@@ -5651,7 +6551,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 351,
-   "file": "symi-harbour.png"
+   "file": "symi-harbour.png",
+   "lat": 36.5904,
+   "lng": 27.8412,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Panormitis Monastery",
@@ -5666,7 +6570,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 352,
-   "file": "panormitis-monastery.png"
+   "file": "panormitis-monastery.png",
+   "lat": 36.54837,
+   "lng": 27.84671,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stefanos Crater of Nisyros",
@@ -5681,7 +6589,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 353,
-   "file": "stefanos-crater-of-nisyros.png"
+   "file": "stefanos-crater-of-nisyros.png",
+   "lat": 36.57793,
+   "lng": 27.16818,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Olympos of Karpathos",
@@ -5696,7 +6608,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 354,
-   "file": "olympos-of-karpathos.png"
+   "file": "olympos-of-karpathos.png",
+   "lat": 35.75514,
+   "lng": 27.21005,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Apella Beach",
@@ -5711,7 +6627,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 355,
-   "file": "apella-beach.png"
+   "file": "apella-beach.png",
+   "lat": 35.6027,
+   "lng": 27.15883,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pothia",
@@ -5726,7 +6646,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 356,
-   "file": "pothia.png"
+   "file": "pothia.png",
+   "lat": 36.95158,
+   "lng": 26.98207,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chora of Astypalea",
@@ -5741,7 +6665,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 357,
-   "file": "chora-of-astypalea.png"
+   "file": "chora-of-astypalea.png",
+   "lat": 36.57608,
+   "lng": 26.30293,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Blue Grotto of Kastellorizo",
@@ -5756,7 +6684,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 358,
-   "file": "blue-grotto-of-kastellorizo.png"
+   "file": "blue-grotto-of-kastellorizo.png",
+   "lat": 39.19682,
+   "lng": 20.18584,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kastellorizo Harbour",
@@ -5771,7 +6703,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 359,
-   "file": "kastellorizo-harbour.png"
+   "file": "kastellorizo-harbour.png",
+   "lat": 36.15037,
+   "lng": 29.59079,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Filerimos Monastery",
@@ -5786,7 +6722,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 360,
-   "file": "filerimos-monastery.png"
+   "file": "filerimos-monastery.png",
+   "lat": 36.39866,
+   "lng": 28.14435,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seven Springs",
@@ -5801,7 +6741,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 361,
-   "file": "seven-springs.png"
+   "file": "seven-springs.png",
+   "lat": 36.253,
+   "lng": 28.11328,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chorio of Symi",
@@ -5816,7 +6760,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 362,
-   "file": "chorio-of-symi.png"
+   "file": "chorio-of-symi.png",
+   "lat": 36.6128,
+   "lng": 27.83698,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Telendos",
@@ -5831,7 +6779,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 363,
-   "file": "telendos.png"
+   "file": "telendos.png",
+   "lat": 37.00389,
+   "lng": 26.91338,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kalymnos Climbing Crags",
@@ -5846,7 +6798,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 364,
-   "file": "kalymnos-climbing-crags.png"
+   "file": "kalymnos-climbing-crags.png",
+   "lat": 36.97014,
+   "lng": 26.9394,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pandeli Castle",
@@ -5861,7 +6817,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 365,
-   "file": "pandeli-castle.png"
+   "file": "pandeli-castle.png",
+   "lat": 37.15631,
+   "lng": 26.85958,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Windmills of Astypalea",
@@ -5876,7 +6836,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 366,
-   "file": "windmills-of-astypalea.png"
+   "file": "windmills-of-astypalea.png",
+   "lat": 36.54587,
+   "lng": 26.35172,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palace of Knossos",
@@ -5966,7 +6930,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 371,
-   "file": "old-harbour-of-chania.png"
+   "file": "old-harbour-of-chania.png",
+   "lat": 35.51751,
+   "lng": 24.01212,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Spinalonga",
@@ -6019,7 +6987,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 374,
-   "file": "koules-fortress.png"
+   "file": "koules-fortress.png",
+   "lat": 35.34281,
+   "lng": 25.1343,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Morosini Lions Fountain",
@@ -6085,7 +7057,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 378,
-   "file": "matala.png"
+   "file": "matala.png",
+   "lat": 34.99541,
+   "lng": 24.75039,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gortyna",
@@ -6100,7 +7076,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 379,
-   "file": "gortyna.png"
+   "file": "gortyna.png",
+   "lat": 35.06174,
+   "lng": 24.94737,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Malia Palace",
@@ -6134,7 +7114,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 381,
-   "file": "chania-lighthouse.png"
+   "file": "chania-lighthouse.png",
+   "lat": 35.51952,
+   "lng": 24.0167,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chania Old Town",
@@ -6149,7 +7133,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 382,
-   "file": "chania-old-town.png"
+   "file": "chania-old-town.png",
+   "lat": 35.51751,
+   "lng": 24.01212,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chania Municipal Market",
@@ -6164,7 +7152,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 383,
-   "file": "chania-municipal-market.png"
+   "file": "chania-municipal-market.png",
+   "lat": 35.5145,
+   "lng": 24.02028,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Falassarna Beach",
@@ -6179,7 +7171,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 384,
-   "file": "falassarna-beach.png"
+   "file": "falassarna-beach.png",
+   "lat": 35.5037,
+   "lng": 23.5772,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seitan Limania",
@@ -6194,7 +7190,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 385,
-   "file": "seitan-limania.png"
+   "file": "seitan-limania.png",
+   "lat": 35.5519,
+   "lng": 24.1934,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gramvousa",
@@ -6209,7 +7209,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 386,
-   "file": "gramvousa.png"
+   "file": "gramvousa.png",
+   "lat": 35.61085,
+   "lng": 23.57934,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Loutro",
@@ -6224,7 +7228,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 387,
-   "file": "loutro.png"
+   "file": "loutro.png",
+   "lat": 35.19665,
+   "lng": 24.08288,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Frangokastello",
@@ -6257,7 +7265,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 389,
-   "file": "imbros-gorge.png"
+   "file": "imbros-gorge.png",
+   "lat": 35.2461,
+   "lng": 24.16688,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Agia Triada Tzagarolon Monastery",
@@ -6272,7 +7284,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 390,
-   "file": "agia-triada-tzagarolon-monastery.png"
+   "file": "agia-triada-tzagarolon-monastery.png",
+   "lat": 35.56068,
+   "lng": 24.13523,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rethymno Old Town",
@@ -6287,7 +7303,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 391,
-   "file": "rethymno-old-town.png"
+   "file": "rethymno-old-town.png",
+   "lat": 35.3684,
+   "lng": 24.47439,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fortezza of Rethymno",
@@ -6302,7 +7322,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 392,
-   "file": "fortezza-of-rethymno.png"
+   "file": "fortezza-of-rethymno.png",
+   "lat": 35.37214,
+   "lng": 24.47093,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arkadi Monastery",
@@ -6351,7 +7375,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 395,
-   "file": "lake-kournas.png"
+   "file": "lake-kournas.png",
+   "lat": 35.33211,
+   "lng": 24.27553,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Voulismeni",
@@ -6366,7 +7394,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 396,
-   "file": "lake-voulismeni.png"
+   "file": "lake-voulismeni.png",
+   "lat": 35.19057,
+   "lng": 25.71747,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Elounda",
@@ -6381,7 +7413,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 397,
-   "file": "elounda.png"
+   "file": "elounda.png",
+   "lat": 35.26651,
+   "lng": 25.71139,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vai Palm Beach",
@@ -6414,7 +7450,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 399,
-   "file": "toplou-monastery.png"
+   "file": "toplou-monastery.png",
+   "lat": 35.22161,
+   "lng": 26.21609,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lasithi Plateau",
@@ -6429,7 +7469,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 400,
-   "file": "lasithi-plateau.png"
+   "file": "lasithi-plateau.png",
+   "lat": 35.18086,
+   "lng": 25.46785,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dikteon Cave",
@@ -6444,7 +7488,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 401,
-   "file": "dikteon-cave.png"
+   "file": "dikteon-cave.png",
+   "lat": 35.16286,
+   "lng": 25.44506,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zakros Palace and the Gorge of the Dead",
@@ -6459,7 +7507,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 402,
-   "file": "zakros-palace-and-the-gorge-of-the-dead.png"
+   "file": "zakros-palace-and-the-gorge-of-the-dead.png",
+   "lat": 35.1021,
+   "lng": 26.25293,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chrissi Island",
@@ -6474,7 +7526,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 403,
-   "file": "chrissi-island.png"
+   "file": "chrissi-island.png",
+   "lat": 34.87351,
+   "lng": 25.70358,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Anogia",
@@ -6489,7 +7545,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 404,
-   "file": "anogia.png"
+   "file": "anogia.png",
+   "lat": 35.29076,
+   "lng": 24.88373,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Psiloritis and the Ideon Cave",
@@ -6536,7 +7596,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 407,
-   "file": "stavros-beach.png"
+   "file": "stavros-beach.png",
+   "lat": 35.58375,
+   "lng": 24.15276,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "CretAquarium",
@@ -6551,7 +7615,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 408,
-   "file": "cretaquarium.png"
+   "file": "cretaquarium.png",
+   "lat": 35.33225,
+   "lng": 25.28252,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Agiofarago Gorge",
@@ -6566,7 +7634,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 409,
-   "file": "agiofarago-gorge.png"
+   "file": "agiofarago-gorge.png",
+   "lat": 34.93175,
+   "lng": 24.77893,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Firkas Fortress and the Maritime Museum",
@@ -6596,7 +7668,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 411,
-   "file": "omalos-plateau.png"
+   "file": "omalos-plateau.png",
+   "lat": 35.32411,
+   "lng": 23.93189,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paleochora",
@@ -6611,7 +7687,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 412,
-   "file": "paleochora.png"
+   "file": "paleochora.png",
+   "lat": 35.23056,
+   "lng": 23.68218,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chrysoskalitissa Monastery",
@@ -6645,7 +7725,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 414,
-   "file": "kedrodasos-beach.png"
+   "file": "kedrodasos-beach.png",
+   "lat": 35.26945,
+   "lng": 23.53164,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Olive Tree of Vouves",
@@ -6679,7 +7763,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 416,
-   "file": "plakias.png"
+   "file": "plakias.png",
+   "lat": 35.19043,
+   "lng": 24.39392,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Argyroupoli Springs",
@@ -6694,7 +7782,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 417,
-   "file": "argyroupoli-springs.png"
+   "file": "argyroupoli-springs.png",
+   "lat": 35.2868,
+   "lng": 24.33214,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Panagia Kera of Kritsa",
@@ -6709,7 +7801,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 418,
-   "file": "panagia-kera-of-kritsa.png"
+   "file": "panagia-kera-of-kritsa.png",
+   "lat": 35.15679,
+   "lng": 25.65519,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lato",
@@ -6761,7 +7857,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 421,
-   "file": "pythagoreion.png"
+   "file": "pythagoreion.png",
+   "lat": 37.69741,
+   "lng": 26.93539,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Heraion of Samos",
@@ -6776,7 +7876,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 422,
-   "file": "heraion-of-samos.png"
+   "file": "heraion-of-samos.png",
+   "lat": 37.672,
+   "lng": 26.88603,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tunnel of Eupalinos",
@@ -6827,7 +7931,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 425,
-   "file": "potami-waterfalls.png"
+   "file": "potami-waterfalls.png",
+   "lat": 37.78271,
+   "lng": 26.67162,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seychelles Beach",
@@ -6842,7 +7950,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 426,
-   "file": "seychelles-beach.png"
+   "file": "seychelles-beach.png",
+   "lat": 37.55934,
+   "lng": 26.14032,
+   "pin": "wikidata",
+   "qid": "Q125121904"
   },
   {
    "name": "Therma of Ikaria",
@@ -6857,7 +7969,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 427,
-   "file": "therma-of-ikaria.png"
+   "file": "therma-of-ikaria.png",
+   "lat": 37.61357,
+   "lng": 26.29187,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pyrgi",
@@ -6872,7 +7988,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 428,
-   "file": "pyrgi.png"
+   "file": "pyrgi.png",
+   "lat": 38.22721,
+   "lng": 25.99893,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mesta",
@@ -6887,7 +8007,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 429,
-   "file": "mesta.png"
+   "file": "mesta.png",
+   "lat": 38.26003,
+   "lng": 25.92269,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nea Moni",
@@ -6920,7 +8044,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 431,
-   "file": "anavatos.png"
+   "file": "anavatos.png",
+   "lat": 38.40347,
+   "lng": 26.02005,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Molyvos",
@@ -6935,7 +8063,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 432,
-   "file": "molyvos.png"
+   "file": "molyvos.png",
+   "lat": 39.36851,
+   "lng": 26.17373,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Molyvos Castle",
@@ -6950,7 +8082,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 433,
-   "file": "molyvos-castle.png"
+   "file": "molyvos-castle.png",
+   "lat": 39.35036,
+   "lng": 26.17548,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Petrified Forest of Lesbos",
@@ -6965,7 +8101,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 434,
-   "file": "petrified-forest-of-lesbos.png"
+   "file": "petrified-forest-of-lesbos.png",
+   "lat": 39.21149,
+   "lng": 25.85497,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Petra of Lesbos",
@@ -6980,7 +8120,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 435,
-   "file": "petra-of-lesbos.png"
+   "file": "petra-of-lesbos.png",
+   "lat": 39.32737,
+   "lng": 26.17556,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mytilene Castle",
@@ -6995,7 +8139,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 436,
-   "file": "mytilene-castle.png"
+   "file": "mytilene-castle.png",
+   "lat": 39.11148,
+   "lng": 26.56283,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plomari",
@@ -7010,7 +8158,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 437,
-   "file": "plomari.png"
+   "file": "plomari.png",
+   "lat": 38.97539,
+   "lng": 26.36842,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Myrina Castle",
@@ -7025,7 +8177,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 438,
-   "file": "myrina-castle.png"
+   "file": "myrina-castle.png",
+   "lat": 39.87726,
+   "lng": 25.05541,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Manolates",
@@ -7040,7 +8196,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 439,
-   "file": "manolates.png"
+   "file": "manolates.png",
+   "lat": 37.78472,
+   "lng": 26.82646,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nas Beach",
@@ -7055,7 +8215,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 440,
-   "file": "nas-beach.png"
+   "file": "nas-beach.png",
+   "lat": 37.62229,
+   "lng": 26.05921,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Christos Raches",
@@ -7070,7 +8234,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 441,
-   "file": "christos-raches.png"
+   "file": "christos-raches.png",
+   "lat": 37.60142,
+   "lng": 26.07988,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mavra Volia Beach",
@@ -7085,7 +8253,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 442,
-   "file": "mavra-volia-beach.png"
+   "file": "mavra-volia-beach.png",
+   "lat": 38.18469,
+   "lng": 26.02851,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chios Mastic Museum",
@@ -7100,7 +8272,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 443,
-   "file": "chios-mastic-museum.png"
+   "file": "chios-mastic-museum.png",
+   "lat": 38.2152,
+   "lng": 26.01257,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Agiasos",
@@ -7115,7 +8291,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 444,
-   "file": "agiasos.png"
+   "file": "agiasos.png",
+   "lat": 39.08318,
+   "lng": 26.37215,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Skala Eressos",
@@ -7130,7 +8310,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 445,
-   "file": "skala-eressos.png"
+   "file": "skala-eressos.png",
+   "lat": 39.13333,
+   "lng": 25.93333,
+   "pin": "wikidata",
+   "qid": "Q1241368"
   },
   {
    "name": "Poliochni",
@@ -7164,7 +8348,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 447,
-   "file": "ammothines-sand-dunes.png"
+   "file": "ammothines-sand-dunes.png",
+   "lat": 39.99334,
+   "lng": 25.14389,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

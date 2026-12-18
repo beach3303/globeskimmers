@@ -1,5 +1,1713 @@
-{"miradouro-de-sta-luzia": {"lat": 38.7119, "lng": -9.1302, "src": "hand"},
-"santuario-de-sta-luzia": {"lat": 41.7013, "lng": -8.8357, "src": "hand"},
-"mosteiro-de-sta-cruz": {"lat": 40.2113, "lng": -8.4293, "src": "hand"},
-"ponta-de-s-lourenco": {"lat": 32.7437, "lng": -16.6998, "src": "hand"},
-"baia-de-s-lourenco": {"lat": 36.9908, "lng": -25.0535, "src": "hand"}}
+{
+"miradouro-de-sta-luzia": {
+"lat": 38.7119,
+"lng": -9.1302,
+"src": "hand"
+},
+"santuario-de-sta-luzia": {
+"lat": 41.7013,
+"lng": -8.8357,
+"src": "hand"
+},
+"mosteiro-de-sta-cruz": {
+"lat": 40.2113,
+"lng": -8.4293,
+"src": "hand"
+},
+"ponta-de-s-lourenco": {
+"lat": 32.7437,
+"lng": -16.6998,
+"src": "hand"
+},
+"baia-de-s-lourenco": {
+"lat": 36.9908,
+"lng": -25.0535,
+"src": "hand"
+},
+"alfama": {
+"lat": 38.71177,
+"lng": -9.12838,
+"qid": null,
+"src": "photon",
+"label": "Alfama"
+},
+"tram-28": {
+"lat": 38.712,
+"lng": -9.139,
+"qid": null,
+"src": "photon",
+"label": "Golden Tram 242 LISBONne Hostel"
+},
+"pasteis-de-belem": {
+"lat": 38.69748,
+"lng": -9.20332,
+"qid": null,
+"src": "photon",
+"label": "Pastéis de Belém"
+},
+"bairro-alto": {
+"lat": 38.71339,
+"lng": -9.14555,
+"qid": null,
+"src": "photon",
+"label": "Bairro Alto"
+},
+"chiado": {
+"lat": 38.71033,
+"lng": -9.14052,
+"qid": null,
+"src": "photon",
+"label": "Chiado"
+},
+"lx-factory": {
+"lat": 38.7026,
+"lng": -9.17866,
+"qid": null,
+"src": "photon",
+"label": "LX Factory"
+},
+"mercado-da-ribeira": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"carmo-convent": {
+"lat": 38.71201,
+"lng": -9.14059,
+"qid": null,
+"src": "photon",
+"label": "Museu Arqueológico do Carmo"
+},
+"miradouro-de-sao-pedro-de-alcantara": {
+"lat": 38.71546,
+"lng": -9.14404,
+"qid": null,
+"src": "photon",
+"label": "Miradouro de São Pedro de Alcântara"
+},
+"museu-nacional-do-azulejo": {
+"lat": 38.72472,
+"lng": -9.11391,
+"qid": null,
+"src": "photon",
+"label": "National Ceramic Tile Museum"
+},
+"maat": {
+"lat": 38.69574,
+"lng": -9.1954,
+"qid": null,
+"src": "photon",
+"label": "MAAT - Tejo Power Station"
+},
+"parque-das-nacoes": {
+"lat": 38.76387,
+"lng": -9.09537,
+"qid": null,
+"src": "photon",
+"label": "Parque das Nações"
+},
+"parque-eduardo-vii": {
+"lat": 38.72821,
+"lng": -9.15301,
+"qid": null,
+"src": "photon",
+"label": "Parque Eduardo VII"
+},
+"avenida-da-liberdade": {
+"lat": 38.72035,
+"lng": -9.14572,
+"qid": null,
+"src": "photon",
+"label": "Avenida da Liberdade"
+},
+"elevador-da-bica": {
+"lat": 38.70869,
+"lng": -9.14674,
+"qid": null,
+"src": "photon",
+"label": "Elevador da Bica"
+},
+"igreja-de-sao-roque": {
+"lat": 38.71362,
+"lng": -9.14343,
+"qid": null,
+"src": "photon",
+"label": "Igreja de São Roque"
+},
+"igreja-de-sao-vicente-de-fora": {
+"lat": 38.71473,
+"lng": -9.12749,
+"qid": null,
+"src": "photon",
+"label": "Igreja de São Vicente de Fora"
+},
+"palacio-nacional-da-ajuda": {
+"lat": 38.70763,
+"lng": -9.19783,
+"qid": null,
+"src": "photon",
+"label": "Palácio Nacional da Ajuda"
+},
+"museu-do-fado": {
+"lat": 38.71103,
+"lng": -9.12766,
+"qid": null,
+"src": "photon",
+"label": "Museu do Fado"
+},
+"palacio-fronteira": {
+"lat": 38.73907,
+"lng": -9.18021,
+"qid": null,
+"src": "photon",
+"label": "Jardim do Palácio Marquês de Fronteira"
+},
+"miradouro-da-graca": {
+"lat": 38.71908,
+"lng": -9.13291,
+"qid": null,
+"src": "photon",
+"label": "Miradouro da Senhora do Monte"
+},
+"mouraria": {
+"lat": 38.71499,
+"lng": -9.13484,
+"qid": null,
+"src": "photon",
+"label": "Mouraria"
+},
+"feira-da-ladra": {
+"lat": 38.71539,
+"lng": -9.12593,
+"qid": null,
+"src": "photon",
+"label": "Flea Market"
+},
+"jardim-da-estrela": {
+"lat": 38.71469,
+"lng": -9.15905,
+"qid": null,
+"src": "photon",
+"label": "Jardim da Estrela"
+},
+"palacio-de-monserrate": {
+"lat": 38.79423,
+"lng": -9.42065,
+"qid": null,
+"src": "photon",
+"label": "Monserrate Palace"
+},
+"sintra-old-town": {
+"lat": 38.79019,
+"lng": -9.3785,
+"qid": null,
+"src": "photon",
+"label": "Sintra Small Hostel"
+},
+"azenhas-do-mar": {
+"lat": 38.84096,
+"lng": -9.46191,
+"qid": null,
+"src": "photon",
+"label": "Azenhas do Mar"
+},
+"cascais": {
+"lat": 38.69689,
+"lng": -9.42045,
+"qid": null,
+"src": "photon",
+"label": "Cascais"
+},
+"praia-do-guincho": {
+"lat": 38.73316,
+"lng": -9.47278,
+"qid": null,
+"src": "photon",
+"label": "Praia do Guincho"
+},
+"estoril-casino": {
+"lat": 38.70505,
+"lng": -9.39804,
+"qid": null,
+"src": "photon",
+"label": "Jardim do Casino do Estoril"
+},
+"mafra-national-palace": {
+"lat": 38.93689,
+"lng": -9.32577,
+"qid": null,
+"src": "photon",
+"label": "Palácio Nacional de Mafra"
+},
+"ericeira": {
+"lat": 38.96324,
+"lng": -9.41708,
+"qid": null,
+"src": "photon",
+"label": "Ericeira"
+},
+"praia-de-galapinhos": {
+"lat": 38.4834,
+"lng": -8.96907,
+"qid": null,
+"src": "photon",
+"label": "Praia de Galapinhos"
+},
+"mercado-do-livramento": {
+"lat": 38.52232,
+"lng": -8.89426,
+"qid": null,
+"src": "photon",
+"label": "Mercado do Livramento"
+},
+"sado-estuary-dolphins": {
+"lat": 38.47567,
+"lng": -8.83982,
+"qid": null,
+"src": "photon",
+"label": "Sado Estuary"
+},
+"sesimbra": {
+"lat": 38.44369,
+"lng": -9.09963,
+"qid": null,
+"src": "photon",
+"label": "Sesimbra"
+},
+"cabo-espichel": {
+"lat": 38.41397,
+"lng": -9.22217,
+"qid": null,
+"src": "photon",
+"label": "Cabo Espichel"
+},
+"praia-da-costa-da-caparica": {
+"lat": 38.64736,
+"lng": -9.24355,
+"qid": null,
+"src": "photon",
+"label": "Praia de Santo António da Caparica"
+},
+"palacio-de-seteais": {
+"lat": 38.79671,
+"lng": -9.39987,
+"qid": null,
+"src": "photon",
+"label": "Palácio de Seteais"
+},
+"praia-da-ursa": {
+"lat": 38.79082,
+"lng": -9.49175,
+"qid": null,
+"src": "photon",
+"label": "Praia da Ursa Cascata Sul"
+},
+"cidadela-de-cascais": {
+"lat": 38.69401,
+"lng": -9.41912,
+"qid": null,
+"src": "photon",
+"label": "Palácio da Cidadela de Cascais"
+},
+"praia-de-carcavelos": {
+"lat": 38.67922,
+"lng": -9.33524,
+"qid": null,
+"src": "photon",
+"label": "Praia de Carcavelos"
+},
+"convento-da-arrabida": {
+"lat": 38.47465,
+"lng": -8.99345,
+"qid": null,
+"src": "photon",
+"label": "Convento de Nossa Senhora da Arrábida"
+},
+"castelo-de-sesimbra": {
+"lat": 38.45142,
+"lng": -9.10791,
+"qid": null,
+"src": "photon",
+"label": "Castelo de Sesimbra"
+},
+"praia-do-meco": {
+"lat": 38.48844,
+"lng": -9.18383,
+"qid": null,
+"src": "photon",
+"label": "Praia do Meco"
+},
+"castelo-de-palmela": {
+"lat": 38.56597,
+"lng": -8.90037,
+"qid": null,
+"src": "photon",
+"label": "Castelo de Palmela"
+},
+"port-wine-cellars-of-gaia": {
+"lat": 41.13575,
+"lng": -8.615,
+"qid": null,
+"src": "photon",
+"label": "foncesa porto wine cellars"
+},
+"mosteiro-da-serra-do-pilar": {
+"lat": 41.13835,
+"lng": -8.60806,
+"qid": null,
+"src": "photon",
+"label": "Mosteiro da Serra do Pilar"
+},
+"carmo-church": {
+"lat": 41.14746,
+"lng": -8.61625,
+"qid": null,
+"src": "photon",
+"label": "Igreja do Carmo"
+},
+"jardins-do-palacio-de-cristal": {
+"lat": 41.14703,
+"lng": -8.62628,
+"qid": null,
+"src": "photon",
+"label": "Jardins do Palácio de Cristal"
+},
+"avenida-dos-aliados": {
+"lat": 41.14787,
+"lng": -8.61129,
+"qid": null,
+"src": "photon",
+"label": "Avenida dos Aliados"
+},
+"majestic-cafe": {
+"lat": 41.14717,
+"lng": -8.60664,
+"qid": null,
+"src": "photon",
+"label": "Café Majestic"
+},
+"foz-do-douro": {
+"lat": 41.15085,
+"lng": -8.66911,
+"qid": null,
+"src": "photon",
+"label": "Foz do Douro"
+},
+"douro-six-bridges-cruise": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"igreja-de-santo-ildefonso": {
+"lat": 41.1462,
+"lng": -8.60658,
+"qid": null,
+"src": "photon",
+"label": "Igreja de Santo Ildefonso"
+},
+"wow-porto": {
+"lat": 41.13517,
+"lng": -8.6134,
+"qid": null,
+"src": "photon",
+"label": "WOW - World of Wine"
+},
+"rua-das-flores": {
+"lat": 41.1437,
+"lng": -8.6147,
+"qid": null,
+"src": "photon",
+"label": "Misericórdia do Porto Museum"
+},
+"passadicos-do-paiva": {
+"lat": 40.97094,
+"lng": -8.2029,
+"qid": null,
+"src": "photon",
+"label": "Estrada dos Passadiços do Paiva"
+},
+"miradouro-da-vitoria": {
+"lat": 41.14312,
+"lng": -8.61577,
+"qid": null,
+"src": "photon",
+"label": "Miradouro da Vitória"
+},
+"teleferico-de-gaia": {
+"lat": 41.13762,
+"lng": -8.61291,
+"qid": null,
+"src": "photon",
+"label": "Teleférico de Gaia"
+},
+"praia-de-matosinhos": {
+"lat": 41.17648,
+"lng": -8.69301,
+"qid": null,
+"src": "photon",
+"label": "Praia de Matosinhos"
+},
+"piscina-das-mares": {
+"lat": 41.19328,
+"lng": -8.7075,
+"qid": null,
+"src": "photon",
+"label": "Bar Piscina das Marés"
+},
+"porto-tram-line-1": {
+"lat": 41.16872,
+"lng": -8.68746,
+"qid": null,
+"src": "photon",
+"label": "Sea Life Porto"
+},
+"paco-dos-duques-de-braganca": {
+"lat": 41.44648,
+"lng": -8.29081,
+"qid": null,
+"src": "photon",
+"label": "Paço dos Duques de Bragança"
+},
+"guimaraes-historic-centre": {
+"lat": 41.15025,
+"lng": -8.60915,
+"qid": null,
+"src": "photon",
+"label": "Casa de Guimarães"
+},
+"santuario-do-sameiro": {
+"lat": 41.54182,
+"lng": -8.36954,
+"qid": null,
+"src": "photon",
+"label": "Santuário de Nossa Senhora da Conceição do Sameiro"
+},
+"cascata-do-arado": {
+"lat": 41.72379,
+"lng": -8.12987,
+"qid": null,
+"src": "photon",
+"label": "Cascata do Arado"
+},
+"cascata-do-tahiti": {
+"lat": 41.7039,
+"lng": -8.10957,
+"qid": null,
+"src": "photon",
+"label": "Cascatas de Fecha de Barjas"
+},
+"miradouro-da-pedra-bela": {
+"lat": 41.71576,
+"lng": -8.1532,
+"qid": null,
+"src": "photon",
+"label": "Miradouro da Pedra Bela"
+},
+"ponte-de-lima-roman-bridge": {
+"lat": 41.7675,
+"lng": -8.5831,
+"qid": null,
+"src": "photon",
+"label": "Ponte de Lima"
+},
+"fortaleza-de-valenca": {
+"lat": 42.03043,
+"lng": -8.63884,
+"qid": null,
+"src": "photon",
+"label": "Academia de Música da Fortaleza de Valença"
+},
+"barcelos-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ponte-de-sao-goncalo": {
+"lat": 41.26885,
+"lng": -8.07807,
+"qid": null,
+"src": "photon",
+"label": "Ponte de São Gonçalo"
+},
+"pinhao": {
+"lat": 41.19105,
+"lng": -7.546,
+"qid": null,
+"src": "photon",
+"label": "Pinhão"
+},
+"miradouro-de-sao-leonardo-de-galafura": {
+"lat": 41.17264,
+"lng": -7.67234,
+"qid": null,
+"src": "photon",
+"label": "Miradouro de São Leonardo de Galafura"
+},
+"miradouro-de-casal-de-loivos": {
+"lat": 41.19853,
+"lng": -7.53214,
+"qid": null,
+"src": "photon",
+"label": "Miradouro de Casal de Loivos"
+},
+"santuario-dos-remedios": {
+"lat": 41.09167,
+"lng": -7.81663,
+"qid": null,
+"src": "photon",
+"label": "Santuário de Nossa Senhora dos Remédios"
+},
+"douro-international-natural-park": {
+"lat": 41.20637,
+"lng": -6.73835,
+"qid": null,
+"src": "photon",
+"label": "International Douro Natural Park"
+},
+"chaves-roman-bridge": {
+"lat": 41.73933,
+"lng": -7.46806,
+"qid": null,
+"src": "photon",
+"label": "Museu Termas Romanas de Chaves"
+},
+"fisgas-de-ermelo": {
+"lat": 41.37638,
+"lng": -7.87034,
+"qid": null,
+"src": "photon",
+"label": "Miradouro das Cascata de Fisgas de Ermelo"
+},
+"santuario-da-penha": {
+"lat": 41.4318,
+"lng": -8.26983,
+"qid": null,
+"src": "photon",
+"label": "Santuário de Nossa Senhora do Carmo da Penha"
+},
+"vila-do-geres": {
+"lat": 41.72894,
+"lng": -8.16281,
+"qid": null,
+"src": "photon",
+"label": "Termas do Gerês"
+},
+"castelo-de-lindoso": {
+"lat": 41.8671,
+"lng": -8.1993,
+"qid": null,
+"src": "photon",
+"label": "Castelo de Lindoso"
+},
+"quinta-do-seixo": {
+"lat": 41.16807,
+"lng": -7.55524,
+"qid": null,
+"src": "photon",
+"label": "Quinta do Seixo"
+},
+"quinta-da-pacheca": {
+"lat": 41.15439,
+"lng": -7.79706,
+"qid": null,
+"src": "photon",
+"label": "Quinta da Pacheca"
+},
+"montesinho-natural-park": {
+"lat": 41.8624,
+"lng": -6.76424,
+"qid": null,
+"src": "photon",
+"label": "Montesinho Nature Park"
+},
+"rio-de-onor": {
+"lat": 41.9404,
+"lng": -6.61651,
+"qid": null,
+"src": "photon",
+"label": "Rio de Onor"
+},
+"castelo-de-chaves": {
+"lat": 41.75914,
+"lng": -7.41904,
+"qid": null,
+"src": "photon",
+"label": "Castelo de Santo Estêvão"
+},
+"joanina-library": {
+"lat": 40.20712,
+"lng": -8.42652,
+"qid": null,
+"src": "photon",
+"label": "Biblioteca Joanina"
+},
+"nazare-big-waves": {
+"lat": 39.61243,
+"lng": -9.07897,
+"qid": null,
+"src": "photon",
+"label": "Centro de Alto Rendimento de Surf da Nazaré"
+},
+"se-velha-de-coimbra": {
+"lat": 40.20878,
+"lng": -8.427,
+"qid": null,
+"src": "photon",
+"label": "Sé Velha de Coimbra"
+},
+"conimbriga-roman-ruins": {
+"lat": 40.09874,
+"lng": -8.4953,
+"qid": null,
+"src": "photon",
+"label": "Conímbriga Roman Ruins"
+},
+"aveiro-moliceiro-boats": {
+"lat": 40.64229,
+"lng": -8.65612,
+"qid": null,
+"src": "photon",
+"label": "Restaurante O Moliceiro"
+},
+"costa-nova-striped-houses": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"obidos-medieval-town": {
+"lat": 39.36365,
+"lng": -9.15834,
+"qid": null,
+"src": "photon",
+"label": "Liça - Torneio Medieval"
+},
+"sitio-da-nazare": {
+"lat": 39.60636,
+"lng": -9.07565,
+"qid": null,
+"src": "photon",
+"label": "Sítio da Nazaré"
+},
+"nazare-funicular": {
+"lat": 39.60288,
+"lng": -9.07348,
+"qid": null,
+"src": "photon",
+"label": "Elevador da Nazaré"
+},
+"grutas-de-mira-de-aire": {
+"lat": 39.54049,
+"lng": -8.70392,
+"qid": null,
+"src": "photon",
+"label": "Baloiço das Grutas de Mira de Aire"
+},
+"castelo-de-almourol": {
+"lat": 39.46194,
+"lng": -8.38399,
+"qid": null,
+"src": "photon",
+"label": "Castelo de Almourol"
+},
+"festa-dos-tabuleiros": {
+"lat": 39.60256,
+"lng": -8.4119,
+"qid": null,
+"src": "photon",
+"label": "Tabuleiro"
+},
+"castelo-de-leiria": {
+"lat": 39.91395,
+"lng": -8.62481,
+"qid": null,
+"src": "photon",
+"label": "Castelo de Pombal"
+},
+"berlengas-islands": {
+"lat": 39.41436,
+"lng": -9.51112,
+"qid": null,
+"src": "photon",
+"label": "Site of Community Importance Berlengas Archipelago"
+},
+"serra-da-estrela-natural-park": {
+"lat": 40.4198,
+"lng": -7.70202,
+"qid": null,
+"src": "photon",
+"label": "Parque Natural da Serra da Estrela / Seia (Delegação)"
+},
+"torre-serra-da-estrela": {
+"lat": 40.32188,
+"lng": -7.61293,
+"qid": null,
+"src": "photon",
+"label": "Estrela"
+},
+"covao-dos-conchos": {
+"lat": 40.36392,
+"lng": -7.61089,
+"qid": null,
+"src": "photon",
+"label": "Captação do Covão dos Conchos"
+},
+"poco-do-inferno": {
+"lat": 40.37254,
+"lng": -7.51653,
+"qid": null,
+"src": "photon",
+"label": "Waterfall Poço do Inferno"
+},
+"monsanto": {
+"lat": 40.03591,
+"lng": -7.11389,
+"qid": null,
+"src": "photon",
+"label": "Castelo de Monsanto"
+},
+"piodao": {
+"lat": 40.22955,
+"lng": -7.82476,
+"qid": null,
+"src": "photon",
+"label": "Piódão"
+},
+"sortelha": {
+"lat": 40.33152,
+"lng": -7.21188,
+"qid": null,
+"src": "photon",
+"label": "Sortelha"
+},
+"almeida-star-fortress": {
+"lat": 40.72511,
+"lng": -6.90588,
+"qid": null,
+"src": "photon",
+"label": "Star"
+},
+"castelo-rodrigo": {
+"lat": 40.89751,
+"lng": -6.96279,
+"qid": null,
+"src": "photon",
+"label": "Figueira de Castelo Rodrigo"
+},
+"palacio-do-bucaco": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sao-martinho-do-porto-bay": {
+"lat": 32.63796,
+"lng": -16.93289,
+"qid": null,
+"src": "photon",
+"label": "Porto Bay"
+},
+"portas-de-rodao": {
+"lat": 39.64547,
+"lng": -7.69008,
+"qid": null,
+"src": "photon",
+"label": "Portas de Ródão"
+},
+"quinta-das-lagrimas": {
+"lat": 40.19764,
+"lng": -8.4356,
+"qid": null,
+"src": "photon",
+"label": "Jardins da Quinta das Lágrimas"
+},
+"fortaleza-de-peniche": {
+"lat": 39.35319,
+"lng": -9.3813,
+"qid": null,
+"src": "photon",
+"label": "Fortaleza de Peniche"
+},
+"praia-dos-supertubos": {
+"lat": 39.37677,
+"lng": -9.34047,
+"qid": null,
+"src": "photon",
+"label": "Praia dos barcos"
+},
+"talasnal": {
+"lat": 40.09082,
+"lng": -8.22969,
+"qid": null,
+"src": "photon",
+"label": "Miradouro do Talasnal - Montanhas de Amor"
+},
+"castelo-de-belmonte": {
+"lat": 40.35933,
+"lng": -7.34802,
+"qid": null,
+"src": "photon",
+"label": "Castelo de Belmonte"
+},
+"mata-do-bucaco": {
+"lat": 40.37558,
+"lng": -8.36195,
+"qid": null,
+"src": "photon",
+"label": "Mata Nacional do Bussaco"
+},
+"dornes": {
+"lat": 39.77145,
+"lng": -8.26939,
+"qid": null,
+"src": "photon",
+"label": "Torre de Dornes"
+},
+"monsaraz": {
+"lat": 38.4244,
+"lng": -7.53471,
+"qid": null,
+"src": "photon",
+"label": "Reguengos de Monsaraz"
+},
+"praca-do-giraldo": {
+"lat": 38.57105,
+"lng": -7.90968,
+"qid": null,
+"src": "photon",
+"label": "Fonte Henriquina da Praça do Giraldo"
+},
+"evora-historic-centre": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"alqueva-great-lake": {
+"lat": 38.44821,
+"lng": -7.48208,
+"qid": null,
+"src": "photon",
+"label": "Alqueva Lake Gin"
+},
+"marvao": {
+"lat": 39.39711,
+"lng": -7.38,
+"qid": null,
+"src": "photon",
+"label": "Castelo de Marvão"
+},
+"castelo-de-estremoz": {
+"lat": 38.7068,
+"lng": -9.34249,
+"qid": null,
+"src": "photon",
+"label": "Rua Castelo de Estremoz"
+},
+"mertola": {
+"lat": 37.64204,
+"lng": -7.66064,
+"qid": null,
+"src": "photon",
+"label": "Mértola"
+},
+"praia-da-comporta": {
+"lat": 38.38112,
+"lng": -8.80357,
+"qid": null,
+"src": "photon",
+"label": "Praia da Comporta"
+},
+"troia-peninsula": {
+"lat": 38.43674,
+"lng": -8.83564,
+"qid": null,
+"src": "photon",
+"label": "Tróia Peninsula"
+},
+"porto-covo": {
+"lat": 37.85173,
+"lng": -8.79184,
+"qid": null,
+"src": "photon",
+"label": "Porto Covo"
+},
+"vila-nova-de-milfontes": {
+"lat": 37.72528,
+"lng": -8.78229,
+"qid": null,
+"src": "photon",
+"label": "Vila Nova de Milfontes"
+},
+"praia-da-zambujeira-do-mar": {
+"lat": 37.52553,
+"lng": -8.78535,
+"qid": null,
+"src": "photon",
+"label": "Casa da Praia"
+},
+"fishermens-trail": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dark-sky-alqueva": {
+"lat": 38.36695,
+"lng": -7.51382,
+"qid": null,
+"src": "photon",
+"label": "Observatório Oficial Dark Sky Alqueva"
+},
+"herdade-do-esporao": {
+"lat": 38.38104,
+"lng": -7.55992,
+"qid": null,
+"src": "photon",
+"label": "Herdade do Esporão"
+},
+"serpa": {
+"lat": 37.94365,
+"lng": -7.59669,
+"qid": null,
+"src": "photon",
+"label": "Serpa"
+},
+"praia-do-pego-comporta": {
+"lat": 38.29225,
+"lng": -8.77873,
+"qid": null,
+"src": "photon",
+"label": "Praia do Pêgo"
+},
+"ilha-do-pessegueiro": {
+"lat": 37.83236,
+"lng": -8.7927,
+"qid": null,
+"src": "photon",
+"label": "Praia da Ilha do Pessegueiro"
+},
+"cabo-sardao": {
+"lat": 37.59863,
+"lng": -8.81614,
+"qid": null,
+"src": "photon",
+"label": "Farol do Cabo Sardão"
+},
+"ponta-da-piedade": {
+"lat": 37.07919,
+"lng": -8.66778,
+"qid": null,
+"src": "photon",
+"label": "Ponta da Piedade"
+},
+"cabo-de-sao-vicente": {
+"lat": 37.02291,
+"lng": -8.99652,
+"qid": null,
+"src": "photon",
+"label": "Farol do Cabo de São Vicente"
+},
+"ria-formosa-natural-park": {
+"lat": 37.06853,
+"lng": -7.71551,
+"qid": null,
+"src": "photon",
+"label": "Ria Formosa Nature Park"
+},
+"lagos-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"praia-dona-ana": {
+"lat": 37.09209,
+"lng": -8.66888,
+"qid": null,
+"src": "photon",
+"label": "Praia de Dona Ana"
+},
+"praia-do-camilo": {
+"lat": 37.08737,
+"lng": -8.66845,
+"qid": null,
+"src": "photon",
+"label": "Praia do Camilo"
+},
+"praia-do-amado": {
+"lat": 37.16436,
+"lng": -8.9033,
+"qid": null,
+"src": "photon",
+"label": "Praia do Amado"
+},
+"praia-de-odeceixe": {
+"lat": 37.44212,
+"lng": -8.79739,
+"qid": null,
+"src": "photon",
+"label": "Praia de Odeceixe-Mar"
+},
+"carvoeiro": {
+"lat": 37.09706,
+"lng": -8.47111,
+"qid": null,
+"src": "photon",
+"label": "Carvoeiro"
+},
+"algar-seco": {
+"lat": 37.09413,
+"lng": -8.46368,
+"qid": null,
+"src": "photon",
+"label": "Algar Seco"
+},
+"seven-hanging-valleys-trail": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"praia-da-falesia": {
+"lat": 37.0805,
+"lng": -8.14946,
+"qid": null,
+"src": "photon",
+"label": "Praia da Falésia"
+},
+"albufeira-old-town": {
+"lat": 37.09166,
+"lng": -8.25503,
+"qid": null,
+"src": "photon",
+"label": "Albufeira Old Town Bus Terminus"
+},
+"alvor": {
+"lat": 37.12911,
+"lng": -8.59294,
+"qid": null,
+"src": "photon",
+"label": "Alvor"
+},
+"castelo-de-silves": {
+"lat": 37.19106,
+"lng": -8.43836,
+"qid": null,
+"src": "photon",
+"label": "Castelo de Silves"
+},
+"foia": {
+"lat": 37.3156,
+"lng": -8.59644,
+"qid": null,
+"src": "photon",
+"label": "Fóia"
+},
+"vilamoura-marina": {
+"lat": 37.07667,
+"lng": -8.12143,
+"qid": null,
+"src": "photon",
+"label": "Marina de Vilamoura"
+},
+"loule-market": {
+"lat": 37.13995,
+"lng": -8.02332,
+"qid": null,
+"src": "photon",
+"label": "Loulé"
+},
+"faro-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ilha-deserta": {
+"lat": 36.96302,
+"lng": -7.87965,
+"qid": null,
+"src": "photon",
+"label": "Praia da Ilha Deserta"
+},
+"ilha-de-tavira": {
+"lat": 37.08459,
+"lng": -7.67054,
+"qid": null,
+"src": "photon",
+"label": "Ilha de Tavira"
+},
+"praia-do-barril": {
+"lat": 37.08529,
+"lng": -7.66298,
+"qid": null,
+"src": "photon",
+"label": "Praia do Barril"
+},
+"tavira-old-town": {
+"lat": 37.0432,
+"lng": -7.86623,
+"qid": null,
+"src": "photon",
+"label": "Caminho de Tavira"
+},
+"cacela-velha": {
+"lat": 37.15739,
+"lng": -7.54622,
+"qid": null,
+"src": "photon",
+"label": "Cacela Velha"
+},
+"olhao-market": {
+"lat": 37.02704,
+"lng": -7.84113,
+"qid": null,
+"src": "photon",
+"label": "Olhão"
+},
+"ferragudo": {
+"lat": 37.12359,
+"lng": -8.51989,
+"qid": null,
+"src": "photon",
+"label": "Ferragudo"
+},
+"meia-praia": {
+"lat": 37.11915,
+"lng": -8.63867,
+"qid": null,
+"src": "photon",
+"label": "Meia Praia"
+},
+"praia-da-luz": {
+"lat": 37.08676,
+"lng": -8.72551,
+"qid": null,
+"src": "photon",
+"label": "Praia da Luz"
+},
+"praia-da-bordeira": {
+"lat": 37.19944,
+"lng": -8.90039,
+"qid": null,
+"src": "photon",
+"label": "Praia da Bordeira"
+},
+"praia-da-arrifana": {
+"lat": 37.29237,
+"lng": -8.86484,
+"qid": null,
+"src": "photon",
+"label": "Praia da Arrifana"
+},
+"caldas-de-monchique": {
+"lat": 37.28637,
+"lng": -8.5525,
+"qid": null,
+"src": "photon",
+"label": "Capela das Caldas de Monchique"
+},
+"monchique": {
+"lat": 37.31797,
+"lng": -8.55587,
+"qid": null,
+"src": "photon",
+"label": "Monchique"
+},
+"alte": {
+"lat": 37.23606,
+"lng": -8.17539,
+"qid": null,
+"src": "photon",
+"label": "Alte"
+},
+"palacio-de-estoi": {
+"lat": 37.09569,
+"lng": -7.89619,
+"qid": null,
+"src": "photon",
+"label": "Jardim do Palácio de Estói"
+},
+"ilha-da-culatra": {
+"lat": 36.98597,
+"lng": -7.84744,
+"qid": null,
+"src": "photon",
+"label": "Ilha da Culatra"
+},
+"tavira-roman-bridge": {
+"lat": 37.12688,
+"lng": -7.64982,
+"qid": null,
+"src": "photon",
+"label": "Ponte romana de Tavira"
+},
+"castelo-de-castro-marim": {
+"lat": 37.21876,
+"lng": -7.44172,
+"qid": null,
+"src": "photon",
+"label": "Castelo de Castro Marim"
+},
+"levada-das-25-fontes": {
+"lat": 32.76162,
+"lng": -17.13442,
+"qid": null,
+"src": "photon",
+"label": "PR6 Levada das 25 Fontes/PR 6.1 Levada do Risco"
+},
+"pico-ruivo": {
+"lat": 32.7633,
+"lng": -16.93394,
+"qid": null,
+"src": "photon",
+"label": "Levada do Pico Ruivo"
+},
+"vereda-do-areeiro": {
+"lat": 32.73837,
+"lng": -16.93362,
+"qid": null,
+"src": "photon",
+"label": "Vereda do Areeiro"
+},
+"monte-palace-tropical-garden": {
+"lat": 32.67419,
+"lng": -16.90288,
+"qid": null,
+"src": "photon",
+"label": "Monte Palace Tropical Garden"
+},
+"rua-de-santa-maria-painted-doors": {
+"lat": 32.64789,
+"lng": -16.90076,
+"qid": null,
+"src": "photon",
+"label": "Rua de Santa Maria"
+},
+"blandys-wine-lodge": {
+"lat": 32.64783,
+"lng": -16.91058,
+"qid": null,
+"src": "photon",
+"label": "Blandy's Wine Lodge"
+},
+"camara-de-lobos": {
+"lat": 32.64855,
+"lng": -16.97524,
+"qid": null,
+"src": "photon",
+"label": "Câmara de Lobos"
+},
+"curral-das-freiras": {
+"lat": 32.72036,
+"lng": -16.96642,
+"qid": null,
+"src": "photon",
+"label": "Bombeiros Voluntários de Câmara de Lobos - Destacamento Curr"
+},
+"eira-do-serrado": {
+"lat": 32.71035,
+"lng": -16.96576,
+"qid": null,
+"src": "photon",
+"label": "Eira do Serrado"
+},
+"levada-do-caldeirao-verde": {
+"lat": 32.78079,
+"lng": -16.91693,
+"qid": null,
+"src": "photon",
+"label": "Levada do Caldeirão Verde"
+},
+"vereda-dos-balcoes": {
+"lat": 32.73709,
+"lng": -16.88796,
+"qid": null,
+"src": "photon",
+"label": "Vereda dos Balcões"
+},
+"fanal": {
+"lat": 32.8094,
+"lng": -17.14073,
+"qid": null,
+"src": "photon",
+"label": "Fanal"
+},
+"piscinas-naturais-do-porto-moniz": {
+"lat": 32.86866,
+"lng": -17.17019,
+"qid": null,
+"src": "photon",
+"label": "Porto Moniz Natural Swimming Pools"
+},
+"veu-da-noiva": {
+"lat": 32.81523,
+"lng": -17.08999,
+"qid": null,
+"src": "photon",
+"label": "Véu da Noiva"
+},
+"casas-tipicas-de-santana": {
+"lat": 32.80526,
+"lng": -16.88241,
+"qid": null,
+"src": "photon",
+"label": "Casas de Santana"
+},
+"grutas-de-sao-vicente": {
+"lat": 32.79755,
+"lng": -17.04239,
+"qid": null,
+"src": "photon",
+"label": "Grutas de S. Vicente"
+},
+"madeira-whale-watching": {
+"lat": 32.71726,
+"lng": -16.75994,
+"qid": null,
+"src": "photon",
+"label": "Oceanodroma Whale Watching"
+},
+"festa-da-flor": {
+"lat": 32.64991,
+"lng": -16.93766,
+"qid": null,
+"src": "photon",
+"label": "Boutique da Flor"
+},
+"funchal-new-years-eve-fireworks": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"praia-do-porto-santo": {
+"lat": 33.07316,
+"lng": -16.29578,
+"qid": null,
+"src": "photon",
+"label": "Praia do Gastão"
+},
+"se-do-funchal": {
+"lat": 32.64821,
+"lng": -16.90822,
+"qid": null,
+"src": "photon",
+"label": "Sé do Funchal"
+},
+"cr7-museum": {
+"lat": 32.64412,
+"lng": -16.91385,
+"qid": null,
+"src": "photon",
+"label": "Museu CR7"
+},
+"cascata-do-risco": {
+"lat": 37.85319,
+"lng": -25.28905,
+"qid": null,
+"src": "photon",
+"label": "Cascata do Risco"
+},
+"paul-da-serra": {
+"lat": 32.74922,
+"lng": -17.14369,
+"qid": null,
+"src": "photon",
+"label": "Conduta do Paul da Serra"
+},
+"piscinas-naturais-do-seixal": {
+"lat": 32.82706,
+"lng": -17.11051,
+"qid": null,
+"src": "photon",
+"label": "Seixal Natural Swimming Pools"
+},
+"ponta-do-sol": {
+"lat": 32.68124,
+"lng": -17.10408,
+"qid": null,
+"src": "photon",
+"label": "Ponta do Sol"
+},
+"farol-da-ponta-do-pargo": {
+"lat": 32.81393,
+"lng": -17.26307,
+"qid": null,
+"src": "photon",
+"label": "Farol da Ponta do Pargo"
+},
+"teleferico-das-achadas-da-cruz": {
+"lat": 32.843,
+"lng": -17.20221,
+"qid": null,
+"src": "photon",
+"label": "Teleférico das Achadas da Cruz"
+},
+"garajau-christ-statue": {
+"lat": 32.63856,
+"lng": -16.85068,
+"qid": null,
+"src": "photon",
+"label": "Christ"
+},
+"pico-de-ana-ferreira": {
+"lat": 33.04904,
+"lng": -16.36779,
+"qid": null,
+"src": "photon",
+"label": "Geossítio Pico de Ana Ferreira"
+},
+"casa-colombo-museum": {
+"lat": 33.05942,
+"lng": -16.33569,
+"qid": null,
+"src": "photon",
+"label": "Casa Colombo"
+},
+"lagoa-do-fogo": {
+"lat": 37.76687,
+"lng": -25.48179,
+"qid": null,
+"src": "photon",
+"label": "Lagoa do Fogo"
+},
+"furnas": {
+"lat": 37.77247,
+"lng": -25.31331,
+"qid": null,
+"src": "photon",
+"label": "Furnas"
+},
+"angra-do-heroismo-historic-centre": {
+"lat": 38.65932,
+"lng": -27.21956,
+"qid": null,
+"src": "photon",
+"label": "Angra do Heroísmo"
+},
+"parque-terra-nostra": {
+"lat": 37.77222,
+"lng": -25.31525,
+"qid": null,
+"src": "photon",
+"label": "Parque Terra Nostra"
+},
+"caldeiras-das-furnas": {
+"lat": 37.76855,
+"lng": -25.33155,
+"qid": null,
+"src": "photon",
+"label": "Caldeiras das Furnas"
+},
+"cozido-das-furnas": {
+"lat": 37.77893,
+"lng": -25.31435,
+"qid": null,
+"src": "photon",
+"label": "Reserva Florestal de Recreio do Viveiro das Furnas"
+},
+"portas-da-cidade": {
+"lat": 37.73986,
+"lng": -25.66787,
+"qid": null,
+"src": "photon",
+"label": "Cervejaria portas da cidade"
+},
+"miradouro-da-grota-do-inferno": {
+"lat": 37.84293,
+"lng": -25.76361,
+"qid": null,
+"src": "photon",
+"label": "Boca do Inferno Viewpoint"
+},
+"cha-gorreana": {
+"lat": 37.81848,
+"lng": -25.40261,
+"qid": null,
+"src": "photon",
+"label": "Chá Gorreana"
+},
+"miradouro-da-ponta-do-sossego": {
+"lat": 37.79919,
+"lng": -25.14575,
+"qid": null,
+"src": "photon",
+"label": "Miradouro da Ponta do Sossego"
+},
+"ilheu-de-vila-franca-do-campo": {
+"lat": 37.70565,
+"lng": -25.44449,
+"qid": null,
+"src": "photon",
+"label": "Área Marinha Protegida para a Gestão de Habitats ou Espécies"
+},
+"algar-do-carvao": {
+"lat": 38.72814,
+"lng": -27.2159,
+"qid": null,
+"src": "photon",
+"label": "Gruta do Algar do Carvão"
+},
+"piscinas-naturais-dos-biscoitos": {
+"lat": 38.80249,
+"lng": -27.25728,
+"qid": null,
+"src": "photon",
+"label": "Acesso às Piscinas Naturais"
+},
+"miradouro-da-serra-do-cume": {
+"lat": 38.7126,
+"lng": -27.11405,
+"qid": null,
+"src": "photon",
+"label": "Miradouro Serra do Cume"
+},
+"marina-da-horta": {
+"lat": 38.53111,
+"lng": -28.62611,
+"qid": null,
+"src": "photon",
+"label": "Marina da Horta"
+},
+"peter-cafe-sport": {
+"lat": 38.52961,
+"lng": -28.62676,
+"qid": null,
+"src": "photon",
+"label": "Peter Café Sport"
+},
+"caldeira-do-faial": {
+"lat": 38.5854,
+"lng": -28.7135,
+"qid": null,
+"src": "photon",
+"label": "Reserva Natural da Caldeira do Faial"
+},
+"faja-dos-cubres": {
+"lat": 38.6475,
+"lng": -27.98817,
+"qid": null,
+"src": "photon",
+"label": "Miradouro Fajã dos Cubres"
+},
+"faja-da-caldeira-de-santo-cristo": {
+"lat": 38.62471,
+"lng": -27.9287,
+"qid": null,
+"src": "photon",
+"label": "Fajã da Caldeira de Santo Cristo"
+},
+"poco-da-alagoinha": {
+"lat": 39.4369,
+"lng": -31.23861,
+"qid": null,
+"src": "photon",
+"label": "Poço da Ribeira do Ferreiro"
+},
+"caldeirao-do-corvo": {
+"lat": 39.69971,
+"lng": -31.1123,
+"qid": null,
+"src": "photon",
+"label": "Área Protegida para a Gestão de Habitats ou Espécies da Cost"
+},
+"furna-do-enxofre": {
+"lat": 39.02447,
+"lng": -27.97242,
+"qid": null,
+"src": "photon",
+"label": "Furna do Enxofre"
+},
+"barreiro-da-faneca": {
+"lat": 37.0001,
+"lng": -25.1221,
+"qid": null,
+"src": "photon",
+"label": "Barreiro da Faneca"
+},
+"praia-dos-mosteiros": {
+"lat": 37.88772,
+"lng": -25.82377,
+"qid": null,
+"src": "photon",
+"label": "Praia dos Mosteiros"
+},
+"salto-do-prego": {
+"lat": 37.76059,
+"lng": -25.19683,
+"qid": null,
+"src": "photon",
+"label": "Salto do Prego"
+},
+"praia-de-santa-barbara": {
+"lat": 37.81665,
+"lng": -25.54878,
+"qid": null,
+"src": "photon",
+"label": "Areal de Santa Barbara"
+},
+"museu-dos-baleeiros": {
+"lat": 38.39631,
+"lng": -28.25342,
+"qid": null,
+"src": "photon",
+"label": "Whalers Museum"
+},
+"arcos-do-cachorro": {
+"lat": 38.55601,
+"lng": -28.44681,
+"qid": null,
+"src": "photon",
+"label": "Núcleo do Cachorro"
+},
+"monte-da-guia": {
+"lat": 38.51996,
+"lng": -28.62405,
+"qid": null,
+"src": "photon",
+"label": "Monte da Guia"
+},
+"praia-de-porto-pim": {
+"lat": 38.52483,
+"lng": -28.62576,
+"qid": null,
+"src": "photon",
+"label": "Praia de Porto Pim"
+},
+"velas": {
+"lat": 38.67975,
+"lng": -28.2053,
+"qid": null,
+"src": "photon",
+"label": "Velas"
+},
+"poca-simao-dias": {
+"lat": 38.67898,
+"lng": -28.05354,
+"qid": null,
+"src": "photon",
+"label": "Simão Dias Natural Swimming Pool"
+},
+"faja-grande": {
+"lat": 39.45405,
+"lng": -31.26232,
+"qid": null,
+"src": "photon",
+"label": "Fajã Grande"
+},
+"cascata-do-poco-do-bacalhau": {
+"lat": 39.45836,
+"lng": -31.25571,
+"qid": null,
+"src": "photon",
+"label": "Poço do Bacalhau"
+},
+"vila-do-corvo": {
+"lat": 39.67324,
+"lng": -31.11371,
+"qid": null,
+"src": "photon",
+"label": "Vila do Corvo"
+},
+"termas-do-carapacho": {
+"lat": 39.01281,
+"lng": -27.95943,
+"qid": null,
+"src": "photon",
+"label": "Termas do Carapacho"
+}
+}

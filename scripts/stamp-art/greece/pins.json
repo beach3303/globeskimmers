@@ -1,0 +1,2156 @@
+{
+"panathenaic-stadium": {
+"lat": 37.96844,
+"lng": 23.74095,
+"qid": null,
+"src": "photon",
+"label": "Panathenaic Stadium"
+},
+"hadrians-arch": {
+"lat": 37.97019,
+"lng": 23.73208,
+"qid": null,
+"src": "photon",
+"label": "Hadrian's Arch"
+},
+"national-archaeological-museum": {
+"lat": 37.98901,
+"lng": 23.73296,
+"qid": null,
+"src": "photon",
+"label": "National Archaeological Museum"
+},
+"anafiotika": {
+"lat": 37.97241,
+"lng": 23.72813,
+"qid": null,
+"src": "photon",
+"label": "Anafiotika"
+},
+"philopappos-hill": {
+"lat": 37.96756,
+"lng": 23.72212,
+"qid": null,
+"src": "photon",
+"label": "Philopappos Hill"
+},
+"national-garden-of-athens": {
+"lat": 37.97358,
+"lng": 23.73779,
+"qid": null,
+"src": "photon",
+"label": "National Garden"
+},
+"stavros-niarchos-foundation-cultural-center": {
+"lat": 37.94104,
+"lng": 23.69331,
+"qid": null,
+"src": "photon",
+"label": "Stavros Niarchos Foundation Cultural Center"
+},
+"varvakios-central-market": {
+"lat": 37.98037,
+"lng": 23.72762,
+"qid": null,
+"src": "photon",
+"label": "Varvakios Market"
+},
+"benaki-museum": {
+"lat": 37.97603,
+"lng": 23.74034,
+"qid": null,
+"src": "photon",
+"label": "Benaki Museum"
+},
+"temple-of-poseidon-at-cape-sounion": {
+"lat": 37.65011,
+"lng": 24.02628,
+"qid": null,
+"src": "photon",
+"label": "Cape Sounion"
+},
+"hydra-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"aegina-town": {
+"lat": 37.74538,
+"lng": 23.42968,
+"qid": null,
+"src": "photon",
+"label": "Aegina Town Hall"
+},
+"spetses-town": {
+"lat": 37.2587,
+"lng": 23.13972,
+"qid": null,
+"src": "photon",
+"label": "Spetses"
+},
+"poros-town": {
+"lat": 37.49851,
+"lng": 23.4537,
+"qid": null,
+"src": "photon",
+"label": "Poros Town Hall"
+},
+"marathon-tomb": {
+"lat": 38.12133,
+"lng": 23.95463,
+"qid": null,
+"src": "photon",
+"label": "Mycenaean Tholos Tomb of Arnos at Marathon"
+},
+"sanctuary-of-eleusis": {
+"lat": 38.04761,
+"lng": 23.53487,
+"qid": null,
+"src": "photon",
+"label": "Eleusis"
+},
+"athens-riviera": {
+"lat": 37.85324,
+"lng": 23.75083,
+"qid": null,
+"src": "photon",
+"label": "Chargespot - Athens Riviera P1"
+},
+"agios-nektarios-monastery": {
+"lat": 37.52271,
+"lng": 23.46986,
+"qid": null,
+"src": "photon",
+"label": "Agios Nektarios"
+},
+"bourtzi-of-spetses": {
+"lat": 37.2587,
+"lng": 23.13972,
+"qid": null,
+"src": "photon",
+"label": "Spetses"
+},
+"nafplio-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"monemvasia": {
+"lat": 36.68724,
+"lng": 23.05542,
+"qid": null,
+"src": "photon",
+"label": "Monemvasia Mosque"
+},
+"palamidi-fortress": {
+"lat": 37.5611,
+"lng": 22.80375,
+"qid": null,
+"src": "photon",
+"label": "Palamidi"
+},
+"diros-caves": {
+"lat": 36.63804,
+"lng": 22.3801,
+"qid": null,
+"src": "photon",
+"label": "Parking Diros Caves"
+},
+"simos-beach": {
+"lat": 36.46747,
+"lng": 22.98062,
+"qid": null,
+"src": "photon",
+"label": "Simos Beach"
+},
+"koroni-castle": {
+"lat": 36.79451,
+"lng": 21.96327,
+"qid": null,
+"src": "photon",
+"label": "Castle of Koroni"
+},
+"ancient-nemea": {
+"lat": 37.80744,
+"lng": 22.70546,
+"qid": null,
+"src": "photon",
+"label": "Ancient Nemea"
+},
+"odontotos-rack-railway": {
+"lat": 38.1919,
+"lng": 22.19757,
+"qid": null,
+"src": "photon",
+"label": "Odontotos scenic railway (Diakopto - Kalavryta)"
+},
+"rio-antirrio-bridge": {
+"lat": 38.32002,
+"lng": 21.77355,
+"qid": null,
+"src": "photon",
+"label": "Rio–Antirrio bridge \"Charilaos Trikoupis\""
+},
+"vathia-tower-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"areopoli": {
+"lat": 36.66554,
+"lng": 22.38291,
+"qid": null,
+"src": "photon",
+"label": "AREOPOLI"
+},
+"cape-tainaron": {
+"lat": 36.40131,
+"lng": 22.48675,
+"qid": null,
+"src": "photon",
+"label": "Ancient Tainaron"
+},
+"gythio": {
+"lat": 36.76158,
+"lng": 22.56595,
+"qid": null,
+"src": "photon",
+"label": "Gythio"
+},
+"kardamyli": {
+"lat": 36.88838,
+"lng": 22.23238,
+"qid": null,
+"src": "photon",
+"label": "Kardamyli"
+},
+"dimitsana": {
+"lat": 37.59562,
+"lng": 22.03947,
+"qid": null,
+"src": "photon",
+"label": "Dimitsana"
+},
+"lousios-gorge": {
+"lat": 37.6402,
+"lng": 22.08118,
+"qid": null,
+"src": "photon",
+"label": "Lousios"
+},
+"stemnitsa": {
+"lat": 37.55609,
+"lng": 22.08312,
+"qid": null,
+"src": "photon",
+"label": "Stemnitsa"
+},
+"pylos-castle": {
+"lat": 36.95829,
+"lng": 21.65728,
+"qid": null,
+"src": "photon",
+"label": "Old Navarino Castle"
+},
+"church-of-saint-andrew-of-patras": {
+"lat": 38.24241,
+"lng": 21.7273,
+"qid": null,
+"src": "photon",
+"label": "Old church of St. Andrew"
+},
+"kalamata-old-town": {
+"lat": 37.04474,
+"lng": 22.11396,
+"qid": null,
+"src": "photon",
+"label": "Sacred Parish Church of Agios Ioannis the Old Market Baptist"
+},
+"sparta-statue-of-leonidas": {
+"lat": 37.07911,
+"lng": 22.42838,
+"qid": null,
+"src": "photon",
+"label": "King Leonidas Statue"
+},
+"limeni": {
+"lat": 37.02452,
+"lng": 22.1057,
+"qid": null,
+"src": "photon",
+"label": "Limeni"
+},
+"polylimnio-waterfalls": {
+"lat": 36.98355,
+"lng": 21.85382,
+"qid": "Q16329450",
+"src": "wikidata",
+"label": "Polylimnio waterfalls"
+},
+"nemea-wine-region": {
+"lat": 37.82029,
+"lng": 22.66316,
+"qid": null,
+"src": "photon",
+"label": "S.O.N. - Winemakers Association P.D.O. Nemea"
+},
+"temple-of-apollo-at-delphi": {
+"lat": 37.96857,
+"lng": 23.73299,
+"qid": null,
+"src": "photon",
+"label": "Temple of Apollo Delphinios"
+},
+"tholos-of-athena-pronaia": {
+"lat": 38.48016,
+"lng": 22.50787,
+"qid": null,
+"src": "photon",
+"label": "Tholos of Athena Pronaia"
+},
+"delphi-archaeological-museum": {
+"lat": 38.52967,
+"lng": 22.3753,
+"qid": null,
+"src": "photon",
+"label": "Amfissa Archaeological Museum"
+},
+"arachova": {
+"lat": 38.48007,
+"lng": 22.5842,
+"qid": null,
+"src": "photon",
+"label": "Arachova"
+},
+"thermopylae-and-the-leonidas-monument": {
+"lat": 38.7968,
+"lng": 22.53656,
+"qid": null,
+"src": "photon",
+"label": "Memorial of Leonidas and 300 Spartans"
+},
+"galaxidi": {
+"lat": 38.37753,
+"lng": 22.38299,
+"qid": null,
+"src": "photon",
+"label": "Galaxidi"
+},
+"mount-parnassus": {
+"lat": 38.53486,
+"lng": 22.62225,
+"qid": null,
+"src": "photon",
+"label": "Mount Parnassus"
+},
+"ancient-theatre-of-delphi": {
+"lat": 38.4825,
+"lng": 22.50048,
+"qid": null,
+"src": "photon",
+"label": "Theatre of Delphi"
+},
+"karpenisi": {
+"lat": 38.91524,
+"lng": 21.79435,
+"qid": null,
+"src": "photon",
+"label": "Karpenisi"
+},
+"missolonghi-lagoon": {
+"lat": 38.39275,
+"lng": 21.39283,
+"qid": null,
+"src": "photon",
+"label": "Missolonghi Salt Pits"
+},
+"nafpaktos-castle": {
+"lat": 38.39626,
+"lng": 21.82497,
+"qid": null,
+"src": "photon",
+"label": "Castle of Nafpaktos"
+},
+"great-meteoron-monastery": {
+"lat": 39.72675,
+"lng": 21.62531,
+"qid": null,
+"src": "photon",
+"label": "Holy Monastery of Great Meteoron"
+},
+"varlaam-monastery": {
+"lat": 39.72507,
+"lng": 21.6298,
+"qid": null,
+"src": "photon",
+"label": "The Holy Monastery of Varlaam"
+},
+"roussanou-monastery": {
+"lat": 39.72165,
+"lng": 21.63222,
+"qid": null,
+"src": "photon",
+"label": "The Holy Monastery of Roussanou"
+},
+"kastraki": {
+"lat": 39.71684,
+"lng": 21.62061,
+"qid": null,
+"src": "photon",
+"label": "Kastraki"
+},
+"makrinitsa": {
+"lat": 39.40182,
+"lng": 22.9863,
+"qid": null,
+"src": "photon",
+"label": "Makrinitsa"
+},
+"portaria": {
+"lat": 39.38885,
+"lng": 22.99896,
+"qid": null,
+"src": "photon",
+"label": "Portaria"
+},
+"tsagarada": {
+"lat": 39.38389,
+"lng": 23.17533,
+"qid": null,
+"src": "photon",
+"label": "Τσαγκαράδα"
+},
+"milies": {
+"lat": 37.73483,
+"lng": 21.69436,
+"qid": null,
+"src": "photon",
+"label": "Milies"
+},
+"pelion-steam-train": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mylopotamos-beach": {
+"lat": 39.37534,
+"lng": 23.20284,
+"qid": null,
+"src": "photon",
+"label": "Mylopotamos Beach"
+},
+"damouchari": {
+"lat": 39.40397,
+"lng": 23.18018,
+"qid": null,
+"src": "photon",
+"label": "Palia damouchari"
+},
+"lake-plastiras": {
+"lat": 39.35136,
+"lng": 21.7528,
+"qid": null,
+"src": "photon",
+"label": "Center for Historical Studies Nikolaos Plastiras"
+},
+"volos-waterfront": {
+"lat": 39.36248,
+"lng": 22.94019,
+"qid": null,
+"src": "photon",
+"label": "Volos"
+},
+"vizitsa": {
+"lat": 39.33391,
+"lng": 23.13179,
+"qid": null,
+"src": "photon",
+"label": "Vizitsa"
+},
+"ancient-theatre-of-larissa": {
+"lat": 39.64016,
+"lng": 22.41523,
+"qid": null,
+"src": "photon",
+"label": "Ancient Theatre's stage"
+},
+"rotunda-of-thessaloniki": {
+"lat": 40.63331,
+"lng": 22.95287,
+"qid": null,
+"src": "photon",
+"label": "Rotunda"
+},
+"ano-poli": {
+"lat": 40.68146,
+"lng": 22.91585,
+"qid": null,
+"src": "photon",
+"label": "Ano Nea Politeia"
+},
+"heptapyrgion": {
+"lat": 40.64391,
+"lng": 22.96168,
+"qid": null,
+"src": "photon",
+"label": "The Fort of Heptapyrgion"
+},
+"trigonion-tower": {
+"lat": 40.64143,
+"lng": 22.9595,
+"qid": null,
+"src": "photon",
+"label": "Πύργος Τριγωνίου"
+},
+"ladadika": {
+"lat": 40.63544,
+"lng": 22.9368,
+"qid": null,
+"src": "photon",
+"label": "Ladadika"
+},
+"nea-paralia-and-the-umbrellas": {
+"lat": 40.69033,
+"lng": 23.69406,
+"qid": null,
+"src": "photon",
+"label": "Vrasna Beach"
+},
+"modiano-market": {
+"lat": 40.63497,
+"lng": 22.94188,
+"qid": null,
+"src": "photon",
+"label": "Modiano Market"
+},
+"kapani-market": {
+"lat": 40.63593,
+"lng": 22.94263,
+"qid": null,
+"src": "photon",
+"label": "Kapani Market"
+},
+"statue-of-alexander-the-great": {
+"lat": 40.6241,
+"lng": 22.94998,
+"qid": null,
+"src": "photon",
+"label": "Alexander the Great Statue"
+},
+"mount-athos": {
+"lat": 40.23215,
+"lng": 24.26704,
+"qid": null,
+"src": "photon",
+"label": "The cave of the monk Gabriel of mount Athos"
+},
+"ouranoupoli": {
+"lat": 40.32927,
+"lng": 23.97821,
+"qid": null,
+"src": "photon",
+"label": "Paralia Ouranoupoli"
+},
+"ancient-pella": {
+"lat": 40.762,
+"lng": 22.51924,
+"qid": null,
+"src": "photon",
+"label": "Archaeological Museum of Ancient Pella"
+},
+"dion-archaeological-park": {
+"lat": 40.1758,
+"lng": 22.49131,
+"qid": null,
+"src": "photon",
+"label": "Archaeological Park of Dion"
+},
+"edessa-waterfalls": {
+"lat": 40.80381,
+"lng": 22.05522,
+"qid": null,
+"src": "photon",
+"label": "Edessa Waterfalls"
+},
+"pozar-thermal-baths": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kastoria-lake-orestiada": {
+"lat": 40.51837,
+"lng": 21.29877,
+"qid": null,
+"src": "photon",
+"label": "Lake Kastoria"
+},
+"prespa-lakes": {
+"lat": 40.75105,
+"lng": 21.0999,
+"qid": null,
+"src": "photon",
+"label": "Lesser Prespa Lake"
+},
+"agios-achilleios-island": {
+"lat": 40.77959,
+"lng": 21.08896,
+"qid": null,
+"src": "photon",
+"label": "Saint Achilleios Holy Cross"
+},
+"nymfaio": {
+"lat": 40.64026,
+"lng": 21.49685,
+"qid": null,
+"src": "photon",
+"label": "Nymfaio - Paragliding Takeoff"
+},
+"kavala-old-town-panagia": {
+"lat": 35.36752,
+"lng": 24.47615,
+"qid": null,
+"src": "photon",
+"label": "metropolitan church of Megali Panagia"
+},
+"kamares-aqueduct-of-kavala": {
+"lat": 40.93703,
+"lng": 24.41549,
+"qid": null,
+"src": "photon",
+"label": "Aqueduct of Kavala"
+},
+"kavala-castle": {
+"lat": 40.77225,
+"lng": 23.95045,
+"qid": null,
+"src": "photon",
+"label": "Castle of Orfanio"
+},
+"platamon-castle": {
+"lat": 40.00617,
+"lng": 22.59851,
+"qid": null,
+"src": "photon",
+"label": "Platamonas Castle"
+},
+"old-panteleimonas": {
+"lat": 40.00617,
+"lng": 22.59851,
+"qid": null,
+"src": "photon",
+"label": "Platamonas Castle"
+},
+"enipeas-gorge": {
+"lat": 40.10438,
+"lng": 22.48959,
+"qid": null,
+"src": "photon",
+"label": "Enipeas"
+},
+"litochoro": {
+"lat": 40.10245,
+"lng": 22.50182,
+"qid": null,
+"src": "photon",
+"label": "Litochoro"
+},
+"sani-beach-of-halkidiki": {
+"lat": 40.10051,
+"lng": 23.30694,
+"qid": null,
+"src": "osm",
+"label": "Sani Beach Hotel & Spa, Νέα Φώκαια - Σάνη, Σανή, Δημοτική Ενότητα Κασσάνδρας, Δή"
+},
+"afitos": {
+"lat": 40.09957,
+"lng": 23.43317,
+"qid": null,
+"src": "photon",
+"label": "EV Loader - Aloni Afitos Parking"
+},
+"kavourotripes-beach": {
+"lat": 40.12678,
+"lng": 23.97135,
+"qid": null,
+"src": "photon",
+"label": "Orange Nudist Beach Kavourotripes"
+},
+"vourvourou": {
+"lat": 40.19067,
+"lng": 23.80349,
+"qid": null,
+"src": "photon",
+"label": "Vourvourou"
+},
+"porto-koufo": {
+"lat": 39.96531,
+"lng": 23.9253,
+"qid": null,
+"src": "photon",
+"label": "Porto Koufo"
+},
+"sarti": {
+"lat": 40.09505,
+"lng": 23.97836,
+"qid": null,
+"src": "photon",
+"label": "Sarti"
+},
+"golden-beach-of-thasos": {
+"lat": 40.70815,
+"lng": 24.76258,
+"qid": null,
+"src": "photon",
+"label": "Potamia-Thasos Fire Safety Association"
+},
+"giola-lagoon": {
+"lat": 40.58643,
+"lng": 24.67859,
+"qid": null,
+"src": "photon",
+"label": "Giola"
+},
+"xanthi-old-town": {
+"lat": 41.14408,
+"lng": 24.8876,
+"qid": "Q12875291",
+"src": "wikidata",
+"label": "Xanthi Old Town Festival"
+},
+"evros-delta": {
+"lat": 40.84567,
+"lng": 25.87788,
+"qid": null,
+"src": "photon",
+"label": "Alexandroupolis"
+},
+"alexandroupoli-lighthouse": {
+"lat": 40.84365,
+"lng": 25.87504,
+"qid": null,
+"src": "photon",
+"label": "Alexandroupoli Lighthouse"
+},
+"fonias-waterfalls": {
+"lat": 40.49275,
+"lng": 25.65727,
+"qid": null,
+"src": "photon",
+"label": "Fonias Tower"
+},
+"mount-saos": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ioannina-castle": {
+"lat": 39.67128,
+"lng": 20.86023,
+"qid": null,
+"src": "photon",
+"label": "Castle of Ioannina"
+},
+"lake-pamvotida": {
+"lat": 39.66074,
+"lng": 20.89335,
+"qid": null,
+"src": "photon",
+"label": "Pamvotida Lake"
+},
+"ioannina-island": {
+"lat": 39.67751,
+"lng": 20.87532,
+"qid": null,
+"src": "photon",
+"label": "Ioannina Island"
+},
+"papingo": {
+"lat": 39.98759,
+"lng": 20.75395,
+"qid": null,
+"src": "photon",
+"label": "Papingo"
+},
+"monodendri": {
+"lat": 39.88317,
+"lng": 20.74667,
+"qid": null,
+"src": "photon",
+"label": "Monodendri Hotel"
+},
+"oxya-viewpoint": {
+"lat": 39.90715,
+"lng": 20.75262,
+"qid": null,
+"src": "photon",
+"label": "Viewpoint Oxia"
+},
+"beloi-viewpoint": {
+"lat": 39.90715,
+"lng": 20.75262,
+"qid": null,
+"src": "photon",
+"label": "Viewpoint Oxia"
+},
+"drakolimni-of-tymfi": {
+"lat": 38.94387,
+"lng": 21.82415,
+"qid": null,
+"src": "photon",
+"label": "Tymfristos"
+},
+"voidomatis-river": {
+"lat": 39.96781,
+"lng": 20.66338,
+"qid": null,
+"src": "photon",
+"label": "Voidomatis Stone Arch Bridge of Klidonia (Kleidonia)"
+},
+"kokkori-bridge": {
+"lat": 39.86217,
+"lng": 20.77535,
+"qid": null,
+"src": "photon",
+"label": "Bridge of Noutsos or Kokkoris"
+},
+"plakidas-bridge": {
+"lat": 39.8617,
+"lng": 20.78634,
+"qid": null,
+"src": "photon",
+"label": "Bridge of Plakida or Kalogeriko"
+},
+"metsovo": {
+"lat": 39.7693,
+"lng": 21.18305,
+"qid": null,
+"src": "photon",
+"label": "Metsovo"
+},
+"parga": {
+"lat": 39.28526,
+"lng": 20.39982,
+"qid": null,
+"src": "photon",
+"label": "Parga"
+},
+"acheron-springs": {
+"lat": 39.32898,
+"lng": 20.62163,
+"qid": null,
+"src": "photon",
+"label": "Πηγές Αχέρωντα - Springs of Acheron"
+},
+"sivota": {
+"lat": 39.40067,
+"lng": 20.22863,
+"qid": null,
+"src": "photon",
+"label": "Sivota - Blue Lagoon"
+},
+"syrrako": {
+"lat": 39.59189,
+"lng": 21.10839,
+"qid": null,
+"src": "photon",
+"label": "Boza Waterfalls Syrrako"
+},
+"its-kale": {
+"lat": 39.67071,
+"lng": 20.86222,
+"qid": null,
+"src": "photon",
+"label": "Its Kale Citadel"
+},
+"aslan-pasha-mosque": {
+"lat": 39.6736,
+"lng": 20.8603,
+"qid": null,
+"src": "photon",
+"label": "Τζαμί Ασλάν Πασά"
+},
+"aoos-gorge": {
+"lat": 40.04456,
+"lng": 20.74046,
+"qid": null,
+"src": "photon",
+"label": "Hotel Aoos"
+},
+"valia-calda-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"parga-castle": {
+"lat": 39.28318,
+"lng": 20.39803,
+"qid": null,
+"src": "photon",
+"label": "Castle of Parga"
+},
+"nekromanteion-of-acheron": {
+"lat": 39.2412,
+"lng": 20.53124,
+"qid": null,
+"src": "photon",
+"label": "Archeological site of Efyra - Nekromanteion"
+},
+"plaka-bridge": {
+"lat": 39.46056,
+"lng": 21.03005,
+"qid": null,
+"src": "photon",
+"label": "Plaka Bridge"
+},
+"lalaria-beach": {
+"lat": 39.20659,
+"lng": 23.47859,
+"qid": null,
+"src": "photon",
+"label": "Lalaria Beach"
+},
+"skiathos-town": {
+"lat": 39.1627,
+"lng": 23.49101,
+"qid": null,
+"src": "photon",
+"label": "Ethnarhou Makariou - Skiathos Trail 01 - Skiathos Town Loop "
+},
+"bourtzi-of-skiathos": {
+"lat": 39.1612,
+"lng": 23.49087,
+"qid": null,
+"src": "photon",
+"label": "Bourtzi of Skiathos"
+},
+"chapel-of-kastri": {
+"lat": 35.42766,
+"lng": 24.19437,
+"qid": null,
+"src": "photon",
+"label": "Agios Ioannis Rock Chapel"
+},
+"skopelos-town": {
+"lat": 39.14017,
+"lng": 23.68138,
+"qid": null,
+"src": "photon",
+"label": "Skopelos"
+},
+"alonissos-marine-park": {
+"lat": 39.28189,
+"lng": 24.10138,
+"qid": null,
+"src": "photon",
+"label": "National Marine Park of Alonissos, Northern Sporades (NMPANS"
+},
+"edipsos-thermal-springs": {
+"lat": 38.89771,
+"lng": 22.27831,
+"qid": null,
+"src": "photon",
+"label": "Thermal Springs of Ipatis"
+},
+"chalkida-waterfront-and-the-euripus-strait": {
+"lat": 38.46283,
+"lng": 23.58937,
+"qid": null,
+"src": "photon",
+"label": "Tide of Euripus"
+},
+"skyros-chora": {
+"lat": 38.87304,
+"lng": 24.52448,
+"qid": null,
+"src": "photon",
+"label": "Skyros"
+},
+"panormos-beach-of-skopelos": {
+"lat": 39.11063,
+"lng": 23.66359,
+"qid": null,
+"src": "photon",
+"label": "Panormos beach, Skopelos"
+},
+"glossa": {
+"lat": 39.17556,
+"lng": 23.61557,
+"qid": null,
+"src": "photon",
+"label": "Glossa"
+},
+"kastani-beach": {
+"lat": 39.12147,
+"lng": 23.65579,
+"qid": null,
+"src": "photon",
+"label": "Kastani beach bar"
+},
+"old-town-of-alonissos": {
+"lat": 38.10921,
+"lng": 21.58192,
+"qid": null,
+"src": "photon",
+"label": "Mycenaean cemetery of Spaliareika"
+},
+"castello-rosso": {
+"lat": 38.03484,
+"lng": 24.43139,
+"qid": null,
+"src": "photon",
+"label": "Castello Rosso - Kokkinókastro"
+},
+"dragon-houses-of-mount-ochi": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"melissani-cave": {
+"lat": 38.25705,
+"lng": 20.62404,
+"qid": null,
+"src": "photon",
+"label": "Melissani lake cave"
+},
+"old-fortress-of-corfu": {
+"lat": 39.62341,
+"lng": 19.92951,
+"qid": null,
+"src": "photon",
+"label": "Old Fortress"
+},
+"achilleion-palace": {
+"lat": 39.56278,
+"lng": 19.90415,
+"qid": null,
+"src": "photon",
+"label": "Achilleion Palace"
+},
+"paleokastritsa": {
+"lat": 39.67253,
+"lng": 19.71064,
+"qid": null,
+"src": "photon",
+"label": "Paleokastritsa Bay"
+},
+"pontikonisi-and-vlacherna-monastery": {
+"lat": 39.27896,
+"lng": 20.38779,
+"qid": null,
+"src": "photon",
+"label": "Monastery of Panagia Vlacherna"
+},
+"liston-and-spianada-square": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"church-of-saint-spyridon": {
+"lat": 39.61976,
+"lng": 19.91118,
+"qid": null,
+"src": "photon",
+"label": "Church of Saint Spyridon Kotselas"
+},
+"canal-damour": {
+"lat": 39.79747,
+"lng": 19.69808,
+"qid": null,
+"src": "photon",
+"label": "Canal d'Amour"
+},
+"angelokastro": {
+"lat": 39.67827,
+"lng": 19.68658,
+"qid": null,
+"src": "photon",
+"label": "Angelokastro Castle"
+},
+"egremni-beach": {
+"lat": 38.63622,
+"lng": 20.55838,
+"qid": null,
+"src": "photon",
+"label": "Egremni"
+},
+"kathisma-beach": {
+"lat": 38.77615,
+"lng": 20.60007,
+"qid": null,
+"src": "photon",
+"label": "Kathisma"
+},
+"nydri-waterfalls": {
+"lat": 38.75421,
+"lng": 20.71852,
+"qid": null,
+"src": "photon",
+"label": "Provincial Road of Lefkada-Nydri"
+},
+"assos": {
+"lat": 38.38199,
+"lng": 20.53307,
+"qid": null,
+"src": "photon",
+"label": "Assos Fortress"
+},
+"fiskardo": {
+"lat": 38.46093,
+"lng": 20.57524,
+"qid": null,
+"src": "photon",
+"label": "Fiskardo"
+},
+"drogarati-cave": {
+"lat": 38.22703,
+"lng": 20.62843,
+"qid": null,
+"src": "photon",
+"label": "Drogarati Cave"
+},
+"marathonisi-turtle-island": {
+"lat": 37.68486,
+"lng": 20.87032,
+"qid": null,
+"src": "photon",
+"label": "Marathonisi"
+},
+"bochali-castle": {
+"lat": 37.79075,
+"lng": 20.89382,
+"qid": null,
+"src": "photon",
+"label": "Bochali"
+},
+"church-of-saint-dionysios": {
+"lat": 37.78859,
+"lng": 20.89872,
+"qid": null,
+"src": "photon",
+"label": "Saint Mark's Roman Catholic Church"
+},
+"kioni": {
+"lat": 38.44918,
+"lng": 20.68939,
+"qid": null,
+"src": "photon",
+"label": "Kioni"
+},
+"vathy-of-ithaca": {
+"lat": 38.36391,
+"lng": 20.72342,
+"qid": null,
+"src": "photon",
+"label": "Municipal Stadium of Ithaca"
+},
+"gaios": {
+"lat": 39.19624,
+"lng": 20.18682,
+"qid": null,
+"src": "photon",
+"label": "Paxos Museum"
+},
+"voutoumi-beach": {
+"lat": 39.15773,
+"lng": 20.22747,
+"qid": null,
+"src": "photon",
+"label": "Voutoumi"
+},
+"kaladi-beach": {
+"lat": 36.20977,
+"lng": 23.05248,
+"qid": null,
+"src": "photon",
+"label": "Παραλία Καλαδί"
+},
+"porto-timoni": {
+"lat": 39.71509,
+"lng": 19.65775,
+"qid": null,
+"src": "photon",
+"label": "Porto Timoni"
+},
+"cape-drastis": {
+"lat": 39.79863,
+"lng": 19.67381,
+"qid": null,
+"src": "photon",
+"label": "Cape Drastis"
+},
+"kaisers-throne": {
+"lat": 39.59478,
+"lng": 19.82138,
+"qid": null,
+"src": "photon",
+"label": "Kaiser's Observatory"
+},
+"cape-lefkatas-lighthouse": {
+"lat": 38.56359,
+"lng": 20.5426,
+"qid": null,
+"src": "photon",
+"label": "Cape Lefkatas Lighthouse"
+},
+"antisamos-beach": {
+"lat": 38.26038,
+"lng": 20.67439,
+"qid": null,
+"src": "photon",
+"label": "Antisamos Beach Bar"
+},
+"mount-ainos-national-park": {
+"lat": 38.16065,
+"lng": 20.63962,
+"qid": null,
+"src": "photon",
+"label": "Mount Ainos National Park"
+},
+"monastery-of-saint-gerasimos": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cave-of-the-nymphs": {
+"lat": 38.36105,
+"lng": 20.70651,
+"qid": null,
+"src": "photon",
+"label": "Cave of Nymphs"
+},
+"santorini-caldera": {
+"lat": 36.40711,
+"lng": 25.45666,
+"qid": null,
+"src": "photon",
+"label": "Santorini"
+},
+"little-venice": {
+"lat": 37.44586,
+"lng": 25.32643,
+"qid": null,
+"src": "photon",
+"label": "Little Venice"
+},
+"delos": {
+"lat": 37.39089,
+"lng": 25.27174,
+"qid": null,
+"src": "photon",
+"label": "Delos"
+},
+"akrotiri-archaeological-site": {
+"lat": 36.35179,
+"lng": 25.40349,
+"qid": null,
+"src": "photon",
+"label": "Ancient Akrotiri"
+},
+"pyrgos-kallistis": {
+"lat": 36.3826,
+"lng": 25.45015,
+"qid": null,
+"src": "photon",
+"label": "Pyrgos Kallistis"
+},
+"ancient-thera": {
+"lat": 36.37468,
+"lng": 25.47764,
+"qid": null,
+"src": "photon",
+"label": "Sandblu Santorini, LXR Hotels & Resorts"
+},
+"santo-wines-winery": {
+"lat": 35.21605,
+"lng": 25.19453,
+"qid": null,
+"src": "photon",
+"label": "MINOS CRETAN WINES SA – Miliarakis Winery"
+},
+"super-paradise-beach": {
+"lat": 37.41477,
+"lng": 25.36854,
+"qid": null,
+"src": "photon",
+"label": "Super Paradise Beach"
+},
+"psarou-beach-of-mykonos": {
+"lat": 37.42547,
+"lng": 25.33175,
+"qid": null,
+"src": "photon",
+"label": "Philosophy Of Mykonos Boutique Hotel"
+},
+"portara": {
+"lat": 37.10746,
+"lng": 25.37459,
+"qid": null,
+"src": "photon",
+"label": "Portara Coffee & Bar"
+},
+"naxos-chora-kastro": {
+"lat": 36.72171,
+"lng": 25.26603,
+"qid": null,
+"src": "photon",
+"label": "Ios - Naxos"
+},
+"plaka-beach-of-naxos": {
+"lat": 37.05025,
+"lng": 25.37019,
+"qid": null,
+"src": "photon",
+"label": "Plaka Beach"
+},
+"apeiranthos": {
+"lat": 37.07179,
+"lng": 25.51962,
+"qid": null,
+"src": "photon",
+"label": "Aperathos"
+},
+"naoussa-of-paros": {
+"lat": 37.12213,
+"lng": 25.23721,
+"qid": null,
+"src": "photon",
+"label": "Naoussa Parking"
+},
+"kolymbithres-beach": {
+"lat": 36.98229,
+"lng": 25.18942,
+"qid": null,
+"src": "photon",
+"label": "Glyfá beach"
+},
+"lefkes": {
+"lat": 37.05583,
+"lng": 25.20778,
+"qid": null,
+"src": "photon",
+"label": "Lefkes"
+},
+"cave-of-antiparos": {
+"lat": 37.04051,
+"lng": 25.07919,
+"qid": null,
+"src": "photon",
+"label": "Castle of Antiparos"
+},
+"kleftiko": {
+"lat": 36.65222,
+"lng": 24.33303,
+"qid": null,
+"src": "photon",
+"label": "Kleftiko"
+},
+"klima-of-milos": {
+"lat": 36.74385,
+"lng": 24.42362,
+"qid": null,
+"src": "photon",
+"label": "Archaeological Museum of Milos"
+},
+"plaka-of-milos": {
+"lat": 36.74385,
+"lng": 24.42362,
+"qid": null,
+"src": "photon",
+"label": "Archaeological Museum of Milos"
+},
+"catacombs-of-milos": {
+"lat": 36.73731,
+"lng": 24.42369,
+"qid": null,
+"src": "photon",
+"label": "Catacombs of Trypiti"
+},
+"hozoviotissa-monastery": {
+"lat": 36.83471,
+"lng": 25.9095,
+"qid": null,
+"src": "photon",
+"label": "Chozoviotissa Monastry"
+},
+"chora-of-amorgos": {
+"lat": 36.83172,
+"lng": 25.89816,
+"qid": null,
+"src": "photon",
+"label": "Amorgos"
+},
+"chora-of-ios": {
+"lat": 36.72176,
+"lng": 25.28097,
+"qid": null,
+"src": "photon",
+"label": "Archaeological museum of Ios"
+},
+"mylopotas-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chora-of-folegandros": {
+"lat": 36.6143,
+"lng": 24.92136,
+"qid": null,
+"src": "photon",
+"label": "Community of Folegandros"
+},
+"panagia-of-folegandros": {
+"lat": 36.63022,
+"lng": 24.92558,
+"qid": null,
+"src": "photon",
+"label": "Παναγία"
+},
+"ermoupoli": {
+"lat": 37.44457,
+"lng": 24.94232,
+"qid": null,
+"src": "photon",
+"label": "Ermoupoli"
+},
+"ano-syros": {
+"lat": 37.4502,
+"lng": 24.93577,
+"qid": null,
+"src": "photon",
+"label": "Ano Syros"
+},
+"panagia-evangelistria-of-tinos": {
+"lat": 37.63879,
+"lng": 25.04292,
+"qid": null,
+"src": "photon",
+"label": "Παναγιά Ελεούσα"
+},
+"kastro-of-sifnos": {
+"lat": 36.97551,
+"lng": 24.74476,
+"qid": null,
+"src": "photon",
+"label": "Kastro of Sifnos"
+},
+"chrysopigi-monastery": {
+"lat": 36.6984,
+"lng": 25.12412,
+"qid": null,
+"src": "photon",
+"label": "Chrysopigi Monastery"
+},
+"chora-of-serifos": {
+"lat": 37.15456,
+"lng": 24.50717,
+"qid": null,
+"src": "photon",
+"label": "Castle of Serifos"
+},
+"chora-of-andros": {
+"lat": 37.83675,
+"lng": 24.93666,
+"qid": null,
+"src": "photon",
+"label": "Andros"
+},
+"pori-beach": {
+"lat": 36.8648,
+"lng": 25.53849,
+"qid": null,
+"src": "photon",
+"label": "Pori beach"
+},
+"kolona-beach-of-kythnos": {
+"lat": 37.41551,
+"lng": 24.37932,
+"qid": null,
+"src": "photon",
+"label": "Kolona Experience"
+},
+"thirassia": {
+"lat": 36.43698,
+"lng": 25.34487,
+"qid": null,
+"src": "photon",
+"label": "Medical Unit of Thirassia"
+},
+"halki-of-naxos": {
+"lat": 37.0639,
+"lng": 25.48399,
+"qid": null,
+"src": "photon",
+"label": "Halki"
+},
+"papafragas-cave": {
+"lat": 36.67398,
+"lng": 24.51329,
+"qid": null,
+"src": "photon",
+"label": "Cave"
+},
+"ancient-theatre-of-milos": {
+"lat": 36.97574,
+"lng": 24.69003,
+"qid": null,
+"src": "photon",
+"label": "Ancient Iron Mine"
+},
+"olympia-shipwreck": {
+"lat": 36.78874,
+"lng": 25.7567,
+"qid": null,
+"src": "photon",
+"label": "Shipwreck Olympia"
+},
+"dovecotes-of-tarabados": {
+"lat": 37.57939,
+"lng": 25.1443,
+"qid": null,
+"src": "photon",
+"label": "Ταραμπάδος"
+},
+"lion-of-kea": {
+"lat": 37.64084,
+"lng": 24.34802,
+"qid": null,
+"src": "photon",
+"label": "Lion of Kea"
+},
+"chora-of-koufonisia": {
+"lat": 36.93351,
+"lng": 25.60163,
+"qid": null,
+"src": "photon",
+"label": "Koufonisia"
+},
+"street-of-the-knights": {
+"lat": 36.44505,
+"lng": 28.22624,
+"qid": "Q1159415",
+"src": "wikidata",
+"label": "Street of the Knights (Rhodes)"
+},
+"lindos": {
+"lat": 36.09116,
+"lng": 28.0885,
+"qid": null,
+"src": "photon",
+"label": "Lindos Acropolis"
+},
+"mandraki-harbour": {
+"lat": 36.1484,
+"lng": 29.5978,
+"qid": null,
+"src": "photon",
+"label": "Mandraki"
+},
+"st-pauls-bay": {
+"lat": 36.08646,
+"lng": 28.08816,
+"qid": null,
+"src": "photon",
+"label": "St. Paul's Bay"
+},
+"anthony-quinn-bay": {
+"lat": 36.32237,
+"lng": 28.21021,
+"qid": null,
+"src": "photon",
+"label": "Anthony Quinn Bay"
+},
+"valley-of-the-butterflies": {
+"lat": 36.33774,
+"lng": 28.06181,
+"qid": null,
+"src": "photon",
+"label": "Butterflies Valley Park"
+},
+"kallithea-springs": {
+"lat": 36.37829,
+"lng": 28.23866,
+"qid": null,
+"src": "photon",
+"label": "Kallithea Springs"
+},
+"tsambika-beach": {
+"lat": 36.22821,
+"lng": 28.14719,
+"qid": null,
+"src": "photon",
+"label": "Tsampika"
+},
+"prasonisi": {
+"lat": 35.87762,
+"lng": 27.7497,
+"qid": null,
+"src": "photon",
+"label": "Prasonisi"
+},
+"monolithos-castle": {
+"lat": 36.12442,
+"lng": 27.72597,
+"qid": null,
+"src": "photon",
+"label": "Monolithos Castle"
+},
+"ancient-kamiros": {
+"lat": 36.33615,
+"lng": 27.92143,
+"qid": null,
+"src": "photon",
+"label": "Ancient Kamiros"
+},
+"chora-of-patmos": {
+"lat": 37.30964,
+"lng": 26.54869,
+"qid": null,
+"src": "photon",
+"label": "Joltie - Chora Patmos"
+},
+"asklepieion-of-kos": {
+"lat": 36.87567,
+"lng": 27.25716,
+"qid": null,
+"src": "photon",
+"label": "Kos Asklepieion"
+},
+"neratzia-castle": {
+"lat": 36.8963,
+"lng": 27.29001,
+"qid": null,
+"src": "photon",
+"label": "Fortress of Neratzia"
+},
+"zia": {
+"lat": 36.84715,
+"lng": 27.2076,
+"qid": null,
+"src": "photon",
+"label": "Kos Natural Park of Zia"
+},
+"symi-harbour": {
+"lat": 36.5904,
+"lng": 27.8412,
+"qid": null,
+"src": "photon",
+"label": "Symi"
+},
+"panormitis-monastery": {
+"lat": 36.54837,
+"lng": 27.84671,
+"qid": null,
+"src": "photon",
+"label": "Panormitis"
+},
+"stefanos-crater-of-nisyros": {
+"lat": 36.57793,
+"lng": 27.16818,
+"qid": null,
+"src": "photon",
+"label": "Stefanos"
+},
+"olympos-of-karpathos": {
+"lat": 35.75514,
+"lng": 27.21005,
+"qid": null,
+"src": "photon",
+"label": "Trekking Karpathos"
+},
+"apella-beach": {
+"lat": 35.6027,
+"lng": 27.15883,
+"qid": null,
+"src": "photon",
+"label": "Apella"
+},
+"pothia": {
+"lat": 36.95158,
+"lng": 26.98207,
+"qid": null,
+"src": "photon",
+"label": "Pothia"
+},
+"chora-of-astypalea": {
+"lat": 36.57608,
+"lng": 26.30293,
+"qid": null,
+"src": "photon",
+"label": "Astypalea"
+},
+"blue-grotto-of-kastellorizo": {
+"lat": 39.19682,
+"lng": 20.18584,
+"qid": null,
+"src": "photon",
+"label": "Blue Grotto"
+},
+"kastellorizo-harbour": {
+"lat": 36.15037,
+"lng": 29.59079,
+"qid": null,
+"src": "photon",
+"label": "Kastellorizo Harbor"
+},
+"filerimos-monastery": {
+"lat": 36.39866,
+"lng": 28.14435,
+"qid": null,
+"src": "photon",
+"label": "Filerimos Monastery"
+},
+"seven-springs": {
+"lat": 36.253,
+"lng": 28.11328,
+"qid": null,
+"src": "photon",
+"label": "Seven Springs"
+},
+"chorio-of-symi": {
+"lat": 36.6128,
+"lng": 27.83698,
+"qid": null,
+"src": "photon",
+"label": "Castle of Symi"
+},
+"telendos": {
+"lat": 37.00389,
+"lng": 26.91338,
+"qid": null,
+"src": "photon",
+"label": "Telendos"
+},
+"kalymnos-climbing-crags": {
+"lat": 36.97014,
+"lng": 26.9394,
+"qid": null,
+"src": "photon",
+"label": "Stefanos Gerakios Climbing House"
+},
+"pandeli-castle": {
+"lat": 37.15631,
+"lng": 26.85958,
+"qid": null,
+"src": "photon",
+"label": "Castle of Leros"
+},
+"windmills-of-astypalea": {
+"lat": 36.54587,
+"lng": 26.35172,
+"qid": null,
+"src": "photon",
+"label": "Joltie - Windmills 1"
+},
+"old-harbour-of-chania": {
+"lat": 35.51751,
+"lng": 24.01212,
+"qid": null,
+"src": "photon",
+"label": "Hilton Chania Old Town Resort & Spa"
+},
+"koules-fortress": {
+"lat": 35.34281,
+"lng": 25.1343,
+"qid": null,
+"src": "photon",
+"label": "VENETIAN FORTRESS KOULES"
+},
+"venetian-walls-of-heraklion-and-the-kazantzakis-tomb": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"matala": {
+"lat": 34.99541,
+"lng": 24.75039,
+"qid": null,
+"src": "photon",
+"label": "Matala Tombs"
+},
+"gortyna": {
+"lat": 35.06174,
+"lng": 24.94737,
+"qid": null,
+"src": "photon",
+"label": "Gortyna"
+},
+"chania-lighthouse": {
+"lat": 35.51952,
+"lng": 24.0167,
+"qid": null,
+"src": "photon",
+"label": "Venetian Lighthouse"
+},
+"chania-old-town": {
+"lat": 35.51751,
+"lng": 24.01212,
+"qid": null,
+"src": "photon",
+"label": "Hilton Chania Old Town Resort & Spa"
+},
+"chania-municipal-market": {
+"lat": 35.5145,
+"lng": 24.02028,
+"qid": null,
+"src": "photon",
+"label": "Municipal Market of Chania"
+},
+"falassarna-beach": {
+"lat": 35.5037,
+"lng": 23.5772,
+"qid": null,
+"src": "photon",
+"label": "Falassarna"
+},
+"seitan-limania": {
+"lat": 35.5519,
+"lng": 24.1934,
+"qid": null,
+"src": "photon",
+"label": "Seitan Limania Beach"
+},
+"gramvousa": {
+"lat": 35.61085,
+"lng": 23.57934,
+"qid": null,
+"src": "photon",
+"label": "Imeri Gramvousa"
+},
+"loutro": {
+"lat": 35.19665,
+"lng": 24.08288,
+"qid": null,
+"src": "photon",
+"label": "Loutro"
+},
+"imbros-gorge": {
+"lat": 35.2461,
+"lng": 24.16688,
+"qid": null,
+"src": "photon",
+"label": "Imbros gorge"
+},
+"agia-triada-tzagarolon-monastery": {
+"lat": 35.56068,
+"lng": 24.13523,
+"qid": null,
+"src": "photon",
+"label": "Agia Triada Monastery"
+},
+"rethymno-old-town": {
+"lat": 35.3684,
+"lng": 24.47439,
+"qid": null,
+"src": "photon",
+"label": "Archeological museum of Rethymno"
+},
+"fortezza-of-rethymno": {
+"lat": 35.37214,
+"lng": 24.47093,
+"qid": null,
+"src": "photon",
+"label": "Fortezza Fortress"
+},
+"preveli-monastery-and-palm-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lake-kournas": {
+"lat": 35.33211,
+"lng": 24.27553,
+"qid": null,
+"src": "photon",
+"label": "Lake Kourna"
+},
+"lake-voulismeni": {
+"lat": 35.19057,
+"lng": 25.71747,
+"qid": null,
+"src": "photon",
+"label": "Lake Voulismeni"
+},
+"elounda": {
+"lat": 35.26651,
+"lng": 25.71139,
+"qid": null,
+"src": "photon",
+"label": "Epano Elounda"
+},
+"toplou-monastery": {
+"lat": 35.22161,
+"lng": 26.21609,
+"qid": null,
+"src": "photon",
+"label": "Μονή Τοπλού"
+},
+"lasithi-plateau": {
+"lat": 35.18086,
+"lng": 25.46785,
+"qid": null,
+"src": "photon",
+"label": "Lasithi Plateau"
+},
+"dikteon-cave": {
+"lat": 35.16286,
+"lng": 25.44506,
+"qid": null,
+"src": "photon",
+"label": "Diktaean Cave / Cave of Zeus"
+},
+"zakros-palace-and-the-gorge-of-the-dead": {
+"lat": 35.1021,
+"lng": 26.25293,
+"qid": null,
+"src": "photon",
+"label": "Gorge of the Dead"
+},
+"chrissi-island": {
+"lat": 34.87351,
+"lng": 25.70358,
+"qid": null,
+"src": "photon",
+"label": "Chrissi"
+},
+"anogia": {
+"lat": 35.29076,
+"lng": 24.88373,
+"qid": null,
+"src": "photon",
+"label": "Anogia"
+},
+"psiloritis-and-the-ideon-cave": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"stavros-beach": {
+"lat": 35.58375,
+"lng": 24.15276,
+"qid": null,
+"src": "photon",
+"label": "Stavro Chordaki Dimou Akrotiriou"
+},
+"cretaquarium": {
+"lat": 35.33225,
+"lng": 25.28252,
+"qid": null,
+"src": "photon",
+"label": "Cretaquarium"
+},
+"agiofarago-gorge": {
+"lat": 34.93175,
+"lng": 24.77893,
+"qid": null,
+"src": "photon",
+"label": "Agiofarago Gorge"
+},
+"firkas-fortress-and-the-maritime-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"omalos-plateau": {
+"lat": 35.32411,
+"lng": 23.93189,
+"qid": null,
+"src": "photon",
+"label": "Omalos Plateau via Koukoule"
+},
+"paleochora": {
+"lat": 35.23056,
+"lng": 23.68218,
+"qid": null,
+"src": "photon",
+"label": "Paleochora"
+},
+"kedrodasos-beach": {
+"lat": 35.26945,
+"lng": 23.53164,
+"qid": null,
+"src": "photon",
+"label": "Elafonisi"
+},
+"plakias": {
+"lat": 35.19043,
+"lng": 24.39392,
+"qid": null,
+"src": "photon",
+"label": "Plakias"
+},
+"argyroupoli-springs": {
+"lat": 35.2868,
+"lng": 24.33214,
+"qid": null,
+"src": "photon",
+"label": "Argyroupoli Springs"
+},
+"panagia-kera-of-kritsa": {
+"lat": 35.15679,
+"lng": 25.65519,
+"qid": null,
+"src": "photon",
+"label": "Panagia Kera"
+},
+"pythagoreion": {
+"lat": 37.69741,
+"lng": 26.93539,
+"qid": null,
+"src": "photon",
+"label": "Pythagoreion"
+},
+"heraion-of-samos": {
+"lat": 37.672,
+"lng": 26.88603,
+"qid": null,
+"src": "photon",
+"label": "Heraion"
+},
+"potami-waterfalls": {
+"lat": 37.78271,
+"lng": 26.67162,
+"qid": null,
+"src": "photon",
+"label": "Potami Waterfalls"
+},
+"seychelles-beach": {
+"lat": 37.55934,
+"lng": 26.14032,
+"qid": "Q125121904",
+"src": "wikidata",
+"label": "Seychelles Beach"
+},
+"therma-of-ikaria": {
+"lat": 37.61357,
+"lng": 26.29187,
+"qid": null,
+"src": "photon",
+"label": "Archaeological Museum of Agios Kirikos"
+},
+"pyrgi": {
+"lat": 38.22721,
+"lng": 25.99893,
+"qid": null,
+"src": "photon",
+"label": "Pyrgi"
+},
+"mesta": {
+"lat": 38.26003,
+"lng": 25.92269,
+"qid": null,
+"src": "photon",
+"label": "Mesta"
+},
+"anavatos": {
+"lat": 38.40347,
+"lng": 26.02005,
+"qid": null,
+"src": "photon",
+"label": "Anavatos"
+},
+"molyvos": {
+"lat": 39.36851,
+"lng": 26.17373,
+"qid": null,
+"src": "photon",
+"label": "Molyvos"
+},
+"molyvos-castle": {
+"lat": 39.35036,
+"lng": 26.17548,
+"qid": null,
+"src": "photon",
+"label": "Villa Molyvos Castle"
+},
+"petrified-forest-of-lesbos": {
+"lat": 39.21149,
+"lng": 25.85497,
+"qid": null,
+"src": "photon",
+"label": "Natural History Museum of the Lesvos Petrified Forest"
+},
+"petra-of-lesbos": {
+"lat": 39.32737,
+"lng": 26.17556,
+"qid": null,
+"src": "photon",
+"label": "Petra"
+},
+"mytilene-castle": {
+"lat": 39.11148,
+"lng": 26.56283,
+"qid": null,
+"src": "photon",
+"label": "Castle of Mytilene"
+},
+"plomari": {
+"lat": 38.97539,
+"lng": 26.36842,
+"qid": null,
+"src": "photon",
+"label": "Plomari"
+},
+"myrina-castle": {
+"lat": 39.87726,
+"lng": 25.05541,
+"qid": null,
+"src": "photon",
+"label": "Myrina Castle"
+},
+"manolates": {
+"lat": 37.78472,
+"lng": 26.82646,
+"qid": null,
+"src": "photon",
+"label": "Manolates"
+},
+"nas-beach": {
+"lat": 37.62229,
+"lng": 26.05921,
+"qid": null,
+"src": "photon",
+"label": "Nas"
+},
+"christos-raches": {
+"lat": 37.60142,
+"lng": 26.07988,
+"qid": null,
+"src": "photon",
+"label": "Christos"
+},
+"mavra-volia-beach": {
+"lat": 38.18469,
+"lng": 26.02851,
+"qid": null,
+"src": "photon",
+"label": "Mavra Volia"
+},
+"chios-mastic-museum": {
+"lat": 38.2152,
+"lng": 26.01257,
+"qid": null,
+"src": "photon",
+"label": "The Chios Mastic Museum"
+},
+"agiasos": {
+"lat": 39.08318,
+"lng": 26.37215,
+"qid": null,
+"src": "photon",
+"label": "Agiasos"
+},
+"skala-eressos": {
+"lat": 39.13333,
+"lng": 25.93333,
+"qid": "Q1241368",
+"src": "wikidata",
+"label": "Skala Eresou"
+},
+"ammothines-sand-dunes": {
+"lat": 39.99334,
+"lng": 25.14389,
+"qid": null,
+"src": "photon",
+"label": "Sand dunes"
+}
+}

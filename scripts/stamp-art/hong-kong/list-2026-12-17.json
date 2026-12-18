@@ -78,7 +78,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 4,
-   "file": "peak-tram.png"
+   "file": "peak-tram.png",
+   "lat": 22.27204,
+   "lng": 114.15487,
+   "pin": "wikidata",
+   "qid": "Q1652985"
   },
   {
    "name": "Central–Mid-Levels Escalator",
@@ -150,7 +154,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 8,
-   "file": "soho-hong-kong.png"
+   "file": "soho-hong-kong.png",
+   "lat": 22.28189,
+   "lng": 114.1594,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Tai Kwun Centre for Heritage and Arts",
@@ -252,7 +260,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 14,
-   "file": "hong-kong-observation-wheel.png"
+   "file": "hong-kong-observation-wheel.png",
+   "lat": 22.2853,
+   "lng": 114.1617,
+   "pin": "wikidata",
+   "qid": "Q18119458"
   },
   {
    "name": "International Finance Centre (IFC)",
@@ -285,7 +297,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 16,
-   "file": "bank-of-china-tower.png"
+   "file": "bank-of-china-tower.png",
+   "lat": 22.27917,
+   "lng": 114.16139,
+   "pin": "wikidata",
+   "qid": "Q214855"
   },
   {
    "name": "Golden Bauhinia Square",
@@ -337,7 +353,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 19,
-   "file": "happy-valley-racecourse.png"
+   "file": "happy-valley-racecourse.png",
+   "lat": 22.2728,
+   "lng": 114.182,
+   "pin": "wikidata",
+   "qid": "Q837662"
   },
   {
    "name": "Causeway Bay",
@@ -352,7 +372,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 20,
-   "file": "causeway-bay.png"
+   "file": "causeway-bay.png",
+   "lat": 22.28066,
+   "lng": 114.18096,
+   "pin": "wikidata",
+   "qid": "Q564732"
   },
   {
    "name": "Tai Hang Fire Dragon Dance",
@@ -501,7 +525,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 29,
-   "file": "pmq.png"
+   "file": "pmq.png",
+   "lat": 22.28335,
+   "lng": 114.15186,
+   "pin": "wikidata",
+   "qid": "Q16922815"
   },
   {
    "name": "St John's Cathedral",
@@ -516,7 +544,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 30,
-   "file": "st-johns-cathedral.png"
+   "file": "st-johns-cathedral.png",
+   "lat": 22.27885,
+   "lng": 114.15956,
+   "pin": "wikidata",
+   "qid": "Q2942473"
   },
   {
    "name": "Government House",
@@ -601,7 +633,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 35,
-   "file": "sai-wan-swimming-shed.png"
+   "file": "sai-wan-swimming-shed.png",
+   "lat": 22.27995,
+   "lng": 114.11739,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Blue House",
@@ -616,7 +652,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 36,
-   "file": "blue-house.png"
+   "file": "blue-house.png",
+   "lat": 22.2739,
+   "lng": 114.17415,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Pak Tai Temple Wan Chai",
@@ -631,7 +671,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "pak-tai-temple-wan-chai.png"
+   "file": "pak-tai-temple-wan-chai.png",
+   "lat": 22.27295,
+   "lng": 114.17383,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Noon Day Gun",
@@ -717,7 +761,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "braemar-hill-lookout.png"
+   "file": "braemar-hill-lookout.png",
+   "lat": 22.28547,
+   "lng": 114.20715,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Murray House and Blake Pier",
@@ -799,7 +847,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "pokfulam-village.png"
+   "file": "pokfulam-village.png",
+   "lat": 22.26311,
+   "lng": 114.14129,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Cape D'Aguilar (Hok Tsui)",
@@ -814,7 +866,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 48,
-   "file": "cape-daguilar.png"
+   "file": "cape-daguilar.png",
+   "lat": 22.2214,
+   "lng": 114.24351,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Tai Tam Country Park and Reservoirs",
@@ -897,7 +953,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "a-symphony-of-lights.png"
+   "file": "a-symphony-of-lights.png",
+   "lat": 22.28775,
+   "lng": 114.17362,
+   "pin": "wikidata",
+   "qid": "Q1068874"
   },
   {
    "name": "Ladies' Market",
@@ -913,7 +973,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 54,
-   "file": "ladies-market.png"
+   "file": "ladies-market.png",
+   "lat": 22.31752,
+   "lng": 114.17093,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Clock Tower Tsim Sha Tsui",
@@ -928,7 +992,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "clock-tower-tsim-sha-tsui.png"
+   "file": "clock-tower-tsim-sha-tsui.png",
+   "lat": 22.29359,
+   "lng": 114.16954,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Nathan Road (Golden Mile)",
@@ -958,7 +1026,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "mong-kok.png"
+   "file": "mong-kok.png",
+   "lat": 22.3225,
+   "lng": 114.17056,
+   "pin": "wikidata",
+   "qid": "Q1207691"
   },
   {
    "name": "Hong Kong Museum of Art",
@@ -1098,7 +1170,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "west-kowloon-cultural-district.png"
+   "file": "west-kowloon-cultural-district.png",
+   "lat": 22.3051,
+   "lng": 114.162,
+   "pin": "wikidata",
+   "qid": "Q7985661"
   },
   {
    "name": "M+ Museum",
@@ -1113,7 +1189,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "m-museum.png"
+   "file": "m-museum.png",
+   "lat": 22.301,
+   "lng": 114.15914,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Palace Museum (Hong Kong)",
@@ -1177,7 +1257,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "chi-lin-nunnery.png"
+   "file": "chi-lin-nunnery.png",
+   "lat": 22.3407,
+   "lng": 114.205,
+   "pin": "wikidata",
+   "qid": "Q2180716"
   },
   {
    "name": "Nan Lian Garden",
@@ -1211,7 +1295,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "lion-rock.png"
+   "file": "lion-rock.png",
+   "lat": 22.35289,
+   "lng": 114.18685,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Kowloon Walled City Park",
@@ -1279,7 +1367,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "1881-heritage.png"
+   "file": "1881-heritage.png",
+   "lat": 22.29535,
+   "lng": 114.16995,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Jade Market",
@@ -1309,7 +1401,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 78,
-   "file": "yau-ma-tei-wholesale-fruit-market.png"
+   "file": "yau-ma-tei-wholesale-fruit-market.png",
+   "lat": 22.3122,
+   "lng": 114.168,
+   "pin": "wikidata",
+   "qid": "Q8050312"
   },
   {
    "name": "Flower Market Road",
@@ -1324,7 +1420,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "flower-market-road.png"
+   "file": "flower-market-road.png",
+   "lat": 22.3252,
+   "lng": 114.17199,
+   "pin": "wikidata",
+   "qid": "Q7212592"
   },
   {
    "name": "Yuen Po Street Bird Garden",
@@ -1339,7 +1439,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "yuen-po-street-bird-garden.png"
+   "file": "yuen-po-street-bird-garden.png",
+   "lat": 22.32598,
+   "lng": 114.17389,
+   "pin": "wikidata",
+   "qid": "Q10927471"
   },
   {
    "name": "Lei Cheng Uk Han Tomb Museum",
@@ -1371,7 +1475,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "mei-ho-house.png"
+   "file": "mei-ho-house.png",
+   "lat": 22.33405,
+   "lng": 114.16368,
+   "pin": "wikidata",
+   "qid": "Q6809925"
   },
   {
    "name": "Choi Hung Estate",
@@ -1386,7 +1494,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "choi-hung-estate.png"
+   "file": "choi-hung-estate.png",
+   "lat": 22.335,
+   "lng": 114.207,
+   "pin": "wikidata",
+   "qid": "Q5103895"
   },
   {
    "name": "Kowloon Peak (Fei Ngo Shan)",
@@ -1401,7 +1513,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "kowloon-peak.png"
+   "file": "kowloon-peak.png",
+   "lat": 22.35308,
+   "lng": 114.221,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Devil's Peak",
@@ -1416,7 +1532,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "devils-peak.png"
+   "file": "devils-peak.png",
+   "lat": 22.2939,
+   "lng": 114.244,
+   "pin": "wikidata",
+   "qid": "Q5267200"
   },
   {
    "name": "Ten Thousand Buddhas Monastery",
@@ -1431,7 +1551,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "ten-thousand-buddhas-monastery.png"
+   "file": "ten-thousand-buddhas-monastery.png",
+   "lat": 22.3875,
+   "lng": 114.18472,
+   "pin": "wikidata",
+   "qid": "Q2976197"
   },
   {
    "name": "Hong Kong Heritage Museum",
@@ -1518,7 +1642,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "tsing-ma-bridge.png"
+   "file": "tsing-ma-bridge.png",
+   "lat": 22.35139,
+   "lng": 114.07417,
+   "pin": "wikidata",
+   "qid": "Q16396"
   },
   {
    "name": "Lam Tsuen Wishing Trees",
@@ -1533,7 +1661,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "lam-tsuen-wishing-trees.png"
+   "file": "lam-tsuen-wishing-trees.png",
+   "lat": 22.4562,
+   "lng": 114.143,
+   "pin": "wikidata",
+   "qid": "Q839956"
   },
   {
    "name": "Plover Cove Reservoir",
@@ -1548,7 +1680,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "plover-cove-reservoir.png"
+   "file": "plover-cove-reservoir.png",
+   "lat": 22.47083,
+   "lng": 114.25278,
+   "pin": "wikidata",
+   "qid": "Q3135349"
   },
   {
    "name": "Kadoorie Farm and Botanic Garden",
@@ -1633,7 +1769,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "mai-po-nature-reserve.png"
+   "file": "mai-po-nature-reserve.png",
+   "lat": 22.48784,
+   "lng": 114.04188,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Sai Kung Town",
@@ -1648,7 +1788,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "sai-kung-town.png"
+   "file": "sai-kung-town.png",
+   "lat": 22.3825,
+   "lng": 114.2719,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Tai Long Wan Sai Kung",
@@ -1663,7 +1807,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "tai-long-wan-sai-kung.png"
+   "file": "tai-long-wan-sai-kung.png",
+   "lat": 22.3919,
+   "lng": 114.27368,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Hong Kong UNESCO Global Geopark",
@@ -1745,7 +1893,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "ma-on-shan.png"
+   "file": "ma-on-shan.png",
+   "lat": 22.42478,
+   "lng": 114.23157,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Kam Shan Country Park (Monkey Hill)",
@@ -1777,7 +1929,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "shing-mun-reservoir.png"
+   "file": "shing-mun-reservoir.png",
+   "lat": 22.38699,
+   "lng": 114.15007,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Sam Tung Uk Museum",
@@ -1810,7 +1966,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "noahs-ark-hong-kong.png"
+   "file": "noahs-ark-hong-kong.png",
+   "lat": 22.34813,
+   "lng": 114.06146,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Tai Po Market",
@@ -1825,7 +1985,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "tai-po-market.png"
+   "file": "tai-po-market.png",
+   "lat": 22.44476,
+   "lng": 114.17079,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Hong Kong Railway Museum",
@@ -1859,7 +2023,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "brides-pool.png"
+   "file": "brides-pool.png",
+   "lat": 22.48215,
+   "lng": 114.24229,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Ng Tung Chai Waterfalls",
@@ -1889,7 +2057,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "pat-sin-leng.png"
+   "file": "pat-sin-leng.png",
+   "lat": 22.48614,
+   "lng": 114.22837,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Lai Chi Wo Village",
@@ -1934,7 +2106,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "fung-ying-seen-koon.png"
+   "file": "fung-ying-seen-koon.png",
+   "lat": 22.49053,
+   "lng": 114.13905,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Tsui Sing Lau Pagoda",
@@ -1997,7 +2173,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "nam-sang-wai.png"
+   "file": "nam-sang-wai.png",
+   "lat": 22.4624,
+   "lng": 114.03797,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Tai Fu Tai Mansion",
@@ -2045,7 +2225,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "tsing-shan-monastery.png"
+   "file": "tsing-shan-monastery.png",
+   "lat": 22.39177,
+   "lng": 113.95935,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Tai Lam Chung Reservoir (Thousand Islands)",
@@ -2090,7 +2274,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "yim-tin-tsai.png"
+   "file": "yim-tin-tsai.png",
+   "lat": 22.37714,
+   "lng": 114.30375,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Clear Water Bay",
@@ -2105,7 +2293,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "clear-water-bay.png"
+   "file": "clear-water-bay.png",
+   "lat": 22.28714,
+   "lng": 114.287,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Tai Miu Temple (Joss House Bay)",
@@ -2246,7 +2438,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "cheung-sha-beach.png"
+   "file": "cheung-sha-beach.png",
+   "lat": 22.23353,
+   "lng": 113.95691,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Hong Kong–Zhuhai–Macau Bridge",
@@ -2276,7 +2472,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "wisdom-path.png"
+   "file": "wisdom-path.png",
+   "lat": 22.25241,
+   "lng": 113.91175,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Sunset Peak",
@@ -2291,7 +2491,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "sunset-peak.png"
+   "file": "sunset-peak.png",
+   "lat": 22.25896,
+   "lng": 113.93931,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Pui O Beach",
@@ -2306,7 +2510,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "pui-o-beach.png"
+   "file": "pui-o-beach.png",
+   "lat": 22.23888,
+   "lng": 113.97866,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Mui Wo and Silvermine Waterfall",
@@ -2355,7 +2563,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "tung-chung-fort.png"
+   "file": "tung-chung-fort.png",
+   "lat": 22.27789,
+   "lng": 113.93616,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Inspiration Lake",
@@ -2436,7 +2648,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "pak-tai-temple.png"
+   "file": "pak-tai-temple.png",
+   "lat": 22.21235,
+   "lng": 114.02786,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Cheung Po Tsai Cave",
@@ -2469,7 +2685,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "yung-shue-wan.png"
+   "file": "yung-shue-wan.png",
+   "lat": 22.22557,
+   "lng": 114.11171,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Sok Kwu Wan Seafood Village",

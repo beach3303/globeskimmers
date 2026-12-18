@@ -1,0 +1,1661 @@
+{
+"unter-den-linden-boulevard": {
+"lat": 52.51627,
+"lng": 13.37963,
+"qid": null,
+"src": "photon",
+"label": "Unter den Linden"
+},
+"tiergarten": {
+"lat": 52.5163,
+"lng": 13.36182,
+"qid": null,
+"src": "photon",
+"label": "Großer Tiergarten"
+},
+"victory-column": {
+"lat": 52.51451,
+"lng": 13.35011,
+"qid": null,
+"src": "photon",
+"label": "Victory Column"
+},
+"berlin-zoo": {
+"lat": 52.50845,
+"lng": 13.33923,
+"qid": null,
+"src": "photon",
+"label": "Berlin Zoo"
+},
+"kurfurstendamm": {
+"lat": 52.50025,
+"lng": 13.30871,
+"qid": null,
+"src": "photon",
+"label": "Kurfürstendamm"
+},
+"tempelhofer-feld": {
+"lat": 52.48165,
+"lng": 13.37803,
+"qid": null,
+"src": "photon",
+"label": "Kirche auf dem Tempelhofer Feld"
+},
+"treptower-park-soviet-war-memorial": {
+"lat": 52.48767,
+"lng": 13.46882,
+"qid": null,
+"src": "photon",
+"label": "Soviet War Memorial"
+},
+"bebelplatz": {
+"lat": 52.51649,
+"lng": 13.39383,
+"qid": null,
+"src": "photon",
+"label": "Bebelplatz"
+},
+"nikolaiviertel": {
+"lat": 52.51679,
+"lng": 13.40677,
+"qid": null,
+"src": "photon",
+"label": "Nikolaiviertel"
+},
+"berlin-philharmonie": {
+"lat": 52.50999,
+"lng": 13.36961,
+"qid": null,
+"src": "photon",
+"label": "Philharmonie"
+},
+"pfaueninsel": {
+"lat": 52.43514,
+"lng": 13.13027,
+"qid": null,
+"src": "photon",
+"label": "Pfaueninsel"
+},
+"wannsee-lake": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"glienicke-palace": {
+"lat": 52.41442,
+"lng": 13.09391,
+"qid": null,
+"src": "photon",
+"label": "Schlossgarten Glienicke"
+},
+"olympic-stadium-berlin": {
+"lat": 52.51458,
+"lng": 13.23981,
+"qid": null,
+"src": "photon",
+"label": "Berlin Olympic Stadium"
+},
+"hohenschonhausen-memorial": {
+"lat": 52.5417,
+"lng": 13.50136,
+"qid": null,
+"src": "photon",
+"label": "Memorial Berlin-Hohenschönhausen"
+},
+"neues-palais": {
+"lat": 52.4022,
+"lng": 13.01073,
+"qid": null,
+"src": "photon",
+"label": "Neues Palais/ Universität"
+},
+"dutch-quarter": {
+"lat": 52.40319,
+"lng": 13.04116,
+"qid": null,
+"src": "photon",
+"label": "Dutch garden"
+},
+"glienicke-bridge": {
+"lat": 52.4666,
+"lng": 13.10451,
+"qid": null,
+"src": "photon",
+"label": "Groß Glienicke"
+},
+"babelsberg-palace-and-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"spreewald": {
+"lat": 51.86801,
+"lng": 13.96895,
+"qid": null,
+"src": "photon",
+"label": "Lübbenau/Spreewald - Lubnjow/Błota"
+},
+"sachsenhausen-memorial": {
+"lat": 52.76628,
+"lng": 13.2628,
+"qid": null,
+"src": "photon",
+"label": "Memorial Sachsenhausen"
+},
+"tropical-islands": {
+"lat": 52.02959,
+"lng": 13.73922,
+"qid": null,
+"src": "photon",
+"label": "Tropical-Islands-Allee"
+},
+"rheinsberg-palace": {
+"lat": 53.12415,
+"lng": 12.87426,
+"qid": null,
+"src": "photon",
+"label": "Rheinsberger See"
+},
+"branitz-park": {
+"lat": 51.74239,
+"lng": 14.37189,
+"qid": null,
+"src": "photon",
+"label": "Branitz Park"
+},
+"brandenburg-cathedral": {
+"lat": 52.41528,
+"lng": 12.56738,
+"qid": null,
+"src": "photon",
+"label": "St. Peter and Paul Cathedral"
+},
+"senftenberg-lake": {
+"lat": 51.5223,
+"lng": 13.98579,
+"qid": null,
+"src": "photon",
+"label": "Brandenburgische Technische Universität Cottbus-Senftenberg"
+},
+"bmw-welt-and-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"theatinerkirche": {
+"lat": 48.14203,
+"lng": 11.57661,
+"qid": null,
+"src": "photon",
+"label": "Theatinerkirche St. Kajetan"
+},
+"eisbach-wave": {
+"lat": 48.14349,
+"lng": 11.58776,
+"qid": null,
+"src": "photon",
+"label": "Eisbach surfer wave"
+},
+"schleissheim-palace": {
+"lat": 48.25494,
+"lng": 11.55461,
+"qid": null,
+"src": "photon",
+"label": "Oberschleißheim"
+},
+"bavaria-statue-and-theresienwiese": {
+"lat": 50.24028,
+"lng": 11.3295,
+"qid": null,
+"src": "photon",
+"label": "Johannes-Nepomuk-Statue"
+},
+"maximilianstrasse": {
+"lat": 48.13956,
+"lng": 11.57758,
+"qid": null,
+"src": "photon",
+"label": "Maximilianstraße"
+},
+"olympic-tower": {
+"lat": 48.17442,
+"lng": 11.55376,
+"qid": null,
+"src": "photon",
+"label": "Olympic Tower"
+},
+"eagles-nest": {
+"lat": 47.6115,
+"lng": 13.04193,
+"qid": null,
+"src": "photon",
+"label": "Eagle's Nest"
+},
+"herrenchiemsee-palace": {
+"lat": 47.86039,
+"lng": 12.40185,
+"qid": null,
+"src": "photon",
+"label": "Neues Schloss Herrenchiemsee"
+},
+"partnach-gorge": {
+"lat": 47.46465,
+"lng": 11.12212,
+"qid": null,
+"src": "photon",
+"label": "Partnach Gorge"
+},
+"oberammergau": {
+"lat": 47.59734,
+"lng": 11.06407,
+"qid": null,
+"src": "photon",
+"label": "Oberammergau"
+},
+"lake-tegernsee": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chiemsee": {
+"lat": 47.85417,
+"lng": 12.34555,
+"qid": null,
+"src": "photon",
+"label": "Prien am Chiemsee"
+},
+"lake-starnberg": {
+"lat": 47.90927,
+"lng": 11.30836,
+"qid": null,
+"src": "photon",
+"label": "Lake Starnberg"
+},
+"mittenwald": {
+"lat": 47.44178,
+"lng": 11.26143,
+"qid": null,
+"src": "photon",
+"label": "Mittenwald"
+},
+"garmisch-partenkirchen": {
+"lat": 47.49237,
+"lng": 11.09628,
+"qid": null,
+"src": "photon",
+"label": "Garmisch-Partenkirchen"
+},
+"berchtesgaden-salt-mine": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lake-eibsee": {
+"lat": 47.45825,
+"lng": 10.97084,
+"qid": null,
+"src": "photon",
+"label": "Eibsee"
+},
+"wendelstein": {
+"lat": 47.69912,
+"lng": 12.01244,
+"qid": null,
+"src": "photon",
+"label": "Skigebiet Wendelstein"
+},
+"ramsau-church": {
+"lat": 47.60701,
+"lng": 12.89682,
+"qid": null,
+"src": "photon",
+"label": "Ramsau bei Berchtesgaden"
+},
+"lake-forggensee": {
+"lat": 47.59144,
+"lng": 10.71015,
+"qid": null,
+"src": "photon",
+"label": "Segelclub Füssen Forggensee"
+},
+"breitachklamm": {
+"lat": 47.39354,
+"lng": 10.23213,
+"qid": null,
+"src": "photon",
+"label": "Breitachklamm"
+},
+"nebelhorn": {
+"lat": 47.42187,
+"lng": 10.34235,
+"qid": null,
+"src": "photon",
+"label": "Nebelhorn"
+},
+"oberstdorf": {
+"lat": 47.40531,
+"lng": 10.29326,
+"qid": null,
+"src": "photon",
+"label": "Orlen Arena Oberstdorf Allgäu"
+},
+"hintersee-lake": {
+"lat": 47.60653,
+"lng": 12.85375,
+"qid": null,
+"src": "photon",
+"label": "Hintersee"
+},
+"bad-tolz": {
+"lat": 47.761,
+"lng": 11.55961,
+"qid": null,
+"src": "photon",
+"label": "Bad Tölz"
+},
+"lake-walchensee": {
+"lat": 47.59344,
+"lng": 11.34646,
+"qid": null,
+"src": "photon",
+"label": "Walchensee"
+},
+"rossfeld-panorama-road": {
+"lat": 47.62779,
+"lng": 13.09383,
+"qid": null,
+"src": "photon",
+"label": "Rossfeld Hennenköpfl"
+},
+"christkindlesmarkt-nuremberg": {
+"lat": 49.45394,
+"lng": 11.07731,
+"qid": null,
+"src": "photon",
+"label": "Nürnberger Christkindlesmarkt"
+},
+"nuremberg-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"documentation-center-nazi-party-rally-grounds": {
+"lat": 49.43384,
+"lng": 11.11247,
+"qid": null,
+"src": "photon",
+"label": "Documentation Center Nazi Party Rally Grounds"
+},
+"bamberg-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bamberg-cathedral": {
+"lat": 49.89073,
+"lng": 10.88252,
+"qid": null,
+"src": "photon",
+"label": "Bamberg Cathedral"
+},
+"bamberg-old-town-hall": {
+"lat": 49.89166,
+"lng": 10.88679,
+"qid": null,
+"src": "photon",
+"label": "Old City Hall"
+},
+"little-venice-bamberg": {
+"lat": 49.89361,
+"lng": 10.88386,
+"qid": null,
+"src": "photon",
+"label": "Little Venice"
+},
+"dinkelsbuhl": {
+"lat": 49.06917,
+"lng": 10.3194,
+"qid": null,
+"src": "photon",
+"label": "Dinkelsbühl"
+},
+"nordlingen": {
+"lat": 48.85166,
+"lng": 10.48859,
+"qid": null,
+"src": "photon",
+"label": "Nördlingen"
+},
+"bayreuth-festival-theatre": {
+"lat": 49.96,
+"lng": 11.57972,
+"qid": "Q329133",
+"src": "wikidata",
+"label": "Bayreuth Festival Theatre"
+},
+"vierzehnheiligen-basilica": {
+"lat": 50.11568,
+"lng": 11.05405,
+"qid": null,
+"src": "photon",
+"label": "Basilika Vierzehnheiligen"
+},
+"franconian-switzerland": {
+"lat": 49.839,
+"lng": 11.302,
+"qid": "Q702543",
+"src": "wikidata",
+"label": "Franconian Switzerland"
+},
+"plonlein-rothenburg": {
+"lat": 49.37427,
+"lng": 10.18019,
+"qid": null,
+"src": "photon",
+"label": "Plönlein"
+},
+"rothenburg-town-wall": {
+"lat": 49.3658,
+"lng": 10.16292,
+"qid": null,
+"src": "photon",
+"label": "Rothenburg ob der Tauber"
+},
+"erlangen-bergkirchweih": {
+"lat": 49.60729,
+"lng": 11.00611,
+"qid": null,
+"src": "photon",
+"label": "Bergkirchweih"
+},
+"banz-abbey": {
+"lat": 50.13291,
+"lng": 11.00099,
+"qid": null,
+"src": "photon",
+"label": "Kloster Banz"
+},
+"aschaffenburg-johannisburg-palace": {
+"lat": 49.97602,
+"lng": 9.14113,
+"qid": null,
+"src": "photon",
+"label": "Schloss Johannisburg"
+},
+"playmobil-funpark": {
+"lat": 49.43067,
+"lng": 10.94343,
+"qid": null,
+"src": "photon",
+"label": "Playmobil Funpark"
+},
+"walhalla": {
+"lat": 49.03114,
+"lng": 12.22406,
+"qid": null,
+"src": "photon",
+"label": "Walhalla"
+},
+"weltenburg-abbey": {
+"lat": 48.89915,
+"lng": 11.8198,
+"qid": null,
+"src": "photon",
+"label": "Kloster Weltenburg"
+},
+"augsburg-town-hall": {
+"lat": 48.35417,
+"lng": 10.77934,
+"qid": null,
+"src": "photon",
+"label": "Town hall Diedorf"
+},
+"lindau-harbour": {
+"lat": 54.38465,
+"lng": 9.90343,
+"qid": null,
+"src": "photon",
+"label": "Lindau"
+},
+"great-arber": {
+"lat": 49.11247,
+"lng": 13.13619,
+"qid": null,
+"src": "photon",
+"label": "Großer Arber"
+},
+"baumwipfelpfad-neuschonau": {
+"lat": 48.89156,
+"lng": 13.48421,
+"qid": null,
+"src": "photon",
+"label": "Baumwipfelpfad"
+},
+"ingolstadt-audi-forum": {
+"lat": 48.78258,
+"lng": 11.41457,
+"qid": null,
+"src": "photon",
+"label": "Marktrestaurant Audi Forum Ingolstadt"
+},
+"lake-constance": {
+"lat": 47.64777,
+"lng": 9.34718,
+"qid": null,
+"src": "photon",
+"label": "Lake Constance"
+},
+"heidelberg-old-bridge": {
+"lat": 49.41248,
+"lng": 8.70956,
+"qid": null,
+"src": "photon",
+"label": "Old Bridge Store"
+},
+"heidelberg-altstadt": {
+"lat": 49.41524,
+"lng": 8.72087,
+"qid": null,
+"src": "photon",
+"label": "Heidelberg-Altstadt"
+},
+"cannstatter-volksfest": {
+"lat": 48.81245,
+"lng": 9.21333,
+"qid": null,
+"src": "photon",
+"label": "Lager des Cannstatter Volksfestverein e.V."
+},
+"freiburg-old-town": {
+"lat": 47.99555,
+"lng": 7.85292,
+"qid": null,
+"src": "photon",
+"label": "Freiburg Minster"
+},
+"feldberg": {
+"lat": 47.87399,
+"lng": 8.00467,
+"qid": null,
+"src": "photon",
+"label": "Feldberg"
+},
+"baden-baden-spa-town": {
+"lat": 47.99563,
+"lng": 7.84427,
+"qid": null,
+"src": "photon",
+"label": "Sparda-Bank Baden-Württemberg"
+},
+"caracalla-spa": {
+"lat": 48.76379,
+"lng": 8.2449,
+"qid": null,
+"src": "photon",
+"label": "Caracalla Spa"
+},
+"kurhaus-baden-baden": {
+"lat": 48.76032,
+"lng": 8.23863,
+"qid": null,
+"src": "photon",
+"label": "Baden-Baden Kurhaus"
+},
+"ulm-minster": {
+"lat": 48.39851,
+"lng": 9.9925,
+"qid": null,
+"src": "photon",
+"label": "Ulm Minster"
+},
+"mainau-island": {
+"lat": 47.70529,
+"lng": 9.19473,
+"qid": null,
+"src": "photon",
+"label": "Mainau"
+},
+"reichenau-island": {
+"lat": 47.69564,
+"lng": 9.0592,
+"qid": null,
+"src": "photon",
+"label": "Reichenau"
+},
+"schwetzingen-palace": {
+"lat": 49.3838,
+"lng": 8.56488,
+"qid": null,
+"src": "photon",
+"label": "Schwetzingen Palace Gardens"
+},
+"sigmaringen-castle": {
+"lat": 48.06688,
+"lng": 9.2632,
+"qid": null,
+"src": "photon",
+"label": "Sigmaringendorf"
+},
+"schwabisch-hall": {
+"lat": 49.11243,
+"lng": 9.73712,
+"qid": null,
+"src": "photon",
+"label": "Schwäbisch Hall"
+},
+"burg-hohenbaden": {
+"lat": 48.77676,
+"lng": 8.25261,
+"qid": null,
+"src": "photon",
+"label": "Battertfelsen beim Schloß Hohenbaden"
+},
+"ravenna-gorge": {
+"lat": 47.91912,
+"lng": 8.08013,
+"qid": null,
+"src": "photon",
+"label": "Ravenna"
+},
+"wutach-gorge": {
+"lat": 47.82857,
+"lng": 8.42021,
+"qid": null,
+"src": "photon",
+"label": "Wutach"
+},
+"hornisgrinde": {
+"lat": 48.60129,
+"lng": 8.20055,
+"qid": null,
+"src": "photon",
+"label": "Hornisgrinde Bunker"
+},
+"allerheiligen-waterfalls": {
+"lat": 48.53749,
+"lng": 8.19423,
+"qid": null,
+"src": "photon",
+"label": "Klosterruine Allerheiligen"
+},
+"solitude-palace": {
+"lat": 48.78685,
+"lng": 9.08433,
+"qid": null,
+"src": "photon",
+"label": "Schloss Solitude"
+},
+"hohentubingen-castle": {
+"lat": 48.51949,
+"lng": 9.04981,
+"qid": null,
+"src": "photon",
+"label": "Schloss Hohentübingen"
+},
+"blautopf": {
+"lat": 48.41629,
+"lng": 9.78381,
+"qid": null,
+"src": "photon",
+"label": "Blautopf"
+},
+"bad-wimpfen": {
+"lat": 49.23034,
+"lng": 9.16216,
+"qid": null,
+"src": "photon",
+"label": "Bad Wimpfen"
+},
+"birnau-basilica": {
+"lat": 47.74616,
+"lng": 9.21926,
+"qid": null,
+"src": "photon",
+"label": "Basilika Birnau"
+},
+"frankfurt-cathedral": {
+"lat": 50.11067,
+"lng": 8.68534,
+"qid": null,
+"src": "photon",
+"label": "Imperial Cathedral of Saint Bartholomew"
+},
+"goethe-house": {
+"lat": 50.1112,
+"lng": 8.67759,
+"qid": null,
+"src": "photon",
+"label": "Goethe House"
+},
+"senckenberg-natural-history-museum": {
+"lat": 51.15343,
+"lng": 14.98679,
+"qid": null,
+"src": "photon",
+"label": "Senckenberg Museum of Natural History Goerlitz"
+},
+"frankfurt-zoo": {
+"lat": 50.11564,
+"lng": 8.70196,
+"qid": null,
+"src": "photon",
+"label": "Zoo Frankfurt"
+},
+"hercules-monument-kassel": {
+"lat": 51.33,
+"lng": 9.57853,
+"qid": null,
+"src": "photon",
+"label": "Hercules"
+},
+"wiesbaden-kurhaus": {
+"lat": 50.08478,
+"lng": 8.24759,
+"qid": null,
+"src": "photon",
+"label": "Kurhaus Wiesbaden"
+},
+"rudesheim-drosselgasse": {
+"lat": 49.97835,
+"lng": 7.9208,
+"qid": null,
+"src": "photon",
+"label": "Drosselgasse"
+},
+"niederwald-monument": {
+"lat": 49.98095,
+"lng": 7.87493,
+"qid": null,
+"src": "photon",
+"label": "Niederwald bei Rüdesheim"
+},
+"eberbach-abbey": {
+"lat": 50.04343,
+"lng": 8.04646,
+"qid": null,
+"src": "photon",
+"label": "Eberbach Abbey"
+},
+"lorsch-abbey": {
+"lat": 49.65358,
+"lng": 8.56978,
+"qid": null,
+"src": "photon",
+"label": "Lorsch Abbey"
+},
+"messel-pit": {
+"lat": 49.91788,
+"lng": 8.75867,
+"qid": null,
+"src": "photon",
+"label": "UNESCO Weltnaturerbe Grube Messel"
+},
+"mathildenhohe-darmstadt": {
+"lat": 49.87655,
+"lng": 8.66885,
+"qid": null,
+"src": "photon",
+"label": "Institut Mathildenhöhe Darmstadt Direktion"
+},
+"edersee-lake": {
+"lat": 51.1375,
+"lng": 8.95691,
+"qid": null,
+"src": "photon",
+"label": "Nationalpark Kellerwald-Edersee"
+},
+"wiesbaden-neroberg": {
+"lat": 50.09864,
+"lng": 8.23042,
+"qid": null,
+"src": "photon",
+"label": "Neroberg"
+},
+"russian-church-wiesbaden": {
+"lat": 50.0976,
+"lng": 8.23475,
+"qid": null,
+"src": "photon",
+"label": "Russian Orthodox Church of Saint Elizabeth in Wiesbaden"
+},
+"wasserkuppe": {
+"lat": 50.49942,
+"lng": 9.94614,
+"qid": null,
+"src": "photon",
+"label": "Feriendorf Wasserkuppe"
+},
+"zollverein-coal-mine": {
+"lat": 51.488,
+"lng": 7.03869,
+"qid": null,
+"src": "photon",
+"label": "Zollverein Coal Mine Industrial Complex"
+},
+"cologne-chocolate-museum": {
+"lat": 50.93198,
+"lng": 6.96444,
+"qid": null,
+"src": "photon",
+"label": "Chocolate Museum"
+},
+"cologne-carnival": {
+"lat": 50.93836,
+"lng": 6.95997,
+"qid": null,
+"src": "photon",
+"label": "Cologne"
+},
+"cologne-weihnachtsmarkt": {
+"lat": 50.93836,
+"lng": 6.95997,
+"qid": null,
+"src": "photon",
+"label": "Cologne"
+},
+"dusseldorf-old-town": {
+"lat": 51.22074,
+"lng": 6.77293,
+"qid": null,
+"src": "photon",
+"label": "Townhouse Düsseldorf"
+},
+"konigsallee": {
+"lat": 51.22287,
+"lng": 6.77926,
+"qid": null,
+"src": "photon",
+"label": "Königsallee"
+},
+"rhine-promenade-dusseldorf": {
+"lat": 51.2254,
+"lng": 6.77631,
+"qid": null,
+"src": "photon",
+"label": "Dusseldorf"
+},
+"beethoven-house": {
+"lat": 50.7369,
+"lng": 7.10128,
+"qid": null,
+"src": "photon",
+"label": "Beethoven House"
+},
+"hermann-monument": {
+"lat": 51.91165,
+"lng": 8.83948,
+"qid": null,
+"src": "photon",
+"label": "Hermann Memorial"
+},
+"munster-prinzipalmarkt": {
+"lat": 51.96147,
+"lng": 7.6277,
+"qid": null,
+"src": "photon",
+"label": "Prinzipalmarkt"
+},
+"munster-cathedral": {
+"lat": 48.39851,
+"lng": 9.9925,
+"qid": null,
+"src": "photon",
+"label": "Ulm Minster"
+},
+"german-football-museum": {
+"lat": 51.45856,
+"lng": 7.48469,
+"qid": null,
+"src": "photon",
+"label": "Automobil Museum Dortmund"
+},
+"signal-iduna-park": {
+"lat": 51.49249,
+"lng": 7.45185,
+"qid": null,
+"src": "photon",
+"label": "SIGNAL IDUNA PARK"
+},
+"movie-park-germany": {
+"lat": 51.62232,
+"lng": 6.97492,
+"qid": null,
+"src": "photon",
+"label": "Movie Park Germany"
+},
+"monschau": {
+"lat": 50.55447,
+"lng": 6.2408,
+"qid": null,
+"src": "photon",
+"label": "Monschau"
+},
+"aachen-elisenbrunnen": {
+"lat": 50.77451,
+"lng": 6.08667,
+"qid": null,
+"src": "photon",
+"label": "Restaurant Elisenbrunnen"
+},
+"wuppertal-schwebebahn": {
+"lat": 51.21994,
+"lng": 7.06323,
+"qid": null,
+"src": "photon",
+"label": "Wuppertaler Schwebebahn / Zoo"
+},
+"roman-germanic-museum": {
+"lat": 50.94057,
+"lng": 6.95866,
+"qid": null,
+"src": "photon",
+"label": "Romano-Germanic Museum"
+},
+"benrath-palace": {
+"lat": 51.16348,
+"lng": 6.87273,
+"qid": null,
+"src": "photon",
+"label": "Benrath"
+},
+"burg-altena": {
+"lat": 51.29954,
+"lng": 7.67523,
+"qid": null,
+"src": "photon",
+"label": "Burg Altena"
+},
+"dechen-cave": {
+"lat": 51.36567,
+"lng": 7.64376,
+"qid": null,
+"src": "photon",
+"label": "Dechenhöhle"
+},
+"atta-cave": {
+"lat": 51.12547,
+"lng": 7.915,
+"qid": null,
+"src": "photon",
+"label": "Atta-Höhle"
+},
+"xanten-archaeological-park": {
+"lat": 51.66668,
+"lng": 6.44039,
+"qid": null,
+"src": "photon",
+"label": "LVR-Archäologischer Park Xanten"
+},
+"burg-vischering": {
+"lat": 51.77737,
+"lng": 7.44024,
+"qid": null,
+"src": "photon",
+"label": "Burg Vischering"
+},
+"kahler-asten": {
+"lat": 51.17934,
+"lng": 8.48934,
+"qid": null,
+"src": "photon",
+"label": "Kahler Asten"
+},
+"schloss-burg": {
+"lat": 51.1714,
+"lng": 7.08439,
+"qid": null,
+"src": "photon",
+"label": "Stromkasten Schloss Burg"
+},
+"trier-roman-amphitheatre": {
+"lat": 49.79393,
+"lng": 6.83453,
+"qid": null,
+"src": "photon",
+"label": "Rustic Roman Villa"
+},
+"ehrenbreitstein-fortress": {
+"lat": 50.36471,
+"lng": 7.61535,
+"qid": null,
+"src": "photon",
+"label": "Ehrenbreitstein Fortress"
+},
+"koblenz-cable-car": {
+"lat": 50.37888,
+"lng": 7.56104,
+"qid": null,
+"src": "photon",
+"label": "Jobcenter Stadt Koblenz"
+},
+"rheinfels-castle": {
+"lat": 50.15424,
+"lng": 7.70464,
+"qid": null,
+"src": "photon",
+"label": "Rheinfels Castle"
+},
+"bacharach": {
+"lat": 50.05979,
+"lng": 7.7684,
+"qid": null,
+"src": "photon",
+"label": "Bacharach"
+},
+"boppard-rhine-loop": {
+"lat": 50.23128,
+"lng": 7.58859,
+"qid": null,
+"src": "photon",
+"label": "Boppard"
+},
+"bernkastel-kues": {
+"lat": 49.91574,
+"lng": 7.07082,
+"qid": null,
+"src": "photon",
+"label": "Bernkastel-Kues"
+},
+"speyer-cathedral": {
+"lat": 49.31719,
+"lng": 8.4424,
+"qid": null,
+"src": "photon",
+"label": "Dom zu Speyer"
+},
+"mainz-cathedral": {
+"lat": 49.99888,
+"lng": 8.27383,
+"qid": null,
+"src": "photon",
+"label": "St. Martin's Cathedral"
+},
+"german-wine-route": {
+"lat": 49.35361,
+"lng": 8.13602,
+"qid": null,
+"src": "photon",
+"label": "Neustadt an der Weinstraße"
+},
+"geierlay-suspension-bridge": {
+"lat": 50.08997,
+"lng": 7.34115,
+"qid": null,
+"src": "photon",
+"label": "Geierlay Bridge"
+},
+"saar-loop": {
+"lat": 49.49279,
+"lng": 6.58852,
+"qid": null,
+"src": "photon",
+"label": "Mettlacher Saarbrücke"
+},
+"traben-trarbach": {
+"lat": 49.95304,
+"lng": 7.12332,
+"qid": null,
+"src": "photon",
+"label": "Traben-Trarbach"
+},
+"laacher-see": {
+"lat": 50.41279,
+"lng": 7.27139,
+"qid": null,
+"src": "photon",
+"label": "Laacher See"
+},
+"mainz-old-town": {
+"lat": 49.94607,
+"lng": 8.21989,
+"qid": null,
+"src": "photon",
+"label": "Längs der Mainzer Straße"
+},
+"burg-trifels": {
+"lat": 49.19438,
+"lng": 7.98064,
+"qid": null,
+"src": "photon",
+"label": "Annweiler, Burg Trifels"
+},
+"dahner-felsenland": {
+"lat": 49.14846,
+"lng": 7.75587,
+"qid": null,
+"src": "photon",
+"label": "Wandern im Dahner Felsenland (Naturpark Pfälzerwald) - Dahn"
+},
+"holiday-park-hassloch": {
+"lat": 49.37917,
+"lng": 8.23346,
+"qid": null,
+"src": "photon",
+"label": "Holiday Park"
+},
+"bostalsee": {
+"lat": 49.5589,
+"lng": 7.06616,
+"qid": null,
+"src": "photon",
+"label": "Bostalsee"
+},
+"bruhls-terrace": {
+"lat": 51.05341,
+"lng": 13.74061,
+"qid": null,
+"src": "photon",
+"label": "Brühl's Terrace"
+},
+"monument-to-the-battle-of-the-nations": {
+"lat": 51.31247,
+"lng": 12.41352,
+"qid": null,
+"src": "photon",
+"label": "Monument to the Battle of the Nations"
+},
+"albrechtsburg-meissen": {
+"lat": 51.16668,
+"lng": 13.47041,
+"qid": null,
+"src": "photon",
+"label": "Albrechtsburg Meißen"
+},
+"pillnitz-palace": {
+"lat": 51.01266,
+"lng": 13.87138,
+"qid": null,
+"src": "photon",
+"label": "Pillnitz"
+},
+"rakotzbrucke": {
+"lat": 51.53617,
+"lng": 14.64038,
+"qid": null,
+"src": "photon",
+"label": "Die Rakotzbrücke"
+},
+"dresden-striezelmarkt": {
+"lat": 51.04933,
+"lng": 13.73814,
+"qid": null,
+"src": "photon",
+"label": "Dresden"
+},
+"meissen-porcelain-manufactory": {
+"lat": 48.16024,
+"lng": 11.5077,
+"qid": null,
+"src": "photon",
+"label": "Nymphenburg Porcelain Manufactory"
+},
+"bautzen-old-town": {
+"lat": 51.17371,
+"lng": 14.45058,
+"qid": null,
+"src": "photon",
+"label": "TaekwonDo - Dojang Bautzen e.V."
+},
+"freiberg-cathedral": {
+"lat": 50.9201,
+"lng": 13.34373,
+"qid": null,
+"src": "photon",
+"label": "Freiberg Cathedral"
+},
+"seiffen-toy-village": {
+"lat": 50.64814,
+"lng": 13.4484,
+"qid": null,
+"src": "photon",
+"label": "Touristinformation Seiffen"
+},
+"schrammsteine": {
+"lat": 50.91151,
+"lng": 14.20841,
+"qid": null,
+"src": "photon",
+"label": "Schrammsteine"
+},
+"goethe-house-weimar": {
+"lat": 50.97751,
+"lng": 11.32858,
+"qid": null,
+"src": "photon",
+"label": "Goethe-Wohnhaus"
+},
+"erfurt-cathedral": {
+"lat": 50.97571,
+"lng": 11.02291,
+"qid": null,
+"src": "photon",
+"label": "Erfurt Cathedral"
+},
+"duchess-anna-amalia-library": {
+"lat": 50.97866,
+"lng": 11.33211,
+"qid": null,
+"src": "photon",
+"label": "Duchess Anna Amalia Library"
+},
+"erfurt-old-town": {
+"lat": 51.00156,
+"lng": 11.03712,
+"qid": null,
+"src": "photon",
+"label": "Oldtimer-Club Erfurt"
+},
+"rennsteig-trail": {
+"lat": 50.70739,
+"lng": 10.69482,
+"qid": null,
+"src": "photon",
+"label": "Lotto Thüringen Arena am Rennsteig Oberhof"
+},
+"saalfeld-fairy-grottoes": {
+"lat": 50.63529,
+"lng": 11.34203,
+"qid": null,
+"src": "photon",
+"label": "Grottoneum"
+},
+"friedenstein-palace": {
+"lat": 50.92704,
+"lng": 10.72298,
+"qid": null,
+"src": "photon",
+"label": "Friedenstein-Kaserne"
+},
+"magdeburg-cathedral": {
+"lat": 52.12465,
+"lng": 11.63472,
+"qid": null,
+"src": "photon",
+"label": "Cathedral of Magdeburg"
+},
+"brocken": {
+"lat": 51.79913,
+"lng": 10.61564,
+"qid": null,
+"src": "photon",
+"label": "Brocken"
+},
+"harz-narrow-gauge-railway": {
+"lat": 51.83882,
+"lng": 10.78704,
+"qid": null,
+"src": "photon",
+"label": "Harz Narrow Gauge Railways"
+},
+"luther-house-wittenberg": {
+"lat": 51.86665,
+"lng": 12.64676,
+"qid": null,
+"src": "photon",
+"label": "Lutherstadt Wittenberg"
+},
+"handel-house": {
+"lat": 51.48418,
+"lng": 11.96711,
+"qid": null,
+"src": "photon",
+"label": "Händel-Haus"
+},
+"bode-gorge": {
+"lat": 51.76164,
+"lng": 11.06841,
+"qid": null,
+"src": "photon",
+"label": "Teufelsmauer und Bode nordöstlich Thale"
+},
+"elbphilharmonie": {
+"lat": 53.54152,
+"lng": 9.98423,
+"qid": null,
+"src": "photon",
+"label": "Konzertkasse Elbphilharmonie"
+},
+"speicherstadt": {
+"lat": 53.54401,
+"lng": 9.98698,
+"qid": null,
+"src": "photon",
+"label": "Speicherstadt"
+},
+"st-michaels-church-hamburg": {
+"lat": 53.54843,
+"lng": 9.97889,
+"qid": null,
+"src": "photon",
+"label": "Church of St. Michael"
+},
+"hamburg-fish-market": {
+"lat": 53.55154,
+"lng": 9.99239,
+"qid": null,
+"src": "photon",
+"label": "Denkmal für die Gefallenen beider Weltkriege"
+},
+"alster-lakes": {
+"lat": 53.5576,
+"lng": 10.02561,
+"qid": null,
+"src": "photon",
+"label": "Alster-Gate Hamburg"
+},
+"hamburg-city-hall": {
+"lat": 53.55086,
+"lng": 9.9929,
+"qid": null,
+"src": "photon",
+"label": "City Hall Marketplace"
+},
+"hafencity": {
+"lat": 53.54291,
+"lng": 9.99583,
+"qid": null,
+"src": "photon",
+"label": "HafenCity"
+},
+"hagenbeck-zoo": {
+"lat": 53.59682,
+"lng": 9.93814,
+"qid": null,
+"src": "osm",
+"label": "Tierpark Hagenbeck, 2, Lokstedter Grenzstraße, Lokstedt, Eimsbüttel, Hamburg, 22"
+},
+"old-elbe-tunnel": {
+"lat": 53.54587,
+"lng": 9.9666,
+"qid": null,
+"src": "photon",
+"label": "St. Pauli Elbe Tunnel"
+},
+"international-maritime-museum": {
+"lat": 53.54335,
+"lng": 9.99982,
+"qid": null,
+"src": "photon",
+"label": "Internationales Maritimes Museum Hamburg"
+},
+"blankenese-treppenviertel": {
+"lat": 53.55732,
+"lng": 9.80802,
+"qid": null,
+"src": "photon",
+"label": "Treppenviertel"
+},
+"bremen-town-musicians-statue": {
+"lat": 53.07621,
+"lng": 8.80753,
+"qid": null,
+"src": "photon",
+"label": "Town Musicians of Bremen"
+},
+"schnoor-quarter": {
+"lat": 53.07284,
+"lng": 8.80967,
+"qid": null,
+"src": "photon",
+"label": "Schnoor"
+},
+"german-emigration-center": {
+"lat": 53.56073,
+"lng": 8.5529,
+"qid": null,
+"src": "photon",
+"label": "Columbus Cruise Center Bremerhaven"
+},
+"klimahaus-bremerhaven": {
+"lat": 53.54321,
+"lng": 8.57446,
+"qid": null,
+"src": "photon",
+"label": "Klimahaus Bremerhaven"
+},
+"universum-bremen": {
+"lat": 53.10533,
+"lng": 8.8478,
+"qid": null,
+"src": "photon",
+"label": "Universum / Universitätsallee"
+},
+"celle-old-town": {
+"lat": 52.62129,
+"lng": 10.07431,
+"qid": null,
+"src": "photon",
+"label": "rak.seminare GmbH Celle und Oldenburg"
+},
+"rammelsberg-mine": {
+"lat": 51.88755,
+"lng": 10.43186,
+"qid": null,
+"src": "photon",
+"label": "Rammelsberg"
+},
+"luneburg-old-town": {
+"lat": 53.24677,
+"lng": 10.41296,
+"qid": null,
+"src": "photon",
+"label": "Lüneburg Water Tower"
+},
+"luneburger-heide": {
+"lat": 53.23717,
+"lng": 9.91813,
+"qid": null,
+"src": "photon",
+"label": "Lüneburger Heide Infotafel"
+},
+"hamelin-pied-piper-town": {
+"lat": 52.10444,
+"lng": 9.37471,
+"qid": null,
+"src": "photon",
+"label": "Tattoo & Piercingstudio Pied Piper Ink."
+},
+"norderney": {
+"lat": 53.71239,
+"lng": 7.23402,
+"qid": null,
+"src": "photon",
+"label": "Norderney"
+},
+"marienburg-castle": {
+"lat": 52.17226,
+"lng": 9.76584,
+"qid": null,
+"src": "photon",
+"label": "Schloss Marienburg"
+},
+"worpswede-artists-colony": {
+"lat": 49.87645,
+"lng": 8.66819,
+"qid": null,
+"src": "photon",
+"label": "Artists' colony"
+},
+"borkum": {
+"lat": 53.58596,
+"lng": 6.69151,
+"qid": null,
+"src": "photon",
+"label": "Borkum"
+},
+"spiekeroog": {
+"lat": 53.76662,
+"lng": 7.72556,
+"qid": null,
+"src": "photon",
+"label": "Spiekeroog"
+},
+"steinhuder-meer": {
+"lat": 52.47318,
+"lng": 9.32917,
+"qid": null,
+"src": "photon",
+"label": "Steinhuder Meer"
+},
+"lubeck-old-town": {
+"lat": 53.9922,
+"lng": 10.45513,
+"qid": null,
+"src": "photon",
+"label": "Historischer Grenzstein Großherzogtum Oldenburg / Fürstentum"
+},
+"sylt": {
+"lat": 54.91116,
+"lng": 8.30936,
+"qid": null,
+"src": "photon",
+"label": "Dialysezentrum Sylt Westerland"
+},
+"kiel-week": {
+"lat": 54.32271,
+"lng": 10.13556,
+"qid": null,
+"src": "photon",
+"label": "Kiel"
+},
+"flensburg-harbour": {
+"lat": 54.51154,
+"lng": 9.56992,
+"qid": null,
+"src": "photon",
+"label": "Harbour Master"
+},
+"marienkirche-lubeck": {
+"lat": 53.86817,
+"lng": 10.68402,
+"qid": null,
+"src": "photon",
+"label": "Hotel an der Marienkirche"
+},
+"plon-castle": {
+"lat": 54.15808,
+"lng": 10.41771,
+"qid": null,
+"src": "photon",
+"label": "Plön"
+},
+"hallig-hooge": {
+"lat": 54.56937,
+"lng": 8.54504,
+"qid": null,
+"src": "photon",
+"label": "Hallig Hooge"
+},
+"westerhever-lighthouse": {
+"lat": 54.3732,
+"lng": 8.63984,
+"qid": null,
+"src": "photon",
+"label": "Ausstellung Westerheversand"
+},
+"eutin-castle": {
+"lat": 54.13646,
+"lng": 10.61591,
+"qid": null,
+"src": "photon",
+"label": "Eutin"
+},
+"haithabu-viking-museum": {
+"lat": 54.49708,
+"lng": 9.5694,
+"qid": null,
+"src": "photon",
+"label": "Wikinger-Museum Haithabu"
+},
+"fehmarn": {
+"lat": 54.43942,
+"lng": 11.19694,
+"qid": null,
+"src": "photon",
+"label": "Burg auf Fehmarn"
+},
+"sankt-peter-ording-beach": {
+"lat": 54.32414,
+"lng": 8.60869,
+"qid": null,
+"src": "photon",
+"label": "Ording Beach"
+},
+"schwerin-castle": {
+"lat": 53.62447,
+"lng": 11.41817,
+"qid": null,
+"src": "photon",
+"label": "Schwerin Castle"
+},
+"heiligendamm": {
+"lat": 54.14237,
+"lng": 11.8422,
+"qid": null,
+"src": "photon",
+"label": "Heiligendamm"
+},
+"warnemunde": {
+"lat": 54.1779,
+"lng": 12.08129,
+"qid": null,
+"src": "photon",
+"label": "Warnemünde"
+},
+"wismar-old-town": {
+"lat": 53.91629,
+"lng": 11.50216,
+"qid": null,
+"src": "photon",
+"label": "Tower Flugplatz Wismar"
+},
+"binz": {
+"lat": 54.40103,
+"lng": 13.60765,
+"qid": null,
+"src": "photon",
+"label": "Ostseebad Binz"
+},
+"cape-arkona": {
+"lat": 54.67678,
+"lng": 13.43782,
+"qid": null,
+"src": "photon",
+"label": "Cape Arkona"
+},
+"hiddensee": {
+"lat": 54.5316,
+"lng": 13.09492,
+"qid": null,
+"src": "photon",
+"label": "Hiddensee"
+},
+"gustrow-castle": {
+"lat": 53.79359,
+"lng": 12.17649,
+"qid": null,
+"src": "photon",
+"label": "Güstrow"
+},
+"fischland-dar-zingst": {
+"lat": 54.42307,
+"lng": 12.70428,
+"qid": null,
+"src": "photon",
+"label": "Fischland-Darß-Zingst"
+},
+"rasender-roland": {
+"lat": 52.52815,
+"lng": 13.39609,
+"qid": null,
+"src": "photon",
+"label": "Rasender Roland"
+},
+"bad-doberan-minster": {
+"lat": 54.10743,
+"lng": 11.90866,
+"qid": null,
+"src": "photon",
+"label": "Bad Doberaner Schwan"
+}
+}
