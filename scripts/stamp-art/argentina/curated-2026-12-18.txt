@@ -1,0 +1,410 @@
+## Buenos Aires
+Obelisco | Buenos Aires | Buenos Aires | W | monument
+Casa Rosada | Buenos Aires | Buenos Aires | W | palace
+Plaza de Mayo | Buenos Aires | Buenos Aires | W | landmark
+Teatro Colón | Buenos Aires | Buenos Aires | W | landmark
+Caminito, La Boca | Buenos Aires | Buenos Aires | W | district
+Recoleta Cemetery | Buenos Aires | Buenos Aires | W | heritage
+La Bombonera | Buenos Aires | Buenos Aires | W | landmark
+Puerto Madero | Buenos Aires | Buenos Aires | N | district
+Feria de San Telmo | Buenos Aires | Buenos Aires | N | market
+Plaza Dorrego | Buenos Aires | Buenos Aires | N | landmark
+Mercado San Telmo | Buenos Aires | Buenos Aires | N | market
+Palermo Viejo (Palermo Soho) | Buenos Aires | Buenos Aires | N | district
+Bosques de Palermo | Buenos Aires | Buenos Aires | N | park
+El Rosedal de Palermo | Buenos Aires | Buenos Aires | N | garden
+Floralis Genérica | Buenos Aires | Buenos Aires | N | monument
+Puente de la Mujer | Buenos Aires | Buenos Aires | N | bridge
+El Ateneo Grand Splendid | Buenos Aires | Buenos Aires | N | landmark
+Palacio Barolo | Buenos Aires | Buenos Aires | N | landmark
+Palacio del Congreso | Buenos Aires | Buenos Aires | N | palace
+Catedral Metropolitana | Buenos Aires | Buenos Aires | N | church
+Cabildo of Buenos Aires | Buenos Aires | Buenos Aires | N | museum
+Café Tortoni | Buenos Aires | Buenos Aires | N | experience
+Avenida 9 de Julio | Buenos Aires | Buenos Aires | N | landmark
+Plaza San Martín | Buenos Aires | Buenos Aires | N | park
+Edificio Kavanagh | Buenos Aires | Buenos Aires | N | landmark
+Basilica of Our Lady of the Pillar | Buenos Aires | Buenos Aires | N | church
+Museum of Latin American Art of Buenos Aires (MALBA) | Buenos Aires | Buenos Aires | N | museum
+National Fine Arts Museum | Buenos Aires | Buenos Aires | N | museum
+Centro Cultural Kirchner | Buenos Aires | Buenos Aires | N | landmark
+Reserva Ecológica Costanera Sur | Buenos Aires | Buenos Aires | N | park
+Buenos Aires Japanese Gardens | Buenos Aires | Buenos Aires | N | garden
+Buenos Aires Botanical Garden | Buenos Aires | Buenos Aires | N | garden
+Buenos Aires Zoo (Ecoparque) | Buenos Aires | Buenos Aires | N | zoo
+Galerías Pacífico | Buenos Aires | Buenos Aires | N | landmark
+Confitería del Molino | Buenos Aires | Buenos Aires | N | landmark
+Palacio de Aguas Corrientes | Buenos Aires | Buenos Aires | N | landmark
+Museo Evita | Buenos Aires | Buenos Aires | N | museum
+ESMA Museum and Site of Memory | Buenos Aires | Buenos Aires | N | heritage
+Mafalda Statue (Paseo de la Historieta) | Buenos Aires | Buenos Aires | N | monument
+Feria de Mataderos | Buenos Aires | Buenos Aires | N | market
+Manzana de las Luces | Buenos Aires | Buenos Aires | N | heritage
+Teatro Cervantes | Buenos Aires | Buenos Aires | R | landmark
+Palacio Paz | Buenos Aires | Buenos Aires | R | palace
+English Tower | Buenos Aires | Buenos Aires | R | tower
+Puente Transbordador | Buenos Aires | Buenos Aires | R | bridge
+National Museum of Decorative Arts | Buenos Aires | Buenos Aires | R | museum
+Bernardino Rivadavia Natural Sciences Museum | Buenos Aires | Buenos Aires | R | museum
+Buenos Aires Museum of Modern Art | Buenos Aires | Buenos Aires | R | museum
+Museo Histórico Nacional | Buenos Aires | Buenos Aires | R | museum
+Museo de Arte Español Enrique Larreta | Buenos Aires | Buenos Aires | R | museum
+Museo Casa Carlos Gardel | Buenos Aires | Buenos Aires | R | museum
+Chacarita Cemetery | Buenos Aires | Buenos Aires | R | heritage
+Parque Lezama | Buenos Aires | Buenos Aires | R | park
+Barrio Chino | Buenos Aires | Buenos Aires | R | district
+El Zanjón de Granados | Buenos Aires | Buenos Aires | R | heritage
+Plaza Serrano | Buenos Aires | Buenos Aires | R | landmark
+Basílica de San Francisco | Buenos Aires | Buenos Aires | R | church
+Fragata Sarmiento | Buenos Aires | Buenos Aires | R | museum
+## Buenos Aires surroundings & the Pampas
+Mar del Plata | Mar del Plata | Buenos Aires | W | beach
+Tigre Delta | Tigre | Buenos Aires | N | experience
+Puerto de Frutos | Tigre | Buenos Aires | N | market
+Parque de la Costa | Tigre | Buenos Aires | R | theme_park
+Villa Ocampo | San Isidro | Buenos Aires | R | heritage
+San Antonio de Areco | San Antonio de Areco | Buenos Aires | N | village
+Museo Gauchesco Ricardo Güiraldes | San Antonio de Areco | Buenos Aires | R | museum
+Puente Viejo de Areco | San Antonio de Areco | Buenos Aires | R | bridge
+Basílica de Luján | Luján | Buenos Aires | N | church
+Museo Udaondo (Complejo Museográfico Enrique Udaondo) | Luján | Buenos Aires | R | museum
+Cathedral of La Plata | La Plata | Buenos Aires | N | church
+Museum of La Plata | La Plata | Buenos Aires | N | museum
+Curutchet House | La Plata | Buenos Aires | N | heritage
+República de los Niños | La Plata | Buenos Aires | N | theme_park
+Paseo del Bosque | La Plata | Buenos Aires | R | park
+Temaikèn | Escobar | Buenos Aires | N | zoo
+Ciervo de los Pantanos National Park | Campana | Buenos Aires | R | national_park
+Campanópolis | González Catán | Buenos Aires | R | theme_park
+Torreón del Monje | Mar del Plata | Buenos Aires | N | landmark
+Monumento a los Lobos Marinos | Mar del Plata | Buenos Aires | N | monument
+Puerto Sea Lion Colony (Banquina de Pescadores) | Mar del Plata | Buenos Aires | N | experience
+Playa Grande | Mar del Plata | Buenos Aires | R | beach
+Museo de Arte Contemporáneo MAR | Mar del Plata | Buenos Aires | R | museum
+Villa Victoria Ocampo | Mar del Plata | Buenos Aires | R | heritage
+Pinamar | Pinamar | Buenos Aires | N | beach
+Cariló | Cariló | Buenos Aires | N | beach
+Villa Gesell | Villa Gesell | Buenos Aires | N | beach
+Mundo Marino | San Clemente del Tuyú | Buenos Aires | N | aquarium
+Monte Hermoso | Monte Hermoso | Buenos Aires | R | beach
+Cerro Ventana | Sierra de la Ventana | Buenos Aires | N | mountain
+Parque Provincial Ernesto Tornquist | Sierra de la Ventana | Buenos Aires | N | park
+Piedra Movediza | Tandil | Buenos Aires | N | landmark
+Monte Calvario | Tandil | Buenos Aires | N | monument
+Cerro El Centinela | Tandil | Buenos Aires | R | viewpoint
+Laguna de Chascomús | Chascomús | Buenos Aires | R | lake
+Carlos Keen | Luján | Buenos Aires | R | village
+Tomás Jofré | Mercedes | Buenos Aires | R | village
+Uribelarrea | Cañuelas | Buenos Aires | R | village
+Capilla del Señor | Capilla del Señor | Buenos Aires | R | village
+Villa Epecuén | Carhué | Buenos Aires | N | heritage
+Campos del Tuyú National Park | General Lavalle | Buenos Aires | R | national_park
+Lihué Calel National Park | Puelches | La Pampa | R | national_park
+Reserva Provincial Parque Luro | Santa Rosa | La Pampa | R | park
+## Iguazú & the North-East
+Iguazú Falls | Puerto Iguazú | Misiones | W | waterfall
+San Ignacio Miní | San Ignacio | Misiones | W | heritage
+Iberá Wetlands | Colonia Carlos Pellegrini | Corrientes | W | national_park
+National Flag Memorial (Monumento a la Bandera) | Rosario | Santa Fe | W | monument
+Hito Tres Fronteras | Puerto Iguazú | Misiones | N | landmark
+Jardín de los Picaflores | Puerto Iguazú | Misiones | R | garden
+Güirá Oga | Puerto Iguazú | Misiones | R | zoo
+Nuestra Señora de Loreto | Candelaria | Misiones | R | heritage
+Nuestra Señora de Santa Ana | Santa Ana | Misiones | R | heritage
+Santa María la Mayor | Santa María | Misiones | R | heritage
+Saltos del Moconá | El Soberbio | Misiones | N | waterfall
+Salto Encantado | Aristóbulo del Valle | Misiones | R | waterfall
+Parque Temático de la Cruz | Santa Ana | Misiones | R | viewpoint
+Fiesta Nacional del Inmigrante | Oberá | Misiones | R | festival
+San Roque González de Santa Cruz Bridge | Posadas | Misiones | R | bridge
+Colonia Carlos Pellegrini | Colonia Carlos Pellegrini | Corrientes | R | village
+Mburucuyá National Park | Mburucuyá | Corrientes | R | national_park
+Basílica de Itatí | Itatí | Corrientes | N | church
+Carnaval de Corrientes | Corrientes | Corrientes | N | festival
+Costanera de Corrientes | Corrientes | Corrientes | R | landmark
+Puente General Belgrano | Corrientes | Corrientes | R | bridge
+Yapeyú | Yapeyú | Corrientes | R | village
+Campo del Cielo | Gancedo | Chaco | N | landmark
+Chaco National Park | Capitán Solari | Chaco | R | national_park
+El Impenetrable National Park | Nueva Pompeya | Chaco | R | national_park
+Bienal Internacional de Esculturas | Resistencia | Chaco | R | festival
+Bañado La Estrella | Las Lomitas | Formosa | N | park
+Río Pilcomayo National Park | Laguna Blanca | Formosa | R | national_park
+El Palmar National Park | Colón | Entre Ríos | N | national_park
+Termas de Colón | Colón | Entre Ríos | R | hot_spring
+Carnaval del País | Gualeguaychú | Entre Ríos | N | festival
+Palacio San José | Concepción del Uruguay | Entre Ríos | N | palace
+Paraná Cathedral | Paraná | Entre Ríos | R | church
+Urquiza Park | Paraná | Entre Ríos | R | park
+Túnel Subfluvial | Paraná | Entre Ríos | R | landmark
+Predelta National Park | Diamante | Entre Ríos | R | national_park
+Salto Grande Dam | Concordia | Entre Ríos | R | landmark
+Termas de Federación | Federación | Entre Ríos | R | hot_spring
+Puente Rosario–Victoria | Victoria | Entre Ríos | R | bridge
+Parque de la Independencia | Rosario | Santa Fe | R | park
+Parque de España | Rosario | Santa Fe | R | park
+El Che Guevara Birthplace House | Rosario | Santa Fe | R | landmark
+Bulevar Oroño | Rosario | Santa Fe | R | district
+Catedral de Rosario | Rosario | Santa Fe | R | church
+Basílica de Guadalupe | Santa Fe | Santa Fe | R | church
+Suspended Bridge Eng. Marcial Candioti (Puente Colgante) | Santa Fe | Santa Fe | R | bridge
+Convento de San Francisco | Santa Fe | Santa Fe | R | church
+Museo de la Constitución Nacional | Santa Fe | Santa Fe | R | museum
+Cayastá (Santa Fe la Vieja) | Cayastá | Santa Fe | R | heritage
+## The North-West
+Quebrada de Humahuaca | Humahuaca | Jujuy | W | heritage
+Cerro de los Siete Colores | Purmamarca | Jujuy | W | mountain
+Serranía de Hornocal | Humahuaca | Jujuy | W | mountain
+Salinas Grandes | Purmamarca | Jujuy | W | landmark
+Tren a las Nubes | Salta | Salta | W | experience
+Quebrada de las Conchas | Cafayate | Salta | W | gorge
+Talampaya National Park | Villa Unión | La Rioja | W | national_park
+Purmamarca | Purmamarca | Jujuy | N | village
+Pucará (Tilcara) | Tilcara | Jujuy | N | heritage
+Humahuaca | Humahuaca | Jujuy | N | village
+Monumento a los Héroes de la Independencia | Humahuaca | Jujuy | N | monument
+Cabildo (Humahuaca) | Humahuaca | Jujuy | R | landmark
+Paleta del Pintor | Maimará | Jujuy | N | viewpoint
+Cuesta de Lipán | Purmamarca | Jujuy | N | viewpoint
+Carnaval Jujeño (Tilcara) | Tilcara | Jujuy | N | festival
+San Francisco de Paula Church | Uquía | Jujuy | R | church
+Laguna de los Pozuelos | Abra Pampa | Jujuy | R | lake
+Calilegua National Park | Calilegua | Jujuy | R | national_park
+Termas de Reyes | San Salvador de Jujuy | Jujuy | R | hot_spring
+Catedral de Jujuy | San Salvador de Jujuy | Jujuy | R | church
+Salón de la Bandera | San Salvador de Jujuy | Jujuy | R | heritage
+Cafayate | Cafayate | Salta | N | village
+Ruta del Vino de Cafayate | Cafayate | Salta | N | experience
+El Anfiteatro (Quebrada de las Conchas) | Cafayate | Salta | N | landmark
+Los Colorados (Quebrada de las Conchas) | Cafayate | Salta | R | landmark
+Museo de la Vid y el Vino | Cafayate | Salta | R | museum
+Cerro San Bernardo | Salta | Salta | N | viewpoint
+Catedral Basílica de Salta | Salta | Salta | N | church
+Iglesia San Francisco | Salta | Salta | N | church
+MAAM Museum (Museo de Arqueología de Alta Montaña) | Salta | Salta | N | museum
+Cabildo Histórico de Salta | Salta | Salta | N | museum
+Plaza 9 de Julio | Salta | Salta | N | landmark
+Convento de San Bernardo | Salta | Salta | R | church
+Viaducto La Polvorilla | San Antonio de los Cobres | Salta | N | bridge
+San Antonio de los Cobres | San Antonio de los Cobres | Salta | R | village
+Cachi | Cachi | Salta | N | village
+Los Cardones National Park | Cachi | Salta | N | national_park
+Cuesta del Obispo | Cachi | Salta | N | viewpoint
+Recta de Tin Tin | Cachi | Salta | R | landmark
+Iruya | Iruya | Salta | N | village
+Quebrada de las Flechas | Angastaco | Salta | N | landmark
+Quebrada de San Lorenzo | San Lorenzo | Salta | R | park
+Termas de Rosario de la Frontera | Rosario de la Frontera | Salta | R | hot_spring
+Cono de Arita | Tolar Grande | Salta | N | landmark
+Tolar Grande | Tolar Grande | Salta | R | village
+El Rey National Park | Las Lajitas | Salta | R | national_park
+Baritú National Park | Los Toldos | Salta | R | national_park
+Independence House (Casa Histórica) | San Miguel de Tucumán | Tucumán | N | heritage
+Tucumán Cathedral | San Miguel de Tucumán | Tucumán | R | church
+San Francisco Church | San Miguel de Tucumán | Tucumán | R | church
+Palacio de Gobierno de Tucumán | San Miguel de Tucumán | Tucumán | R | palace
+Cristo Bendicente (San Javier) | Yerba Buena | Tucumán | N | monument
+Tafí del Valle | Tafí del Valle | Tucumán | N | village
+Ruinas de Quilmes | Amaicha del Valle | Tucumán | N | heritage
+Parque de los Menhires | El Mollar | Tucumán | R | heritage
+Feria de Simoca | Simoca | Tucumán | R | market
+Catedral Basílica de Nuestra Señora del Valle | San Fernando del Valle de Catamarca | Catamarca | N | church
+Cuesta del Portezuelo | San Fernando del Valle de Catamarca | Catamarca | N | viewpoint
+Campo de Piedra Pómez | Antofagasta de la Sierra | Catamarca | N | landmark
+Termas de Fiambalá | Fiambalá | Catamarca | N | hot_spring
+Ruta de los Seismiles | Fiambalá | Catamarca | R | trail
+Ruta del Adobe | Tinogasta | Catamarca | R | heritage
+El Shincal de Quimivil | Londres | Catamarca | N | heritage
+Belén | Belén | Catamarca | R | village
+Cuesta de Miranda | Villa Unión | La Rioja | N | viewpoint
+Laguna Brava | Vinchina | La Rioja | N | lake
+Cable Carril La Mejicana | Chilecito | La Rioja | N | heritage
+Cerro Famatina | Chilecito | La Rioja | R | mountain
+Fiesta Nacional de la Chaya | La Rioja | La Rioja | N | festival
+Convento de Santo Domingo (La Rioja) | La Rioja | La Rioja | R | church
+Termas de Río Hondo | Termas de Río Hondo | Santiago del Estero | N | hot_spring
+Catedral Basílica de Santiago del Estero | Santiago del Estero | Santiago del Estero | R | church
+Marcha de los Bombos | Santiago del Estero | Santiago del Estero | R | festival
+Copo National Park | Pampa de los Guanacos | Santiago del Estero | R | national_park
+## Cuyo & Mendoza
+Aconcagua | Mendoza | Mendoza | W | mountain
+Mendoza Vineyards | Mendoza | Mendoza | W | experience
+Puente del Inca | Puente del Inca | Mendoza | W | landmark
+Ischigualasto (Valle de la Luna) | Valle Fértil | San Juan | W | park
+Cerro de la Gloria | Mendoza | Mendoza | N | monument
+Parque General San Martín | Mendoza | Mendoza | N | park
+Plaza Independencia de Mendoza | Mendoza | Mendoza | R | landmark
+Fiesta Nacional de la Vendimia | Mendoza | Mendoza | N | festival
+Cristo Redentor de los Andes | Las Cuevas | Mendoza | N | monument
+Uspallata | Uspallata | Mendoza | R | village
+Embalse Potrerillos | Potrerillos | Mendoza | N | lake
+Termas de Cacheuta | Cacheuta | Mendoza | N | hot_spring
+Reserva Natural Villavicencio | Las Heras | Mendoza | R | park
+Valle de Uco | Tunuyán | Mendoza | N | experience
+Bodega Catena Zapata | Luján de Cuyo | Mendoza | N | landmark
+Ruta del Vino de Maipú | Maipú | Mendoza | R | experience
+Manzano Histórico | Tunuyán | Mendoza | N | monument
+Las Leñas Ski Resort | Las Leñas | Mendoza | N | mountain
+Cañón del Atuel | San Rafael | Mendoza | N | gorge
+Embalse Valle Grande | San Rafael | Mendoza | R | lake
+Caverna de las Brujas | Malargüe | Mendoza | N | cave
+La Payunia | Malargüe | Mendoza | N | landmark
+Laguna del Diamante | San Carlos | Mendoza | N | lake
+Pozo de las Ánimas | Malargüe | Mendoza | R | landmark
+Casa Natal de Sarmiento | San Juan | San Juan | N | museum
+Santuario de la Difunta Correa | Vallecito | San Juan | N | shrine
+Embalse Dique de Ullum | Ullum | San Juan | R | lake
+Dique Cuesta del Viento | Rodeo | San Juan | N | lake
+El Leoncito National Park | Barreal | San Juan | R | national_park
+Barreal Blanco (Pampa del Leoncito) | Barreal | San Juan | N | landmark
+San Guillermo National Park | Rodeo | San Juan | R | national_park
+Termas de Pismanta | Pismanta | San Juan | R | hot_spring
+Valle Fértil | San Agustín de Valle Fértil | San Juan | R | village
+Ruta del Vino de San Juan | Pocito | San Juan | R | experience
+Sierra de las Quijadas National Park | San Luis | San Luis | N | national_park
+Villa de Merlo | Merlo | San Luis | N | village
+Potrero de los Funes | Potrero de los Funes | San Luis | N | lake
+Mirador del Sol | Merlo | San Luis | R | viewpoint
+La Carolina | La Carolina | San Luis | R | village
+Iglesia Catedral de San Luis | San Luis | San Luis | R | church
+Quebrada de los Cóndores | San Luis | San Luis | R | gorge
+## The Lake District & Northern Patagonia
+Bariloche | Bariloche | Río Negro | W | landmark
+Cerro Campanario | Bariloche | Río Negro | W | viewpoint
+Llao Llao | Bariloche | Río Negro | W | landmark
+Nahuel Huapi National Park | Bariloche | Río Negro | W | national_park
+Ruta de los Siete Lagos | Villa La Angostura | Neuquén | W | trail
+Volcán Lanín | Junín de los Andes | Neuquén | W | mountain
+Península Valdés | Puerto Pirámides | Chubut | W | landmark
+Punta Tombo Pinguinera | Trelew | Chubut | W | park
+Los Alerces National Park | Esquel | Chubut | W | national_park
+Cerro Catedral | Bariloche | Río Negro | N | mountain
+Circuito Chico | Bariloche | Río Negro | N | trail
+Centro Cívico | Bariloche | Río Negro | N | landmark
+Cerro Tronador | Bariloche | Río Negro | N | mountain
+Isla Victoria | Bariloche | Río Negro | N | island
+Cerro Otto | Bariloche | Río Negro | N | viewpoint
+Colonia Suiza | Bariloche | Río Negro | N | village
+Lago Mascardi | Bariloche | Río Negro | R | lake
+Ventisquero Negro | Bariloche | Río Negro | R | landmark
+Cerro Frey trek (Refugio Frey) | Bariloche | Río Negro | R | trail
+El Bolsón | El Bolsón | Río Negro | N | village
+Cerro Piltriquitrón | El Bolsón | Río Negro | N | viewpoint
+Feria Regional de El Bolsón | El Bolsón | Río Negro | R | market
+Cajón del Azul | El Bolsón | Río Negro | R | gorge
+Las Grutas | Las Grutas | Río Negro | N | beach
+Villa La Angostura | Villa La Angostura | Neuquén | N | village
+Los Arrayanes National Park | Villa La Angostura | Neuquén | N | national_park
+San Martín de los Andes | San Martín de los Andes | Neuquén | N | village
+Lago Lácar | San Martín de los Andes | Neuquén | N | lake
+Cerro Chapelco | San Martín de los Andes | Neuquén | N | mountain
+Lanín National Park | Junín de los Andes | Neuquén | N | national_park
+Lago Huechulafquen | Junín de los Andes | Neuquén | N | lake
+Villa Pehuenia | Villa Pehuenia | Neuquén | R | village
+Termas de Copahue | Copahue | Neuquén | N | hot_spring
+Caviahue | Caviahue | Neuquén | R | village
+Salto del Agrio | Caviahue | Neuquén | N | waterfall
+Laguna Blanca National Park | Zapala | Neuquén | R | national_park
+Museo Ernesto Bachmann | Villa El Chocón | Neuquén | N | museum
+Bodega del Fin del Mundo | San Patricio del Chañar | Neuquén | R | experience
+Puerto Madryn | Puerto Madryn | Chubut | N | experience
+Playa El Doradillo | Puerto Madryn | Chubut | N | beach
+Puerto Pirámides | Puerto Pirámides | Chubut | N | village
+Punta Loma | Puerto Madryn | Chubut | R | park
+Museo Paleontológico Egido Feruglio | Trelew | Chubut | N | museum
+Gaiman | Gaiman | Chubut | N | village
+Trevelin | Trevelin | Chubut | N | village
+La Trochita | Esquel | Chubut | N | experience
+Nant y Fall | Trevelin | Chubut | R | waterfall
+Lago Futalaufquen | Esquel | Chubut | R | lake
+Alerzal Milenario (Lago Menéndez) | Esquel | Chubut | R | landmark
+Cabaña de Butch Cassidy (Cholila) | Cholila | Chubut | R | heritage
+Lago Puelo National Park | Lago Puelo | Chubut | N | national_park
+Pinguinera Cabo Dos Bahías | Camarones | Chubut | R | park
+Rada Tilly | Rada Tilly | Chubut | R | beach
+## Southern Patagonia
+Perito Moreno Glacier | El Calafate | Santa Cruz | W | landmark
+Los Glaciares National Park | El Calafate | Santa Cruz | W | national_park
+Mount Fitz Roy | El Chaltén | Santa Cruz | W | mountain
+Laguna de los Tres | El Chaltén | Santa Cruz | W | lake
+Cerro Torre | El Chaltén | Santa Cruz | W | mountain
+Cueva de las Manos | Perito Moreno | Santa Cruz | W | heritage
+El Chaltén | El Chaltén | Santa Cruz | N | village
+Laguna Torre | El Chaltén | Santa Cruz | N | lake
+Upsala Glacier | El Calafate | Santa Cruz | N | landmark
+Viedma Glacier | El Chaltén | Santa Cruz | R | landmark
+Lago del Desierto | El Chaltén | Santa Cruz | N | lake
+Chorrillo del Salto | El Chaltén | Santa Cruz | R | waterfall
+Glaciarium | El Calafate | Santa Cruz | R | museum
+Laguna Nimez | El Calafate | Santa Cruz | R | park
+Lago Argentino | El Calafate | Santa Cruz | N | lake
+Estancia Cristina | El Calafate | Santa Cruz | R | heritage
+Parque Nacional Perito Moreno | Gobernador Gregores | Santa Cruz | R | national_park
+Patagonia National Park | Los Antiguos | Santa Cruz | R | national_park
+Los Antiguos | Los Antiguos | Santa Cruz | R | village
+Bosques Petrificados de Jaramillo National Park | Jaramillo | Santa Cruz | N | national_park
+Monte León National Park | Puerto Santa Cruz | Santa Cruz | R | national_park
+Ría Deseado | Puerto Deseado | Santa Cruz | R | experience
+Isla Pingüino | Puerto Deseado | Santa Cruz | R | island
+Replica of Victoria (Nao Victoria) | Puerto San Julián | Santa Cruz | R | museum
+## Tierra del Fuego
+Ushuaia (End of the World) | Ushuaia | Tierra del Fuego | W | landmark
+Tierra del Fuego National Park | Ushuaia | Tierra del Fuego | W | national_park
+Beagle Channel | Ushuaia | Tierra del Fuego | W | experience
+Les Eclaireurs Lighthouse | Ushuaia | Tierra del Fuego | W | landmark
+Tren del Fin del Mundo | Ushuaia | Tierra del Fuego | N | experience
+Bahía Lapataia | Ushuaia | Tierra del Fuego | N | landmark
+Ushuaia Fin del Mundo Sign | Ushuaia | Tierra del Fuego | N | landmark
+Glaciar Martial | Ushuaia | Tierra del Fuego | N | viewpoint
+Laguna Esmeralda | Ushuaia | Tierra del Fuego | N | lake
+Cerro Castor | Ushuaia | Tierra del Fuego | N | mountain
+Museo del Fin del Mundo | Ushuaia | Tierra del Fuego | N | museum
+Ushuaia Maritime Museum | Ushuaia | Tierra del Fuego | N | museum
+Estancia Harberton | Ushuaia | Tierra del Fuego | N | heritage
+Isla Martillo | Ushuaia | Tierra del Fuego | N | island
+Lago Escondido | Ushuaia | Tierra del Fuego | R | lake
+Lago Fagnano | Tolhuin | Tierra del Fuego | R | lake
+Puerto Almanza | Puerto Almanza | Tierra del Fuego | R | village
+Panadería La Unión (Tolhuin) | Tolhuin | Tierra del Fuego | R | experience
+Desdémona Shipwreck | Cabo San Pablo | Tierra del Fuego | R | landmark
+## Córdoba & the Centre
+Jesuit Block (Manzana Jesuítica) | Córdoba | Córdoba | W | heritage
+Estancia Jesuítica de Alta Gracia | Alta Gracia | Córdoba | N | heritage
+Córdoba Cathedral | Córdoba | Córdoba | N | church
+Iglesia Compañía de Jesús | Córdoba | Córdoba | N | church
+Cabildo de Córdoba | Córdoba | Córdoba | N | heritage
+Iglesia Sagrado Corazón (Capuchinos) | Córdoba | Córdoba | N | church
+Paseo del Buen Pastor | Córdoba | Córdoba | N | landmark
+Barrio Güemes | Córdoba | Córdoba | R | district
+Paseo de las Artes | Córdoba | Córdoba | R | market
+Parque Sarmiento | Córdoba | Córdoba | R | park
+Museo de Bellas Artes Evita (Palacio Ferreyra) | Córdoba | Córdoba | R | museum
+Museo Provincial de Bellas Artes Emilio E. Caraffa | Córdoba | Córdoba | R | museum
+Monasterio de Santa Teresa | Córdoba | Córdoba | R | church
+Che Guevara Museum | Alta Gracia | Córdoba | N | museum
+Villa General Belgrano | Villa General Belgrano | Córdoba | N | village
+Oktoberfest Argentina | Villa General Belgrano | Córdoba | N | festival
+La Cumbrecita | La Cumbrecita | Córdoba | N | village
+Cerro Champaquí | Villa Alpina | Córdoba | N | mountain
+Cerro Uritorco | Capilla del Monte | Córdoba | N | mountain
+Capilla del Monte | Capilla del Monte | Córdoba | R | village
+Ongamira | Ongamira | Córdoba | R | cave
+Reloj Cu-Cú | Villa Carlos Paz | Córdoba | N | landmark
+Lago San Roque | Villa Carlos Paz | Córdoba | R | lake
+Festival Nacional de Folklore de Cosquín | Cosquín | Córdoba | N | festival
+Hotel Edén (La Falda) | La Falda | Córdoba | R | heritage
+Los Gigantes | Tanti | Córdoba | R | mountain
+Estancia Jesuítica de Jesús María | Jesús María | Córdoba | N | heritage
+Festival de Doma y Folklore | Jesús María | Córdoba | R | festival
+Estancia Santa Catalina | Ascochinga | Córdoba | N | heritage
+Estancia La Candelaria | Cruz del Eje | Córdoba | R | heritage
+Cerro Colorado | Cerro Colorado | Córdoba | N | heritage
+Laguna Mar Chiquita (Ansenuza) | Miramar de Ansenuza | Córdoba | N | lake
+Mina Clavero | Mina Clavero | Córdoba | N | village
+Museo Rocsen | Nono | Córdoba | N | museum
+Villa Cura Brochero | Villa Cura Brochero | Córdoba | N | village
+Camino de las Altas Cumbres | Villa Carlos Paz | Córdoba | N | viewpoint
+Parque el Condorito (Quebrada del Condorito) | Villa Carlos Paz | Córdoba | N | national_park
+Los Molinos Dam | Santa María | Córdoba | R | lake
+San Marcos Sierras | San Marcos Sierras | Córdoba | R | village
+Observatorio Bosque Alegre | Bosque Alegre | Córdoba | R | landmark
