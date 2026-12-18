@@ -1,0 +1,317 @@
+## Rabat & the capital coast
+Hassan Tower | Rabat | Rabat-Salé-Kénitra | W | tower
+Kasbah of the Udayas | Rabat | Rabat-Salé-Kénitra | W | fortress
+Chellah | Rabat | Rabat-Salé-Kénitra | W | heritage
+Mausoleum of Mohammed V | Rabat | Rabat-Salé-Kénitra | W | monument
+Rabat Medina | Rabat | Rabat-Salé-Kénitra | N | district
+Andalusian Gardens of the Udayas | Rabat | Rabat-Salé-Kénitra | N | garden
+Mohammed VI Museum (MMVI) | Rabat | Rabat-Salé-Kénitra | N | museum
+National Archaeological Museum | Rabat | Rabat-Salé-Kénitra | N | museum
+Royal Palace of Rabat | Rabat | Rabat-Salé-Kénitra | N | palace
+Bab er-Rouah | Rabat | Rabat-Salé-Kénitra | N | monument
+Grand Theatre of Rabat | Rabat | Rabat-Salé-Kénitra | N | landmark
+Rabat Zoo | Rabat | Rabat-Salé-Kénitra | N | zoo
+Salé Medina | Salé | Rabat-Salé-Kénitra | N | district
+Exotic Gardens of Bouknadel | Bouknadel | Rabat-Salé-Kénitra | N | garden
+Moulay Bousselham Lagoon | Moulay Bousselham | Rabat-Salé-Kénitra | N | beach
+St. Peter's Cathedral | Rabat | Rabat-Salé-Kénitra | R | church
+Rabat Beach | Rabat | Rabat-Salé-Kénitra | R | beach
+Bou Regreg Riverfront | Rabat | Rabat-Salé-Kénitra | R | landmark
+Mohammed VI Tower | Salé | Rabat-Salé-Kénitra | R | tower
+Great Mosque of Salé | Salé | Rabat-Salé-Kénitra | R | mosque
+Abu al-Hasan Madrasa | Salé | Rabat-Salé-Kénitra | R | heritage
+Bab Mrisa | Salé | Rabat-Salé-Kénitra | R | monument
+Plage des Nations | Bouknadel | Rabat-Salé-Kénitra | R | beach
+Kasbah of Mehdya | Mehdya | Rabat-Salé-Kénitra | R | fortress
+## Casablanca & the Chaouia coast
+Hassan II Mosque | Casablanca | Casablanca-Settat | W | mosque
+Rick's Café | Casablanca | Casablanca-Settat | N | landmark
+Ain Diab Corniche | Casablanca | Casablanca-Settat | N | landmark
+Old Medina of Casablanca | Casablanca | Casablanca-Settat | N | district
+Habous Quarter | Casablanca | Casablanca-Settat | N | district
+Mohammed V Square | Casablanca | Casablanca-Settat | N | landmark
+Sacré-Cœur Cathedral of Casablanca | Casablanca | Casablanca-Settat | N | church
+Mahkama du Pacha | Casablanca | Casablanca-Settat | N | palace
+Museum of Moroccan Judaism | Casablanca | Casablanca-Settat | N | museum
+Morocco Mall | Casablanca | Casablanca-Settat | N | landmark
+Portuguese Cistern | El Jadida | Casablanca-Settat | N | heritage
+Portuguese Fortress of El Jadida | El Jadida | Casablanca-Settat | N | fortress
+Oualidia Lagoon | Oualidia | Casablanca-Settat | N | beach
+Art Deco Downtown of Casablanca | Casablanca | Casablanca-Settat | R | district
+Villa des Arts | Casablanca | Casablanca-Settat | R | museum
+Abderrahman Slaoui Museum | Casablanca | Casablanca-Settat | R | museum
+Sidi Abderrahman Islet | Casablanca | Casablanca-Settat | R | island
+Mohammedia Beach | Mohammedia | Casablanca-Settat | R | beach
+Sidi Bouzid Beach | El Jadida | Casablanca-Settat | R | beach
+Azemmour Medina | Azemmour | Casablanca-Settat | R | district
+Kasbah Boulaouane | Boulaouane | Casablanca-Settat | R | fortress
+## Marrakech
+Jemaa el-Fnaa | Marrakech | Marrakech-Safi | W | landmark
+Koutoubia Mosque | Marrakech | Marrakech-Safi | W | mosque
+Majorelle Garden | Marrakech | Marrakech-Safi | W | garden
+Bahia Palace | Marrakech | Marrakech-Safi | W | palace
+Saadian Tombs | Marrakech | Marrakech-Safi | W | monument
+Ben Youssef Madrasa | Marrakech | Marrakech-Safi | W | heritage
+El Badi Palace | Marrakech | Marrakech-Safi | W | palace
+Souks of the Marrakech Medina | Marrakech | Marrakech-Safi | W | market
+Yves Saint Laurent Museum | Marrakech | Marrakech-Safi | N | museum
+Menara Gardens | Marrakech | Marrakech-Safi | N | garden
+Agdal Gardens | Marrakech | Marrakech-Safi | N | garden
+Le Jardin Secret | Marrakech | Marrakech-Safi | N | garden
+Dar Si Said Museum | Marrakech | Marrakech-Safi | N | museum
+Marrakech Museum | Marrakech | Marrakech-Safi | N | museum
+Almoravid Koubba | Marrakech | Marrakech-Safi | N | heritage
+Mellah of Marrakech | Marrakech | Marrakech-Safi | N | district
+Bab Agnaou | Marrakech | Marrakech-Safi | N | monument
+Ramparts of Marrakech | Marrakech | Marrakech-Safi | N | heritage
+Maison de la Photographie | Marrakech | Marrakech-Safi | N | museum
+Dar El Bacha Museum of Confluences | Marrakech | Marrakech-Safi | N | museum
+Gueliz | Marrakech | Marrakech-Safi | N | district
+La Mamounia | Marrakech | Marrakech-Safi | N | landmark
+Palmeraie of Marrakech | Marrakech | Marrakech-Safi | N | park
+Anima Garden | Marrakech | Marrakech-Safi | N | garden
+Hot-air balloon over Marrakech | Marrakech | Marrakech-Safi | N | experience
+Traditional hammam in Marrakech | Marrakech | Marrakech-Safi | N | experience
+Marrakech International Film Festival | Marrakech | Marrakech-Safi | N | festival
+Ali Ben Youssef Mosque | Marrakech | Marrakech-Safi | R | mosque
+Slat Al Azama Synagogue | Marrakech | Marrakech-Safi | R | heritage
+Mouassine Museum | Marrakech | Marrakech-Safi | R | museum
+Rahba Kedima Spice Square | Marrakech | Marrakech-Safi | R | market
+Zaouia of Sidi Bel Abbès | Marrakech | Marrakech-Safi | R | shrine
+## High Atlas
+Mount Toubkal | Imlil | Marrakech-Safi | W | mountain
+Imlil | Imlil | Marrakech-Safi | N | village
+Toubkal National Park | Imlil | Marrakech-Safi | N | national_park
+Ourika Valley | Ourika | Marrakech-Safi | N | landmark
+Setti Fatma Waterfalls | Setti Fatma | Marrakech-Safi | N | waterfall
+Oukaïmeden | Oukaïmeden | Marrakech-Safi | N | mountain
+Tizi n'Tichka Pass | Tizi n'Tichka | Marrakech-Safi | N | viewpoint
+Agafay Desert | Agafay | Marrakech-Safi | N | experience
+Tin Mal Mosque | Tinmel | Marrakech-Safi | N | mosque
+Kasbah Telouet | Telouet | Drâa-Tafilalet | N | palace
+Aït Bougmez Valley | Tabant | Béni Mellal-Khénifra | N | landmark
+Imi n'Ifri Natural Bridge | Demnate | Béni Mellal-Khénifra | N | bridge
+Tizi n'Test Pass | Tizi n'Test | Souss-Massa | R | viewpoint
+Ouirgane | Ouirgane | Marrakech-Safi | R | village
+Lalla Takerkoust Lake | Lalla Takerkoust | Marrakech-Safi | R | lake
+Aroumd | Imlil | Marrakech-Safi | R | village
+Sidi Chamharouch Shrine | Imlil | Marrakech-Safi | R | shrine
+Moulay Brahim Gorge | Moulay Brahim | Marrakech-Safi | R | gorge
+Ounila Valley | Anmiter | Drâa-Tafilalet | R | landmark
+M'Goun Massif | Aït Bougmez | Béni Mellal-Khénifra | R | mountain
+Zaouiat Ahansal | Zaouiat Ahansal | Béni Mellal-Khénifra | R | village
+Taghia Gorge | Zaouiat Ahansal | Béni Mellal-Khénifra | R | gorge
+Iouaridene Dinosaur Footprints | Demnate | Béni Mellal-Khénifra | R | heritage
+## Ouarzazate & the Kasbah Route
+Aït Benhaddou | Aït Benhaddou | Drâa-Tafilalet | W | heritage
+Kasbah Taourirt | Ouarzazate | Drâa-Tafilalet | N | fortress
+Atlas Studios | Ouarzazate | Drâa-Tafilalet | N | experience
+Fint Oasis | Ouarzazate | Drâa-Tafilalet | N | village
+Skoura Palm Grove | Skoura | Drâa-Tafilalet | N | landmark
+Kasbah Amridil | Skoura | Drâa-Tafilalet | N | fortress
+Valley of the Roses | Kelaat M'Gouna | Drâa-Tafilalet | N | landmark
+Rose Festival of Kelaat M'Gouna | Kelaat M'Gouna | Drâa-Tafilalet | N | festival
+Kasbah Tifoultoute | Ouarzazate | Drâa-Tafilalet | R | fortress
+Cinema Museum of Ouarzazate | Ouarzazate | Drâa-Tafilalet | R | museum
+Lake El Mansour Eddahbi | Ouarzazate | Drâa-Tafilalet | R | lake
+Kasbah Tamdaght | Tamdaght | Drâa-Tafilalet | R | fortress
+## Dadès & Todgha
+Todgha Gorge | Tinghir | Drâa-Tafilalet | W | gorge
+Dadès Gorge | Boumalne Dadès | Drâa-Tafilalet | W | gorge
+Dadès Valley | Boumalne Dadès | Drâa-Tafilalet | N | landmark
+Monkey Fingers Rocks | Dadès Gorge | Drâa-Tafilalet | N | landmark
+Tinghir Oasis | Tinghir | Drâa-Tafilalet | N | landmark
+Lakes Isli and Tislit | Imilchil | Drâa-Tafilalet | N | lake
+Imilchil Marriage Festival | Imilchil | Drâa-Tafilalet | N | festival
+Tissdrine Hairpin Bends | Dadès Gorge | Drâa-Tafilalet | R | viewpoint
+Aït Arbi Kasbahs | Dadès Valley | Drâa-Tafilalet | R | fortress
+Agoudal | Agoudal | Drâa-Tafilalet | R | village
+Ksar of Goulmima | Goulmima | Drâa-Tafilalet | R | village
+Ksar El Khorbat Oasis Museum | Tinejdad | Drâa-Tafilalet | R | museum
+## Draa Valley & Zagora
+Draa Valley | Agdz | Drâa-Tafilalet | N | landmark
+Erg Chigaga Dunes | M'Hamid El Ghizlane | Drâa-Tafilalet | N | landmark
+Kasbah Tamnougalt | Agdz | Drâa-Tafilalet | N | fortress
+Tamegroute Zaouia Library | Tamegroute | Drâa-Tafilalet | N | heritage
+Tamegroute Green Pottery Workshops | Tamegroute | Drâa-Tafilalet | N | experience
+M'Hamid El Ghizlane | M'Hamid El Ghizlane | Drâa-Tafilalet | N | village
+Agdz | Agdz | Drâa-Tafilalet | R | village
+Jbel Zagora Viewpoint | Zagora | Drâa-Tafilalet | R | viewpoint
+Ksar Tissergate Museum | Zagora | Drâa-Tafilalet | R | museum
+Tinfou Dunes | Tamegroute | Drâa-Tafilalet | R | landmark
+Erg Lihoudi Dunes | M'Hamid El Ghizlane | Drâa-Tafilalet | R | landmark
+Iriqui National Park | M'Hamid El Ghizlane | Drâa-Tafilalet | R | national_park
+Nekob Kasbahs | Nekob | Drâa-Tafilalet | R | village
+Aït Ouazik Rock Engravings | Tazzarine | Drâa-Tafilalet | R | heritage
+## Merzouga & the Tafilalet
+Erg Chebbi Dunes | Merzouga | Drâa-Tafilalet | W | landmark
+Merzouga | Merzouga | Drâa-Tafilalet | N | village
+Merzouga camel trek and desert camp | Merzouga | Drâa-Tafilalet | N | experience
+Khamlia Gnaoua Village | Khamlia | Drâa-Tafilalet | N | village
+Rissani Souk | Rissani | Drâa-Tafilalet | N | market
+Mausoleum of Moulay Ali Cherif | Rissani | Drâa-Tafilalet | N | shrine
+Sijilmasa | Rissani | Drâa-Tafilalet | N | heritage
+Ziz Gorges | Errachidia | Drâa-Tafilalet | N | gorge
+Ziz Valley | Aoufous | Drâa-Tafilalet | N | landmark
+Blue Spring of Meski | Meski | Drâa-Tafilalet | N | landmark
+Dayet Srji Lake | Merzouga | Drâa-Tafilalet | R | lake
+Erfoud Date Festival | Erfoud | Drâa-Tafilalet | R | festival
+Erfoud Fossil Workshops | Erfoud | Drâa-Tafilalet | R | experience
+Taouz Rock Engravings | Taouz | Drâa-Tafilalet | R | heritage
+Ksar El Fida Museum | Rissani | Drâa-Tafilalet | R | museum
+## Fes
+Fes el-Bali Medina | Fes | Fès-Meknès | W | district
+Chouara Tannery | Fes | Fès-Meknès | W | heritage
+Al Quaraouiyine Mosque | Fes | Fès-Meknès | W | mosque
+Bou Inania Madrasa | Fes | Fès-Meknès | W | heritage
+Bab Boujloud | Fes | Fès-Meknès | W | monument
+Al-Attarine Madrasa | Fes | Fès-Meknès | N | heritage
+Merenid Tombs | Fes | Fès-Meknès | N | monument
+Borj Nord | Fes | Fès-Meknès | N | fortress
+Zaouia of Moulay Idriss II | Fes | Fès-Meknès | N | shrine
+Nejjarine Museum | Fes | Fès-Meknès | N | museum
+Dar Batha Museum | Fes | Fès-Meknès | N | museum
+Royal Palace of Fes | Fes | Fès-Meknès | N | palace
+Mellah of Fes | Fes | Fès-Meknès | N | district
+Ibn Danan Synagogue | Fes | Fès-Meknès | N | heritage
+Jnan Sbil Gardens | Fes | Fès-Meknès | N | garden
+Fes el-Jdid | Fes | Fès-Meknès | N | district
+Place Seffarine | Fes | Fès-Meknès | N | market
+Fes Festival of World Sacred Music | Fes | Fès-Meknès | N | festival
+Andalusian Mosque | Fes | Fès-Meknès | R | mosque
+Moulay Yacoub Thermal Baths | Moulay Yacoub | Fès-Meknès | R | hot_spring
+Sidi Harazem Thermal Springs | Sidi Harazem | Fès-Meknès | R | hot_spring
+## Meknes & Volubilis
+Volubilis | Moulay Idriss Zerhoun | Fès-Meknès | W | heritage
+Bab Mansour | Meknes | Fès-Meknès | W | monument
+Moulay Idriss Zerhoun | Moulay Idriss Zerhoun | Fès-Meknès | N | village
+Mausoleum of Moulay Ismail | Meknes | Fès-Meknès | N | shrine
+Heri es-Souani Royal Granaries | Meknes | Fès-Meknès | N | heritage
+Place el-Hedim | Meknes | Fès-Meknès | N | landmark
+Meknes Medina | Meknes | Fès-Meknès | N | district
+Dar Jamaï Museum | Meknes | Fès-Meknès | N | museum
+Agdal Basin of Meknes | Meknes | Fès-Meknès | R | landmark
+## Middle Atlas & Béni Mellal
+Ouzoud Falls | Azilal | Béni Mellal-Khénifra | W | waterfall
+Ifrane | Ifrane | Fès-Meknès | N | village
+Ifrane Stone Lion | Ifrane | Fès-Meknès | N | monument
+Ifrane National Park | Ifrane | Fès-Meknès | N | national_park
+Cedar Forest of Azrou | Azrou | Fès-Meknès | N | park
+Barbary macaques of the Azrou cedars | Azrou | Fès-Meknès | N | experience
+Dayet Aoua | Ifrane | Fès-Meknès | N | lake
+Michlifen Ski Resort | Ifrane | Fès-Meknès | N | mountain
+Sefrou Medina | Sefrou | Fès-Meknès | N | district
+Sefrou Cherry Festival | Sefrou | Fès-Meknès | N | festival
+Bhalil Troglodyte Houses | Bhalil | Fès-Meknès | N | village
+Aguelmame Sidi Ali | Timahdite | Fès-Meknès | N | lake
+Friouato Caves | Taza | Fès-Meknès | N | cave
+Tazekka National Park | Taza | Fès-Meknès | N | national_park
+Bin el Ouidane Lake | Azilal | Béni Mellal-Khénifra | N | lake
+Oum Er-Rbia Springs | Khenifra | Béni Mellal-Khénifra | N | waterfall
+Aguelmame Azigza | Khenifra | Béni Mellal-Khénifra | N | lake
+Ain Asserdoun Springs | Béni Mellal | Béni Mellal-Khénifra | N | park
+Ito Panorama | El Hajeb | Fès-Meknès | R | viewpoint
+Kasbah Ras el-Ain | Béni Mellal | Béni Mellal-Khénifra | R | fortress
+## Chefchaouen & the Rif
+Chefchaouen Medina | Chefchaouen | Tangier-Tetouan-Al Hoceima | W | district
+Plaza Uta el-Hammam | Chefchaouen | Tangier-Tetouan-Al Hoceima | N | landmark
+Chefchaouen Kasbah | Chefchaouen | Tangier-Tetouan-Al Hoceima | N | fortress
+Ras El Maa Waterfall | Chefchaouen | Tangier-Tetouan-Al Hoceima | N | waterfall
+Spanish Mosque | Chefchaouen | Tangier-Tetouan-Al Hoceima | N | viewpoint
+Akchour Waterfalls | Akchour | Tangier-Tetouan-Al Hoceima | N | waterfall
+God's Bridge | Akchour | Tangier-Tetouan-Al Hoceima | N | bridge
+Talassemtane National Park | Chefchaouen | Tangier-Tetouan-Al Hoceima | N | national_park
+Al Hoceima National Park | Al Hoceima | Tangier-Tetouan-Al Hoceima | N | national_park
+Quemado Beach | Al Hoceima | Tangier-Tetouan-Al Hoceima | N | beach
+Cala Iris | Al Hoceima | Tangier-Tetouan-Al Hoceima | N | beach
+Grand Mosque of Chefchaouen | Chefchaouen | Tangier-Tetouan-Al Hoceima | R | mosque
+## Tangier & the North
+Hercules Caves | Tangier | Tangier-Tetouan-Al Hoceima | W | cave
+Cap Spartel Lighthouse | Tangier | Tangier-Tetouan-Al Hoceima | N | viewpoint
+Tangier Medina | Tangier | Tangier-Tetouan-Al Hoceima | N | district
+Tangier Kasbah | Tangier | Tangier-Tetouan-Al Hoceima | N | fortress
+Grand Socco | Tangier | Tangier-Tetouan-Al Hoceima | N | landmark
+Petit Socco | Tangier | Tangier-Tetouan-Al Hoceima | N | landmark
+American Legation Museum | Tangier | Tangier-Tetouan-Al Hoceima | N | museum
+Café Hafa | Tangier | Tangier-Tetouan-Al Hoceima | N | experience
+Perdicaris Park | Tangier | Tangier-Tetouan-Al Hoceima | N | park
+Asilah Medina | Asilah | Tangier-Tetouan-Al Hoceima | N | district
+Asilah Arts Festival | Asilah | Tangier-Tetouan-Al Hoceima | N | festival
+Tetouan Medina | Tetouan | Tangier-Tetouan-Al Hoceima | N | district
+Martil Beach | Martil | Tangier-Tetouan-Al Hoceima | N | beach
+The Ruins of Lixus | Larache | Tangier-Tetouan-Al Hoceima | N | heritage
+Jbel Musa | Belyounech | Tangier-Tetouan-Al Hoceima | N | mountain
+Gran Teatro Cervantes | Tangier | Tangier-Tetouan-Al Hoceima | R | landmark
+Church of Saint Andrew | Tangier | Tangier-Tetouan-Al Hoceima | R | church
+Cap Malabata Lighthouse | Tangier | Tangier-Tetouan-Al Hoceima | R | tower
+Achakkar Beach | Tangier | Tangier-Tetouan-Al Hoceima | R | beach
+Paradise Beach of Asilah | Asilah | Tangier-Tetouan-Al Hoceima | R | beach
+Hassan II Square of Tetouan | Tetouan | Tangier-Tetouan-Al Hoceima | R | landmark
+Cabo Negro Beach | Cabo Negro | Tangier-Tetouan-Al Hoceima | R | beach
+Larache Medina | Larache | Tangier-Tetouan-Al Hoceima | R | district
+## The Oriental
+Saïdia Beach | Saïdia | Oriental | N | beach
+Oujda Medina | Oujda | Oriental | N | district
+Zegzel Gorges | Berkane | Oriental | N | gorge
+Grotte du Chameau | Taforalt | Oriental | N | cave
+Marchica Lagoon | Nador | Oriental | N | lake
+Cap des Trois Fourches | Nador | Oriental | N | viewpoint
+Figuig Oasis | Figuig | Oriental | N | village
+Bab Sidi Abdelwahab | Oujda | Oriental | R | monument
+Sidi Yahya Oasis | Oujda | Oriental | R | shrine
+Beni Snassen Mountains | Berkane | Oriental | R | mountain
+Taforalt Cave | Taforalt | Oriental | R | cave
+## Essaouira & the Atlantic coast
+Essaouira Medina | Essaouira | Marrakech-Safi | W | district
+Skala de la Ville | Essaouira | Marrakech-Safi | W | fortress
+Skala du Port of Essaouira | Essaouira | Marrakech-Safi | N | landmark
+Essaouira Beach | Essaouira | Marrakech-Safi | N | beach
+Mogador Island | Essaouira | Marrakech-Safi | N | island
+Gnaoua World Music Festival | Essaouira | Marrakech-Safi | N | festival
+Sidi Kaouki Beach | Sidi Kaouki | Marrakech-Safi | N | beach
+Safi Pottery Hill | Safi | Marrakech-Safi | N | experience
+Tree-climbing goats of the Essaouira road | Essaouira | Marrakech-Safi | R | experience
+Bayt Dakira | Essaouira | Marrakech-Safi | R | heritage
+Kechla of Safi | Safi | Marrakech-Safi | R | fortress
+## Agadir, the Souss & the Anti-Atlas
+Legzira Beach | Sidi Ifni | Guelmim-Oued Noun | W | beach
+Paradise Valley | Imouzzer Ida Outanane | Souss-Massa | N | gorge
+Agadir Beach | Agadir | Souss-Massa | N | beach
+Taghazout | Taghazout | Souss-Massa | N | village
+Anchor Point | Taghazout | Souss-Massa | N | beach
+Agadir Oufella Kasbah | Agadir | Souss-Massa | N | fortress
+Souk El Had | Agadir | Souss-Massa | N | market
+Imsouane Bay | Imsouane | Souss-Massa | N | beach
+Souss-Massa National Park | Sidi Rbat | Souss-Massa | N | national_park
+Taroudant Medina | Taroudant | Souss-Massa | N | district
+Ramparts of Taroudant | Taroudant | Souss-Massa | N | fortress
+Tiznit Medina | Tiznit | Souss-Massa | N | district
+Mirleft | Mirleft | Souss-Massa | N | beach
+Sidi Ifni | Sidi Ifni | Guelmim-Oued Noun | N | district
+Tafraoute | Tafraoute | Souss-Massa | N | village
+Painted Rocks of Tafraoute | Tafraoute | Souss-Massa | N | landmark
+Ameln Valley | Tafraoute | Souss-Massa | N | landmark
+Crocoparc | Agadir | Souss-Massa | R | zoo
+Amazigh Heritage Museum | Agadir | Souss-Massa | R | museum
+Tiout Oasis | Tiout | Souss-Massa | R | village
+Saffron fields of Taliouine | Taliouine | Souss-Massa | R | experience
+Aït Mansour Gorge | Tafraoute | Souss-Massa | R | gorge
+Tata Oasis | Tata | Souss-Massa | R | village
+Rock Engravings of Akka | Akka | Souss-Massa | R | heritage
+## The Deep South & the Saharan coast
+Dakhla Lagoon | Dakhla | Dakhla-Oued Ed-Dahab | W | beach
+Dragon Island | Dakhla | Dakhla-Oued Ed-Dahab | N | island
+White Dune of Dakhla | Dakhla | Dakhla-Oued Ed-Dahab | N | landmark
+Khenifiss National Park | Akhfenir | Laâyoune-Sakia El Hamra | N | national_park
+Antoine de St-Exupéry Museum | Tarfaya | Laâyoune-Sakia El Hamra | N | museum
+Guelmim Camel Market | Guelmim | Guelmim-Oued Noun | N | market
+Plage Blanche | Guelmim | Guelmim-Oued Noun | N | beach
+Tan-Tan Moussem | Tan-Tan | Guelmim-Oued Noun | N | festival
+Asnaa Hot Springs | Dakhla | Dakhla-Oued Ed-Dahab | R | hot_spring
+Oyster farms of Dakhla | Dakhla | Dakhla-Oued Ed-Dahab | R | experience
+Casa del Mar | Tarfaya | Laâyoune-Sakia El Hamra | R | fortress
+Spanish Cathedral of Laâyoune | Laâyoune | Laâyoune-Sakia El Hamra | R | church
+Boujdour Lighthouse | Boujdour | Laâyoune-Sakia El Hamra | R | tower
+Zaouia of Ma el-Aïnin | Smara | Laâyoune-Sakia El Hamra | R | heritage
+Tighmert Oasis | Guelmim | Guelmim-Oued Noun | R | village
+Fort Bou Jerif | Guelmim | Guelmim-Oued Noun | R | fortress

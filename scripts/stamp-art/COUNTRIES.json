@@ -203,6 +203,18 @@
   "to_insert": 174,
   "pinned": 156
  },
+ "MA": {
+  "country": "Morocco",
+  "folder": "morocco",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 300,
+  "to_draw": 290,
+  "stampable_today": 62,
+  "to_promote": 17,
+  "to_insert": 211,
+  "pinned": 0
+ },
  "MO": {
   "country": "Macau",
   "folder": "macau",
