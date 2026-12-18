@@ -175,7 +175,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "grafton-street.png"
+   "file": "grafton-street.png",
+   "lat": 53.34139,
+   "lng": -6.26028,
+   "pin": "wikidata",
+   "qid": "Q135501"
   },
   {
    "name": "Howth Cliff Walk",
@@ -190,7 +194,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 10,
-   "file": "howth-cliff-walk.png"
+   "file": "howth-cliff-walk.png",
+   "lat": 53.38454,
+   "lng": -6.04781,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Christ Church Cathedral",
@@ -463,7 +471,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 25,
-   "file": "dublinia.png"
+   "file": "dublinia.png",
+   "lat": 53.34324,
+   "lng": -6.27202,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Irish Museum of Modern Art",
@@ -534,7 +546,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 29,
-   "file": "marshs-library.png"
+   "file": "marshs-library.png",
+   "lat": 53.3392,
+   "lng": -6.27058,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Abbey Theatre",
@@ -568,7 +584,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 31,
-   "file": "molly-malone-statue.png"
+   "file": "molly-malone-statue.png",
+   "lat": 53.35276,
+   "lng": -6.26167,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Famine Memorial",
@@ -583,7 +603,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 32,
-   "file": "famine-memorial.png"
+   "file": "famine-memorial.png",
+   "lat": 53.34804,
+   "lng": -6.25004,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Poolbeg Lighthouse",
@@ -598,7 +622,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 33,
-   "file": "poolbeg-lighthouse.png"
+   "file": "poolbeg-lighthouse.png",
+   "lat": 53.34211,
+   "lng": -6.15137,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dún Laoghaire Pier",
@@ -614,7 +642,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 34,
-   "file": "dun-laoghaire-pier.png"
+   "file": "dun-laoghaire-pier.png",
+   "lat": 53.30325,
+   "lng": -6.13087,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Forty Foot",
@@ -629,7 +661,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 35,
-   "file": "forty-foot.png"
+   "file": "forty-foot.png",
+   "lat": 53.28949,
+   "lng": -6.1137,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Malahide Castle",
@@ -663,7 +699,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "st-michans-church.png"
+   "file": "st-michans-church.png",
+   "lat": 53.34749,
+   "lng": -6.27546,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St Mary's Pro-Cathedral",
@@ -751,7 +791,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "the-brazen-head.png"
+   "file": "the-brazen-head.png",
+   "lat": 53.34494,
+   "lng": -6.27631,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Teeling Distillery",
@@ -784,7 +828,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 44,
-   "file": "casino-at-marino.png"
+   "file": "casino-at-marino.png",
+   "lat": 53.37132,
+   "lng": -6.22704,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rathfarnham Castle",
@@ -1042,7 +1090,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "house-of-waterford-crystal.png"
+   "file": "house-of-waterford-crystal.png",
+   "lat": 52.25909,
+   "lng": -7.10684,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Knowth",
@@ -1075,7 +1127,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "monasterboice.png"
+   "file": "monasterboice.png",
+   "lat": 53.77784,
+   "lng": -6.41788,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Old Mellifont Abbey",
@@ -1109,7 +1165,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "battle-of-the-boyne-visitor-centre.png"
+   "file": "battle-of-the-boyne-visitor-centre.png",
+   "lat": 53.72339,
+   "lng": -6.42338,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Slane Castle",
@@ -1162,7 +1222,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "carlingford.png"
+   "file": "carlingford.png",
+   "lat": 54.04321,
+   "lng": -6.18684,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Powerscourt Waterfall",
@@ -1196,7 +1260,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "sally-gap.png"
+   "file": "sally-gap.png",
+   "lat": 53.13774,
+   "lng": -6.31228,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lough Tay",
@@ -1211,7 +1279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "lough-tay.png"
+   "file": "lough-tay.png",
+   "lat": 53.10588,
+   "lng": -6.2673,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bray to Greystones Cliff Walk",
@@ -1226,7 +1298,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 69,
-   "file": "bray-to-greystones-cliff-walk.png"
+   "file": "bray-to-greystones-cliff-walk.png",
+   "lat": 53.1653,
+   "lng": -6.07819,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Russborough House",
@@ -1260,7 +1336,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "wicklow-way.png"
+   "file": "wicklow-way.png",
+   "lat": 53.24733,
+   "lng": -6.2563,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Irish National Stud & Gardens",
@@ -1312,7 +1392,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "st-canices-cathedral-round-tower.png"
+   "file": "st-canices-cathedral-round-tower.png",
+   "lat": 52.65649,
+   "lng": -7.25717,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Smithwick's Experience",
@@ -1327,7 +1411,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "smithwicks-experience.png"
+   "file": "smithwicks-experience.png",
+   "lat": 52.65433,
+   "lng": -7.25428,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jerpoint Abbey",
@@ -1342,7 +1430,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "jerpoint-abbey.png"
+   "file": "jerpoint-abbey.png",
+   "lat": 52.51086,
+   "lng": -7.15766,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hook Lighthouse",
@@ -1412,7 +1504,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "curracloe-beach.png"
+   "file": "curracloe-beach.png",
+   "lat": 52.38716,
+   "lng": -6.36359,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Waterford Viking Triangle",
@@ -1427,7 +1523,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 81,
-   "file": "waterford-viking-triangle.png"
+   "file": "waterford-viking-triangle.png",
+   "lat": 52.26049,
+   "lng": -7.10804,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Reginald's Tower",
@@ -1442,7 +1542,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "reginalds-tower.png"
+   "file": "reginalds-tower.png",
+   "lat": 52.26047,
+   "lng": -7.1054,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Waterford Greenway",
@@ -1457,7 +1561,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "waterford-greenway.png"
+   "file": "waterford-greenway.png",
+   "lat": 52.19268,
+   "lng": -7.45889,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cahir Castle",
@@ -1529,7 +1637,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "st-peters-church-drogheda.png"
+   "file": "st-peters-church-drogheda.png",
+   "lat": 53.71512,
+   "lng": -6.35218,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Emerald Park",
@@ -1562,7 +1674,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "great-sugar-loaf.png"
+   "file": "great-sugar-loaf.png",
+   "lat": 53.1679,
+   "lng": -6.1373,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Avondale Forest Park",
@@ -1630,7 +1746,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "brittas-bay.png"
+   "file": "brittas-bay.png",
+   "lat": 52.88315,
+   "lng": -6.05758,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kilruddery House",
@@ -1700,7 +1820,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "medieval-mile-museum.png"
+   "file": "medieval-mile-museum.png",
+   "lat": 52.6518,
+   "lng": -7.25224,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dunmore Cave",
@@ -1715,7 +1839,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "dunmore-cave.png"
+   "file": "dunmore-cave.png",
+   "lat": 52.69505,
+   "lng": -7.24914,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Woodstock Gardens",
@@ -1748,7 +1876,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "inistioge.png"
+   "file": "inistioge.png",
+   "lat": 52.48837,
+   "lng": -7.06564,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Duiske Abbey",
@@ -1874,7 +2006,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "saltee-islands.png"
+   "file": "saltee-islands.png",
+   "lat": 52.1719,
+   "lng": -6.5887,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National 1798 Rebellion Centre",
@@ -1942,7 +2078,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "dunmore-east.png"
+   "file": "dunmore-east.png",
+   "lat": 52.14884,
+   "lng": -6.99473,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lismore Castle Gardens",
@@ -1976,7 +2116,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "ardmore-cliff-walk.png"
+   "file": "ardmore-cliff-walk.png",
+   "lat": 53.50289,
+   "lng": -10.12142,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Congreve Gardens",
@@ -2009,7 +2153,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "tramore-beach.png"
+   "file": "tramore-beach.png",
+   "lat": 52.15964,
+   "lng": -7.13892,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hore Abbey",
@@ -2098,7 +2246,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "glen-of-aherlow.png"
+   "file": "glen-of-aherlow.png",
+   "lat": 52.42975,
+   "lng": -8.16847,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Emo Court",
@@ -2170,7 +2322,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "gap-of-dunloe.png"
+   "file": "gap-of-dunloe.png",
+   "lat": 51.99439,
+   "lng": -9.64429,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Skellig Michael",
@@ -2205,7 +2361,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "dingle-peninsula.png"
+   "file": "dingle-peninsula.png",
+   "lat": 52.20679,
+   "lng": -10.03637,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Slea Head Drive",
@@ -2220,7 +2380,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "slea-head-drive.png"
+   "file": "slea-head-drive.png",
+   "lat": 52.09809,
+   "lng": -10.4553,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Blarney Castle",
@@ -2254,7 +2418,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "english-market.png"
+   "file": "english-market.png",
+   "lat": 51.89774,
+   "lng": -8.47448,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kinsale",
@@ -2269,7 +2437,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "kinsale.png"
+   "file": "kinsale.png",
+   "lat": 51.70574,
+   "lng": -8.52298,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cobh",
@@ -2284,7 +2456,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "cobh.png"
+   "file": "cobh.png",
+   "lat": 51.85023,
+   "lng": -8.29506,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mizen Head",
@@ -2299,7 +2475,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "mizen-head.png"
+   "file": "mizen-head.png",
+   "lat": 51.4501,
+   "lng": -9.81976,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kenmare",
@@ -2314,7 +2494,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "kenmare.png"
+   "file": "kenmare.png",
+   "lat": 51.8791,
+   "lng": -9.58395,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Muckross House & Gardens",
@@ -2329,7 +2513,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "muckross-house-gardens.png"
+   "file": "muckross-house-gardens.png",
+   "lat": 52.01956,
+   "lng": -9.5028,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Muckross Abbey",
@@ -2381,7 +2569,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "torc-waterfall.png"
+   "file": "torc-waterfall.png",
+   "lat": 52.00312,
+   "lng": -9.5056,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ladies View",
@@ -2396,7 +2588,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "ladies-view.png"
+   "file": "ladies-view.png",
+   "lat": 51.96843,
+   "lng": -9.59487,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lakes of Killarney",
@@ -2411,7 +2607,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "lakes-of-killarney.png"
+   "file": "lakes-of-killarney.png",
+   "lat": 52.04167,
+   "lng": -9.55,
+   "pin": "wikidata",
+   "qid": "Q181613"
   },
   {
    "name": "Carrauntoohil",
@@ -2426,7 +2626,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "carrauntoohil.png"
+   "file": "carrauntoohil.png",
+   "lat": 51.99945,
+   "lng": -9.74269,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Inch Beach",
@@ -2441,7 +2645,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "inch-beach.png"
+   "file": "inch-beach.png",
+   "lat": 52.12448,
+   "lng": -9.96834,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Conor Pass",
@@ -2456,7 +2664,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "conor-pass.png"
+   "file": "conor-pass.png",
+   "lat": 52.18198,
+   "lng": -10.20775,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dunquin Pier",
@@ -2471,7 +2683,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "dunquin-pier.png"
+   "file": "dunquin-pier.png",
+   "lat": 52.12414,
+   "lng": -10.46046,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gallarus Oratory",
@@ -2486,7 +2702,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "gallarus-oratory.png"
+   "file": "gallarus-oratory.png",
+   "lat": 52.1727,
+   "lng": -10.34936,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Great Blasket Island",
@@ -2501,7 +2721,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "great-blasket-island.png"
+   "file": "great-blasket-island.png",
+   "lat": 52.0916,
+   "lng": -10.54103,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valentia Island",
@@ -2516,7 +2740,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "valentia-island.png"
+   "file": "valentia-island.png",
+   "lat": 51.92616,
+   "lng": -10.28801,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kerry Cliffs",
@@ -2531,7 +2759,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "kerry-cliffs.png"
+   "file": "kerry-cliffs.png",
+   "lat": 51.86836,
+   "lng": -10.38696,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Derrynane Beach",
@@ -2546,7 +2778,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "derrynane-beach.png"
+   "file": "derrynane-beach.png",
+   "lat": 51.75822,
+   "lng": -10.09006,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rose of Tralee Festival",
@@ -2561,7 +2797,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "rose-of-tralee-festival.png"
+   "file": "rose-of-tralee-festival.png",
+   "lat": 52.26698,
+   "lng": -9.70433,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Healy Pass",
@@ -2576,7 +2816,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "healy-pass.png"
+   "file": "healy-pass.png",
+   "lat": 51.71646,
+   "lng": -9.72949,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Beara Peninsula",
@@ -2591,7 +2835,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "beara-peninsula.png"
+   "file": "beara-peninsula.png",
+   "lat": 51.65109,
+   "lng": -9.91013,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dursey Island Cable Car",
@@ -2606,7 +2854,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 152,
-   "file": "dursey-island-cable-car.png"
+   "file": "dursey-island-cable-car.png",
+   "lat": 51.61031,
+   "lng": -10.15471,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Garinish Island",
@@ -2621,7 +2873,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "garinish-island.png"
+   "file": "garinish-island.png",
+   "lat": 51.62159,
+   "lng": -10.13306,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gougane Barra",
@@ -2636,7 +2892,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "gougane-barra.png"
+   "file": "gougane-barra.png",
+   "lat": 51.83969,
+   "lng": -9.32335,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Drombeg Stone Circle",
@@ -2651,7 +2911,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "drombeg-stone-circle.png"
+   "file": "drombeg-stone-circle.png",
+   "lat": 51.56456,
+   "lng": -9.08703,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Inchydoney Beach",
@@ -2666,7 +2930,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "inchydoney-beach.png"
+   "file": "inchydoney-beach.png",
+   "lat": 51.59885,
+   "lng": -8.85353,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Charles Fort",
@@ -2700,7 +2968,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "titanic-experience-cobh.png"
+   "file": "titanic-experience-cobh.png",
+   "lat": 51.84996,
+   "lng": -8.29481,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St Colman's Cathedral",
@@ -2809,7 +3081,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "fota-wildlife-park.png"
+   "file": "fota-wildlife-park.png",
+   "lat": 51.89252,
+   "lng": -8.31324,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Midleton Distillery (Jameson)",
@@ -2824,7 +3100,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "midleton-distillery.png"
+   "file": "midleton-distillery.png",
+   "lat": 51.91382,
+   "lng": -8.16831,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Skellig Ring",
@@ -2839,7 +3119,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "skellig-ring.png"
+   "file": "skellig-ring.png",
+   "lat": 51.88297,
+   "lng": -10.3699,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kell's Bay House and Gardens",
@@ -2871,7 +3155,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "sneem.png"
+   "file": "sneem.png",
+   "lat": 51.83787,
+   "lng": -9.90131,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Puck Fair",
@@ -2886,7 +3174,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "puck-fair.png"
+   "file": "puck-fair.png",
+   "lat": 52.10639,
+   "lng": -9.78182,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ballybunion Beach",
@@ -2901,7 +3193,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 170,
-   "file": "ballybunion-beach.png"
+   "file": "ballybunion-beach.png",
+   "lat": 52.51891,
+   "lng": -9.67687,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bantry House",
@@ -2935,7 +3231,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 172,
-   "file": "baltimore-beacon.png"
+   "file": "baltimore-beacon.png",
+   "lat": 51.48331,
+   "lng": -9.37298,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Clear Island",
@@ -2950,7 +3250,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "cape-clear-island.png"
+   "file": "cape-clear-island.png",
+   "lat": 51.43696,
+   "lng": -9.49771,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Old Head of Kinsale",
@@ -2965,7 +3269,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "old-head-of-kinsale.png"
+   "file": "old-head-of-kinsale.png",
+   "lat": 51.60403,
+   "lng": -8.5347,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Desmond Castle",
@@ -3053,7 +3361,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "blackrock-castle-observatory.png"
+   "file": "blackrock-castle-observatory.png",
+   "lat": 51.90034,
+   "lng": -8.4024,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Clock Gate",
@@ -3118,7 +3430,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "lough-hyne.png"
+   "file": "lough-hyne.png",
+   "lat": 51.53315,
+   "lng": -9.29999,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cliffs of Moher",
@@ -3170,7 +3486,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 186,
-   "file": "doolin.png"
+   "file": "doolin.png",
+   "lat": 53.04103,
+   "lng": -9.34518,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Inis Mór",
@@ -3185,7 +3505,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 187,
-   "file": "inis-mor.png"
+   "file": "inis-mor.png",
+   "lat": 52.63698,
+   "lng": -8.67171,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dún Aonghasa",
@@ -3219,7 +3543,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "galway-latin-quarter.png"
+   "file": "galway-latin-quarter.png",
+   "lat": 53.60629,
+   "lng": -8.75349,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Connemara National Park",
@@ -3310,7 +3638,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "loop-head-lighthouse.png"
+   "file": "loop-head-lighthouse.png",
+   "lat": 52.5609,
+   "lng": -9.93218,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Inis Oírr",
@@ -3325,7 +3657,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 195,
-   "file": "inis-oirr.png"
+   "file": "inis-oirr.png",
+   "lat": 53.05697,
+   "lng": -9.52535,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eyre Square",
@@ -3340,7 +3676,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 196,
-   "file": "eyre-square.png"
+   "file": "eyre-square.png",
+   "lat": 53.27438,
+   "lng": -9.04923,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Spanish Arch",
@@ -3355,7 +3695,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 197,
-   "file": "spanish-arch.png"
+   "file": "spanish-arch.png",
+   "lat": 53.2698,
+   "lng": -9.05399,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Galway Cathedral",
@@ -3390,7 +3734,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "salthill-promenade.png"
+   "file": "salthill-promenade.png",
+   "lat": 53.25887,
+   "lng": -9.07661,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Galway International Arts Festival",
@@ -3420,7 +3768,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 201,
-   "file": "sky-road.png"
+   "file": "sky-road.png",
+   "lat": 53.4891,
+   "lng": -10.02869,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Clifden",
@@ -3435,7 +3787,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "clifden.png"
+   "file": "clifden.png",
+   "lat": 53.48849,
+   "lng": -10.02107,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Twelve Bens",
@@ -3450,7 +3806,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "twelve-bens.png"
+   "file": "twelve-bens.png",
+   "lat": 53.50966,
+   "lng": -9.82995,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dog's Bay",
@@ -3465,7 +3825,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "dogs-bay.png"
+   "file": "dogs-bay.png",
+   "lat": 53.378,
+   "lng": -9.962,
+   "pin": "wikidata",
+   "qid": "Q111972870"
   },
   {
    "name": "Killary Fjord",
@@ -3480,7 +3844,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "killary-fjord.png"
+   "file": "killary-fjord.png",
+   "lat": 53.59948,
+   "lng": -9.78195,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dunguaire Castle",
@@ -3495,7 +3863,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "dunguaire-castle.png"
+   "file": "dunguaire-castle.png",
+   "lat": 53.14219,
+   "lng": -8.92629,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Doolin Cave",
@@ -3566,7 +3938,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "kilkee-cliffs.png"
+   "file": "kilkee-cliffs.png",
+   "lat": 52.67702,
+   "lng": -9.67617,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lahinch Beach",
@@ -3581,7 +3957,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 211,
-   "file": "lahinch-beach.png"
+   "file": "lahinch-beach.png",
+   "lat": 52.93728,
+   "lng": -9.35609,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lisdoonvarna Matchmaking Festival",
@@ -3611,7 +3991,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "adare.png"
+   "file": "adare.png",
+   "lat": 52.56417,
+   "lng": -8.77762,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Inis Meáin",
@@ -3626,7 +4010,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "inis-meain.png"
+   "file": "inis-meain.png",
+   "lat": 55.10429,
+   "lng": -8.33744,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dún Dúchathair",
@@ -3660,7 +4048,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 216,
-   "file": "wormhole.png"
+   "file": "wormhole.png",
+   "lat": 53.12035,
+   "lng": -9.70563,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plassey Shipwreck",
@@ -3675,7 +4067,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "plassey-shipwreck.png"
+   "file": "plassey-shipwreck.png",
+   "lat": 53.05571,
+   "lng": -9.50375,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Galway City Museum",
@@ -3727,7 +4123,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "the-claddagh.png"
+   "file": "the-claddagh.png",
+   "lat": 53.27243,
+   "lng": -9.05339,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Roundstone",
@@ -3742,7 +4142,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 221,
-   "file": "roundstone.png"
+   "file": "roundstone.png",
+   "lat": 53.39632,
+   "lng": -9.91875,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Inishbofin",
@@ -3757,7 +4161,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 222,
-   "file": "inishbofin.png"
+   "file": "inishbofin.png",
+   "lat": 55.17647,
+   "lng": -8.1699,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aughnanure Castle",
@@ -3829,7 +4237,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "spanish-point.png"
+   "file": "spanish-point.png",
+   "lat": 52.84568,
+   "lng": -9.4374,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ennis Friary",
@@ -4011,7 +4423,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "sliabh-liag.png"
+   "file": "sliabh-liag.png",
+   "lat": 54.65166,
+   "lng": -8.70721,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Glenveagh National Park",
@@ -4045,7 +4461,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "fanad-head-lighthouse.png"
+   "file": "fanad-head-lighthouse.png",
+   "lat": 55.2762,
+   "lng": -7.63199,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Malin Head",
@@ -4060,7 +4480,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "malin-head.png"
+   "file": "malin-head.png",
+   "lat": 55.37479,
+   "lng": -7.39985,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Benbulben",
@@ -4075,7 +4499,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "benbulben.png"
+   "file": "benbulben.png",
+   "lat": 54.31938,
+   "lng": -8.48382,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Achill Island",
@@ -4090,7 +4518,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "achill-island.png"
+   "file": "achill-island.png",
+   "lat": 53.95216,
+   "lng": -10.00896,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Keem Bay",
@@ -4105,7 +4537,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "keem-bay.png"
+   "file": "keem-bay.png",
+   "lat": 53.967,
+   "lng": -10.19024,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Croagh Patrick",
@@ -4120,7 +4556,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 243,
-   "file": "croagh-patrick.png"
+   "file": "croagh-patrick.png",
+   "lat": 53.76003,
+   "lng": -9.65925,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Westport",
@@ -4135,7 +4575,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 244,
-   "file": "westport.png"
+   "file": "westport.png",
+   "lat": 53.80069,
+   "lng": -9.53552,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Donegal Castle",
@@ -4150,7 +4594,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 245,
-   "file": "donegal-castle.png"
+   "file": "donegal-castle.png",
+   "lat": 54.65505,
+   "lng": -8.1106,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grianan of Aileach",
@@ -4184,7 +4632,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "mount-errigal.png"
+   "file": "mount-errigal.png",
+   "lat": 54.95053,
+   "lng": -7.714,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ballymastocker Bay",
@@ -4199,7 +4651,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 248,
-   "file": "ballymastocker-bay.png"
+   "file": "ballymastocker-bay.png",
+   "lat": 55.19737,
+   "lng": -7.60738,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bundoran",
@@ -4214,7 +4670,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 249,
-   "file": "bundoran.png"
+   "file": "bundoran.png",
+   "lat": 54.47888,
+   "lng": -8.27825,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Inishowen Peninsula",
@@ -4229,7 +4689,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 250,
-   "file": "inishowen-peninsula.png"
+   "file": "inishowen-peninsula.png",
+   "lat": 55.12829,
+   "lng": -7.45763,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Drumcliffe & Yeats' Grave",
@@ -4244,7 +4708,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 251,
-   "file": "drumcliffe-yeats-grave.png"
+   "file": "drumcliffe-yeats-grave.png",
+   "lat": 54.32631,
+   "lng": -8.49374,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Knocknarea",
@@ -4259,7 +4727,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 252,
-   "file": "knocknarea.png"
+   "file": "knocknarea.png",
+   "lat": 54.27117,
+   "lng": -8.60332,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Carrowmore Megalithic Cemetery",
@@ -4293,7 +4765,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 254,
-   "file": "strandhill.png"
+   "file": "strandhill.png",
+   "lat": 54.26995,
+   "lng": -8.5943,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mullaghmore Head",
@@ -4308,7 +4784,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 255,
-   "file": "mullaghmore-head.png"
+   "file": "mullaghmore-head.png",
+   "lat": 54.4703,
+   "lng": -8.46364,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Glencar Waterfall",
@@ -4323,7 +4803,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "glencar-waterfall.png"
+   "file": "glencar-waterfall.png",
+   "lat": 54.34052,
+   "lng": -8.36769,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Great Western Greenway",
@@ -4338,7 +4822,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "great-western-greenway.png"
+   "file": "great-western-greenway.png",
+   "lat": 53.9068,
+   "lng": -9.5917,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ashford Castle, County Mayo",
@@ -4371,7 +4859,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "cong.png"
+   "file": "cong.png",
+   "lat": 53.5402,
+   "lng": -9.28697,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Céide Fields",
@@ -4386,7 +4878,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 260,
-   "file": "ceide-fields.png"
+   "file": "ceide-fields.png",
+   "lat": 54.30652,
+   "lng": -9.4569,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Downpatrick Head",
@@ -4401,7 +4897,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 261,
-   "file": "downpatrick-head.png"
+   "file": "downpatrick-head.png",
+   "lat": 54.32775,
+   "lng": -9.34532,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Knock Shrine",
@@ -4416,7 +4916,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 262,
-   "file": "knock-shrine.png"
+   "file": "knock-shrine.png",
+   "lat": 53.79076,
+   "lng": -8.91825,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Glencolmcille Folk Village",
@@ -4467,7 +4971,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 265,
-   "file": "horn-head.png"
+   "file": "horn-head.png",
+   "lat": 55.21227,
+   "lng": -7.95877,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tory Island",
@@ -4482,7 +4990,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "tory-island.png"
+   "file": "tory-island.png",
+   "lat": 55.26443,
+   "lng": -8.23723,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Doagh Famine Village",
@@ -4515,7 +5027,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 268,
-   "file": "murder-hole-beach.png"
+   "file": "murder-hole-beach.png",
+   "lat": 55.23764,
+   "lng": -7.80729,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort Dunree",
@@ -4548,7 +5064,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 270,
-   "file": "lough-derg.png"
+   "file": "lough-derg.png",
+   "lat": 54.6088,
+   "lng": -7.87097,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parke's Castle",
@@ -4601,7 +5121,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "lissadell-house.png"
+   "file": "lissadell-house.png",
+   "lat": 54.34673,
+   "lng": -8.58085,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gleniff Horseshoe",
@@ -4616,7 +5140,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 274,
-   "file": "gleniff-horseshoe.png"
+   "file": "gleniff-horseshoe.png",
+   "lat": 54.40115,
+   "lng": -8.4039,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Carrick-on-Shannon",
@@ -4631,7 +5159,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "carrick-on-shannon.png"
+   "file": "carrick-on-shannon.png",
+   "lat": 53.94415,
+   "lng": -8.09528,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Westport House",
@@ -4646,7 +5178,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 276,
-   "file": "westport-house.png"
+   "file": "westport-house.png",
+   "lat": 53.80069,
+   "lng": -9.53552,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cong Abbey",
@@ -4698,7 +5234,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 279,
-   "file": "deserted-village-of-slievemore.png"
+   "file": "deserted-village-of-slievemore.png",
+   "lat": 53.99633,
+   "lng": -10.07642,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ballintubber Abbey",
@@ -4782,7 +5322,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 284,
-   "file": "seans-bar.png"
+   "file": "seans-bar.png",
+   "lat": 53.42267,
+   "lng": -7.94226,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Birr Castle",
@@ -4816,7 +5360,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 286,
-   "file": "lough-derg.png"
+   "file": "lough-derg.png",
+   "lat": 54.6088,
+   "lng": -7.87097,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tullamore D.E.W. Heritage Centre",
@@ -4866,7 +5414,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 289,
-   "file": "hill-of-uisneach.png"
+   "file": "hill-of-uisneach.png",
+   "lat": 53.4899,
+   "lng": -7.56226,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lough Key Forest Park",
@@ -4881,7 +5433,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 290,
-   "file": "lough-key-forest-park.png"
+   "file": "lough-key-forest-park.png",
+   "lat": 53.97929,
+   "lng": -8.2452,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Famine Museum",
@@ -4914,7 +5470,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 292,
-   "file": "killaloe.png"
+   "file": "killaloe.png",
+   "lat": 52.80676,
+   "lng": -8.44054,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Portumna Castle",
@@ -4966,7 +5526,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 295,
-   "file": "holy-island.png"
+   "file": "holy-island.png",
+   "lat": 52.91544,
+   "lng": -8.45008,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lough Boora Discovery Park",
@@ -4981,7 +5545,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 296,
-   "file": "lough-boora-discovery-park.png"
+   "file": "lough-boora-discovery-park.png",
+   "lat": 53.21889,
+   "lng": -7.73149,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Charleville Castle",
@@ -5053,7 +5621,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 300,
-   "file": "fore-abbey.png"
+   "file": "fore-abbey.png",
+   "lat": 53.68397,
+   "lng": -7.22776,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Corlea Trackway",
@@ -5106,7 +5678,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 303,
-   "file": "boyle-abbey.png"
+   "file": "boyle-abbey.png",
+   "lat": 53.97339,
+   "lng": -8.29678,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rathcroghan",
@@ -5158,7 +5734,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 306,
-   "file": "cavan-burren-park.png"
+   "file": "cavan-burren-park.png",
+   "lat": 54.26412,
+   "lng": -7.88455,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shannon Pot",
@@ -5173,7 +5753,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "shannon-pot.png"
+   "file": "shannon-pot.png",
+   "lat": 54.23472,
+   "lng": -7.91896,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castle Leslie",
@@ -5188,7 +5772,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 308,
-   "file": "castle-leslie.png"
+   "file": "castle-leslie.png",
+   "lat": 54.32034,
+   "lng": -6.88993,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

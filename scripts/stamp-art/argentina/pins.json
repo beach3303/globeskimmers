@@ -1,0 +1,1612 @@
+{
+"puerto-madero": {
+"lat": -34.61038,
+"lng": -58.36221,
+"qid": null,
+"src": "photon",
+"label": "Puerto Madero"
+},
+"bosques-de-palermo": {
+"lat": -34.58034,
+"lng": -58.42452,
+"qid": null,
+"src": "photon",
+"label": "Palermo"
+},
+"cafe-tortoni": {
+"lat": -34.60869,
+"lng": -58.37814,
+"qid": null,
+"src": "photon",
+"label": "Café Tortoni"
+},
+"avenida-9-de-julio": {
+"lat": -34.59082,
+"lng": -58.38223,
+"qid": null,
+"src": "photon",
+"label": "Avenida 9 de Julio"
+},
+"centro-cultural-kirchner": {
+"lat": -34.6033,
+"lng": -58.3694,
+"qid": "Q19960845",
+"src": "wikidata",
+"label": "Libertad Palace, Domingo Faustino Sarmiento Cultural Center"
+},
+"reserva-ecologica-costanera-sur": {
+"lat": -34.60695,
+"lng": -58.35274,
+"qid": null,
+"src": "photon",
+"label": "Reserva Ecológica Costanera Sur"
+},
+"galerias-pacifico": {
+"lat": -34.59924,
+"lng": -58.37476,
+"qid": null,
+"src": "photon",
+"label": "Galerías Pacífico"
+},
+"palacio-de-aguas-corrientes": {
+"lat": -34.60031,
+"lng": -58.39468,
+"qid": null,
+"src": "photon",
+"label": "Palacio de Aguas Corrientes"
+},
+"mafalda-statue": {
+"lat": -34.63896,
+"lng": -58.50366,
+"qid": null,
+"src": "photon",
+"label": "La Historia Oficial (Paseo del Cine)"
+},
+"feria-de-mataderos": {
+"lat": -34.66246,
+"lng": -58.50003,
+"qid": null,
+"src": "photon",
+"label": "Feria de Mataderos"
+},
+"museo-casa-carlos-gardel": {
+"lat": -34.60167,
+"lng": -58.40781,
+"qid": null,
+"src": "photon",
+"label": "Museo Casa Carlos Gardel"
+},
+"chacarita-cemetery": {
+"lat": -34.59106,
+"lng": -58.46457,
+"qid": null,
+"src": "photon",
+"label": "Buenos Aires British Cemetery"
+},
+"parque-lezama": {
+"lat": -34.62712,
+"lng": -58.36928,
+"qid": null,
+"src": "photon",
+"label": "Parque Lezama"
+},
+"plaza-serrano": {
+"lat": -34.58879,
+"lng": -58.43011,
+"qid": null,
+"src": "photon",
+"label": "Plaza Serrano"
+},
+"basilica-de-san-francisco": {
+"lat": -34.61061,
+"lng": -58.37181,
+"qid": null,
+"src": "photon",
+"label": "Basílica de San Francisco"
+},
+"fragata-sarmiento": {
+"lat": -34.69506,
+"lng": -58.58688,
+"qid": null,
+"src": "photon",
+"label": "Estadio Fragata Presidente Sarmiento"
+},
+"tigre-delta": {
+"lat": -34.42127,
+"lng": -58.57952,
+"qid": null,
+"src": "photon",
+"label": "Delegación Delta Tigre"
+},
+"puerto-de-frutos": {
+"lat": -34.41892,
+"lng": -58.57257,
+"qid": null,
+"src": "photon",
+"label": "Puerto de Frutos"
+},
+"san-antonio-de-areco": {
+"lat": -34.24373,
+"lng": -59.47342,
+"qid": null,
+"src": "photon",
+"label": "San Antonio de Areco"
+},
+"basilica-de-lujan": {
+"lat": -34.56444,
+"lng": -59.12147,
+"qid": null,
+"src": "photon",
+"label": "Basílica Nuestra Señora de Luján"
+},
+"republica-de-los-ninos": {
+"lat": -34.88139,
+"lng": -58.01872,
+"qid": null,
+"src": "photon",
+"label": "Ferrocarril de la República de los Niños"
+},
+"temaiken": {
+"lat": -34.36575,
+"lng": -58.80266,
+"qid": null,
+"src": "photon",
+"label": "Bioparque Temaikèn"
+},
+"torreon-del-monje": {
+"lat": -38.00801,
+"lng": -57.53333,
+"qid": null,
+"src": "photon",
+"label": "Torreón del Monje"
+},
+"monumento-a-los-lobos-marinos": {
+"lat": -38.00485,
+"lng": -57.54124,
+"qid": null,
+"src": "photon",
+"label": "Estatuas de los Lobos Marinos"
+},
+"puerto-sea-lion-colony": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pinamar": {
+"lat": -37.10995,
+"lng": -56.8539,
+"qid": null,
+"src": "photon",
+"label": "Pinamar"
+},
+"carilo": {
+"lat": -37.16782,
+"lng": -56.89613,
+"qid": null,
+"src": "photon",
+"label": "Carilo Soleil Apart Hotel"
+},
+"villa-gesell": {
+"lat": -37.25566,
+"lng": -56.96794,
+"qid": null,
+"src": "photon",
+"label": "Villa Gesell"
+},
+"mundo-marino": {
+"lat": -36.34084,
+"lng": -56.74703,
+"qid": null,
+"src": "photon",
+"label": "Mundo Marino"
+},
+"cerro-ventana": {
+"lat": -38.12698,
+"lng": -61.80595,
+"qid": null,
+"src": "photon",
+"label": "Del Cerro"
+},
+"piedra-movediza": {
+"lat": -37.30951,
+"lng": -59.16953,
+"qid": null,
+"src": "photon",
+"label": "Réplica de la Piedra Movediza"
+},
+"monte-calvario": {
+"lat": -37.32896,
+"lng": -59.15526,
+"qid": null,
+"src": "photon",
+"label": "Monte Calvario"
+},
+"villa-ocampo": {
+"lat": -34.45802,
+"lng": -58.51846,
+"qid": null,
+"src": "photon",
+"label": "Villa Ocampo"
+},
+"museo-gauchesco-ricardo-guiraldes": {
+"lat": -34.23752,
+"lng": -59.48148,
+"qid": null,
+"src": "photon",
+"label": "Museo Gauchesco Ricardo Güiraldes"
+},
+"puente-viejo-de-areco": {
+"lat": -34.24039,
+"lng": -59.4777,
+"qid": null,
+"src": "photon",
+"label": "Puente Viejo"
+},
+"museo-udaondo": {
+"lat": -34.56101,
+"lng": -59.12048,
+"qid": null,
+"src": "photon",
+"label": "Complejo Museográfico Provincial Enrique Udaondo - Museo del"
+},
+"paseo-del-bosque": {
+"lat": -34.90429,
+"lng": -57.93704,
+"qid": null,
+"src": "photon",
+"label": "Paseo del Bosque"
+},
+"ciervo-de-los-pantanos-national-park": {
+"lat": -34.23763,
+"lng": -58.88434,
+"qid": null,
+"src": "photon",
+"label": "Parque Nacional Ciervo de Los Pantanos"
+},
+"campanopolis": {
+"lat": -34.78982,
+"lng": -58.60538,
+"qid": null,
+"src": "photon",
+"label": "Campanópolis"
+},
+"playa-grande": {
+"lat": -38.02432,
+"lng": -57.54118,
+"qid": null,
+"src": "photon",
+"label": "Playa Grande"
+},
+"museo-de-arte-contemporaneo-mar": {
+"lat": -37.97335,
+"lng": -57.54368,
+"qid": null,
+"src": "photon",
+"label": "Museo Provincial de Arte Contemporáneo"
+},
+"villa-victoria-ocampo": {
+"lat": -38.0197,
+"lng": -57.55276,
+"qid": null,
+"src": "photon",
+"label": "Centro Cultural 'Victoria Ocampo'"
+},
+"monte-hermoso": {
+"lat": -38.98355,
+"lng": -61.30496,
+"qid": null,
+"src": "photon",
+"label": "Monte Hermoso"
+},
+"cerro-el-centinela": {
+"lat": -37.35547,
+"lng": -59.17198,
+"qid": null,
+"src": "photon",
+"label": "Cerro El Centinela"
+},
+"laguna-de-chascomus": {
+"lat": -35.59158,
+"lng": -58.02571,
+"qid": null,
+"src": "photon",
+"label": "Laguna de Chascomús"
+},
+"carlos-keen": {
+"lat": -34.48636,
+"lng": -59.21916,
+"qid": null,
+"src": "photon",
+"label": "Carlos Keen"
+},
+"tomas-jofre": {
+"lat": -34.70054,
+"lng": -59.3182,
+"qid": null,
+"src": "photon",
+"label": "Tomás Jofré"
+},
+"uribelarrea": {
+"lat": -35.1239,
+"lng": -58.89211,
+"qid": null,
+"src": "photon",
+"label": "Uribelarrea"
+},
+"capilla-del-senor": {
+"lat": -34.29411,
+"lng": -59.09919,
+"qid": null,
+"src": "photon",
+"label": "Capilla del Señor"
+},
+"hito-tres-fronteras": {
+"lat": -25.59476,
+"lng": -54.59076,
+"qid": null,
+"src": "photon",
+"label": "Hito Tres Fronteras"
+},
+"saltos-del-mocona": {
+"lat": -27.2991,
+"lng": -54.19822,
+"qid": null,
+"src": "photon",
+"label": "Instituto Superior Saltos del Moconá"
+},
+"basilica-de-itati": {
+"lat": -27.26917,
+"lng": -58.24387,
+"qid": null,
+"src": "photon",
+"label": "Basílica Nuestra Señora de Itatí"
+},
+"carnaval-de-corrientes": {
+"lat": -27.46481,
+"lng": -58.84426,
+"qid": null,
+"src": "photon",
+"label": "Centro de Interpretación del Carnaval"
+},
+"campo-del-cielo": {
+"lat": -27.60872,
+"lng": -61.6848,
+"qid": null,
+"src": "photon",
+"label": "Reserva Natural Cultural Pigüen N' Onaxá Campo del Cielo"
+},
+"banado-la-estrella": {
+"lat": -24.37227,
+"lng": -60.35924,
+"qid": null,
+"src": "photon",
+"label": "Bañado la Estrella"
+},
+"carnaval-del-pais": {
+"lat": -33.01871,
+"lng": -58.52198,
+"qid": null,
+"src": "photon",
+"label": "Museo del carnaval"
+},
+"palacio-san-jose": {
+"lat": -32.48422,
+"lng": -58.30314,
+"qid": null,
+"src": "photon",
+"label": "Ciudad de San José de Feliciano"
+},
+"guira-oga": {
+"lat": -25.59796,
+"lng": -54.56764,
+"qid": null,
+"src": "photon",
+"label": "Kerana Oga"
+},
+"salto-encantado": {
+"lat": -27.06454,
+"lng": -54.82245,
+"qid": null,
+"src": "photon",
+"label": "Cabañas Salto Encantado"
+},
+"parque-tematico-de-la-cruz": {
+"lat": -27.44824,
+"lng": -55.57513,
+"qid": null,
+"src": "photon",
+"label": "Parque Temático de la Cruz de Santa Ana"
+},
+"fiesta-nacional-del-inmigrante": {
+"lat": -40.72731,
+"lng": -64.94225,
+"qid": null,
+"src": "photon",
+"label": "Fiesta Nacional del Tamarisco"
+},
+"colonia-carlos-pellegrini": {
+"lat": -28.5372,
+"lng": -57.17143,
+"qid": null,
+"src": "photon",
+"label": "Plaza principal Colonia Carlos Pellegrini"
+},
+"costanera-de-corrientes": {
+"lat": -27.47586,
+"lng": -58.85607,
+"qid": null,
+"src": "photon",
+"label": "Cartel de Corrientes"
+},
+"puente-general-belgrano": {
+"lat": -27.47485,
+"lng": -58.85227,
+"qid": null,
+"src": "photon",
+"label": "Puente General Belgrano"
+},
+"yapeyu": {
+"lat": -29.47111,
+"lng": -56.8173,
+"qid": null,
+"src": "photon",
+"label": "Ruinas Jesuíticas de Nuestra Señora de los Tres Reyes de Yap"
+},
+"el-impenetrable-national-park": {
+"lat": -25.00297,
+"lng": -61.09906,
+"qid": null,
+"src": "photon",
+"label": "Parque Nacional El Impenetrable"
+},
+"bienal-internacional-de-esculturas": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"termas-de-colon": {
+"lat": -32.20895,
+"lng": -58.14703,
+"qid": null,
+"src": "photon",
+"label": "Termas de Colón"
+},
+"tunel-subfluvial": {
+"lat": -31.70194,
+"lng": -60.50373,
+"qid": null,
+"src": "photon",
+"label": "Túnel Subfluvial Raúl Uranga - Carlos Sylvestre Begnis"
+},
+"salto-grande-dam": {
+"lat": -31.26148,
+"lng": -57.96812,
+"qid": null,
+"src": "photon",
+"label": "EcoParque Salto Grande"
+},
+"termas-de-federacion": {
+"lat": -30.97826,
+"lng": -57.92944,
+"qid": null,
+"src": "photon",
+"label": "Parque termal Termas de Federación"
+},
+"puente-rosario-victoria": {
+"lat": -32.86945,
+"lng": -60.68068,
+"qid": null,
+"src": "photon",
+"label": "Puente Rosario Victoria"
+},
+"bulevar-orono": {
+"lat": -32.98213,
+"lng": -60.66289,
+"qid": null,
+"src": "photon",
+"label": "Bulevar Nicasio Oroño"
+},
+"catedral-de-rosario": {
+"lat": -32.94749,
+"lng": -60.63226,
+"qid": null,
+"src": "photon",
+"label": "Basílica Catedral de Nuestra Señora del Rosario"
+},
+"convento-de-san-francisco": {
+"lat": -31.65956,
+"lng": -60.70999,
+"qid": null,
+"src": "photon",
+"label": "Convento de San Francisco"
+},
+"cayasta": {
+"lat": -31.21311,
+"lng": -60.15832,
+"qid": null,
+"src": "photon",
+"label": "Parque Arqueológico Santa Fe La Vieja"
+},
+"cerro-de-los-siete-colores": {
+"lat": -23.74592,
+"lng": -65.50321,
+"qid": null,
+"src": "photon",
+"label": "Cerro de los 7 Colores"
+},
+"purmamarca": {
+"lat": -23.74655,
+"lng": -65.49922,
+"qid": null,
+"src": "photon",
+"label": "Purmamarca"
+},
+"humahuaca": {
+"lat": -23.09964,
+"lng": -65.333,
+"qid": null,
+"src": "photon",
+"label": "quebrada de Humahuaca"
+},
+"paleta-del-pintor": {
+"lat": -23.62958,
+"lng": -65.40461,
+"qid": null,
+"src": "photon",
+"label": "Cerro Paleta del Pintor"
+},
+"cuesta-de-lipan": {
+"lat": -23.73134,
+"lng": -65.51598,
+"qid": null,
+"src": "photon",
+"label": "Cuesta de Lipán"
+},
+"carnaval-jujeno": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cafayate": {
+"lat": -26.07292,
+"lng": -65.97603,
+"qid": null,
+"src": "photon",
+"label": "Cafayate"
+},
+"ruta-del-vino-de-cafayate": {
+"lat": -26.07594,
+"lng": -65.97592,
+"qid": null,
+"src": "photon",
+"label": "Museo del Vino"
+},
+"catedral-basilica-de-salta": {
+"lat": -24.78823,
+"lng": -65.41039,
+"qid": null,
+"src": "photon",
+"label": "Catedral Basílica de Salta"
+},
+"plaza-9-de-julio": {
+"lat": -24.78925,
+"lng": -65.41026,
+"qid": null,
+"src": "photon",
+"label": "Plaza 9 de Julio"
+},
+"viaducto-la-polvorilla": {
+"lat": -24.20353,
+"lng": -66.41459,
+"qid": null,
+"src": "photon",
+"label": "Viaducto La Polvorilla"
+},
+"cachi": {
+"lat": -25.11989,
+"lng": -66.16194,
+"qid": null,
+"src": "photon",
+"label": "Cachi"
+},
+"cuesta-del-obispo": {
+"lat": -25.17109,
+"lng": -65.85329,
+"qid": null,
+"src": "photon",
+"label": "Cuesta del Obispo"
+},
+"iruya": {
+"lat": -22.79226,
+"lng": -65.21652,
+"qid": null,
+"src": "photon",
+"label": "Iruya"
+},
+"quebrada-de-las-flechas": {
+"lat": -25.70345,
+"lng": -66.14266,
+"qid": null,
+"src": "photon",
+"label": "Quebrada de las Flechas"
+},
+"cono-de-arita": {
+"lat": -25.0181,
+"lng": -67.72894,
+"qid": null,
+"src": "photon",
+"label": "Cono de Arita"
+},
+"cristo-bendicente": {
+"lat": -26.79629,
+"lng": -65.36095,
+"qid": null,
+"src": "photon",
+"label": "El Cristo Bendiciente"
+},
+"tafi-del-valle": {
+"lat": -26.85197,
+"lng": -65.71081,
+"qid": null,
+"src": "photon",
+"label": "Tafi del Valle"
+},
+"ruinas-de-quilmes": {
+"lat": -26.46448,
+"lng": -66.03789,
+"qid": null,
+"src": "photon",
+"label": "Ruinas de los Quilmes"
+},
+"catedral-basilica-de-nuestra-senora-del-valle": {
+"lat": -28.46896,
+"lng": -65.78018,
+"qid": null,
+"src": "photon",
+"label": "Catedral Basilica de Nuestra Señora del Valle"
+},
+"cuesta-del-portezuelo": {
+"lat": -28.46796,
+"lng": -65.77987,
+"qid": null,
+"src": "photon",
+"label": "Regionales Cuesta del Portezuelo"
+},
+"campo-de-piedra-pomez": {
+"lat": -26.70233,
+"lng": -67.67405,
+"qid": null,
+"src": "photon",
+"label": "Campo de Piedra Pomez"
+},
+"termas-de-fiambala": {
+"lat": -27.74288,
+"lng": -67.55089,
+"qid": null,
+"src": "photon",
+"label": "Termas de Fiambalá"
+},
+"el-shincal-de-quimivil": {
+"lat": -27.68845,
+"lng": -67.18284,
+"qid": null,
+"src": "photon",
+"label": "Shincal de Quimivil"
+},
+"cuesta-de-miranda": {
+"lat": -29.32806,
+"lng": -68.22765,
+"qid": null,
+"src": "photon",
+"label": "Cuesta de Cubana"
+},
+"laguna-brava": {
+"lat": -28.33682,
+"lng": -68.86754,
+"qid": null,
+"src": "photon",
+"label": "Laguna Brava"
+},
+"cable-carril-la-mejicana": {
+"lat": -29.13247,
+"lng": -67.55662,
+"qid": null,
+"src": "photon",
+"label": "La Fundición, Mina La Mejicana"
+},
+"fiesta-nacional-de-la-chaya": {
+"lat": -27.61005,
+"lng": -55.31812,
+"qid": null,
+"src": "photon",
+"label": "Predio FIESTA NACIONAL de la NAVIDAD"
+},
+"termas-de-rio-hondo": {
+"lat": -27.49593,
+"lng": -64.86408,
+"qid": null,
+"src": "photon",
+"label": "Termas de Río Hondo"
+},
+"laguna-de-los-pozuelos": {
+"lat": -22.35127,
+"lng": -66.00129,
+"qid": null,
+"src": "photon",
+"label": "Laguna de los Pozuelos"
+},
+"catedral-de-jujuy": {
+"lat": -24.1855,
+"lng": -65.30089,
+"qid": null,
+"src": "photon",
+"label": "Museo y Patio de la Catedral Basílica"
+},
+"salon-de-la-bandera": {
+"lat": -24.18537,
+"lng": -65.3035,
+"qid": null,
+"src": "photon",
+"label": "Monumento a la Jura de la Bandera"
+},
+"museo-de-la-vid-y-el-vino": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"convento-de-san-bernardo": {
+"lat": -24.79036,
+"lng": -65.40375,
+"qid": null,
+"src": "photon",
+"label": "Convento San Bernardo"
+},
+"san-antonio-de-los-cobres": {
+"lat": -24.21767,
+"lng": -66.31787,
+"qid": null,
+"src": "photon",
+"label": "San Antonio de los Cobres"
+},
+"recta-de-tin-tin": {
+"lat": -25.13768,
+"lng": -65.99776,
+"qid": null,
+"src": "photon",
+"label": "Recta del Tin Tin"
+},
+"termas-de-rosario-de-la-frontera": {
+"lat": -25.83774,
+"lng": -64.93122,
+"qid": null,
+"src": "photon",
+"label": "Hotel Termas Rosario de la Frontera"
+},
+"tolar-grande": {
+"lat": -24.59029,
+"lng": -67.39673,
+"qid": null,
+"src": "photon",
+"label": "Tolar Grande"
+},
+"tucuman-cathedral": {
+"lat": -26.83037,
+"lng": -65.20381,
+"qid": null,
+"src": "photon",
+"label": "San Miguel de Tucumán"
+},
+"palacio-de-gobierno-de-tucuman": {
+"lat": -26.83006,
+"lng": -65.20482,
+"qid": null,
+"src": "photon",
+"label": "Casa de Gobierno Tucumán"
+},
+"parque-de-los-menhires": {
+"lat": -26.94019,
+"lng": -65.71081,
+"qid": null,
+"src": "photon",
+"label": "Parque provincial de los Menhires"
+},
+"feria-de-simoca": {
+"lat": -27.26247,
+"lng": -65.35863,
+"qid": null,
+"src": "photon",
+"label": "Comisaría de Simoca"
+},
+"ruta-de-los-seismiles": {
+"lat": -27.70313,
+"lng": -67.91916,
+"qid": null,
+"src": "photon",
+"label": "Ruta Nacional 60"
+},
+"ruta-del-adobe": {
+"lat": -28.18772,
+"lng": -67.48614,
+"qid": null,
+"src": "photon",
+"label": "Ruta del adobe"
+},
+"belen": {
+"lat": -27.6496,
+"lng": -67.02636,
+"qid": null,
+"src": "photon",
+"label": "Belén"
+},
+"cerro-famatina": {
+"lat": -29.16789,
+"lng": -67.49654,
+"qid": null,
+"src": "photon",
+"label": "El Famatina"
+},
+"convento-de-santo-domingo": {
+"lat": -29.41164,
+"lng": -66.85364,
+"qid": null,
+"src": "photon",
+"label": "Convento Santo Domingo"
+},
+"catedral-basilica-de-santiago-del-estero": {
+"lat": -27.80143,
+"lng": -64.25093,
+"qid": null,
+"src": "photon",
+"label": "Universidad Nacional de Santiago del Estero"
+},
+"marcha-de-los-bombos": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"puente-del-inca": {
+"lat": -32.83864,
+"lng": -69.91143,
+"qid": null,
+"src": "photon",
+"label": "Monumento Natural Provincial Puente del Inca"
+},
+"cerro-de-la-gloria": {
+"lat": -32.88893,
+"lng": -68.89122,
+"qid": null,
+"src": "photon",
+"label": "Cerro de La Gloria"
+},
+"parque-general-san-martin": {
+"lat": -32.89168,
+"lng": -68.87371,
+"qid": null,
+"src": "photon",
+"label": "Parque General San Martín"
+},
+"fiesta-nacional-de-la-vendimia": {
+"lat": -32.97348,
+"lng": -68.78807,
+"qid": null,
+"src": "photon",
+"label": "Museo Nacional del Vino y la vendimia"
+},
+"cristo-redentor-de-los-andes": {
+"lat": -32.81007,
+"lng": -70.07757,
+"qid": null,
+"src": "photon",
+"label": "Túnel del Cristo Redentor"
+},
+"embalse-potrerillos": {
+"lat": -32.96486,
+"lng": -69.17187,
+"qid": null,
+"src": "photon",
+"label": "Embalse Potrerillos"
+},
+"termas-de-cacheuta": {
+"lat": -33.01338,
+"lng": -69.11689,
+"qid": null,
+"src": "photon",
+"label": "Termas de Cacheuta"
+},
+"valle-de-uco": {
+"lat": -33.57703,
+"lng": -69.00871,
+"qid": null,
+"src": "photon",
+"label": "Unidad Fiscal Valle de Uco"
+},
+"bodega-catena-zapata": {
+"lat": -33.16396,
+"lng": -68.91939,
+"qid": null,
+"src": "photon",
+"label": "Bodega Catena Zapata"
+},
+"manzano-historico": {
+"lat": -33.6037,
+"lng": -69.38223,
+"qid": null,
+"src": "photon",
+"label": "Manzano Histórico"
+},
+"canon-del-atuel": {
+"lat": -34.75492,
+"lng": -68.41731,
+"qid": null,
+"src": "photon",
+"label": "Arco de ingreso al Cañón del Atuel"
+},
+"caverna-de-las-brujas": {
+"lat": -35.80069,
+"lng": -69.82041,
+"qid": null,
+"src": "photon",
+"label": "Caverna de las Brujas"
+},
+"la-payunia": {
+"lat": -36.37618,
+"lng": -69.2523,
+"qid": null,
+"src": "photon",
+"label": "Reserva La Payunia"
+},
+"laguna-del-diamante": {
+"lat": -34.16573,
+"lng": -69.69683,
+"qid": null,
+"src": "photon",
+"label": "Laguna del Diamante"
+},
+"casa-natal-de-sarmiento": {
+"lat": -31.53479,
+"lng": -68.52886,
+"qid": null,
+"src": "photon",
+"label": "Casa Natal de Domingo Faustino Sarmiento"
+},
+"santuario-de-la-difunta-correa": {
+"lat": -31.73443,
+"lng": -67.98271,
+"qid": null,
+"src": "photon",
+"label": "Santuario de la Difunta Correa"
+},
+"dique-cuesta-del-viento": {
+"lat": -30.19277,
+"lng": -69.06285,
+"qid": null,
+"src": "photon",
+"label": "Dique Cuesta del Viento"
+},
+"barreal-blanco": {
+"lat": -31.84219,
+"lng": -69.46293,
+"qid": null,
+"src": "photon",
+"label": "Pampa del Leoncito"
+},
+"villa-de-merlo": {
+"lat": -32.34256,
+"lng": -65.01369,
+"qid": null,
+"src": "photon",
+"label": "Villa de Merlo"
+},
+"potrero-de-los-funes": {
+"lat": -33.21352,
+"lng": -66.22294,
+"qid": null,
+"src": "photon",
+"label": "Potrero de los Funes"
+},
+"plaza-independencia-de-mendoza": {
+"lat": -32.88972,
+"lng": -68.8445,
+"qid": null,
+"src": "photon",
+"label": "Plaza Independencia"
+},
+"uspallata": {
+"lat": -32.5968,
+"lng": -69.33842,
+"qid": null,
+"src": "photon",
+"label": "Uspallata"
+},
+"reserva-natural-villavicencio": {
+"lat": -32.5205,
+"lng": -69.00669,
+"qid": null,
+"src": "photon",
+"label": "Reserva Natural Villavicencio"
+},
+"ruta-del-vino-de-maipu": {
+"lat": -32.97348,
+"lng": -68.78807,
+"qid": null,
+"src": "photon",
+"label": "Museo Nacional del Vino y la vendimia"
+},
+"pozo-de-las-animas": {
+"lat": -35.18963,
+"lng": -70.00165,
+"qid": null,
+"src": "photon",
+"label": "Pozo de las Ánimas"
+},
+"termas-de-pismanta": {
+"lat": -30.28013,
+"lng": -69.22779,
+"qid": null,
+"src": "photon",
+"label": "Termas de Pismanta"
+},
+"valle-fertil": {
+"lat": -30.63548,
+"lng": -67.46709,
+"qid": null,
+"src": "photon",
+"label": "Centro Educativo de Nivel Secundario Valle Fértil"
+},
+"ruta-del-vino-de-san-juan": {
+"lat": -31.61195,
+"lng": -68.52818,
+"qid": null,
+"src": "photon",
+"label": "Estadio San Juan del Bicentenario"
+},
+"mirador-del-sol": {
+"lat": -32.36239,
+"lng": -64.94985,
+"qid": null,
+"src": "photon",
+"label": "Mirador del Sol"
+},
+"la-carolina": {
+"lat": -32.81108,
+"lng": -66.09215,
+"qid": null,
+"src": "photon",
+"label": "La Carolina"
+},
+"ruta-de-los-siete-lagos": {
+"lat": -40.74479,
+"lng": -71.66708,
+"qid": null,
+"src": "photon",
+"label": "Avenida Siete Lagos"
+},
+"volcan-lanin": {
+"lat": -40.13208,
+"lng": -71.22702,
+"qid": null,
+"src": "photon",
+"label": "Volcán Lanín"
+},
+"colonia-suiza": {
+"lat": -41.09544,
+"lng": -71.50976,
+"qid": null,
+"src": "photon",
+"label": "Colonia Suiza"
+},
+"el-bolson": {
+"lat": -41.94516,
+"lng": -71.53265,
+"qid": null,
+"src": "photon",
+"label": "El Bolson Airport"
+},
+"cerro-piltriquitron": {
+"lat": -41.98537,
+"lng": -71.4596,
+"qid": null,
+"src": "photon",
+"label": "Cerro Piltriquitrón"
+},
+"las-grutas": {
+"lat": -40.80427,
+"lng": -65.09221,
+"qid": null,
+"src": "photon",
+"label": "Sol de Las Grutas"
+},
+"villa-la-angostura": {
+"lat": -40.76207,
+"lng": -71.64723,
+"qid": null,
+"src": "photon",
+"label": "Villa La Angostura"
+},
+"san-martin-de-los-andes": {
+"lat": -40.15688,
+"lng": -71.35256,
+"qid": null,
+"src": "photon",
+"label": "San Martín de los Andes"
+},
+"lago-lacar": {
+"lat": -40.16033,
+"lng": -71.36035,
+"qid": null,
+"src": "photon",
+"label": "Balneario Lago Lácar"
+},
+"cerro-chapelco": {
+"lat": -40.21948,
+"lng": -71.36355,
+"qid": null,
+"src": "photon",
+"label": "Acceso al Cerro Chapelco"
+},
+"lago-huechulafquen": {
+"lat": -40.06844,
+"lng": -71.31858,
+"qid": null,
+"src": "photon",
+"label": "Lago Lolog"
+},
+"termas-de-copahue": {
+"lat": -37.81788,
+"lng": -71.09807,
+"qid": null,
+"src": "photon",
+"label": "Termas de Copahue"
+},
+"salto-del-agrio": {
+"lat": -37.88517,
+"lng": -71.07706,
+"qid": null,
+"src": "photon",
+"label": "Cascada del Agrio"
+},
+"museo-ernesto-bachmann": {
+"lat": -39.26062,
+"lng": -68.78382,
+"qid": null,
+"src": "photon",
+"label": "Museo Municipal Ernesto Bachmann"
+},
+"puerto-madryn": {
+"lat": -42.76734,
+"lng": -65.03659,
+"qid": null,
+"src": "photon",
+"label": "Puerto Madryn"
+},
+"playa-el-doradillo": {
+"lat": -42.65508,
+"lng": -64.98696,
+"qid": null,
+"src": "photon",
+"label": "Playa El Doradillo"
+},
+"puerto-piramides": {
+"lat": -42.57187,
+"lng": -64.28248,
+"qid": null,
+"src": "photon",
+"label": "Puerto Pirámides"
+},
+"gaiman": {
+"lat": -43.2915,
+"lng": -65.4983,
+"qid": null,
+"src": "photon",
+"label": "Gaiman"
+},
+"trevelin": {
+"lat": -43.07916,
+"lng": -71.46408,
+"qid": null,
+"src": "photon",
+"label": "Trevelin"
+},
+"lago-mascardi": {
+"lat": -41.3097,
+"lng": -71.59081,
+"qid": null,
+"src": "photon",
+"label": "Mirador Lago Mascardi"
+},
+"ventisquero-negro": {
+"lat": -41.20234,
+"lng": -71.82758,
+"qid": null,
+"src": "photon",
+"label": "Ventisquero Negro"
+},
+"feria-regional-de-el-bolson": {
+"lat": -41.94516,
+"lng": -71.53265,
+"qid": null,
+"src": "photon",
+"label": "El Bolson Airport"
+},
+"cajon-del-azul": {
+"lat": -41.85649,
+"lng": -71.5892,
+"qid": null,
+"src": "photon",
+"label": "Sendero Cajón del Azul - Warton"
+},
+"villa-pehuenia": {
+"lat": -38.88131,
+"lng": -71.174,
+"qid": null,
+"src": "photon",
+"label": "Villa Pehuenia"
+},
+"caviahue": {
+"lat": -37.86913,
+"lng": -71.05043,
+"qid": null,
+"src": "photon",
+"label": "Costanera de Caviahue"
+},
+"bodega-del-fin-del-mundo": {
+"lat": -38.5565,
+"lng": -68.3839,
+"qid": null,
+"src": "photon",
+"label": "Bodega del Fin del Mundo"
+},
+"lago-futalaufquen": {
+"lat": -42.93971,
+"lng": -71.24571,
+"qid": null,
+"src": "photon",
+"label": "Lago FUTALAUFQUEN"
+},
+"alerzal-milenario": {
+"lat": -41.97216,
+"lng": -71.74175,
+"qid": null,
+"src": "photon",
+"label": "Alerzal milenario"
+},
+"cabana-de-butch-cassidy": {
+"lat": -42.43963,
+"lng": -71.42555,
+"qid": null,
+"src": "photon",
+"label": "Butch Cassidy House"
+},
+"rada-tilly": {
+"lat": -45.92385,
+"lng": -67.55578,
+"qid": null,
+"src": "photon",
+"label": "Rada Tilly"
+},
+"cerro-torre": {
+"lat": -49.33224,
+"lng": -72.8822,
+"qid": null,
+"src": "photon",
+"label": "Cabañas Cerro Torre"
+},
+"el-chalten": {
+"lat": -49.33385,
+"lng": -72.88142,
+"qid": null,
+"src": "photon",
+"label": "Usina y Planta Cloacal El Chalten"
+},
+"lago-del-desierto": {
+"lat": -49.33243,
+"lng": -72.8883,
+"qid": null,
+"src": "photon",
+"label": "Lago del Desierto"
+},
+"lago-argentino": {
+"lat": -50.34428,
+"lng": -72.27834,
+"qid": null,
+"src": "photon",
+"label": "Lago Argentino"
+},
+"chorrillo-del-salto": {
+"lat": -49.29983,
+"lng": -72.90359,
+"qid": null,
+"src": "photon",
+"label": "Chorrillo del Salto"
+},
+"glaciarium": {
+"lat": -50.3366,
+"lng": -72.33983,
+"qid": null,
+"src": "photon",
+"label": "Glaciarium"
+},
+"estancia-cristina": {
+"lat": -50.33814,
+"lng": -72.26175,
+"qid": null,
+"src": "photon",
+"label": "Estancia El Tranquilo"
+},
+"patagonia-national-park": {
+"lat": -46.54868,
+"lng": -71.63147,
+"qid": null,
+"src": "photon",
+"label": "Centro de Atención - Red Universidad Nacional de la Patagoni"
+},
+"los-antiguos": {
+"lat": -46.55032,
+"lng": -71.6268,
+"qid": null,
+"src": "photon",
+"label": "Los Antiguos"
+},
+"ria-deseado": {
+"lat": -47.7977,
+"lng": -66.0773,
+"qid": null,
+"src": "photon",
+"label": "Reserva Natural Provincial Ría de Puerto Deseado"
+},
+"isla-pinguino": {
+"lat": -48.09303,
+"lng": -65.8177,
+"qid": null,
+"src": "photon",
+"label": "Parque Interjurisdiccional Marino Isla Pingüino"
+},
+"bahia-lapataia": {
+"lat": -54.85527,
+"lng": -68.57675,
+"qid": null,
+"src": "photon",
+"label": "Bahía Lapataia"
+},
+"ushuaia-fin-del-mundo-sign": {
+"lat": -54.80738,
+"lng": -68.30257,
+"qid": null,
+"src": "photon",
+"label": "End of the world sign"
+},
+"estancia-harberton": {
+"lat": -54.87776,
+"lng": -67.32939,
+"qid": null,
+"src": "photon",
+"label": "Estancia Harberton"
+},
+"isla-martillo": {
+"lat": -54.90626,
+"lng": -67.38708,
+"qid": null,
+"src": "photon",
+"label": "Isla Martillo"
+},
+"lago-escondido": {
+"lat": -54.65603,
+"lng": -67.80356,
+"qid": null,
+"src": "photon",
+"label": "Lago Escondido"
+},
+"lago-fagnano": {
+"lat": -54.52846,
+"lng": -67.23077,
+"qid": null,
+"src": "photon",
+"label": "Lago Fagnano"
+},
+"puerto-almanza": {
+"lat": -54.87096,
+"lng": -67.56146,
+"qid": null,
+"src": "photon",
+"label": "Puerto Almanza"
+},
+"panaderia-la-union": {
+"lat": -54.50997,
+"lng": -67.19769,
+"qid": null,
+"src": "photon",
+"label": "Panadería La Unión"
+},
+"desdemona-shipwreck": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jesuit-block": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"estancia-jesuitica-de-alta-gracia": {
+"lat": -31.65768,
+"lng": -64.43501,
+"qid": null,
+"src": "photon",
+"label": "Estancia Jesuitica Alta Gracia"
+},
+"cabildo-de-cordoba": {
+"lat": -31.48705,
+"lng": -64.23515,
+"qid": null,
+"src": "photon",
+"label": "Cabildo"
+},
+"villa-general-belgrano": {
+"lat": -31.97649,
+"lng": -64.55902,
+"qid": null,
+"src": "photon",
+"label": "Villa General Belgrano"
+},
+"oktoberfest-argentina": {
+"lat": -31.97678,
+"lng": -64.5579,
+"qid": null,
+"src": "photon",
+"label": "Oktoberfest Argentina"
+},
+"la-cumbrecita": {
+"lat": -31.90049,
+"lng": -64.77293,
+"qid": null,
+"src": "photon",
+"label": "La Cumbrecita"
+},
+"cerro-champaqui": {
+"lat": -32.43325,
+"lng": -63.24007,
+"qid": null,
+"src": "photon",
+"label": "Cerro Champaquí"
+},
+"cerro-uritorco": {
+"lat": -30.84526,
+"lng": -64.47702,
+"qid": null,
+"src": "photon",
+"label": "Cerro Uritorco"
+},
+"reloj-cu-cu": {
+"lat": -31.4153,
+"lng": -64.50308,
+"qid": null,
+"src": "photon",
+"label": "Reloj Cucú"
+},
+"festival-nacional-de-folklore-de-cosquin": {
+"lat": -31.23863,
+"lng": -64.46396,
+"qid": null,
+"src": "photon",
+"label": "Plaza Nacional de Folklore Próspero Molina"
+},
+"estancia-jesuitica-de-jesus-maria": {
+"lat": -30.96988,
+"lng": -64.0966,
+"qid": null,
+"src": "photon",
+"label": "Estancia Jesuítica Jesús Maria"
+},
+"estancia-santa-catalina": {
+"lat": -30.86914,
+"lng": -64.23327,
+"qid": null,
+"src": "photon",
+"label": "Estancia Jesuitica Santa Catalina"
+},
+"cerro-colorado": {
+"lat": -30.09707,
+"lng": -63.9323,
+"qid": null,
+"src": "photon",
+"label": "Cerro Colorado"
+},
+"laguna-mar-chiquita": {
+"lat": -30.39212,
+"lng": -62.81884,
+"qid": null,
+"src": "photon",
+"label": "Reserva Bañados del Río Dulce y Laguna Mar Chiquita"
+},
+"mina-clavero": {
+"lat": -31.72095,
+"lng": -65.00388,
+"qid": null,
+"src": "photon",
+"label": "Mina Clavero"
+},
+"museo-rocsen": {
+"lat": -31.79931,
+"lng": -64.95655,
+"qid": null,
+"src": "photon",
+"label": "Museo Rocsen"
+},
+"villa-cura-brochero": {
+"lat": -31.70598,
+"lng": -65.01852,
+"qid": null,
+"src": "photon",
+"label": "Villa Cura Brochero"
+},
+"camino-de-las-altas-cumbres": {
+"lat": -31.45087,
+"lng": -64.16027,
+"qid": null,
+"src": "photon",
+"label": "Plaza de Altas Cumbres"
+},
+"barrio-guemes": {
+"lat": -31.39931,
+"lng": -64.27168,
+"qid": null,
+"src": "photon",
+"label": "General Güemes"
+},
+"capilla-del-monte": {
+"lat": -30.85721,
+"lng": -64.52632,
+"qid": null,
+"src": "photon",
+"label": "Capilla del Monte"
+},
+"ongamira": {
+"lat": -30.77439,
+"lng": -64.40537,
+"qid": null,
+"src": "photon",
+"label": "Ongamira"
+},
+"lago-san-roque": {
+"lat": -31.39142,
+"lng": -64.45882,
+"qid": null,
+"src": "photon",
+"label": "Costas del Lago San Roque"
+},
+"hotel-eden": {
+"lat": -31.09209,
+"lng": -64.46885,
+"qid": null,
+"src": "photon",
+"label": "Parques del Hotel Eden"
+},
+"los-gigantes": {
+"lat": -31.3731,
+"lng": -64.56985,
+"qid": null,
+"src": "photon",
+"label": "Los Gigantes"
+},
+"festival-de-doma-y-folklore": {
+"lat": -27.65177,
+"lng": -65.44074,
+"qid": null,
+"src": "photon",
+"label": "Sede del Festival de Doma y Folklore \"Graneros canta al País"
+},
+"estancia-la-candelaria": {
+"lat": -31.09838,
+"lng": -64.85493,
+"qid": null,
+"src": "photon",
+"label": "Estancia Jesuítica La Candelaria"
+},
+"san-marcos-sierras": {
+"lat": -30.78308,
+"lng": -64.63613,
+"qid": null,
+"src": "photon",
+"label": "San Marcos Sierras"
+}
+}

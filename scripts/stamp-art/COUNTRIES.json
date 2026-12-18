@@ -21,7 +21,7 @@
   "stampable_today": 91,
   "to_promote": 61,
   "to_insert": 232,
-  "pinned": 0
+  "pinned": 225
  },
  "AT": {
   "country": "Austria",
@@ -33,7 +33,7 @@
   "stampable_today": 135,
   "to_promote": 14,
   "to_insert": 194,
-  "pinned": 149
+  "pinned": 153
  },
  "AU": {
   "country": "Australia",
@@ -81,7 +81,7 @@
   "stampable_today": 106,
   "to_promote": 28,
   "to_insert": 199,
-  "pinned": 159
+  "pinned": 163
  },
  "DE": {
   "country": "Germany",
@@ -179,6 +179,18 @@
   "to_insert": 276,
   "pinned": 240
  },
+ "IE": {
+  "country": "Ireland",
+  "folder": "ireland",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 308,
+  "to_draw": 303,
+  "stampable_today": 103,
+  "to_promote": 49,
+  "to_insert": 151,
+  "pinned": 147
+ },
  "IN": {
   "country": "India",
   "folder": "india",
@@ -237,7 +249,7 @@
   "stampable_today": 62,
   "to_promote": 17,
   "to_insert": 211,
-  "pinned": 173
+  "pinned": 179
  },
  "MO": {
   "country": "Macau",
@@ -285,7 +297,7 @@
   "stampable_today": 122,
   "to_promote": 17,
   "to_insert": 150,
-  "pinned": 136
+  "pinned": 144
  },
  "NZ": {
   "country": "New Zealand",
@@ -297,7 +309,7 @@
   "stampable_today": 71,
   "to_promote": 62,
   "to_insert": 197,
-  "pinned": 188
+  "pinned": 197
  },
  "PE": {
   "country": "Peru",
@@ -309,7 +321,19 @@
   "stampable_today": 63,
   "to_promote": 39,
   "to_insert": 219,
-  "pinned": 197
+  "pinned": 204
+ },
+ "PL": {
+  "country": "Poland",
+  "folder": "poland",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 340,
+  "to_draw": 335,
+  "stampable_today": 193,
+  "to_promote": 36,
+  "to_insert": 106,
+  "pinned": 0
  },
  "PT": {
   "country": "Portugal",
@@ -333,7 +357,7 @@
   "stampable_today": 32,
   "to_promote": 38,
   "to_insert": 197,
-  "pinned": 0
+  "pinned": 160
  },
  "SG": {
   "country": "Singapore",

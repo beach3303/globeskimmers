@@ -1,0 +1,1172 @@
+{
+"boulevard-riyadh-city": {
+"lat": 24.76842,
+"lng": 46.60447,
+"qid": null,
+"src": "photon",
+"label": "Boulevard Riyadh City"
+},
+"al-faisaliah-tower": {
+"lat": 24.68938,
+"lng": 46.68559,
+"qid": null,
+"src": "photon",
+"label": "Al Faisaliah Mall"
+},
+"al-bujairi-terrace": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"souq-al-zal": {
+"lat": 23.614,
+"lng": 46.5657,
+"qid": null,
+"src": "photon",
+"label": "old souq in Al-Mafijr"
+},
+"al-rajhi-grand-mosque": {
+"lat": 24.68024,
+"lng": 46.77948,
+"qid": null,
+"src": "photon",
+"label": "Al Rajhi Grand Mosque"
+},
+"kafd": {
+"lat": 24.7657,
+"lng": 46.64071,
+"qid": null,
+"src": "photon",
+"label": "KAFD"
+},
+"king-abdulaziz-historical-center": {
+"lat": 24.64716,
+"lng": 46.70987,
+"qid": null,
+"src": "photon",
+"label": "King Abdulaziz Historical Center Park"
+},
+"wadi-hanifah": {
+"lat": 24.45,
+"lng": 46.81667,
+"qid": null,
+"src": "photon",
+"label": "Wadi Hanifah"
+},
+"red-sand-dunes": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"al-thumamah-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"rawdat-khuraim": {
+"lat": 25.389,
+"lng": 47.2937,
+"qid": "Q12213899",
+"src": "wikidata",
+"label": ""
+},
+"ushaiqer-heritage-village": {
+"lat": 16.6691,
+"lng": 42.14857,
+"qid": null,
+"src": "photon",
+"label": "Al Qesar Heritage Village"
+},
+"riyadh-season": {
+"lat": 24.78344,
+"lng": 46.70584,
+"qid": null,
+"src": "photon",
+"label": "The Only Season Spa"
+},
+"jabal-tuwaiq": {
+"lat": 19.75479,
+"lng": 45.16929,
+"qid": null,
+"src": "photon",
+"label": "Al-Faw, piedmont of Jabal Tuwaiq"
+},
+"imam-turki-bin-abdullah-grand-mosque": {
+"lat": 24.63079,
+"lng": 46.71069,
+"qid": null,
+"src": "photon",
+"label": "Imam turki Bin Abdullah Grand Mosque"
+},
+"king-khalid-grand-mosque": {
+"lat": 24.70103,
+"lng": 46.65251,
+"qid": null,
+"src": "photon",
+"label": "King Khalid Grand Mosque"
+},
+"qasr-al-hukm-district": {
+"lat": 24.7431,
+"lng": 46.63502,
+"qid": null,
+"src": "photon",
+"label": "Al Qasr Valley"
+},
+"wadi-namar": {
+"lat": 24.59956,
+"lng": 46.5382,
+"qid": null,
+"src": "photon",
+"label": "Wadi Laban"
+},
+"riyadh-zoo": {
+"lat": 24.67677,
+"lng": 46.73736,
+"qid": null,
+"src": "photon",
+"label": "Malaz Zoo"
+},
+"king-fahd-national-library": {
+"lat": 24.6862,
+"lng": 46.68787,
+"qid": null,
+"src": "photon",
+"label": "King Fahad Library Park"
+},
+"riyadh-tv-tower": {
+"lat": 24.64322,
+"lng": 46.69601,
+"qid": null,
+"src": "photon",
+"label": "Riyadh TV Tower"
+},
+"riyadh-water-tower": {
+"lat": 24.64513,
+"lng": 46.71227,
+"qid": null,
+"src": "photon",
+"label": "Riyadh Water Tower"
+},
+"tuwaiq-palace": {
+"lat": 24.6888,
+"lng": 46.61965,
+"qid": null,
+"src": "photon",
+"label": "Tuwaiq Palace"
+},
+"diplomatic-quarter": {
+"lat": 24.68311,
+"lng": 46.63121,
+"qid": null,
+"src": "photon",
+"label": "Vivienda Hotel Villas, Diplomatic Quarters"
+},
+"tahlia-street": {
+"lat": 24.69422,
+"lng": 46.67943,
+"qid": null,
+"src": "photon",
+"label": "TOPKAPI Tahlia"
+},
+"boulevard-world": {
+"lat": 24.77665,
+"lng": 46.60037,
+"qid": null,
+"src": "photon",
+"label": "Boulevard World"
+},
+"al-hokair-land": {
+"lat": 24.72369,
+"lng": 46.64749,
+"qid": null,
+"src": "photon",
+"label": "Common land"
+},
+"jax-district": {
+"lat": 24.733,
+"lng": 46.57338,
+"qid": null,
+"src": "photon",
+"label": "At-Turaif District in ad-Dir'iyah"
+},
+"wadi-laban-bridge": {
+"lat": 24.61438,
+"lng": 46.56778,
+"qid": null,
+"src": "photon",
+"label": "Wadi Laban"
+},
+"riyadh-camel-market": {
+"lat": 23.51774,
+"lng": 46.86844,
+"qid": null,
+"src": "photon",
+"label": "Nawader Najd Camel Market"
+},
+"ain-heet-cave": {
+"lat": 24.48616,
+"lng": 46.99715,
+"qid": null,
+"src": "photon",
+"label": "Heet Cave"
+},
+"layla-lakes": {
+"lat": 21.5785,
+"lng": 49.61458,
+"qid": null,
+"src": "photon",
+"label": "Marbakh Abu Layla"
+},
+"rawdat-al-tanhat": {
+"lat": 24.81917,
+"lng": 46.85278,
+"qid": null,
+"src": "photon",
+"label": "Al Janadiriyah"
+},
+"al-ghat-heritage-village": {
+"lat": 16.6691,
+"lng": 42.14857,
+"qid": null,
+"src": "photon",
+"label": "Al Qesar Heritage Village"
+},
+"shaqra-old-town": {
+"lat": 25.248,
+"lng": 45.25486,
+"qid": null,
+"src": "photon",
+"label": "shaqra municipality-old building"
+},
+"thadiq-national-park": {
+"lat": 25.27929,
+"lng": 45.85973,
+"qid": null,
+"src": "photon",
+"label": "King Fahad Public Park"
+},
+"masjid-aisha": {
+"lat": 21.46771,
+"lng": 39.80137,
+"qid": null,
+"src": "osm",
+"label": "مسجد أم المؤمنين السيدة عائشة, طريق المدينة المنورة, التنعيم, محافظة مكة المكرمة"
+},
+"hira-cultural-district": {
+"lat": 21.45685,
+"lng": 39.86845,
+"qid": null,
+"src": "photon",
+"label": "Hira Cultural District"
+},
+"masjid-al-jiranah": {
+"lat": 21.56818,
+"lng": 39.95114,
+"qid": null,
+"src": "photon",
+"label": "Masjid Ji'ranah"
+},
+"al-hudaybiyah": {
+"lat": 21.39681,
+"lng": 39.65304,
+"qid": null,
+"src": "photon",
+"label": "Al Hudaybiyah"
+},
+"masjid-al-khayf": {
+"lat": 21.6912,
+"lng": 39.73678,
+"qid": null,
+"src": "photon",
+"label": "Al Khayf"
+},
+"masjid-al-jinn": {
+"lat": 21.43345,
+"lng": 39.82897,
+"qid": null,
+"src": "photon",
+"label": "Masjid al Jinn"
+},
+"masjid-al-bayah": {
+"lat": 21.42472,
+"lng": 39.86749,
+"qid": null,
+"src": "photon",
+"label": "Bay'ah Mosque"
+},
+"jeddah-corniche": {
+"lat": 21.62618,
+"lng": 39.10477,
+"qid": null,
+"src": "photon",
+"label": "Jeddah Corniche Circuit"
+},
+"al-rahma-floating-mosque": {
+"lat": 21.64871,
+"lng": 39.10083,
+"qid": null,
+"src": "photon",
+"label": "Al Rahma Mosque"
+},
+"al-shafii-mosque": {
+"lat": 21.5219,
+"lng": 39.23677,
+"qid": null,
+"src": "photon",
+"label": "Imam Al-Shafi'i Grand Mosque"
+},
+"bab-makkah": {
+"lat": 21.38355,
+"lng": 39.44833,
+"qid": null,
+"src": "photon",
+"label": "Jeddah-Makkah Expressway"
+},
+"jeddah-sculpture-museum": {
+"lat": 21.47339,
+"lng": 39.20635,
+"qid": null,
+"src": "photon",
+"label": "Jeddah Regional Museum of Archaeology and Ethnography"
+},
+"fakieh-aquarium": {
+"lat": 21.57229,
+"lng": 39.10937,
+"qid": null,
+"src": "photon",
+"label": "Fakieh Aquarium"
+},
+"jeddah-flagpole": {
+"lat": 21.55044,
+"lng": 39.17424,
+"qid": null,
+"src": "photon",
+"label": "Jeddah"
+},
+"hayy-jameel": {
+"lat": 21.54922,
+"lng": 39.15342,
+"qid": null,
+"src": "photon",
+"label": "jameel square"
+},
+"khuzam-palace-museum": {
+"lat": 21.47541,
+"lng": 39.20857,
+"qid": null,
+"src": "photon",
+"label": "Khuzam Palace"
+},
+"al-matbouli-house-museum": {
+"lat": 21.48499,
+"lng": 39.18884,
+"qid": null,
+"src": "photon",
+"label": "Matbouli House Museum"
+},
+"sharbatly-house": {
+"lat": 21.48905,
+"lng": 39.18713,
+"qid": null,
+"src": "photon",
+"label": "Sharbatly House"
+},
+"al-mimar-mosque": {
+"lat": 21.48434,
+"lng": 39.1867,
+"qid": null,
+"src": "photon",
+"label": "Al Maamar Mosque"
+},
+"bicycle-square": {
+"lat": 21.56796,
+"lng": 39.18345,
+"qid": null,
+"src": "photon",
+"label": "Bicycle roundabout"
+},
+"jeddah-fish-market": {
+"lat": 21.48896,
+"lng": 39.17284,
+"qid": null,
+"src": "photon",
+"label": "Fish market"
+},
+"obhur-creek": {
+"lat": 21.77285,
+"lng": 39.13108,
+"qid": null,
+"src": "photon",
+"label": "Diyar Obhur Residence"
+},
+"ain-al-harrah-hot-spring": {
+"lat": 17.03598,
+"lng": 42.98856,
+"qid": null,
+"src": "photon",
+"label": "Hot spring"
+},
+"umm-al-qamari-island": {
+"lat": 18.27458,
+"lng": 40.73347,
+"qid": null,
+"src": "photon",
+"label": "Al Umm"
+},
+"al-hada-mountain-road": {
+"lat": 21.33666,
+"lng": 39.9464,
+"qid": null,
+"src": "photon",
+"label": "Taif Road Al Hada"
+},
+"shubra-palace": {
+"lat": 21.2859,
+"lng": 40.41508,
+"qid": null,
+"src": "photon",
+"label": "Shubra Palace"
+},
+"al-wahbah-crater": {
+"lat": 22.9011,
+"lng": 41.1394,
+"qid": null,
+"src": "photon",
+"label": "Al-Wahbah crater"
+},
+"abdullah-ibn-abbas-mosque": {
+"lat": 21.27035,
+"lng": 40.40846,
+"qid": null,
+"src": "photon",
+"label": "Abdullah Ibn Abbas Mosque"
+},
+"jabal-daka": {
+"lat": 21.09367,
+"lng": 40.28731,
+"qid": null,
+"src": "photon",
+"label": "Jabal Dakah"
+},
+"seven-mosques": {
+"lat": 24.47721,
+"lng": 39.59497,
+"qid": null,
+"src": "photon",
+"label": "The Seven Mosques"
+},
+"wadi-al-baida": {
+"lat": 24.54275,
+"lng": 39.58597,
+"qid": null,
+"src": "photon",
+"label": "Wadi al Hamd"
+},
+"madinah-dates-market": {
+"lat": 24.46376,
+"lng": 39.60813,
+"qid": null,
+"src": "photon",
+"label": "Dates Market Madinah"
+},
+"khaybar-oasis-al-qamus-fort": {
+"lat": 25.73073,
+"lng": 39.26789,
+"qid": null,
+"src": "photon",
+"label": "Qamus Fort"
+},
+"quba-walkway": {
+"lat": 24.43942,
+"lng": 39.61746,
+"qid": null,
+"src": "photon",
+"label": "QUBA Mosque"
+},
+"masjid-al-ijabah": {
+"lat": 24.47195,
+"lng": 39.61847,
+"qid": null,
+"src": "photon",
+"label": "Masjid Al Ijabah"
+},
+"king-fahd-glorious-quran-printing-complex": {
+"lat": 24.51595,
+"lng": 39.54138,
+"qid": null,
+"src": "photon",
+"label": "King Fahd Glorious Quran Printing Complex"
+},
+"wadi-al-aqiq": {
+"lat": 24.54275,
+"lng": 39.58597,
+"qid": null,
+"src": "photon",
+"label": "Wadi al Hamd"
+},
+"harrat-khaybar": {
+"lat": 24.98325,
+"lng": 39.64298,
+"qid": null,
+"src": "photon",
+"label": "Jabal al Abyad"
+},
+"yanbu-historic-town": {
+"lat": 24.08902,
+"lng": 38.06871,
+"qid": null,
+"src": "photon",
+"label": "Yanbu`"
+},
+"yanbu-corniche": {
+"lat": 24.08902,
+"lng": 38.06871,
+"qid": null,
+"src": "photon",
+"label": "Yanbu`"
+},
+"yanbu-lake-park": {
+"lat": 24.00855,
+"lng": 38.23079,
+"qid": null,
+"src": "photon",
+"label": "Yanbu lake park"
+},
+"yanbu-al-nakhl-oasis": {
+"lat": 24.32803,
+"lng": 38.42855,
+"qid": null,
+"src": "photon",
+"label": "Yanbu Al-Nakhl"
+},
+"alula-oasis": {
+"lat": 26.62696,
+"lng": 37.91683,
+"qid": null,
+"src": "photon",
+"label": "Oasis heritage trail"
+},
+"sharaan-nature-reserve": {
+"lat": 26.8663,
+"lng": 38.24419,
+"qid": null,
+"src": "photon",
+"label": "Sharaan Nature Reserve"
+},
+"al-jadidah-arts-district": {
+"lat": 24.61204,
+"lng": 46.72033,
+"qid": null,
+"src": "photon",
+"label": "Manfuhah al Jadidah"
+},
+"wadi-ashar": {
+"lat": 25.5902,
+"lng": 45.83079,
+"qid": null,
+"src": "photon",
+"label": "وادي ابا المياه"
+},
+"tabuk-castle": {
+"lat": 28.38248,
+"lng": 36.55659,
+"qid": null,
+"src": "photon",
+"label": "Tabuk Castle"
+},
+"al-tawbah-mosque": {
+"lat": 28.38402,
+"lng": 36.55766,
+"qid": null,
+"src": "photon",
+"label": "Al Tawbah Mosque"
+},
+"wadi-disah": {
+"lat": 27.63284,
+"lng": 36.52817,
+"qid": null,
+"src": "photon",
+"label": "Wadi Disah Nabataean Petroglyphs"
+},
+"jabal-al-lawz": {
+"lat": 28.6547,
+"lng": 35.30523,
+"qid": null,
+"src": "photon",
+"label": "Jabal al Lawz"
+},
+"umluj-red-sea-islands": {
+"lat": 25.38004,
+"lng": 37.3328,
+"qid": null,
+"src": "photon",
+"label": "Six Senses Southern Dunes, The Red Sea"
+},
+"maghaer-shuaib": {
+"lat": 28.48,
+"lng": 35.01139,
+"qid": null,
+"src": "photon",
+"label": "مغائر شعيب"
+},
+"wadi-tayyib-al-ism": {
+"lat": 26.36031,
+"lng": 37.35512,
+"qid": null,
+"src": "photon",
+"label": "Tayyib al Ism"
+},
+"tabuk-hejaz-railway-station": {
+"lat": 26.80712,
+"lng": 37.94717,
+"qid": null,
+"src": "photon",
+"label": "Al-Hajar Station (Madain Saleh) - Hejaz Railway"
+},
+"al-wajh-old-town": {
+"lat": 26.62558,
+"lng": 37.91479,
+"qid": null,
+"src": "photon",
+"label": "Al Ula Old town"
+},
+"al-azlam-castle": {
+"lat": 27.68213,
+"lng": 35.47607,
+"qid": null,
+"src": "photon",
+"label": "Al-Muwaylih Castle"
+},
+"catalina-seaplane-wreck": {
+"lat": 28.09074,
+"lng": 34.60857,
+"qid": null,
+"src": "photon",
+"label": "Catalina Flying Boat PBY-5A N5593V"
+},
+"al-shaq-canyon": {
+"lat": 29.15789,
+"lng": 37.21132,
+"qid": null,
+"src": "photon",
+"label": "SHAʻĪB UMM AL LUQĀʼ"
+},
+"hisma-desert": {
+"lat": 28.77174,
+"lng": 35.84647,
+"qid": null,
+"src": "photon",
+"label": "Hisma"
+},
+"al-ahsa-oasis": {
+"lat": 25.35397,
+"lng": 49.59923,
+"qid": null,
+"src": "photon",
+"label": "Oasis"
+},
+"king-fahd-causeway": {
+"lat": 26.22124,
+"lng": 50.21281,
+"qid": null,
+"src": "photon",
+"label": "Hilton Al Khobar King Fahd Causeway"
+},
+"qasr-ibrahim": {
+"lat": 25.37888,
+"lng": 49.58676,
+"qid": null,
+"src": "osm",
+"label": "قصر إبراهيم, شارع أبو ريالين, حي وسط الهفوف التاريخي, الهفوف, محافظة الأحساء, ال"
+},
+"jabal-al-qarah": {
+"lat": 25.41963,
+"lng": 49.68184,
+"qid": null,
+"src": "photon",
+"label": "Al Qarah"
+},
+"jawatha-mosque": {
+"lat": 25.46981,
+"lng": 49.67847,
+"qid": null,
+"src": "photon",
+"label": "Jawatha mosque"
+},
+"al-asfar-lake": {
+"lat": 25.54569,
+"lng": 49.7889,
+"qid": null,
+"src": "photon",
+"label": "Al-Asfar Lake"
+},
+"al-khobar-corniche": {
+"lat": 26.30537,
+"lng": 50.22365,
+"qid": null,
+"src": "photon",
+"label": "Centro Corniche Al Khobar by Rotana"
+},
+"half-moon-bay": {
+"lat": 26.03934,
+"lng": 49.99392,
+"qid": null,
+"src": "photon",
+"label": "Radisson Blu Resort, Al Khobar Half Moon Bay"
+},
+"khobar-water-tower": {
+"lat": 26.30778,
+"lng": 50.23189,
+"qid": null,
+"src": "photon",
+"label": "Khobar Water Tower"
+},
+"al-uqair-port": {
+"lat": 25.94224,
+"lng": 49.71043,
+"qid": null,
+"src": "photon",
+"label": "Abqaiq to Al.Uqair"
+},
+"dammam-heritage-village": {
+"lat": 16.6691,
+"lng": 42.14857,
+"qid": null,
+"src": "photon",
+"label": "Al Qesar Heritage Village"
+},
+"dammam-regional-museum": {
+"lat": 21.47339,
+"lng": 39.20635,
+"qid": null,
+"src": "photon",
+"label": "Jeddah Regional Museum of Archaeology and Ethnography"
+},
+"scitech-technology-center": {
+"lat": 26.31917,
+"lng": 50.22799,
+"qid": null,
+"src": "photon",
+"label": "Sultan Bin Abdulaziz Science and Technology Center"
+},
+"saudi-aramco-energy-exhibit": {
+"lat": 26.33447,
+"lng": 50.12269,
+"qid": null,
+"src": "photon",
+"label": "Saudi Aramco Exhibit"
+},
+"ain-najm-hot-spring": {
+"lat": 25.39127,
+"lng": 49.56093,
+"qid": null,
+"src": "photon",
+"label": "Ain Najm Street"
+},
+"umm-sabah-springs": {
+"lat": 27.10995,
+"lng": 48.22295,
+"qid": null,
+"src": "photon",
+"label": "Jabal Umm Sab`ah"
+},
+"al-ahsa-national-park": {
+"lat": 25.44961,
+"lng": 49.51939,
+"qid": null,
+"src": "photon",
+"label": "Al Ahsa National Guard Housing Estate"
+},
+"al-ahsa-regional-museum": {
+"lat": 21.47339,
+"lng": 39.20635,
+"qid": null,
+"src": "photon",
+"label": "Jeddah Regional Museum of Archaeology and Ethnography"
+},
+"rijal-almaa-heritage-village": {
+"lat": 18.21246,
+"lng": 42.27342,
+"qid": null,
+"src": "photon",
+"label": "Rijal Almaa Heritage Village"
+},
+"jabal-sawda": {
+"lat": 22.33784,
+"lng": 40.67506,
+"qid": null,
+"src": "photon",
+"label": "Jabal al Ablah as Sawda'"
+},
+"abha-high-city": {
+"lat": 18.21616,
+"lng": 42.4978,
+"qid": null,
+"src": "photon",
+"label": "Abha private hospital (1,877 patient )"
+},
+"al-muftaha-village": {
+"lat": 18.21314,
+"lng": 42.49556,
+"qid": null,
+"src": "photon",
+"label": "Al Muftaha Art Village"
+},
+"shada-palace": {
+"lat": 18.21659,
+"lng": 42.501,
+"qid": null,
+"src": "photon",
+"label": "Shada Archaeological Palace"
+},
+"asir-national-park": {
+"lat": 18.25856,
+"lng": 42.49209,
+"qid": null,
+"src": "photon",
+"label": "Samaa Abha Park"
+},
+"abha-dam-lake": {
+"lat": 18.24166,
+"lng": 42.65377,
+"qid": null,
+"src": "photon",
+"label": "Abha International Airport"
+},
+"abha-art-street": {
+"lat": 18.21643,
+"lng": 42.50436,
+"qid": null,
+"src": "photon",
+"label": "Abha"
+},
+"abha-tuesday-market": {
+"lat": 18.21474,
+"lng": 42.4967,
+"qid": null,
+"src": "photon",
+"label": "Tuesday Market"
+},
+"shamsan-castle": {
+"lat": 18.2252,
+"lng": 42.50362,
+"qid": null,
+"src": "photon",
+"label": "Shamsan Historical Castle"
+},
+"al-basta-heritage-district": {
+"lat": 24.79845,
+"lng": 46.63116,
+"qid": null,
+"src": "photon",
+"label": "Saud Al Babtain Center for Heritage and Culture"
+},
+"abu-khayal-park": {
+"lat": 18.25856,
+"lng": 42.49209,
+"qid": null,
+"src": "photon",
+"label": "Samaa Abha Park"
+},
+"al-sahab-park": {
+"lat": 20.07273,
+"lng": 41.4342,
+"qid": null,
+"src": "photon",
+"label": "Al Sahab"
+},
+"al-dalaghan-park": {
+"lat": 24.7292,
+"lng": 46.62377,
+"qid": null,
+"src": "photon",
+"label": "Al-Awwal Park"
+},
+"tanomah-waterfalls": {
+"lat": 26.8512,
+"lng": 44.16747,
+"qid": null,
+"src": "photon",
+"label": "Tanomah Heritage Village"
+},
+"al-namas-highlands": {
+"lat": 24.6175,
+"lng": 46.54768,
+"qid": null,
+"src": "photon",
+"label": "Al Namas"
+},
+"dhahran-al-janoub-heritage-village": {
+"lat": 17.66179,
+"lng": 43.51943,
+"qid": null,
+"src": "photon",
+"label": "Dhahran Al Janub"
+},
+"farasan-islands": {
+"lat": 16.76717,
+"lng": 41.94563,
+"qid": null,
+"src": "photon",
+"label": "Farasan Islands"
+},
+"jabal-fayfa": {
+"lat": 17.2635,
+"lng": 43.10903,
+"qid": null,
+"src": "photon",
+"label": "Jabal Fayfa"
+},
+"wadi-lajab": {
+"lat": 17.60959,
+"lng": 42.93943,
+"qid": null,
+"src": "photon",
+"label": "Wadi Lajab"
+},
+"jazan-corniche": {
+"lat": 16.91608,
+"lng": 42.54772,
+"qid": null,
+"src": "photon",
+"label": "North Corniche"
+},
+"al-qassar-heritage-village": {
+"lat": 16.6691,
+"lng": 42.14857,
+"qid": null,
+"src": "photon",
+"label": "Al Qesar Heritage Village"
+},
+"beit-al-rifai": {
+"lat": 16.70514,
+"lng": 42.12235,
+"qid": null,
+"src": "photon",
+"label": "The House of Ahmad Al-Rifai"
+},
+"jabal-al-qahar": {
+"lat": 17.62919,
+"lng": 42.91287,
+"qid": null,
+"src": "photon",
+"label": "Jabal al Qahr"
+},
+"al-ukhdood-archaeological-site": {
+"lat": 17.48094,
+"lng": 44.17753,
+"qid": null,
+"src": "photon",
+"label": "Al Ukhdud Archaeological Site entrance"
+},
+"al-aan-palace": {
+"lat": 17.48025,
+"lng": 44.09598,
+"qid": null,
+"src": "photon",
+"label": "Aan Palace"
+},
+"emarah-palace": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"najran-museum": {
+"lat": 17.54398,
+"lng": 44.22468,
+"qid": null,
+"src": "photon",
+"label": "Najran"
+},
+"najran-dam": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"raum-castle": {
+"lat": 17.46907,
+"lng": 44.08736,
+"qid": null,
+"src": "photon",
+"label": "Qal`at Ra`um"
+},
+"sharurah-sand-dunes": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dhee-ayn-marble-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"raghadan-forest-park": {
+"lat": 20.02172,
+"lng": 41.43448,
+"qid": null,
+"src": "photon",
+"label": "Raghadan Park"
+},
+"shada-al-ala-mountain": {
+"lat": 19.56921,
+"lng": 41.48441,
+"qid": null,
+"src": "photon",
+"label": "Jabal Shada al A`la"
+},
+"al-atawlah-heritage-village": {
+"lat": 16.6691,
+"lng": 42.14857,
+"qid": null,
+"src": "photon",
+"label": "Al Qesar Heritage Village"
+},
+"baljurashi-saturday-souq": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"shuwaymis-rock-art": {
+"lat": 29.7498,
+"lng": 41.77332,
+"qid": null,
+"src": "photon",
+"label": "Sha`ib ash Shuwaymah"
+},
+"al-qishlah-palace": {
+"lat": 24.63125,
+"lng": 46.71333,
+"qid": null,
+"src": "photon",
+"label": "Al Masmak Palace"
+},
+"nafud-al-kabir-desert": {
+"lat": 24.66298,
+"lng": 46.69083,
+"qid": null,
+"src": "photon",
+"label": "Prince Sultan Al Kabir Kindergarden"
+},
+"jabal-aja": {
+"lat": 27.46677,
+"lng": 41.4612,
+"qid": null,
+"src": "photon",
+"label": "Jibal Aja"
+},
+"jabal-salma": {
+"lat": 28.00995,
+"lng": 40.91224,
+"qid": null,
+"src": "photon",
+"label": "Jabal Umm Silman"
+},
+"barzan-palace-ruins": {
+"lat": 27.52534,
+"lng": 41.70504,
+"qid": null,
+"src": "photon",
+"label": "Barzan Palace"
+},
+"faid-historic-site": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"yatib-rock-art": {
+"lat": 27.4787,
+"lng": 41.89266,
+"qid": null,
+"src": "photon",
+"label": "Wadi Yatib"
+},
+"buraidah-dates-market": {
+"lat": 26.32427,
+"lng": 43.9936,
+"qid": null,
+"src": "photon",
+"label": "Alhussainan dates"
+},
+"al-shinanah-tower": {
+"lat": 25.83405,
+"lng": 43.4398,
+"qid": null,
+"src": "photon",
+"label": "Al Shinanah tower"
+},
+"al-bassam-heritage-house": {
+"lat": 25.25424,
+"lng": 45.25402,
+"qid": null,
+"src": "photon",
+"label": "Al-Subai'i House for Heritage"
+},
+"al-musawkaf-market": {
+"lat": 26.11193,
+"lng": 44.02989,
+"qid": null,
+"src": "photon",
+"label": "Onaizah Dates Market"
+},
+"riyadh-al-khabra-heritage-town": {
+"lat": 26.33837,
+"lng": 42.31976,
+"qid": null,
+"src": "photon",
+"label": "Riyadh Al Khabra"
+},
+"buraidah-water-tower": {
+"lat": 26.3535,
+"lng": 43.95589,
+"qid": null,
+"src": "photon",
+"label": "Buraida Tower"
+},
+"al-ghadha-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"zaabal-castle": {
+"lat": 29.9931,
+"lng": 40.2019,
+"qid": null,
+"src": "photon",
+"label": "Zabal Castle"
+},
+"al-dari-quarter": {
+"lat": 24.69439,
+"lng": 46.61914,
+"qid": null,
+"src": "photon",
+"label": "Dar Al Islam St"
+},
+"dumat-al-jandal-lake": {
+"lat": 29.8165,
+"lng": 39.90918,
+"qid": null,
+"src": "photon",
+"label": "Dawmat al Jandal Lake"
+},
+"qasr-kaf": {
+"lat": 31.39675,
+"lng": 37.49958,
+"qid": null,
+"src": "photon",
+"label": "Qasr Kaf"
+},
+"linah-historic-wells": {
+"lat": 28.761,
+"lng": 43.7379,
+"qid": null,
+"src": "photon",
+"label": "King Abdul Aziz’s historic palace"
+},
+"uruq-bani-maarid-reserve": {
+"lat": 19.25484,
+"lng": 45.60995,
+"qid": null,
+"src": "photon",
+"label": "'Uruq Bani Ma'arid"
+}
+}
