@@ -227,6 +227,18 @@
   "to_insert": 191,
   "pinned": 163
  },
+ "NL": {
+  "country": "Netherlands",
+  "folder": "netherlands",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 294,
+  "to_draw": 289,
+  "stampable_today": 122,
+  "to_promote": 17,
+  "to_insert": 150,
+  "pinned": 0
+ },
  "PT": {
   "country": "Portugal",
   "folder": "portugal",
