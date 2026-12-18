@@ -21,7 +21,9 @@ REPO = Path(__file__).resolve().parents[2]; S = REPO / "scripts/stamp-art"; DESK
 DAY = datetime.date.today().isoformat(); TIER = {"W": "World-famous", "N": "National favorite", "R": "Regional favorite"}
 STAMPABLE = {"world", "national", "regional"}; UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/130 Safari/537.36"
 PIN_UA = "place-pins-script/1.0 (small travel-list research; one request a second)"   # the free map services ask robots to say so
-COUNTRY_QID = {"US": "Q30", "IN": "Q668", "JP": "Q17", "PH": "Q928", "CN": "Q148", "TH": "Q869", "KR": "Q884", "VN": "Q881", "FR": "Q142", "ES": "Q29", "MX": "Q96", "AE": "Q878", "BR": "Q155", "IT": "Q38", "GB": "Q145", "DE": "Q183", "ID": "Q252", "MY": "Q833", "SG": "Q334", "TW": "Q865", "TR": "Q43", "GR": "Q41", "PT": "Q45", "CH": "Q39", "AT": "Q40", "NL": "Q55", "EG": "Q79", "MA": "Q1028", "AU": "Q408", "NZ": "Q664", "CA": "Q16", "PE": "Q419", "AR": "Q414"}
+COUNTRY_QID = {"US": "Q30", "IN": "Q668", "JP": "Q17", "PH": "Q928", "CN": "Q148", "TH": "Q869", "KR": "Q884", "VN": "Q881", "FR": "Q142", "ES": "Q29", "MX": "Q96", "AE": "Q878", "BR": "Q155", "IT": "Q38", "GB": "Q145", "DE": "Q183", "ID": "Q252", "MY": "Q833", "SG": "Q334", "TW": "Q865", "TR": "Q43", "GR": "Q41", "PT": "Q45", "CH": "Q39", "AT": "Q40", "NL": "Q55", "EG": "Q79", "MA": "Q1028", "AU": "Q408", "NZ": "Q664", "CA": "Q16", "PE": "Q419", "AR": "Q414", "SA": "Q851", "IE": "Q27", "PL": "Q36", "CZ": "Q213", "HR": "Q224", "HU": "Q28", "IS": "Q189", "NO": "Q20", "SE": "Q34", "DK": "Q35", "FI": "Q33", "BE": "Q31", "KH": "Q424", "NP": "Q837", "LK": "Q854", "MV": "Q826", "ZA": "Q258", "KE": "Q114", "TZ": "Q924", "CO": "Q739", "CL": "Q298", "CU": "Q241", "CR": "Q800", "JM": "Q766", "JO": "Q810", "IL": "Q801", "QA": "Q846", "OM": "Q842"}
+# True bounds (lat_min, lat_max, lng_min, lng_max) where the database's own rows would clip a coast or a far region.
+COUNTRY_BOX = {"SA": (16.3, 32.2, 34.5, 55.7), "AR": (-55.1, -21.7, -73.6, -53.6), "NZ": (-47.4, -34.3, 166.3, 178.6)}
 REGION = {  # area → region, in display order, for countries whose file lists areas without regions
  "IN": [("Delhi", ["Delhi"]), ("North India", ["Uttar Pradesh", "Uttarakhand", "Himachal Pradesh", "Punjab", "Haryana", "Chandigarh", "Jammu and Kashmir", "Ladakh"]),
         ("Rajasthan", ["Rajasthan"]), ("West India", ["Maharashtra", "Gujarat", "Goa", "Madhya Pradesh", "Chhattisgarh", "Daman and Diu", "Dadra and Nagar Haveli"]),
@@ -290,7 +292,7 @@ def pins(folder):
     doc = latest(folder); assert doc, "build first"
     cc, country = doc["cc"], doc["country"]; db = db_rows(folder, cc, country)
     lats = [r["lat"] for r in db if r.get("lat") is not None]; lngs = [r["lng"] for r in db if r.get("lng") is not None]
-    box = (min(lats) - 1.5, max(lats) + 1.5, min(lngs) - 1.5, max(lngs) + 1.5) if lats else None
+    box = COUNTRY_BOX.get(cc) or ((min(lats) - 1.5, max(lats) + 1.5, min(lngs) - 1.5, max(lngs) + 1.5) if lats else None)
     inside = lambda p: not box or (box[0] <= p["lat"] <= box[1] and box[2] <= p["lng"] <= box[3])
     pp = S / folder / "pins.json"; cache = json.load(open(pp)) if pp.exists() else {}
     need = [p for p in doc["places"] if p["status"] == "Not in the database" and not p["drawn"]]
