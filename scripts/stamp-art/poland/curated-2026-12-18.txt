@@ -1,0 +1,351 @@
+## Warsaw and Masovia, the capital
+Old Town Market Square | Warsaw | Masovian | W | heritage
+The Royal Castle (Zamek Królewski) | Warsaw | Masovian | W | castle
+Palace of Culture and Science | Warsaw | Masovian | W | landmark
+Łazienki Park | Warsaw | Masovian | W | park
+Wilanów Palace | Warsaw | Masovian | W | palace
+POLIN Museum of the History of Polish Jews | Warsaw | Masovian | W | museum
+The Warsaw Rising Museum (Warsaw Uprising Museum) | Warsaw | Masovian | W | museum
+Frederic Chopin Monument in Warsaw | Warsaw | Masovian | N | monument
+Royal Route (Krakowskie Przedmieście) | Warsaw | Masovian | N | district
+Copernicus Science Centre | Warsaw | Masovian | N | museum
+Castle Square | Warsaw | Masovian | N | landmark
+Sigismund's Column | Warsaw | Masovian | N | monument
+The Barbican (Warsaw Barbican) | Warsaw | Masovian | N | fortress
+St. John's Cathedral | Warsaw | Masovian | N | church
+Palace on the Isle | Warsaw | Masovian | N | palace
+Ogród Saski (Saxon Garden) | Warsaw | Masovian | N | garden
+Tomb of The Unknown Soldier | Warsaw | Masovian | N | monument
+Piłsudski Square | Warsaw | Masovian | N | landmark
+Pałac Prezydencki (Presidential Palace) | Warsaw | Masovian | N | palace
+Holy Cross Church (Chopin's heart) | Warsaw | Masovian | N | church
+St. Anne's Church (bell-tower view over the Old Town) | Warsaw | Masovian | N | church
+National Museum in Warsaw | Warsaw | Masovian | N | museum
+Fryderyk Chopin Museum | Warsaw | Masovian | N | museum
+Monument to the Ghetto Heroes | Warsaw | Masovian | N | monument
+Umschlagplatz in Warsaw ghetto | Warsaw | Masovian | N | monument
+Warsaw Uprising Monument | Warsaw | Masovian | N | monument
+Nożyk Synagogue | Warsaw | Masovian | N | heritage
+Okopowa Street Jewish Cemetery | Warsaw | Masovian | N | heritage
+Stare Powązki (Old Powązki Cemetery) | Warsaw | Masovian | N | heritage
+Warsaw Citadel | Warsaw | Masovian | N | fortress
+Warsaw Zoo | Warsaw | Masovian | N | zoo
+Teatr Wielki - Polish National Opera | Warsaw | Masovian | N | landmark
+Syrena (Warsaw Mermaid statue) | Warsaw | Masovian | N | monument
+Belweder (Belvedere Palace) | Warsaw | Masovian | N | palace
+Praga (Ząbkowska Street and Koneser) | Warsaw | Masovian | N | district
+Kampinos National Park | Kampinos | Masovian | N | national_park
+Żelazowa Wola (Chopin's birthplace) | Sochaczew | Masovian | N | museum
+Modlin Fortress | Nowy Dwór Mazowiecki | Masovian | N | fortress
+Treblinka Memorial | Treblinka | Masovian | N | monument
+Tumskie Hill in Płock (cathedral and castle over the Vistula) | Płock | Masovian | N | landmark
+Neon Museum | Warsaw | Masovian | R | museum
+Palmiry Memorial | Palmiry | Masovian | R | monument
+Pułtusk Castle (longest market square in Europe) | Pułtusk | Masovian | R | castle
+
+## Kraków, the Tatras and Lesser Poland
+Rynek Główny (Main Market Square) | Kraków | Lesser Poland | W | landmark
+Cloth Hall (Sukiennice) | Kraków | Lesser Poland | W | market
+St. Mary's Basilica in Kraków | Kraków | Lesser Poland | W | church
+Wawel Castle | Kraków | Lesser Poland | W | castle
+Wawel Cathedral | Kraków | Lesser Poland | W | church
+Kazimierz | Kraków | Lesser Poland | W | district
+Schindler's Factory | Kraków | Lesser Poland | W | museum
+Wieliczka Salt Mine | Wieliczka | Lesser Poland | W | experience
+Auschwitz-Birkenau Memorial | Oświęcim | Lesser Poland | W | monument
+Morskie Oko | Zakopane | Lesser Poland | W | lake
+Tatra National Park | Zakopane | Lesser Poland | W | national_park
+Krupówki | Zakopane | Lesser Poland | N | district
+Gubałówka | Zakopane | Lesser Poland | N | viewpoint
+Kasprowy Wierch | Zakopane | Lesser Poland | N | mountain
+Giewont | Zakopane | Lesser Poland | N | mountain
+Rysy | Zakopane | Lesser Poland | N | mountain
+Dolina Pięciu Stawów Polskich (Valley of Five Lakes) | Zakopane | Lesser Poland | N | lake
+Dolina Kościeliska | Kościelisko | Lesser Poland | N | trail
+Dunajec Gorge (raft trip through the Pieniny) | Szczawnica | Lesser Poland | N | gorge
+Pieniny National Park | Szczawnica | Lesser Poland | N | national_park
+Trzy Korony (Three Crowns) | Szczawnica | Lesser Poland | N | mountain
+Niedzica Castle | Niedzica | Lesser Poland | N | castle
+Krynica-Zdrój (spa promenade and Góra Parkowa) | Krynica-Zdrój | Lesser Poland | N | village
+Ojców National Park | Ojców | Lesser Poland | N | national_park
+Pieskowa Skała Castle | Sułoszowa | Lesser Poland | N | castle
+Family Home of John Paul II Museum | Wadowice | Lesser Poland | N | museum
+Kalwaria Zebrzydowska Park (UNESCO pilgrimage park) | Kalwaria Zebrzydowska | Lesser Poland | N | heritage
+Energylandia | Zator | Lesser Poland | N | theme_park
+Bochnia Salt Mine | Bochnia | Lesser Poland | N | experience
+Planty Park | Kraków | Lesser Poland | N | park
+St. Florian's Gate | Kraków | Lesser Poland | N | landmark
+Kraków Barbican | Kraków | Lesser Poland | N | fortress
+Town Hall Tower | Kraków | Lesser Poland | N | tower
+Collegium Maius | Kraków | Lesser Poland | N | heritage
+Saints Peter and Paul Church | Kraków | Lesser Poland | N | church
+Czartoryski Museum (Lady with an Ermine) | Kraków | Lesser Poland | N | museum
+Rynek Underground | Kraków | Lesser Poland | N | museum
+Kościuszko Mound | Kraków | Lesser Poland | N | viewpoint
+Remuh Synagogue | Kraków | Lesser Poland | N | heritage
+Old Synagogue | Kraków | Lesser Poland | N | heritage
+Ghetto Heroes Square (Plac Bohaterów Getta) | Kraków | Lesser Poland | N | monument
+Dragon's Den (Smocza Jama) | Kraków | Lesser Poland | N | cave
+Divine Mercy Sanctuary | Kraków | Lesser Poland | N | church
+The Benedictine Abbey in Tyniec | Kraków | Lesser Poland | N | church
+Czorsztyn Castle | Czorsztyn | Lesser Poland | R | castle
+Wielka Siklawa | Zakopane | Lesser Poland | R | waterfall
+Villa Koliba (Museum of Zakopane Style) | Zakopane | Lesser Poland | R | museum
+The Tatra Museum | Zakopane | Lesser Poland | R | museum
+Termy Bukovina | Bukowina Tatrzańska | Lesser Poland | R | hot_spring
+Chochołów wooden village | Chochołów | Lesser Poland | R | village
+Maczuga Herkulesa (Hercules' Club) | Sułoszowa | Lesser Poland | R | landmark
+Łokietek Cave | Ojców | Lesser Poland | R | cave
+National Museum in Kraków | Kraków | Lesser Poland | R | museum
+MOCAK | Kraków | Lesser Poland | R | museum
+Krakus Mound | Kraków | Lesser Poland | R | viewpoint
+Tempel Synagogue | Kraków | Lesser Poland | R | heritage
+Under the Eagle Pharmacy | Kraków | Lesser Poland | R | museum
+Krakow-Plaszow concentration camp (KL Plaszow Memorial) | Kraków | Lesser Poland | R | monument
+Plac Centralny (Nowa Huta) | Kraków | Lesser Poland | R | district
+Zalipie painted village | Zalipie | Lesser Poland | R | village
+Nowy Wiśnicz Castle | Nowy Wiśnicz | Lesser Poland | R | castle
+Tarnów Cathedral | Tarnów | Lesser Poland | R | church
+Dębno wooden church (St. Michael Archangel, UNESCO) | Dębno Podhalańskie | Lesser Poland | R | church
+Lipnica Murowana wooden church (St. Leonard, UNESCO) | Lipnica Murowana | Lesser Poland | R | church
+
+## Silesia and the south-west
+Wrocław Old Town Hall (Rynek, Market Square) | Wrocław | Lower Silesian | W | landmark
+Wrocław Dwarfs (krasnale) | Wrocław | Lower Silesian | W | experience
+Centennial Hall | Wrocław | Lower Silesian | W | heritage
+Książ Castle | Wałbrzych | Lower Silesian | W | castle
+Peace Church (Church of Peace in Świdnica, UNESCO) | Świdnica | Lower Silesian | W | church
+Jasna Góra | Częstochowa | Silesian | W | church
+Cathedral Island (Ostrów Tumski) | Wrocław | Lower Silesian | N | district
+Cathedral of St. John the Baptist | Wrocław | Lower Silesian | N | church
+Panorama Racławicka | Wrocław | Lower Silesian | N | museum
+Wrocław Fountain (Pergola) | Wrocław | Lower Silesian | N | landmark
+Zoo Wrocław (Afrykarium) | Wrocław | Lower Silesian | N | zoo
+Aula Leopoldina (University of Wrocław) | Wrocław | Lower Silesian | N | heritage
+Karkonosze National Park | Karpacz | Lower Silesian | N | national_park
+Śnieżka | Karpacz | Lower Silesian | N | mountain
+Kościół Pokoju w Jaworze (Church of Peace in Jawor, UNESCO) | Jawor | Lower Silesian | N | church
+Vang Church (Wang) | Karpacz | Lower Silesian | N | church
+Kamieńczyk Waterfall | Szklarska Poręba | Lower Silesian | N | waterfall
+Stołowe Mountains National Park | Kudowa-Zdrój | Lower Silesian | N | national_park
+Szczeliniec Wielki | Karłów | Lower Silesian | N | mountain
+Błędne Skały (Errant Rocks) | Kudowa-Zdrój | Lower Silesian | N | landmark
+Chapel of Skulls | Kudowa-Zdrój | Lower Silesian | N | church
+Kłodzko Fortress | Kłodzko | Lower Silesian | N | fortress
+Czocha Castle | Leśna | Lower Silesian | N | castle
+Krzeszów Abbey | Krzeszów | Lower Silesian | N | church
+Lubiąż Abbey | Lubiąż | Lower Silesian | N | church
+Nikiszowiec | Katowice | Silesian | N | district
+Silesian Museum | Katowice | Silesian | N | museum
+Silesian Park (Park Śląski) | Chorzów | Silesian | N | park
+Guido Mine | Zabrze | Silesian | N | experience
+Historic Silver Mine in Tarnowskie Góry (UNESCO) | Tarnowskie Góry | Silesian | N | experience
+Pszczyna Castle | Pszczyna | Silesian | N | castle
+Ogrodzieniec Castle | Ogrodzieniec | Silesian | N | castle
+Bobolice Castle | Bobolice | Silesian | N | castle
+Gliwice Radio Tower | Gliwice | Silesian | N | tower
+Moszna Castle | Moszna | Opole | N | castle
+Góra Świętej Anny (St. Anne Mountain) | Góra Świętej Anny | Opole | N | church
+Park Szczytnicki (Japanese Garden) | Wrocław | Lower Silesian | R | garden
+St. Elizabeth's Church (tower view) | Wrocław | Lower Silesian | R | church
+Synagogue "Under the White Stork" | Wrocław | Lower Silesian | R | heritage
+Wrocław Market Hall (Hala Targowa) | Wrocław | Lower Silesian | R | market
+Chojnik Castle | Jelenia Góra | Lower Silesian | R | castle
+Śnieżne Kotły | Piechowice | Lower Silesian | R | viewpoint
+Bolków Castle | Bolków | Lower Silesian | R | castle
+Złoty Stok Gold Mine | Złoty Stok | Lower Silesian | R | experience
+Project Riese (Osówka underground city) | Głuszyca | Lower Silesian | R | heritage
+Legendia | Chorzów | Silesian | R | theme_park
+Planetarium (Silesian Planetarium) | Chorzów | Silesian | R | museum
+Pszczyna Bison Show Reserve | Pszczyna | Silesian | R | zoo
+Mirów Castle | Mirów | Silesian | R | castle
+Castle Olsztyn (Jura ruins near Częstochowa) | Olsztyn near Częstochowa | Silesian | R | castle
+Żywiec Brewery Museum | Żywiec | Silesian | R | experience
+Szyndzielnia cable car | Bielsko-Biała | Silesian | R | mountain
+Cieszyn Castle (Piast Tower and Romanesque Rotunda) | Cieszyn | Silesian | R | castle
+Będzin Castle | Będzin | Silesian | R | castle
+Opole Town Hall | Opole | Opole | R | landmark
+National Centre of Polish Song (Opole amphitheatre and song festival) | Opole | Opole | R | festival
+The Castle of the Silesian Piasts | Brzeg | Opole | R | castle
+Paczków town walls | Paczków | Opole | R | village
+
+## Gdańsk, the Baltic coast and the north
+Gdańsk Old Town (Long Market) | Gdańsk | Pomeranian | W | heritage
+Neptune's Fountain | Gdańsk | Pomeranian | W | monument
+St. Mary's Basilica in Gdańsk | Gdańsk | Pomeranian | W | church
+European Solidarity Centre | Gdańsk | Pomeranian | W | museum
+Westerplatte | Gdańsk | Pomeranian | W | monument
+Sopot Pier | Sopot | Pomeranian | W | landmark
+Malbork Castle | Malbork | Pomeranian | W | castle
+Masurian Lake District | Mikołajki | Warmian-Masurian | W | lake
+The Wolf's Lair (Wolfsschanze) | Gierłoż near Kętrzyn | Warmian-Masurian | W | heritage
+Toruń Old Town (UNESCO) | Toruń | Kuyavian-Pomeranian | W | heritage
+Hel Peninsula | Hel | Pomeranian | N | beach
+Słowiński National Park (moving dunes) | Łeba | Pomeranian | N | national_park
+Crane over the Motława River (Żuraw) | Gdańsk | Pomeranian | N | landmark
+Museum of the Second World War | Gdańsk | Pomeranian | N | museum
+Artus Court | Gdańsk | Pomeranian | N | heritage
+Golden Gate | Gdańsk | Pomeranian | N | landmark
+Gdańsk Main Town Hall | Gdańsk | Pomeranian | N | landmark
+Mariacka Street | Gdańsk | Pomeranian | N | district
+Oliwa Cathedral | Gdańsk | Pomeranian | N | church
+Monument to the Fallen Shipyard Workers of 1970 | Gdańsk | Pomeranian | N | monument
+Stutthof concentration camp (Memorial) | Sztutowo | Pomeranian | N | monument
+Crooked House (Krzywy Domek) | Sopot | Pomeranian | N | landmark
+Dar Pomorza | Gdynia | Pomeranian | N | museum
+Emigration Museum in Poland | Gdynia | Pomeranian | N | museum
+Cliff and wooden pier in Orłowo | Gdynia | Pomeranian | N | beach
+Wydma Łącka (Łącka Dune) | Łeba | Pomeranian | N | landmark
+Pomeranian Dukes Castle | Szczecin | West Pomeranian | N | castle
+Wały Chrobrego (Chrobry Embankment) | Szczecin | West Pomeranian | N | landmark
+Szczecin Philharmonic | Szczecin | West Pomeranian | N | landmark
+Crooked Forest | Gryfino | West Pomeranian | N | landmark
+Wolin National Park | Międzyzdroje | West Pomeranian | N | national_park
+Świnoujście Lighthouse (tallest on the Baltic) | Świnoujście | West Pomeranian | N | tower
+Kołobrzeg Lighthouse | Kołobrzeg | West Pomeranian | N | tower
+Mikołajki | Mikołajki | Warmian-Masurian | N | village
+Boyen Fortress | Giżycko | Warmian-Masurian | N | fortress
+Lake Śniardwy | Mikołajki | Warmian-Masurian | N | lake
+Krutynia River kayak trail | Krutyń | Warmian-Masurian | N | experience
+Święta Lipka Basilica | Święta Lipka | Warmian-Masurian | N | church
+Frombork Cathedral (Copernicus) | Frombork | Warmian-Masurian | N | church
+Castle of the Warmian Chapter (Olsztyn Castle) | Olsztyn | Warmian-Masurian | N | castle
+Lidzbark Warmiński Castle | Lidzbark Warmiński | Warmian-Masurian | N | castle
+Elbląg-Ostróda Canal (inclined planes) | Elbląg | Warmian-Masurian | N | experience
+Museum of the Battle of Grunwald in Stębark (Grunwald battlefield) | Stębark | Warmian-Masurian | N | monument
+Toruń Old Town Hall | Toruń | Kuyavian-Pomeranian | N | landmark
+Toruń Cathedral (SS. Johns) | Toruń | Kuyavian-Pomeranian | N | church
+Leaning Tower of Toruń | Toruń | Kuyavian-Pomeranian | N | tower
+Nicolaus Copernicus' House | Toruń | Kuyavian-Pomeranian | N | museum
+Museum of Toruń Gingerbread | Toruń | Kuyavian-Pomeranian | N | experience
+Mill Island (Wyspa Młyńska) | Bydgoszcz | Kuyavian-Pomeranian | N | district
+Ciechocinek graduation towers | Ciechocinek | Kuyavian-Pomeranian | N | landmark
+Green Gate | Gdańsk | Pomeranian | R | landmark
+Oliwa Park | Gdańsk | Pomeranian | R | park
+National Maritime Museum (and the Sołdek) | Gdańsk | Pomeranian | R | museum
+Amber Museum | Gdańsk | Pomeranian | R | museum
+Wisłoujście Fortress | Gdańsk | Pomeranian | R | fortress
+Heroes of Monte Cassino Street (Monciak) | Sopot | Pomeranian | R | district
+ORP Błyskawica | Gdynia | Pomeranian | R | museum
+Kamienna Góra | Gdynia | Pomeranian | R | viewpoint
+Hel Lighthouse | Hel | Pomeranian | R | tower
+Seal Sanctuary | Hel | Pomeranian | R | zoo
+Jurata | Jastarnia | Pomeranian | R | beach
+Łeba | Łeba | Pomeranian | R | beach
+Gniew Castle | Gniew | Pomeranian | R | castle
+Wieżyca (Kashubian Switzerland) | Szymbark | Pomeranian | R | viewpoint
+Upside-Down House (Szymbark) | Szymbark | Pomeranian | R | landmark
+Kashubian Ethnographic Park in Wdzydze | Wdzydze Kiszewskie | Pomeranian | R | museum
+Bory Tucholskie National Park | Tuchola | Pomeranian | R | national_park
+Katedra św. Jakuba (St. James Cathedral) | Szczecin | West Pomeranian | R | church
+Międzyzdroje pier and Promenade of Stars | Międzyzdroje | West Pomeranian | R | beach
+Kołobrzeg pier | Kołobrzeg | West Pomeranian | R | beach
+Trzęsacz church ruins on the cliff | Trzęsacz | West Pomeranian | R | heritage
+Jomsborg (Slavs and Vikings Festival) | Wolin | West Pomeranian | R | festival
+Reszel Castle | Reszel | Warmian-Masurian | R | castle
+Iława and Lake Jeziorak | Iława | Warmian-Masurian | R | lake
+Chełmno Old Town and medieval walls (the town of lovers) | Chełmno | Kuyavian-Pomeranian | R | village
+
+## Poznań, Łódź and the west and centre
+Stary Rynek (Old Market Square) | Poznań | Greater Poland | W | landmark
+Poznań Town Hall (the goats) | Poznań | Greater Poland | W | landmark
+Piotrkowska Street | Łódź | Łódź | W | district
+Muskau Park (UNESCO) | Łęknica | Lubusz | W | park
+Imperial Castle | Poznań | Greater Poland | N | castle
+St. Peter's and Paul's Cathedral (Ostrów Tumski) | Poznań | Greater Poland | N | church
+Croissant Museum (Rogalowe Muzeum) | Poznań | Greater Poland | N | experience
+The City Church of St. Stanislaus and Our Lady (Fara) | Poznań | Greater Poland | N | church
+Kórnik Castle | Kórnik | Greater Poland | N | castle
+Raczyński Palace (Rogalin) | Rogalin | Greater Poland | N | palace
+Gniezno Cathedral | Gniezno | Greater Poland | N | church
+Basilica of Our Lady of Licheń | Licheń Stary | Greater Poland | N | church
+Archaeological Museum in Biskupin | Biskupin | Kuyavian-Pomeranian | N | heritage
+Manufaktura | Łódź | Łódź | N | landmark
+Księży Młyn | Łódź | Łódź | N | district
+Poznański Palace | Łódź | Łódź | N | palace
+EC1 Łódź (science centre and planetarium) | Łódź | Łódź | N | museum
+Orientarium Łódź Zoo | Łódź | Łódź | N | zoo
+Nieborów Palace and Arkadia Park | Nieborów | Łódź | N | palace
+Christ the King statue | Świebodzin | Lubusz | N | monument
+Międzyrzecz Fortified Region (bunkers and bats) | Międzyrzecz | Lubusz | N | heritage
+Brama Poznania ICHOT | Poznań | Greater Poland | R | museum
+Malta Lake | Poznań | Greater Poland | R | lake
+Palmiarnia Poznańska (Palm House) | Poznań | Greater Poland | R | garden
+The famous Rogalin Oak-Trees | Rogalin | Greater Poland | R | park
+Gołuchów Castle | Gołuchów | Greater Poland | R | castle
+White Factory (Central Museum of Textiles) | Łódź | Łódź | R | museum
+Museum of Art in Łódź (ms2) | Łódź | Łódź | R | museum
+Łódź Jewish Cemetery | Łódź | Łódź | R | heritage
+Radegast Station (Litzmannstadt Ghetto memorial) | Łódź | Łódź | R | monument
+Łowicz Corpus Christi procession | Łowicz | Łódź | R | festival
+Uniejów Castle and thermal baths | Uniejów | Łódź | R | hot_spring
+Zielona Góra Wine Festival (Winobranie) | Zielona Góra | Lubusz | R | festival
+Wikipedia monument | Słubice | Lubusz | R | monument
+
+## Lublin, Podlasie and the east
+Majdanek State Museum (Majdanek Memorial) | Lublin | Lublin | W | monument
+Zamość Old Town (UNESCO) | Zamość | Lublin | W | heritage
+Białowieża Forest | Białowieża | Podlaskie | W | national_park
+Lublin Old Town | Lublin | Lublin | N | heritage
+The Castle of Lublin and Chapel of the Holy Trinity | Lublin | Lublin | N | castle
+Kraków Gate | Lublin | Lublin | N | landmark
+Lublin Cathedral and Trinity Tower | Lublin | Lublin | N | church
+Zamość Town Hall | Zamość | Lublin | N | landmark
+Kazimierz Dolny | Kazimierz Dolny | Lublin | N | village
+Zamoyski Palace in Kozłówka | Kamionka | Lublin | N | palace
+Roztocze National Park | Zwierzyniec | Lublin | N | national_park
+Bełżec Nazi-German Extermination Camp (Memorial Museum) | Bełżec | Lublin | N | monument
+European Bison Show Reserve | Białowieża | Podlaskie | N | zoo
+Branickis' Palace | Białystok | Podlaskie | N | palace
+Great Synagogue | Tykocin | Podlaskie | N | heritage
+Kruszyniany Mosque | Kruszyniany | Podlaskie | N | mosque
+Supraśl Orthodox Monastery | Supraśl | Podlaskie | N | church
+Biebrza National Park | Goniądz | Podlaskie | N | national_park
+Wigry National Park | Suwałki | Podlaskie | N | national_park
+Wigry Monastery (Camaldolese) | Wigry | Podlaskie | N | church
+Augustów Canal | Augustów | Podlaskie | N | experience
+Holy Mount Grabarka | Grabarka | Podlaskie | N | church
+Łańcut Castle and Park | Łańcut | Subcarpathian | N | palace
+Bieszczady National Park | Ustrzyki Górne | Subcarpathian | N | national_park
+Połonina Wetlińska | Wetlina | Subcarpathian | N | mountain
+Tarnica | Wołosate | Subcarpathian | N | mountain
+Solina Lake and dam | Solina | Subcarpathian | N | lake
+Castle and park in Krasiczyn | Krasiczyn | Subcarpathian | N | castle
+Sanok Museum of Folk Architecture (open-air) | Sanok | Subcarpathian | N | museum
+Haczów wooden church (UNESCO) | Haczów | Subcarpathian | N | church
+Baranów Sandomierski Castle | Baranów Sandomierski | Subcarpathian | N | castle
+Sandomierz Old Town | Sandomierz | Świętokrzyskie | N | heritage
+Sandomierz Castle | Sandomierz | Świętokrzyskie | N | castle
+Palace of the Kraków Bishops | Kielce | Świętokrzyskie | N | palace
+Świętokrzyski National Park | Bodzentyn | Świętokrzyskie | N | national_park
+Święty Krzyż Monastery (Holy Cross) | Nowa Słupia | Świętokrzyskie | N | church
+Chęciny Castle | Chęciny | Świętokrzyskie | N | castle
+Paradise Cave (Jaskinia Raj) | Chęciny | Świętokrzyskie | N | cave
+Krzyżtopór Castle | Ujazd | Świętokrzyskie | N | castle
+Krzemionki flint mines (UNESCO) | Sudół | Świętokrzyskie | N | heritage
+Krakowskie Przedmieście | Lublin | Lublin | R | district
+Lublin Underground Route | Lublin | Lublin | R | experience
+Crown Tribunal | Lublin | Lublin | R | landmark
+Zamość Synagogue | Zamość | Lublin | R | heritage
+Cathedral of the Resurrection and St. Thomas the Apostle | Zamość | Lublin | R | church
+Three Crosses Hill | Kazimierz Dolny | Lublin | R | viewpoint
+Janowiec Castle | Janowiec | Lublin | R | castle
+Nałęczów spa park | Nałęczów | Lublin | R | village
+Chełm Chalk Tunnels | Chełm | Lublin | R | experience
+Sobibór Memorial | Sobibór | Lublin | R | monument
+Tykocin Castle | Tykocin | Podlaskie | R | castle
+Pentowo – European Stork Village | Tykocin | Podlaskie | R | village
+Museum of Icons | Supraśl | Podlaskie | R | museum
+Osowiec Fortress | Osowiec-Twierdza | Podlaskie | R | fortress
+Łańcut Synagogue | Łańcut | Subcarpathian | R | heritage
+Połonina Caryńska | Ustrzyki Górne | Subcarpathian | R | mountain
+Bieszczady Forest Railway | Majdan | Subcarpathian | R | experience
+Lubomirski Castle | Rzeszów | Subcarpathian | R | castle
+Rzeszów Town Hall | Rzeszów | Subcarpathian | R | landmark
+Przemyśl Fortress forts | Przemyśl | Subcarpathian | R | fortress
+Smolnik tserkva (UNESCO) | Smolnik | Subcarpathian | R | church
+Sandomierz Cathedral | Sandomierz | Świętokrzyskie | R | church
+Opatowska Gate | Sandomierz | Świętokrzyskie | R | landmark
+Kadzielnia Amphitheatre (Kadzielnia rock reserve) | Kielce | Świętokrzyskie | R | park
+Łysica | Święta Katarzyna | Świętokrzyskie | R | mountain
+JuraPark Bałtów | Bałtów | Świętokrzyskie | R | theme_park
