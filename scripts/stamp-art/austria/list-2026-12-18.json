@@ -343,7 +343,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 18,
-   "file": "cafe-sacher.png"
+   "file": "cafe-sacher.png",
+   "lat": 48.20394,
+   "lng": 16.36966,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Café Central",
@@ -358,7 +362,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 19,
-   "file": "cafe-central.png"
+   "file": "cafe-central.png",
+   "lat": 48.21037,
+   "lng": 16.36539,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wiener Secession (Secession Building)",
@@ -600,7 +608,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 32,
-   "file": "grinzing-heuriger-wine-taverns.png"
+   "file": "grinzing-heuriger-wine-taverns.png",
+   "lat": 48.256,
+   "lng": 16.34181,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zentralfriedhof",
@@ -747,7 +759,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 40,
-   "file": "vienna-boys-choir-at-the-hofburgkapelle.png"
+   "file": "vienna-boys-choir-at-the-hofburgkapelle.png",
+   "lat": 48.19666,
+   "lng": 16.37925,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Graben",
@@ -875,7 +891,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "gloriette.png"
+   "file": "gloriette.png",
+   "lat": 48.17827,
+   "lng": 16.30873,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Judenplatz Holocaust Memorial",
@@ -890,7 +910,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 48,
-   "file": "judenplatz-holocaust-memorial.png"
+   "file": "judenplatz-holocaust-memorial.png",
+   "lat": 48.21169,
+   "lng": 16.36946,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pestsäule (Plague Column)",
@@ -956,7 +980,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 52,
-   "file": "demel.png"
+   "file": "demel.png",
+   "lat": 48.20861,
+   "lng": 16.36721,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Café Landtmann",
@@ -971,7 +999,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "cafe-landtmann.png"
+   "file": "cafe-landtmann.png",
+   "lat": 48.21156,
+   "lng": 16.36145,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Figlmüller (Wiener Schnitzel)",
@@ -1096,7 +1128,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "third-man-museum.png"
+   "file": "third-man-museum.png",
+   "lat": 48.19633,
+   "lng": 16.36228,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Liechtenstein Museum (Garden Palace)",
@@ -1279,7 +1315,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "durnstein.png"
+   "file": "durnstein.png",
+   "lat": 48.39539,
+   "lng": 15.52031,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Burgruine Dürnstein (Richard the Lionheart's castle)",
@@ -1313,7 +1353,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "semmering-railway.png"
+   "file": "semmering-railway.png",
+   "lat": 47.64878,
+   "lng": 15.82797,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Göttweig Abbey",
@@ -1383,7 +1427,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "spitz-an-der-donau.png"
+   "file": "spitz-an-der-donau.png",
+   "lat": 48.36313,
+   "lng": 15.41735,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Weissenkirchen in der Wachau",
@@ -1398,7 +1446,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "weissenkirchen-in-der-wachau.png"
+   "file": "weissenkirchen-in-der-wachau.png",
+   "lat": 48.39721,
+   "lng": 15.46826,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wachau Apricot Blossom (Marillenblüte)",
@@ -1464,7 +1516,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 81,
-   "file": "schloss-hof.png"
+   "file": "schloss-hof.png",
+   "lat": 48.21445,
+   "lng": 16.93427,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Laxenburg Castle Park & Franzensburg",
@@ -1560,7 +1616,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "seegrotte-hinterbruhl.png"
+   "file": "seegrotte-hinterbruhl.png",
+   "lat": 48.08613,
+   "lng": 16.25734,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Liechtenstein Castle",
@@ -1627,7 +1687,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "schneeberg-schneebergbahn.png"
+   "file": "schneeberg-schneebergbahn.png",
+   "lat": 47.75462,
+   "lng": 15.84694,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ötschergräben",
@@ -1642,7 +1706,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "otschergraben.png"
+   "file": "otschergraben.png",
+   "lat": 47.84379,
+   "lng": 15.26428,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Park Thayatal",
@@ -1708,7 +1776,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "maria-taferl-basilica.png"
+   "file": "maria-taferl-basilica.png",
+   "lat": 48.22524,
+   "lng": 15.15622,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Myrafälle (Myra Falls)",
@@ -1723,7 +1795,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "myrafalle.png"
+   "file": "myrafalle.png",
+   "lat": 47.91479,
+   "lng": 15.93572,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hohe Wand Nature Park Skywalk",
@@ -1794,7 +1870,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "rosenburg-castle.png"
+   "file": "rosenburg-castle.png",
+   "lat": 48.62762,
+   "lng": 15.63425,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rappottenstein Castle",
@@ -1809,7 +1889,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "rappottenstein-castle.png"
+   "file": "rappottenstein-castle.png",
+   "lat": 48.5121,
+   "lng": 15.08778,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Retz Windmill & Erlebniskeller",
@@ -1824,7 +1908,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "retz-windmill-erlebniskeller.png"
+   "file": "retz-windmill-erlebniskeller.png",
+   "lat": 48.75938,
+   "lng": 15.95247,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Loisium Wine World",
@@ -1839,7 +1927,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "loisium-wine-world.png"
+   "file": "loisium-wine-world.png",
+   "lat": 46.72321,
+   "lng": 15.59187,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rosarium Baden",
@@ -1872,7 +1964,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "lake-neusiedl.png"
+   "file": "lake-neusiedl.png",
+   "lat": 47.80031,
+   "lng": 16.73667,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schloss Esterházy (Esterházy Palace)",
@@ -1953,7 +2049,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "seefestspiele-morbisch.png"
+   "file": "seefestspiele-morbisch.png",
+   "lat": 47.75395,
+   "lng": 16.69925,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Römersteinbruch St. Margarethen (Opera in the Quarry)",
@@ -1983,7 +2083,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "podersdorf-lighthouse.png"
+   "file": "podersdorf-lighthouse.png",
+   "lat": 47.85709,
+   "lng": 16.83414,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Neusiedler See–Seewinkel National Park",
@@ -2016,7 +2120,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "nova-rock-festival.png"
+   "file": "nova-rock-festival.png",
+   "lat": 47.91265,
+   "lng": 17.08343,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lockenhaus Castle",
@@ -2049,7 +2157,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "gussing-castle.png"
+   "file": "gussing-castle.png",
+   "lat": 47.05877,
+   "lng": 16.32434,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Friedensburg Schlaining",
@@ -2064,7 +2176,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "friedensburg-schlaining.png"
+   "file": "friedensburg-schlaining.png",
+   "lat": 47.32314,
+   "lng": 16.27934,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Purbach Kellergasse",
@@ -2079,7 +2195,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "purbach-kellergasse.png"
+   "file": "purbach-kellergasse.png",
+   "lat": 47.91559,
+   "lng": 16.69158,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sonnentherme Lutzmannsburg",
@@ -2094,7 +2214,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "sonnentherme-lutzmannsburg.png"
+   "file": "sonnentherme-lutzmannsburg.png",
+   "lat": 47.4647,
+   "lng": 16.6574,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St. Martins Therme & Lodge",
@@ -2109,7 +2233,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "st-martins-therme-lodge.png"
+   "file": "st-martins-therme-lodge.png",
+   "lat": 47.80741,
+   "lng": 16.91899,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Halbturn Castle",
@@ -2124,7 +2252,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "halbturn-castle.png"
+   "file": "halbturn-castle.png",
+   "lat": 47.87141,
+   "lng": 16.97425,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Liszt Birthplace Raiding",
@@ -2139,7 +2271,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "liszt-birthplace-raiding.png"
+   "file": "liszt-birthplace-raiding.png",
+   "lat": 47.56687,
+   "lng": 16.52912,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hallstatt",
@@ -2190,7 +2326,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "hallstatt-skywalk-welterbeblick.png"
+   "file": "hallstatt-skywalk-welterbeblick.png",
+   "lat": 47.5612,
+   "lng": 13.64353,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dachstein Ice Caves (Rieseneishöhle)",
@@ -2238,7 +2378,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "vorderer-gosausee.png"
+   "file": "vorderer-gosausee.png",
+   "lat": 47.52775,
+   "lng": 13.50815,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kaiservilla",
@@ -2271,7 +2415,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "st-wolfgang-im-salzkammergut.png"
+   "file": "st-wolfgang-im-salzkammergut.png",
+   "lat": 47.74975,
+   "lng": 13.50269,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schafberg & Schafbergbahn",
@@ -2286,7 +2434,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "schafberg-schafbergbahn.png"
+   "file": "schafberg-schafbergbahn.png",
+   "lat": 47.73963,
+   "lng": 13.43984,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Traunsee",
@@ -2301,7 +2453,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "traunsee.png"
+   "file": "traunsee.png",
+   "lat": 47.8631,
+   "lng": 13.79665,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schloss Ort",
@@ -2316,7 +2472,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "schloss-ort.png"
+   "file": "schloss-ort.png",
+   "lat": 47.91144,
+   "lng": 13.79206,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Attersee",
@@ -2331,7 +2491,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "attersee.png"
+   "file": "attersee.png",
+   "lat": 47.91439,
+   "lng": 13.53561,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mondsee Basilica St. Michael",
@@ -2346,7 +2510,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "mondsee-basilica-st-michael.png"
+   "file": "mondsee-basilica-st-michael.png",
+   "lat": 47.85618,
+   "lng": 13.35142,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Linz Hauptplatz & Trinity Column",
@@ -2398,7 +2566,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "postlingberg-postlingbergbahn.png"
+   "file": "postlingberg-postlingbergbahn.png",
+   "lat": 48.3247,
+   "lng": 14.25915,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "New Cathedral (Mariendom) Linz",
@@ -2431,7 +2603,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "linzer-klangwolke.png"
+   "file": "linzer-klangwolke.png",
+   "lat": 48.33161,
+   "lng": 14.2994,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mauthausen Concentration Camp Memorial",
@@ -2516,7 +2692,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "scharding-silberzeile.png"
+   "file": "scharding-silberzeile.png",
+   "lat": 48.4569,
+   "lng": 13.43196,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schiederweiher",
@@ -2531,7 +2711,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "schiederweiher.png"
+   "file": "schiederweiher.png",
+   "lat": 47.69126,
+   "lng": 14.12972,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kalkalpen National Park",
@@ -2564,7 +2748,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "donauschlinge-schlogen.png"
+   "file": "donauschlinge-schlogen.png",
+   "lat": 48.42243,
+   "lng": 13.87129,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lentos Museum of Art",
@@ -2650,7 +2838,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "konditorei-zauner.png"
+   "file": "konditorei-zauner.png",
+   "lat": 47.71086,
+   "lng": 13.62183,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Johannesbergkapelle Traunkirchen",
@@ -2665,7 +2857,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "johannesbergkapelle-traunkirchen.png"
+   "file": "johannesbergkapelle-traunkirchen.png",
+   "lat": 47.84483,
+   "lng": 13.79028,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baumwipfelpfad Salzkammergut (Grünberg)",
@@ -2680,7 +2876,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "baumwipfelpfad-salzkammergut.png"
+   "file": "baumwipfelpfad-salzkammergut.png",
+   "lat": 47.89817,
+   "lng": 13.81816,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Traunstein",
@@ -2695,7 +2895,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "traunstein.png"
+   "file": "traunstein.png",
+   "lat": 47.8732,
+   "lng": 13.8398,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Freistadt Old Town",
@@ -2725,7 +2929,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "burg-clam.png"
+   "file": "burg-clam.png",
+   "lat": 48.22088,
+   "lng": 14.77868,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Salzburg Old Town",
@@ -2851,7 +3059,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "salzburg-festival.png"
+   "file": "salzburg-festival.png",
+   "lat": 47.79738,
+   "lng": 13.03196,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schloss Hellbrunn (Trick Fountains)",
@@ -2900,7 +3112,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "mozart-residence.png"
+   "file": "mozart-residence.png",
+   "lat": 47.80265,
+   "lng": 13.04377,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Residenzplatz",
@@ -2932,7 +3148,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "domquartier-salzburg.png"
+   "file": "domquartier-salzburg.png",
+   "lat": 47.79831,
+   "lng": 13.04564,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St Peter's Archabbey Salzburg (Petersfriedhof)",
@@ -2965,7 +3185,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "st-peter-stiftskulinarium.png"
+   "file": "st-peter-stiftskulinarium.png",
+   "lat": 47.79698,
+   "lng": 13.04416,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nonnberg Abbey",
@@ -2980,7 +3204,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "nonnberg-abbey.png"
+   "file": "nonnberg-abbey.png",
+   "lat": 47.79589,
+   "lng": 13.05085,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mönchsberg Terrace",
@@ -3031,7 +3259,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "salzburg-christkindlmarkt.png"
+   "file": "salzburg-christkindlmarkt.png",
+   "lat": 47.79785,
+   "lng": 13.04662,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Café Tomaselli",
@@ -3046,7 +3278,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "cafe-tomaselli.png"
+   "file": "cafe-tomaselli.png",
+   "lat": 47.79922,
+   "lng": 13.04488,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Café Fürst (original Mozartkugel)",
@@ -3076,7 +3312,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "augustiner-brau-mulln.png"
+   "file": "augustiner-brau-mulln.png",
+   "lat": 47.80541,
+   "lng": 13.03384,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schloss Leopoldskron",
@@ -3091,7 +3331,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 181,
-   "file": "schloss-leopoldskron.png"
+   "file": "schloss-leopoldskron.png",
+   "lat": 47.78835,
+   "lng": 13.03868,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Untersberg",
@@ -3163,7 +3407,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "salzburg-museum-in-the-neue-residenz.png"
+   "file": "salzburg-museum-in-the-neue-residenz.png",
+   "lat": 47.79844,
+   "lng": 13.04808,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Salzburg Marionette Theatre",
@@ -3178,7 +3426,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 186,
-   "file": "salzburg-marionette-theatre.png"
+   "file": "salzburg-marionette-theatre.png",
+   "lat": 47.80298,
+   "lng": 13.04288,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Salzburg Zoo",
@@ -3212,7 +3464,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "gaisberg.png"
+   "file": "gaisberg.png",
+   "lat": 47.80512,
+   "lng": 13.11272,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Großglockner High Alpine Road",
@@ -3265,7 +3521,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "eisriesenwelt-ice-caves.png"
+   "file": "eisriesenwelt-ice-caves.png",
+   "lat": 47.51086,
+   "lng": 13.19323,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hohenwerfen Castle",
@@ -3298,7 +3558,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "zeller-see.png"
+   "file": "zeller-see.png",
+   "lat": 47.32236,
+   "lng": 12.80777,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schmittenhöhe",
@@ -3313,7 +3577,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "schmittenhohe.png"
+   "file": "schmittenhohe.png",
+   "lat": 47.32936,
+   "lng": 12.73762,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kitzsteinhorn",
@@ -3362,7 +3630,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 197,
-   "file": "liechtensteinklamm.png"
+   "file": "liechtensteinklamm.png",
+   "lat": 47.3146,
+   "lng": 13.19203,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bad Gastein Waterfall",
@@ -3412,7 +3684,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "saalbach-hinterglemm.png"
+   "file": "saalbach-hinterglemm.png",
+   "lat": 47.3725,
+   "lng": 12.59368,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Obertauern",
@@ -3427,7 +3703,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 201,
-   "file": "obertauern.png"
+   "file": "obertauern.png",
+   "lat": 47.24944,
+   "lng": 13.55696,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wolfgangsee",
@@ -3443,7 +3723,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "wolfgangsee.png"
+   "file": "wolfgangsee.png",
+   "lat": 47.76574,
+   "lng": 13.36824,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hallein Salt Mine (Salzwelten Dürrnberg)",
@@ -3491,7 +3775,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "edelweissspitze.png"
+   "file": "edelweissspitze.png",
+   "lat": 47.12377,
+   "lng": 12.83142,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sigmund-Thun-Klamm",
@@ -3506,7 +3794,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "sigmund-thun-klamm.png"
+   "file": "sigmund-thun-klamm.png",
+   "lat": 47.25905,
+   "lng": 12.73829,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gasteiner Heilstollen",
@@ -3521,7 +3813,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "gasteiner-heilstollen.png"
+   "file": "gasteiner-heilstollen.png",
+   "lat": 47.08008,
+   "lng": 13.09727,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stubnerkogel Suspension Bridge",
@@ -3551,7 +3847,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "st-gilgen.png"
+   "file": "st-gilgen.png",
+   "lat": 47.76656,
+   "lng": 13.36446,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fuschlsee",
@@ -3566,7 +3866,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "fuschlsee.png"
+   "file": "fuschlsee.png",
+   "lat": 47.80292,
+   "lng": 13.28068,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Filzmoos & Bischofsmütze",
@@ -3581,7 +3885,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 211,
-   "file": "filzmoos-bischofsmutze.png"
+   "file": "filzmoos-bischofsmutze.png",
+   "lat": 47.43488,
+   "lng": 13.52115,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lammerklamm",
@@ -3596,7 +3904,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "lammerklamm.png"
+   "file": "lammerklamm.png",
+   "lat": 47.5876,
+   "lng": 13.26959,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maria Plain Basilica",
@@ -3611,7 +3923,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "maria-plain-basilica.png"
+   "file": "maria-plain-basilica.png",
+   "lat": 47.83865,
+   "lng": 13.03981,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rauriser Urwald",
@@ -3626,7 +3942,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "rauriser-urwald.png"
+   "file": "rauriser-urwald.png",
+   "lat": 47.0753,
+   "lng": 12.99167,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seisenbergklamm",
@@ -3641,7 +3961,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "seisenbergklamm.png"
+   "file": "seisenbergklamm.png",
+   "lat": 47.52378,
+   "lng": 12.75634,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lamprechtsofen",
@@ -3674,7 +3998,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "mauterndorf-castle.png"
+   "file": "mauterndorf-castle.png",
+   "lat": 47.13741,
+   "lng": 13.67815,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hochkönig",
@@ -3689,7 +4017,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "hochkonig.png"
+   "file": "hochkonig.png",
+   "lat": 47.38651,
+   "lng": 12.95641,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Golden Roof",
@@ -3739,7 +4071,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 221,
-   "file": "nordkette.png"
+   "file": "nordkette.png",
+   "lat": 47.31696,
+   "lng": 11.40554,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hahnenkamm (the Streif)",
@@ -3919,7 +4255,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 231,
-   "file": "innsbruck-christmas-market.png"
+   "file": "innsbruck-christmas-market.png",
+   "lat": 47.26233,
+   "lng": 11.39593,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kitzbühel Old Town",
@@ -3949,7 +4289,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 233,
-   "file": "st-anton-am-arlberg.png"
+   "file": "st-anton-am-arlberg.png",
+   "lat": 47.1289,
+   "lng": 10.26637,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ischgl",
@@ -3964,7 +4308,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "ischgl.png"
+   "file": "ischgl.png",
+   "lat": 47.01202,
+   "lng": 10.29132,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sölden",
@@ -3979,7 +4327,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "solden.png"
+   "file": "solden.png",
+   "lat": 46.96663,
+   "lng": 11.00728,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "007 Elements (Gaislachkogl)",
@@ -3994,7 +4346,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "007-elements.png"
+   "file": "007-elements.png",
+   "lat": 46.942,
+   "lng": 10.96692,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aqua Dome",
@@ -4009,7 +4365,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 237,
-   "file": "aqua-dome.png"
+   "file": "aqua-dome.png",
+   "lat": 47.07008,
+   "lng": 10.96478,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stuibenfall",
@@ -4024,7 +4384,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "stuibenfall.png"
+   "file": "stuibenfall.png",
+   "lat": 47.12662,
+   "lng": 10.94905,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mayrhofen & Penken",
@@ -4039,7 +4403,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "mayrhofen-penken.png"
+   "file": "mayrhofen-penken.png",
+   "lat": 47.16354,
+   "lng": 11.86021,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hintertux Glacier",
@@ -4054,7 +4422,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "hintertux-glacier.png"
+   "file": "hintertux-glacier.png",
+   "lat": 47.10809,
+   "lng": 11.67343,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schlegeis Reservoir",
@@ -4084,7 +4456,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "achensee.png"
+   "file": "achensee.png",
+   "lat": 47.46298,
+   "lng": 11.70909,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Großer Ahornboden",
@@ -4118,7 +4494,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 244,
-   "file": "hall-in-tirol-old-town-munzerturm.png"
+   "file": "hall-in-tirol-old-town-munzerturm.png",
+   "lat": 47.27914,
+   "lng": 11.50716,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schwaz Silver Mine (Silberbergwerk)",
@@ -4151,7 +4531,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 246,
-   "file": "seefeld-in-tirol.png"
+   "file": "seefeld-in-tirol.png",
+   "lat": 47.32892,
+   "lng": 11.18672,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tiroler Zugspitzbahn (Zugspitze)",
@@ -4166,7 +4550,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "tiroler-zugspitzbahn.png"
+   "file": "tiroler-zugspitzbahn.png",
+   "lat": 47.4229,
+   "lng": 10.96319,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Highline179",
@@ -4181,7 +4569,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 248,
-   "file": "highline179.png"
+   "file": "highline179.png",
+   "lat": 47.46414,
+   "lng": 10.71927,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kufstein Fortress",
@@ -4214,7 +4606,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 250,
-   "file": "wilder-kaiser.png"
+   "file": "wilder-kaiser.png",
+   "lat": 47.51867,
+   "lng": 12.30093,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alpbach",
@@ -4229,7 +4625,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 251,
-   "file": "alpbach.png"
+   "file": "alpbach.png",
+   "lat": 47.39882,
+   "lng": 11.94345,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stubai Glacier",
@@ -4244,7 +4644,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 252,
-   "file": "stubai-glacier.png"
+   "file": "stubai-glacier.png",
+   "lat": 47.11064,
+   "lng": 11.30758,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Timmelsjoch High Alpine Road",
@@ -4366,7 +4770,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "kitzbuheler-horn.png"
+   "file": "kitzbuheler-horn.png",
+   "lat": 47.47612,
+   "lng": 12.42979,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Obergurgl",
@@ -4381,7 +4789,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 260,
-   "file": "obergurgl.png"
+   "file": "obergurgl.png",
+   "lat": 46.87116,
+   "lng": 11.02825,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zillertalbahn Steam Train",
@@ -4411,7 +4823,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 262,
-   "file": "rattenberg.png"
+   "file": "rattenberg.png",
+   "lat": 47.43988,
+   "lng": 11.89411,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hintersteiner See",
@@ -4426,7 +4842,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 263,
-   "file": "hintersteiner-see.png"
+   "file": "hintersteiner-see.png",
+   "lat": 47.54103,
+   "lng": 12.21439,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schloss Bruck",
@@ -4441,7 +4861,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 264,
-   "file": "schloss-bruck.png"
+   "file": "schloss-bruck.png",
+   "lat": 46.83217,
+   "lng": 12.749,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bregenzer Festspiele (Bregenz Festival floating stage)",
@@ -4527,7 +4951,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 269,
-   "file": "lech-am-arlberg.png"
+   "file": "lech-am-arlberg.png",
+   "lat": 47.19816,
+   "lng": 10.09954,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Silvretta High Alpine Road",
@@ -4557,7 +4985,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 271,
-   "file": "lunersee.png"
+   "file": "lunersee.png",
+   "lat": 47.05368,
+   "lng": 9.75487,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bregenzerwald (Schwarzenberg & Bezau)",
@@ -4572,7 +5004,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "bregenzerwald.png"
+   "file": "bregenzerwald.png",
+   "lat": 47.38422,
+   "lng": 9.90084,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schattenburg Castle",
@@ -4606,7 +5042,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 274,
-   "file": "kleinwalsertal.png"
+   "file": "kleinwalsertal.png",
+   "lat": 47.34411,
+   "lng": 10.17244,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Martinsturm (Bregenz Oberstadt)",
@@ -4654,7 +5094,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 277,
-   "file": "rappenlochschlucht.png"
+   "file": "rappenlochschlucht.png",
+   "lat": 47.38377,
+   "lng": 9.77959,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rolls-Royce Museum",
@@ -4723,7 +5167,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 281,
-   "file": "damuls.png"
+   "file": "damuls.png",
+   "lat": 47.28045,
+   "lng": 9.89096,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wörthersee",
@@ -4738,7 +5186,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 282,
-   "file": "worthersee.png"
+   "file": "worthersee.png",
+   "lat": 46.61386,
+   "lng": 14.04232,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lindwurmbrunnen (Dragon Fountain)",
@@ -4786,7 +5238,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 285,
-   "file": "pyramidenkogel.png"
+   "file": "pyramidenkogel.png",
+   "lat": 46.609,
+   "lng": 14.14496,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maria Wörth Pilgrimage Church",
@@ -4816,7 +5272,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 287,
-   "file": "schloss-velden.png"
+   "file": "schloss-velden.png",
+   "lat": 46.62009,
+   "lng": 14.04485,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hochosterwitz Castle",
@@ -4905,7 +5365,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 292,
-   "file": "villacher-kirchtag.png"
+   "file": "villacher-kirchtag.png",
+   "lat": 46.60463,
+   "lng": 13.8091,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Villacher Alpenstraße & Dobratsch",
@@ -4937,7 +5401,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 294,
-   "file": "ossiacher-see.png"
+   "file": "ossiacher-see.png",
+   "lat": 46.67275,
+   "lng": 13.97595,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Millstätter See",
@@ -4952,7 +5420,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 295,
-   "file": "millstatter-see.png"
+   "file": "millstatter-see.png",
+   "lat": 46.80344,
+   "lng": 13.56856,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Weissensee",
@@ -4967,7 +5439,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 296,
-   "file": "weissensee.png"
+   "file": "weissensee.png",
+   "lat": 46.70953,
+   "lng": 13.3333,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nockalmstraße",
@@ -4982,7 +5458,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 297,
-   "file": "nockalmstra-e.png"
+   "file": "nockalmstra-e.png",
+   "lat": 46.96253,
+   "lng": 13.72801,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kölnbrein Dam (Malta High Alpine Road)",
@@ -5027,7 +5507,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 300,
-   "file": "tscheppaschlucht.png"
+   "file": "tscheppaschlucht.png",
+   "lat": 46.48534,
+   "lng": 14.26899,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Klopeiner See",
@@ -5042,7 +5526,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 301,
-   "file": "klopeiner-see.png"
+   "file": "klopeiner-see.png",
+   "lat": 46.61533,
+   "lng": 14.57612,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Friesach Medieval Town",
@@ -5072,7 +5560,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 303,
-   "file": "nassfeld.png"
+   "file": "nassfeld.png",
+   "lat": 46.58466,
+   "lng": 13.24613,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pörtschach Promenade",
@@ -5087,7 +5579,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 304,
-   "file": "portschach-promenade.png"
+   "file": "portschach-promenade.png",
+   "lat": 46.6359,
+   "lng": 14.14031,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maria Saal Cathedral",
@@ -5102,7 +5598,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 305,
-   "file": "maria-saal-cathedral.png"
+   "file": "maria-saal-cathedral.png",
+   "lat": 46.68083,
+   "lng": 14.34907,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Affenberg Landskron",
@@ -5117,7 +5617,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 306,
-   "file": "affenberg-landskron.png"
+   "file": "affenberg-landskron.png",
+   "lat": 46.64319,
+   "lng": 13.90086,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gerlitzen Alpe",
@@ -5132,7 +5636,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "gerlitzen-alpe.png"
+   "file": "gerlitzen-alpe.png",
+   "lat": 46.66332,
+   "lng": 13.91576,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bad Kleinkirchheim Thermal Spa",
@@ -5147,7 +5655,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 308,
-   "file": "bad-kleinkirchheim-thermal-spa.png"
+   "file": "bad-kleinkirchheim-thermal-spa.png",
+   "lat": 46.81337,
+   "lng": 13.79922,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Raggaschlucht",
@@ -5162,7 +5674,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 309,
-   "file": "raggaschlucht.png"
+   "file": "raggaschlucht.png",
+   "lat": 46.92898,
+   "lng": 13.14107,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St. Paul's Abbey Lavanttal",
@@ -5177,7 +5693,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 310,
-   "file": "st-pauls-abbey-lavanttal.png"
+   "file": "st-pauls-abbey-lavanttal.png",
+   "lat": 46.70062,
+   "lng": 14.8739,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Heinrich Harrer Museum",
@@ -5192,7 +5712,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 311,
-   "file": "heinrich-harrer-museum.png"
+   "file": "heinrich-harrer-museum.png",
+   "lat": 46.93677,
+   "lng": 14.548,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Klagenfurt Alter Platz & Landhaus",
@@ -5207,7 +5731,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 312,
-   "file": "klagenfurt-alter-platz-landhaus.png"
+   "file": "klagenfurt-alter-platz-landhaus.png",
+   "lat": 46.62554,
+   "lng": 14.30771,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Graz Old Town",
@@ -5311,7 +5839,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 318,
-   "file": "landeszeughaus.png"
+   "file": "landeszeughaus.png",
+   "lat": 47.0698,
+   "lng": 15.43988,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Riegersburg Castle",
@@ -5374,7 +5906,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 322,
-   "file": "rogner-bad-blumau.png"
+   "file": "rogner-bad-blumau.png",
+   "lat": 47.11591,
+   "lng": 16.0559,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mariazell Basilica",
@@ -5407,7 +5943,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 324,
-   "file": "erzberg.png"
+   "file": "erzberg.png",
+   "lat": 47.53977,
+   "lng": 14.89767,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grüner See (Green Lake)",
@@ -5473,7 +6013,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 328,
-   "file": "dachstein-skywalk-ice-palace.png"
+   "file": "dachstein-skywalk-ice-palace.png",
+   "lat": 47.46938,
+   "lng": 13.62498,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Planai & Hochwurzen",
@@ -5505,7 +6049,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 330,
-   "file": "riesachfall.png"
+   "file": "riesachfall.png",
+   "lat": 47.32786,
+   "lng": 13.764,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Toplitzsee",
@@ -5520,7 +6068,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 331,
-   "file": "toplitzsee.png"
+   "file": "toplitzsee.png",
+   "lat": 47.64377,
+   "lng": 13.92778,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Altausseer See",
@@ -5535,7 +6087,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 332,
-   "file": "altausseer-see.png"
+   "file": "altausseer-see.png",
+   "lat": 47.64193,
+   "lng": 13.78669,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Salzwelten Altaussee",
@@ -5550,7 +6106,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 333,
-   "file": "salzwelten-altaussee.png"
+   "file": "salzwelten-altaussee.png",
+   "lat": 47.65141,
+   "lng": 13.73916,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Narzissenfest (Daffodil Festival)",
@@ -5595,7 +6155,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 336,
-   "file": "barenschutzklamm.png"
+   "file": "barenschutzklamm.png",
+   "lat": 47.34561,
+   "lng": 15.40449,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Austrian Open-Air Museum Stübing",
@@ -5640,7 +6204,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 339,
-   "file": "graz-hauptplatz-rathaus.png"
+   "file": "graz-hauptplatz-rathaus.png",
+   "lat": 46.96759,
+   "lng": 15.40215,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Graz Cathedral & Mausoleum",
@@ -5673,7 +6241,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 341,
-   "file": "kaiser-josef-markt.png"
+   "file": "kaiser-josef-markt.png",
+   "lat": 47.06853,
+   "lng": 15.4467,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Styrassic Park",
@@ -5688,7 +6260,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 342,
-   "file": "styrassic-park.png"
+   "file": "styrassic-park.png",
+   "lat": 46.89094,
+   "lng": 15.88588,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Therme Loipersdorf",
@@ -5703,7 +6279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 343,
-   "file": "therme-loipersdorf.png"
+   "file": "therme-loipersdorf.png",
+   "lat": 46.98423,
+   "lng": 16.1122,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Leopoldsteiner See",
@@ -5718,7 +6298,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 344,
-   "file": "leopoldsteiner-see.png"
+   "file": "leopoldsteiner-see.png",
+   "lat": 47.5717,
+   "lng": 14.8628,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grundlsee",
@@ -5733,7 +6317,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 345,
-   "file": "grundlsee.png"
+   "file": "grundlsee.png",
+   "lat": 47.6303,
+   "lng": 13.85938,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Loser Panoramastraße",
@@ -5748,7 +6336,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 346,
-   "file": "loser-panoramastra-e.png"
+   "file": "loser-panoramastra-e.png",
+   "lat": 47.65561,
+   "lng": 13.77288,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lurgrotte",
@@ -5763,7 +6355,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 347,
-   "file": "lurgrotte.png"
+   "file": "lurgrotte.png",
+   "lat": 47.2163,
+   "lng": 15.34337,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bad Radkersburg Old Town",

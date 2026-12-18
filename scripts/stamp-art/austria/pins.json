@@ -1,0 +1,1065 @@
+{
+"ringstrasse": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vienna-christmas-market-at-rathausplatz": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cafe-sacher": {
+"lat": 48.20394,
+"lng": 16.36966,
+"qid": null,
+"src": "photon",
+"label": "Café Sacher Wien"
+},
+"cafe-central": {
+"lat": 48.21037,
+"lng": 16.36539,
+"qid": null,
+"src": "photon",
+"label": "Café Central"
+},
+"grinzing-heuriger-wine-taverns": {
+"lat": 48.256,
+"lng": 16.34181,
+"qid": null,
+"src": "photon",
+"label": "Grinzing Heuriger Rudolfshof"
+},
+"vienna-boys-choir-at-the-hofburgkapelle": {
+"lat": 48.19666,
+"lng": 16.37925,
+"qid": null,
+"src": "photon",
+"label": "Parkcafé at the Lower Belvedere Vienna"
+},
+"gloriette": {
+"lat": 48.17827,
+"lng": 16.30873,
+"qid": null,
+"src": "photon",
+"label": "Gloriette"
+},
+"judenplatz-holocaust-memorial": {
+"lat": 48.21169,
+"lng": 16.36946,
+"qid": null,
+"src": "photon",
+"label": "Holocaust-Mahnmal"
+},
+"donauinselfest": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"demel": {
+"lat": 48.20861,
+"lng": 16.36721,
+"qid": null,
+"src": "photon",
+"label": "Demel"
+},
+"cafe-landtmann": {
+"lat": 48.21156,
+"lng": 16.36145,
+"qid": null,
+"src": "photon",
+"label": "Café Landtmann"
+},
+"figlmuller": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"third-man-museum": {
+"lat": 48.19633,
+"lng": 16.36228,
+"qid": null,
+"src": "photon",
+"label": "3rd Man Museum"
+},
+"durnstein": {
+"lat": 48.39539,
+"lng": 15.52031,
+"qid": null,
+"src": "photon",
+"label": "Dürnstein"
+},
+"semmering-railway": {
+"lat": 47.64878,
+"lng": 15.82797,
+"qid": null,
+"src": "photon",
+"label": "Semmering railway"
+},
+"spitz-an-der-donau": {
+"lat": 48.36313,
+"lng": 15.41735,
+"qid": null,
+"src": "photon",
+"label": "Spitz an der Donau Fähre"
+},
+"weissenkirchen-in-der-wachau": {
+"lat": 48.39721,
+"lng": 15.46826,
+"qid": null,
+"src": "photon",
+"label": "Gästehaus & Heuriger Turm Wachau"
+},
+"schloss-hof": {
+"lat": 48.21445,
+"lng": 16.93427,
+"qid": null,
+"src": "photon",
+"label": "Schloss Hof"
+},
+"seegrotte-hinterbruhl": {
+"lat": 48.08613,
+"lng": 16.25734,
+"qid": null,
+"src": "photon",
+"label": "Schaubergwerk Seegrotte Hinterbrühl"
+},
+"schneeberg-schneebergbahn": {
+"lat": 47.75462,
+"lng": 15.84694,
+"qid": null,
+"src": "photon",
+"label": "Schneebergbahn"
+},
+"otschergraben": {
+"lat": 47.84379,
+"lng": 15.26428,
+"qid": null,
+"src": "photon",
+"label": "Ötschergräben"
+},
+"maria-taferl-basilica": {
+"lat": 48.22524,
+"lng": 15.15622,
+"qid": null,
+"src": "photon",
+"label": "Basilika Maria Taferl"
+},
+"myrafalle": {
+"lat": 47.91479,
+"lng": 15.93572,
+"qid": null,
+"src": "photon",
+"label": "02 Die Myrafälle - das Naturdenkmal"
+},
+"rosenburg-castle": {
+"lat": 48.62762,
+"lng": 15.63425,
+"qid": null,
+"src": "photon",
+"label": "Schloss Rosenburg"
+},
+"rappottenstein-castle": {
+"lat": 48.5121,
+"lng": 15.08778,
+"qid": null,
+"src": "photon",
+"label": "Burg Rappottenstein"
+},
+"retz-windmill-erlebniskeller": {
+"lat": 48.75938,
+"lng": 15.95247,
+"qid": null,
+"src": "photon",
+"label": "Erlebniskeller Retz"
+},
+"loisium-wine-world": {
+"lat": 46.72321,
+"lng": 15.59187,
+"qid": null,
+"src": "photon",
+"label": "LOISIUM Wine & Spa Resort Südsteiermark"
+},
+"lake-neusiedl": {
+"lat": 47.80031,
+"lng": 16.73667,
+"qid": null,
+"src": "photon",
+"label": "Lake Neusiedl"
+},
+"seefestspiele-morbisch": {
+"lat": 47.75395,
+"lng": 16.69925,
+"qid": null,
+"src": "photon",
+"label": "Seefestspiele Mörbisch"
+},
+"podersdorf-lighthouse": {
+"lat": 47.85709,
+"lng": 16.83414,
+"qid": null,
+"src": "photon",
+"label": "Podersdorf am See"
+},
+"nova-rock-festival": {
+"lat": 47.91265,
+"lng": 17.08343,
+"qid": null,
+"src": "photon",
+"label": "Nova Rock Festival"
+},
+"gussing-castle": {
+"lat": 47.05877,
+"lng": 16.32434,
+"qid": null,
+"src": "photon",
+"label": "Güssing"
+},
+"friedensburg-schlaining": {
+"lat": 47.32314,
+"lng": 16.27934,
+"qid": null,
+"src": "photon",
+"label": "Friedensburg Schlaining"
+},
+"purbach-kellergasse": {
+"lat": 47.91559,
+"lng": 16.69158,
+"qid": null,
+"src": "photon",
+"label": "Kellergasse"
+},
+"sonnentherme-lutzmannsburg": {
+"lat": 47.4647,
+"lng": 16.6574,
+"qid": null,
+"src": "photon",
+"label": "Sonnentherme Lutzmannsburg"
+},
+"st-martins-therme-lodge": {
+"lat": 47.80741,
+"lng": 16.91899,
+"qid": null,
+"src": "photon",
+"label": "St. Martins Lodge"
+},
+"halbturn-castle": {
+"lat": 47.87141,
+"lng": 16.97425,
+"qid": null,
+"src": "photon",
+"label": "Halbturn"
+},
+"liszt-birthplace-raiding": {
+"lat": 47.56687,
+"lng": 16.52912,
+"qid": null,
+"src": "photon",
+"label": "Liszt-Geburtshaus"
+},
+"hallstatt-skywalk-welterbeblick": {
+"lat": 47.5612,
+"lng": 13.64353,
+"qid": null,
+"src": "photon",
+"label": "Aussichtsplattform Welterbeblick"
+},
+"vorderer-gosausee": {
+"lat": 47.52775,
+"lng": 13.50815,
+"qid": null,
+"src": "photon",
+"label": "Vorderer Gosausee"
+},
+"st-wolfgang-im-salzkammergut": {
+"lat": 47.74975,
+"lng": 13.50269,
+"qid": null,
+"src": "photon",
+"label": "St. Wolfgang im Salzkammergut"
+},
+"schafberg-schafbergbahn": {
+"lat": 47.73963,
+"lng": 13.43984,
+"qid": null,
+"src": "photon",
+"label": "Schafbergbahn"
+},
+"traunsee": {
+"lat": 47.8631,
+"lng": 13.79665,
+"qid": null,
+"src": "photon",
+"label": "Traunsee"
+},
+"schloss-ort": {
+"lat": 47.91144,
+"lng": 13.79206,
+"qid": null,
+"src": "photon",
+"label": "Seeschloss Ort"
+},
+"attersee": {
+"lat": 47.91439,
+"lng": 13.53561,
+"qid": null,
+"src": "photon",
+"label": "Attersee am Attersee"
+},
+"mondsee-basilica-st-michael": {
+"lat": 47.85618,
+"lng": 13.35142,
+"qid": null,
+"src": "photon",
+"label": "Basilika St. Michael"
+},
+"postlingberg-postlingbergbahn": {
+"lat": 48.3247,
+"lng": 14.25915,
+"qid": null,
+"src": "photon",
+"label": "Pöstlingbergbahn"
+},
+"linzer-klangwolke": {
+"lat": 48.33161,
+"lng": 14.2994,
+"qid": null,
+"src": "photon",
+"label": "Linzer Straße"
+},
+"scharding-silberzeile": {
+"lat": 48.4569,
+"lng": 13.43196,
+"qid": null,
+"src": "photon",
+"label": "Silberzeile"
+},
+"schiederweiher": {
+"lat": 47.69126,
+"lng": 14.12972,
+"qid": null,
+"src": "photon",
+"label": "Schiederweiher"
+},
+"donauschlinge-schlogen": {
+"lat": 48.42243,
+"lng": 13.87129,
+"qid": null,
+"src": "photon",
+"label": "Schlögen Donauschlinge"
+},
+"konditorei-zauner": {
+"lat": 47.71086,
+"lng": 13.62183,
+"qid": null,
+"src": "photon",
+"label": "Konditorei & Café Zauner"
+},
+"johannesbergkapelle-traunkirchen": {
+"lat": 47.84483,
+"lng": 13.79028,
+"qid": null,
+"src": "photon",
+"label": "Traunkirchen"
+},
+"baumwipfelpfad-salzkammergut": {
+"lat": 47.89817,
+"lng": 13.81816,
+"qid": null,
+"src": "photon",
+"label": "Baumwipfelpfad Salzkammergut"
+},
+"traunstein": {
+"lat": 47.8732,
+"lng": 13.8398,
+"qid": null,
+"src": "photon",
+"label": "Traunstein"
+},
+"burg-clam": {
+"lat": 48.22088,
+"lng": 14.77868,
+"qid": null,
+"src": "photon",
+"label": "Burg Clam"
+},
+"salzburg-festival": {
+"lat": 47.79738,
+"lng": 13.03196,
+"qid": null,
+"src": "photon",
+"label": "Archiv Salzburger Festspiele"
+},
+"mozart-residence": {
+"lat": 47.80265,
+"lng": 13.04377,
+"qid": null,
+"src": "photon",
+"label": "Mozart Wohnhaus"
+},
+"domquartier-salzburg": {
+"lat": 47.79831,
+"lng": 13.04564,
+"qid": null,
+"src": "photon",
+"label": "DomQuartier"
+},
+"st-peter-stiftskulinarium": {
+"lat": 47.79698,
+"lng": 13.04416,
+"qid": null,
+"src": "photon",
+"label": "Sankt Peter Stiftskulinarium"
+},
+"nonnberg-abbey": {
+"lat": 47.79589,
+"lng": 13.05085,
+"qid": null,
+"src": "photon",
+"label": "Benediktinen Frauenstift Nonnberg"
+},
+"salzburg-christkindlmarkt": {
+"lat": 47.79785,
+"lng": 13.04662,
+"qid": null,
+"src": "photon",
+"label": "Salzburg Cathedral"
+},
+"cafe-tomaselli": {
+"lat": 47.79922,
+"lng": 13.04488,
+"qid": null,
+"src": "photon",
+"label": "Café Tomaselli"
+},
+"augustiner-brau-mulln": {
+"lat": 47.80541,
+"lng": 13.03384,
+"qid": null,
+"src": "photon",
+"label": "Augustiner Bräustübl"
+},
+"schloss-leopoldskron": {
+"lat": 47.78835,
+"lng": 13.03868,
+"qid": null,
+"src": "photon",
+"label": "Schloss Leopoldskron"
+},
+"salzburg-museum-in-the-neue-residenz": {
+"lat": 47.79844,
+"lng": 13.04808,
+"qid": null,
+"src": "photon",
+"label": "SalzburgMuseum in der Neuen Residenz"
+},
+"salzburg-marionette-theatre": {
+"lat": 47.80298,
+"lng": 13.04288,
+"qid": null,
+"src": "photon",
+"label": "Salzburg State Theatre"
+},
+"gaisberg": {
+"lat": 47.80512,
+"lng": 13.11272,
+"qid": null,
+"src": "photon",
+"label": "Gaisberg"
+},
+"eisriesenwelt-ice-caves": {
+"lat": 47.51086,
+"lng": 13.19323,
+"qid": null,
+"src": "photon",
+"label": "Werfen Ice Caves"
+},
+"zeller-see": {
+"lat": 47.32236,
+"lng": 12.80777,
+"qid": null,
+"src": "photon",
+"label": "Zeller See"
+},
+"schmittenhohe": {
+"lat": 47.32936,
+"lng": 12.73762,
+"qid": null,
+"src": "photon",
+"label": "Schmittenhöhe"
+},
+"liechtensteinklamm": {
+"lat": 47.3146,
+"lng": 13.19203,
+"qid": null,
+"src": "photon",
+"label": "Liechtensteinklamm"
+},
+"saalbach-hinterglemm": {
+"lat": 47.3725,
+"lng": 12.59368,
+"qid": null,
+"src": "photon",
+"label": "Saalbach-Hinterglemm"
+},
+"obertauern": {
+"lat": 47.24944,
+"lng": 13.55696,
+"qid": null,
+"src": "photon",
+"label": "Obertauern"
+},
+"wolfgangsee": {
+"lat": 47.76574,
+"lng": 13.36824,
+"qid": null,
+"src": "photon",
+"label": "Wolfgangsee Schifffahrt"
+},
+"edelweissspitze": {
+"lat": 47.12377,
+"lng": 12.83142,
+"qid": null,
+"src": "photon",
+"label": "Edelweißspitze"
+},
+"sigmund-thun-klamm": {
+"lat": 47.25905,
+"lng": 12.73829,
+"qid": null,
+"src": "photon",
+"label": "Sigmund Thun-Klamm"
+},
+"gasteiner-heilstollen": {
+"lat": 47.08008,
+"lng": 13.09727,
+"qid": null,
+"src": "photon",
+"label": "Gasteiner Heilstollen"
+},
+"st-gilgen": {
+"lat": 47.76656,
+"lng": 13.36446,
+"qid": null,
+"src": "photon",
+"label": "Heimatmuseum St. Gilgen"
+},
+"fuschlsee": {
+"lat": 47.80292,
+"lng": 13.28068,
+"qid": null,
+"src": "photon",
+"label": "Fuschlsee"
+},
+"filzmoos-bischofsmutze": {
+"lat": 47.43488,
+"lng": 13.52115,
+"qid": null,
+"src": "photon",
+"label": "Hotel Bischofsmütze"
+},
+"lammerklamm": {
+"lat": 47.5876,
+"lng": 13.26959,
+"qid": null,
+"src": "photon",
+"label": "Lammerklamm"
+},
+"maria-plain-basilica": {
+"lat": 47.83865,
+"lng": 13.03981,
+"qid": null,
+"src": "photon",
+"label": "Basilika Maria Plain"
+},
+"rauriser-urwald": {
+"lat": 47.0753,
+"lng": 12.99167,
+"qid": null,
+"src": "photon",
+"label": "Rauriser Urwald"
+},
+"seisenbergklamm": {
+"lat": 47.52378,
+"lng": 12.75634,
+"qid": null,
+"src": "photon",
+"label": "Seisenbergklamm"
+},
+"mauterndorf-castle": {
+"lat": 47.13741,
+"lng": 13.67815,
+"qid": null,
+"src": "photon",
+"label": "Burg Mauterndorf"
+},
+"hochkonig": {
+"lat": 47.38651,
+"lng": 12.95641,
+"qid": null,
+"src": "photon",
+"label": "Hochkönig"
+},
+"nordkette": {
+"lat": 47.31696,
+"lng": 11.40554,
+"qid": null,
+"src": "photon",
+"label": "Nordkette"
+},
+"innsbruck-christmas-market": {
+"lat": 47.26233,
+"lng": 11.39593,
+"qid": null,
+"src": "photon",
+"label": "All Afro Market Innsbruck"
+},
+"st-anton-am-arlberg": {
+"lat": 47.1289,
+"lng": 10.26637,
+"qid": null,
+"src": "photon",
+"label": "St. Anton am Arlberg"
+},
+"ischgl": {
+"lat": 47.01202,
+"lng": 10.29132,
+"qid": null,
+"src": "photon",
+"label": "Ischgl"
+},
+"solden": {
+"lat": 46.96663,
+"lng": 11.00728,
+"qid": null,
+"src": "photon",
+"label": "Sölden"
+},
+"007-elements": {
+"lat": 46.942,
+"lng": 10.96692,
+"qid": null,
+"src": "photon",
+"label": "007 Elements"
+},
+"aqua-dome": {
+"lat": 47.07008,
+"lng": 10.96478,
+"qid": null,
+"src": "photon",
+"label": "Aqua Dome"
+},
+"stuibenfall": {
+"lat": 47.12662,
+"lng": 10.94905,
+"qid": null,
+"src": "photon",
+"label": "Stuibenfall"
+},
+"mayrhofen-penken": {
+"lat": 47.16354,
+"lng": 11.86021,
+"qid": null,
+"src": "photon",
+"label": "Mayrhofen, Penkenbahn Brücke"
+},
+"hintertux-glacier": {
+"lat": 47.10809,
+"lng": 11.67343,
+"qid": null,
+"src": "photon",
+"label": "Life in the Glacier Region"
+},
+"achensee": {
+"lat": 47.46298,
+"lng": 11.70909,
+"qid": null,
+"src": "photon",
+"label": "Achensee"
+},
+"hall-in-tirol-old-town-munzerturm": {
+"lat": 47.27914,
+"lng": 11.50716,
+"qid": null,
+"src": "photon",
+"label": "Münzerturm"
+},
+"seefeld-in-tirol": {
+"lat": 47.32892,
+"lng": 11.18672,
+"qid": null,
+"src": "photon",
+"label": "Seefeld in Tirol"
+},
+"tiroler-zugspitzbahn": {
+"lat": 47.4229,
+"lng": 10.96319,
+"qid": null,
+"src": "photon",
+"label": "Tiroler Zugspitzbahn alte Mittelstation"
+},
+"highline179": {
+"lat": 47.46414,
+"lng": 10.71927,
+"qid": null,
+"src": "photon",
+"label": "highline179"
+},
+"wilder-kaiser": {
+"lat": 47.51867,
+"lng": 12.30093,
+"qid": null,
+"src": "photon",
+"label": "Golfclub Wilder Kaiser-Ellmau"
+},
+"alpbach": {
+"lat": 47.39882,
+"lng": 11.94345,
+"qid": null,
+"src": "photon",
+"label": "Alpbach"
+},
+"stubai-glacier": {
+"lat": 47.11064,
+"lng": 11.30758,
+"qid": null,
+"src": "photon",
+"label": "Neustift im Stubaital"
+},
+"kitzbuheler-horn": {
+"lat": 47.47612,
+"lng": 12.42979,
+"qid": null,
+"src": "photon",
+"label": "Kitzbüheler Horn"
+},
+"obergurgl": {
+"lat": 46.87116,
+"lng": 11.02825,
+"qid": null,
+"src": "photon",
+"label": "Obergurgl"
+},
+"rattenberg": {
+"lat": 47.43988,
+"lng": 11.89411,
+"qid": null,
+"src": "photon",
+"label": "Rattenberg"
+},
+"hintersteiner-see": {
+"lat": 47.54103,
+"lng": 12.21439,
+"qid": null,
+"src": "photon",
+"label": "Hintersteiner See"
+},
+"schloss-bruck": {
+"lat": 46.83217,
+"lng": 12.749,
+"qid": null,
+"src": "photon",
+"label": "Museum Schloss Bruck"
+},
+"lech-am-arlberg": {
+"lat": 47.19816,
+"lng": 10.09954,
+"qid": null,
+"src": "photon",
+"label": "Golfclub Lech Arlberg"
+},
+"lunersee": {
+"lat": 47.05368,
+"lng": 9.75487,
+"qid": null,
+"src": "photon",
+"label": "Lünersee"
+},
+"bregenzerwald": {
+"lat": 47.38422,
+"lng": 9.90084,
+"qid": null,
+"src": "photon",
+"label": "Österreichische Wasserrettung Stützpunkt Bregenzerwald"
+},
+"kleinwalsertal": {
+"lat": 47.34411,
+"lng": 10.17244,
+"qid": null,
+"src": "photon",
+"label": "Kleinwalsertal"
+},
+"rappenlochschlucht": {
+"lat": 47.38377,
+"lng": 9.77959,
+"qid": null,
+"src": "photon",
+"label": "Rappenlochschlucht"
+},
+"damuls": {
+"lat": 47.28045,
+"lng": 9.89096,
+"qid": null,
+"src": "photon",
+"label": "Damüls"
+},
+"worthersee": {
+"lat": 46.61386,
+"lng": 14.04232,
+"qid": null,
+"src": "photon",
+"label": "Tourismusinformation Velden am Wörthersee / Info-Cube im Kur"
+},
+"pyramidenkogel": {
+"lat": 46.609,
+"lng": 14.14496,
+"qid": null,
+"src": "photon",
+"label": "Aussichtsturm Pyramidenkogel"
+},
+"schloss-velden": {
+"lat": 46.62009,
+"lng": 14.04485,
+"qid": null,
+"src": "photon",
+"label": "Velden am Wörther See"
+},
+"villacher-kirchtag": {
+"lat": 46.60463,
+"lng": 13.8091,
+"qid": null,
+"src": "photon",
+"label": "Villacher Alpenarena"
+},
+"ossiacher-see": {
+"lat": 46.67275,
+"lng": 13.97595,
+"qid": null,
+"src": "photon",
+"label": "Naturschutzgebiet Meerspitz am Ossiacher See"
+},
+"millstatter-see": {
+"lat": 46.80344,
+"lng": 13.56856,
+"qid": null,
+"src": "photon",
+"label": "Millstätter See"
+},
+"weissensee": {
+"lat": 46.70953,
+"lng": 13.3333,
+"qid": null,
+"src": "photon",
+"label": "Weißensee"
+},
+"nockalmstra-e": {
+"lat": 46.96253,
+"lng": 13.72801,
+"qid": null,
+"src": "photon",
+"label": "Nockalmstraße"
+},
+"tscheppaschlucht": {
+"lat": 46.48534,
+"lng": 14.26899,
+"qid": null,
+"src": "photon",
+"label": "Tscheppaschlucht"
+},
+"klopeiner-see": {
+"lat": 46.61533,
+"lng": 14.57612,
+"qid": null,
+"src": "photon",
+"label": "Sankt Kanzian am Klopeiner See"
+},
+"nassfeld": {
+"lat": 46.58466,
+"lng": 13.24613,
+"qid": null,
+"src": "photon",
+"label": "Nassfeld"
+},
+"portschach-promenade": {
+"lat": 46.6359,
+"lng": 14.14031,
+"qid": null,
+"src": "photon",
+"label": "Tourismusbüro Pörtschach"
+},
+"maria-saal-cathedral": {
+"lat": 46.68083,
+"lng": 14.34907,
+"qid": null,
+"src": "photon",
+"label": "Maria Saal"
+},
+"affenberg-landskron": {
+"lat": 46.64319,
+"lng": 13.90086,
+"qid": null,
+"src": "photon",
+"label": "Affenberg Landskron"
+},
+"gerlitzen-alpe": {
+"lat": 46.66332,
+"lng": 13.91576,
+"qid": null,
+"src": "photon",
+"label": "Tourismus Information Gerlitzen Alpe – Ossiacher See"
+},
+"bad-kleinkirchheim-thermal-spa": {
+"lat": 46.81337,
+"lng": 13.79922,
+"qid": null,
+"src": "photon",
+"label": "Thermal-Römerbad"
+},
+"raggaschlucht": {
+"lat": 46.92898,
+"lng": 13.14107,
+"qid": null,
+"src": "photon",
+"label": "Kiosk Raggaschlucht"
+},
+"st-pauls-abbey-lavanttal": {
+"lat": 46.70062,
+"lng": 14.8739,
+"qid": null,
+"src": "photon",
+"label": "Stift St. Paul im Lavanttal"
+},
+"heinrich-harrer-museum": {
+"lat": 46.93677,
+"lng": 14.548,
+"qid": null,
+"src": "photon",
+"label": "Heinrich-Harrer-Museum"
+},
+"klagenfurt-alter-platz-landhaus": {
+"lat": 46.62554,
+"lng": 14.30771,
+"qid": null,
+"src": "photon",
+"label": "Alter Platz"
+},
+"landeszeughaus": {
+"lat": 47.0698,
+"lng": 15.43988,
+"qid": null,
+"src": "photon",
+"label": "Styrian Armoury"
+},
+"rogner-bad-blumau": {
+"lat": 47.11591,
+"lng": 16.0559,
+"qid": null,
+"src": "photon",
+"label": "USC Rogner Bad Blumau"
+},
+"erzberg": {
+"lat": 47.53977,
+"lng": 14.89767,
+"qid": null,
+"src": "photon",
+"label": "Abenteuer Erzberg"
+},
+"dachstein-skywalk-ice-palace": {
+"lat": 47.46938,
+"lng": 13.62498,
+"qid": null,
+"src": "photon",
+"label": "Ice Palace"
+},
+"riesachfall": {
+"lat": 47.32786,
+"lng": 13.764,
+"qid": null,
+"src": "photon",
+"label": "Riesachfall"
+},
+"toplitzsee": {
+"lat": 47.64377,
+"lng": 13.92778,
+"qid": null,
+"src": "photon",
+"label": "Toplitzsee"
+},
+"altausseer-see": {
+"lat": 47.64193,
+"lng": 13.78669,
+"qid": null,
+"src": "photon",
+"label": "Altausseer See"
+},
+"salzwelten-altaussee": {
+"lat": 47.65141,
+"lng": 13.73916,
+"qid": null,
+"src": "photon",
+"label": "Salzwelten Altaussee"
+},
+"barenschutzklamm": {
+"lat": 47.34561,
+"lng": 15.40449,
+"qid": null,
+"src": "photon",
+"label": "Bärenschützklamm"
+},
+"graz-hauptplatz-rathaus": {
+"lat": 46.96759,
+"lng": 15.40215,
+"qid": null,
+"src": "photon",
+"label": "Rathaus der Marktgemeinde Premstätten"
+},
+"kaiser-josef-markt": {
+"lat": 47.06853,
+"lng": 15.4467,
+"qid": null,
+"src": "photon",
+"label": "Bauernmarkt Kaiser-Josef-Platz"
+},
+"styrassic-park": {
+"lat": 46.89094,
+"lng": 15.88588,
+"qid": null,
+"src": "photon",
+"label": "Styrassic Park"
+},
+"therme-loipersdorf": {
+"lat": 46.98423,
+"lng": 16.1122,
+"qid": null,
+"src": "photon",
+"label": "Therme Loipersdorf"
+},
+"leopoldsteiner-see": {
+"lat": 47.5717,
+"lng": 14.8628,
+"qid": null,
+"src": "photon",
+"label": "Leopoldsteiner See"
+},
+"grundlsee": {
+"lat": 47.6303,
+"lng": 13.85938,
+"qid": null,
+"src": "photon",
+"label": "Grundlsee"
+},
+"loser-panoramastra-e": {
+"lat": 47.65561,
+"lng": 13.77288,
+"qid": null,
+"src": "photon",
+"label": "Loser Panoramastraße"
+},
+"lurgrotte": {
+"lat": 47.2163,
+"lng": 15.34337,
+"qid": null,
+"src": "photon",
+"label": "Lurgrotte"
+}
+}

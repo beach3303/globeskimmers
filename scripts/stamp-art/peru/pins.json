@@ -1,0 +1,1411 @@
+{
+"miraflores-malecon": {
+"lat": -12.12795,
+"lng": -77.0298,
+"qid": null,
+"src": "photon",
+"label": "Interbank Malecón Miraflores"
+},
+"barranco": {
+"lat": -12.14916,
+"lng": -77.02319,
+"qid": null,
+"src": "photon",
+"label": "Iglesia La Ermita de Barranco"
+},
+"basilica-of-la-merced": {
+"lat": -13.51823,
+"lng": -71.97942,
+"qid": null,
+"src": "photon",
+"label": "Basílica Menor de la Merced"
+},
+"church-of-san-pedro": {
+"lat": -12.04943,
+"lng": -77.02869,
+"qid": null,
+"src": "photon",
+"label": "Basílica de San Pedro"
+},
+"sanctuary-of-las-nazarenas": {
+"lat": -12.04552,
+"lng": -77.03741,
+"qid": null,
+"src": "photon",
+"label": "Iglesia de Las Nazarenas"
+},
+"lord-of-miracles-procession": {
+"lat": -12.00887,
+"lng": -77.00491,
+"qid": null,
+"src": "photon",
+"label": "Institución Educativa Lord Thomas Cochrane"
+},
+"plaza-san-martin": {
+"lat": -11.24018,
+"lng": -76.8153,
+"qid": null,
+"src": "photon",
+"label": "Plaza San Martín"
+},
+"jiron-de-la-union": {
+"lat": -12.04406,
+"lng": -77.02991,
+"qid": null,
+"src": "photon",
+"label": "Jirón de la Unión"
+},
+"casa-de-la-literatura-peruana": {
+"lat": -12.04442,
+"lng": -77.02876,
+"qid": null,
+"src": "photon",
+"label": "Casa de la Literatura Peruana"
+},
+"mate-mario-testino-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lugar-de-la-memoria": {
+"lat": -12.11005,
+"lng": -77.05369,
+"qid": null,
+"src": "photon",
+"label": "Lugar de la Memoria"
+},
+"bajada-de-los-banos": {
+"lat": -12.14922,
+"lng": -77.02265,
+"qid": null,
+"src": "photon",
+"label": "Bajada de los Baños"
+},
+"huaca-huallamarca": {
+"lat": -12.0974,
+"lng": -77.04049,
+"qid": null,
+"src": "photon",
+"label": "Huaca Huallamarca"
+},
+"chinatown-of-lima": {
+"lat": -12.05092,
+"lng": -77.02582,
+"qid": null,
+"src": "photon",
+"label": "Chinatown Gate"
+},
+"central-market-of-lima": {
+"lat": -12.10691,
+"lng": -76.95843,
+"qid": null,
+"src": "photon",
+"label": "Market Central"
+},
+"el-olivar-park": {
+"lat": -13.14928,
+"lng": -76.37086,
+"qid": null,
+"src": "photon",
+"label": "El Olivar"
+},
+"costa-verde": {
+"lat": -12.09974,
+"lng": -77.0714,
+"qid": null,
+"src": "photon",
+"label": "Parque Costa Verde"
+},
+"punta-hermosa": {
+"lat": -12.34167,
+"lng": -76.82528,
+"qid": null,
+"src": "photon",
+"label": "Punta Hermosa"
+},
+"boulevard-de-asia-beaches": {
+"lat": -12.7626,
+"lng": -76.60359,
+"qid": null,
+"src": "photon",
+"label": "Boulevard de Asia"
+},
+"lunahuana": {
+"lat": -12.96297,
+"lng": -76.14006,
+"qid": null,
+"src": "photon",
+"label": "Lunahuaná"
+},
+"lomas-de-lachay-national-reserve": {
+"lat": -11.37643,
+"lng": -77.35815,
+"qid": null,
+"src": "photon",
+"label": "Lachay National Reserve"
+},
+"marcahuasi": {
+"lat": -11.78607,
+"lng": -76.57478,
+"qid": null,
+"src": "photon",
+"label": "Marcahuasi Plateau"
+},
+"churin-hot-springs": {
+"lat": -10.80931,
+"lng": -76.87502,
+"qid": null,
+"src": "photon",
+"label": "Hotel Manantial de Churin"
+},
+"nor-yauyos-cochas-landscape-reserve": {
+"lat": -12.10828,
+"lng": -75.89442,
+"qid": null,
+"src": "photon",
+"label": "Nor Yauyos-Cochas Landscape Reserve"
+},
+"la-punta": {
+"lat": -12.07266,
+"lng": -77.16425,
+"qid": null,
+"src": "photon",
+"label": "La Punta"
+},
+"palomino-islands": {
+"lat": -12.12949,
+"lng": -77.23323,
+"qid": null,
+"src": "photon",
+"label": "Palomino Islands"
+},
+"chorrillos-fishermens-pier": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"morro-solar": {
+"lat": -12.17024,
+"lng": -77.03207,
+"qid": null,
+"src": "photon",
+"label": "Morro Solar"
+},
+"san-bartolo": {
+"lat": -12.38982,
+"lng": -76.78059,
+"qid": null,
+"src": "photon",
+"label": "San Bartolo"
+},
+"cerro-azul": {
+"lat": -12.96732,
+"lng": -76.46936,
+"qid": null,
+"src": "photon",
+"label": "Cerro Azul"
+},
+"antioquia": {
+"lat": -12.05756,
+"lng": -76.56112,
+"qid": null,
+"src": "photon",
+"label": "Antioquía"
+},
+"rupac": {
+"lat": -11.32537,
+"lng": -76.80446,
+"qid": null,
+"src": "photon",
+"label": "Rupac"
+},
+"monumental-callao": {
+"lat": -12.05226,
+"lng": -77.13911,
+"qid": null,
+"src": "photon",
+"label": "Callao"
+},
+"humantay-lake": {
+"lat": -13.37955,
+"lng": -72.58466,
+"qid": null,
+"src": "photon",
+"label": "Humantay Ccocha"
+},
+"inca-trail": {
+"lat": -13.19703,
+"lng": -72.89764,
+"qid": null,
+"src": "photon",
+"label": "Inca Trail"
+},
+"inti-raymi": {
+"lat": -13.51937,
+"lng": -71.97501,
+"qid": null,
+"src": "photon",
+"label": "Inti Raymi Restaurant"
+},
+"aguas-calientes": {
+"lat": -7.46005,
+"lng": -78.11013,
+"qid": null,
+"src": "photon",
+"label": "Aguas Calientes"
+},
+"sun-gate-inti-punku": {
+"lat": -13.15565,
+"lng": -72.52388,
+"qid": null,
+"src": "photon",
+"label": "Inti Punku Machupicchu Hotel & Suites"
+},
+"chinchero": {
+"lat": -13.3958,
+"lng": -72.05177,
+"qid": null,
+"src": "photon",
+"label": "Chinchero"
+},
+"salkantay-trek": {
+"lat": -13.47585,
+"lng": -72.55524,
+"qid": null,
+"src": "photon",
+"label": "Salkantay Trek"
+},
+"ausangate": {
+"lat": -13.78907,
+"lng": -71.2299,
+"qid": null,
+"src": "photon",
+"label": "Ausangate"
+},
+"palccoyo": {
+"lat": -14.03689,
+"lng": -71.25428,
+"qid": null,
+"src": "photon",
+"label": "Bosque de Piedras Palccoyo"
+},
+"church-of-la-compania-de-jesus": {
+"lat": -13.5176,
+"lng": -71.97796,
+"qid": null,
+"src": "photon",
+"label": "Church of the Society of Jesus"
+},
+"museum-of-pre-columbian-art": {
+"lat": -13.51491,
+"lng": -71.97735,
+"qid": null,
+"src": "photon",
+"label": "Museum of Precolumbian Art"
+},
+"tipon": {
+"lat": -13.59013,
+"lng": -71.78982,
+"qid": null,
+"src": "photon",
+"label": "Tipón"
+},
+"pikillacta": {
+"lat": -13.63042,
+"lng": -71.71339,
+"qid": null,
+"src": "photon",
+"label": "Pikillaqta National Archaeological Park"
+},
+"church-of-andahuaylillas": {
+"lat": -13.67391,
+"lng": -71.67765,
+"qid": null,
+"src": "photon",
+"label": "Andahuaylillas"
+},
+"cocalmayo-hot-springs": {
+"lat": -13.1096,
+"lng": -72.60071,
+"qid": "Q105122163",
+"src": "wikidata",
+"label": "Cocalmayo Hot Springs"
+},
+"waqrapukara": {
+"lat": -14.01994,
+"lng": -71.69378,
+"qid": null,
+"src": "photon",
+"label": "Waqrapukara"
+},
+"qeswachaka-rope-bridge": {
+"lat": -14.38116,
+"lng": -71.4838,
+"qid": null,
+"src": "photon",
+"label": "Q'eswachaka Inka Rope Bridge"
+},
+"raqchi": {
+"lat": -14.17364,
+"lng": -71.37096,
+"qid": null,
+"src": "photon",
+"label": "Raqchi Anansaya"
+},
+"qoyllur-riti-pilgrimage": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"virgen-del-carmen-festival-of-paucartambo": {
+"lat": -13.25653,
+"lng": -71.62382,
+"qid": null,
+"src": "photon",
+"label": "Virgen Del Carmen"
+},
+"rail-journey-to-aguas-calientes": {
+"lat": -13.15565,
+"lng": -72.52441,
+"qid": null,
+"src": "photon",
+"label": "Inca Rail"
+},
+"corpus-christi-of-cusco": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"huchuy-qosqo": {
+"lat": -13.36644,
+"lng": -71.94512,
+"qid": null,
+"src": "photon",
+"label": "Huchuy Qosqo"
+},
+"urubamba": {
+"lat": -13.30595,
+"lng": -72.11597,
+"qid": null,
+"src": "photon",
+"label": "Urubamba"
+},
+"lares-hot-springs": {
+"lat": -12.68095,
+"lng": -72.27826,
+"qid": null,
+"src": "photon",
+"label": "Jirón Lares"
+},
+"seven-lakes-of-ausangate": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tres-cruces-viewpoint": {
+"lat": -13.12049,
+"lng": -71.61138,
+"qid": null,
+"src": "photon",
+"label": "Mirador de Tres Cruces"
+},
+"el-misti": {
+"lat": -16.29648,
+"lng": -71.41065,
+"qid": null,
+"src": "photon",
+"label": "El Misti"
+},
+"yanahuara-viewpoint": {
+"lat": -16.38682,
+"lng": -71.54291,
+"qid": null,
+"src": "photon",
+"label": "Plaza de Yanahuara"
+},
+"chivay": {
+"lat": -15.63669,
+"lng": -71.60222,
+"qid": null,
+"src": "photon",
+"label": "Chivay"
+},
+"cabanaconde": {
+"lat": -15.62208,
+"lng": -71.98087,
+"qid": null,
+"src": "photon",
+"label": "Cabanaconde"
+},
+"sangalle-oasis": {
+"lat": -15.59673,
+"lng": -71.97572,
+"qid": null,
+"src": "photon",
+"label": "Sangalle"
+},
+"salinas-y-aguada-blanca-national-reserve": {
+"lat": -16.08234,
+"lng": -71.28,
+"qid": null,
+"src": "photon",
+"label": "Salinas y Aguada Blanca National Reserve"
+},
+"toro-muerto-petroglyphs": {
+"lat": -16.2244,
+"lng": -72.4968,
+"qid": null,
+"src": "photon",
+"label": "Petroglyphos del Toro Muerto"
+},
+"cotahuasi-canyon": {
+"lat": -15.21295,
+"lng": -72.88905,
+"qid": null,
+"src": "photon",
+"label": "Cotahuasi"
+},
+"sillar-route": {
+"lat": -16.39429,
+"lng": -71.69063,
+"qid": null,
+"src": "photon",
+"label": "Ruta del Sillar - quebrada Culebrillas"
+},
+"yanque": {
+"lat": -15.64951,
+"lng": -71.65885,
+"qid": null,
+"src": "photon",
+"label": "Yanque"
+},
+"patapampa-viewpoint": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sipia-falls": {
+"lat": -15.2092,
+"lng": -72.89958,
+"qid": null,
+"src": "photon",
+"label": "Pasaje Sipia"
+},
+"valley-of-the-volcanoes": {
+"lat": -13.6926,
+"lng": -73.02331,
+"qid": null,
+"src": "photon",
+"label": "shortcut to paved road in the valley"
+},
+"mollendo": {
+"lat": -17.02925,
+"lng": -72.01554,
+"qid": null,
+"src": "photon",
+"label": "Mollendo"
+},
+"uros-floating-islands": {
+"lat": -15.81634,
+"lng": -69.97191,
+"qid": null,
+"src": "photon",
+"label": "Uros floating islands"
+},
+"taquile-island": {
+"lat": -15.77415,
+"lng": -69.68389,
+"qid": null,
+"src": "photon",
+"label": "Taquile"
+},
+"amantani-island": {
+"lat": -15.65722,
+"lng": -69.7182,
+"qid": null,
+"src": "photon",
+"label": "Amantaní"
+},
+"sillustani": {
+"lat": -15.72165,
+"lng": -70.15899,
+"qid": null,
+"src": "photon",
+"label": "Sillustani"
+},
+"virgen-de-la-candelaria-festival": {
+"lat": -14.32368,
+"lng": -69.46509,
+"qid": null,
+"src": "photon",
+"label": "Virgen de la Candelaria"
+},
+"pucara": {
+"lat": -15.04199,
+"lng": -70.36807,
+"qid": null,
+"src": "photon",
+"label": "Pucará"
+},
+"aramu-muru": {
+"lat": -16.17072,
+"lng": -69.54106,
+"qid": null,
+"src": "photon",
+"label": "Aramu Muru's Doorway"
+},
+"yavari-ship": {
+"lat": -15.82343,
+"lng": -70.00541,
+"qid": null,
+"src": "photon",
+"label": "Yavari"
+},
+"llachon": {
+"lat": -15.72292,
+"lng": -69.78393,
+"qid": null,
+"src": "photon",
+"label": "Llachon"
+},
+"chucuito": {
+"lat": -15.89447,
+"lng": -69.88984,
+"qid": null,
+"src": "photon",
+"label": "Chucuito"
+},
+"santiago-apostol-church-of-pomata": {
+"lat": -16.2721,
+"lng": -69.29209,
+"qid": null,
+"src": "photon",
+"label": "Templo de Santiago Apostol o Nuestra Señora del Rosario"
+},
+"lampa": {
+"lat": -15.36443,
+"lng": -70.36662,
+"qid": null,
+"src": "photon",
+"label": "Lampa"
+},
+"titicaca-national-reserve": {
+"lat": -15.73349,
+"lng": -69.93578,
+"qid": null,
+"src": "photon",
+"label": "Titicaca National Reserve"
+},
+"paracas-national-reserve": {
+"lat": -14.12324,
+"lng": -76.26315,
+"qid": null,
+"src": "photon",
+"label": "Paracas National Reserve"
+},
+"cantalloc-aqueducts": {
+"lat": -14.82644,
+"lng": -74.91095,
+"qid": null,
+"src": "photon",
+"label": "Acueductos de Cantalloc"
+},
+"chauchilla-cemetery": {
+"lat": -14.98281,
+"lng": -74.92686,
+"qid": null,
+"src": "photon",
+"label": "Cementerio de Chauchilla"
+},
+"cerro-blanco": {
+"lat": -12.59278,
+"lng": -76.70889,
+"qid": null,
+"src": "photon",
+"label": "Cerro Blanco"
+},
+"palpa-lines": {
+"lat": -14.68748,
+"lng": -75.17154,
+"qid": null,
+"src": "photon",
+"label": "Lines and Geoglyphs of Nasca and Palpa"
+},
+"red-beach-of-paracas": {
+"lat": -13.89252,
+"lng": -76.30642,
+"qid": null,
+"src": "photon",
+"label": "Red Beach"
+},
+"paracas-candelabra": {
+"lat": -13.80153,
+"lng": -76.31643,
+"qid": null,
+"src": "photon",
+"label": "Cultural Landscape The Candelabro of Paracas"
+},
+"el-chaco": {
+"lat": -13.83234,
+"lng": -76.24901,
+"qid": null,
+"src": "photon",
+"label": "El Chaco"
+},
+"tacama-winery": {
+"lat": -14.00231,
+"lng": -75.71751,
+"qid": null,
+"src": "photon",
+"label": "Tacama"
+},
+"senor-de-luren-sanctuary": {
+"lat": -14.04125,
+"lng": -75.74215,
+"qid": null,
+"src": "photon",
+"label": "Señor de Luren"
+},
+"el-carmen": {
+"lat": -13.49984,
+"lng": -76.05752,
+"qid": null,
+"src": "osm",
+"label": "El Carmen, Chincha, Ica, Perú"
+},
+"tambo-colorado": {
+"lat": -13.70588,
+"lng": -75.82911,
+"qid": null,
+"src": "photon",
+"label": "Tambo Colorado"
+},
+"maria-reiche-museum": {
+"lat": -12.19189,
+"lng": -76.9484,
+"qid": null,
+"src": "photon",
+"label": "Institución educativa inicial La Dama De Nazca Maria Reiche"
+},
+"julio-c-tello-museum": {
+"lat": -13.86845,
+"lng": -76.273,
+"qid": null,
+"src": "photon",
+"label": "Museo de Sitio de la Cultura Paracas"
+},
+"hacienda-san-jose": {
+"lat": -13.52041,
+"lng": -76.07205,
+"qid": null,
+"src": "photon",
+"label": "Casa Hacienda San José"
+},
+"huanchaco": {
+"lat": -8.08003,
+"lng": -79.12048,
+"qid": null,
+"src": "photon",
+"label": "Huanchaco"
+},
+"caballitos-de-totora": {
+"lat": -8.08265,
+"lng": -79.12285,
+"qid": null,
+"src": "photon",
+"label": "Caballito de Totora"
+},
+"marinera-festival-of-trujillo": {
+"lat": -8.11283,
+"lng": -79.03229,
+"qid": null,
+"src": "photon",
+"label": "Parque de la Marinera"
+},
+"chicama-wave": {
+"lat": -7.70268,
+"lng": -79.44121,
+"qid": null,
+"src": "photon",
+"label": "Chicama"
+},
+"huaca-rajada-sipan": {
+"lat": -6.79966,
+"lng": -79.60032,
+"qid": null,
+"src": "photon",
+"label": "Museo de sitio Huaca Rajada - Sipán"
+},
+"mercado-modelo-of-chiclayo": {
+"lat": -6.76594,
+"lng": -79.83909,
+"qid": null,
+"src": "photon",
+"label": "Mercado Modelo"
+},
+"vichayito": {
+"lat": -4.14572,
+"lng": -81.10914,
+"qid": null,
+"src": "photon",
+"label": "Vichayito"
+},
+"los-organos": {
+"lat": -4.17964,
+"lng": -81.12868,
+"qid": null,
+"src": "photon",
+"label": "Los Órganos"
+},
+"cabo-blanco": {
+"lat": -4.25104,
+"lng": -81.23072,
+"qid": null,
+"src": "photon",
+"label": "Cabo Blanco"
+},
+"catacaos": {
+"lat": -5.26548,
+"lng": -80.67608,
+"qid": null,
+"src": "photon",
+"label": "Catacaos"
+},
+"las-huaringas": {
+"lat": -5.22952,
+"lng": -79.45289,
+"qid": null,
+"src": "photon",
+"label": "Avenida Las Huaringas"
+},
+"sea-turtles-of-el-nuro": {
+"lat": -4.22853,
+"lng": -81.17292,
+"qid": null,
+"src": "photon",
+"label": "Mirador El Nuro"
+},
+"las-pocitas-beach": {
+"lat": -4.11483,
+"lng": -81.07969,
+"qid": null,
+"src": "photon",
+"label": "Las Pocitas"
+},
+"punta-sal": {
+"lat": -3.97985,
+"lng": -80.97442,
+"qid": null,
+"src": "photon",
+"label": "Punta Sal"
+},
+"zorritos": {
+"lat": -3.68053,
+"lng": -80.67974,
+"qid": null,
+"src": "photon",
+"label": "Zorritos"
+},
+"tumbes-mangroves-national-sanctuary": {
+"lat": -3.42565,
+"lng": -80.2691,
+"qid": null,
+"src": "photon",
+"label": "Manglares de Tumbes National Sanctuary"
+},
+"pacasmayo": {
+"lat": -7.4029,
+"lng": -79.56848,
+"qid": null,
+"src": "photon",
+"label": "Pacasmayo"
+},
+"marcahuamachuco": {
+"lat": -7.78707,
+"lng": -78.07665,
+"qid": null,
+"src": "photon",
+"label": "Marcahuamachuco"
+},
+"sanctuary-of-the-virgen-de-la-puerta": {
+"lat": -7.90145,
+"lng": -78.56845,
+"qid": null,
+"src": "photon",
+"label": "Mural Virgen de la Puerta"
+},
+"monsefu": {
+"lat": -6.8779,
+"lng": -79.87196,
+"qid": null,
+"src": "photon",
+"label": "Plaza de Armas de Monsefu"
+},
+"colan": {
+"lat": -5.0063,
+"lng": -81.05888,
+"qid": null,
+"src": "photon",
+"label": "Colán"
+},
+"chulucanas": {
+"lat": -5.09651,
+"lng": -80.16092,
+"qid": null,
+"src": "photon",
+"label": "Chulucanas"
+},
+"sanctuary-of-the-senor-cautivo-de-ayabaca": {
+"lat": -11.91228,
+"lng": -76.99717,
+"qid": null,
+"src": "photon",
+"label": "Señor Cautivo de Ayabaca"
+},
+"puerto-pizarro": {
+"lat": -3.50276,
+"lng": -80.39148,
+"qid": null,
+"src": "photon",
+"label": "Puerto Pizarro"
+},
+"kuelap-cable-car": {
+"lat": -6.36717,
+"lng": -77.91042,
+"qid": null,
+"src": "photon",
+"label": "small cable car"
+},
+"sarcophagi-of-karajia": {
+"lat": -6.16261,
+"lng": -78.02142,
+"qid": null,
+"src": "photon",
+"label": "Sarcophagi of Carajía"
+},
+"chachapoyas": {
+"lat": -6.22932,
+"lng": -77.87146,
+"qid": null,
+"src": "photon",
+"label": "Chachapoyas"
+},
+"leymebamba-museum": {
+"lat": -6.72467,
+"lng": -77.79837,
+"qid": null,
+"src": "photon",
+"label": "Leymebamba Museum"
+},
+"revash-mausoleums": {
+"lat": -6.5423,
+"lng": -77.85897,
+"qid": null,
+"src": "photon",
+"label": "Mausoleums of Revash"
+},
+"sonche-canyon": {
+"lat": -6.15793,
+"lng": -77.86472,
+"qid": null,
+"src": "photon",
+"label": "Sonche Canyon Mirador"
+},
+"cajamarca-main-square": {
+"lat": -7.96416,
+"lng": -78.80885,
+"qid": null,
+"src": "photon",
+"label": "Plaza de Armas de Cajamarca"
+},
+"cajamarca-carnival": {
+"lat": -7.15667,
+"lng": -78.51731,
+"qid": null,
+"src": "photon",
+"label": "Cajamarca"
+},
+"quiocta-cavern": {
+"lat": -6.13913,
+"lng": -77.99053,
+"qid": null,
+"src": "photon",
+"label": "Quiocta Cave"
+},
+"laguna-de-los-condores": {
+"lat": -6.78978,
+"lng": -77.75913,
+"qid": null,
+"src": "photon",
+"label": "Leimebamba - Laguna de los Condores"
+},
+"pomacochas-lake": {
+"lat": -5.82226,
+"lng": -77.94782,
+"qid": null,
+"src": "photon",
+"label": "Laguna Pomacochas"
+},
+"llanganuco-lakes": {
+"lat": -9.07807,
+"lng": -77.65106,
+"qid": null,
+"src": "photon",
+"label": "Llanganuco lakes"
+},
+"pastoruri-glacier": {
+"lat": -9.91446,
+"lng": -77.17732,
+"qid": null,
+"src": "photon",
+"label": "Pastoruri"
+},
+"huayhuash-circuit": {
+"lat": -10.15476,
+"lng": -77.15143,
+"qid": null,
+"src": "photon",
+"label": "Mirador Chiquian - Huayhuash"
+},
+"alpamayo": {
+"lat": -9.05136,
+"lng": -77.80627,
+"qid": null,
+"src": "photon",
+"label": "Alpamayo Sport Club - Caraz"
+},
+"yungay-campo-santo": {
+"lat": -9.15041,
+"lng": -77.73654,
+"qid": null,
+"src": "photon",
+"label": "Campo Santo Yungay"
+},
+"puya-raimondi-forest-of-carpa": {
+"lat": -18.04005,
+"lng": -70.24885,
+"qid": null,
+"src": "photon",
+"label": "Avenida Puya Raimondi"
+},
+"sechin": {
+"lat": -9.46448,
+"lng": -78.26476,
+"qid": null,
+"src": "photon",
+"label": "Sechín Bajo"
+},
+"monterrey-hot-springs": {
+"lat": -9.46882,
+"lng": -77.53556,
+"qid": null,
+"src": "photon",
+"label": "Real Hotel Monterrey"
+},
+"wilcahuain": {
+"lat": -9.52411,
+"lng": -77.52694,
+"qid": null,
+"src": "photon",
+"label": "Bus to Wilcahuain"
+},
+"tortugas-beach": {
+"lat": -9.363,
+"lng": -78.40788,
+"qid": null,
+"src": "photon",
+"label": "Tortugas"
+},
+"caraz": {
+"lat": -9.04851,
+"lng": -77.81006,
+"qid": null,
+"src": "photon",
+"label": "Caraz"
+},
+"canon-del-pato": {
+"lat": -8.86297,
+"lng": -77.8302,
+"qid": null,
+"src": "photon",
+"label": "Cañón del Pato"
+},
+"belen-market": {
+"lat": -3.73482,
+"lng": -73.23124,
+"qid": null,
+"src": "photon",
+"label": "Isla Iquitos"
+},
+"pacaya-samiria-national-reserve": {
+"lat": -5.30894,
+"lng": -74.96317,
+"qid": null,
+"src": "photon",
+"label": "Pacaya Samiria National Reserve"
+},
+"lake-sandoval": {
+"lat": -12.59975,
+"lng": -69.06873,
+"qid": null,
+"src": "photon",
+"label": "Puesto de Control y Vigilancia Sandoval"
+},
+"casa-de-fierro": {
+"lat": -3.74991,
+"lng": -73.24407,
+"qid": null,
+"src": "photon",
+"label": "Casa de Fierro"
+},
+"malecon-tarapaca": {
+"lat": -3.75336,
+"lng": -73.24468,
+"qid": null,
+"src": "photon",
+"label": "Malecon Tarapaca"
+},
+"quistococha": {
+"lat": -3.82762,
+"lng": -73.32226,
+"qid": null,
+"src": "photon",
+"label": "Quistococha Zoo"
+},
+"birthplace-of-the-amazon-at-nauta": {
+"lat": -3.74929,
+"lng": -73.24256,
+"qid": null,
+"src": "photon",
+"label": "Dawn on the Amazon Cafe"
+},
+"puerto-maldonado": {
+"lat": -12.59386,
+"lng": -69.18668,
+"qid": null,
+"src": "photon",
+"label": "Puerto Maldonado"
+},
+"chuncho-macaw-clay-lick": {
+"lat": -12.99964,
+"lng": -69.51277,
+"qid": null,
+"src": "photon",
+"label": "Chuncho Macaw Clay Lick"
+},
+"tarapoto": {
+"lat": -6.48772,
+"lng": -76.35987,
+"qid": null,
+"src": "photon",
+"label": "Tarapoto"
+},
+"ahuashiyacu-waterfall": {
+"lat": -6.48403,
+"lng": -76.36604,
+"qid": null,
+"src": "photon",
+"label": "Ahuashiyacu"
+},
+"laguna-azul-of-sauce": {
+"lat": -6.69447,
+"lng": -76.2074,
+"qid": null,
+"src": "photon",
+"label": "Calle Laguna Azul"
+},
+"lamas": {
+"lat": -6.26559,
+"lng": -76.50737,
+"qid": null,
+"src": "photon",
+"label": "Province of Lamas"
+},
+"cueva-de-las-lechuzas": {
+"lat": -9.32968,
+"lng": -76.02205,
+"qid": null,
+"src": "photon",
+"label": "Cueva de las Lechuzas"
+},
+"kotosh": {
+"lat": -9.93218,
+"lng": -76.27956,
+"qid": null,
+"src": "photon",
+"label": "Kotosh"
+},
+"allpahuayo-mishana-national-reserve": {
+"lat": -3.93234,
+"lng": -73.53828,
+"qid": null,
+"src": "photon",
+"label": "Allpahuayo Mishana National Reserve"
+},
+"castillo-de-lamas": {
+"lat": -6.41994,
+"lng": -76.52042,
+"qid": null,
+"src": "photon",
+"label": "Castillo de Lamas"
+},
+"moyobamba": {
+"lat": -6.03473,
+"lng": -76.97468,
+"qid": null,
+"src": "photon",
+"label": "Moyobamba"
+},
+"huanuco-pampa": {
+"lat": -9.87405,
+"lng": -76.8172,
+"qid": null,
+"src": "photon",
+"label": "Huánuco Pampa"
+},
+"ayacucho-main-square": {
+"lat": -12.04594,
+"lng": -77.03057,
+"qid": null,
+"src": "photon",
+"label": "Main Square of Lima"
+},
+"ayacucho-cathedral": {
+"lat": -13.16043,
+"lng": -74.2257,
+"qid": null,
+"src": "photon",
+"label": "Ayacucho"
+},
+"santa-ana-quarter": {
+"lat": -14.22675,
+"lng": -73.95684,
+"qid": null,
+"src": "photon",
+"label": "Santa Ana de Huaycahuacho"
+},
+"pampa-de-ayacucho-obelisk": {
+"lat": -13.03919,
+"lng": -74.12917,
+"qid": null,
+"src": "photon",
+"label": "Santuario Histórico de la Pampa de Ayacucho"
+},
+"wari-archaeological-complex": {
+"lat": -13.5399,
+"lng": -75.3779,
+"qid": null,
+"src": "photon",
+"label": "Wiraqocha Pirqa Archaeological Complex"
+},
+"vilcashuaman": {
+"lat": -13.65304,
+"lng": -73.9539,
+"qid": null,
+"src": "photon",
+"label": "Plaza de Armas de Vilcashuamán"
+},
+"millpu-turquoise-pools": {
+"lat": -13.7503,
+"lng": -74.13188,
+"qid": null,
+"src": "photon",
+"label": "The Natural Pools of Millpu (Turquoise Waters)"
+},
+"huancayo-sunday-market": {
+"lat": -12.07565,
+"lng": -75.2278,
+"qid": null,
+"src": "photon",
+"label": "Market Centro"
+},
+"torre-torre": {
+"lat": -12.05985,
+"lng": -75.1815,
+"qid": null,
+"src": "photon",
+"label": "Torre Torre"
+},
+"convent-of-santa-rosa-de-ocopa": {
+"lat": -11.87374,
+"lng": -75.29422,
+"qid": null,
+"src": "photon",
+"label": "Convento de Ocopa"
+},
+"tarma": {
+"lat": -11.41999,
+"lng": -75.68771,
+"qid": null,
+"src": "photon",
+"label": "Tarma"
+},
+"chanchamayo-valley": {
+"lat": -11.05607,
+"lng": -75.32824,
+"qid": null,
+"src": "photon",
+"label": "Plaza de Armas Chanchamayo"
+},
+"oxapampa": {
+"lat": -10.57441,
+"lng": -75.40443,
+"qid": null,
+"src": "photon",
+"label": "Oxapampa"
+},
+"pozuzo": {
+"lat": -10.0689,
+"lng": -75.55075,
+"qid": null,
+"src": "photon",
+"label": "Pozuzo"
+},
+"quinua": {
+"lat": -13.04899,
+"lng": -74.13932,
+"qid": null,
+"src": "photon",
+"label": "Quinua"
+},
+"church-of-santo-domingo-of-ayacucho": {
+"lat": -17.19404,
+"lng": -70.93361,
+"qid": null,
+"src": "photon",
+"label": "Catedral Santo Domingo"
+},
+"pampa-galeras-national-reserve": {
+"lat": -14.70219,
+"lng": -74.36632,
+"qid": null,
+"src": "photon",
+"label": "Pampa Galeras Bárbara D’Achille National Reserve"
+},
+"jauja": {
+"lat": -11.77516,
+"lng": -75.50001,
+"qid": null,
+"src": "photon",
+"label": "Jauja"
+},
+"tirol-waterfall": {
+"lat": -11.1371,
+"lng": -75.33197,
+"qid": null,
+"src": "osm",
+"label": "Catarata \" El Tirol\", Campamento Chino, San Ramón, Chanchamayo, Junín, 12840, Pe"
+},
+"huaytapallana": {
+"lat": -11.90851,
+"lng": -75.05402,
+"qid": null,
+"src": "photon",
+"label": "Huaytapallana"
+},
+"huancavelica": {
+"lat": -12.78728,
+"lng": -74.9731,
+"qid": null,
+"src": "photon",
+"label": "Huancavelica"
+},
+"santa-barbara-mine": {
+"lat": -12.78726,
+"lng": -74.97312,
+"qid": null,
+"src": "photon",
+"label": "Plaza de Armas de Huancavelica"
+},
+"tren-macho": {
+"lat": -13.33285,
+"lng": -75.52156,
+"qid": null,
+"src": "photon",
+"label": "Macho Cruz"
+},
+"pachachaca-bridge": {
+"lat": -13.66008,
+"lng": -72.91931,
+"qid": null,
+"src": "photon",
+"label": "Pachachaca"
+},
+"ampay-national-sanctuary": {
+"lat": -13.5839,
+"lng": -72.88619,
+"qid": null,
+"src": "photon",
+"label": "Ampay National Sanctuary"
+},
+"pacucha-lagoon": {
+"lat": -13.60934,
+"lng": -73.34389,
+"qid": null,
+"src": "photon",
+"label": "Pacucha"
+},
+"paseo-civico-of-tacna": {
+"lat": -18.01419,
+"lng": -70.25155,
+"qid": null,
+"src": "photon",
+"label": "Paseo Cívico de Tacna"
+},
+"arco-parabolico": {
+"lat": -18.01359,
+"lng": -70.25065,
+"qid": null,
+"src": "photon",
+"label": "Parabolic Arch"
+},
+"tacna-cathedral": {
+"lat": -18.01386,
+"lng": -70.2511,
+"qid": null,
+"src": "photon",
+"label": "Tacna"
+},
+"alto-de-la-alianza": {
+"lat": -17.99273,
+"lng": -70.24435,
+"qid": null,
+"src": "photon",
+"label": "Alto de la Alianza"
+},
+"miculla-petroglyphs": {
+"lat": -17.87538,
+"lng": -70.13161,
+"qid": null,
+"src": "photon",
+"label": "Miculla"
+},
+"moquegua-main-square": {
+"lat": -12.04594,
+"lng": -77.03057,
+"qid": null,
+"src": "photon",
+"label": "Main Square of Lima"
+},
+"cerro-baul": {
+"lat": -17.1131,
+"lng": -70.86159,
+"qid": null,
+"src": "photon",
+"label": "Cerro Baúl"
+},
+"ilo": {
+"lat": -17.64588,
+"lng": -71.3452,
+"qid": null,
+"src": "photon",
+"label": "Ilo"
+},
+"ubinas-volcano": {
+"lat": -16.34885,
+"lng": -70.90203,
+"qid": null,
+"src": "photon",
+"label": "Volcán Ubinas"
+}
+}
