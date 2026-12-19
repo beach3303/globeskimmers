@@ -35,9 +35,9 @@
 "label": "Kaivopuisto"
 },
 "katajanokka": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 60.167,
+"lng": 24.965,
+"src": "hand"
 },
 "old-porvoo": {
 "lat": 60.39718,
@@ -75,9 +75,9 @@
 "label": "Old Town"
 },
 "aura-river-banks-and-the-fori-ferry": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 60.448,
+"lng": 22.262,
+"src": "hand"
 },
 "naantali-old-town": {
 "lat": 60.46549,
@@ -122,9 +122,9 @@
 "label": "Bothnian Sea National Park"
 },
 "kirjurinluoto-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 61.492,
+"lng": 21.79,
+"src": "hand"
 },
 "aland-maritime-museum": {
 "lat": 60.09725,
@@ -148,9 +148,9 @@
 "label": "Tammerkoski"
 },
 "serlachius-museums": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 62.025,
+"lng": 24.63,
+"src": "hand"
 },
 "tampereen-kauppahalli": {
 "lat": 61.49693,
@@ -209,9 +209,9 @@
 "label": "Lappeenranta Photo-Frame"
 },
 "parppeinvaara-bards-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 62.67,
+"lng": 30.94,
+"src": "hand"
 },
 "saimaa-canal": {
 "lat": 61.0673,
@@ -228,9 +228,9 @@
 "label": "Kvarken Archipelago"
 },
 "toripolliisi-statue": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 65.013,
+"lng": 25.465,
+"src": "hand"
 },
 "hailuoto-island": {
 "lat": 65.00881,
@@ -247,19 +247,19 @@
 "label": "Hossa National Park"
 },
 "svedjehamn-and-saltkaret-tower": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 63.38,
+"lng": 21.21,
+"src": "hand"
 },
 "kristinestad-old-wooden-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 62.274,
+"lng": 21.377,
+"src": "hand"
 },
 "neristan-old-wooden-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 63.839,
+"lng": 23.127,
+"src": "hand"
 },
 "oulu-market-hall": {
 "lat": 65.01307,
@@ -276,9 +276,9 @@
 "label": "Stone age village"
 },
 "kakslauttanen-arctic-resort": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 68.33,
+"lng": 27.33,
+"src": "hand"
 },
 "levi": {
 "lat": 67.78441,
@@ -309,9 +309,9 @@
 "label": "Lake Inari"
 },
 "kevo-strict-nature-reserve": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 69.69,
+"lng": 26.97,
+"src": "hand"
 },
 "kilpisjarvi": {
 "lat": 69.01655,
@@ -342,9 +342,9 @@
 "label": "Karhunkierros"
 },
 "jatkankynttila-bridge": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 66.5,
+"lng": 25.73,
+"src": "hand"
 },
 "nuorgam": {
 "lat": 70.08845,

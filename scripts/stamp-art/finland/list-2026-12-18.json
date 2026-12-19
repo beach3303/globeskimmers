@@ -498,7 +498,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 27,
-   "file": "katajanokka.png"
+   "file": "katajanokka.png",
+   "lat": 60.167,
+   "lng": 24.965,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Nuuksio National Park",
@@ -1125,7 +1129,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "aura-river-banks-and-the-fori-ferry.png"
+   "file": "aura-river-banks-and-the-fori-ferry.png",
+   "lat": 60.448,
+   "lng": 22.262,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Luostarinmäki",
@@ -1648,7 +1656,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "kirjurinluoto-park.png"
+   "file": "kirjurinluoto-park.png",
+   "lat": 61.492,
+   "lng": 21.79,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Reposaari",
@@ -2022,7 +2034,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "serlachius-museums.png"
+   "file": "serlachius-museums.png",
+   "lat": 62.025,
+   "lng": 24.63,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Häme castle",
@@ -2975,7 +2991,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "parppeinvaara-bards-village.png"
+   "file": "parppeinvaara-bards-village.png",
+   "lat": 62.67,
+   "lng": 30.94,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "The Bomba house and Karelian village",
@@ -3206,7 +3226,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "toripolliisi-statue.png"
+   "file": "toripolliisi-statue.png",
+   "lat": 65.013,
+   "lng": 25.465,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Nallikari",
@@ -3313,7 +3337,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 184,
-   "file": "svedjehamn-and-saltkaret-tower.png"
+   "file": "svedjehamn-and-saltkaret-tower.png",
+   "lat": 63.38,
+   "lng": 21.21,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Old Vaasa",
@@ -3364,7 +3392,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 187,
-   "file": "kristinestad-old-wooden-town.png"
+   "file": "kristinestad-old-wooden-town.png",
+   "lat": 62.274,
+   "lng": 21.377,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Skata",
@@ -3397,7 +3429,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "neristan-old-wooden-town.png"
+   "file": "neristan-old-wooden-town.png",
+   "lat": 63.839,
+   "lng": 23.127,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tankar Island",
@@ -3714,7 +3750,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "kakslauttanen-arctic-resort.png"
+   "file": "kakslauttanen-arctic-resort.png",
+   "lat": 68.33,
+   "lng": 27.33,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Arktikum Science Centre",
@@ -4019,7 +4059,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 224,
-   "file": "kevo-strict-nature-reserve.png"
+   "file": "kevo-strict-nature-reserve.png",
+   "lat": 69.69,
+   "lng": 26.97,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Saana",
@@ -4200,7 +4244,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "jatkankynttila-bridge.png"
+   "file": "jatkankynttila-bridge.png",
+   "lat": 66.5,
+   "lng": 25.73,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Auttiköngäs waterfall",
