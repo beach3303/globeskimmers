@@ -573,7 +573,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 30,
-   "file": "day-of-the-dead-parade.png"
+   "file": "day-of-the-dead-parade.png",
+   "lat": 19.427,
+   "lng": -99.167,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "La Merced Market",
@@ -626,7 +630,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 33,
-   "file": "ciudadela-craft-market.png"
+   "file": "ciudadela-craft-market.png",
+   "lat": 19.429,
+   "lng": -99.15,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mercado de Coyoacán",
@@ -1162,7 +1170,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "izta-popo-national-park.png"
+   "file": "izta-popo-national-park.png",
+   "lat": 19.087,
+   "lng": -98.647,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Grutas de Tolantongo",
@@ -2488,7 +2500,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "queretaro-wine-and-cheese-route.png"
+   "file": "queretaro-wine-and-cheese-route.png",
+   "lat": 20.66,
+   "lng": -99.88,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Templo de Santa Rosa de Viterbo",
@@ -2576,7 +2592,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "diego-rivera-house-museum.png"
+   "file": "diego-rivera-house-museum.png",
+   "lat": 21.018,
+   "lng": -101.257,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Jardín de la Unión",
@@ -3901,7 +3921,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "progreso-beach-and-pier.png"
+   "file": "progreso-beach-and-pier.png",
+   "lat": 21.287,
+   "lng": -89.663,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dzibilchaltún",
@@ -4323,7 +4347,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 233,
-   "file": "day-of-the-dead-in-oaxaca.png"
+   "file": "day-of-the-dead-in-oaxaca.png",
+   "lat": 17.061,
+   "lng": -96.725,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Museo de las Culturas de Oaxaca",
@@ -4524,7 +4552,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 244,
-   "file": "pueblos-mancomunados.png"
+   "file": "pueblos-mancomunados.png",
+   "lat": 17.25,
+   "lng": -96.45,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "San José del Pacífico",
@@ -4762,7 +4794,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "villahermosa-olmec-park-museum.png"
+   "file": "villahermosa-olmec-park-museum.png",
+   "lat": 17.995,
+   "lng": -92.937,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "San Cristóbal Cathedral",
@@ -5520,7 +5556,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 298,
-   "file": "filobobos-river-rafting.png"
+   "file": "filobobos-river-rafting.png",
+   "lat": 19.96,
+   "lng": -97.21,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Chachalacas Dunes",
@@ -5624,7 +5664,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 304,
-   "file": "acapulco-bay.png"
+   "file": "acapulco-bay.png",
+   "lat": 16.853,
+   "lng": -99.879,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "La Quebrada Cliff Divers",
@@ -5894,7 +5938,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 319,
-   "file": "church-of-our-lady-of-guadalupe-vallarta.png"
+   "file": "church-of-our-lady-of-guadalupe-vallarta.png",
+   "lat": 20.608,
+   "lng": -105.234,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Arcos de Mismaloya Marine Park",
@@ -6314,7 +6362,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 342,
-   "file": "mexican-turtle-center.png"
+   "file": "mexican-turtle-center.png",
+   "lat": 15.666,
+   "lng": -96.554,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Zipolite",
@@ -6775,7 +6827,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 367,
-   "file": "day-of-the-dead-in-patzcuaro.png"
+   "file": "day-of-the-dead-in-patzcuaro.png",
+   "lat": 19.516,
+   "lng": -101.609,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Paricutín Volcano",
@@ -7858,7 +7914,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 425,
-   "file": "el-chepe-railway.png"
+   "file": "el-chepe-railway.png",
+   "lat": 27.752,
+   "lng": -107.635,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Creel",
@@ -7949,7 +8009,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 430,
-   "file": "quinta-luz.png"
+   "file": "quinta-luz.png",
+   "lat": 28.626,
+   "lng": -106.085,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Macroplaza",
@@ -8170,7 +8234,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 442,
-   "file": "durango-historic-center.png"
+   "file": "durango-historic-center.png",
+   "lat": 24.023,
+   "lng": -104.671,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Zona del Silencio",
@@ -9218,7 +9286,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 498,
-   "file": "whale-shark-swim-la-paz.png"
+   "file": "whale-shark-swim-la-paz.png",
+   "lat": 24.16,
+   "lng": -110.32,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Loreto",
@@ -9537,7 +9609,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 515,
-   "file": "catavina-boulder-field.png"
+   "file": "catavina-boulder-field.png",
+   "lat": 29.73,
+   "lng": -114.72,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Playa Santa María",
@@ -9666,7 +9742,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 522,
-   "file": "loreto-bay-national-park.png"
+   "file": "loreto-bay-national-park.png",
+   "lat": 25.99,
+   "lng": -111.32,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mulegé",
@@ -9794,7 +9874,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 529,
-   "file": "bahia-magdalena-whale-watching.png"
+   "file": "bahia-magdalena-whale-watching.png",
+   "lat": 24.79,
+   "lng": -112.11,
+   "pin": "hand",
+   "qid": null
   }
  ]
 }

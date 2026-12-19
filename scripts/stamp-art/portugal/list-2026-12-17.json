@@ -348,7 +348,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 18,
-   "file": "mercado-da-ribeira.png"
+   "file": "mercado-da-ribeira.png",
+   "lat": 38.707,
+   "lng": -9.146,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Carmo Convent",
@@ -2013,7 +2017,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "douro-six-bridges-cruise.png"
+   "file": "douro-six-bridges-cruise.png",
+   "lat": 41.14,
+   "lng": -8.613,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Igreja de Santo Ildefonso",
@@ -2573,7 +2581,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "barcelos-market.png"
+   "file": "barcelos-market.png",
+   "lat": 41.532,
+   "lng": -8.619,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ponte de São Gonçalo",
@@ -3244,7 +3256,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "costa-nova-striped-houses.png"
+   "file": "costa-nova-striped-houses.png",
+   "lat": 40.61,
+   "lng": -8.753,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Óbidos Medieval Town",
@@ -3733,7 +3749,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "palacio-do-bucaco.png"
+   "file": "palacio-do-bucaco.png",
+   "lat": 40.376,
+   "lng": -8.365,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "São Martinho do Porto Bay",
@@ -4122,7 +4142,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "evora-historic-centre.png"
+   "file": "evora-historic-centre.png",
+   "lat": 38.571,
+   "lng": -7.907,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Alqueva Great Lake",
@@ -4401,7 +4425,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "fishermens-trail.png"
+   "file": "fishermens-trail.png",
+   "lat": 37.852,
+   "lng": -8.79,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dark Sky Alqueva",
@@ -4738,7 +4766,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 253,
-   "file": "lagos-old-town.png"
+   "file": "lagos-old-town.png",
+   "lat": 37.102,
+   "lng": -8.673,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Praia Dona Ana",
@@ -4867,7 +4899,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 260,
-   "file": "seven-hanging-valleys-trail.png"
+   "file": "seven-hanging-valleys-trail.png",
+   "lat": 37.09,
+   "lng": -8.41,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Praia da Falésia",
@@ -5051,7 +5087,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 270,
-   "file": "faro-old-town.png"
+   "file": "faro-old-town.png",
+   "lat": 37.014,
+   "lng": -7.934,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Faro Cathedral",
@@ -5972,7 +6012,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 319,
-   "file": "funchal-new-years-eve-fireworks.png"
+   "file": "funchal-new-years-eve-fireworks.png",
+   "lat": 32.648,
+   "lng": -16.908,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Praia do Porto Santo",

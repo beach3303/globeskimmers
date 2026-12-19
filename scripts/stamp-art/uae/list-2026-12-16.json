@@ -759,7 +759,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 40,
-   "file": "arabian-wildlife-park.png"
+   "file": "arabian-wildlife-park.png",
+   "lat": 24.33,
+   "lng": 52.6,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Delma Island",
@@ -1998,7 +2002,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "ajman-dhow-yard.png"
+   "file": "ajman-dhow-yard.png",
+   "lat": 25.417,
+   "lng": 55.436,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Masfout",

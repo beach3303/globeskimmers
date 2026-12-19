@@ -1,0 +1,1539 @@
+{
+"la-candelaria-historic-quarter": {
+"lat": 4.59818,
+"lng": -74.0775,
+"qid": null,
+"src": "photon",
+"label": "Academia Colombiana de la Historia y Geografia"
+},
+"capitolio-nacional": {
+"lat": 4.59721,
+"lng": -74.07662,
+"qid": null,
+"src": "photon",
+"label": "Capitolio Nacional"
+},
+"palacio-de-narino": {
+"lat": 4.59437,
+"lng": -74.10914,
+"qid": null,
+"src": "photon",
+"label": "Palacio del Granizado"
+},
+"teatro-colon": {
+"lat": 4.59668,
+"lng": -74.07442,
+"qid": null,
+"src": "photon",
+"label": "Teatro Colón"
+},
+"simon-bolivar-park": {
+"lat": 4.65875,
+"lng": -74.09413,
+"qid": null,
+"src": "photon",
+"label": "Simón Bolívar Park"
+},
+"quinta-de-bolivar": {
+"lat": 4.60257,
+"lng": -74.06285,
+"qid": null,
+"src": "photon",
+"label": "Quinta de Bolivar"
+},
+"cerro-de-guadalupe": {
+"lat": 4.59143,
+"lng": -74.05458,
+"qid": null,
+"src": "photon",
+"label": "Cerro de Guadalupe"
+},
+"ciclovia": {
+"lat": 4.60024,
+"lng": -74.08932,
+"qid": null,
+"src": "photon",
+"label": "Ciclovía Avenida de los Comuneros"
+},
+"torre-colpatria": {
+"lat": 4.611,
+"lng": -74.07025,
+"qid": null,
+"src": "photon",
+"label": "Mirador Torre Colpatria"
+},
+"iglesia-de-san-francisco-bogota": {
+"lat": 4.60195,
+"lng": -74.07321,
+"qid": null,
+"src": "photon",
+"label": "Iglesia de San Francisco"
+},
+"santuario-nuestra-senora-del-carmen": {
+"lat": 9.71596,
+"lng": -75.12072,
+"qid": null,
+"src": "photon",
+"label": "Santuario Arquidiocesano Nuestra Señora del Carmen"
+},
+"iglesia-museo-santa-clara": {
+"lat": 4.59684,
+"lng": -74.07746,
+"qid": null,
+"src": "photon",
+"label": "Museo Iglesia Santa Clara"
+},
+"zona-t": {
+"lat": 4.66884,
+"lng": -74.05347,
+"qid": null,
+"src": "photon",
+"label": "Camacho's Zona T"
+},
+"parque-de-la-93": {
+"lat": 4.67999,
+"lng": -74.04826,
+"qid": null,
+"src": "photon",
+"label": "Selina Parque de la 93"
+},
+"centro-cultural-gabriel-garcia-marquez": {
+"lat": 4.59769,
+"lng": -74.07408,
+"qid": null,
+"src": "photon",
+"label": "plazoleta central del Centro Cultural Gabriel García Márquez"
+},
+"carrera-septima": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cementerio-central-de-bogota": {
+"lat": 4.78407,
+"lng": -74.04763,
+"qid": null,
+"src": "photon",
+"label": "Cementerio Judío de Bogotá"
+},
+"iglesia-de-nuestra-senora-de-lourdes": {
+"lat": 4.6495,
+"lng": -74.06241,
+"qid": null,
+"src": "photon",
+"label": "Nuestra Señora de Lourdes"
+},
+"biblioteca-virgilio-barco": {
+"lat": 4.65695,
+"lng": -74.0883,
+"qid": null,
+"src": "photon",
+"label": "Biblioteca Pública Virgilio Barco"
+},
+"plaza-de-mercado-la-perseverancia": {
+"lat": 4.61643,
+"lng": -74.06596,
+"qid": null,
+"src": "photon",
+"label": "Plaza de Mercado La Perseverancia"
+},
+"planetario-de-bogota": {
+"lat": 4.61206,
+"lng": -74.06882,
+"qid": null,
+"src": "photon",
+"label": "Planetario de Bogotá"
+},
+"paramo-de-sumapaz": {
+"lat": 4.03516,
+"lng": -74.20199,
+"qid": null,
+"src": "photon",
+"label": "Páramo de Sumapaz"
+},
+"laguna-de-guatavita": {
+"lat": 4.97774,
+"lng": -73.77529,
+"qid": null,
+"src": "photon",
+"label": "Laguna de Guatavita"
+},
+"chingaza-national-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nemocon-salt-mine": {
+"lat": 5.069,
+"lng": -73.87493,
+"qid": null,
+"src": "photon",
+"label": "Saló del Reino en Nemocón"
+},
+"suesca-rocks": {
+"lat": 5.10182,
+"lng": -73.76505,
+"qid": null,
+"src": "photon",
+"label": "Rocas de Suesca"
+},
+"parque-jaime-duque": {
+"lat": 4.9491,
+"lng": -73.96375,
+"qid": null,
+"src": "photon",
+"label": "Parque Jaime Duque"
+},
+"tren-turistico-de-la-sabana": {
+"lat": 4.61507,
+"lng": -74.0887,
+"qid": null,
+"src": "photon",
+"label": "Asesorias de tránsito"
+},
+"raquira": {
+"lat": 5.53801,
+"lng": -73.63222,
+"qid": null,
+"src": "photon",
+"label": "Ráquira"
+},
+"el-fosil-museum": {
+"lat": 5.63706,
+"lng": -73.55862,
+"qid": null,
+"src": "photon",
+"label": "Museo El Fósil"
+},
+"iguaque-fauna-and-flora-sanctuary": {
+"lat": 5.66958,
+"lng": -73.48551,
+"qid": null,
+"src": "photon",
+"label": "Santuario de Fauna y Flora Iguaque"
+},
+"basilica-de-chiquinquira": {
+"lat": 5.6188,
+"lng": -73.81723,
+"qid": null,
+"src": "photon",
+"label": "Basílica de Nuestra Señora del Rosario de Chiquinquirá"
+},
+"guatavita": {
+"lat": 4.9344,
+"lng": -73.8353,
+"qid": null,
+"src": "photon",
+"label": "Guatavita"
+},
+"chicaque-natural-park": {
+"lat": 4.6145,
+"lng": -74.31248,
+"qid": null,
+"src": "photon",
+"label": "Parque ecológico Chicaque"
+},
+"piedras-del-tunjo-archaeological-park": {
+"lat": 4.81655,
+"lng": -74.346,
+"qid": "Q3902764",
+"src": "wikidata",
+"label": "Piedras del Tunjo Archaeological Park"
+},
+"la-chorrera-waterfall": {
+"lat": 4.58754,
+"lng": -73.95132,
+"qid": null,
+"src": "photon",
+"label": "Ticket office for waterfall"
+},
+"embalse-del-neusa": {
+"lat": 5.1357,
+"lng": -73.96669,
+"qid": null,
+"src": "photon",
+"label": "Vía Embalse Neusa"
+},
+"guaduas": {
+"lat": 5.06747,
+"lng": -74.59508,
+"qid": null,
+"src": "photon",
+"label": "Guaduas"
+},
+"convento-del-santo-ecce-homo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pozos-azules": {
+"lat": 5.61805,
+"lng": -73.54597,
+"qid": null,
+"src": "photon",
+"label": "Other Pozos Azules"
+},
+"el-infiernito": {
+"lat": 5.55523,
+"lng": -73.5023,
+"qid": null,
+"src": "photon",
+"label": "I.E. Tecnica Nacionalizada De Samaca - Esc El Infiernito"
+},
+"museo-de-antioquia": {
+"lat": 6.25241,
+"lng": -75.56914,
+"qid": null,
+"src": "photon",
+"label": "Museo de Antioquia"
+},
+"medellin-metrocable": {
+"lat": 6.26927,
+"lng": -75.61386,
+"qid": null,
+"src": "photon",
+"label": "Plazoleta metrocable pilona 15"
+},
+"parque-explora": {
+"lat": 6.27062,
+"lng": -75.56558,
+"qid": null,
+"src": "photon",
+"label": "Parque Explora"
+},
+"feria-de-las-flores": {
+"lat": 6.30892,
+"lng": -75.66003,
+"qid": null,
+"src": "photon",
+"label": "Las Flores"
+},
+"santa-fe-de-antioquia": {
+"lat": 6.5564,
+"lng": -75.82777,
+"qid": null,
+"src": "photon",
+"label": "Santa Fé de Antioquia"
+},
+"puente-de-occidente": {
+"lat": 6.57796,
+"lng": -75.79823,
+"qid": null,
+"src": "photon",
+"label": "Puente de Occidente"
+},
+"jardin": {
+"lat": 5.59905,
+"lng": -75.81918,
+"qid": null,
+"src": "photon",
+"label": "Jardín"
+},
+"jerico": {
+"lat": 5.79146,
+"lng": -75.78621,
+"qid": null,
+"src": "photon",
+"label": "Jericó"
+},
+"parque-lleras": {
+"lat": 6.20766,
+"lng": -75.5683,
+"qid": null,
+"src": "photon",
+"label": "Hostal Lleras Calle 8"
+},
+"el-poblado": {
+"lat": 6.20062,
+"lng": -75.56368,
+"qid": null,
+"src": "photon",
+"label": "El Poblado"
+},
+"parque-de-los-pies-descalzos": {
+"lat": 6.24474,
+"lng": -75.57688,
+"qid": null,
+"src": "photon",
+"label": "Parque de Los Pies Descalzos"
+},
+"plaza-de-cisneros": {
+"lat": 6.24605,
+"lng": -75.5723,
+"qid": null,
+"src": "photon",
+"label": "Parque de Las Luces"
+},
+"palacio-de-la-cultura-rafael-uribe-uribe": {
+"lat": 6.2517,
+"lng": -75.56806,
+"qid": null,
+"src": "photon",
+"label": "Palacio de La Cultura Rafael Uribe Uribe"
+},
+"museo-casa-de-la-memoria": {
+"lat": 6.24592,
+"lng": -75.55656,
+"qid": null,
+"src": "photon",
+"label": "Museo Casa de la Memoria"
+},
+"museo-de-arte-moderno-de-medellin": {
+"lat": 6.2237,
+"lng": -75.57407,
+"qid": null,
+"src": "photon",
+"label": "Medellín Museum of Modern Art"
+},
+"catedral-metropolitana-de-medellin": {
+"lat": 6.25399,
+"lng": -75.5639,
+"qid": null,
+"src": "photon",
+"label": "Basílica Metropolitana de Medellín"
+},
+"cerro-el-volador": {
+"lat": 6.26657,
+"lng": -75.58291,
+"qid": null,
+"src": "photon",
+"label": "Cerro El Volador"
+},
+"museo-el-castillo": {
+"lat": 6.19027,
+"lng": -75.56964,
+"qid": null,
+"src": "photon",
+"label": "Museo y Jardines El Castillo"
+},
+"santa-elena-silletero-farms": {
+"lat": 6.20973,
+"lng": -75.49819,
+"qid": null,
+"src": "photon",
+"label": "Cuando pasa un Silletero"
+},
+"medellin-christmas-lights": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cueva-del-esplendor": {
+"lat": 5.6401,
+"lng": -75.80963,
+"qid": null,
+"src": "photon",
+"label": "Cueva del Esplendor"
+},
+"garrucha-cable-car-jardin": {
+"lat": 5.60145,
+"lng": -75.81964,
+"qid": null,
+"src": "photon",
+"label": "Cable car"
+},
+"cerro-tusa": {
+"lat": 5.96474,
+"lng": -75.77072,
+"qid": null,
+"src": "photon",
+"label": "Cerro Tusa"
+},
+"salto-del-buey": {
+"lat": 5.93322,
+"lng": -75.44566,
+"qid": null,
+"src": "photon",
+"label": "Cascada Salto del Buey"
+},
+"salento": {
+"lat": 4.6373,
+"lng": -75.5698,
+"qid": null,
+"src": "photon",
+"label": "Salento"
+},
+"filandia": {
+"lat": 4.67508,
+"lng": -75.658,
+"qid": null,
+"src": "photon",
+"label": "Filandia"
+},
+"parque-nacional-del-cafe": {
+"lat": 4.53962,
+"lng": -75.77428,
+"qid": null,
+"src": "photon",
+"label": "Parqueadero Parque del Café"
+},
+"panaca": {
+"lat": 4.60708,
+"lng": -75.81883,
+"qid": null,
+"src": "photon",
+"label": "Parque Nacional de la Cultura Agropecuaria - PANACA"
+},
+"quindio-botanical-garden-and-butterfly-house": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"quimbaya-gold-museum": {
+"lat": 4.60184,
+"lng": -74.07185,
+"qid": null,
+"src": "photon",
+"label": "Gold Museum"
+},
+"nevado-del-ruiz": {
+"lat": 4.9705,
+"lng": -75.37807,
+"qid": null,
+"src": "photon",
+"label": "Hotel Termales del Ruiz"
+},
+"catedral-basilica-de-manizales": {
+"lat": 5.06739,
+"lng": -75.51732,
+"qid": null,
+"src": "photon",
+"label": "Catedral basílica de Nuestra Señora del Rosario de Manizales"
+},
+"feria-de-manizales": {
+"lat": 5.04142,
+"lng": -75.47536,
+"qid": null,
+"src": "photon",
+"label": "Centro de Ferias y Exposiciones Expoferias"
+},
+"termales-de-santa-rosa-de-cabal": {
+"lat": 4.83763,
+"lng": -75.54875,
+"qid": null,
+"src": "photon",
+"label": "Termales de Santa Rosa de Cabal"
+},
+"termales-san-vicente": {
+"lat": 4.85469,
+"lng": -75.55901,
+"qid": null,
+"src": "photon",
+"label": "La Playita - Termales San Vicente (Aproximado)"
+},
+"bolivar-desnudo": {
+"lat": 4.81427,
+"lng": -75.6945,
+"qid": null,
+"src": "photon",
+"label": "Bolívar Desnudo"
+},
+"nevado-del-tolima": {
+"lat": 4.66744,
+"lng": -75.37678,
+"qid": null,
+"src": "photon",
+"label": "Valle de Cocora - Nevado del Tolima"
+},
+"honda": {
+"lat": 5.21042,
+"lng": -74.73619,
+"qid": null,
+"src": "photon",
+"label": "Honda"
+},
+"buenavista": {
+"lat": 5.48753,
+"lng": -73.95631,
+"qid": null,
+"src": "photon",
+"label": "Buenavista"
+},
+"pijao": {
+"lat": 4.33414,
+"lng": -75.70381,
+"qid": null,
+"src": "photon",
+"label": "Pijao"
+},
+"mirador-colina-iluminada": {
+"lat": 4.66904,
+"lng": -75.66584,
+"qid": null,
+"src": "photon",
+"label": "Colina Iluminada"
+},
+"recuca-coffee-experience": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chipre-and-the-torre-al-cielo": {
+"lat": 5.07247,
+"lng": -75.52497,
+"qid": null,
+"src": "photon",
+"label": "Torre al Cielo"
+},
+"recinto-del-pensamiento": {
+"lat": 5.04046,
+"lng": -75.44582,
+"qid": null,
+"src": "photon",
+"label": "Recinto del Pensamiento Jaime Restrepo Mejía"
+},
+"ecoparque-los-yarumos": {
+"lat": 5.06784,
+"lng": -75.48208,
+"qid": null,
+"src": "photon",
+"label": "Ecoparque Los Yarumos"
+},
+"reserva-natural-rio-blanco": {
+"lat": 5.08254,
+"lng": -75.44982,
+"qid": null,
+"src": "photon",
+"label": "Cantares Reserva Natural"
+},
+"termales-del-ruiz": {
+"lat": 4.9705,
+"lng": -75.37807,
+"qid": null,
+"src": "photon",
+"label": "Hotel Termales del Ruiz"
+},
+"nevado-santa-isabel": {
+"lat": 4.807,
+"lng": -75.37138,
+"qid": null,
+"src": "photon",
+"label": "Nevado de Santa Isabel"
+},
+"salamina": {
+"lat": 5.40785,
+"lng": -75.48805,
+"qid": null,
+"src": "photon",
+"label": "Salamina"
+},
+"aguadas": {
+"lat": 5.61311,
+"lng": -75.45759,
+"qid": null,
+"src": "photon",
+"label": "Aguadas"
+},
+"viaducto-cesar-gaviria-trujillo": {
+"lat": 4.81741,
+"lng": -75.68621,
+"qid": null,
+"src": "photon",
+"label": "Viaducto César Gaviria Trujillo"
+},
+"santuario-de-fauna-y-flora-otun-quimbaya": {
+"lat": 4.72219,
+"lng": -75.57585,
+"qid": null,
+"src": "photon",
+"label": "Santuario de Flora y Fauna Otún-Quimbaya"
+},
+"laguna-del-otun": {
+"lat": 4.7812,
+"lng": -75.41409,
+"qid": null,
+"src": "photon",
+"label": "Laguna del Otún"
+},
+"puente-helicoidal": {
+"lat": 4.85324,
+"lng": -75.64219,
+"qid": null,
+"src": "photon",
+"label": "Puente Helicoidal"
+},
+"ambalema": {
+"lat": 4.78359,
+"lng": -74.76439,
+"qid": null,
+"src": "photon",
+"label": "Ambalema"
+},
+"represa-de-prado": {
+"lat": 3.74607,
+"lng": -74.88465,
+"qid": null,
+"src": "photon",
+"label": "Represa de Prado"
+},
+"tatacoa-desert": {
+"lat": 3.23111,
+"lng": -75.16667,
+"qid": null,
+"src": "photon",
+"label": "Antique desert eye"
+},
+"carnaval-de-negros-y-blancos": {
+"lat": 1.23024,
+"lng": -77.28669,
+"qid": null,
+"src": "photon",
+"label": "Museo del Carnaval"
+},
+"san-antonio-hill-and-chapel-cali": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cristo-rey-statue-cali": {
+"lat": 3.44361,
+"lng": -76.55368,
+"qid": null,
+"src": "photon",
+"label": "Vía a Cristo Rey"
+},
+"cerro-de-las-tres-cruces": {
+"lat": 3.4674,
+"lng": -76.54507,
+"qid": null,
+"src": "photon",
+"label": "Cerro de Las Tres Cruces"
+},
+"zoologico-de-cali": {
+"lat": 3.44855,
+"lng": -76.55916,
+"qid": null,
+"src": "photon",
+"label": "Zoológico de Cali"
+},
+"la-ermita-church-cali": {
+"lat": 3.454,
+"lng": -76.53202,
+"qid": null,
+"src": "photon",
+"label": "Iglesia La Ermita"
+},
+"feria-de-cali": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hacienda-el-paraiso": {
+"lat": 3.64083,
+"lng": -76.19745,
+"qid": null,
+"src": "photon",
+"label": "Casa Museo Hacienda El Paraiso"
+},
+"lago-calima": {
+"lat": 3.89657,
+"lng": -76.51013,
+"qid": null,
+"src": "photon",
+"label": "Zona de Camping LAGO CALIMA BERLIN"
+},
+"farallones-de-cali-national-park": {
+"lat": 3.39246,
+"lng": -76.86312,
+"qid": null,
+"src": "photon",
+"label": "Parque Nacional Natural Farallones de Cali"
+},
+"san-cipriano": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bahia-malaga-whale-watching": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gorgona-island-national-park": {
+"lat": 2.9675,
+"lng": -78.18028,
+"qid": "Q33054552",
+"src": "wikidata",
+"label": "Gorgona Island National Park"
+},
+"malpelo-fauna-and-flora-sanctuary": {
+"lat": 4,
+"lng": -81.6,
+"qid": "Q108379504",
+"src": "wikidata",
+"label": "Malpelo Fauna and Flora Sanctuary"
+},
+"popayan-historic-centre": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"semana-santa-in-popayan": {
+"lat": 2.44557,
+"lng": -76.44427,
+"qid": null,
+"src": "photon",
+"label": "Reserva Natural de la Sociedad Civil Santa Ines"
+},
+"silvia-tuesday-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"alto-de-los-idolos": {
+"lat": 1.9163,
+"lng": -76.23947,
+"qid": null,
+"src": "photon",
+"label": "Parque Arqueologico Alto de Los Idolos"
+},
+"estrecho-del-magdalena": {
+"lat": 1.92731,
+"lng": -76.29897,
+"qid": null,
+"src": "photon",
+"label": "Camino al Estrecho del Magdalena"
+},
+"cueva-de-los-guacharos-national-park": {
+"lat": 1.67917,
+"lng": -76.11129,
+"qid": null,
+"src": "photon",
+"label": "Vía Cueva de los Guácharos"
+},
+"azufral-volcano-and-laguna-verde": {
+"lat": 1.09793,
+"lng": -77.65734,
+"qid": null,
+"src": "photon",
+"label": "Camino a la Laguna Verde"
+},
+"nuqui": {
+"lat": 5.70744,
+"lng": -77.2711,
+"qid": null,
+"src": "photon",
+"label": "Nuquí"
+},
+"bahia-solano": {
+"lat": 6.22456,
+"lng": -77.40344,
+"qid": null,
+"src": "photon",
+"label": "Bahía Solano"
+},
+"utria-national-park": {
+"lat": 6.00541,
+"lng": -77.26973,
+"qid": null,
+"src": "osm",
+"label": "Parque Nacional Natural Utría, Alto Baudó (Pie de Pató), Pacífico Sur, Chocó, RA"
+},
+"gato-del-rio": {
+"lat": 3.45138,
+"lng": -76.54306,
+"qid": null,
+"src": "photon",
+"label": "El Gato del Río"
+},
+"plaza-de-cayzedo": {
+"lat": 3.45184,
+"lng": -76.53247,
+"qid": null,
+"src": "photon",
+"label": "Plaza de Cayzedo"
+},
+"museo-la-tertulia": {
+"lat": 3.45019,
+"lng": -76.54538,
+"qid": null,
+"src": "photon",
+"label": "Museo La Tertulia"
+},
+"bulevar-del-rio": {
+"lat": 3.45332,
+"lng": -76.53321,
+"qid": null,
+"src": "photon",
+"label": "El Pizzaron | Pizzería Bulevar del Río"
+},
+"parque-del-perro": {
+"lat": 3.43595,
+"lng": -76.54554,
+"qid": null,
+"src": "photon",
+"label": "Parque del Perro"
+},
+"hacienda-piedechinche": {
+"lat": 3.62388,
+"lng": -76.2269,
+"qid": null,
+"src": "photon",
+"label": "Museo de la Caña de Azúcar"
+},
+"termales-de-coconuco": {
+"lat": 2.33003,
+"lng": -76.48894,
+"qid": null,
+"src": "photon",
+"label": "Termales de Agua Hirviendo"
+},
+"salto-de-bordones": {
+"lat": 2.01231,
+"lng": -76.16695,
+"qid": null,
+"src": "photon",
+"label": "Salto de Bordones"
+},
+"salto-del-mortino": {
+"lat": 1.87795,
+"lng": -76.20452,
+"qid": null,
+"src": "photon",
+"label": "Salto El Mortiño"
+},
+"tatacoa-astronomical-observatory": {
+"lat": 3.23426,
+"lng": -75.17039,
+"qid": null,
+"src": "photon",
+"label": "Observatorio Astronomico de Tatacoa"
+},
+"termales-de-rivera": {
+"lat": 2.75668,
+"lng": -75.23776,
+"qid": null,
+"src": "photon",
+"label": "Termales de Rivera"
+},
+"isla-la-corota": {
+"lat": 1.12918,
+"lng": -77.14942,
+"qid": null,
+"src": "photon",
+"label": "Isla de la Corota"
+},
+"cumbal-volcano": {
+"lat": 0.95568,
+"lng": -77.88673,
+"qid": null,
+"src": "photon",
+"label": "Volcán Cumbal"
+},
+"playa-guachalito": {
+"lat": 5.62821,
+"lng": -77.40416,
+"qid": null,
+"src": "photon",
+"label": "Playa Guachalito"
+},
+"termales-de-nuqui": {
+"lat": 5.62938,
+"lng": -77.40556,
+"qid": null,
+"src": "photon",
+"label": "Peñas de Guachalito"
+},
+"el-valle-turtle-beach": {
+"lat": 6.11573,
+"lng": -77.43638,
+"qid": null,
+"src": "photon",
+"label": "The Humpback Turtle"
+},
+"getsemani": {
+"lat": 10.42083,
+"lng": -75.54674,
+"qid": null,
+"src": "photon",
+"label": "Getsemaní"
+},
+"barranquilla-carnival": {
+"lat": 10.99386,
+"lng": -74.79261,
+"qid": null,
+"src": "photon",
+"label": "Barranquilla"
+},
+"mompox": {
+"lat": 9.24154,
+"lng": -74.42511,
+"qid": null,
+"src": "photon",
+"label": "Santa Cruz de Mompox"
+},
+"palenque-de-san-basilio": {
+"lat": 10.10433,
+"lng": -75.19884,
+"qid": null,
+"src": "photon",
+"label": "San Basilio de Palenque"
+},
+"totumo-mud-volcano": {
+"lat": 10.74916,
+"lng": -75.2501,
+"qid": null,
+"src": "photon",
+"label": "Vía al Volcán del Totumo"
+},
+"parque-cultural-del-caribe": {
+"lat": 10.98638,
+"lng": -74.77801,
+"qid": null,
+"src": "photon",
+"label": "Parque Cultural del Caribe"
+},
+"taganga": {
+"lat": 11.26839,
+"lng": -74.18942,
+"qid": null,
+"src": "photon",
+"label": "Taganga"
+},
+"minca": {
+"lat": 11.14276,
+"lng": -74.11693,
+"qid": null,
+"src": "photon",
+"label": "Minca"
+},
+"palomino": {
+"lat": 11.24489,
+"lng": -73.55981,
+"qid": null,
+"src": "photon",
+"label": "Palomino"
+},
+"casa-museo-gabriel-garcia-marquez": {
+"lat": 10.59239,
+"lng": -74.19281,
+"qid": null,
+"src": "photon",
+"label": "Casa Museo Gabriel García Márquez"
+},
+"cabo-de-la-vela-bay": {
+"lat": 12.20713,
+"lng": -72.18022,
+"qid": null,
+"src": "photon",
+"label": "Cabo de la Vela"
+},
+"los-flamencos-fauna-and-flora-sanctuary": {
+"lat": 11.39391,
+"lng": -73.11142,
+"qid": null,
+"src": "photon",
+"label": "Santuario de Fauna y Flora Los Flamencos"
+},
+"festival-de-la-leyenda-vallenata": {
+"lat": 10.49731,
+"lng": -73.26572,
+"qid": null,
+"src": "photon",
+"label": "Parque de La Leyenda Vallenata - Consuelo Araújo Noguera"
+},
+"capurgana": {
+"lat": 8.6366,
+"lng": -77.34719,
+"qid": null,
+"src": "photon",
+"label": "Capurganá"
+},
+"parque-de-bolivar-cartagena": {
+"lat": 10.42328,
+"lng": -75.55126,
+"qid": null,
+"src": "photon",
+"label": "Parque de Bolívar"
+},
+"bazurto-market": {
+"lat": 10.41612,
+"lng": -75.53402,
+"qid": null,
+"src": "photon",
+"label": "Caño de Bazurto"
+},
+"tierra-bomba-island": {
+"lat": 10.34975,
+"lng": -75.5705,
+"qid": null,
+"src": "osm",
+"label": "Isla Tierra Bomba, Cartagena de Indias, Bolívar, RAP Caribe, 130018, Colombia"
+},
+"oceanario-islas-del-rosario": {
+"lat": 4.615,
+"lng": -74.10337,
+"qid": null,
+"src": "photon",
+"label": "Islas del Rosario"
+},
+"santa-cruz-del-islote": {
+"lat": 9.7859,
+"lng": -75.85897,
+"qid": null,
+"src": "photon",
+"label": "Santa Cruz del Islote"
+},
+"tolu": {
+"lat": 9.52411,
+"lng": -75.58418,
+"qid": null,
+"src": "photon",
+"label": "Santiago de Tolú"
+},
+"covenas": {
+"lat": 9.40176,
+"lng": -75.6787,
+"qid": null,
+"src": "photon",
+"label": "Coveñas"
+},
+"la-ventana-al-mundo": {
+"lat": 11.03098,
+"lng": -74.83183,
+"qid": null,
+"src": "photon",
+"label": "EDS Terpel Ventana al Mundo"
+},
+"casa-del-carnaval": {
+"lat": 10.99284,
+"lng": -74.78767,
+"qid": null,
+"src": "photon",
+"label": "Museo del Carnaval"
+},
+"muelle-de-puerto-colombia": {
+"lat": 5.97649,
+"lng": -74.59975,
+"qid": null,
+"src": "photon",
+"label": "Muelle de Pescadores"
+},
+"parque-de-los-novios": {
+"lat": 11.24222,
+"lng": -74.21331,
+"qid": null,
+"src": "photon",
+"label": "Parque de los Novios"
+},
+"catedral-basilica-de-santa-marta": {
+"lat": 11.24348,
+"lng": -74.21107,
+"qid": null,
+"src": "photon",
+"label": "Plaza de La Catedral Basilica"
+},
+"bahia-concha": {
+"lat": 11.29902,
+"lng": -74.14761,
+"qid": null,
+"src": "photon",
+"label": "Playa Bahía Concha"
+},
+"playa-cristal": {
+"lat": 11.32747,
+"lng": -74.07718,
+"qid": null,
+"src": "photon",
+"label": "Playa Cristal"
+},
+"cienaga-grande-de-santa-marta": {
+"lat": 10.92142,
+"lng": -74.50854,
+"qid": null,
+"src": "photon",
+"label": "Ciénaga Grande De Santa Marta"
+},
+"riohacha-malecon": {
+"lat": 11.55369,
+"lng": -72.9067,
+"qid": null,
+"src": "photon",
+"label": "Malecón Playa Lounge"
+},
+"sapzurro": {
+"lat": 8.66123,
+"lng": -77.36556,
+"qid": null,
+"src": "photon",
+"label": "Sapzurro"
+},
+"johnny-cay": {
+"lat": 12.59945,
+"lng": -81.69034,
+"qid": null,
+"src": "photon",
+"label": "Johnny Cay"
+},
+"el-acuario-and-haynes-cay": {
+"lat": 12.55272,
+"lng": -81.68878,
+"qid": null,
+"src": "photon",
+"label": "Acuario Cay"
+},
+"hoyo-soplador": {
+"lat": 12.48136,
+"lng": -81.73111,
+"qid": null,
+"src": "photon",
+"label": "Hoyo Soplador"
+},
+"providencia-island": {
+"lat": 13.35312,
+"lng": -81.37499,
+"qid": null,
+"src": "photon",
+"label": "Providence Island"
+},
+"crab-cay": {
+"lat": 13.37654,
+"lng": -81.34637,
+"qid": null,
+"src": "photon",
+"label": "Crab Cay"
+},
+"old-providence-mcbean-lagoon-national-park": {
+"lat": 13.37404,
+"lng": -81.34265,
+"qid": null,
+"src": "photon",
+"label": "Parque Nacional Natural Old Providence McBean Lagoon"
+},
+"spratt-bight-beach": {
+"lat": 12.58706,
+"lng": -81.6986,
+"qid": null,
+"src": "photon",
+"label": "Spratt Bight"
+},
+"la-piscinita": {
+"lat": 12.50859,
+"lng": -81.72962,
+"qid": null,
+"src": "photon",
+"label": "La Piscinita"
+},
+"morgans-cave": {
+"lat": 12.54246,
+"lng": -81.72963,
+"qid": null,
+"src": "photon",
+"label": "Morgan Cave"
+},
+"west-view": {
+"lat": 12.52072,
+"lng": -81.72917,
+"qid": null,
+"src": "photon",
+"label": "West View"
+},
+"rocky-cay": {
+"lat": 12.54157,
+"lng": -81.70184,
+"qid": null,
+"src": "photon",
+"label": "Rocky Cay"
+},
+"lovers-bridge": {
+"lat": 13.38286,
+"lng": -81.36986,
+"qid": null,
+"src": "photon",
+"label": "Puente de los Enamorados"
+},
+"santa-catalina-island-and-morgans-head": {
+"lat": 13.38595,
+"lng": -81.38081,
+"qid": null,
+"src": "photon",
+"label": "Morgan´s Head"
+},
+"manzanillo-beach-providencia": {
+"lat": 13.32298,
+"lng": -81.38329,
+"qid": null,
+"src": "photon",
+"label": "Manzanillo"
+},
+"the-peak-providencia": {
+"lat": 13.34678,
+"lng": -81.37413,
+"qid": null,
+"src": "photon",
+"label": "High Peak"
+},
+"barichara": {
+"lat": 6.63572,
+"lng": -73.22344,
+"qid": null,
+"src": "photon",
+"label": "Barichara"
+},
+"chicamocha-canyon": {
+"lat": 6.78962,
+"lng": -73.00367,
+"qid": null,
+"src": "photon",
+"label": "Chicamocha paragliding"
+},
+"camino-real-barichara-guane": {
+"lat": 6.63875,
+"lng": -73.22476,
+"qid": null,
+"src": "photon",
+"label": "Camino Real Barichara - Guane"
+},
+"san-gil": {
+"lat": 6.55529,
+"lng": -73.13124,
+"qid": null,
+"src": "photon",
+"label": "San Gil"
+},
+"parque-nacional-del-chicamocha": {
+"lat": 6.79066,
+"lng": -73.00357,
+"qid": null,
+"src": "photon",
+"label": "Parque Nacional del Chicamocha"
+},
+"giron": {
+"lat": 7.06907,
+"lng": -73.17003,
+"qid": null,
+"src": "photon",
+"label": "Girón"
+},
+"cerro-del-santisimo": {
+"lat": 7.0821,
+"lng": -73.06824,
+"qid": null,
+"src": "photon",
+"label": "EcoParque Cerro del Santísimo"
+},
+"termales-de-paipa": {
+"lat": 5.72857,
+"lng": -73.11374,
+"qid": null,
+"src": "photon",
+"label": "Termales El Delfin"
+},
+"pantano-de-vargas-los-lanceros-monument": {
+"lat": 5.73904,
+"lng": -73.07174,
+"qid": null,
+"src": "photon",
+"label": "Lanceros del Pantano de Vargas"
+},
+"lago-de-tota": {
+"lat": 5.51612,
+"lng": -72.88277,
+"qid": null,
+"src": "photon",
+"label": "Museo Lago de Tota"
+},
+"mongui": {
+"lat": 5.72847,
+"lng": -72.84772,
+"qid": null,
+"src": "photon",
+"label": "Granja Ie Tecnica de Mongui"
+},
+"parque-gran-colombiano": {
+"lat": 7.83505,
+"lng": -72.47222,
+"qid": null,
+"src": "photon",
+"label": "Polideportivo Gran Colombiano"
+},
+"area-natural-unica-los-estoraques": {
+"lat": 8.23236,
+"lng": -73.24609,
+"qid": null,
+"src": "photon",
+"label": "Área Natural Única Los Estoraques"
+},
+"guane": {
+"lat": 6.66462,
+"lng": -73.23937,
+"qid": null,
+"src": "photon",
+"label": "Barichara - Guane"
+},
+"mesa-de-los-santos": {
+"lat": 6.83988,
+"lng": -73.09132,
+"qid": null,
+"src": "photon",
+"label": "La Mesa de Los Santos"
+},
+"curiti": {
+"lat": 6.60931,
+"lng": -73.04479,
+"qid": null,
+"src": "photon",
+"label": "Los Posos De Curiti"
+},
+"socorro": {
+"lat": 6.47052,
+"lng": -73.26232,
+"qid": null,
+"src": "photon",
+"label": "Socorro"
+},
+"zapatoca": {
+"lat": 6.81666,
+"lng": -73.26865,
+"qid": null,
+"src": "photon",
+"label": "Zapatoca"
+},
+"cueva-del-indio": {
+"lat": 6.41868,
+"lng": -73.16985,
+"qid": null,
+"src": "photon",
+"label": "Cueva del Indio"
+},
+"playa-blanca-de-tota": {
+"lat": 5.50692,
+"lng": -72.96704,
+"qid": null,
+"src": "photon",
+"label": "El Arca De Noah"
+},
+"paramo-de-oceta": {
+"lat": 5.70424,
+"lng": -72.81165,
+"qid": null,
+"src": "photon",
+"label": "Parque Natural Municipal Páramo de Ocetá - Monguí"
+},
+"nobsa": {
+"lat": 5.77056,
+"lng": -72.93975,
+"qid": null,
+"src": "photon",
+"label": "Nobsa"
+},
+"pamplona": {
+"lat": 7.37638,
+"lng": -72.64826,
+"qid": null,
+"src": "photon",
+"label": "Pamplona"
+},
+"leticia": {
+"lat": -4.20825,
+"lng": -69.93929,
+"qid": null,
+"src": "photon",
+"label": "Leticia"
+},
+"puerto-narino": {
+"lat": -3.77994,
+"lng": -70.36398,
+"qid": null,
+"src": "photon",
+"label": "Puerto Nariño"
+},
+"amacayacu-national-park": {
+"lat": -3.40651,
+"lng": -70.02743,
+"qid": null,
+"src": "photon",
+"label": "Parque Nacional Natural Amacayacu"
+},
+"isla-de-los-micos": {
+"lat": -4.0458,
+"lng": -70.09952,
+"qid": null,
+"src": "photon",
+"label": "Isla de los Micos"
+},
+"hato-la-aurora": {
+"lat": 6.01306,
+"lng": -71.29865,
+"qid": null,
+"src": "photon",
+"label": "Reserva Natural Hato La Aurora"
+},
+"cerros-de-mavecure": {
+"lat": 3.47358,
+"lng": -67.9625,
+"qid": null,
+"src": "photon",
+"label": "Puesto de Salud"
+},
+"cerro-azul-rock-art": {
+"lat": 2.5303,
+"lng": -72.86559,
+"qid": null,
+"src": "photon",
+"label": "Cerro Azul"
+},
+"fin-del-mundo-waterfall": {
+"lat": 1.10377,
+"lng": -76.61593,
+"qid": null,
+"src": "photon",
+"label": "Cascada Fin del Mundo"
+},
+"mundo-amazonico": {
+"lat": -4.14402,
+"lng": -69.93044,
+"qid": null,
+"src": "photon",
+"label": "Parque Ecologico Mundo Amazonico"
+},
+"obelisco-de-puerto-lopez": {
+"lat": 4.09991,
+"lng": -72.9088,
+"qid": null,
+"src": "photon",
+"label": "Obelisco Alto Menegua - Centro Geográfico de Colombia"
+},
+"estrella-fluvial-de-inirida": {
+"lat": 3.86721,
+"lng": -67.93196,
+"qid": null,
+"src": "photon",
+"label": "Puesto fluvial de Policia"
+},
+"puerta-de-orion": {
+"lat": 2.51084,
+"lng": -72.70732,
+"qid": null,
+"src": "photon",
+"label": "Puerta de Orion"
+},
+"ciudad-de-piedra": {
+"lat": 2.46648,
+"lng": -72.70567,
+"qid": null,
+"src": "photon",
+"label": "Cuiudad de Piedra"
+},
+"cano-sabana": {
+"lat": 2.38722,
+"lng": -72.28396,
+"qid": null,
+"src": "photon",
+"label": "Caño Mosco"
+},
+"puentes-naturales": {
+"lat": 2.53994,
+"lng": -72.71393,
+"qid": null,
+"src": "photon",
+"label": "Puentes Naturales"
+},
+"valle-de-sibundoy": {
+"lat": 1.16249,
+"lng": -76.95901,
+"qid": null,
+"src": "photon",
+"label": "Valle de Sibundoy"
+}
+}

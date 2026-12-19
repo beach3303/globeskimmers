@@ -2402,7 +2402,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "sant-pau-art-nouveau-site.png"
+   "file": "sant-pau-art-nouveau-site.png",
+   "lat": 41.414,
+   "lng": 2.174,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Montjuïc Castle",
@@ -2583,7 +2587,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "temple-of-the-sacred-heart-of-tibidabo.png"
+   "file": "temple-of-the-sacred-heart-of-tibidabo.png",
+   "lat": 41.422,
+   "lng": 2.119,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bunkers del Carmel",
@@ -2949,7 +2957,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "houses-on-the-onyar.png"
+   "file": "houses-on-the-onyar.png",
+   "lat": 41.984,
+   "lng": 2.824,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Jewish Quarter of Girona",
@@ -3546,7 +3558,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 190,
-   "file": "priorat-wine-country.png"
+   "file": "priorat-wine-country.png",
+   "lat": 41.145,
+   "lng": 0.82,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "City of Arts and Sciences",
@@ -4147,7 +4163,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 222,
-   "file": "moors-and-christians-of-alcoy.png"
+   "file": "moors-and-christians-of-alcoy.png",
+   "lat": 38.698,
+   "lng": -0.474,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ruzafa",
@@ -4238,7 +4258,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "villajoyosa-coloured-houses.png"
+   "file": "villajoyosa-coloured-houses.png",
+   "lat": 38.506,
+   "lng": -0.233,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Seville Cathedral",
@@ -4495,7 +4519,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "museum-of-fine-arts-of-seville.png"
+   "file": "museum-of-fine-arts-of-seville.png",
+   "lat": 37.392,
+   "lng": -5.999,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Triana Bridge",
@@ -6432,7 +6460,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 345,
-   "file": "tree-of-gernika.png"
+   "file": "tree-of-gernika.png",
+   "lat": 43.315,
+   "lng": -2.679,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Vitoria-Gasteiz Old Town",
@@ -6881,7 +6913,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 369,
-   "file": "vivanco-wine-museum.png"
+   "file": "vivanco-wine-museum.png",
+   "lat": 42.54,
+   "lng": -2.785,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Arnedillo Hot Springs",
@@ -6896,7 +6932,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 370,
-   "file": "arnedillo-hot-springs.png"
+   "file": "arnedillo-hot-springs.png",
+   "lat": 42.213,
+   "lng": -2.237,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Basílica del Pilar",
@@ -8091,7 +8131,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 434,
-   "file": "as-burgas-thermal-springs.png"
+   "file": "as-burgas-thermal-springs.png",
+   "lat": 42.335,
+   "lng": -7.865,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "A Lanzada Beach",
@@ -8351,7 +8395,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 448,
-   "file": "trujillo-old-town.png"
+   "file": "trujillo-old-town.png",
+   "lat": 39.459,
+   "lng": -5.882,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Monastery of Guadalupe",
@@ -8700,7 +8748,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 467,
-   "file": "lorca-castle.png"
+   "file": "lorca-castle.png",
+   "lat": 37.679,
+   "lng": -1.703,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sierra Espuña",
@@ -8734,7 +8786,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 469,
-   "file": "bolnuevo-eroded-rocks.png"
+   "file": "bolnuevo-eroded-rocks.png",
+   "lat": 37.561,
+   "lng": -1.308,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Palma Cathedral",
@@ -10091,7 +10147,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 542,
-   "file": "royal-walls-of-ceuta.png"
+   "file": "royal-walls-of-ceuta.png",
+   "lat": 35.888,
+   "lng": -5.317,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Melilla la Vieja",

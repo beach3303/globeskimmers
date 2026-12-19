@@ -189,9 +189,9 @@
 "label": "Ba Vang Pagoda"
 },
 "binh-lieu-reed-hills": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 21.52,
+"lng": 107.4,
+"src": "hand-approx"
 },
 "monkey-island": {
 "lat": 20.72788,
@@ -306,9 +306,9 @@
 "label": "Bac Ha Market"
 },
 "sa-pa-town-centre": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.336,
+"lng": 103.844,
+"src": "hand"
 },
 "mu-cang-chai-rice-terraces": {
 "lat": 21.85161,
@@ -374,9 +374,9 @@
 "label": "Silver Waterfall"
 },
 "sa-pa-stone-church": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.335,
+"lng": 103.842,
+"src": "hand"
 },
 "hoang-a-tuong-palace": {
 "lat": 22.54116,
@@ -442,9 +442,9 @@
 "label": "Lotus Lake Board Walk"
 },
 "tan-trao-historical-site": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 21.77,
+"lng": 105.45,
+"src": "hand-approx"
 },
 "na-hang-lake": {
 "lat": 20.85168,
@@ -524,9 +524,9 @@
 "label": "Xuan Thuy National Park"
 },
 "hai-ly-ruined-church": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 20.12,
+"lng": 106.3,
+"src": "hand-approx"
 },
 "keo-pagoda": {
 "lat": 20.32359,
@@ -613,9 +613,9 @@
 "label": "Quảng Trị Citadel"
 },
 "la-vang-holy-land": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 16.7,
+"lng": 107.19,
+"src": "hand"
 },
 "lam-kinh-historical-site": {
 "lat": 17.91114,
@@ -765,9 +765,9 @@
 "label": "Hill of Scenic Views"
 },
 "phuoc-tich-ancient-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 16.68,
+"lng": 107.35,
+"src": "hand-approx"
 },
 "sun-world-ba-na-hills": {
 "lat": 15.99586,
@@ -840,9 +840,9 @@
 "label": "Han Market"
 },
 "asia-park-sun-wheel": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 16.038,
+"lng": 108.227,
+"src": "hand"
 },
 "da-nang-cathedral": {
 "lat": 16.06668,
@@ -901,9 +901,9 @@
 "label": "Ly Thai To Road"
 },
 "thoi-loi-volcano-crater": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 15.386,
+"lng": 109.134,
+"src": "hand"
 },
 "ky-co-beach": {
 "lat": 13.85012,
@@ -1291,9 +1291,9 @@
 "label": "Binh Tay Market"
 },
 "cho-lon": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.75,
+"lng": 106.659,
+"src": "hand"
 },
 "tan-dinh-pink-church": {
 "lat": 10.78836,
@@ -1492,9 +1492,9 @@
 "label": "Cai Rang Floating Market"
 },
 "ninh-kieu-wharf-riverfront": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.033,
+"lng": 105.788,
+"src": "hand"
 },
 "thoi-son-island": {
 "lat": 10.33241,
@@ -1518,9 +1518,9 @@
 "label": "Tram Chim National Park"
 },
 "sa-dec-flower-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.3,
+"lng": 105.76,
+"src": "hand"
 },
 "ba-chua-xu-temple": {
 "lat": 10.68211,
@@ -1530,9 +1530,9 @@
 "label": "Miếu Bà Chúa Xứ"
 },
 "tra-su-cajuput-forest-bird-sanctuary": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.58,
+"lng": 105.05,
+"src": "hand"
 },
 "nam-du-islands": {
 "lat": 9.68555,
@@ -1584,14 +1584,14 @@
 "label": "Co. Farm island caygiong. Com"
 },
 "mang-thit-brick-kilns": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.18,
+"lng": 106.01,
+"src": "hand-approx"
 },
 "ang-pagoda-ba-om-pond": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 9.924,
+"lng": 106.322,
+"src": "hand"
 },
 "huynh-thuy-le-old-house": {
 "lat": 10.29392,
@@ -1615,9 +1615,9 @@
 "label": "Bãi biển Thiên Cầm"
 },
 "oc-eo-archaeological-site": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.25,
+"lng": 105.15,
+"src": "hand-approx"
 },
 "ha-tien": {
 "lat": 10.38014,
@@ -1662,9 +1662,9 @@
 "label": "Pem Buol Pagoda"
 },
 "oc-om-boc-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 9.603,
+"lng": 105.98,
+"src": "hand"
 },
 "bac-lieu-princes-mansion": {
 "lat": 9.28736,
@@ -1723,9 +1723,9 @@
 "label": "Hon Thom Cable Car"
 },
 "sunset-town-kiss-bridge": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.017,
+"lng": 104.018,
+"src": "hand"
 },
 "vinwonders-phu-quoc": {
 "lat": 10.3384,
@@ -1749,9 +1749,9 @@
 "label": "Phu Quoc Night Market"
 },
 "khem-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.045,
+"lng": 104.04,
+"src": "hand"
 },
 "grand-world-phu-quoc": {
 "lat": 10.32552,

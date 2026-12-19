@@ -224,9 +224,9 @@
 "label": "Hwadam Botanical Garden"
 },
 "incheon-open-port-street": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.473,
+"lng": 126.621,
+"src": "hand"
 },
 "eurwangni-beach": {
 "lat": 37.44692,
@@ -278,9 +278,9 @@
 "label": "Hwanseongul Cave"
 },
 "hwacheon-sancheoneo-ice-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.106,
+"lng": 127.707,
+"src": "hand"
 },
 "sogeumsan-suspension-bridge": {
 "lat": 37.36837,
@@ -290,9 +290,9 @@
 "label": "Sogeumsan Suspension Bridge"
 },
 "museum-san": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.412,
+"lng": 127.862,
+"src": "hand"
 },
 "sokcho-tourist-fishery-market": {
 "lat": 38.20477,
@@ -344,14 +344,14 @@
 "label": "Cheongnyeongpo"
 },
 "seonam-village-korean-peninsula-terrain": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.187,
+"lng": 128.39,
+"src": "hand"
 },
 "hantangang-jusangjeolli-trail": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.13,
+"lng": 127.26,
+"src": "hand"
 },
 "gongsanseong-fortress": {
 "lat": 36.46314,
@@ -396,9 +396,9 @@
 "label": "Gosu Cave"
 },
 "mancheonha-skywalk": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.987,
+"lng": 128.353,
+"src": "hand"
 },
 "boryeong-mud-festival": {
 "lat": 36.24633,
@@ -436,9 +436,9 @@
 "label": "Sejong lake park"
 },
 "kkotji-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.48,
+"lng": 126.33,
+"src": "hand"
 },
 "taeanhaean-national-park": {
 "lat": 36.75327,
@@ -448,9 +448,9 @@
 "label": "Taeanhaean National Park"
 },
 "seosan-rock-carved-buddha-triad": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.856,
+"lng": 126.592,
+"src": "hand"
 },
 "suncheonman-national-garden": {
 "lat": 34.92697,
@@ -460,9 +460,9 @@
 "label": "Suncheon Bay National Garden"
 },
 "juknokwon-bamboo-garden": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.325,
+"lng": 126.987,
+"src": "hand"
 },
 "metasequoia-lined-road": {
 "lat": 35.33414,
@@ -493,9 +493,9 @@
 "label": "Yeosu Maritime Cable Car"
 },
 "jindo-sea-parting-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 34.43,
+"lng": 126.36,
+"src": "hand"
 },
 "purple-island": {
 "lat": 34.7158,
@@ -505,9 +505,9 @@
 "label": "Purple Island"
 },
 "ttangkkeut-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 34.299,
+"lng": 126.522,
+"src": "hand"
 },
 "gyeonggijeon-shrine": {
 "lat": 35.81135,
@@ -650,9 +650,9 @@
 "label": "SeonUnSa Temple"
 },
 "daedunsan-mountain": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.124,
+"lng": 127.324,
+"src": "hand"
 },
 "huinnyeoul-culture-village": {
 "lat": 35.07776,
@@ -837,9 +837,9 @@
 "label": "Space Walk"
 },
 "guryongpo-japanese-house-street": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.988,
+"lng": 129.556,
+"src": "hand"
 },
 "seongnyugul-cave": {
 "lat": 36.95382,
@@ -898,9 +898,9 @@
 "label": "Petroglyphs of Bangudae Terrace in Daegok-ri, Ulju"
 },
 "hallyeosudo-viewing-ropeway": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 34.826,
+"lng": 128.428,
+"src": "hand"
 },
 "hallyeohaesang-national-park": {
 "lat": 34.7197,
@@ -938,9 +938,9 @@
 "label": "Boriam Temple"
 },
 "jinju-namgang-yudeung-lantern-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.192,
+"lng": 128.082,
+"src": "hand"
 },
 "upo-wetland": {
 "lat": 35.55302,
@@ -950,14 +950,14 @@
 "label": "Upo Marsh"
 },
 "yangnyeongsi-herbal-medicine-market": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.869,
+"lng": 128.59,
+"src": "hand"
 },
 "jangsaengpo-whale-culture-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.5,
+"lng": 129.381,
+"src": "hand"
 },
 "yeongnam-alps": {
 "lat": 35.55192,
@@ -1128,9 +1128,9 @@
 "label": "Darangswi-Oreum"
 },
 "jeju-april-3rd-peace-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 33.45,
+"lng": 126.61,
+"src": "hand"
 },
 "bunker-de-lumieres": {
 "lat": 33.4403,

@@ -67,9 +67,9 @@
 "label": "LX Factory"
 },
 "mercado-da-ribeira": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.707,
+"lng": -9.146,
+"src": "hand"
 },
 "carmo-convent": {
 "lat": 38.71201,
@@ -394,9 +394,9 @@
 "label": "Foz do Douro"
 },
 "douro-six-bridges-cruise": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 41.14,
+"lng": -8.613,
+"src": "hand"
 },
 "igreja-de-santo-ildefonso": {
 "lat": 41.1462,
@@ -518,9 +518,9 @@
 "label": "Academia de Música da Fortaleza de Valença"
 },
 "barcelos-market": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 41.532,
+"lng": -8.619,
+"src": "hand"
 },
 "ponte-de-sao-goncalo": {
 "lat": 41.26885,
@@ -670,9 +670,9 @@
 "label": "Restaurante O Moliceiro"
 },
 "costa-nova-striped-houses": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.61,
+"lng": -8.753,
+"src": "hand"
 },
 "obidos-medieval-town": {
 "lat": 39.36365,
@@ -794,9 +794,9 @@
 "label": "Figueira de Castelo Rodrigo"
 },
 "palacio-do-bucaco": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.376,
+"lng": -8.365,
+"src": "hand"
 },
 "sao-martinho-do-porto-bay": {
 "lat": 32.63796,
@@ -876,9 +876,9 @@
 "label": "Fonte Henriquina da Praça do Giraldo"
 },
 "evora-historic-centre": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.571,
+"lng": -7.907,
+"src": "hand"
 },
 "alqueva-great-lake": {
 "lat": 38.44821,
@@ -944,9 +944,9 @@
 "label": "Casa da Praia"
 },
 "fishermens-trail": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.852,
+"lng": -8.79,
+"src": "hand"
 },
 "dark-sky-alqueva": {
 "lat": 38.36695,
@@ -1012,9 +1012,9 @@
 "label": "Ria Formosa Nature Park"
 },
 "lagos-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.102,
+"lng": -8.673,
+"src": "hand"
 },
 "praia-dona-ana": {
 "lat": 37.09209,
@@ -1059,9 +1059,9 @@
 "label": "Algar Seco"
 },
 "seven-hanging-valleys-trail": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.09,
+"lng": -8.41,
+"src": "hand"
 },
 "praia-da-falesia": {
 "lat": 37.0805,
@@ -1113,9 +1113,9 @@
 "label": "Loulé"
 },
 "faro-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.014,
+"lng": -7.934,
+"src": "hand"
 },
 "ilha-deserta": {
 "lat": 36.96302,
@@ -1370,9 +1370,9 @@
 "label": "Boutique da Flor"
 },
 "funchal-new-years-eve-fireworks": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 32.648,
+"lng": -16.908,
+"src": "hand"
 },
 "praia-do-porto-santo": {
 "lat": 33.07316,

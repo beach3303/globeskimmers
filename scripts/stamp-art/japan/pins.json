@@ -301,9 +301,9 @@
 "label": "Sumida Aquarium"
 },
 "minato-mirai-cosmo-clock": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.455,
+"lng": 139.637,
+"src": "hand"
 },
 "lake-chuzenji": {
 "lat": 36.73685,
@@ -355,9 +355,9 @@
 "label": "Shonan-Fukasawa"
 },
 "ikaho-onsen-stone-steps": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.495,
+"lng": 138.917,
+"src": "hand"
 },
 "fukuroda-falls": {
 "lat": 36.75441,
@@ -423,9 +423,9 @@
 "label": "Asama Mountain"
 },
 "fuji-five-lakes-kawaguchiko": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.517,
+"lng": 138.751,
+"src": "hand"
 },
 "takayama-old-town": {
 "lat": 36.14087,
@@ -463,9 +463,9 @@
 "label": "Tsumago-juku"
 },
 "kurobe-gorge-railway": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.816,
+"lng": 137.587,
+"src": "hand"
 },
 "gokayama-ainokura": {
 "lat": 36.42529,
@@ -615,9 +615,9 @@
 "label": "Okage Yokocho Ancient Street"
 },
 "yokkaichi-industrial-night-view": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 34.97,
+"lng": 136.64,
+"src": "hand"
 },
 "ginkaku-ji": {
 "lat": 35.0269,
@@ -704,9 +704,9 @@
 "label": "Nishi-Hongan-ji"
 },
 "kinkaku-ji-ryoan-ji-ninna-ji-walk": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.034,
+"lng": 135.718,
+"src": "hand"
 },
 "uji-tea-town": {
 "lat": 34.89737,
@@ -828,9 +828,9 @@
 "label": "Tower of the Sun"
 },
 "minoo-falls": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 34.854,
+"lng": 135.471,
+"src": "hand"
 },
 "hasedera-nara": {
 "lat": 34.5267,
@@ -854,9 +854,9 @@
 "label": "Awaji Island"
 },
 "enryaku-ji-mount-hiei": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.07,
+"lng": 135.841,
+"src": "hand"
 },
 "omihachiman": {
 "lat": 35.12838,
@@ -887,14 +887,14 @@
 "label": "Nachi Katsuura-Asahi Post Office"
 },
 "osaka-expo-2025-site-yumeshima": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 34.65,
+"lng": 135.387,
+"src": "hand"
 },
 "miyajima-island-mount-misen": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 34.279,
+"lng": 132.319,
+"src": "hand"
 },
 "onomichi-temple-walk": {
 "lat": 34.41036,
@@ -1009,9 +1009,9 @@
 "label": "Ritsurin Garden"
 },
 "iya-valley-kazurabashi-vine-bridge": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 33.882,
+"lng": 133.838,
+"src": "hand"
 },
 "awa-odori-festival": {
 "lat": 34.07007,
@@ -1021,9 +1021,9 @@
 "label": "Awa Odori Hall"
 },
 "angel-road-shodoshima": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 34.479,
+"lng": 134.18,
+"src": "hand"
 },
 "teshima-art-museum": {
 "lat": 34.49001,
@@ -1110,9 +1110,9 @@
 "label": "Yatai Food Stalls"
 },
 "mount-inasa-night-view": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 32.761,
+"lng": 129.852,
+"src": "hand"
 },
 "mount-aso": {
 "lat": 32.8827,
@@ -1227,9 +1227,9 @@
 "label": "Kumamoto Suizenji Stadium"
 },
 "amakusa-dolphin-watching": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 32.53,
+"lng": 130.03,
+"src": "hand-approx"
 },
 "usuki-stone-buddhas": {
 "lat": 33.08987,
@@ -1386,9 +1386,9 @@
 "label": "Zakimi Castle"
 },
 "odori-park-sapporo-snow-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 43.06,
+"lng": 141.347,
+"src": "hand"
 },
 "mount-hakodate-night-view": {
 "lat": 41.7614,
@@ -1482,9 +1482,9 @@
 "label": "JOZANKEI ONSEN"
 },
 "aoi-ike-winter-illumination": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 43.495,
+"lng": 142.618,
+"src": "hand"
 },
 "matsushima-bay": {
 "lat": 38.35469,
@@ -1529,9 +1529,9 @@
 "label": "Snow Monsters"
 },
 "mount-haguro-five-story-pagoda": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.705,
+"lng": 139.983,
+"src": "hand"
 },
 "ouchi-juku": {
 "lat": 37.33363,
@@ -1611,9 +1611,9 @@
 "label": "Namahage Museum"
 },
 "goshikinuma-ponds": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.65,
+"lng": 140.07,
+"src": "hand"
 },
 "abukuma-cave": {
 "lat": 37.34477,

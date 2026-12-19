@@ -70,9 +70,9 @@
 "label": "Cape Sounion"
 },
 "hydra-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.35,
+"lng": 23.466,
+"src": "hand"
 },
 "aegina-town": {
 "lat": 37.74538,
@@ -131,9 +131,9 @@
 "label": "Spetses"
 },
 "nafplio-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.567,
+"lng": 22.798,
+"src": "hand"
 },
 "monemvasia": {
 "lat": 36.68724,
@@ -192,9 +192,9 @@
 "label": "Rio–Antirrio bridge \"Charilaos Trikoupis\""
 },
 "vathia-tower-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.468,
+"lng": 22.468,
+"src": "hand"
 },
 "areopoli": {
 "lat": 36.66554,
@@ -428,9 +428,9 @@
 "label": "Milies"
 },
 "pelion-steam-train": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.33,
+"lng": 23.15,
+"src": "hand"
 },
 "mylopotamos-beach": {
 "lat": 39.37534,
@@ -573,9 +573,9 @@
 "label": "Edessa Waterfalls"
 },
 "pozar-thermal-baths": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.97,
+"lng": 21.94,
+"src": "hand"
 },
 "kastoria-lake-orestiada": {
 "lat": 40.51837,
@@ -739,9 +739,9 @@
 "label": "Fonias Tower"
 },
 "mount-saos": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.45,
+"lng": 25.59,
+"src": "hand-approx"
 },
 "ioannina-castle": {
 "lat": 39.67128,
@@ -877,9 +877,9 @@
 "label": "Hotel Aoos"
 },
 "valia-calda-national-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.92,
+"lng": 21.14,
+"src": "hand"
 },
 "parga-castle": {
 "lat": 39.28318,
@@ -1001,9 +1001,9 @@
 "label": "Castello Rosso - Kokkinókastro"
 },
 "dragon-houses-of-mount-ochi": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.05,
+"lng": 24.45,
+"src": "hand-approx"
 },
 "melissani-cave": {
 "lat": 38.25705,
@@ -1041,9 +1041,9 @@
 "label": "Monastery of Panagia Vlacherna"
 },
 "liston-and-spianada-square": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.625,
+"lng": 19.923,
+"src": "hand"
 },
 "church-of-saint-spyridon": {
 "lat": 39.61976,
@@ -1207,9 +1207,9 @@
 "label": "Mount Ainos National Park"
 },
 "monastery-of-saint-gerasimos": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.17,
+"lng": 20.58,
+"src": "hand"
 },
 "cave-of-the-nymphs": {
 "lat": 38.36105,
@@ -1387,9 +1387,9 @@
 "label": "Archaeological museum of Ios"
 },
 "mylopotas-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.715,
+"lng": 25.29,
+"src": "hand"
 },
 "chora-of-folegandros": {
 "lat": 36.6143,
@@ -1756,9 +1756,9 @@
 "label": "VENETIAN FORTRESS KOULES"
 },
 "venetian-walls-of-heraklion-and-the-kazantzakis-tomb": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.333,
+"lng": 25.132,
+"src": "hand"
 },
 "matala": {
 "lat": 34.99541,
@@ -1852,9 +1852,9 @@
 "label": "Fortezza Fortress"
 },
 "preveli-monastery-and-palm-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.158,
+"lng": 24.47,
+"src": "hand"
 },
 "lake-kournas": {
 "lat": 35.33211,
@@ -1920,9 +1920,9 @@
 "label": "Anogia"
 },
 "psiloritis-and-the-ideon-cave": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.208,
+"lng": 24.829,
+"src": "hand"
 },
 "stavros-beach": {
 "lat": 35.58375,
@@ -1946,9 +1946,9 @@
 "label": "Agiofarago Gorge"
 },
 "firkas-fortress-and-the-maritime-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.518,
+"lng": 24.017,
+"src": "hand"
 },
 "omalos-plateau": {
 "lat": 35.32411,

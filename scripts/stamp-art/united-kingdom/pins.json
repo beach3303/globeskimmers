@@ -70,9 +70,9 @@
 "label": "Hampstead Heath"
 },
 "theatreland": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 51.512,
+"lng": -0.131,
+"src": "hand"
 },
 "thames-river-cruise": {
 "lat": 51.49496,
@@ -425,9 +425,9 @@
 "label": "IWM Duxford"
 },
 "bridge-of-sighs-cambridge": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.208,
+"lng": 0.116,
+"src": "hand"
 },
 "st-albans-cathedral": {
 "lat": 51.75053,
@@ -1025,9 +1025,9 @@
 "label": "East Neuk Pharmacy"
 },
 "galloway-forest-dark-sky-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 55.06,
+"lng": -4.28,
+"src": "hand"
 },
 "ben-nevis": {
 "lat": 56.82383,
@@ -1044,9 +1044,9 @@
 "label": "Culloden Battlefield Visitor Centre"
 },
 "jacobite-steam-train": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 56.82,
+"lng": -5.106,
+"src": "hand"
 },
 "quiraing": {
 "lat": 57.63974,
@@ -1070,9 +1070,9 @@
 "label": "Neist Point Lighthouse"
 },
 "kilt-rock-mealt-falls": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 57.61,
+"lng": -6.173,
+"src": "hand"
 },
 "dunvegan-castle": {
 "lat": 57.44843,
@@ -1117,9 +1117,9 @@
 "label": "Stacks of Duncansby"
 },
 "glenfiddich-distillery": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 57.455,
+"lng": -3.129,
+"src": "hand"
 },
 "queens-view": {
 "lat": 56.6864,
@@ -1157,9 +1157,9 @@
 "label": "Old Man of Hoy"
 },
 "up-helly-aa": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 60.154,
+"lng": -1.149,
+"src": "hand"
 },
 "luskentyre-beach": {
 "lat": 57.88584,
@@ -1176,9 +1176,9 @@
 "label": "St Kilda"
 },
 "three-sisters-of-glen-coe": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 56.66,
+"lng": -5.03,
+"src": "hand"
 },
 "glen-etive": {
 "lat": 56.61606,
@@ -1258,9 +1258,9 @@
 "label": "Silver Sands"
 },
 "isle-of-barra-traigh-mhor": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 57.024,
+"lng": -7.443,
+"src": "hand"
 },
 "dark-hedges": {
 "lat": 55.13517,
@@ -1291,9 +1291,9 @@
 "label": "Belfast City Hall Grounds"
 },
 "belfast-peace-walls-murals": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 54.602,
+"lng": -5.956,
+"src": "hand"
 },
 "saint-georges-market": {
 "lat": 54.59589,

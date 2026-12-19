@@ -1164,7 +1164,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "minato-mirai-cosmo-clock.png"
+   "file": "minato-mirai-cosmo-clock.png",
+   "lat": 35.455,
+   "lng": 139.637,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hakone Open-Air Museum",
@@ -1529,7 +1533,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "ikaho-onsen-stone-steps.png"
+   "file": "ikaho-onsen-stone-steps.png",
+   "lat": 36.495,
+   "lng": 138.917,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Oze National Park",
@@ -1900,7 +1908,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "fuji-five-lakes-kawaguchiko.png"
+   "file": "fuji-five-lakes-kawaguchiko.png",
+   "lat": 35.517,
+   "lng": 138.751,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Chureito Pagoda",
@@ -2231,7 +2243,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "kurobe-gorge-railway.png"
+   "file": "kurobe-gorge-railway.png",
+   "lat": 36.816,
+   "lng": 137.587,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Gokayama Ainokura",
@@ -3179,7 +3195,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "yokkaichi-industrial-night-view.png"
+   "file": "yokkaichi-industrial-night-view.png",
+   "lat": 34.97,
+   "lng": 136.64,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Gion",
@@ -3797,7 +3817,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "kinkaku-ji-ryoan-ji-ninna-ji-walk.png"
+   "file": "kinkaku-ji-ryoan-ji-ninna-ji-walk.png",
+   "lat": 35.034,
+   "lng": 135.718,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Uji Tea Town",
@@ -4453,7 +4477,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "minoo-falls.png"
+   "file": "minoo-falls.png",
+   "lat": 34.854,
+   "lng": 135.471,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Namba Yasaka Shrine",
@@ -4655,7 +4683,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 250,
-   "file": "enryaku-ji-mount-hiei.png"
+   "file": "enryaku-ji-mount-hiei.png",
+   "lat": 35.07,
+   "lng": 135.841,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Omihachiman",
@@ -4822,7 +4854,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "osaka-expo-2025-site-yumeshima.png"
+   "file": "osaka-expo-2025-site-yumeshima.png",
+   "lat": 34.65,
+   "lng": 135.387,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hiroshima Peace Memorial Park & Atomic Bomb Dome",
@@ -4855,7 +4891,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 261,
-   "file": "miyajima-island-mount-misen.png"
+   "file": "miyajima-island-mount-misen.png",
+   "lat": 34.279,
+   "lng": 132.319,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Onomichi Temple Walk",
@@ -5545,7 +5585,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 298,
-   "file": "iya-valley-kazurabashi-vine-bridge.png"
+   "file": "iya-valley-kazurabashi-vine-bridge.png",
+   "lat": 33.882,
+   "lng": 133.838,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Awa Odori Festival",
@@ -5598,7 +5642,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 301,
-   "file": "angel-road-shodoshima.png"
+   "file": "angel-road-shodoshima.png",
+   "lat": 34.479,
+   "lng": 134.18,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Teshima Art Museum",
@@ -6101,7 +6149,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 328,
-   "file": "mount-inasa-night-view.png"
+   "file": "mount-inasa-night-view.png",
+   "lat": 32.761,
+   "lng": 129.852,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mount Aso",
@@ -6515,7 +6567,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 350,
-   "file": "amakusa-dolphin-watching.png"
+   "file": "amakusa-dolphin-watching.png",
+   "lat": 32.53,
+   "lng": 130.03,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Usuki Stone Buddhas",
@@ -7221,7 +7277,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 388,
-   "file": "odori-park-sapporo-snow-festival.png"
+   "file": "odori-park-sapporo-snow-festival.png",
+   "lat": 43.06,
+   "lng": 141.347,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Otaru Canal",
@@ -7753,7 +7813,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 417,
-   "file": "aoi-ike-winter-illumination.png"
+   "file": "aoi-ike-winter-illumination.png",
+   "lat": 43.495,
+   "lng": 142.618,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Matsushima Bay",
@@ -7993,7 +8057,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 430,
-   "file": "mount-haguro-five-story-pagoda.png"
+   "file": "mount-haguro-five-story-pagoda.png",
+   "lat": 38.705,
+   "lng": 139.983,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ouchi-juku",
@@ -8236,7 +8304,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 443,
-   "file": "goshikinuma-ponds.png"
+   "file": "goshikinuma-ponds.png",
+   "lat": 37.65,
+   "lng": 140.07,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hanamiyama Park",

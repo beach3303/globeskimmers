@@ -2062,7 +2062,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "penedo-finnish-village.png"
+   "file": "penedo-finnish-village.png",
+   "lat": -22.43,
+   "lng": -44.52,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Itacoatiara Beach",
@@ -3989,7 +3993,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "araxa-thermal-springs.png"
+   "file": "araxa-thermal-springs.png",
+   "lat": -19.63,
+   "lng": -46.95,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Poços de Caldas",

@@ -1035,7 +1035,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "jodd-fairs-night-market.png"
+   "file": "jodd-fairs-night-market.png",
+   "lat": 13.758,
+   "lng": 100.567,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Khlong Lat Mayom Floating Market",
@@ -2308,7 +2312,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "loy-krathong-festival-sukhothai.png"
+   "file": "loy-krathong-festival-sukhothai.png",
+   "lat": 17.018,
+   "lng": 99.703,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Wat Phra Sri Rattana Mahathat",
@@ -2633,7 +2641,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "yi-peng-lantern-festival.png"
+   "file": "yi-peng-lantern-festival.png",
+   "lat": 18.788,
+   "lng": 98.993,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Elephant Nature Park",
@@ -4108,7 +4120,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 222,
-   "file": "chiang-saen-old-city.png"
+   "file": "chiang-saen-old-city.png",
+   "lat": 20.275,
+   "lng": 100.085,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Doi Tung Royal Villa",
@@ -4626,7 +4642,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 250,
-   "file": "hin-sam-wan.png"
+   "file": "hin-sam-wan.png",
+   "lat": 18.34,
+   "lng": 103.59,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Phra Mahathat Kaen Nakhon",
@@ -4716,7 +4736,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 255,
-   "file": "bun-bang-fai-rocket-festival.png"
+   "file": "bun-bang-fai-rocket-festival.png",
+   "lat": 15.794,
+   "lng": 104.145,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Haew Narok Waterfall",
@@ -4861,7 +4885,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 263,
-   "file": "wat-lan-khuat.png"
+   "file": "wat-lan-khuat.png",
+   "lat": 14.62,
+   "lng": 104.42,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Wat Thung Si Muang",

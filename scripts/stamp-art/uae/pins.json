@@ -175,9 +175,9 @@
 "label": "Qasr Al Sarab"
 },
 "arabian-wildlife-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 24.33,
+"lng": 52.6,
+"src": "hand"
 },
 "delma-island": {
 "lat": 24.21351,
@@ -397,9 +397,9 @@
 "label": "Al Zorah Natural Reserve"
 },
 "ajman-dhow-yard": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.417,
+"lng": 55.436,
+"src": "hand"
 },
 "umm-al-quwain-fort": {
 "lat": 25.35197,

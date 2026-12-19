@@ -1074,7 +1074,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "binh-lieu-reed-hills.png"
+   "file": "binh-lieu-reed-hills.png",
+   "lat": 21.52,
+   "lng": 107.4,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Monkey Island (Cat Dua)",
@@ -1530,7 +1534,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "sa-pa-town-centre.png"
+   "file": "sa-pa-town-centre.png",
+   "lat": 22.336,
+   "lng": 103.844,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lung Cu Flag Tower",
@@ -1753,7 +1761,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 94,
-   "file": "sa-pa-stone-church.png"
+   "file": "sa-pa-stone-church.png",
+   "lat": 22.335,
+   "lng": 103.842,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hoang A Tuong Palace",
@@ -1993,7 +2005,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "tan-trao-historical-site.png"
+   "file": "tan-trao-historical-site.png",
+   "lat": 21.77,
+   "lng": 105.45,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Na Hang Lake",
@@ -2358,7 +2374,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "hai-ly-ruined-church.png"
+   "file": "hai-ly-ruined-church.png",
+   "lat": 20.12,
+   "lng": 106.3,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Keo Pagoda",
@@ -2799,7 +2819,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "la-vang-holy-land.png"
+   "file": "la-vang-holy-land.png",
+   "lat": 16.7,
+   "lng": 107.19,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Truong Son National Cemetery",
@@ -3430,7 +3454,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "phuoc-tich-ancient-village.png"
+   "file": "phuoc-tich-ancient-village.png",
+   "lat": 16.68,
+   "lng": 107.35,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Golden Bridge",
@@ -3820,7 +3848,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "asia-park-sun-wheel.png"
+   "file": "asia-park-sun-wheel.png",
+   "lat": 16.038,
+   "lng": 108.227,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Da Nang Cathedral (Pink Church)",
@@ -4072,7 +4104,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "thoi-loi-volcano-crater.png"
+   "file": "thoi-loi-volcano-crater.png",
+   "lat": 15.386,
+   "lng": 109.134,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "White Sand Dunes (Mui Ne)",
@@ -5668,7 +5704,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 306,
-   "file": "cho-lon.png"
+   "file": "cho-lon.png",
+   "lat": 10.75,
+   "lng": 106.659,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tan Dinh Pink Church",
@@ -6408,7 +6448,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 346,
-   "file": "ninh-kieu-wharf-riverfront.png"
+   "file": "ninh-kieu-wharf-riverfront.png",
+   "lat": 10.033,
+   "lng": 105.788,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Thoi Son Island",
@@ -6497,7 +6541,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 351,
-   "file": "sa-dec-flower-village.png"
+   "file": "sa-dec-flower-village.png",
+   "lat": 10.3,
+   "lng": 105.76,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sam Mountain",
@@ -6548,7 +6596,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 354,
-   "file": "tra-su-cajuput-forest-bird-sanctuary.png"
+   "file": "tra-su-cajuput-forest-bird-sanctuary.png",
+   "lat": 10.58,
+   "lng": 105.05,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Nam Du Islands",
@@ -6731,7 +6783,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 364,
-   "file": "mang-thit-brick-kilns.png"
+   "file": "mang-thit-brick-kilns.png",
+   "lat": 10.18,
+   "lng": 106.01,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Ang Pagoda & Ba Om Pond",
@@ -6746,7 +6802,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 365,
-   "file": "ang-pagoda-ba-om-pond.png"
+   "file": "ang-pagoda-ba-om-pond.png",
+   "lat": 9.924,
+   "lng": 106.322,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Huynh Thuy Le Old House",
@@ -6818,7 +6878,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 369,
-   "file": "oc-eo-archaeological-site.png"
+   "file": "oc-eo-archaeological-site.png",
+   "lat": 10.25,
+   "lng": 105.15,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Ha Tien",
@@ -6947,7 +7011,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 376,
-   "file": "oc-om-boc-festival.png"
+   "file": "oc-om-boc-festival.png",
+   "lat": 9.603,
+   "lng": 105.98,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bac Lieu Prince's Mansion",
@@ -7131,7 +7199,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 386,
-   "file": "sunset-town-kiss-bridge.png"
+   "file": "sunset-town-kiss-bridge.png",
+   "lat": 10.017,
+   "lng": 104.018,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "VinWonders Phu Quoc",
@@ -7238,7 +7310,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 392,
-   "file": "khem-beach.png"
+   "file": "khem-beach.png",
+   "lat": 10.045,
+   "lng": 104.04,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Grand World Phu Quoc",

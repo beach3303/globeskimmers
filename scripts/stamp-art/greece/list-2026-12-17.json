@@ -574,7 +574,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 30,
-   "file": "hydra-town.png"
+   "file": "hydra-town.png",
+   "lat": 37.35,
+   "lng": 23.466,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Aegina Town",
@@ -835,7 +839,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 44,
-   "file": "nafplio-old-town.png"
+   "file": "nafplio-old-town.png",
+   "lat": 37.567,
+   "lng": 22.798,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Monemvasia",
@@ -1280,7 +1288,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "vathia-tower-village.png"
+   "file": "vathia-tower-village.png",
+   "lat": 36.468,
+   "lng": 22.468,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Areopoli",
@@ -2118,7 +2130,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "pelion-steam-train.png"
+   "file": "pelion-steam-train.png",
+   "lat": 39.33,
+   "lng": 23.15,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mylopotamos Beach",
@@ -2732,7 +2748,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "pozar-thermal-baths.png"
+   "file": "pozar-thermal-baths.png",
+   "lat": 40.97,
+   "lng": 21.94,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kastoria Lake Orestiada",
@@ -3365,7 +3385,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "mount-saos.png"
+   "file": "mount-saos.png",
+   "lat": 40.45,
+   "lng": 25.59,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Bayezid Mosque of Didymoteicho",
@@ -3887,7 +3911,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 208,
-   "file": "valia-calda-national-park.png"
+   "file": "valia-calda-national-park.png",
+   "lat": 39.92,
+   "lng": 21.14,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Parga Castle",
@@ -4260,7 +4288,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "dragon-houses-of-mount-ochi.png"
+   "file": "dragon-houses-of-mount-ochi.png",
+   "lat": 38.05,
+   "lng": 24.45,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Navagio Beach",
@@ -4461,7 +4493,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "liston-and-spianada-square.png"
+   "file": "liston-and-spianada-square.png",
+   "lat": 39.625,
+   "lng": 19.923,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Church of Saint Spyridon",
@@ -4930,7 +4966,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 264,
-   "file": "monastery-of-saint-gerasimos.png"
+   "file": "monastery-of-saint-gerasimos.png",
+   "lat": 38.17,
+   "lng": 20.58,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cave of the Nymphs",
@@ -5670,7 +5710,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 304,
-   "file": "mylopotas-beach.png"
+   "file": "mylopotas-beach.png",
+   "lat": 36.715,
+   "lng": 25.29,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Chora of Folegandros",
@@ -7024,7 +7068,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 376,
-   "file": "venetian-walls-of-heraklion-and-the-kazantzakis-tomb.png"
+   "file": "venetian-walls-of-heraklion-and-the-kazantzakis-tomb.png",
+   "lat": 35.333,
+   "lng": 25.132,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Phaistos",
@@ -7360,7 +7408,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 394,
-   "file": "preveli-monastery-and-palm-beach.png"
+   "file": "preveli-monastery-and-palm-beach.png",
+   "lat": 35.158,
+   "lng": 24.47,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lake Kournas",
@@ -7564,7 +7616,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 405,
-   "file": "psiloritis-and-the-ideon-cave.png"
+   "file": "psiloritis-and-the-ideon-cave.png",
+   "lat": 35.208,
+   "lng": 24.829,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Agia Roumeli",
@@ -7653,7 +7709,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 410,
-   "file": "firkas-fortress-and-the-maritime-museum.png"
+   "file": "firkas-fortress-and-the-maritime-museum.png",
+   "lat": 35.518,
+   "lng": 24.017,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Omalos Plateau",

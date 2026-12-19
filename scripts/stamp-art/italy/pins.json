@@ -147,14 +147,14 @@
 "label": "Cortona"
 },
 "arezzo-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 43.463,
+"lng": 11.882,
+"src": "hand"
 },
 "lucca-city-walls": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 43.843,
+"lng": 10.505,
+"src": "hand"
 },
 "elba-island": {
 "lat": 42.78,
@@ -297,9 +297,9 @@
 "label": "Basilica of Santa Rita da Cascia"
 },
 "ducal-palace-of-urbino": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 43.724,
+"lng": 12.636,
+"src": "hand"
 },
 "spiaggia-delle-due-sorelle": {
 "lat": 43.54625,
@@ -330,9 +330,9 @@
 "label": "Recanati"
 },
 "velvet-beach-of-senigallia": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 43.718,
+"lng": 13.22,
+"src": "hand"
 },
 "venice-carnival": {
 "lat": 45.44609,
@@ -377,9 +377,9 @@
 "label": "Home Venice Apartments - Biennale"
 },
 "basilica-of-st-anthony": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 45.401,
+"lng": 11.881,
+"src": "hand"
 },
 "riva-del-garda": {
 "lat": 45.88477,
@@ -438,9 +438,9 @@
 "label": "Isola Torcello"
 },
 "jewish-ghetto-of-venice": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 45.445,
+"lng": 12.327,
+"src": "hand"
 },
 "orto-botanico-di-padova": {
 "lat": 45.40025,
@@ -464,9 +464,9 @@
 "label": "Asolo"
 },
 "marostica-chess-square": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 45.745,
+"lng": 11.656,
+"src": "hand"
 },
 "lago-di-braies": {
 "lat": 46.69472,
@@ -581,9 +581,9 @@
 "label": "Grado"
 },
 "devils-bridge": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 46.092,
+"lng": 13.434,
+"src": "hand"
 },
 "piazza-della-liberta": {
 "lat": 46.06345,
@@ -663,9 +663,9 @@
 "label": "Sabbioneta"
 },
 "borromean-islands": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 45.893,
+"lng": 8.525,
+"src": "hand"
 },
 "skyway-monte-bianco": {
 "lat": 45.83754,
@@ -682,14 +682,14 @@
 "label": "Piazza San Carlo"
 },
 "langhe-and-barolo-wine-country": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 44.611,
+"lng": 7.942,
+"src": "hand"
 },
 "alba-white-truffle-fair": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 44.7,
+"lng": 8.035,
+"src": "hand"
 },
 "lake-orta": {
 "lat": 45.79808,
@@ -720,9 +720,9 @@
 "label": "View Cervino/Matterhorn"
 },
 "porta-palazzo-market": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 45.076,
+"lng": 7.683,
+"src": "hand"
 },
 "isola-dei-pescatori": {
 "lat": 45.90105,
@@ -809,9 +809,9 @@
 "label": "Baia del Silenzio"
 },
 "quadrilatero-market-of-bologna": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 44.494,
+"lng": 11.345,
+"src": "hand"
 },
 "lamborghini-museum": {
 "lat": 44.65914,
@@ -905,14 +905,14 @@
 "label": "Civitella del Tronto"
 },
 "termoli-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 42.004,
+"lng": 14.996,
+"src": "hand"
 },
 "samnite-theatre-of-pietrabbondante": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 41.745,
+"lng": 14.384,
+"src": "hand"
 },
 "positano": {
 "lat": 40.62866,
@@ -1013,9 +1013,9 @@
 "label": "Atrani"
 },
 "poseidon-thermal-gardens": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.71,
+"lng": 13.86,
+"src": "hand"
 },
 "quartieri-spagnoli": {
 "lat": 40.84148,
@@ -1116,9 +1116,9 @@
 "label": "Cathedral Square"
 },
 "pescoluse": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.83,
+"lng": 18.28,
+"src": "hand"
 },
 "cisternino": {
 "lat": 40.74299,
@@ -1149,9 +1149,9 @@
 "label": "Tropea"
 },
 "murgia-materana-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.67,
+"lng": 16.63,
+"src": "hand"
 },
 "castelmezzano": {
 "lat": 40.53024,
@@ -1322,9 +1322,9 @@
 "label": "Riserva naturale integrale Saline di Trapani e Paceco"
 },
 "favignana": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.932,
+"lng": 12.326,
+"src": "hand"
 },
 "panarea": {
 "lat": 38.63601,

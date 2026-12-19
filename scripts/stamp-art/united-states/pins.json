@@ -168,9 +168,9 @@
 "label": "Redstone Rocket"
 },
 "ben-jerrys-flavor-graveyard": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 44.352,
+"lng": -72.742,
+"src": "hand"
 },
 "whale-tails": {
 "lat": 44.44561,
@@ -460,9 +460,9 @@
 "label": "Boldt Castle"
 },
 "cardiff-giant": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 42.713,
+"lng": -74.925,
+"src": "hand-approx"
 },
 "kazoo-museum": {
 "lat": 42.64911,
@@ -1228,9 +1228,9 @@
 "label": "Snowshoe Mountain"
 },
 "kuwohi": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.563,
+"lng": -83.498,
+"src": "hand"
 },
 "grandfather-mountain": {
 "lat": 36.09537,
@@ -1485,9 +1485,9 @@
 "label": "Dorothy's House and Land of Oz"
 },
 "shell-shaped-shell-station": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.089,
+"lng": -80.216,
+"src": "hand"
 },
 "worlds-largest-chest-of-drawers": {
 "lat": 35.96358,
@@ -1623,9 +1623,9 @@
 "label": "Rattlesnake Saloon"
 },
 "cross-garden": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 32.48,
+"lng": -86.48,
+"src": "hand-approx"
 },
 "coon-dog-cemetery": {
 "lat": 34.63004,
@@ -2216,9 +2216,9 @@
 "label": "Woodford Reserve Distillery"
 },
 "jim-beam-american-stillhouse": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.931,
+"lng": -85.652,
+"src": "hand"
 },
 "shaker-village-of-pleasant-hill": {
 "lat": 37.81883,
@@ -2718,9 +2718,9 @@
 "label": "Abita Mystery House / UCM Museum"
 },
 "nicolas-cages-pyramid-tomb": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 29.959,
+"lng": -90.071,
+"src": "hand"
 },
 "mike-the-tiger-habitat": {
 "lat": 30.41342,
@@ -3143,9 +3143,9 @@
 "label": "Old Ben Drive"
 },
 "worlds-largest-sycamore-stump": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.481,
+"lng": -86.126,
+"src": "hand"
 },
 "superdawg-drive-in": {
 "lat": 42.13502,
@@ -3995,9 +3995,9 @@
 "label": "Lake of the Ozarks"
 },
 "wonders-of-wildlife-national-museum-aquarium": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.182,
+"lng": -93.296,
+"src": "hand"
 },
 "cosmosphere": {
 "lat": 38.06561,
@@ -4154,9 +4154,9 @@
 "label": "Uranus Fudge Factory"
 },
 "vacuum-cleaner-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.997,
+"lng": -91.615,
+"src": "hand"
 },
 "lamberts-cafe": {
 "lat": 37.06936,
@@ -4229,9 +4229,9 @@
 "label": "Big Brutus Museum"
 },
 "worlds-largest-hand-dug-well": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.603,
+"lng": -99.292,
+"src": "hand"
 },
 "mushroom-rock-state-park": {
 "lat": 38.72595,
@@ -4276,14 +4276,14 @@
 "label": "World's Largest Tiger Muskie"
 },
 "worlds-largest-porch-swing": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.166,
+"lng": -97.586,
+"src": "hand"
 },
 "kool-aid-exhibit-at-hastings-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.602,
+"lng": -98.388,
+"src": "hand"
 },
 "ogallala-front-street": {
 "lat": 41.12595,
@@ -4314,9 +4314,9 @@
 "label": "1880 Town"
 },
 "cosmos-mystery-area": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 43.93,
+"lng": -103.35,
+"src": "hand"
 },
 "porter-sculpture-park": {
 "lat": 43.66397,
@@ -7574,9 +7574,9 @@
 "label": "Monarch Butterfly Grove"
 },
 "piedras-blancas-elephant-seal-rookery": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.663,
+"lng": -121.257,
+"src": "hand"
 },
 "paso-robles": {
 "lat": 35.62626,
@@ -7922,9 +7922,9 @@
 "label": "Voodoo Doughnut"
 },
 "keep-portland-weird-sign": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 45.522,
+"lng": -122.673,
+"src": "hand"
 },
 "shanghai-tunnels": {
 "lat": 45.52262,
@@ -7976,9 +7976,9 @@
 "label": "Underground Tour"
 },
 "starbucks-reserve-roastery-seattle": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.614,
+"lng": -122.328,
+"src": "hand"
 },
 "original-starbucks": {
 "lat": 47.5376,
@@ -8611,9 +8611,9 @@
 "label": "Hyatt Residence Club Maui, Kāʻanapali Beach"
 },
 "molokini-crater": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 20.63,
+"lng": -156.496,
+"src": "hand"
 },
 "waianapanapa-state-park": {
 "lat": 20.78655,

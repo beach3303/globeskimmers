@@ -105,14 +105,14 @@
 "label": "Dibeen Forest Reserve"
 },
 "al-himma-hot-springs": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 32.683,
+"lng": 35.66,
+"src": "hand"
 },
 "dar-as-saraya-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 32.556,
+"lng": 35.85,
+"src": "hand"
 },
 "wadi-mujib-siq-trail": {
 "lat": 31.46355,
@@ -122,14 +122,14 @@
 "label": "Wadi Mujib Canyon Trail"
 },
 "amman-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 31.73,
+"lng": 35.58,
+"src": "hand"
 },
 "wadi-mujib-viewpoint": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 31.46,
+"lng": 35.79,
+"src": "hand"
 },
 "wadi-numeira": {
 "lat": 31.94822,
@@ -237,9 +237,9 @@
 "label": "Al-Hussein Bin Ali Mosque"
 },
 "japanese-garden-reef": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 29.46,
+"lng": 34.99,
+"src": "hand-approx"
 },
 "cedar-pride-wreck": {
 "lat": 29.43107,

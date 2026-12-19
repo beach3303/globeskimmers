@@ -119,9 +119,9 @@
 "label": "Island of the Dead Dolls"
 },
 "day-of-the-dead-parade": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 19.427,
+"lng": -99.167,
+"src": "hand"
 },
 "la-merced-market": {
 "lat": 19.42592,
@@ -138,9 +138,9 @@
 "label": "Mercado de San Juan Ernesto Pugibet"
 },
 "ciudadela-craft-market": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 19.429,
+"lng": -99.15,
+"src": "hand"
 },
 "mercado-de-coyoacan": {
 "lat": 19.31304,
@@ -234,9 +234,9 @@
 "label": "Santuario de la Mariposa Monarca Piedra Herrada"
 },
 "izta-popo-national-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 19.087,
+"lng": -98.647,
+"src": "hand"
 },
 "tula-archaeological-site": {
 "lat": 20.06745,
@@ -540,9 +540,9 @@
 "label": "Tequisquiapan"
 },
 "queretaro-wine-and-cheese-route": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 20.66,
+"lng": -99.88,
+"src": "hand"
 },
 "templo-de-santa-rosa-de-viterbo": {
 "lat": 20.58805,
@@ -559,9 +559,9 @@
 "label": "Puente de Dios"
 },
 "diego-rivera-house-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 21.018,
+"lng": -101.257,
+"src": "hand"
 },
 "fabrica-la-aurora": {
 "lat": 20.92328,
@@ -816,9 +816,9 @@
 "label": "Santa Barbara Restaurant & Cenotes"
 },
 "progreso-beach-and-pier": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 21.287,
+"lng": -89.663,
+"src": "hand"
 },
 "loltun-caves": {
 "lat": 20.25356,
@@ -870,9 +870,9 @@
 "label": "Guelaguetza"
 },
 "day-of-the-dead-in-oaxaca": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 17.061,
+"lng": -96.725,
+"src": "hand"
 },
 "oaxaca-cathedral": {
 "lat": 17.0615,
@@ -910,9 +910,9 @@
 "label": "Cuilápam"
 },
 "pueblos-mancomunados": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 17.25,
+"lng": -96.45,
+"src": "hand-approx"
 },
 "san-jose-del-pacifico": {
 "lat": 16.16985,
@@ -957,9 +957,9 @@
 "label": "Cascadas de El Chiflón"
 },
 "villahermosa-olmec-park-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 17.995,
+"lng": -92.937,
+"src": "hand"
 },
 "san-cristobal-cathedral": {
 "lat": 16.73538,
@@ -1151,9 +1151,9 @@
 "label": "casa de Cortes"
 },
 "filobobos-river-rafting": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 19.96,
+"lng": -97.21,
+"src": "hand"
 },
 "chachalacas-dunes": {
 "lat": 19.40694,
@@ -1177,9 +1177,9 @@
 "label": "Ciudad Tula"
 },
 "acapulco-bay": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 16.853,
+"lng": -99.879,
+"src": "hand"
 },
 "sayulita": {
 "lat": 20.85452,
@@ -1231,9 +1231,9 @@
 "label": "Mazatlán International Center"
 },
 "church-of-our-lady-of-guadalupe-vallarta": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 20.608,
+"lng": -105.234,
+"src": "hand"
 },
 "arcos-de-mismaloya-marine-park": {
 "lat": 20.54186,
@@ -1341,9 +1341,9 @@
 "label": "Punta Cometa"
 },
 "mexican-turtle-center": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 15.666,
+"lng": -96.554,
+"src": "hand"
 },
 "zipolite": {
 "lat": 15.6622,
@@ -1458,9 +1458,9 @@
 "label": "Isla de Janitzio"
 },
 "day-of-the-dead-in-patzcuaro": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 19.516,
+"lng": -101.609,
+"src": "hand"
 },
 "paricutin-volcano": {
 "lat": 19.54584,
@@ -1778,9 +1778,9 @@
 "label": "Zona Arqueológica Tamtoc"
 },
 "el-chepe-railway": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 27.752,
+"lng": -107.635,
+"src": "hand"
 },
 "creel": {
 "lat": 27.75302,
@@ -1811,9 +1811,9 @@
 "label": "Parque Infonavit Paquimé"
 },
 "quinta-luz": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 28.626,
+"lng": -106.085,
+"src": "hand"
 },
 "fundidora-park-monterrey": {
 "lat": 25.6771,
@@ -1865,9 +1865,9 @@
 "label": "Parras de la Fuente"
 },
 "durango-historic-center": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 24.023,
+"lng": -104.671,
+"src": "hand"
 },
 "zona-del-silencio": {
 "lat": 26.72707,
@@ -2192,9 +2192,9 @@
 "label": "Isla Espíritu Santo"
 },
 "whale-shark-swim-la-paz": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 24.16,
+"lng": -110.32,
+"src": "hand"
 },
 "loreto": {
 "lat": 26.00979,
@@ -2309,9 +2309,9 @@
 "label": "Bahía de los Ángeles"
 },
 "catavina-boulder-field": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 29.73,
+"lng": -114.72,
+"src": "hand"
 },
 "playa-santa-maria": {
 "lat": 22.92973,
@@ -2356,9 +2356,9 @@
 "label": "Misión San Javier"
 },
 "loreto-bay-national-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.99,
+"lng": -111.32,
+"src": "hand"
 },
 "mulege": {
 "lat": 26.89133,
@@ -2396,8 +2396,8 @@
 "label": "Reserva de la Biósfera Sierra La Laguna"
 },
 "bahia-magdalena-whale-watching": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 24.79,
+"lng": -112.11,
+"src": "hand"
 }
 }

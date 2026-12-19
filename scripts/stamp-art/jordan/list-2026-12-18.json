@@ -939,7 +939,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "al-himma-hot-springs.png"
+   "file": "al-himma-hot-springs.png",
+   "lat": 32.683,
+   "lng": 35.66,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dar As-Saraya Museum",
@@ -954,7 +958,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "dar-as-saraya-museum.png"
+   "file": "dar-as-saraya-museum.png",
+   "lat": 32.556,
+   "lng": 35.85,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dead Sea",
@@ -1148,7 +1156,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "amman-beach.png"
+   "file": "amman-beach.png",
+   "lat": 31.73,
+   "lng": 35.58,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Madaba Archaeological Park",
@@ -1233,7 +1245,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "wadi-mujib-viewpoint.png"
+   "file": "wadi-mujib-viewpoint.png",
+   "lat": 31.46,
+   "lng": 35.79,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lot's Cave",
@@ -2234,7 +2250,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "japanese-garden-reef.png"
+   "file": "japanese-garden-reef.png",
+   "lat": 29.46,
+   "lng": 34.99,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Cedar Pride Wreck",

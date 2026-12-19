@@ -861,9 +861,9 @@
 "label": "Hogenakkal Falls"
 },
 "manali-old-town-hadimba-temple": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 32.248,
+"lng": 77.18,
+"src": "hand"
 },
 "tsuglagkhang": {
 "lat": 32.23244,
@@ -929,9 +929,9 @@
 "label": "Trek Registration & Permit Office"
 },
 "kheerganga-trek": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 32.01,
+"lng": 77.44,
+"src": "hand-approx"
 },
 "hemkund-sahib": {
 "lat": 30.69875,
@@ -948,9 +948,9 @@
 "label": "Chopta"
 },
 "tomb-of-akbar-sikandra": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 27.22,
+"lng": 77.95,
+"src": "hand"
 },
 "tirthan-valley": {
 "lat": 31.64218,
@@ -1023,9 +1023,9 @@
 "label": "Gagron Fort"
 },
 "ranakpur-to-kumbhalgarh-hills": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.13,
+"lng": 73.5,
+"src": "hand-approx"
 },
 "lonavala-khandala": {
 "lat": 18.75473,
@@ -1091,9 +1091,9 @@
 "label": "Shri Manguesh Temple"
 },
 "grand-island-scuba": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 15.36,
+"lng": 73.77,
+"src": "hand"
 },
 "tirathgarh-falls": {
 "lat": 18.91463,
@@ -1117,9 +1117,9 @@
 "label": "Bee Fall"
 },
 "vittala-temple-stone-chariot": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 15.342,
+"lng": 76.475,
+"src": "hand"
 },
 "murudeshwar-temple": {
 "lat": 12.92725,
@@ -1150,9 +1150,9 @@
 "label": "Rameshwaram Ramanathaswamy Temple"
 },
 "promenade-beach-white-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 11.933,
+"lng": 79.836,
+"src": "hand"
 },
 "rk-beach-kailasagiri": {
 "lat": 17.71133,
@@ -1274,9 +1274,9 @@
 "label": "Laad Bazaar"
 },
 "warangal-fort-thousand-pillar-temple": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 17.957,
+"lng": 79.6,
+"src": "hand"
 },
 "kavaratti": {
 "lat": 10.56722,
@@ -1531,9 +1531,9 @@
 "label": "Happy valley"
 },
 "hornbill-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.62,
+"lng": 94.1,
+"src": "hand"
 },
 "loktak-lake": {
 "lat": 24.55843,
@@ -1550,9 +1550,9 @@
 "label": "Peacock Island"
 },
 "sivasagar-ahom-monuments": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 26.983,
+"lng": 94.637,
+"src": "hand"
 },
 "haflong": {
 "lat": 25.1645,
@@ -1646,9 +1646,9 @@
 "label": "Neil Island"
 },
 "baratang-limestone-caves": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 12.13,
+"lng": 92.75,
+"src": "hand"
 },
 "north-bay-island": {
 "lat": 11.70001,
@@ -1672,8 +1672,8 @@
 "label": "Corbyn's Cove"
 },
 "long-island": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 12.38,
+"lng": 92.93,
+"src": "hand"
 }
 }

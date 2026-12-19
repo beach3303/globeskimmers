@@ -294,9 +294,9 @@
 "label": "Malharia Visconde de Mauá"
 },
 "penedo-finnish-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -22.43,
+"lng": -44.52,
+"src": "hand"
 },
 "itacoatiara-beach": {
 "lat": -22.97486,
@@ -726,9 +726,9 @@
 "label": "Rio Sabará"
 },
 "araxa-thermal-springs": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -19.63,
+"lng": -46.95,
+"src": "hand"
 },
 "pocos-de-caldas": {
 "lat": -21.8047,

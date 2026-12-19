@@ -143,7 +143,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 7,
-   "file": "coptic-quarter-of-old-cairo.png"
+   "file": "coptic-quarter-of-old-cairo.png",
+   "lat": 30.006,
+   "lng": 31.23,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hanging Church",
@@ -649,7 +653,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 34,
-   "file": "felucca-ride-on-the-nile-at-cairo.png"
+   "file": "felucca-ride-on-the-nile-at-cairo.png",
+   "lat": 30.037,
+   "lng": 31.229,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Qasr al-Nil Bridge",
@@ -738,7 +746,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "cave-church-of-st-simon-the-tanner.png"
+   "file": "cave-church-of-st-simon-the-tanner.png",
+   "lat": 30.033,
+   "lng": 31.277,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "St. Mark's Coptic Orthodox Cathedral",
@@ -886,7 +898,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "qaitbay-mosque-and-mausoleum.png"
+   "file": "qaitbay-mosque-and-mausoleum.png",
+   "lat": 30.045,
+   "lng": 31.277,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Umm Kulthum Museum",
@@ -1968,7 +1984,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "rosetta-old-town.png"
+   "file": "rosetta-old-town.png",
+   "lat": 31.404,
+   "lng": 30.416,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Fort Qaitbay of Rosetta",
@@ -2040,7 +2060,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "nile-barrages-at-el-qanater.png"
+   "file": "nile-barrages-at-el-qanater.png",
+   "lat": 30.192,
+   "lng": 31.132,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tanis",
@@ -2223,7 +2247,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "baltim-beach.png"
+   "file": "baltim-beach.png",
+   "lat": 31.58,
+   "lng": 31.08,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Suez Canal at Ismailia",
@@ -2765,7 +2793,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "blue-lagoon-of-dahab.png"
+   "file": "blue-lagoon-of-dahab.png",
+   "lat": 28.62,
+   "lng": 34.56,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Nuweiba",
@@ -2947,7 +2979,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "hammam-pharaon.png"
+   "file": "hammam-pharaon.png",
+   "lat": 29.2,
+   "lng": 32.95,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Ras Sudr",
@@ -2981,7 +3017,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "springs-of-moses.png"
+   "file": "springs-of-moses.png",
+   "lat": 29.87,
+   "lng": 32.65,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "El Arish Beach",
@@ -2996,7 +3036,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "el-arish-beach.png"
+   "file": "el-arish-beach.png",
+   "lat": 31.13,
+   "lng": 33.8,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Pelusium",
@@ -3482,7 +3526,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 187,
-   "file": "hamata-islands.png"
+   "file": "hamata-islands.png",
+   "lat": 24.28,
+   "lng": 35.38,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Shalateen Camel Market",
@@ -3705,7 +3753,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "monastery-of-the-virgin-mary-at-gabal-al-tayr.png"
+   "file": "monastery-of-the-virgin-mary-at-gabal-al-tayr.png",
+   "lat": 28.33,
+   "lng": 30.77,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Monastery of the Virgin Mary at Durunka",
@@ -3739,7 +3791,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 201,
-   "file": "al-muharraq-monastery.png"
+   "file": "al-muharraq-monastery.png",
+   "lat": 27.45,
+   "lng": 30.76,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Pyramid of Hawara",
@@ -3884,7 +3940,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "meir-tombs.png"
+   "file": "meir-tombs.png",
+   "lat": 27.43,
+   "lng": 30.72,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Temple of Hathor",
@@ -4011,7 +4071,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 216,
-   "file": "temple-of-ramesses-ii-at-abydos.png"
+   "file": "temple-of-ramesses-ii-at-abydos.png",
+   "lat": 26.185,
+   "lng": 31.917,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sohag National Museum",
@@ -4045,7 +4109,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "statue-of-meritamen-at-akhmim.png"
+   "file": "statue-of-meritamen-at-akhmim.png",
+   "lat": 26.563,
+   "lng": 31.744,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Abdel Rahim al-Qenawi Mosque",
@@ -4060,7 +4128,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 219,
-   "file": "abdel-rahim-al-qenawi-mosque.png"
+   "file": "abdel-rahim-al-qenawi-mosque.png",
+   "lat": 26.166,
+   "lng": 32.723,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Wadi Hammamat",
@@ -4226,7 +4298,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "nile-cruise-from-luxor-to-aswan.png"
+   "file": "nile-cruise-from-luxor-to-aswan.png",
+   "lat": 25.7,
+   "lng": 32.639,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Valley of the Queens",
@@ -4374,7 +4450,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "tombs-of-the-nobles-at-sheikh-abd-el-qurna.png"
+   "file": "tombs-of-the-nobles-at-sheikh-abd-el-qurna.png",
+   "lat": 25.732,
+   "lng": 32.609,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tomb of Seti I",
@@ -4749,7 +4829,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "nubian-village-of-gharb-soheil.png"
+   "file": "nubian-village-of-gharb-soheil.png",
+   "lat": 24.07,
+   "lng": 32.87,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Felucca ride at Aswan",
@@ -5118,7 +5202,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 276,
-   "file": "temple-of-the-oracle-of-amun.png"
+   "file": "temple-of-the-oracle-of-amun.png",
+   "lat": 29.203,
+   "lng": 25.548,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cleopatra's Spring",
@@ -5376,7 +5464,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 290,
-   "file": "dakrour-mountain.png"
+   "file": "dakrour-mountain.png",
+   "lat": 29.17,
+   "lng": 25.56,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Valley of the Golden Mummies",

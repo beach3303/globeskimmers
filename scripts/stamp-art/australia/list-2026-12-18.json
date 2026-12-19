@@ -660,7 +660,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 33,
-   "file": "bondi-to-coogee-coastal-walk.png"
+   "file": "bondi-to-coogee-coastal-walk.png",
+   "lat": -33.891,
+   "lng": 151.275,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bondi Icebergs Pool",
@@ -1377,7 +1381,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "everglades-house-and-gardens.png"
+   "file": "everglades-house-and-gardens.png",
+   "lat": -33.719,
+   "lng": 150.336,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lincoln's Rock",
@@ -1593,7 +1601,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "terrigal-beach-and-the-skillion.png"
+   "file": "terrigal-beach-and-the-skillion.png",
+   "lat": -33.447,
+   "lng": 151.447,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "The Entrance Pelican Feeding",
@@ -2756,7 +2768,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "orange-wine-region.png"
+   "file": "orange-wine-region.png",
+   "lat": -33.284,
+   "lng": 149.1,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hill End",
@@ -3034,7 +3050,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "melbourne-laneways.png"
+   "file": "melbourne-laneways.png",
+   "lat": -37.817,
+   "lng": 144.966,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Block Arcade",
@@ -3897,7 +3917,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "dandenong-ranges-national-park.png"
+   "file": "dandenong-ranges-national-park.png",
+   "lat": -37.89,
+   "lng": 145.314,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "SkyHigh Mount Dandenong",
@@ -4188,7 +4212,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "hepburn-bathhouse-and-spa.png"
+   "file": "hepburn-bathhouse-and-spa.png",
+   "lat": -37.316,
+   "lng": 144.137,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Silo Art Trail",
@@ -5001,7 +5029,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 269,
-   "file": "toowoomba-carnival-of-flowers.png"
+   "file": "toowoomba-carnival-of-flowers.png",
+   "lat": -27.56,
+   "lng": 151.96,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Curtis Falls",
@@ -5890,7 +5922,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 317,
-   "file": "the-forts-walk.png"
+   "file": "the-forts-walk.png",
+   "lat": -19.13,
+   "lng": 146.87,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dunk Island",
@@ -6312,7 +6348,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 340,
-   "file": "tip-of-cape-york.png"
+   "file": "tip-of-cape-york.png",
+   "lat": -10.687,
+   "lng": 142.532,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cooktown and Grassy Hill",
@@ -6868,7 +6908,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 370,
-   "file": "the-cedars.png"
+   "file": "the-cedars.png",
+   "lat": -35.02,
+   "lng": 138.8,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "National Motor Museum",
@@ -7346,7 +7390,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 396,
-   "file": "port-lincoln-shark-cage-diving.png"
+   "file": "port-lincoln-shark-cage-diving.png",
+   "lat": -34.726,
+   "lng": 135.86,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Coffin Bay",
@@ -7771,7 +7819,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 419,
-   "file": "cappuccino-strip.png"
+   "file": "cappuccino-strip.png",
+   "lat": -32.056,
+   "lng": 115.747,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "The Basin",
@@ -8680,7 +8732,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 468,
-   "file": "el-questro-wilderness-park.png"
+   "file": "el-questro-wilderness-park.png",
+   "lat": -16.01,
+   "lng": 127.98,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lake Argyle",
@@ -8789,7 +8845,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 474,
-   "file": "dales-gorge-and-fortescue-falls.png"
+   "file": "dales-gorge-and-fortescue-falls.png",
+   "lat": -22.477,
+   "lng": 118.561,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hamersley Gorge",
@@ -9061,7 +9121,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 489,
-   "file": "dark-mofo.png"
+   "file": "dark-mofo.png",
+   "lat": -42.882,
+   "lng": 147.33,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Port Arthur Historic Site",
@@ -9411,7 +9475,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 508,
-   "file": "table-cape-tulip-farm.png"
+   "file": "table-cape-tulip-farm.png",
+   "lat": -40.95,
+   "lng": 145.73,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Gordon River Cruise",
@@ -9707,7 +9775,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 524,
-   "file": "palm-valley.png"
+   "file": "palm-valley.png",
+   "lat": -24.06,
+   "lng": 132.68,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Royal Flying Doctor Service Tourist Facility",

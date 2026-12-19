@@ -35,9 +35,9 @@
 "label": "Tidbinbilla Nature Reserve"
 },
 "bondi-to-coogee-coastal-walk": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -33.891,
+"lng": 151.275,
+"src": "hand"
 },
 "museum-of-contemporary-art-australia": {
 "lat": -33.85996,
@@ -124,9 +124,9 @@
 "label": "Grand Canyon Track"
 },
 "everglades-house-and-gardens": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -33.719,
+"lng": 150.336,
+"src": "hand"
 },
 "lincolns-rock": {
 "lat": -33.74058,
@@ -1814,5 +1814,85 @@
 "qid": null,
 "src": "photon",
 "label": "Direction Island"
+},
+"terrigal-beach-and-the-skillion": {
+"lat": -33.447,
+"lng": 151.447,
+"src": "hand"
+},
+"orange-wine-region": {
+"lat": -33.284,
+"lng": 149.1,
+"src": "hand"
+},
+"melbourne-laneways": {
+"lat": -37.817,
+"lng": 144.966,
+"src": "hand"
+},
+"dandenong-ranges-national-park": {
+"lat": -37.89,
+"lng": 145.314,
+"src": "hand"
+},
+"hepburn-bathhouse-and-spa": {
+"lat": -37.316,
+"lng": 144.137,
+"src": "hand"
+},
+"toowoomba-carnival-of-flowers": {
+"lat": -27.56,
+"lng": 151.96,
+"src": "hand"
+},
+"the-forts-walk": {
+"lat": -19.13,
+"lng": 146.87,
+"src": "hand"
+},
+"tip-of-cape-york": {
+"lat": -10.687,
+"lng": 142.532,
+"src": "hand"
+},
+"the-cedars": {
+"lat": -35.02,
+"lng": 138.8,
+"src": "hand"
+},
+"port-lincoln-shark-cage-diving": {
+"lat": -34.726,
+"lng": 135.86,
+"src": "hand"
+},
+"cappuccino-strip": {
+"lat": -32.056,
+"lng": 115.747,
+"src": "hand"
+},
+"el-questro-wilderness-park": {
+"lat": -16.01,
+"lng": 127.98,
+"src": "hand"
+},
+"dales-gorge-and-fortescue-falls": {
+"lat": -22.477,
+"lng": 118.561,
+"src": "hand"
+},
+"dark-mofo": {
+"lat": -42.882,
+"lng": 147.33,
+"src": "hand"
+},
+"table-cape-tulip-farm": {
+"lat": -40.95,
+"lng": 145.73,
+"src": "hand"
+},
+"palm-valley": {
+"lat": -24.06,
+"lng": 132.68,
+"src": "hand"
 }
 }

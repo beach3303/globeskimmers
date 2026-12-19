@@ -56,9 +56,9 @@
 "label": "Tiong Bahru"
 },
 "chinatown-chinese-new-year-light-up": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 1.283,
+"lng": 103.844,
+"src": "hand"
 },
 "keong-saik-road": {
 "lat": 1.2811,
@@ -89,9 +89,9 @@
 "label": "Mustafa Centre"
 },
 "deepavali-light-up": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 1.307,
+"lng": 103.852,
+"src": "hand"
 },
 "kampong-glam": {
 "lat": 1.30226,
@@ -136,9 +136,9 @@
 "label": "Emerald Hill Road"
 },
 "christmas-on-a-great-street": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 1.304,
+"lng": 103.832,
+"src": "hand"
 },
 "newton-food-centre": {
 "lat": 1.31208,

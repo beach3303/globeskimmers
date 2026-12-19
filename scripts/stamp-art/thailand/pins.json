@@ -49,9 +49,9 @@
 "label": "Talat Noi"
 },
 "jodd-fairs-night-market": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 13.758,
+"lng": 100.567,
+"src": "hand"
 },
 "khlong-lat-mayom-floating-market": {
 "lat": 13.76108,
@@ -229,9 +229,9 @@
 "label": "Si Satchanalai Historical Park"
 },
 "loy-krathong-festival-sukhothai": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 17.018,
+"lng": 99.703,
+"src": "hand"
 },
 "phu-thap-boek": {
 "lat": 16.87856,
@@ -283,9 +283,9 @@
 "label": "Bueng Boraphet"
 },
 "yi-peng-lantern-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 18.788,
+"lng": 98.993,
+"src": "hand"
 },
 "sunday-walking-street-market": {
 "lat": 18.78821,
@@ -561,9 +561,9 @@
 "label": "Singha Park"
 },
 "chiang-saen-old-city": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 20.275,
+"lng": 100.085,
+"src": "hand"
 },
 "doi-tung-royal-villa": {
 "lat": 20.28728,
@@ -678,9 +678,9 @@
 "label": "Phi Ta Khon Festival"
 },
 "hin-sam-wan": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 18.34,
+"lng": 103.59,
+"src": "hand"
 },
 "phra-that-phanom": {
 "lat": 16.94265,
@@ -704,9 +704,9 @@
 "label": "Pa Hin Ngam National Park"
 },
 "bun-bang-fai-rocket-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 15.794,
+"lng": 104.145,
+"src": "hand"
 },
 "haew-narok-waterfall": {
 "lat": 8.13346,
@@ -744,9 +744,9 @@
 "label": "Surin Elephant Round-up"
 },
 "wat-lan-khuat": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 14.62,
+"lng": 104.42,
+"src": "hand"
 },
 "wat-thung-si-muang": {
 "lat": 15.2303,

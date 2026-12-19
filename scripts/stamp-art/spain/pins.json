@@ -322,14 +322,14 @@
 "label": "Cathedral of Santa Eulalia"
 },
 "sant-pau-art-nouveau-site": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 41.414,
+"lng": 2.174,
+"src": "hand"
 },
 "temple-of-the-sacred-heart-of-tibidabo": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 41.422,
+"lng": 2.119,
+"src": "hand"
 },
 "passeig-de-gracia": {
 "lat": 41.38963,
@@ -395,9 +395,9 @@
 "label": "Monument to the builders of the Cathedral of Girona"
 },
 "houses-on-the-onyar": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 41.984,
+"lng": 2.824,
+"src": "hand"
 },
 "jewish-quarter-of-girona": {
 "lat": 41.98611,
@@ -554,9 +554,9 @@
 "label": "Catedral de Tarragona"
 },
 "priorat-wine-country": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 41.145,
+"lng": 0.82,
+"src": "hand"
 },
 "oceanografic": {
 "lat": 39.45305,
@@ -713,9 +713,9 @@
 "label": "Calle Torrevieja"
 },
 "moors-and-christians-of-alcoy": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.698,
+"lng": -0.474,
+"src": "hand"
 },
 "ruzafa": {
 "lat": 39.46274,
@@ -725,9 +725,9 @@
 "label": "Sercotel Valencia Ruzafa"
 },
 "villajoyosa-coloured-houses": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.506,
+"lng": -0.233,
+"src": "hand"
 },
 "semana-santa-in-seville": {
 "lat": 37.39346,
@@ -758,9 +758,9 @@
 "label": "Archivo de Indias"
 },
 "museum-of-fine-arts-of-seville": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.392,
+"lng": -5.999,
+"src": "hand"
 },
 "basilica-de-la-macarena": {
 "lat": 37.40245,
@@ -1204,9 +1204,9 @@
 "label": "Mundaka"
 },
 "tree-of-gernika": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 43.315,
+"lng": -2.679,
+"src": "hand"
 },
 "vitoria-gasteiz-old-town": {
 "lat": 42.8463,
@@ -1342,14 +1342,14 @@
 "label": "Barrio de La Estación"
 },
 "vivanco-wine-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 42.54,
+"lng": -2.785,
+"src": "hand"
 },
 "arnedillo-hot-springs": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 42.213,
+"lng": -2.237,
+"src": "hand"
 },
 "basilica-del-pilar": {
 "lat": 41.65677,
@@ -1632,9 +1632,9 @@
 "label": "Ribeira Sacra"
 },
 "as-burgas-thermal-springs": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 42.335,
+"lng": -7.865,
+"src": "hand"
 },
 "monte-de-santa-trega": {
 "lat": 41.88806,
@@ -1714,9 +1714,9 @@
 "label": "Hoya Trujillo"
 },
 "trujillo-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.459,
+"lng": -5.882,
+"src": "hand"
 },
 "hervas": {
 "lat": 40.27386,
@@ -1782,9 +1782,9 @@
 "label": "Santuario de la Vera Cruz"
 },
 "lorca-castle": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.679,
+"lng": -1.703,
+"src": "hand"
 },
 "sierra-espuna": {
 "lat": 37.85145,
@@ -1794,9 +1794,9 @@
 "label": "Avenida de la Sierra Espuña"
 },
 "bolnuevo-eroded-rocks": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.561,
+"lng": -1.308,
+"src": "hand"
 },
 "serra-de-tramuntana": {
 "lat": 39.80075,
@@ -2093,8 +2093,8 @@
 "label": "Teror"
 },
 "royal-walls-of-ceuta": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 35.888,
+"lng": -5.317,
+"src": "hand"
 }
 }

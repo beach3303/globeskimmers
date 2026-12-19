@@ -2326,7 +2326,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "arezzo-old-town.png"
+   "file": "arezzo-old-town.png",
+   "lat": 43.463,
+   "lng": 11.882,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lucca City Walls",
@@ -2341,7 +2345,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "lucca-city-walls.png"
+   "file": "lucca-city-walls.png",
+   "lat": 43.843,
+   "lng": 10.505,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Piazza dell'Anfiteatro",
@@ -3111,7 +3119,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "ducal-palace-of-urbino.png"
+   "file": "ducal-palace-of-urbino.png",
+   "lat": 43.724,
+   "lng": 12.636,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Frasassi Caves",
@@ -3238,7 +3250,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 172,
-   "file": "velvet-beach-of-senigallia.png"
+   "file": "velvet-beach-of-senigallia.png",
+   "lat": 43.718,
+   "lng": 13.22,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "St. Mark's Basilica",
@@ -3768,7 +3784,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 201,
-   "file": "basilica-of-st-anthony.png"
+   "file": "basilica-of-st-anthony.png",
+   "lat": 45.401,
+   "lng": 11.881,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Prato della Valle",
@@ -4190,7 +4210,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 224,
-   "file": "jewish-ghetto-of-venice.png"
+   "file": "jewish-ghetto-of-venice.png",
+   "lat": 45.445,
+   "lng": 12.327,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Basilica of St Zeno",
@@ -4300,7 +4324,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "marostica-chess-square.png"
+   "file": "marostica-chess-square.png",
+   "lat": 45.745,
+   "lng": 11.656,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cinque Torri",
@@ -4804,7 +4832,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "devils-bridge.png"
+   "file": "devils-bridge.png",
+   "lat": 46.092,
+   "lng": 13.434,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Piazza della Libertà",
@@ -5626,7 +5658,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 301,
-   "file": "borromean-islands.png"
+   "file": "borromean-islands.png",
+   "lat": 45.893,
+   "lng": 8.525,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Skyway Monte Bianco",
@@ -5809,7 +5845,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 311,
-   "file": "langhe-and-barolo-wine-country.png"
+   "file": "langhe-and-barolo-wine-country.png",
+   "lat": 44.611,
+   "lng": 7.942,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Alba White Truffle Fair",
@@ -5824,7 +5864,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 312,
-   "file": "alba-white-truffle-fair.png"
+   "file": "alba-white-truffle-fair.png",
+   "lat": 44.7,
+   "lng": 8.035,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lake Orta (Orta San Giulio)",
@@ -5970,7 +6014,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 320,
-   "file": "porta-palazzo-market.png"
+   "file": "porta-palazzo-market.png",
+   "lat": 45.076,
+   "lng": 7.683,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Isola dei Pescatori",
@@ -6491,7 +6539,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 348,
-   "file": "quadrilatero-market-of-bologna.png"
+   "file": "quadrilatero-market-of-bologna.png",
+   "lat": 44.494,
+   "lng": 11.345,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Enzo Ferrari Home Museum (Museo Enzo Ferrari)",
@@ -7061,7 +7113,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 379,
-   "file": "termoli-old-town.png"
+   "file": "termoli-old-town.png",
+   "lat": 42.004,
+   "lng": 14.996,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Samnite Theatre of Pietrabbondante",
@@ -7076,7 +7132,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 380,
-   "file": "samnite-theatre-of-pietrabbondante.png"
+   "file": "samnite-theatre-of-pietrabbondante.png",
+   "lat": 41.745,
+   "lng": 14.384,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Pompeii",
@@ -7842,7 +7902,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 421,
-   "file": "poseidon-thermal-gardens.png"
+   "file": "poseidon-thermal-gardens.png",
+   "lat": 40.71,
+   "lng": 13.86,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Catacombe di San Gennaro (Catacombs of San Gennaro)",
@@ -8364,7 +8428,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 449,
-   "file": "pescoluse.png"
+   "file": "pescoluse.png",
+   "lat": 39.83,
+   "lng": 18.28,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cisternino",
@@ -8473,7 +8541,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 455,
-   "file": "murgia-materana-park.png"
+   "file": "murgia-materana-park.png",
+   "lat": 40.67,
+   "lng": 16.63,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Castelmezzano",
@@ -9421,7 +9493,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 506,
-   "file": "favignana.png"
+   "file": "favignana.png",
+   "lat": 37.932,
+   "lng": 12.326,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Vulcano",

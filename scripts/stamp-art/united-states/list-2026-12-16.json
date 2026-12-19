@@ -1202,7 +1202,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "ben-jerrys-flavor-graveyard.png"
+   "file": "ben-jerrys-flavor-graveyard.png",
+   "lat": 44.352,
+   "lng": -72.742,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Whale Tails",
@@ -3476,7 +3480,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 170,
-   "file": "cardiff-giant.png"
+   "file": "cardiff-giant.png",
+   "lat": 42.713,
+   "lng": -74.925,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Jell-O Gallery",
@@ -8940,7 +8948,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 438,
-   "file": "kuwohi.png"
+   "file": "kuwohi.png",
+   "lat": 35.563,
+   "lng": -83.498,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Chimney Rock State Park",
@@ -10771,7 +10783,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 528,
-   "file": "shell-shaped-shell-station.png"
+   "file": "shell-shaped-shell-station.png",
+   "lat": 36.089,
+   "lng": -80.216,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "World's Largest Chest of Drawers",
@@ -11267,7 +11283,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 552,
-   "file": "cross-garden.png"
+   "file": "cross-garden.png",
+   "lat": 32.48,
+   "lng": -86.48,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Coon Dog Cemetery",
@@ -14425,7 +14445,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 706,
-   "file": "jim-beam-american-stillhouse.png"
+   "file": "jim-beam-american-stillhouse.png",
+   "lat": 37.931,
+   "lng": -85.652,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Newport Aquarium",
@@ -17773,7 +17797,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 870,
-   "file": "nicolas-cages-pyramid-tomb.png"
+   "file": "nicolas-cages-pyramid-tomb.png",
+   "lat": 29.959,
+   "lng": -90.071,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mike the Tiger Habitat",
@@ -20526,7 +20554,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 1005,
-   "file": "worlds-largest-sycamore-stump.png"
+   "file": "worlds-largest-sycamore-stump.png",
+   "lat": 40.481,
+   "lng": -86.126,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Superdawg Drive-In",
@@ -25681,7 +25713,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 1257,
-   "file": "wonders-of-wildlife-national-museum-aquarium.png"
+   "file": "wonders-of-wildlife-national-museum-aquarium.png",
+   "lat": 37.182,
+   "lng": -93.296,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Alley Spring Mill",
@@ -26780,7 +26816,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 1311,
-   "file": "vacuum-cleaner-museum.png"
+   "file": "vacuum-cleaner-museum.png",
+   "lat": 37.997,
+   "lng": -91.615,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "World's Largest Rocking Chair",
@@ -27048,7 +27088,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 1324,
-   "file": "worlds-largest-hand-dug-well.png"
+   "file": "worlds-largest-hand-dug-well.png",
+   "lat": 37.603,
+   "lng": -99.292,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Geographic Center of the Contiguous United States",
@@ -27271,7 +27315,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 1335,
-   "file": "worlds-largest-porch-swing.png"
+   "file": "worlds-largest-porch-swing.png",
+   "lat": 40.166,
+   "lng": -97.586,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kool-Aid Exhibit at Hastings Museum",
@@ -27288,7 +27336,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 1336,
-   "file": "kool-aid-exhibit-at-hastings-museum.png"
+   "file": "kool-aid-exhibit-at-hastings-museum.png",
+   "lat": 40.602,
+   "lng": -98.388,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ogallala Front Street",
@@ -27429,7 +27481,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 1343,
-   "file": "cosmos-mystery-area.png"
+   "file": "cosmos-mystery-area.png",
+   "lat": 43.93,
+   "lng": -103.35,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Porter Sculpture Park",
@@ -47816,7 +47872,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 2341,
-   "file": "piedras-blancas-elephant-seal-rookery.png"
+   "file": "piedras-blancas-elephant-seal-rookery.png",
+   "lat": 35.663,
+   "lng": -121.257,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Paso Robles",
@@ -50082,7 +50142,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 2452,
-   "file": "keep-portland-weird-sign.png"
+   "file": "keep-portland-weird-sign.png",
+   "lat": 45.522,
+   "lng": -122.673,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Portlandia",
@@ -50426,7 +50490,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 2469,
-   "file": "starbucks-reserve-roastery-seattle.png"
+   "file": "starbucks-reserve-roastery-seattle.png",
+   "lat": 47.614,
+   "lng": -122.328,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Original Starbucks",
@@ -53852,7 +53920,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 2636,
-   "file": "molokini-crater.png"
+   "file": "molokini-crater.png",
+   "lat": 20.63,
+   "lng": -156.496,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "ʻĪao Valley State Monument",

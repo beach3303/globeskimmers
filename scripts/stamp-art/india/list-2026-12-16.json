@@ -969,7 +969,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 52,
-   "file": "manali-old-town-hadimba-temple.png"
+   "file": "manali-old-town-hadimba-temple.png",
+   "lat": 32.248,
+   "lng": 77.18,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Rohtang Pass",
@@ -1791,7 +1795,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "kheerganga-trek.png"
+   "file": "kheerganga-trek.png",
+   "lat": 32.01,
+   "lng": 77.44,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Dalhousie",
@@ -2221,7 +2229,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "tomb-of-akbar-sikandra.png"
+   "file": "tomb-of-akbar-sikandra.png",
+   "lat": 27.22,
+   "lng": 77.95,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Chunar Fort",
@@ -3340,7 +3352,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "ranakpur-to-kumbhalgarh-hills.png"
+   "file": "ranakpur-to-kumbhalgarh-hills.png",
+   "lat": 25.13,
+   "lng": 73.5,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Gateway of India",
@@ -4988,7 +5004,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 267,
-   "file": "grand-island-scuba.png"
+   "file": "grand-island-scuba.png",
+   "lat": 15.36,
+   "lng": 73.77,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Pench National Park",
@@ -5506,7 +5526,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 295,
-   "file": "vittala-temple-stone-chariot.png"
+   "file": "vittala-temple-stone-chariot.png",
+   "lat": 15.342,
+   "lng": 76.475,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lalbagh Botanical Garden",
@@ -6145,7 +6169,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 329,
-   "file": "promenade-beach-white-town.png"
+   "file": "promenade-beach-white-town.png",
+   "lat": 11.933,
+   "lng": 79.836,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Araku Valley",
@@ -7229,7 +7257,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 387,
-   "file": "warangal-fort-thousand-pillar-temple.png"
+   "file": "warangal-fort-thousand-pillar-temple.png",
+   "lat": 17.957,
+   "lng": 79.6,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kavaratti",
@@ -8631,7 +8663,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 462,
-   "file": "hornbill-festival.png"
+   "file": "hornbill-festival.png",
+   "lat": 25.62,
+   "lng": 94.1,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Loktak Lake",
@@ -8703,7 +8739,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 466,
-   "file": "sivasagar-ahom-monuments.png"
+   "file": "sivasagar-ahom-monuments.png",
+   "lat": 26.983,
+   "lng": 94.637,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Haflong",
@@ -9330,7 +9370,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 500,
-   "file": "baratang-limestone-caves.png"
+   "file": "baratang-limestone-caves.png",
+   "lat": 12.13,
+   "lng": 92.75,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "North Bay Island",
@@ -9438,7 +9482,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 506,
-   "file": "long-island.png"
+   "file": "long-island.png",
+   "lat": 12.38,
+   "lng": 92.93,
+   "pin": "hand",
+   "qid": null
   }
  ]
 }

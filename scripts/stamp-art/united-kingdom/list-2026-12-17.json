@@ -1325,7 +1325,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "theatreland.png"
+   "file": "theatreland.png",
+   "lat": 51.512,
+   "lng": -0.131,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Thames River Cruise (Westminster to Greenwich)",
@@ -4297,7 +4301,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 229,
-   "file": "bridge-of-sighs-cambridge.png"
+   "file": "bridge-of-sighs-cambridge.png",
+   "lat": 52.208,
+   "lng": 0.116,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Trinity College, Cambridge",
@@ -8717,7 +8725,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 465,
-   "file": "galloway-forest-dark-sky-park.png"
+   "file": "galloway-forest-dark-sky-park.png",
+   "lat": 55.06,
+   "lng": -4.28,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Loch Ness",
@@ -8884,7 +8896,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 474,
-   "file": "jacobite-steam-train.png"
+   "file": "jacobite-steam-train.png",
+   "lat": 56.82,
+   "lng": -5.106,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Quiraing",
@@ -8956,7 +8972,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 478,
-   "file": "kilt-rock-mealt-falls.png"
+   "file": "kilt-rock-mealt-falls.png",
+   "lat": 57.61,
+   "lng": -6.173,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dunvegan Castle",
@@ -9179,7 +9199,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 490,
-   "file": "glenfiddich-distillery.png"
+   "file": "glenfiddich-distillery.png",
+   "lat": 57.455,
+   "lng": -3.129,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dunnottar Castle",
@@ -9401,7 +9425,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 502,
-   "file": "up-helly-aa.png"
+   "file": "up-helly-aa.png",
+   "lat": 60.154,
+   "lng": -1.149,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Callanish Standing Stones",
@@ -9511,7 +9539,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 508,
-   "file": "three-sisters-of-glen-coe.png"
+   "file": "three-sisters-of-glen-coe.png",
+   "lat": 56.66,
+   "lng": -5.03,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Glen Etive",
@@ -9792,7 +9824,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 523,
-   "file": "isle-of-barra-traigh-mhor.png"
+   "file": "isle-of-barra-traigh-mhor.png",
+   "lat": 57.024,
+   "lng": -7.443,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Giant's Causeway",
@@ -9974,7 +10010,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 533,
-   "file": "belfast-peace-walls-murals.png"
+   "file": "belfast-peace-walls-murals.png",
+   "lat": 54.602,
+   "lng": -5.956,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Saint George's Market",

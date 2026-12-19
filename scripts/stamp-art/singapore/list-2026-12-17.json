@@ -780,7 +780,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "chinatown-chinese-new-year-light-up.png"
+   "file": "chinatown-chinese-new-year-light-up.png",
+   "lat": 1.283,
+   "lng": 103.844,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Jamae Mosque",
@@ -984,7 +988,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 52,
-   "file": "deepavali-light-up.png"
+   "file": "deepavali-light-up.png",
+   "lat": 1.307,
+   "lng": 103.852,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kampong Glam",
@@ -1245,7 +1253,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "christmas-on-a-great-street.png"
+   "file": "christmas-on-a-great-street.png",
+   "lat": 1.304,
+   "lng": 103.832,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Newton Food Centre",

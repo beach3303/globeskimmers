@@ -9,7 +9,7 @@
   "stampable_today": 33,
   "to_promote": 15,
   "to_insert": 77,
-  "pinned": 75
+  "pinned": 77
  },
  "AR": {
   "country": "Argentina",
@@ -45,7 +45,7 @@
   "stampable_today": 118,
   "to_promote": 122,
   "to_insert": 276,
-  "pinned": 258
+  "pinned": 276
  },
  "BR": {
   "country": "Brazil",
@@ -57,7 +57,7 @@
   "stampable_today": 65,
   "to_promote": 41,
   "to_insert": 118,
-  "pinned": 116
+  "pinned": 118
  },
  "CA": {
   "country": "Canada",
@@ -93,7 +93,7 @@
   "stampable_today": 41,
   "to_promote": 79,
   "to_insert": 234,
-  "pinned": 0
+  "pinned": 211
  },
  "CZ": {
   "country": "Czechia",
@@ -129,7 +129,7 @@
   "stampable_today": 109,
   "to_promote": 17,
   "to_insert": 159,
-  "pinned": 136
+  "pinned": 159
  },
  "ES": {
   "country": "Spain",
@@ -141,7 +141,7 @@
   "stampable_today": 203,
   "to_promote": 17,
   "to_insert": 304,
-  "pinned": 289
+  "pinned": 304
  },
  "FR": {
   "country": "France",
@@ -165,7 +165,7 @@
   "stampable_today": 293,
   "to_promote": 39,
   "to_insert": 200,
-  "pinned": 190
+  "pinned": 200
  },
  "GR": {
   "country": "Greece",
@@ -177,7 +177,7 @@
   "stampable_today": 97,
   "to_promote": 26,
   "to_insert": 312,
-  "pinned": 297
+  "pinned": 312
  },
  "HK": {
   "country": "Hong Kong",
@@ -237,7 +237,7 @@
   "stampable_today": 190,
   "to_promote": 42,
   "to_insert": 243,
-  "pinned": 231
+  "pinned": 243
  },
  "IT": {
   "country": "Italy",
@@ -249,7 +249,7 @@
   "stampable_today": 271,
   "to_promote": 29,
   "to_insert": 229,
-  "pinned": 210
+  "pinned": 229
  },
  "JO": {
   "country": "Jordan",
@@ -261,7 +261,7 @@
   "stampable_today": 40,
   "to_promote": 36,
   "to_insert": 41,
-  "pinned": 36
+  "pinned": 41
  },
  "JP": {
   "country": "Japan",
@@ -273,7 +273,7 @@
   "stampable_today": 160,
   "to_promote": 39,
   "to_insert": 239,
-  "pinned": 221
+  "pinned": 239
  },
  "KH": {
   "country": "Cambodia",
@@ -297,7 +297,7 @@
   "stampable_today": 103,
   "to_promote": 111,
   "to_insert": 174,
-  "pinned": 156
+  "pinned": 174
  },
  "MA": {
   "country": "Morocco",
@@ -333,7 +333,7 @@
   "stampable_today": 86,
   "to_promote": 71,
   "to_insert": 349,
-  "pinned": 328
+  "pinned": 349
  },
  "MY": {
   "country": "Malaysia",
@@ -358,6 +358,18 @@
   "to_promote": 17,
   "to_insert": 150,
   "pinned": 150
+ },
+ "NP": {
+  "country": "Nepal",
+  "folder": "nepal",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 198,
+  "to_draw": 190,
+  "stampable_today": 33,
+  "to_promote": 16,
+  "to_insert": 141,
+  "pinned": 0
  },
  "NZ": {
   "country": "New Zealand",
@@ -405,7 +417,7 @@
   "stampable_today": 100,
   "to_promote": 24,
   "to_insert": 249,
-  "pinned": 238
+  "pinned": 249
  },
  "SA": {
   "country": "Saudi Arabia",
@@ -429,7 +441,7 @@
   "stampable_today": 51,
   "to_promote": 21,
   "to_insert": 58,
-  "pinned": 55
+  "pinned": 58
  },
  "TH": {
   "country": "Thailand",
@@ -441,7 +453,7 @@
   "stampable_today": 107,
   "to_promote": 116,
   "to_insert": 207,
-  "pinned": 200
+  "pinned": 207
  },
  "TR": {
   "country": "Türkiye",
@@ -477,7 +489,7 @@
   "stampable_today": 727,
   "to_promote": 656,
   "to_insert": 1322,
-  "pinned": 1304
+  "pinned": 1322
  },
  "VN": {
   "country": "Vietnam",
@@ -489,7 +501,7 @@
   "stampable_today": 61,
   "to_promote": 62,
   "to_insert": 261,
-  "pinned": 242
+  "pinned": 261
  },
  "ZA": {
   "country": "South Africa",
