@@ -1,0 +1,244 @@
+## Reykjavík and the Capital Region
+Hallgrímskirkja | Reykjavík | Capital Region | W | church
+Harpa | Reykjavík | Capital Region | N | landmark
+Sun Voyager | Reykjavík | Capital Region | N | monument
+Perlan | Reykjavík | Capital Region | N | museum
+Sky Lagoon | Kópavogur | Capital Region | N | hot_spring
+Laugavegur shopping street | Reykjavík | Capital Region | N | district
+Rainbow Street (Skólavörðustígur) | Reykjavík | Capital Region | N | landmark
+Reykjavík Old Harbour (whale watching) | Reykjavík | Capital Region | N | experience
+Tjörnin | Reykjavík | Capital Region | N | lake
+Grótta (lighthouse island) | Seltjarnarnes | Capital Region | N | viewpoint
+Viðey | Reykjavík | Capital Region | N | island
+Imagine Peace Tower | Viðey, Reykjavík | Capital Region | N | monument
+Árbær Open Air Museum | Reykjavík | Capital Region | N | museum
+National Museum of Iceland | Reykjavík | Capital Region | N | museum
+Nautholsvík Thermal Beach | Reykjavík | Capital Region | N | beach
+Esja (Mount Esja) | Mosfellsbær | Capital Region | N | mountain
+Bessastaðir | Garðabær | Capital Region | N | heritage
+Höfði House | Reykjavík | Capital Region | N | heritage
+Austurvöllur | Reykjavík | Capital Region | N | landmark
+Inside the Volcano (Þríhnúkagígur) | Bláfjöll, Reykjavík | Capital Region | N | experience
+Whales of Iceland | Reykjavík | Capital Region | N | museum
+Alþingi (Parliament House) | Reykjavík | Capital Region | R | landmark
+Reykjavík Cathedral | Reykjavík | Capital Region | R | church
+Christ the King Cathedral (Landakotskirkja) | Reykjavík | Capital Region | R | church
+The Settlement Exhibition Reykjavík 871±2 | Reykjavík | Capital Region | R | museum
+Reykjavík Art Museum - Hafnarhús | Reykjavík | Capital Region | R | museum
+National Gallery of Iceland | Reykjavík | Capital Region | R | museum
+Icelandic Phallological Museum | Reykjavík | Capital Region | R | museum
+Reykjavík Maritime Museum | Reykjavík | Capital Region | R | museum
+Reykjavík Botanical Gardens | Reykjavík | Capital Region | R | garden
+Laugardalslaug | Reykjavík | Capital Region | R | experience
+Hellisgerði | Hafnarfjörður | Capital Region | R | garden
+Álafoss (old wool mill village) | Mosfellsbær | Capital Region | R | village
+
+## Golden Circle and the South Coast
+Þingvellir National Park | Þingvellir | South | W | national_park
+Geysir Geothermal Area (Strokkur) | Haukadalur | South | W | hot_spring
+Gullfoss | Haukadalur | South | W | waterfall
+Seljalandsfoss | Hvolsvöllur | South | W | waterfall
+Skógafoss | Skógar | South | W | waterfall
+Reynisfjara Black Sand Beach | Vík í Mýrdal | South | W | beach
+Jökulsárlón Glacier Lagoon | Breiðamerkursandur | East | W | lake
+Diamond Beach (Breiðamerkursandur) | Breiðamerkursandur | East | W | beach
+Vatnajökull National Park | Skaftafell | East | W | national_park
+Silfra Fissure | Þingvellir | South | N | experience
+Almannagjá Gorge | Þingvellir | South | N | gorge
+Öxarárfoss | Þingvellir | South | N | waterfall
+Kerið Crater | Grímsnes | South | N | lake
+Friðheimar Tomato Farm | Reykholt, Biskupstungur | South | N | experience
+Secret Lagoon, Flúðir | Flúðir | South | N | hot_spring
+Laugarvatn Fontana Geothermal Baths | Laugarvatn | South | N | hot_spring
+Skálholt Cathedral | Skálholt | South | N | church
+Brúarfoss | Brúará, Bláskógabyggð | South | N | waterfall
+Reykjadalur Hot River hike & soak | Hveragerði | South | N | hot_spring
+Raufarhólshellir Lava Tunnel | Þorlákshöfn | South | N | cave
+Háifoss | Þjórsárdalur | South | N | waterfall
+Hekla | Rangárvellir | South | N | mountain
+Landmannalaugar | Fjallabak | South | N | hot_spring
+Laugavegur Trail | Landmannalaugar to Þórsmörk | South | N | trail
+Þórsmörk | Rangárþing eystra | South | N | park
+Eyjafjallajökull | Þorvaldseyri | South | N | mountain
+Gljúfrabúi | Hamragarðar | South | N | waterfall
+Skógar Folk Museum | Skógar | South | N | museum
+Seljavallalaug swimming pool | Skógar | South | N | hot_spring
+Sólheimajökull | Mýrdalur | South | N | experience
+Sólheimasandur DC-3 Plane Wreck | Sólheimasandur | South | N | landmark
+Dyrhólaey | Vík í Mýrdal | South | N | viewpoint
+Víkurkirkja (Vík church) | Vík í Mýrdal | South | N | church
+Fjaðrárgljúfur | Kirkjubæjarklaustur | South | N | gorge
+Eldhraun Lava Field | Skaftárhreppur | South | N | landmark
+Lakagígar (Laki craters) | Skaftárhreppur | South | N | landmark
+Eldgjá | Skaftárhreppur | South | N | gorge
+Skaftafell National Park | Öræfi | East | N | national_park
+Svartifoss | Skaftafell | East | N | waterfall
+Vatnajökull Crystal Ice Cave (Breiðamerkurjökull) | Breiðamerkurjökull | East | N | cave
+Fjallsárlón Glacier Lagoon | Öræfi | East | N | lake
+Vestrahorn, Stokksnes | Höfn | East | N | mountain
+Heimaey | Vestmannaeyjar | South | N | island
+Eldfell Volcano | Heimaey | South | N | mountain
+Eldheimar | Heimaey | South | N | museum
+Kerlingarfjöll (Hveradalir) | Kjölur highlands | South | N | mountain
+Faxi (Vatnsleysufoss) | Golden Circle | South | R | waterfall
+Hrunalaug Hot Spring | Flúðir | South | R | hot_spring
+Urriðafoss | Þjórsá, near Selfoss | South | R | waterfall
+Eyrarbakki | Eyrarbakki | South | R | village
+Hjálparfoss | Þjórsárdalur | South | R | waterfall
+Gjáin | Þjórsárdalur | South | R | gorge
+Þjóðveldisbærinn Commonwealth Farm, Stöng | Þjórsárdalur | South | R | heritage
+Caves of Hella (Ægissíðuhellar) | Hella | South | R | cave
+Keldur Turf Farm | Rangárvellir | South | R | heritage
+Lava Centre | Hvolsvöllur | South | R | museum
+Fimmvörðuháls Trail | Skógar to Þórsmörk | South | R | trail
+Kvernufoss | Skógar | South | R | waterfall
+Hjörleifshöfði | Mýrdalssandur | South | R | viewpoint
+Yoda Cave (Gígjagjá) | Hjörleifshöfði | South | R | cave
+Kirkjugólf | Kirkjubæjarklaustur | South | R | landmark
+Foss á Síðu | Síða | South | R | waterfall
+Lómagnúpur | Skeiðarársandur | South | R | mountain
+Hvannadalshnúkur | Öræfajökull | East | R | mountain
+Múlagljúfur Canyon | Öræfi | East | R | gorge
+Höfn í Hornafirði | Höfn | East | R | village
+Stórhöfði | Heimaey | South | R | viewpoint
+Elephant Rock | Heimaey | South | R | landmark
+Sæheimar Aquarium (Beluga Whale Sanctuary) | Heimaey | South | R | aquarium
+
+## Reykjanes Peninsula
+Blue Lagoon | Grindavík | Southern Peninsula | W | hot_spring
+Fagradalsfjall Volcano and lava fields | Grindavík | Southern Peninsula | N | mountain
+Bridge Between Continents | Reykjanes | Southern Peninsula | N | bridge
+Gunnuhver | Reykjanes | Southern Peninsula | N | hot_spring
+Reykjanesviti Lighthouse | Reykjanes | Southern Peninsula | N | landmark
+Seltún Geothermal Area, Krýsuvík | Krýsuvík | Southern Peninsula | N | hot_spring
+Kleifarvatn | Krýsuvík | Southern Peninsula | N | lake
+Valahnúkamöl | Reykjanes | Southern Peninsula | R | viewpoint
+Brimketill | Grindavík | Southern Peninsula | R | landmark
+Viking World | Reykjanesbær | Southern Peninsula | R | museum
+Garðskagaviti (Garður lighthouses) | Garður | Southern Peninsula | R | landmark
+Icelandic Museum of Rock 'n' Roll | Reykjanesbær | Southern Peninsula | R | museum
+
+## West Iceland and Snæfellsnes
+Kirkjufell | Grundarfjörður | West | W | mountain
+Kirkjufellsfoss | Grundarfjörður | West | N | waterfall
+Snæfellsjökull National Park | Snæfellsnes | West | N | national_park
+Arnarstapi harbour and cliffs | Arnarstapi | West | N | viewpoint
+Djúpalónssandur | Snæfellsnes | West | N | beach
+Lóndrangar | Snæfellsnes | West | N | landmark
+Búðakirkja (black church at Búðir) | Búðir | West | N | church
+Ytri-Tunga Seal Beach | Snæfellsnes | West | N | beach
+Stykkishólmur | Stykkishólmur | West | N | village
+Hraunfossar | Húsafell | West | N | waterfall
+Barnafossar | Húsafell | West | N | waterfall
+Deildartunguhver | Reykholt | West | N | hot_spring
+Reykholt and Snorrastofa | Reykholt | West | N | heritage
+Into the Glacier, Langjökull ice tunnel | Húsafell | West | N | experience
+Víðgelmir Lava Cave | Fljótstunga | West | N | cave
+Glymur | Hvalfjörður | West | N | waterfall
+Hvammsvík Hot Springs | Hvalfjörður | West | N | hot_spring
+Gatklettur | Arnarstapi | West | R | landmark
+Bárður Snæfellsás sculpture | Arnarstapi | West | R | monument
+Hellnar | Hellnar | West | R | village
+Vatnshellir Lava Cave | Snæfellsnes | West | R | cave
+Saxhóll Crater | Snæfellsnes | West | R | viewpoint
+Rauðfeldsgjá Gorge | Snæfellsnes | West | R | gorge
+Bjarnarhöfn Shark Museum | Bjarnarhöfn | West | R | museum
+Flatey | Breiðafjörður | West | R | island
+Krauma Geothermal Baths | Reykholt | West | R | hot_spring
+Surtshellir | Hallmundarhraun | West | R | cave
+The Settlement Center, Borgarnes | Borgarnes | West | R | museum
+Grábrók Crater | Bifröst | West | R | viewpoint
+Eiríksstaðir Viking Longhouse | Haukadalur, Dalir | West | R | heritage
+
+## Westfjords
+Dynjandi | Arnarfjörður | Westfjords | N | waterfall
+Látrabjarg | Látrabjarg | Westfjords | N | viewpoint
+Rauðasandur (red sand beach) | Patreksfjörður | Westfjords | N | beach
+Ísafjörður | Ísafjörður | Westfjords | N | village
+Hornstrandir Nature Reserve | Hornstrandir | Westfjords | N | national_park
+Museum of Icelandic Sorcery and Witchcraft | Hólmavík | Westfjords | N | museum
+Vestfjords Maritime Museum (Westfjords Heritage Museum) | Ísafjörður | Westfjords | R | museum
+Hornbjarg | Hornstrandir | Westfjords | R | viewpoint
+Drangsnes Hot Tubs | Drangsnes | Westfjords | R | hot_spring
+Krossneslaug | Norðurfjörður | Westfjords | R | hot_spring
+Djúpavík Herring Factory | Djúpavík | Westfjords | R | heritage
+Garðar BA 64 Shipwreck | Patreksfjörður | Westfjords | R | landmark
+Bolafjall Viewing Platform | Bolungarvík | Westfjords | R | viewpoint
+Ósvör Maritime Museum | Bolungarvík | Westfjords | R | museum
+Arctic Fox Centre | Súðavík | Westfjords | R | museum
+Vigur | Ísafjarðardjúp | Westfjords | R | island
+Sea Monster Museum | Bíldudalur | Westfjords | R | museum
+
+## North Iceland
+Dettifoss | Jökulsárgljúfur | Northeast | W | waterfall
+Hvítserkur | Vatnsnes | Northwest | N | landmark
+Kolugljúfur Canyon and Kolufossar | Víðidalur | Northwest | N | gorge
+Glaumbær turf house - Folk Museum | Skagafjörður | Northwest | N | heritage
+Hofsós Swimming Pool | Hofsós | Northwest | N | experience
+Hveravellir | Kjölur | Northwest | N | hot_spring
+Akureyrarkirkja | Akureyri | Northeast | N | church
+Akureyri Botanical Garden | Akureyri | Northeast | N | garden
+Forest Lagoon | Akureyri | Northeast | N | hot_spring
+Goðafoss | Fosshóll | Northeast | N | waterfall
+Grímsey Arctic Circle (Orbis et Globus) | Grímsey | Northeast | N | island
+Herring Era Museum | Siglufjörður | Northeast | N | museum
+Mývatn | Mývatn | Northeast | N | lake
+Mývatn Nature Baths | Mývatn | Northeast | N | hot_spring
+Dimmuborgir | Mývatn | Northeast | N | landmark
+Námaskarð (Hverir geothermal field) | Mývatn | Northeast | N | hot_spring
+Krafla | Mývatn | Northeast | N | mountain
+Grjótagjá Fissure | Mývatn | Northeast | N | cave
+Hverfjall Crater | Mývatn | Northeast | N | mountain
+Skútustaðagígar | Mývatn | Northeast | N | landmark
+Húsavík Harbour (whale watching) | Húsavík | Northeast | N | experience
+Húsavík Whale Museum | Húsavík | Northeast | N | museum
+GeoSea Geothermal Sea Baths | Húsavík | Northeast | N | hot_spring
+Ásbyrgi | Jökulsárgljúfur | Northeast | N | gorge
+Hljóðaklettar | Jökulsárgljúfur | Northeast | N | landmark
+Askja | Dyngjufjöll | Northeast | N | mountain
+Arctic Henge | Raufarhöfn | Northeast | N | monument
+Borgarvirki | Vesturhóp | Northwest | R | fortress
+Icelandic Seal Center | Hvammstangi | Northwest | R | museum
+Hólar í Hjaltadal | Hólar | Northwest | R | heritage
+Drangey | Skagafjörður | Northwest | R | island
+Grettislaug & Jarlslaug | Reykir, Skagafjörður | Northwest | R | hot_spring
+Víðimýrarkirkja turf church | Skagafjörður | Northwest | R | church
+Hof (Akureyri cultural centre) | Akureyri | Northeast | R | landmark
+Akureyri Art Museum | Akureyri | Northeast | R | museum
+Aldeyjarfoss | Bárðardalur | Northeast | R | waterfall
+Laufás turf houses | Eyjafjörður | Northeast | R | heritage
+Bjórböðin Beer Spa | Árskógssandur | Northeast | R | experience
+Hrísey | Eyjafjörður | Northeast | R | island
+Dalvík | Dalvík | Northeast | R | village
+Víti crater at Krafla | Mývatn | Northeast | R | lake
+Leirhnjúkur | Krafla | Northeast | R | landmark
+Höfði peninsula, Mývatn | Mývatn | Northeast | R | park
+Húsavíkurkirkja | Húsavík | Northeast | R | church
+Selfoss | Jökulsá á Fjöllum, by Dettifoss | Northeast | R | waterfall
+Hafragilsfoss | Jökulsárgljúfur | Northeast | R | waterfall
+Herðubreið | Ódáðahraun | Northeast | R | mountain
+
+## East Iceland
+Stuðlagil Canyon | Jökuldalur | East | N | gorge
+Seyðisfjörður Blue Church (Bláa kirkjan) and rainbow road | Seyðisfjörður | East | N | church
+Hengifoss | Fljótsdalur | East | N | waterfall
+Lagarfljót | Egilsstaðir | East | N | lake
+Hallormsstaðaskógur | Hallormsstaður | East | N | park
+Vök Baths | Egilsstaðir | East | N | hot_spring
+Hafnarhólmi puffin colony | Borgarfjörður eystri | East | N | viewpoint
+Stórurð | Dyrfjöll | East | N | trail
+Eggin í Gleðivík (The Eggs of Merry Bay) | Djúpivogur | East | N | monument
+Petra's Stone Collection (Steinasafn Petru) | Stöðvarfjörður | East | N | museum
+Litlanesfoss | Fljótsdalur | East | R | waterfall
+Álfaborg | Borgarfjörður eystri | East | R | landmark
+Dyrfjöll | Borgarfjörður eystri | East | R | mountain
+Búlandstindur | Djúpivogur | East | R | mountain
+Papey | Djúpivogur | East | R | island
+French Museum, Fáskrúðsfjörður | Fáskrúðsfjörður | East | R | museum
+Skriðuklaustur | Fljótsdalur | East | R | heritage
+Laugarfell Hot Pools | Fljótsdalur | East | R | hot_spring
+Snæfell | Fljótsdalur | East | R | mountain
+Bustarfell turf farm | Vopnafjörður | East | R | heritage
+Eystrahorn, Hvalnes | Lón | East | R | mountain
+Mjóifjörður and Klifbrekkufossar | Mjóifjörður | East | R | waterfall
+Tvísöngur Sound Sculpture | Seyðisfjörður | East | R | monument
