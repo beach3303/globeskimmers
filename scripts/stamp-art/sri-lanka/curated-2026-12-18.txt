@@ -1,0 +1,249 @@
+## Colombo and the west
+Galle Face Green | Colombo | Western | W | park
+Gangaramaya Temple | Colombo | Western | W | temple
+Independence Memorial Hall (Independence Square) | Colombo | Western | N | monument
+Jami Ul-Alfar Mosque (Red Mosque) | Colombo | Western | N | mosque
+Pettah Market | Colombo | Western | N | market
+Lotus Tower | Colombo | Western | N | tower
+The National Museum of Colombo | Colombo | Western | N | museum
+Seema Malaka | Colombo | Western | N | temple
+Viharamahadevi Park | Colombo | Western | N | park
+Colombo Fort (Old Dutch Hospital quarter) | Colombo | Western | N | district
+Beira Lake | Colombo | Western | N | lake
+Church of St Anthony (St Anthony's Shrine, Kochchikade) | Colombo | Western | N | church
+Colombo Zoological Gardens (Dehiwala Zoo) | Dehiwala | Western | N | zoo
+Mount Lavinia Beach | Mount Lavinia | Western | N | beach
+Kalani Raja Maha Viharaya (Kelaniya Raja Maha Vihara) | Kelaniya | Western | N | temple
+Basilica of Our Lady of Lanka | Ragama | Western | N | church
+Negombo Beach | Negombo | Western | N | beach
+Negombo Lagoon | Negombo | Western | N | lake
+Negombo Fish Market | Negombo | Western | N | market
+Kalutara Bodhiya | Kalutara | Western | N | temple
+Kalpitiya (kitesurfing and dolphin watching) | Kalpitiya | North Western | N | beach
+Wilpattu National Park | Puttalam | North Western | N | national_park
+Sri Munneswaram Devasthanam (Munneswaram Temple) | Chilaw | North Western | N | temple
+Yapahuwa Rock Fortress | Maho | North Western | N | fortress
+Old Parliament Building | Colombo | Western | R | landmark
+Colombo Lighthouse | Colombo | Western | R | landmark
+Wolvendaal Church | Colombo | Western | R | church
+St Lucia's Cathedral | Colombo | Western | R | church
+Sri Ponnambalam Vaneswaram Temple | Colombo | Western | R | temple
+Buddha Jayanthi Chaithya stupa (Sambodhi Chaithya) | Colombo | Western | R | monument
+Nelum Pokuna Theatre | Colombo | Western | R | landmark
+Dutch Period Museum | Colombo | Western | R | museum
+Muthurajawela Marsh | Wattala | Western | R | park
+Dutch Canal, Negombo | Negombo | Western | R | heritage
+St. Mary's Church, Negombo | Negombo | Western | R | church
+Angurukaramulla Temple | Negombo | Western | R | temple
+Bolgoda Lake | Piliyandala | Western | R | lake
+Richmond Castle, Kalutara | Kalutara | Western | R | heritage
+Brief Garden | Beruwala | Western | R | garden
+Bar Reef Marine Sanctuary | Kalpitiya | North Western | R | park
+Kurunegala Elephant Rock (Athugala) | Kurunegala | North Western | R | viewpoint
+Ridi Viharaya (Silver Temple) | Ridigama | North Western | R | temple
+
+## The Cultural Triangle
+Sigiriya Rock Fortress | Sigiriya | Central | W | fortress
+Pidurangala Rock | Sigiriya | Central | W | viewpoint
+Dambulla Cave Temple | Dambulla | Central | W | temple
+Polonnaruwa | Polonnaruwa | North Central | W | heritage
+Gal Vihara | Polonnaruwa | North Central | W | monument
+Anuradhapura | Anuradhapura | North Central | W | heritage
+Ruwanwelisaya | Anuradhapura | North Central | W | monument
+Bodhi Tree Temple (Jaya Sri Maha Bodhi) | Anuradhapura | North Central | W | temple
+Minneriya National Park Safari (The Gathering) | Habarana | North Central | W | national_park
+Polonnaruwa Vatadage | Polonnaruwa | North Central | N | heritage
+Parakrama Samudra | Polonnaruwa | North Central | N | lake
+Lankatilaka Gedige | Polonnaruwa | North Central | N | heritage
+Jetavana or Jetavanaramaya | Anuradhapura | North Central | N | monument
+Abhayagiri Vihara | Anuradhapura | North Central | N | monument
+Thuparamaya | Anuradhapura | North Central | N | monument
+Isurumuniya Vihara | Anuradhapura | North Central | N | temple
+Mihintale | Mihintale | North Central | N | temple
+Ritigala | Habarana | North Central | N | heritage
+Avukana Buddha statue | Kekirawa | North Central | N | monument
+Kaudulla National Park | Habarana | North Central | N | national_park
+Aluvihara Rock Temple | Matale | Central | N | temple
+Rankoth Vehera | Polonnaruwa | North Central | R | monument
+Kiri Vihara | Polonnaruwa | North Central | R | monument
+Thivanka Image House | Polonnaruwa | North Central | R | heritage
+The Royal Palace | Polonnaruwa | North Central | R | palace
+King Parakramabahu I Statue | Polonnaruwa | North Central | R | monument
+Nissanka Latha Mandapaya | Polonnaruwa | North Central | R | heritage
+Medirigiriya Vatadage | Medirigiriya | North Central | R | heritage
+Lovamahapaya (Brazen Palace) | Anuradhapura | North Central | R | heritage
+Mirisaveti Stupa | Anuradhapura | North Central | R | monument
+Kuttam Pokuna (Twin Ponds) | Anuradhapura | North Central | R | heritage
+Samadhi Buddha Statue | Anuradhapura | North Central | R | monument
+Hurulu Eco Park | Habarana | North Central | R | national_park
+Jathika Namal Uyana | Dambulla | Central | R | park
+Nalanda Gedige | Matale | Central | R | temple
+
+## Kandy and the hill country
+Temple of the Sacred Tooth Relic | Kandy | Central | W | temple
+Royal Botanical Gardens, Peradeniya | Peradeniya | Central | W | garden
+Kandy Esala Perahera | Kandy | Central | W | festival
+Pinnawala Elephant Orphanage | Pinnawala | Sabaragamuwa | W | zoo
+Kandy to Ella Train Ride | Kandy | Central | W | experience
+Nuwara Eliya | Nuwara Eliya | Central | W | district
+Horton Plains National Park | Ohiya | Central | W | national_park
+World's End (Horton Plains) | Ohiya | Central | W | viewpoint
+Adam's Peak (Sri Pada) | Hatton | Central | W | mountain
+Nine Arch Bridge | Ella | Uva | W | bridge
+Kandy Lake | Kandy | Central | N | lake
+Bahirawakanda Temple (Big Buddha of Kandy) | Kandy | Central | N | monument
+Udawattakele Royal Forest Sanctuary | Kandy | Central | N | park
+Ambuluwawa Tower | Gampola | Central | N | tower
+Knuckles Mountain Range | Matale | Central | N | mountain
+Riverston | Matale | Central | N | viewpoint
+Lake Gregory | Nuwara Eliya | Central | N | lake
+Hakgala Botanical Garden | Nuwara Eliya | Central | N | garden
+Seetha Amman Temple | Seetha Eliya | Central | N | temple
+Ramboda Falls | Ramboda | Central | N | waterfall
+St. Clair's Falls | Talawakele | Central | N | waterfall
+Devon Falls | Talawakele | Central | N | waterfall
+Ella Rock | Ella | Uva | N | mountain
+Punchi Sri Pada (Little Adam's Peak) | Ella | Uva | N | mountain
+Rawana (Ravana) Falls | Ella | Uva | N | waterfall
+Lipton's Seat | Haputale | Uva | N | viewpoint
+Adisham Bungalow | Haputale | Uva | N | heritage
+Diyaluma Falls | Koslanda | Uva | N | waterfall
+Bambarakanda Falls | Kalupahana | Uva | N | waterfall
+Buduruwagala Rock Carvings | Wellawaya | Uva | N | monument
+Dunhinda Waterfall | Badulla | Uva | N | waterfall
+Kelani River at Kitulgala | Kitulgala | Sabaragamuwa | N | experience
+Bopath Ella Falls | Kuruwita | Sabaragamuwa | N | waterfall
+Royal Palace of Kandy | Kandy | Central | R | palace
+National Museum of Kandy | Kandy | Central | R | museum
+Arthur's Seat Viewpoint | Kandy | Central | R | viewpoint
+Ceylon Tea Museum | Hantane | Central | R | museum
+Embekka Temple | Kandy | Central | R | temple
+Gadaladeniya Temple | Kandy | Central | R | temple
+Lankatilaka Vihara, Kandy | Kandy | Central | R | temple
+Degaldoruwa Temple | Kandy | Central | R | temple
+Nelligala International Buddhist Centre | Muruthalawa | Central | R | temple
+Hanthana Mountain Range | Kandy | Central | R | mountain
+Victoria Reservoir | Teldeniya | Central | R | lake
+Hunas Falls | Elkaduwa | Central | R | waterfall
+Baker's Falls | Ohiya | Central | R | waterfall
+Victoria Park | Nuwara Eliya | Central | R | park
+Pedro Tea Factory | Nuwara Eliya | Central | R | experience
+Lover's Leap waterfall | Nuwara Eliya | Central | R | waterfall
+Nuwara Eliya Post Office | Nuwara Eliya | Central | R | landmark
+Moon Plains | Nuwara Eliya | Central | R | viewpoint
+Blue Field Tea Factory | Ramboda | Central | R | experience
+Damro Labookellie Tea Centre | Labookellie | Central | R | experience
+Castlereagh Reservoir | Hatton | Central | R | lake
+Laxapana Falls | Maskeliya | Central | R | waterfall
+Ravana Cave | Ella | Uva | R | cave
+Ella Gap | Ella | Uva | R | viewpoint
+Dambatenne Tea Factory | Haputale | Uva | R | experience
+The Maligawila Buddha statue | Maligawila | Uva | R | monument
+Bogoda Wooden Bridge | Badulla | Uva | R | bridge
+Muthiyangana Raja Maha Vihara | Badulla | Uva | R | temple
+Dhowa Temple | Bandarawela | Uva | R | temple
+Belilena Cave | Kitulgala | Sabaragamuwa | R | cave
+
+## The south coast
+Galle Fort | Galle | Southern | W | fortress
+Unawatuna Beach | Unawatuna | Southern | W | beach
+Stilt Fishermen of Koggala | Koggala | Southern | W | experience
+Mirissa Beach | Mirissa | Southern | W | beach
+Mirissa Whale Watching | Mirissa | Southern | W | experience
+Yala National Park | Yala | Southern | W | national_park
+Udawalawe National Park | Udawalawe | Sabaragamuwa | W | national_park
+Sinharaja Forest Reserve | Deniyaya | Sabaragamuwa | W | national_park
+Galle Lighthouse | Galle | Southern | N | landmark
+Japanese Peace Pagoda | Unawatuna | Southern | N | temple
+Jungle Beach | Unawatuna | Southern | N | beach
+Koggala Lake | Koggala | Southern | N | lake
+Weligama Bay | Weligama | Southern | N | beach
+Taprobane Island | Weligama | Southern | N | island
+Coconut Tree Hill | Mirissa | Southern | N | viewpoint
+Dondra Lighthouse | Dondra | Southern | N | landmark
+Wewurukannala Vihara | Dikwella | Southern | N | temple
+Hiriketiya Beach | Dikwella | Southern | N | beach
+Hummanaya Blowhole | Kudawella | Southern | N | landmark
+Tangalle Beach | Tangalle | Southern | N | beach
+Rekawa Turtle Beach | Tangalle | Southern | N | beach
+Mulkirigala Rock Temple | Mulkirigala | Southern | N | temple
+Bundala National Park | Hambantota | Southern | N | national_park
+Kataragama Temple (Ruhunu Maha Kataragama Devalaya) | Kataragama | Uva | N | temple
+Tissamaharama Raja Maha Vihara | Tissamaharama | Southern | N | temple
+Kirinda | Kirinda | Southern | N | beach
+Elephant Transit Home | Udawalawe | Sabaragamuwa | N | experience
+Hikkaduwa Beach | Hikkaduwa | Southern | N | beach
+Hikkaduwa National Park | Hikkaduwa | Southern | N | park
+Ambalangoda Mask Museum | Ambalangoda | Southern | N | museum
+Kosgoda Sea Turtle Conservation Project | Kosgoda | Southern | N | experience
+Madu River Boat Safari (Madu Ganga) | Balapitiya | Southern | N | experience
+Bentota Beach | Bentota | Southern | N | beach
+Lunuganga | Bentota | Southern | N | garden
+Dutch Reformed Church, Galle | Galle | Southern | R | church
+National Sea Museum | Galle | Southern | R | museum
+Historical Mansion Museum | Galle | Southern | R | museum
+Meeran Masjid | Galle | Southern | R | mosque
+Yatagala Raja Maha Viharaya | Unawatuna | Southern | R | temple
+Dalawella Beach | Unawatuna | Southern | R | beach
+Talpe Beach | Thalpe | Southern | R | beach
+Handunugoda Tea Estate | Ahangama | Southern | R | experience
+Martin Wickramasinghe Folk Museum | Koggala | Southern | R | museum
+Kataluwa Purvarama Temple | Koggala | Southern | R | temple
+Parrot Rock | Mirissa | Southern | R | viewpoint
+Polhena Beach | Matara | Southern | R | beach
+Matara Fort | Matara | Southern | R | fortress
+Star Fort, Matara | Matara | Southern | R | fortress
+Paravi Duwa Temple | Matara | Southern | R | temple
+Weherahena Temple | Matara | Southern | R | temple
+Goyambokka Beach | Tangalle | Southern | R | beach
+Kalametiya Bird Sanctuary | Hungama | Southern | R | park
+Kiri Vehera, Kataragama | Kataragama | Uva | R | monument
+Tissa Wewa | Tissamaharama | Southern | R | lake
+Big Buddha Statue (Tsunami Honganji Vihara) | Hikkaduwa | Southern | R | monument
+Seenigama Devalaya | Hikkaduwa | Southern | R | temple
+Kanneliya Forest Reserve | Galle | Southern | R | national_park
+
+## The east and the north
+Arugam Bay | Arugam Bay | Eastern | W | beach
+Koneswaram Temple | Trincomalee | Eastern | W | temple
+Kumana National Park Safari (Yala East) | Arugam Bay | Eastern | N | national_park
+Pasikudah Beach | Pasikudah | Eastern | N | beach
+Batticaloa Lagoon | Batticaloa | Eastern | N | lake
+Batticaloa Fort | Batticaloa | Eastern | N | fortress
+Fort Fredrick | Trincomalee | Eastern | N | fortress
+Nilaveli | Nilaveli | Eastern | N | beach
+Pigeon Island National Park | Nilaveli | Eastern | N | island
+Uppuveli Beach | Uppuveli | Eastern | N | beach
+Marble Beach | Trincomalee | Eastern | N | beach
+Jaffna Fort | Jaffna | Northern | N | fortress
+Nallur Kandaswamy Temple | Jaffna | Northern | N | temple
+Jaffna Library | Jaffna | Northern | N | landmark
+Nagadeepa Purana Viharaya | Nainativu | Northern | N | temple
+Nagapoosani Temple | Nainativu | Northern | N | temple
+Delft Island | Delft Island | Northern | N | island
+Point Pedro | Point Pedro | Northern | N | landmark
+Casuarina Beach | Karainagar | Northern | N | beach
+Keerimalai Springs | Keerimalai | Northern | N | landmark
+Mannar Fort | Mannar | Northern | N | fortress
+Adam's Bridge (Rama Setu) | Talaimannar | Northern | N | landmark
+Baobab Tree, Mannar | Mannar | Northern | N | landmark
+Thiruketheeswaram Kovil | Mannar | Northern | N | temple
+National Shrine of Our Lady of Madhu | Madhu | Northern | N | church
+Pottuvil Lagoon | Pottuvil | Eastern | R | lake
+Elephant Rock, Arugam Bay | Arugam Bay | Eastern | R | viewpoint
+Muhudu Maha Viharaya | Pottuvil | Eastern | R | temple
+Whiskey Point | Pottuvil | Eastern | R | beach
+Gal Oya National Park | Ampara | Eastern | R | national_park
+Kalkudah Beach | Kalkudah | Eastern | R | beach
+Batticaloa Lighthouse | Batticaloa | Eastern | R | landmark
+St Mary's Cathedral | Batticaloa | Eastern | R | church
+Kanniya Hot Wells | Trincomalee | Eastern | R | hot_spring
+Arisimale Beach | Pulmoddai | Eastern | R | beach
+Jaffna Archaeological Museum | Jaffna | Northern | R | museum
+Baobab Tree, Delft Island | Delft Island | Northern | R | landmark
+Banyan Tree | Delft Island | Northern | R | landmark
+Kankesanthurai (KKS Beach) | Kankesanthurai | Northern | R | beach
+Thondaimanaru Selva Sannithi Temple | Thondaimanaru | Northern | R | temple
+Talaimannar Lighthouse | Talaimannar | Northern | R | landmark
+Keeri Beach | Mannar | Northern | R | beach
+Arippu Dutch Fort | Arippu | Northern | R | fortress
