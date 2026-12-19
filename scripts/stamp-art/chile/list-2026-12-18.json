@@ -173,7 +173,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "barrio-lastarria.png"
+   "file": "barrio-lastarria.png",
+   "lat": -33.43797,
+   "lng": -70.64102,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mercado Central de Santiago",
@@ -299,7 +303,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 16,
-   "file": "barrio-italia.png"
+   "file": "barrio-italia.png",
+   "lat": -33.44846,
+   "lng": -70.62453,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parque Bicentenario",
@@ -333,7 +341,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 18,
-   "file": "templo-bahai-de-sudamerica.png"
+   "file": "templo-bahai-de-sudamerica.png",
+   "lat": -33.47585,
+   "lng": -70.51282,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Centro Artesanal Los Dominicos (Pueblito Los Dominicos)",
@@ -383,7 +395,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "teatro-municipal-de-santiago.png"
+   "file": "teatro-municipal-de-santiago.png",
+   "lat": -33.44117,
+   "lng": -70.64757,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parque Forestal",
@@ -417,7 +433,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 23,
-   "file": "cajon-del-maipo.png"
+   "file": "cajon-del-maipo.png",
+   "lat": -33.83363,
+   "lng": -70.11629,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Embalse El Yeso",
@@ -432,7 +452,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "embalse-el-yeso.png"
+   "file": "embalse-el-yeso.png",
+   "lat": -33.65107,
+   "lng": -70.08103,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valle Nevado",
@@ -448,7 +472,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 25,
-   "file": "valle-nevado.png"
+   "file": "valle-nevado.png",
+   "lat": -33.35296,
+   "lng": -70.24868,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Viña Concha y Toro (Casillero del Diablo)",
@@ -463,7 +491,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 26,
-   "file": "vina-concha-y-toro.png"
+   "file": "vina-concha-y-toro.png",
+   "lat": -34.4906,
+   "lng": -71.20224,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pomaire",
@@ -478,7 +510,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 27,
-   "file": "pomaire.png"
+   "file": "pomaire.png",
+   "lat": -33.65015,
+   "lng": -71.15121,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "San Francisco Church and Museum",
@@ -695,7 +731,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "barrio-yungay.png"
+   "file": "barrio-yungay.png",
+   "lat": -33.44293,
+   "lng": -70.67173,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parque O'Higgins",
@@ -710,7 +750,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 40,
-   "file": "parque-ohiggins.png"
+   "file": "parque-ohiggins.png",
+   "lat": -33.45029,
+   "lng": -70.67678,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Persa Bío Bío (Barrio Franklin)",
@@ -725,7 +769,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "persa-bio-bio.png"
+   "file": "persa-bio-bio.png",
+   "lat": -33.47502,
+   "lng": -70.6419,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Zoológico Nacional de Chile",
@@ -740,7 +788,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "zoologico-nacional-de-chile.png"
+   "file": "zoologico-nacional-de-chile.png",
+   "lat": -33.42964,
+   "lng": -70.63396,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cerro Manquehue",
@@ -755,7 +807,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 43,
-   "file": "cerro-manquehue.png"
+   "file": "cerro-manquehue.png",
+   "lat": -33.35662,
+   "lng": -70.59317,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Farellones and El Colorado",
@@ -770,7 +826,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 44,
-   "file": "farellones-and-el-colorado.png"
+   "file": "farellones-and-el-colorado.png",
+   "lat": -33.35244,
+   "lng": -70.31125,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monumento Natural El Morado",
@@ -785,7 +845,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "monumento-natural-el-morado.png"
+   "file": "monumento-natural-el-morado.png",
+   "lat": -33.82252,
+   "lng": -70.06385,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Termas Valle de Colina",
@@ -800,7 +864,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 46,
-   "file": "termas-valle-de-colina.png"
+   "file": "termas-valle-de-colina.png",
+   "lat": -34.09756,
+   "lng": -70.03284,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cascada de las Ánimas",
@@ -815,7 +883,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "cascada-de-las-animas.png"
+   "file": "cascada-de-las-animas.png",
+   "lat": -33.77065,
+   "lng": -70.31833,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Viña Santa Rita",
@@ -830,7 +902,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 48,
-   "file": "vina-santa-rita.png"
+   "file": "vina-santa-rita.png",
+   "lat": -33.72524,
+   "lng": -70.6748,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valparaíso Historic Quarter",
@@ -882,7 +958,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "cerro-alegre.png"
+   "file": "cerro-alegre.png",
+   "lat": -33.04341,
+   "lng": -71.62984,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "La Sebastiana",
@@ -1001,7 +1081,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "museo-a-cielo-abierto-de-valparaiso.png"
+   "file": "museo-a-cielo-abierto-de-valparaiso.png",
+   "lat": -33.04836,
+   "lng": -71.62099,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baburizza Palace",
@@ -1033,7 +1117,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "reloj-de-flores.png"
+   "file": "reloj-de-flores.png",
+   "lat": -33.02329,
+   "lng": -71.56718,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Playa Reñaca",
@@ -1048,7 +1136,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "playa-renaca.png"
+   "file": "playa-renaca.png",
+   "lat": -32.9634,
+   "lng": -71.54664,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castillo Wulff",
@@ -1063,7 +1155,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "castillo-wulff.png"
+   "file": "castillo-wulff.png",
+   "lat": -33.01925,
+   "lng": -71.56487,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Quinta Vergara",
@@ -1078,7 +1174,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "quinta-vergara.png"
+   "file": "quinta-vergara.png",
+   "lat": -33.0328,
+   "lng": -71.5531,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo Fonck",
@@ -1093,7 +1193,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 64,
-   "file": "museo-fonck.png"
+   "file": "museo-fonck.png",
+   "lat": -33.01983,
+   "lng": -71.54987,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dunas de Concón",
@@ -1108,7 +1212,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "dunas-de-concon.png"
+   "file": "dunas-de-concon.png",
+   "lat": -32.94107,
+   "lng": -71.54975,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Casa de Isla Negra (Pablo Neruda)",
@@ -1123,7 +1231,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "casa-de-isla-negra.png"
+   "file": "casa-de-isla-negra.png",
+   "lat": -33.44314,
+   "lng": -71.68161,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "San Alfonso del Mar",
@@ -1138,7 +1250,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "san-alfonso-del-mar.png"
+   "file": "san-alfonso-del-mar.png",
+   "lat": -33.35028,
+   "lng": -71.65252,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zapallar",
@@ -1153,7 +1269,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "zapallar.png"
+   "file": "zapallar.png",
+   "lat": -32.55283,
+   "lng": -71.45882,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "La Campana National Park",
@@ -1204,7 +1324,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "portillo.png"
+   "file": "portillo.png",
+   "lat": -32.83642,
+   "lng": -70.12908,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Punta de Lobos",
@@ -1219,7 +1343,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "punta-de-lobos.png"
+   "file": "punta-de-lobos.png",
+   "lat": -34.42545,
+   "lng": -72.04892,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pichilemu",
@@ -1234,7 +1362,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 73,
-   "file": "pichilemu.png"
+   "file": "pichilemu.png",
+   "lat": -34.38517,
+   "lng": -72.00466,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sewell Mining Town",
@@ -1249,7 +1381,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "sewell-mining-town.png"
+   "file": "sewell-mining-town.png",
+   "lat": -34.08437,
+   "lng": -70.38284,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Colchagua Valley wineries",
@@ -1264,7 +1400,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "colchagua-valley-wineries.png"
+   "file": "colchagua-valley-wineries.png",
+   "lat": -34.54225,
+   "lng": -71.37524,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo de Colchagua",
@@ -1279,7 +1419,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "museo-de-colchagua.png"
+   "file": "museo-de-colchagua.png",
+   "lat": -34.64009,
+   "lng": -71.36379,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ascensor Polanco",
@@ -1294,7 +1438,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "ascensor-polanco.png"
+   "file": "ascensor-polanco.png",
+   "lat": -33.05056,
+   "lng": -71.59892,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo Naval y Marítimo de Valparaíso",
@@ -1343,7 +1491,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "muelle-prat.png"
+   "file": "muelle-prat.png",
+   "lat": -33.03747,
+   "lng": -71.6271,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Muelle Vergara",
@@ -1358,7 +1510,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 81,
-   "file": "muelle-vergara.png"
+   "file": "muelle-vergara.png",
+   "lat": -33.01129,
+   "lng": -71.55465,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Casino de Viña del Mar",
@@ -1373,7 +1529,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "casino-de-vina-del-mar.png"
+   "file": "casino-de-vina-del-mar.png",
+   "lat": -33.01895,
+   "lng": -71.56019,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jardín Botánico Nacional",
@@ -1388,7 +1548,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "jardin-botanico-nacional.png"
+   "file": "jardin-botanico-nacional.png",
+   "lat": -33.0476,
+   "lng": -71.49244,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cachagua and Isla de los Pingüinos",
@@ -1403,7 +1567,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "cachagua-and-isla-de-los-pinguinos.png"
+   "file": "cachagua-and-isla-de-los-pinguinos.png",
+   "lat": -32.58282,
+   "lng": -71.45283,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Horcón",
@@ -1418,7 +1586,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "horcon.png"
+   "file": "horcon.png",
+   "lat": -32.71124,
+   "lng": -71.48848,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Viña Emiliana",
@@ -1451,7 +1623,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "vina-matetic.png"
+   "file": "vina-matetic.png",
+   "lat": -33.47789,
+   "lng": -71.47479,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo Ex Ballenera de Quintay",
@@ -1520,7 +1696,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "salinas-de-cahuil.png"
+   "file": "salinas-de-cahuil.png",
+   "lat": -34.50381,
+   "lng": -71.98804,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Viña Montes",
@@ -1535,7 +1715,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "vina-montes.png"
+   "file": "vina-montes.png",
+   "lat": -34.61235,
+   "lng": -71.27367,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Clos Apalta (Lapostolle)",
@@ -1550,7 +1734,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "clos-apalta.png"
+   "file": "clos-apalta.png",
+   "lat": -34.60846,
+   "lng": -71.29638,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Reserva Nacional Río de los Cipreses",
@@ -1565,7 +1753,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 94,
-   "file": "reserva-nacional-rio-de-los-cipreses.png"
+   "file": "reserva-nacional-rio-de-los-cipreses.png",
+   "lat": -34.46074,
+   "lng": -70.44417,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Atacama Desert",
@@ -1637,7 +1829,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "san-pedro-de-atacama.png"
+   "file": "san-pedro-de-atacama.png",
+   "lat": -22.91083,
+   "lng": -68.20014,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Salar de Atacama",
@@ -1652,7 +1848,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "salar-de-atacama.png"
+   "file": "salar-de-atacama.png",
+   "lat": -23.30834,
+   "lng": -68.16033,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Laguna Chaxa (Los Flamencos National Reserve)",
@@ -1667,7 +1867,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "laguna-chaxa.png"
+   "file": "laguna-chaxa.png",
+   "lat": -23.28707,
+   "lng": -68.17463,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Laguna Cejar",
@@ -1718,7 +1922,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "piedras-rojas.png"
+   "file": "piedras-rojas.png",
+   "lat": -23.52912,
+   "lng": -70.39804,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "ALMA Observatory",
@@ -1733,7 +1941,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "alma-observatory.png"
+   "file": "alma-observatory.png",
+   "lat": -23.03207,
+   "lng": -67.75628,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valle del Arcoíris",
@@ -1766,7 +1978,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "pukara-de-quitor.png"
+   "file": "pukara-de-quitor.png",
+   "lat": -22.89117,
+   "lng": -68.21485,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valle de Marte (Valle de la Muerte)",
@@ -1816,7 +2032,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "lagunas-escondidas-de-baltinache.png"
+   "file": "lagunas-escondidas-de-baltinache.png",
+   "lat": -23.19051,
+   "lng": -68.51465,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Volcán Licancabur",
@@ -1831,7 +2051,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "volcan-licancabur.png"
+   "file": "volcan-licancabur.png",
+   "lat": -22.83369,
+   "lng": -67.88241,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Iglesia de San Pedro de Atacama",
@@ -1846,7 +2070,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "iglesia-de-san-pedro-de-atacama.png"
+   "file": "iglesia-de-san-pedro-de-atacama.png",
+   "lat": -22.91099,
+   "lng": -68.20052,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mirador de Kari (Piedra del Coyote)",
@@ -1861,7 +2089,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "mirador-de-kari.png"
+   "file": "mirador-de-kari.png",
+   "lat": -22.91698,
+   "lng": -68.2545,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chuquicamata Mine",
@@ -1914,7 +2146,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "mano-del-desierto.png"
+   "file": "mano-del-desierto.png",
+   "lat": -24.15854,
+   "lng": -70.15641,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "ESO Hotel – Paranal Observatory",
@@ -1966,7 +2202,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "laguna-tebinquiche.png"
+   "file": "laguna-tebinquiche.png",
+   "lat": -23.49891,
+   "lng": -67.69276,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aldea de Tulor",
@@ -1981,7 +2221,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "aldea-de-tulor.png"
+   "file": "aldea-de-tulor.png",
+   "lat": -22.96831,
+   "lng": -68.24266,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo del Meteorito",
@@ -1996,7 +2240,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "museo-del-meteorito.png"
+   "file": "museo-del-meteorito.png",
+   "lat": -22.908,
+   "lng": -68.20166,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Toconao",
@@ -2011,7 +2259,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "toconao.png"
+   "file": "toconao.png",
+   "lat": -23.19052,
+   "lng": -68.00704,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pukará de Lasana",
@@ -2026,7 +2278,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "pukara-de-lasana.png"
+   "file": "pukara-de-lasana.png",
+   "lat": -22.26938,
+   "lng": -68.63088,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chiu Chiu church (San Francisco de Chiu Chiu)",
@@ -2041,7 +2297,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "chiu-chiu-church.png"
+   "file": "chiu-chiu-church.png",
+   "lat": -33.51105,
+   "lng": -70.78568,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ruinas de Huanchaca",
@@ -2129,7 +2389,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "santa-laura-saltpeter-works.png"
+   "file": "santa-laura-saltpeter-works.png",
+   "lat": -20.20644,
+   "lng": -69.79549,
+   "pin": "wikidata",
+   "qid": "Q42959015"
   },
   {
    "name": "Playa Cavancha",
@@ -2144,7 +2408,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "playa-cavancha.png"
+   "file": "playa-cavancha.png",
+   "lat": -20.23138,
+   "lng": -70.1469,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cerro Dragón",
@@ -2159,7 +2427,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "cerro-dragon.png"
+   "file": "cerro-dragon.png",
+   "lat": -20.26701,
+   "lng": -70.11881,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paseo Baquedano",
@@ -2174,7 +2446,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "paseo-baquedano.png"
+   "file": "paseo-baquedano.png",
+   "lat": -20.21409,
+   "lng": -70.15204,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo Corbeta Esmeralda",
@@ -2189,7 +2465,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "museo-corbeta-esmeralda.png"
+   "file": "museo-corbeta-esmeralda.png",
+   "lat": -20.20936,
+   "lng": -70.15162,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gigante de Atacama",
@@ -2256,7 +2536,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "catedral-de-san-marcos-de-arica.png"
+   "file": "catedral-de-san-marcos-de-arica.png",
+   "lat": -18.47897,
+   "lng": -70.3207,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo Arqueológico San Miguel de Azapa (Chinchorro mummies)",
@@ -2326,7 +2610,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "parinacota-volcano.png"
+   "file": "parinacota-volcano.png",
+   "lat": -18.19034,
+   "lng": -69.33537,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palacio Astoreca",
@@ -2341,7 +2629,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "palacio-astoreca.png"
+   "file": "palacio-astoreca.png",
+   "lat": -20.21818,
+   "lng": -70.15183,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pica",
@@ -2356,7 +2648,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "pica.png"
+   "file": "pica.png",
+   "lat": -20.49114,
+   "lng": -69.32908,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Geoglifos de Pintados",
@@ -2371,7 +2667,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "geoglifos-de-pintados.png"
+   "file": "geoglifos-de-pintados.png",
+   "lat": -20.62272,
+   "lng": -69.66886,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Volcán Isluga National Park",
@@ -2423,7 +2723,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "ex-aduana-de-arica.png"
+   "file": "ex-aduana-de-arica.png",
+   "lat": -18.47715,
+   "lng": -70.32109,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cuevas de Anzota",
@@ -2438,7 +2742,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "cuevas-de-anzota.png"
+   "file": "cuevas-de-anzota.png",
+   "lat": -18.54994,
+   "lng": -70.3314,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Putre",
@@ -2453,7 +2761,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "putre.png"
+   "file": "putre.png",
+   "lat": -18.19638,
+   "lng": -69.55922,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lagunas de Cotacotani",
@@ -2468,7 +2780,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "lagunas-de-cotacotani.png"
+   "file": "lagunas-de-cotacotani.png",
+   "lat": -18.19144,
+   "lng": -69.21951,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Salar de Surire",
@@ -2483,7 +2799,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "salar-de-surire.png"
+   "file": "salar-de-surire.png",
+   "lat": -18.85571,
+   "lng": -69.01707,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Elqui Valley – Valle de Elqui",
@@ -2534,7 +2854,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "bahia-inglesa.png"
+   "file": "bahia-inglesa.png",
+   "lat": -27.10232,
+   "lng": -70.85592,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Playa La Virgen",
@@ -2549,7 +2873,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "playa-la-virgen.png"
+   "file": "playa-la-virgen.png",
+   "lat": -27.36286,
+   "lng": -70.95825,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Desierto Florido (flowering desert)",
@@ -2564,7 +2892,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "desierto-florido.png"
+   "file": "desierto-florido.png",
+   "lat": -28.56411,
+   "lng": -70.77476,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nevado Tres Cruces National Park",
@@ -2597,7 +2929,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "ojos-del-salado.png"
+   "file": "ojos-del-salado.png",
+   "lat": -27.10954,
+   "lng": -68.54148,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mina San José (Los 33)",
@@ -2627,7 +2963,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "pisco-elqui.png"
+   "file": "pisco-elqui.png",
+   "lat": -30.12312,
+   "lng": -70.493,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mamalluca Observatory",
@@ -2642,7 +2982,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "mamalluca-observatory.png"
+   "file": "mamalluca-observatory.png",
+   "lat": -29.9896,
+   "lng": -70.68539,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo Gabriela Mistral",
@@ -2657,7 +3001,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "museo-gabriela-mistral.png"
+   "file": "museo-gabriela-mistral.png",
+   "lat": -30.03344,
+   "lng": -70.70652,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cerro Tololo Inter-American Observatory",
@@ -2672,7 +3020,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "cerro-tololo-inter-american-observatory.png"
+   "file": "cerro-tololo-inter-american-observatory.png",
+   "lat": -30.17113,
+   "lng": -70.80356,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Avenida del Mar",
@@ -2687,7 +3039,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 163,
-   "file": "avenida-del-mar.png"
+   "file": "avenida-del-mar.png",
+   "lat": -29.92457,
+   "lng": -71.27785,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Faro Monumental de La Serena",
@@ -2702,7 +3058,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "faro-monumental-de-la-serena.png"
+   "file": "faro-monumental-de-la-serena.png",
+   "lat": -29.90555,
+   "lng": -71.27431,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cruz del Tercer Milenio",
@@ -2735,7 +3095,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "pinguino-de-humboldt-national-reserve.png"
+   "file": "pinguino-de-humboldt-national-reserve.png",
+   "lat": -29.03383,
+   "lng": -71.57719,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bosque Fray Jorge National Park",
@@ -2768,7 +3132,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "llanos-de-challe-national-park.png"
+   "file": "llanos-de-challe-national-park.png",
+   "lat": -28.14868,
+   "lng": -71.01384,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Laguna Verde (Atacama)",
@@ -2783,7 +3151,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "laguna-verde.png"
+   "file": "laguna-verde.png",
+   "lat": -26.88111,
+   "lng": -68.46856,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Puclaro Dam",
@@ -2816,7 +3188,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "montegrande.png"
+   "file": "montegrande.png",
+   "lat": -30.09306,
+   "lng": -70.49425,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cathedral of San Bartolomé de La Serena",
@@ -2867,7 +3243,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "la-recova-market.png"
+   "file": "la-recova-market.png",
+   "lat": -29.9016,
+   "lng": -71.24618,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Barrio Inglés de Coquimbo",
@@ -2915,7 +3295,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "tongoy.png"
+   "file": "tongoy.png",
+   "lat": -30.25722,
+   "lng": -71.49286,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valle del Encanto",
@@ -2930,7 +3314,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "valle-del-encanto.png"
+   "file": "valle-del-encanto.png",
+   "lat": -30.70368,
+   "lng": -71.37858,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basílica de Andacollo",
@@ -2945,7 +3333,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "basilica-de-andacollo.png"
+   "file": "basilica-de-andacollo.png",
+   "lat": -30.23123,
+   "lng": -71.0848,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Radal Siete Tazas National Park",
@@ -2979,7 +3371,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 181,
-   "file": "ramal-talca-constitucion.png"
+   "file": "ramal-talca-constitucion.png",
+   "lat": -35.33183,
+   "lng": -72.4119,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nevados de Chillán",
@@ -2994,7 +3390,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "nevados-de-chillan.png"
+   "file": "nevados-de-chillan.png",
+   "lat": -36.90733,
+   "lng": -71.41936,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Termas de Chillán",
@@ -3009,7 +3409,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "termas-de-chillan.png"
+   "file": "termas-de-chillan.png",
+   "lat": -36.90393,
+   "lng": -71.40822,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Murals of the Mexico School",
@@ -3059,7 +3463,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 186,
-   "file": "monitor-huascar.png"
+   "file": "monitor-huascar.png",
+   "lat": -36.70537,
+   "lng": -73.11153,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parque de Lota (Parque Isidora Cousiño)",
@@ -3074,7 +3482,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 187,
-   "file": "parque-de-lota.png"
+   "file": "parque-de-lota.png",
+   "lat": -37.09158,
+   "lng": -73.16726,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Altos de Lircay National Reserve",
@@ -3107,7 +3519,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "piedra-de-la-iglesia.png"
+   "file": "piedra-de-la-iglesia.png",
+   "lat": -35.34481,
+   "lng": -72.42222,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lago Vichuquén",
@@ -3122,7 +3538,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 190,
-   "file": "lago-vichuquen.png"
+   "file": "lago-vichuquen.png",
+   "lat": -33.48228,
+   "lng": -70.56372,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valle Las Trancas",
@@ -3137,7 +3557,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "valle-las-trancas.png"
+   "file": "valle-las-trancas.png",
+   "lat": -36.91105,
+   "lng": -71.53904,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Catedral de Chillán",
@@ -3152,7 +3576,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "catedral-de-chillan.png"
+   "file": "catedral-de-chillan.png",
+   "lat": -36.60688,
+   "lng": -72.1021,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mercado de Chillán",
@@ -3167,7 +3595,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "mercado-de-chillan.png"
+   "file": "mercado-de-chillan.png",
+   "lat": -36.61109,
+   "lng": -72.10165,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Iglesia de Piedra de Cobquecura",
@@ -3182,7 +3614,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "iglesia-de-piedra-de-cobquecura.png"
+   "file": "iglesia-de-piedra-de-cobquecura.png",
+   "lat": -36.11413,
+   "lng": -72.81168,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Laguna del Laja National Park",
@@ -3251,7 +3687,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "plaza-de-la-independencia.png"
+   "file": "plaza-de-la-independencia.png",
+   "lat": -36.82708,
+   "lng": -73.05023,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo Mapuche de Cañete",
@@ -3266,7 +3706,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "museo-mapuche-de-canete.png"
+   "file": "museo-mapuche-de-canete.png",
+   "lat": -37.81984,
+   "lng": -73.3939,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Villarrica Volcano",
@@ -3300,7 +3744,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 201,
-   "file": "termas-geometricas.png"
+   "file": "termas-geometricas.png",
+   "lat": -39.50154,
+   "lng": -71.87442,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Conguillío National Park",
@@ -3352,7 +3800,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "pucon.png"
+   "file": "pucon.png",
+   "lat": -39.27312,
+   "lng": -71.97776,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lago Villarrica",
@@ -3367,7 +3819,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "lago-villarrica.png"
+   "file": "lago-villarrica.png",
+   "lat": -39.26992,
+   "lng": -71.98718,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lago Caburgua",
@@ -3382,7 +3838,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "lago-caburgua.png"
+   "file": "lago-caburgua.png",
+   "lat": -39.19791,
+   "lng": -71.80753,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ojos del Caburgua",
@@ -3397,7 +3857,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "ojos-del-caburgua.png"
+   "file": "ojos-del-caburgua.png",
+   "lat": -39.24682,
+   "lng": -71.84288,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Llaima Volcano",
@@ -3412,7 +3876,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 208,
-   "file": "llaima-volcano.png"
+   "file": "llaima-volcano.png",
+   "lat": -38.88126,
+   "lng": -71.82671,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cerro Ñielol",
@@ -3427,7 +3895,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "cerro-nielol.png"
+   "file": "cerro-nielol.png",
+   "lat": -38.72362,
+   "lng": -72.58829,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Huilo Huilo Biological Reserve",
@@ -3442,7 +3914,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "huilo-huilo-biological-reserve.png"
+   "file": "huilo-huilo-biological-reserve.png",
+   "lat": -39.94432,
+   "lng": -71.87202,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mercado Fluvial de Valdivia",
@@ -3457,7 +3933,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 211,
-   "file": "mercado-fluvial-de-valdivia.png"
+   "file": "mercado-fluvial-de-valdivia.png",
+   "lat": -39.81285,
+   "lng": -73.24836,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castillo de Niebla",
@@ -3472,7 +3952,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "castillo-de-niebla.png"
+   "file": "castillo-de-niebla.png",
+   "lat": -39.87011,
+   "lng": -73.3997,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cervecería Kunstmann",
@@ -3487,7 +3971,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "cerveceria-kunstmann.png"
+   "file": "cerveceria-kunstmann.png",
+   "lat": -39.83699,
+   "lng": -73.27827,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alerce Costero National Park (Gran Abuelo)",
@@ -3520,7 +4008,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "lago-ranco.png"
+   "file": "lago-ranco.png",
+   "lat": -40.12319,
+   "lng": -72.40264,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thermal Springs Los Pozones",
@@ -3570,7 +4062,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "lican-ray.png"
+   "file": "lican-ray.png",
+   "lat": -39.48972,
+   "lng": -72.15539,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tolhuaca National Park",
@@ -3603,7 +4099,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "lonquimay-volcano.png"
+   "file": "lonquimay-volcano.png",
+   "lat": -38.41486,
+   "lng": -71.54175,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo Regional de la Araucanía",
@@ -3618,7 +4118,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 221,
-   "file": "museo-regional-de-la-araucania.png"
+   "file": "museo-regional-de-la-araucania.png",
+   "lat": -38.73731,
+   "lng": -72.60301,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castillo San Sebastián de la Cruz",
@@ -3633,7 +4137,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 222,
-   "file": "castillo-san-sebastian-de-la-cruz.png"
+   "file": "castillo-san-sebastian-de-la-cruz.png",
+   "lat": -39.8887,
+   "lng": -73.42595,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Isla Mancera",
@@ -3648,7 +4156,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "isla-mancera.png"
+   "file": "isla-mancera.png",
+   "lat": -39.89094,
+   "lng": -73.39386,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Santuario de la Naturaleza Carlos Anwandter",
@@ -3663,7 +4175,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 224,
-   "file": "santuario-de-la-naturaleza-carlos-anwandter.png"
+   "file": "santuario-de-la-naturaleza-carlos-anwandter.png",
+   "lat": -39.68806,
+   "lng": -73.19372,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Salto del Huilo Huilo",
@@ -3678,7 +4194,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "salto-del-huilo-huilo.png"
+   "file": "salto-del-huilo-huilo.png",
+   "lat": -39.85383,
+   "lng": -71.95236,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lago Pirihueico",
@@ -3693,7 +4213,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "lago-pirihueico.png"
+   "file": "lago-pirihueico.png",
+   "lat": -39.87378,
+   "lng": -71.88926,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Panguipulli",
@@ -3708,7 +4232,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "panguipulli.png"
+   "file": "panguipulli.png",
+   "lat": -39.73801,
+   "lng": -72.20356,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Osorno Volcano",
@@ -3761,7 +4289,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "saltos-del-petrohue.png"
+   "file": "saltos-del-petrohue.png",
+   "lat": -41.17331,
+   "lng": -72.44742,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vicente Pérez Rosales National Park",
@@ -3794,7 +4326,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 232,
-   "file": "lago-todos-los-santos.png"
+   "file": "lago-todos-los-santos.png",
+   "lat": -41.13674,
+   "lng": -72.39872,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Puerto Varas",
@@ -3809,7 +4345,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 233,
-   "file": "puerto-varas.png"
+   "file": "puerto-varas.png",
+   "lat": -41.3178,
+   "lng": -72.98291,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Iglesia del Sagrado Corazón de Puerto Varas",
@@ -3824,7 +4364,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "iglesia-del-sagrado-corazon-de-puerto-varas.png"
+   "file": "iglesia-del-sagrado-corazon-de-puerto-varas.png",
+   "lat": -41.32059,
+   "lng": -72.98606,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lago Llanquihue",
@@ -3839,7 +4383,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "lago-llanquihue.png"
+   "file": "lago-llanquihue.png",
+   "lat": -41.3321,
+   "lng": -72.97395,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Teatro del Lago",
@@ -3854,7 +4402,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "teatro-del-lago.png"
+   "file": "teatro-del-lago.png",
+   "lat": -41.13938,
+   "lng": -73.02485,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Frutillar",
@@ -3869,7 +4421,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 237,
-   "file": "frutillar.png"
+   "file": "frutillar.png",
+   "lat": -41.12585,
+   "lng": -73.06047,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Angelmó",
@@ -3884,7 +4440,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "angelmo.png"
+   "file": "angelmo.png",
+   "lat": -41.48555,
+   "lng": -72.96325,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Calbuco Volcano",
@@ -3899,7 +4459,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "calbuco-volcano.png"
+   "file": "calbuco-volcano.png",
+   "lat": -41.32999,
+   "lng": -72.60834,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monte Verde",
@@ -3932,7 +4496,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "termas-de-puyehue.png"
+   "file": "termas-de-puyehue.png",
+   "lat": -40.71177,
+   "lng": -72.3285,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cochamó Valley",
@@ -3983,7 +4551,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 244,
-   "file": "palafitos-de-castro.png"
+   "file": "palafitos-de-castro.png",
+   "lat": -42.47694,
+   "lng": -73.75984,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Muelle de las Almas",
@@ -3998,7 +4570,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 245,
-   "file": "muelle-de-las-almas.png"
+   "file": "muelle-de-las-almas.png",
+   "lat": -42.71231,
+   "lng": -74.13032,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chiloé National Park",
@@ -4031,7 +4607,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "pinguineras-de-punihuil.png"
+   "file": "pinguineras-de-punihuil.png",
+   "lat": -41.92916,
+   "lng": -74.03403,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parque Pumalín",
@@ -4063,7 +4643,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 249,
-   "file": "futaleufu-river.png"
+   "file": "futaleufu-river.png",
+   "lat": -43.18928,
+   "lng": -71.78678,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Puerto Octay",
@@ -4078,7 +4662,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 250,
-   "file": "puerto-octay.png"
+   "file": "puerto-octay.png",
+   "lat": -40.97276,
+   "lng": -72.88422,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alerce Andino National Park",
@@ -4166,7 +4754,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 255,
-   "file": "dalcahue.png"
+   "file": "dalcahue.png",
+   "lat": -42.37955,
+   "lng": -73.6473,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fuerte San Antonio de Ancud",
@@ -4181,7 +4773,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "fuerte-san-antonio-de-ancud.png"
+   "file": "fuerte-san-antonio-de-ancud.png",
+   "lat": -41.86257,
+   "lng": -73.83049,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Iglesia de Chonchi",
@@ -4196,7 +4792,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "iglesia-de-chonchi.png"
+   "file": "iglesia-de-chonchi.png",
+   "lat": -42.60361,
+   "lng": -74.11954,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parque Tantauco",
@@ -4211,7 +4811,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 258,
-   "file": "parque-tantauco.png"
+   "file": "parque-tantauco.png",
+   "lat": -43.01621,
+   "lng": -73.78184,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Volcán Chaitén",
@@ -4301,7 +4905,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 263,
-   "file": "carretera-austral.png"
+   "file": "carretera-austral.png",
+   "lat": -45.48783,
+   "lng": -72.04928,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Queulat National Park",
@@ -4369,7 +4977,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 267,
-   "file": "lago-general-carrera.png"
+   "file": "lago-general-carrera.png",
+   "lat": -46.62269,
+   "lng": -72.67453,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Glaciar Exploradores",
@@ -4384,7 +4996,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 268,
-   "file": "glaciar-exploradores.png"
+   "file": "glaciar-exploradores.png",
+   "lat": -46.6225,
+   "lng": -72.67815,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Patagonia National Park (Valle Chacabuco)",
@@ -4399,7 +5015,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 269,
-   "file": "patagonia-national-park.png"
+   "file": "patagonia-national-park.png",
+   "lat": -47.11756,
+   "lng": -72.48675,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Caleta Tortel",
@@ -4414,7 +5034,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 270,
-   "file": "caleta-tortel.png"
+   "file": "caleta-tortel.png",
+   "lat": -47.80368,
+   "lng": -73.53746,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Confluencia Baker–Nef",
@@ -4429,7 +5053,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 271,
-   "file": "confluencia-baker-nef.png"
+   "file": "confluencia-baker-nef.png",
+   "lat": -47.12082,
+   "lng": -72.77543,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Puyuhuapi",
@@ -4444,7 +5072,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "puyuhuapi.png"
+   "file": "puyuhuapi.png",
+   "lat": -44.32521,
+   "lng": -72.55843,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Termas de Puyuhuapi",
@@ -4459,7 +5091,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "termas-de-puyuhuapi.png"
+   "file": "termas-de-puyuhuapi.png",
+   "lat": -27.35212,
+   "lng": -70.34787,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bosque Encantado",
@@ -4491,7 +5127,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "reserva-nacional-coyhaique.png"
+   "file": "reserva-nacional-coyhaique.png",
+   "lat": -45.52383,
+   "lng": -72.0132,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Puerto Río Tranquilo",
@@ -4506,7 +5146,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 276,
-   "file": "puerto-rio-tranquilo.png"
+   "file": "puerto-rio-tranquilo.png",
+   "lat": -46.62397,
+   "lng": -72.67658,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Villa O'Higgins",
@@ -4521,7 +5165,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 277,
-   "file": "villa-ohiggins.png"
+   "file": "villa-ohiggins.png",
+   "lat": -48.46848,
+   "lng": -72.55925,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Glaciar O'Higgins",
@@ -4536,7 +5184,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 278,
-   "file": "glaciar-ohiggins.png"
+   "file": "glaciar-ohiggins.png",
+   "lat": -48.483,
+   "lng": -72.53203,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Torres del Paine National Park",
@@ -4658,7 +5310,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 285,
-   "file": "cuernos-del-paine.png"
+   "file": "cuernos-del-paine.png",
+   "lat": -51.23387,
+   "lng": -72.90695,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Salto Grande",
@@ -4708,7 +5364,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 288,
-   "file": "w-trek.png"
+   "file": "w-trek.png",
+   "lat": -51.27638,
+   "lng": -72.96436,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Puerto Natales",
@@ -4723,7 +5383,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 289,
-   "file": "puerto-natales.png"
+   "file": "puerto-natales.png",
+   "lat": -51.7262,
+   "lng": -72.506,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cueva del Milodón Natural Monument",
@@ -4757,7 +5421,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 291,
-   "file": "balmaceda-and-serrano-glaciers.png"
+   "file": "balmaceda-and-serrano-glaciers.png",
+   "lat": -51.41632,
+   "lng": -73.11,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Strait of Magellan",
@@ -4772,7 +5440,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 292,
-   "file": "strait-of-magellan.png"
+   "file": "strait-of-magellan.png",
+   "lat": -53.16267,
+   "lng": -70.90806,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plaza Muñoz Gamero",
@@ -4894,7 +5566,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 299,
-   "file": "porvenir.png"
+   "file": "porvenir.png",
+   "lat": -53.29567,
+   "lng": -70.36874,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karukinka Natural Park",
@@ -4909,7 +5585,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 300,
-   "file": "karukinka-natural-park.png"
+   "file": "karukinka-natural-park.png",
+   "lat": -54.13856,
+   "lng": -68.7048,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parque Pingüino Rey",
@@ -4924,7 +5604,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 301,
-   "file": "parque-pinguino-rey.png"
+   "file": "parque-pinguino-rey.png",
+   "lat": -53.51111,
+   "lng": -69.19032,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Puerto Williams",
@@ -4939,7 +5623,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 302,
-   "file": "puerto-williams.png"
+   "file": "puerto-williams.png",
+   "lat": -54.93577,
+   "lng": -67.60625,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Glacier Alley, Beagle Channel",
@@ -4969,7 +5657,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 304,
-   "file": "laguna-amarga.png"
+   "file": "laguna-amarga.png",
+   "lat": -50.97539,
+   "lng": -72.74672,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lago Sarmiento",
@@ -5021,7 +5713,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "puerto-bories.png"
+   "file": "puerto-bories.png",
+   "lat": -51.68995,
+   "lng": -72.53637,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cerro de la Cruz",
@@ -5125,7 +5821,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 313,
-   "file": "dientes-de-navarino.png"
+   "file": "dientes-de-navarino.png",
+   "lat": -54.93706,
+   "lng": -67.60318,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo Antropológico Martín Gusinde",
@@ -5140,7 +5840,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 314,
-   "file": "museo-antropologico-martin-gusinde.png"
+   "file": "museo-antropologico-martin-gusinde.png",
+   "lat": -54.93565,
+   "lng": -67.61474,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alberto de Agostini National Park",
@@ -5341,7 +6045,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 325,
-   "file": "hanga-roa.png"
+   "file": "hanga-roa.png",
+   "lat": -27.14812,
+   "lng": -109.42734,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tapati festival (Tapati Rapa Nui)",
@@ -5409,7 +6117,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 329,
-   "file": "te-pito-kura.png"
+   "file": "te-pito-kura.png",
+   "lat": -27.08513,
+   "lng": -109.30202,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ana Kai Tangata",
@@ -5424,7 +6136,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 330,
-   "file": "ana-kai-tangata.png"
+   "file": "ana-kai-tangata.png",
+   "lat": -27.16103,
+   "lng": -109.44181,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ovahe beach",
@@ -5511,7 +6227,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 335,
-   "file": "museo-antropologico-padre-sebastian-englert.png"
+   "file": "museo-antropologico-padre-sebastian-englert.png",
+   "lat": -27.13744,
+   "lng": -109.42409,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

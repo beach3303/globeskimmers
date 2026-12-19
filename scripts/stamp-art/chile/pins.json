@@ -1,0 +1,1287 @@
+{
+"barrio-lastarria": {
+"lat": -33.43797,
+"lng": -70.64102,
+"qid": null,
+"src": "photon",
+"label": "Barrio Lastarria"
+},
+"barrio-italia": {
+"lat": -33.44846,
+"lng": -70.62453,
+"qid": null,
+"src": "photon",
+"label": "Barrio Italia"
+},
+"templo-bahai-de-sudamerica": {
+"lat": -33.47585,
+"lng": -70.51282,
+"qid": null,
+"src": "photon",
+"label": "Casa de Adoración Bahá'í de Sudamérica"
+},
+"teatro-municipal-de-santiago": {
+"lat": -33.44117,
+"lng": -70.64757,
+"qid": null,
+"src": "photon",
+"label": "Teatro Municipal de Santiago"
+},
+"cajon-del-maipo": {
+"lat": -33.83363,
+"lng": -70.11629,
+"qid": null,
+"src": "photon",
+"label": "Cascada Cajón del Maipo"
+},
+"embalse-el-yeso": {
+"lat": -33.65107,
+"lng": -70.08103,
+"qid": null,
+"src": "photon",
+"label": "Embalse El Yeso"
+},
+"valle-nevado": {
+"lat": -33.35296,
+"lng": -70.24868,
+"qid": null,
+"src": "photon",
+"label": "Valle Nevado"
+},
+"vina-concha-y-toro": {
+"lat": -34.4906,
+"lng": -71.20224,
+"qid": null,
+"src": "photon",
+"label": "Viña Concha y Toro"
+},
+"pomaire": {
+"lat": -33.65015,
+"lng": -71.15121,
+"qid": null,
+"src": "photon",
+"label": "Pomaire"
+},
+"barrio-yungay": {
+"lat": -33.44293,
+"lng": -70.67173,
+"qid": null,
+"src": "photon",
+"label": "Barrio Yungay"
+},
+"parque-ohiggins": {
+"lat": -33.45029,
+"lng": -70.67678,
+"qid": null,
+"src": "photon",
+"label": "Parque Central Alameda Bernardo O'Higgins"
+},
+"persa-bio-bio": {
+"lat": -33.47502,
+"lng": -70.6419,
+"qid": null,
+"src": "osm",
+"label": "Persa Bío Bío, Avenida Santa Rosa, Santiago, Provincia de Santiago, Región Metro"
+},
+"zoologico-nacional-de-chile": {
+"lat": -33.42964,
+"lng": -70.63396,
+"qid": null,
+"src": "photon",
+"label": "Zoológico Nacional"
+},
+"cerro-manquehue": {
+"lat": -33.35662,
+"lng": -70.59317,
+"qid": null,
+"src": "photon",
+"label": "Sendero Cerro El Carbón-Manquehue"
+},
+"farellones-and-el-colorado": {
+"lat": -33.35244,
+"lng": -70.31125,
+"qid": null,
+"src": "photon",
+"label": "El Colorado"
+},
+"monumento-natural-el-morado": {
+"lat": -33.82252,
+"lng": -70.06385,
+"qid": null,
+"src": "photon",
+"label": "Monumento Natural El Morado"
+},
+"termas-valle-de-colina": {
+"lat": -34.09756,
+"lng": -70.03284,
+"qid": null,
+"src": "photon",
+"label": "Termas Puente de Tierra"
+},
+"cascada-de-las-animas": {
+"lat": -33.77065,
+"lng": -70.31833,
+"qid": null,
+"src": "photon",
+"label": "Santuario de la Naturaleza Cascada de las Ánimas"
+},
+"vina-santa-rita": {
+"lat": -33.72524,
+"lng": -70.6748,
+"qid": null,
+"src": "photon",
+"label": "Patio de Luz Viña Santa Rita"
+},
+"cerro-alegre": {
+"lat": -33.04341,
+"lng": -71.62984,
+"qid": null,
+"src": "photon",
+"label": "Cerro Alegre"
+},
+"museo-a-cielo-abierto-de-valparaiso": {
+"lat": -33.04836,
+"lng": -71.62099,
+"qid": null,
+"src": "photon",
+"label": "Museo a Cielo Abierto de Valparaíso"
+},
+"reloj-de-flores": {
+"lat": -33.02329,
+"lng": -71.56718,
+"qid": null,
+"src": "photon",
+"label": "Flower Clock"
+},
+"playa-renaca": {
+"lat": -32.9634,
+"lng": -71.54664,
+"qid": null,
+"src": "photon",
+"label": "Biciestacionamiento Playa Reñaca"
+},
+"castillo-wulff": {
+"lat": -33.01925,
+"lng": -71.56487,
+"qid": null,
+"src": "photon",
+"label": "Castillo Wulff"
+},
+"quinta-vergara": {
+"lat": -33.0328,
+"lng": -71.5531,
+"qid": null,
+"src": "photon",
+"label": "Quinta Vergara"
+},
+"museo-fonck": {
+"lat": -33.01983,
+"lng": -71.54987,
+"qid": null,
+"src": "photon",
+"label": "Museo de Arqueología e Historia Francisco Fonck"
+},
+"dunas-de-concon": {
+"lat": -32.94107,
+"lng": -71.54975,
+"qid": null,
+"src": "photon",
+"label": "Dunas de Concón"
+},
+"casa-de-isla-negra": {
+"lat": -33.44314,
+"lng": -71.68161,
+"qid": null,
+"src": "photon",
+"label": "Casa Pablo Neruda"
+},
+"san-alfonso-del-mar": {
+"lat": -33.35028,
+"lng": -71.65252,
+"qid": null,
+"src": "photon",
+"label": "San Alfonso del Mar"
+},
+"zapallar": {
+"lat": -32.55283,
+"lng": -71.45882,
+"qid": null,
+"src": "photon",
+"label": "Zapallar"
+},
+"portillo": {
+"lat": -32.83642,
+"lng": -70.12908,
+"qid": null,
+"src": "photon",
+"label": "Portillo"
+},
+"punta-de-lobos": {
+"lat": -34.42545,
+"lng": -72.04892,
+"qid": null,
+"src": "photon",
+"label": "Punta de Lobos"
+},
+"pichilemu": {
+"lat": -34.38517,
+"lng": -72.00466,
+"qid": null,
+"src": "photon",
+"label": "Pichilemu"
+},
+"sewell-mining-town": {
+"lat": -34.08437,
+"lng": -70.38284,
+"qid": null,
+"src": "photon",
+"label": "Sewell Mining Town"
+},
+"colchagua-valley-wineries": {
+"lat": -34.54225,
+"lng": -71.37524,
+"qid": null,
+"src": "photon",
+"label": "Colchagua Valley"
+},
+"museo-de-colchagua": {
+"lat": -34.64009,
+"lng": -71.36379,
+"qid": null,
+"src": "photon",
+"label": "Museo de Colchagua"
+},
+"ascensor-polanco": {
+"lat": -33.05056,
+"lng": -71.59892,
+"qid": null,
+"src": "photon",
+"label": "Ascensor Polanco"
+},
+"muelle-prat": {
+"lat": -33.03747,
+"lng": -71.6271,
+"qid": null,
+"src": "photon",
+"label": "Muelle Prat"
+},
+"muelle-vergara": {
+"lat": -33.01129,
+"lng": -71.55465,
+"qid": null,
+"src": "photon",
+"label": "Vergara Dock"
+},
+"casino-de-vina-del-mar": {
+"lat": -33.01895,
+"lng": -71.56019,
+"qid": null,
+"src": "photon",
+"label": "Casino Municipal de Viña del Mar"
+},
+"jardin-botanico-nacional": {
+"lat": -33.0476,
+"lng": -71.49244,
+"qid": null,
+"src": "photon",
+"label": "Jardín Botánico Nacional Viña del Mar - Sector Bastión Ecoló"
+},
+"cachagua-and-isla-de-los-pinguinos": {
+"lat": -32.58282,
+"lng": -71.45283,
+"qid": null,
+"src": "photon",
+"label": "Los Pingüinos"
+},
+"horcon": {
+"lat": -32.71124,
+"lng": -71.48848,
+"qid": null,
+"src": "photon",
+"label": "Horcón"
+},
+"vina-matetic": {
+"lat": -33.47789,
+"lng": -71.47479,
+"qid": null,
+"src": "photon",
+"label": "Viña Matetic"
+},
+"salinas-de-cahuil": {
+"lat": -34.50381,
+"lng": -71.98804,
+"qid": null,
+"src": "photon",
+"label": "Humedal de Cahuil"
+},
+"vina-montes": {
+"lat": -34.61235,
+"lng": -71.27367,
+"qid": null,
+"src": "photon",
+"label": "Montes Wines"
+},
+"clos-apalta": {
+"lat": -34.60846,
+"lng": -71.29638,
+"qid": null,
+"src": "photon",
+"label": "Clos Apalta, Viña Lapostolle"
+},
+"reserva-nacional-rio-de-los-cipreses": {
+"lat": -34.46074,
+"lng": -70.44417,
+"qid": null,
+"src": "photon",
+"label": "Río Los Cipreses National Reserve"
+},
+"san-pedro-de-atacama": {
+"lat": -22.91083,
+"lng": -68.20014,
+"qid": null,
+"src": "photon",
+"label": "San Pedro de Atacama"
+},
+"salar-de-atacama": {
+"lat": -23.30834,
+"lng": -68.16033,
+"qid": null,
+"src": "photon",
+"label": "Sitio Ramsar Sistema Hidrológico de Soncor del Salar de Atac"
+},
+"laguna-chaxa": {
+"lat": -23.28707,
+"lng": -68.17463,
+"qid": null,
+"src": "photon",
+"label": "Reserva Nacional Los Flamencos -Sector Laguna Chaxa"
+},
+"piedras-rojas": {
+"lat": -23.52912,
+"lng": -70.39804,
+"qid": null,
+"src": "photon",
+"label": "Alcalde Miguel Rojas Acuña"
+},
+"alma-observatory": {
+"lat": -23.03207,
+"lng": -67.75628,
+"qid": null,
+"src": "photon",
+"label": "ALMA"
+},
+"pukara-de-quitor": {
+"lat": -22.89117,
+"lng": -68.21485,
+"qid": null,
+"src": "photon",
+"label": "Pukará de Quitor"
+},
+"lagunas-escondidas-de-baltinache": {
+"lat": -23.19051,
+"lng": -68.51465,
+"qid": null,
+"src": "photon",
+"label": "Lagunas Escondidas de Baltinache"
+},
+"volcan-licancabur": {
+"lat": -22.83369,
+"lng": -67.88241,
+"qid": null,
+"src": "photon",
+"label": "Volcán Licancabur"
+},
+"iglesia-de-san-pedro-de-atacama": {
+"lat": -22.91099,
+"lng": -68.20052,
+"qid": null,
+"src": "photon",
+"label": "Iglesia San Pedro"
+},
+"mirador-de-kari": {
+"lat": -22.91698,
+"lng": -68.2545,
+"qid": null,
+"src": "photon",
+"label": "Piedra del Coyote"
+},
+"mano-del-desierto": {
+"lat": -24.15854,
+"lng": -70.15641,
+"qid": null,
+"src": "photon",
+"label": "Mano Del Desierto"
+},
+"laguna-tebinquiche": {
+"lat": -23.49891,
+"lng": -67.69276,
+"qid": null,
+"src": "photon",
+"label": "Laguna Lejía"
+},
+"aldea-de-tulor": {
+"lat": -22.96831,
+"lng": -68.24266,
+"qid": null,
+"src": "photon",
+"label": "Aldea de Tulor"
+},
+"museo-del-meteorito": {
+"lat": -22.908,
+"lng": -68.20166,
+"qid": null,
+"src": "photon",
+"label": "Meteor Museum"
+},
+"toconao": {
+"lat": -23.19052,
+"lng": -68.00704,
+"qid": null,
+"src": "photon",
+"label": "Toconao"
+},
+"pukara-de-lasana": {
+"lat": -22.26938,
+"lng": -68.63088,
+"qid": null,
+"src": "photon",
+"label": "Pukará de Lasana"
+},
+"chiu-chiu-church": {
+"lat": -33.51105,
+"lng": -70.78568,
+"qid": null,
+"src": "photon",
+"label": "Pasaje Chiu Chiu"
+},
+"santa-laura-saltpeter-works": {
+"lat": -20.20644,
+"lng": -69.79549,
+"qid": "Q42959015",
+"src": "wikidata",
+"label": "Santa Laura saltpeter works"
+},
+"playa-cavancha": {
+"lat": -20.23138,
+"lng": -70.1469,
+"qid": null,
+"src": "photon",
+"label": "Playa Cavancha"
+},
+"cerro-dragon": {
+"lat": -20.26701,
+"lng": -70.11881,
+"qid": null,
+"src": "photon",
+"label": "Santuario de la Naturaleza Cerro Dragón"
+},
+"paseo-baquedano": {
+"lat": -20.21409,
+"lng": -70.15204,
+"qid": null,
+"src": "photon",
+"label": "Paseo Baquedano"
+},
+"museo-corbeta-esmeralda": {
+"lat": -20.20936,
+"lng": -70.15162,
+"qid": null,
+"src": "photon",
+"label": "Museo Corbeta Esmeralda"
+},
+"fiesta-de-la-tirana": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"catedral-de-san-marcos-de-arica": {
+"lat": -18.47897,
+"lng": -70.3207,
+"qid": null,
+"src": "photon",
+"label": "Catedral San Marcos"
+},
+"parinacota-volcano": {
+"lat": -18.19034,
+"lng": -69.33537,
+"qid": null,
+"src": "photon",
+"label": "Bofedal de Parinacota"
+},
+"palacio-astoreca": {
+"lat": -20.21818,
+"lng": -70.15183,
+"qid": null,
+"src": "photon",
+"label": "Centro de Extensión Cultural Palacio Astoreca"
+},
+"pica": {
+"lat": -20.49114,
+"lng": -69.32908,
+"qid": null,
+"src": "photon",
+"label": "Pica"
+},
+"geoglifos-de-pintados": {
+"lat": -20.62272,
+"lng": -69.66886,
+"qid": null,
+"src": "photon",
+"label": "Geoglifos de Pintados"
+},
+"ex-aduana-de-arica": {
+"lat": -18.47715,
+"lng": -70.32109,
+"qid": null,
+"src": "photon",
+"label": "Casa de la Cultura Alfredo Raiteri Cortez"
+},
+"cuevas-de-anzota": {
+"lat": -18.54994,
+"lng": -70.3314,
+"qid": null,
+"src": "photon",
+"label": "Cuevas de Anzota"
+},
+"putre": {
+"lat": -18.19638,
+"lng": -69.55922,
+"qid": null,
+"src": "photon",
+"label": "Putre"
+},
+"lagunas-de-cotacotani": {
+"lat": -18.19144,
+"lng": -69.21951,
+"qid": null,
+"src": "photon",
+"label": "Laguna de Cotacotani"
+},
+"salar-de-surire": {
+"lat": -18.85571,
+"lng": -69.01707,
+"qid": null,
+"src": "photon",
+"label": "Salar de Surire"
+},
+"bahia-inglesa": {
+"lat": -27.10232,
+"lng": -70.85592,
+"qid": null,
+"src": "photon",
+"label": "Bahía Inglesa"
+},
+"playa-la-virgen": {
+"lat": -27.36286,
+"lng": -70.95825,
+"qid": null,
+"src": "photon",
+"label": "Playa La Virgen"
+},
+"desierto-florido": {
+"lat": -28.56411,
+"lng": -70.77476,
+"qid": null,
+"src": "photon",
+"label": "Desierto Florido"
+},
+"ojos-del-salado": {
+"lat": -27.10954,
+"lng": -68.54148,
+"qid": null,
+"src": "photon",
+"label": "Ojos del Salado"
+},
+"mina-san-jose": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pisco-elqui": {
+"lat": -30.12312,
+"lng": -70.493,
+"qid": null,
+"src": "photon",
+"label": "Pisco Elqui"
+},
+"mamalluca-observatory": {
+"lat": -29.9896,
+"lng": -70.68539,
+"qid": null,
+"src": "photon",
+"label": "Observatorio Cerro Mamalluca"
+},
+"museo-gabriela-mistral": {
+"lat": -30.03344,
+"lng": -70.70652,
+"qid": null,
+"src": "photon",
+"label": "Museo Gabriela Mistral"
+},
+"cerro-tololo-inter-american-observatory": {
+"lat": -30.17113,
+"lng": -70.80356,
+"qid": null,
+"src": "photon",
+"label": "Cerro Tololo Inter American Observatory"
+},
+"avenida-del-mar": {
+"lat": -29.92457,
+"lng": -71.27785,
+"qid": null,
+"src": "photon",
+"label": "Avenida del Mar"
+},
+"faro-monumental-de-la-serena": {
+"lat": -29.90555,
+"lng": -71.27431,
+"qid": null,
+"src": "photon",
+"label": "Faro Monumental La Serena"
+},
+"pinguino-de-humboldt-national-reserve": {
+"lat": -29.03383,
+"lng": -71.57719,
+"qid": null,
+"src": "photon",
+"label": "Reserva Nacional Pingüino de Humboldt"
+},
+"llanos-de-challe-national-park": {
+"lat": -28.14868,
+"lng": -71.01384,
+"qid": null,
+"src": "photon",
+"label": "Parque Nacional Llanos de Challe"
+},
+"laguna-verde": {
+"lat": -26.88111,
+"lng": -68.46856,
+"qid": null,
+"src": "photon",
+"label": "Laguna Verde"
+},
+"montegrande": {
+"lat": -30.09306,
+"lng": -70.49425,
+"qid": null,
+"src": "photon",
+"label": "Museum School Gabriela Mistral"
+},
+"la-recova-market": {
+"lat": -29.9016,
+"lng": -71.24618,
+"qid": null,
+"src": "photon",
+"label": "La Recova"
+},
+"barrio-ingles-de-coquimbo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tongoy": {
+"lat": -30.25722,
+"lng": -71.49286,
+"qid": null,
+"src": "photon",
+"label": "Tongoy"
+},
+"valle-del-encanto": {
+"lat": -30.70368,
+"lng": -71.37858,
+"qid": null,
+"src": "photon",
+"label": "Valle del Encanto"
+},
+"basilica-de-andacollo": {
+"lat": -30.23123,
+"lng": -71.0848,
+"qid": null,
+"src": "photon",
+"label": "Basilica Andacollo"
+},
+"ramal-talca-constitucion": {
+"lat": -35.33183,
+"lng": -72.4119,
+"qid": null,
+"src": "photon",
+"label": "Constitución"
+},
+"nevados-de-chillan": {
+"lat": -36.90733,
+"lng": -71.41936,
+"qid": null,
+"src": "photon",
+"label": "Nevados de Chillán"
+},
+"termas-de-chillan": {
+"lat": -36.90393,
+"lng": -71.40822,
+"qid": null,
+"src": "photon",
+"label": "Termas de Chillán"
+},
+"monitor-huascar": {
+"lat": -36.70537,
+"lng": -73.11153,
+"qid": null,
+"src": "photon",
+"label": "Monitor Huáscar"
+},
+"parque-de-lota": {
+"lat": -37.09158,
+"lng": -73.16726,
+"qid": null,
+"src": "photon",
+"label": "Parque de Lota Isidora Cousiño"
+},
+"piedra-de-la-iglesia": {
+"lat": -35.34481,
+"lng": -72.42222,
+"qid": null,
+"src": "photon",
+"label": "Piedra de la Iglesia"
+},
+"lago-vichuquen": {
+"lat": -33.48228,
+"lng": -70.56372,
+"qid": null,
+"src": "photon",
+"label": "Villa Lago Vichuquén"
+},
+"valle-las-trancas": {
+"lat": -36.91105,
+"lng": -71.53904,
+"qid": null,
+"src": "photon",
+"label": "Valle Las Trancas - Valle Diguillín"
+},
+"catedral-de-chillan": {
+"lat": -36.60688,
+"lng": -72.1021,
+"qid": null,
+"src": "photon",
+"label": "Catedral de Chillán"
+},
+"mercado-de-chillan": {
+"lat": -36.61109,
+"lng": -72.10165,
+"qid": null,
+"src": "photon",
+"label": "Mercado de Chillán"
+},
+"iglesia-de-piedra-de-cobquecura": {
+"lat": -36.11413,
+"lng": -72.81168,
+"qid": null,
+"src": "photon",
+"label": "Santuario de la Naturaleza Islotes Lobería y Lobería Iglesia"
+},
+"plaza-de-la-independencia": {
+"lat": -36.82708,
+"lng": -73.05023,
+"qid": null,
+"src": "photon",
+"label": "Plaza de la Independencia"
+},
+"museo-mapuche-de-canete": {
+"lat": -37.81984,
+"lng": -73.3939,
+"qid": null,
+"src": "photon",
+"label": "Museo Mapuche de Cañete \"Ruka Kimvn Taiñ Volil Juan Antonio "
+},
+"termas-geometricas": {
+"lat": -39.50154,
+"lng": -71.87442,
+"qid": null,
+"src": "photon",
+"label": "Termas Geométricas"
+},
+"pucon": {
+"lat": -39.27312,
+"lng": -71.97776,
+"qid": null,
+"src": "photon",
+"label": "Pucón"
+},
+"lago-villarrica": {
+"lat": -39.26992,
+"lng": -71.98718,
+"qid": null,
+"src": "photon",
+"label": "Humedal Urbano La Poza y Delta del Trancura, Lago Villarrica"
+},
+"lago-caburgua": {
+"lat": -39.19791,
+"lng": -71.80753,
+"qid": null,
+"src": "photon",
+"label": "Playa Lago Caburgua"
+},
+"ojos-del-caburgua": {
+"lat": -39.24682,
+"lng": -71.84288,
+"qid": null,
+"src": "photon",
+"label": "Ojos del Caburgua"
+},
+"llaima-volcano": {
+"lat": -38.88126,
+"lng": -71.82671,
+"qid": null,
+"src": "photon",
+"label": "Río Llaima"
+},
+"cerro-nielol": {
+"lat": -38.72362,
+"lng": -72.58829,
+"qid": null,
+"src": "photon",
+"label": "Monumento Natural Cerro Ñielol"
+},
+"huilo-huilo-biological-reserve": {
+"lat": -39.94432,
+"lng": -71.87202,
+"qid": null,
+"src": "photon",
+"label": "Huilo-Huilo Biological Reserve"
+},
+"mercado-fluvial-de-valdivia": {
+"lat": -39.81285,
+"lng": -73.24836,
+"qid": null,
+"src": "photon",
+"label": "Mercado Fluvial"
+},
+"castillo-de-niebla": {
+"lat": -39.87011,
+"lng": -73.3997,
+"qid": null,
+"src": "photon",
+"label": "Estacionamientos Castillo de Niebla"
+},
+"cerveceria-kunstmann": {
+"lat": -39.83699,
+"lng": -73.27827,
+"qid": null,
+"src": "photon",
+"label": "La Cerveceria Kunstmann"
+},
+"lago-ranco": {
+"lat": -40.12319,
+"lng": -72.40264,
+"qid": null,
+"src": "photon",
+"label": "Mirador Lago Ranco"
+},
+"lican-ray": {
+"lat": -39.48972,
+"lng": -72.15539,
+"qid": null,
+"src": "photon",
+"label": "Licán Ray"
+},
+"lonquimay-volcano": {
+"lat": -38.41486,
+"lng": -71.54175,
+"qid": null,
+"src": "photon",
+"label": "Mirador Volcán Lonquimay"
+},
+"museo-regional-de-la-araucania": {
+"lat": -38.73731,
+"lng": -72.60301,
+"qid": null,
+"src": "photon",
+"label": "Museo Regional de la Araucanía"
+},
+"castillo-san-sebastian-de-la-cruz": {
+"lat": -39.8887,
+"lng": -73.42595,
+"qid": null,
+"src": "photon",
+"label": "Castillo de San Sebastián de la Cruz"
+},
+"isla-mancera": {
+"lat": -39.89094,
+"lng": -73.39386,
+"qid": null,
+"src": "photon",
+"label": "Isla Mancera"
+},
+"santuario-de-la-naturaleza-carlos-anwandter": {
+"lat": -39.68806,
+"lng": -73.19372,
+"qid": null,
+"src": "photon",
+"label": "Santuario de la Naturaleza Río Cruces y Chorocamayo"
+},
+"salto-del-huilo-huilo": {
+"lat": -39.85383,
+"lng": -71.95236,
+"qid": null,
+"src": "photon",
+"label": "Café del Duende"
+},
+"lago-pirihueico": {
+"lat": -39.87378,
+"lng": -71.88926,
+"qid": null,
+"src": "photon",
+"label": "Mirador Lago Pirihueico"
+},
+"panguipulli": {
+"lat": -39.73801,
+"lng": -72.20356,
+"qid": null,
+"src": "photon",
+"label": "Panguipulli Lake"
+},
+"saltos-del-petrohue": {
+"lat": -41.17331,
+"lng": -72.44742,
+"qid": null,
+"src": "photon",
+"label": "Saltos del Petrohué"
+},
+"lago-todos-los-santos": {
+"lat": -41.13674,
+"lng": -72.39872,
+"qid": null,
+"src": "photon",
+"label": "Lago Todos los Santos"
+},
+"puerto-varas": {
+"lat": -41.3178,
+"lng": -72.98291,
+"qid": null,
+"src": "photon",
+"label": "Puerto Varas"
+},
+"iglesia-del-sagrado-corazon-de-puerto-varas": {
+"lat": -41.32059,
+"lng": -72.98606,
+"qid": null,
+"src": "photon",
+"label": "Iglesia del Sagrado Corazón de Jesús"
+},
+"lago-llanquihue": {
+"lat": -41.3321,
+"lng": -72.97395,
+"qid": null,
+"src": "photon",
+"label": "Población Lago Llanquihue"
+},
+"teatro-del-lago": {
+"lat": -41.13938,
+"lng": -73.02485,
+"qid": null,
+"src": "photon",
+"label": "Teatro del Lago"
+},
+"frutillar": {
+"lat": -41.12585,
+"lng": -73.06047,
+"qid": null,
+"src": "photon",
+"label": "Frutillar"
+},
+"angelmo": {
+"lat": -41.48555,
+"lng": -72.96325,
+"qid": null,
+"src": "photon",
+"label": "Angelmó"
+},
+"calbuco-volcano": {
+"lat": -41.32999,
+"lng": -72.60834,
+"qid": null,
+"src": "photon",
+"label": "Volcán Calbuco"
+},
+"termas-de-puyehue": {
+"lat": -40.71177,
+"lng": -72.3285,
+"qid": null,
+"src": "photon",
+"label": "Hotel Termas de Puyehue"
+},
+"palafitos-de-castro": {
+"lat": -42.47694,
+"lng": -73.75984,
+"qid": null,
+"src": "photon",
+"label": "Palafitos de Castro"
+},
+"muelle-de-las-almas": {
+"lat": -42.71231,
+"lng": -74.13032,
+"qid": null,
+"src": "photon",
+"label": "Estacionamiento y Parada de buses hacia Cucao y Castro"
+},
+"pinguineras-de-punihuil": {
+"lat": -41.92916,
+"lng": -74.03403,
+"qid": null,
+"src": "photon",
+"label": "Pingüineras"
+},
+"futaleufu-river": {
+"lat": -43.18928,
+"lng": -71.78678,
+"qid": null,
+"src": "photon",
+"label": "Viewpoint Futaleufú River"
+},
+"puerto-octay": {
+"lat": -40.97276,
+"lng": -72.88422,
+"qid": null,
+"src": "photon",
+"label": "Puerto Octay"
+},
+"dalcahue": {
+"lat": -42.37955,
+"lng": -73.6473,
+"qid": null,
+"src": "photon",
+"label": "Dalcahue"
+},
+"fuerte-san-antonio-de-ancud": {
+"lat": -41.86257,
+"lng": -73.83049,
+"qid": null,
+"src": "photon",
+"label": "Fuerte de San Antonio"
+},
+"iglesia-de-chonchi": {
+"lat": -42.60361,
+"lng": -74.11954,
+"qid": null,
+"src": "photon",
+"label": "Iglesia de Chanquín"
+},
+"parque-tantauco": {
+"lat": -43.01621,
+"lng": -73.78184,
+"qid": null,
+"src": "photon",
+"label": "Guarda Parque Tantauco"
+},
+"carretera-austral": {
+"lat": -45.48783,
+"lng": -72.04928,
+"qid": null,
+"src": "photon",
+"label": "Carretera Austral"
+},
+"lago-general-carrera": {
+"lat": -46.62269,
+"lng": -72.67453,
+"qid": null,
+"src": "photon",
+"label": "Carrera Tour’s"
+},
+"glaciar-exploradores": {
+"lat": -46.6225,
+"lng": -72.67815,
+"qid": null,
+"src": "photon",
+"label": "Exploradores"
+},
+"patagonia-national-park": {
+"lat": -47.11756,
+"lng": -72.48675,
+"qid": null,
+"src": "photon",
+"label": "Centro de visitantes del Parque Nacional Patagonia"
+},
+"caleta-tortel": {
+"lat": -47.80368,
+"lng": -73.53746,
+"qid": null,
+"src": "photon",
+"label": "Caleta Tortel"
+},
+"confluencia-baker-nef": {
+"lat": -47.12082,
+"lng": -72.77543,
+"qid": null,
+"src": "photon",
+"label": "Confluencia Ríos Baker y Neff"
+},
+"puyuhuapi": {
+"lat": -44.32521,
+"lng": -72.55843,
+"qid": null,
+"src": "photon",
+"label": "Puyuhuapi"
+},
+"termas-de-puyuhuapi": {
+"lat": -27.35212,
+"lng": -70.34787,
+"qid": null,
+"src": "photon",
+"label": "Termas de Puyuhuapi"
+},
+"reserva-nacional-coyhaique": {
+"lat": -45.52383,
+"lng": -72.0132,
+"qid": null,
+"src": "photon",
+"label": "Reserva Nacional Coyhaique"
+},
+"puerto-rio-tranquilo": {
+"lat": -46.62397,
+"lng": -72.67658,
+"qid": null,
+"src": "photon",
+"label": "Plaza Puerto Río Tranquilo"
+},
+"villa-ohiggins": {
+"lat": -48.46848,
+"lng": -72.55925,
+"qid": null,
+"src": "photon",
+"label": "Villa O'Higgins"
+},
+"glaciar-ohiggins": {
+"lat": -48.483,
+"lng": -72.53203,
+"qid": null,
+"src": "photon",
+"label": "Glaciar Submarino"
+},
+"cuernos-del-paine": {
+"lat": -51.23387,
+"lng": -72.90695,
+"qid": null,
+"src": "photon",
+"label": "Mirador Cuernos Del Paine"
+},
+"w-trek": {
+"lat": -51.27638,
+"lng": -72.96436,
+"qid": null,
+"src": "photon",
+"label": "William's Lookout"
+},
+"puerto-natales": {
+"lat": -51.7262,
+"lng": -72.506,
+"qid": null,
+"src": "photon",
+"label": "Puerto Natales"
+},
+"balmaceda-and-serrano-glaciers": {
+"lat": -51.41632,
+"lng": -73.11,
+"qid": null,
+"src": "photon",
+"label": "Serrano Glacier"
+},
+"strait-of-magellan": {
+"lat": -53.16267,
+"lng": -70.90806,
+"qid": null,
+"src": "photon",
+"label": "Statue of Ferdinand Magellan"
+},
+"porvenir": {
+"lat": -53.29567,
+"lng": -70.36874,
+"qid": null,
+"src": "photon",
+"label": "Porvenir"
+},
+"karukinka-natural-park": {
+"lat": -54.13856,
+"lng": -68.7048,
+"qid": null,
+"src": "photon",
+"label": "Karukinka Park"
+},
+"parque-pinguino-rey": {
+"lat": -53.51111,
+"lng": -69.19032,
+"qid": null,
+"src": "photon",
+"label": "Reserva Natural Pingüino Rey"
+},
+"puerto-williams": {
+"lat": -54.93577,
+"lng": -67.60625,
+"qid": null,
+"src": "photon",
+"label": "Puerto Williams"
+},
+"glacier-alley-beagle-channel": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"laguna-amarga": {
+"lat": -50.97539,
+"lng": -72.74672,
+"qid": null,
+"src": "photon",
+"label": "Laguna Amarga"
+},
+"puerto-bories": {
+"lat": -51.68995,
+"lng": -72.53637,
+"qid": null,
+"src": "photon",
+"label": "Puerto Bories"
+},
+"dientes-de-navarino": {
+"lat": -54.93706,
+"lng": -67.60318,
+"qid": null,
+"src": "photon",
+"label": "Hostel Dientes de Navarino"
+},
+"museo-antropologico-martin-gusinde": {
+"lat": -54.93565,
+"lng": -67.61474,
+"qid": null,
+"src": "photon",
+"label": "Museo Territorial Yagan Usi  \"Martín González Calderón\""
+},
+"hanga-roa": {
+"lat": -27.14812,
+"lng": -109.42734,
+"qid": null,
+"src": "photon",
+"label": "Hanga Roa"
+},
+"tapati-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"te-pito-kura": {
+"lat": -27.08513,
+"lng": -109.30202,
+"qid": null,
+"src": "photon",
+"label": "Te Pito Kura"
+},
+"ana-kai-tangata": {
+"lat": -27.16103,
+"lng": -109.44181,
+"qid": null,
+"src": "photon",
+"label": "Ana Kai Taŋata"
+},
+"museo-antropologico-padre-sebastian-englert": {
+"lat": -27.13744,
+"lng": -109.42409,
+"qid": null,
+"src": "photon",
+"label": "Father Sebastian Englert Anthropological Museum"
+}
+}

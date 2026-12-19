@@ -83,6 +83,18 @@
   "to_insert": 199,
   "pinned": 199
  },
+ "CL": {
+  "country": "Chile",
+  "folder": "chile",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 335,
+  "to_draw": 318,
+  "stampable_today": 81,
+  "to_promote": 52,
+  "to_insert": 185,
+  "pinned": 180
+ },
  "CO": {
   "country": "Colombia",
   "folder": "colombia",
@@ -298,6 +310,18 @@
   "to_promote": 111,
   "to_insert": 174,
   "pinned": 174
+ },
+ "LK": {
+  "country": "Sri Lanka",
+  "folder": "sri-lanka",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 240,
+  "to_draw": 232,
+  "stampable_today": 48,
+  "to_promote": 73,
+  "to_insert": 111,
+  "pinned": 0
  },
  "MA": {
   "country": "Morocco",
