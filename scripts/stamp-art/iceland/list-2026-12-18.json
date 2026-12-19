@@ -102,7 +102,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 5,
-   "file": "sky-lagoon.png"
+   "file": "sky-lagoon.png",
+   "lat": 64.11647,
+   "lng": -21.94644,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Laugavegur shopping street",
@@ -292,7 +296,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 16,
-   "file": "esja.png"
+   "file": "esja.png",
+   "lat": 64.24501,
+   "lng": -21.65686,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bessastaðir",
@@ -307,7 +315,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "bessastadir.png"
+   "file": "bessastadir.png",
+   "lat": 64.10608,
+   "lng": -21.99505,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Höfði House",
@@ -322,7 +334,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 18,
-   "file": "hofdi-house.png"
+   "file": "hofdi-house.png",
+   "lat": 64.14652,
+   "lng": -21.90636,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Austurvöllur",
@@ -373,7 +389,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "whales-of-iceland.png"
+   "file": "whales-of-iceland.png",
+   "lat": 64.15571,
+   "lng": -21.94884,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Alþingi (Parliament House)",
@@ -519,7 +539,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 29,
-   "file": "reykjavik-maritime-museum.png"
+   "file": "reykjavik-maritime-museum.png",
+   "lat": 64.15331,
+   "lng": -21.94858,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Reykjavík Botanical Gardens",
@@ -735,7 +759,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "diamond-beach.png"
+   "file": "diamond-beach.png",
+   "lat": 64.04314,
+   "lng": -16.17825,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vatnajökull National Park",
@@ -816,7 +844,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 46,
-   "file": "kerid-crater.png"
+   "file": "kerid-crater.png",
+   "lat": 64.04179,
+   "lng": -20.88648,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Friðheimar Tomato Farm",
@@ -846,7 +878,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 48,
-   "file": "secret-lagoon-fludir.png"
+   "file": "secret-lagoon-fludir.png",
+   "lat": 64.13719,
+   "lng": -20.30902,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Laugarvatn Fontana Geothermal Baths",
@@ -861,7 +897,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 49,
-   "file": "laugarvatn-fontana-geothermal-baths.png"
+   "file": "laugarvatn-fontana-geothermal-baths.png",
+   "lat": 64.2146,
+   "lng": -20.73021,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Skálholt Cathedral",
@@ -876,7 +916,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "skalholt-cathedral.png"
+   "file": "skalholt-cathedral.png",
+   "lat": 64.12531,
+   "lng": -20.52414,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Brúarfoss",
@@ -891,7 +935,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "bruarfoss.png"
+   "file": "bruarfoss.png",
+   "lat": 64.26424,
+   "lng": -20.51587,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Reykjadalur Hot River hike & soak",
@@ -923,7 +971,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "raufarholshellir-lava-tunnel.png"
+   "file": "raufarholshellir-lava-tunnel.png",
+   "lat": 63.93992,
+   "lng": -21.39633,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Háifoss",
@@ -956,7 +1008,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "hekla.png"
+   "file": "hekla.png",
+   "lat": 63.9927,
+   "lng": -19.66582,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Landmannalaugar",
@@ -1005,7 +1061,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "thorsmork.png"
+   "file": "thorsmork.png",
+   "lat": 63.69199,
+   "lng": -19.50178,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eyjafjallajökull",
@@ -1020,7 +1080,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 59,
-   "file": "eyjafjallajokull.png"
+   "file": "eyjafjallajokull.png",
+   "lat": 63.54307,
+   "lng": -19.66773,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gljúfrabúi",
@@ -1035,7 +1099,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "gljufrabui.png"
+   "file": "gljufrabui.png",
+   "lat": 66.06185,
+   "lng": -21.78594,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Skógar Folk Museum",
@@ -1122,7 +1190,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "dyrholaey.png"
+   "file": "dyrholaey.png",
+   "lat": 63.40225,
+   "lng": -19.13055,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Víkurkirkja (Vík church)",
@@ -1137,7 +1209,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "vikurkirkja.png"
+   "file": "vikurkirkja.png",
+   "lat": 63.42053,
+   "lng": -19.00293,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fjaðrárgljúfur",
@@ -1170,7 +1246,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "eldhraun-lava-field.png"
+   "file": "eldhraun-lava-field.png",
+   "lat": 63.6864,
+   "lng": -18.13198,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lakagígar (Laki craters)",
@@ -1274,7 +1354,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "fjallsarlon-glacier-lagoon.png"
+   "file": "fjallsarlon-glacier-lagoon.png",
+   "lat": 63.90005,
+   "lng": -16.60809,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vestrahorn, Stokksnes",
@@ -1289,7 +1373,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "vestrahorn-stokksnes.png"
+   "file": "vestrahorn-stokksnes.png",
+   "lat": 64.25507,
+   "lng": -14.99405,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Heimaey",
@@ -1304,7 +1392,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "heimaey.png"
+   "file": "heimaey.png",
+   "lat": 63.4422,
+   "lng": -20.2711,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eldfell Volcano",
@@ -1319,7 +1411,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "eldfell-volcano.png"
+   "file": "eldfell-volcano.png",
+   "lat": 64.12898,
+   "lng": -21.91876,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eldheimar",
@@ -1399,7 +1495,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "urridafoss.png"
+   "file": "urridafoss.png",
+   "lat": 63.9249,
+   "lng": -20.67194,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eyrarbakki",
@@ -1414,7 +1514,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "eyrarbakki.png"
+   "file": "eyrarbakki.png",
+   "lat": 63.86301,
+   "lng": -21.14814,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hjálparfoss",
@@ -1447,7 +1551,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "gjain.png"
+   "file": "gjain.png",
+   "lat": 64.14918,
+   "lng": -19.73641,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Þjóðveldisbærinn Commonwealth Farm, Stöng",
@@ -1477,7 +1585,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "caves-of-hella.png"
+   "file": "caves-of-hella.png",
+   "lat": 63.83834,
+   "lng": -20.40731,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Keldur Turf Farm",
@@ -1492,7 +1604,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 88,
-   "file": "keldur-turf-farm.png"
+   "file": "keldur-turf-farm.png",
+   "lat": 63.8217,
+   "lng": -20.07419,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lava Centre",
@@ -1524,7 +1640,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "fimmvorduhals-trail.png"
+   "file": "fimmvorduhals-trail.png",
+   "lat": 63.61084,
+   "lng": -19.43329,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kvernufoss",
@@ -1592,7 +1712,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 94,
-   "file": "kirkjugolf.png"
+   "file": "kirkjugolf.png",
+   "lat": 63.79524,
+   "lng": -18.04617,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Foss á Síðu",
@@ -1607,7 +1731,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 95,
-   "file": "foss-a-sidu.png"
+   "file": "foss-a-sidu.png",
+   "lat": 63.85608,
+   "lng": -17.86945,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lómagnúpur",
@@ -1622,7 +1750,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "lomagnupur.png"
+   "file": "lomagnupur.png",
+   "lat": 63.99278,
+   "lng": -17.52482,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hvannadalshnúkur",
@@ -1637,7 +1769,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "hvannadalshnukur.png"
+   "file": "hvannadalshnukur.png",
+   "lat": 64.01415,
+   "lng": -16.67696,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Múlagljúfur Canyon",
@@ -1669,7 +1805,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "hofn-i-hornafirdi.png"
+   "file": "hofn-i-hornafirdi.png",
+   "lat": 64.25901,
+   "lng": -15.21507,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stórhöfði",
@@ -1702,7 +1842,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "elephant-rock.png"
+   "file": "elephant-rock.png",
+   "lat": 63.4393,
+   "lng": -20.3112,
+   "pin": "wikidata",
+   "qid": "Q21514705"
   },
   {
    "name": "Sæheimar Aquarium (Beluga Whale Sanctuary)",
@@ -1766,7 +1910,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "bridge-between-continents.png"
+   "file": "bridge-between-continents.png",
+   "lat": 63.86822,
+   "lng": -22.67516,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gunnuhver",
@@ -1781,7 +1929,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "gunnuhver.png"
+   "file": "gunnuhver.png",
+   "lat": 63.81944,
+   "lng": -22.68418,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Reykjanesviti Lighthouse",
@@ -1796,7 +1948,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "reykjanesviti-lighthouse.png"
+   "file": "reykjanesviti-lighthouse.png",
+   "lat": 63.81561,
+   "lng": -22.70437,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seltún Geothermal Area, Krýsuvík",
@@ -1811,7 +1967,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "seltun-geothermal-area-krysuvik.png"
+   "file": "seltun-geothermal-area-krysuvik.png",
+   "lat": 63.89546,
+   "lng": -22.05164,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kleifarvatn",
@@ -1826,7 +1986,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "kleifarvatn.png"
+   "file": "kleifarvatn.png",
+   "lat": 63.92993,
+   "lng": -21.99465,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valahnúkamöl",
@@ -1856,7 +2020,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "brimketill.png"
+   "file": "brimketill.png",
+   "lat": 63.81935,
+   "lng": -22.60605,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Viking World",
@@ -1890,7 +2058,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "gardskagaviti.png"
+   "file": "gardskagaviti.png",
+   "lat": 64.08199,
+   "lng": -22.68993,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Icelandic Museum of Rock 'n' Roll",
@@ -1905,7 +2077,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "icelandic-museum-of-rock-n-roll.png"
+   "file": "icelandic-museum-of-rock-n-roll.png",
+   "lat": 63.98987,
+   "lng": -22.55045,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kirkjufell",
@@ -1921,7 +2097,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "kirkjufell.png"
+   "file": "kirkjufell.png",
+   "lat": 64.93995,
+   "lng": -23.30748,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kirkjufellsfoss",
@@ -1936,7 +2116,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "kirkjufellsfoss.png"
+   "file": "kirkjufellsfoss.png",
+   "lat": 64.92616,
+   "lng": -23.31236,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Snæfellsjökull National Park",
@@ -1986,7 +2170,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "djupalonssandur.png"
+   "file": "djupalonssandur.png",
+   "lat": 64.7521,
+   "lng": -23.90322,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lóndrangar",
@@ -2001,7 +2189,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "londrangar.png"
+   "file": "londrangar.png",
+   "lat": 64.73241,
+   "lng": -23.7839,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Búðakirkja (black church at Búðir)",
@@ -2031,7 +2223,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "ytri-tunga-seal-beach.png"
+   "file": "ytri-tunga-seal-beach.png",
+   "lat": 64.80276,
+   "lng": -23.08004,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stykkishólmur",
@@ -2046,7 +2242,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "stykkisholmur.png"
+   "file": "stykkisholmur.png",
+   "lat": 65.07426,
+   "lng": -22.7303,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hraunfossar",
@@ -2097,7 +2297,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "deildartunguhver.png"
+   "file": "deildartunguhver.png",
+   "lat": 64.66363,
+   "lng": -21.41057,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Reykholt and Snorrastofa",
@@ -2112,7 +2316,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "reykholt-and-snorrastofa.png"
+   "file": "reykholt-and-snorrastofa.png",
+   "lat": 64.66471,
+   "lng": -21.29339,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Into the Glacier, Langjökull ice tunnel",
@@ -2127,7 +2335,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "into-the-glacier-langjokull-ice-tunnel.png"
+   "file": "into-the-glacier-langjokull-ice-tunnel.png",
+   "lat": 64.62811,
+   "lng": -20.489,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Víðgelmir Lava Cave",
@@ -2175,7 +2387,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "hvammsvik-hot-springs.png"
+   "file": "hvammsvik-hot-springs.png",
+   "lat": 64.37377,
+   "lng": -21.56387,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gatklettur",
@@ -2224,7 +2440,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "hellnar.png"
+   "file": "hellnar.png",
+   "lat": 64.75091,
+   "lng": -23.64692,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vatnshellir Lava Cave",
@@ -2284,7 +2504,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "bjarnarhofn-shark-museum.png"
+   "file": "bjarnarhofn-shark-museum.png",
+   "lat": 64.99785,
+   "lng": -22.96354,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Flatey",
@@ -2299,7 +2523,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "flatey.png"
+   "file": "flatey.png",
+   "lat": 65.37495,
+   "lng": -22.91566,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Krauma Geothermal Baths",
@@ -2314,7 +2542,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "krauma-geothermal-baths.png"
+   "file": "krauma-geothermal-baths.png",
+   "lat": 64.02045,
+   "lng": -21.39849,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Surtshellir",
@@ -2364,7 +2596,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "grabrok-crater.png"
+   "file": "grabrok-crater.png",
+   "lat": 64.77145,
+   "lng": -21.53124,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eiríksstaðir Viking Longhouse",
@@ -2412,7 +2648,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "latrabjarg.png"
+   "file": "latrabjarg.png",
+   "lat": 65.49071,
+   "lng": -24.49282,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rauðasandur (red sand beach)",
@@ -2427,7 +2667,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "raudasandur.png"
+   "file": "raudasandur.png",
+   "lat": 65.43687,
+   "lng": -23.95557,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ísafjörður",
@@ -2442,7 +2686,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "isafjordur.png"
+   "file": "isafjordur.png",
+   "lat": 66.07269,
+   "lng": -23.11935,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hornstrandir Nature Reserve",
@@ -2472,7 +2720,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "museum-of-icelandic-sorcery-and-witchcraft.png"
+   "file": "museum-of-icelandic-sorcery-and-witchcraft.png",
+   "lat": 65.70654,
+   "lng": -21.66539,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vestfjords Maritime Museum (Westfjords Heritage Museum)",
@@ -2504,7 +2756,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 152,
-   "file": "hornbjarg.png"
+   "file": "hornbjarg.png",
+   "lat": 66.46054,
+   "lng": -22.44181,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Drangsnes Hot Tubs",
@@ -2519,7 +2775,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "drangsnes-hot-tubs.png"
+   "file": "drangsnes-hot-tubs.png",
+   "lat": 65.68819,
+   "lng": -21.44819,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Krossneslaug",
@@ -2534,7 +2794,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "krossneslaug.png"
+   "file": "krossneslaug.png",
+   "lat": 66.05649,
+   "lng": -21.50806,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Djúpavík Herring Factory",
@@ -2549,7 +2813,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "djupavik-herring-factory.png"
+   "file": "djupavik-herring-factory.png",
+   "lat": 65.94423,
+   "lng": -21.55624,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Garðar BA 64 Shipwreck",
@@ -2564,7 +2832,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "gardar-ba-64-shipwreck.png"
+   "file": "gardar-ba-64-shipwreck.png",
+   "lat": 65.51675,
+   "lng": -23.83679,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bolafjall Viewing Platform",
@@ -2609,7 +2881,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "arctic-fox-centre.png"
+   "file": "arctic-fox-centre.png",
+   "lat": 66.0304,
+   "lng": -22.99138,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vigur",
@@ -2624,7 +2900,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "vigur.png"
+   "file": "vigur.png",
+   "lat": 66.05478,
+   "lng": -22.82867,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sea Monster Museum",
@@ -2639,7 +2919,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "sea-monster-museum.png"
+   "file": "sea-monster-museum.png",
+   "lat": 65.68647,
+   "lng": -23.59721,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dettifoss",
@@ -2673,7 +2957,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 163,
-   "file": "hvitserkur.png"
+   "file": "hvitserkur.png",
+   "lat": 65.52262,
+   "lng": -20.64981,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kolugljúfur Canyon and Kolufossar",
@@ -2735,7 +3023,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "hveravellir.png"
+   "file": "hveravellir.png",
+   "lat": 64.75598,
+   "lng": -19.99753,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Akureyrarkirkja",
@@ -2788,7 +3080,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 170,
-   "file": "forest-lagoon.png"
+   "file": "forest-lagoon.png",
+   "lat": 65.66992,
+   "lng": -18.0418,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Goðafoss",
@@ -2822,7 +3118,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 172,
-   "file": "grimsey-arctic-circle.png"
+   "file": "grimsey-arctic-circle.png",
+   "lat": 66.55967,
+   "lng": -18.01111,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Herring Era Museum",
@@ -3064,7 +3364,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 186,
-   "file": "hljodaklettar.png"
+   "file": "hljodaklettar.png",
+   "lat": 65.94441,
+   "lng": -16.53302,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Askja",
@@ -3098,7 +3402,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "arctic-henge.png"
+   "file": "arctic-henge.png",
+   "lat": 66.4622,
+   "lng": -15.96233,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Borgarvirki",
@@ -3113,7 +3421,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "borgarvirki.png"
+   "file": "borgarvirki.png",
+   "lat": 65.4748,
+   "lng": -20.59661,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Icelandic Seal Center",
@@ -3128,7 +3440,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 190,
-   "file": "icelandic-seal-center.png"
+   "file": "icelandic-seal-center.png",
+   "lat": 65.39535,
+   "lng": -20.94777,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hólar í Hjaltadal",
@@ -3269,7 +3585,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "laufas-turf-houses.png"
+   "file": "laufas-turf-houses.png",
+   "lat": 63.52432,
+   "lng": -19.5543,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bjórböðin Beer Spa",
@@ -3284,7 +3604,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "bjorbodin-beer-spa.png"
+   "file": "bjorbodin-beer-spa.png",
+   "lat": 65.94502,
+   "lng": -18.36258,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hrísey",
@@ -3299,7 +3623,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "hrisey.png"
+   "file": "hrisey.png",
+   "lat": 66.00336,
+   "lng": -18.38474,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dalvík",
@@ -3314,7 +3642,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 201,
-   "file": "dalvik.png"
+   "file": "dalvik.png",
+   "lat": 65.97109,
+   "lng": -18.53044,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Víti crater at Krafla",
@@ -3344,7 +3676,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "leirhnjukur.png"
+   "file": "leirhnjukur.png",
+   "lat": 65.72127,
+   "lng": -16.79354,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Höfði peninsula, Mývatn",
@@ -3359,7 +3695,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "hofdi-peninsula-myvatn.png"
+   "file": "hofdi-peninsula-myvatn.png",
+   "lat": 63.8691,
+   "lng": -22.22272,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Húsavíkurkirkja",
@@ -3500,7 +3840,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "lagarfljot.png"
+   "file": "lagarfljot.png",
+   "lat": 65.16962,
+   "lng": -14.63331,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hallormsstaðaskógur",
@@ -3534,7 +3878,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "vok-baths.png"
+   "file": "vok-baths.png",
+   "lat": 65.30307,
+   "lng": -14.44748,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hafnarhólmi puffin colony",
@@ -3549,7 +3897,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "hafnarholmi-puffin-colony.png"
+   "file": "hafnarholmi-puffin-colony.png",
+   "lat": 65.54264,
+   "lng": -13.75676,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stórurð",
@@ -3564,7 +3916,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 216,
-   "file": "storurd.png"
+   "file": "storurd.png",
+   "lat": 65.51202,
+   "lng": -13.97877,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eggin í Gleðivík (The Eggs of Merry Bay)",
@@ -3594,7 +3950,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "petras-stone-collection.png"
+   "file": "petras-stone-collection.png",
+   "lat": 64.83572,
+   "lng": -13.88052,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Litlanesfoss",
@@ -3609,7 +3969,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 219,
-   "file": "litlanesfoss.png"
+   "file": "litlanesfoss.png",
+   "lat": 65.08364,
+   "lng": -14.8831,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Álfaborg",
@@ -3624,7 +3988,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "alfaborg.png"
+   "file": "alfaborg.png",
+   "lat": 65.54338,
+   "lng": -13.78797,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dyrfjöll",
@@ -3639,7 +4007,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 221,
-   "file": "dyrfjoll.png"
+   "file": "dyrfjoll.png",
+   "lat": 65.54338,
+   "lng": -13.78797,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Búlandstindur",
@@ -3654,7 +4026,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 222,
-   "file": "bulandstindur.png"
+   "file": "bulandstindur.png",
+   "lat": 64.69491,
+   "lng": -14.41595,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Papey",
@@ -3669,7 +4045,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "papey.png"
+   "file": "papey.png",
+   "lat": 64.59185,
+   "lng": -14.17043,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "French Museum, Fáskrúðsfjörður",
@@ -3684,7 +4064,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 224,
-   "file": "french-museum-faskrudsfjordur.png"
+   "file": "french-museum-faskrudsfjordur.png",
+   "lat": 64.92649,
+   "lng": -14.0007,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Skriðuklaustur",
@@ -3699,7 +4083,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "skriduklaustur.png"
+   "file": "skriduklaustur.png",
+   "lat": 65.04061,
+   "lng": -14.95227,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Laugarfell Hot Pools",
@@ -3714,7 +4102,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "laugarfell-hot-pools.png"
+   "file": "laugarfell-hot-pools.png",
+   "lat": 64.88536,
+   "lng": -15.35216,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Snæfell",

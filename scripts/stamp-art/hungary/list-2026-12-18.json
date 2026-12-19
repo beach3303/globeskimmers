@@ -316,7 +316,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "danube-evening-cruise.png"
+   "file": "danube-evening-cruise.png",
+   "lat": 47.496,
+   "lng": 19.048,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "House of Terror Museum",
@@ -521,7 +525,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 28,
-   "file": "dunakorzo.png"
+   "file": "dunakorzo.png",
+   "lat": 47.495,
+   "lng": 19.049,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hospital in the Rock Nuclear Bunker Museum",
@@ -761,7 +769,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "budapest-christmas-fair-and-winter-festival.png"
+   "file": "budapest-christmas-fair-and-winter-festival.png",
+   "lat": 47.497,
+   "lng": 19.051,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Király Baths",
@@ -1685,7 +1697,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "debrecen-flower-carnival.png"
+   "file": "debrecen-flower-carnival.png",
+   "lat": 47.532,
+   "lng": 21.626,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Nyíregyházi Zoo (Sóstó Zoo)",
@@ -2089,7 +2105,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "mezokovesd.png"
+   "file": "mezokovesd.png",
+   "lat": 47.813,
+   "lng": 20.575,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Déri Museum",
@@ -2156,7 +2176,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "mariapocs.png"
+   "file": "mariapocs.png",
+   "lat": 47.88,
+   "lng": 22.026,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Szatmárcseke Cemetery (boat-shaped grave markers)",
@@ -2171,7 +2195,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "szatmarcseke-cemetery.png"
+   "file": "szatmarcseke-cemetery.png",
+   "lat": 48.082,
+   "lng": 22.63,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lake Tisza Ecocentre",
@@ -2355,7 +2383,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "badacsony.png"
+   "file": "badacsony.png",
+   "lat": 46.8,
+   "lng": 17.495,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Szigliget (castle ruins)",
@@ -2480,7 +2512,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "siofok.png"
+   "file": "siofok.png",
+   "lat": 46.906,
+   "lng": 18.05,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Győr Baroque Old Town",
@@ -2495,7 +2531,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "gyor-baroque-old-town.png"
+   "file": "gyor-baroque-old-town.png",
+   "lat": 47.688,
+   "lng": 17.635,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Firewatch Tower (Sopron Old Town)",
@@ -2582,7 +2622,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "szombathely.png"
+   "file": "szombathely.png",
+   "lat": 47.23,
+   "lng": 16.622,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ják (Benedictine abbey church)",
@@ -3022,7 +3066,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "balatonboglar-spherical-lookout.png"
+   "file": "balatonboglar-spherical-lookout.png",
+   "lat": 46.776,
+   "lng": 17.645,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Balaton Sound Festival",
@@ -3449,7 +3497,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "szeged-open-air-festival.png"
+   "file": "szeged-open-air-festival.png",
+   "lat": 46.249,
+   "lng": 20.149,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ópusztaszer (National Heritage Park)",
@@ -3537,7 +3589,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "bugac.png"
+   "file": "bugac.png",
+   "lat": 46.64,
+   "lng": 19.64,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hajdúszoboszló (Hungarospa baths)",

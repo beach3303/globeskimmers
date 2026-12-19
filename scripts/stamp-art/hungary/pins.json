@@ -7,9 +7,9 @@
 "label": "Budapest, including the Banks of the Danube, the Buda Castle"
 },
 "danube-evening-cruise": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.496,
+"lng": 19.048,
+"src": "hand"
 },
 "szimpla-kert": {
 "lat": 47.49693,
@@ -40,9 +40,9 @@
 "label": "Castle Hill Funicular"
 },
 "dunakorzo": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.495,
+"lng": 19.049,
+"src": "hand"
 },
 "house-of-music-hungary": {
 "lat": 47.51315,
@@ -59,9 +59,9 @@
 "label": "Memorial of Jewish Life in Budapest"
 },
 "budapest-christmas-fair-and-winter-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.497,
+"lng": 19.051,
+"src": "hand"
 },
 "veli-bej-bath": {
 "lat": 47.50225,
@@ -113,9 +113,9 @@
 "label": "Lillafüred"
 },
 "debrecen-flower-carnival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.532,
+"lng": 21.626,
+"src": "hand"
 },
 "lake-tisza": {
 "lat": 47.61906,
@@ -174,19 +174,19 @@
 "label": "Rákóczi"
 },
 "mezokovesd": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.813,
+"lng": 20.575,
+"src": "hand"
 },
 "mariapocs": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.88,
+"lng": 22.026,
+"src": "hand"
 },
 "szatmarcseke-cemetery": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.082,
+"lng": 22.63,
+"src": "hand"
 },
 "lake-tisza-ecocentre": {
 "lat": 47.58165,
@@ -203,9 +203,9 @@
 "label": "Tagore sétány"
 },
 "badacsony": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 46.8,
+"lng": 17.495,
+"src": "hand"
 },
 "veszprem-castle-district": {
 "lat": 47.09516,
@@ -215,9 +215,9 @@
 "label": "Ernő, The guardian of the castle of Veszprém"
 },
 "siofok": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 46.906,
+"lng": 18.05,
+"src": "hand"
 },
 "esterhazy-palace-fertod": {
 "lat": 47.62101,
@@ -337,5 +337,30 @@
 "qid": null,
 "src": "photon",
 "label": "Munkácsy Mihály Múzeum"
+},
+"gyor-baroque-old-town": {
+"lat": 47.688,
+"lng": 17.635,
+"src": "hand"
+},
+"szombathely": {
+"lat": 47.23,
+"lng": 16.622,
+"src": "hand"
+},
+"balatonboglar-spherical-lookout": {
+"lat": 46.776,
+"lng": 17.645,
+"src": "hand"
+},
+"szeged-open-air-festival": {
+"lat": 46.249,
+"lng": 20.149,
+"src": "hand"
+},
+"bugac": {
+"lat": 46.64,
+"lng": 19.64,
+"src": "hand"
 }
 }

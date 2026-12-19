@@ -1,0 +1,748 @@
+{
+"sky-lagoon": {
+"lat": 64.11647,
+"lng": -21.94644,
+"qid": null,
+"src": "photon",
+"label": "Sky Lagoon"
+},
+"laugavegur-shopping-street": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"reykjavik-old-harbour": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"arbaer-open-air-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"esja": {
+"lat": 64.24501,
+"lng": -21.65686,
+"qid": null,
+"src": "photon",
+"label": "Esja"
+},
+"bessastadir": {
+"lat": 64.10608,
+"lng": -21.99505,
+"qid": null,
+"src": "photon",
+"label": "Bessastaðir"
+},
+"hofdi-house": {
+"lat": 64.14652,
+"lng": -21.90636,
+"qid": null,
+"src": "photon",
+"label": "Hofdi house"
+},
+"whales-of-iceland": {
+"lat": 64.15571,
+"lng": -21.94884,
+"qid": null,
+"src": "photon",
+"label": "Whales of Iceland"
+},
+"reykjavik-maritime-museum": {
+"lat": 64.15331,
+"lng": -21.94858,
+"qid": null,
+"src": "photon",
+"label": "Reykjavík Maritime Museum"
+},
+"diamond-beach": {
+"lat": 64.04314,
+"lng": -16.17825,
+"qid": null,
+"src": "photon",
+"label": "Diamond Beach"
+},
+"silfra-fissure": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"almannagja-gorge": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kerid-crater": {
+"lat": 64.04179,
+"lng": -20.88648,
+"qid": null,
+"src": "photon",
+"label": "Kerið Crater"
+},
+"fridheimar-tomato-farm": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"secret-lagoon-fludir": {
+"lat": 64.13719,
+"lng": -20.30902,
+"qid": null,
+"src": "photon",
+"label": "Secret Lagoon"
+},
+"laugarvatn-fontana-geothermal-baths": {
+"lat": 64.2146,
+"lng": -20.73021,
+"qid": null,
+"src": "photon",
+"label": "Laugarvatn Fontana Geothermal Baths"
+},
+"skalholt-cathedral": {
+"lat": 64.12531,
+"lng": -20.52414,
+"qid": null,
+"src": "photon",
+"label": "Skálholt Cathedral"
+},
+"bruarfoss": {
+"lat": 64.26424,
+"lng": -20.51587,
+"qid": null,
+"src": "photon",
+"label": "Bruarfoss Waterfall"
+},
+"raufarholshellir-lava-tunnel": {
+"lat": 63.93992,
+"lng": -21.39633,
+"qid": null,
+"src": "photon",
+"label": "The Lava Tunnel"
+},
+"hekla": {
+"lat": 63.9927,
+"lng": -19.66582,
+"qid": null,
+"src": "photon",
+"label": "Hekla"
+},
+"laugavegur-trail": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"thorsmork": {
+"lat": 63.69199,
+"lng": -19.50178,
+"qid": null,
+"src": "photon",
+"label": "Þórsmörk"
+},
+"eyjafjallajokull": {
+"lat": 63.54307,
+"lng": -19.66773,
+"qid": null,
+"src": "photon",
+"label": "Eyjafjallajökull Viewpoint"
+},
+"gljufrabui": {
+"lat": 66.06185,
+"lng": -21.78594,
+"qid": null,
+"src": "photon",
+"label": "Gljúfrabúi"
+},
+"dyrholaey": {
+"lat": 63.40225,
+"lng": -19.13055,
+"qid": null,
+"src": "photon",
+"label": "Dyrhólaey Lighthouse"
+},
+"vikurkirkja": {
+"lat": 63.42053,
+"lng": -19.00293,
+"qid": null,
+"src": "photon",
+"label": "Víkurkirkja"
+},
+"eldhraun-lava-field": {
+"lat": 63.6864,
+"lng": -18.13198,
+"qid": null,
+"src": "photon",
+"label": "Eldhraun lava field"
+},
+"vatnajokull-crystal-ice-cave": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"fjallsarlon-glacier-lagoon": {
+"lat": 63.90005,
+"lng": -16.60809,
+"qid": null,
+"src": "photon",
+"label": "Fosshotel Glacier Lagoon"
+},
+"vestrahorn-stokksnes": {
+"lat": 64.25507,
+"lng": -14.99405,
+"qid": null,
+"src": "photon",
+"label": "Vestrahorn"
+},
+"heimaey": {
+"lat": 63.4422,
+"lng": -20.2711,
+"qid": null,
+"src": "photon",
+"label": "Gallery Heimaey"
+},
+"eldfell-volcano": {
+"lat": 64.12898,
+"lng": -21.91876,
+"qid": null,
+"src": "photon",
+"label": "Volcano Exhibition"
+},
+"kerlingarfjoll": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hrunalaug-hot-spring": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"urridafoss": {
+"lat": 63.9249,
+"lng": -20.67194,
+"qid": null,
+"src": "photon",
+"label": "Urriðafoss"
+},
+"eyrarbakki": {
+"lat": 63.86301,
+"lng": -21.14814,
+"qid": null,
+"src": "photon",
+"label": "Eyrarbakki"
+},
+"gjain": {
+"lat": 64.14918,
+"lng": -19.73641,
+"qid": null,
+"src": "photon",
+"label": "Gjáin í Þjórsárdal"
+},
+"thjodveldisbaerinn-commonwealth-farm-stong": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"caves-of-hella": {
+"lat": 63.83834,
+"lng": -20.40731,
+"qid": null,
+"src": "photon",
+"label": "Caves of Hella"
+},
+"keldur-turf-farm": {
+"lat": 63.8217,
+"lng": -20.07419,
+"qid": null,
+"src": "photon",
+"label": "Keldur Turf House"
+},
+"fimmvorduhals-trail": {
+"lat": 63.61084,
+"lng": -19.43329,
+"qid": null,
+"src": "photon",
+"label": "Fimmvörðuháls Trail"
+},
+"kirkjugolf": {
+"lat": 63.79524,
+"lng": -18.04617,
+"qid": null,
+"src": "photon",
+"label": "Kirkjugólf"
+},
+"foss-a-sidu": {
+"lat": 63.85608,
+"lng": -17.86945,
+"qid": null,
+"src": "photon",
+"label": "Foss á Síðu"
+},
+"lomagnupur": {
+"lat": 63.99278,
+"lng": -17.52482,
+"qid": null,
+"src": "photon",
+"label": "Lómagnúpur"
+},
+"hvannadalshnukur": {
+"lat": 64.01415,
+"lng": -16.67696,
+"qid": null,
+"src": "photon",
+"label": "Hvannadalshnúkur"
+},
+"hofn-i-hornafirdi": {
+"lat": 64.25901,
+"lng": -15.21507,
+"qid": null,
+"src": "photon",
+"label": "Heilsugæslan Höfn í Hornafirði"
+},
+"elephant-rock": {
+"lat": 63.4393,
+"lng": -20.3112,
+"qid": "Q21514705",
+"src": "wikidata",
+"label": "Elephant Rock, Heimaey"
+},
+"saeheimar-aquarium": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bridge-between-continents": {
+"lat": 63.86822,
+"lng": -22.67516,
+"qid": null,
+"src": "photon",
+"label": "Europe – Bridge between continents"
+},
+"gunnuhver": {
+"lat": 63.81944,
+"lng": -22.68418,
+"qid": null,
+"src": "photon",
+"label": "Gunnuhver - fumarole"
+},
+"reykjanesviti-lighthouse": {
+"lat": 63.81561,
+"lng": -22.70437,
+"qid": null,
+"src": "photon",
+"label": "Reykjanesviti"
+},
+"seltun-geothermal-area-krysuvik": {
+"lat": 63.89546,
+"lng": -22.05164,
+"qid": null,
+"src": "photon",
+"label": "Seltún Geothermal Area"
+},
+"kleifarvatn": {
+"lat": 63.92993,
+"lng": -21.99465,
+"qid": null,
+"src": "photon",
+"label": "Lake Kleifarvatn Car Park"
+},
+"brimketill": {
+"lat": 63.81935,
+"lng": -22.60605,
+"qid": null,
+"src": "photon",
+"label": "Brimketill"
+},
+"gardskagaviti": {
+"lat": 64.08199,
+"lng": -22.68993,
+"qid": null,
+"src": "photon",
+"label": "Garðskagaviti"
+},
+"icelandic-museum-of-rock-n-roll": {
+"lat": 63.98987,
+"lng": -22.55045,
+"qid": null,
+"src": "photon",
+"label": "Icelandic Museum of Rock 'n' Roll"
+},
+"kirkjufell": {
+"lat": 64.93995,
+"lng": -23.30748,
+"qid": null,
+"src": "photon",
+"label": "Kirkjufell"
+},
+"kirkjufellsfoss": {
+"lat": 64.92616,
+"lng": -23.31236,
+"qid": null,
+"src": "photon",
+"label": "Kirkjufellsfoss"
+},
+"djupalonssandur": {
+"lat": 64.7521,
+"lng": -23.90322,
+"qid": null,
+"src": "photon",
+"label": "Djúpalónssandur"
+},
+"londrangar": {
+"lat": 64.73241,
+"lng": -23.7839,
+"qid": null,
+"src": "photon",
+"label": "Lóndrangar"
+},
+"ytri-tunga-seal-beach": {
+"lat": 64.80276,
+"lng": -23.08004,
+"qid": null,
+"src": "photon",
+"label": "Ytri Tunga"
+},
+"stykkisholmur": {
+"lat": 65.07426,
+"lng": -22.7303,
+"qid": null,
+"src": "photon",
+"label": "Stykkishólmur"
+},
+"deildartunguhver": {
+"lat": 64.66363,
+"lng": -21.41057,
+"qid": null,
+"src": "photon",
+"label": "Deildartunguhver"
+},
+"reykholt-and-snorrastofa": {
+"lat": 64.66471,
+"lng": -21.29339,
+"qid": null,
+"src": "photon",
+"label": "Snorrastofa"
+},
+"into-the-glacier-langjokull-ice-tunnel": {
+"lat": 64.62811,
+"lng": -20.489,
+"qid": null,
+"src": "photon",
+"label": "Into the Glacier"
+},
+"hvammsvik-hot-springs": {
+"lat": 64.37377,
+"lng": -21.56387,
+"qid": null,
+"src": "photon",
+"label": "Hvammsvík Hot Springs"
+},
+"hellnar": {
+"lat": 64.75091,
+"lng": -23.64692,
+"qid": null,
+"src": "photon",
+"label": "Hellnar"
+},
+"bjarnarhofn-shark-museum": {
+"lat": 64.99785,
+"lng": -22.96354,
+"qid": null,
+"src": "photon",
+"label": "Bjarnarhöfn Museum"
+},
+"flatey": {
+"lat": 65.37495,
+"lng": -22.91566,
+"qid": null,
+"src": "photon",
+"label": "Flatey"
+},
+"krauma-geothermal-baths": {
+"lat": 64.02045,
+"lng": -21.39849,
+"qid": null,
+"src": "photon",
+"label": "Geothermal Mud Baths in Hveradalir"
+},
+"grabrok-crater": {
+"lat": 64.77145,
+"lng": -21.53124,
+"qid": null,
+"src": "photon",
+"label": "Grábrók"
+},
+"latrabjarg": {
+"lat": 65.49071,
+"lng": -24.49282,
+"qid": null,
+"src": "photon",
+"label": "Látrabjarg"
+},
+"raudasandur": {
+"lat": 65.43687,
+"lng": -23.95557,
+"qid": null,
+"src": "photon",
+"label": "Rauðasandur Beach Viewpoint"
+},
+"isafjordur": {
+"lat": 66.07269,
+"lng": -23.11935,
+"qid": null,
+"src": "photon",
+"label": "Ísafjörður"
+},
+"museum-of-icelandic-sorcery-and-witchcraft": {
+"lat": 65.70654,
+"lng": -21.66539,
+"qid": null,
+"src": "photon",
+"label": "Museum of Sorcery and Witchcraft"
+},
+"hornbjarg": {
+"lat": 66.46054,
+"lng": -22.44181,
+"qid": null,
+"src": "photon",
+"label": "Hornbjarg"
+},
+"drangsnes-hot-tubs": {
+"lat": 65.68819,
+"lng": -21.44819,
+"qid": null,
+"src": "photon",
+"label": "Drangsnes Hot Pots"
+},
+"krossneslaug": {
+"lat": 66.05649,
+"lng": -21.50806,
+"qid": null,
+"src": "photon",
+"label": "Krossneslaug"
+},
+"djupavik-herring-factory": {
+"lat": 65.94423,
+"lng": -21.55624,
+"qid": null,
+"src": "photon",
+"label": "Old Herring Factory"
+},
+"gardar-ba-64-shipwreck": {
+"lat": 65.51675,
+"lng": -23.83679,
+"qid": null,
+"src": "photon",
+"label": "Garðar BA 64"
+},
+"arctic-fox-centre": {
+"lat": 66.0304,
+"lng": -22.99138,
+"qid": null,
+"src": "photon",
+"label": "Arctic Fox Centre"
+},
+"vigur": {
+"lat": 66.05478,
+"lng": -22.82867,
+"qid": null,
+"src": "photon",
+"label": "Vigur"
+},
+"sea-monster-museum": {
+"lat": 65.68647,
+"lng": -23.59721,
+"qid": null,
+"src": "photon",
+"label": "Sea Monster Museum"
+},
+"hvitserkur": {
+"lat": 65.52262,
+"lng": -20.64981,
+"qid": null,
+"src": "photon",
+"label": "Hvítserkur"
+},
+"hveravellir": {
+"lat": 64.75598,
+"lng": -19.99753,
+"qid": null,
+"src": "photon",
+"label": "Hveravellir"
+},
+"forest-lagoon": {
+"lat": 65.66992,
+"lng": -18.0418,
+"qid": null,
+"src": "photon",
+"label": "Forest Lagoon"
+},
+"grimsey-arctic-circle": {
+"lat": 66.55967,
+"lng": -18.01111,
+"qid": null,
+"src": "photon",
+"label": "Orbis et Globus"
+},
+"hljodaklettar": {
+"lat": 65.94441,
+"lng": -16.53302,
+"qid": null,
+"src": "photon",
+"label": "Hljodaklettar"
+},
+"arctic-henge": {
+"lat": 66.4622,
+"lng": -15.96233,
+"qid": null,
+"src": "photon",
+"label": "The Arctic Henge"
+},
+"borgarvirki": {
+"lat": 65.4748,
+"lng": -20.59661,
+"qid": null,
+"src": "photon",
+"label": "Borgarvirki"
+},
+"icelandic-seal-center": {
+"lat": 65.39535,
+"lng": -20.94777,
+"qid": null,
+"src": "photon",
+"label": "Seal Center"
+},
+"laufas-turf-houses": {
+"lat": 63.52432,
+"lng": -19.5543,
+"qid": null,
+"src": "photon",
+"label": "Turf Houses"
+},
+"bjorbodin-beer-spa": {
+"lat": 65.94502,
+"lng": -18.36258,
+"qid": null,
+"src": "photon",
+"label": "Bjorbodin Beer Spa"
+},
+"hrisey": {
+"lat": 66.00336,
+"lng": -18.38474,
+"qid": null,
+"src": "photon",
+"label": "Hrísey"
+},
+"dalvik": {
+"lat": 65.97109,
+"lng": -18.53044,
+"qid": null,
+"src": "photon",
+"label": "Dalvík"
+},
+"leirhnjukur": {
+"lat": 65.72127,
+"lng": -16.79354,
+"qid": null,
+"src": "photon",
+"label": "Leirhnjúkur"
+},
+"hofdi-peninsula-myvatn": {
+"lat": 63.8691,
+"lng": -22.22272,
+"qid": null,
+"src": "photon",
+"label": "Höfði"
+},
+"lagarfljot": {
+"lat": 65.16962,
+"lng": -14.63331,
+"qid": null,
+"src": "photon",
+"label": "Lagarfljót"
+},
+"vok-baths": {
+"lat": 65.30307,
+"lng": -14.44748,
+"qid": null,
+"src": "photon",
+"label": "Vök Baths"
+},
+"hafnarholmi-puffin-colony": {
+"lat": 65.54264,
+"lng": -13.75676,
+"qid": null,
+"src": "photon",
+"label": "Puffins Colony"
+},
+"storurd": {
+"lat": 65.51202,
+"lng": -13.97877,
+"qid": null,
+"src": "photon",
+"label": "Stórurð"
+},
+"petras-stone-collection": {
+"lat": 64.83572,
+"lng": -13.88052,
+"qid": null,
+"src": "photon",
+"label": "Petra's Stone Collection"
+},
+"litlanesfoss": {
+"lat": 65.08364,
+"lng": -14.8831,
+"qid": null,
+"src": "photon",
+"label": "Litlanesfoss"
+},
+"alfaborg": {
+"lat": 65.54338,
+"lng": -13.78797,
+"qid": null,
+"src": "photon",
+"label": "Borgarfjörður"
+},
+"dyrfjoll": {
+"lat": 65.54338,
+"lng": -13.78797,
+"qid": null,
+"src": "photon",
+"label": "Borgarfjörður"
+},
+"bulandstindur": {
+"lat": 64.69491,
+"lng": -14.41595,
+"qid": null,
+"src": "photon",
+"label": "Búlandstindur"
+},
+"papey": {
+"lat": 64.59185,
+"lng": -14.17043,
+"qid": null,
+"src": "photon",
+"label": "Papey"
+},
+"french-museum-faskrudsfjordur": {
+"lat": 64.92649,
+"lng": -14.0007,
+"qid": null,
+"src": "photon",
+"label": "The French Museum"
+},
+"skriduklaustur": {
+"lat": 65.04061,
+"lng": -14.95227,
+"qid": null,
+"src": "photon",
+"label": "Skriðuklaustur"
+},
+"laugarfell-hot-pools": {
+"lat": 64.88536,
+"lng": -15.35216,
+"qid": null,
+"src": "photon",
+"label": "Hotpot Laugarfell"
+}
+}
