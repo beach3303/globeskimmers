@@ -21,7 +21,7 @@
   "stampable_today": 91,
   "to_promote": 61,
   "to_insert": 232,
-  "pinned": 225
+  "pinned": 232
  },
  "AT": {
   "country": "Austria",
@@ -33,7 +33,7 @@
   "stampable_today": 135,
   "to_promote": 14,
   "to_insert": 194,
-  "pinned": 153
+  "pinned": 151
  },
  "AU": {
   "country": "Australia",
@@ -86,14 +86,14 @@
  "DE": {
   "country": "Germany",
   "folder": "germany",
-  "list": "list-2026-12-17.json",
-  "date": "2026-12-17",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
   "places": 517,
   "to_draw": 504,
-  "stampable_today": 213,
-  "to_promote": 16,
-  "to_insert": 275,
-  "pinned": 232
+  "stampable_today": 461,
+  "to_promote": 0,
+  "to_insert": 43,
+  "pinned": 0
  },
  "EG": {
   "country": "Egypt",
@@ -122,14 +122,14 @@
  "FR": {
   "country": "France",
   "folder": "france",
-  "list": "list-2026-12-16.json",
-  "date": "2026-12-16",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
   "places": 597,
-  "to_draw": 574,
-  "stampable_today": 250,
-  "to_promote": 25,
-  "to_insert": 299,
-  "pinned": 263
+  "to_draw": 573,
+  "stampable_today": 536,
+  "to_promote": 0,
+  "to_insert": 37,
+  "pinned": 1
  },
  "GB": {
   "country": "United Kingdom",
@@ -189,7 +189,7 @@
   "stampable_today": 103,
   "to_promote": 49,
   "to_insert": 151,
-  "pinned": 147
+  "pinned": 151
  },
  "IN": {
   "country": "India",
@@ -249,7 +249,7 @@
   "stampable_today": 62,
   "to_promote": 17,
   "to_insert": 211,
-  "pinned": 179
+  "pinned": 178
  },
  "MO": {
   "country": "Macau",
@@ -357,7 +357,7 @@
   "stampable_today": 32,
   "to_promote": 38,
   "to_insert": 197,
-  "pinned": 160
+  "pinned": 171
  },
  "SG": {
   "country": "Singapore",

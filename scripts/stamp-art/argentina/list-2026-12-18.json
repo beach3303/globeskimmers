@@ -1340,7 +1340,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "puerto-sea-lion-colony.png"
+   "file": "puerto-sea-lion-colony.png",
+   "lat": -38.0368,
+   "lng": -57.5312,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Pinamar",
@@ -2457,7 +2461,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "bienal-internacional-de-esculturas.png"
+   "file": "bienal-internacional-de-esculturas.png",
+   "lat": -27.442,
+   "lng": -58.97,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Río Pilcomayo National Park",
@@ -3064,7 +3072,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "carnaval-jujeno.png"
+   "file": "carnaval-jujeno.png",
+   "lat": -23.577,
+   "lng": -65.394,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cafayate",
@@ -3786,7 +3798,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "museo-de-la-vid-y-el-vino.png"
+   "file": "museo-de-la-vid-y-el-vino.png",
+   "lat": -26.074,
+   "lng": -65.976,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Convento de San Bernardo",
@@ -4157,7 +4173,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "marcha-de-los-bombos.png"
+   "file": "marcha-de-los-bombos.png",
+   "lat": -27.784,
+   "lng": -64.264,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Copo National Park",
@@ -6710,7 +6730,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 361,
-   "file": "desdemona-shipwreck.png"
+   "file": "desdemona-shipwreck.png",
+   "lat": -54.283,
+   "lng": -66.71,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Jesuit Block (Manzana Jesuítica)",
@@ -6726,7 +6750,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 362,
-   "file": "jesuit-block.png"
+   "file": "jesuit-block.png",
+   "lat": -31.4194,
+   "lng": -64.1879,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Estancia Jesuítica de Alta Gracia",

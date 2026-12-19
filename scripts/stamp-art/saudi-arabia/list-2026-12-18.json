@@ -188,7 +188,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "al-bujairi-terrace.png"
+   "file": "al-bujairi-terrace.png",
+   "lat": 24.734,
+   "lng": 46.574,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Souq Al Zal",
@@ -298,7 +302,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 15,
-   "file": "red-sand-dunes.png"
+   "file": "red-sand-dunes.png",
+   "lat": 25.14,
+   "lng": 46.93,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Al Thumamah National Park",
@@ -313,7 +321,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 16,
-   "file": "al-thumamah-national-park.png"
+   "file": "al-thumamah-national-park.png",
+   "lat": 25.2,
+   "lng": 46.8,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Rawdat Khuraim",
@@ -1272,7 +1284,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "masjid-namirah.png"
+   "file": "masjid-namirah.png",
+   "lat": 21.35278,
+   "lng": 39.96611,
+   "pin": "wikidata",
+   "qid": "Q12242853"
   },
   {
    "name": "Masjid al-Khayf",
@@ -2646,7 +2662,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "maraya.png"
+   "file": "maraya.png",
+   "lat": 20.9251,
+   "lng": 41.7545,
+   "pin": "wikidata",
+   "qid": "Q30345833"
   },
   {
    "name": "Old Town of Al-Ula",
@@ -3639,7 +3659,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "sahood-fort.png"
+   "file": "sahood-fort.png",
+   "lat": 25.4125,
+   "lng": 49.58417,
+   "pin": "wikidata",
+   "qid": "Q12233052"
   },
   {
    "name": "Qatif Al Qalaa Heritage District",
@@ -4291,7 +4315,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "emarah-palace.png"
+   "file": "emarah-palace.png",
+   "lat": 17.4929,
+   "lng": 44.1297,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Najran Museum",
@@ -4359,7 +4387,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "sharurah-sand-dunes.png"
+   "file": "sharurah-sand-dunes.png",
+   "lat": 17.5,
+   "lng": 47.12,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dhee Ayn Marble Village",
@@ -4374,7 +4406,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "dhee-ayn-marble-village.png"
+   "file": "dhee-ayn-marble-village.png",
+   "lat": 19.9314,
+   "lng": 41.4425,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Raghadan Forest Park",
@@ -4446,7 +4482,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 243,
-   "file": "baljurashi-saturday-souq.png"
+   "file": "baljurashi-saturday-souq.png",
+   "lat": 19.86,
+   "lng": 41.56,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Jubbah Rock Art",
@@ -4609,7 +4649,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 252,
-   "file": "faid-historic-site.png"
+   "file": "faid-historic-site.png",
+   "lat": 27.12,
+   "lng": 42.53,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Yatib Rock Art",

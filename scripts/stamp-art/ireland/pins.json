@@ -546,9 +546,9 @@
 "label": "MTU Blackrock Castle Observatory"
 },
 "barleycove-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 51.469,
+"lng": -9.78,
+"src": "hand"
 },
 "lough-hyne": {
 "lat": 51.53315,
@@ -614,9 +614,9 @@
 "label": "Salthill Promenade"
 },
 "galway-international-arts-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 53.2745,
+"lng": -9.049,
+"src": "hand"
 },
 "sky-road": {
 "lat": 53.4891,
@@ -675,9 +675,9 @@
 "label": "Lahinch Beach"
 },
 "lisdoonvarna-matchmaking-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 53.03,
+"lng": -9.29,
+"src": "hand"
 },
 "adare": {
 "lat": 52.56417,
@@ -960,9 +960,9 @@
 "label": "The Deserted Village at Slievemore"
 },
 "doolough-valley": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 53.66,
+"lng": -9.76,
+"src": "hand"
 },
 "seans-bar": {
 "lat": 53.42267,

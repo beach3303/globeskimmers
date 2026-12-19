@@ -168,9 +168,9 @@
 "label": "Estatuas de los Lobos Marinos"
 },
 "puerto-sea-lion-colony": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -38.0368,
+"lng": -57.5312,
+"src": "hand"
 },
 "pinamar": {
 "lat": -37.10995,
@@ -460,9 +460,9 @@
 "label": "Parque Nacional El Impenetrable"
 },
 "bienal-internacional-de-esculturas": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -27.442,
+"lng": -58.97,
+"src": "hand"
 },
 "termas-de-colon": {
 "lat": -32.20895,
@@ -563,9 +563,9 @@
 "label": "Cuesta de Lipán"
 },
 "carnaval-jujeno": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -23.577,
+"lng": -65.394,
+"src": "hand"
 },
 "cafayate": {
 "lat": -26.07292,
@@ -750,9 +750,9 @@
 "label": "Monumento a la Jura de la Bandera"
 },
 "museo-de-la-vid-y-el-vino": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -26.074,
+"lng": -65.976,
+"src": "hand"
 },
 "convento-de-san-bernardo": {
 "lat": -24.79036,
@@ -860,9 +860,9 @@
 "label": "Universidad Nacional de Santiago del Estero"
 },
 "marcha-de-los-bombos": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -27.784,
+"lng": -64.264,
+"src": "hand"
 },
 "puente-del-inca": {
 "lat": -32.83864,
@@ -1418,14 +1418,14 @@
 "label": "Panadería La Unión"
 },
 "desdemona-shipwreck": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -54.283,
+"lng": -66.71,
+"src": "hand"
 },
 "jesuit-block": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -31.4194,
+"lng": -64.1879,
+"src": "hand"
 },
 "estancia-jesuitica-de-alta-gracia": {
 "lat": -31.65768,

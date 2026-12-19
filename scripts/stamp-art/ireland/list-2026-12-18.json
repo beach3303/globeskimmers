@@ -3415,7 +3415,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "barleycove-beach.png"
+   "file": "barleycove-beach.png",
+   "lat": 51.469,
+   "lng": -9.78,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lough Hyne",
@@ -3753,7 +3757,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "galway-international-arts-festival.png"
+   "file": "galway-international-arts-festival.png",
+   "lat": 53.2745,
+   "lng": -9.049,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sky Road",
@@ -3976,7 +3984,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "lisdoonvarna-matchmaking-festival.png"
+   "file": "lisdoonvarna-matchmaking-festival.png",
+   "lat": 53.03,
+   "lng": -9.29,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Adare",
@@ -5271,7 +5283,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 281,
-   "file": "doolough-valley.png"
+   "file": "doolough-valley.png",
+   "lat": 53.66,
+   "lng": -9.76,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Clonmacnoise",
