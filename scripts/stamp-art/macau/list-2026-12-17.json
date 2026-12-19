@@ -133,7 +133,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 7,
-   "file": "guia-fortress-and-lighthouse.png"
+   "file": "guia-fortress-and-lighthouse.png",
+   "lat": 22.197,
+   "lng": 113.55,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "St. Dominic's Church",
@@ -316,7 +320,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "lou-lim-ieoc-garden.png"
+   "file": "lou-lim-ieoc-garden.png",
+   "lat": 22.199,
+   "lng": 113.548,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Holy House of Mercy",
@@ -588,7 +596,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 32,
-   "file": "macau-fishermans-wharf.png"
+   "file": "macau-fishermans-wharf.png",
+   "lat": 22.195,
+   "lng": 113.559,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Wynn Macau Performance Lake",
@@ -621,7 +633,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 34,
-   "file": "guanyin-statue.png"
+   "file": "guanyin-statue.png",
+   "lat": 22.186,
+   "lng": 113.556,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Macao Science Center",
@@ -636,7 +652,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 35,
-   "file": "macao-science-center.png"
+   "file": "macao-science-center.png",
+   "lat": 22.186,
+   "lng": 113.557,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Macao Museum of Art",
@@ -651,7 +671,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 36,
-   "file": "macao-museum-of-art.png"
+   "file": "macao-museum-of-art.png",
+   "lat": 22.189,
+   "lng": 113.557,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Macau Grand Prix Museum",
@@ -666,7 +690,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "macau-grand-prix-museum.png"
+   "file": "macau-grand-prix-museum.png",
+   "lat": 22.195,
+   "lng": 113.553,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Nam Van Lake",
@@ -700,7 +728,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "pawnshop-museum.png"
+   "file": "pawnshop-museum.png",
+   "lat": 22.194,
+   "lng": 113.54,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "St. Lazarus Quarter and Tap Seac Square",
@@ -715,7 +747,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 40,
-   "file": "st-lazarus-quarter-and-tap-seac-square.png"
+   "file": "st-lazarus-quarter-and-tap-seac-square.png",
+   "lat": 22.197,
+   "lng": 113.546,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lin Fung Temple",
@@ -730,7 +766,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "lin-fung-temple.png"
+   "file": "lin-fung-temple.png",
+   "lat": 22.208,
+   "lng": 113.548,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Red Market",
@@ -746,7 +786,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "red-market.png"
+   "file": "red-market.png",
+   "lat": 22.206,
+   "lng": 113.546,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Three Lamps District",
@@ -761,7 +805,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 43,
-   "file": "three-lamps-district.png"
+   "file": "three-lamps-district.png",
+   "lat": 22.205,
+   "lng": 113.545,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Portas do Cerco",
@@ -928,7 +976,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 52,
-   "file": "cotai-strip.png"
+   "file": "cotai-strip.png",
+   "lat": 22.147,
+   "lng": 113.562,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "The Parisian Macao",
@@ -962,7 +1014,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 54,
-   "file": "city-of-dreams-and-morpheus.png"
+   "file": "city-of-dreams-and-morpheus.png",
+   "lat": 22.149,
+   "lng": 113.564,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Galaxy Macau",
@@ -996,7 +1052,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 56,
-   "file": "studio-city-golden-reel.png"
+   "file": "studio-city-golden-reel.png",
+   "lat": 22.14,
+   "lng": 113.562,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "The Londoner Macao",
@@ -1030,7 +1090,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "wynn-palace-skycab.png"
+   "file": "wynn-palace-skycab.png",
+   "lat": 22.148,
+   "lng": 113.569,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Coloane Village",
@@ -1120,7 +1184,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "macau-giant-panda-pavilion.png"
+   "file": "macau-giant-panda-pavilion.png",
+   "lat": 22.127,
+   "lng": 113.56,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cheoc Van Beach",
@@ -1152,7 +1220,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "alto-de-coloane.png"
+   "file": "alto-de-coloane.png",
+   "lat": 22.122,
+   "lng": 113.556,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tam Kung Temple Coloane",
@@ -1167,7 +1239,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "tam-kung-temple-coloane.png"
+   "file": "tam-kung-temple-coloane.png",
+   "lat": 22.115,
+   "lng": 113.553,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Coloane Trail",

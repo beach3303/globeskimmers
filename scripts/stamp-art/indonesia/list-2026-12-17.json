@@ -335,7 +335,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "jin-de-yuan-temple.png"
+   "file": "jin-de-yuan-temple.png",
+   "lat": -6.14,
+   "lng": 106.813,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Museum Bank Indonesia",
@@ -744,7 +748,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "asia-africa-conference-museum.png"
+   "file": "asia-africa-conference-museum.png",
+   "lat": -6.921,
+   "lng": 107.609,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Saung Angklung Udjo",
@@ -944,7 +952,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "cibodas-botanical-garden.png"
+   "file": "cibodas-botanical-garden.png",
+   "lat": -6.74,
+   "lng": 107.006,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Gunung Mas Tea Plantation",
@@ -1165,7 +1177,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "cipanas-garut-hot-springs.png"
+   "file": "cipanas-garut-hot-springs.png",
+   "lat": -7.188,
+   "lng": 107.877,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mount Galunggung",
@@ -1574,7 +1590,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "gereja-ayam.png"
+   "file": "gereja-ayam.png",
+   "lat": -7.605,
+   "lng": 110.199,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ullen Sentalu Museum",
@@ -1738,7 +1758,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "dieng-coloured-lake.png"
+   "file": "dieng-coloured-lake.png",
+   "lat": -7.211,
+   "lng": 109.915,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sikunir Hill",
@@ -2150,7 +2174,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "parangkusumo-sand-dunes.png"
+   "file": "parangkusumo-sand-dunes.png",
+   "lat": -8.017,
+   "lng": 110.316,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Imogiri Royal Cemetery",
@@ -2332,7 +2360,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 125,
-   "file": "dieng-culture-festival.png"
+   "file": "dieng-culture-festival.png",
+   "lat": -7.205,
+   "lng": 109.907,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Blenduk Church",
@@ -2699,7 +2731,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "tengger-sand-sea.png"
+   "file": "tengger-sand-sea.png",
+   "lat": -7.93,
+   "lng": 112.95,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mount Semeru",
@@ -2808,7 +2844,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "g-land.png"
+   "file": "g-land.png",
+   "lat": -8.736,
+   "lng": 114.355,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Heroes Monument (Tugu Pahlawan)",
@@ -2991,7 +3031,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "karapan-sapi.png"
+   "file": "karapan-sapi.png",
+   "lat": -7.157,
+   "lng": 113.475,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Alas Purwo National Park",
@@ -3436,7 +3480,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "jember-fashion-carnaval.png"
+   "file": "jember-fashion-carnaval.png",
+   "lat": -8.172,
+   "lng": 113.7,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Klayar Beach",
@@ -3837,7 +3885,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "kecak-dance-at-uluwatu.png"
+   "file": "kecak-dance-at-uluwatu.png",
+   "lat": -8.829,
+   "lng": 115.085,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ubud Palace (Puri Saren Agung)",
@@ -4713,7 +4765,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 254,
-   "file": "wanagiri-hidden-hills.png"
+   "file": "wanagiri-hidden-hills.png",
+   "lat": -8.232,
+   "lng": 115.11,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Banyumala Twin Waterfalls",
@@ -4933,7 +4989,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "virgin-beach.png"
+   "file": "virgin-beach.png",
+   "lat": -8.476,
+   "lng": 115.617,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Candidasa",
@@ -5005,7 +5065,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 270,
-   "file": "goa-lawah.png"
+   "file": "goa-lawah.png",
+   "lat": -8.551,
+   "lng": 115.47,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kerta Gosa",
@@ -5818,7 +5882,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 314,
-   "file": "pasola-festival.png"
+   "file": "pasola-festival.png",
+   "lat": -9.69,
+   "lng": 119.4,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Nemberala Beach (Rote Island)",
@@ -5871,7 +5939,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 317,
-   "file": "benang-stokel-benang-kelambu-waterfalls.png"
+   "file": "benang-stokel-benang-kelambu-waterfalls.png",
+   "lat": -8.545,
+   "lng": 116.3,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Pink Beach Lombok (Tangsi Beach)",
@@ -6151,7 +6223,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 332,
-   "file": "riung-17-islands-marine-park.png"
+   "file": "riung-17-islands-marine-park.png",
+   "lat": -8.41,
+   "lng": 121.03,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Blue Stone Beach (Penggajawa)",
@@ -6223,7 +6299,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 336,
-   "file": "lamalera-whaling-village.png"
+   "file": "lamalera-whaling-village.png",
+   "lat": -8.56,
+   "lng": 123.29,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tanggedu Waterfall",
@@ -6257,7 +6337,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 338,
-   "file": "praijing-village.png"
+   "file": "praijing-village.png",
+   "lat": -9.66,
+   "lng": 119.39,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lapopu Waterfall",
@@ -6291,7 +6375,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 340,
-   "file": "mandorak-beach.png"
+   "file": "mandorak-beach.png",
+   "lat": -9.36,
+   "lng": 118.95,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kolbano Beach",
@@ -6306,7 +6394,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 341,
-   "file": "kolbano-beach.png"
+   "file": "kolbano-beach.png",
+   "lat": -10.22,
+   "lng": 124.45,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Boti Village",
@@ -6321,7 +6413,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 342,
-   "file": "boti-village.png"
+   "file": "boti-village.png",
+   "lat": -9.98,
+   "lng": 124.47,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Lake Toba",
@@ -6374,7 +6470,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 345,
-   "file": "bukit-lawang.png"
+   "file": "bukit-lawang.png",
+   "lat": 3.554,
+   "lng": 98.139,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Weh Island (Sabang)",
@@ -6426,7 +6526,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 348,
-   "file": "jam-gadang.png"
+   "file": "jam-gadang.png",
+   "lat": -0.305,
+   "lng": 100.369,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Pagaruyung Palace",
@@ -6740,7 +6844,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 365,
-   "file": "bawomataluo-village.png"
+   "file": "bawomataluo-village.png",
+   "lat": 0.61,
+   "lng": 97.79,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sianok Canyon (Ngarai Sianok)",
@@ -6830,7 +6938,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 370,
-   "file": "sawahlunto-old-coal-mining-town.png"
+   "file": "sawahlunto-old-coal-mining-town.png",
+   "lat": -0.68,
+   "lng": 100.779,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mandeh Islands",
@@ -7129,7 +7241,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 386,
-   "file": "kelok-44.png"
+   "file": "kelok-44.png",
+   "lat": -0.29,
+   "lng": 100.23,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kaolin Lake",
@@ -7292,7 +7408,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 395,
-   "file": "kakaban-island.png"
+   "file": "kakaban-island.png",
+   "lat": 2.14,
+   "lng": 118.53,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Maratua Island",
@@ -7364,7 +7484,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 399,
-   "file": "singkawang-cap-go-meh-festival.png"
+   "file": "singkawang-cap-go-meh-festival.png",
+   "lat": 0.908,
+   "lng": 108.985,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Nusantara Capital City (IKN)",
@@ -7379,7 +7503,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 400,
-   "file": "nusantara-capital-city.png"
+   "file": "nusantara-capital-city.png",
+   "lat": -0.97,
+   "lng": 116.7,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mahakam River",
@@ -7413,7 +7541,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 402,
-   "file": "loksado.png"
+   "file": "loksado.png",
+   "lat": -2.78,
+   "lng": 115.53,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Martapura Diamond Market",
@@ -7538,7 +7670,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 409,
-   "file": "lemo-cliff-graves.png"
+   "file": "lemo-cliff-graves.png",
+   "lat": -3.022,
+   "lng": 119.87,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lolai (Negeri di Atas Awan)",
@@ -8133,7 +8269,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 441,
-   "file": "cenderawasih-bay-national-park.png"
+   "file": "cenderawasih-bay-national-park.png",
+   "lat": -3.25,
+   "lng": 134.9,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Triton Bay",
@@ -8242,7 +8382,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 447,
-   "file": "sota.png"
+   "file": "sota.png",
+   "lat": -8.43,
+   "lng": 141.0,
+   "pin": "hand",
+   "qid": null
   }
  ]
 }

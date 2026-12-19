@@ -14,9 +14,9 @@
 "label": "Centennial Flame"
 },
 "maman-spider-sculpture": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 45.429,
+"lng": -75.699,
+"src": "hand"
 },
 "notre-dame-cathedral-basilica-of-ottawa": {
 "lat": 45.42979,
@@ -201,9 +201,9 @@
 "label": "Fort Langley National Historic Site"
 },
 "boldt-castle-cruise": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 44.329,
+"lng": -76.163,
+"src": "hand"
 },
 "stratford-festival": {
 "lat": 43.37433,
@@ -241,9 +241,9 @@
 "label": "Niagara Escarpment"
 },
 "crawford-lake-longhouse-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 43.47,
+"lng": -79.949,
+"src": "hand"
 },
 "elora-quarry": {
 "lat": 43.69046,
@@ -323,9 +323,9 @@
 "label": "Muskoka Wharf Boardwalk"
 },
 "rms-segwun-steamship": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 44.918,
+"lng": -79.369,
+"src": "hand"
 },
 "bala-falls": {
 "lat": 45.01227,
@@ -426,9 +426,9 @@
 "label": "Terry Fox Monument & Tourist Information Centre"
 },
 "polar-bear-express-train": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 49.06,
+"lng": -81.02,
+"src": "hand"
 },
 "lake-of-the-woods": {
 "lat": 49.76778,
@@ -564,14 +564,14 @@
 "label": "Summer Festival"
 },
 "just-for-laughs-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 45.508,
+"lng": -73.567,
+"src": "hand"
 },
 "igloofest": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 45.505,
+"lng": -73.552,
+"src": "hand"
 },
 "parc-omega": {
 "lat": 45.6934,
@@ -735,19 +735,19 @@
 "label": "Chemin de Lac-Tremblant-Nord"
 },
 "mont-tremblant-panoramic-gondola": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 46.21,
+"lng": -74.585,
+"src": "hand"
 },
 "saint-sauveur-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 45.89,
+"lng": -74.17,
+"src": "hand"
 },
 "parc-omega-wolf-walk": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 45.65,
+"lng": -74.97,
+"src": "hand"
 },
 "mont-orford-national-park": {
 "lat": 45.34875,
@@ -2512,5 +2512,120 @@
 "qid": null,
 "src": "photon",
 "label": "Mount Duval"
+},
+"bonaventure-island-gannet-colony": {
+"lat": 48.495,
+"lng": -64.158,
+"src": "hand"
+},
+"perce-geopark-suspended-glass-platform": {
+"lat": 48.528,
+"lng": -64.225,
+"src": "hand"
+},
+"celebration-of-light-fireworks": {
+"lat": 49.286,
+"lng": -123.142,
+"src": "hand"
+},
+"chinatown-victoria-gate-of-harmonious-interest": {
+"lat": 48.429,
+"lng": -123.368,
+"src": "hand"
+},
+"glacier-national-park-of-canada": {
+"lat": 51.301,
+"lng": -117.52,
+"src": "hand"
+},
+"khutzeymateen-grizzly-bear-sanctuary": {
+"lat": 54.65,
+"lng": -129.95,
+"src": "hand-approx"
+},
+"maligne-lake-and-spirit-island": {
+"lat": 52.689,
+"lng": -117.59,
+"src": "hand"
+},
+"jasper-townsite": {
+"lat": 52.873,
+"lng": -118.081,
+"src": "hand"
+},
+"horsethief-canyon": {
+"lat": 51.545,
+"lng": -112.83,
+"src": "hand"
+},
+"red-rock-canyon-waterton": {
+"lat": 49.124,
+"lng": -114.026,
+"src": "hand"
+},
+"abraham-lake-ice-bubbles": {
+"lat": 52.23,
+"lng": -116.47,
+"src": "hand"
+},
+"assiniboine-park-zoo-journey-to-churchill": {
+"lat": 49.872,
+"lng": -97.245,
+"src": "hand"
+},
+"spirit-sands-spruce-woods": {
+"lat": 49.664,
+"lng": -99.272,
+"src": "hand"
+},
+"mahone-bay-three-churches": {
+"lat": 44.449,
+"lng": -64.381,
+"src": "hand"
+},
+"fairview-lawn-cemetery-titanic-graves": {
+"lat": 44.661,
+"lng": -63.617,
+"src": "hand"
+},
+"chester-village": {
+"lat": 44.542,
+"lng": -64.24,
+"src": "hand"
+},
+"celtic-colours-international-festival": {
+"lat": 46.1,
+"lng": -60.75,
+"src": "hand-approx"
+},
+"sable-island-wild-horses": {
+"lat": 43.933,
+"lng": -59.915,
+"src": "hand"
+},
+"basin-head-singing-sands": {
+"lat": 46.38,
+"lng": -62.11,
+"src": "hand"
+},
+"north-cape-wind-energy-lighthouse": {
+"lat": 47.059,
+"lng": -63.996,
+"src": "hand"
+},
+"jellybean-row": {
+"lat": 47.566,
+"lng": -52.708,
+"src": "hand"
+},
+"screech-in-ceremony": {
+"lat": 47.563,
+"lng": -52.708,
+"src": "hand"
+},
+"sourtoe-cocktail": {
+"lat": 64.062,
+"lng": -139.433,
+"src": "hand"
 }
 }

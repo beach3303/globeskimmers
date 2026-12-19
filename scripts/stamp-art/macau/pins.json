@@ -1,8 +1,8 @@
 {
 "guia-fortress-and-lighthouse": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.197,
+"lng": 113.55,
+"src": "hand"
 },
 "leal-senado-building": {
 "lat": 22.19333,
@@ -19,9 +19,9 @@
 "label": "Mandarin's House"
 },
 "lou-lim-ieoc-garden": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.199,
+"lng": 113.548,
+"src": "hand"
 },
 "st-lawrences-church": {
 "lat": 22.19067,
@@ -99,5 +99,90 @@
 "qid": null,
 "src": "osm",
 "label": "路環步行徑 Trilho de Coloane, 竹灣 Cheoc Van, 平民村 Bairro das Missões, 黑沙村 Povoação Hác "
+},
+"macau-fishermans-wharf": {
+"lat": 22.195,
+"lng": 113.559,
+"src": "hand"
+},
+"guanyin-statue": {
+"lat": 22.186,
+"lng": 113.556,
+"src": "hand"
+},
+"macao-science-center": {
+"lat": 22.186,
+"lng": 113.557,
+"src": "hand"
+},
+"macao-museum-of-art": {
+"lat": 22.189,
+"lng": 113.557,
+"src": "hand"
+},
+"macau-grand-prix-museum": {
+"lat": 22.195,
+"lng": 113.553,
+"src": "hand"
+},
+"pawnshop-museum": {
+"lat": 22.194,
+"lng": 113.54,
+"src": "hand"
+},
+"st-lazarus-quarter-and-tap-seac-square": {
+"lat": 22.197,
+"lng": 113.546,
+"src": "hand"
+},
+"lin-fung-temple": {
+"lat": 22.208,
+"lng": 113.548,
+"src": "hand"
+},
+"red-market": {
+"lat": 22.206,
+"lng": 113.546,
+"src": "hand"
+},
+"three-lamps-district": {
+"lat": 22.205,
+"lng": 113.545,
+"src": "hand"
+},
+"cotai-strip": {
+"lat": 22.147,
+"lng": 113.562,
+"src": "hand"
+},
+"city-of-dreams-and-morpheus": {
+"lat": 22.149,
+"lng": 113.564,
+"src": "hand"
+},
+"studio-city-golden-reel": {
+"lat": 22.14,
+"lng": 113.562,
+"src": "hand"
+},
+"wynn-palace-skycab": {
+"lat": 22.148,
+"lng": 113.569,
+"src": "hand"
+},
+"macau-giant-panda-pavilion": {
+"lat": 22.127,
+"lng": 113.56,
+"src": "hand"
+},
+"alto-de-coloane": {
+"lat": 22.122,
+"lng": 113.556,
+"src": "hand"
+},
+"tam-kung-temple-coloane": {
+"lat": 22.115,
+"lng": 113.553,
+"src": "hand"
 }
 }

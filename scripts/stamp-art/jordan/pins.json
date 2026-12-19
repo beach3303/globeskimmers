@@ -1,0 +1,279 @@
+{
+"rainbow-street": {
+"lat": 31.94946,
+"lng": 35.93146,
+"qid": null,
+"src": "photon",
+"label": "Rainbow Street"
+},
+"al-balad-downtown-amman": {
+"lat": 31.95934,
+"lng": 35.90698,
+"qid": null,
+"src": "photon",
+"label": "Al Balad"
+},
+"royal-tank-museum": {
+"lat": 31.90885,
+"lng": 35.92489,
+"qid": null,
+"src": "photon",
+"label": "Royal tank museum"
+},
+"al-husseini-mosque": {
+"lat": 31.94961,
+"lng": 35.93469,
+"qid": null,
+"src": "photon",
+"label": "Husseini Mosque"
+},
+"king-hussein-bin-talal-mosque": {
+"lat": 31.98569,
+"lng": 35.8228,
+"qid": null,
+"src": "photon",
+"label": "King Hussein Ben Talal Mosque"
+},
+"souk-jara": {
+"lat": 31.94939,
+"lng": 35.93032,
+"qid": null,
+"src": "photon",
+"label": "Souk Jara"
+},
+"jabal-amman": {
+"lat": 31.95071,
+"lng": 35.92147,
+"qid": null,
+"src": "photon",
+"label": "Jabal Amman"
+},
+"jabal-al-weibdeh": {
+"lat": 31.96084,
+"lng": 35.90536,
+"qid": null,
+"src": "photon",
+"label": "Bawabeh al Weibdeh"
+},
+"king-hussein-park": {
+"lat": 31.97236,
+"lng": 35.83396,
+"qid": null,
+"src": "photon",
+"label": "King Hussein Business Park"
+},
+"dukes-diwan": {
+"lat": 31.9519,
+"lng": 35.93343,
+"qid": null,
+"src": "photon",
+"label": "The Duke's Diwan"
+},
+"qasr-al-abd": {
+"lat": 31.91283,
+"lng": 35.7519,
+"qid": null,
+"src": "photon",
+"label": "Qasr Al-Abd"
+},
+"umm-al-jimal": {
+"lat": 32.32467,
+"lng": 36.36834,
+"qid": null,
+"src": "photon",
+"label": "Umm al-Jimal City"
+},
+"shaumari-wildlife-reserve": {
+"lat": 31.7447,
+"lng": 36.78257,
+"qid": null,
+"src": "photon",
+"label": "Shaumari Wildlife Reserve"
+},
+"temple-of-zeus": {
+"lat": 32.27681,
+"lng": 35.89034,
+"qid": null,
+"src": "photon",
+"label": "Temple of Zeus"
+},
+"dibeen-forest-reserve": {
+"lat": 32.24406,
+"lng": 35.82845,
+"qid": null,
+"src": "photon",
+"label": "Dibeen Forest Reserve"
+},
+"al-himma-hot-springs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dar-as-saraya-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"wadi-mujib-siq-trail": {
+"lat": 31.46355,
+"lng": 35.58023,
+"qid": null,
+"src": "photon",
+"label": "Wadi Mujib Canyon Trail"
+},
+"amman-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"wadi-mujib-viewpoint": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"wadi-numeira": {
+"lat": 31.94822,
+"lng": 35.91345,
+"qid": null,
+"src": "photon",
+"label": "Hafilaat to the Dead Sea and to Wadi Mudjib"
+},
+"hammamat-afra": {
+"lat": 30.96773,
+"lng": 35.64224,
+"qid": null,
+"src": "photon",
+"label": "Hammamat Afra Hot Springs"
+},
+"sela": {
+"lat": 30.77151,
+"lng": 35.58345,
+"qid": null,
+"src": "photon",
+"label": "Al Sil"
+},
+"dana-village": {
+"lat": 30.6751,
+"lng": 35.61054,
+"qid": null,
+"src": "photon",
+"label": "Dana Village"
+},
+"feynan-ecolodge": {
+"lat": 30.62556,
+"lng": 35.44528,
+"qid": null,
+"src": "photon",
+"label": "Wadi Feynan"
+},
+"petra-by-night": {
+"lat": 30.322,
+"lng": 35.48034,
+"qid": null,
+"src": "photon",
+"label": "Petra By Night"
+},
+"qasr-al-bint": {
+"lat": 30.32948,
+"lng": 35.44013,
+"qid": null,
+"src": "photon",
+"label": "Qasr al-Bint"
+},
+"new-petra-museum": {
+"lat": 30.3243,
+"lng": 35.46785,
+"qid": null,
+"src": "photon",
+"label": "Petra Tourist Information Center;Visitor Center and museum"
+},
+"jabal-umm-ad-dami": {
+"lat": 29.30833,
+"lng": 35.42917,
+"qid": "Q1261902",
+"src": "wikidata",
+"label": "Jabal Umm ad Dami"
+},
+"red-sand-dune": {
+"lat": 29.54842,
+"lng": 35.44885,
+"qid": null,
+"src": "photon",
+"label": "Al Hasany Sand dunes"
+},
+"jabal-rum": {
+"lat": 29.50844,
+"lng": 35.33622,
+"qid": null,
+"src": "photon",
+"label": "Wadi Rum"
+},
+"barrah-canyon": {
+"lat": 29.55629,
+"lng": 35.49063,
+"qid": null,
+"src": "photon",
+"label": "Barrah Canyon"
+},
+"aqaba-flagpole": {
+"lat": 29.52147,
+"lng": 35.00081,
+"qid": null,
+"src": "photon",
+"label": "Arab Revolt Flagpole"
+},
+"aqaba-marine-park": {
+"lat": 29.42815,
+"lng": 34.97149,
+"qid": null,
+"src": "photon",
+"label": "Aqaba marine park"
+},
+"sharif-hussein-bin-ali-mosque": {
+"lat": 29.5277,
+"lng": 35.00235,
+"qid": null,
+"src": "photon",
+"label": "Al-Hussein Bin Ali Mosque"
+},
+"japanese-garden-reef": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cedar-pride-wreck": {
+"lat": 29.43107,
+"lng": 34.97316,
+"qid": null,
+"src": "photon",
+"label": "Cedar Pride Shipwreck"
+},
+"underwater-military-museum": {
+"lat": 29.44647,
+"lng": 34.9671,
+"qid": null,
+"src": "photon",
+"label": "Underwater military museum"
+},
+"berenice-beach": {
+"lat": 29.43502,
+"lng": 34.97433,
+"qid": null,
+"src": "photon",
+"label": "Berenice Beach Club"
+},
+"aqaba-south-beach": {
+"lat": 29.42329,
+"lng": 34.97338,
+"qid": null,
+"src": "photon",
+"label": "Aqaba South Beach"
+},
+"tala-bay": {
+"lat": 29.4092,
+"lng": 34.97982,
+"qid": null,
+"src": "photon",
+"label": "Tala Bay"
+}
+}

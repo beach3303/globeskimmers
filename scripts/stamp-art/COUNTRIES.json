@@ -69,7 +69,7 @@
   "stampable_today": 216,
   "to_promote": 164,
   "to_insert": 385,
-  "pinned": 352
+  "pinned": 385
  },
  "CH": {
   "country": "Switzerland",
@@ -82,6 +82,18 @@
   "to_promote": 28,
   "to_insert": 199,
   "pinned": 199
+ },
+ "CO": {
+  "country": "Colombia",
+  "folder": "colombia",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 367,
+  "to_draw": 354,
+  "stampable_today": 41,
+  "to_promote": 79,
+  "to_insert": 234,
+  "pinned": 0
  },
  "CZ": {
   "country": "Czechia",
@@ -177,7 +189,7 @@
   "stampable_today": 33,
   "to_promote": 33,
   "to_insert": 88,
-  "pinned": 55
+  "pinned": 88
  },
  "HR": {
   "country": "Croatia",
@@ -201,7 +213,7 @@
   "stampable_today": 103,
   "to_promote": 51,
   "to_insert": 276,
-  "pinned": 240
+  "pinned": 276
  },
  "IE": {
   "country": "Ireland",
@@ -249,7 +261,7 @@
   "stampable_today": 40,
   "to_promote": 36,
   "to_insert": 41,
-  "pinned": 0
+  "pinned": 36
  },
  "JP": {
   "country": "Japan",
@@ -309,7 +321,7 @@
   "stampable_today": 26,
   "to_promote": 9,
   "to_insert": 32,
-  "pinned": 13
+  "pinned": 32
  },
  "MX": {
   "country": "Mexico",
@@ -333,7 +345,7 @@
   "stampable_today": 72,
   "to_promote": 71,
   "to_insert": 191,
-  "pinned": 163
+  "pinned": 191
  },
  "NL": {
   "country": "Netherlands",
@@ -453,7 +465,7 @@
   "stampable_today": 53,
   "to_promote": 95,
   "to_insert": 195,
-  "pinned": 166
+  "pinned": 195
  },
  "US": {
   "country": "United States",

@@ -63,9 +63,9 @@
 "label": "Taman Kantor Kelurahan Glodok"
 },
 "jin-de-yuan-temple": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -6.14,
+"lng": 106.813,
+"src": "hand"
 },
 "wayang-museum": {
 "lat": -6.13481,
@@ -131,9 +131,9 @@
 "label": "Braga"
 },
 "asia-africa-conference-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -6.921,
+"lng": 107.609,
+"src": "hand"
 },
 "pangandaran-beach": {
 "lat": -7.69302,
@@ -171,9 +171,9 @@
 "label": "Sawarna Beach"
 },
 "cibodas-botanical-garden": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -6.74,
+"lng": 107.006,
+"src": "hand"
 },
 "gunung-mas-tea-plantation": {
 "lat": -6.70298,
@@ -211,9 +211,9 @@
 "label": "Tebing Keraton"
 },
 "cipanas-garut-hot-springs": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -7.188,
+"lng": 107.877,
+"src": "hand"
 },
 "batu-karas-beach": {
 "lat": -7.74888,
@@ -293,9 +293,9 @@
 "label": "Borobudur Nirwana Sunrise / Punthuk Setumbu"
 },
 "gereja-ayam": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -7.605,
+"lng": 110.199,
+"src": "hand"
 },
 "tugu-yogyakarta": {
 "lat": -7.78291,
@@ -319,9 +319,9 @@
 "label": "Arjuna Temple complex"
 },
 "dieng-coloured-lake": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -7.211,
+"lng": 109.915,
+"src": "hand"
 },
 "sikunir-hill": {
 "lat": -7.97109,
@@ -394,9 +394,9 @@
 "label": "Museum Fort Vredeburg (Diorama 4)"
 },
 "parangkusumo-sand-dunes": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -8.017,
+"lng": 110.316,
+"src": "hand"
 },
 "imogiri-royal-cemetery": {
 "lat": -7.92041,
@@ -448,9 +448,9 @@
 "label": "Kawasan Gunung Sumbing"
 },
 "dieng-culture-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -7.205,
+"lng": 109.907,
+"src": "hand"
 },
 "blenduk-church": {
 "lat": -6.96816,
@@ -530,9 +530,9 @@
 "label": "Car park and lowest viewpoint"
 },
 "tengger-sand-sea": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -7.93,
+"lng": 112.95,
+"src": "hand"
 },
 "mount-semeru": {
 "lat": -8.10784,
@@ -556,9 +556,9 @@
 "label": "Red Island"
 },
 "g-land": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -8.736,
+"lng": 114.355,
+"src": "hand"
 },
 "heroes-monument": {
 "lat": -7.24586,
@@ -603,9 +603,9 @@
 "label": "Museum Majapahit Trowulan"
 },
 "karapan-sapi": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -7.157,
+"lng": 113.475,
+"src": "hand"
 },
 "bangsring-underwater": {
 "lat": -8.06574,
@@ -720,9 +720,9 @@
 "label": "Papuma"
 },
 "jember-fashion-carnaval": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -8.172,
+"lng": 113.7,
+"src": "hand"
 },
 "jatiluwih-rice-terraces": {
 "lat": -8.3702,
@@ -753,9 +753,9 @@
 "label": "Canggu"
 },
 "kecak-dance-at-uluwatu": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -8.829,
+"lng": 115.085,
+"src": "hand"
 },
 "ubud-palace": {
 "lat": -8.50672,
@@ -947,9 +947,9 @@
 "label": "Buyan-Tamblingan Lakes Nature Park"
 },
 "wanagiri-hidden-hills": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -8.232,
+"lng": 115.11,
+"src": "hand"
 },
 "banyumala-twin-waterfalls": {
 "lat": -8.2173,
@@ -1001,9 +1001,9 @@
 "label": "Sunrise over Pinggan Village"
 },
 "virgin-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -8.476,
+"lng": 115.617,
+"src": "hand"
 },
 "candidasa": {
 "lat": -8.5097,
@@ -1027,9 +1027,9 @@
 "label": "Sidemen"
 },
 "goa-lawah": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -8.551,
+"lng": 115.47,
+"src": "hand"
 },
 "kerta-gosa": {
 "lat": -8.53557,
@@ -1228,9 +1228,9 @@
 "label": "Nihiwatu Beach"
 },
 "pasola-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -9.69,
+"lng": 119.4,
+"src": "hand-approx"
 },
 "nemberala-beach": {
 "lat": -10.8914,
@@ -1247,9 +1247,9 @@
 "label": "Mawun Beach"
 },
 "benang-stokel-benang-kelambu-waterfalls": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -8.545,
+"lng": 116.3,
+"src": "hand"
 },
 "pink-beach-lombok": {
 "lat": -8.85931,
@@ -1343,9 +1343,9 @@
 "label": "Keli Inerie"
 },
 "riung-17-islands-marine-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -8.41,
+"lng": 121.03,
+"src": "hand"
 },
 "blue-stone-beach": {
 "lat": -8.79851,
@@ -1369,9 +1369,9 @@
 "label": "Gereja Santa Maria Pembantu Abadi, Weri"
 },
 "lamalera-whaling-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -8.56,
+"lng": 123.29,
+"src": "hand"
 },
 "tanggedu-waterfall": {
 "lat": -9.57452,
@@ -1381,9 +1381,9 @@
 "label": "Tanggendu Waterfall"
 },
 "praijing-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -9.66,
+"lng": 119.39,
+"src": "hand"
 },
 "lapopu-waterfall": {
 "lat": -9.67832,
@@ -1393,19 +1393,19 @@
 "label": "Lapopu Waterfall"
 },
 "mandorak-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -9.36,
+"lng": 118.95,
+"src": "hand"
 },
 "kolbano-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -10.22,
+"lng": 124.45,
+"src": "hand"
 },
 "boti-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -9.98,
+"lng": 124.47,
+"src": "hand-approx"
 },
 "samosir-island": {
 "lat": 2.59363,
@@ -1415,9 +1415,9 @@
 "label": "Samosir Island"
 },
 "bukit-lawang": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 3.554,
+"lng": 98.139,
+"src": "hand"
 },
 "weh-island": {
 "lat": 5.90788,
@@ -1427,9 +1427,9 @@
 "label": "Weh Island Nature Park"
 },
 "jam-gadang": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -0.305,
+"lng": 100.369,
+"src": "hand"
 },
 "pagaruyung-palace": {
 "lat": -0.47139,
@@ -1509,9 +1509,9 @@
 "label": "Lighthous and good a view on the bay."
 },
 "bawomataluo-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 0.61,
+"lng": 97.79,
+"src": "hand"
 },
 "harau-valley": {
 "lat": -0.09985,
@@ -1528,9 +1528,9 @@
 "label": "Maninjau Lake"
 },
 "sawahlunto-old-coal-mining-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -0.68,
+"lng": 100.779,
+"src": "hand"
 },
 "mandeh-islands": {
 "lat": -1.19045,
@@ -1582,9 +1582,9 @@
 "label": "Danau Laut Tawar"
 },
 "kelok-44": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -0.29,
+"lng": 100.23,
+"src": "hand"
 },
 "laskar-pelangi-museum": {
 "lat": -2.96698,
@@ -1622,9 +1622,9 @@
 "label": "Camp Leakey"
 },
 "kakaban-island": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 2.14,
+"lng": 118.53,
+"src": "hand"
 },
 "maratua-island": {
 "lat": 2.23749,
@@ -1648,14 +1648,14 @@
 "label": "Equator Monument"
 },
 "singkawang-cap-go-meh-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 0.908,
+"lng": 108.985,
+"src": "hand"
 },
 "nusantara-capital-city": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -0.97,
+"lng": 116.7,
+"src": "hand"
 },
 "mahakam-river": {
 "lat": -0.49266,
@@ -1665,9 +1665,9 @@
 "label": "SMP Mahakam Samarinda"
 },
 "loksado": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -2.78,
+"lng": 115.53,
+"src": "hand"
 },
 "martapura-diamond-market": {
 "lat": -3.31951,
@@ -1691,9 +1691,9 @@
 "label": "Burial caves Londa"
 },
 "lemo-cliff-graves": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -3.022,
+"lng": 119.87,
+"src": "hand"
 },
 "lolai": {
 "lat": -2.94625,
@@ -1829,9 +1829,9 @@
 "label": "Arborek Homestay"
 },
 "cenderawasih-bay-national-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -3.25,
+"lng": 134.9,
+"src": "hand-approx"
 },
 "triton-bay": {
 "lat": -3.48921,
@@ -1855,8 +1855,8 @@
 "label": "Agats"
 },
 "sota": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -8.43,
+"lng": 141.0,
+"src": "hand"
 }
 }

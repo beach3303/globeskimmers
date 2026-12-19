@@ -112,9 +112,9 @@
 "label": "Klang Gates Quartz Ridge"
 },
 "frim-kepong-forest-reserve": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 3.233,
+"lng": 101.635,
+"src": "hand"
 },
 "putra-square": {
 "lat": 2.93523,
@@ -187,9 +187,9 @@
 "label": "We ♥︎ Sungai Chiling"
 },
 "pantai-redang-sekinchan": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 3.507,
+"lng": 101.087,
+"src": "hand"
 },
 "bagan-lalang-beach": {
 "lat": 2.60614,
@@ -206,9 +206,9 @@
 "label": "Tanjung Sepat Lovers' Bridge"
 },
 "mah-meri-cultural-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 2.87,
+"lng": 101.38,
+"src": "hand"
 },
 "putra-bridge": {
 "lat": 2.93258,
@@ -239,9 +239,9 @@
 "label": "Palace of Justice"
 },
 "putrajaya-international-hot-air-balloon-fiesta": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 2.926,
+"lng": 101.692,
+"src": "hand"
 },
 "st-georges-church": {
 "lat": 5.41962,
@@ -265,9 +265,9 @@
 "label": "Gurney Drive"
 },
 "monkey-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 5.47,
+"lng": 100.192,
+"src": "hand"
 },
 "escape-penang": {
 "lat": 5.44865,
@@ -277,9 +277,9 @@
 "label": "ESCAPE"
 },
 "wat-chaiyamangalaram": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 5.429,
+"lng": 100.313,
+"src": "hand"
 },
 "balik-pulau": {
 "lat": 5.3507,
@@ -352,9 +352,9 @@
 "label": "Taming Sari Tower"
 },
 "melaka-decorated-trishaw-ride": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 2.194,
+"lng": 102.249,
+"src": "hand"
 },
 "harmony-street": {
 "lat": 2.19791,
@@ -525,9 +525,9 @@
 "label": "Fraser's Hill"
 },
 "awana-skyway-cable-car": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 3.4,
+"lng": 101.79,
+"src": "hand"
 },
 "kuala-tahan-canopy-walkway": {
 "lat": 4.39359,
@@ -565,9 +565,9 @@
 "label": "Cherating Beach"
 },
 "sungai-lembing-rainbow-waterfall": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 3.93,
+"lng": 103.02,
+"src": "hand-approx"
 },
 "tasik-chini": {
 "lat": 3.42762,
@@ -626,9 +626,9 @@
 "label": "Sultan Abu Bakar Museum"
 },
 "raub-musang-king-durian-orchards": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 3.79,
+"lng": 101.857,
+"src": "hand"
 },
 "juara-beach-tioman": {
 "lat": 2.79733,
@@ -659,9 +659,9 @@
 "label": "Lata Berkoh"
 },
 "istana-besar": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 1.46,
+"lng": 103.75,
+"src": "hand"
 },
 "jalan-tan-hiok-nee-heritage-street": {
 "lat": 1.45633,
@@ -685,9 +685,9 @@
 "label": "Gunung Ledang - Lagenda Trail"
 },
 "kukup-fishing-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 1.327,
+"lng": 103.443,
+"src": "hand"
 },
 "pulau-rawa": {
 "lat": 2.51994,
@@ -725,9 +725,9 @@
 "label": "Aur Island"
 },
 "muar-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 2.044,
+"lng": 102.568,
+"src": "hand"
 },
 "port-dickson-beaches": {
 "lat": 2.52625,
@@ -807,14 +807,14 @@
 "label": "Pulau Payar Marine Park"
 },
 "pulau-dayang-bunting": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 6.19,
+"lng": 99.79,
+"src": "hand"
 },
 "mahsuris-tomb": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 6.346,
+"lng": 99.738,
+"src": "hand"
 },
 "alor-setar-tower": {
 "lat": 6.12451,
@@ -824,9 +824,9 @@
 "label": "Alor Setar Tower"
 },
 "bujang-valley-archaeological-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 5.733,
+"lng": 100.43,
+"src": "hand"
 },
 "gunung-jerai": {
 "lat": 5.84313,
@@ -962,14 +962,14 @@
 "label": "Siti Khadijah Market"
 },
 "wat-photivihan": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 6.196,
+"lng": 102.166,
+"src": "hand"
 },
 "islamic-heritage-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 5.335,
+"lng": 103.123,
+"src": "hand"
 },
 "tenggol-island": {
 "lat": 4.80539,
@@ -993,14 +993,14 @@
 "label": "Restoran Pulau Duyong"
 },
 "rantau-abang-turtle-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 4.88,
+"lng": 103.4,
+"src": "hand"
 },
 "sekayu-waterfall": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 5.04,
+"lng": 102.95,
+"src": "hand"
 },
 "batu-buruk-beach": {
 "lat": 5.31251,
@@ -1017,9 +1017,9 @@
 "label": "Royal Museum"
 },
 "wat-machimmaram": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 6.19,
+"lng": 102.13,
+"src": "hand"
 },
 "pantai-cahaya-bulan": {
 "lat": 6.14626,
@@ -1036,9 +1036,9 @@
 "label": "Masjid Muhammadi"
 },
 "gunung-stong-state-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 5.34,
+"lng": 101.97,
+"src": "hand"
 },
 "istana-batu": {
 "lat": 6.13211,
@@ -1048,14 +1048,14 @@
 "label": "Royal Museum"
 },
 "kampung-kraftangan": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 6.13,
+"lng": 102.24,
+"src": "hand"
 },
 "kinabatangan-river-wildlife-cruise": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 5.52,
+"lng": 118.29,
+"src": "hand"
 },
 "mabul-island": {
 "lat": 4.24579,
@@ -1114,14 +1114,14 @@
 "label": "Danum Valley Conservation Area"
 },
 "maliau-basin": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 4.75,
+"lng": 116.9,
+"src": "hand-approx"
 },
 "klias-wetlands-river-cruise": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 5.37,
+"lng": 115.67,
+"src": "hand"
 },
 "padas-river-rafting": {
 "lat": 5.29814,
@@ -1264,14 +1264,14 @@
 "label": "Wind Cave"
 },
 "canada-hill": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 4.395,
+"lng": 113.995,
+"src": "hand"
 },
 "tusan-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 4.13,
+"lng": 113.85,
+"src": "hand"
 },
 "bario-highlands": {
 "lat": 3.74792,

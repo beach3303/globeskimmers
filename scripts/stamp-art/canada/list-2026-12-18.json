@@ -154,7 +154,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 7,
-   "file": "maman-spider-sculpture.png"
+   "file": "maman-spider-sculpture.png",
+   "lat": 45.429,
+   "lng": -75.699,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "ByWard Market",
@@ -1673,7 +1677,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "boldt-castle-cruise.png"
+   "file": "boldt-castle-cruise.png",
+   "lat": 44.329,
+   "lng": -76.163,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sandbanks Provincial Park",
@@ -1949,7 +1957,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "crawford-lake-longhouse-village.png"
+   "file": "crawford-lake-longhouse-village.png",
+   "lat": 43.47,
+   "lng": -79.949,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Elora Quarry",
@@ -2354,7 +2366,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "rms-segwun-steamship.png"
+   "file": "rms-segwun-steamship.png",
+   "lat": 44.918,
+   "lng": -79.369,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bala Falls",
@@ -2849,7 +2865,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "polar-bear-express-train.png"
+   "file": "polar-bear-express-train.png",
+   "lat": 49.06,
+   "lng": -81.02,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lake of the Woods",
@@ -3573,7 +3593,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "just-for-laughs-festival.png"
+   "file": "just-for-laughs-festival.png",
+   "lat": 45.508,
+   "lng": -73.567,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Igloofest",
@@ -3588,7 +3612,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "igloofest.png"
+   "file": "igloofest.png",
+   "lat": 45.505,
+   "lng": -73.552,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Parc Omega",
@@ -4420,7 +4448,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "mont-tremblant-panoramic-gondola.png"
+   "file": "mont-tremblant-panoramic-gondola.png",
+   "lat": 46.21,
+   "lng": -74.585,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Saint-Sauveur Village",
@@ -4435,7 +4467,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "saint-sauveur-village.png"
+   "file": "saint-sauveur-village.png",
+   "lat": 45.89,
+   "lng": -74.17,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Parc Omega Wolf Walk",
@@ -4450,7 +4486,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "parc-omega-wolf-walk.png"
+   "file": "parc-omega-wolf-walk.png",
+   "lat": 45.65,
+   "lng": -74.97,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mont-Orford National Park",
@@ -5099,7 +5139,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "bonaventure-island-gannet-colony.png"
+   "file": "bonaventure-island-gannet-colony.png",
+   "lat": 48.495,
+   "lng": -64.158,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Forillon National Park",
@@ -5283,7 +5327,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 285,
-   "file": "perce-geopark-suspended-glass-platform.png"
+   "file": "perce-geopark-suspended-glass-platform.png",
+   "lat": 48.528,
+   "lng": -64.225,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Chic-Chocs Mountains",
@@ -5838,7 +5886,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 315,
-   "file": "celebration-of-light-fireworks.png"
+   "file": "celebration-of-light-fireworks.png",
+   "lat": 49.286,
+   "lng": -123.142,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Vancouver Chinatown Millennium Gate",
@@ -6592,7 +6644,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 356,
-   "file": "chinatown-victoria-gate-of-harmonious-interest.png"
+   "file": "chinatown-victoria-gate-of-harmonious-interest.png",
+   "lat": 48.429,
+   "lng": -123.368,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sooke Potholes",
@@ -7643,7 +7699,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 413,
-   "file": "glacier-national-park-of-canada.png"
+   "file": "glacier-national-park-of-canada.png",
+   "lat": 51.301,
+   "lng": -117.52,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Barkerville Historic Town",
@@ -8342,7 +8402,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 451,
-   "file": "khutzeymateen-grizzly-bear-sanctuary.png"
+   "file": "khutzeymateen-grizzly-bear-sanctuary.png",
+   "lat": 54.65,
+   "lng": -129.95,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Gwaii Haanas National Park Reserve",
@@ -9297,7 +9361,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 503,
-   "file": "maligne-lake-and-spirit-island.png"
+   "file": "maligne-lake-and-spirit-island.png",
+   "lat": 52.689,
+   "lng": -117.59,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Athabasca Falls",
@@ -9514,7 +9582,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 515,
-   "file": "jasper-townsite.png"
+   "file": "jasper-townsite.png",
+   "lat": 52.873,
+   "lng": -118.081,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Fairmont Jasper Park Lodge",
@@ -10178,7 +10250,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 551,
-   "file": "horsethief-canyon.png"
+   "file": "horsethief-canyon.png",
+   "lat": 51.545,
+   "lng": -112.83,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Atlas Coal Mine",
@@ -10247,7 +10323,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 555,
-   "file": "red-rock-canyon-waterton.png"
+   "file": "red-rock-canyon-waterton.png",
+   "lat": 49.124,
+   "lng": -114.026,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cameron Falls Waterton",
@@ -10635,7 +10715,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 576,
-   "file": "abraham-lake-ice-bubbles.png"
+   "file": "abraham-lake-ice-bubbles.png",
+   "lat": 52.23,
+   "lng": -116.47,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Edmonton River Valley",
@@ -11025,7 +11109,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 597,
-   "file": "assiniboine-park-zoo-journey-to-churchill.png"
+   "file": "assiniboine-park-zoo-journey-to-churchill.png",
+   "lat": 49.872,
+   "lng": -97.245,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Riding Mountain National Park",
@@ -11501,7 +11589,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 623,
-   "file": "spirit-sands-spruce-woods.png"
+   "file": "spirit-sands-spruce-woods.png",
+   "lat": 49.664,
+   "lng": -99.272,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Pisew Falls",
@@ -11813,7 +11905,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 640,
-   "file": "mahone-bay-three-churches.png"
+   "file": "mahone-bay-three-churches.png",
+   "lat": 44.449,
+   "lng": -64.381,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Old Town Clock Halifax",
@@ -11901,7 +11997,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 645,
-   "file": "fairview-lawn-cemetery-titanic-graves.png"
+   "file": "fairview-lawn-cemetery-titanic-graves.png",
+   "lat": 44.661,
+   "lng": -63.617,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Georges Island",
@@ -11990,7 +12090,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 650,
-   "file": "chester-village.png"
+   "file": "chester-village.png",
+   "lat": 44.542,
+   "lng": -64.24,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kejimkujik Seaside",
@@ -12209,7 +12313,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 662,
-   "file": "celtic-colours-international-festival.png"
+   "file": "celtic-colours-international-festival.png",
+   "lat": 46.1,
+   "lng": -60.75,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Ingonish Beach",
@@ -12279,7 +12387,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 666,
-   "file": "sable-island-wild-horses.png"
+   "file": "sable-island-wild-horses.png",
+   "lat": 43.933,
+   "lng": -59.915,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bay of Fundy",
@@ -13052,7 +13164,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 708,
-   "file": "basin-head-singing-sands.png"
+   "file": "basin-head-singing-sands.png",
+   "lat": 46.38,
+   "lng": -62.11,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "North Cape Wind Energy Lighthouse",
@@ -13067,7 +13183,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 709,
-   "file": "north-cape-wind-energy-lighthouse.png"
+   "file": "north-cape-wind-energy-lighthouse.png",
+   "lat": 47.059,
+   "lng": -63.996,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "East Point Lighthouse",
@@ -13289,7 +13409,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 721,
-   "file": "jellybean-row.png"
+   "file": "jellybean-row.png",
+   "lat": 47.566,
+   "lng": -52.708,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cape Spear Lighthouse",
@@ -13582,7 +13706,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 737,
-   "file": "screech-in-ceremony.png"
+   "file": "screech-in-ceremony.png",
+   "lat": 47.563,
+   "lng": -52.708,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "East Coast Trail",
@@ -14337,7 +14465,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 778,
-   "file": "sourtoe-cocktail.png"
+   "file": "sourtoe-cocktail.png",
+   "lat": 64.062,
+   "lng": -139.433,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dempster Highway",

@@ -945,7 +945,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "frim-kepong-forest-reserve.png"
+   "file": "frim-kepong-forest-reserve.png",
+   "lat": 3.233,
+   "lng": 101.635,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Perdana Putra",
@@ -1169,7 +1173,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "pantai-redang-sekinchan.png"
+   "file": "pantai-redang-sekinchan.png",
+   "lat": 3.507,
+   "lng": 101.087,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bagan Lalang Beach (Sepang Gold Coast)",
@@ -1222,7 +1230,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "mah-meri-cultural-village.png"
+   "file": "mah-meri-cultural-village.png",
+   "lat": 2.87,
+   "lng": 101.38,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Putra Bridge",
@@ -1349,7 +1361,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "putrajaya-international-hot-air-balloon-fiesta.png"
+   "file": "putrajaya-international-hot-air-balloon-fiesta.png",
+   "lat": 2.926,
+   "lng": 101.692,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "George Town",
@@ -1658,7 +1674,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "monkey-beach.png"
+   "file": "monkey-beach.png",
+   "lat": 5.47,
+   "lng": 100.192,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Entopia Butterfly Farm",
@@ -1799,7 +1819,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "wat-chaiyamangalaram.png"
+   "file": "wat-chaiyamangalaram.png",
+   "lat": 5.429,
+   "lng": 100.313,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "The Habitat (Penang Hill)",
@@ -2330,7 +2354,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "melaka-decorated-trishaw-ride.png"
+   "file": "melaka-decorated-trishaw-ride.png",
+   "lat": 2.194,
+   "lng": 102.249,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Harmony Street (Jalan Tokong)",
@@ -3181,7 +3209,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 172,
-   "file": "awana-skyway-cable-car.png"
+   "file": "awana-skyway-cable-car.png",
+   "lat": 3.4,
+   "lng": 101.79,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mossy Forest (Gunung Brinchang)",
@@ -3308,7 +3340,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "sungai-lembing-rainbow-waterfall.png"
+   "file": "sungai-lembing-rainbow-waterfall.png",
+   "lat": 3.93,
+   "lng": 103.02,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Tasik Chini",
@@ -3492,7 +3528,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "raub-musang-king-durian-orchards.png"
+   "file": "raub-musang-king-durian-orchards.png",
+   "lat": 3.79,
+   "lng": 101.857,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Juara Beach Tioman",
@@ -3659,7 +3699,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "istana-besar.png"
+   "file": "istana-besar.png",
+   "lat": 1.46,
+   "lng": 103.75,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Jalan Tan Hiok Nee Heritage Street",
@@ -3749,7 +3793,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "kukup-fishing-village.png"
+   "file": "kukup-fishing-village.png",
+   "lat": 1.327,
+   "lng": 103.443,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tanjung Piai (Southernmost Tip of Mainland Asia)",
@@ -3950,7 +3998,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "muar-old-town.png"
+   "file": "muar-old-town.png",
+   "lat": 2.044,
+   "lng": 102.568,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kota Tinggi Waterfalls",
@@ -4335,7 +4387,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "pulau-dayang-bunting.png"
+   "file": "pulau-dayang-bunting.png",
+   "lat": 6.19,
+   "lng": 99.79,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mahsuri's Tomb (Makam Mahsuri)",
@@ -4350,7 +4406,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "mahsuris-tomb.png"
+   "file": "mahsuris-tomb.png",
+   "lat": 6.346,
+   "lng": 99.738,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Alor Setar Tower (Menara Alor Setar)",
@@ -4402,7 +4462,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "bujang-valley-archaeological-museum.png"
+   "file": "bujang-valley-archaeological-museum.png",
+   "lat": 5.733,
+   "lng": 100.43,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Gunung Jerai (Kedah Peak)",
@@ -4882,7 +4946,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 265,
-   "file": "wat-photivihan.png"
+   "file": "wat-photivihan.png",
+   "lat": 6.196,
+   "lng": 102.166,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Islamic Heritage Park (Taman Tamadun Islam)",
@@ -4897,7 +4965,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "islamic-heritage-park.png"
+   "file": "islamic-heritage-park.png",
+   "lat": 5.335,
+   "lng": 103.123,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tenggol Island",
@@ -4987,7 +5059,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 271,
-   "file": "rantau-abang-turtle-beach.png"
+   "file": "rantau-abang-turtle-beach.png",
+   "lat": 4.88,
+   "lng": 103.4,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sekayu Waterfall",
@@ -5002,7 +5078,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "sekayu-waterfall.png"
+   "file": "sekayu-waterfall.png",
+   "lat": 5.04,
+   "lng": 102.95,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Batu Buruk Beach",
@@ -5073,7 +5153,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 276,
-   "file": "wat-machimmaram.png"
+   "file": "wat-machimmaram.png",
+   "lat": 6.19,
+   "lng": 102.13,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Pantai Cahaya Bulan (PCB)",
@@ -5143,7 +5227,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 280,
-   "file": "gunung-stong-state-park.png"
+   "file": "gunung-stong-state-park.png",
+   "lat": 5.34,
+   "lng": 101.97,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Istana Batu (Royal Museum Kelantan)",
@@ -5177,7 +5265,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 282,
-   "file": "kampung-kraftangan.png"
+   "file": "kampung-kraftangan.png",
+   "lat": 6.13,
+   "lng": 102.24,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mount Kinabalu",
@@ -5248,7 +5340,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 286,
-   "file": "kinabatangan-river-wildlife-cruise.png"
+   "file": "kinabatangan-river-wildlife-cruise.png",
+   "lat": 5.52,
+   "lng": 118.29,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mabul Island",
@@ -5666,7 +5762,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 309,
-   "file": "maliau-basin.png"
+   "file": "maliau-basin.png",
+   "lat": 4.75,
+   "lng": 116.9,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Klias Wetlands River Cruise",
@@ -5681,7 +5781,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 310,
-   "file": "klias-wetlands-river-cruise.png"
+   "file": "klias-wetlands-river-cruise.png",
+   "lat": 5.37,
+   "lng": 115.67,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Padas River Rafting",
@@ -6256,7 +6360,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 341,
-   "file": "canada-hill.png"
+   "file": "canada-hill.png",
+   "lat": 4.395,
+   "lng": 113.995,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tusan Beach (Blue Tears)",
@@ -6271,7 +6379,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 342,
-   "file": "tusan-beach.png"
+   "file": "tusan-beach.png",
+   "lat": 4.13,
+   "lng": 113.85,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bario Highlands",

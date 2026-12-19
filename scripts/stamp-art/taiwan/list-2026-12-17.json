@@ -903,7 +903,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 48,
-   "file": "pingxi-sky-lantern-festival.png"
+   "file": "pingxi-sky-lantern-festival.png",
+   "lat": 25.041,
+   "lng": 121.776,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Gold Museum Jinguashi",
@@ -975,7 +979,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 52,
-   "file": "remains-of-the-thirteen-levels.png"
+   "file": "remains-of-the-thirteen-levels.png",
+   "lat": 25.114,
+   "lng": 121.858,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Houtong Cat Village",
@@ -1322,7 +1330,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "jinshan-candlestick-islets.png"
+   "file": "jinshan-candlestick-islets.png",
+   "lat": 25.231,
+   "lng": 121.645,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Fuguijiao Lighthouse",
@@ -1481,7 +1493,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "keelung-mid-summer-ghost-festival.png"
+   "file": "keelung-mid-summer-ghost-festival.png",
+   "lat": 25.134,
+   "lng": 121.743,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Keelung Zhongzheng Park",
@@ -1958,7 +1974,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "dabajian-mountain.png"
+   "file": "dabajian-mountain.png",
+   "lat": 24.461,
+   "lng": 121.256,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Smangus",
@@ -2162,7 +2182,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "sanyi-wood-sculpture-museum.png"
+   "file": "sanyi-wood-sculpture-museum.png",
+   "lat": 24.418,
+   "lng": 120.772,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tai'an Hot Springs",
@@ -2215,7 +2239,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "dahu-strawberry-farms.png"
+   "file": "dahu-strawberry-farms.png",
+   "lat": 24.422,
+   "lng": 120.865,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Fengjia Night Market",
@@ -3254,7 +3282,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "tianwei-highway-garden.png"
+   "file": "tianwei-highway-garden.png",
+   "lat": 23.897,
+   "lng": 120.529,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Xiluo Yanping Old Street",
@@ -3288,7 +3320,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "caoling-scenic-area.png"
+   "file": "caoling-scenic-area.png",
+   "lat": 23.59,
+   "lng": 120.7,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Huwei Sugar Factory",
@@ -3858,7 +3894,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "guanziling-hot-springs.png"
+   "file": "guanziling-hot-springs.png",
+   "lat": 23.337,
+   "lng": 120.5,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Yanshui Beehive Fireworks Festival",
@@ -3873,7 +3913,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "yanshui-beehive-fireworks-festival.png"
+   "file": "yanshui-beehive-fireworks-festival.png",
+   "lat": 23.32,
+   "lng": 120.266,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Nankunshen Daitian Temple",
@@ -4113,7 +4157,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "cijin-island.png"
+   "file": "cijin-island.png",
+   "lat": 22.612,
+   "lng": 120.268,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dome of Light",
@@ -4238,7 +4286,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "maolin-purple-butterfly-valley.png"
+   "file": "maolin-purple-butterfly-valley.png",
+   "lat": 22.888,
+   "lng": 120.662,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tianliao Moon World",
@@ -4603,7 +4655,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 250,
-   "file": "donggang-king-boat-festival.png"
+   "file": "donggang-king-boat-festival.png",
+   "lat": 22.468,
+   "lng": 120.448,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Little Liuqiu",
@@ -4918,7 +4974,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 267,
-   "file": "nanfangao-fishing-harbor.png"
+   "file": "nanfangao-fishing-harbor.png",
+   "lat": 24.583,
+   "lng": 121.866,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Wai'ao Beach",
@@ -4952,7 +5012,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 269,
-   "file": "yilan-international-childrens-folklore-and-folkgame-festival.png"
+   "file": "yilan-international-childrens-folklore-and-folkgame-festival.png",
+   "lat": 24.67,
+   "lng": 121.799,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Jiuzhize Hot Springs",
@@ -5277,7 +5341,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 287,
-   "file": "sixty-stone-mountain.png"
+   "file": "sixty-stone-mountain.png",
+   "lat": 23.205,
+   "lng": 121.334,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tianxiang",
@@ -5346,7 +5414,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 291,
-   "file": "mugumuyu.png"
+   "file": "mugumuyu.png",
+   "lat": 24.09,
+   "lng": 121.5,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Jici Beach",
@@ -5436,7 +5508,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 296,
-   "file": "taiwan-international-balloon-festival.png"
+   "file": "taiwan-international-balloon-festival.png",
+   "lat": 22.914,
+   "lng": 121.126,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Brown Avenue",
@@ -5622,7 +5698,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 306,
-   "file": "taimali-jinzhen-mountain.png"
+   "file": "taimali-jinzhen-mountain.png",
+   "lat": 22.62,
+   "lng": 120.95,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Baxian Caves",
@@ -5637,7 +5717,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "baxian-caves.png"
+   "file": "baxian-caves.png",
+   "lat": 23.398,
+   "lng": 121.479,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Penghu Great Bridge",
@@ -5783,7 +5867,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 315,
-   "file": "penghu-fireworks-festival.png"
+   "file": "penghu-fireworks-festival.png",
+   "lat": 23.565,
+   "lng": 119.562,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Magong Central Street",
@@ -5889,7 +5977,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 321,
-   "file": "kinmen-kaoliang-liquor-factory.png"
+   "file": "kinmen-kaoliang-liquor-factory.png",
+   "lat": 24.46,
+   "lng": 118.34,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Shuitou Village",
@@ -6261,7 +6353,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 341,
-   "file": "zhaori-saltwater-hot-springs.png"
+   "file": "zhaori-saltwater-hot-springs.png",
+   "lat": 22.646,
+   "lng": 121.511,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Orchid Island",
@@ -6295,7 +6391,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 343,
-   "file": "lanyu-flying-fish-festival.png"
+   "file": "lanyu-flying-fish-festival.png",
+   "lat": 22.065,
+   "lng": 121.55,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Green Island Human Rights Memorial Park",
@@ -6310,7 +6410,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 344,
-   "file": "green-island-human-rights-memorial-park.png"
+   "file": "green-island-human-rights-memorial-park.png",
+   "lat": 22.674,
+   "lng": 121.492,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Green Island Lighthouse",
@@ -6325,7 +6429,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 345,
-   "file": "green-island-lighthouse.png"
+   "file": "green-island-lighthouse.png",
+   "lat": 22.677,
+   "lng": 121.474,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Pekingese Dog and Sleeping Beauty Rock",
@@ -6359,7 +6467,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 347,
-   "file": "green-island-little-great-wall.png"
+   "file": "green-island-little-great-wall.png",
+   "lat": 22.662,
+   "lng": 121.511,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lanyu Lighthouse",
@@ -6412,7 +6524,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 350,
-   "file": "dongqing-bay.png"
+   "file": "dongqing-bay.png",
+   "lat": 22.073,
+   "lng": 121.59,
+   "pin": "hand",
+   "qid": null
   }
  ]
 }

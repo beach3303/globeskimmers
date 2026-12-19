@@ -238,39 +238,39 @@
 "label": "Plover Cove Reservoir"
 },
 "tai-kwun-centre-for-heritage-and-arts": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.282,
+"lng": 114.154,
+"src": "hand"
 },
 "hollywood-road-and-cat-street-antiques": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.284,
+"lng": 114.15,
+"src": "hand"
 },
 "tai-hang-fire-dragon-dance": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.279,
+"lng": 114.192,
+"src": "hand"
 },
 "stanley-market-and-waterfront": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.219,
+"lng": 114.212,
+"src": "hand"
 },
 "aberdeen-harbour-sampan-ride": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.247,
+"lng": 114.156,
+"src": "hand"
 },
 "peak-circle-walk": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.271,
+"lng": 114.15,
+"src": "hand"
 },
 "sheung-wan-dried-seafood-street": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.287,
+"lng": 114.146,
+"src": "hand"
 },
 "mai-po-nature-reserve": {
 "lat": 22.48784,
@@ -418,5 +418,135 @@
 "qid": null,
 "src": "osm",
 "label": "榕樹灣 Yung Shue Wan, 離島區 Islands District, 新界 New Territories, 香港 Hong Kong, 中国"
+},
+"yick-cheong-building": {
+"lat": 22.285,
+"lng": 114.214,
+"src": "hand"
+},
+"longevity-bridge": {
+"lat": 22.234,
+"lng": 114.199,
+"src": "hand"
+},
+"tai-tam-country-park-and-reservoirs": {
+"lat": 22.252,
+"lng": 114.22,
+"src": "hand"
+},
+"nathan-road": {
+"lat": 22.3,
+"lng": 114.172,
+"src": "hand"
+},
+"sky100-observation-deck": {
+"lat": 22.303,
+"lng": 114.16,
+"src": "hand"
+},
+"palace-museum": {
+"lat": 22.301,
+"lng": 114.156,
+"src": "hand"
+},
+"sham-shui-po-street-markets": {
+"lat": 22.331,
+"lng": 114.162,
+"src": "hand"
+},
+"lei-yue-mun-seafood-village": {
+"lat": 22.289,
+"lng": 114.237,
+"src": "hand"
+},
+"jade-market": {
+"lat": 22.311,
+"lng": 114.169,
+"src": "hand"
+},
+"kadoorie-farm-and-botanic-garden": {
+"lat": 22.432,
+"lng": 114.118,
+"src": "hand"
+},
+"hong-kong-unesco-global-geopark": {
+"lat": 22.36,
+"lng": 114.37,
+"src": "hand"
+},
+"high-island-reservoir-east-dam": {
+"lat": 22.362,
+"lng": 114.372,
+"src": "hand"
+},
+"ng-tung-chai-waterfalls": {
+"lat": 22.421,
+"lng": 114.134,
+"src": "hand"
+},
+"lai-chi-wo-village": {
+"lat": 22.526,
+"lng": 114.255,
+"src": "hand"
+},
+"lung-yeuk-tau-heritage-trail": {
+"lat": 22.502,
+"lng": 114.148,
+"src": "hand"
+},
+"lau-fau-shan-oyster-village": {
+"lat": 22.469,
+"lng": 113.983,
+"src": "hand"
+},
+"ha-pak-nai-sunset": {
+"lat": 22.447,
+"lng": 113.947,
+"src": "hand"
+},
+"tai-fu-tai-mansion": {
+"lat": 22.505,
+"lng": 114.071,
+"src": "hand"
+},
+"tai-lam-chung-reservoir": {
+"lat": 22.39,
+"lng": 114.03,
+"src": "hand"
+},
+"sharp-island-and-hap-mun-bay": {
+"lat": 22.36,
+"lng": 114.29,
+"src": "hand"
+},
+"tai-miu-temple": {
+"lat": 22.271,
+"lng": 114.292,
+"src": "hand"
+},
+"hong-kong-zhuhai-macau-bridge": {
+"lat": 22.305,
+"lng": 113.946,
+"src": "hand"
+},
+"inspiration-lake": {
+"lat": 22.324,
+"lng": 114.047,
+"src": "hand"
+},
+"bun-festival": {
+"lat": 22.211,
+"lng": 114.028,
+"src": "hand"
+},
+"sok-kwu-wan-seafood-village": {
+"lat": 22.204,
+"lng": 114.131,
+"src": "hand"
+},
+"hung-shing-yeh-beach": {
+"lat": 22.217,
+"lng": 114.119,
+"src": "hand"
 }
 }

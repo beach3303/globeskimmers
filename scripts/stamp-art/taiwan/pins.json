@@ -49,9 +49,9 @@
 "label": "Fort Santo Domingo"
 },
 "pingxi-sky-lantern-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.041,
+"lng": 121.776,
+"src": "hand"
 },
 "gold-museum-jinguashi": {
 "lat": 25.10738,
@@ -75,9 +75,9 @@
 "label": "Overlooking the Ying Yang Sea"
 },
 "remains-of-the-thirteen-levels": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.114,
+"lng": 121.858,
+"src": "hand"
 },
 "houtong-cat-village": {
 "lat": 25.0868,
@@ -157,9 +157,9 @@
 "label": "Yingge Ceramics Museum"
 },
 "jinshan-candlestick-islets": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.231,
+"lng": 121.645,
+"src": "hand"
 },
 "fuguijiao-lighthouse": {
 "lat": 25.29853,
@@ -183,9 +183,9 @@
 "label": "MiaoKow Night Market"
 },
 "keelung-mid-summer-ghost-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.134,
+"lng": 121.743,
+"src": "hand"
 },
 "keelung-dianji-temple": {
 "lat": 25.12937,
@@ -1180,5 +1180,130 @@
 "qid": null,
 "src": "photon",
 "label": "Traditional underground houses"
+},
+"dabajian-mountain": {
+"lat": 24.461,
+"lng": 121.256,
+"src": "hand"
+},
+"sanyi-wood-sculpture-museum": {
+"lat": 24.418,
+"lng": 120.772,
+"src": "hand"
+},
+"dahu-strawberry-farms": {
+"lat": 24.422,
+"lng": 120.865,
+"src": "hand"
+},
+"tianwei-highway-garden": {
+"lat": 23.897,
+"lng": 120.529,
+"src": "hand"
+},
+"caoling-scenic-area": {
+"lat": 23.59,
+"lng": 120.7,
+"src": "hand"
+},
+"guanziling-hot-springs": {
+"lat": 23.337,
+"lng": 120.5,
+"src": "hand"
+},
+"yanshui-beehive-fireworks-festival": {
+"lat": 23.32,
+"lng": 120.266,
+"src": "hand"
+},
+"cijin-island": {
+"lat": 22.612,
+"lng": 120.268,
+"src": "hand"
+},
+"maolin-purple-butterfly-valley": {
+"lat": 22.888,
+"lng": 120.662,
+"src": "hand"
+},
+"donggang-king-boat-festival": {
+"lat": 22.468,
+"lng": 120.448,
+"src": "hand"
+},
+"nanfangao-fishing-harbor": {
+"lat": 24.583,
+"lng": 121.866,
+"src": "hand"
+},
+"yilan-international-childrens-folklore-and-folkgame-festival": {
+"lat": 24.67,
+"lng": 121.799,
+"src": "hand"
+},
+"sixty-stone-mountain": {
+"lat": 23.205,
+"lng": 121.334,
+"src": "hand"
+},
+"mugumuyu": {
+"lat": 24.09,
+"lng": 121.5,
+"src": "hand-approx"
+},
+"taiwan-international-balloon-festival": {
+"lat": 22.914,
+"lng": 121.126,
+"src": "hand"
+},
+"taimali-jinzhen-mountain": {
+"lat": 22.62,
+"lng": 120.95,
+"src": "hand-approx"
+},
+"baxian-caves": {
+"lat": 23.398,
+"lng": 121.479,
+"src": "hand"
+},
+"penghu-fireworks-festival": {
+"lat": 23.565,
+"lng": 119.562,
+"src": "hand"
+},
+"kinmen-kaoliang-liquor-factory": {
+"lat": 24.46,
+"lng": 118.34,
+"src": "hand"
+},
+"zhaori-saltwater-hot-springs": {
+"lat": 22.646,
+"lng": 121.511,
+"src": "hand"
+},
+"lanyu-flying-fish-festival": {
+"lat": 22.065,
+"lng": 121.55,
+"src": "hand"
+},
+"green-island-human-rights-memorial-park": {
+"lat": 22.674,
+"lng": 121.492,
+"src": "hand"
+},
+"green-island-lighthouse": {
+"lat": 22.677,
+"lng": 121.474,
+"src": "hand"
+},
+"green-island-little-great-wall": {
+"lat": 22.662,
+"lng": 121.511,
+"src": "hand"
+},
+"dongqing-bay": {
+"lat": 22.073,
+"lng": 121.59,
+"src": "hand"
 }
 }
