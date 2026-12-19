@@ -1,0 +1,226 @@
+## Havana
+Old Havana | Havana | Havana | W | heritage
+El Malecón | Havana | Havana | W | landmark
+El Capitolio | Havana | Havana | W | landmark
+Plaza de la Catedral | Havana | Havana | W | landmark
+Plaza de la Revolución | Havana | Havana | W | landmark
+Castillo del Morro | Havana | Havana | W | fortress
+Hotel Nacional | Havana | Havana | W | landmark
+La Bodeguita del Medio | Havana | Havana | W | landmark
+El Floridita | Havana | Havana | W | landmark
+Catedral de San Cristóbal de La Habana | Havana | Havana | N | church
+Plaza Vieja | Havana | Havana | N | landmark
+Plaza de Armas | Havana | Havana | N | landmark
+Plaza de San Francisco de Asís | Havana | Havana | N | landmark
+Gran Teatro de La Habana | Havana | Havana | N | landmark
+Paseo del Prado | Havana | Havana | N | landmark
+Fortaleza de San Carlos de la Cabaña (the nine o'clock cannon ceremony) | Havana | Havana | N | fortress
+Castillo de la Real Fuerza | Havana | Havana | N | fortress
+Museum of the Revolution (Museo de la Revolución) | Havana | Havana | N | museum
+Museo Nacional de Bellas Artes | Havana | Havana | N | museum
+Palacio de los Capitanes Generales (Museo de la Ciudad) | Havana | Havana | N | museum
+Christ of Havana | Casablanca | Havana | N | monument
+Fábrica de Arte Cubano | Vedado | Havana | N | experience
+Callejón de Hamel | Centro Habana | Havana | N | district
+Fusterlandia | Jaimanitas | Havana | N | landmark
+Colón Cemetery (Necrópolis de Cristóbal Colón) | Vedado | Havana | N | heritage
+Finca Vigía (Hemingway's house museum) | San Francisco de Paula | Havana | N | museum
+Tropicana cabaret | Marianao | Havana | N | experience
+Partagás Cigar Factory | Havana | Havana | N | experience
+Havana Club Rum Museum (Museo del Ron) | Havana | Havana | N | museum
+Playas del Este (Santa María del Mar) | Habana del Este | Havana | N | beach
+Santuario de San Lázaro (El Rincón) | Santiago de las Vegas | Havana | N | church
+Cojímar (Hemingway's fishing village) | Cojímar | Havana | R | village
+Basílica Menor de San Francisco de Asís | Havana | Havana | R | church
+Castillo de San Salvador de la Punta | Havana | Havana | R | fortress
+Parque Central | Havana | Havana | R | park
+Calle Obispo | Havana | Havana | R | district
+Hotel Ambos Mundos (Hemingway's room 511) | Havana | Havana | R | landmark
+El Templete | Havana | Havana | R | monument
+Edificio Bacardí | Havana | Havana | R | landmark
+Barrio Chino (Havana's Chinatown) | Centro Habana | Havana | R | district
+Almacenes San José craft market | Havana | Havana | R | market
+Coppelia ice-cream parlour | Vedado | Havana | R | landmark
+Lennon Park (John Lennon statue) | Vedado | Havana | R | park
+Monumento a las Víctimas del Maine (the Maine Monument on the Malecón) | Vedado | Havana | R | monument
+
+## The west: Artemisa and Pinar del Río
+Viñales Valley | Viñales | Pinar del Río | W | landmark
+Mural de la Prehistoria | Viñales | Pinar del Río | N | landmark
+Cueva del Indio | Viñales | Pinar del Río | N | cave
+Los Jazmines viewpoint (Hotel Los Jazmines mirador) | Viñales | Pinar del Río | N | viewpoint
+Tobacco Farm Casa del Veguero | Viñales | Pinar del Río | N | experience
+Gran Caverna de Santo Tomás | El Moncada | Pinar del Río | N | cave
+Cayo Levisa | Palma Rubia | Pinar del Río | N | island
+Cayo Jutías | Santa Lucía | Pinar del Río | N | beach
+María la Gorda | Guanahacabibes peninsula | Pinar del Río | N | beach
+Guanahacabibes National Park | La Bajada | Pinar del Río | N | national_park
+Las Terrazas | Las Terrazas | Artemisa | N | village
+Orquideario (Soroa orchid garden) | Soroa | Artemisa | N | garden
+Central plaza of Viñales (Parque José Martí and the church) | Viñales | Pinar del Río | R | landmark
+Finca Agroecológica El Paraíso | Viñales | Pinar del Río | R | experience
+Palenque de los Cimarrones (Cueva de San Miguel) | Viñales | Pinar del Río | R | cave
+Cabo de San Antonio (Roncali lighthouse) | Guanahacabibes peninsula | Pinar del Río | R | landmark
+Palacio de Guasch (Museo de Ciencias Naturales) | Pinar del Río | Pinar del Río | R | landmark
+Fábrica de Tabacos Francisco Donatién | Pinar del Río | Pinar del Río | R | experience
+San Diego de los Baños hot springs | San Diego de los Baños | Pinar del Río | R | hot_spring
+Cueva de los Portales (Che's Missile Crisis headquarters) | La Güira | Pinar del Río | R | cave
+Cascadas El Salto (Salto de Soroa) | Soroa | Artemisa | R | waterfall
+Baños del San Juan | Las Terrazas | Artemisa | R | experience
+Cafetal Buenavista | Las Terrazas | Artemisa | R | heritage
+Cafetal Angerona | Artemisa | Artemisa | R | heritage
+
+## Matanzas, Varadero and the Zapata peninsula
+Varadero Beach | Varadero | Matanzas | W | beach
+Playa Girón (Bay of Pigs) | Playa Girón | Matanzas | W | beach
+Parque Josone | Varadero | Matanzas | N | park
+Cuevas de Bellamar | Matanzas | Matanzas | N | cave
+Museo Girón (Bay of Pigs museum) | Playa Girón | Matanzas | N | museum
+Playa Larga | Playa Larga | Matanzas | N | beach
+Cueva de los Peces | Playa Larga | Matanzas | N | cave
+Boca de Guamá crocodile farm | Boca de Guamá | Matanzas | N | zoo
+Ciénaga de Zapata National Park (Las Salinas) | Zapata peninsula | Matanzas | N | national_park
+Teatro Sauto | Matanzas | Matanzas | N | landmark
+Puente de Bacunayagua viewpoint | Bacunayagua | Matanzas | R | bridge
+Varahicacos Ecological Reserve (Cueva de Ambrosio) | Varadero | Matanzas | R | park
+Mansión Xanadú (Du Pont mansion) | Varadero | Matanzas | R | landmark
+Cueva de Saturno | Varadero | Matanzas | R | cave
+Plaza de la Vigía | Matanzas | Matanzas | R | landmark
+Ermita de Monserrate viewpoint (Valle de Yumurí) | Matanzas | Matanzas | R | viewpoint
+Castillo de San Severino (Museo de la Ruta del Esclavo) | Matanzas | Matanzas | R | fortress
+Museo Farmacéutico (Farmacia Francesa Triolet) | Matanzas | Matanzas | R | museum
+Caleta Buena | Playa Girón | Matanzas | R | beach
+Punta Perdiz | Playa Larga | Matanzas | R | beach
+Laguna del Tesoro and the Guamá Taíno village | Boca de Guamá | Matanzas | R | lake
+San Miguel de los Baños | San Miguel de los Baños | Matanzas | R | heritage
+Hershey Electric Railway (Tren de Hershey) | Camilo Cienfuegos (Hershey) | Mayabeque | R | experience
+Playa Jibacoa | Jibacoa | Mayabeque | R | beach
+
+## The centre: Cienfuegos, Villa Clara, Trinidad and Sancti Spíritus
+Trinidad | Trinidad | Sancti Spíritus | W | heritage
+Plaza Mayor | Trinidad | Sancti Spíritus | W | landmark
+Che Guevara Mausoleum | Santa Clara | Villa Clara | W | monument
+Valle de los Ingenios | Trinidad | Sancti Spíritus | N | heritage
+Manaca Iznaga tower | Manaca Iznaga | Sancti Spíritus | N | tower
+Museum of the War Against the Bandits (Museo de la Lucha Contra Bandidos) | Trinidad | Sancti Spíritus | N | museum
+Museo Romántico (Palacio Brunet) | Trinidad | Sancti Spíritus | N | museum
+Palacio Cantero tower (Museo de Historia Municipal) | Trinidad | Sancti Spíritus | N | museum
+Casa de la Música (the steps) | Trinidad | Sancti Spíritus | N | experience
+Playa Ancón | Trinidad | Sancti Spíritus | N | beach
+Topes de Collantes National Park | Topes de Collantes | Sancti Spíritus | N | national_park
+Salto del Caburní | Topes de Collantes | Sancti Spíritus | N | waterfall
+Puente Yayabo | Sancti Spíritus | Sancti Spíritus | N | bridge
+Cienfuegos historic centre and Parque Martí | Cienfuegos | Cienfuegos | N | heritage
+Tomás Terry Theatre (Teatro Tomás Terry) | Cienfuegos | Cienfuegos | N | landmark
+Palacio de Valle | Punta Gorda | Cienfuegos | N | palace
+Punta Gorda | Cienfuegos | Cienfuegos | N | district
+Castillo de Jagua | Jagua | Cienfuegos | N | fortress
+El Nicho waterfalls | Cumanayagua | Cienfuegos | N | waterfall
+Jardín Botánico de Cienfuegos | Pepito Tey | Cienfuegos | N | garden
+Tren Blindado (Armoured Train monument) | Santa Clara | Villa Clara | N | monument
+Parque Vidal | Santa Clara | Villa Clara | N | park
+Plaza de San Juan de los Remedios | Remedios | Villa Clara | N | landmark
+Parrandas de Remedios (Christmas Eve festival) | Remedios | Villa Clara | N | festival
+Museo de las Parrandas | Remedios | Villa Clara | N | museum
+Cayo Santa María | Cayo Santa María | Villa Clara | N | island
+Cayo Las Brujas | Cayo Las Brujas | Villa Clara | N | beach
+Trinidad Cathedral (Iglesia Parroquial de la Santísima Trinidad) | Trinidad | Sancti Spíritus | R | church
+Cerro de la Vigía viewpoint | Trinidad | Sancti Spíritus | R | viewpoint
+Parque El Cubano (Salto Javira) | Trinidad | Sancti Spíritus | R | waterfall
+Parroquial Mayor church (Iglesia Parroquial Mayor del Espíritu Santo) | Sancti Spíritus | Sancti Spíritus | R | church
+Colonial Art Museum (Museo de Arte Colonial) | Sancti Spíritus | Sancti Spíritus | R | museum
+Catedral de la Purísima Concepción | Cienfuegos | Cienfuegos | R | church
+Paseo del Prado and the Malecón of Cienfuegos | Cienfuegos | Cienfuegos | R | landmark
+Playa Rancho Luna | Rancho Luna | Cienfuegos | R | beach
+Laguna Guanaroca | Cienfuegos | Cienfuegos | R | lake
+Teatro La Caridad | Santa Clara | Villa Clara | R | landmark
+Loma del Capiro | Santa Clara | Villa Clara | R | viewpoint
+Museo de la Música Alejandro García Caturla | Remedios | Villa Clara | R | museum
+Museo de la Agroindustria Azucarera | Caibarién | Villa Clara | R | museum
+Pedraplén causeway to the cays | Caibarién | Villa Clara | R | bridge
+Embalse Hanabanilla | Manicaragua | Villa Clara | R | lake
+
+## The centre-east: Ciego de Ávila, Camagüey and Las Tunas
+Cayo Coco | Cayo Coco | Ciego de Ávila | W | island
+Cayo Guillermo | Cayo Guillermo | Ciego de Ávila | N | island
+Playa Pilar | Cayo Guillermo | Ciego de Ávila | N | beach
+Jardines de la Reina National Park | Júcaro | Ciego de Ávila | N | national_park
+Camagüey historic centre and its tinajones | Camagüey | Camagüey | N | heritage
+Plaza San Juan de Dios | Camagüey | Camagüey | N | landmark
+Plaza del Carmen (Martha Jiménez sculptures) | Camagüey | Camagüey | N | landmark
+Playa Santa Lucía | Santa Lucía | Camagüey | N | beach
+Playa Flamenco | Cayo Coco | Ciego de Ávila | R | beach
+Gallo de Morón (the rooster of Morón) | Morón | Ciego de Ávila | R | monument
+Laguna de la Leche | Morón | Ciego de Ávila | R | lake
+Catedral de Nuestra Señora de la Candelaria | Camagüey | Camagüey | R | church
+Iglesia de Nuestra Señora de la Merced | Camagüey | Camagüey | R | church
+Iglesia de Nuestra Señora de la Soledad | Camagüey | Camagüey | R | church
+Casino Campestre | Camagüey | Camagüey | R | park
+Museo Ignacio Agramonte | Camagüey | Camagüey | R | museum
+Casa Natal de Ignacio Agramonte | Camagüey | Camagüey | R | museum
+Cayo Sabinal | Nuevitas | Camagüey | R | island
+Las Tunas, city of sculptures | Las Tunas | Las Tunas | R | district
+Playa Covarrubias | Puerto Padre | Las Tunas | R | beach
+
+## The east: Holguín, Granma, Santiago de Cuba and Guantánamo
+Castillo San Pedro de la Roca (the Morro of Santiago) | Santiago de Cuba | Santiago de Cuba | W | fortress
+Santa Ifigenia Cemetery (Martí and Fidel) | Santiago de Cuba | Santiago de Cuba | N | heritage
+Parque Céspedes | Santiago de Cuba | Santiago de Cuba | N | landmark
+Catedral de Nuestra Señora de la Asunción | Santiago de Cuba | Santiago de Cuba | N | church
+Casa de Diego Velázquez (Museo de Ambiente Histórico Cubano) | Santiago de Cuba | Santiago de Cuba | N | museum
+Casa de la Trova | Santiago de Cuba | Santiago de Cuba | N | experience
+Cuartel Moncada (Museo 26 de Julio) | Santiago de Cuba | Santiago de Cuba | N | museum
+Basílica de Nuestra Señora de la Caridad del Cobre | El Cobre | Santiago de Cuba | N | church
+La Gran Piedra | Santiago de Cuba | Santiago de Cuba | N | viewpoint
+Baconao Park | Baconao | Santiago de Cuba | N | park
+Plaza de la Revolución Antonio Maceo | Santiago de Cuba | Santiago de Cuba | N | monument
+Carnaval de Santiago de Cuba | Santiago de Cuba | Santiago de Cuba | N | festival
+Baracoa | Baracoa | Guantánamo | N | heritage
+El Yunque | Baracoa | Guantánamo | N | mountain
+Playa Maguana | Baracoa | Guantánamo | N | beach
+Alejandro de Humbold National Park (Parque Nacional Alejandro de Humboldt) | Baracoa | Guantánamo | N | national_park
+Río Toa | Baracoa | Guantánamo | N | experience
+La Farola road | Baracoa | Guantánamo | N | viewpoint
+Zoológico de Piedra | Boquerón | Guantánamo | N | zoo
+Loma de la Cruz | Holguín | Holguín | N | viewpoint
+Gibara (Villa Blanca) | Gibara | Holguín | N | village
+Guardalavaca | Guardalavaca | Holguín | N | beach
+Playa Esmeralda | Guardalavaca | Holguín | N | beach
+Bariay (Columbus landing site) | Bariay | Holguín | N | monument
+Chorro de Maíta (Taíno burial museum and Aldea Taína) | Yaguajay | Holguín | N | museum
+Cayo Saetía | Cayo Saetía | Holguín | N | island
+Finca Las Manacas (Fidel Castro's birthplace) | Birán | Holguín | N | museum
+Plaza de la Revolución, Bayamo (Parque Céspedes) | Bayamo | Granma | N | landmark
+Pico Turquino | Sierra Maestra | Granma | N | mountain
+Comandancia de la Plata | Santo Domingo | Granma | N | heritage
+Desembarco del Granma National Park | Niquero | Granma | N | national_park
+La Demajagua (Céspedes' sugar mill) | Manzanillo | Granma | N | heritage
+Plaza de Marte | Santiago de Cuba | Santiago de Cuba | R | landmark
+Balcón de Velázquez | Santiago de Cuba | Santiago de Cuba | R | viewpoint
+Museo Emilio Bacardí Moreau | Santiago de Cuba | Santiago de Cuba | R | museum
+San Juan Hill | Santiago de Cuba | Santiago de Cuba | R | monument
+Calle Padre Pico steps (Tivolí) | Santiago de Cuba | Santiago de Cuba | R | district
+Valle de la Prehistoria | Baconao | Santiago de Cuba | R | theme_park
+Cafetal La Isabelica | La Gran Piedra | Santiago de Cuba | R | heritage
+Yumurí (Boca de Yumurí river canyon) | Baracoa | Guantánamo | R | gorge
+Fuerte Matachín (Museo Municipal) | Baracoa | Guantánamo | R | fortress
+Castillo de Seboruco | Baracoa | Guantánamo | R | fortress
+Parque Independencia (the Cruz de la Parra cathedral square) | Baracoa | Guantánamo | R | landmark
+Finca Duaba (cacao farm) | Baracoa | Guantánamo | R | experience
+Punta de Maisí (the easternmost point) | Maisí | Guantánamo | R | landmark
+Parque Calixto García | Holguín | Holguín | R | park
+St. Isidore Cathedral (Catedral de San Isidoro) | Holguín | Holguín | R | church
+Museo Indocubano Baní | Banes | Holguín | R | museum
+Salto del Guayabo | Pinares de Mayarí | Holguín | R | waterfall
+Casa Natal de Carlos Manuel de Céspedes | Bayamo | Granma | R | museum
+Catedral del Santísimo Salvador | Bayamo | Granma | R | church
+Playa Las Coloradas (the Granma landing) | Niquero | Granma | R | monument
+Glorieta Morisca of Manzanillo | Manzanillo | Granma | R | landmark
+
+## Isla de la Juventud and Cayo Largo
+Presidio Modelo | Nueva Gerona | Isla de la Juventud | N | heritage
+Punta Francés marine park | Isla de la Juventud | Isla de la Juventud | N | beach
+Cayo Largo del Sur | Cayo Largo | Isla de la Juventud | N | island
+Playa Sirena | Cayo Largo | Isla de la Juventud | N | beach
+Cuevas de Punta del Este (Taíno pictographs) | Isla de la Juventud | Isla de la Juventud | R | cave
+Playa Paraíso | Cayo Largo | Isla de la Juventud | R | beach
