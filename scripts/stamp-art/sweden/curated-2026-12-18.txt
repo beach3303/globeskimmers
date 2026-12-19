@@ -1,0 +1,299 @@
+## Stockholm and around
+Gamla Stan | Stockholm | Stockholm | W | district
+Royal Palace | Gamla Stan, Stockholm | Stockholm | W | palace
+Vasa Museum | Djurgården, Stockholm | Stockholm | W | museum
+Skansen | Djurgården, Stockholm | Stockholm | W | park
+ABBA The Museum | Djurgården, Stockholm | Stockholm | W | museum
+Stockholm City Hall | Kungsholmen, Stockholm | Stockholm | W | landmark
+Drottningholm Palace | Ekerö | Stockholm | W | palace
+Stortorget | Gamla Stan, Stockholm | Stockholm | N | landmark
+Stockholm Cathedral (Storkyrkan) | Gamla Stan, Stockholm | Stockholm | N | church
+Djurgården | Stockholm | Stockholm | N | park
+Fotografiska | Södermalm, Stockholm | Stockholm | N | museum
+Museum of Modern Art (Moderna Museet) | Skeppsholmen, Stockholm | Stockholm | N | museum
+Nordiska Museet (Nordic Museum) | Djurgården, Stockholm | Stockholm | N | museum
+Gröna Lund | Djurgården, Stockholm | Stockholm | N | theme_park
+Monteliusvägen | Södermalm, Stockholm | Stockholm | N | viewpoint
+Stockholm Metro Art (T-Centralen) | Stockholm | Stockholm | N | experience
+Nobel Prize Museum | Gamla Stan, Stockholm | Stockholm | N | museum
+Riddarholmen Church | Riddarholmen, Stockholm | Stockholm | N | church
+Nationalmuseum | Blasieholmen, Stockholm | Stockholm | N | museum
+Swedish History Museum | Östermalm, Stockholm | Stockholm | N | museum
+Skogskyrkogården | Enskede, Stockholm | Stockholm | N | heritage
+Millesgården | Lidingö | Stockholm | N | museum
+Waldemarsudde | Djurgården, Stockholm | Stockholm | N | museum
+Junibacken | Djurgården, Stockholm | Stockholm | N | museum
+Östermalms Saluhall | Östermalm, Stockholm | Stockholm | N | market
+Hagaparken (Haga Park) | Solna | Stockholm | N | park
+Fjäderholmarna | Stockholm archipelago | Stockholm | N | island
+Vaxholm (town and fortress) | Vaxholm | Stockholm | N | island
+Sandhamn | Sandön, Stockholm archipelago | Stockholm | N | island
+Grinda | Stockholm archipelago | Stockholm | N | island
+Utö | Stockholm archipelago | Stockholm | N | island
+Birka | Björkö, Ekerö | Stockholm | N | heritage
+Sigtuna Old Town (Stora gatan) | Sigtuna | Stockholm | N | district
+Uppsala Cathedral | Uppsala | Uppsala | N | church
+Uppsala Castle | Uppsala | Uppsala | N | castle
+Gamla Uppsala (Royal Mounds) | Uppsala | Uppsala | N | heritage
+Linnéträdgården & Linnémuseet | Uppsala | Uppsala | N | garden
+Gripsholm Castle | Mariefred | Södermanland | N | castle
+Skokloster Castle | Håbo | Uppsala | N | castle
+Mårten Trotzigs gränd | Gamla Stan, Stockholm | Stockholm | R | landmark
+German Church | Gamla Stan, Stockholm | Stockholm | R | church
+The Royal Armoury (Livrustkammaren) | Gamla Stan, Stockholm | Stockholm | R | museum
+Katarina Elevator | Slussen, Stockholm | Stockholm | R | landmark
+Fjällgatan | Södermalm, Stockholm | Stockholm | R | viewpoint
+Skinnarviksberget | Södermalm, Stockholm | Stockholm | R | viewpoint
+SoFo | Södermalm, Stockholm | Stockholm | R | district
+Långholmen | Stockholm | Stockholm | R | island
+Strandvägen | Östermalm, Stockholm | Stockholm | R | district
+The Royal Swedish Opera | Stockholm | Stockholm | R | landmark
+Royal Dramatic Theatre | Stockholm | Stockholm | R | landmark
+Konserthuset (Stockholm Concert Hall) | Hötorget, Stockholm | Stockholm | R | landmark
+Swedish Museum of Natural History | Frescati, Stockholm | Stockholm | R | museum
+Thiel Gallery | Djurgården, Stockholm | Stockholm | R | museum
+Rosendal Gardens | Djurgården, Stockholm | Stockholm | R | garden
+Ulriksdal Palace | Solna | Stockholm | R | palace
+Artipelag | Gustavsberg, Värmdö | Stockholm | R | museum
+Tyresta National Park | Haninge | Stockholm | R | national_park
+Taxinge-Näsby Castle | Nykvarn | Stockholm | R | castle
+Gustavianum | Uppsala | Uppsala | R | museum
+Mariefred | Mariefred | Södermanland | R | village
+Strängnäs Cathedral | Strängnäs | Södermanland | R | church
+Nyköpingshus Castle | Nyköping | Södermanland | R | castle
+Tullgarn Palace | Trosa | Södermanland | R | palace
+
+## The south and Skåne
+Turning Torso | Malmö | Skåne | W | tower
+Öresund Bridge | Malmö | Skåne | W | bridge
+Lund Cathedral | Lund | Skåne | N | church
+Malmöhus Castle (Malmö Castle) | Malmö | Skåne | N | castle
+Lilla torg | Malmö | Skåne | N | landmark
+Ale's Stones (Ales Stenar) | Kåseberga, Ystad | Skåne | N | monument
+Ystad (medieval town) | Ystad | Skåne | N | district
+Kärnan | Helsingborg | Skåne | N | tower
+Sofiero Castle | Helsingborg | Skåne | N | palace
+Kullaberg Nature Reserve | Mölle, Höganäs | Skåne | N | park
+Ribersborgsstranden (Ribban) | Malmö | Skåne | N | beach
+Stenshuvud National Park | Kivik, Simrishamn | Skåne | N | national_park
+Söderåsen National Park | Klippan | Skåne | N | national_park
+Kulturen | Lund | Skåne | N | museum
+Glimmingehus | Hammenhög, Simrishamn | Skåne | N | castle
+The King's Grave (Kungagraven, Kivik) | Kivik | Skåne | N | monument
+Smygehuk (Sweden's southernmost point) | Smygehamn, Trelleborg | Skåne | N | landmark
+Ven (Tycho Brahe's island) | Landskrona | Skåne | N | island
+Wanås Konst | Knislinge, Östra Göinge | Skåne | R | garden
+Stortorget | Malmö | Skåne | R | landmark
+Museum of Modern Art (Moderna Museet Malmö) | Malmö | Skåne | R | museum
+S:t Petri kyrka | Malmö | Skåne | R | church
+Gamla Väster | Malmö | Skåne | R | district
+Möllevångstorget | Malmö | Skåne | R | market
+Uppåkra Arkeologiska Center | Staffanstorp | Skåne | R | heritage
+Fredriksdal | Helsingborg | Skåne | R | museum
+Mölle | Höganäs | Skåne | R | village
+Ladonia (Nimis) | Kullaberg, Höganäs | Skåne | R | landmark
+Båstad | Båstad | Skåne | R | village
+Simrishamn | Simrishamn | Skåne | R | village
+Trelleborgen (Viking ring fortress) | Trelleborg | Skåne | R | heritage
+Foteviken Museum | Höllviken, Vellinge | Skåne | R | museum
+Kristianstads Vattenrike | Kristianstad | Skåne | R | park
+Skåne Zoo | Höör | Skåne | R | zoo
+Karlskrona Naval Port | Karlskrona | Blekinge | N | heritage
+Karlskrona Maritime Museum | Karlskrona | Blekinge | N | museum
+Amiralitetskyrkan | Karlskrona | Blekinge | R | church
+Ronneby Brunnspark | Ronneby | Blekinge | R | park
+Kalmar Castle | Kalmar | Kalmar | N | castle
+Öland Bridge | Kalmar | Kalmar | N | bridge
+Borgholm Castle | Borgholm, Öland | Kalmar | N | castle
+Långe Jan | Ottenby, Öland | Kalmar | N | tower
+Stora Alvaret | Öland | Kalmar | N | heritage
+Astrid Lindgren's World | Vimmerby | Kalmar | N | theme_park
+Kalmar Cathedral | Kalmar | Kalmar | R | church
+Långe Erik | Byxelkrok, Öland | Kalmar | R | tower
+Eketorp | Öland | Kalmar | R | heritage
+Böda Sand | Öland | Kalmar | R | beach
+Neptuni åkrar | Byxelkrok, Öland | Kalmar | R | landmark
+Orrefors Glassworks | Orrefors, Nybro | Kalmar | R | experience
+Bullerbyn | Sevedstorp, Vimmerby | Kalmar | R | village
+IKEA Museum | Älmhult | Kronoberg | N | museum
+Kosta Glasbruk (Kosta Boda) | Kosta, Lessebo | Kronoberg | N | experience
+Åsnen National Park | Tingsryd | Kronoberg | N | national_park
+Växjö Cathedral | Växjö | Kronoberg | R | church
+Smålands Museum (Swedish Glass Museum) | Växjö | Kronoberg | R | museum
+Utvandrarnas Hus (House of Emigrants) | Växjö | Kronoberg | R | museum
+Linnaeus' Råshult | Diö, Älmhult | Kronoberg | R | museum
+Gränna | Gränna, Jönköping | Jönköping | N | village
+Visingsö | Lake Vättern | Jönköping | N | island
+Lake Vättern | Jönköping | Jönköping | N | lake
+Eksjö Old Town | Eksjö | Jönköping | R | district
+High Chaparral | Kulltorp, Gnosjö | Jönköping | R | theme_park
+Tändsticksmuseet | Jönköping | Jönköping | R | museum
+
+## Gothenburg and the west
+Liseberg | Gothenburg | Västra Götaland | N | theme_park
+Haga (Gothenburg's old quarter) | Gothenburg | Västra Götaland | N | district
+Feskekôrka | Gothenburg | Västra Götaland | N | market
+Universeum | Gothenburg | Västra Götaland | N | museum
+Gothenburg Art Museum | Götaplatsen, Gothenburg | Västra Götaland | N | museum
+Götaplatsen (Poseidon statue) | Gothenburg | Västra Götaland | N | landmark
+Kungsportsavenyen (Avenyn) | Gothenburg | Västra Götaland | N | district
+Trädgårdsföreningen | Gothenburg | Västra Götaland | N | garden
+Slottsskogen | Gothenburg | Västra Götaland | N | park
+Marstrand | Kungälv | Västra Götaland | N | island
+Carlstens Fort (Marstrand) | Marstrand | Västra Götaland | N | fortress
+Smögenbryggan (Smögen boardwalk) | Smögen, Sotenäs | Västra Götaland | N | landmark
+Fjällbacka | Tanum | Västra Götaland | N | village
+Rock Carvings in Tanum | Tanumshede | Västra Götaland | N | heritage
+Koster Islands | Strömstad | Västra Götaland | N | island
+Kosterhavet National Park | Strömstad | Västra Götaland | N | national_park
+Läckö Castle | Kållandsö, Lidköping | Västra Götaland | N | castle
+Trollhättan Falls | Trollhättan | Västra Götaland | N | waterfall
+Bohus fästning (Bohus Fortress) | Kungälv | Västra Götaland | N | fortress
+Nordens Ark | Hunnebostrand, Sotenäs | Västra Götaland | N | zoo
+Hornborgasjön | Falköping | Västra Götaland | N | lake
+Vrångö | Gothenburg archipelago | Västra Götaland | R | island
+Styrsö | Gothenburg archipelago | Västra Götaland | R | island
+Botanical Gardens (Göteborgs botaniska trädgård) | Gothenburg | Västra Götaland | R | garden
+Gothenburg Cathedral | Gothenburg | Västra Götaland | R | church
+Skansen Kronan | Gothenburg | Västra Götaland | R | fortress
+Masthuggskyrkan | Gothenburg | Västra Götaland | R | church
+Lilla Bommen (Läppstiftet) | Gothenburg | Västra Götaland | R | landmark
+Karlatornet | Gothenburg | Västra Götaland | R | tower
+GöteborgsOperan | Gothenburg | Västra Götaland | R | landmark
+East Indiaman Götheborg | Gothenburg | Västra Götaland | R | experience
+World of Volvo | Gothenburg | Västra Götaland | R | museum
+Tjörn Bridge | Tjörn | Västra Götaland | R | bridge
+Nordiska Akvarellmuseet | Skärhamn, Tjörn | Västra Götaland | R | museum
+Mollösund | Orust | Västra Götaland | R | village
+Vitlycke museum | Tanumshede | Västra Götaland | R | museum
+Väderöarna | Fjällbacka | Västra Götaland | R | island
+Havets Hus | Lysekil | Västra Götaland | R | aquarium
+Håverud Aqueduct | Håverud, Mellerud | Västra Götaland | R | bridge
+Skara Cathedral | Skara | Västra Götaland | R | church
+Tylösand | Halmstad | Halland | N | beach
+Varberg Fortress | Varberg | Halland | N | fortress
+Tjolöholm Castle | Fjärås, Kungsbacka | Halland | N | castle
+Kallbadhuset | Varberg | Halland | R | landmark
+Gekås Ullared | Ullared, Falkenberg | Halland | R | experience
+
+## Central Sweden and the lakes
+Vadstena Castle | Vadstena | Östergötland | N | castle
+Vadstena Abbey Church | Vadstena | Östergötland | N | church
+Linköping Cathedral | Linköping | Östergötland | N | church
+Gamla Linköping | Linköping | Östergötland | N | museum
+Norrköping Industrial Landscape | Norrköping | Östergötland | N | heritage
+Kolmården Wildlife Park | Kolmården, Norrköping | Östergötland | N | zoo
+Rök Runestone | Rök, Ödeshög | Östergötland | N | monument
+Göta Canal (Berg locks) | Berg, Linköping | Östergötland | N | landmark
+Omberg | Ödeshög | Östergötland | R | mountain
+Söderköping | Söderköping | Östergötland | R | village
+Örebro Castle | Örebro | Örebro | N | castle
+Wadköping | Örebro | Örebro | R | museum
+Nora | Nora | Örebro | R | village
+Tiveden National Park | Laxå | Örebro | R | national_park
+Anundshög | Västerås | Västmanland | N | monument
+Sala Silvergruva | Sala | Västmanland | N | experience
+Engelsbergs bruk | Ängelsberg, Fagersta | Västmanland | N | heritage
+Västerås Cathedral | Västerås | Västmanland | R | church
+Lake Siljan | Mora, Rättvik and Leksand | Dalarna | N | lake
+Falun Copper Mine (Falu Gruva) | Falun | Dalarna | N | heritage
+Carl Larsson-gården | Sundborn, Falun | Dalarna | N | museum
+Zorngården (Zorn Museum) | Mora | Dalarna | N | museum
+Nils Olsson Hemslöjd (Dala horse workshop) | Nusnäs, Mora | Dalarna | N | experience
+Dalhalla | Rättvik | Dalarna | N | experience
+Långbryggan | Rättvik | Dalarna | N | landmark
+Tällberg | Leksand | Dalarna | N | village
+Sälen | Malung-Sälen | Dalarna | N | experience
+Fulufjället National Park | Älvdalen | Dalarna | N | national_park
+Njupeskär | Fulufjället, Älvdalen | Dalarna | N | waterfall
+Orsa Predator Park | Orsa | Dalarna | N | zoo
+Vasaloppsmuséet (Vasaloppet finish) | Mora | Dalarna | R | museum
+Dalarnas Museum | Falun | Dalarna | R | museum
+Rättvik Church | Rättvik | Dalarna | R | church
+Idre Fjäll | Idre, Älvdalen | Dalarna | R | experience
+Giant Dala Horse, Avesta | Avesta | Dalarna | R | monument
+Mårbacka minnesgård (Selma Lagerlöf's home) | Östra Ämtervik, Sunne | Värmland | N | museum
+Rottneros Park | Rottneros, Sunne | Värmland | N | park
+Karlstad Cathedral | Karlstad | Värmland | R | church
+Värmlands Museum | Karlstad | Värmland | R | museum
+Tossebergsklätten | Sunne | Värmland | R | viewpoint
+Fryken Lakes | Sunne | Värmland | R | lake
+Klarälven timber rafting | Klarälven | Värmland | R | experience
+Gävle Goat (Gävlebocken) | Gävle | Gävleborg | N | monument
+Decorated Farmhouses of Hälsingland | Hälsingland | Gävleborg | N | heritage
+Erik Anders, Askesta | Söderhamn | Gävleborg | R | heritage
+Bortom Åa, Fågelsjö | Fågelsjö, Ljusdal | Gävleborg | R | heritage
+Swedish Railway Museum | Gävle | Gävleborg | R | museum
+Järvzoo | Järvsö | Gävleborg | R | zoo
+Skuleskogen National Park | Höga Kusten, Kramfors | Västernorrland | N | national_park
+Slåttdalsskrevan | Skuleskogen, Örnsköldsvik | Västernorrland | N | gorge
+Höga Kusten Bridge | Kramfors | Västernorrland | N | bridge
+Ulvön | Höga Kusten, Örnsköldsvik | Västernorrland | N | island
+Skuleberget | Docksta, Kramfors | Västernorrland | R | mountain
+Trysunda | Höga Kusten, Örnsköldsvik | Västernorrland | R | island
+Stenstaden (Sundsvall stone town) | Sundsvall | Västernorrland | R | district
+Norra Berget Friluftsmuseum | Sundsvall | Västernorrland | R | museum
+Mannaminne | Nordingrå, Kramfors | Västernorrland | R | museum
+
+## Gotland
+Visby Medieval Town | Visby | Gotland | W | heritage
+City wall of Visby | Visby | Gotland | N | fortress
+Fårö | Fårö | Gotland | N | island
+Langhammars rauk field | Fårö | Gotland | N | landmark
+The Lummelunda cave | Lummelunda | Gotland | N | cave
+Hoburgsgubben | Hoburgen, Sudret | Gotland | N | landmark
+Stora Karlsö | Klintehamn | Gotland | N | island
+Medeltidsveckan | Visby | Gotland | N | festival
+Visby Cathedral | Visby | Gotland | R | church
+Gotlands Museum | Visby | Gotland | R | museum
+Almedalen | Visby | Gotland | R | park
+DBW's Botanical Gardens | Visby | Gotland | R | garden
+Bergmancenter | Fårö | Gotland | R | museum
+Sudersand beach | Fårö | Gotland | R | beach
+Digerhuvud | Fårö | Gotland | R | landmark
+Lickershamn rauk field and "Jungfrun" | Lickershamn | Gotland | R | landmark
+Stora Hammars stones | Lärbro | Gotland | R | monument
+
+## The north and Lapland
+Icehotel | Jukkasjärvi, Kiruna | Norrbotten | W | experience
+Aurora Sky Station | Abisko | Norrbotten | W | experience
+Treehotel | Harads, Boden | Norrbotten | W | experience
+Abisko National Park | Abisko | Norrbotten | N | national_park
+Lapporten | Abisko | Norrbotten | N | viewpoint
+Kungsleden Trail | Abisko to Hemavan | Norrbotten | N | trail
+Kebnekaise | Nikkaluokta, Kiruna | Norrbotten | N | mountain
+Kiruna kyrka (Kiruna Church) | Kiruna | Norrbotten | N | church
+Gammelstad (church town) | Luleå | Norrbotten | N | heritage
+Luleå Archipelago | Luleå | Norrbotten | N | island
+Jokkmokk Winter Market | Jokkmokk | Norrbotten | N | festival
+Ájtte (Swedish Mountain and Sámi Museum) | Jokkmokk | Norrbotten | N | museum
+Sarek National Park | Jokkmokk | Norrbotten | N | national_park
+Stora Sjöfallet National Park | Gällivare | Norrbotten | N | national_park
+Laponia | Gällivare and Jokkmokk | Norrbotten | N | heritage
+Riksgränsen | Kiruna | Norrbotten | N | experience
+Storforsen | Älvsbyn | Norrbotten | N | waterfall
+Kiruna Mine (LKAB visitor tour) | Kiruna | Norrbotten | R | experience
+Jukkasjärvi church | Jukkasjärvi, Kiruna | Norrbotten | R | church
+Nutti Sámi Siida | Jukkasjärvi, Kiruna | Norrbotten | R | experience
+Björkliden | Kiruna | Norrbotten | R | experience
+Arctic Circle marker, Jokkmokk | Jokkmokk | Norrbotten | R | landmark
+Padjelanta National Park | Jokkmokk | Norrbotten | R | national_park
+Dundret | Gällivare | Norrbotten | R | mountain
+Haparanda Archipelago National Park | Haparanda | Norrbotten | R | national_park
+Lappstaden, Arvidsjaur | Arvidsjaur | Norrbotten | R | heritage
+Sara Kulturhus | Skellefteå | Västerbotten | N | landmark
+Västerbottens museum | Umeå | Västerbotten | R | museum
+Guitars – the Museum | Umeå | Västerbotten | R | museum
+The Church Town (Bonnstan) | Skellefteå | Västerbotten | R | heritage
+Lycksele Zoo | Lycksele | Västerbotten | R | zoo
+Vindelfjällen Nature Reserve | Ammarnäs, Sorsele | Västerbotten | R | park
+Hemavan Tärnaby | Storuman | Västerbotten | R | experience
+Åre | Åre | Jämtland | N | experience
+Jamtli | Östersund | Jämtland | N | museum
+Storsjön | Östersund | Jämtland | N | lake
+Tännforsen | Duved, Åre | Jämtland | N | waterfall
+Åreskutan | Åre | Jämtland | R | mountain
+Frösö Runestone | Frösön, Östersund | Jämtland | R | monument
+Ristafallet | Järpen, Åre | Jämtland | R | waterfall
+Sonfjället National Park | Hede, Härjedalen | Jämtland | R | national_park
+Döda fallet | Ragunda | Jämtland | R | landmark
