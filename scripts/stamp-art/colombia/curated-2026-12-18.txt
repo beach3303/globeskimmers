@@ -1,0 +1,376 @@
+## Bogotá
+La Candelaria historic quarter | Bogotá | Bogotá | W | district
+Plaza de Bolívar | Bogotá | Bogotá | W | landmark
+Monserrate | Bogotá | Bogotá | W | viewpoint
+Gold Museum (Museo del Oro) | Bogotá | Bogotá | W | museum
+Museo Botero | Bogotá | Bogotá | N | museum
+Primatial Cathedral of Bogotá | Bogotá | Bogotá | N | church
+Capitolio Nacional | Bogotá | Bogotá | N | landmark
+Palacio de Nariño | Bogotá | Bogotá | N | palace
+Teatro Colón | Bogotá | Bogotá | N | landmark
+Museo Nacional de Colombia | Bogotá | Bogotá | N | museum
+Museum of Modern Art of Bogota | Bogotá | Bogotá | N | museum
+Bogotá Botanical Garden | Bogotá | Bogotá | N | garden
+Simón Bolívar Park | Bogotá | Bogotá | N | park
+Quinta de Bolívar | Bogotá | Bogotá | N | museum
+Mercado de Usaquén | Bogotá | Bogotá | N | market
+Chorro de Quevedo | Bogotá | Bogotá | N | landmark
+Cerro de Guadalupe | Bogotá | Bogotá | N | viewpoint
+Ciclovía | Bogotá | Bogotá | N | experience
+Torre Colpatria | Bogotá | Bogotá | N | tower
+Plaza de Mercado Paloquemao | Bogotá | Bogotá | N | market
+Iglesia de San Francisco, Bogotá | Bogotá | Bogotá | N | church
+Santuario Nuestra Señora del Carmen | Bogotá | Bogotá | N | church
+Iglesia Museo Santa Clara | Bogotá | Bogotá | N | museum
+Zona T (Zona Rosa) | Bogotá | Bogotá | R | district
+Parque de la 93 | Bogotá | Bogotá | R | park
+Casa de Moneda | Bogotá | Bogotá | R | museum
+Museum of Colonial Art | Bogotá | Bogotá | R | museum
+Maloka | Bogotá | Bogotá | R | museum
+Fragmentos | Bogotá | Bogotá | R | museum
+Centro Cultural Gabriel García Márquez | Bogotá | Bogotá | R | landmark
+Carrera Séptima (Septimazo) | Bogotá | Bogotá | R | district
+Cementerio Central de Bogotá | Bogotá | Bogotá | R | heritage
+Salitre Mágico | Bogotá | Bogotá | R | theme_park
+Iglesia de Nuestra Señora de Lourdes | Bogotá | Bogotá | R | church
+Biblioteca Virgilio Barco | Bogotá | Bogotá | R | landmark
+Plaza de Mercado La Perseverancia | Bogotá | Bogotá | R | market
+Planetario de Bogotá | Bogotá | Bogotá | R | museum
+TransMiCable cable car | Bogotá | Bogotá | R | experience
+Páramo de Sumapaz | Bogotá | Bogotá | R | national_park
+## Around Bogotá: Cundinamarca and Villa de Leyva
+Salt Cathedral of Zipaquirá | Zipaquirá | Cundinamarca | W | church
+Villa de Leyva | Villa de Leyva | Boyacá | W | heritage
+Laguna de Guatavita | Guatavita | Cundinamarca | N | lake
+Chingaza National Park | La Calera | Cundinamarca | N | national_park
+Nemocón Salt Mine | Nemocón | Cundinamarca | N | cave
+Tequendama Falls | Soacha | Cundinamarca | N | waterfall
+Suesca Rocks (Rocas de Suesca) | Suesca | Cundinamarca | N | landmark
+Parque Jaime Duque | Tocancipá | Cundinamarca | N | theme_park
+Tren Turístico de la Sabana | Bogotá | Cundinamarca | N | experience
+Ráquira | Ráquira | Boyacá | N | village
+El Fósil Museum | Villa de Leyva | Boyacá | N | museum
+Iguaque Fauna and Flora Sanctuary | Villa de Leyva | Boyacá | N | national_park
+Basílica de Chiquinquirá | Chiquinquirá | Boyacá | N | church
+Guatavita | Guatavita | Cundinamarca | R | village
+Chicaque Natural Park | San Antonio del Tequendama | Cundinamarca | R | park
+Piedras del Tunjo Archaeological Park | Facatativá | Cundinamarca | R | heritage
+La Chorrera Waterfall | Choachí | Cundinamarca | R | waterfall
+Embalse del Neusa | Cogua | Cundinamarca | R | lake
+Guaduas | Guaduas | Cundinamarca | R | heritage
+Monasterio de la Candelaria | Ráquira | Boyacá | R | church
+Convento del Santo Ecce Homo | Sutamarchán | Boyacá | R | church
+Pozos Azules | Villa de Leyva | Boyacá | R | lake
+Casa Terracota | Villa de Leyva | Boyacá | R | landmark
+El Infiernito (Muisca observatory) | Villa de Leyva | Boyacá | R | heritage
+## Medellín and Antioquia
+Comuna 13 | Medellín | Antioquia | W | district
+Plaza Botero | Medellín | Antioquia | W | landmark
+Rock of Guatapé (El Peñol) | Guatapé | Antioquia | W | landmark
+Museo de Antioquia | Medellín | Antioquia | N | museum
+Parque Arví | Medellín | Antioquia | N | park
+Medellín Metrocable | Medellín | Antioquia | N | experience
+Pueblito Paisa | Medellín | Antioquia | N | viewpoint
+Jardín Botánico de Medellín | Medellín | Antioquia | N | garden
+Parque Explora | Medellín | Antioquia | N | museum
+Feria de las Flores | Medellín | Antioquia | N | festival
+Santa Fe de Antioquia | Santa Fe de Antioquia | Antioquia | N | heritage
+Puente de Occidente | Santa Fe de Antioquia | Antioquia | N | bridge
+Jardín | Jardín | Antioquia | N | village
+Jericó | Jericó | Antioquia | N | village
+Hacienda Nápoles | Puerto Triunfo | Antioquia | N | theme_park
+Río Claro | San Francisco | Antioquia | N | gorge
+Parque Lleras | Medellín | Antioquia | R | district
+El Poblado | Medellín | Antioquia | R | district
+Parque de los Pies Descalzos | Medellín | Antioquia | R | park
+Plaza de Cisneros (Parque de las Luces) | Medellín | Antioquia | R | landmark
+Palacio de la Cultura Rafael Uribe Uribe | Medellín | Antioquia | R | landmark
+Museo Casa de la Memoria | Medellín | Antioquia | R | museum
+Museo de Arte Moderno de Medellín | Medellín | Antioquia | R | museum
+Catedral Metropolitana de Medellín | Medellín | Antioquia | R | church
+Cerro El Volador | Medellín | Antioquia | R | viewpoint
+Museo El Castillo | Medellín | Antioquia | R | museum
+Santa Elena silletero farms | Santa Elena | Antioquia | R | experience
+Medellín Christmas Lights (Alumbrados) | Medellín | Antioquia | R | festival
+Cueva del Esplendor | Jardín | Antioquia | R | waterfall
+Garrucha cable car, Jardín | Jardín | Antioquia | R | experience
+Cerro Tusa | Venecia | Antioquia | R | mountain
+Salto del Buey | La Ceja | Antioquia | R | waterfall
+## Coffee Axis and Tolima
+Cocora Valley | Salento | Quindío | W | landmark
+Salento | Salento | Quindío | N | village
+Filandia | Filandia | Quindío | N | village
+Parque Nacional del Café | Montenegro | Quindío | N | theme_park
+Panaca | Quimbaya | Quindío | N | theme_park
+Quindío Botanical Garden and Butterfly House | Calarcá | Quindío | N | garden
+Quimbaya Gold Museum | Armenia | Quindío | N | museum
+Los Nevados National Natural Park | Manizales | Caldas | N | national_park
+Nevado del Ruiz | Manizales | Caldas | N | mountain
+Catedral Basílica de Manizales | Manizales | Caldas | N | church
+Feria de Manizales | Manizales | Caldas | N | festival
+Termales de Santa Rosa de Cabal | Santa Rosa de Cabal | Risaralda | N | hot_spring
+Termales San Vicente | Santa Rosa de Cabal | Risaralda | N | hot_spring
+Bioparque Ukumarí | Pereira | Risaralda | N | zoo
+Bolívar Desnudo | Pereira | Risaralda | N | monument
+Nevado del Tolima | Ibagué | Tolima | N | mountain
+Honda | Honda | Tolima | N | heritage
+Buenavista | Buenavista | Quindío | R | viewpoint
+Pijao | Pijao | Quindío | R | village
+Mirador Colina Iluminada | Filandia | Quindío | R | viewpoint
+Recuca coffee experience | Calarcá | Quindío | R | experience
+Chipre and the Torre al Cielo | Manizales | Caldas | R | viewpoint
+Recinto del Pensamiento | Manizales | Caldas | R | garden
+Ecoparque Los Yarumos | Manizales | Caldas | R | park
+Reserva Natural Río Blanco | Manizales | Caldas | R | park
+Termales del Ruiz | Villamaría | Caldas | R | hot_spring
+Nevado Santa Isabel | Villamaría | Caldas | R | mountain
+Salamina | Salamina | Caldas | R | heritage
+Aguadas | Aguadas | Caldas | R | village
+Viaducto César Gaviria Trujillo | Pereira | Risaralda | R | bridge
+Santuario de Fauna y Flora Otún Quimbaya | Pereira | Risaralda | R | national_park
+Laguna del Otún | Pereira | Risaralda | R | lake
+Puente Helicoidal | Dosquebradas | Risaralda | R | bridge
+Combeima Canyon | Ibagué | Tolima | R | gorge
+Ambalema | Ambalema | Tolima | R | heritage
+Represa de Prado | Prado | Tolima | R | lake
+## Cali, the Southwest and the Pacific
+Parque Arqueológico (San Agustín Archaeological Park) | San Agustín | Huila | W | heritage
+Tatacoa Desert | Villavieja | Huila | W | landmark
+Las Lajas Sanctuary | Ipiales | Nariño | W | church
+Tierradentro | Inzá | Cauca | W | heritage
+Carnaval de Negros y Blancos | Pasto | Nariño | W | festival
+San Antonio hill and chapel, Cali | Cali | Valle del Cauca | N | district
+Cristo Rey statue, Cali | Cali | Valle del Cauca | N | monument
+Cerro de las Tres Cruces | Cali | Valle del Cauca | N | viewpoint
+Zoológico de Cali | Cali | Valle del Cauca | N | zoo
+La Ermita church, Cali | Cali | Valle del Cauca | N | church
+Feria de Cali | Cali | Valle del Cauca | N | festival
+Hacienda El Paraíso | El Cerrito | Valle del Cauca | N | museum
+Lago Calima | Calima El Darién | Valle del Cauca | N | lake
+Farallones de Cali National Park | Cali | Valle del Cauca | N | national_park
+San Cipriano (brujitas rail carts) | Buenaventura | Valle del Cauca | N | experience
+Bahía Málaga whale watching | Buenaventura | Valle del Cauca | N | experience
+Gorgona Island National Park | Guapi | Cauca | N | island
+Malpelo Fauna and Flora Sanctuary | Buenaventura | Valle del Cauca | N | island
+Popayán historic centre (the White City) | Popayán | Cauca | N | heritage
+Semana Santa in Popayán | Popayán | Cauca | N | festival
+Puracé National Natural Park | Puracé | Cauca | N | national_park
+Silvia Tuesday market (Misak) | Silvia | Cauca | N | market
+Alto de los Ídolos | Isnos | Huila | N | heritage
+Estrecho del Magdalena | San Agustín | Huila | N | gorge
+Cueva de los Guácharos National Park | Palestina | Huila | N | national_park
+Festival Folclórico del Bambuco | Neiva | Huila | N | festival
+Galeras Volcano | Pasto | Nariño | N | mountain
+La Cocha Lake | Pasto | Nariño | N | lake
+Azufral Volcano and Laguna Verde | Túquerres | Nariño | N | mountain
+Nuquí | Nuquí | Chocó | N | beach
+Bahía Solano | Bahía Solano | Chocó | N | beach
+Utría National Park | Nuquí | Chocó | N | national_park
+Los Katíos National Park | Riosucio | Chocó | N | national_park
+Fiestas de San Pacho | Quibdó | Chocó | N | festival
+Gato del Río | Cali | Valle del Cauca | R | landmark
+Plaza de Cayzedo | Cali | Valle del Cauca | R | landmark
+Museo La Tertulia | Cali | Valle del Cauca | R | museum
+Bulevar del Río | Cali | Valle del Cauca | R | landmark
+Parque del Perro | Cali | Valle del Cauca | R | district
+Hacienda Piedechinche (Museo de la Caña) | El Cerrito | Valle del Cauca | R | museum
+Ladrilleros and Juanchaco beaches | Buenaventura | Valle del Cauca | R | beach
+Iglesia de San Francisco | Popayán | Cauca | R | church
+Belén (Iglesia de Belén) | Popayán | Cauca | R | church
+El Morro de Tulcán | Popayán | Cauca | R | viewpoint
+Puente del Humilladero | Popayán | Cauca | R | bridge
+Parque de Caldas | Popayán | Cauca | R | park
+Iglesia La Ermita | Popayán | Cauca | R | church
+Termales de Coconuco | Puracé | Cauca | R | hot_spring
+Segovia (Alto de Segovia tombs, Tierradentro) | Inzá | Cauca | R | heritage
+Alto de las Piedras | Isnos | Huila | R | heritage
+La Chaquira | San Agustín | Huila | R | heritage
+Salto de Bordones | Isnos | Huila | R | waterfall
+Salto del Mortiño | Isnos | Huila | R | waterfall
+Tatacoa Astronomical Observatory | Villavieja | Huila | R | experience
+Museo Paleontológico de Villavieja | Villavieja | Huila | R | museum
+Malecón del Río Magdalena | Neiva | Huila | R | park
+Gaitana Chief Monument | Neiva | Huila | R | monument
+Termales de Rivera | Rivera | Huila | R | hot_spring
+Isla La Corota | Pasto | Nariño | R | island
+Plaza de Nariño | Pasto | Nariño | R | landmark
+Museo del Oro Nariño | Pasto | Nariño | R | museum
+San Juan Bautista (Iglesia de San Juan Bautista, Pasto) | Pasto | Nariño | R | church
+Cumbal Volcano | Cumbal | Nariño | R | mountain
+Playa Guachalito | Nuquí | Chocó | R | beach
+Termales de Nuquí | Nuquí | Chocó | R | hot_spring
+El Valle turtle beach | Bahía Solano | Chocó | R | beach
+Tutunendo | Quibdó | Chocó | R | experience
+Catedral San Francisco de Asís | Quibdó | Chocó | R | church
+Malecón de Quibdó | Quibdó | Chocó | R | landmark
+## Caribbean Coast
+Cartagena Walled Old Town | Cartagena | Bolívar | W | heritage
+Castillo San Felipe de Barajas | Cartagena | Bolívar | W | fortress
+Rosario Islands | Cartagena | Bolívar | W | island
+Getsemaní | Cartagena | Bolívar | W | district
+Tayrona National Park | Santa Marta | Magdalena | W | national_park
+Ciudad Perdida (Lost City) | Santa Marta | Magdalena | W | heritage
+Barranquilla Carnival | Barranquilla | Atlántico | W | festival
+Playa Blanca Barú | Cartagena | Bolívar | N | beach
+Torre del Reloj | Cartagena | Bolívar | N | landmark
+Las Bóvedas | Cartagena | Bolívar | N | market
+Plaza Santo Domingo | Cartagena | Bolívar | N | landmark
+Plaza de la Trinidad | Cartagena | Bolívar | N | landmark
+Café del Mar Baluarte | Cartagena | Bolívar | N | viewpoint
+Playa de Bocagrande | Cartagena | Bolívar | N | beach
+Convento de la Popa | Cartagena | Bolívar | N | viewpoint
+Palacio de la Inquisición | Cartagena | Bolívar | N | museum
+Iglesia de San Pedro Claver | Cartagena | Bolívar | N | church
+Catedral de Santa Catalina de Alejandría | Cartagena | Bolívar | N | church
+Mompox (Santa Cruz de Mompox) | Mompox | Bolívar | N | heritage
+Palenque de San Basilio | Mahates | Bolívar | N | village
+Totumo Mud Volcano | Santa Catalina | Bolívar | N | experience
+Islas de San Bernardo | Tolú | Sucre | N | island
+Gran Malecón del Río | Barranquilla | Atlántico | N | landmark
+Parque Cultural del Caribe (Museo del Caribe) | Barranquilla | Atlántico | N | museum
+Quinta de San Pedro Alejandrino – Simon Bolivar's place of death | Santa Marta | Magdalena | N | museum
+Playa El Rodadero | Santa Marta | Magdalena | N | beach
+Taganga | Santa Marta | Magdalena | N | beach
+Minca | Minca | Magdalena | N | village
+El Cabo San Juan de la Guía | Santa Marta | Magdalena | N | beach
+Sierra Nevada de Santa Marta National Natural Park | Santa Marta | Magdalena | N | national_park
+Palomino | Palomino | La Guajira | N | beach
+Casa Museo Gabriel García Márquez | Aracataca | Magdalena | N | museum
+Cabo de la Vela bay | Uribia | La Guajira | N | beach
+Pilón de Azúcar | Cabo de la Vela | La Guajira | N | viewpoint
+Punta Gallinas | Uribia | La Guajira | N | landmark
+Dunas de Taroa | Uribia | La Guajira | N | beach
+Los Flamencos Fauna and Flora Sanctuary | Camarones | La Guajira | N | national_park
+Mosque of Omar Ibn Al-Khattab | Maicao | La Guajira | N | mosque
+Festival de la Leyenda Vallenata | Valledupar | Cesar | N | festival
+Capurganá | Acandí | Chocó | N | beach
+Plaza de los Coches | Cartagena | Bolívar | R | landmark
+Plaza de la Aduana | Cartagena | Bolívar | R | landmark
+Parque de Bolívar, Cartagena | Cartagena | Bolívar | R | park
+Museo Naval del Caribe | Cartagena | Bolívar | R | museum
+Monumento a la India Catalina | Cartagena | Bolívar | R | monument
+Museo del Oro y Arqueología (Museo del Oro Zenú) | Cartagena | Bolívar | R | museum
+Casa de Rafael Núñez | Cartagena | Bolívar | R | museum
+Bazurto Market | Cartagena | Bolívar | R | market
+Tierra Bomba Island | Cartagena | Bolívar | R | beach
+Oceanario Islas del Rosario | Cartagena | Bolívar | R | aquarium
+Santa Cruz del Islote | Tolú | Sucre | R | island
+Tolú | Tolú | Sucre | R | beach
+Coveñas | Coveñas | Sucre | R | beach
+La Ventana al Mundo | Barranquilla | Atlántico | R | landmark
+Casa del Carnaval | Barranquilla | Atlántico | R | museum
+Castillo de Salgar | Puerto Colombia | Atlántico | R | castle
+Muelle de Puerto Colombia | Puerto Colombia | Atlántico | R | landmark
+Bocas de Ceniza | Barranquilla | Atlántico | R | experience
+Zoológico de Barranquilla | Barranquilla | Atlántico | R | zoo
+Parque de los Novios | Santa Marta | Magdalena | R | park
+Catedral Basílica de Santa Marta | Santa Marta | Magdalena | R | church
+Bahía Concha | Santa Marta | Magdalena | R | beach
+Playa Cristal | Santa Marta | Magdalena | R | beach
+Pozo Azul | Minca | Magdalena | R | waterfall
+Marinka Waterfall | Minca | Magdalena | R | waterfall
+Cerro Kennedy | Minca | Magdalena | R | viewpoint
+Cañaveral | Santa Marta | Magdalena | R | beach
+Arrecifes | Santa Marta | Magdalena | R | beach
+La Piscina | Santa Marta | Magdalena | R | beach
+El Pueblito | Santa Marta | Magdalena | R | heritage
+Ciénaga Grande de Santa Marta | Ciénaga | Magdalena | R | lake
+Faro Cabo de la Vela | Cabo de la Vela | La Guajira | R | landmark
+Ojo del Agua | Cabo de la Vela | La Guajira | R | beach
+Manaure salt flats | Manaure | La Guajira | R | landmark
+Bahía Hondita | Uribia | La Guajira | R | viewpoint
+Riohacha Malecón | Riohacha | La Guajira | R | landmark
+Macuira National Park | Nazareth | La Guajira | R | national_park
+Museo del Acordeón | Valledupar | Cesar | R | museum
+Ronda del Sinú | Montería | Córdoba | R | park
+Sapzurro | Acandí | Chocó | R | beach
+## San Andrés and Providencia
+San Andrés Island | San Andrés | San Andrés y Providencia | W | island
+Johnny Cay | San Andrés | San Andrés y Providencia | N | island
+El Acuario and Haynes Cay | San Andrés | San Andrés y Providencia | N | island
+Hoyo Soplador | San Andrés | San Andrés y Providencia | N | landmark
+Providencia Island | Providencia | San Andrés y Providencia | N | island
+Crab Cay (Cayo Cangrejo) | Providencia | San Andrés y Providencia | N | island
+Old Providence McBean Lagoon National Park | Providencia | San Andrés y Providencia | N | national_park
+Spratt Bight beach | San Andrés | San Andrés y Providencia | R | beach
+La Piscinita | San Andrés | San Andrés y Providencia | R | beach
+Morgan's Cave (Cueva de Morgan) | San Andrés | San Andrés y Providencia | R | cave
+First Baptist Church, La Loma | San Andrés | San Andrés y Providencia | R | church
+West View | San Andrés | San Andrés y Providencia | R | experience
+Rocky Cay | San Andrés | San Andrés y Providencia | R | beach
+Lovers' Bridge (Puente de los Enamorados) | Providencia | San Andrés y Providencia | R | bridge
+Santa Catalina Island and Morgan's Head | Providencia | San Andrés y Providencia | R | island
+Southwest Bay (Bahía Suroeste) | Providencia | San Andrés y Providencia | R | beach
+Manzanillo Beach, Providencia | Providencia | San Andrés y Providencia | R | beach
+The Peak, Providencia | Providencia | San Andrés y Providencia | R | trail
+## Santanderes and Boyacá
+Barichara | Barichara | Santander | W | heritage
+Chicamocha Canyon | Aratoca | Santander | W | gorge
+Camino Real Barichara–Guane | Barichara | Santander | N | trail
+San Gil | San Gil | Santander | N | village
+Parque El Gallineral | San Gil | Santander | N | park
+Cascadas de Juan Curi | Páramo | Santander | N | waterfall
+Parque Nacional del Chicamocha (Panachi) | Aratoca | Santander | N | theme_park
+Girón | Girón | Santander | N | heritage
+Cerro del Santísimo | Floridablanca | Santander | N | monument
+Puente de Boyacá | Tunja | Boyacá | N | monument
+Termales de Paipa | Paipa | Boyacá | N | hot_spring
+Pantano de Vargas – Los Lanceros monument | Paipa | Boyacá | N | monument
+Lago de Tota | Aquitania | Boyacá | N | lake
+Monguí | Monguí | Boyacá | N | village
+El Cocuy National Park | El Cocuy | Boyacá | N | national_park
+Sogamoso Archaeological Museum and Templo del Sol | Sogamoso | Boyacá | N | museum
+Parque Gran Colombiano | Villa del Rosario | Norte de Santander | N | heritage
+Área Natural Única Los Estoraques | La Playa de Belén | Norte de Santander | N | park
+Guane | Barichara | Santander | R | village
+Cementerio de Barichara | Barichara | Santander | R | heritage
+Templo Parroquial de la Inmaculada Concepción | Barichara | Santander | R | church
+Mesa de los Santos | Los Santos | Santander | R | viewpoint
+Curití | Curití | Santander | R | village
+Socorro | Socorro | Santander | R | heritage
+Zapatoca | Zapatoca | Santander | R | village
+Cueva del Indio | Páramo | Santander | R | cave
+Catedral Basílica Metropolitana Santiago de Tunja | Tunja | Boyacá | R | church
+Plaza de Bolívar de Tunja | Tunja | Boyacá | R | landmark
+Hunzahúa Well | Tunja | Boyacá | R | heritage
+Casa del Fundador Gonzalo Suárez Rendón | Tunja | Boyacá | R | museum
+Capilla Museo Santa Clara La Real | Tunja | Boyacá | R | museum
+Iglesia de Santo Domingo | Tunja | Boyacá | R | church
+Playa Blanca de Tota | Aquitania | Boyacá | R | beach
+Páramo de Ocetá | Monguí | Boyacá | R | trail
+Nobsa | Nobsa | Boyacá | R | village
+Templo Histórico de Cúcuta | Villa del Rosario | Norte de Santander | R | church
+House of Francisco de Paula Santander | Villa del Rosario | Norte de Santander | R | museum
+Cathedral of Cúcuta | Cúcuta | Norte de Santander | R | church
+Pamplona | Pamplona | Norte de Santander | R | heritage
+## Amazon and the Llanos
+Caño Cristales | La Macarena | Meta | W | waterfall
+Chiribiquete National Park | San Vicente del Caguán | Caquetá | W | national_park
+Leticia | Leticia | Amazonas | N | village
+Puerto Nariño | Puerto Nariño | Amazonas | N | village
+Amacayacu National Park | Leticia | Amazonas | N | national_park
+Lago Tarapoto (pink river dolphins) | Puerto Nariño | Amazonas | N | lake
+Isla de los Micos (Monkey Island) | Leticia | Amazonas | N | island
+Hato La Aurora | Paz de Ariporo | Casanare | N | experience
+Torneo Internacional del Joropo | Villavicencio | Meta | N | festival
+El Tuparro National Natural Park | Puerto Carreño | Vichada | N | national_park
+Cerros de Mavecure | Inírida | Guainía | N | mountain
+Cerro Azul rock art | San José del Guaviare | Guaviare | N | heritage
+Fin del Mundo waterfall | Mocoa | Putumayo | N | waterfall
+Parque Santander parrots at dusk | Leticia | Amazonas | R | experience
+Mundo Amazónico | Leticia | Amazonas | R | park
+Macedonia Ticuna village | Puerto Nariño | Amazonas | R | village
+La Macarena | La Macarena | Meta | R | village
+Bioparque Los Ocarros | Villavicencio | Meta | R | zoo
+Cerro Cristo Rey | Villavicencio | Meta | R | viewpoint
+Parque Las Malokas | Villavicencio | Meta | R | park
+Parque Los Fundadores | Villavicencio | Meta | R | landmark
+Obelisco de Puerto López | Puerto López | Meta | R | monument
+Garcero del Llano | Yopal | Casanare | R | experience
+Reserva Natural El Encanto de Guanapalo | San Luis de Palenque | Casanare | R | experience
+Estrella Fluvial de Inírida | Inírida | Guainía | R | experience
+Puerta de Orión | San José del Guaviare | Guaviare | R | landmark
+Ciudad de Piedra | San José del Guaviare | Guaviare | R | landmark
+Caño Sabana (Tranquilandia) | San José del Guaviare | Guaviare | R | experience
+Puentes Naturales | San José del Guaviare | Guaviare | R | landmark
+Valle de Sibundoy | Sibundoy | Putumayo | R | village
