@@ -1,0 +1,203 @@
+## Nairobi and around
+Nairobi National Park | Nairobi | Nairobi | W | national_park
+Giraffe Centre | Nairobi | Nairobi | W | zoo
+Sheldrick Elephant Orphanage | Nairobi | Nairobi | W | zoo
+Karen Blixen Museum | Nairobi | Nairobi | W | museum
+Bomas of Kenya | Nairobi | Nairobi | N | experience
+Nairobi National Museum | Nairobi | Nairobi | N | museum
+Kenyatta International Conference Centre (KICC) | Nairobi | Nairobi | N | tower
+Uhuru Park | Nairobi | Nairobi | N | park
+Uhuru Gardens | Nairobi | Nairobi | N | monument
+Maasai Market | Nairobi | Nairobi | N | market
+Ngong Hills | Ngong | Kajiado | N | viewpoint
+Karura Forest | Nairobi | Nairobi | N | park
+Fourteen Falls | Thika | Kiambu | N | waterfall
+Ol Donyo Sabuk National Park | Thika | Machakos | N | national_park
+Olorgesailie pre-historic site | Magadi | Kajiado | N | heritage
+Lake Magadi | Magadi | Kajiado | N | lake
+Nairobi Snake Park | Nairobi | Nairobi | R | zoo
+Kazuri Beads | Nairobi | Nairobi | R | experience
+National Railway Museum | Nairobi | Nairobi | R | museum
+Nairobi Arboretum | Nairobi | Nairobi | R | garden
+Nairobi Gallery | Nairobi | Nairobi | R | museum
+Kenya National Archives | Nairobi | Nairobi | R | museum
+August 7 Memorial Park | Nairobi | Nairobi | R | monument
+Jamia Mosque | Nairobi | Nairobi | R | mosque
+Holy Family Basilica | Nairobi | Nairobi | R | church
+All Saints Cathedral | Nairobi | Nairobi | R | church
+Nairobi Safari Walk | Nairobi | Nairobi | R | zoo
+Oloolua Nature Trail | Karen | Nairobi | R | trail
+Kiambethu Tea Farm | Limuru | Kiambu | R | experience
+Paradise Lost | Kiambu | Kiambu | R | cave
+Kereita Forest Zip Line (The Forest) | Kimende | Kiambu | R | experience
+Chania and Thika Falls | Thika | Kiambu | R | waterfall
+The Anti-Gravity Hill (Kituluni Hill) | Machakos | Machakos | R | viewpoint
+Nzambani Rock | Kitui | Kitui | R | landmark
+## The Maasai Mara and the Rift Valley
+Masai Mara National Reserve | Narok | Narok | W | national_park
+Mara River crossing | Maasai Mara | Narok | W | experience
+Lake Naivasha | Naivasha | Nakuru | W | lake
+Hell's Gate National Park | Naivasha | Nakuru | W | national_park
+Lake Nakuru National Park | Nakuru | Nakuru | W | national_park
+Mara Triangle | Maasai Mara | Narok | N | national_park
+Balloon safari over the Mara | Maasai Mara | Narok | N | experience
+Crescent Island Game Sanctuary | Naivasha | Nakuru | N | island
+Mount Longonot National Park | Naivasha | Nakuru | N | mountain
+Menengai Crater | Nakuru | Nakuru | N | viewpoint
+Lake Elementaita | Gilgil | Nakuru | N | lake
+Lake Bogoria National Reserve | Marigat | Baringo | N | hot_spring
+Lake Baringo | Marigat | Baringo | N | lake
+Thomson's Falls | Nyahururu | Laikipia | N | waterfall
+Kerio Valley | Iten | Elgeyo-Marakwet | N | viewpoint
+Iten – Home of Champions | Iten | Elgeyo-Marakwet | N | viewpoint
+Kakamega Forest National Reserve | Kakamega | Kakamega | N | national_park
+Mount Elgon National Park | Kitale | Trans-Nzoia | N | national_park
+Kitum Caves | Kitale | Trans-Nzoia | N | cave
+Kisumu Impala Sanctuary | Kisumu | Kisumu | N | zoo
+Kit Mikayi | Kisumu | Kisumu | N | landmark
+Thimlich Ohinga | Migori | Migori | N | heritage
+Kericho tea plantations | Kericho | Kericho | N | experience
+Oloololo Escarpment | Maasai Mara | Narok | R | viewpoint
+Talek | Talek | Narok | R | village
+Elsamere | Naivasha | Nakuru | R | museum
+Crater Lake Game Sanctuary (Lake Sonachi) | Naivasha | Nakuru | R | lake
+Hyrax Hill Prehistoric Site | Nakuru | Nakuru | R | heritage
+Kariandusi Prehistoric Site | Gilgil | Nakuru | R | heritage
+Soysambu Conservancy | Gilgil | Nakuru | R | park
+Lord Egerton Castle | Njoro | Nakuru | R | castle
+Chepkiit Waterfalls | Eldoret | Uasin Gishu | R | waterfall
+Crying Stone of Ilesi | Kakamega | Kakamega | R | landmark
+Saiwa Swamp National Park | Kitale | Trans-Nzoia | R | national_park
+Dunga Beach | Kisumu | Kisumu | R | beach
+Hippo Point | Kisumu | Kisumu | R | viewpoint
+Kisumu Museum | Kisumu | Kisumu | R | museum
+Kibuye Market | Kisumu | Kisumu | R | market
+Ndere Island National Park | Bondo | Siaya | R | island
+Kogelo | Kogelo | Siaya | R | village
+Ruma National Park | Homa Bay | Homa Bay | R | national_park
+Tabaka soapstone carvings | Tabaka | Kisii | R | experience
+Chagaik Arboretum | Kericho | Kericho | R | garden
+## Mount Kenya and the central highlands
+Mount Kenya | Nanyuki | Nyeri | W | mountain
+Ol Pejeta Conservancy | Nanyuki | Laikipia | W | national_park
+Aberdare National Park | Nyeri | Nyeri | W | national_park
+Point Lenana | Mount Kenya | Nyeri | N | trail
+Sweetwaters Chimpanzee Sanctuary | Nanyuki | Laikipia | N | zoo
+Equator Mark | Nanyuki | Laikipia | N | landmark
+Treetops Lodge | Nyeri | Nyeri | N | experience
+Karuru Falls | Aberdare | Nyandarua | N | waterfall
+Solio Game Reserve | Nyeri | Laikipia | N | national_park
+Baden-Powell grave | Nyeri | Nyeri | N | monument
+Karatina Market | Karatina | Nyeri | N | market
+Mukurwe wa Nyagathanga | Murang'a | Murang'a | N | heritage
+Ngare Ndare Forest | Timau | Meru | N | trail
+Lewa Wildlife Conservancy | Isiolo | Meru | N | national_park
+Lake Michaelson | Chogoria | Tharaka-Nithi | R | lake
+Mount Kenya Wildlife Conservancy | Nanyuki | Laikipia | R | zoo
+The Ark Lodge | Nyeri | Nyeri | R | experience
+Baden Powell Museum | Nyeri | Nyeri | R | museum
+Italian War Memorial Church | Nyeri | Nyeri | R | church
+Mwea National Reserve | Embu | Embu | R | national_park
+Borana Conservancy | Timau | Laikipia | R | national_park
+Loisaba Conservancy | Rumuruti | Laikipia | R | national_park
+## The north
+Samburu National Reserve | Archer's Post | Samburu | W | national_park
+Lake Turkana | Loiyangalani | Marsabit | W | lake
+Buffalo Springs National Reserve | Isiolo | Isiolo | N | national_park
+Shaba National Reserve | Isiolo | Isiolo | N | national_park
+Mount Ololokwe | Archer's Post | Samburu | N | mountain
+Reteti Elephant Sanctuary | Wamba | Samburu | N | zoo
+Maralal International Camel Derby | Maralal | Samburu | N | festival
+Meru National Park | Meru | Meru | N | national_park
+Loiyangalani | Loiyangalani | Marsabit | N | village
+Lake Turkana Cultural Festival | Loiyangalani | Marsabit | N | festival
+Sibiloi National Park | Loiyangalani | Marsabit | N | national_park
+Koobi Fora | Loiyangalani | Marsabit | N | heritage
+Central Island National Park | Lodwar | Turkana | N | island
+Marsabit National Park | Marsabit | Marsabit | N | national_park
+Lake Paradise | Marsabit | Marsabit | N | lake
+Chalbi Desert | North Horr | Marsabit | N | landmark
+Matthews Range | Wamba | Samburu | R | mountain
+Sera Rhino Sanctuary | Wamba | Samburu | R | national_park
+Kora National Park | Kyuso | Tana River | R | national_park
+South Island National Park | Loiyangalani | Marsabit | R | island
+Eliye Springs | Lodwar | Turkana | R | beach
+Kalacha | Kalacha | Marsabit | R | village
+## Tsavo, Amboseli and the south
+Amboseli National Park | Amboseli | Kajiado | W | national_park
+Tsavo East National Park | Voi | Taita-Taveta | W | national_park
+Tsavo West National Park | Mtito Andei | Taita-Taveta | W | national_park
+Mudanda Rock | Voi | Taita-Taveta | N | landmark
+Lugard Falls | Voi | Taita-Taveta | N | waterfall
+Mzima Springs | Mtito Andei | Taita-Taveta | N | landmark
+Shetani Lava Flows | Mtito Andei | Taita-Taveta | N | landmark
+Chyulu Hills National Park | Kibwezi | Makueni | N | national_park
+Taita Hills Wildlife Sanctuary | Mwatate | Taita-Taveta | N | national_park
+Salt Lick Safari Lodge | Mwatate | Taita-Taveta | N | experience
+Lake Chala | Taveta | Taita-Taveta | N | lake
+Kimana Sanctuary | Kimana | Kajiado | R | national_park
+Aruba Dam | Voi | Taita-Taveta | R | lake
+Yatta Plateau | Voi | Taita-Taveta | R | landmark
+Chaimu Crater | Mtito Andei | Taita-Taveta | R | viewpoint
+Ngulia Rhino Sanctuary | Mtito Andei | Taita-Taveta | R | national_park
+Leviathan Cave | Kibwezi | Makueni | R | cave
+Lake Jipe | Taveta | Taita-Taveta | R | lake
+Lumo Community Wildlife Sanctuary | Mwatate | Taita-Taveta | R | national_park
+## The coast
+Fort Jesus | Mombasa | Mombasa | W | fortress
+Diani Beach | Diani | Kwale | W | beach
+Kisite-Mpunguti Marine National Park | Shimoni | Kwale | W | national_park
+Ruins of Gedi | Watamu | Kilifi | W | heritage
+Lamu Old Town | Lamu | Lamu | W | heritage
+Shela Beach | Shela | Lamu | W | beach
+Old Town | Mombasa | Mombasa | N | district
+Tusks of Moi Avenue (Mombasa Tusks) | Mombasa | Mombasa | N | monument
+Haller Park | Bamburi | Mombasa | N | park
+Nyali Beach | Nyali | Mombasa | N | beach
+Bamburi Beach | Bamburi | Mombasa | N | beach
+Mamba Village | Nyali | Mombasa | N | zoo
+Likoni Ferry | Mombasa | Mombasa | N | experience
+Jumba la Mtwana Ruins | Mtwapa | Kilifi | N | heritage
+Kongo Mosque | Diani | Kwale | N | mosque
+Shimba Hills National Reserve | Kwale | Kwale | N | national_park
+Sheldrick Falls | Kwale | Kwale | N | waterfall
+Wasini Island | Shimoni | Kwale | N | island
+Shimoni Slave Caves | Shimoni | Kwale | N | cave
+Kaya Kinondo Sacred Forest | Kinondo | Kwale | N | heritage
+Watamu | Watamu | Kilifi | N | beach
+Mida Creek | Watamu | Kilifi | N | experience
+Watamu Marine National Park | Watamu | Kilifi | N | national_park
+Arabuko Sokoke National Park | Gede | Kilifi | N | national_park
+Vasco da Gama Pillar | Malindi | Kilifi | N | monument
+Portuguese Chapel | Malindi | Kilifi | N | church
+Malindi Marine National Park | Malindi | Kilifi | N | national_park
+Marafa Depression (Hell's Kitchen) | Marafa | Kilifi | N | gorge
+Kilifi Creek | Kilifi | Kilifi | N | viewpoint
+Masjid Riyadha | Lamu | Lamu | N | mosque
+Lamu Cultural Festival | Lamu | Lamu | N | festival
+Takwa Ruins | Manda Island | Lamu | N | heritage
+Pate Island | Pate | Lamu | N | island
+Shanzu Beach | Shanzu | Mombasa | R | beach
+Mama Ngina Waterfront Park | Mombasa | Mombasa | R | park
+Holy Ghost Cathedral | Mombasa | Mombasa | R | church
+Mombasa Marine National Park | Mombasa | Mombasa | R | national_park
+Bombolulu Cultural Centre | Mombasa | Mombasa | R | experience
+Tiwi Beach | Tiwi | Kwale | R | beach
+Galu Beach | Diani | Kwale | R | beach
+Msambweni | Msambweni | Kwale | R | beach
+Colobus Conservation | Diani | Kwale | R | zoo
+Funzi Island | Funzi | Kwale | R | island
+Chale Island | Chale | Kwale | R | island
+Turtle Bay Beach | Watamu | Kilifi | R | beach
+Bio-Ken Snake Farm | Watamu | Kilifi | R | zoo
+Malindi Beach | Malindi | Kilifi | R | beach
+Silversand Beach | Malindi | Kilifi | R | beach
+Malindi Museum | Malindi | Kilifi | R | museum
+Mnarani Ruins | Kilifi | Kilifi | R | heritage
+Manda Beach | Manda Island | Lamu | R | beach
+Kipungani Beach | Lamu | Lamu | R | beach
+Matondoni | Lamu | Lamu | R | village
+Siyu Fort | Pate | Lamu | R | fortress
+Kiwayu Island | Kiwayu | Lamu | R | island
+Kiunga Marine National Reserve | Kiunga | Lamu | R | national_park
+Lamu Donkey Sanctuary | Lamu | Lamu | R | zoo
