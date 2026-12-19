@@ -5683,3 +5683,15 @@ before the SQL). US PDF on the Desktop. India/Japan/US pins + SQL files generati
 South Korea, Vietnam. **Activate per country:** founder runs `scripts/stamp-art/<folder>/d1-<folder>-stamps.sql` → the places are
 stampable (typographic stamp until art lands) → push (globe data) → the art later via the intake recipe.
 
+
+### 2026-12-18 — 46 country lists (16 new today), every listed country fully pinned, globe at 17,900 dots — COMMITTED, push pending
+
+New lists: Netherlands, Switzerland, New Zealand, Morocco, Peru, Austria, Saudi Arabia, Argentina, Ireland, Poland, Czechia,
+South Africa, Croatia, Cambodia, Jordan, Colombia (Nepal, Chile curating). Agents curate and commit through a private index; the
+coordinator runs ONE pin queue (Wikidata rests on 429) and `scripts/explore/build-places.py`. ~800 hand pins placed (`src: hand`;
+`hand-approx` ≈ 50 to verify). Tool fixes: whole-word slugs for ł/ß/œ/ø/đ (Płock split in two and matched the wrong row), true pin
+bounds per country (COUNTRY_BOX), database spellings (Czechia: 17 rows under "Czech Republic"), the brief's "Known matcher traps".
+Founder RAN the 30-country block earlier today (D1 counts confirm). **Activate:** founder runs the 12 pending SQL files
+(peru austria argentina saudi-arabia ireland poland czechia south-africa croatia cambodia jordan colombia) + the Saudi Edge of the
+World fix; the earlier 30 grew with today's hand pins and are safe to re-run (INSERT OR IGNORE); then "push" → the site Action ships
+site/explore/data/places.json and the globe shows every dot. Research delivered: docs/research/reports/Tourism partnership money plan.md.
