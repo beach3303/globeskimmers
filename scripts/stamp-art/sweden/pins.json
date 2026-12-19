@@ -1,0 +1,587 @@
+{
+"stockholm-metro-art": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nationalmuseum": {
+"lat": 59.32949,
+"lng": 18.07782,
+"qid": null,
+"src": "photon",
+"label": "Blasieholmen"
+},
+"ostermalms-saluhall": {
+"lat": 59.33593,
+"lng": 18.07771,
+"qid": null,
+"src": "photon",
+"label": "Östermalms Saluhall"
+},
+"vaxholm": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sandhamn": {
+"lat": 59.28169,
+"lng": 18.91352,
+"qid": null,
+"src": "photon",
+"label": "Sandön"
+},
+"grinda": {
+"lat": 59.41229,
+"lng": 18.56432,
+"qid": null,
+"src": "photon",
+"label": "Grinda"
+},
+"uto": {
+"lat": 58.94759,
+"lng": 18.2623,
+"qid": null,
+"src": "photon",
+"label": "Utö"
+},
+"sigtuna-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"marten-trotzigs-grand": {
+"lat": 59.32295,
+"lng": 18.07273,
+"qid": null,
+"src": "photon",
+"label": "Mårten Trotzigs Gränd"
+},
+"sofo": {
+"lat": 59.30872,
+"lng": 18.07917,
+"qid": null,
+"src": "photon",
+"label": "Sofo Hotel"
+},
+"strandvagen": {
+"lat": 59.33248,
+"lng": 18.07799,
+"qid": null,
+"src": "photon",
+"label": "Strandvägen"
+},
+"konserthuset": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mariefred": {
+"lat": 59.25995,
+"lng": 17.22295,
+"qid": null,
+"src": "photon",
+"label": "Mariefred"
+},
+"strangnas-cathedral": {
+"lat": 59.39678,
+"lng": 17.01047,
+"qid": null,
+"src": "photon",
+"label": "Strängnäsbron"
+},
+"ystad": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kullaberg-nature-reserve": {
+"lat": 56.28502,
+"lng": 12.53021,
+"qid": null,
+"src": "osm",
+"label": "Kullabergs naturreservat, Mölle, Höganäs kommun, Skåne län, Sverige"
+},
+"soderasen-national-park": {
+"lat": 56.02414,
+"lng": 13.23009,
+"qid": "Q1530442",
+"src": "wikidata",
+"label": "Söderåsen National Park"
+},
+"kulturen": {
+"lat": 55.70484,
+"lng": 13.19733,
+"qid": null,
+"src": "photon",
+"label": "Kulturen"
+},
+"smygehuk": {
+"lat": 55.33847,
+"lng": 13.35269,
+"qid": null,
+"src": "photon",
+"label": "Smygehuk fyr"
+},
+"karlskrona-naval-port": {
+"lat": 56.16244,
+"lng": 15.59565,
+"qid": null,
+"src": "photon",
+"label": "Karlskrona Porslinsmuseum"
+},
+"kosta-glasbruk": {
+"lat": 56.85122,
+"lng": 15.39638,
+"qid": null,
+"src": "photon",
+"label": "Kosta Boda Art Gallery"
+},
+"asnen-national-park": {
+"lat": 56.60828,
+"lng": 14.66155,
+"qid": null,
+"src": "photon",
+"label": "Åsnens nationalpark"
+},
+"granna": {
+"lat": 58.02506,
+"lng": 14.46731,
+"qid": null,
+"src": "photon",
+"label": "Gränna"
+},
+"visingso": {
+"lat": 58.05282,
+"lng": 14.34447,
+"qid": null,
+"src": "photon",
+"label": "Visingsö"
+},
+"lake-vattern": {
+"lat": 58.02591,
+"lng": 14.45753,
+"qid": null,
+"src": "photon",
+"label": "First Camp Gränna - Vättern"
+},
+"wanas-konst": {
+"lat": 56.18368,
+"lng": 14.04703,
+"qid": null,
+"src": "photon",
+"label": "Wanås"
+},
+"molle": {
+"lat": 56.28275,
+"lng": 12.49832,
+"qid": null,
+"src": "photon",
+"label": "Mölle"
+},
+"bastad": {
+"lat": 56.4269,
+"lng": 12.86088,
+"qid": null,
+"src": "photon",
+"label": "Båstad"
+},
+"simrishamn": {
+"lat": 55.55655,
+"lng": 14.34999,
+"qid": null,
+"src": "photon",
+"label": "Simrishamn"
+},
+"neptuni-akrar": {
+"lat": 57.35028,
+"lng": 17.0371,
+"qid": null,
+"src": "photon",
+"label": "Välkommen till Neptuni åkrar"
+},
+"gotaplatsen": {
+"lat": 57.69718,
+"lng": 11.97959,
+"qid": null,
+"src": "photon",
+"label": "Statue of Poseidon"
+},
+"kungsportsavenyen": {
+"lat": 57.69856,
+"lng": 11.97767,
+"qid": null,
+"src": "photon",
+"label": "Kungsportsavenyen"
+},
+"marstrand": {
+"lat": 57.88676,
+"lng": 11.5888,
+"qid": null,
+"src": "photon",
+"label": "Marstrand"
+},
+"smogenbryggan": {
+"lat": 58.35394,
+"lng": 11.22138,
+"qid": null,
+"src": "photon",
+"label": "Smögenbryggan"
+},
+"fjallbacka": {
+"lat": 58.63005,
+"lng": 11.31444,
+"qid": null,
+"src": "photon",
+"label": "Fjällbacka Anra Airfield"
+},
+"nordens-ark": {
+"lat": 58.43986,
+"lng": 11.43319,
+"qid": null,
+"src": "photon",
+"label": "Nordens Ark"
+},
+"hornborgasjon": {
+"lat": 58.31677,
+"lng": 13.55301,
+"qid": null,
+"src": "photon",
+"label": "Lake Hornborga"
+},
+"vrango": {
+"lat": 56.81425,
+"lng": 13.67393,
+"qid": null,
+"src": "photon",
+"label": "Vrångö"
+},
+"styrso": {
+"lat": 57.60943,
+"lng": 11.78215,
+"qid": null,
+"src": "photon",
+"label": "Styrsö"
+},
+"masthuggskyrkan": {
+"lat": 57.6971,
+"lng": 11.93745,
+"qid": null,
+"src": "photon",
+"label": "Masthugg Church"
+},
+"lilla-bommen": {
+"lat": 57.71327,
+"lng": 11.96745,
+"qid": null,
+"src": "photon",
+"label": "Lilla Bommen"
+},
+"world-of-volvo": {
+"lat": 57.68951,
+"lng": 11.9978,
+"qid": null,
+"src": "photon",
+"label": "World of Volvo"
+},
+"nordiska-akvarellmuseet": {
+"lat": 57.98816,
+"lng": 11.53996,
+"qid": null,
+"src": "photon",
+"label": "Nordiska Akvarellmuseet"
+},
+"mollosund": {
+"lat": 58.07254,
+"lng": 11.47111,
+"qid": null,
+"src": "photon",
+"label": "Tempo Orust Mollösund"
+},
+"havets-hus": {
+"lat": 58.26917,
+"lng": 11.43206,
+"qid": null,
+"src": "photon",
+"label": "Havets Hus"
+},
+"haverud-aqueduct": {
+"lat": 58.82372,
+"lng": 12.41514,
+"qid": null,
+"src": "photon",
+"label": "Håverud"
+},
+"gekas-ullared": {
+"lat": 57.13385,
+"lng": 12.7139,
+"qid": null,
+"src": "photon",
+"label": "Gekås Ullared"
+},
+"gota-canal": {
+"lat": 58.48455,
+"lng": 15.52822,
+"qid": null,
+"src": "photon",
+"label": "Motor home parking, Berg's locks, Göta Kanal"
+},
+"carl-larsson-garden": {
+"lat": 60.65005,
+"lng": 15.77578,
+"qid": null,
+"src": "photon",
+"label": "Carl Larsson-gården"
+},
+"langbryggan": {
+"lat": 60.88301,
+"lng": 15.10916,
+"qid": null,
+"src": "photon",
+"label": "Långbryggan"
+},
+"tallberg": {
+"lat": 60.69902,
+"lng": 15.32419,
+"qid": null,
+"src": "photon",
+"label": "Åhl-Tällberg"
+},
+"salen": {
+"lat": 61.2672,
+"lng": 12.89185,
+"qid": null,
+"src": "photon",
+"label": "Stöten i Sälen"
+},
+"gavle-goat": {
+"lat": 60.67499,
+"lng": 17.14419,
+"qid": null,
+"src": "photon",
+"label": "Gävlebocken"
+},
+"slattdalsskrevan": {
+"lat": 63.11117,
+"lng": 18.48906,
+"qid": null,
+"src": "photon",
+"label": "Skuleskogen"
+},
+"ulvon": {
+"lat": 56.96823,
+"lng": 15.16324,
+"qid": null,
+"src": "photon",
+"label": "Ulvön"
+},
+"omberg": {
+"lat": 58.25789,
+"lng": 14.62022,
+"qid": null,
+"src": "photon",
+"label": "Omberg Golf Resort"
+},
+"soderkoping": {
+"lat": 58.48238,
+"lng": 16.32162,
+"qid": null,
+"src": "photon",
+"label": "Söderköping"
+},
+"wadkoping": {
+"lat": 59.27293,
+"lng": 15.23238,
+"qid": null,
+"src": "photon",
+"label": "Wadköping"
+},
+"nora": {
+"lat": 59.51875,
+"lng": 15.0388,
+"qid": null,
+"src": "photon",
+"label": "Nora"
+},
+"idre-fjall": {
+"lat": 61.89247,
+"lng": 12.82979,
+"qid": null,
+"src": "photon",
+"label": "Idre fjäll skidsstadion (längd, cross country)"
+},
+"fryken-lakes": {
+"lat": 59.72523,
+"lng": 13.18035,
+"qid": null,
+"src": "photon",
+"label": "Lake Mellan Fryken"
+},
+"klaralven-timber-rafting": {
+"lat": 64.39387,
+"lng": 15.14227,
+"qid": null,
+"src": "photon",
+"label": "Remnants of timber rafting"
+},
+"skuleberget": {
+"lat": 63.07475,
+"lng": 18.34797,
+"qid": null,
+"src": "photon",
+"label": "Skuleberget"
+},
+"trysunda": {
+"lat": 63.13121,
+"lng": 18.78755,
+"qid": null,
+"src": "photon",
+"label": "Trysunda"
+},
+"faro": {
+"lat": 57.92028,
+"lng": 19.0953,
+"qid": null,
+"src": "photon",
+"label": "Fårö"
+},
+"stora-karlso": {
+"lat": 57.28575,
+"lng": 17.97331,
+"qid": null,
+"src": "photon",
+"label": "Stora Karlsö"
+},
+"almedalen": {
+"lat": 57.64087,
+"lng": 18.29085,
+"qid": null,
+"src": "photon",
+"label": "Almedalen"
+},
+"digerhuvud": {
+"lat": 57.96888,
+"lng": 19.09085,
+"qid": null,
+"src": "photon",
+"label": "Digerhuvud"
+},
+"treehotel": {
+"lat": 66.07286,
+"lng": 20.98187,
+"qid": null,
+"src": "photon",
+"label": "Treehotel"
+},
+"lapporten": {
+"lat": 68.36089,
+"lng": 18.79049,
+"qid": null,
+"src": "photon",
+"label": "Lapporten view"
+},
+"kungsleden-trail": {
+"lat": 65.81494,
+"lng": 15.10469,
+"qid": null,
+"src": "photon",
+"label": "Southern terminus of Kungsleden Trail"
+},
+"kebnekaise": {
+"lat": 67.90078,
+"lng": 18.5169,
+"qid": null,
+"src": "photon",
+"label": "Kebnekaise sydtoppen"
+},
+"jokkmokk-winter-market": {
+"lat": 67.24031,
+"lng": 16.59111,
+"qid": null,
+"src": "photon",
+"label": "winter shelter and emergency telephone"
+},
+"laponia": {
+"lat": 66.64239,
+"lng": 19.82424,
+"qid": null,
+"src": "photon",
+"label": "Laponia"
+},
+"riksgransen": {
+"lat": 68.4149,
+"lng": 18.1205,
+"qid": null,
+"src": "photon",
+"label": "Riksgränsen"
+},
+"storforsen": {
+"lat": 65.85172,
+"lng": 20.40978,
+"qid": null,
+"src": "photon",
+"label": "Storforsen"
+},
+"sara-kulturhus": {
+"lat": 64.75244,
+"lng": 20.9542,
+"qid": null,
+"src": "photon",
+"label": "Sara kulturhus"
+},
+"are": {
+"lat": 63.40109,
+"lng": 13.08222,
+"qid": null,
+"src": "photon",
+"label": "Åre"
+},
+"storsjon": {
+"lat": 63.05216,
+"lng": 14.41811,
+"qid": null,
+"src": "photon",
+"label": "Storsjön"
+},
+"arctic-circle-marker-jokkmokk": {
+"lat": 66.55114,
+"lng": 19.7647,
+"qid": null,
+"src": "photon",
+"label": "Arctic Circle"
+},
+"lappstaden-arvidsjaur": {
+"lat": 65.59645,
+"lng": 19.17099,
+"qid": null,
+"src": "photon",
+"label": "Lappstaden"
+},
+"lycksele-zoo": {
+"lat": 64.58085,
+"lng": 18.66331,
+"qid": null,
+"src": "osm",
+"label": "Lycksele Djurpark, 33, Brännbergsvägen, Jonsta, Lycksele, Lycksele kommun, Väste"
+},
+"hemavan-tarnaby": {
+"lat": 65.80571,
+"lng": 15.08357,
+"qid": null,
+"src": "photon",
+"label": "Hemavan Tärnaby Airport"
+},
+"areskutan": {
+"lat": 63.43139,
+"lng": 13.09328,
+"qid": null,
+"src": "photon",
+"label": "Åreskutan"
+},
+"doda-fallet": {
+"lat": 63.05224,
+"lng": 16.52104,
+"qid": null,
+"src": "photon",
+"label": "Döda fallet"
+}
+}

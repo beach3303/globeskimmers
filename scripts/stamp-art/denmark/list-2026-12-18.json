@@ -783,7 +783,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 43,
-   "file": "dragor-old-town.png"
+   "file": "dragor-old-town.png",
+   "lat": 55.593,
+   "lng": 12.672,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kongens Have (The King's Garden)",
@@ -1510,7 +1514,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "marielyst-beach.png"
+   "file": "marielyst-beach.png",
+   "lat": 54.68,
+   "lng": 11.96,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Gedser Odde",
@@ -1617,7 +1625,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "den-fynske-landsby.png"
+   "file": "den-fynske-landsby.png",
+   "lat": 55.37,
+   "lng": 10.39,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Nyborg Castle",
@@ -1958,7 +1970,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "sort-sol.png"
+   "file": "sort-sol.png",
+   "lat": 54.94,
+   "lng": 8.75,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Lakolk Beach (Rømø)",
@@ -2191,7 +2207,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "blavandshuk-lighthouse.png"
+   "file": "blavandshuk-lighthouse.png",
+   "lat": 55.558,
+   "lng": 8.082,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Fisheries and Maritime Museum",
@@ -2424,7 +2444,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "the-infinite-bridge.png"
+   "file": "the-infinite-bridge.png",
+   "lat": 56.123,
+   "lng": 10.232,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mols Bjerge (Mols Bjerge National Park)",
@@ -2619,7 +2643,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "ebeltoft-old-town.png"
+   "file": "ebeltoft-old-town.png",
+   "lat": 56.194,
+   "lng": 10.68,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kattegatcentret",
@@ -2743,7 +2771,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 152,
-   "file": "fur-island.png"
+   "file": "fur-island.png",
+   "lat": 56.83,
+   "lng": 9.02,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "HEART Herning Museum of Contemporary Art",
@@ -2886,7 +2918,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "den-tilsandede-kirke.png"
+   "file": "den-tilsandede-kirke.png",
+   "lat": 57.7,
+   "lng": 10.55,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Råbjerg Mile",
@@ -3377,7 +3413,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 187,
-   "file": "osterlars-round-church.png"
+   "file": "osterlars-round-church.png",
+   "lat": 55.126,
+   "lng": 14.936,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dueodde Beach",
@@ -3411,7 +3451,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "christianso.png"
+   "file": "christianso.png",
+   "lat": 55.32,
+   "lng": 15.187,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Helligdomsklipperne",
@@ -3445,7 +3489,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "ronne-old-town.png"
+   "file": "ronne-old-town.png",
+   "lat": 55.1,
+   "lng": 14.7,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bornholms Kustmuseum (Bornholm Art Museum)",
@@ -3478,7 +3526,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "nylars-round-church.png"
+   "file": "nylars-round-church.png",
+   "lat": 55.07,
+   "lng": 14.81,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ekkodalen (Echo Valley, Almindingen)",
@@ -3493,7 +3545,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "ekkodalen.png"
+   "file": "ekkodalen.png",
+   "lat": 55.12,
+   "lng": 14.9,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Opalsøen (Hammerknuden)",

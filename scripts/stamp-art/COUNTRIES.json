@@ -165,7 +165,7 @@
   "stampable_today": 103,
   "to_promote": 29,
   "to_insert": 62,
-  "pinned": 48
+  "pinned": 62
  },
  "EG": {
   "country": "Egypt",
@@ -547,9 +547,9 @@
   "places": 288,
   "to_draw": 285,
   "stampable_today": 137,
-  "to_promote": 52,
-  "to_insert": 96,
-  "pinned": 0
+  "to_promote": 53,
+  "to_insert": 95,
+  "pinned": 79
  },
  "SG": {
   "country": "Singapore",

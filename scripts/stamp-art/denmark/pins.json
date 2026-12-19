@@ -42,9 +42,9 @@
 "label": "Christianshavn"
 },
 "dragor-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 55.593,
+"lng": 12.672,
+"src": "hand"
 },
 "kodbyen": {
 "lat": 55.6683,
@@ -131,9 +131,9 @@
 "label": "Liselund"
 },
 "marielyst-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 54.68,
+"lng": 11.96,
+"src": "hand"
 },
 "gedser-odde": {
 "lat": 54.55915,
@@ -150,9 +150,9 @@
 "label": "Tech Town Odense"
 },
 "den-fynske-landsby": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 55.37,
+"lng": 10.39,
+"src": "hand"
 },
 "aeroskobing": {
 "lat": 54.88966,
@@ -183,9 +183,9 @@
 "label": "The Old Townhall"
 },
 "sort-sol": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 54.94,
+"lng": 8.75,
+"src": "hand-approx"
 },
 "givskud-zoo": {
 "lat": 55.80847,
@@ -209,9 +209,9 @@
 "label": "Sønderho"
 },
 "blavandshuk-lighthouse": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 55.558,
+"lng": 8.082,
+"src": "hand"
 },
 "fredericia-ramparts": {
 "lat": 55.56848,
@@ -228,9 +228,9 @@
 "label": "Fjordenhus"
 },
 "the-infinite-bridge": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 56.123,
+"lng": 10.232,
+"src": "hand"
 },
 "latin-quarter": {
 "lat": 56.15866,
@@ -240,9 +240,9 @@
 "label": "Latin Quarter"
 },
 "ebeltoft-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 56.194,
+"lng": 10.68,
+"src": "hand"
 },
 "kattegatcentret": {
 "lat": 56.40621,
@@ -369,5 +369,40 @@
 "qid": null,
 "src": "photon",
 "label": "Allinge-Sandvig"
+},
+"fur-island": {
+"lat": 56.83,
+"lng": 9.02,
+"src": "hand"
+},
+"den-tilsandede-kirke": {
+"lat": 57.7,
+"lng": 10.55,
+"src": "hand"
+},
+"osterlars-round-church": {
+"lat": 55.126,
+"lng": 14.936,
+"src": "hand"
+},
+"christianso": {
+"lat": 55.32,
+"lng": 15.187,
+"src": "hand"
+},
+"ronne-old-town": {
+"lat": 55.1,
+"lng": 14.7,
+"src": "hand"
+},
+"nylars-round-church": {
+"lat": 55.07,
+"lng": 14.81,
+"src": "hand"
+},
+"ekkodalen": {
+"lat": 55.12,
+"lng": 14.9,
+"src": "hand"
 }
 }
