@@ -1,0 +1,188 @@
+## San José and the Central Valley
+National Theater (Teatro Nacional) | San José | San José | W | landmark
+Poás Volcano | Poás | Alajuela | W | mountain
+Volcán Irazú | Cartago | Cartago | W | mountain
+La Paz Waterfall Gardens | Vara Blanca | Heredia | W | waterfall
+Museo del Jade | San José | San José | N | museum
+Museo de Oro Precolombino | San José | San José | N | museum
+Mercado Central | San José | San José | N | market
+Museo Nacional (National Museum, Bellavista fortress) | San José | San José | N | museum
+Plaza de la Cultura | San José | San José | N | landmark
+Barrio Amón | San José | San José | N | district
+La Sabana (Parque Metropolitano La Sabana) | San José | San José | N | park
+Catarata del Toro | Bajos del Toro | Alajuela | N | waterfall
+Sarchí oxcart workshops (Fábrica de Carretas Eloy Alfaro) | Sarchí | Alajuela | N | experience
+Zarcero topiary garden (Parque Francisco Alvarado) | Zarcero | Alajuela | N | garden
+Basílica de Nuestra Señora de los Ángeles | Cartago | Cartago | N | church
+Ruinas de la Parroquia de Santiago Apóstol | Cartago | Cartago | N | heritage
+Jardín Botánico Lankester | Paraíso | Cartago | N | garden
+Iglesia de San José de Orosi | Orosi | Cartago | N | church
+Tapantí National Park | Orosi | Cartago | N | national_park
+Guayabo National Monument | Turrialba | Cartago | N | heritage
+Turrialba Volcano | Turrialba | Cartago | N | mountain
+Pacuare River rafting | Turrialba | Cartago | N | experience
+Britt Coffee Tour | Heredia | Heredia | N | experience
+Braulio Carrillo National Park (Barva Volcano sector) | Sacramento | Heredia | N | national_park
+Costa Rican Museum of Art | San José | San José | R | museum
+Melico Salazar Popular Theater (Teatro Popular Melico Salazar) | San José | San José | R | landmark
+Museo de Arte y Diseño Contemporáneo (MADC) | San José | San José | R | museum
+Catedral Metropolitana de San José | San José | San José | R | church
+Parque Morazán and the Templo de la Música | San José | San José | R | park
+Avenida Central pedestrian boulevard | San José | San José | R | district
+Barrio Escalante | San José | San José | R | district
+Museo de los Niños (the old penitentiary) | San José | San José | R | museum
+Escazú old town (San Miguel de Escazú) | Escazú | San José | R | district
+Museo Histórico Cultural Juan Santamaría | Alajuela | Alajuela | R | museum
+Iglesia Nuestra Señora de las Mercedes (the red metal church of Grecia) | Grecia | Alajuela | R | church
+Parque Recreativo los Chorros | Grecia | Alajuela | R | waterfall
+Doka Estate coffee tour | Sabanilla de Alajuela | Alajuela | R | experience
+Else Kientzler Botanical Garden | Sarchí | Alajuela | R | garden
+Blue Falls of Costa Rica | Bajos del Toro | Alajuela | R | waterfall
+Orosi Overlook (Mirador de Orosi) | Orosi | Cartago | R | viewpoint
+Ujarrás Ruins | Ujarrás | Cartago | R | heritage
+Cachí Dam | Cachí | Cartago | R | lake
+La Casa del Soñador | Cachí | Cartago | R | landmark
+Prusia forest trails (Volcán Irazú) | Cartago | Cartago | R | trail
+CATIE botanical garden | Turrialba | Cartago | R | garden
+El Fortín | Heredia | Heredia | R | landmark
+Iglesia de la Inmaculada Concepción | Heredia | Heredia | R | church
+Barva historic town centre | Barva | Heredia | R | village
+Monte de la Cruz | San Rafael de Heredia | Heredia | R | viewpoint
+Toucan Rescue Ranch | San Isidro de Heredia | Heredia | R | zoo
+## Arenal and the north
+Arenal Volcano | La Fortuna | Alajuela | W | mountain
+Catarata La Fortuna (La Fortuna Waterfall) | La Fortuna | Alajuela | W | waterfall
+Tabacón Hot Springs | La Fortuna | Alajuela | W | hot_spring
+Mistico Hanging Bridges | La Fortuna | Alajuela | W | bridge
+Río Celeste | Bijagua | Alajuela | W | waterfall
+Lake Arenal | La Fortuna | Alajuela | N | lake
+Baldí Hot Springs | La Fortuna | Alajuela | N | hot_spring
+Venado Caves (Cavernas de Venado) | Venado | Alajuela | N | cave
+Tenorio Volcano National Park | Bijagua | Alajuela | N | national_park
+Caño Negro Wildlife Refuge | Caño Negro | Alajuela | N | national_park
+La Selva Biological Station | Puerto Viejo de Sarapiquí | Heredia | N | experience
+EcoTermales Fortuna | La Fortuna | Alajuela | R | hot_spring
+Río Chollín free hot river | La Fortuna | Alajuela | R | hot_spring
+Arenal Butterfly Conservatory | El Castillo | Alajuela | R | garden
+Arenal Observatory Lodge trails | El Castillo | Alajuela | R | trail
+Sky Adventures Arenal Park | El Castillo | Alajuela | R | experience
+Arenal 1968 trail (the lava fields) | La Fortuna | Alajuela | R | trail
+Bogarin Trail (the sloth trail) | La Fortuna | Alajuela | R | trail
+Las Hornillas Volcano Hot Springs | Fortuna de Bagaces | Guanacaste | R | hot_spring
+Miravalles Volcano | Guayabo de Bagaces | Guanacaste | R | mountain
+Maleku indigenous village (Palenque Margarita) | Guatuso | Alajuela | R | village
+Juan Castro Blanco National Park | Ciudad Quesada | Alajuela | R | national_park
+Tirimbina Rainforest Center | La Virgen de Sarapiquí | Heredia | R | experience
+Sarapiquí River rafting | La Virgen de Sarapiquí | Heredia | R | experience
+## Monteverde
+Monteverde Cloud Forest Reserve | Monteverde | Puntarenas | W | national_park
+Santa Elena Cloud Forest Reserve | Santa Elena | Puntarenas | N | national_park
+Selvatura Park (hanging bridges and zipline) | Monteverde | Puntarenas | N | experience
+Sky Adventures Monteverde Park | Monteverde | Puntarenas | R | experience
+Curi-Cancha Reserve | Monteverde | Puntarenas | R | park
+Children's Eternal Rainforest (Bosque Eterno de los Niños) | Monteverde | Puntarenas | R | park
+Monteverde night walks | Santa Elena | Puntarenas | R | experience
+The Original Monteverde Butterfly Garden | Monteverde | Puntarenas | R | garden
+Monteverde Cheese Factory | Monteverde | Puntarenas | R | experience
+The Hollow Ficus Tree (El Árbol Hueco) | Monteverde | Puntarenas | R | landmark
+Monteverde Orchid Garden | Santa Elena | Puntarenas | R | garden
+## Guanacaste and the Nicoya peninsula
+Tamarindo Beach | Tamarindo | Guanacaste | W | beach
+Rincón de la Vieja National Park | Liberia | Guanacaste | W | national_park
+Santa Teresa Beach | Santa Teresa | Puntarenas | W | beach
+Playa Conchal | Brasilito | Guanacaste | N | beach
+Playa Flamingo | Flamingo | Guanacaste | N | beach
+Papagayo peninsula (Gulf of Papagayo) | Papagayo | Guanacaste | N | beach
+Playas del Coco | El Coco | Guanacaste | N | beach
+Las Baulas National Marine Park (Playa Grande) | Playa Grande | Guanacaste | N | national_park
+Santa Rosa National Park | La Cruz | Guanacaste | N | national_park
+Witch's Rock (Roca Bruja), Playa Naranjo | Santa Rosa | Guanacaste | N | beach
+Palo Verde National Park | Bagaces | Guanacaste | N | national_park
+Llanos de Cortés Waterfall | Bagaces | Guanacaste | N | waterfall
+Playa Guiones, Nosara | Nosara | Guanacaste | N | beach
+Ostional Wildlife Refuge (the turtle arribada) | Ostional | Guanacaste | N | national_park
+Playa Sámara | Sámara | Guanacaste | N | beach
+Barra Honda National Park (the caves) | Nicoya | Guanacaste | N | cave
+Montezuma Waterfalls | Montezuma | Puntarenas | N | waterfall
+Cabo Blanco Absolute Nature Reserve | Cabuya | Puntarenas | N | national_park
+Isla Tortuga (Tortuga Island) | Paquera | Puntarenas | N | island
+Guanacaste National Park | La Cruz | Guanacaste | R | national_park
+Río Negro Hot Springs (Hacienda Guachipelín) | Curubandé | Guanacaste | R | hot_spring
+Playa Hermosa, Guanacaste | Playa Hermosa | Guanacaste | R | beach
+Las Catalinas (Playa Danta) | Las Catalinas | Guanacaste | R | beach
+Playa Avellanas | Avellanas | Guanacaste | R | beach
+Playa Junquillal | Junquillal | Guanacaste | R | beach
+Calle Real, Liberia (La Ciudad Blanca) | Liberia | Guanacaste | R | district
+Africa Safari Adventure Park | Liberia | Guanacaste | R | zoo
+Las Pumas Rescue Center | Cañas | Guanacaste | R | zoo
+Playa Carrillo | Carrillo | Guanacaste | R | beach
+Isla Chora | Sámara | Guanacaste | R | island
+Parroquia de San Blas | Nicoya | Guanacaste | R | church
+Guaitil pottery village | Guaitil | Guanacaste | R | village
+Mal País fishing village | Mal País | Puntarenas | R | village
+Curú Wildlife Refuge | Paquera | Puntarenas | R | national_park
+Isla San Lucas (the old prison island) | Puntarenas | Puntarenas | R | island
+## The central Pacific
+Manuel Antonio National Park | Quepos | Puntarenas | W | national_park
+Nauyaca Waterfalls | Dominical | Puntarenas | W | waterfall
+Ballena Marine National Park (Marino Ballena, the Whale's Tail) | Uvita | Puntarenas | W | national_park
+Playa Espadilla | Manuel Antonio | Puntarenas | N | beach
+Jacó Beach | Jacó | Puntarenas | N | beach
+Playa Hermosa de Jacó | Jacó | Puntarenas | N | beach
+Carara National Park | Tárcoles | Puntarenas | N | national_park
+River Tarcoles Crocodile Bridge (Puente de los Cocodrilos) | Tárcoles | Puntarenas | N | bridge
+Playa Dominical | Dominical | Puntarenas | N | beach
+Playa Biesanz | Manuel Antonio | Puntarenas | R | beach
+Isla Damas mangrove tour | Quepos | Puntarenas | R | experience
+Marina Pez Vela | Quepos | Puntarenas | R | landmark
+Rainmaker Conservation Park | Parrita | Puntarenas | R | bridge
+Mirador El Miro | Jacó | Puntarenas | R | viewpoint
+Playa Herradura | Herradura | Puntarenas | R | beach
+Punta Leona (Playa Blanca) | Punta Leona | Puntarenas | R | beach
+Playa Esterillos | Esterillos | Puntarenas | R | beach
+Uvita Waterfall (Catarata Uvita) | Uvita | Puntarenas | R | waterfall
+Envision festival | Uvita | Puntarenas | R | festival
+Playa Ventanas | Ojochal | Puntarenas | R | beach
+Hacienda Barú National Wildlife Refuge | Dominical | Puntarenas | R | park
+Paseo de los Turistas, Puntarenas | Puntarenas | Puntarenas | R | district
+## The south and Osa
+Corcovado National Park | Puerto Jiménez | Puntarenas | W | national_park
+Drake Bay (Bahía Drake) | Drake Bay | Puntarenas | W | beach
+Caño Island Biological Reserve | Drake Bay | Puntarenas | N | island
+Golfo Dulce | Puerto Jiménez | Puntarenas | N | experience
+Pavones surf break | Pavones | Puntarenas | N | beach
+Stone spheres of Costa Rica (Finca 6, Palmar Sur) | Palmar Sur | Puntarenas | N | heritage
+Boruca indigenous village (Fiesta de los Diablitos) | Boruca | Puntarenas | N | village
+San Gerardo de Dota (the quetzal valley) | San Gerardo de Dota | San José | N | village
+Los Quetzales National Park | Cerro de la Muerte | San José | N | national_park
+Chirripó National Park (Cerro Chirripó) | San Gerardo de Rivas | San José | N | mountain
+Playa San Josecito | Drake Bay | Puntarenas | R | beach
+Piedras Blancas National Park | Golfito | Puntarenas | R | national_park
+Playa Zancudo | Zancudo | Puntarenas | R | beach
+Cabo Matapalo | Cabo Matapalo | Puntarenas | R | beach
+Sierpe mangroves (Térraba-Sierpe wetlands) | Sierpe | Puntarenas | R | experience
+Cerro de la Muerte | Cerro de la Muerte | San José | R | viewpoint
+Cloudbridge Nature Reserve | San Gerardo de Rivas | San José | R | park
+La Amistad International Park (Altamira) | Buenos Aires | Puntarenas | R | national_park
+Wilson Botanical Garden (Las Cruces) | San Vito | Puntarenas | R | garden
+## The Caribbean
+Tortuguero National Park | Tortuguero | Limón | W | national_park
+Puerto Viejo de Talamanca | Puerto Viejo de Talamanca | Limón | W | village
+Cahuita National Park | Cahuita | Limón | W | national_park
+Playa Cocles | Cocles | Limón | N | beach
+Punta Uva | Punta Uva | Limón | N | beach
+Gandoca-Manzanillo Wildlife Refuge | Manzanillo | Limón | N | national_park
+Jaguar Rescue Center | Punta Cocles | Limón | N | zoo
+Playa Chiquita | Playa Chiquita | Limón | R | beach
+Playa Negra (Cahuita) | Cahuita | Limón | R | beach
+Salsa Brava surf break | Puerto Viejo de Talamanca | Limón | R | beach
+Bribri chocolate tours (Talamanca) | Bribri | Limón | R | experience
+Volio Waterfall | Bribri | Limón | R | waterfall
+Sloth Sanctuary of Costa Rica | Cahuita | Limón | R | zoo
+Parque Vargas, Limón | Limón | Limón | R | park
+Playa Bonita | Limón | Limón | R | beach
+Isla Uvita | Limón | Limón | R | island
+Veragua Rainforest Park | Liverpool | Limón | R | theme_park
+Rainforest Adventures aerial tram (Braulio Carrillo) | Guápiles | Limón | R | experience
+Hitoy-Cerere Biological Reserve | Valle de la Estrella | Limón | R | park
+Barra del Colorado Wildlife Refuge | Barra del Colorado | Limón | R | national_park
