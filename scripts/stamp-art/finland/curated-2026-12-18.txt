@@ -1,0 +1,270 @@
+## Helsinki and Uusimaa
+Helsinki Cathedral & Senate Square | Helsinki | Uusimaa | W | church
+Suomenlinna | Helsinki | Uusimaa | W | fortress
+Uspenski Cathedral | Helsinki | Uusimaa | W | church
+Temppeliaukio Rock Church | Helsinki | Uusimaa | W | church
+Kauppatori (Market Square) | Helsinki | Uusimaa | N | market
+Helsinki Central Library Oodi | Helsinki | Uusimaa | N | landmark
+Vanha Kauppahalli (Old Market Hall) | Helsinki | Uusimaa | N | market
+Sibelius Monument | Helsinki | Uusimaa | N | monument
+Kamppi Chapel of Silence | Helsinki | Uusimaa | N | church
+Ateneum Art Museum | Helsinki | Uusimaa | N | museum
+Kiasma Museum of Contemporary Art | Helsinki | Uusimaa | N | museum
+Amos Rex | Helsinki | Uusimaa | N | museum
+Design Museum Helsinki | Helsinki | Uusimaa | N | museum
+Löyly (Hernesaari sauna) | Helsinki | Uusimaa | N | experience
+Allas Sea Pool | Helsinki | Uusimaa | N | experience
+Esplanadi Park | Helsinki | Uusimaa | N | park
+Seurasaari Open Air Museum | Helsinki | Uusimaa | N | museum
+Linnanmäki | Helsinki | Uusimaa | N | theme_park
+Korkeasaari Zoo | Helsinki | Uusimaa | N | zoo
+National Museum of Finland | Helsinki | Uusimaa | N | museum
+Parliament House | Helsinki | Uusimaa | N | landmark
+Presidential Palace | Helsinki | Uusimaa | N | palace
+Havis Amanda | Helsinki | Uusimaa | N | monument
+Central Railway Station | Helsinki | Uusimaa | N | landmark
+Kallio Church | Helsinki | Uusimaa | N | church
+Kaivopuisto Park | Helsinki | Uusimaa | N | park
+Katajanokka (Art Nouveau quarter) | Helsinki | Uusimaa | N | district
+Hietaniemi Beach | Helsinki | Uusimaa | R | beach
+Pihlajasaari | Helsinki | Uusimaa | R | island
+Vallisaari island | Helsinki | Uusimaa | R | island
+Urho Kekkonen Museum Tamminiemi | Helsinki | Uusimaa | R | museum
+Kotiharjun sauna | Kallio, Helsinki | Uusimaa | R | experience
+Hakaniemi Market Hall | Helsinki | Uusimaa | R | market
+Töölönlahti | Helsinki | Uusimaa | R | park
+University of Helsinki Botanical Garden | Helsinki | Uusimaa | R | garden
+Nuuksio National Park | Espoo | Uusimaa | N | national_park
+EMMA - Espoo Museum of Modern Art | Espoo | Uusimaa | N | museum
+Finnish Nature Centre Haltia | Espoo | Uusimaa | R | museum
+Heureka | Vantaa | Uusimaa | N | museum
+Sipoonkorpi National Park | Vantaa | Uusimaa | R | national_park
+Hvitträsk manor | Kirkkonummi | Uusimaa | N | museum
+Ainola | Järvenpää | Uusimaa | N | museum
+Halosenniemi | Tuusula | Uusimaa | R | museum
+Tuusulanjärvi | Tuusula | Uusimaa | R | lake
+Porvoo Cathedral | Porvoo | Uusimaa | N | church
+Old Porvoo (Vanha Porvoo) | Porvoo | Uusimaa | N | district
+Porvoo River | Porvoo | Uusimaa | N | landmark
+Home of J.L. Runeberg | Porvoo | Uusimaa | R | museum
+Raseborg castle ruins | Raseborg | Uusimaa | N | castle
+Fiskars | Raseborg | Uusimaa | N | village
+Ekenäs Old Town (Gamla Stan) | Ekenäs, Raseborg | Uusimaa | R | district
+Ekenäs Archipelago National Park | Raseborg | Uusimaa | R | national_park
+Hanko Casino | Hanko | Uusimaa | R | landmark
+The House of the Four Winds | Hanko | Uusimaa | R | landmark
+Svartholma fortress | Loviisa | Uusimaa | R | fortress
+Strömfors ironworks | Loviisa | Uusimaa | R | village
+Tytyri Mine Experience | Lohja | Uusimaa | R | experience
+Lohja Church | Lohja | Uusimaa | R | church
+
+## Turku and the south-west
+Turku Castle | Turku | Southwest Finland | W | castle
+Turku Cathedral | Turku | Southwest Finland | N | church
+Aura River banks and the Föri ferry | Turku | Southwest Finland | N | landmark
+Luostarinmäki | Turku | Southwest Finland | N | museum
+Aboa Vetus et Ars Nova | Turku | Southwest Finland | N | museum
+Forum Marinum | Turku | Southwest Finland | N | museum
+Turku Art Museum | Turku | Southwest Finland | R | museum
+Turku Market Hall | Turku | Southwest Finland | R | market
+Old Great Square | Turku | Southwest Finland | R | district
+Ruissalo Island | Turku | Southwest Finland | R | island
+Ecumenical Art Chapel | Hirvensalo, Turku | Southwest Finland | R | church
+Sibelius Museum | Turku | Southwest Finland | R | museum
+Moominworld | Naantali | Southwest Finland | N | theme_park
+Kultaranta | Naantali | Southwest Finland | N | palace
+Naantali Old Town | Naantali | Southwest Finland | N | district
+Naantali Convent Church | Naantali | Southwest Finland | R | church
+Louhisaari manor | Masku | Southwest Finland | N | museum
+Kuusisto Castle | Kaarina | Southwest Finland | R | castle
+Archipelago National Park | Kimitoön | Southwest Finland | N | national_park
+Bengtskär lighthouse | Kimitoön | Southwest Finland | N | landmark
+Archipelago Trail (Saariston Rengastie) | Pargas | Southwest Finland | N | trail
+Själö (Seili island) | Nagu | Southwest Finland | R | island
+Utö Lighthouse | Pargas | Southwest Finland | R | landmark
+Uusikaupunki Old Town | Uusikaupunki | Southwest Finland | R | district
+Bonk Museum | Uusikaupunki | Southwest Finland | R | museum
+Bothnian Sea National Park | Uusikaupunki | Southwest Finland | R | national_park
+Old Rauma | Rauma | Satakunta | W | heritage
+Sammallahdenmäki | Rauma | Satakunta | N | heritage
+Kylmäpihlaja | Rauma | Satakunta | R | island
+Yyteri sand beach | Pori | Satakunta | N | beach
+Pori Jazz Festival | Pori | Satakunta | N | festival
+Villa Mairea | Noormarkku, Pori | Satakunta | N | landmark
+Kirjurinluoto Park | Pori | Satakunta | R | park
+Reposaari | Pori | Satakunta | R | village
+
+## Åland
+Pommern | Mariehamn | Åland | N | museum
+Åland Maritime Museum | Mariehamn | Åland | N | museum
+Maritime Quarter (Sjökvarteret) | Mariehamn | Åland | R | district
+Kastelholm Castle | Sund | Åland | N | castle
+Bomarsund Fortress | Sund | Åland | N | fortress
+Jan Karlsgården Open Air Museum | Sund | Åland | R | museum
+Eckerö Mail and Customs House | Eckerö | Åland | R | landmark
+Getabergen (Geta mountains) | Geta | Åland | R | viewpoint
+The Church and Franciscan Monastery Ruins | Kökar | Åland | R | heritage
+Kobba Klintar | Mariehamn | Åland | R | island
+
+## Tampere and Häme
+The Pyynikki observation tower | Tampere | Pirkanmaa | N | tower
+Näsinneula tower | Tampere | Pirkanmaa | N | tower
+Moomin Museum | Tampere | Pirkanmaa | N | museum
+Finlayson historic factory complex | Tampere | Pirkanmaa | N | district
+Vapriikki | Tampere | Pirkanmaa | N | museum
+Rajaportin sauna | Pispala, Tampere | Pirkanmaa | N | experience
+Särkänniemi Amusement Park | Tampere | Pirkanmaa | N | theme_park
+Tampere Cathedral | Tampere | Pirkanmaa | N | church
+Tammerkoski rapids | Tampere | Pirkanmaa | N | landmark
+The Lenin Museum | Tampere | Pirkanmaa | R | museum
+Tampereen Kauppahalli (market hall) | Tampere | Pirkanmaa | R | market
+Pispala | Tampere | Pirkanmaa | R | district
+Kaleva Church | Tampere | Pirkanmaa | R | church
+Emperor's Ridge | Kangasala | Pirkanmaa | R | viewpoint
+Helvetinjärvi National Park | Ruovesi | Pirkanmaa | R | national_park
+Seitseminen National Park | Ylöjärvi | Pirkanmaa | R | national_park
+Serlachius Museums (Gösta and Gustaf) | Mänttä | Pirkanmaa | N | museum
+Visavuori | Valkeakoski | Pirkanmaa | R | museum
+Häme castle | Hämeenlinna | Kanta-Häme | N | castle
+Aulanko | Hämeenlinna | Kanta-Häme | N | park
+The birthplace of Jean Sibelius | Hämeenlinna | Kanta-Häme | R | museum
+Parola Tank Museum | Hattula | Kanta-Häme | R | museum
+Hattula Church of the Holy Cross | Hattula | Kanta-Häme | R | church
+Suomen lasimuseo (Finnish Glass Museum) | Riihimäki | Kanta-Häme | R | museum
+Lahti Sports Centre ski jumps | Lahti | Päijät-Häme | N | landmark
+Sibelius Hall | Lahti | Päijät-Häme | N | landmark
+Church of the Cross | Lahti | Päijät-Häme | R | church
+Päijänne National Park | Asikkala | Päijät-Häme | R | national_park
+Vääksy Canal | Asikkala | Päijät-Häme | R | landmark
+Pulkkilanharju ridge | Asikkala | Päijät-Häme | R | viewpoint
+
+## Lakeland: Central Finland and Savo
+Alvar Aalto Museum, Jyväskylä | Jyväskylä | Central Finland | N | museum
+Säynätsalo town hall | Jyväskylä | Central Finland | R | landmark
+Harju Ridge | Jyväskylä | Central Finland | R | viewpoint
+Petäjävesi Old Church | Petäjävesi | Central Finland | N | church
+Oravivuori Arc Point | Korpilahti, Jyväskylä | Central Finland | R | heritage
+Himos | Jämsä | Central Finland | R | experience
+Pyhä-Häkki National Park | Saarijärvi | Central Finland | R | national_park
+Olavinlinna | Savonlinna | South Savo | W | castle
+Savonlinna Opera Festival | Savonlinna | South Savo | N | festival
+Punkaharju esker ridge and Punkaharju Nature Reserve | Punkaharju, Savonlinna | South Savo | N | viewpoint
+Kerimäki Church | Kerimäki, Savonlinna | South Savo | N | church
+Lusto | Punkaharju, Savonlinna | South Savo | R | museum
+Linnansaari National Park | Rantasalmi | South Savo | N | national_park
+Kolovesi National Park | Heinävesi | South Savo | R | national_park
+New Valamo Monastery | Heinävesi | South Savo | N | temple
+Lintula Holy Trinity Convent | Heinävesi | South Savo | R | temple
+Astuvansalmi | Ristiina, Mikkeli | South Savo | N | heritage
+The Puijo Panorama Tower | Kuopio | North Savo | N | tower
+The Kuopio Market Hall | Kuopio | North Savo | R | market
+Kuopio Cathedral | Kuopio | North Savo | R | church
+The Orthodox Church Museum | Kuopio | North Savo | R | museum
+Tahko | Nilsiä, Kuopio | North Savo | R | experience
+
+## Karelia and the south-east
+Koli National Park | Lieksa | North Karelia | N | national_park
+Ruunaa Hiking Centre | Lieksa | North Karelia | R | trail
+Patvinsuo National Park | Lieksa | North Karelia | R | national_park
+Petkeljärvi National Park | Ilomantsi | North Karelia | R | national_park
+Parppeinvaara Bard's Village | Ilomantsi | North Karelia | R | village
+The Bomba house and Karelian village | Nurmes | North Karelia | R | village
+Lappeenranta Fortress (Linnoitus) | Lappeenranta | South Karelia | N | fortress
+Lappeenranta Sandcastle | Lappeenranta | South Karelia | N | landmark
+Saimaa Canal | Lappeenranta | South Karelia | R | landmark
+Imatrankoski Rapids | Imatra | South Karelia | N | landmark
+Church of the Three Crosses | Imatra | South Karelia | R | church
+Kummakivi | Ruokolahti | South Karelia | R | landmark
+Repovesi National Park | Kouvola | Kymenlaakso | N | national_park
+Verla Groundwood and Board Mill | Kouvola | Kymenlaakso | N | heritage
+Maritime Centre Vellamo | Kotka | Kymenlaakso | N | museum
+Sapokka Park | Kotka | Kymenlaakso | R | park
+Langinkoski Imperial Fishing Lodge and Nature Reserve | Kotka | Kymenlaakso | R | heritage
+Hamina fortress | Hamina | Kymenlaakso | R | fortress
+Eastern Gulf of Finland National Park | Kotka | Kymenlaakso | R | national_park
+
+## The west coast and Oulu
+Kvarken Archipelago | Korsholm | Ostrobothnia | N | heritage
+Replot bridge | Replot, Korsholm | Ostrobothnia | N | bridge
+Svedjehamn and Saltkaret tower | Björköby, Korsholm | Ostrobothnia | R | viewpoint
+Old Vaasa | Vaasa | Ostrobothnia | R | heritage
+Strömsö | Vaasa | Ostrobothnia | R | landmark
+Kristinestad Old Wooden Town | Kristinestad | Ostrobothnia | R | district
+Skata | Jakobstad | Ostrobothnia | R | district
+Neristan old wooden town | Kokkola | Central Ostrobothnia | R | district
+Tankar Island | Kokkola | Central Ostrobothnia | R | island
+Lakeuden Risti Church and Parish Centre | Seinäjoki | South Ostrobothnia | N | church
+Ähtäri Zoo | Ähtäri | South Ostrobothnia | N | zoo
+Powerpark | Härmä, Kauhava | South Ostrobothnia | R | theme_park
+Oulu Cathedral | Oulu | North Ostrobothnia | R | church
+Toripolliisi statue (Market Square) | Oulu | North Ostrobothnia | N | monument
+Oulu Market Hall (Kauppahalli) | Oulu | North Ostrobothnia | R | market
+Rotuaari | Oulu | North Ostrobothnia | R | district
+Nallikari | Oulu | North Ostrobothnia | N | beach
+Hupisaaret park, Fountains and salmon stairs | Oulu | North Ostrobothnia | R | park
+Turkansaari Open Air Museum | Oulu | North Ostrobothnia | R | museum
+Hailuoto Island | Hailuoto | North Ostrobothnia | N | island
+Marjaniemi (Hailuoto lighthouse) | Hailuoto | North Ostrobothnia | R | landmark
+Liminganlahti Visitor Centre | Liminka | North Ostrobothnia | R | experience
+Kalajoki Beach | Kalajoki | North Ostrobothnia | N | beach
+Rokua National Park | Vaala | North Ostrobothnia | N | national_park
+Old Raahe | Raahe | North Ostrobothnia | R | district
+Kierikki Stone Age Centre | Yli-Ii, Oulu | North Ostrobothnia | R | museum
+Vuokatti | Sotkamo | Kainuu | R | experience
+Paltaniemi | Kajaani | Kainuu | R | village
+Kajaani Castle | Kajaani | Kainuu | R | castle
+Hossa National Park | Suomussalmi | Kainuu | N | national_park
+Juminkeko | Kuhmo | Kainuu | R | museum
+Hiidenportti National Park | Sotkamo | Kainuu | R | national_park
+
+## Lapland and Kuusamo
+Santa Claus Village | Rovaniemi | Lapland | W | landmark
+Arktikum Science Centre | Rovaniemi | Lapland | N | museum
+Santapark | Rovaniemi | Lapland | N | theme_park
+Jätkänkynttilä Bridge (Lumberjack's Candle) | Rovaniemi | Lapland | R | bridge
+Auttiköngäs waterfall | Rovaniemi | Lapland | R | waterfall
+Ranua Zoo | Ranua | Lapland | N | zoo
+Kemi Snow Castle | Kemi | Lapland | N | landmark
+Sampo icebreaker cruise | Kemi | Lapland | N | experience
+Kukkola Rapids | Tornio | Lapland | R | landmark
+Church of Tornio | Tornio | Lapland | R | church
+Bothnian Bay National Park | Tornio | Lapland | R | national_park
+Levi (Levitunturi ski resort) | Kittilä | Lapland | N | mountain
+Ylläs (Yllästunturi) | Kolari | Lapland | N | mountain
+Pallas-Yllästunturi National Park | Muonio | Lapland | N | national_park
+Pyhä-Luosto National Park | Pelkosenniemi | Lapland | N | national_park
+Lampivaara amethyst mine | Luosto, Sodankylä | Lapland | N | experience
+Isokuru ravine | Pyhä, Pelkosenniemi | Lapland | R | gorge
+Urho Kekkonen National Park | Saariselkä, Inari | Lapland | N | national_park
+Saariselkä fell resort | Inari | Lapland | N | mountain
+Kakslauttanen Arctic Resort (glass igloos) | Saariselkä, Inari | Lapland | W | experience
+Kaunispää | Saariselkä, Inari | Lapland | R | viewpoint
+Tankavaara | Sodankylä | Lapland | R | museum
+Siida | Inari | Lapland | N | museum
+Sajos cultural centre | Inari | Lapland | R | landmark
+Lake Inari | Inari | Lapland | N | lake
+Ukonsaari | Inari | Lapland | N | island
+Pielpajärvi Wilderness Church | Inari | Lapland | R | church
+Lemmenjoki National Park | Inari | Lapland | N | national_park
+Utsjoki church and the Church Huts | Utsjoki | Lapland | R | church
+The Sámi Bridge | Utsjoki | Lapland | R | bridge
+Kevo Strict Nature Reserve (Kevo canyon) | Utsjoki | Lapland | N | gorge
+Nuorgam (northernmost village in the EU) | Utsjoki | Lapland | R | village
+Saana | Kilpisjärvi, Enontekiö | Lapland | N | mountain
+Kilpisjärvi | Enontekiö | Lapland | N | lake
+Halti fell | Enontekiö | Lapland | R | mountain
+Pitsusköngäs | Enontekiö | Lapland | R | waterfall
+Korvatunturi fell | Savukoski | Lapland | N | mountain
+Salla National Park | Salla | Lapland | N | national_park
+Sallatunturi ski resort | Salla | Lapland | R | experience
+Sodankylä Old Wooden Church | Sodankylä | Lapland | R | church
+Midnight Sun Film Festival | Sodankylä | Lapland | R | festival
+Riisitunturi National Park | Posio | Lapland | N | national_park
+Korouoma canyon | Posio | Lapland | N | gorge
+Pentik Mäki Culture Centre | Posio | Lapland | R | museum
+Oulanka National Park | Kuusamo | North Ostrobothnia | N | national_park
+Karhunkierros Trail | Kuusamo | North Ostrobothnia | N | trail
+Kiutaköngäs | Kuusamo | North Ostrobothnia | R | waterfall
+Jyrävä waterfall | Kuusamo | North Ostrobothnia | R | waterfall
+Rukatunturi | Ruka, Kuusamo | North Ostrobothnia | N | mountain
+Syöte National Park | Pudasjärvi | North Ostrobothnia | R | national_park
