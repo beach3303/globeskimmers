@@ -1,0 +1,199 @@
+## Arusha and the northern safari circuit
+Serengeti National Park | Seronera | Mara | W | national_park
+Ngorongoro Crater | Ngorongoro | Arusha | W | national_park
+Mara River Crossing | Kogatende, Serengeti | Mara | W | experience
+Olduvai Gorge | Ngorongoro | Arusha | W | heritage
+Tarangire National Park | Babati | Manyara | N | national_park
+Lake Manyara National Park | Mto wa Mbu | Manyara | N | national_park
+Arusha National Park | Arusha | Arusha | N | national_park
+Mount Meru | Arusha National Park | Arusha | N | mountain
+Seronera Valley | Seronera, Serengeti | Mara | N | landmark
+Grumeti River Crossing | Western Corridor, Serengeti | Mara | N | experience
+Lake Ndutu | Ndutu, Ngorongoro Conservation Area | Arusha | N | lake
+Naabi Hill Gate | Serengeti | Mara | N | landmark
+Serengeti Balloon Safari | Seronera | Mara | N | experience
+Empakaai Crater | Ngorongoro Conservation Area | Arusha | N | lake
+Laetoli | Ngorongoro Conservation Area | Arusha | N | heritage
+Lake Natron | Ngare Sero | Arusha | N | lake
+Ol Doinyo Lengai | Ngare Sero | Arusha | N | mountain
+Lake Eyasi | Mang'ola (Hadzabe country) | Arusha | N | lake
+Mto wa Mbu | Mto wa Mbu | Arusha | N | village
+Arusha Clock Tower | Arusha | Arusha | N | landmark
+Cultural Heritage Centre | Arusha | Arusha | N | museum
+Mount Hanang | Katesh | Manyara | N | mountain
+Moru Kopjes | Serengeti | Mara | R | landmark
+Lobo Valley | northern Serengeti | Mara | R | viewpoint
+Olmoti Crater | Ngorongoro Conservation Area | Arusha | R | mountain
+Shifting Sands | Olduvai, Ngorongoro Conservation Area | Arusha | R | landmark
+Loduare Gate | Karatu | Arusha | R | landmark
+Engaruka Ruins | Engaruka | Arusha | R | heritage
+Ngare Sero Waterfalls | Lake Natron | Arusha | R | waterfall
+Momella Lakes | Arusha National Park | Arusha | R | lake
+Ngurdoto Crater | Arusha National Park | Arusha | R | viewpoint
+Tululusia Waterfall | Arusha National Park | Arusha | R | waterfall
+Arusha Maasai Market | Arusha | Arusha | R | market
+Arusha Declaration Museum | Arusha | Arusha | R | museum
+Arusha National Natural History Museum | Arusha | Arusha | R | museum
+Lake Duluti | Tengeru | Arusha | R | lake
+Meserani Snake Park | Meserani | Arusha | R | zoo
+Karatu | Karatu | Arusha | R | village
+Lake Babati | Babati | Manyara | R | lake
+Maswa Game Reserve | Maswa | Simiyu | R | park
+
+## Kilimanjaro, Pare and Usambara
+Mount Kilimanjaro | Moshi | Kilimanjaro | W | mountain
+Uhuru Peak | Kibo, Mount Kilimanjaro | Kilimanjaro | W | mountain
+Machame Gate | Machame | Kilimanjaro | N | landmark
+Marangu Gate | Marangu | Kilimanjaro | N | landmark
+Materuni Waterfalls | Materuni, Moshi | Kilimanjaro | N | waterfall
+Chemka Hot Springs | Kikuletwa, Rundugai | Kilimanjaro | N | hot_spring
+Lake Chala | Rombo | Kilimanjaro | N | lake
+Moshi (Kilimanjaro's town) | Moshi | Kilimanjaro | N | district
+Mkomazi National Park | Same | Kilimanjaro | N | national_park
+Usambara Mountains | Lushoto | Tanga | N | mountain
+Irente Viewpoint | Lushoto | Tanga | N | viewpoint
+Chagga Caves | Marangu | Kilimanjaro | R | cave
+Ndoro Waterfalls | Marangu | Kilimanjaro | R | waterfall
+Kinukamori Waterfall | Marangu | Kilimanjaro | R | waterfall
+Shira Plateau | Mount Kilimanjaro | Kilimanjaro | R | viewpoint
+Lake Jipe | Mwanga | Kilimanjaro | R | lake
+Pare Mountains | Same | Kilimanjaro | R | mountain
+Lushoto | Lushoto | Tanga | R | village
+Soni Falls | Soni, Lushoto | Tanga | R | waterfall
+Mambo Viewpoint | Mambo, Lushoto | Tanga | R | viewpoint
+Amani Nature Reserve | Muheza | Tanga | R | park
+
+## Zanzibar, Pemba and Mafia
+Stone Town | Zanzibar City | Zanzibar Urban/West | W | heritage
+Nungwi Beach | Nungwi | Zanzibar North | W | beach
+House of Wonders | Stone Town | Zanzibar Urban/West | N | museum
+Old Fort (Ngome Kongwe) | Stone Town | Zanzibar Urban/West | N | fortress
+Forodhani Gardens | Stone Town | Zanzibar Urban/West | N | park
+Freddie Mercury Museum | Stone Town | Zanzibar Urban/West | N | museum
+Darajani Market | Stone Town | Zanzibar Urban/West | N | market
+Christ Church Anglican Cathedral (Old Slave Market) | Stone Town | Zanzibar Urban/West | N | church
+Palace Museum | Stone Town | Zanzibar Urban/West | N | museum
+Prison Island (Changuu) | Zanzibar City | Zanzibar Urban/West | N | island
+Kendwa Beach | Kendwa | Zanzibar North | N | beach
+Paje Beach | Paje | Zanzibar South | N | beach
+Jambiani Beach | Jambiani | Zanzibar South | N | beach
+Mnemba Atoll | Matemwe | Zanzibar North | N | island
+The Rock Restaurant | Michamvi Pingwe | Zanzibar South | N | landmark
+Jozani Chwaka Bay National Park | Jozani (red colobus forest) | Zanzibar South | N | national_park
+Kizimkazi | Kizimkazi (dolphin tours) | Zanzibar South | N | village
+Kuza Cave | Jambiani | Zanzibar South | N | cave
+Zanzibar Spice Farms | Kidichi | Zanzibar Urban/West | N | experience
+Chumbe Island | Chumbe | Zanzibar Urban/West | N | island
+Misali Island | Chake Chake | Pemba | N | island
+Ngezi Forest Reserve | Konde | Pemba | N | park
+Mafia Island (whale sharks) | Kilindoni | Pwani | N | island
+Hamamni Persian Baths | Stone Town | Zanzibar Urban/West | R | heritage
+Old Dispensary | Stone Town | Zanzibar Urban/West | R | heritage
+St. Joseph's Cathedral | Stone Town | Zanzibar Urban/West | R | church
+Livingstone's House | Stone Town | Zanzibar Urban/West | R | heritage
+Peace Memorial Museum | Stone Town | Zanzibar Urban/West | R | museum
+Tippu Tip House | Stone Town | Zanzibar Urban/West | R | heritage
+Mtoni Palace Ruins | Mtoni | Zanzibar Urban/West | R | heritage
+Maruhubi Palace Ruins | Maruhubi | Zanzibar Urban/West | R | heritage
+Mangapwani Slave Chambers | Mangapwani | Zanzibar Urban/West | R | heritage
+Nakupenda Sandbank | Stone Town | Zanzibar Urban/West | R | island
+Menai Bay | Fumba | Zanzibar Urban/West | R | experience
+Kizimkazi Dimbani Mosque | Kizimkazi | Zanzibar South | R | mosque
+Dunga Palace Ruins | Dunga | Zanzibar South | R | heritage
+Zanzibar Butterfly Centre | Pete, Jozani | Zanzibar South | R | zoo
+Bwejuu Beach | Bwejuu | Zanzibar South | R | beach
+Michamvi Kae Beach | Michamvi | Zanzibar South | R | beach
+Mwaka Kogwa Festival | Makunduchi | Zanzibar South | R | festival
+Matemwe Beach | Matemwe | Zanzibar North | R | beach
+Kiwengwa Beach | Kiwengwa | Zanzibar North | R | beach
+Mnarani Aquarium | Nungwi | Zanzibar North | R | aquarium
+Tumbatu Island | Mkokotoni | Zanzibar North | R | island
+Vumawimbi Beach | Micheweni | Pemba | R | beach
+Ras Mkumbuu Ruins | Chake Chake | Pemba | R | heritage
+Kidike Flying Fox Sanctuary | Kidike, Chake Chake | Pemba | R | zoo
+Mafia Island Marine Park | Chole Bay, Mafia | Pwani | R | park
+Chole Island | Chole Bay, Mafia | Pwani | R | island
+
+## Dar es Salaam and the Swahili coast
+National Museum (Dar es Salaam) | Dar es Salaam | Dar es Salaam | N | museum
+Kariakoo Market | Dar es Salaam | Dar es Salaam | N | market
+Coco Beach | Oyster Bay, Dar es Salaam | Dar es Salaam | N | beach
+Kivukoni Fish Market | Dar es Salaam | Dar es Salaam | N | market
+Askari Monument | Dar es Salaam | Dar es Salaam | N | monument
+Bongoyo Island | Dar es Salaam | Dar es Salaam | N | island
+Mbudya Island | Dar es Salaam | Dar es Salaam | N | island
+Bagamoyo (old town) | Bagamoyo | Pwani | N | heritage
+Kaole Ruins | Bagamoyo | Pwani | N | heritage
+Saadani National Park | Saadani | Pwani | N | national_park
+Kilwa (Kisiwani ruins) | Kilwa Kisiwani | Lindi | N | heritage
+Songo Mnara | Kilwa Masoko | Lindi | N | heritage
+Amboni Caves | Tanga | Tanga | N | cave
+Pangani | Pangani | Tanga | N | village
+Azania Front Lutheran Church | Dar es Salaam | Dar es Salaam | R | church
+St Joseph Metropolitan Cathedral | Dar es Salaam | Dar es Salaam | R | church
+Makumbusho Village Museum | Dar es Salaam | Dar es Salaam | R | museum
+Mwenge Carvers Market | Dar es Salaam | Dar es Salaam | R | market
+Kunduchi Beach | Kunduchi, Dar es Salaam | Dar es Salaam | R | beach
+Kunduchi Ruins | Kunduchi, Dar es Salaam | Dar es Salaam | R | heritage
+Kigamboni South Beach | Kigamboni | Dar es Salaam | R | beach
+Slavery & Missionary Museum (Bagamoyo Catholic Mission) | Bagamoyo | Pwani | R | museum
+Bagamoyo German Boma | Bagamoyo | Pwani | R | heritage
+Kilwa Kivinje | Kilwa Kivinje | Lindi | R | heritage
+Mikindani Old Boma | Mikindani | Mtwara | R | heritage
+Mnazi Bay Marine Park | Msimbati | Mtwara | R | park
+Tongoni Ruins | Tanga | Tanga | R | heritage
+Ushongo Beach | Pangani | Tanga | R | beach
+Maziwe Island | Pangani | Tanga | R | island
+Galanos Sulphur Springs | Tanga | Tanga | R | hot_spring
+
+## The south
+Nyerere National Park (Selous) | Rufiji | Morogoro | N | national_park
+Ruaha National Park | Iringa | Iringa | N | national_park
+Mikumi National Park | Mikumi | Morogoro | N | national_park
+Udzungwa Mountains National Park | Mang'ula | Morogoro | N | national_park
+Sanje Waterfalls | Udzungwa Mountains National Park | Morogoro | N | waterfall
+Kitulo National Park (Kitulo Plateau) | Matamba | Mbeya | N | national_park
+Isimila Stone Age Site | Iringa | Iringa | N | heritage
+Ngozi Crater Lake | Mbeya | Mbeya | N | lake
+Matema Beach | Matema, Lake Nyasa | Mbeya | N | beach
+Rufiji River | Nyerere National Park | Morogoro | N | landmark
+Uluguru Mountains | Morogoro | Morogoro | R | mountain
+Gangilonga Rock | Iringa | Iringa | R | viewpoint
+Iringa Boma Museum | Iringa | Iringa | R | museum
+Mkwawa Memorial Museum | Kalenga, Iringa | Iringa | R | museum
+Mbeya Peak | Mbeya | Mbeya | R | mountain
+Daraja la Mungu | Tukuyu | Mbeya | R | bridge
+Kaporogwe Falls | Tukuyu | Mbeya | R | waterfall
+Mount Rungwe | Tukuyu | Mbeya | R | mountain
+Mbozi Meteorite | Mbozi | Songwe | R | landmark
+Maji Maji Memorial Museum | Songea | Ruvuma | R | museum
+Mbamba Bay | Mbamba Bay, Lake Nyasa | Ruvuma | R | beach
+
+## The west, the lakes and Dodoma
+Gombe National Park (Gombe Stream) | Kigoma | Kigoma | N | national_park
+Mahale Mountains National Park | Lake Tanganyika | Kigoma | N | national_park
+Lake Tanganyika | Kigoma | Kigoma | N | lake
+Livingstone Memorial Ujiji | Ujiji, Kigoma | Kigoma | N | monument
+Katavi National Park | Mpanda | Katavi | N | national_park
+Kalambo Falls | Kalambo | Rukwa | N | waterfall
+Bismarck Rock | Mwanza | Mwanza | N | landmark
+Saanane Island National Park | Mwanza | Mwanza | N | national_park
+Rubondo Island National Park | Lake Victoria | Geita | N | national_park
+Lake Victoria | Mwanza (ferries to Ukerewe and Bukoba) | Mwanza | N | lake
+Mwalimu Nyerere Museum | Butiama | Mara | N | museum
+Parliament of Tanzania (Bunge) | Dodoma | Dodoma | N | landmark
+Kondoa Irangi Rock Paintings | Kolo, Kondoa | Dodoma | N | heritage
+Kigoma (Lake Tanganyika port) | Kigoma | Kigoma | R | district
+MV Liemba | Kigoma | Kigoma | R | experience
+Lake Rukwa | Sumbawanga | Rukwa | R | lake
+Ukerewe Island | Nansio | Mwanza | R | island
+Sukuma Museum | Bujora, Kisesa | Mwanza | R | museum
+Musoma | Musoma | Mara | R | district
+Rusumo Falls | Rusumo | Kagera | R | waterfall
+Bukoba | Bukoba | Kagera | R | district
+Burigi-Chato National Park | Chato | Geita | R | national_park
+Lion Rock | Dodoma | Dodoma | R | viewpoint
+Gaddafi Mosque | Dodoma | Dodoma | R | mosque
+Tabora (old caravan town) | Tabora | Tabora | R | district
+Livingstone's Tembe | Kwihara, Tabora | Tabora | R | museum
+Ugalla River National Park | Tabora | Tabora | R | national_park
