@@ -1796,7 +1796,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "provins-medieval-town.png"
+   "file": "provins-medieval-town.png",
+   "lat": 48.559,
+   "lng": 3.299,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Château de Malmaison",
@@ -2637,7 +2641,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "pink-granite-coast.png"
+   "file": "pink-granite-coast.png",
+   "lat": 48.833,
+   "lng": -3.48,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Belle-Île-en-Mer",
@@ -2807,7 +2815,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "vannes-old-town.png"
+   "file": "vannes-old-town.png",
+   "lat": 47.656,
+   "lng": -2.76,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Île de Bréhat",
@@ -2995,7 +3007,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "cancale-oyster-beds.png"
+   "file": "cancale-oyster-beds.png",
+   "lat": 48.675,
+   "lng": -1.85,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Château de Chambord",
@@ -5163,7 +5179,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 286,
-   "file": "dijon-owl-trail.png"
+   "file": "dijon-owl-trail.png",
+   "lat": 47.322,
+   "lng": 5.041,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Musée des Beaux-Arts de Dijon",
@@ -6277,7 +6297,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 349,
-   "file": "valensole-lavender-fields.png"
+   "file": "valensole-lavender-fields.png",
+   "lat": 43.838,
+   "lng": 5.983,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "La Croisette",
@@ -6309,7 +6333,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 351,
-   "file": "saint-tropez-harbour.png"
+   "file": "saint-tropez-harbour.png",
+   "lat": 43.272,
+   "lng": 6.639,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Vieux Port",
@@ -6787,7 +6815,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 378,
-   "file": "antibes-old-town.png"
+   "file": "antibes-old-town.png",
+   "lat": 43.581,
+   "lng": 7.127,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Picasso Museum Antibes",
@@ -6838,7 +6870,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 381,
-   "file": "menton-old-town.png"
+   "file": "menton-old-town.png",
+   "lat": 43.776,
+   "lng": 7.505,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Villa Ephrussi de Rothschild",
@@ -9611,7 +9647,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 538,
-   "file": "bonifacio-citadel.png"
+   "file": "bonifacio-citadel.png",
+   "lat": 41.387,
+   "lng": 9.159,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Aiguilles de Bavella",
@@ -9974,7 +10014,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 559,
-   "file": "bora-bora.png"
+   "file": "bora-bora.png",
+   "lat": -16.5,
+   "lng": -151.75,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Piton de la Fournaise",
@@ -10077,7 +10121,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 565,
-   "file": "carbet-falls.png"
+   "file": "carbet-falls.png",
+   "lat": 16.045,
+   "lng": -61.646,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Pointe des Châteaux",
@@ -10110,7 +10158,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 567,
-   "file": "les-saintes.png"
+   "file": "les-saintes.png",
+   "lat": 15.865,
+   "lng": -61.583,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mémorial ACTe",
@@ -10125,7 +10177,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 568,
-   "file": "memorial-acte.png"
+   "file": "memorial-acte.png",
+   "lat": 16.238,
+   "lng": -61.53,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mont Pelée",
@@ -10140,7 +10196,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 569,
-   "file": "mont-pelee.png"
+   "file": "mont-pelee.png",
+   "lat": 14.813,
+   "lng": -61.165,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Les Salines",
@@ -10155,7 +10215,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 570,
-   "file": "les-salines.png"
+   "file": "les-salines.png",
+   "lat": 14.396,
+   "lng": -60.873,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Jardin de Balata",
@@ -10170,7 +10234,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 571,
-   "file": "jardin-de-balata.png"
+   "file": "jardin-de-balata.png",
+   "lat": 14.669,
+   "lng": -61.109,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Rocher du Diamant",
@@ -10185,7 +10253,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 572,
-   "file": "rocher-du-diamant.png"
+   "file": "rocher-du-diamant.png",
+   "lat": 14.444,
+   "lng": -61.04,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mount Otemanu",
@@ -10200,7 +10272,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 573,
-   "file": "mount-otemanu.png"
+   "file": "mount-otemanu.png",
+   "lat": -16.506,
+   "lng": -151.742,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Moorea",
@@ -10215,7 +10291,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 574,
-   "file": "moorea.png"
+   "file": "moorea.png",
+   "lat": -17.539,
+   "lng": -149.83,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Teahupo'o",
@@ -10230,7 +10310,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 575,
-   "file": "teahupoo.png"
+   "file": "teahupoo.png",
+   "lat": -17.847,
+   "lng": -149.267,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Marae Taputapuatea",
@@ -10245,7 +10329,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 576,
-   "file": "marae-taputapuatea.png"
+   "file": "marae-taputapuatea.png",
+   "lat": -16.837,
+   "lng": -151.367,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lagoons of New Caledonia",
@@ -10260,7 +10348,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 577,
-   "file": "lagoons-of-new-caledonia.png"
+   "file": "lagoons-of-new-caledonia.png",
+   "lat": -22.3,
+   "lng": 166.4,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Île des Pins",
@@ -10275,7 +10367,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 578,
-   "file": "ile-des-pins.png"
+   "file": "ile-des-pins.png",
+   "lat": -22.617,
+   "lng": 167.483,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Heart of Voh",
@@ -10392,7 +10488,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 585,
-   "file": "plage-de-grande-anse.png"
+   "file": "plage-de-grande-anse.png",
+   "lat": 16.329,
+   "lng": -61.789,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Marie-Galante",
@@ -10407,7 +10507,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 586,
-   "file": "marie-galante.png"
+   "file": "marie-galante.png",
+   "lat": 15.883,
+   "lng": -61.317,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Réserve Cousteau",
@@ -10422,7 +10526,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 587,
-   "file": "reserve-cousteau.png"
+   "file": "reserve-cousteau.png",
+   "lat": 16.169,
+   "lng": -61.788,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Saint-Pierre Ruins, Martinique",
@@ -10437,7 +10545,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 588,
-   "file": "saint-pierre-ruins-martinique.png"
+   "file": "saint-pierre-ruins-martinique.png",
+   "lat": 14.743,
+   "lng": -61.177,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bibliothèque Schoelcher",
@@ -10452,7 +10564,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 589,
-   "file": "bibliotheque-schoelcher.png"
+   "file": "bibliotheque-schoelcher.png",
+   "lat": 14.604,
+   "lng": -61.073,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Matira Beach",
@@ -10467,7 +10583,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 590,
-   "file": "matira-beach.png"
+   "file": "matira-beach.png",
+   "lat": -16.544,
+   "lng": -151.742,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Rangiroa Lagoon",
@@ -10482,7 +10602,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 591,
-   "file": "rangiroa-lagoon.png"
+   "file": "rangiroa-lagoon.png",
+   "lat": -15.12,
+   "lng": -147.64,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Fakarava",
@@ -10497,7 +10621,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 592,
-   "file": "fakarava.png"
+   "file": "fakarava.png",
+   "lat": -16.31,
+   "lng": -145.61,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Marché de Papeete",
@@ -10512,7 +10640,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 593,
-   "file": "marche-de-papeete.png"
+   "file": "marche-de-papeete.png",
+   "lat": -17.537,
+   "lng": -149.569,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tjibaou Cultural Centre",
@@ -10527,7 +10659,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 594,
-   "file": "tjibaou-cultural-centre.png"
+   "file": "tjibaou-cultural-centre.png",
+   "lat": -22.257,
+   "lng": 166.483,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Amédée Lighthouse",
@@ -10542,7 +10678,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 595,
-   "file": "amedee-lighthouse.png"
+   "file": "amedee-lighthouse.png",
+   "lat": -22.478,
+   "lng": 166.467,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ouvéa",
@@ -10557,7 +10697,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 596,
-   "file": "ouvea.png"
+   "file": "ouvea.png",
+   "lat": -20.65,
+   "lng": 166.57,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Guiana Amazonian Park",

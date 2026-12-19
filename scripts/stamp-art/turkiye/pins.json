@@ -7,9 +7,9 @@
 "label": "Atakule"
 },
 "beypazar-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.168,
+"lng": 31.921,
+"src": "hand"
 },
 "salt-lake": {
 "lat": 39.07415,
@@ -54,14 +54,14 @@
 "label": "Ankara Rahmi M. Koç Museum"
 },
 "war-of-independence-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.941,
+"lng": 32.854,
+"src": "hand"
 },
 "nall-han-rainbow-hills": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.19,
+"lng": 31.34,
+"src": "hand-approx"
 },
 "odunpazar-houses": {
 "lat": 39.77439,
@@ -71,9 +71,9 @@
 "label": "Eskisehir"
 },
 "odunpazar-modern-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.764,
+"lng": 30.524,
+"src": "hand"
 },
 "mount-erciyes": {
 "lat": 38.53274,
@@ -111,9 +111,9 @@
 "label": "Hasan Dağı"
 },
 "midas-monument": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.027,
+"lng": 30.625,
+"src": "hand"
 },
 "phrygian-valley": {
 "lat": 39.58402,
@@ -130,9 +130,9 @@
 "label": "Çifte Minareli Medrese"
 },
 "bal-kl-kapl-ca": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.46,
+"lng": 37.45,
+"src": "hand-approx"
 },
 "hunat-hatun-complex": {
 "lat": 38.72087,
@@ -142,9 +142,9 @@
 "label": "Hunat Hatun Külliyesi"
 },
 "seljuk-civilization-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.722,
+"lng": 35.487,
+"src": "hand"
 },
 "doner-kumbet": {
 "lat": 38.71411,
@@ -154,19 +154,19 @@
 "label": "Döner Kümbet"
 },
 "whirling-dervishes-sema-ceremony": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.87,
+"lng": 32.509,
+"src": "hand"
 },
 "karatay-medrese": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.875,
+"lng": 32.493,
+"src": "hand"
 },
 "ince-minareli-medrese": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.873,
+"lng": 32.491,
+"src": "hand"
 },
 "sille-village": {
 "lat": 37.92821,
@@ -281,9 +281,9 @@
 "label": "Ürgüp"
 },
 "three-beauties": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.636,
+"lng": 34.887,
+"src": "hand"
 },
 "ortahisar-castle": {
 "lat": 38.61981,
@@ -300,9 +300,9 @@
 "label": "Ihlara Valley"
 },
 "selime-monastery": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.3,
+"lng": 34.256,
+"src": "hand"
 },
 "hac-bektas-veli-complex": {
 "lat": 38.94312,
@@ -368,9 +368,9 @@
 "label": "Maiden's Tower"
 },
 "hippodrome-of-constantinople": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 41.006,
+"lng": 28.975,
+"src": "hand"
 },
 "eyup-sultan-mosque": {
 "lat": 41.04801,
@@ -422,9 +422,9 @@
 "label": "Hagia Sophia Grand Mosque Ticket  Office"
 },
 "sahaflar-cars-s": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 41.01,
+"lng": 28.964,
+"src": "hand"
 },
 "valens-aqueduct": {
 "lat": 41.01616,
@@ -434,9 +434,9 @@
 "label": "Valens Aqueduct"
 },
 "fener-and-the-ecumenical-patriarchate": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 41.029,
+"lng": 28.952,
+"src": "hand"
 },
 "galata-mevlevi-lodge-museum": {
 "lat": 41.02801,
@@ -530,9 +530,9 @@
 "label": "Gökçeada"
 },
 "assos-and-the-temple-of-athena": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.488,
+"lng": 26.337,
+"src": "hand"
 },
 "mount-ida-national-park": {
 "lat": 39.67285,
@@ -570,14 +570,14 @@
 "label": "Koza Han, Uzun Çarşı Caddeai, Hanlar Bölgesi, Nalbantoğlu, Nalbantoğlu Mahallesi"
 },
 "tophane-park-and-the-tombs-of-osman-and-orhan-gazi": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.185,
+"lng": 29.056,
+"src": "hand"
 },
 "iznik-old-town-and-walls": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.429,
+"lng": 29.721,
+"src": "hand"
 },
 "golyaz": {
 "lat": 40.1654,
@@ -587,14 +587,14 @@
 "label": "Gölyazı"
 },
 "ayval-k-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.319,
+"lng": 26.694,
+"src": "hand"
 },
 "cunda-island": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.347,
+"lng": 26.644,
+"src": "hand"
 },
 "lake-sapanca": {
 "lat": 40.71723,
@@ -625,9 +625,9 @@
 "label": "Tomb of Ertuğrul Gazi"
 },
 "k-rkp-nar-oil-wrestling-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 41.688,
+"lng": 26.559,
+"src": "hand"
 },
 "ali-pasha-bazaar": {
 "lat": 41.67557,
@@ -651,9 +651,9 @@
 "label": "Lone Pine Memorial"
 },
 "seytan-sofras": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.286,
+"lng": 26.648,
+"src": "hand"
 },
 "sar-msakl-beach": {
 "lat": 39.27039,
@@ -698,9 +698,9 @@
 "label": "Huge plane tree"
 },
 "iznik-ayasofya": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.429,
+"lng": 29.72,
+"src": "hand"
 },
 "lake-iznik": {
 "lat": 40.44296,
@@ -738,9 +738,9 @@
 "label": "Su Dusen Waterfall"
 },
 "tomb-of-seyh-edebali": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.142,
+"lng": 29.976,
+"src": "hand"
 },
 "dupnisa-cave": {
 "lat": 41.84058,
@@ -757,14 +757,14 @@
 "label": "İğneada Longoz Forest National Park"
 },
 "temple-of-artemis": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.949,
+"lng": 27.364,
+"src": "hand"
 },
 "mausoleum-at-halicarnassus": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.038,
+"lng": 27.424,
+"src": "hand"
 },
 "bodrum-castle": {
 "lat": 37.0318,
@@ -851,9 +851,9 @@
 "label": "Temple of Apollo at Didyma"
 },
 "cleopatras-antique-pool": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.924,
+"lng": 29.126,
+"src": "hand"
 },
 "gumusluk": {
 "lat": 37.05315,
@@ -877,9 +877,9 @@
 "label": "Ancient mosaic (free)"
 },
 "sedir-island": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.001,
+"lng": 28.211,
+"src": "hand"
 },
 "akyaka": {
 "lat": 37.05803,
@@ -889,9 +889,9 @@
 "label": "Akyaka"
 },
 "marmaris-old-town-and-marina": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.85,
+"lng": 28.272,
+"src": "hand"
 },
 "datca": {
 "lat": 36.70749,
@@ -908,9 +908,9 @@
 "label": "Dalyan"
 },
 "kaunos-ancient-city-and-rock-tombs": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.826,
+"lng": 28.624,
+"src": "hand"
 },
 "iztuzu-beach": {
 "lat": 36.78835,
@@ -920,9 +920,9 @@
 "label": "Iztuzu Beach"
 },
 "fethiye-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.621,
+"lng": 29.115,
+"src": "hand"
 },
 "tomb-of-amyntas": {
 "lat": 36.61869,
@@ -967,9 +967,9 @@
 "label": "Tlos"
 },
 "gocek-and-the-twelve-islands": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.754,
+"lng": 28.94,
+"src": "hand"
 },
 "lycian-way": {
 "lat": 36.61012,
@@ -986,9 +986,9 @@
 "label": "Kula Volkanik Jeoparkı"
 },
 "manisa-mesir-paste-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.613,
+"lng": 27.426,
+"src": "hand"
 },
 "afyon-castle": {
 "lat": 38.7562,
@@ -1047,9 +1047,9 @@
 "label": "Alsancak"
 },
 "urla-vineyards-and-art-street": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.323,
+"lng": 26.765,
+"src": "hand"
 },
 "s-gac-k-and-teos": {
 "lat": 38.19137,
@@ -1108,9 +1108,9 @@
 "label": "Turunç"
 },
 "selimiye": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.709,
+"lng": 28.092,
+"src": "hand"
 },
 "palamutbuku": {
 "lat": 36.67448,
@@ -1120,9 +1120,9 @@
 "label": "Palamutbükü"
 },
 "dalyan-mud-baths": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.87,
+"lng": 28.627,
+"src": "hand"
 },
 "cal-s-beach": {
 "lat": 36.59565,
@@ -1139,9 +1139,9 @@
 "label": "Pınara - Sidyma old road"
 },
 "lake-bafa-and-herakleia": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.498,
+"lng": 27.53,
+"src": "hand"
 },
 "labraunda": {
 "lat": 37.41889,
@@ -1158,24 +1158,24 @@
 "label": "Stratonicea"
 },
 "mugla-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.215,
+"lng": 28.364,
+"src": "hand"
 },
 "bin-tepe": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.549,
+"lng": 28.05,
+"src": "hand"
 },
 "spil-mountain-national-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.55,
+"lng": 27.43,
+"src": "hand"
 },
 "ayazini-rock-church": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.019,
+"lng": 30.52,
+"src": "hand"
 },
 "kocatepe-great-offensive-monument": {
 "lat": 38.79094,
@@ -1185,14 +1185,14 @@
 "label": "Great Offensive Martyrs' Cemetery"
 },
 "kutahya-tile-museum-and-germiyan-street": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.419,
+"lng": 29.983,
+"src": "hand"
 },
 "usak-archaeology-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.679,
+"lng": 29.408,
+"src": "hand"
 },
 "yivli-minaret-mosque": {
 "lat": 36.88661,
@@ -1216,9 +1216,9 @@
 "label": "Trendy Lara Beach"
 },
 "side-ancient-city-and-the-temple-of-apollo": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.766,
+"lng": 31.39,
+"src": "hand"
 },
 "manavgat-waterfall": {
 "lat": 36.81354,
@@ -1249,9 +1249,9 @@
 "label": "Olympos Ancient City"
 },
 "chimaera": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.429,
+"lng": 30.463,
+"src": "hand"
 },
 "c-ral-beach": {
 "lat": 36.40851,
@@ -1261,9 +1261,9 @@
 "label": "Çıralı Beach"
 },
 "olympos-cable-car": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.5447,
+"lng": 30.4603,
+"src": "hand"
 },
 "kas": {
 "lat": 36.19938,
@@ -1301,9 +1301,9 @@
 "label": "Latmos Ancient City"
 },
 "kekova-sunken-city": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.188,
+"lng": 29.86,
+"src": "hand"
 },
 "simena": {
 "lat": 36.19127,
@@ -1362,14 +1362,14 @@
 "label": "Lavin Rose Fabrika Satış Mağazası"
 },
 "kuyucak-lavender-fields": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.845,
+"lng": 30.49,
+"src": "hand"
 },
 "maidens-castle": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.451,
+"lng": 34.148,
+"src": "hand"
 },
 "st-pauls-well": {
 "lat": 36.91914,
@@ -1386,14 +1386,14 @@
 "label": "Tomb of Tawakkul Khatun"
 },
 "varda-bridge": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.2566,
+"lng": 35.0022,
+"src": "hand"
 },
 "adana-orange-blossom-carnival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.0,
+"lng": 35.321,
+"src": "hand"
 },
 "church-of-st-peter": {
 "lat": 36.20938,
@@ -1410,9 +1410,9 @@
 "label": "Hatay Archaeology Museum"
 },
 "antakya-old-town-and-long-bazaar": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.202,
+"lng": 36.16,
+"src": "hand"
 },
 "titus-tunnel": {
 "lat": 36.12232,
@@ -1436,9 +1436,9 @@
 "label": "Karatepe-Aslantaş Open-Air Museum"
 },
 "side-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.767,
+"lng": 31.388,
+"src": "hand"
 },
 "green-canyon": {
 "lat": 36.91084,
@@ -1609,14 +1609,14 @@
 "label": "Erfelek"
 },
 "band-rma-ferry-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 41.292,
+"lng": 36.335,
+"src": "hand"
 },
 "k-z-l-rmak-delta-bird-sanctuary": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 41.67,
+"lng": 36.05,
+"src": "hand-approx"
 },
 "sahinkaya-canyon": {
 "lat": 41.27079,
@@ -1724,9 +1724,9 @@
 "label": "Lake Van"
 },
 "akdamar-island-and-the-church-of-the-holy-cross": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.341,
+"lng": 43.037,
+"src": "hand"
 },
 "van-castle": {
 "lat": 38.50307,
@@ -1736,9 +1736,9 @@
 "label": "Van Castle"
 },
 "van-breakfast-street": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 38.498,
+"lng": 43.38,
+"src": "hand-approx"
 },
 "muradiye-waterfall": {
 "lat": 38.9903,
@@ -1776,9 +1776,9 @@
 "label": "Mount Suphan"
 },
 "kars-cathedral": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.608,
+"lng": 43.096,
+"src": "hand"
 },
 "eastern-express": {
 "lat": 38.48874,
@@ -1795,9 +1795,9 @@
 "label": "Lake Çıldır"
 },
 "sar-kam-s-ski-resort": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 40.32,
+"lng": 42.59,
+"src": "hand"
 },
 "cifte-minareli-medrese-of-erzurum": {
 "lat": 39.90563,
@@ -1877,9 +1877,9 @@
 "label": "Hakkâri Cilo and Sat Mountains National Park"
 },
 "noahs-ark-site": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 39.441,
+"lng": 44.236,
+"src": "hand"
 },
 "van-cat-house": {
 "lat": 38.57549,
@@ -1924,9 +1924,9 @@
 "label": "Harput Castle"
 },
 "bal-kl-gol": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.148,
+"lng": 38.785,
+"src": "hand"
 },
 "mardin-old-town": {
 "lat": 37.31363,
@@ -1950,14 +1950,14 @@
 "label": "Beehive house & Cafe"
 },
 "haleplibahce-mosaic-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.155,
+"lng": 38.782,
+"src": "hand"
 },
 "urfa-bazaar": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.149,
+"lng": 38.79,
+"src": "hand"
 },
 "halfeti": {
 "lat": 37.24585,
@@ -1967,14 +1967,14 @@
 "label": "Sunken minaret"
 },
 "s-ra-gecesi": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.15,
+"lng": 38.792,
+"src": "hand"
 },
 "gaziantep-coppersmiths-bazaar": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.062,
+"lng": 37.383,
+"src": "hand"
 },
 "zeugma-ancient-city": {
 "lat": 36.52281,
@@ -1984,9 +1984,9 @@
 "label": "Phaselis Ancient City"
 },
 "yesemek-open-air-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 36.955,
+"lng": 36.681,
+"src": "hand-approx"
 },
 "zinciriye-medrese": {
 "lat": 37.31423,
@@ -2003,14 +2003,14 @@
 "label": "Kasımiye Medrese"
 },
 "dara-ancient-city": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.178,
+"lng": 40.956,
+"src": "hand"
 },
 "midyat-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.419,
+"lng": 41.372,
+"src": "hand"
 },
 "hevsel-gardens": {
 "lat": 37.92205,
@@ -2048,14 +2048,14 @@
 "label": "Tillo"
 },
 "halil-ur-rahman-mosque": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.147,
+"lng": 38.784,
+"src": "hand"
 },
 "tahmis-coffee-house": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.062,
+"lng": 37.384,
+"src": "hand"
 },
 "emine-gogus-culinary-museum": {
 "lat": 37.0645,
@@ -2072,9 +2072,9 @@
 "label": "Grand Mosque"
 },
 "mardin-city-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 37.313,
+"lng": 40.736,
+"src": "hand"
 },
 "mor-behnam-church": {
 "lat": 37.31346,

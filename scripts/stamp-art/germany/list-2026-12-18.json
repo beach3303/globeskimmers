@@ -767,7 +767,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "wannsee-lake.png"
+   "file": "wannsee-lake.png",
+   "lat": 52.433,
+   "lng": 13.17,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Glienicke Palace",
@@ -1054,7 +1058,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "babelsberg-palace-and-park.png"
+   "file": "babelsberg-palace-and-park.png",
+   "lat": 52.406,
+   "lng": 13.093,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Filmpark Babelsberg",
@@ -1440,7 +1448,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "bmw-welt-and-museum.png"
+   "file": "bmw-welt-and-museum.png",
+   "lat": 48.177,
+   "lng": 11.556,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Olympiapark Munich",
@@ -1976,7 +1988,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "lake-tegernsee.png"
+   "file": "lake-tegernsee.png",
+   "lat": 47.713,
+   "lng": 11.74,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Chiemsee",
@@ -2059,7 +2075,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "berchtesgaden-salt-mine.png"
+   "file": "berchtesgaden-salt-mine.png",
+   "lat": 47.634,
+   "lng": 13.017,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Füssen Old Town",
@@ -2350,7 +2370,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "nuremberg-old-town.png"
+   "file": "nuremberg-old-town.png",
+   "lat": 49.454,
+   "lng": 11.077,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Documentation Center Nazi Party Rally Grounds",
@@ -2438,7 +2462,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "bamberg-old-town.png"
+   "file": "bamberg-old-town.png",
+   "lat": 49.892,
+   "lng": 10.887,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bamberg Cathedral",
@@ -2838,7 +2866,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "regensburg-old-town.png"
+   "file": "regensburg-old-town.png",
+   "lat": 49.019,
+   "lng": 12.097,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Regensburg Cathedral",
@@ -2907,7 +2939,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 163,
-   "file": "passau-old-town.png"
+   "file": "passau-old-town.png",
+   "lat": 48.574,
+   "lng": 13.465,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "St. Stephen's Cathedral Passau",
@@ -3046,7 +3082,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "altotting-chapel-of-grace.png"
+   "file": "altotting-chapel-of-grace.png",
+   "lat": 48.227,
+   "lng": 12.676,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lindau Harbour",
@@ -3401,7 +3441,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "philosophers-walk.png"
+   "file": "philosophers-walk.png",
+   "lat": 49.415,
+   "lng": 8.705,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mercedes-Benz Museum",
@@ -3793,7 +3837,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "pfahlbauten-lake-dwelling-museum.png"
+   "file": "pfahlbauten-lake-dwelling-museum.png",
+   "lat": 47.728,
+   "lng": 9.222,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Zeppelin Museum",
@@ -3827,7 +3875,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "tubingen-old-town.png"
+   "file": "tubingen-old-town.png",
+   "lat": 48.52,
+   "lng": 9.055,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Maulbronn Monastery",
@@ -3970,7 +4022,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "vogtsbauernhof-open-air-museum.png"
+   "file": "vogtsbauernhof-open-air-museum.png",
+   "lat": 48.274,
+   "lng": 8.2,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Schauinsland",
@@ -4057,7 +4113,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "lake-schluchsee.png"
+   "file": "lake-schluchsee.png",
+   "lat": 47.817,
+   "lng": 8.18,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ravenna Gorge",
@@ -4176,7 +4236,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "esslingen-old-town.png"
+   "file": "esslingen-old-town.png",
+   "lat": 48.741,
+   "lng": 9.307,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bebenhausen Monastery",
@@ -4277,7 +4341,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "salem-monastery-and-palace.png"
+   "file": "salem-monastery-and-palace.png",
+   "lat": 47.776,
+   "lng": 9.278,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Rottweil Old Town",
@@ -4292,7 +4360,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "rottweil-old-town.png"
+   "file": "rottweil-old-town.png",
+   "lat": 48.168,
+   "lng": 8.627,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Römerberg",
@@ -4543,7 +4615,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "marburg-castle.png"
+   "file": "marburg-castle.png",
+   "lat": 50.81,
+   "lng": 8.767,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Wiesbaden Kurhaus",
@@ -4837,7 +4913,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "hessenpark-open-air-museum.png"
+   "file": "hessenpark-open-air-museum.png",
+   "lat": 50.298,
+   "lng": 8.569,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Löwenburg Castle Kassel",
@@ -4870,7 +4950,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "sababurg-sleeping-beauty-castle.png"
+   "file": "sababurg-sleeping-beauty-castle.png",
+   "lat": 51.546,
+   "lng": 9.537,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cologne Cathedral",
@@ -4959,7 +5043,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 280,
-   "file": "cologne-old-town.png"
+   "file": "cologne-old-town.png",
+   "lat": 50.938,
+   "lng": 6.96,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cologne Chocolate Museum",
@@ -5582,7 +5670,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 315,
-   "file": "rheinauhafen-crane-houses.png"
+   "file": "rheinauhafen-crane-houses.png",
+   "lat": 50.922,
+   "lng": 6.965,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Benrath Palace",
@@ -5827,7 +5919,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 329,
-   "file": "rhine-gorge-and-lorelei.png"
+   "file": "rhine-gorge-and-lorelei.png",
+   "lat": 50.139,
+   "lng": 7.729,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Eltz Castle",
@@ -6112,7 +6208,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 345,
-   "file": "moselle-loop-bremm.png"
+   "file": "moselle-loop-bremm.png",
+   "lat": 50.103,
+   "lng": 7.118,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Speyer Cathedral",
@@ -6399,7 +6499,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 361,
-   "file": "beilstein-moselle.png"
+   "file": "beilstein-moselle.png",
+   "lat": 50.109,
+   "lng": 7.239,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Traben-Trarbach",
@@ -6483,7 +6587,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 366,
-   "file": "st-stephan-mainz-chagall-windows.png"
+   "file": "st-stephan-mainz-chagall-windows.png",
+   "lat": 49.996,
+   "lng": 8.267,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Burg Trifels",
@@ -6549,7 +6657,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 370,
-   "file": "idar-oberstein-church-in-the-rock.png"
+   "file": "idar-oberstein-church-in-the-rock.png",
+   "lat": 49.705,
+   "lng": 7.307,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bad Dürkheim Giant Barrel",
@@ -6564,7 +6676,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 371,
-   "file": "bad-durkheim-giant-barrel.png"
+   "file": "bad-durkheim-giant-barrel.png",
+   "lat": 49.462,
+   "lng": 8.174,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Saarbrücken Ludwigskirche",
@@ -6704,7 +6820,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 379,
-   "file": "dresden-royal-palace-and-green-vault.png"
+   "file": "dresden-royal-palace-and-green-vault.png",
+   "lat": 51.052,
+   "lng": 13.737,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Brühl's Terrace",
@@ -6881,7 +7001,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 389,
-   "file": "gorlitz-old-town.png"
+   "file": "gorlitz-old-town.png",
+   "lat": 51.156,
+   "lng": 14.989,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Pillnitz Palace",
@@ -6983,7 +7107,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 395,
-   "file": "blue-wonder-bridge.png"
+   "file": "blue-wonder-bridge.png",
+   "lat": 51.053,
+   "lng": 13.81,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Leipzig Old Town Hall",
@@ -7350,7 +7478,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 416,
-   "file": "quedlinburg-old-town.png"
+   "file": "quedlinburg-old-town.png",
+   "lat": 51.79,
+   "lng": 11.142,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Wittenberg Castle Church",
@@ -7365,7 +7497,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 417,
-   "file": "wittenberg-castle-church.png"
+   "file": "wittenberg-castle-church.png",
+   "lat": 51.866,
+   "lng": 12.637,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bauhaus Dessau",
@@ -7574,7 +7710,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 429,
-   "file": "rappbode-dam-suspension-bridge.png"
+   "file": "rappbode-dam-suspension-bridge.png",
+   "lat": 51.739,
+   "lng": 10.89,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Luther's Birth House",
@@ -7607,7 +7747,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 431,
-   "file": "nebra-sky-disc-visitor-centre.png"
+   "file": "nebra-sky-disc-visitor-centre.png",
+   "lat": 51.283,
+   "lng": 11.531,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Elbphilharmonie",
@@ -7961,7 +8105,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 451,
-   "file": "bremen-market-square-and-town-hall.png"
+   "file": "bremen-market-square-and-town-hall.png",
+   "lat": 53.076,
+   "lng": 8.807,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bremen Roland",
@@ -8152,7 +8300,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 462,
-   "file": "goslar-old-town.png"
+   "file": "goslar-old-town.png",
+   "lat": 51.906,
+   "lng": 10.429,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Rammelsberg Mine",
@@ -8447,7 +8599,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 479,
-   "file": "braunschweig-lion-and-dankwarderode-castle.png"
+   "file": "braunschweig-lion-and-dankwarderode-castle.png",
+   "lat": 52.265,
+   "lng": 10.525,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bergen-Belsen Memorial",
@@ -8568,7 +8724,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 486,
-   "file": "travemunde-beach.png"
+   "file": "travemunde-beach.png",
+   "lat": 53.964,
+   "lng": 10.876,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Gottorf Castle",
@@ -8774,7 +8934,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 498,
-   "file": "rugen-chalk-cliffs.png"
+   "file": "rugen-chalk-cliffs.png",
+   "lat": 54.571,
+   "lng": 13.662,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Schwerin Castle",
@@ -8842,7 +9006,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 502,
-   "file": "stralsund-old-town.png"
+   "file": "stralsund-old-town.png",
+   "lat": 54.315,
+   "lng": 13.09,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ozeaneum",
@@ -8928,7 +9096,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 507,
-   "file": "usedom-imperial-spas.png"
+   "file": "usedom-imperial-spas.png",
+   "lat": 53.955,
+   "lng": 14.165,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Wismar Old Town",

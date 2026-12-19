@@ -77,9 +77,9 @@
 "label": "Pfaueninsel"
 },
 "wannsee-lake": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.433,
+"lng": 13.17,
+"src": "hand"
 },
 "glienicke-palace": {
 "lat": 52.41442,
@@ -124,9 +124,9 @@
 "label": "Groß Glienicke"
 },
 "babelsberg-palace-and-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.406,
+"lng": 13.093,
+"src": "hand"
 },
 "spreewald": {
 "lat": 51.86801,
@@ -178,9 +178,9 @@
 "label": "Brandenburgische Technische Universität Cottbus-Senftenberg"
 },
 "bmw-welt-and-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.177,
+"lng": 11.556,
+"src": "hand"
 },
 "theatinerkirche": {
 "lat": 48.14203,
@@ -253,9 +253,9 @@
 "label": "Oberammergau"
 },
 "lake-tegernsee": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.713,
+"lng": 11.74,
+"src": "hand"
 },
 "chiemsee": {
 "lat": 47.85417,
@@ -286,9 +286,9 @@
 "label": "Garmisch-Partenkirchen"
 },
 "berchtesgaden-salt-mine": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.634,
+"lng": 13.017,
+"src": "hand"
 },
 "lake-eibsee": {
 "lat": 47.45825,
@@ -375,9 +375,9 @@
 "label": "Nürnberger Christkindlesmarkt"
 },
 "nuremberg-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 49.454,
+"lng": 11.077,
+"src": "hand"
 },
 "documentation-center-nazi-party-rally-grounds": {
 "lat": 49.43384,
@@ -387,9 +387,9 @@
 "label": "Documentation Center Nazi Party Rally Grounds"
 },
 "bamberg-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 49.892,
+"lng": 10.887,
+"src": "hand"
 },
 "bamberg-cathedral": {
 "lat": 49.89073,
@@ -1659,43 +1659,183 @@
 "label": "Bad Doberaner Schwan"
 },
 "regensburg-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 49.019,
+"lng": 12.097,
+"src": "hand"
 },
 "passau-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.574,
+"lng": 13.465,
+"src": "hand"
 },
 "altotting-chapel-of-grace": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.227,
+"lng": 12.676,
+"src": "hand"
 },
 "philosophers-walk": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 49.415,
+"lng": 8.705,
+"src": "hand"
 },
 "pfahlbauten-lake-dwelling-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.728,
+"lng": 9.222,
+"src": "hand"
 },
 "tubingen-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.52,
+"lng": 9.055,
+"src": "hand"
 },
 "vogtsbauernhof-open-air-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.274,
+"lng": 8.2,
+"src": "hand"
 },
 "lake-schluchsee": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.817,
+"lng": 8.18,
+"src": "hand"
+},
+"esslingen-old-town": {
+"lat": 48.741,
+"lng": 9.307,
+"src": "hand"
+},
+"salem-monastery-and-palace": {
+"lat": 47.776,
+"lng": 9.278,
+"src": "hand"
+},
+"rottweil-old-town": {
+"lat": 48.168,
+"lng": 8.627,
+"src": "hand"
+},
+"marburg-castle": {
+"lat": 50.81,
+"lng": 8.767,
+"src": "hand"
+},
+"hessenpark-open-air-museum": {
+"lat": 50.298,
+"lng": 8.569,
+"src": "hand"
+},
+"sababurg-sleeping-beauty-castle": {
+"lat": 51.546,
+"lng": 9.537,
+"src": "hand"
+},
+"cologne-old-town": {
+"lat": 50.938,
+"lng": 6.96,
+"src": "hand"
+},
+"rheinauhafen-crane-houses": {
+"lat": 50.922,
+"lng": 6.965,
+"src": "hand"
+},
+"rhine-gorge-and-lorelei": {
+"lat": 50.139,
+"lng": 7.729,
+"src": "hand"
+},
+"moselle-loop-bremm": {
+"lat": 50.103,
+"lng": 7.118,
+"src": "hand"
+},
+"beilstein-moselle": {
+"lat": 50.109,
+"lng": 7.239,
+"src": "hand"
+},
+"st-stephan-mainz-chagall-windows": {
+"lat": 49.996,
+"lng": 8.267,
+"src": "hand"
+},
+"idar-oberstein-church-in-the-rock": {
+"lat": 49.705,
+"lng": 7.307,
+"src": "hand"
+},
+"bad-durkheim-giant-barrel": {
+"lat": 49.462,
+"lng": 8.174,
+"src": "hand"
+},
+"dresden-royal-palace-and-green-vault": {
+"lat": 51.052,
+"lng": 13.737,
+"src": "hand"
+},
+"gorlitz-old-town": {
+"lat": 51.156,
+"lng": 14.989,
+"src": "hand"
+},
+"blue-wonder-bridge": {
+"lat": 51.053,
+"lng": 13.81,
+"src": "hand"
+},
+"quedlinburg-old-town": {
+"lat": 51.79,
+"lng": 11.142,
+"src": "hand"
+},
+"wittenberg-castle-church": {
+"lat": 51.866,
+"lng": 12.637,
+"src": "hand"
+},
+"rappbode-dam-suspension-bridge": {
+"lat": 51.739,
+"lng": 10.89,
+"src": "hand"
+},
+"nebra-sky-disc-visitor-centre": {
+"lat": 51.283,
+"lng": 11.531,
+"src": "hand"
+},
+"bremen-market-square-and-town-hall": {
+"lat": 53.076,
+"lng": 8.807,
+"src": "hand"
+},
+"goslar-old-town": {
+"lat": 51.906,
+"lng": 10.429,
+"src": "hand"
+},
+"braunschweig-lion-and-dankwarderode-castle": {
+"lat": 52.265,
+"lng": 10.525,
+"src": "hand"
+},
+"travemunde-beach": {
+"lat": 53.964,
+"lng": 10.876,
+"src": "hand"
+},
+"rugen-chalk-cliffs": {
+"lat": 54.571,
+"lng": 13.662,
+"src": "hand"
+},
+"stralsund-old-town": {
+"lat": 54.315,
+"lng": 13.09,
+"src": "hand"
+},
+"usedom-imperial-spas": {
+"lat": 53.955,
+"lng": 14.165,
+"src": "hand"
 }
 }

@@ -154,9 +154,9 @@
 "label": "Passage des Panoramas"
 },
 "provins-medieval-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.559,
+"lng": 3.299,
+"src": "hand"
 },
 "auvers-sur-oise": {
 "lat": 49.07043,
@@ -285,9 +285,9 @@
 "label": "Point de vue de la Pointe du Raz"
 },
 "pink-granite-coast": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.833,
+"lng": -3.48,
+"src": "hand"
 },
 "belle-ile-en-mer": {
 "lat": 47.36165,
@@ -332,9 +332,9 @@
 "label": "Festival Interceltique"
 },
 "vannes-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.656,
+"lng": -2.76,
+"src": "hand"
 },
 "pont-aven": {
 "lat": 47.85474,
@@ -386,9 +386,9 @@
 "label": "Fougères Castle"
 },
 "cancale-oyster-beds": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.675,
+"lng": -1.85,
+"src": "hand"
 },
 "chateau-damboise": {
 "lat": 47.41363,
@@ -769,9 +769,9 @@
 "label": "Vedettes panoramiques du Saut du Doubs"
 },
 "dijon-owl-trail": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.322,
+"lng": 5.041,
+"src": "hand"
 },
 "chablis": {
 "lat": 47.81521,
@@ -998,9 +998,9 @@
 "label": "Château de Murol"
 },
 "valensole-lavender-fields": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 43.838,
+"lng": 5.983,
+"src": "hand"
 },
 "la-croisette": {
 "lat": 43.55156,
@@ -1010,9 +1010,9 @@
 "label": "Boulevard de la Croisette"
 },
 "saint-tropez-harbour": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 43.272,
+"lng": 6.639,
+"src": "hand"
 },
 "chateau-dif": {
 "lat": 43.28337,
@@ -1106,9 +1106,9 @@
 "label": "Les Baux-de-Provence"
 },
 "antibes-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 43.581,
+"lng": 7.127,
+"src": "hand"
 },
 "picasso-museum-antibes": {
 "lat": 43.58071,
@@ -1118,9 +1118,9 @@
 "label": "Musée Picasso"
 },
 "menton-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 43.776,
+"lng": 7.505,
+"src": "hand"
 },
 "villa-ephrussi-de-rothschild": {
 "lat": 43.6966,
@@ -1697,9 +1697,9 @@
 "label": "Réserve naturelle de Scandola"
 },
 "bonifacio-citadel": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 41.387,
+"lng": 9.159,
+"src": "hand"
 },
 "aiguilles-de-bavella": {
 "lat": 41.80339,
@@ -1814,9 +1814,9 @@
 "label": "Lion de Roccapina"
 },
 "bora-bora": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -16.5,
+"lng": -151.75,
+"src": "hand"
 },
 "piton-de-la-fournaise": {
 "lat": -21.24312,
@@ -1847,9 +1847,9 @@
 "label": "La Soufrière"
 },
 "carbet-falls": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 16.045,
+"lng": -61.646,
+"src": "hand"
 },
 "pointe-des-chateaux": {
 "lat": -21.1496,
@@ -1859,64 +1859,64 @@
 "label": ""
 },
 "les-saintes": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 15.865,
+"lng": -61.583,
+"src": "hand"
 },
 "memorial-acte": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 16.238,
+"lng": -61.53,
+"src": "hand"
 },
 "mont-pelee": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 14.813,
+"lng": -61.165,
+"src": "hand"
 },
 "les-salines": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 14.396,
+"lng": -60.873,
+"src": "hand"
 },
 "jardin-de-balata": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 14.669,
+"lng": -61.109,
+"src": "hand"
 },
 "rocher-du-diamant": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 14.444,
+"lng": -61.04,
+"src": "hand"
 },
 "mount-otemanu": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -16.506,
+"lng": -151.742,
+"src": "hand"
 },
 "moorea": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -17.539,
+"lng": -149.83,
+"src": "hand"
 },
 "teahupoo": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -17.847,
+"lng": -149.267,
+"src": "hand"
 },
 "marae-taputapuatea": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -16.837,
+"lng": -151.367,
+"src": "hand"
 },
 "lagoons-of-new-caledonia": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -22.3,
+"lng": 166.4,
+"src": "hand-approx"
 },
 "ile-des-pins": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -22.617,
+"lng": 167.483,
+"src": "hand"
 },
 "heart-of-voh": {
 "lat": 48.88681,
@@ -1961,63 +1961,63 @@
 "label": "Trou de Fer"
 },
 "plage-de-grande-anse": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 16.329,
+"lng": -61.789,
+"src": "hand"
 },
 "marie-galante": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 15.883,
+"lng": -61.317,
+"src": "hand"
 },
 "reserve-cousteau": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 16.169,
+"lng": -61.788,
+"src": "hand"
 },
 "saint-pierre-ruins-martinique": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 14.743,
+"lng": -61.177,
+"src": "hand"
 },
 "bibliotheque-schoelcher": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 14.604,
+"lng": -61.073,
+"src": "hand"
 },
 "matira-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -16.544,
+"lng": -151.742,
+"src": "hand"
 },
 "rangiroa-lagoon": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -15.12,
+"lng": -147.64,
+"src": "hand"
 },
 "fakarava": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -16.31,
+"lng": -145.61,
+"src": "hand"
 },
 "marche-de-papeete": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -17.537,
+"lng": -149.569,
+"src": "hand"
 },
 "tjibaou-cultural-centre": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -22.257,
+"lng": 166.483,
+"src": "hand"
 },
 "amedee-lighthouse": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -22.478,
+"lng": 166.467,
+"src": "hand"
 },
 "ouvea": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -20.65,
+"lng": 166.57,
+"src": "hand"
 }
 }

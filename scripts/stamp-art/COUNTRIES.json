@@ -105,7 +105,7 @@
   "stampable_today": 461,
   "to_promote": 0,
   "to_insert": 43,
-  "pinned": 0
+  "pinned": 43
  },
  "EG": {
   "country": "Egypt",
@@ -141,7 +141,7 @@
   "stampable_today": 536,
   "to_promote": 0,
   "to_insert": 37,
-  "pinned": 1
+  "pinned": 37
  },
  "GB": {
   "country": "United Kingdom",
@@ -238,6 +238,18 @@
   "to_promote": 29,
   "to_insert": 229,
   "pinned": 210
+ },
+ "JO": {
+  "country": "Jordan",
+  "folder": "jordan",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 127,
+  "to_draw": 117,
+  "stampable_today": 40,
+  "to_promote": 36,
+  "to_insert": 41,
+  "pinned": 0
  },
  "JP": {
   "country": "Japan",
@@ -429,7 +441,7 @@
   "stampable_today": 115,
   "to_promote": 21,
   "to_insert": 324,
-  "pinned": 253
+  "pinned": 324
  },
  "TW": {
   "country": "Taiwan",
