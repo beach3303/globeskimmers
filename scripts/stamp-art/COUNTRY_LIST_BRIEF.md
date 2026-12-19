@@ -27,6 +27,23 @@ placed there… tell me which ones we don't have information of… ensure they a
 2. **Build**: `python3 scripts/stamp-art/country-list.py build <folder> "<Country>" <CC> scripts/stamp-art/<folder>/curated-<date>.txt`
    → `list-<date>.json` (the saved list), the PDF on the Desktop, and a line in `scripts/stamp-art/COUNTRIES.json`. Read the
    printout: fix bad lines, look at what matched as "drawn" (the first thousand) and make sure those are the right places.
+## Known matcher traps (read before you trust a "drawn" or "In the database" match)
+
+The matcher compares token sets after dropping filler words (the, of, park, castle, garden, museum, old, town, …). Three
+traps have bitten real lists:
+- **A short row name swallows every longer name that contains it.** Warsaw's drawn `old-town-market-square` → {market, square},
+  so every "X Market Square" in Poland was marked drawn; Soweto's "Nelson Mandela National Museum" → {nelson, mandela} takes
+  every "Nelson Mandela …"; "Garden Castle Nature Reserve" (Drakensberg) → {nature, reserve} took twelve South African
+  reserves. Fix by wording: use the database's own name for the real match, and give the others a word the short row lacks
+  ("Rynek Główny (Main Market Square)", "Mandela Capture Site, Howick", "Silvermine (Table Mountain reserve section)").
+- **Filler words hide the difference.** "Castle of Good Hope" → {good, hope} ⊆ the drawn `cape-of-good-hope`. Add the
+  distinguishing word ("Castle of Good Hope – Kasteel de Goede Hoop").
+- **Same name, other city.** "Plaza de Armas", "Cathedral", "Town Hall", "Museo MAR", "Jameson Distillery" matched another
+  city's row. Check the row's city in the printout; rename with the city when it is wrong.
+Always open the build printout's drawn list and the fuzzy matches and read them line by line. The country's spellings in the
+database may differ from the country name (`COUNTRY_NAMES` in country-list.py; Czechia had 17 rows under "Czech Republic") —
+check with a read-only `SELECT country, COUNT(*) … GROUP BY country` before the first build.
+
 3. **Pins — do NOT run this step yourself.** The coordinator runs `country-list.py pins` for every country in one queue (the
    free map services allow one request a second from this Mac, and parallel runs got us blocked on 2026-12-16). Skip to 4.
    For reference: `python3 scripts/stamp-art/country-list.py pins <folder>` → coordinates for every place without a database row
