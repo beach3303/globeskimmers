@@ -1,0 +1,614 @@
+{
+"royal-route": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"st-annes-church": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"stare-powazki": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"praga": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"zelazowa-wola": {
+"lat": 52.25721,
+"lng": 20.31102,
+"qid": null,
+"src": "photon",
+"label": "Dom Urodzenia Fryderyka Chopina i Park w Żelazowej Woli"
+},
+"treblinka-memorial": {
+"lat": 52.63118,
+"lng": 22.05229,
+"qid": null,
+"src": "photon",
+"label": "Treblinka memorial at the site of the former gas chambers"
+},
+"neon-museum": {
+"lat": 52.23188,
+"lng": 21.00611,
+"qid": null,
+"src": "photon",
+"label": "Neon Museum"
+},
+"pultusk-castle": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"krupowki": {
+"lat": 49.29427,
+"lng": 19.95296,
+"qid": null,
+"src": "photon",
+"label": "Krupówki"
+},
+"gubalowka": {
+"lat": 49.30779,
+"lng": 19.93593,
+"qid": null,
+"src": "photon",
+"label": "Gubałówka"
+},
+"rysy": {
+"lat": 49.29385,
+"lng": 19.96136,
+"qid": null,
+"src": "photon",
+"label": "Willa Rysy"
+},
+"dolina-pieciu-stawow-polskich": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dolina-koscieliska": {
+"lat": 49.25264,
+"lng": 19.86601,
+"qid": null,
+"src": "photon",
+"label": "Dolina Kościeliska"
+},
+"dunajec-gorge": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"trzy-korony": {
+"lat": 49.41383,
+"lng": 20.41422,
+"qid": null,
+"src": "photon",
+"label": "Three Crowns"
+},
+"niedzica-castle": {
+"lat": 49.40752,
+"lng": 20.29984,
+"qid": null,
+"src": "photon",
+"label": "Niedzica"
+},
+"krynica-zdroj": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"family-home-of-john-paul-ii-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"krakow-barbican": {
+"lat": 50.06546,
+"lng": 19.94145,
+"qid": null,
+"src": "photon",
+"label": "Barbican"
+},
+"rynek-underground": {
+"lat": 50.062,
+"lng": 19.93778,
+"qid": null,
+"src": "photon",
+"label": "Rynek Underground"
+},
+"ghetto-heroes-square": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"czorsztyn-castle": {
+"lat": 49.44352,
+"lng": 20.26266,
+"qid": null,
+"src": "photon",
+"label": "Lake Czorsztyn"
+},
+"villa-koliba": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"termy-bukovina": {
+"lat": 49.32518,
+"lng": 20.09417,
+"qid": null,
+"src": "photon",
+"label": "Terma Bukovina"
+},
+"chocholow-wooden-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"plac-centralny": {
+"lat": 50.07146,
+"lng": 20.03781,
+"qid": null,
+"src": "photon",
+"label": "Plac Centralny imienia Ronalda Reagana"
+},
+"zalipie-painted-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nowy-wisnicz-castle": {
+"lat": 49.91527,
+"lng": 20.46217,
+"qid": null,
+"src": "photon",
+"label": "Nowy Wiśnicz"
+},
+"debno-wooden-church": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lipnica-murowana-wooden-church": {
+"lat": 49.86046,
+"lng": 20.53041,
+"qid": null,
+"src": "photon",
+"label": "St. Leonard's Church in Lipnica Murowana"
+},
+"wroclaw-dwarfs": {
+"lat": 51.10645,
+"lng": 17.02707,
+"qid": null,
+"src": "photon",
+"label": "Krasnale Filharmonii Wrocławskiej"
+},
+"aula-leopoldina": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kosciol-pokoju-w-jaworze": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"szczeliniec-wielki": {
+"lat": 50.48481,
+"lng": 16.34101,
+"qid": null,
+"src": "photon",
+"label": "Szczeliniec Wielki"
+},
+"lubiaz-abbey": {
+"lat": 51.26148,
+"lng": 16.46883,
+"qid": null,
+"src": "photon",
+"label": "Klasztor Cystersów w Lubiążu"
+},
+"silesian-park": {
+"lat": 50.28657,
+"lng": 18.98707,
+"qid": null,
+"src": "photon",
+"label": "Silesian Park"
+},
+"gora-swietej-anny": {
+"lat": 50.45585,
+"lng": 18.16963,
+"qid": null,
+"src": "photon",
+"label": "Góra Świętej Anny"
+},
+"wroclaw-market-hall": {
+"lat": 51.11243,
+"lng": 17.04034,
+"qid": null,
+"src": "photon",
+"label": "Wrocław Market Hall"
+},
+"bolkow-castle": {
+"lat": 50.92178,
+"lng": 16.09793,
+"qid": null,
+"src": "photon",
+"label": "Bolków Castle"
+},
+"zloty-stok-gold-mine": {
+"lat": 50.44335,
+"lng": 16.87218,
+"qid": null,
+"src": "photon",
+"label": "Gold Stok"
+},
+"pszczyna-bison-show-reserve": {
+"lat": 52.7062,
+"lng": 23.79949,
+"qid": null,
+"src": "photon",
+"label": "European bison Show Reserve"
+},
+"mirow-castle": {
+"lat": 50.6145,
+"lng": 19.47511,
+"qid": null,
+"src": "photon",
+"label": "Zamek w Mirowie"
+},
+"szyndzielnia-cable-car": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"paczkow-town-walls": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"torun-old-town": {
+"lat": 53.01446,
+"lng": 18.60445,
+"qid": null,
+"src": "photon",
+"label": "Muzeum Etnograficzne im. Marii Znamierowskiej-Prufferowskiej"
+},
+"crooked-house": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"swinoujscie-lighthouse": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mikolajki": {
+"lat": 53.79818,
+"lng": 21.57725,
+"qid": null,
+"src": "photon",
+"label": "Mikołajki"
+},
+"boyen-fortress": {
+"lat": 54.03194,
+"lng": 21.74919,
+"qid": null,
+"src": "photon",
+"label": "Twierdza Boyen"
+},
+"lake-sniardwy": {
+"lat": 53.87552,
+"lng": 19.23392,
+"qid": null,
+"src": "photon",
+"label": "Krasna Łąka"
+},
+"krutynia-river-kayak-trail": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"swieta-lipka-basilica": {
+"lat": 54.0254,
+"lng": 21.21678,
+"qid": null,
+"src": "photon",
+"label": "Święta Lipka"
+},
+"frombork-cathedral": {
+"lat": 54.3573,
+"lng": 19.68066,
+"qid": null,
+"src": "photon",
+"label": "Nicholas Copernicus"
+},
+"lidzbark-warminski-castle": {
+"lat": 54.12572,
+"lng": 20.58311,
+"qid": null,
+"src": "photon",
+"label": "Zamek Biskupi w Lidzbarku Warmińskim"
+},
+"mill-island": {
+"lat": 51.11601,
+"lng": 17.04052,
+"qid": null,
+"src": "photon",
+"label": "Wyspa Młyńska"
+},
+"ciechocinek-graduation-towers": {
+"lat": 52.88958,
+"lng": 18.78116,
+"qid": null,
+"src": "photon",
+"label": "Graduation towers"
+},
+"oliwa-park": {
+"lat": 54.41374,
+"lng": 18.58198,
+"qid": null,
+"src": "photon",
+"label": "Oliwa Park"
+},
+"amber-museum": {
+"lat": 54.35416,
+"lng": 18.65,
+"qid": null,
+"src": "photon",
+"label": "Amber Museum"
+},
+"jurata": {
+"lat": 54.68248,
+"lng": 18.71695,
+"qid": null,
+"src": "photon",
+"label": "Jurata"
+},
+"leba": {
+"lat": 54.75852,
+"lng": 17.55542,
+"qid": null,
+"src": "photon",
+"label": "Łeba"
+},
+"gniew-castle": {
+"lat": 53.83422,
+"lng": 18.82516,
+"qid": null,
+"src": "photon",
+"label": "Gniew"
+},
+"wiezyca": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"upside-down-house": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kashubian-ethnographic-park-in-wdzydze": {
+"lat": 54.0097,
+"lng": 17.94,
+"qid": "Q10980679",
+"src": "wikidata",
+"label": "Kashubian Ethnographic Park in Wdzydze Kiszewskie"
+},
+"miedzyzdroje-pier-and-promenade-of-stars": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kolobrzeg-pier": {
+"lat": 54.17596,
+"lng": 15.57642,
+"qid": null,
+"src": "photon",
+"label": "Kołobrzeg"
+},
+"trzesacz-church-ruins-on-the-cliff": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"reszel-castle": {
+"lat": 54.04826,
+"lng": 21.14216,
+"qid": null,
+"src": "photon",
+"label": "Reszel"
+},
+"croissant-museum": {
+"lat": 52.40838,
+"lng": 16.93501,
+"qid": null,
+"src": "photon",
+"label": "Poznan Croissant Museum"
+},
+"ec1-lodz": {
+"lat": 51.76713,
+"lng": 19.46989,
+"qid": null,
+"src": "photon",
+"label": "The Comics and Interactive Narrative Center"
+},
+"nieborow-palace-and-arkadia-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"miedzyrzecz-fortified-region": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"palmiarnia-poznanska": {
+"lat": 52.40178,
+"lng": 16.90127,
+"qid": null,
+"src": "photon",
+"label": "Palm house"
+},
+"radegast-station": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lowicz-corpus-christi-procession": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"uniejow-castle-and-thermal-baths": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"zamosc-old-town": {
+"lat": 50.71762,
+"lng": 23.25308,
+"qid": null,
+"src": "photon",
+"label": "Museum of Zamość"
+},
+"lublin-old-town": {
+"lat": 50.71875,
+"lng": 23.25023,
+"qid": null,
+"src": "photon",
+"label": "The Old Lublin Gate"
+},
+"zamosc-town-hall": {
+"lat": 50.7175,
+"lng": 23.25258,
+"qid": null,
+"src": "photon",
+"label": "The Town Hall"
+},
+"kazimierz-dolny": {
+"lat": 51.32201,
+"lng": 21.94737,
+"qid": null,
+"src": "photon",
+"label": "Kazimierz Dolny"
+},
+"european-bison-show-reserve": {
+"lat": 52.7062,
+"lng": 23.79949,
+"qid": null,
+"src": "photon",
+"label": "European bison Show Reserve"
+},
+"wigry-monastery": {
+"lat": 50.04576,
+"lng": 19.84089,
+"qid": null,
+"src": "photon",
+"label": "Camaldolese Hermit Monastery"
+},
+"augustow-canal": {
+"lat": 53.88446,
+"lng": 23.2207,
+"qid": null,
+"src": "photon",
+"label": "Augustów Canal"
+},
+"holy-mount-grabarka": {
+"lat": 50.9788,
+"lng": 21.29537,
+"qid": null,
+"src": "photon",
+"label": "Grabówka"
+},
+"sanok-museum-of-folk-architecture": {
+"lat": 49.57325,
+"lng": 22.21632,
+"qid": null,
+"src": "photon",
+"label": "The Museum of Folk Architecture in Sanok"
+},
+"sandomierz-old-town": {
+"lat": 50.05282,
+"lng": 19.9351,
+"qid": null,
+"src": "photon",
+"label": "Sandomierska Tower"
+},
+"swiety-krzyz-monastery": {
+"lat": 50.85926,
+"lng": 21.05339,
+"qid": null,
+"src": "photon",
+"label": "The Holy Cross Wood Relic"
+},
+"krzyztopor-castle": {
+"lat": 50.71399,
+"lng": 21.31036,
+"qid": null,
+"src": "photon",
+"label": "Zamek Krzyżtopór"
+},
+"three-crosses-hill": {
+"lat": 51.22037,
+"lng": 20.85618,
+"qid": null,
+"src": "photon",
+"label": "The Hill of Three Crosses"
+},
+"janowiec-castle": {
+"lat": 51.37111,
+"lng": 21.88876,
+"qid": null,
+"src": "photon",
+"label": "Paintball Puławy Janowiec Castle Coach"
+},
+"naleczow-spa-park": {
+"lat": 51.28698,
+"lng": 22.20723,
+"qid": null,
+"src": "photon",
+"label": "Spa Nałęczów \"Atrium\""
+},
+"sobibor-memorial": {
+"lat": 51.42701,
+"lng": 23.58411,
+"qid": null,
+"src": "photon",
+"label": "Sobiborski Park Krajobrazowy"
+},
+"tykocin-castle": {
+"lat": 53.21312,
+"lng": 22.77094,
+"qid": null,
+"src": "photon",
+"label": "Tykocin Castle"
+},
+"przemysl-fortress-forts": {
+"lat": 49.78478,
+"lng": 22.7661,
+"qid": null,
+"src": "photon",
+"label": "Trasa rowerowa po fortach Twierdzy Przemyśl"
+},
+"lysica": {
+"lat": 50.89162,
+"lng": 20.8966,
+"qid": null,
+"src": "photon",
+"label": "Łysica"
+},
+"jurapark-baltow": {
+"lat": 51.01771,
+"lng": 21.54169,
+"qid": null,
+"src": "photon",
+"label": "Bałtów"
+}
+}

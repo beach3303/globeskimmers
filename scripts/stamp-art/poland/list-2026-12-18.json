@@ -76,7 +76,7 @@
    "region": "Warsaw and Masovia, the capital",
    "tier": "World-famous",
    "category": "park",
-   "slug": "azienki-park",
+   "slug": "lazienki-park",
    "source": "curated",
    "dbId": "wikidata:Q345279",
    "row": "wikidata:Q345279",
@@ -86,7 +86,7 @@
    "qid": "Q345279",
    "drawn": null,
    "n": 4,
-   "file": "azienki-park.png"
+   "file": "lazienki-park.png"
   },
   {
    "name": "Wilanów Palace",
@@ -335,7 +335,7 @@
    "region": "Warsaw and Masovia, the capital",
    "tier": "National favorite",
    "category": "landmark",
-   "slug": "pi-sudski-square",
+   "slug": "pilsudski-square",
    "source": "curated",
    "row": "icon:Q929269",
    "status": "Stampable today",
@@ -344,7 +344,7 @@
    "qid": "Q929269",
    "drawn": null,
    "n": 18,
-   "file": "pi-sudski-square.png"
+   "file": "pilsudski-square.png"
   },
   {
    "name": "Pałac Prezydencki (Presidential Palace)",
@@ -353,7 +353,7 @@
    "region": "Warsaw and Masovia, the capital",
    "tier": "National favorite",
    "category": "palace",
-   "slug": "pa-ac-prezydencki",
+   "slug": "palac-prezydencki",
    "source": "curated",
    "dbId": "wikidata:Q608932",
    "row": "wikidata:Q608932",
@@ -363,7 +363,7 @@
    "qid": "Q608932",
    "drawn": null,
    "n": 19,
-   "file": "pa-ac-prezydencki.png"
+   "file": "palac-prezydencki.png"
   },
   {
    "name": "Holy Cross Church (Chopin's heart)",
@@ -677,7 +677,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "zelazowa-wola.png"
+   "file": "zelazowa-wola.png",
+   "lat": 52.25721,
+   "lng": 20.31102,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Modlin Fortress",
@@ -710,17 +714,22 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "treblinka-memorial.png"
+   "file": "treblinka-memorial.png",
+   "lat": 52.63118,
+   "lng": 22.05229,
+   "pin": "photon",
+   "qid": null
   },
   {
-   "name": "Tumskie Hill in Płock (cathedral and castle over the Vistula)",
+   "name": "Płock Castle (Tumskie Hill, with the cathedral over the Vistula)",
    "where": "Płock",
    "area": "Masovian",
    "region": "Warsaw and Masovia, the capital",
    "tier": "National favorite",
-   "category": "landmark",
-   "slug": "tumskie-hill-in-p-ock",
+   "category": "castle",
+   "slug": "plock-castle",
    "source": "curated",
+   "dbId": "wikidata:Q9386589",
    "row": "wikidata:Q9386589",
    "status": "Stampable today",
    "lat": 52.541417,
@@ -728,7 +737,7 @@
    "qid": "Q9386589",
    "drawn": null,
    "n": 40,
-   "file": "tumskie-hill-in-p-ock.png"
+   "file": "plock-castle.png"
   },
   {
    "name": "Neon Museum",
@@ -743,7 +752,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "neon-museum.png"
+   "file": "neon-museum.png",
+   "lat": 52.23188,
+   "lng": 21.00611,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Palmiry Memorial",
@@ -770,13 +783,13 @@
    "region": "Warsaw and Masovia, the capital",
    "tier": "Regional favorite",
    "category": "castle",
-   "slug": "pu-tusk-castle",
+   "slug": "pultusk-castle",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 43,
-   "file": "pu-tusk-castle.png"
+   "file": "pultusk-castle.png"
   },
   {
    "name": "Rynek Główny (Main Market Square)",
@@ -785,7 +798,7 @@
    "region": "Kraków, the Tatras and Lesser Poland",
    "tier": "World-famous",
    "category": "landmark",
-   "slug": "rynek-g-owny",
+   "slug": "rynek-glowny",
    "source": "curated",
    "row": "wikidata:Q770631",
    "status": "Stampable today",
@@ -794,7 +807,7 @@
    "qid": "Q770631",
    "drawn": null,
    "n": 44,
-   "file": "rynek-g-owny.png"
+   "file": "rynek-glowny.png"
   },
   {
    "name": "Cloth Hall (Sukiennice)",
@@ -993,7 +1006,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "krupowki.png"
+   "file": "krupowki.png",
+   "lat": 49.29427,
+   "lng": 19.95296,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gubałówka",
@@ -1002,13 +1019,17 @@
    "region": "Kraków, the Tatras and Lesser Poland",
    "tier": "National favorite",
    "category": "viewpoint",
-   "slug": "guba-owka",
+   "slug": "gubalowka",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 56,
-   "file": "guba-owka.png"
+   "file": "gubalowka.png",
+   "lat": 49.30779,
+   "lng": 19.93593,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kasprowy Wierch",
@@ -1061,7 +1082,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 59,
-   "file": "rysy.png"
+   "file": "rysy.png",
+   "lat": 49.29385,
+   "lng": 19.96136,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dolina Pięciu Stawów Polskich (Valley of Five Lakes)",
@@ -1091,7 +1116,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "dolina-koscieliska.png"
+   "file": "dolina-koscieliska.png",
+   "lat": 49.25264,
+   "lng": 19.86601,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dunajec Gorge (raft trip through the Pieniny)",
@@ -1139,7 +1168,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 64,
-   "file": "trzy-korony.png"
+   "file": "trzy-korony.png",
+   "lat": 49.41383,
+   "lng": 20.41422,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Niedzica Castle",
@@ -1154,7 +1187,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "niedzica-castle.png"
+   "file": "niedzica-castle.png",
+   "lat": 49.40752,
+   "lng": 20.29984,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Krynica-Zdrój (spa promenade and Góra Parkowa)",
@@ -1196,7 +1233,7 @@
    "region": "Kraków, the Tatras and Lesser Poland",
    "tier": "National favorite",
    "category": "castle",
-   "slug": "pieskowa-ska-a-castle",
+   "slug": "pieskowa-skala-castle",
    "source": "curated",
    "dbId": "wikidata:Q1780430",
    "row": "wikidata:Q1780430",
@@ -1206,7 +1243,7 @@
    "qid": "Q1780430",
    "drawn": null,
    "n": 68,
-   "file": "pieskowa-ska-a-castle.png"
+   "file": "pieskowa-skala-castle.png"
   },
   {
    "name": "Family Home of John Paul II Museum",
@@ -1328,7 +1365,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "krakow-barbican.png"
+   "file": "krakow-barbican.png",
+   "lat": 50.06546,
+   "lng": 19.94145,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Town Hall Tower",
@@ -1417,7 +1458,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "rynek-underground.png"
+   "file": "rynek-underground.png",
+   "lat": 50.062,
+   "lng": 19.93778,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kościuszko Mound",
@@ -1558,7 +1603,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 88,
-   "file": "czorsztyn-castle.png"
+   "file": "czorsztyn-castle.png",
+   "lat": 49.44352,
+   "lng": 20.26266,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wielka Siklawa",
@@ -1626,7 +1675,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "termy-bukovina.png"
+   "file": "termy-bukovina.png",
+   "lat": 49.32518,
+   "lng": 20.09417,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chochołów wooden village",
@@ -1635,13 +1688,13 @@
    "region": "Kraków, the Tatras and Lesser Poland",
    "tier": "Regional favorite",
    "category": "village",
-   "slug": "chocho-ow-wooden-village",
+   "slug": "chocholow-wooden-village",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "chocho-ow-wooden-village.png"
+   "file": "chocholow-wooden-village.png"
   },
   {
    "name": "Maczuga Herkulesa (Hercules' Club)",
@@ -1669,7 +1722,7 @@
    "region": "Kraków, the Tatras and Lesser Poland",
    "tier": "Regional favorite",
    "category": "cave",
-   "slug": "okietek-cave",
+   "slug": "lokietek-cave",
    "source": "curated",
    "row": "wikidata:Q11721307",
    "status": "In the database",
@@ -1678,7 +1731,7 @@
    "qid": "Q11721307",
    "drawn": null,
    "n": 95,
-   "file": "okietek-cave.png"
+   "file": "lokietek-cave.png"
   },
   {
    "name": "National Museum in Kraków",
@@ -1806,7 +1859,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "plac-centralny.png"
+   "file": "plac-centralny.png",
+   "lat": 50.07146,
+   "lng": 20.03781,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zalipie painted village",
@@ -1836,7 +1893,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "nowy-wisnicz-castle.png"
+   "file": "nowy-wisnicz-castle.png",
+   "lat": 49.91527,
+   "lng": 20.46217,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tarnów Cathedral",
@@ -1885,7 +1946,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "lipnica-murowana-wooden-church.png"
+   "file": "lipnica-murowana-wooden-church.png",
+   "lat": 49.86046,
+   "lng": 20.53041,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wrocław Old Town Hall (Rynek, Market Square)",
@@ -1894,7 +1959,7 @@
    "region": "Silesia and the south-west",
    "tier": "World-famous",
    "category": "landmark",
-   "slug": "wroc-aw-old-town-hall",
+   "slug": "wroclaw-old-town-hall",
    "source": "curated",
    "row": "wikidata:Q910225",
    "status": "Stampable today",
@@ -1903,7 +1968,7 @@
    "qid": "Q910225",
    "drawn": null,
    "n": 108,
-   "file": "wroc-aw-old-town-hall.png"
+   "file": "wroclaw-old-town-hall.png"
   },
   {
    "name": "Wrocław Dwarfs (krasnale)",
@@ -1912,13 +1977,17 @@
    "region": "Silesia and the south-west",
    "tier": "World-famous",
    "category": "experience",
-   "slug": "wroc-aw-dwarfs",
+   "slug": "wroclaw-dwarfs",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "wroc-aw-dwarfs.png"
+   "file": "wroclaw-dwarfs.png",
+   "lat": 51.10645,
+   "lng": 17.02707,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Centennial Hall",
@@ -2040,7 +2109,7 @@
    "region": "Silesia and the south-west",
    "tier": "National favorite",
    "category": "museum",
-   "slug": "panorama-rac-awicka",
+   "slug": "panorama-raclawicka",
    "source": "curated",
    "dbId": "wikidata:Q1753248",
    "row": "wikidata:Q1753248",
@@ -2050,7 +2119,7 @@
    "qid": "Q1753248",
    "drawn": null,
    "n": 116,
-   "file": "panorama-rac-awicka.png"
+   "file": "panorama-raclawicka.png"
   },
   {
    "name": "Wrocław Fountain (Pergola)",
@@ -2059,7 +2128,7 @@
    "region": "Silesia and the south-west",
    "tier": "National favorite",
    "category": "landmark",
-   "slug": "wroc-aw-fountain",
+   "slug": "wroclaw-fountain",
    "source": "curated",
    "dbId": "wikidata:Q8038592",
    "row": "wikidata:Q8038592",
@@ -2069,7 +2138,7 @@
    "qid": "Q8038592",
    "drawn": null,
    "n": 117,
-   "file": "wroc-aw-fountain.png"
+   "file": "wroclaw-fountain.png"
   },
   {
    "name": "Zoo Wrocław (Afrykarium)",
@@ -2078,7 +2147,7 @@
    "region": "Silesia and the south-west",
    "tier": "National favorite",
    "category": "zoo",
-   "slug": "zoo-wroc-aw",
+   "slug": "zoo-wroclaw",
    "source": "curated",
    "dbId": "wikidata:Q220237",
    "row": "wikidata:Q220237",
@@ -2088,7 +2157,7 @@
    "qid": "Q220237",
    "drawn": null,
    "n": 118,
-   "file": "zoo-wroc-aw.png"
+   "file": "zoo-wroclaw.png"
   },
   {
    "name": "Aula Leopoldina (University of Wrocław)",
@@ -2149,13 +2218,13 @@
    "region": "Silesia and the south-west",
    "tier": "National favorite",
    "category": "church",
-   "slug": "koscio-pokoju-w-jaworze",
+   "slug": "kosciol-pokoju-w-jaworze",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "koscio-pokoju-w-jaworze.png"
+   "file": "kosciol-pokoju-w-jaworze.png"
   },
   {
    "name": "Vang Church (Wang)",
@@ -2200,7 +2269,7 @@
    "region": "Silesia and the south-west",
    "tier": "National favorite",
    "category": "national_park",
-   "slug": "sto-owe-mountains-national-park",
+   "slug": "stolowe-mountains-national-park",
    "source": "curated",
    "row": "icon:Q619001",
    "status": "Stampable today",
@@ -2209,7 +2278,7 @@
    "qid": "Q619001",
    "drawn": null,
    "n": 125,
-   "file": "sto-owe-mountains-national-park.png"
+   "file": "stolowe-mountains-national-park.png"
   },
   {
    "name": "Szczeliniec Wielki",
@@ -2224,7 +2293,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "szczeliniec-wielki.png"
+   "file": "szczeliniec-wielki.png",
+   "lat": 50.48481,
+   "lng": 16.34101,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Błędne Skały (Errant Rocks)",
@@ -2233,13 +2306,13 @@
    "region": "Silesia and the south-west",
    "tier": "National favorite",
    "category": "landmark",
-   "slug": "b-edne-ska-y",
+   "slug": "bledne-skaly",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "b-edne-ska-y.png"
+   "file": "bledne-skaly.png"
   },
   {
    "name": "Chapel of Skulls",
@@ -2267,7 +2340,7 @@
    "region": "Silesia and the south-west",
    "tier": "National favorite",
    "category": "fortress",
-   "slug": "k-odzko-fortress",
+   "slug": "klodzko-fortress",
    "source": "curated",
    "dbId": "wikidata:Q6454959",
    "row": "wikidata:Q6454959",
@@ -2277,7 +2350,7 @@
    "qid": "Q6454959",
    "drawn": null,
    "n": 129,
-   "file": "k-odzko-fortress.png"
+   "file": "klodzko-fortress.png"
   },
   {
    "name": "Czocha Castle",
@@ -2325,7 +2398,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "lubiaz-abbey.png"
+   "file": "lubiaz-abbey.png",
+   "lat": 51.26148,
+   "lng": 16.46883,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nikiszowiec",
@@ -2378,7 +2455,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "silesian-park.png"
+   "file": "silesian-park.png",
+   "lat": 50.28657,
+   "lng": 18.98707,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Guido Mine",
@@ -2524,7 +2605,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "gora-swietej-anny.png"
+   "file": "gora-swietej-anny.png",
+   "lat": 50.45585,
+   "lng": 18.16963,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Park Szczytnicki (Japanese Garden)",
@@ -2590,13 +2675,17 @@
    "region": "Silesia and the south-west",
    "tier": "Regional favorite",
    "category": "market",
-   "slug": "wroc-aw-market-hall",
+   "slug": "wroclaw-market-hall",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "wroc-aw-market-hall.png"
+   "file": "wroclaw-market-hall.png",
+   "lat": 51.11243,
+   "lng": 17.04034,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chojnik Castle",
@@ -2624,7 +2713,7 @@
    "region": "Silesia and the south-west",
    "tier": "Regional favorite",
    "category": "viewpoint",
-   "slug": "sniezne-kot-y",
+   "slug": "sniezne-kotly",
    "source": "curated",
    "dbId": "wikidata:Q3493625",
    "row": "wikidata:Q3493625",
@@ -2634,7 +2723,7 @@
    "qid": "Q3493625",
    "drawn": null,
    "n": 149,
-   "file": "sniezne-kot-y.png"
+   "file": "sniezne-kotly.png"
   },
   {
    "name": "Bolków Castle",
@@ -2649,7 +2738,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "bolkow-castle.png"
+   "file": "bolkow-castle.png",
+   "lat": 50.92178,
+   "lng": 16.09793,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Złoty Stok Gold Mine",
@@ -2658,13 +2751,17 @@
    "region": "Silesia and the south-west",
    "tier": "Regional favorite",
    "category": "experience",
-   "slug": "z-oty-stok-gold-mine",
+   "slug": "zloty-stok-gold-mine",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "z-oty-stok-gold-mine.png"
+   "file": "zloty-stok-gold-mine.png",
+   "lat": 50.44335,
+   "lng": 16.87218,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Project Riese (Osówka underground city)",
@@ -2735,7 +2832,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "pszczyna-bison-show-reserve.png"
+   "file": "pszczyna-bison-show-reserve.png",
+   "lat": 52.7062,
+   "lng": 23.79949,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mirów Castle",
@@ -2750,7 +2851,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "mirow-castle.png"
+   "file": "mirow-castle.png",
+   "lat": 50.6145,
+   "lng": 19.47511,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castle Olsztyn (Jura ruins near Częstochowa)",
@@ -3091,7 +3196,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "torun-old-town.png"
+   "file": "torun-old-town.png",
+   "lat": 53.01446,
+   "lng": 18.60445,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hel Peninsula",
@@ -3119,7 +3228,7 @@
    "region": "Gdańsk, the Baltic coast and the north",
    "tier": "National favorite",
    "category": "national_park",
-   "slug": "s-owinski-national-park",
+   "slug": "slowinski-national-park",
    "source": "curated",
    "row": "icon:Q1572525",
    "status": "Stampable today",
@@ -3128,7 +3237,7 @@
    "qid": "Q1572525",
    "drawn": null,
    "n": 177,
-   "file": "s-owinski-national-park.png"
+   "file": "slowinski-national-park.png"
   },
   {
    "name": "Crane over the Motława River (Żuraw)",
@@ -3137,7 +3246,7 @@
    "region": "Gdańsk, the Baltic coast and the north",
    "tier": "National favorite",
    "category": "landmark",
-   "slug": "crane-over-the-mot-awa-river",
+   "slug": "crane-over-the-motlawa-river",
    "source": "curated",
    "row": "wv:gdansk-crane-over-the-mot-awa-river",
    "status": "In the database",
@@ -3145,7 +3254,7 @@
    "lng": 18.65744,
    "drawn": null,
    "n": 178,
-   "file": "crane-over-the-mot-awa-river.png"
+   "file": "crane-over-the-motlawa-river.png"
   },
   {
    "name": "Museum of the Second World War",
@@ -3354,7 +3463,7 @@
    "region": "Gdańsk, the Baltic coast and the north",
    "tier": "National favorite",
    "category": "beach",
-   "slug": "cliff-and-wooden-pier-in-or-owo",
+   "slug": "cliff-and-wooden-pier-in-orlowo",
    "source": "curated",
    "row": "wv:gdynia-cliff-and-wooden-pier-in-or-owo",
    "status": "In the database",
@@ -3362,7 +3471,7 @@
    "lng": 18.56359,
    "drawn": null,
    "n": 190,
-   "file": "cliff-and-wooden-pier-in-or-owo.png"
+   "file": "cliff-and-wooden-pier-in-orlowo.png"
   },
   {
    "name": "Wydma Łącka (Łącka Dune)",
@@ -3371,7 +3480,7 @@
    "region": "Gdańsk, the Baltic coast and the north",
    "tier": "National favorite",
    "category": "landmark",
-   "slug": "wydma-acka",
+   "slug": "wydma-lacka",
    "source": "curated",
    "row": "wikidata:Q353704",
    "status": "In the database",
@@ -3380,7 +3489,7 @@
    "qid": "Q353704",
    "drawn": null,
    "n": 191,
-   "file": "wydma-acka.png"
+   "file": "wydma-lacka.png"
   },
   {
    "name": "Pomeranian Dukes Castle",
@@ -3408,7 +3517,7 @@
    "region": "Gdańsk, the Baltic coast and the north",
    "tier": "National favorite",
    "category": "landmark",
-   "slug": "wa-y-chrobrego",
+   "slug": "waly-chrobrego",
    "source": "curated",
    "dbId": "wikidata:Q549934",
    "row": "wikidata:Q549934",
@@ -3418,7 +3527,7 @@
    "qid": "Q549934",
    "drawn": null,
    "n": 193,
-   "file": "wa-y-chrobrego.png"
+   "file": "waly-chrobrego.png"
   },
   {
    "name": "Szczecin Philharmonic",
@@ -3498,7 +3607,7 @@
    "region": "Gdańsk, the Baltic coast and the north",
    "tier": "National favorite",
    "category": "tower",
-   "slug": "ko-obrzeg-lighthouse",
+   "slug": "kolobrzeg-lighthouse",
    "source": "curated",
    "dbId": "wikidata:Q11309665",
    "row": "wikidata:Q11309665",
@@ -3508,7 +3617,7 @@
    "qid": "Q11309665",
    "drawn": null,
    "n": 198,
-   "file": "ko-obrzeg-lighthouse.png"
+   "file": "kolobrzeg-lighthouse.png"
   },
   {
    "name": "Mikołajki",
@@ -3517,13 +3626,17 @@
    "region": "Gdańsk, the Baltic coast and the north",
    "tier": "National favorite",
    "category": "village",
-   "slug": "miko-ajki",
+   "slug": "mikolajki",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "miko-ajki.png"
+   "file": "mikolajki.png",
+   "lat": 53.79818,
+   "lng": 21.57725,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Boyen Fortress",
@@ -3538,7 +3651,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "boyen-fortress.png"
+   "file": "boyen-fortress.png",
+   "lat": 54.03194,
+   "lng": 21.74919,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Śniardwy",
@@ -3553,7 +3670,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 201,
-   "file": "lake-sniardwy.png"
+   "file": "lake-sniardwy.png",
+   "lat": 53.87552,
+   "lng": 19.23392,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Krutynia River kayak trail",
@@ -3583,7 +3704,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "swieta-lipka-basilica.png"
+   "file": "swieta-lipka-basilica.png",
+   "lat": 54.0254,
+   "lng": 21.21678,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Frombork Cathedral (Copernicus)",
@@ -3598,7 +3723,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "frombork-cathedral.png"
+   "file": "frombork-cathedral.png",
+   "lat": 54.3573,
+   "lng": 19.68066,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castle of the Warmian Chapter (Olsztyn Castle)",
@@ -3631,7 +3760,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "lidzbark-warminski-castle.png"
+   "file": "lidzbark-warminski-castle.png",
+   "lat": 54.12572,
+   "lng": 20.58311,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Elbląg-Ostróda Canal (inclined planes)",
@@ -3771,7 +3904,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "mill-island.png"
+   "file": "mill-island.png",
+   "lat": 51.11601,
+   "lng": 17.04052,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ciechocinek graduation towers",
@@ -3786,7 +3923,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "ciechocinek-graduation-towers.png"
+   "file": "ciechocinek-graduation-towers.png",
+   "lat": 52.88958,
+   "lng": 18.78116,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Green Gate",
@@ -3820,7 +3961,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "oliwa-park.png"
+   "file": "oliwa-park.png",
+   "lat": 54.41374,
+   "lng": 18.58198,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Maritime Museum (and the Sołdek)",
@@ -3854,7 +3999,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 219,
-   "file": "amber-museum.png"
+   "file": "amber-museum.png",
+   "lat": 54.35416,
+   "lng": 18.65,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wisłoujście Fortress",
@@ -3863,7 +4012,7 @@
    "region": "Gdańsk, the Baltic coast and the north",
    "tier": "Regional favorite",
    "category": "fortress",
-   "slug": "wis-oujscie-fortress",
+   "slug": "wisloujscie-fortress",
    "source": "curated",
    "dbId": "wikidata:Q1409002",
    "row": "wikidata:Q1409002",
@@ -3873,7 +4022,7 @@
    "qid": "Q1409002",
    "drawn": null,
    "n": 220,
-   "file": "wis-oujscie-fortress.png"
+   "file": "wisloujscie-fortress.png"
   },
   {
    "name": "Heroes of Monte Cassino Street (Monciak)",
@@ -3899,7 +4048,7 @@
    "region": "Gdańsk, the Baltic coast and the north",
    "tier": "Regional favorite",
    "category": "museum",
-   "slug": "orp-b-yskawica",
+   "slug": "orp-blyskawica",
    "source": "curated",
    "dbId": "wikidata:Q349091",
    "row": "wikidata:Q349091",
@@ -3909,7 +4058,7 @@
    "qid": "Q349091",
    "drawn": null,
    "n": 222,
-   "file": "orp-b-yskawica.png"
+   "file": "orp-blyskawica.png"
   },
   {
    "name": "Kamienna Góra",
@@ -3978,7 +4127,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "jurata.png"
+   "file": "jurata.png",
+   "lat": 54.68248,
+   "lng": 18.71695,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Łeba",
@@ -3987,13 +4140,17 @@
    "region": "Gdańsk, the Baltic coast and the north",
    "tier": "Regional favorite",
    "category": "beach",
-   "slug": "eba",
+   "slug": "leba",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "eba.png"
+   "file": "leba.png",
+   "lat": 54.75852,
+   "lng": 17.55542,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gniew Castle",
@@ -4008,7 +4165,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "gniew-castle.png"
+   "file": "gniew-castle.png",
+   "lat": 53.83422,
+   "lng": 18.82516,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wieżyca (Kashubian Switzerland)",
@@ -4053,7 +4214,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 231,
-   "file": "kashubian-ethnographic-park-in-wdzydze.png"
+   "file": "kashubian-ethnographic-park-in-wdzydze.png",
+   "lat": 54.0097,
+   "lng": 17.94,
+   "pin": "wikidata",
+   "qid": "Q10980679"
   },
   {
    "name": "Bory Tucholskie National Park",
@@ -4114,13 +4279,17 @@
    "region": "Gdańsk, the Baltic coast and the north",
    "tier": "Regional favorite",
    "category": "beach",
-   "slug": "ko-obrzeg-pier",
+   "slug": "kolobrzeg-pier",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "ko-obrzeg-pier.png"
+   "file": "kolobrzeg-pier.png",
+   "lat": 54.17596,
+   "lng": 15.57642,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trzęsacz church ruins on the cliff",
@@ -4169,7 +4338,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "reszel-castle.png"
+   "file": "reszel-castle.png",
+   "lat": 54.04826,
+   "lng": 21.14216,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Iława and Lake Jeziorak",
@@ -4178,7 +4351,7 @@
    "region": "Gdańsk, the Baltic coast and the north",
    "tier": "Regional favorite",
    "category": "lake",
-   "slug": "i-awa-and-lake-jeziorak",
+   "slug": "ilawa-and-lake-jeziorak",
    "source": "curated",
    "row": "wv:ostroda-i-awa-and-lake-jeziorak",
    "status": "In the database",
@@ -4186,7 +4359,7 @@
    "lng": 19.553559,
    "drawn": null,
    "n": 239,
-   "file": "i-awa-and-lake-jeziorak.png"
+   "file": "ilawa-and-lake-jeziorak.png"
   },
   {
    "name": "Chełmno Old Town and medieval walls (the town of lovers)",
@@ -4195,13 +4368,13 @@
    "region": "Gdańsk, the Baltic coast and the north",
    "tier": "Regional favorite",
    "category": "village",
-   "slug": "che-mno-old-town-and-medieval-walls",
+   "slug": "chelmno-old-town-and-medieval-walls",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "che-mno-old-town-and-medieval-walls.png"
+   "file": "chelmno-old-town-and-medieval-walls.png"
   },
   {
    "name": "Stary Rynek (Old Market Square)",
@@ -4328,7 +4501,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "croissant-museum.png"
+   "file": "croissant-museum.png",
+   "lat": 52.40838,
+   "lng": 16.93501,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The City Church of St. Stanislaus and Our Lady (Fara)",
@@ -4464,7 +4641,7 @@
    "region": "Poznań, Łódź and the west and centre",
    "tier": "National favorite",
    "category": "district",
-   "slug": "ksiezy-m-yn",
+   "slug": "ksiezy-mlyn",
    "source": "curated",
    "dbId": "wikidata:Q684754",
    "row": "wikidata:Q684754",
@@ -4474,7 +4651,7 @@
    "qid": "Q684754",
    "drawn": null,
    "n": 255,
-   "file": "ksiezy-m-yn.png"
+   "file": "ksiezy-mlyn.png"
   },
   {
    "name": "Poznański Palace",
@@ -4502,13 +4679,17 @@
    "region": "Poznań, Łódź and the west and centre",
    "tier": "National favorite",
    "category": "museum",
-   "slug": "ec1-odz",
+   "slug": "ec1-lodz",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "ec1-odz.png"
+   "file": "ec1-lodz.png",
+   "lat": 51.76713,
+   "lng": 19.46989,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Orientarium Łódź Zoo",
@@ -4517,7 +4698,7 @@
    "region": "Poznań, Łódź and the west and centre",
    "tier": "National favorite",
    "category": "zoo",
-   "slug": "orientarium-odz-zoo",
+   "slug": "orientarium-lodz-zoo",
    "source": "curated",
    "row": "wv:odz-odz-zoo",
    "status": "In the database",
@@ -4525,7 +4706,7 @@
    "lng": 19.4124,
    "drawn": null,
    "n": 258,
-   "file": "orientarium-odz-zoo.png"
+   "file": "orientarium-lodz-zoo.png"
   },
   {
    "name": "Nieborów Palace and Arkadia Park",
@@ -4625,7 +4806,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 264,
-   "file": "palmiarnia-poznanska.png"
+   "file": "palmiarnia-poznanska.png",
+   "lat": 52.40178,
+   "lng": 16.90127,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The famous Rogalin Oak-Trees",
@@ -4651,7 +4836,7 @@
    "region": "Poznań, Łódź and the west and centre",
    "tier": "Regional favorite",
    "category": "castle",
-   "slug": "go-uchow-castle",
+   "slug": "goluchow-castle",
    "source": "curated",
    "dbId": "wikidata:Q9386639",
    "row": "wikidata:Q9386639",
@@ -4661,7 +4846,7 @@
    "qid": "Q9386639",
    "drawn": null,
    "n": 266,
-   "file": "go-uchow-castle.png"
+   "file": "goluchow-castle.png"
   },
   {
    "name": "White Factory (Central Museum of Textiles)",
@@ -4689,7 +4874,7 @@
    "region": "Poznań, Łódź and the west and centre",
    "tier": "Regional favorite",
    "category": "museum",
-   "slug": "museum-of-art-in-odz",
+   "slug": "museum-of-art-in-lodz",
    "source": "curated",
    "row": "icon:Q1141934",
    "status": "Stampable today",
@@ -4698,7 +4883,7 @@
    "qid": "Q1141934",
    "drawn": null,
    "n": 268,
-   "file": "museum-of-art-in-odz.png"
+   "file": "museum-of-art-in-lodz.png"
   },
   {
    "name": "Łódź Jewish Cemetery",
@@ -4707,7 +4892,7 @@
    "region": "Poznań, Łódź and the west and centre",
    "tier": "Regional favorite",
    "category": "heritage",
-   "slug": "odz-jewish-cemetery",
+   "slug": "lodz-jewish-cemetery",
    "source": "curated",
    "row": "wikidata:Q115094",
    "status": "Stampable today",
@@ -4716,7 +4901,7 @@
    "qid": "Q115094",
    "drawn": null,
    "n": 269,
-   "file": "odz-jewish-cemetery.png"
+   "file": "lodz-jewish-cemetery.png"
   },
   {
    "name": "Radegast Station (Litzmannstadt Ghetto memorial)",
@@ -4740,13 +4925,13 @@
    "region": "Poznań, Łódź and the west and centre",
    "tier": "Regional favorite",
    "category": "festival",
-   "slug": "owicz-corpus-christi-procession",
+   "slug": "lowicz-corpus-christi-procession",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 271,
-   "file": "owicz-corpus-christi-procession.png"
+   "file": "lowicz-corpus-christi-procession.png"
   },
   {
    "name": "Uniejów Castle and thermal baths",
@@ -4829,7 +5014,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 276,
-   "file": "zamosc-old-town.png"
+   "file": "zamosc-old-town.png",
+   "lat": 50.71762,
+   "lng": 23.25308,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Białowieża Forest",
@@ -4838,7 +5027,7 @@
    "region": "Lublin, Podlasie and the east",
    "tier": "World-famous",
    "category": "national_park",
-   "slug": "bia-owieza-forest",
+   "slug": "bialowieza-forest",
    "source": "curated",
    "dbId": "icon:Q192666",
    "row": "icon:Q192666",
@@ -4848,7 +5037,7 @@
    "qid": "Q192666",
    "drawn": null,
    "n": 277,
-   "file": "bia-owieza-forest.png"
+   "file": "bialowieza-forest.png"
   },
   {
    "name": "Lublin Old Town",
@@ -4863,7 +5052,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 278,
-   "file": "lublin-old-town.png"
+   "file": "lublin-old-town.png",
+   "lat": 50.71875,
+   "lng": 23.25023,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The Castle of Lublin and Chapel of the Holy Trinity",
@@ -4932,7 +5125,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 282,
-   "file": "zamosc-town-hall.png"
+   "file": "zamosc-town-hall.png",
+   "lat": 50.7175,
+   "lng": 23.25258,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kazimierz Dolny",
@@ -4947,7 +5144,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 283,
-   "file": "kazimierz-dolny.png"
+   "file": "kazimierz-dolny.png",
+   "lat": 51.32201,
+   "lng": 21.94737,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zamoyski Palace in Kozłówka",
@@ -4956,7 +5157,7 @@
    "region": "Lublin, Podlasie and the east",
    "tier": "National favorite",
    "category": "palace",
-   "slug": "zamoyski-palace-in-koz-owka",
+   "slug": "zamoyski-palace-in-kozlowka",
    "source": "curated",
    "dbId": "wikidata:Q6435449",
    "row": "wikidata:Q6435449",
@@ -4966,7 +5167,7 @@
    "qid": "Q6435449",
    "drawn": null,
    "n": 284,
-   "file": "zamoyski-palace-in-koz-owka.png"
+   "file": "zamoyski-palace-in-kozlowka.png"
   },
   {
    "name": "Roztocze National Park",
@@ -4993,7 +5194,7 @@
    "region": "Lublin, Podlasie and the east",
    "tier": "National favorite",
    "category": "monument",
-   "slug": "be-zec-nazi-german-extermination-camp",
+   "slug": "belzec-nazi-german-extermination-camp",
    "source": "curated",
    "row": "wikidata:Q160143",
    "status": "In the database",
@@ -5002,7 +5203,7 @@
    "qid": "Q160143",
    "drawn": null,
    "n": 286,
-   "file": "be-zec-nazi-german-extermination-camp.png"
+   "file": "belzec-nazi-german-extermination-camp.png"
   },
   {
    "name": "European Bison Show Reserve",
@@ -5017,7 +5218,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 287,
-   "file": "european-bison-show-reserve.png"
+   "file": "european-bison-show-reserve.png",
+   "lat": 52.7062,
+   "lng": 23.79949,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Branickis' Palace",
@@ -5143,7 +5348,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 294,
-   "file": "wigry-monastery.png"
+   "file": "wigry-monastery.png",
+   "lat": 50.04576,
+   "lng": 19.84089,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Augustów Canal",
@@ -5158,7 +5367,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 295,
-   "file": "augustow-canal.png"
+   "file": "augustow-canal.png",
+   "lat": 53.88446,
+   "lng": 23.2207,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Holy Mount Grabarka",
@@ -5173,7 +5386,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 296,
-   "file": "holy-mount-grabarka.png"
+   "file": "holy-mount-grabarka.png",
+   "lat": 50.9788,
+   "lng": 21.29537,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Łańcut Castle and Park",
@@ -5182,7 +5399,7 @@
    "region": "Lublin, Podlasie and the east",
    "tier": "National favorite",
    "category": "palace",
-   "slug": "ancut-castle-and-park",
+   "slug": "lancut-castle-and-park",
    "source": "curated",
    "dbId": "wikidata:Q773316",
    "row": "wikidata:Q773316",
@@ -5192,7 +5409,7 @@
    "qid": "Q773316",
    "drawn": null,
    "n": 297,
-   "file": "ancut-castle-and-park.png"
+   "file": "lancut-castle-and-park.png"
   },
   {
    "name": "Bieszczady National Park",
@@ -5219,7 +5436,7 @@
    "region": "Lublin, Podlasie and the east",
    "tier": "National favorite",
    "category": "mountain",
-   "slug": "po-onina-wetlinska",
+   "slug": "polonina-wetlinska",
    "source": "curated",
    "row": "wv:bieszczady-national-park-po-onina-wetlinska",
    "status": "In the database",
@@ -5227,7 +5444,7 @@
    "lng": 22.5337,
    "drawn": null,
    "n": 299,
-   "file": "po-onina-wetlinska.png"
+   "file": "polonina-wetlinska.png"
   },
   {
    "name": "Tarnica",
@@ -5295,7 +5512,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 303,
-   "file": "sanok-museum-of-folk-architecture.png"
+   "file": "sanok-museum-of-folk-architecture.png",
+   "lat": 49.57325,
+   "lng": 22.21632,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Haczów wooden church (UNESCO)",
@@ -5344,7 +5565,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 306,
-   "file": "sandomierz-old-town.png"
+   "file": "sandomierz-old-town.png",
+   "lat": 50.05282,
+   "lng": 19.9351,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sandomierz Castle",
@@ -5415,7 +5640,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 310,
-   "file": "swiety-krzyz-monastery.png"
+   "file": "swiety-krzyz-monastery.png",
+   "lat": 50.85926,
+   "lng": 21.05339,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chęciny Castle",
@@ -5464,7 +5693,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 313,
-   "file": "krzyztopor-castle.png"
+   "file": "krzyztopor-castle.png",
+   "lat": 50.71399,
+   "lng": 21.31036,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Krzemionki flint mines (UNESCO)",
@@ -5587,7 +5820,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 320,
-   "file": "three-crosses-hill.png"
+   "file": "three-crosses-hill.png",
+   "lat": 51.22037,
+   "lng": 20.85618,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Janowiec Castle",
@@ -5602,7 +5839,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 321,
-   "file": "janowiec-castle.png"
+   "file": "janowiec-castle.png",
+   "lat": 51.37111,
+   "lng": 21.88876,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nałęczów spa park",
@@ -5611,13 +5852,17 @@
    "region": "Lublin, Podlasie and the east",
    "tier": "Regional favorite",
    "category": "village",
-   "slug": "na-eczow-spa-park",
+   "slug": "naleczow-spa-park",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 322,
-   "file": "na-eczow-spa-park.png"
+   "file": "naleczow-spa-park.png",
+   "lat": 51.28698,
+   "lng": 22.20723,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chełm Chalk Tunnels",
@@ -5626,7 +5871,7 @@
    "region": "Lublin, Podlasie and the east",
    "tier": "Regional favorite",
    "category": "experience",
-   "slug": "che-m-chalk-tunnels",
+   "slug": "chelm-chalk-tunnels",
    "source": "curated",
    "dbId": "wikidata:Q2916845",
    "row": "wikidata:Q2916845",
@@ -5636,7 +5881,7 @@
    "qid": "Q2916845",
    "drawn": null,
    "n": 323,
-   "file": "che-m-chalk-tunnels.png"
+   "file": "chelm-chalk-tunnels.png"
   },
   {
    "name": "Sobibór Memorial",
@@ -5651,7 +5896,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 324,
-   "file": "sobibor-memorial.png"
+   "file": "sobibor-memorial.png",
+   "lat": 51.42701,
+   "lng": 23.58411,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tykocin Castle",
@@ -5666,7 +5915,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 325,
-   "file": "tykocin-castle.png"
+   "file": "tykocin-castle.png",
+   "lat": 53.21312,
+   "lng": 22.77094,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pentowo – European Stork Village",
@@ -5728,7 +5981,7 @@
    "region": "Lublin, Podlasie and the east",
    "tier": "Regional favorite",
    "category": "heritage",
-   "slug": "ancut-synagogue",
+   "slug": "lancut-synagogue",
    "source": "curated",
    "row": "wikidata:Q178728",
    "status": "Stampable today",
@@ -5737,7 +5990,7 @@
    "qid": "Q178728",
    "drawn": null,
    "n": 329,
-   "file": "ancut-synagogue.png"
+   "file": "lancut-synagogue.png"
   },
   {
    "name": "Połonina Caryńska",
@@ -5746,7 +5999,7 @@
    "region": "Lublin, Podlasie and the east",
    "tier": "Regional favorite",
    "category": "mountain",
-   "slug": "po-onina-carynska",
+   "slug": "polonina-carynska",
    "source": "curated",
    "dbId": "wikidata:Q11826251",
    "row": "wikidata:Q11826251",
@@ -5756,7 +6009,7 @@
    "qid": "Q11826251",
    "drawn": null,
    "n": 330,
-   "file": "po-onina-carynska.png"
+   "file": "polonina-carynska.png"
   },
   {
    "name": "Bieszczady Forest Railway",
@@ -5823,7 +6076,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 334,
-   "file": "przemysl-fortress-forts.png"
+   "file": "przemysl-fortress-forts.png",
+   "lat": 49.78478,
+   "lng": 22.7661,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Smolnik tserkva (UNESCO)",
@@ -5900,13 +6157,17 @@
    "region": "Lublin, Podlasie and the east",
    "tier": "Regional favorite",
    "category": "mountain",
-   "slug": "ysica",
+   "slug": "lysica",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 339,
-   "file": "ysica.png"
+   "file": "lysica.png",
+   "lat": 50.89162,
+   "lng": 20.8966,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "JuraPark Bałtów",
@@ -5915,13 +6176,17 @@
    "region": "Lublin, Podlasie and the east",
    "tier": "Regional favorite",
    "category": "theme_park",
-   "slug": "jurapark-ba-tow",
+   "slug": "jurapark-baltow",
    "source": "curated",
    "row": null,
    "status": "Not in the database",
    "drawn": null,
    "n": 340,
-   "file": "jurapark-ba-tow.png"
+   "file": "jurapark-baltow.png",
+   "lat": 51.01771,
+   "lng": 21.54169,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

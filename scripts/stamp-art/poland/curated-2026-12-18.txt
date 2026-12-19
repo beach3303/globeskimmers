@@ -38,7 +38,7 @@ Kampinos National Park | Kampinos | Masovian | N | national_park
 Żelazowa Wola (Chopin's birthplace) | Sochaczew | Masovian | N | museum
 Modlin Fortress | Nowy Dwór Mazowiecki | Masovian | N | fortress
 Treblinka Memorial | Treblinka | Masovian | N | monument
-Tumskie Hill in Płock (cathedral and castle over the Vistula) | Płock | Masovian | N | landmark
+Płock Castle (Tumskie Hill, with the cathedral over the Vistula) | Płock | Masovian | N | castle
 Neon Museum | Warsaw | Masovian | R | museum
 Palmiry Memorial | Palmiry | Masovian | R | monument
 Pułtusk Castle (longest market square in Europe) | Pułtusk | Masovian | R | castle

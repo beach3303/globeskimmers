@@ -1086,5 +1086,156 @@
 "lat": null,
 "lng": null,
 "src": null
+},
+"grafenegg-castle": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"haydn-church-haydn-mausoleum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"rust-stork-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"romersteinbruch-st-margarethen": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"5fingers-viewing-platform": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"steyr-old-town-bummerlhaus": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"konditorei-jindrak": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"freistadt-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"sound-of-music-filming-locations": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cafe-furst": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kaprun-high-mountain-reservoirs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"stille-nacht-kapelle": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"stubnerkogel-suspension-bridge": {
+"lat": 47.11239,
+"lng": 13.09883,
+"qid": "Q131727984",
+"src": "wikidata",
+"label": "Stubnerkogel Suspension Bridge"
+},
+"innsbruck-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hofburg-innsbruck": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kitzbuhel-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bregenz-lakeside-promenade": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"silvretta-high-alpine-road": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"feldkirch-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lindwurmbrunnen": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"maria-worth-pilgrimage-church": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nockalmstrasse": {
+"lat": 46.96253,
+"lng": 13.72801,
+"qid": null,
+"src": "photon",
+"label": "Nockalmstraße"
+},
+"kolnbrein-dam": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"heiligenblut-pilgrimage-church-st-vincent": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"friesach-medieval-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"graz-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"zotter-chocolate-factory": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"south-styrian-wine-road": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"loser-panoramastrasse": {
+"lat": 47.65561,
+"lng": 13.77288,
+"qid": null,
+"src": "photon",
+"label": "Loser Panoramastraße"
 }
 }

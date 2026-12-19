@@ -1263,5 +1263,37 @@
 "lat": null,
 "lng": null,
 "src": null
+},
+"sacre-coeur-cathedral-of-casablanca": {
+"lat": 33.59118,
+"lng": -7.6245,
+"qid": null,
+"src": "photon",
+"label": "Cathédrale du Sacré-Coeur"
+},
+"tissdrine-hairpin-bends": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ksar-el-khorbat-oasis-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tamegroute-green-pottery-workshops": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ait-ouazik-rock-engravings": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"merzouga-camel-trek-and-desert-camp": {
+"lat": null,
+"lng": null,
+"src": null
 }
 }

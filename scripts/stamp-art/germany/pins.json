@@ -1657,5 +1657,45 @@
 "qid": null,
 "src": "photon",
 "label": "Bad Doberaner Schwan"
+},
+"regensburg-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"passau-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"altotting-chapel-of-grace": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"philosophers-walk": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pfahlbauten-lake-dwelling-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tubingen-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vogtsbauernhof-open-air-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lake-schluchsee": {
+"lat": null,
+"lng": null,
+"src": null
 }
 }

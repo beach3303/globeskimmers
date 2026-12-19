@@ -33,7 +33,7 @@
   "stampable_today": 135,
   "to_promote": 14,
   "to_insert": 194,
-  "pinned": 151
+  "pinned": 154
  },
  "AU": {
   "country": "Australia",
@@ -249,7 +249,7 @@
   "stampable_today": 62,
   "to_promote": 17,
   "to_insert": 211,
-  "pinned": 178
+  "pinned": 179
  },
  "MO": {
   "country": "Macau",
@@ -333,7 +333,7 @@
   "stampable_today": 193,
   "to_promote": 36,
   "to_insert": 106,
-  "pinned": 0
+  "pinned": 66
  },
  "PT": {
   "country": "Portugal",
