@@ -2445,23 +2445,19 @@
    "file": "national-park-kornati.png"
   },
   {
-   "name": "Krka National Park",
+   "name": "Krka Waterfalls (Krka National Park)",
    "where": "Skradin",
    "area": "Šibenik-Knin",
    "region": "Northern Dalmatia",
    "tier": "World-famous",
    "category": "national_park",
-   "slug": "krka-national-park",
+   "slug": "krka-waterfalls",
    "source": "curated",
-   "dbId": "icon:Q828155",
-   "row": "curated:croatia-krka-national-park",
-   "status": "Stampable today",
-   "lat": 43.8009,
-   "lng": 15.9692,
-   "qid": "Q828155",
-   "drawn": null,
+   "row": null,
+   "status": "Not in the database",
+   "drawn": "krka-waterfalls",
    "n": 152,
-   "file": "krka-national-park.png"
+   "file": "krka-waterfalls.png"
   },
   {
    "name": "Katedrala sv. Jakova (Cathedral of St. James)",

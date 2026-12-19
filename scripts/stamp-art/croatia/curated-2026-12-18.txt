@@ -175,7 +175,7 @@ Veli Rat | Sali | Zadar | R | landmark
 Murter | Murter | Šibenik-Knin | R | island
 Biograd na Moru | Biograd na Moru | Zadar | R | village
 National Park Kornati | Murter-Kornati | Šibenik-Knin | W | national_park
-Krka National Park | Skradin | Šibenik-Knin | W | national_park
+Krka Waterfalls (Krka National Park) | Skradin | Šibenik-Knin | W | national_park
 Skradinski buk | Krka National Park | Šibenik-Knin | N | waterfall
 Roški slap | Drniš | Šibenik-Knin | R | waterfall
 Visovac | Drniš | Šibenik-Knin | N | island
