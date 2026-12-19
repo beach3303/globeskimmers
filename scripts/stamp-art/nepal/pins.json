@@ -1,0 +1,965 @@
+{
+"nagarkot": {
+"lat": 27.69205,
+"lng": 85.52,
+"qid": null,
+"src": "photon",
+"label": "Nagarkot"
+},
+"dhulikhel": {
+"lat": 27.61892,
+"lng": 85.55292,
+"qid": null,
+"src": "photon",
+"label": "Dhulikhel"
+},
+"kirtipur": {
+"lat": 27.67666,
+"lng": 85.27824,
+"qid": null,
+"src": "photon",
+"label": "Kirtipur"
+},
+"asan-tole": {
+"lat": 27.70603,
+"lng": 85.30949,
+"qid": null,
+"src": "photon",
+"label": "Asan Bazar"
+},
+"national-museum-of-nepal": {
+"lat": 27.71457,
+"lng": 85.28783,
+"qid": null,
+"src": "photon",
+"label": "Natural History Museum"
+},
+"golden-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nyatapola-temple": {
+"lat": 27.67141,
+"lng": 85.42937,
+"qid": null,
+"src": "photon",
+"label": "Nyatapola Temple"
+},
+"dakshinkali-temple": {
+"lat": 27.60526,
+"lng": 85.26349,
+"qid": null,
+"src": "photon",
+"label": "Dakshinkali Temple"
+},
+"freak-street": {
+"lat": 27.70308,
+"lng": 85.30761,
+"qid": null,
+"src": "photon",
+"label": "Freak Street Kaffe"
+},
+"seto-machhendranath-temple": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"rani-pokhari": {
+"lat": 27.70781,
+"lng": 85.31531,
+"qid": null,
+"src": "photon",
+"label": "Rani Pokhari"
+},
+"gokarna-mahadev-temple": {
+"lat": 27.73961,
+"lng": 85.38808,
+"qid": null,
+"src": "photon",
+"label": "Gokarna Mahadev Temple"
+},
+"amideva-buddha-park": {
+"lat": 27.71617,
+"lng": 85.28431,
+"qid": null,
+"src": "photon",
+"label": "Amideva Buddha Park"
+},
+"asura-cave": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bajrayogini-temple": {
+"lat": 27.7438,
+"lng": 85.46724,
+"qid": null,
+"src": "photon",
+"label": "Bajrayogini temple"
+},
+"kumbheshwar-temple": {
+"lat": 27.67637,
+"lng": 85.32627,
+"qid": null,
+"src": "photon",
+"label": "Kumbheshwar Temple Complex"
+},
+"bungamati": {
+"lat": 27.6286,
+"lng": 85.30367,
+"qid": null,
+"src": "photon",
+"label": "Bungamati"
+},
+"godavari-botanical-garden": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"phulchoki-hill": {
+"lat": 27.57127,
+"lng": 85.40612,
+"qid": null,
+"src": "photon",
+"label": "Godavari Phulchoki Marg"
+},
+"dattatreya-square": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"pottery-square": {
+"lat": 27.6699,
+"lng": 85.4277,
+"qid": null,
+"src": "photon",
+"label": "Pottery Square"
+},
+"doleshwar-mahadev-temple": {
+"lat": 27.67757,
+"lng": 85.38646,
+"qid": null,
+"src": "photon",
+"label": "Mahadev Temple"
+},
+"panauti": {
+"lat": 27.58559,
+"lng": 85.51374,
+"qid": null,
+"src": "photon",
+"label": "Gupteshwor Mahadev Temple"
+},
+"annapurna-base-camp": {
+"lat": 28.53046,
+"lng": 83.87827,
+"qid": null,
+"src": "photon",
+"label": "Annapurna Sanctuary Lodge & Restaurant"
+},
+"poon-hill": {
+"lat": 28.40004,
+"lng": 83.68954,
+"qid": null,
+"src": "photon",
+"label": "Poon Hill"
+},
+"thorong-la-pass": {
+"lat": 28.79358,
+"lng": 83.93884,
+"qid": null,
+"src": "photon",
+"label": "Thorong La Pass"
+},
+"muktinath-temple": {
+"lat": 27.69712,
+"lng": 85.3754,
+"qid": null,
+"src": "photon",
+"label": "Muktinath temple"
+},
+"lo-manthang": {
+"lat": 29.18284,
+"lng": 83.9563,
+"qid": null,
+"src": "photon",
+"label": "Lo Manthang"
+},
+"tal-barahi-temple": {
+"lat": 28.19466,
+"lng": 84.05229,
+"qid": null,
+"src": "photon",
+"label": "Khaste Tal Barahi Mandir"
+},
+"bindhyabasini-temple": {
+"lat": 28.23785,
+"lng": 83.98419,
+"qid": null,
+"src": "photon",
+"label": "Bindhyabasini Temple"
+},
+"lakeside-pokhara": {
+"lat": 28.20435,
+"lng": 83.96625,
+"qid": null,
+"src": "photon",
+"label": "The Lakeside Retreat - Pokhara"
+},
+"ghandruk": {
+"lat": 28.37686,
+"lng": 83.80779,
+"qid": null,
+"src": "photon",
+"label": "Ghandruk"
+},
+"mardi-himal-base-camp": {
+"lat": 28.45999,
+"lng": 83.89503,
+"qid": null,
+"src": "photon",
+"label": "Mardi Himal Base Camp (lower)"
+},
+"tilicho-lake": {
+"lat": 28.69154,
+"lng": 83.85285,
+"qid": null,
+"src": "photon",
+"label": "Tilicho Lake"
+},
+"manang": {
+"lat": 28.66611,
+"lng": 84.02312,
+"qid": null,
+"src": "photon",
+"label": "Manang"
+},
+"jomsom": {
+"lat": 28.78381,
+"lng": 83.7305,
+"qid": null,
+"src": "photon",
+"label": "Jomsom"
+},
+"marpha": {
+"lat": 28.75191,
+"lng": 83.68623,
+"qid": null,
+"src": "photon",
+"label": "Marpha"
+},
+"kagbeni": {
+"lat": 28.84076,
+"lng": 83.78656,
+"qid": null,
+"src": "photon",
+"label": "Kagbeni Stupa"
+},
+"kali-gandaki-gorge": {
+"lat": 28.78195,
+"lng": 83.72291,
+"qid": null,
+"src": "photon",
+"label": "Kali Gandaki Guesthouse"
+},
+"chhoser-sky-caves": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bat-cave": {
+"lat": 27.98881,
+"lng": 84.04673,
+"qid": null,
+"src": "photon",
+"label": "Chamera (BAT) Cave"
+},
+"seti-river-gorge": {
+"lat": 28.24562,
+"lng": 83.98932,
+"qid": null,
+"src": "photon",
+"label": "Seti River George"
+},
+"pumdikot-shiva-statue": {
+"lat": 28.19973,
+"lng": 83.92961,
+"qid": null,
+"src": "photon",
+"label": "Lord Shiva Statue"
+},
+"australian-camp": {
+"lat": 28.30446,
+"lng": 83.82829,
+"qid": null,
+"src": "photon",
+"label": "Australian Camp"
+},
+"machhapuchhre-base-camp": {
+"lat": 28.52651,
+"lng": 83.90756,
+"qid": null,
+"src": "photon",
+"label": "Machhapuchhare Base Camp"
+},
+"jhinu-danda-hot-springs": {
+"lat": 28.41554,
+"lng": 83.82838,
+"qid": null,
+"src": "photon",
+"label": "Jhinu Hot Springs"
+},
+"khopra-danda": {
+"lat": 28.47211,
+"lng": 83.70863,
+"qid": null,
+"src": "photon",
+"label": "Khopra Danda 3600m"
+},
+"tatopani-hot-springs": {
+"lat": 28.50015,
+"lng": 83.6555,
+"qid": null,
+"src": "photon",
+"label": "Tatopani Hot Springs II"
+},
+"sikles": {
+"lat": 28.36113,
+"lng": 84.10296,
+"qid": null,
+"src": "photon",
+"label": "Sikles Park"
+},
+"gangapurna-lake": {
+"lat": 28.60565,
+"lng": 83.96351,
+"qid": null,
+"src": "photon",
+"label": "Gangapurna"
+},
+"braga-monastery": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dhumba-lake": {
+"lat": 28.76397,
+"lng": 83.71782,
+"qid": null,
+"src": "photon",
+"label": "Dhumba Lake"
+},
+"dhaulagiri-base-camp": {
+"lat": 28.74715,
+"lng": 83.49955,
+"qid": null,
+"src": "photon",
+"label": "Dhaulagari Base Camp"
+},
+"luri-gompa": {
+"lat": 29.08531,
+"lng": 84.03515,
+"qid": null,
+"src": "photon",
+"label": "Luri Gompa Monastery"
+},
+"ghar-gompa": {
+"lat": 29.12437,
+"lng": 83.88853,
+"qid": null,
+"src": "photon",
+"label": "Ghar Gompa"
+},
+"dhakmar-red-cliffs": {
+"lat": 29.09103,
+"lng": 83.87934,
+"qid": null,
+"src": "photon",
+"label": "Dhakmar Redhill Guest House"
+},
+"tsarang-monastery": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kushma-bungee-and-glass-bridge": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"baglung-kalika-temple": {
+"lat": 28.25433,
+"lng": 83.61548,
+"qid": null,
+"src": "photon",
+"label": "Baglung Kalika Temple Viewpoint"
+},
+"dhorpatan-hunting-reserve": {
+"lat": 28.64713,
+"lng": 82.99602,
+"qid": null,
+"src": "photon",
+"label": "Dhorpatan Hunting Reserve"
+},
+"everest-base-camp": {
+"lat": 27.99966,
+"lng": 86.84879,
+"qid": null,
+"src": "photon",
+"label": "Everest Base Camp"
+},
+"namche-bazaar": {
+"lat": 27.80417,
+"lng": 86.7098,
+"qid": null,
+"src": "photon",
+"label": "Namche Bazaar"
+},
+"tenzing-hillary-airport": {
+"lat": 27.68651,
+"lng": 86.72883,
+"qid": null,
+"src": "photon",
+"label": "Tenzing-Hillary Airport"
+},
+"kala-patthar": {
+"lat": 27.9958,
+"lng": 86.82844,
+"qid": null,
+"src": "photon",
+"label": "Kala Patthar"
+},
+"tengboche-monastery": {
+"lat": 27.83615,
+"lng": 86.76378,
+"qid": null,
+"src": "photon",
+"label": "Tengboche Monastery"
+},
+"gokyo-lakes": {
+"lat": 27.96154,
+"lng": 86.68313,
+"qid": null,
+"src": "photon",
+"label": "Gokyo Ri"
+},
+"gokyo-ri": {
+"lat": 27.96154,
+"lng": 86.68313,
+"qid": null,
+"src": "photon",
+"label": "Gokyo Ri"
+},
+"hotel-everest-view": {
+"lat": 27.81672,
+"lng": 86.7236,
+"qid": null,
+"src": "photon",
+"label": "Hotel Everest View"
+},
+"kanchenjunga-base-camp": {
+"lat": 27.45695,
+"lng": 87.89977,
+"qid": null,
+"src": "photon",
+"label": "1st Kanchenjunga South Base Camp hotel and lodge"
+},
+"ilam-tea-gardens": {
+"lat": 26.91027,
+"lng": 87.92106,
+"qid": null,
+"src": "photon",
+"label": "Ilam Tea Estate"
+},
+"koshi-tappu-wildlife-reserve": {
+"lat": 26.64768,
+"lng": 86.99811,
+"qid": null,
+"src": "photon",
+"label": "Koshi Tappu Wildlife Reserve"
+},
+"budha-subba-temple": {
+"lat": 26.82327,
+"lng": 87.29366,
+"qid": null,
+"src": "photon",
+"label": "Budha Subba Kirant Temple"
+},
+"khumjung": {
+"lat": 27.82362,
+"lng": 86.7173,
+"qid": null,
+"src": "photon",
+"label": "Khumjung"
+},
+"thame": {
+"lat": 27.82976,
+"lng": 86.65706,
+"qid": null,
+"src": "photon",
+"label": "Thame Khola"
+},
+"pangboche-monastery": {
+"lat": 27.85578,
+"lng": 86.79017,
+"qid": null,
+"src": "photon",
+"label": "Pangboche"
+},
+"dingboche": {
+"lat": 27.89063,
+"lng": 86.82838,
+"qid": null,
+"src": "photon",
+"label": "Hotel Tashi Delek Dingboche"
+},
+"ama-dablam-base-camp": {
+"lat": 27.85482,
+"lng": 86.82635,
+"qid": null,
+"src": "photon",
+"label": "Ama Dablam Base Camp"
+},
+"island-peak": {
+"lat": 27.92001,
+"lng": 86.93465,
+"qid": null,
+"src": "photon",
+"label": "Imja Tse"
+},
+"cho-la-pass": {
+"lat": 27.94063,
+"lng": 86.71995,
+"qid": null,
+"src": "photon",
+"label": "Cho La Pass Resort"
+},
+"pikey-peak": {
+"lat": 27.53252,
+"lng": 86.4728,
+"qid": null,
+"src": "photon",
+"label": "Pikey Peak"
+},
+"kanyam-tea-garden": {
+"lat": 26.8678,
+"lng": 88.07872,
+"qid": null,
+"src": "photon",
+"label": "Kanyam Tea Estate"
+},
+"mai-pokhari": {
+"lat": 27.00663,
+"lng": 87.92963,
+"qid": null,
+"src": "photon",
+"label": "Mai Pokhari"
+},
+"antu-danda": {
+"lat": 26.878,
+"lng": 88.13496,
+"qid": null,
+"src": "photon",
+"label": "Hotel Antu Danda"
+},
+"gupha-pokhari": {
+"lat": 27.28492,
+"lng": 87.50608,
+"qid": null,
+"src": "photon",
+"label": "Stadha Pokhari"
+},
+"tinjure-milke-jaljale": {
+"lat": 28.296,
+"lng": 83.62216,
+"qid": null,
+"src": "photon",
+"label": "Timmure"
+},
+"bhedetar": {
+"lat": 26.86796,
+"lng": 87.32339,
+"qid": null,
+"src": "photon",
+"label": "Bhedetar"
+},
+"barahachhetra-temple": {
+"lat": 26.52453,
+"lng": 87.24273,
+"qid": null,
+"src": "photon",
+"label": "Shiva Temple"
+},
+"dhanush-sagar": {
+"lat": 26.74131,
+"lng": 85.91685,
+"qid": null,
+"src": "photon",
+"label": "Ratna Sagar"
+},
+"sauraha": {
+"lat": 27.58016,
+"lng": 84.50231,
+"qid": null,
+"src": "photon",
+"label": "Sauraha"
+},
+"devghat": {
+"lat": 27.78666,
+"lng": 84.36395,
+"qid": null,
+"src": "photon",
+"label": "Devghat-01"
+},
+"bandipur": {
+"lat": 27.93802,
+"lng": 84.4067,
+"qid": null,
+"src": "photon",
+"label": "Bandipur"
+},
+"gorkha-durbar": {
+"lat": 27.99876,
+"lng": 84.62449,
+"qid": null,
+"src": "photon",
+"label": "Tallo Durbar Prithivi Museum"
+},
+"manakamana-temple": {
+"lat": 27.90328,
+"lng": 84.5855,
+"qid": null,
+"src": "photon",
+"label": "Manakamana cable car hill station"
+},
+"tansen-bazaar": {
+"lat": 27.86637,
+"lng": 83.54691,
+"qid": null,
+"src": "photon",
+"label": "Tansen"
+},
+"rani-mahal": {
+"lat": 27.92671,
+"lng": 83.5278,
+"qid": null,
+"src": "photon",
+"label": "Rani Mahal"
+},
+"tilaurakot": {
+"lat": 27.57588,
+"lng": 83.05481,
+"qid": null,
+"src": "photon",
+"label": "Kapilavastu (I) Tilaurakot"
+},
+"lumbini-peace-pagoda": {
+"lat": 27.49891,
+"lng": 83.27626,
+"qid": null,
+"src": "photon",
+"label": "Shanti Stupa (World Peace Pagoda)"
+},
+"bis-hazari-tal": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"maula-kalika-temple": {
+"lat": 27.72755,
+"lng": 84.40876,
+"qid": null,
+"src": "photon",
+"label": "Maula Kalika Temple Complex"
+},
+"siddha-gufa": {
+"lat": 28.38079,
+"lng": 82.00869,
+"qid": null,
+"src": "photon",
+"label": "Siddha Gufa"
+},
+"royal-thai-monastery": {
+"lat": 27.48116,
+"lng": 83.27797,
+"qid": null,
+"src": "photon",
+"label": "Royal Thai Monastery"
+},
+"great-lotus-stupa": {
+"lat": 27.48469,
+"lng": 83.27209,
+"qid": null,
+"src": "photon",
+"label": "The Great Drigung Kugyud Lotus Stupa (Germany)"
+},
+"zhong-hua-chinese-monastery": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"myanmar-golden-temple": {
+"lat": 27.47614,
+"lng": 83.2778,
+"qid": null,
+"src": "photon",
+"label": "Myanmar Golden Temple"
+},
+"ramagrama-stupa": {
+"lat": 27.49791,
+"lng": 83.68042,
+"qid": null,
+"src": "photon",
+"label": "Ramagrama Relic Stupa"
+},
+"shreenagar-hill": {
+"lat": 27.87047,
+"lng": 83.54689,
+"qid": null,
+"src": "photon",
+"label": "Shreenagar Ganesh Temple"
+},
+"bhairabsthan-temple": {
+"lat": 27.85867,
+"lng": 83.47018,
+"qid": null,
+"src": "photon",
+"label": "shree Mahendra Janta pra bi Ribdikot 4 bhairabsthan ranithat"
+},
+"siddha-baba-temple": {
+"lat": 27.72132,
+"lng": 83.46926,
+"qid": null,
+"src": "photon",
+"label": "Sano Siddha Baba Mandir"
+},
+"bageshwori-temple": {
+"lat": 28.06719,
+"lng": 81.62693,
+"qid": null,
+"src": "photon",
+"label": "Bageshwori DTH Home, Nepalgunj"
+},
+"swargadwari-temple": {
+"lat": 28.12103,
+"lng": 82.67432,
+"qid": null,
+"src": "photon",
+"label": "Swargadwari"
+},
+"daman": {
+"lat": 27.61053,
+"lng": 85.09385,
+"qid": null,
+"src": "photon",
+"label": "Daman View Tower"
+},
+"indra-sarovar": {
+"lat": 27.60864,
+"lng": 85.15479,
+"qid": null,
+"src": "photon",
+"label": "Indra Sarovar (Kulekhani Reservoir)"
+},
+"langtang-valley": {
+"lat": 28.21045,
+"lng": 83.95695,
+"qid": null,
+"src": "photon",
+"label": "Langtang Valley Thanka Art"
+},
+"kyanjin-gompa": {
+"lat": 28.19747,
+"lng": 85.45392,
+"qid": null,
+"src": "photon",
+"label": "Ntc data works from here to Kyanjin gompa"
+},
+"gosaikunda-lake": {
+"lat": 28.0869,
+"lng": 85.40909,
+"qid": null,
+"src": "photon",
+"label": "Lake viewpoint"
+},
+"manaslu-circuit": {
+"lat": 28.38607,
+"lng": 84.89182,
+"qid": null,
+"src": "photon",
+"label": "Manaslu Circuit"
+},
+"larkya-la-pass": {
+"lat": 28.66396,
+"lng": 84.52031,
+"qid": null,
+"src": "photon",
+"label": "Larkya Pass Sign (5160 meters)"
+},
+"tsum-valley": {
+"lat": 28.57713,
+"lng": 85.10887,
+"qid": null,
+"src": "photon",
+"label": "Tsum Valley Path"
+},
+"kalinchowk-bhagwati-temple": {
+"lat": 27.75778,
+"lng": 86.03374,
+"qid": null,
+"src": "photon",
+"label": "Kalinchok Bhagwati Temple"
+},
+"phoksundo-lake": {
+"lat": 29.19588,
+"lng": 82.95225,
+"qid": null,
+"src": "photon",
+"label": "Phoksundo Lake"
+},
+"kyanjin-ri": {
+"lat": 28.21767,
+"lng": 85.57069,
+"qid": null,
+"src": "photon",
+"label": "Lower Kyāṅjiṅ Ri"
+},
+"helambu": {
+"lat": 27.80583,
+"lng": 85.46492,
+"qid": null,
+"src": "photon",
+"label": "Helambu Trek"
+},
+"tamang-heritage-trail": {
+"lat": 28.16618,
+"lng": 85.31092,
+"qid": null,
+"src": "photon",
+"label": "Goljung,chauhatter Tamang heritage"
+},
+"panch-pokhari": {
+"lat": 27.85661,
+"lng": 86.91868,
+"qid": null,
+"src": "photon",
+"label": "Panch Pokhari"
+},
+"dolakha-bhimsen-temple": {
+"lat": 27.66708,
+"lng": 85.43652,
+"qid": null,
+"src": "photon",
+"label": "Dolakha Bhimsen Fresh Meat shop"
+},
+"sailung": {
+"lat": 27.61432,
+"lng": 85.97715,
+"qid": null,
+"src": "photon",
+"label": "Sailung"
+},
+"samagaun": {
+"lat": 28.58931,
+"lng": 84.63934,
+"qid": null,
+"src": "photon",
+"label": "Samagaon Gompa"
+},
+"birendra-lake": {
+"lat": 28.59574,
+"lng": 84.62851,
+"qid": null,
+"src": "photon",
+"label": "Birendra Lake"
+},
+"manaslu-base-camp": {
+"lat": 28.61141,
+"lng": 84.47049,
+"qid": null,
+"src": "photon",
+"label": "Route to Manaslu base camp"
+},
+"mu-gompa": {
+"lat": 28.5431,
+"lng": 85.11009,
+"qid": null,
+"src": "photon",
+"label": "Gonhgye Gompa"
+},
+"shey-gompa": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dho-tarap": {
+"lat": 29.12847,
+"lng": 83.18673,
+"qid": null,
+"src": "photon",
+"label": "Dho Tarap"
+},
+"sinja-valley": {
+"lat": 29.34201,
+"lng": 82.02879,
+"qid": null,
+"src": "photon",
+"label": "Sinja"
+},
+"kakrebihar": {
+"lat": 28.57672,
+"lng": 81.60905,
+"qid": null,
+"src": "photon",
+"label": "Kakrebihar Khel maidan"
+},
+"limi-valley": {
+"lat": 30.24477,
+"lng": 81.62886,
+"qid": null,
+"src": "photon",
+"label": "Limi"
+},
+"badimalika-temple": {
+"lat": 29.44004,
+"lng": 81.49746,
+"qid": null,
+"src": "photon",
+"label": "Badimalika"
+},
+"ghodaghodi-lake": {
+"lat": 28.6746,
+"lng": 80.96397,
+"qid": null,
+"src": "photon",
+"label": "Ghodaghodi Municipality"
+},
+"karnali-bridge": {
+"lat": 28.6452,
+"lng": 81.28281,
+"qid": null,
+"src": "photon",
+"label": "Shree Karnali National Academy"
+},
+"dodhara-chandani-bridge": {
+"lat": 28.92393,
+"lng": 80.11505,
+"qid": null,
+"src": "photon",
+"label": "Chadani dodhara suspension bridge"
+},
+"amargadhi-fort": {
+"lat": 29.30154,
+"lng": 80.58866,
+"qid": null,
+"src": "photon",
+"label": "Amargadhi"
+},
+"shaileshwari-temple": {
+"lat": 29.26477,
+"lng": 80.97693,
+"qid": null,
+"src": "photon",
+"label": "Small temple"
+}
+}
