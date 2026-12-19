@@ -1,0 +1,207 @@
+## Kathmandu Valley
+Kathmandu Durbar Square | Kathmandu | Bagmati | W | heritage
+Patan Durbar Square | Patan (Lalitpur) | Bagmati | W | heritage
+Bhaktapur Durbar Square | Bhaktapur | Bagmati | W | heritage
+Swayambhunath (Monkey Temple) | Kathmandu | Bagmati | W | temple
+Boudhanath Stupa | Kathmandu | Bagmati | W | temple
+Pashupatinath Temple | Kathmandu | Bagmati | W | temple
+Thamel | Kathmandu | Bagmati | N | district
+Garden of Dreams | Kathmandu | Bagmati | N | garden
+Narayanhiti Palace Museum | Kathmandu | Bagmati | N | museum
+Kopan Monastery | Kathmandu | Bagmati | N | temple
+Budhanilkantha Temple | Budhanilkantha | Bagmati | N | temple
+Changu Narayan Temple | Bhaktapur | Bagmati | N | temple
+Nagarkot | Nagarkot | Bagmati | N | viewpoint
+Dhulikhel | Dhulikhel | Bagmati | N | viewpoint
+Thrangu Tashi Yangtse Monastery (Namobuddha) | Namobuddha | Bagmati | N | temple
+Kirtipur | Kirtipur | Bagmati | N | heritage
+Chandragiri Hills Cable Car | Thankot | Bagmati | N | experience
+Shivapuri Nagarjun National Park | Kathmandu | Bagmati | N | national_park
+Kumari Palace (Kumari Ghar) | Kathmandu | Bagmati | N | palace
+Dharahara | Kathmandu | Bagmati | N | tower
+Asan Tole (Asan Bazaar) | Kathmandu | Bagmati | N | market
+National Museum of Nepal | Kathmandu | Bagmati | N | museum
+Patan Museum | Patan (Lalitpur) | Bagmati | N | museum
+Golden Temple (Hiranya Varna Mahavihar) | Patan (Lalitpur) | Bagmati | N | temple
+Nyatapola Temple | Bhaktapur | Bagmati | N | temple
+Kailashnath Mahadev Statue | Sanga | Bagmati | N | monument
+Dakshinkali Temple | Pharping | Bagmati | N | temple
+Kasthamandap | Kathmandu | Bagmati | R | heritage
+Freak Street (Jhochhen Tole) | Kathmandu | Bagmati | R | district
+Kathesimbu Stupa | Kathmandu | Bagmati | R | temple
+Seto Machhendranath Temple (Jana Baha) | Kathmandu | Bagmati | R | temple
+Rani Pokhari | Kathmandu | Bagmati | R | lake
+Guhyeshwari Temple | Kathmandu | Bagmati | R | temple
+Gokarna Mahadev Temple | Kathmandu | Bagmati | R | temple
+Ka-Nying Shedrub Ling (White Monastery) | Kathmandu | Bagmati | R | temple
+Taragaon Museum | Kathmandu | Bagmati | R | museum
+Amideva Buddha Park | Kathmandu | Bagmati | R | park
+Baisdhara Park (Balaju Water Garden) | Kathmandu | Bagmati | R | garden
+Chobhar Caves | Chobhar | Bagmati | R | cave
+Asura Cave | Pharping | Bagmati | R | cave
+Bajrayogini Temple | Sankhu | Bagmati | R | temple
+Mahaboudha Temple | Patan (Lalitpur) | Bagmati | R | temple
+Kumbheshwar Temple | Patan (Lalitpur) | Bagmati | R | temple
+Machchhendranath Temple (Rato Machhindranath) | Patan (Lalitpur) | Bagmati | R | temple
+Central Zoo | Lalitpur | Bagmati | R | zoo
+Bungamati | Bungamati | Bagmati | R | village
+Godavari Botanical Garden | Godavari | Bagmati | R | garden
+Phulchoki Hill | Godavari | Bagmati | R | viewpoint
+Dattatreya Square (Tachupal Tole) | Bhaktapur | Bagmati | R | heritage
+Pottery Square | Bhaktapur | Bagmati | R | heritage
+Doleshwar Mahadev Temple | Bhaktapur | Bagmati | R | temple
+Panauti (Indreshwar Mahadev Temple) | Panauti | Bagmati | R | heritage
+
+## Pokhara and the Annapurnas
+Phewa Lake & Annapurna Views | Pokhara | Gandaki | W | lake
+Annapurna Base Camp | Annapurna Sanctuary | Gandaki | W | trail
+Annapurna Circuit | Manang | Gandaki | W | trail
+Poon Hill | Ghorepani | Gandaki | W | viewpoint
+Thorong La Pass | Manang | Gandaki | W | mountain
+Muktinath Temple | Muktinath | Gandaki | W | temple
+Lo Manthang | Lo Manthang | Gandaki | W | heritage
+Sarangkot | Pokhara | Gandaki | N | viewpoint
+World Peace Pagoda (Shanti Stupa) | Pokhara | Gandaki | N | temple
+Tal Barahi Temple | Pokhara | Gandaki | N | temple
+Devi's Falls (Patale Chhango) | Pokhara | Gandaki | N | waterfall
+Gupteshwor Mahadev Cave | Pokhara | Gandaki | N | cave
+International Mountain Museum | Pokhara | Gandaki | N | museum
+Begnas Lake (Begnas Tal) | Pokhara | Gandaki | N | lake
+Bindhyabasini Temple | Pokhara | Gandaki | N | temple
+Lakeside, Pokhara | Pokhara | Gandaki | N | district
+Ghandruk | Ghandruk | Gandaki | N | village
+Mardi Himal Base Camp | Mardi Himal | Gandaki | N | trail
+Tilicho Lake | Manang | Gandaki | N | lake
+Manang | Manang | Gandaki | N | village
+Jomsom | Jomsom | Gandaki | N | village
+Marpha | Marpha | Gandaki | N | village
+Kagbeni | Kagbeni | Gandaki | N | village
+Kali Gandaki Gorge | Jomsom | Gandaki | N | gorge
+Chhoser Sky Caves (Jhong Cave) | Chhoser | Gandaki | N | cave
+Mahendra Cave | Pokhara | Gandaki | R | cave
+Bat Cave (Chamere Gufa) | Pokhara | Gandaki | R | cave
+Gurkha Memorial Museum | Pokhara | Gandaki | R | museum
+Seti River Gorge | Pokhara | Gandaki | R | gorge
+Pumdikot Shiva Statue | Pokhara | Gandaki | R | monument
+Rupa Lake (Rupa Tal) | Pokhara | Gandaki | R | lake
+Australian Camp | Dhampus | Gandaki | R | viewpoint
+Machhapuchhre Base Camp | Annapurna Sanctuary | Gandaki | R | trail
+Jhinu Danda Hot Springs | Jhinu Danda | Gandaki | R | hot_spring
+Khopra Danda (Khopra Ridge) | Myagdi | Gandaki | R | trail
+Tatopani Hot Springs (Myagdi) | Tatopani | Gandaki | R | hot_spring
+Sikles | Sikles | Gandaki | R | village
+Gangapurna Lake | Manang | Gandaki | R | lake
+Braga Monastery (Braka Gompa) | Braga | Gandaki | R | temple
+Dhumba Lake | Jomsom | Gandaki | R | lake
+Dhaulagiri Base Camp | Myagdi | Gandaki | R | trail
+Luri Gompa | Upper Mustang | Gandaki | R | temple
+Ghar Gompa (Lo Gekar) | Upper Mustang | Gandaki | R | temple
+Dhakmar Red Cliffs | Dhakmar | Gandaki | R | landmark
+Tsarang Monastery | Tsarang | Gandaki | R | temple
+Kushma Bungee and Glass Bridge | Kushma | Gandaki | R | experience
+Baglung Kalika Temple | Baglung | Gandaki | R | temple
+Dhorpatan Hunting Reserve | Dhorpatan | Gandaki | R | national_park
+
+## Everest and the east
+Mount Everest (Sagarmatha) | Solukhumbu | Koshi | W | mountain
+Everest Base Camp | Gorak Shep | Koshi | W | trail
+Namche Bazaar | Namche Bazaar | Koshi | W | village
+Sagarmatha National Park | Solukhumbu | Koshi | W | national_park
+Tenzing-Hillary Airport (Lukla) | Lukla | Koshi | W | landmark
+Kala Patthar | Gorak Shep | Koshi | N | viewpoint
+Tengboche Monastery | Tengboche | Koshi | N | temple
+Gokyo Lakes | Gokyo | Koshi | N | lake
+Gokyo Ri | Gokyo | Koshi | N | viewpoint
+Hotel Everest View | Syangboche | Koshi | N | viewpoint
+Makalu Barun National Park | Sankhuwasabha | Koshi | N | national_park
+Kanchenjunga Base Camp (Pangpema) | Taplejung | Koshi | N | trail
+Pathibhara Devi Temple | Taplejung | Koshi | N | temple
+Ilam Tea Gardens | Ilam | Koshi | N | garden
+Janaki Mandir | Janakpur | Madhesh | N | temple
+Koshi Tappu Wildlife Reserve | Sunsari | Koshi | N | national_park
+Maratika Cave (Halesi Mahadev) | Halesi | Koshi | N | cave
+Budha Subba Temple | Dharan | Koshi | N | temple
+Khumjung | Khumjung | Koshi | R | village
+Thame | Thame | Koshi | R | village
+Pangboche Monastery | Pangboche | Koshi | R | temple
+Dingboche | Dingboche | Koshi | R | village
+Ama Dablam Base Camp | Pangboche | Koshi | R | trail
+Island Peak (Imja Tse) | Chukhung | Koshi | R | mountain
+Cho La Pass | Khumbu | Koshi | R | mountain
+Pikey Peak | Solukhumbu | Koshi | R | viewpoint
+Kanyam Tea Garden | Ilam | Koshi | R | garden
+Mai Pokhari | Ilam | Koshi | R | lake
+Antu Danda (Shree Antu) | Ilam | Koshi | R | viewpoint
+Gupha Pokhari | Sankhuwasabha | Koshi | R | lake
+Tinjure Milke Jaljale | Tehrathum | Koshi | R | trail
+Bhedetar | Dharan | Koshi | R | viewpoint
+Barahachhetra Temple | Sunsari | Koshi | R | temple
+Dhanush Sagar | Janakpur | Madhesh | R | lake
+
+## Chitwan and the Terai
+Chitwan National Park | Chitwan | Bagmati | W | national_park
+Lumbini | Lumbini | Lumbini | W | heritage
+Maya Devi Temple | Lumbini | Lumbini | W | temple
+Bardiya National Park | Thakurdwara | Lumbini | N | national_park
+Sauraha | Sauraha | Bagmati | N | village
+Devghat | Devghat | Gandaki | N | heritage
+Bandipur | Bandipur | Gandaki | N | heritage
+Gorkha Durbar | Gorkha | Gandaki | N | palace
+Manakamana Temple (cable car) | Gorkha | Gandaki | N | temple
+Tansen Bazaar (Palpa) | Tansen | Lumbini | N | heritage
+Rani Mahal | Tansen | Lumbini | N | palace
+Tilaurakot (ancient Kapilvastu) | Kapilvastu | Lumbini | N | heritage
+Lumbini Peace Pagoda (World Peace Pagoda, Lumbini) | Lumbini | Lumbini | N | temple
+Bis Hazari Tal (Twenty Thousand Lakes) | Chitwan | Bagmati | R | lake
+Maula Kalika Temple | Gaindakot | Gandaki | R | temple
+Siddha Gufa | Bandipur | Gandaki | R | cave
+Royal Thai Monastery | Lumbini | Lumbini | R | temple
+Great Lotus Stupa (German Monastery) | Lumbini | Lumbini | R | temple
+Zhong Hua Chinese Monastery | Lumbini | Lumbini | R | temple
+Myanmar Golden Temple | Lumbini | Lumbini | R | temple
+Ramagrama Stupa | Parasi | Lumbini | R | heritage
+Shreenagar Hill | Tansen | Lumbini | R | viewpoint
+Bhairabsthan Temple | Palpa | Lumbini | R | temple
+Siddha Baba Temple | Butwal | Lumbini | R | temple
+Bageshwori Temple | Nepalgunj | Lumbini | R | temple
+Swargadwari Temple | Pyuthan | Lumbini | R | temple
+Banke National Park | Banke | Lumbini | R | national_park
+Parsa Wildlife Reserve (Parsa National Park) | Parsa | Madhesh | R | national_park
+Daman (Himalaya view tower) | Daman | Bagmati | R | viewpoint
+Indra Sarovar (Kulekhani) | Markhu | Bagmati | R | lake
+
+## Langtang, Manaslu and the far west
+Langtang Valley | Langtang | Bagmati | N | trail
+Kyanjin Gompa | Langtang | Bagmati | N | village
+Gosaikunda Lake | Rasuwa | Bagmati | N | lake
+Langtang National Park | Rasuwa | Bagmati | N | national_park
+Manaslu Circuit | Gorkha | Gandaki | N | trail
+Larkya La Pass | Manaslu | Gandaki | N | mountain
+Tsum Valley | Gorkha | Gandaki | N | trail
+Kalinchowk Bhagwati Temple | Dolakha | Bagmati | N | temple
+Rara National Park (Rara Lake) | Mugu | Karnali | N | lake
+Shey Phoksundo National Park | Dolpa | Karnali | N | national_park
+Phoksundo Lake (Shey Phoksundo) | Ringmo | Karnali | N | lake
+Khaptad National Park | Doti | Sudurpashchim | N | national_park
+Shuklaphanta National Park | Kanchanpur | Sudurpashchim | N | national_park
+Kyanjin Ri | Langtang | Bagmati | R | viewpoint
+Helambu | Melamchi | Bagmati | R | trail
+Tamang Heritage Trail | Rasuwa | Bagmati | R | trail
+Panch Pokhari | Sindhupalchok | Bagmati | R | lake
+Dolakha Bhimsen Temple | Dolakha | Bagmati | R | temple
+Sailung | Dolakha | Bagmati | R | viewpoint
+Samagaun | Manaslu | Gandaki | R | village
+Birendra Lake | Samagaun | Gandaki | R | lake
+Manaslu Base Camp | Samagaun | Gandaki | R | trail
+Mu Gompa | Tsum Valley | Gandaki | R | temple
+Shey Gompa (Crystal Mountain) | Dolpa | Karnali | R | temple
+Dho Tarap | Dolpa | Karnali | R | village
+Sinja Valley | Jumla | Karnali | R | heritage
+Kakrebihar | Surkhet | Karnali | R | heritage
+Limi Valley | Humla | Karnali | R | trail
+Badimalika Temple | Bajura | Sudurpashchim | R | temple
+Ghodaghodi Lake | Kailali | Sudurpashchim | R | lake
+Karnali Bridge | Chisapani | Sudurpashchim | R | bridge
+Dodhara Chandani Bridge | Kanchanpur | Sudurpashchim | R | bridge
+Amargadhi Fort | Dadeldhura | Sudurpashchim | R | fortress
+Shaileshwari Temple | Silgadhi | Sudurpashchim | R | temple
