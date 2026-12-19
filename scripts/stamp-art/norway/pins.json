@@ -1,0 +1,867 @@
+{
+"museum-of-the-viking-age": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"aker-brygge": {
+"lat": 59.90993,
+"lng": 10.72504,
+"qid": null,
+"src": "photon",
+"label": "Aker brygge"
+},
+"grunerlokka": {
+"lat": 59.92386,
+"lng": 10.75789,
+"qid": null,
+"src": "photon",
+"label": "Grünerløkka"
+},
+"deichman-bjorvika": {
+"lat": 59.90867,
+"lng": 10.75256,
+"qid": null,
+"src": "photon",
+"label": "Deichman Bjørvika"
+},
+"mathallen": {
+"lat": 59.92212,
+"lng": 10.75203,
+"qid": null,
+"src": "photon",
+"label": "Mathallen"
+},
+"hovedoya": {
+"lat": 59.89512,
+"lng": 10.7379,
+"qid": null,
+"src": "photon",
+"label": "Hovedøya"
+},
+"frognerseteren": {
+"lat": 59.97912,
+"lng": 10.67663,
+"qid": null,
+"src": "photon",
+"label": "Frognerseteren"
+},
+"drobak": {
+"lat": 59.6633,
+"lng": 10.62934,
+"qid": null,
+"src": "photon",
+"label": "Drøbak"
+},
+"fredriksten-fortress": {
+"lat": 59.1199,
+"lng": 11.39686,
+"qid": null,
+"src": "photon",
+"label": "Fredriksten fortress"
+},
+"verdens-ende": {
+"lat": 59.05459,
+"lng": 10.40564,
+"qid": null,
+"src": "photon",
+"label": "Verdens ende"
+},
+"blaafarvevaerket": {
+"lat": 59.91244,
+"lng": 9.8878,
+"qid": null,
+"src": "photon",
+"label": "Blaafarveværket"
+},
+"geilo": {
+"lat": 60.53372,
+"lng": 8.20897,
+"qid": null,
+"src": "photon",
+"label": "Geilo"
+},
+"faerder-national-park": {
+"lat": 59.15,
+"lng": 10.51,
+"qid": "Q14915623",
+"src": "wikidata",
+"label": "Færder National Park"
+},
+"finse": {
+"lat": 60.60714,
+"lng": 7.47372,
+"qid": null,
+"src": "photon",
+"label": "Finse biotopvernområde"
+},
+"rallarvegen": {
+"lat": 60.60116,
+"lng": 7.50519,
+"qid": null,
+"src": "photon",
+"label": "Rallarvegen"
+},
+"sognefjord": {
+"lat": 61.23193,
+"lng": 7.10644,
+"qid": null,
+"src": "photon",
+"label": "Sognefjord Coffee Roastery"
+},
+"hardangerfjord": {
+"lat": 60.33459,
+"lng": 6.26942,
+"qid": null,
+"src": "photon",
+"label": "Hardangerfjord"
+},
+"mount-floyen": {
+"lat": 60.39456,
+"lng": 5.34285,
+"qid": null,
+"src": "photon",
+"label": "Fløyen"
+},
+"bergen-railway": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"stegastein-viewpoint": {
+"lat": 60.90863,
+"lng": 7.21177,
+"qid": null,
+"src": "photon",
+"label": "Stegastein"
+},
+"aurlandsfjord": {
+"lat": 60.90714,
+"lng": 7.18928,
+"qid": null,
+"src": "photon",
+"label": "Hotel Aurlandsfjord"
+},
+"lovatnet": {
+"lat": 61.81854,
+"lng": 6.9667,
+"qid": null,
+"src": "photon",
+"label": "Lovatnet"
+},
+"geiranger": {
+"lat": 62.09884,
+"lng": 7.20715,
+"qid": null,
+"src": "photon",
+"label": "Geiranger kyrkje"
+},
+"romsdalseggen": {
+"lat": 62.56385,
+"lng": 7.69176,
+"qid": null,
+"src": "photon",
+"label": "Romsdalseggen energistasjon"
+},
+"alesund": {
+"lat": 62.47114,
+"lng": 6.15518,
+"qid": null,
+"src": "photon",
+"label": "Ålesund"
+},
+"varden-viewpoint": {
+"lat": 62.74831,
+"lng": 7.12624,
+"qid": null,
+"src": "photon",
+"label": "Varden"
+},
+"hjorundfjord": {
+"lat": 62.20944,
+"lng": 6.47327,
+"qid": null,
+"src": "photon",
+"label": "Hjørundfjord kyrkje"
+},
+"lysoen": {
+"lat": 60.21098,
+"lng": 5.36888,
+"qid": null,
+"src": "photon",
+"label": "Museet Lysøen"
+},
+"gudvangen": {
+"lat": 60.85719,
+"lng": 6.77894,
+"qid": null,
+"src": "photon",
+"label": "Gudvangen brannstasjon"
+},
+"balestrand": {
+"lat": 61.20962,
+"lng": 6.53608,
+"qid": null,
+"src": "photon",
+"label": "Balestrand"
+},
+"hopperstad-stave-church": {
+"lat": 61.11093,
+"lng": 10.47637,
+"qid": null,
+"src": "photon",
+"label": "Garmo stave church"
+},
+"laerdalsoyri-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"fjaerland": {
+"lat": 61.40364,
+"lng": 6.73964,
+"qid": null,
+"src": "photon",
+"label": "Fjærland kyrkje"
+},
+"odda": {
+"lat": 60.06792,
+"lng": 6.54693,
+"qid": null,
+"src": "photon",
+"label": "Odda"
+},
+"eidfjord": {
+"lat": 60.46318,
+"lng": 7.06966,
+"qid": null,
+"src": "photon",
+"label": "Eidfjord kyrkje"
+},
+"lofthus": {
+"lat": 60.32038,
+"lng": 6.655,
+"qid": null,
+"src": "photon",
+"label": "Ullensvang"
+},
+"husedalen-waterfalls": {
+"lat": 60.36345,
+"lng": 6.74434,
+"qid": null,
+"src": "photon",
+"label": "Husedalen Parkering"
+},
+"hoddevik-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"romsdalsgondolen": {
+"lat": 62.56427,
+"lng": 7.70416,
+"qid": null,
+"src": "photon",
+"label": "Romsdalsgondolen"
+},
+"runde": {
+"lat": 62.39844,
+"lng": 5.63105,
+"qid": null,
+"src": "photon",
+"label": "Runde"
+},
+"kristiansund": {
+"lat": 63.11185,
+"lng": 7.73239,
+"qid": null,
+"src": "photon",
+"label": "Kristiansund"
+},
+"grip": {
+"lat": 63.21958,
+"lng": 7.59365,
+"qid": null,
+"src": "photon",
+"label": "Grip"
+},
+"kjeragbolten": {
+"lat": 58.92225,
+"lng": 6.1007,
+"qid": null,
+"src": "photon",
+"label": "Lysefjord"
+},
+"lysefjord": {
+"lat": 58.90601,
+"lng": 6.09822,
+"qid": null,
+"src": "photon",
+"label": "Lysefjorden marina"
+},
+"telemark-canal": {
+"lat": 59.30031,
+"lng": 9.20605,
+"qid": null,
+"src": "photon",
+"label": "Telemark Canal"
+},
+"gamle-stavanger": {
+"lat": 58.97214,
+"lng": 5.72571,
+"qid": null,
+"src": "photon",
+"label": "Gamle Stavanger"
+},
+"flor-og-fjaere": {
+"lat": 59.05161,
+"lng": 5.82132,
+"qid": null,
+"src": "photon",
+"label": "Flor & fjære"
+},
+"under-restaurant": {
+"lat": 58.40387,
+"lng": 7.58785,
+"qid": null,
+"src": "photon",
+"label": "Under Fjellan"
+},
+"tyholmen": {
+"lat": 58.45817,
+"lng": 8.76416,
+"qid": null,
+"src": "photon",
+"label": "Arendal videregående skole, Tyholmen"
+},
+"risor": {
+"lat": 58.72142,
+"lng": 9.23066,
+"qid": null,
+"src": "photon",
+"label": "Risør kirke"
+},
+"lyngor": {
+"lat": 58.63263,
+"lng": 9.13015,
+"qid": null,
+"src": "photon",
+"label": "Lyngør"
+},
+"dalen-hotel": {
+"lat": 59.44365,
+"lng": 8.01133,
+"qid": null,
+"src": "photon",
+"label": "Dalen hotel"
+},
+"florli-4444-steps": {
+"lat": 59.01455,
+"lng": 6.42867,
+"qid": null,
+"src": "photon",
+"label": "Terrace Flørli 4444 café"
+},
+"manafossen": {
+"lat": 58.85784,
+"lng": 6.38473,
+"qid": null,
+"src": "photon",
+"label": "Månafossen"
+},
+"jaeren-beaches": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"skudeneshavn": {
+"lat": 59.14975,
+"lng": 5.25817,
+"qid": null,
+"src": "photon",
+"label": "Skudeneshavn"
+},
+"posebyen": {
+"lat": 58.14913,
+"lng": 7.99824,
+"qid": null,
+"src": "photon",
+"label": "Posebyen"
+},
+"hovden-ski-resort": {
+"lat": 59.56877,
+"lng": 7.3487,
+"qid": null,
+"src": "photon",
+"label": "Hovden Skisenter (tidligere navn)"
+},
+"setesdal": {
+"lat": 59.20034,
+"lng": 7.53212,
+"qid": null,
+"src": "photon",
+"label": "Setesdal vidaregåande skule, Valle"
+},
+"gaustabanen": {
+"lat": 59.8513,
+"lng": 8.66263,
+"qid": null,
+"src": "photon",
+"label": "Gaustabanen"
+},
+"rjukan-sun-mirrors": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"bo-sommarland": {
+"lat": 59.44902,
+"lng": 9.07498,
+"qid": null,
+"src": "photon",
+"label": "Bø Sommarland"
+},
+"besseggen": {
+"lat": 61.50415,
+"lng": 8.73156,
+"qid": null,
+"src": "photon",
+"label": "Besseggen"
+},
+"roros-mining-town": {
+"lat": 62.57389,
+"lng": 11.38556,
+"qid": "Q19387263",
+"src": "wikidata",
+"label": "Røros Mining Town and the Circumference"
+},
+"lake-gjende": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"valdresflye": {
+"lat": 61.40281,
+"lng": 8.808,
+"qid": null,
+"src": "photon",
+"label": "VALDRESFLYE"
+},
+"musk-ox-safari-dovrefjell": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"snohetta-viewpoint": {
+"lat": 62.22386,
+"lng": 9.49016,
+"qid": null,
+"src": "photon",
+"label": "Viewpoint Snøhetta"
+},
+"lysgardsbakkene-ski-jumping-arena": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gamle-bybro": {
+"lat": 63.42824,
+"lng": 10.40135,
+"qid": null,
+"src": "photon",
+"label": "Old Town Bridge"
+},
+"bakklandet": {
+"lat": 63.42802,
+"lng": 10.40286,
+"qid": null,
+"src": "photon",
+"label": "Bakklandet"
+},
+"norwegian-olympic-museum": {
+"lat": 61.11167,
+"lng": 10.47809,
+"qid": null,
+"src": "photon",
+"label": "Norwegian Olympic Museum"
+},
+"archbishops-palace": {
+"lat": 63.42618,
+"lng": 10.39598,
+"qid": null,
+"src": "photon",
+"label": "Archbishop's Palace"
+},
+"kristiansten-fortress": {
+"lat": 63.42699,
+"lng": 10.41086,
+"qid": null,
+"src": "photon",
+"label": "Kristiansten festning"
+},
+"stiftsgarden": {
+"lat": 63.43158,
+"lng": 10.39494,
+"qid": null,
+"src": "photon",
+"label": "Stiftsgården"
+},
+"hamnoy": {
+"lat": 67.94631,
+"lng": 13.13338,
+"qid": null,
+"src": "photon",
+"label": "Hamnøya"
+},
+"henningsvaer": {
+"lat": 68.15289,
+"lng": 14.20072,
+"qid": null,
+"src": "photon",
+"label": "Henningsvær"
+},
+"a-i-lofoten": {
+"lat": 67.88023,
+"lng": 12.97858,
+"qid": null,
+"src": "photon",
+"label": "Å i Lofoten"
+},
+"nusfjord": {
+"lat": 68.03541,
+"lng": 13.3477,
+"qid": null,
+"src": "photon",
+"label": "Nusfjord"
+},
+"svolvaer": {
+"lat": 68.23217,
+"lng": 14.5646,
+"qid": null,
+"src": "photon",
+"label": "Svolvær"
+},
+"haukland-beach": {
+"lat": 68.19799,
+"lng": 13.52919,
+"qid": null,
+"src": "photon",
+"label": "Haukland Beach"
+},
+"uttakleiv-beach": {
+"lat": 68.21368,
+"lng": 13.50829,
+"qid": null,
+"src": "photon",
+"label": "Uttakleiv Beach"
+},
+"kvalvika-beach": {
+"lat": 67.94206,
+"lng": 13.10065,
+"qid": null,
+"src": "photon",
+"label": "Kvalvika"
+},
+"trollfjord": {
+"lat": 68.36267,
+"lng": 14.93078,
+"qid": null,
+"src": "photon",
+"label": "Trollfjord 1 kraftverk"
+},
+"whale-safari-andenes": {
+"lat": 69.32416,
+"lng": 16.13315,
+"qid": null,
+"src": "photon",
+"label": "Arctic Whale Tours - Andenes"
+},
+"kjerringoy": {
+"lat": 67.52078,
+"lng": 14.76455,
+"qid": null,
+"src": "photon",
+"label": "Kjerringøy"
+},
+"svartisen-glacier": {
+"lat": 66.70755,
+"lng": 13.72093,
+"qid": null,
+"src": "photon",
+"label": "Svartisen"
+},
+"de-syv-sostre-mountains": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vega-archipelago": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"arctic-circle-centre": {
+"lat": 66.5524,
+"lng": 15.32281,
+"qid": null,
+"src": "photon",
+"label": "Arctic Circle Centre"
+},
+"stetind": {
+"lat": 68.16494,
+"lng": 16.59278,
+"qid": null,
+"src": "photon",
+"label": "Stetinden"
+},
+"sommaroy": {
+"lat": 69.63289,
+"lng": 18.00615,
+"qid": null,
+"src": "photon",
+"label": "Sommarøy Adventure Tromsø"
+},
+"lyngen-alps": {
+"lat": 69.72248,
+"lng": 20.41153,
+"qid": null,
+"src": "photon",
+"label": "Lyngen - Ivguvuotna - Yykeänvuono"
+},
+"segla": {
+"lat": 69.47013,
+"lng": 17.56588,
+"qid": null,
+"src": "photon",
+"label": "Parking Viewpoint Mountain Segla"
+},
+"tungeneset": {
+"lat": 69.48685,
+"lng": 17.33297,
+"qid": null,
+"src": "photon",
+"label": "Tungeneset"
+},
+"northern-lights-cathedral": {
+"lat": 69.96511,
+"lng": 23.26678,
+"qid": null,
+"src": "photon",
+"label": "Northern Lights Cathedral"
+},
+"meridian-column": {
+"lat": 70.66999,
+"lng": 23.66343,
+"qid": null,
+"src": "photon",
+"label": "The Struve Geodetic Arc - Hammerfest"
+},
+"king-crab-safari-kirkenes": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"steilneset-memorial": {
+"lat": 70.36881,
+"lng": 31.09331,
+"qid": null,
+"src": "photon",
+"label": "Steilneset Memorial"
+},
+"sami-parliament": {
+"lat": 69.471,
+"lng": 25.49562,
+"qid": null,
+"src": "photon",
+"label": "Sami Parliament"
+},
+"svolvaergeita": {
+"lat": 68.24623,
+"lng": 14.58847,
+"qid": null,
+"src": "photon",
+"label": "Svolværgeita"
+},
+"ryten": {
+"lat": 68.08933,
+"lng": 13.0929,
+"qid": null,
+"src": "photon",
+"label": "Ryten"
+},
+"sakrisoy": {
+"lat": 67.94121,
+"lng": 13.11109,
+"qid": null,
+"src": "photon",
+"label": "Sakrisoy"
+},
+"unstad-beach": {
+"lat": 68.26735,
+"lng": 13.58749,
+"qid": null,
+"src": "photon",
+"label": "Unstad"
+},
+"vaeroy": {
+"lat": 67.69295,
+"lng": 12.7095,
+"qid": null,
+"src": "photon",
+"label": "Værøy gamle kirke"
+},
+"rost": {
+"lat": 67.52156,
+"lng": 12.10451,
+"qid": null,
+"src": "photon",
+"label": "Røst"
+},
+"bleik-beach-and-bleiksoya": {
+"lat": 69.27338,
+"lng": 15.87569,
+"qid": null,
+"src": "photon",
+"label": "Bleiksøya"
+},
+"nyksund": {
+"lat": 68.99576,
+"lng": 15.01344,
+"qid": null,
+"src": "photon",
+"label": "Nyksund"
+},
+"lovund": {
+"lat": 66.36373,
+"lng": 12.33836,
+"qid": null,
+"src": "photon",
+"label": "Lovund"
+},
+"narvik-war-museum": {
+"lat": 68.43778,
+"lng": 17.42537,
+"qid": null,
+"src": "photon",
+"label": "Narvik War Museum"
+},
+"ofoten-line": {
+"lat": 68.44147,
+"lng": 17.44333,
+"qid": null,
+"src": "photon",
+"label": "Commemorative Stone for Ofot railway 1903"
+},
+"hamsun-centre": {
+"lat": 68.08362,
+"lng": 15.62448,
+"qid": null,
+"src": "photon",
+"label": "Knut Hamsun videregående skole, Joarkkaskåvllå"
+},
+"blaisvatnet": {
+"lat": 69.72904,
+"lng": 20.034,
+"qid": null,
+"src": "photon",
+"label": "Blåisvatnet - Jiehkkejávri"
+},
+"bergsbotn-viewpoint": {
+"lat": 69.42307,
+"lng": 17.50384,
+"qid": null,
+"src": "photon",
+"label": "viewpoint Bergsbotn"
+},
+"husoy": {
+"lat": 69.54415,
+"lng": 17.66424,
+"qid": null,
+"src": "photon",
+"label": "Kople Oskarbakken 2 Husøy i Senja"
+},
+"sorrisniva-igloo-hotel": {
+"lat": 69.86515,
+"lng": 23.3182,
+"qid": null,
+"src": "photon",
+"label": "Sorrisniva Igloo Hotel"
+},
+"knivskjellodden": {
+"lat": 71.18499,
+"lng": 25.6765,
+"qid": null,
+"src": "photon",
+"label": "Knivskjellodden"
+},
+"gjesvaerstappan-bird-cliffs": {
+"lat": 78.36199,
+"lng": 16.11525,
+"qid": null,
+"src": "photon",
+"label": "Bird cliffs"
+},
+"longyearbyen": {
+"lat": 78.22316,
+"lng": 15.64637,
+"qid": null,
+"src": "photon",
+"label": "Longyearbyen"
+},
+"pyramiden": {
+"lat": 78.65582,
+"lng": 16.32287,
+"qid": null,
+"src": "photon",
+"label": "Pyramiden"
+},
+"barentsburg": {
+"lat": 78.06536,
+"lng": 14.21724,
+"qid": null,
+"src": "photon",
+"label": "Barentsburg"
+},
+"svalbard-global-seed-vault": {
+"lat": 78.23499,
+"lng": 15.49111,
+"qid": null,
+"src": "photon",
+"label": "Svalbard Global Seed Vault"
+},
+"ny-alesund": {
+"lat": 78.91974,
+"lng": 11.99436,
+"qid": null,
+"src": "photon",
+"label": "Kongsfjorden fuglereservat"
+},
+"svalbard-museum": {
+"lat": 78.22238,
+"lng": 15.65231,
+"qid": null,
+"src": "photon",
+"label": "Svalbard Museum"
+},
+"svalbard-church": {
+"lat": 78.22322,
+"lng": 15.63728,
+"qid": null,
+"src": "photon",
+"label": "Longyearbyen Taxi AS - Taxi i Svalbard"
+},
+"magdalenefjorden": {
+"lat": 79.56852,
+"lng": 11.01758,
+"qid": null,
+"src": "photon",
+"label": "Magdalenefjorden"
+},
+"nordenskiold-glacier": {
+"lat": 78.66667,
+"lng": 17.16667,
+"qid": "Q1659727",
+"src": "wikidata",
+"label": "Nordenskiöld Glacier"
+}
+}

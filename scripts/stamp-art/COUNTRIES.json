@@ -119,6 +119,18 @@
   "to_insert": 119,
   "pinned": 119
  },
+ "CU": {
+  "country": "Cuba",
+  "folder": "cuba",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 213,
+  "to_draw": 211,
+  "stampable_today": 31,
+  "to_promote": 46,
+  "to_insert": 134,
+  "pinned": 0
+ },
  "CZ": {
   "country": "Czechia",
   "folder": "czechia",
@@ -430,6 +442,18 @@
   "to_promote": 17,
   "to_insert": 150,
   "pinned": 150
+ },
+ "NO": {
+  "country": "Norway",
+  "folder": "norway",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 318,
+  "to_draw": 311,
+  "stampable_today": 137,
+  "to_promote": 47,
+  "to_insert": 127,
+  "pinned": 115
  },
  "NP": {
   "country": "Nepal",
