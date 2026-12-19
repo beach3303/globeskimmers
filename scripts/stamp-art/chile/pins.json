@@ -490,9 +490,9 @@
 "label": "Museo Corbeta Esmeralda"
 },
 "fiesta-de-la-tirana": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -20.343,
+"lng": -69.658,
+"src": "hand"
 },
 "catedral-de-san-marcos-de-arica": {
 "lat": -18.47897,
@@ -593,9 +593,9 @@
 "label": "Ojos del Salado"
 },
 "mina-san-jose": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -27.157,
+"lng": -70.497,
+"src": "hand-approx"
 },
 "pisco-elqui": {
 "lat": -30.12312,
@@ -675,9 +675,9 @@
 "label": "La Recova"
 },
 "barrio-ingles-de-coquimbo": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -29.953,
+"lng": -71.34,
+"src": "hand"
 },
 "tongoy": {
 "lat": -30.25722,
@@ -1219,9 +1219,9 @@
 "label": "Puerto Williams"
 },
 "glacier-alley-beagle-channel": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -54.93,
+"lng": -69.4,
+"src": "hand-approx"
 },
 "laguna-amarga": {
 "lat": -50.97539,
@@ -1259,9 +1259,9 @@
 "label": "Hanga Roa"
 },
 "tapati-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -27.15,
+"lng": -109.43,
+"src": "hand"
 },
 "te-pito-kura": {
 "lat": -27.08513,

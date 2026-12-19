@@ -2503,7 +2503,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "fiesta-de-la-tirana.png"
+   "file": "fiesta-de-la-tirana.png",
+   "lat": -20.343,
+   "lng": -69.658,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Morro de Arica",
@@ -2948,7 +2952,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "mina-san-jose.png"
+   "file": "mina-san-jose.png",
+   "lat": -27.157,
+   "lng": -70.497,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Pisco Elqui",
@@ -3262,7 +3270,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "barrio-ingles-de-coquimbo.png"
+   "file": "barrio-ingles-de-coquimbo.png",
+   "lat": -29.953,
+   "lng": -71.34,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Fuerte de Coquimbo",
@@ -5642,7 +5654,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 303,
-   "file": "glacier-alley-beagle-channel.png"
+   "file": "glacier-alley-beagle-channel.png",
+   "lat": -54.93,
+   "lng": -69.4,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Laguna Amarga",
@@ -6064,7 +6080,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 326,
-   "file": "tapati-festival.png"
+   "file": "tapati-festival.png",
+   "lat": -27.15,
+   "lng": -109.43,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ahu Vinapu",

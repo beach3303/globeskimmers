@@ -1,0 +1,704 @@
+{
+"pettah-market": {
+"lat": 6.93625,
+"lng": 79.84996,
+"qid": null,
+"src": "photon",
+"label": "Pettah Market"
+},
+"seema-malaka": {
+"lat": 6.91681,
+"lng": 79.85461,
+"qid": null,
+"src": "photon",
+"label": "Gangarama Sima Malaka"
+},
+"colombo-fort": {
+"lat": 6.93352,
+"lng": 79.84377,
+"qid": null,
+"src": "photon",
+"label": "Old Dutch Hospital"
+},
+"beira-lake": {
+"lat": 6.92448,
+"lng": 79.84692,
+"qid": null,
+"src": "photon",
+"label": "Beira Lake"
+},
+"mount-lavinia-beach": {
+"lat": 6.8424,
+"lng": 79.86393,
+"qid": null,
+"src": "photon",
+"label": "Lavinia Beach Hostel"
+},
+"negombo-beach": {
+"lat": 7.24246,
+"lng": 79.8409,
+"qid": null,
+"src": "photon",
+"label": "Negombo Beach Park"
+},
+"negombo-lagoon": {
+"lat": 7.16851,
+"lng": 79.82659,
+"qid": null,
+"src": "photon",
+"label": "Jetwing Lagoon"
+},
+"kalutara-bodhiya": {
+"lat": 6.58698,
+"lng": 79.96008,
+"qid": null,
+"src": "photon",
+"label": "Kalutara Bodhiya"
+},
+"kalpitiya": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"yapahuwa-rock-fortress": {
+"lat": 7.81965,
+"lng": 80.31301,
+"qid": null,
+"src": "photon",
+"label": "Ettambura Rock"
+},
+"old-parliament-building": {
+"lat": 6.93096,
+"lng": 79.84292,
+"qid": null,
+"src": "photon",
+"label": "Old Parliament"
+},
+"muthurajawela-marsh": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dutch-canal-negombo": {
+"lat": 7.20866,
+"lng": 79.83118,
+"qid": null,
+"src": "photon",
+"label": "Negombo Dutch Fort"
+},
+"angurukaramulla-temple": {
+"lat": 7.20966,
+"lng": 79.85376,
+"qid": null,
+"src": "photon",
+"label": "Angurukaramulla Temple"
+},
+"bolgoda-lake": {
+"lat": 6.6871,
+"lng": 79.95196,
+"qid": null,
+"src": "photon",
+"label": "South Bolgoda Lake (Dikwella Lake)"
+},
+"richmond-castle-kalutara": {
+"lat": 6.60169,
+"lng": 79.97512,
+"qid": null,
+"src": "photon",
+"label": "Richmond Castle"
+},
+"brief-garden": {
+"lat": 6.45715,
+"lng": 80.03759,
+"qid": null,
+"src": "photon",
+"label": "Brief Garden"
+},
+"bar-reef-marine-sanctuary": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kurunegala-elephant-rock": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ridi-viharaya": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"parakrama-samudra": {
+"lat": 7.91455,
+"lng": 80.98249,
+"qid": null,
+"src": "photon",
+"label": "Parakrama Samudraya"
+},
+"isurumuniya-vihara": {
+"lat": 8.33433,
+"lng": 80.3904,
+"qid": null,
+"src": "photon",
+"label": "Isurumuniya Museum"
+},
+"mihintale": {
+"lat": 8.36184,
+"lng": 80.50733,
+"qid": null,
+"src": "photon",
+"label": "Mihintale Tank"
+},
+"ritigala": {
+"lat": 8.0845,
+"lng": 80.66918,
+"qid": null,
+"src": "photon",
+"label": "New Ritigala Restaurant"
+},
+"kaudulla-national-park": {
+"lat": 8.17581,
+"lng": 80.91455,
+"qid": null,
+"src": "photon",
+"label": "Kaudulla National Park"
+},
+"aluvihara-rock-temple": {
+"lat": 7.85663,
+"lng": 80.6485,
+"qid": null,
+"src": "photon",
+"label": "Dambulla Cave Temple"
+},
+"medirigiriya-vatadage": {
+"lat": 8.15615,
+"lng": 80.99618,
+"qid": null,
+"src": "photon",
+"label": "Medirigiriya Vatadage"
+},
+"mirisaveti-stupa": {
+"lat": 8.35385,
+"lng": 80.51583,
+"qid": null,
+"src": "photon",
+"label": "Giribhanda Stupa"
+},
+"kuttam-pokuna": {
+"lat": 8.37114,
+"lng": 80.40183,
+"qid": null,
+"src": "photon",
+"label": "Twin Pond"
+},
+"samadhi-buddha-statue": {
+"lat": 8.36988,
+"lng": 80.39816,
+"qid": null,
+"src": "photon",
+"label": "Samadhi Buddha Statue"
+},
+"hurulu-eco-park": {
+"lat": 8.05837,
+"lng": 80.77022,
+"qid": null,
+"src": "photon",
+"label": "Entrance Hurulu Eco Park"
+},
+"jathika-namal-uyana": {
+"lat": 7.90492,
+"lng": 80.58037,
+"qid": null,
+"src": "photon",
+"label": "Jathika Namal Uyana"
+},
+"nalanda-gedige": {
+"lat": 7.66974,
+"lng": 80.64593,
+"qid": null,
+"src": "photon",
+"label": "Nalanda Gedige"
+},
+"kandy-esala-perahera": {
+"lat": 7.29696,
+"lng": 80.63845,
+"qid": "Q3183439",
+"src": "wikidata",
+"label": "Kandy Esala Perahera"
+},
+"kandy-to-ella-train-ride": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kandy-lake": {
+"lat": 7.29022,
+"lng": 80.64323,
+"qid": null,
+"src": "photon",
+"label": "Kandy Lake"
+},
+"knuckles-mountain-range": {
+"lat": 7.35923,
+"lng": 80.84927,
+"qid": null,
+"src": "photon",
+"label": "Trekking sky camp - knuckles range"
+},
+"riverston": {
+"lat": 7.53039,
+"lng": 80.73306,
+"qid": null,
+"src": "photon",
+"label": "Riverston"
+},
+"seetha-amman-temple": {
+"lat": 6.93321,
+"lng": 80.81065,
+"qid": null,
+"src": "photon",
+"label": "Seetha Amman Kovil"
+},
+"st-clairs-falls": {
+"lat": 6.95137,
+"lng": 80.64815,
+"qid": null,
+"src": "photon",
+"label": "St. Clair Falls"
+},
+"devon-falls": {
+"lat": 6.9509,
+"lng": 80.63659,
+"qid": null,
+"src": "photon",
+"label": "Devon Holiday Bungalow"
+},
+"adisham-bungalow": {
+"lat": 6.77217,
+"lng": 80.93093,
+"qid": null,
+"src": "photon",
+"label": "Adisham Bungalow (St.Benedict's Monastery)"
+},
+"diyaluma-falls": {
+"lat": 6.74137,
+"lng": 81.03629,
+"qid": null,
+"src": "photon",
+"label": "Diyaluma waterfall stop (upper way)"
+},
+"bopath-ella-falls": {
+"lat": 6.80176,
+"lng": 80.36921,
+"qid": null,
+"src": "photon",
+"label": "Bopath Ella"
+},
+"lankatilaka-vihara-kandy": {
+"lat": 7.23391,
+"lng": 80.56504,
+"qid": null,
+"src": "photon",
+"label": "Lankatilaka Raja Maha Viharaya"
+},
+"nelligala-international-buddhist-centre": {
+"lat": 7.3023,
+"lng": 80.56013,
+"qid": null,
+"src": "photon",
+"label": "Nelligala International Buddhist Center"
+},
+"hunas-falls": {
+"lat": 7.4017,
+"lng": 80.68978,
+"qid": null,
+"src": "photon",
+"label": "Hunas Falls"
+},
+"bakers-falls": {
+"lat": 6.79256,
+"lng": 80.78962,
+"qid": null,
+"src": "photon",
+"label": "Gonagala Falls"
+},
+"moon-plains": {
+"lat": 6.94308,
+"lng": 80.82015,
+"qid": null,
+"src": "photon",
+"label": "Moon Plains"
+},
+"damro-labookellie-tea-centre": {
+"lat": 7.02413,
+"lng": 80.71942,
+"qid": null,
+"src": "photon",
+"label": "Damro Labookellie Tea Centre"
+},
+"castlereagh-reservoir": {
+"lat": 6.84626,
+"lng": 80.60174,
+"qid": null,
+"src": "photon",
+"label": "Castlereagh Reservoir viewpoint"
+},
+"laxapana-falls": {
+"lat": 6.89911,
+"lng": 80.5009,
+"qid": null,
+"src": "photon",
+"label": "Laxapana Falls"
+},
+"ravana-cave": {
+"lat": 6.85092,
+"lng": 81.0523,
+"qid": null,
+"src": "photon",
+"label": "Ravana's Cave"
+},
+"ella-gap": {
+"lat": 6.87265,
+"lng": 81.04976,
+"qid": null,
+"src": "photon",
+"label": "Oak Ray Ella Gap"
+},
+"belilena-cave": {
+"lat": 6.99385,
+"lng": 80.41706,
+"qid": null,
+"src": "photon",
+"label": "The Cave"
+},
+"unawatuna-beach": {
+"lat": 6.01027,
+"lng": 80.24949,
+"qid": null,
+"src": "photon",
+"label": "Unawatuna Beach Resort"
+},
+"mirissa-beach": {
+"lat": 5.94316,
+"lng": 80.4618,
+"qid": null,
+"src": "photon",
+"label": "Mirissa Beach"
+},
+"mirissa-whale-watching": {
+"lat": 5.94786,
+"lng": 80.45206,
+"qid": null,
+"src": "photon",
+"label": "Whale watching club"
+},
+"sinharaja-forest-reserve": {
+"lat": 6.40105,
+"lng": 80.50264,
+"qid": null,
+"src": "photon",
+"label": "Sinharaja Forest Reserve"
+},
+"galle-lighthouse": {
+"lat": 6.02455,
+"lng": 80.21937,
+"qid": null,
+"src": "photon",
+"label": "Galle Fort Lighthouse"
+},
+"koggala-lake": {
+"lat": 6.00237,
+"lng": 80.33194,
+"qid": null,
+"src": "photon",
+"label": "Koggala Lake"
+},
+"weligama-bay": {
+"lat": 5.97298,
+"lng": 80.43956,
+"qid": null,
+"src": "photon",
+"label": "Weligama Bay Marriott Resort & Spa"
+},
+"taprobane-island": {
+"lat": 5.96793,
+"lng": 80.42578,
+"qid": null,
+"src": "photon",
+"label": "Taprobane Island"
+},
+"coconut-tree-hill": {
+"lat": 5.93925,
+"lng": 80.46828,
+"qid": null,
+"src": "photon",
+"label": "Coconut Tree Hill"
+},
+"wewurukannala-vihara": {
+"lat": 5.97687,
+"lng": 80.69905,
+"qid": null,
+"src": "photon",
+"label": "Wewurukannala Raja Maha Viharaya"
+},
+"hummanaya-blowhole": {
+"lat": 5.97762,
+"lng": 80.73873,
+"qid": null,
+"src": "photon",
+"label": "Hummanaya Blow Hole"
+},
+"tangalle-beach": {
+"lat": 6.0353,
+"lng": 80.80336,
+"qid": null,
+"src": "photon",
+"label": "Rekawa Beach"
+},
+"rekawa-turtle-beach": {
+"lat": 6.0353,
+"lng": 80.80336,
+"qid": null,
+"src": "photon",
+"label": "Rekawa Beach"
+},
+"mulkirigala-rock-temple": {
+"lat": 6.12305,
+"lng": 80.73638,
+"qid": null,
+"src": "photon",
+"label": "Mulkirigala Rock Monastery"
+},
+"kataragama-temple": {
+"lat": 6.41846,
+"lng": 81.33365,
+"qid": null,
+"src": "photon",
+"label": "Ruhunu Maha Kataragama Devalaya"
+},
+"tissamaharama-raja-maha-vihara": {
+"lat": 6.27975,
+"lng": 81.29077,
+"qid": null,
+"src": "photon",
+"label": "Tissamaharama Raja Maha Viharaya"
+},
+"kirinda": {
+"lat": 6.05234,
+"lng": 80.62914,
+"qid": null,
+"src": "photon",
+"label": "Kirinda"
+},
+"elephant-transit-home": {
+"lat": 6.42688,
+"lng": 80.81711,
+"qid": null,
+"src": "photon",
+"label": "Elephant Transit Home"
+},
+"hikkaduwa-beach": {
+"lat": 6.13469,
+"lng": 80.09971,
+"qid": null,
+"src": "photon",
+"label": "Hikkaduwa Beach"
+},
+"ambalangoda-mask-museum": {
+"lat": 6.22953,
+"lng": 80.06079,
+"qid": null,
+"src": "photon",
+"label": "Tukkawadu Mask Museum"
+},
+"kosgoda-sea-turtle-conservation-project": {
+"lat": 6.32747,
+"lng": 80.03184,
+"qid": null,
+"src": "photon",
+"label": "Kosgoda Sea Turtle Conservation Project"
+},
+"bentota-beach": {
+"lat": 6.42469,
+"lng": 79.99714,
+"qid": null,
+"src": "photon",
+"label": "Bentota Beach by Cinnamon"
+},
+"lunuganga": {
+"lat": 6.40391,
+"lng": 80.02174,
+"qid": null,
+"src": "photon",
+"label": "Lunuganga Estate"
+},
+"dutch-reformed-church-galle": {
+"lat": 6.02816,
+"lng": 80.21713,
+"qid": null,
+"src": "photon",
+"label": "Dutch Reformed Church (1755)"
+},
+"martin-wickramasinghe-folk-museum": {
+"lat": 5.98898,
+"lng": 80.32749,
+"qid": null,
+"src": "photon",
+"label": "Martin Wickramasinghe Folk Museum Complex"
+},
+"kataluwa-purvarama-temple": {
+"lat": 7.07863,
+"lng": 79.96907,
+"qid": null,
+"src": "photon",
+"label": "Makilangamuwa Sri Purwarama Temple"
+},
+"parrot-rock": {
+"lat": 5.94162,
+"lng": 80.46225,
+"qid": null,
+"src": "photon",
+"label": "Parrot Rock"
+},
+"star-fort-matara": {
+"lat": 5.94829,
+"lng": 80.54866,
+"qid": null,
+"src": "photon",
+"label": "Star Fort Matara"
+},
+"paravi-duwa-temple": {
+"lat": 6.83666,
+"lng": 79.94404,
+"qid": null,
+"src": "photon",
+"label": "Duwa Temple"
+},
+"goyambokka-beach": {
+"lat": 6.00914,
+"lng": 80.78054,
+"qid": null,
+"src": "photon",
+"label": "Goyambokka"
+},
+"kalametiya-bird-sanctuary": {
+"lat": 6.08044,
+"lng": 80.934,
+"qid": null,
+"src": "photon",
+"label": "Kalametiya Lagoon Bird Sanctuary & Wetland Park"
+},
+"kiri-vehera-kataragama": {
+"lat": 6.42399,
+"lng": 81.33236,
+"qid": null,
+"src": "photon",
+"label": "Kataragama Kiri Vehera"
+},
+"tissa-wewa": {
+"lat": 6.29148,
+"lng": 81.28458,
+"qid": null,
+"src": "photon",
+"label": "Tissa Wewa"
+},
+"seenigama-devalaya": {
+"lat": 6.15646,
+"lng": 80.09239,
+"qid": null,
+"src": "photon",
+"label": "Seenigama Sri Devol Maha Devalaya"
+},
+"kanneliya-forest-reserve": {
+"lat": 6.23655,
+"lng": 80.37986,
+"qid": null,
+"src": "photon",
+"label": "Kanneliya-Dediyagala-Nakiyadeniya Forest Reserve"
+},
+"arugam-bay": {
+"lat": 6.85051,
+"lng": 81.83675,
+"qid": null,
+"src": "photon",
+"label": "Arugam Bay"
+},
+"batticaloa-lagoon": {
+"lat": 7.75535,
+"lng": 81.68465,
+"qid": null,
+"src": "photon",
+"label": "Batticaloa Lagoon Environmental Centre"
+},
+"pigeon-island-national-park": {
+"lat": 8.6935,
+"lng": 81.19477,
+"qid": null,
+"src": "photon",
+"label": "Pigeon Island National Park- Marine Park Ticket Office"
+},
+"jaffna-fort": {
+"lat": 9.66234,
+"lng": 80.00817,
+"qid": null,
+"src": "photon",
+"label": "Jaffna Fort"
+},
+"delft-island": {
+"lat": 9.5133,
+"lng": 79.69719,
+"qid": null,
+"src": "photon",
+"label": "Delft island"
+},
+"point-pedro": {
+"lat": 9.82807,
+"lng": 80.23549,
+"qid": null,
+"src": "photon",
+"label": "Point Pedro"
+},
+"casuarina-beach": {
+"lat": 9.7631,
+"lng": 79.88767,
+"qid": null,
+"src": "photon",
+"label": "Casuarina Beach"
+},
+"keerimalai-springs": {
+"lat": 9.8148,
+"lng": 80.01115,
+"qid": null,
+"src": "photon",
+"label": "Keerimalai Holy Springs"
+},
+"baobab-tree-mannar": {
+"lat": 8.98167,
+"lng": 79.92336,
+"qid": null,
+"src": "photon",
+"label": "Baobab Tree"
+},
+"muhudu-maha-viharaya": {
+"lat": 6.86791,
+"lng": 81.83908,
+"qid": null,
+"src": "photon",
+"label": "Muhudu Maha Viharaya"
+},
+"whiskey-point": {
+"lat": 6.89146,
+"lng": 81.84459,
+"qid": null,
+"src": "photon",
+"label": "Pottuvil Point Beach"
+},
+"gal-oya-national-park": {
+"lat": 6.92526,
+"lng": 81.70797,
+"qid": null,
+"src": "photon",
+"label": "Karanda Oya Campsite"
+}
+}

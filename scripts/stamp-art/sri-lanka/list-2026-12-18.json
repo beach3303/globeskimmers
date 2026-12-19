@@ -99,7 +99,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 5,
-   "file": "pettah-market.png"
+   "file": "pettah-market.png",
+   "lat": 6.93625,
+   "lng": 79.84996,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lotus Tower",
@@ -152,7 +156,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 8,
-   "file": "seema-malaka.png"
+   "file": "seema-malaka.png",
+   "lat": 6.91681,
+   "lng": 79.85461,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Viharamahadevi Park",
@@ -186,7 +194,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 10,
-   "file": "colombo-fort.png"
+   "file": "colombo-fort.png",
+   "lat": 6.93352,
+   "lng": 79.84377,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Beira Lake",
@@ -201,7 +213,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 11,
-   "file": "beira-lake.png"
+   "file": "beira-lake.png",
+   "lat": 6.92448,
+   "lng": 79.84692,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Church of St Anthony (St Anthony's Shrine, Kochchikade)",
@@ -250,7 +266,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 14,
-   "file": "mount-lavinia-beach.png"
+   "file": "mount-lavinia-beach.png",
+   "lat": 6.8424,
+   "lng": 79.86393,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kalani Raja Maha Viharaya (Kelaniya Raja Maha Vihara)",
@@ -302,7 +322,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "negombo-beach.png"
+   "file": "negombo-beach.png",
+   "lat": 7.24246,
+   "lng": 79.8409,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Negombo Lagoon",
@@ -317,7 +341,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 18,
-   "file": "negombo-lagoon.png"
+   "file": "negombo-lagoon.png",
+   "lat": 7.16851,
+   "lng": 79.82659,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Negombo Fish Market",
@@ -349,7 +377,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 20,
-   "file": "kalutara-bodhiya.png"
+   "file": "kalutara-bodhiya.png",
+   "lat": 6.58698,
+   "lng": 79.96008,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kalpitiya (kitesurfing and dolphin watching)",
@@ -414,7 +446,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "yapahuwa-rock-fortress.png"
+   "file": "yapahuwa-rock-fortress.png",
+   "lat": 7.81965,
+   "lng": 80.31301,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Old Parliament Building",
@@ -429,7 +465,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 25,
-   "file": "old-parliament-building.png"
+   "file": "old-parliament-building.png",
+   "lat": 6.93096,
+   "lng": 79.84292,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Colombo Lighthouse",
@@ -588,7 +628,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 34,
-   "file": "dutch-canal-negombo.png"
+   "file": "dutch-canal-negombo.png",
+   "lat": 7.20866,
+   "lng": 79.83118,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St. Mary's Church, Negombo",
@@ -620,7 +664,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 36,
-   "file": "angurukaramulla-temple.png"
+   "file": "angurukaramulla-temple.png",
+   "lat": 7.20966,
+   "lng": 79.85376,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bolgoda Lake",
@@ -635,7 +683,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "bolgoda-lake.png"
+   "file": "bolgoda-lake.png",
+   "lat": 6.6871,
+   "lng": 79.95196,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Richmond Castle, Kalutara",
@@ -650,7 +702,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 38,
-   "file": "richmond-castle-kalutara.png"
+   "file": "richmond-castle-kalutara.png",
+   "lat": 6.60169,
+   "lng": 79.97512,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Brief Garden",
@@ -665,7 +721,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "brief-garden.png"
+   "file": "brief-garden.png",
+   "lat": 6.45715,
+   "lng": 80.03759,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bar Reef Marine Sanctuary",
@@ -909,7 +969,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "parakrama-samudra.png"
+   "file": "parakrama-samudra.png",
+   "lat": 7.91455,
+   "lng": 80.98249,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lankatilaka Gedige",
@@ -996,7 +1060,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "isurumuniya-vihara.png"
+   "file": "isurumuniya-vihara.png",
+   "lat": 8.33433,
+   "lng": 80.3904,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mihintale",
@@ -1011,7 +1079,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 59,
-   "file": "mihintale.png"
+   "file": "mihintale.png",
+   "lat": 8.36184,
+   "lng": 80.50733,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ritigala",
@@ -1026,7 +1098,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "ritigala.png"
+   "file": "ritigala.png",
+   "lat": 8.0845,
+   "lng": 80.66918,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Avukana Buddha statue",
@@ -1059,7 +1135,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "kaudulla-national-park.png"
+   "file": "kaudulla-national-park.png",
+   "lat": 8.17581,
+   "lng": 80.91455,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aluvihara Rock Temple",
@@ -1074,7 +1154,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "aluvihara-rock-temple.png"
+   "file": "aluvihara-rock-temple.png",
+   "lat": 7.85663,
+   "lng": 80.6485,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rankoth Vehera",
@@ -1194,7 +1278,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "medirigiriya-vatadage.png"
+   "file": "medirigiriya-vatadage.png",
+   "lat": 8.15615,
+   "lng": 80.99618,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lovamahapaya (Brazen Palace)",
@@ -1227,7 +1315,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "mirisaveti-stupa.png"
+   "file": "mirisaveti-stupa.png",
+   "lat": 8.35385,
+   "lng": 80.51583,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kuttam Pokuna (Twin Ponds)",
@@ -1242,7 +1334,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 73,
-   "file": "kuttam-pokuna.png"
+   "file": "kuttam-pokuna.png",
+   "lat": 8.37114,
+   "lng": 80.40183,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Samadhi Buddha Statue",
@@ -1257,7 +1353,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "samadhi-buddha-statue.png"
+   "file": "samadhi-buddha-statue.png",
+   "lat": 8.36988,
+   "lng": 80.39816,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hurulu Eco Park",
@@ -1272,7 +1372,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "hurulu-eco-park.png"
+   "file": "hurulu-eco-park.png",
+   "lat": 8.05837,
+   "lng": 80.77022,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jathika Namal Uyana",
@@ -1287,7 +1391,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "jathika-namal-uyana.png"
+   "file": "jathika-namal-uyana.png",
+   "lat": 7.90492,
+   "lng": 80.58037,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nalanda Gedige",
@@ -1302,7 +1410,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "nalanda-gedige.png"
+   "file": "nalanda-gedige.png",
+   "lat": 7.66974,
+   "lng": 80.64593,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Temple of the Sacred Tooth Relic",
@@ -1354,7 +1466,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "kandy-esala-perahera.png"
+   "file": "kandy-esala-perahera.png",
+   "lat": 7.29696,
+   "lng": 80.63845,
+   "pin": "wikidata",
+   "qid": "Q3183439"
   },
   {
    "name": "Pinnawala Elephant Orphanage",
@@ -1492,7 +1608,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 88,
-   "file": "kandy-lake.png"
+   "file": "kandy-lake.png",
+   "lat": 7.29022,
+   "lng": 80.64323,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bahirawakanda Temple (Big Buddha of Kandy)",
@@ -1559,7 +1679,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "knuckles-mountain-range.png"
+   "file": "knuckles-mountain-range.png",
+   "lat": 7.35923,
+   "lng": 80.84927,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Riverston",
@@ -1574,7 +1698,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "riverston.png"
+   "file": "riverston.png",
+   "lat": 7.53039,
+   "lng": 80.73306,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Gregory",
@@ -1626,7 +1754,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "seetha-amman-temple.png"
+   "file": "seetha-amman-temple.png",
+   "lat": 6.93321,
+   "lng": 80.81065,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ramboda Falls",
@@ -1660,7 +1792,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "st-clairs-falls.png"
+   "file": "st-clairs-falls.png",
+   "lat": 6.95137,
+   "lng": 80.64815,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Devon Falls",
@@ -1675,7 +1811,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "devon-falls.png"
+   "file": "devon-falls.png",
+   "lat": 6.9509,
+   "lng": 80.63659,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ella Rock",
@@ -1761,7 +1901,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "adisham-bungalow.png"
+   "file": "adisham-bungalow.png",
+   "lat": 6.77217,
+   "lng": 80.93093,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Diyaluma Falls",
@@ -1776,7 +1920,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "diyaluma-falls.png"
+   "file": "diyaluma-falls.png",
+   "lat": 6.74137,
+   "lng": 81.03629,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bambarakanda Falls",
@@ -1861,7 +2009,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "bopath-ella-falls.png"
+   "file": "bopath-ella-falls.png",
+   "lat": 6.80176,
+   "lng": 80.36921,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Royal Palace of Kandy",
@@ -1985,7 +2137,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "lankatilaka-vihara-kandy.png"
+   "file": "lankatilaka-vihara-kandy.png",
+   "lat": 7.23391,
+   "lng": 80.56504,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Degaldoruwa Temple",
@@ -2017,7 +2173,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "nelligala-international-buddhist-centre.png"
+   "file": "nelligala-international-buddhist-centre.png",
+   "lat": 7.3023,
+   "lng": 80.56013,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hanthana Mountain Range",
@@ -2062,7 +2222,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "hunas-falls.png"
+   "file": "hunas-falls.png",
+   "lat": 7.4017,
+   "lng": 80.68978,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baker's Falls",
@@ -2077,7 +2241,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "bakers-falls.png"
+   "file": "bakers-falls.png",
+   "lat": 6.79256,
+   "lng": 80.78962,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Victoria Park",
@@ -2162,7 +2330,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "moon-plains.png"
+   "file": "moon-plains.png",
+   "lat": 6.94308,
+   "lng": 80.82015,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Blue Field Tea Factory",
@@ -2194,7 +2366,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "damro-labookellie-tea-centre.png"
+   "file": "damro-labookellie-tea-centre.png",
+   "lat": 7.02413,
+   "lng": 80.71942,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castlereagh Reservoir",
@@ -2209,7 +2385,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "castlereagh-reservoir.png"
+   "file": "castlereagh-reservoir.png",
+   "lat": 6.84626,
+   "lng": 80.60174,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Laxapana Falls",
@@ -2224,7 +2404,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "laxapana-falls.png"
+   "file": "laxapana-falls.png",
+   "lat": 6.89911,
+   "lng": 80.5009,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ravana Cave",
@@ -2239,7 +2423,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "ravana-cave.png"
+   "file": "ravana-cave.png",
+   "lat": 6.85092,
+   "lng": 81.0523,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ella Gap",
@@ -2254,7 +2442,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "ella-gap.png"
+   "file": "ella-gap.png",
+   "lat": 6.87265,
+   "lng": 81.04976,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dambatenne Tea Factory",
@@ -2355,7 +2547,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "belilena-cave.png"
+   "file": "belilena-cave.png",
+   "lat": 6.99385,
+   "lng": 80.41706,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Galle Fort",
@@ -2390,7 +2586,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "unawatuna-beach.png"
+   "file": "unawatuna-beach.png",
+   "lat": 6.01027,
+   "lng": 80.24949,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stilt Fishermen of Koggala",
@@ -2421,7 +2621,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "mirissa-beach.png"
+   "file": "mirissa-beach.png",
+   "lat": 5.94316,
+   "lng": 80.4618,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mirissa Whale Watching",
@@ -2436,7 +2640,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "mirissa-whale-watching.png"
+   "file": "mirissa-whale-watching.png",
+   "lat": 5.94786,
+   "lng": 80.45206,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Yala National Park",
@@ -2488,7 +2696,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "sinharaja-forest-reserve.png"
+   "file": "sinharaja-forest-reserve.png",
+   "lat": 6.40105,
+   "lng": 80.50264,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Galle Lighthouse",
@@ -2503,7 +2715,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "galle-lighthouse.png"
+   "file": "galle-lighthouse.png",
+   "lat": 6.02455,
+   "lng": 80.21937,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Japanese Peace Pagoda",
@@ -2554,7 +2770,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 152,
-   "file": "koggala-lake.png"
+   "file": "koggala-lake.png",
+   "lat": 6.00237,
+   "lng": 80.33194,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Weligama Bay",
@@ -2569,7 +2789,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "weligama-bay.png"
+   "file": "weligama-bay.png",
+   "lat": 5.97298,
+   "lng": 80.43956,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Taprobane Island",
@@ -2584,7 +2808,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "taprobane-island.png"
+   "file": "taprobane-island.png",
+   "lat": 5.96793,
+   "lng": 80.42578,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Coconut Tree Hill",
@@ -2599,7 +2827,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "coconut-tree-hill.png"
+   "file": "coconut-tree-hill.png",
+   "lat": 5.93925,
+   "lng": 80.46828,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dondra Lighthouse",
@@ -2632,7 +2864,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "wewurukannala-vihara.png"
+   "file": "wewurukannala-vihara.png",
+   "lat": 5.97687,
+   "lng": 80.69905,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hiriketiya Beach",
@@ -2662,7 +2898,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "hummanaya-blowhole.png"
+   "file": "hummanaya-blowhole.png",
+   "lat": 5.97762,
+   "lng": 80.73873,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tangalle Beach",
@@ -2677,7 +2917,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "tangalle-beach.png"
+   "file": "tangalle-beach.png",
+   "lat": 6.0353,
+   "lng": 80.80336,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rekawa Turtle Beach",
@@ -2692,7 +2936,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "rekawa-turtle-beach.png"
+   "file": "rekawa-turtle-beach.png",
+   "lat": 6.0353,
+   "lng": 80.80336,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mulkirigala Rock Temple",
@@ -2707,7 +2955,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "mulkirigala-rock-temple.png"
+   "file": "mulkirigala-rock-temple.png",
+   "lat": 6.12305,
+   "lng": 80.73638,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bundala National Park",
@@ -2741,7 +2993,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "kataragama-temple.png"
+   "file": "kataragama-temple.png",
+   "lat": 6.41846,
+   "lng": 81.33365,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tissamaharama Raja Maha Vihara",
@@ -2756,7 +3012,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "tissamaharama-raja-maha-vihara.png"
+   "file": "tissamaharama-raja-maha-vihara.png",
+   "lat": 6.27975,
+   "lng": 81.29077,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kirinda",
@@ -2771,7 +3031,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "kirinda.png"
+   "file": "kirinda.png",
+   "lat": 6.05234,
+   "lng": 80.62914,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Elephant Transit Home",
@@ -2786,7 +3050,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "elephant-transit-home.png"
+   "file": "elephant-transit-home.png",
+   "lat": 6.42688,
+   "lng": 80.81711,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hikkaduwa Beach",
@@ -2801,7 +3069,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "hikkaduwa-beach.png"
+   "file": "hikkaduwa-beach.png",
+   "lat": 6.13469,
+   "lng": 80.09971,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hikkaduwa National Park",
@@ -2835,7 +3107,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 170,
-   "file": "ambalangoda-mask-museum.png"
+   "file": "ambalangoda-mask-museum.png",
+   "lat": 6.22953,
+   "lng": 80.06079,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kosgoda Sea Turtle Conservation Project",
@@ -2850,7 +3126,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "kosgoda-sea-turtle-conservation-project.png"
+   "file": "kosgoda-sea-turtle-conservation-project.png",
+   "lat": 6.32747,
+   "lng": 80.03184,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Madu River Boat Safari (Madu Ganga)",
@@ -2882,7 +3162,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "bentota-beach.png"
+   "file": "bentota-beach.png",
+   "lat": 6.42469,
+   "lng": 79.99714,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lunuganga",
@@ -2897,7 +3181,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "lunuganga.png"
+   "file": "lunuganga.png",
+   "lat": 6.40391,
+   "lng": 80.02174,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dutch Reformed Church, Galle",
@@ -2912,7 +3200,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "dutch-reformed-church-galle.png"
+   "file": "dutch-reformed-church-galle.png",
+   "lat": 6.02816,
+   "lng": 80.21713,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Sea Museum",
@@ -3045,7 +3337,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "martin-wickramasinghe-folk-museum.png"
+   "file": "martin-wickramasinghe-folk-museum.png",
+   "lat": 5.98898,
+   "lng": 80.32749,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kataluwa Purvarama Temple",
@@ -3060,7 +3356,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 184,
-   "file": "kataluwa-purvarama-temple.png"
+   "file": "kataluwa-purvarama-temple.png",
+   "lat": 7.07863,
+   "lng": 79.96907,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parrot Rock",
@@ -3075,7 +3375,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "parrot-rock.png"
+   "file": "parrot-rock.png",
+   "lat": 5.94162,
+   "lng": 80.46225,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Polhena Beach",
@@ -3125,7 +3429,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "star-fort-matara.png"
+   "file": "star-fort-matara.png",
+   "lat": 5.94829,
+   "lng": 80.54866,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paravi Duwa Temple",
@@ -3140,7 +3448,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "paravi-duwa-temple.png"
+   "file": "paravi-duwa-temple.png",
+   "lat": 6.83666,
+   "lng": 79.94404,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Weherahena Temple",
@@ -3172,7 +3484,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "goyambokka-beach.png"
+   "file": "goyambokka-beach.png",
+   "lat": 6.00914,
+   "lng": 80.78054,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kalametiya Bird Sanctuary",
@@ -3187,7 +3503,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "kalametiya-bird-sanctuary.png"
+   "file": "kalametiya-bird-sanctuary.png",
+   "lat": 6.08044,
+   "lng": 80.934,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kiri Vehera, Kataragama",
@@ -3202,7 +3522,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "kiri-vehera-kataragama.png"
+   "file": "kiri-vehera-kataragama.png",
+   "lat": 6.42399,
+   "lng": 81.33236,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tissa Wewa",
@@ -3217,7 +3541,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "tissa-wewa.png"
+   "file": "tissa-wewa.png",
+   "lat": 6.29148,
+   "lng": 81.28458,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Big Buddha Statue (Tsunami Honganji Vihara)",
@@ -3249,7 +3577,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 196,
-   "file": "seenigama-devalaya.png"
+   "file": "seenigama-devalaya.png",
+   "lat": 6.15646,
+   "lng": 80.09239,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kanneliya Forest Reserve",
@@ -3264,7 +3596,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 197,
-   "file": "kanneliya-forest-reserve.png"
+   "file": "kanneliya-forest-reserve.png",
+   "lat": 6.23655,
+   "lng": 80.37986,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arugam Bay",
@@ -3279,7 +3615,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "arugam-bay.png"
+   "file": "arugam-bay.png",
+   "lat": 6.85051,
+   "lng": 81.83675,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koneswaram Temple",
@@ -3348,7 +3688,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "batticaloa-lagoon.png"
+   "file": "batticaloa-lagoon.png",
+   "lat": 7.75535,
+   "lng": 81.68465,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Batticaloa Fort",
@@ -3419,7 +3763,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "pigeon-island-national-park.png"
+   "file": "pigeon-island-national-park.png",
+   "lat": 8.6935,
+   "lng": 81.19477,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Uppuveli Beach",
@@ -3468,7 +3816,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "jaffna-fort.png"
+   "file": "jaffna-fort.png",
+   "lat": 9.66234,
+   "lng": 80.00817,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nallur Kandaswamy Temple",
@@ -3556,7 +3908,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "delft-island.png"
+   "file": "delft-island.png",
+   "lat": 9.5133,
+   "lng": 79.69719,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Point Pedro",
@@ -3571,7 +3927,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "point-pedro.png"
+   "file": "point-pedro.png",
+   "lat": 9.82807,
+   "lng": 80.23549,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Casuarina Beach",
@@ -3586,7 +3946,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 216,
-   "file": "casuarina-beach.png"
+   "file": "casuarina-beach.png",
+   "lat": 9.7631,
+   "lng": 79.88767,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Keerimalai Springs",
@@ -3601,7 +3965,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "keerimalai-springs.png"
+   "file": "keerimalai-springs.png",
+   "lat": 9.8148,
+   "lng": 80.01115,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mannar Fort",
@@ -3654,7 +4022,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "baobab-tree-mannar.png"
+   "file": "baobab-tree-mannar.png",
+   "lat": 8.98167,
+   "lng": 79.92336,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thiruketheeswaram Kovil",
@@ -3736,7 +4108,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "muhudu-maha-viharaya.png"
+   "file": "muhudu-maha-viharaya.png",
+   "lat": 6.86791,
+   "lng": 81.83908,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Whiskey Point",
@@ -3751,7 +4127,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "whiskey-point.png"
+   "file": "whiskey-point.png",
+   "lat": 6.89146,
+   "lng": 81.84459,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gal Oya National Park",
@@ -3766,7 +4146,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "gal-oya-national-park.png"
+   "file": "gal-oya-national-park.png",
+   "lat": 6.92526,
+   "lng": 81.70797,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kalkudah Beach",
