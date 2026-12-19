@@ -98,9 +98,9 @@
 "label": "Nyamara Kopjes"
 },
 "lobo-valley": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -1.99,
+"lng": 35.04,
+"src": "hand-approx"
 },
 "olmoti-crater": {
 "lat": -3.01154,
@@ -131,9 +131,9 @@
 "label": "Ngare Naironya"
 },
 "momella-lakes": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -3.22,
+"lng": 36.9,
+"src": "hand"
 },
 "ngurdoto-crater": {
 "lat": -3.28804,
@@ -381,9 +381,9 @@
 "label": "Chumbe Island"
 },
 "misali-island": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -5.24,
+"lng": 39.6,
+"src": "hand"
 },
 "ngezi-forest-reserve": {
 "lat": -4.94018,
@@ -860,5 +860,35 @@
 "qid": null,
 "src": "photon",
 "label": "Ugalla River National Park"
+},
+"nakupenda-sandbank": {
+"lat": -6.17,
+"lng": 39.17,
+"src": "hand-approx"
+},
+"mwaka-kogwa-festival": {
+"lat": -6.42,
+"lng": 39.54,
+"src": "hand"
+},
+"ras-mkumbuu-ruins": {
+"lat": -5.25,
+"lng": 39.67,
+"src": "hand"
+},
+"kidike-flying-fox-sanctuary": {
+"lat": -5.2,
+"lng": 39.74,
+"src": "hand"
+},
+"mnazi-bay-marine-park": {
+"lat": -10.33,
+"lng": 40.4,
+"src": "hand"
+},
+"maji-maji-memorial-museum": {
+"lat": -10.68,
+"lng": 35.65,
+"src": "hand"
 }
 }

@@ -459,7 +459,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "lobo-valley.png"
+   "file": "lobo-valley.png",
+   "lat": -1.99,
+   "lng": 35.04,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Olmoti Crater",
@@ -567,7 +571,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 30,
-   "file": "momella-lakes.png"
+   "file": "momella-lakes.png",
+   "lat": -3.22,
+   "lng": 36.9,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ngurdoto Crater",
@@ -1538,7 +1546,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "misali-island.png"
+   "file": "misali-island.png",
+   "lat": -5.24,
+   "lng": 39.6,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ngezi Forest Reserve",
@@ -1758,7 +1770,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 94,
-   "file": "nakupenda-sandbank.png"
+   "file": "nakupenda-sandbank.png",
+   "lat": -6.17,
+   "lng": 39.17,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Menai Bay",
@@ -1887,7 +1903,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "mwaka-kogwa-festival.png"
+   "file": "mwaka-kogwa-festival.png",
+   "lat": -6.42,
+   "lng": 39.54,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Matemwe Beach",
@@ -1995,7 +2015,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "ras-mkumbuu-ruins.png"
+   "file": "ras-mkumbuu-ruins.png",
+   "lat": -5.25,
+   "lng": 39.67,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kidike Flying Fox Sanctuary",
@@ -2010,7 +2034,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "kidike-flying-fox-sanctuary.png"
+   "file": "kidike-flying-fox-sanctuary.png",
+   "lat": -5.2,
+   "lng": 39.74,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mafia Island Marine Park",
@@ -2535,7 +2563,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "mnazi-bay-marine-park.png"
+   "file": "mnazi-bay-marine-park.png",
+   "lat": -10.33,
+   "lng": 40.4,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tongoni Ruins",
@@ -2983,7 +3015,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "maji-maji-memorial-museum.png"
+   "file": "maji-maji-memorial-museum.png",
+   "lat": -10.68,
+   "lng": 35.65,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mbamba Bay",
