@@ -1,0 +1,205 @@
+## Copenhagen
+Nyhavn | Copenhagen | Capital Region | W | landmark
+Tivoli Gardens | Copenhagen | Capital Region | W | theme_park
+The Little Mermaid | Copenhagen | Capital Region | W | monument
+Amalienborg Palace | Copenhagen | Capital Region | W | palace
+Rosenborg Castle | Copenhagen | Capital Region | W | castle
+Christiansborg Palace | Copenhagen | Capital Region | W | palace
+Strøget | Copenhagen | Capital Region | W | district
+Rundetaarn (The Round Tower) | Copenhagen | Capital Region | W | tower
+Freetown Christiania | Christianshavn, Copenhagen | Capital Region | W | district
+Vor Frelsers Kirke (Church of Our Saviour) | Christianshavn, Copenhagen | Capital Region | W | church
+Copenhagen Opera House | Holmen, Copenhagen | Capital Region | W | landmark
+Øresund Bridge | Kastrup, Copenhagen | Capital Region | W | bridge
+The Royal Library (The Black Diamond) | Copenhagen | Capital Region | N | landmark
+Ny Carlsberg Glyptoteket | Copenhagen | Capital Region | N | museum
+Nationalmuseet (National Museum of Denmark) | Copenhagen | Capital Region | N | museum
+The Danish Museum of Art & Design (Designmuseum Danmark) | Copenhagen | Capital Region | N | museum
+Statens Museum for Kunst (SMK) | Copenhagen | Capital Region | N | museum
+Thorvaldsens Museum | Copenhagen | Capital Region | N | museum
+Torvehallerne | Copenhagen | Capital Region | N | market
+Reffen Street Food | Refshaleøen, Copenhagen | Capital Region | N | market
+Nørrebro | Copenhagen | Capital Region | N | district
+Superkilen | Nørrebro, Copenhagen | Capital Region | N | park
+Assistens Cemetery | Nørrebro, Copenhagen | Capital Region | N | park
+Copenhagen Zoo | Frederiksberg | Capital Region | N | zoo
+Kastellet | Copenhagen | Capital Region | N | fortress
+Marmorkirken (Frederik's Church) | Copenhagen | Capital Region | N | church
+The University of Copenhagen Botanical Garden (Botanisk Have) | Copenhagen | Capital Region | N | garden
+CopenHill | Amager, Copenhagen | Capital Region | N | experience
+Havnebadet (Islands Brygge harbour bath) | Islands Brygge, Copenhagen | Capital Region | N | experience
+Dyrehaven (Jægersborg Dyrehave) | Klampenborg | Capital Region | N | park
+Dyrehavsbakken (Bakken) | Klampenborg | Capital Region | N | theme_park
+Frederiksberg Have (Frederiksberg Gardens) | Frederiksberg | Capital Region | N | garden
+Visit Carlsberg / Carlsberg Visitors Centre (Carlsberg Byen) | Frederiksberg | Capital Region | N | experience
+Christianshavn | Copenhagen | Capital Region | N | district
+Gefion Fountain | Copenhagen | Capital Region | N | monument
+Kongens Nytorv | Copenhagen | Capital Region | N | landmark
+City Hall Square (Rådhuspladsen) | Copenhagen | Capital Region | N | landmark
+Grundtvig's Church (Grundtvigs Kirke) | Bispebjerg, Copenhagen | Capital Region | N | church
+Den Blå Planet (National Aquarium Denmark) | Kastrup | Capital Region | N | aquarium
+Experimentarium | Hellerup | Capital Region | N | museum
+Frilandsmuseet (The Open Air Museum) | Kongens Lyngby | Capital Region | N | museum
+Arken Museum of Modern Art | Ishøj | Capital Region | N | museum
+Dragør Old Town | Dragør | Capital Region | N | village
+Kongens Have (The King's Garden) | Copenhagen | Capital Region | R | garden
+Davids Samling | Copenhagen | Capital Region | R | museum
+Det Kongelige Teater (The Royal Danish Theatre) | Copenhagen | Capital Region | R | landmark
+Kødbyen (the Meatpacking District) | Vesterbro, Copenhagen | Capital Region | R | district
+Amager Strand (Amager Strandpark) | Amager, Copenhagen | Capital Region | R | beach
+Bellevue Beach | Klampenborg | Capital Region | R | beach
+Ordrupgaard | Charlottenlund | Capital Region | R | museum
+## North Zealand
+Kronborg Castle | Helsingør | Capital Region | W | castle
+Louisiana Museum of Modern Art | Humlebæk | Capital Region | W | museum
+Frederiksborg Castle | Hillerød | Capital Region | W | castle
+Handels og Søfartsmuseet (M/S Maritime Museum of Denmark) | Helsingør | Capital Region | N | museum
+Fredensborg Palace | Fredensborg | Capital Region | N | palace
+Karen Blixen Museum (Rungstedlund) | Rungsted Kyst | Capital Region | N | museum
+Hornbæk Beach | Hornbæk | Capital Region | R | beach
+Gilleleje Harbour | Gilleleje | Capital Region | R | landmark
+Tisvildeleje | Tisvildeleje | Capital Region | R | beach
+Troldeskoven (Tisvilde Hegn) | Tisvildeleje | Capital Region | R | trail
+Esrum Monastery (Esrum Kloster) | Græsted | Capital Region | R | heritage
+Tegners Museum & Strandpark (Rudolph Tegner) | Dronningmølle | Capital Region | R | museum
+## Zealand, Møn and Lolland-Falster
+Møns Klint | Møn | Zealand | W | landmark
+Roskilde Cathedral | Roskilde | Zealand | N | church
+The Viking Ship Museum (Roskilde) | Roskilde | Zealand | N | museum
+Stevns Klint | Store Heddinge | Zealand | N | landmark
+Trelleborg Castle (Viking ring fortress) | Slagelse | Zealand | N | heritage
+Vordingborg Castle Ruins (Gåsetårnet, the Goose Tower) | Vordingborg | Zealand | N | tower
+Lejre Land of Legends (Sagnlandet Lejre) | Lejre | Zealand | N | heritage
+Camp Adventure Forest Tower (Skovtårnet) | Rønnede | Zealand | N | tower
+Knuthenborg Safaripark | Maribo | Zealand | N | zoo
+BonBon-Land | Holme-Olstrup | Zealand | N | theme_park
+Great Belt Fixed Link (Storebæltsbroen) | Korsør | Zealand | N | bridge
+Roskilde Festival | Roskilde | Zealand | N | festival
+GeoCenter Møns Klint | Møn | Zealand | R | museum
+Køge Old Town (Torvet) | Køge | Zealand | R | district
+Borgring (Viking ring fortress) | Køge | Zealand | R | heritage
+Højerup Old Church | Store Heddinge | Zealand | R | church
+Cold war museum Stevnsfort | Rødvig | Zealand | R | museum
+Sorø Klosterkirke (Sorø Abbey) | Sorø | Zealand | R | church
+Dragsholm Slot | Hørve | Zealand | R | castle
+Liselund Park | Møn | Zealand | R | garden
+Marielyst Beach | Falster | Zealand | R | beach
+Gedser Odde | Gedser | Zealand | R | viewpoint
+## Funen and the islands
+Hans Christian Andersen Museum (H.C. Andersens Hus) | Odense | Southern Denmark | W | museum
+Egeskov Castle | Kværndrup | Southern Denmark | N | castle
+Odense Old Town | Odense | Southern Denmark | N | district
+St. Canute's Cathedral (Odense Domkirke) | Odense | Southern Denmark | N | church
+Den Fynske Landsby (The Funen Village) | Odense | Southern Denmark | N | museum
+Nyborg Castle | Nyborg | Southern Denmark | N | castle
+Ærøskøbing | Ærø | Southern Denmark | N | village
+Ladby ship (Ladbyskibet Viking ship burial) | Kerteminde | Southern Denmark | N | heritage
+Svendborg | Svendborg | Southern Denmark | R | district
+Valdemars Slot | Tåsinge | Southern Denmark | R | castle
+Faaborg Museum | Faaborg | Southern Denmark | R | museum
+Svanninge bakker (the Funen Alps) | Faaborg | Southern Denmark | R | viewpoint
+Langelandsfortet (Cold War museum) | Bagenkop, Langeland | Southern Denmark | R | museum
+Odense Zoo | Odense | Southern Denmark | R | zoo
+Brandts Klædefabrik (Kunstmuseum Brandts) | Odense | Southern Denmark | R | museum
+Little Belt Bridge (Den Gamle Lillebæltsbro, bridge walking) | Middelfart | Southern Denmark | R | bridge
+Nonnebakken (Viking ring fortress) | Odense | Southern Denmark | R | heritage
+## South Jutland
+LEGOLAND Billund | Billund | Southern Denmark | W | theme_park
+LEGO House | Billund | Southern Denmark | N | experience
+Jelling Church (the Jelling Stones and royal mounds, UNESCO) | Jelling | Southern Denmark | N | heritage
+Ribe Cathedral | Ribe | Southern Denmark | N | church
+Ribe Old Town | Ribe | Southern Denmark | N | district
+Wadden Sea National Park | Ribe | Southern Denmark | N | national_park
+Sort Sol (black sun starling murmurations, Tøndermarsken) | Tønder | Southern Denmark | N | experience
+Lakolk Beach (Rømø) | Rømø | Southern Denmark | N | beach
+Island of Fanø (Fanø) | Fanø | Southern Denmark | N | island
+Man meets the sea (Men at Sea, Mennesket ved Havet) | Esbjerg | Southern Denmark | N | monument
+Koldinghus | Kolding | Southern Denmark | N | castle
+Trapholt | Kolding | Southern Denmark | N | museum
+Christiansfeld (Moravian town, UNESCO) | Christiansfeld | Southern Denmark | N | heritage
+Sønderborg Castle | Sønderborg | Southern Denmark | N | castle
+Dybbøl Mølle (Dybbøl Mill) | Sønderborg | Southern Denmark | N | monument
+Tirpitz Museum | Blåvand | Southern Denmark | N | museum
+Givskud Zoo (Zootopia) | Givskud | Southern Denmark | N | zoo
+Mandø | Mandø, Wadden Sea | Southern Denmark | R | island
+Sønderho (Fanø) | Fanø | Southern Denmark | R | village
+Blåvandshuk Lighthouse (Denmark's westernmost point) | Blåvand | Southern Denmark | R | landmark
+Fisheries and Maritime Museum | Esbjerg | Southern Denmark | R | museum
+Ribe VikingeCenter | Ribe | Southern Denmark | R | museum
+The Wadden Sea Centre (Vadehavscentret) | Vester Vedsted, Ribe | Southern Denmark | R | museum
+Schackenborg & Møgeltønder | Møgeltønder | Southern Denmark | R | village
+Gråsten Castle | Gråsten | Southern Denmark | R | palace
+Universe (Universe Science Park, Als) | Nordborg | Southern Denmark | R | theme_park
+Fredericia Ramparts (Fredericia Vold) | Fredericia | Southern Denmark | R | fortress
+Fjordenhus | Vejle | Southern Denmark | R | landmark
+## East and Central Jutland
+ARoS (ARoS Aarhus Art Museum – Your rainbow panorama) | Aarhus | Central Jutland | W | museum
+Den Gamle By | Aarhus | Central Jutland | N | museum
+Moesgaard Museum | Aarhus | Central Jutland | N | museum
+Aarhus Domkirke (Aarhus Cathedral) | Aarhus | Central Jutland | N | church
+The Infinite Bridge (Den Uendelige Bro) | Aarhus | Central Jutland | N | landmark
+Mols Bjerge (Mols Bjerge National Park) | Ebeltoft | Central Jutland | N | national_park
+Frigate Jylland (Fregatten Jylland) | Ebeltoft | Central Jutland | N | museum
+Himmelbjerget | Ry | Central Jutland | N | viewpoint
+Museum Silkeborg (the Tollund Man) | Silkeborg | Central Jutland | N | museum
+Viborg (Viborg Cathedral) | Viborg | Central Jutland | N | church
+Mønsted Kalkgruber (limestone mines) | Mønsted | Central Jutland | N | cave
+Randers Tropical Zoo (Randers Regnskov) | Randers | Central Jutland | N | zoo
+Djurs Sommerland | Nimtofte | Central Jutland | N | theme_park
+Marselisborg Palace | Aarhus | Central Jutland | R | palace
+Latin Quarter (Latinerkvarteret) | Aarhus | Central Jutland | R | district
+Ebeltoft Old Town | Ebeltoft | Central Jutland | R | district
+Kattegatcentret | Grenaa | Central Jutland | R | aquarium
+Hjejlen (the paddle steamer) | Silkeborg | Central Jutland | R | experience
+Museum Jorn | Silkeborg | Central Jutland | R | museum
+Ejer Bavnehøj | Skanderborg | Central Jutland | R | viewpoint
+Hjerl Hede | Vinderup | Central Jutland | R | museum
+Spøttrup Borg | Spøttrup | Central Jutland | R | castle
+Fur Island (the moler cliffs) | Fur | Central Jutland | R | island
+HEART Herning Museum of Contemporary Art | Herning | Central Jutland | R | museum
+Ringkøbing Fjord | Ringkøbing | Central Jutland | R | lake
+Hvide Sande | Hvide Sande | Central Jutland | R | village
+Bovbjerg Lighthouse | Lemvig | Central Jutland | R | landmark
+Fængslet (Horsens prison museum) | Horsens | Central Jutland | R | museum
+Nordby Bakker (Samsø) | Samsø | Central Jutland | R | viewpoint
+## North Jutland
+Grenen (the tip of Denmark) | Skagen | North Jutland | W | landmark
+Den Tilsandede Kirke (the Sand-Covered Church) | Skagen | North Jutland | N | church
+Råbjerg Mile | Skagen | North Jutland | N | landmark
+Skagens Museum | Skagen | North Jutland | N | museum
+Rubjerg Knude (Rubjerg Knude Lighthouse) | Lønstrup | North Jutland | N | landmark
+Løkken Beach | Løkken | North Jutland | N | beach
+Utzon Centre | Aalborg | North Jutland | N | museum
+Lindholm Høje | Aalborg | North Jutland | N | heritage
+Thy National Park | Nørre Vorupør | North Jutland | N | national_park
+Klitmøller (Cold Hawaii) | Klitmøller | North Jutland | N | beach
+Rebild Bakker | Rebild | North Jutland | N | park
+Fårup Sommerland | Blokhus | North Jutland | N | theme_park
+Nordsøen Oceanarium | Hirtshals | North Jutland | N | aquarium
+Fyrkat | Hobro | North Jutland | N | heritage
+Skagen Lighthouse (Skagen Grey Lighthouse) | Skagen | North Jutland | R | landmark
+Lønstrup | Lønstrup | North Jutland | R | village
+Aalborghus Castle | Aalborg | North Jutland | R | castle
+Budolfi Church (Aalborg Cathedral) | Aalborg | North Jutland | R | church
+KUNSTEN Museum of Modern Art Aalborg | Aalborg | North Jutland | R | museum
+Rold Skov | Skørping | North Jutland | R | park
+Lille Vildmose | Storvorde | North Jutland | R | park
+Aggersborg | Løgstør | North Jutland | R | heritage
+Museumscenter Hanstholm | Hanstholm | North Jutland | R | museum
+Hanklit | Mors | North Jutland | R | landmark
+Læsø | Læsø | North Jutland | R | island
+## Bornholm
+Hammershus | Allinge | Capital Region | N | fortress
+Gudhjem | Gudhjem | Capital Region | N | village
+Svaneke | Svaneke | Capital Region | N | village
+Østerlars Round Church (Østerlars Rundkirke) | Østerlars | Capital Region | N | church
+Dueodde Beach | Dueodde | Capital Region | N | beach
+Christiansø (Ertholmene) | Christiansø | Capital Region | N | island
+Helligdomsklipperne | Rø | Capital Region | N | landmark
+Rønne Old Town | Rønne | Capital Region | R | district
+Bornholms Kustmuseum (Bornholm Art Museum) | Rø | Capital Region | R | museum
+Nylars Round Church (Nylars Rundkirke) | Nylars | Capital Region | R | church
+Ekkodalen (Echo Valley, Almindingen) | Almindingen | Capital Region | R | gorge
+Opalsøen (Hammerknuden) | Allinge | Capital Region | R | lake
+Døndalen waterfall | Rø | Capital Region | R | waterfall
+Allinge-Sandvig | Allinge | Capital Region | R | village
