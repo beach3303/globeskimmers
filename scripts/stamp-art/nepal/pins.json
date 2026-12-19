@@ -35,9 +35,9 @@
 "label": "Natural History Museum"
 },
 "golden-temple": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 27.676,
+"lng": 85.324,
+"src": "hand"
 },
 "nyatapola-temple": {
 "lat": 27.67141,
@@ -61,9 +61,9 @@
 "label": "Freak Street Kaffe"
 },
 "seto-machhendranath-temple": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 27.706,
+"lng": 85.31,
+"src": "hand"
 },
 "rani-pokhari": {
 "lat": 27.70781,
@@ -87,9 +87,9 @@
 "label": "Amideva Buddha Park"
 },
 "asura-cave": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 27.605,
+"lng": 85.268,
+"src": "hand"
 },
 "bajrayogini-temple": {
 "lat": 27.7438,
@@ -113,9 +113,9 @@
 "label": "Bungamati"
 },
 "godavari-botanical-garden": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 27.593,
+"lng": 85.383,
+"src": "hand"
 },
 "phulchoki-hill": {
 "lat": 27.57127,
@@ -125,9 +125,9 @@
 "label": "Godavari Phulchoki Marg"
 },
 "dattatreya-square": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 27.673,
+"lng": 85.435,
+"src": "hand"
 },
 "pottery-square": {
 "lat": 27.6699,
@@ -263,9 +263,9 @@
 "label": "Kali Gandaki Guesthouse"
 },
 "chhoser-sky-caves": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 29.26,
+"lng": 83.97,
+"src": "hand-approx"
 },
 "bat-cave": {
 "lat": 27.98881,
@@ -338,9 +338,9 @@
 "label": "Gangapurna"
 },
 "braga-monastery": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 28.648,
+"lng": 84.047,
+"src": "hand"
 },
 "dhumba-lake": {
 "lat": 28.76397,
@@ -378,14 +378,14 @@
 "label": "Dhakmar Redhill Guest House"
 },
 "tsarang-monastery": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 29.12,
+"lng": 83.9,
+"src": "hand-approx"
 },
 "kushma-bungee-and-glass-bridge": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 28.215,
+"lng": 83.69,
+"src": "hand"
 },
 "baglung-kalika-temple": {
 "lat": 28.25433,
@@ -430,11 +430,10 @@
 "label": "Kala Patthar"
 },
 "tengboche-monastery": {
-"lat": 27.83615,
-"lng": 86.76378,
-"qid": null,
-"src": "photon",
-"label": "Tengboche Monastery"
+"lat": 27.836,
+"lng": 86.764,
+"qid": "Q7699760",
+"src": "hand"
 },
 "gokyo-lakes": {
 "lat": 27.96154,
@@ -661,9 +660,9 @@
 "label": "Shanti Stupa (World Peace Pagoda)"
 },
 "bis-hazari-tal": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 27.61,
+"lng": 84.44,
+"src": "hand"
 },
 "maula-kalika-temple": {
 "lat": 27.72755,
@@ -694,9 +693,9 @@
 "label": "The Great Drigung Kugyud Lotus Stupa (Germany)"
 },
 "zhong-hua-chinese-monastery": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 27.487,
+"lng": 83.274,
+"src": "hand"
 },
 "myanmar-golden-temple": {
 "lat": 27.47614,
@@ -888,9 +887,9 @@
 "label": "Gonhgye Gompa"
 },
 "shey-gompa": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 29.33,
+"lng": 82.95,
+"src": "hand-approx"
 },
 "dho-tarap": {
 "lat": 29.12847,

@@ -449,7 +449,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "golden-temple.png"
+   "file": "golden-temple.png",
+   "lat": 27.676,
+   "lng": 85.324,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Nyatapola Temple",
@@ -575,7 +579,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 31,
-   "file": "seto-machhendranath-temple.png"
+   "file": "seto-machhendranath-temple.png",
+   "lat": 27.706,
+   "lng": 85.31,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Rani Pokhari",
@@ -738,7 +746,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 40,
-   "file": "asura-cave.png"
+   "file": "asura-cave.png",
+   "lat": 27.605,
+   "lng": 85.268,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bajrayogini Temple",
@@ -864,7 +876,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "godavari-botanical-garden.png"
+   "file": "godavari-botanical-garden.png",
+   "lat": 27.593,
+   "lng": 85.383,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Phulchoki Hill",
@@ -898,7 +914,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 49,
-   "file": "dattatreya-square.png"
+   "file": "dattatreya-square.png",
+   "lat": 27.673,
+   "lng": 85.435,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Pottery Square",
@@ -1424,7 +1444,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "chhoser-sky-caves.png"
+   "file": "chhoser-sky-caves.png",
+   "lat": 29.26,
+   "lng": 83.97,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Mahendra Cave",
@@ -1682,7 +1706,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "braga-monastery.png"
+   "file": "braga-monastery.png",
+   "lat": 28.648,
+   "lng": 84.047,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dhumba Lake",
@@ -1792,7 +1820,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "tsarang-monastery.png"
+   "file": "tsarang-monastery.png",
+   "lat": 29.12,
+   "lng": 83.9,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Kushma Bungee and Glass Bridge",
@@ -1807,7 +1839,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "kushma-bungee-and-glass-bridge.png"
+   "file": "kushma-bungee-and-glass-bridge.png",
+   "lat": 28.215,
+   "lng": 83.69,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Baglung Kalika Temple",
@@ -1966,15 +2002,16 @@
    "category": "temple",
    "slug": "tengboche-monastery",
    "source": "curated",
-   "row": null,
-   "status": "Not in the database",
+   "row": "wikidata:Q7699760",
+   "status": "In the database",
    "drawn": null,
    "n": 107,
    "file": "tengboche-monastery.png",
-   "lat": 27.83615,
-   "lng": 86.76378,
-   "pin": "photon",
-   "qid": null
+   "qid": "Q7699760",
+   "lat": 27.836,
+   "lng": 86.764,
+   "pin": "hand",
+   "twin": true
   },
   {
    "name": "Gokyo Lakes",
@@ -2746,7 +2783,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "bis-hazari-tal.png"
+   "file": "bis-hazari-tal.png",
+   "lat": 27.61,
+   "lng": 84.44,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Maula Kalika Temple",
@@ -2837,7 +2878,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "zhong-hua-chinese-monastery.png"
+   "file": "zhong-hua-chinese-monastery.png",
+   "lat": 27.487,
+   "lng": 83.274,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Myanmar Golden Temple",
@@ -3492,7 +3537,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "shey-gompa.png"
+   "file": "shey-gompa.png",
+   "lat": 29.33,
+   "lng": 82.95,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Dho Tarap",
