@@ -191,6 +191,18 @@
   "to_insert": 304,
   "pinned": 304
  },
+ "FI": {
+  "country": "Finland",
+  "folder": "finland",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 255,
+  "to_draw": 253,
+  "stampable_today": 115,
+  "to_promote": 82,
+  "to_insert": 56,
+  "pinned": 44
+ },
  "FR": {
   "country": "France",
   "folder": "france",

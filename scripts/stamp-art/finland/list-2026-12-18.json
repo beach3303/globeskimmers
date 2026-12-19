@@ -135,7 +135,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 7,
-   "file": "vanha-kauppahalli.png"
+   "file": "vanha-kauppahalli.png",
+   "lat": 60.16616,
+   "lng": 24.95279,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sibelius Monument",
@@ -168,7 +172,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "kamppi-chapel-of-silence.png"
+   "file": "kamppi-chapel-of-silence.png",
+   "lat": 60.16969,
+   "lng": 24.93722,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ateneum Art Museum",
@@ -236,7 +244,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 13,
-   "file": "design-museum-helsinki.png"
+   "file": "design-museum-helsinki.png",
+   "lat": 60.16313,
+   "lng": 24.94661,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Löyly (Hernesaari sauna)",
@@ -251,7 +263,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 14,
-   "file": "loyly.png"
+   "file": "loyly.png",
+   "lat": 60.15218,
+   "lng": 24.93044,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Allas Sea Pool",
@@ -463,7 +479,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 26,
-   "file": "kaivopuisto-park.png"
+   "file": "kaivopuisto-park.png",
+   "lat": 60.15717,
+   "lng": 24.95731,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Katajanokka (Art Nouveau quarter)",
@@ -601,7 +621,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 34,
-   "file": "old-porvoo.png"
+   "file": "old-porvoo.png",
+   "lat": 60.39718,
+   "lng": 25.65785,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Porvoo River",
@@ -706,7 +730,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 40,
-   "file": "vallisaari-island.png"
+   "file": "vallisaari-island.png",
+   "lat": 60.14481,
+   "lng": 24.98778,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Urho Kekkonen Museum Tamminiemi",
@@ -757,7 +785,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 43,
-   "file": "hakaniemi-market-hall.png"
+   "file": "hakaniemi-market-hall.png",
+   "lat": 60.18007,
+   "lng": 24.95121,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Töölönlahti",
@@ -808,7 +840,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 46,
-   "file": "finnish-nature-centre-haltia.png"
+   "file": "finnish-nature-centre-haltia.png",
+   "lat": 60.29371,
+   "lng": 24.55704,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sipoonkorpi National Park",
@@ -893,7 +929,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "ekenas-old-town.png"
+   "file": "ekenas-old-town.png",
+   "lat": 59.97332,
+   "lng": 23.43295,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ekenäs Archipelago National Park",
@@ -1190,7 +1230,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "naantali-old-town.png"
+   "file": "naantali-old-town.png",
+   "lat": 60.46549,
+   "lng": 22.02003,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Louhisaari manor",
@@ -1259,7 +1303,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "archipelago-trail.png"
+   "file": "archipelago-trail.png",
+   "lat": 60.43575,
+   "lng": 22.23166,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sammallahdenmäki",
@@ -1310,7 +1358,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "pori-jazz-festival.png"
+   "file": "pori-jazz-festival.png",
+   "lat": 61.49299,
+   "lng": 21.79144,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Villa Mairea",
@@ -1361,7 +1413,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 78,
-   "file": "turku-market-hall.png"
+   "file": "turku-market-hall.png",
+   "lat": 60.44975,
+   "lng": 22.26606,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Old Great Square",
@@ -1519,7 +1575,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "uusikaupunki-old-town.png"
+   "file": "uusikaupunki-old-town.png",
+   "lat": 60.95109,
+   "lng": 21.37366,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bonk Museum",
@@ -1552,7 +1612,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "bothnian-sea-national-park.png"
+   "file": "bothnian-sea-national-park.png",
+   "lat": 60.979,
+   "lng": 21.0986,
+   "pin": "wikidata",
+   "qid": "Q4948647"
   },
   {
    "name": "Kylmäpihlaja",
@@ -1635,7 +1699,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 94,
-   "file": "aland-maritime-museum.png"
+   "file": "aland-maritime-museum.png",
+   "lat": 60.09725,
+   "lng": 19.92653,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kastelholm Castle",
@@ -1739,7 +1807,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "getabergen.png"
+   "file": "getabergen.png",
+   "lat": 60.38555,
+   "lng": 19.85171,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The Church and Franciscan Monastery Ruins",
@@ -1931,7 +2003,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "tammerkoski-rapids.png"
+   "file": "tammerkoski-rapids.png",
+   "lat": 61.50296,
+   "lng": 23.7584,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Serlachius Museums (Gösta and Gustaf)",
@@ -2050,7 +2126,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "tampereen-kauppahalli.png"
+   "file": "tampereen-kauppahalli.png",
+   "lat": 61.49693,
+   "lng": 23.75879,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pispala",
@@ -2065,7 +2145,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "pispala.png"
+   "file": "pispala.png",
+   "lat": 61.50343,
+   "lng": 23.71038,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kaleva Church",
@@ -2152,7 +2236,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "visavuori.png"
+   "file": "visavuori.png",
+   "lat": 61.17507,
+   "lng": 24.02156,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The birthplace of Jean Sibelius",
@@ -2274,7 +2362,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "vaaksy-canal.png"
+   "file": "vaaksy-canal.png",
+   "lat": 61.17539,
+   "lng": 25.53461,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pulkkilanharju ridge",
@@ -2289,7 +2381,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "pulkkilanharju-ridge.png"
+   "file": "pulkkilanharju-ridge.png",
+   "lat": 61.27935,
+   "lng": 25.52798,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Olavinlinna",
@@ -2322,7 +2418,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "alvar-aalto-museum-jyvaskyla.png"
+   "file": "alvar-aalto-museum-jyvaskyla.png",
+   "lat": 62.23351,
+   "lng": 25.73097,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Petäjävesi Old Church",
@@ -2355,7 +2455,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "savonlinna-opera-festival.png"
+   "file": "savonlinna-opera-festival.png",
+   "lat": 61.86431,
+   "lng": 28.89807,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Punkaharju esker ridge and Punkaharju Nature Reserve",
@@ -2709,7 +2813,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "lappeenranta-fortress.png"
+   "file": "lappeenranta-fortress.png",
+   "lat": 61.064,
+   "lng": 28.18488,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lappeenranta Sandcastle",
@@ -2899,7 +3007,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "saimaa-canal.png"
+   "file": "saimaa-canal.png",
+   "lat": 61.0673,
+   "lng": 28.31026,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Church of the Three Crosses",
@@ -3021,7 +3133,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "kvarken-archipelago.png"
+   "file": "kvarken-archipelago.png",
+   "lat": 63.33594,
+   "lng": 20.79199,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Replot bridge",
@@ -3123,7 +3239,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "hailuoto-island.png"
+   "file": "hailuoto-island.png",
+   "lat": 65.00881,
+   "lng": 24.71443,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kalajoki Beach",
@@ -3174,7 +3294,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "hossa-national-park.png"
+   "file": "hossa-national-park.png",
+   "lat": 65.46429,
+   "lng": 29.49901,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Svedjehamn and Saltkaret tower",
@@ -3341,7 +3465,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "oulu-market-hall.png"
+   "file": "oulu-market-hall.png",
+   "lat": 65.01307,
+   "lng": 25.46436,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rotuaari",
@@ -3460,7 +3588,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "kierikki-stone-age-centre.png"
+   "file": "kierikki-stone-age-centre.png",
+   "lat": 62.66573,
+   "lng": 25.33984,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vuokatti",
@@ -3685,7 +3817,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "levi.png"
+   "file": "levi.png",
+   "lat": 67.78441,
+   "lng": 24.85573,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ylläs (Yllästunturi)",
@@ -3700,7 +3836,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "yllas.png"
+   "file": "yllas.png",
+   "lat": 67.56471,
+   "lng": 24.22463,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pallas-Yllästunturi National Park",
@@ -3787,7 +3927,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 219,
-   "file": "saariselka-fell-resort.png"
+   "file": "saariselka-fell-resort.png",
+   "lat": 68.18782,
+   "lng": 23.86734,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Siida",
@@ -3820,7 +3964,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 221,
-   "file": "lake-inari.png"
+   "file": "lake-inari.png",
+   "lat": 69.04045,
+   "lng": 27.7438,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ukonsaari",
@@ -3904,7 +4052,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "kilpisjarvi.png"
+   "file": "kilpisjarvi.png",
+   "lat": 69.01655,
+   "lng": 20.87321,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Korvatunturi fell",
@@ -3937,7 +4089,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "salla-national-park.png"
+   "file": "salla-national-park.png",
+   "lat": 66.79037,
+   "lng": 28.84366,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Riisitunturi National Park",
@@ -3970,7 +4126,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "korouoma-canyon.png"
+   "file": "korouoma-canyon.png",
+   "lat": 66.16951,
+   "lng": 27.4881,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oulanka National Park",
@@ -4003,7 +4163,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 232,
-   "file": "karhunkierros-trail.png"
+   "file": "karhunkierros-trail.png",
+   "lat": 66.28633,
+   "lng": 29.54201,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rukatunturi",
@@ -4242,7 +4406,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 246,
-   "file": "nuorgam.png"
+   "file": "nuorgam.png",
+   "lat": 70.08845,
+   "lng": 27.96064,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Halti fell",
@@ -4257,7 +4425,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 247,
-   "file": "halti-fell.png"
+   "file": "halti-fell.png",
+   "lat": 69.27149,
+   "lng": 21.24609,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pitsusköngäs",
@@ -4324,7 +4496,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 251,
-   "file": "midnight-sun-film-festival.png"
+   "file": "midnight-sun-film-festival.png",
+   "lat": 67.41667,
+   "lng": 26.58333,
+   "pin": "wikidata",
+   "qid": "Q1436164"
   },
   {
    "name": "Pentik Mäki Culture Centre",

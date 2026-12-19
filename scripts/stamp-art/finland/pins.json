@@ -1,0 +1,370 @@
+{
+"vanha-kauppahalli": {
+"lat": 60.16616,
+"lng": 24.95279,
+"qid": null,
+"src": "photon",
+"label": "Old Market Hall"
+},
+"kamppi-chapel-of-silence": {
+"lat": 60.16969,
+"lng": 24.93722,
+"qid": null,
+"src": "photon",
+"label": "Footprints of Silence"
+},
+"design-museum-helsinki": {
+"lat": 60.16313,
+"lng": 24.94661,
+"qid": null,
+"src": "photon",
+"label": "Architecture & Design Museum"
+},
+"loyly": {
+"lat": 60.15218,
+"lng": 24.93044,
+"qid": null,
+"src": "photon",
+"label": "Löyly"
+},
+"kaivopuisto-park": {
+"lat": 60.15717,
+"lng": 24.95731,
+"qid": null,
+"src": "photon",
+"label": "Kaivopuisto"
+},
+"katajanokka": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"old-porvoo": {
+"lat": 60.39718,
+"lng": 25.65785,
+"qid": null,
+"src": "photon",
+"label": "Porvoo Cathedral"
+},
+"vallisaari-island": {
+"lat": 60.14481,
+"lng": 24.98778,
+"qid": null,
+"src": "photon",
+"label": "NOferry to Vallisaari island from here"
+},
+"hakaniemi-market-hall": {
+"lat": 60.18007,
+"lng": 24.95121,
+"qid": null,
+"src": "photon",
+"label": "Hakaniemi Market Hall"
+},
+"finnish-nature-centre-haltia": {
+"lat": 60.29371,
+"lng": 24.55704,
+"qid": null,
+"src": "photon",
+"label": "The Finnish nature centre Haltia"
+},
+"ekenas-old-town": {
+"lat": 59.97332,
+"lng": 23.43295,
+"qid": null,
+"src": "photon",
+"label": "Old Town"
+},
+"aura-river-banks-and-the-fori-ferry": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"naantali-old-town": {
+"lat": 60.46549,
+"lng": 22.02003,
+"qid": null,
+"src": "photon",
+"label": "View of the old town of Naantali"
+},
+"archipelago-trail": {
+"lat": 60.43575,
+"lng": 22.23166,
+"qid": null,
+"src": "photon",
+"label": "The Archipelago Trail"
+},
+"pori-jazz-festival": {
+"lat": 61.49299,
+"lng": 21.79144,
+"qid": null,
+"src": "photon",
+"label": "Cafe Pori Jazz"
+},
+"turku-market-hall": {
+"lat": 60.44975,
+"lng": 22.26606,
+"qid": null,
+"src": "photon",
+"label": "Market hall"
+},
+"uusikaupunki-old-town": {
+"lat": 60.95109,
+"lng": 21.37366,
+"qid": null,
+"src": "photon",
+"label": "Old shipyard"
+},
+"bothnian-sea-national-park": {
+"lat": 60.979,
+"lng": 21.0986,
+"qid": "Q4948647",
+"src": "wikidata",
+"label": "Bothnian Sea National Park"
+},
+"kirjurinluoto-park": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"aland-maritime-museum": {
+"lat": 60.09725,
+"lng": 19.92653,
+"qid": null,
+"src": "photon",
+"label": "Åland Maritime Museum"
+},
+"getabergen": {
+"lat": 60.38555,
+"lng": 19.85171,
+"qid": null,
+"src": "photon",
+"label": "Getabergen"
+},
+"tammerkoski-rapids": {
+"lat": 61.50296,
+"lng": 23.7584,
+"qid": null,
+"src": "photon",
+"label": "Tammerkoski"
+},
+"serlachius-museums": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tampereen-kauppahalli": {
+"lat": 61.49693,
+"lng": 23.75879,
+"qid": null,
+"src": "photon",
+"label": "Tampere Market Hall"
+},
+"pispala": {
+"lat": 61.50343,
+"lng": 23.71038,
+"qid": null,
+"src": "photon",
+"label": "Pispala"
+},
+"visavuori": {
+"lat": 61.17507,
+"lng": 24.02156,
+"qid": null,
+"src": "photon",
+"label": "Visavuori"
+},
+"vaaksy-canal": {
+"lat": 61.17539,
+"lng": 25.53461,
+"qid": null,
+"src": "photon",
+"label": "Vääksy canal"
+},
+"pulkkilanharju-ridge": {
+"lat": 61.27935,
+"lng": 25.52798,
+"qid": null,
+"src": "photon",
+"label": "Pulkkilanharju"
+},
+"alvar-aalto-museum-jyvaskyla": {
+"lat": 62.23351,
+"lng": 25.73097,
+"qid": null,
+"src": "photon",
+"label": "Alvar Aalto Museum"
+},
+"savonlinna-opera-festival": {
+"lat": 61.86431,
+"lng": 28.89807,
+"qid": null,
+"src": "photon",
+"label": "Savonlinna Opera Festival"
+},
+"lappeenranta-fortress": {
+"lat": 61.064,
+"lng": 28.18488,
+"qid": null,
+"src": "photon",
+"label": "Lappeenranta Photo-Frame"
+},
+"parppeinvaara-bards-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"saimaa-canal": {
+"lat": 61.0673,
+"lng": 28.31026,
+"qid": null,
+"src": "photon",
+"label": "Saimaa canal information  board"
+},
+"kvarken-archipelago": {
+"lat": 63.33594,
+"lng": 20.79199,
+"qid": null,
+"src": "photon",
+"label": "Kvarken Archipelago"
+},
+"toripolliisi-statue": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hailuoto-island": {
+"lat": 65.00881,
+"lng": 24.71443,
+"qid": null,
+"src": "photon",
+"label": "Hailuoto Church"
+},
+"hossa-national-park": {
+"lat": 65.46429,
+"lng": 29.49901,
+"qid": null,
+"src": "photon",
+"label": "Hossa National Park"
+},
+"svedjehamn-and-saltkaret-tower": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kristinestad-old-wooden-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"neristan-old-wooden-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"oulu-market-hall": {
+"lat": 65.01307,
+"lng": 25.46436,
+"qid": null,
+"src": "photon",
+"label": "Market Hall"
+},
+"kierikki-stone-age-centre": {
+"lat": 62.66573,
+"lng": 25.33984,
+"qid": null,
+"src": "photon",
+"label": "Stone age village"
+},
+"kakslauttanen-arctic-resort": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"levi": {
+"lat": 67.78441,
+"lng": 24.85573,
+"qid": null,
+"src": "photon",
+"label": "Levi Ski Resort"
+},
+"yllas": {
+"lat": 67.56471,
+"lng": 24.22463,
+"qid": null,
+"src": "photon",
+"label": "Yllästunturi"
+},
+"saariselka-fell-resort": {
+"lat": 68.18782,
+"lng": 23.86734,
+"qid": null,
+"src": "photon",
+"label": "Saariselkä"
+},
+"lake-inari": {
+"lat": 69.04045,
+"lng": 27.7438,
+"qid": null,
+"src": "photon",
+"label": "Lake Inari"
+},
+"kevo-strict-nature-reserve": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kilpisjarvi": {
+"lat": 69.01655,
+"lng": 20.87321,
+"qid": null,
+"src": "photon",
+"label": "Kilpisjärvi"
+},
+"salla-national-park": {
+"lat": 66.79037,
+"lng": 28.84366,
+"qid": null,
+"src": "photon",
+"label": "Salla National Park"
+},
+"korouoma-canyon": {
+"lat": 66.16951,
+"lng": 27.4881,
+"qid": null,
+"src": "photon",
+"label": "Korouoma"
+},
+"karhunkierros-trail": {
+"lat": 66.28633,
+"lng": 29.54201,
+"qid": null,
+"src": "photon",
+"label": "Karhunkierros"
+},
+"jatkankynttila-bridge": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"nuorgam": {
+"lat": 70.08845,
+"lng": 27.96064,
+"qid": null,
+"src": "photon",
+"label": "Northernmost point of Finland and the EU"
+},
+"halti-fell": {
+"lat": 69.27149,
+"lng": 21.24609,
+"qid": null,
+"src": "photon",
+"label": "Etu-Halti"
+},
+"midnight-sun-film-festival": {
+"lat": 67.41667,
+"lng": 26.58333,
+"qid": "Q1436164",
+"src": "wikidata",
+"label": "Midnight Sun Film Festival"
+}
+}
