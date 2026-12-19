@@ -319,6 +319,12 @@ def pins(folder):
     for p in doc["places"]:
         c = cache.get(p["slug"])
         if "lat" not in p and c and c.get("lat") is not None: p["lat"], p["lng"], p["pin"] = c["lat"], c["lng"], c["src"]; p["qid"] = c.get("qid") or p.get("qid")
+    # a pin that resolved to a Wikidata item the database already holds under another name is that row, not a new one
+    dbids = {r["id"] for r in db}
+    for p in doc["places"]:
+        if p["status"] == "Not in the database" and p.get("qid"):
+            twin = next((f"{pre}:{p['qid']}" for pre in ("wikidata", "icon") if f"{pre}:{p['qid']}" in dbids), None)
+            if twin: p["status"], p["row"], p["twin"] = "In the database", twin, True
     json.dump(doc, open(S / folder / doc_file(folder), "w"), ensure_ascii=False, indent=1)
     # the SQL: rows for the pinned places, promotions for the ones in the database but not stampable
     scope = {"World-famous": "world", "National favorite": "national", "Regional favorite": "regional"}; pop = {"world": 500000, "national": 200000, "regional": 100000}
