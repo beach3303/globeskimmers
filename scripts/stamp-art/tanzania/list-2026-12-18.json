@@ -63,7 +63,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 3,
-   "file": "mara-river-crossing.png"
+   "file": "mara-river-crossing.png",
+   "lat": -1.56576,
+   "lng": 34.90237,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Olduvai Gorge",
@@ -153,7 +157,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 8,
-   "file": "mount-meru.png"
+   "file": "mount-meru.png",
+   "lat": -3.26276,
+   "lng": 36.88392,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Seronera Valley",
@@ -168,7 +176,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "seronera-valley.png"
+   "file": "seronera-valley.png",
+   "lat": -2.44672,
+   "lng": 34.81909,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grumeti River Crossing",
@@ -183,7 +195,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 10,
-   "file": "grumeti-river-crossing.png"
+   "file": "grumeti-river-crossing.png",
+   "lat": -1.79312,
+   "lng": 35.24086,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Ndutu",
@@ -198,7 +214,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 11,
-   "file": "lake-ndutu.png"
+   "file": "lake-ndutu.png",
+   "lat": -3.00326,
+   "lng": 34.99701,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Naabi Hill Gate",
@@ -230,7 +250,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 13,
-   "file": "serengeti-balloon-safari.png"
+   "file": "serengeti-balloon-safari.png",
+   "lat": -2.23443,
+   "lng": 34.91908,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Empakaai Crater",
@@ -245,7 +269,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 14,
-   "file": "empakaai-crater.png"
+   "file": "empakaai-crater.png",
+   "lat": -2.90919,
+   "lng": 35.82795,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Laetoli",
@@ -278,7 +306,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 16,
-   "file": "lake-natron.png"
+   "file": "lake-natron.png",
+   "lat": -2.6123,
+   "lng": 35.89873,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ol Doinyo Lengai",
@@ -293,7 +325,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "ol-doinyo-lengai.png"
+   "file": "ol-doinyo-lengai.png",
+   "lat": -2.75955,
+   "lng": 35.91409,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Eyasi",
@@ -308,7 +344,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 18,
-   "file": "lake-eyasi.png"
+   "file": "lake-eyasi.png",
+   "lat": -3.59245,
+   "lng": 35.12799,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mto wa Mbu",
@@ -323,7 +363,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 19,
-   "file": "mto-wa-mbu.png"
+   "file": "mto-wa-mbu.png",
+   "lat": -3.39146,
+   "lng": 35.84609,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arusha Clock Tower",
@@ -339,7 +383,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 20,
-   "file": "arusha-clock-tower.png"
+   "file": "arusha-clock-tower.png",
+   "lat": -3.37237,
+   "lng": 36.69447,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cultural Heritage Centre",
@@ -354,7 +402,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "cultural-heritage-centre.png"
+   "file": "cultural-heritage-centre.png",
+   "lat": -3.37719,
+   "lng": 36.65825,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Hanang",
@@ -388,7 +440,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 23,
-   "file": "moru-kopjes.png"
+   "file": "moru-kopjes.png",
+   "lat": -2.47519,
+   "lng": 34.91687,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lobo Valley",
@@ -418,7 +474,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 25,
-   "file": "olmoti-crater.png"
+   "file": "olmoti-crater.png",
+   "lat": -3.01154,
+   "lng": 35.64968,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shifting Sands",
@@ -433,7 +493,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 26,
-   "file": "shifting-sands.png"
+   "file": "shifting-sands.png",
+   "lat": -2.94551,
+   "lng": 35.31663,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Loduare Gate",
@@ -465,7 +529,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 28,
-   "file": "engaruka-ruins.png"
+   "file": "engaruka-ruins.png",
+   "lat": -2.9943,
+   "lng": 35.98365,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ngare Sero Waterfalls",
@@ -480,7 +548,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 29,
-   "file": "ngare-sero-waterfalls.png"
+   "file": "ngare-sero-waterfalls.png",
+   "lat": -2.021,
+   "lng": 35.2116,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Momella Lakes",
@@ -510,7 +582,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 31,
-   "file": "ngurdoto-crater.png"
+   "file": "ngurdoto-crater.png",
+   "lat": -3.28804,
+   "lng": 36.92858,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tululusia Waterfall",
@@ -525,7 +601,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 32,
-   "file": "tululusia-waterfall.png"
+   "file": "tululusia-waterfall.png",
+   "lat": -3.23439,
+   "lng": 36.84115,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arusha Maasai Market",
@@ -540,7 +620,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 33,
-   "file": "arusha-maasai-market.png"
+   "file": "arusha-maasai-market.png",
+   "lat": -3.37243,
+   "lng": 36.68683,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arusha Declaration Museum",
@@ -589,7 +673,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 36,
-   "file": "lake-duluti.png"
+   "file": "lake-duluti.png",
+   "lat": -3.38681,
+   "lng": 36.78894,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Meserani Snake Park",
@@ -604,7 +692,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "meserani-snake-park.png"
+   "file": "meserani-snake-park.png",
+   "lat": -3.40953,
+   "lng": 36.48354,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karatu",
@@ -619,7 +711,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 38,
-   "file": "karatu.png"
+   "file": "karatu.png",
+   "lat": -3.33866,
+   "lng": 35.67335,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Babati",
@@ -634,7 +730,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "lake-babati.png"
+   "file": "lake-babati.png",
+   "lat": -4.26375,
+   "lng": 35.72613,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maswa Game Reserve",
@@ -649,7 +749,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 40,
-   "file": "maswa-game-reserve.png"
+   "file": "maswa-game-reserve.png",
+   "lat": -2.92942,
+   "lng": 34.52614,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Kilimanjaro",
@@ -683,7 +787,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "uhuru-peak.png"
+   "file": "uhuru-peak.png",
+   "lat": -3.07641,
+   "lng": 37.354,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Machame Gate",
@@ -715,7 +823,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 44,
-   "file": "marangu-gate.png"
+   "file": "marangu-gate.png",
+   "lat": -3.24365,
+   "lng": 37.51765,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Materuni Waterfalls",
@@ -731,7 +843,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "materuni-waterfalls.png"
+   "file": "materuni-waterfalls.png",
+   "lat": -3.25025,
+   "lng": 37.40006,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chemka Hot Springs",
@@ -746,7 +862,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 46,
-   "file": "chemka-hot-springs.png"
+   "file": "chemka-hot-springs.png",
+   "lat": -3.44397,
+   "lng": 37.19378,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Chala",
@@ -761,7 +881,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "lake-chala.png"
+   "file": "lake-chala.png",
+   "lat": -3.31742,
+   "lng": 37.70006,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Moshi (Kilimanjaro's town)",
@@ -812,7 +936,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "usambara-mountains.png"
+   "file": "usambara-mountains.png",
+   "lat": -4.76394,
+   "lng": 38.43302,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Irente Viewpoint",
@@ -827,7 +955,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "irente-viewpoint.png"
+   "file": "irente-viewpoint.png",
+   "lat": -4.79077,
+   "lng": 38.25943,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chagga Caves",
@@ -842,7 +974,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 52,
-   "file": "chagga-caves.png"
+   "file": "chagga-caves.png",
+   "lat": -3.28667,
+   "lng": 37.50423,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ndoro Waterfalls",
@@ -857,7 +993,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "ndoro-waterfalls.png"
+   "file": "ndoro-waterfalls.png",
+   "lat": -3.29441,
+   "lng": 37.50839,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kinukamori Waterfall",
@@ -872,7 +1012,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 54,
-   "file": "kinukamori-waterfall.png"
+   "file": "kinukamori-waterfall.png",
+   "lat": -3.2776,
+   "lng": 37.51937,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shira Plateau",
@@ -887,7 +1031,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "shira-plateau.png"
+   "file": "shira-plateau.png",
+   "lat": -2.98597,
+   "lng": 37.23133,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Jipe",
@@ -902,7 +1050,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 56,
-   "file": "lake-jipe.png"
+   "file": "lake-jipe.png",
+   "lat": -3.55743,
+   "lng": 37.72169,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pare Mountains",
@@ -917,7 +1069,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "pare-mountains.png"
+   "file": "pare-mountains.png",
+   "lat": -3.99763,
+   "lng": 37.74822,
+   "pin": "wikidata",
+   "qid": "Q2052132"
   },
   {
    "name": "Lushoto",
@@ -932,7 +1088,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "lushoto.png"
+   "file": "lushoto.png",
+   "lat": -4.79515,
+   "lng": 38.29051,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Soni Falls",
@@ -947,7 +1107,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 59,
-   "file": "soni-falls.png"
+   "file": "soni-falls.png",
+   "lat": -4.84727,
+   "lng": 38.36373,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mambo Viewpoint",
@@ -962,7 +1126,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "mambo-viewpoint.png"
+   "file": "mambo-viewpoint.png",
+   "lat": -4.49941,
+   "lng": 38.21727,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Amani Nature Reserve",
@@ -977,7 +1145,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "amani-nature-reserve.png"
+   "file": "amani-nature-reserve.png",
+   "lat": -5.10118,
+   "lng": 38.62927,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stone Town",
@@ -1103,7 +1275,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "darajani-market.png"
+   "file": "darajani-market.png",
+   "lat": -6.16221,
+   "lng": 39.19373,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Christ Church Anglican Cathedral (Old Slave Market)",
@@ -1173,7 +1349,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "kendwa-beach.png"
+   "file": "kendwa-beach.png",
+   "lat": -5.7538,
+   "lng": 39.28674,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paje Beach",
@@ -1188,7 +1368,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 73,
-   "file": "paje-beach.png"
+   "file": "paje-beach.png",
+   "lat": -6.26595,
+   "lng": 39.53639,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jambiani Beach",
@@ -1203,7 +1387,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "jambiani-beach.png"
+   "file": "jambiani-beach.png",
+   "lat": -6.32811,
+   "lng": 39.55076,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mnemba Atoll",
@@ -1218,7 +1406,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "mnemba-atoll.png"
+   "file": "mnemba-atoll.png",
+   "lat": -5.82056,
+   "lng": 39.38389,
+   "pin": "wikidata",
+   "qid": "Q24061"
   },
   {
    "name": "The Rock Restaurant",
@@ -1233,7 +1425,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "the-rock-restaurant.png"
+   "file": "the-rock-restaurant.png",
+   "lat": -6.15289,
+   "lng": 39.51722,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jozani Chwaka Bay National Park",
@@ -1266,7 +1462,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 78,
-   "file": "kizimkazi.png"
+   "file": "kizimkazi.png",
+   "lat": -6.45017,
+   "lng": 39.47102,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kuza Cave",
@@ -1281,7 +1481,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "kuza-cave.png"
+   "file": "kuza-cave.png",
+   "lat": -6.3038,
+   "lng": 39.5334,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zanzibar Spice Farms",
@@ -1296,7 +1500,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "zanzibar-spice-farms.png"
+   "file": "zanzibar-spice-farms.png",
+   "lat": -6.08964,
+   "lng": 39.24133,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chumbe Island",
@@ -1311,7 +1519,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 81,
-   "file": "chumbe-island.png"
+   "file": "chumbe-island.png",
+   "lat": -6.27852,
+   "lng": 39.17721,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Misali Island",
@@ -1341,7 +1553,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "ngezi-forest-reserve.png"
+   "file": "ngezi-forest-reserve.png",
+   "lat": -4.94018,
+   "lng": 39.71117,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mafia Island (whale sharks)",
@@ -1447,7 +1663,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "peace-memorial-museum.png"
+   "file": "peace-memorial-museum.png",
+   "lat": -6.16799,
+   "lng": 39.19129,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tippu Tip House",
@@ -1462,7 +1682,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "tippu-tip-house.png"
+   "file": "tippu-tip-house.png",
+   "lat": -6.16399,
+   "lng": 39.18709,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mtoni Palace Ruins",
@@ -1477,7 +1701,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "mtoni-palace-ruins.png"
+   "file": "mtoni-palace-ruins.png",
+   "lat": -6.13554,
+   "lng": 39.2135,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maruhubi Palace Ruins",
@@ -1492,7 +1720,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "maruhubi-palace-ruins.png"
+   "file": "maruhubi-palace-ruins.png",
+   "lat": -6.14477,
+   "lng": 39.20908,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mangapwani Slave Chambers",
@@ -1507,7 +1739,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "mangapwani-slave-chambers.png"
+   "file": "mangapwani-slave-chambers.png",
+   "lat": -5.98442,
+   "lng": 39.18603,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nakupenda Sandbank",
@@ -1537,7 +1773,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 95,
-   "file": "menai-bay.png"
+   "file": "menai-bay.png",
+   "lat": -6.41207,
+   "lng": 39.3314,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kizimkazi Dimbani Mosque",
@@ -1552,7 +1792,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "kizimkazi-dimbani-mosque.png"
+   "file": "kizimkazi-dimbani-mosque.png",
+   "lat": -6.43299,
+   "lng": 39.46227,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dunga Palace Ruins",
@@ -1567,7 +1811,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "dunga-palace-ruins.png"
+   "file": "dunga-palace-ruins.png",
+   "lat": -6.13521,
+   "lng": 39.32455,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zanzibar Butterfly Centre",
@@ -1582,7 +1830,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "zanzibar-butterfly-centre.png"
+   "file": "zanzibar-butterfly-centre.png",
+   "lat": -6.28552,
+   "lng": 39.41543,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bwejuu Beach",
@@ -1597,7 +1849,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "bwejuu-beach.png"
+   "file": "bwejuu-beach.png",
+   "lat": -6.22422,
+   "lng": 39.5313,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Michamvi Kae Beach",
@@ -1612,7 +1868,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "michamvi-kae-beach.png"
+   "file": "michamvi-kae-beach.png",
+   "lat": -6.13385,
+   "lng": 39.49234,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mwaka Kogwa Festival",
@@ -1642,7 +1902,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "matemwe-beach.png"
+   "file": "matemwe-beach.png",
+   "lat": -5.86863,
+   "lng": 39.35334,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kiwengwa Beach",
@@ -1657,7 +1921,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "kiwengwa-beach.png"
+   "file": "kiwengwa-beach.png",
+   "lat": -5.99185,
+   "lng": 39.37843,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mnarani Aquarium",
@@ -1689,7 +1957,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "tumbatu-island.png"
+   "file": "tumbatu-island.png",
+   "lat": -5.81268,
+   "lng": 39.22129,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vumawimbi Beach",
@@ -1704,7 +1976,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "vumawimbi-beach.png"
+   "file": "vumawimbi-beach.png",
+   "lat": -4.94018,
+   "lng": 39.71117,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ras Mkumbuu Ruins",
@@ -1749,7 +2025,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "mafia-island-marine-park.png"
+   "file": "mafia-island-marine-park.png",
+   "lat": -7.97244,
+   "lng": 39.74919,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chole Island",
@@ -1764,7 +2044,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "chole-island.png"
+   "file": "chole-island.png",
+   "lat": -7.97931,
+   "lng": 39.7619,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Museum (Dar es Salaam)",
@@ -1799,7 +2083,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "kariakoo-market.png"
+   "file": "kariakoo-market.png",
+   "lat": -6.81929,
+   "lng": 39.2753,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Coco Beach",
@@ -1815,7 +2103,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "coco-beach.png"
+   "file": "coco-beach.png",
+   "lat": -6.76908,
+   "lng": 39.28219,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kivukoni Fish Market",
@@ -1830,7 +2122,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "kivukoni-fish-market.png"
+   "file": "kivukoni-fish-market.png",
+   "lat": -6.8181,
+   "lng": 39.30026,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Askari Monument",
@@ -1865,7 +2161,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "bongoyo-island.png"
+   "file": "bongoyo-island.png",
+   "lat": -6.70085,
+   "lng": 39.26871,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mbudya Island",
@@ -1880,7 +2180,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "mbudya-island.png"
+   "file": "mbudya-island.png",
+   "lat": -6.65632,
+   "lng": 39.24429,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bagamoyo (old town)",
@@ -1931,7 +2235,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "saadani-national-park.png"
+   "file": "saadani-national-park.png",
+   "lat": -5.9653,
+   "lng": 38.72019,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kilwa (Kisiwani ruins)",
@@ -1983,7 +2291,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "amboni-caves.png"
+   "file": "amboni-caves.png",
+   "lat": -5.0735,
+   "lng": 39.04692,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pangani",
@@ -1998,7 +2310,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "pangani.png"
+   "file": "pangani.png",
+   "lat": -5.42438,
+   "lng": 38.97713,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Azania Front Lutheran Church",
@@ -2032,7 +2348,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "st-joseph-metropolitan-cathedral.png"
+   "file": "st-joseph-metropolitan-cathedral.png",
+   "lat": -6.8193,
+   "lng": 39.28799,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Makumbusho Village Museum",
@@ -2064,7 +2384,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "mwenge-carvers-market.png"
+   "file": "mwenge-carvers-market.png",
+   "lat": -6.7668,
+   "lng": 39.22839,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kunduchi Beach",
@@ -2080,7 +2404,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "kunduchi-beach.png"
+   "file": "kunduchi-beach.png",
+   "lat": -6.66705,
+   "lng": 39.21936,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kunduchi Ruins",
@@ -2095,7 +2423,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "kunduchi-ruins.png"
+   "file": "kunduchi-ruins.png",
+   "lat": -6.67287,
+   "lng": 39.20637,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kigamboni South Beach",
@@ -2110,7 +2442,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "kigamboni-south-beach.png"
+   "file": "kigamboni-south-beach.png",
+   "lat": -6.85388,
+   "lng": 39.36462,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Slavery & Missionary Museum (Bagamoyo Catholic Mission)",
@@ -2142,7 +2478,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "bagamoyo-german-boma.png"
+   "file": "bagamoyo-german-boma.png",
+   "lat": -6.44315,
+   "lng": 38.90963,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kilwa Kivinje",
@@ -2157,7 +2497,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "kilwa-kivinje.png"
+   "file": "kilwa-kivinje.png",
+   "lat": -8.74884,
+   "lng": 39.41264,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mikindani Old Boma",
@@ -2172,7 +2516,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "mikindani-old-boma.png"
+   "file": "mikindani-old-boma.png",
+   "lat": -10.2822,
+   "lng": 40.11878,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mnazi Bay Marine Park",
@@ -2202,7 +2550,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "tongoni-ruins.png"
+   "file": "tongoni-ruins.png",
+   "lat": -5.21643,
+   "lng": 39.06332,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ushongo Beach",
@@ -2217,7 +2569,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "ushongo-beach.png"
+   "file": "ushongo-beach.png",
+   "lat": -5.53849,
+   "lng": 38.96933,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maziwe Island",
@@ -2232,7 +2588,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "maziwe-island.png"
+   "file": "maziwe-island.png",
+   "lat": -5.50335,
+   "lng": 39.06379,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Galanos Sulphur Springs",
@@ -2247,7 +2607,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "galanos-sulphur-springs.png"
+   "file": "galanos-sulphur-springs.png",
+   "lat": -5.0415,
+   "lng": 39.05875,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nyerere National Park (Selous)",
@@ -2335,7 +2699,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "sanje-waterfalls.png"
+   "file": "sanje-waterfalls.png",
+   "lat": -7.77027,
+   "lng": 36.91238,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kitulo National Park (Kitulo Plateau)",
@@ -2368,7 +2736,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "isimila-stone-age-site.png"
+   "file": "isimila-stone-age-site.png",
+   "lat": -7.89603,
+   "lng": 35.60342,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ngozi Crater Lake",
@@ -2383,7 +2755,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "ngozi-crater-lake.png"
+   "file": "ngozi-crater-lake.png",
+   "lat": -9.00748,
+   "lng": 33.55272,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Matema Beach",
@@ -2398,7 +2774,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "matema-beach.png"
+   "file": "matema-beach.png",
+   "lat": -2.51744,
+   "lng": 32.90035,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rufiji River",
@@ -2413,7 +2793,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "rufiji-river.png"
+   "file": "rufiji-river.png",
+   "lat": -7.84881,
+   "lng": 38.37442,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Uluguru Mountains",
@@ -2428,7 +2812,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "uluguru-mountains.png"
+   "file": "uluguru-mountains.png",
+   "lat": -7.0306,
+   "lng": 37.65465,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gangilonga Rock",
@@ -2443,7 +2831,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 152,
-   "file": "gangilonga-rock.png"
+   "file": "gangilonga-rock.png",
+   "lat": -7.76972,
+   "lng": 35.71242,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Iringa Boma Museum",
@@ -2458,7 +2850,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "iringa-boma-museum.png"
+   "file": "iringa-boma-museum.png",
+   "lat": -7.78012,
+   "lng": 35.69827,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mkwawa Memorial Museum",
@@ -2473,7 +2869,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "mkwawa-memorial-museum.png"
+   "file": "mkwawa-memorial-museum.png",
+   "lat": -7.79691,
+   "lng": 35.60164,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mbeya Peak",
@@ -2488,7 +2888,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "mbeya-peak.png"
+   "file": "mbeya-peak.png",
+   "lat": -8.8726,
+   "lng": 33.42012,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Daraja la Mungu",
@@ -2503,7 +2907,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "daraja-la-mungu.png"
+   "file": "daraja-la-mungu.png",
+   "lat": -9.27761,
+   "lng": 33.55511,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kaporogwe Falls",
@@ -2518,7 +2926,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "kaporogwe-falls.png"
+   "file": "kaporogwe-falls.png",
+   "lat": -9.39333,
+   "lng": 33.61298,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mount Rungwe",
@@ -2533,7 +2945,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "mount-rungwe.png"
+   "file": "mount-rungwe.png",
+   "lat": -9.25997,
+   "lng": 33.64752,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mbozi Meteorite",
@@ -2548,7 +2964,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "mbozi-meteorite.png"
+   "file": "mbozi-meteorite.png",
+   "lat": -9.10783,
+   "lng": 33.03719,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maji Maji Memorial Museum",
@@ -2578,7 +2998,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "mbamba-bay.png"
+   "file": "mbamba-bay.png",
+   "lat": -11.28544,
+   "lng": 34.80335,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gombe National Park (Gombe Stream)",
@@ -2644,7 +3068,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "livingstone-memorial-ujiji.png"
+   "file": "livingstone-memorial-ujiji.png",
+   "lat": -4.91979,
+   "lng": 29.67465,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Katavi National Park",
@@ -2748,7 +3176,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "lake-victoria.png"
+   "file": "lake-victoria.png",
+   "lat": -1.26594,
+   "lng": 32.86852,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mwalimu Nyerere Museum",
@@ -2763,7 +3195,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 172,
-   "file": "mwalimu-nyerere-museum.png"
+   "file": "mwalimu-nyerere-museum.png",
+   "lat": -1.76256,
+   "lng": 33.96013,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parliament of Tanzania (Bunge)",
@@ -2778,7 +3214,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "parliament-of-tanzania.png"
+   "file": "parliament-of-tanzania.png",
+   "lat": -6.17953,
+   "lng": 35.75636,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kondoa Irangi Rock Paintings",
@@ -2830,7 +3270,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "mv-liemba.png"
+   "file": "mv-liemba.png",
+   "lat": -4.87708,
+   "lng": 29.62463,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Rukwa",
@@ -2845,7 +3289,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "lake-rukwa.png"
+   "file": "lake-rukwa.png",
+   "lat": -8.39811,
+   "lng": 31.98035,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ukerewe Island",
@@ -2860,7 +3308,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "ukerewe-island.png"
+   "file": "ukerewe-island.png",
+   "lat": -2.08943,
+   "lng": 33.09058,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sukuma Museum",
@@ -2875,7 +3327,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "sukuma-museum.png"
+   "file": "sukuma-museum.png",
+   "lat": -2.54219,
+   "lng": 33.04011,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Musoma",
@@ -2890,7 +3346,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "musoma.png"
+   "file": "musoma.png",
+   "lat": -1.49982,
+   "lng": 33.8083,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rusumo Falls",
@@ -2923,7 +3383,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "bukoba.png"
+   "file": "bukoba.png",
+   "lat": -1.33115,
+   "lng": 31.81256,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Burigi-Chato National Park",
@@ -2938,7 +3402,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "burigi-chato-national-park.png"
+   "file": "burigi-chato-national-park.png",
+   "lat": -2.29714,
+   "lng": 31.21321,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lion Rock",
@@ -2953,7 +3421,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 184,
-   "file": "lion-rock.png"
+   "file": "lion-rock.png",
+   "lat": -6.15454,
+   "lng": 35.76155,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gaddafi Mosque",
@@ -2968,7 +3440,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "gaddafi-mosque.png"
+   "file": "gaddafi-mosque.png",
+   "lat": -6.17269,
+   "lng": 35.74573,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tabora (old caravan town)",
@@ -3002,7 +3478,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 187,
-   "file": "livingstones-tembe.png"
+   "file": "livingstones-tembe.png",
+   "lat": -5.06321,
+   "lng": 32.77687,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ugalla River National Park",
@@ -3017,7 +3497,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "ugalla-river-national-park.png"
+   "file": "ugalla-river-national-park.png",
+   "lat": -5.56344,
+   "lng": 31.79459,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

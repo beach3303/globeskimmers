@@ -84,9 +84,9 @@
 "label": "MAASAI MARA SEWERAGE"
 },
 "balloon-safari-over-the-mara": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -1.45,
+"lng": 35.2,
+"src": "hand-approx"
 },
 "crescent-island-game-sanctuary": {
 "lat": -0.77701,
@@ -138,9 +138,9 @@
 "label": "Kerio Valley Development Authority"
 },
 "iten-home-of-champions": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 0.67,
+"lng": 35.508,
+"src": "hand"
 },
 "kakamega-forest-national-reserve": {
 "lat": 0.36441,
@@ -213,9 +213,9 @@
 "label": "Lord Egerton Academy"
 },
 "crying-stone-of-ilesi": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 0.25,
+"lng": 34.77,
+"src": "hand"
 },
 "dunga-beach": {
 "lat": -0.14462,
@@ -664,5 +664,65 @@
 "qid": null,
 "src": "photon",
 "label": "Sanctuary"
+},
+"tabaka-soapstone-carvings": {
+"lat": -0.83,
+"lng": 34.7,
+"src": "hand-approx"
+},
+"sweetwaters-chimpanzee-sanctuary": {
+"lat": 0.03,
+"lng": 36.92,
+"src": "hand"
+},
+"italian-war-memorial-church": {
+"lat": -0.43,
+"lng": 36.95,
+"src": "hand"
+},
+"maralal-international-camel-derby": {
+"lat": 1.096,
+"lng": 36.698,
+"src": "hand"
+},
+"lake-turkana-cultural-festival": {
+"lat": 2.755,
+"lng": 36.72,
+"src": "hand"
+},
+"aruba-dam": {
+"lat": -3.35,
+"lng": 38.8,
+"src": "hand-approx"
+},
+"marafa-depression": {
+"lat": -3.03,
+"lng": 39.77,
+"src": "hand"
+},
+"lamu-cultural-festival": {
+"lat": -2.269,
+"lng": 40.902,
+"src": "hand"
+},
+"pate-island": {
+"lat": -2.09,
+"lng": 41.05,
+"src": "hand"
+},
+"funzi-island": {
+"lat": -4.57,
+"lng": 39.45,
+"src": "hand"
+},
+"bio-ken-snake-farm": {
+"lat": -3.35,
+"lng": 40.02,
+"src": "hand"
+},
+"siyu-fort": {
+"lat": -2.05,
+"lng": 41.09,
+"src": "hand"
 }
 }

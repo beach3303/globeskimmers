@@ -1,0 +1,864 @@
+{
+"mara-river-crossing": {
+"lat": -1.56576,
+"lng": 34.90237,
+"qid": null,
+"src": "photon",
+"label": "Mara river crossing 5"
+},
+"mount-meru": {
+"lat": -3.26276,
+"lng": 36.88392,
+"qid": null,
+"src": "photon",
+"label": "Arusha National Park"
+},
+"seronera-valley": {
+"lat": -2.44672,
+"lng": 34.81909,
+"qid": null,
+"src": "photon",
+"label": "Seronera"
+},
+"grumeti-river-crossing": {
+"lat": -1.79312,
+"lng": 35.24086,
+"qid": null,
+"src": "photon",
+"label": "Grumeti River"
+},
+"lake-ndutu": {
+"lat": -3.00326,
+"lng": 34.99701,
+"qid": null,
+"src": "photon",
+"label": "Lake Ndutu"
+},
+"serengeti-balloon-safari": {
+"lat": -2.23443,
+"lng": 34.91908,
+"qid": null,
+"src": "photon",
+"label": "Four Seasons Safari Lodge Serengeti"
+},
+"empakaai-crater": {
+"lat": -2.90919,
+"lng": 35.82795,
+"qid": null,
+"src": "photon",
+"label": "Empakaai Crater"
+},
+"lake-natron": {
+"lat": -2.6123,
+"lng": 35.89873,
+"qid": null,
+"src": "photon",
+"label": "Lake Natron Camp (Ngare Sero)"
+},
+"ol-doinyo-lengai": {
+"lat": -2.75955,
+"lng": 35.91409,
+"qid": null,
+"src": "photon",
+"label": "Ol Doinyo Lengai"
+},
+"lake-eyasi": {
+"lat": -3.59245,
+"lng": 35.12799,
+"qid": null,
+"src": "photon",
+"label": "Lake Eyasi"
+},
+"mto-wa-mbu": {
+"lat": -3.39146,
+"lng": 35.84609,
+"qid": null,
+"src": "photon",
+"label": "Mto wa Mbu"
+},
+"arusha-clock-tower": {
+"lat": -3.37237,
+"lng": 36.69447,
+"qid": null,
+"src": "photon",
+"label": "Clock Tower"
+},
+"cultural-heritage-centre": {
+"lat": -3.37719,
+"lng": 36.65825,
+"qid": null,
+"src": "photon",
+"label": "Cultural Heritage Centre"
+},
+"moru-kopjes": {
+"lat": -2.47519,
+"lng": 34.91687,
+"qid": null,
+"src": "photon",
+"label": "Nyamara Kopjes"
+},
+"lobo-valley": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"olmoti-crater": {
+"lat": -3.01154,
+"lng": 35.64968,
+"qid": null,
+"src": "photon",
+"label": "Olmoti Crater"
+},
+"shifting-sands": {
+"lat": -2.94551,
+"lng": 35.31663,
+"qid": null,
+"src": "photon",
+"label": "Shifting Sands"
+},
+"engaruka-ruins": {
+"lat": -2.9943,
+"lng": 35.98365,
+"qid": null,
+"src": "photon",
+"label": "Engaruka"
+},
+"ngare-sero-waterfalls": {
+"lat": -2.021,
+"lng": 35.2116,
+"qid": null,
+"src": "photon",
+"label": "Ngare Naironya"
+},
+"momella-lakes": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ngurdoto-crater": {
+"lat": -3.28804,
+"lng": 36.92858,
+"qid": null,
+"src": "photon",
+"label": "Ngurdoto Crater"
+},
+"tululusia-waterfall": {
+"lat": -3.23439,
+"lng": 36.84115,
+"qid": null,
+"src": "photon",
+"label": "Tululusia Waterfall"
+},
+"arusha-maasai-market": {
+"lat": -3.37243,
+"lng": 36.68683,
+"qid": null,
+"src": "photon",
+"label": "Arusha City Great Market"
+},
+"lake-duluti": {
+"lat": -3.38681,
+"lng": 36.78894,
+"qid": null,
+"src": "photon",
+"label": "Lake Duluti"
+},
+"meserani-snake-park": {
+"lat": -3.40953,
+"lng": 36.48354,
+"qid": null,
+"src": "photon",
+"label": "Meserani Snake Park"
+},
+"karatu": {
+"lat": -3.33866,
+"lng": 35.67335,
+"qid": null,
+"src": "photon",
+"label": "Karatu"
+},
+"lake-babati": {
+"lat": -4.26375,
+"lng": 35.72613,
+"qid": null,
+"src": "photon",
+"label": "Lake Babati"
+},
+"maswa-game-reserve": {
+"lat": -2.92942,
+"lng": 34.52614,
+"qid": null,
+"src": "photon",
+"label": "Maswa Game Reserve"
+},
+"uhuru-peak": {
+"lat": -3.07641,
+"lng": 37.354,
+"qid": null,
+"src": "photon",
+"label": "Uhuru Peak"
+},
+"marangu-gate": {
+"lat": -3.24365,
+"lng": 37.51765,
+"qid": null,
+"src": "photon",
+"label": "Marangu Gate"
+},
+"materuni-waterfalls": {
+"lat": -3.25025,
+"lng": 37.40006,
+"qid": null,
+"src": "photon",
+"label": "Materuni Waterfall"
+},
+"chemka-hot-springs": {
+"lat": -3.44397,
+"lng": 37.19378,
+"qid": null,
+"src": "photon",
+"label": "Kikuletwa Hot Spring"
+},
+"lake-chala": {
+"lat": -3.31742,
+"lng": 37.70006,
+"qid": null,
+"src": "photon",
+"label": "Lake Chala"
+},
+"usambara-mountains": {
+"lat": -4.76394,
+"lng": 38.43302,
+"qid": null,
+"src": "photon",
+"label": "West Usambara Mountains"
+},
+"irente-viewpoint": {
+"lat": -4.79077,
+"lng": 38.25943,
+"qid": null,
+"src": "photon",
+"label": "Irente"
+},
+"chagga-caves": {
+"lat": -3.28667,
+"lng": 37.50423,
+"qid": null,
+"src": "photon",
+"label": "Chagga Live Museum"
+},
+"ndoro-waterfalls": {
+"lat": -3.29441,
+"lng": 37.50839,
+"qid": null,
+"src": "photon",
+"label": "Ndoro Waterfall"
+},
+"kinukamori-waterfall": {
+"lat": -3.2776,
+"lng": 37.51937,
+"qid": null,
+"src": "photon",
+"label": "Kinukamori Waterfall"
+},
+"shira-plateau": {
+"lat": -2.98597,
+"lng": 37.23133,
+"qid": null,
+"src": "photon",
+"label": "Shira Plateau"
+},
+"lake-jipe": {
+"lat": -3.55743,
+"lng": 37.72169,
+"qid": null,
+"src": "photon",
+"label": "Jipe"
+},
+"pare-mountains": {
+"lat": -3.99763,
+"lng": 37.74822,
+"qid": "Q2052132",
+"src": "wikidata",
+"label": "Pare Mountains"
+},
+"lushoto": {
+"lat": -4.79515,
+"lng": 38.29051,
+"qid": null,
+"src": "photon",
+"label": "Lushoto"
+},
+"soni-falls": {
+"lat": -4.84727,
+"lng": 38.36373,
+"qid": null,
+"src": "photon",
+"label": "Soni Waterfalls Admission"
+},
+"mambo-viewpoint": {
+"lat": -4.49941,
+"lng": 38.21727,
+"qid": null,
+"src": "photon",
+"label": "Mambo Viewpoint"
+},
+"amani-nature-reserve": {
+"lat": -5.10118,
+"lng": 38.62927,
+"qid": null,
+"src": "photon",
+"label": "Amani Nature Reserve Office"
+},
+"darajani-market": {
+"lat": -6.16221,
+"lng": 39.19373,
+"qid": null,
+"src": "photon",
+"label": "Darajani Market"
+},
+"kendwa-beach": {
+"lat": -5.7538,
+"lng": 39.28674,
+"qid": null,
+"src": "photon",
+"label": "Kendwa beach"
+},
+"paje-beach": {
+"lat": -6.26595,
+"lng": 39.53639,
+"qid": null,
+"src": "photon",
+"label": "surfhouse paje"
+},
+"jambiani-beach": {
+"lat": -6.32811,
+"lng": 39.55076,
+"qid": null,
+"src": "photon",
+"label": "Jambiani beach hotel"
+},
+"mnemba-atoll": {
+"lat": -5.82056,
+"lng": 39.38389,
+"qid": "Q24061",
+"src": "wikidata",
+"label": "Mnemba Island"
+},
+"the-rock-restaurant": {
+"lat": -6.15289,
+"lng": 39.51722,
+"qid": null,
+"src": "photon",
+"label": "The Rock"
+},
+"kizimkazi": {
+"lat": -6.45017,
+"lng": 39.47102,
+"qid": null,
+"src": "photon",
+"label": "Kizimkazi Mkunguni"
+},
+"kuza-cave": {
+"lat": -6.3038,
+"lng": 39.5334,
+"qid": null,
+"src": "photon",
+"label": "Kuza Cave"
+},
+"zanzibar-spice-farms": {
+"lat": -6.08964,
+"lng": 39.24133,
+"qid": null,
+"src": "photon",
+"label": "Kidichi Spice farm"
+},
+"chumbe-island": {
+"lat": -6.27852,
+"lng": 39.17721,
+"qid": null,
+"src": "photon",
+"label": "Chumbe Island"
+},
+"misali-island": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"ngezi-forest-reserve": {
+"lat": -4.94018,
+"lng": 39.71117,
+"qid": null,
+"src": "photon",
+"label": "Ngezi Vumawimbi Nature Forest Reserve"
+},
+"peace-memorial-museum": {
+"lat": -6.16799,
+"lng": 39.19129,
+"qid": null,
+"src": "photon",
+"label": "Peace Memorial Museum"
+},
+"tippu-tip-house": {
+"lat": -6.16399,
+"lng": 39.18709,
+"qid": null,
+"src": "photon",
+"label": "Tippu Tip's House"
+},
+"mtoni-palace-ruins": {
+"lat": -6.13554,
+"lng": 39.2135,
+"qid": null,
+"src": "photon",
+"label": "Mtoni Palace Ruins"
+},
+"maruhubi-palace-ruins": {
+"lat": -6.14477,
+"lng": 39.20908,
+"qid": null,
+"src": "photon",
+"label": "Maruhubi Palace"
+},
+"mangapwani-slave-chambers": {
+"lat": -5.98442,
+"lng": 39.18603,
+"qid": null,
+"src": "photon",
+"label": "Slave Chamber"
+},
+"menai-bay": {
+"lat": -6.41207,
+"lng": 39.3314,
+"qid": null,
+"src": "photon",
+"label": "Menai Bay Conservation Area"
+},
+"kizimkazi-dimbani-mosque": {
+"lat": -6.43299,
+"lng": 39.46227,
+"qid": null,
+"src": "photon",
+"label": "Kizimkazi Dimbani"
+},
+"dunga-palace-ruins": {
+"lat": -6.13521,
+"lng": 39.32455,
+"qid": null,
+"src": "photon",
+"label": "Dunga Ruins"
+},
+"zanzibar-butterfly-centre": {
+"lat": -6.28552,
+"lng": 39.41543,
+"qid": null,
+"src": "photon",
+"label": "Zanzibar Butterfly Centre"
+},
+"bwejuu-beach": {
+"lat": -6.22422,
+"lng": 39.5313,
+"qid": null,
+"src": "photon",
+"label": "Bwejuu Beach Palm Villa Annex"
+},
+"michamvi-kae-beach": {
+"lat": -6.13385,
+"lng": 39.49234,
+"qid": null,
+"src": "photon",
+"label": "Kae Beach Bar"
+},
+"matemwe-beach": {
+"lat": -5.86863,
+"lng": 39.35334,
+"qid": null,
+"src": "photon",
+"label": "Matemwe Beach Village"
+},
+"kiwengwa-beach": {
+"lat": -5.99185,
+"lng": 39.37843,
+"qid": null,
+"src": "photon",
+"label": "Kiwengwa Beach Resort"
+},
+"tumbatu-island": {
+"lat": -5.81268,
+"lng": 39.22129,
+"qid": null,
+"src": "photon",
+"label": "Tumbatu"
+},
+"vumawimbi-beach": {
+"lat": -4.94018,
+"lng": 39.71117,
+"qid": null,
+"src": "photon",
+"label": "Ngezi Vumawimbi Nature Forest Reserve"
+},
+"mafia-island-marine-park": {
+"lat": -7.97244,
+"lng": 39.74919,
+"qid": null,
+"src": "photon",
+"label": "Mafia Island Diving"
+},
+"chole-island": {
+"lat": -7.97931,
+"lng": 39.7619,
+"qid": null,
+"src": "photon",
+"label": "Chole Island"
+},
+"kariakoo-market": {
+"lat": -6.81929,
+"lng": 39.2753,
+"qid": null,
+"src": "photon",
+"label": "Kariakoo Market Cooperation"
+},
+"coco-beach": {
+"lat": -6.76908,
+"lng": 39.28219,
+"qid": null,
+"src": "photon",
+"label": "Coco Beach"
+},
+"kivukoni-fish-market": {
+"lat": -6.8181,
+"lng": 39.30026,
+"qid": null,
+"src": "photon",
+"label": "Fish Market"
+},
+"bongoyo-island": {
+"lat": -6.70085,
+"lng": 39.26871,
+"qid": null,
+"src": "photon",
+"label": "Bongoyo"
+},
+"mbudya-island": {
+"lat": -6.65632,
+"lng": 39.24429,
+"qid": null,
+"src": "photon",
+"label": "Mbudya Island"
+},
+"saadani-national-park": {
+"lat": -5.9653,
+"lng": 38.72019,
+"qid": null,
+"src": "photon",
+"label": "Saadani National Park"
+},
+"amboni-caves": {
+"lat": -5.0735,
+"lng": 39.04692,
+"qid": null,
+"src": "photon",
+"label": "Amboni Caves"
+},
+"pangani": {
+"lat": -5.42438,
+"lng": 38.97713,
+"qid": null,
+"src": "photon",
+"label": "Pangani"
+},
+"st-joseph-metropolitan-cathedral": {
+"lat": -6.8193,
+"lng": 39.28799,
+"qid": null,
+"src": "photon",
+"label": "St. Joseph Cathedral"
+},
+"mwenge-carvers-market": {
+"lat": -6.7668,
+"lng": 39.22839,
+"qid": null,
+"src": "photon",
+"label": "Mwenge market"
+},
+"kunduchi-beach": {
+"lat": -6.66705,
+"lng": 39.21936,
+"qid": null,
+"src": "photon",
+"label": "Kunduchi Beach Hotel & Resort"
+},
+"kunduchi-ruins": {
+"lat": -6.67287,
+"lng": 39.20637,
+"qid": null,
+"src": "photon",
+"label": "Kunduchi"
+},
+"kigamboni-south-beach": {
+"lat": -6.85388,
+"lng": 39.36462,
+"qid": null,
+"src": "photon",
+"label": "South Beach Resort"
+},
+"bagamoyo-german-boma": {
+"lat": -6.44315,
+"lng": 38.90963,
+"qid": null,
+"src": "photon",
+"label": "German Boma"
+},
+"kilwa-kivinje": {
+"lat": -8.74884,
+"lng": 39.41264,
+"qid": null,
+"src": "photon",
+"label": "Kilwa Kivinje"
+},
+"mikindani-old-boma": {
+"lat": -10.2822,
+"lng": 40.11878,
+"qid": null,
+"src": "photon",
+"label": "The Old Boma Tower"
+},
+"tongoni-ruins": {
+"lat": -5.21643,
+"lng": 39.06332,
+"qid": null,
+"src": "photon",
+"label": "Tongoni ruins"
+},
+"ushongo-beach": {
+"lat": -5.53849,
+"lng": 38.96933,
+"qid": null,
+"src": "photon",
+"label": "Ushongo Beach"
+},
+"maziwe-island": {
+"lat": -5.50335,
+"lng": 39.06379,
+"qid": null,
+"src": "photon",
+"label": "Maziwe Island, Pangani"
+},
+"galanos-sulphur-springs": {
+"lat": -5.0415,
+"lng": 39.05875,
+"qid": null,
+"src": "photon",
+"label": "Galanosi Sulphur Hot Spring"
+},
+"sanje-waterfalls": {
+"lat": -7.77027,
+"lng": 36.91238,
+"qid": null,
+"src": "photon",
+"label": "Udzungwa National Park - Sanje Waterfall"
+},
+"isimila-stone-age-site": {
+"lat": -7.89603,
+"lng": 35.60342,
+"qid": null,
+"src": "photon",
+"label": "Isimila Stone Age Site"
+},
+"ngozi-crater-lake": {
+"lat": -9.00748,
+"lng": 33.55272,
+"qid": null,
+"src": "photon",
+"label": "Ngozi Crater Lake"
+},
+"matema-beach": {
+"lat": -2.51744,
+"lng": 32.90035,
+"qid": null,
+"src": "photon",
+"label": "Matema Boutique"
+},
+"rufiji-river": {
+"lat": -7.84881,
+"lng": 38.37442,
+"qid": null,
+"src": "photon",
+"label": "Rufiji River"
+},
+"uluguru-mountains": {
+"lat": -7.0306,
+"lng": 37.65465,
+"qid": null,
+"src": "photon",
+"label": "Uluguru Nature Forest Reserve"
+},
+"gangilonga-rock": {
+"lat": -7.76972,
+"lng": 35.71242,
+"qid": null,
+"src": "photon",
+"label": "Gangilonga Rock"
+},
+"iringa-boma-museum": {
+"lat": -7.78012,
+"lng": 35.69827,
+"qid": null,
+"src": "photon",
+"label": "Iringa Boma Regional Museum and Cultural Center"
+},
+"mkwawa-memorial-museum": {
+"lat": -7.79691,
+"lng": 35.60164,
+"qid": null,
+"src": "photon",
+"label": "Mkwawa Museum"
+},
+"mbeya-peak": {
+"lat": -8.8726,
+"lng": 33.42012,
+"qid": null,
+"src": "photon",
+"label": "Mbeya Peak"
+},
+"daraja-la-mungu": {
+"lat": -9.27761,
+"lng": 33.55511,
+"qid": null,
+"src": "photon",
+"label": "Daraja la Mungu - Natural bridge"
+},
+"kaporogwe-falls": {
+"lat": -9.39333,
+"lng": 33.61298,
+"qid": null,
+"src": "photon",
+"label": "Kaporogwe Waterfall"
+},
+"mount-rungwe": {
+"lat": -9.25997,
+"lng": 33.64752,
+"qid": null,
+"src": "photon",
+"label": "Rungwe"
+},
+"mbozi-meteorite": {
+"lat": -9.10783,
+"lng": 33.03719,
+"qid": null,
+"src": "photon",
+"label": "Mbozi Meteorit"
+},
+"mbamba-bay": {
+"lat": -11.28544,
+"lng": 34.80335,
+"qid": null,
+"src": "photon",
+"label": "Mbamba Bay"
+},
+"livingstone-memorial-ujiji": {
+"lat": -4.91979,
+"lng": 29.67465,
+"qid": null,
+"src": "photon",
+"label": "Dr. Livingstone Memorial"
+},
+"lake-victoria": {
+"lat": -1.26594,
+"lng": 32.86852,
+"qid": null,
+"src": "photon",
+"label": "Lake Victoria"
+},
+"mwalimu-nyerere-museum": {
+"lat": -1.76256,
+"lng": 33.96013,
+"qid": null,
+"src": "photon",
+"label": "Mwalimu Julius Nyerere Museum"
+},
+"parliament-of-tanzania": {
+"lat": -6.17953,
+"lng": 35.75636,
+"qid": null,
+"src": "photon",
+"label": "Parliament Office"
+},
+"mv-liemba": {
+"lat": -4.87708,
+"lng": 29.62463,
+"qid": null,
+"src": "photon",
+"label": "MV Liemba"
+},
+"lake-rukwa": {
+"lat": -8.39811,
+"lng": 31.98035,
+"qid": null,
+"src": "photon",
+"label": "Lake Kwela"
+},
+"ukerewe-island": {
+"lat": -2.08943,
+"lng": 33.09058,
+"qid": null,
+"src": "photon",
+"label": "District Council of Ukerewe"
+},
+"sukuma-museum": {
+"lat": -2.54219,
+"lng": 33.04011,
+"qid": null,
+"src": "photon",
+"label": "Sukuma Museum"
+},
+"musoma": {
+"lat": -1.49982,
+"lng": 33.8083,
+"qid": null,
+"src": "photon",
+"label": "Musoma"
+},
+"bukoba": {
+"lat": -1.33115,
+"lng": 31.81256,
+"qid": null,
+"src": "photon",
+"label": "Bukoba"
+},
+"burigi-chato-national-park": {
+"lat": -2.29714,
+"lng": 31.21321,
+"qid": null,
+"src": "photon",
+"label": "Burigi Chato National Park"
+},
+"lion-rock": {
+"lat": -6.15454,
+"lng": 35.76155,
+"qid": null,
+"src": "photon",
+"label": "Lion Rock"
+},
+"gaddafi-mosque": {
+"lat": -6.17269,
+"lng": 35.74573,
+"qid": null,
+"src": "photon",
+"label": "Gaddafi Mosque"
+},
+"livingstones-tembe": {
+"lat": -5.06321,
+"lng": 32.77687,
+"qid": null,
+"src": "photon",
+"label": "Livingstone tembe"
+},
+"ugalla-river-national-park": {
+"lat": -5.56344,
+"lng": 31.79459,
+"qid": null,
+"src": "photon",
+"label": "Ugalla River National Park"
+}
+}

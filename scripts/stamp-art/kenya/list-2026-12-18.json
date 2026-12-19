@@ -765,7 +765,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "balloon-safari-over-the-mara.png"
+   "file": "balloon-safari-over-the-mara.png",
+   "lat": -1.45,
+   "lng": 35.2,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Crescent Island Game Sanctuary",
@@ -931,7 +935,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "iten-home-of-champions.png"
+   "file": "iten-home-of-champions.png",
+   "lat": 0.67,
+   "lng": 35.508,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kakamega Forest National Reserve",
@@ -1241,7 +1249,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "crying-stone-of-ilesi.png"
+   "file": "crying-stone-of-ilesi.png",
+   "lat": 0.25,
+   "lng": 34.77,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Saiwa Swamp National Park",
@@ -1405,7 +1417,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "tabaka-soapstone-carvings.png"
+   "file": "tabaka-soapstone-carvings.png",
+   "lat": -0.83,
+   "lng": 34.7,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Chagaik Arboretum",
@@ -1512,7 +1528,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "sweetwaters-chimpanzee-sanctuary.png"
+   "file": "sweetwaters-chimpanzee-sanctuary.png",
+   "lat": 0.03,
+   "lng": 36.92,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Equator Mark",
@@ -1770,7 +1790,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "italian-war-memorial-church.png"
+   "file": "italian-war-memorial-church.png",
+   "lat": -0.43,
+   "lng": 36.95,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mwea National Reserve",
@@ -1955,7 +1979,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "maralal-international-camel-derby.png"
+   "file": "maralal-international-camel-derby.png",
+   "lat": 1.096,
+   "lng": 36.698,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Meru National Park",
@@ -2007,7 +2035,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "lake-turkana-cultural-festival.png"
+   "file": "lake-turkana-cultural-festival.png",
+   "lat": 2.755,
+   "lng": 36.72,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sibiloi National Park",
@@ -2471,7 +2503,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "aruba-dam.png"
+   "file": "aruba-dam.png",
+   "lat": -3.35,
+   "lng": 38.8,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Yatta Plateau",
@@ -3091,7 +3127,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "marafa-depression.png"
+   "file": "marafa-depression.png",
+   "lat": -3.03,
+   "lng": 39.77,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kilifi Creek",
@@ -3143,7 +3183,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "lamu-cultural-festival.png"
+   "file": "lamu-cultural-festival.png",
+   "lat": -2.269,
+   "lng": 40.902,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Takwa Ruins",
@@ -3176,7 +3220,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "pate-island.png"
+   "file": "pate-island.png",
+   "lat": -2.09,
+   "lng": 41.05,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Shanzu Beach",
@@ -3350,7 +3398,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "funzi-island.png"
+   "file": "funzi-island.png",
+   "lat": -4.57,
+   "lng": 39.45,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Chale Island",
@@ -3401,7 +3453,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 186,
-   "file": "bio-ken-snake-farm.png"
+   "file": "bio-ken-snake-farm.png",
+   "lat": -3.35,
+   "lng": 40.02,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Malindi Beach",
@@ -3541,7 +3597,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "siyu-fort.png"
+   "file": "siyu-fort.png",
+   "lat": -2.05,
+   "lng": 41.09,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kiwayu Island",
