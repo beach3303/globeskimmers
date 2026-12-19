@@ -1,0 +1,718 @@
+{
+"mercado-central": {
+"lat": 9.93474,
+"lng": -84.08201,
+"qid": null,
+"src": "photon",
+"label": "Mercado Central de San José"
+},
+"plaza-de-la-cultura": {
+"lat": 9.93356,
+"lng": -84.07698,
+"qid": null,
+"src": "photon",
+"label": "Plaza de la Cultura"
+},
+"barrio-amon": {
+"lat": 9.93751,
+"lng": -84.07824,
+"qid": null,
+"src": "photon",
+"label": "ESTACIÓN DE RECARGA PARA BARRIO AMÓN (UBICACIÓN TENTATIVA)."
+},
+"catarata-del-toro": {
+"lat": 10.25433,
+"lng": -84.27137,
+"qid": null,
+"src": "photon",
+"label": "Catarata Del Toro"
+},
+"sarchi-oxcart-workshops": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"zarcero-topiary-garden": {
+"lat": 10.18451,
+"lng": -84.39169,
+"qid": null,
+"src": "photon",
+"label": "Parque Francisco Alvarado Segura"
+},
+"guayabo-national-monument": {
+"lat": 9.97144,
+"lng": -83.69524,
+"qid": null,
+"src": "photon",
+"label": "Monumento nacional Guayabo"
+},
+"turrialba-volcano": {
+"lat": 10.00604,
+"lng": -83.75844,
+"qid": null,
+"src": "photon",
+"label": "Finca Monte Calas hiking trail to Turrialba Volcano"
+},
+"pacuare-river-rafting": {
+"lat": 9.99982,
+"lng": -83.54244,
+"qid": null,
+"src": "photon",
+"label": "Pacuare River Lodge"
+},
+"catedral-metropolitana-de-san-jose": {
+"lat": 9.93275,
+"lng": -84.07876,
+"qid": null,
+"src": "photon",
+"label": "Catedral Metropolitana Santuario Nacional San José"
+},
+"parque-morazan-and-the-templo-de-la-musica": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"avenida-central-pedestrian-boulevard": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"barrio-escalante": {
+"lat": 9.93535,
+"lng": -84.06419,
+"qid": null,
+"src": "photon",
+"label": "Libertario Coffee Roasters Barrio Escalante"
+},
+"museo-de-los-ninos": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"escazu-old-town": {
+"lat": 9.91987,
+"lng": -84.13942,
+"qid": null,
+"src": "photon",
+"label": "Parroquia San Miguel Arcángel"
+},
+"doka-estate-coffee-tour": {
+"lat": 10.09775,
+"lng": -84.21108,
+"qid": null,
+"src": "photon",
+"label": "Entrada del Doka Estate Coffee Tour"
+},
+"else-kientzler-botanical-garden": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"blue-falls-of-costa-rica": {
+"lat": 10.25676,
+"lng": -84.26504,
+"qid": null,
+"src": "photon",
+"label": "Blue Falls of Costa Rica"
+},
+"prusia-forest-trails": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"catie-botanical-garden": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"barva-historic-town-centre": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"toucan-rescue-ranch": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"venado-caves": {
+"lat": 10.55366,
+"lng": -84.76837,
+"qid": null,
+"src": "photon",
+"label": "Cavernas de Venado"
+},
+"la-selva-biological-station": {
+"lat": 10.42466,
+"lng": -84.00643,
+"qid": null,
+"src": "photon",
+"label": "La Selva Biological Station"
+},
+"rio-chollin-free-hot-river": {
+"lat": 10.4886,
+"lng": -84.72397,
+"qid": null,
+"src": "photon",
+"label": "Río Tabacón free hot springs"
+},
+"arenal-observatory-lodge-trails": {
+"lat": 10.43782,
+"lng": -84.71016,
+"qid": null,
+"src": "photon",
+"label": "Arenal Observatory Lodge"
+},
+"sky-adventures-arenal-park": {
+"lat": 10.42477,
+"lng": -84.73587,
+"qid": null,
+"src": "photon",
+"label": "Sky Adventures Arenal Park"
+},
+"arenal-1968-trail": {
+"lat": 10.46631,
+"lng": -84.73659,
+"qid": null,
+"src": "photon",
+"label": "Areal 1968 Volcano trails and MTB paths"
+},
+"bogarin-trail": {
+"lat": 10.47033,
+"lng": -84.65078,
+"qid": null,
+"src": "photon",
+"label": "Bogarin Trail"
+},
+"miravalles-volcano": {
+"lat": 10.75594,
+"lng": -85.19287,
+"qid": null,
+"src": "photon",
+"label": "Guía turístico para recorridos a cumbre del volcán Miravalle"
+},
+"maleku-indigenous-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"juan-castro-blanco-national-park": {
+"lat": 10.28574,
+"lng": -84.32524,
+"qid": null,
+"src": "photon",
+"label": "Juan Castro Blanco National Park"
+},
+"tirimbina-rainforest-center": {
+"lat": 10.41138,
+"lng": -84.11256,
+"qid": null,
+"src": "photon",
+"label": "Refugio de Vida Silvestre La Tirimbina"
+},
+"sarapiqui-river-rafting": {
+"lat": 10.39162,
+"lng": -84.13795,
+"qid": null,
+"src": "photon",
+"label": "Rafting Sarapiquí Outdoor Center"
+},
+"santa-elena-cloud-forest-reserve": {
+"lat": 10.34431,
+"lng": -84.79014,
+"qid": null,
+"src": "photon",
+"label": "Santa Elena Cloud Forest Reserve"
+},
+"sky-adventures-monteverde-park": {
+"lat": 10.42477,
+"lng": -84.73587,
+"qid": null,
+"src": "photon",
+"label": "Sky Adventures Arenal Park"
+},
+"curi-cancha-reserve": {
+"lat": 10.30661,
+"lng": -84.80742,
+"qid": null,
+"src": "photon",
+"label": "Reserva Curi Cancha"
+},
+"childrens-eternal-rainforest": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"monteverde-night-walks": {
+"lat": 10.3234,
+"lng": -84.83056,
+"qid": null,
+"src": "photon",
+"label": "Kinkajou Night Walk Tours"
+},
+"monteverde-cheese-factory": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"the-hollow-ficus-tree": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"monteverde-orchid-garden": {
+"lat": 10.31004,
+"lng": -84.82006,
+"qid": null,
+"src": "photon",
+"label": "Monteverde Butterfly Gardens"
+},
+"santa-teresa-beach": {
+"lat": 9.64974,
+"lng": -85.17747,
+"qid": "Q105966407",
+"src": "wikidata",
+"label": "Santa Teresa Beach"
+},
+"playa-conchal": {
+"lat": 10.4015,
+"lng": -85.80554,
+"qid": null,
+"src": "photon",
+"label": "Playa Conchal"
+},
+"playa-flamingo": {
+"lat": 10.43091,
+"lng": -85.79159,
+"qid": null,
+"src": "photon",
+"label": "Calle Playa Flamingo"
+},
+"papagayo-peninsula": {
+"lat": 10.70666,
+"lng": -85.77795,
+"qid": null,
+"src": "photon",
+"label": "Gulf of Papagayo"
+},
+"playas-del-coco": {
+"lat": 10.54618,
+"lng": -85.69324,
+"qid": null,
+"src": "photon",
+"label": "Farmacia Fischel Playas del Coco"
+},
+"las-baulas-national-marine-park": {
+"lat": 10.32011,
+"lng": -85.95063,
+"qid": null,
+"src": "photon",
+"label": "Las Baulas National Marine Park"
+},
+"palo-verde-national-park": {
+"lat": 10.35012,
+"lng": -85.3351,
+"qid": null,
+"src": "photon",
+"label": "Palo Verde National Park"
+},
+"llanos-de-cortes-waterfall": {
+"lat": 10.5243,
+"lng": -85.2986,
+"qid": null,
+"src": "photon",
+"label": "Catarata Llanos de Cortés"
+},
+"playa-guiones-nosara": {
+"lat": 9.92817,
+"lng": -85.66256,
+"qid": null,
+"src": "photon",
+"label": "Playa Guiones"
+},
+"playa-samara": {
+"lat": 9.87268,
+"lng": -85.50786,
+"qid": null,
+"src": "photon",
+"label": "Piscina de Villas Playa Samara"
+},
+"barra-honda-national-park": {
+"lat": 10.18235,
+"lng": -85.35257,
+"qid": null,
+"src": "photon",
+"label": "Barra Honda National Park"
+},
+"montezuma-waterfalls": {
+"lat": 9.65245,
+"lng": -85.07288,
+"qid": null,
+"src": "photon",
+"label": "Upper Waterfalls"
+},
+"cabo-blanco-absolute-nature-reserve": {
+"lat": 9.56273,
+"lng": -85.10657,
+"qid": null,
+"src": "photon",
+"label": "Reserva Natural Absoluta Cabo Blanco"
+},
+"isla-tortuga": {
+"lat": 9.76862,
+"lng": -84.8931,
+"qid": null,
+"src": "photon",
+"label": "Isla Tortuga"
+},
+"playa-hermosa-guanacaste": {
+"lat": 10.57561,
+"lng": -85.6784,
+"qid": null,
+"src": "photon",
+"label": "Playa Hermosa"
+},
+"playa-avellanas": {
+"lat": 10.22926,
+"lng": -85.83779,
+"qid": null,
+"src": "photon",
+"label": "Playa Avellanas"
+},
+"playa-junquillal": {
+"lat": 10.16571,
+"lng": -85.81185,
+"qid": null,
+"src": "photon",
+"label": "Playa Junquillal"
+},
+"calle-real-liberia": {
+"lat": 10.61364,
+"lng": -85.41042,
+"qid": null,
+"src": "photon",
+"label": "Centro de Atención Institucional Calle Real"
+},
+"las-pumas-rescue-center": {
+"lat": 10.45388,
+"lng": -85.12667,
+"qid": null,
+"src": "photon",
+"label": "Centro de Rescate Las Pumas"
+},
+"playa-carrillo": {
+"lat": 9.8682,
+"lng": -85.49908,
+"qid": null,
+"src": "photon",
+"label": "Playa Carrillo"
+},
+"isla-chora": {
+"lat": 9.8617,
+"lng": -85.51468,
+"qid": null,
+"src": "photon",
+"label": "Isla Chora"
+},
+"curu-wildlife-refuge": {
+"lat": 9.79117,
+"lng": -84.9252,
+"qid": null,
+"src": "photon",
+"label": "Refugio de Vida Silvestre Curú"
+},
+"nauyaca-waterfalls": {
+"lat": 9.25464,
+"lng": -83.80754,
+"qid": null,
+"src": "photon",
+"label": "Nauyaca Waterfalls"
+},
+"jaco-beach": {
+"lat": 9.61243,
+"lng": -84.62631,
+"qid": null,
+"src": "photon",
+"label": "Jaco Beach Realty"
+},
+"playa-hermosa-de-jaco": {
+"lat": 9.56974,
+"lng": -84.59667,
+"qid": null,
+"src": "photon",
+"label": "Arbol de Hermosa"
+},
+"playa-dominical": {
+"lat": 9.25029,
+"lng": -83.86275,
+"qid": null,
+"src": "photon",
+"label": "Playa Dominical"
+},
+"playa-biesanz": {
+"lat": 9.38088,
+"lng": -84.1456,
+"qid": null,
+"src": "photon",
+"label": "Playa Manuel Antonio"
+},
+"marina-pez-vela": {
+"lat": 9.42623,
+"lng": -84.16698,
+"qid": null,
+"src": "photon",
+"label": "Marina Pez Vela"
+},
+"rainmaker-conservation-park": {
+"lat": 9.57838,
+"lng": -84.21394,
+"qid": null,
+"src": "photon",
+"label": "Rainmaker Park"
+},
+"mirador-el-miro": {
+"lat": 9.59579,
+"lng": -84.6179,
+"qid": null,
+"src": "photon",
+"label": "El Miro Ruins"
+},
+"playa-herradura": {
+"lat": 9.65823,
+"lng": -84.64211,
+"qid": null,
+"src": "osm",
+"label": "Súper Playa Herradura, Calle Herradura, Las Parcelas, Jacó, Garabito, Puntarenas"
+},
+"punta-leona": {
+"lat": 9.70157,
+"lng": -84.66843,
+"qid": null,
+"src": "photon",
+"label": "Playa Blanca"
+},
+"playa-esterillos": {
+"lat": 9.52674,
+"lng": -84.50225,
+"qid": null,
+"src": "photon",
+"label": "Playa Esterillos Oeste"
+},
+"uvita-waterfall": {
+"lat": 9.17689,
+"lng": -83.73034,
+"qid": null,
+"src": "photon",
+"label": "Uvita Waterfall"
+},
+"playa-ventanas": {
+"lat": 9.08988,
+"lng": -83.67679,
+"qid": null,
+"src": "photon",
+"label": "Playa Ventanas"
+},
+"paseo-de-los-turistas-puntarenas": {
+"lat": 9.97533,
+"lng": -84.84962,
+"qid": null,
+"src": "photon",
+"label": "Paseo de Los Turistas"
+},
+"drake-bay": {
+"lat": 8.66593,
+"lng": -83.66599,
+"qid": null,
+"src": "photon",
+"label": "Drake Bay Waterfall"
+},
+"cano-island-biological-reserve": {
+"lat": 8.70729,
+"lng": -83.88179,
+"qid": null,
+"src": "photon",
+"label": "Reserva Biológica Isla del Caño"
+},
+"golfo-dulce": {
+"lat": 8.39889,
+"lng": -83.28253,
+"qid": null,
+"src": "photon",
+"label": "Pan Dulce"
+},
+"pavones-surf-break": {
+"lat": 9.90629,
+"lng": -83.6214,
+"qid": null,
+"src": "photon",
+"label": "Clínica CCSS Pavones"
+},
+"los-quetzales-national-park": {
+"lat": 9.6764,
+"lng": -83.72114,
+"qid": null,
+"src": "photon",
+"label": "Parque Nacional Tapantí - Macizo Cerro de la Muerte"
+},
+"playa-san-josecito": {
+"lat": 8.67159,
+"lng": -83.71575,
+"qid": null,
+"src": "photon",
+"label": "Playa San Josecito"
+},
+"piedras-blancas-national-park": {
+"lat": 8.70283,
+"lng": -83.27798,
+"qid": null,
+"src": "photon",
+"label": "Piedras Blancas National Park"
+},
+"playa-zancudo": {
+"lat": 8.51584,
+"lng": -83.13637,
+"qid": null,
+"src": "photon",
+"label": "Playa Zancudo"
+},
+"cabo-matapalo": {
+"lat": 8.37475,
+"lng": -83.29143,
+"qid": null,
+"src": "photon",
+"label": "Cabo Matapalo"
+},
+"sierpe-mangroves": {
+"lat": 8.8967,
+"lng": -83.54911,
+"qid": null,
+"src": "photon",
+"label": "Terraba Sierpe National Wetlands"
+},
+"cerro-de-la-muerte": {
+"lat": 9.6764,
+"lng": -83.72114,
+"qid": null,
+"src": "photon",
+"label": "Parque Nacional Tapantí - Macizo Cerro de la Muerte"
+},
+"cloudbridge-nature-reserve": {
+"lat": 9.46785,
+"lng": -83.59144,
+"qid": null,
+"src": "photon",
+"label": "Talamanca Reserve"
+},
+"wilson-botanical-garden": {
+"lat": 8.79019,
+"lng": -82.96851,
+"qid": null,
+"src": "photon",
+"label": "Wilson Botanical Gardens"
+},
+"puerto-viejo-de-talamanca": {
+"lat": 9.64965,
+"lng": -82.77509,
+"qid": null,
+"src": "photon",
+"label": "Puerto Viejo de Talamanca"
+},
+"playa-cocles": {
+"lat": 9.64833,
+"lng": -82.73306,
+"qid": null,
+"src": "photon",
+"label": "Playa Cocles"
+},
+"punta-uva": {
+"lat": 9.64091,
+"lng": -82.68633,
+"qid": null,
+"src": "photon",
+"label": "Punta Uva"
+},
+"gandoca-manzanillo-wildlife-refuge": {
+"lat": 9.60323,
+"lng": -82.64195,
+"qid": null,
+"src": "photon",
+"label": "Refugio Nacional de Vida Silvestre Gandoca - Manzanillo, Jai"
+},
+"jaguar-rescue-center": {
+"lat": 9.64209,
+"lng": -82.72322,
+"qid": null,
+"src": "photon",
+"label": "Jaguar Rescue Center"
+},
+"playa-chiquita": {
+"lat": 9.6374,
+"lng": -82.70367,
+"qid": null,
+"src": "photon",
+"label": "Playa Chiquita"
+},
+"bribri-chocolate-tours": {
+"lat": 9.62495,
+"lng": -82.88445,
+"qid": null,
+"src": "photon",
+"label": "Catato Chocolate Tour"
+},
+"sloth-sanctuary-of-costa-rica": {
+"lat": 9.79908,
+"lng": -82.91453,
+"qid": null,
+"src": "photon",
+"label": "Sloth sanctuary"
+},
+"parque-vargas-limon": {
+"lat": 9.99267,
+"lng": -83.02517,
+"qid": null,
+"src": "photon",
+"label": "Parque Balvanero Vargas"
+},
+"playa-bonita": {
+"lat": 10.00813,
+"lng": -83.06227,
+"qid": null,
+"src": "photon",
+"label": "Aptos. Playa Bonita"
+},
+"isla-uvita": {
+"lat": 9.99372,
+"lng": -83.01129,
+"qid": null,
+"src": "photon",
+"label": "Isla Uvita"
+},
+"veragua-rainforest-park": {
+"lat": 9.92576,
+"lng": -83.19109,
+"qid": null,
+"src": "photon",
+"label": "Veragua Rainforest Eco-Adventure"
+},
+"rainforest-adventures-aerial-tram": {
+"lat": 10.18242,
+"lng": -83.9207,
+"qid": null,
+"src": "photon",
+"label": "Rainforest Adventures"
+},
+"hitoy-cerere-biological-reserve": {
+"lat": 9.64273,
+"lng": -83.07468,
+"qid": null,
+"src": "photon",
+"label": "Reserva Biológica Hitoy Cerere"
+},
+"barra-del-colorado-wildlife-refuge": {
+"lat": 10.73379,
+"lng": -83.68579,
+"qid": null,
+"src": "photon",
+"label": "Refugio de Vida Silvestre Barra del Colorado"
+}
+}

@@ -107,6 +107,18 @@
   "to_insert": 234,
   "pinned": 234
  },
+ "CR": {
+  "country": "Costa Rica",
+  "folder": "costa-rica",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 181,
+  "to_draw": 176,
+  "stampable_today": 24,
+  "to_promote": 33,
+  "to_insert": 119,
+  "pinned": 93
+ },
  "CZ": {
   "country": "Czechia",
   "folder": "czechia",

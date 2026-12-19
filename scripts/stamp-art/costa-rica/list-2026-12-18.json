@@ -139,7 +139,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 7,
-   "file": "mercado-central.png"
+   "file": "mercado-central.png",
+   "lat": 9.93474,
+   "lng": -84.08201,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo Nacional (National Museum, Bellavista fortress)",
@@ -173,7 +177,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "plaza-de-la-cultura.png"
+   "file": "plaza-de-la-cultura.png",
+   "lat": 9.93356,
+   "lng": -84.07698,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Barrio Amón",
@@ -188,7 +196,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 10,
-   "file": "barrio-amon.png"
+   "file": "barrio-amon.png",
+   "lat": 9.93751,
+   "lng": -84.07824,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "La Sabana (Parque Metropolitano La Sabana)",
@@ -222,7 +234,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 12,
-   "file": "catarata-del-toro.png"
+   "file": "catarata-del-toro.png",
+   "lat": 10.25433,
+   "lng": -84.27137,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sarchí oxcart workshops (Fábrica de Carretas Eloy Alfaro)",
@@ -252,7 +268,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 14,
-   "file": "zarcero-topiary-garden.png"
+   "file": "zarcero-topiary-garden.png",
+   "lat": 10.18451,
+   "lng": -84.39169,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basílica de Nuestra Señora de los Ángeles",
@@ -356,7 +376,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 20,
-   "file": "guayabo-national-monument.png"
+   "file": "guayabo-national-monument.png",
+   "lat": 9.97144,
+   "lng": -83.69524,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Turrialba Volcano",
@@ -371,7 +395,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "turrialba-volcano.png"
+   "file": "turrialba-volcano.png",
+   "lat": 10.00604,
+   "lng": -83.75844,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pacuare River rafting",
@@ -386,7 +414,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 22,
-   "file": "pacuare-river-rafting.png"
+   "file": "pacuare-river-rafting.png",
+   "lat": 9.99982,
+   "lng": -83.54244,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Britt Coffee Tour",
@@ -489,7 +521,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 28,
-   "file": "catedral-metropolitana-de-san-jose.png"
+   "file": "catedral-metropolitana-de-san-jose.png",
+   "lat": 9.93275,
+   "lng": -84.07876,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parque Morazán and the Templo de la Música",
@@ -534,7 +570,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 31,
-   "file": "barrio-escalante.png"
+   "file": "barrio-escalante.png",
+   "lat": 9.93535,
+   "lng": -84.06419,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo de los Niños (the old penitentiary)",
@@ -564,7 +604,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 33,
-   "file": "escazu-old-town.png"
+   "file": "escazu-old-town.png",
+   "lat": 9.91987,
+   "lng": -84.13942,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museo Histórico Cultural Juan Santamaría",
@@ -632,7 +676,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "doka-estate-coffee-tour.png"
+   "file": "doka-estate-coffee-tour.png",
+   "lat": 10.09775,
+   "lng": -84.21108,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Else Kientzler Botanical Garden",
@@ -662,7 +710,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "blue-falls-of-costa-rica.png"
+   "file": "blue-falls-of-costa-rica.png",
+   "lat": 10.25676,
+   "lng": -84.26504,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Orosi Overlook (Mirador de Orosi)",
@@ -981,7 +1033,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "venado-caves.png"
+   "file": "venado-caves.png",
+   "lat": 10.55366,
+   "lng": -84.76837,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tenorio Volcano National Park",
@@ -1033,7 +1089,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "la-selva-biological-station.png"
+   "file": "la-selva-biological-station.png",
+   "lat": 10.42466,
+   "lng": -84.00643,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "EcoTermales Fortuna",
@@ -1065,7 +1125,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "rio-chollin-free-hot-river.png"
+   "file": "rio-chollin-free-hot-river.png",
+   "lat": 10.4886,
+   "lng": -84.72397,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arenal Butterfly Conservatory",
@@ -1097,7 +1161,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "arenal-observatory-lodge-trails.png"
+   "file": "arenal-observatory-lodge-trails.png",
+   "lat": 10.43782,
+   "lng": -84.71016,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sky Adventures Arenal Park",
@@ -1112,7 +1180,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "sky-adventures-arenal-park.png"
+   "file": "sky-adventures-arenal-park.png",
+   "lat": 10.42477,
+   "lng": -84.73587,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arenal 1968 trail (the lava fields)",
@@ -1127,7 +1199,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "arenal-1968-trail.png"
+   "file": "arenal-1968-trail.png",
+   "lat": 10.46631,
+   "lng": -84.73659,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bogarin Trail (the sloth trail)",
@@ -1142,7 +1218,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "bogarin-trail.png"
+   "file": "bogarin-trail.png",
+   "lat": 10.47033,
+   "lng": -84.65078,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Las Hornillas Volcano Hot Springs",
@@ -1174,7 +1254,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "miravalles-volcano.png"
+   "file": "miravalles-volcano.png",
+   "lat": 10.75594,
+   "lng": -85.19287,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maleku indigenous village (Palenque Margarita)",
@@ -1204,7 +1288,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "juan-castro-blanco-national-park.png"
+   "file": "juan-castro-blanco-national-park.png",
+   "lat": 10.28574,
+   "lng": -84.32524,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tirimbina Rainforest Center",
@@ -1219,7 +1307,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 73,
-   "file": "tirimbina-rainforest-center.png"
+   "file": "tirimbina-rainforest-center.png",
+   "lat": 10.41138,
+   "lng": -84.11256,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sarapiquí River rafting",
@@ -1234,7 +1326,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "sarapiqui-river-rafting.png"
+   "file": "sarapiqui-river-rafting.png",
+   "lat": 10.39162,
+   "lng": -84.13795,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monteverde Cloud Forest Reserve",
@@ -1268,7 +1364,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "santa-elena-cloud-forest-reserve.png"
+   "file": "santa-elena-cloud-forest-reserve.png",
+   "lat": 10.34431,
+   "lng": -84.79014,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Selvatura Park (hanging bridges and zipline)",
@@ -1300,7 +1400,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 78,
-   "file": "sky-adventures-monteverde-park.png"
+   "file": "sky-adventures-monteverde-park.png",
+   "lat": 10.42477,
+   "lng": -84.73587,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Curi-Cancha Reserve",
@@ -1315,7 +1419,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "curi-cancha-reserve.png"
+   "file": "curi-cancha-reserve.png",
+   "lat": 10.30661,
+   "lng": -84.80742,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Children's Eternal Rainforest (Bosque Eterno de los Niños)",
@@ -1345,7 +1453,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 81,
-   "file": "monteverde-night-walks.png"
+   "file": "monteverde-night-walks.png",
+   "lat": 10.3234,
+   "lng": -84.83056,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The Original Monteverde Butterfly Garden",
@@ -1407,7 +1519,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "monteverde-orchid-garden.png"
+   "file": "monteverde-orchid-garden.png",
+   "lat": 10.31004,
+   "lng": -84.82006,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tamarindo Beach",
@@ -1460,7 +1576,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 88,
-   "file": "santa-teresa-beach.png"
+   "file": "santa-teresa-beach.png",
+   "lat": 9.64974,
+   "lng": -85.17747,
+   "pin": "wikidata",
+   "qid": "Q105966407"
   },
   {
    "name": "Playa Conchal",
@@ -1475,7 +1595,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "playa-conchal.png"
+   "file": "playa-conchal.png",
+   "lat": 10.4015,
+   "lng": -85.80554,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Playa Flamingo",
@@ -1490,7 +1614,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "playa-flamingo.png"
+   "file": "playa-flamingo.png",
+   "lat": 10.43091,
+   "lng": -85.79159,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Papagayo peninsula (Gulf of Papagayo)",
@@ -1505,7 +1633,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "papagayo-peninsula.png"
+   "file": "papagayo-peninsula.png",
+   "lat": 10.70666,
+   "lng": -85.77795,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Playas del Coco",
@@ -1520,7 +1652,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "playas-del-coco.png"
+   "file": "playas-del-coco.png",
+   "lat": 10.54618,
+   "lng": -85.69324,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Las Baulas National Marine Park (Playa Grande)",
@@ -1535,7 +1671,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "las-baulas-national-marine-park.png"
+   "file": "las-baulas-national-marine-park.png",
+   "lat": 10.32011,
+   "lng": -85.95063,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Santa Rosa National Park",
@@ -1583,7 +1723,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "palo-verde-national-park.png"
+   "file": "palo-verde-national-park.png",
+   "lat": 10.35012,
+   "lng": -85.3351,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Llanos de Cortés Waterfall",
@@ -1598,7 +1742,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "llanos-de-cortes-waterfall.png"
+   "file": "llanos-de-cortes-waterfall.png",
+   "lat": 10.5243,
+   "lng": -85.2986,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Playa Guiones, Nosara",
@@ -1613,7 +1761,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "playa-guiones-nosara.png"
+   "file": "playa-guiones-nosara.png",
+   "lat": 9.92817,
+   "lng": -85.66256,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ostional Wildlife Refuge (the turtle arribada)",
@@ -1643,7 +1795,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "playa-samara.png"
+   "file": "playa-samara.png",
+   "lat": 9.87268,
+   "lng": -85.50786,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Barra Honda National Park (the caves)",
@@ -1658,7 +1814,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "barra-honda-national-park.png"
+   "file": "barra-honda-national-park.png",
+   "lat": 10.18235,
+   "lng": -85.35257,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Montezuma Waterfalls",
@@ -1673,7 +1833,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "montezuma-waterfalls.png"
+   "file": "montezuma-waterfalls.png",
+   "lat": 9.65245,
+   "lng": -85.07288,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cabo Blanco Absolute Nature Reserve",
@@ -1688,7 +1852,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "cabo-blanco-absolute-nature-reserve.png"
+   "file": "cabo-blanco-absolute-nature-reserve.png",
+   "lat": 9.56273,
+   "lng": -85.10657,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Isla Tortuga (Tortuga Island)",
@@ -1703,7 +1871,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "isla-tortuga.png"
+   "file": "isla-tortuga.png",
+   "lat": 9.76862,
+   "lng": -84.8931,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Guanacaste National Park",
@@ -1751,7 +1923,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "playa-hermosa-guanacaste.png"
+   "file": "playa-hermosa-guanacaste.png",
+   "lat": 10.57561,
+   "lng": -85.6784,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Las Catalinas (Playa Danta)",
@@ -1781,7 +1957,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "playa-avellanas.png"
+   "file": "playa-avellanas.png",
+   "lat": 10.22926,
+   "lng": -85.83779,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Playa Junquillal",
@@ -1796,7 +1976,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "playa-junquillal.png"
+   "file": "playa-junquillal.png",
+   "lat": 10.16571,
+   "lng": -85.81185,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Calle Real, Liberia (La Ciudad Blanca)",
@@ -1811,7 +1995,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "calle-real-liberia.png"
+   "file": "calle-real-liberia.png",
+   "lat": 10.61364,
+   "lng": -85.41042,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Africa Safari Adventure Park",
@@ -1844,7 +2032,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "las-pumas-rescue-center.png"
+   "file": "las-pumas-rescue-center.png",
+   "lat": 10.45388,
+   "lng": -85.12667,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Playa Carrillo",
@@ -1859,7 +2051,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "playa-carrillo.png"
+   "file": "playa-carrillo.png",
+   "lat": 9.8682,
+   "lng": -85.49908,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Isla Chora",
@@ -1874,7 +2070,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "isla-chora.png"
+   "file": "isla-chora.png",
+   "lat": 9.8617,
+   "lng": -85.51468,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parroquia de San Blas",
@@ -1936,7 +2136,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "curu-wildlife-refuge.png"
+   "file": "curu-wildlife-refuge.png",
+   "lat": 9.79117,
+   "lng": -84.9252,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Isla San Lucas (the old prison island)",
@@ -1985,7 +2189,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "nauyaca-waterfalls.png"
+   "file": "nauyaca-waterfalls.png",
+   "lat": 9.25464,
+   "lng": -83.80754,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ballena Marine National Park (Marino Ballena, the Whale's Tail)",
@@ -2037,7 +2245,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 125,
-   "file": "jaco-beach.png"
+   "file": "jaco-beach.png",
+   "lat": 9.61243,
+   "lng": -84.62631,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Playa Hermosa de Jacó",
@@ -2052,7 +2264,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "playa-hermosa-de-jaco.png"
+   "file": "playa-hermosa-de-jaco.png",
+   "lat": 9.56974,
+   "lng": -84.59667,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Carara National Park",
@@ -2103,7 +2319,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "playa-dominical.png"
+   "file": "playa-dominical.png",
+   "lat": 9.25029,
+   "lng": -83.86275,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Playa Biesanz",
@@ -2118,7 +2338,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "playa-biesanz.png"
+   "file": "playa-biesanz.png",
+   "lat": 9.38088,
+   "lng": -84.1456,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Isla Damas mangrove tour",
@@ -2148,7 +2372,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "marina-pez-vela.png"
+   "file": "marina-pez-vela.png",
+   "lat": 9.42623,
+   "lng": -84.16698,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rainmaker Conservation Park",
@@ -2163,7 +2391,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "rainmaker-conservation-park.png"
+   "file": "rainmaker-conservation-park.png",
+   "lat": 9.57838,
+   "lng": -84.21394,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mirador El Miro",
@@ -2178,7 +2410,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "mirador-el-miro.png"
+   "file": "mirador-el-miro.png",
+   "lat": 9.59579,
+   "lng": -84.6179,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Playa Herradura",
@@ -2193,7 +2429,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "playa-herradura.png"
+   "file": "playa-herradura.png",
+   "lat": 9.65823,
+   "lng": -84.64211,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Punta Leona (Playa Blanca)",
@@ -2208,7 +2448,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "punta-leona.png"
+   "file": "punta-leona.png",
+   "lat": 9.70157,
+   "lng": -84.66843,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Playa Esterillos",
@@ -2223,7 +2467,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "playa-esterillos.png"
+   "file": "playa-esterillos.png",
+   "lat": 9.52674,
+   "lng": -84.50225,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Uvita Waterfall (Catarata Uvita)",
@@ -2238,7 +2486,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "uvita-waterfall.png"
+   "file": "uvita-waterfall.png",
+   "lat": 9.17689,
+   "lng": -83.73034,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Envision festival",
@@ -2270,7 +2522,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "playa-ventanas.png"
+   "file": "playa-ventanas.png",
+   "lat": 9.08988,
+   "lng": -83.67679,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hacienda Barú National Wildlife Refuge",
@@ -2300,7 +2556,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "paseo-de-los-turistas-puntarenas.png"
+   "file": "paseo-de-los-turistas-puntarenas.png",
+   "lat": 9.97533,
+   "lng": -84.84962,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Corcovado National Park",
@@ -2334,7 +2594,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "drake-bay.png"
+   "file": "drake-bay.png",
+   "lat": 8.66593,
+   "lng": -83.66599,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Caño Island Biological Reserve",
@@ -2349,7 +2613,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "cano-island-biological-reserve.png"
+   "file": "cano-island-biological-reserve.png",
+   "lat": 8.70729,
+   "lng": -83.88179,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Golfo Dulce",
@@ -2364,7 +2632,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "golfo-dulce.png"
+   "file": "golfo-dulce.png",
+   "lat": 8.39889,
+   "lng": -83.28253,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pavones surf break",
@@ -2379,7 +2651,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "pavones-surf-break.png"
+   "file": "pavones-surf-break.png",
+   "lat": 9.90629,
+   "lng": -83.6214,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stone spheres of Costa Rica (Finca 6, Palmar Sur)",
@@ -2442,7 +2718,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "los-quetzales-national-park.png"
+   "file": "los-quetzales-national-park.png",
+   "lat": 9.6764,
+   "lng": -83.72114,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chirripó National Park (Cerro Chirripó)",
@@ -2475,7 +2755,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "playa-san-josecito.png"
+   "file": "playa-san-josecito.png",
+   "lat": 8.67159,
+   "lng": -83.71575,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Piedras Blancas National Park",
@@ -2490,7 +2774,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "piedras-blancas-national-park.png"
+   "file": "piedras-blancas-national-park.png",
+   "lat": 8.70283,
+   "lng": -83.27798,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Playa Zancudo",
@@ -2505,7 +2793,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "playa-zancudo.png"
+   "file": "playa-zancudo.png",
+   "lat": 8.51584,
+   "lng": -83.13637,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cabo Matapalo",
@@ -2520,7 +2812,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "cabo-matapalo.png"
+   "file": "cabo-matapalo.png",
+   "lat": 8.37475,
+   "lng": -83.29143,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sierpe mangroves (Térraba-Sierpe wetlands)",
@@ -2535,7 +2831,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "sierpe-mangroves.png"
+   "file": "sierpe-mangroves.png",
+   "lat": 8.8967,
+   "lng": -83.54911,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cerro de la Muerte",
@@ -2550,7 +2850,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "cerro-de-la-muerte.png"
+   "file": "cerro-de-la-muerte.png",
+   "lat": 9.6764,
+   "lng": -83.72114,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cloudbridge Nature Reserve",
@@ -2565,7 +2869,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "cloudbridge-nature-reserve.png"
+   "file": "cloudbridge-nature-reserve.png",
+   "lat": 9.46785,
+   "lng": -83.59144,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "La Amistad International Park (Altamira)",
@@ -2595,7 +2903,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "wilson-botanical-garden.png"
+   "file": "wilson-botanical-garden.png",
+   "lat": 8.79019,
+   "lng": -82.96851,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tortuguero National Park",
@@ -2629,7 +2941,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 163,
-   "file": "puerto-viejo-de-talamanca.png"
+   "file": "puerto-viejo-de-talamanca.png",
+   "lat": 9.64965,
+   "lng": -82.77509,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cahuita National Park",
@@ -2663,7 +2979,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "playa-cocles.png"
+   "file": "playa-cocles.png",
+   "lat": 9.64833,
+   "lng": -82.73306,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Punta Uva",
@@ -2678,7 +2998,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "punta-uva.png"
+   "file": "punta-uva.png",
+   "lat": 9.64091,
+   "lng": -82.68633,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gandoca-Manzanillo Wildlife Refuge",
@@ -2693,7 +3017,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "gandoca-manzanillo-wildlife-refuge.png"
+   "file": "gandoca-manzanillo-wildlife-refuge.png",
+   "lat": 9.60323,
+   "lng": -82.64195,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jaguar Rescue Center",
@@ -2708,7 +3036,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "jaguar-rescue-center.png"
+   "file": "jaguar-rescue-center.png",
+   "lat": 9.64209,
+   "lng": -82.72322,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Playa Chiquita",
@@ -2723,7 +3055,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "playa-chiquita.png"
+   "file": "playa-chiquita.png",
+   "lat": 9.6374,
+   "lng": -82.70367,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Playa Negra (Cahuita)",
@@ -2770,7 +3106,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 172,
-   "file": "bribri-chocolate-tours.png"
+   "file": "bribri-chocolate-tours.png",
+   "lat": 9.62495,
+   "lng": -82.88445,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Volio Waterfall",
@@ -2803,7 +3143,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "sloth-sanctuary-of-costa-rica.png"
+   "file": "sloth-sanctuary-of-costa-rica.png",
+   "lat": 9.79908,
+   "lng": -82.91453,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Parque Vargas, Limón",
@@ -2818,7 +3162,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "parque-vargas-limon.png"
+   "file": "parque-vargas-limon.png",
+   "lat": 9.99267,
+   "lng": -83.02517,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Playa Bonita",
@@ -2833,7 +3181,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "playa-bonita.png"
+   "file": "playa-bonita.png",
+   "lat": 10.00813,
+   "lng": -83.06227,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Isla Uvita",
@@ -2848,7 +3200,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "isla-uvita.png"
+   "file": "isla-uvita.png",
+   "lat": 9.99372,
+   "lng": -83.01129,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Veragua Rainforest Park",
@@ -2863,7 +3219,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "veragua-rainforest-park.png"
+   "file": "veragua-rainforest-park.png",
+   "lat": 9.92576,
+   "lng": -83.19109,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rainforest Adventures aerial tram (Braulio Carrillo)",
@@ -2878,7 +3238,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "rainforest-adventures-aerial-tram.png"
+   "file": "rainforest-adventures-aerial-tram.png",
+   "lat": 10.18242,
+   "lng": -83.9207,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hitoy-Cerere Biological Reserve",
@@ -2893,7 +3257,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "hitoy-cerere-biological-reserve.png"
+   "file": "hitoy-cerere-biological-reserve.png",
+   "lat": 9.64273,
+   "lng": -83.07468,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Barra del Colorado Wildlife Refuge",
@@ -2908,7 +3276,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 181,
-   "file": "barra-del-colorado-wildlife-refuge.png"
+   "file": "barra-del-colorado-wildlife-refuge.png",
+   "lat": 10.73379,
+   "lng": -83.68579,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }
