@@ -105,9 +105,9 @@
 "label": "plazoleta central del Centro Cultural Gabriel García Márquez"
 },
 "carrera-septima": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 4.605,
+"lng": -74.072,
+"src": "hand"
 },
 "cementerio-central-de-bogota": {
 "lat": 4.78407,
@@ -159,9 +159,9 @@
 "label": "Laguna de Guatavita"
 },
 "chingaza-national-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 4.52,
+"lng": -73.76,
+"src": "hand"
 },
 "nemocon-salt-mine": {
 "lat": 5.069,
@@ -262,9 +262,9 @@
 "label": "Guaduas"
 },
 "convento-del-santo-ecce-homo": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 5.649,
+"lng": -73.602,
+"src": "hand"
 },
 "pozos-azules": {
 "lat": 5.61805,
@@ -414,9 +414,9 @@
 "label": "Cuando pasa un Silletero"
 },
 "medellin-christmas-lights": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 6.24,
+"lng": -75.578,
+"src": "hand"
 },
 "cueva-del-esplendor": {
 "lat": 5.6401,
@@ -475,9 +475,9 @@
 "label": "Parque Nacional de la Cultura Agropecuaria - PANACA"
 },
 "quindio-botanical-garden-and-butterfly-house": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 4.52,
+"lng": -75.66,
+"src": "hand"
 },
 "quimbaya-gold-museum": {
 "lat": 4.60184,
@@ -564,9 +564,9 @@
 "label": "Colina Iluminada"
 },
 "recuca-coffee-experience": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 4.5,
+"lng": -75.66,
+"src": "hand-approx"
 },
 "chipre-and-the-torre-al-cielo": {
 "lat": 5.07247,
@@ -681,9 +681,9 @@
 "label": "Museo del Carnaval"
 },
 "san-antonio-hill-and-chapel-cali": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 3.448,
+"lng": -76.54,
+"src": "hand"
 },
 "cristo-rey-statue-cali": {
 "lat": 3.44361,
@@ -714,9 +714,9 @@
 "label": "Iglesia La Ermita"
 },
 "feria-de-cali": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 3.416,
+"lng": -76.546,
+"src": "hand"
 },
 "hacienda-el-paraiso": {
 "lat": 3.64083,
@@ -740,14 +740,14 @@
 "label": "Parque Nacional Natural Farallones de Cali"
 },
 "san-cipriano": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 3.834,
+"lng": -76.883,
+"src": "hand"
 },
 "bahia-malaga-whale-watching": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 3.93,
+"lng": -77.36,
+"src": "hand-approx"
 },
 "gorgona-island-national-park": {
 "lat": 2.9675,
@@ -764,9 +764,9 @@
 "label": "Malpelo Fauna and Flora Sanctuary"
 },
 "popayan-historic-centre": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 2.442,
+"lng": -76.606,
+"src": "hand"
 },
 "semana-santa-in-popayan": {
 "lat": 2.44557,
@@ -776,9 +776,9 @@
 "label": "Reserva Natural de la Sociedad Civil Santa Ines"
 },
 "silvia-tuesday-market": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 2.615,
+"lng": -76.383,
+"src": "hand"
 },
 "alto-de-los-idolos": {
 "lat": 1.9163,
@@ -1535,5 +1535,60 @@
 "qid": null,
 "src": "photon",
 "label": "Valle de Sibundoy"
+},
+"festival-folclorico-del-bambuco": {
+"lat": 2.927,
+"lng": -75.288,
+"src": "hand"
+},
+"fiestas-de-san-pacho": {
+"lat": 5.692,
+"lng": -76.658,
+"src": "hand"
+},
+"ladrilleros-and-juanchaco-beaches": {
+"lat": 3.945,
+"lng": -77.37,
+"src": "hand"
+},
+"macuira-national-park": {
+"lat": 12.17,
+"lng": -71.32,
+"src": "hand"
+},
+"first-baptist-church-la-loma": {
+"lat": 12.54,
+"lng": -81.72,
+"src": "hand"
+},
+"southwest-bay": {
+"lat": 13.334,
+"lng": -81.385,
+"src": "hand"
+},
+"sogamoso-archaeological-museum-and-templo-del-sol": {
+"lat": 5.71,
+"lng": -72.923,
+"src": "hand"
+},
+"lago-tarapoto": {
+"lat": -3.79,
+"lng": -70.43,
+"src": "hand"
+},
+"torneo-internacional-del-joropo": {
+"lat": 4.142,
+"lng": -73.626,
+"src": "hand"
+},
+"parque-santander-parrots-at-dusk": {
+"lat": -4.215,
+"lng": -69.941,
+"src": "hand"
+},
+"macedonia-ticuna-village": {
+"lat": -3.9,
+"lng": -70.22,
+"src": "hand-approx"
 }
 }

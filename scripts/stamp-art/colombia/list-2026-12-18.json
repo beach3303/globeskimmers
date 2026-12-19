@@ -583,7 +583,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 31,
-   "file": "carrera-septima.png"
+   "file": "carrera-septima.png",
+   "lat": 4.605,
+   "lng": -74.072,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cementerio Central de Bogotá",
@@ -804,7 +808,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 43,
-   "file": "chingaza-national-park.png"
+   "file": "chingaza-national-park.png",
+   "lat": 4.52,
+   "lng": -73.76,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Nemocón Salt Mine",
@@ -1120,7 +1128,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "convento-del-santo-ecce-homo.png"
+   "file": "convento-del-santo-ecce-homo.png",
+   "lat": 5.649,
+   "lng": -73.602,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Pozos Azules",
@@ -1697,7 +1709,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "medellin-christmas-lights.png"
+   "file": "medellin-christmas-lights.png",
+   "lat": 6.24,
+   "lng": -75.578,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cueva del Esplendor",
@@ -1883,7 +1899,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "quindio-botanical-garden-and-butterfly-house.png"
+   "file": "quindio-botanical-garden-and-butterfly-house.png",
+   "lat": 4.52,
+   "lng": -75.66,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Quimbaya Gold Museum",
@@ -2161,7 +2181,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "recuca-coffee-experience.png"
+   "file": "recuca-coffee-experience.png",
+   "lat": 4.5,
+   "lng": -75.66,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Chipre and the Torre al Cielo",
@@ -2553,7 +2577,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "san-antonio-hill-and-chapel-cali.png"
+   "file": "san-antonio-hill-and-chapel-cali.png",
+   "lat": 3.448,
+   "lng": -76.54,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cristo Rey statue, Cali",
@@ -2644,7 +2672,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "feria-de-cali.png"
+   "file": "feria-de-cali.png",
+   "lat": 3.416,
+   "lng": -76.546,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hacienda El Paraíso",
@@ -2716,7 +2748,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "san-cipriano.png"
+   "file": "san-cipriano.png",
+   "lat": 3.834,
+   "lng": -76.883,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bahía Málaga whale watching",
@@ -2731,7 +2767,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "bahia-malaga-whale-watching.png"
+   "file": "bahia-malaga-whale-watching.png",
+   "lat": 3.93,
+   "lng": -77.36,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Gorgona Island National Park",
@@ -2784,7 +2824,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "popayan-historic-centre.png"
+   "file": "popayan-historic-centre.png",
+   "lat": 2.442,
+   "lng": -76.606,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Semana Santa in Popayán",
@@ -2836,7 +2880,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "silvia-tuesday-market.png"
+   "file": "silvia-tuesday-market.png",
+   "lat": 2.615,
+   "lng": -76.383,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Alto de los Ídolos",
@@ -2908,7 +2956,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "festival-folclorico-del-bambuco.png"
+   "file": "festival-folclorico-del-bambuco.png",
+   "lat": 2.927,
+   "lng": -75.288,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Galeras Volcano",
@@ -3053,7 +3105,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "fiestas-de-san-pacho.png"
+   "file": "fiestas-de-san-pacho.png",
+   "lat": 5.692,
+   "lng": -76.658,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Gato del Río",
@@ -3182,7 +3238,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 172,
-   "file": "ladrilleros-and-juanchaco-beaches.png"
+   "file": "ladrilleros-and-juanchaco-beaches.png",
+   "lat": 3.945,
+   "lng": -77.37,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Iglesia de San Francisco",
@@ -5074,7 +5134,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 277,
-   "file": "macuira-national-park.png"
+   "file": "macuira-national-park.png",
+   "lat": 12.17,
+   "lng": -71.32,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Museo del Acordeón",
@@ -5331,7 +5395,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 291,
-   "file": "first-baptist-church-la-loma.png"
+   "file": "first-baptist-church-la-loma.png",
+   "lat": 12.54,
+   "lng": -81.72,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "West View",
@@ -5422,7 +5490,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 296,
-   "file": "southwest-bay.png"
+   "file": "southwest-bay.png",
+   "lat": 13.334,
+   "lng": -81.385,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Manzanillo Beach, Providencia",
@@ -5756,7 +5828,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 314,
-   "file": "sogamoso-archaeological-museum-and-templo-del-sol.png"
+   "file": "sogamoso-archaeological-museum-and-templo-del-sol.png",
+   "lat": 5.71,
+   "lng": -72.923,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Parque Gran Colombiano",
@@ -6287,7 +6363,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 343,
-   "file": "lago-tarapoto.png"
+   "file": "lago-tarapoto.png",
+   "lat": -3.79,
+   "lng": -70.43,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Isla de los Micos (Monkey Island)",
@@ -6340,7 +6420,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 346,
-   "file": "torneo-internacional-del-joropo.png"
+   "file": "torneo-internacional-del-joropo.png",
+   "lat": 4.142,
+   "lng": -73.626,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "El Tuparro National Natural Park",
@@ -6430,7 +6514,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 351,
-   "file": "parque-santander-parrots-at-dusk.png"
+   "file": "parque-santander-parrots-at-dusk.png",
+   "lat": -4.215,
+   "lng": -69.941,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mundo Amazónico",
@@ -6464,7 +6552,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 353,
-   "file": "macedonia-ticuna-village.png"
+   "file": "macedonia-ticuna-village.png",
+   "lat": -3.9,
+   "lng": -70.22,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "La Macarena",
