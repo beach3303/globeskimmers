@@ -1,0 +1,341 @@
+{
+"andrassy-avenue": {
+"lat": 47.49745,
+"lng": 19.04158,
+"qid": null,
+"src": "photon",
+"label": "Budapest, including the Banks of the Danube, the Buda Castle"
+},
+"danube-evening-cruise": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"szimpla-kert": {
+"lat": 47.49693,
+"lng": 19.06331,
+"qid": null,
+"src": "photon",
+"label": "Szimpla Kert"
+},
+"sziget-festival": {
+"lat": 47.55313,
+"lng": 19.05432,
+"qid": null,
+"src": "photon",
+"label": "Sziget Festival"
+},
+"liberty-statue": {
+"lat": 47.48674,
+"lng": 19.04803,
+"qid": null,
+"src": "photon",
+"label": "Liberty Statue"
+},
+"buda-castle-funicular": {
+"lat": 47.49776,
+"lng": 19.03917,
+"qid": null,
+"src": "photon",
+"label": "Castle Hill Funicular"
+},
+"dunakorzo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"house-of-music-hungary": {
+"lat": 47.51315,
+"lng": 19.08372,
+"qid": null,
+"src": "photon",
+"label": "House of Music, Hungary"
+},
+"jewish-quarter": {
+"lat": 47.49628,
+"lng": 19.06538,
+"qid": null,
+"src": "photon",
+"label": "Memorial of Jewish Life in Budapest"
+},
+"budapest-christmas-fair-and-winter-festival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"veli-bej-bath": {
+"lat": 47.50225,
+"lng": 19.02903,
+"qid": null,
+"src": "photon",
+"label": "Veli bej tornya"
+},
+"gerbeaud-cafe": {
+"lat": 47.49701,
+"lng": 19.05034,
+"qid": null,
+"src": "photon",
+"label": "Gerbeaud Confectionary"
+},
+"childrens-railway": {
+"lat": 47.46857,
+"lng": 19.0886,
+"qid": null,
+"src": "photon",
+"label": "Ferencváros railway station"
+},
+"normafa": {
+"lat": 47.503,
+"lng": 18.96639,
+"qid": null,
+"src": "photon",
+"label": "Normafa"
+},
+"szentendre-old-town": {
+"lat": 47.56525,
+"lng": 19.0514,
+"qid": null,
+"src": "photon",
+"label": "Public baths in the north-eastern part of the civil town"
+},
+"tokaj-wine-region": {
+"lat": 48.19277,
+"lng": 21.3232,
+"qid": null,
+"src": "photon",
+"label": "Tokaj wine region"
+},
+"lillafured": {
+"lat": 48.10554,
+"lng": 20.62159,
+"qid": null,
+"src": "photon",
+"label": "Lillafüred"
+},
+"debrecen-flower-carnival": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lake-tisza": {
+"lat": 47.61906,
+"lng": 20.75607,
+"qid": null,
+"src": "photon",
+"label": "Tisza-tó Rádió 88,7 MHz"
+},
+"maria-valeria-bridge": {
+"lat": 47.79495,
+"lng": 18.73165,
+"qid": null,
+"src": "photon",
+"label": "Mária Valéria Bridge"
+},
+"vac-cathedral": {
+"lat": 47.77541,
+"lng": 19.12955,
+"qid": null,
+"src": "photon",
+"label": "The Cathedral"
+},
+"dobogoko-lookout": {
+"lat": 47.71939,
+"lng": 18.89616,
+"qid": null,
+"src": "photon",
+"label": "Dobogókő"
+},
+"ram-gorge": {
+"lat": 47.73875,
+"lng": 18.8938,
+"qid": null,
+"src": "photon",
+"label": "Rám-szakadék"
+},
+"somosko-castle": {
+"lat": 48.16858,
+"lng": 19.85552,
+"qid": null,
+"src": "photon",
+"label": "Somoskő"
+},
+"salgo-castle": {
+"lat": 48.14468,
+"lng": 19.84707,
+"qid": null,
+"src": "photon",
+"label": "Salgó vára"
+},
+"rakoczi-cellar-tokaj": {
+"lat": 48.14084,
+"lng": 21.37873,
+"qid": null,
+"src": "photon",
+"label": "Rákóczi"
+},
+"mezokovesd": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"mariapocs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"szatmarcseke-cemetery": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"lake-tisza-ecocentre": {
+"lat": 47.58165,
+"lng": 20.60652,
+"qid": null,
+"src": "photon",
+"label": "Lake Tisza tourism region"
+},
+"balatonfured-tagore-promenade": {
+"lat": 46.95397,
+"lng": 17.89463,
+"qid": null,
+"src": "photon",
+"label": "Tagore sétány"
+},
+"badacsony": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"veszprem-castle-district": {
+"lat": 47.09516,
+"lng": 17.9055,
+"qid": null,
+"src": "photon",
+"label": "Ernő, The guardian of the castle of Veszprém"
+},
+"siofok": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"esterhazy-palace-fertod": {
+"lat": 47.62101,
+"lng": 16.87065,
+"qid": null,
+"src": "photon",
+"label": "Esterházy-kastély"
+},
+"pecs-cathedral": {
+"lat": 46.06381,
+"lng": 18.26321,
+"qid": null,
+"src": "photon",
+"label": "Pecs Power Plant"
+},
+"busojaras-of-mohacs": {
+"lat": 45.9939,
+"lng": 18.68447,
+"qid": null,
+"src": "photon",
+"label": "Busó oszlop"
+},
+"kali-basin": {
+"lat": 46.87878,
+"lng": 17.58581,
+"qid": null,
+"src": "photon",
+"label": "Káli-medence"
+},
+"hegyestu-geological-site": {
+"lat": 46.8894,
+"lng": 17.64734,
+"qid": null,
+"src": "photon",
+"label": "Hegyestű Geológiai Bemutatóhely"
+},
+"szent-gyorgy-hegy": {
+"lat": 46.83308,
+"lng": 17.43703,
+"qid": null,
+"src": "photon",
+"label": "Angyal Pince Szent György-hegy"
+},
+"balaton-sound-festival": {
+"lat": 46.88365,
+"lng": 17.92926,
+"qid": null,
+"src": "photon",
+"label": "Balaton Sound"
+},
+"bukfurdo": {
+"lat": 47.38116,
+"lng": 16.78706,
+"qid": null,
+"src": "photon",
+"label": "Bükfürdő"
+},
+"majk-camaldolese-hermitage": {
+"lat": 47.4982,
+"lng": 18.33876,
+"qid": null,
+"src": "photon",
+"label": "Camaldolese hermitage"
+},
+"harkany-spa": {
+"lat": 45.85181,
+"lng": 18.23844,
+"qid": null,
+"src": "photon",
+"label": "Harkany Spa"
+},
+"orfu": {
+"lat": 46.13806,
+"lng": 18.1552,
+"qid": null,
+"src": "photon",
+"label": "Orfű"
+},
+"szekszard": {
+"lat": 48.19277,
+"lng": 21.3232,
+"qid": null,
+"src": "photon",
+"label": "Tokaj wine region"
+},
+"kecskemet-town-hall": {
+"lat": 46.89272,
+"lng": 19.68575,
+"qid": null,
+"src": "photon",
+"label": "Kecskemét KK"
+},
+"kalocsa": {
+"lat": 46.48286,
+"lng": 18.95442,
+"qid": null,
+"src": "photon",
+"label": "Paprika múzeum"
+},
+"szolnok": {
+"lat": 47.17039,
+"lng": 20.18927,
+"qid": null,
+"src": "photon",
+"label": "Tiszai Vízirendészeti Rendőrkapitányság Szolnok"
+},
+"jaszbereny": {
+"lat": 47.55912,
+"lng": 19.70592,
+"qid": null,
+"src": "photon",
+"label": "Lehel horgásztó"
+},
+"bekescsaba-munkacsy-museum": {
+"lat": 46.68174,
+"lng": 21.10003,
+"qid": null,
+"src": "photon",
+"label": "Munkácsy Mihály Múzeum"
+}
+}

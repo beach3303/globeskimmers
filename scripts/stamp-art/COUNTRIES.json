@@ -215,6 +215,18 @@
   "to_insert": 187,
   "pinned": 187
  },
+ "HU": {
+  "country": "Hungary",
+  "folder": "hungary",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 212,
+  "to_draw": 209,
+  "stampable_today": 120,
+  "to_promote": 33,
+  "to_insert": 56,
+  "pinned": 42
+ },
  "ID": {
   "country": "Indonesia",
   "folder": "indonesia",
@@ -250,6 +262,18 @@
   "to_promote": 42,
   "to_insert": 243,
   "pinned": 243
+ },
+ "IS": {
+  "country": "Iceland",
+  "folder": "iceland",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 231,
+  "to_draw": 223,
+  "stampable_today": 59,
+  "to_promote": 31,
+  "to_insert": 133,
+  "pinned": 0
  },
  "IT": {
   "country": "Italy",

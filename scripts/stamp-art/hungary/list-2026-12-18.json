@@ -280,7 +280,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 15,
-   "file": "andrassy-avenue.png"
+   "file": "andrassy-avenue.png",
+   "lat": 47.49745,
+   "lng": 19.04158,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hungarian State Opera House",
@@ -346,7 +350,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 19,
-   "file": "szimpla-kert.png"
+   "file": "szimpla-kert.png",
+   "lat": 47.49693,
+   "lng": 19.06331,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sziget Festival",
@@ -361,7 +369,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 20,
-   "file": "sziget-festival.png"
+   "file": "sziget-festival.png",
+   "lat": 47.55313,
+   "lng": 19.05432,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "City Park (Városliget)",
@@ -433,7 +445,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "liberty-statue.png"
+   "file": "liberty-statue.png",
+   "lat": 47.48674,
+   "lng": 19.04803,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Buda Castle Funicular (Budavári Sikló)",
@@ -448,7 +464,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 25,
-   "file": "buda-castle-funicular.png"
+   "file": "buda-castle-funicular.png",
+   "lat": 47.49776,
+   "lng": 19.03917,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rudas Thermal Bath",
@@ -609,7 +629,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 34,
-   "file": "house-of-music-hungary.png"
+   "file": "house-of-music-hungary.png",
+   "lat": 47.51315,
+   "lng": 19.08372,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jewish Quarter (District VII)",
@@ -624,7 +648,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 35,
-   "file": "jewish-quarter.png"
+   "file": "jewish-quarter.png",
+   "lat": 47.49628,
+   "lng": 19.06538,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "New York Palace (New York Café)",
@@ -784,7 +812,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 44,
-   "file": "veli-bej-bath.png"
+   "file": "veli-bej-bath.png",
+   "lat": 47.50225,
+   "lng": 19.02903,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vörösmarty Square",
@@ -875,7 +907,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 49,
-   "file": "gerbeaud-cafe.png"
+   "file": "gerbeaud-cafe.png",
+   "lat": 47.49701,
+   "lng": 19.05034,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gresham Palace",
@@ -1149,7 +1185,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 64,
-   "file": "childrens-railway.png"
+   "file": "childrens-railway.png",
+   "lat": 47.46857,
+   "lng": 19.0886,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Normafa",
@@ -1164,7 +1204,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "normafa.png"
+   "file": "normafa.png",
+   "lat": 47.503,
+   "lng": 18.96639,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Szentendre Old Town",
@@ -1179,7 +1223,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "szentendre-old-town.png"
+   "file": "szentendre-old-town.png",
+   "lat": 47.56525,
+   "lng": 19.0514,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castle of Visegrád (the Citadel)",
@@ -1288,7 +1336,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "tokaj-wine-region.png"
+   "file": "tokaj-wine-region.png",
+   "lat": 48.19277,
+   "lng": 21.3232,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hortobágy National Park",
@@ -1504,7 +1556,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "lillafured.png"
+   "file": "lillafured.png",
+   "lat": 48.10554,
+   "lng": 20.62159,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Miskolctapolca Cave Bath",
@@ -1661,7 +1717,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "lake-tisza.png"
+   "file": "lake-tisza.png",
+   "lat": 47.61906,
+   "lng": 20.75607,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kovács Margit Ceramics Museum",
@@ -1712,7 +1772,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "maria-valeria-bridge.png"
+   "file": "maria-valeria-bridge.png",
+   "lat": 47.79495,
+   "lng": 18.73165,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vác Cathedral",
@@ -1727,7 +1791,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "vac-cathedral.png"
+   "file": "vac-cathedral.png",
+   "lat": 47.77541,
+   "lng": 19.12955,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Memento Mori (the Vác mummies)",
@@ -1780,7 +1848,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "dobogoko-lookout.png"
+   "file": "dobogoko-lookout.png",
+   "lat": 47.71939,
+   "lng": 18.89616,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rám Gorge (Rám-szakadék)",
@@ -1795,7 +1867,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "ram-gorge.png"
+   "file": "ram-gorge.png",
+   "lat": 47.73875,
+   "lng": 18.8938,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Savoyai Castle",
@@ -1863,7 +1939,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "somosko-castle.png"
+   "file": "somosko-castle.png",
+   "lat": 48.16858,
+   "lng": 19.85552,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Salgó Castle",
@@ -1878,7 +1958,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "salgo-castle.png"
+   "file": "salgo-castle.png",
+   "lat": 48.14468,
+   "lng": 19.84707,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eger Lyceum (Camera Obscura)",
@@ -1930,7 +2014,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "rakoczi-cellar-tokaj.png"
+   "file": "rakoczi-cellar-tokaj.png",
+   "lat": 48.14084,
+   "lng": 21.37873,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mád",
@@ -2098,7 +2186,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "lake-tisza-ecocentre.png"
+   "file": "lake-tisza-ecocentre.png",
+   "lat": 47.58165,
+   "lng": 20.60652,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Balaton",
@@ -2244,7 +2336,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "balatonfured-tagore-promenade.png"
+   "file": "balatonfured-tagore-promenade.png",
+   "lat": 46.95397,
+   "lng": 17.89463,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Badacsony (wine hill)",
@@ -2312,7 +2408,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "veszprem-castle-district.png"
+   "file": "veszprem-castle-district.png",
+   "lat": 47.09516,
+   "lng": 17.9055,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Herend porcelain manufactory and Museum",
@@ -2445,7 +2545,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "esterhazy-palace-fertod.png"
+   "file": "esterhazy-palace-fertod.png",
+   "lat": 47.62101,
+   "lng": 16.87065,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jurisics Castle (Kőszeg Old Town)",
@@ -2603,7 +2707,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "pecs-cathedral.png"
+   "file": "pecs-cathedral.png",
+   "lat": 46.06381,
+   "lng": 18.26321,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The Mosque of Pasha Qasim",
@@ -2711,7 +2819,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "busojaras-of-mohacs.png"
+   "file": "busojaras-of-mohacs.png",
+   "lat": 45.9939,
+   "lng": 18.68447,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nagyvázsony (Kinizsi Castle)",
@@ -2783,7 +2895,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "kali-basin.png"
+   "file": "kali-basin.png",
+   "lat": 46.87878,
+   "lng": 17.58581,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hegyestű Geological Site",
@@ -2798,7 +2914,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "hegyestu-geological-site.png"
+   "file": "hegyestu-geological-site.png",
+   "lat": 46.8894,
+   "lng": 17.64734,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Szent György-hegy",
@@ -2813,7 +2933,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "szent-gyorgy-hegy.png"
+   "file": "szent-gyorgy-hegy.png",
+   "lat": 46.83308,
+   "lng": 17.43703,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Balaton Museum",
@@ -2913,7 +3037,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "balaton-sound-festival.png"
+   "file": "balaton-sound-festival.png",
+   "lat": 46.88365,
+   "lng": 17.92926,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basilica of Győr",
@@ -3004,7 +3132,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "bukfurdo.png"
+   "file": "bukfurdo.png",
+   "lat": 47.38116,
+   "lng": 16.78706,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Velemér (medieval church frescoes)",
@@ -3095,7 +3227,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "majk-camaldolese-hermitage.png"
+   "file": "majk-camaldolese-hermitage.png",
+   "lat": 47.4982,
+   "lng": 18.33876,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tatabánya (Turul monument)",
@@ -3166,7 +3302,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "harkany-spa.png"
+   "file": "harkany-spa.png",
+   "lat": 45.85181,
+   "lng": 18.23844,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basilica of Máriagyűd",
@@ -3217,7 +3357,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "orfu.png"
+   "file": "orfu.png",
+   "lat": 46.13806,
+   "lng": 18.1552,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Danube-Drava National Park (Gemenc forest)",
@@ -3250,7 +3394,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "szekszard.png"
+   "file": "szekszard.png",
+   "lat": 48.19277,
+   "lng": 21.3232,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cathedral of Our Lady of Hungary (Votive Church of Szeged)",
@@ -3352,7 +3500,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "kecskemet-town-hall.png"
+   "file": "kecskemet-town-hall.png",
+   "lat": 46.89272,
+   "lng": 19.68575,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kiskunság National Park",
@@ -3531,7 +3683,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 201,
-   "file": "kalocsa.png"
+   "file": "kalocsa.png",
+   "lat": 46.48286,
+   "lng": 18.95442,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hajós (cellar village)",
@@ -3603,7 +3759,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "szolnok.png"
+   "file": "szolnok.png",
+   "lat": 47.17039,
+   "lng": 20.18927,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jászberény (Jász Museum and the Lehel Horn)",
@@ -3618,7 +3778,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "jaszbereny.png"
+   "file": "jaszbereny.png",
+   "lat": 47.55912,
+   "lng": 19.70592,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karcag (Great Cumania heritage)",
@@ -3652,7 +3816,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 208,
-   "file": "bekescsaba-munkacsy-museum.png"
+   "file": "bekescsaba-munkacsy-museum.png",
+   "lat": 46.68174,
+   "lng": 21.10003,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Szarvas (arboretum)",
