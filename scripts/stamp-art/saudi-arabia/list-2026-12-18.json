@@ -397,7 +397,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 20,
-   "file": "king-abdulaziz-camel-festival.png"
+   "file": "king-abdulaziz-camel-festival.png",
+   "lat": 25.57,
+   "lng": 47.16,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Qaryat al-Faw (Al-Faw Archaeological Area)",
@@ -715,7 +719,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "nofa-wildlife-park.png"
+   "file": "nofa-wildlife-park.png",
+   "lat": 24.33,
+   "lng": 46.11,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "JAX District",
@@ -806,7 +814,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "al-hair-lakes.png"
+   "file": "al-hair-lakes.png",
+   "lat": 24.38,
+   "lng": 46.83,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Layla Lakes",
@@ -897,7 +909,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "huraymila-national-park.png"
+   "file": "huraymila-national-park.png",
+   "lat": 25.12,
+   "lng": 46.09,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Thadiq National Park",
@@ -1936,7 +1952,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "taif-cable-car.png"
+   "file": "taif-cable-car.png",
+   "lat": 21.369,
+   "lng": 40.289,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Al Wahbah Crater",
@@ -2074,7 +2094,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "taif-old-town.png"
+   "file": "taif-old-town.png",
+   "lat": 21.27,
+   "lng": 40.416,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Abdullah Al-Suleiman Palace",
@@ -2313,7 +2337,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "masjid-dhul-hulaifah.png"
+   "file": "masjid-dhul-hulaifah.png",
+   "lat": 24.4135,
+   "lng": 39.543,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Khaybar Oasis & Al Qamus Fort",
@@ -2609,7 +2637,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "badr-historic-site.png"
+   "file": "badr-historic-site.png",
+   "lat": 23.78,
+   "lng": 38.79,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hegra (Mada'in Salih)",
@@ -2787,7 +2819,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "gharameel.png"
+   "file": "gharameel.png",
+   "lat": 26.97,
+   "lng": 38.05,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Rainbow Arch (Rainbow Rock)",
@@ -3005,7 +3041,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "georgios-g-shipwreck.png"
+   "file": "georgios-g-shipwreck.png",
+   "lat": 29.246,
+   "lng": 34.936,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Maghaer Shuaib (Al Bad')",
@@ -3058,7 +3098,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "ummahat-islands.png"
+   "file": "ummahat-islands.png",
+   "lat": 25.65,
+   "lng": 36.75,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Tabuk Hejaz Railway Station",
@@ -3130,7 +3174,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "ain-musa.png"
+   "file": "ain-musa.png",
+   "lat": 28.399,
+   "lng": 34.751,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Catalina Seaplane Wreck",
@@ -3240,7 +3288,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "ithra.png"
+   "file": "ithra.png",
+   "lat": 26.325,
+   "lng": 50.127,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Qasr Ibrahim",
@@ -3274,7 +3326,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "al-qaisariah-souq.png"
+   "file": "al-qaisariah-souq.png",
+   "lat": 25.38,
+   "lng": 49.587,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Jabal Al Qarah (Al Qarah Caves)",
@@ -3553,7 +3609,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "jubail-corniche-fanateer-beach.png"
+   "file": "jubail-corniche-fanateer-beach.png",
+   "lat": 27.03,
+   "lng": 49.66,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Jubail Mangrove Park",
@@ -3568,7 +3628,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "jubail-mangrove-park.png"
+   "file": "jubail-mangrove-park.png",
+   "lat": 27.06,
+   "lng": 49.57,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ain Najm Hot Spring",
@@ -3678,7 +3742,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "qatif-al-qalaa-heritage-district.png"
+   "file": "qatif-al-qalaa-heritage-district.png",
+   "lat": 26.565,
+   "lng": 50.01,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Darin Castle",
@@ -3693,7 +3761,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "darin-castle.png"
+   "file": "darin-castle.png",
+   "lat": 26.553,
+   "lng": 50.073,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Rijal Almaa Heritage Village",
@@ -3746,7 +3818,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "al-habala-hanging-village.png"
+   "file": "al-habala-hanging-village.png",
+   "lat": 18.039,
+   "lng": 42.872,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Abha High City",
@@ -3818,7 +3894,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "green-mountain.png"
+   "file": "green-mountain.png",
+   "lat": 18.217,
+   "lng": 42.513,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Asir National Park",
@@ -4210,7 +4290,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "farasan-ottoman-fort.png"
+   "file": "farasan-ottoman-fort.png",
+   "lat": 16.706,
+   "lng": 42.122,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Al Khoubah Hot Springs",
@@ -4225,7 +4309,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 229,
-   "file": "al-khoubah-hot-springs.png"
+   "file": "al-khoubah-hot-springs.png",
+   "lat": 17.17,
+   "lng": 42.9,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Jabal Al Qahar",
@@ -4353,7 +4441,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "najran-dam.png"
+   "file": "najran-dam.png",
+   "lat": 17.479,
+   "lng": 44.01,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Raum Castle",
@@ -4801,7 +4893,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 260,
-   "file": "al-ghadha-national-park.png"
+   "file": "al-ghadha-national-park.png",
+   "lat": 26.06,
+   "lng": 43.92,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Marid Castle",
@@ -4834,7 +4930,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 262,
-   "file": "omar-ibn-al-khattab-mosque.png"
+   "file": "omar-ibn-al-khattab-mosque.png",
+   "lat": 29.812,
+   "lng": 39.868,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Columns of Rajajil (Al-Rajajil Standing Stones)",
@@ -4905,7 +5005,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "sisra-well.png"
+   "file": "sisra-well.png",
+   "lat": 29.97,
+   "lng": 40.206,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dumat al-Jandal Lake",

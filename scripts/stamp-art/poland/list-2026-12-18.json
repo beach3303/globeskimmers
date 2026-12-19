@@ -176,7 +176,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "royal-route.png"
+   "file": "royal-route.png",
+   "lat": 52.242,
+   "lng": 21.016,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Copernicus Science Centre",
@@ -396,7 +400,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "st-annes-church.png"
+   "file": "st-annes-church.png",
+   "lat": 52.248,
+   "lng": 21.014,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "National Museum in Warsaw",
@@ -538,7 +546,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 29,
-   "file": "stare-powazki.png"
+   "file": "stare-powazki.png",
+   "lat": 52.252,
+   "lng": 20.974,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Warsaw Citadel",
@@ -644,7 +656,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 35,
-   "file": "praga.png"
+   "file": "praga.png",
+   "lat": 52.253,
+   "lng": 21.042,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kampinos National Park",
@@ -789,7 +805,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 43,
-   "file": "pultusk-castle.png"
+   "file": "pultusk-castle.png",
+   "lat": 52.703,
+   "lng": 21.087,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Rynek Główny (Main Market Square)",
@@ -1101,7 +1121,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "dolina-pieciu-stawow-polskich.png"
+   "file": "dolina-pieciu-stawow-polskich.png",
+   "lat": 49.214,
+   "lng": 20.046,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dolina Kościeliska",
@@ -1135,7 +1159,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "dunajec-gorge.png"
+   "file": "dunajec-gorge.png",
+   "lat": 49.414,
+   "lng": 20.415,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Pieniny National Park",
@@ -1206,7 +1234,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "krynica-zdroj.png"
+   "file": "krynica-zdroj.png",
+   "lat": 49.422,
+   "lng": 20.959,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ojców National Park",
@@ -1258,7 +1290,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 69,
-   "file": "family-home-of-john-paul-ii-museum.png"
+   "file": "family-home-of-john-paul-ii-museum.png",
+   "lat": 49.883,
+   "lng": 19.493,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kalwaria Zebrzydowska Park (UNESCO pilgrimage park)",
@@ -1534,7 +1570,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "ghetto-heroes-square.png"
+   "file": "ghetto-heroes-square.png",
+   "lat": 50.047,
+   "lng": 19.956,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dragon's Den (Smocza Jama)",
@@ -1641,7 +1681,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "villa-koliba.png"
+   "file": "villa-koliba.png",
+   "lat": 49.293,
+   "lng": 19.962,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "The Tatra Museum",
@@ -1694,7 +1738,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "chocholow-wooden-village.png"
+   "file": "chocholow-wooden-village.png",
+   "lat": 49.365,
+   "lng": 19.817,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Maczuga Herkulesa (Hercules' Club)",
@@ -1878,7 +1926,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "zalipie-painted-village.png"
+   "file": "zalipie-painted-village.png",
+   "lat": 50.213,
+   "lng": 20.856,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Nowy Wiśnicz Castle",
@@ -1931,7 +1983,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "debno-wooden-church.png"
+   "file": "debno-wooden-church.png",
+   "lat": 49.469,
+   "lng": 20.219,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lipnica Murowana wooden church (St. Leonard, UNESCO)",
@@ -2172,7 +2228,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "aula-leopoldina.png"
+   "file": "aula-leopoldina.png",
+   "lat": 51.114,
+   "lng": 17.034,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Karkonosze National Park",
@@ -2224,7 +2284,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "kosciol-pokoju-w-jaworze.png"
+   "file": "kosciol-pokoju-w-jaworze.png",
+   "lat": 51.052,
+   "lng": 16.19,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Vang Church (Wang)",
@@ -2312,7 +2376,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "bledne-skaly.png"
+   "file": "bledne-skaly.png",
+   "lat": 50.47,
+   "lng": 16.302,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Chapel of Skulls",
@@ -2912,7 +2980,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "szyndzielnia-cable-car.png"
+   "file": "szyndzielnia-cable-car.png",
+   "lat": 49.77,
+   "lng": 19.028,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cieszyn Castle (Piast Tower and Romanesque Rotunda)",
@@ -3018,7 +3090,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "paczkow-town-walls.png"
+   "file": "paczkow-town-walls.png",
+   "lat": 50.463,
+   "lng": 17.004,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Gdańsk Old Town (Long Market)",
@@ -3420,7 +3496,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 187,
-   "file": "crooked-house.png"
+   "file": "crooked-house.png",
+   "lat": 54.444,
+   "lng": 18.568,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dar Pomorza",
@@ -3602,7 +3682,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 197,
-   "file": "swinoujscie-lighthouse.png"
+   "file": "swinoujscie-lighthouse.png",
+   "lat": 53.917,
+   "lng": 14.286,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kołobrzeg Lighthouse",
@@ -3693,7 +3777,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "krutynia-river-kayak-trail.png"
+   "file": "krutynia-river-kayak-trail.png",
+   "lat": 53.694,
+   "lng": 21.456,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Święta Lipka Basilica",
@@ -4188,7 +4276,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 229,
-   "file": "wiezyca.png"
+   "file": "wiezyca.png",
+   "lat": 54.224,
+   "lng": 18.141,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Upside-Down House (Szymbark)",
@@ -4203,7 +4295,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "upside-down-house.png"
+   "file": "upside-down-house.png",
+   "lat": 54.2283,
+   "lng": 18.1133,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kashubian Ethnographic Park in Wdzydze",
@@ -4274,7 +4370,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "miedzyzdroje-pier-and-promenade-of-stars.png"
+   "file": "miedzyzdroje-pier-and-promenade-of-stars.png",
+   "lat": 53.93,
+   "lng": 14.45,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kołobrzeg pier",
@@ -4308,7 +4408,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "trzesacz-church-ruins-on-the-cliff.png"
+   "file": "trzesacz-church-ruins-on-the-cliff.png",
+   "lat": 54.073,
+   "lng": 15.018,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Jomsborg (Slavs and Vikings Festival)",
@@ -4378,7 +4482,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "chelmno-old-town-and-medieval-walls.png"
+   "file": "chelmno-old-town-and-medieval-walls.png",
+   "lat": 53.349,
+   "lng": 18.425,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Stary Rynek (Old Market Square)",
@@ -4725,7 +4833,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "nieborow-palace-and-arkadia-park.png"
+   "file": "nieborow-palace-and-arkadia-park.png",
+   "lat": 52.071,
+   "lng": 20.07,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Christ the King statue",
@@ -4758,7 +4870,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 261,
-   "file": "miedzyrzecz-fortified-region.png"
+   "file": "miedzyrzecz-fortified-region.png",
+   "lat": 52.383,
+   "lng": 15.54,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Brama Poznania ICHOT",
@@ -4920,7 +5036,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 270,
-   "file": "radegast-station.png"
+   "file": "radegast-station.png",
+   "lat": 51.796,
+   "lng": 19.475,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Łowicz Corpus Christi procession",
@@ -4935,7 +5055,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 271,
-   "file": "lowicz-corpus-christi-procession.png"
+   "file": "lowicz-corpus-christi-procession.png",
+   "lat": 52.107,
+   "lng": 19.945,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Uniejów Castle and thermal baths",
@@ -4950,7 +5074,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "uniejow-castle-and-thermal-baths.png"
+   "file": "uniejow-castle-and-thermal-baths.png",
+   "lat": 51.974,
+   "lng": 18.798,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Zielona Góra Wine Festival (Winobranie)",
@@ -4965,7 +5093,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "zielona-gora-wine-festival.png"
+   "file": "zielona-gora-wine-festival.png",
+   "lat": 51.938,
+   "lng": 15.506,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Wikipedia monument",
@@ -5482,7 +5614,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 301,
-   "file": "solina-lake-and-dam.png"
+   "file": "solina-lake-and-dam.png",
+   "lat": 49.395,
+   "lng": 22.462,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Castle and park in Krasiczyn",
@@ -5535,7 +5671,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 304,
-   "file": "haczow-wooden-church.png"
+   "file": "haczow-wooden-church.png",
+   "lat": 49.665,
+   "lng": 21.898,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Baranów Sandomierski Castle",
@@ -5682,7 +5822,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 312,
-   "file": "paradise-cave.png"
+   "file": "paradise-cave.png",
+   "lat": 50.832,
+   "lng": 20.499,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Krzyżtopór Castle",
@@ -5716,7 +5860,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 314,
-   "file": "krzemionki-flint-mines.png"
+   "file": "krzemionki-flint-mines.png",
+   "lat": 50.972,
+   "lng": 21.496,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Krakowskie Przedmieście",
@@ -6028,7 +6176,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 331,
-   "file": "bieszczady-forest-railway.png"
+   "file": "bieszczady-forest-railway.png",
+   "lat": 49.211,
+   "lng": 22.328,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lubomirski Castle",
@@ -6099,7 +6251,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 335,
-   "file": "smolnik-tserkva.png"
+   "file": "smolnik-tserkva.png",
+   "lat": 49.196,
+   "lng": 22.606,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sandomierz Cathedral",

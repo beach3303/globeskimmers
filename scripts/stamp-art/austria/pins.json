@@ -1063,89 +1063,89 @@
 "label": "Lurgrotte"
 },
 "wachau-apricot-blossom": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.364,
+"lng": 15.415,
+"src": "hand"
 },
 "mayerling-hunting-lodge": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.052,
+"lng": 16.099,
+"src": "hand"
 },
 "baden-bei-wien-kurpark-casino": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.008,
+"lng": 16.234,
+"src": "hand"
 },
 "wienerwald": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.208,
+"lng": 16.176,
+"src": "hand"
 },
 "rax": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.714,
+"lng": 15.782,
+"src": "hand"
 },
 "grafenegg-castle": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.428,
+"lng": 15.751,
+"src": "hand"
 },
 "haydn-church-haydn-mausoleum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.847,
+"lng": 16.516,
+"src": "hand"
 },
 "rust-stork-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.802,
+"lng": 16.672,
+"src": "hand"
 },
 "romersteinbruch-st-margarethen": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.803,
+"lng": 16.609,
+"src": "hand"
 },
 "5fingers-viewing-platform": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.521,
+"lng": 13.695,
+"src": "hand"
 },
 "steyr-old-town-bummerlhaus": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.04,
+"lng": 14.421,
+"src": "hand"
 },
 "konditorei-jindrak": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.303,
+"lng": 14.288,
+"src": "hand"
 },
 "freistadt-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.511,
+"lng": 14.505,
+"src": "hand"
 },
 "sound-of-music-filming-locations": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.787,
+"lng": 13.035,
+"src": "hand"
 },
 "cafe-furst": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.799,
+"lng": 13.046,
+"src": "hand"
 },
 "kaprun-high-mountain-reservoirs": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.175,
+"lng": 12.726,
+"src": "hand"
 },
 "stille-nacht-kapelle": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.94,
+"lng": 12.942,
+"src": "hand"
 },
 "stubnerkogel-suspension-bridge": {
 "lat": 47.11239,
@@ -1155,44 +1155,44 @@
 "label": "Stubnerkogel Suspension Bridge"
 },
 "innsbruck-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.269,
+"lng": 11.393,
+"src": "hand"
 },
 "hofburg-innsbruck": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.27,
+"lng": 11.394,
+"src": "hand"
 },
 "kitzbuhel-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.447,
+"lng": 12.392,
+"src": "hand"
 },
 "bregenz-lakeside-promenade": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.505,
+"lng": 9.744,
+"src": "hand"
 },
 "silvretta-high-alpine-road": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 46.917,
+"lng": 10.094,
+"src": "hand"
 },
 "feldkirch-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.238,
+"lng": 9.599,
+"src": "hand"
 },
 "lindwurmbrunnen": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 46.624,
+"lng": 14.308,
+"src": "hand"
 },
 "maria-worth-pilgrimage-church": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 46.617,
+"lng": 14.166,
+"src": "hand"
 },
 "nockalmstrasse": {
 "lat": 46.96253,
@@ -1202,34 +1202,34 @@
 "label": "Nockalmstraße"
 },
 "kolnbrein-dam": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.079,
+"lng": 13.338,
+"src": "hand"
 },
 "heiligenblut-pilgrimage-church-st-vincent": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.04,
+"lng": 12.843,
+"src": "hand"
 },
 "friesach-medieval-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 46.956,
+"lng": 14.406,
+"src": "hand"
 },
 "graz-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.071,
+"lng": 15.438,
+"src": "hand"
 },
 "zotter-chocolate-factory": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.0,
+"lng": 15.924,
+"src": "hand"
 },
 "south-styrian-wine-road": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 46.72,
+"lng": 15.555,
+"src": "hand"
 },
 "loser-panoramastrasse": {
 "lat": 47.65561,
@@ -1239,23 +1239,48 @@
 "label": "Loser Panoramastraße"
 },
 "schlegeis-reservoir": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.029,
+"lng": 11.71,
+"src": "hand"
 },
 "timmelsjoch-high-alpine-road": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 46.907,
+"lng": 11.096,
+"src": "hand"
 },
 "zillertalbahn-steam-train": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.389,
+"lng": 11.776,
+"src": "hand"
 },
 "gruner-see": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 47.544,
+"lng": 15.06,
+"src": "hand"
+},
+"narzissenfest": {
+"lat": 47.61,
+"lng": 13.783,
+"src": "hand"
+},
+"lipizzaner-stud-farm-piber": {
+"lat": 47.052,
+"lng": 15.103,
+"src": "hand"
+},
+"austrian-open-air-museum-stubing": {
+"lat": 47.193,
+"lng": 15.345,
+"src": "hand"
+},
+"herberstein-castle-animal-world": {
+"lat": 47.212,
+"lng": 15.802,
+"src": "hand"
+},
+"bad-radkersburg-old-town": {
+"lat": 46.688,
+"lng": 15.987,
+"src": "hand"
 }
 }

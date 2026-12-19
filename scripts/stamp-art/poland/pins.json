@@ -1,23 +1,23 @@
 {
 "royal-route": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.242,
+"lng": 21.016,
+"src": "hand"
 },
 "st-annes-church": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.248,
+"lng": 21.014,
+"src": "hand"
 },
 "stare-powazki": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.252,
+"lng": 20.974,
+"src": "hand"
 },
 "praga": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.253,
+"lng": 21.042,
+"src": "hand"
 },
 "zelazowa-wola": {
 "lat": 52.25721,
@@ -41,9 +41,9 @@
 "label": "Neon Museum"
 },
 "pultusk-castle": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.703,
+"lng": 21.087,
+"src": "hand"
 },
 "krupowki": {
 "lat": 49.29427,
@@ -67,9 +67,9 @@
 "label": "Willa Rysy"
 },
 "dolina-pieciu-stawow-polskich": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 49.214,
+"lng": 20.046,
+"src": "hand"
 },
 "dolina-koscieliska": {
 "lat": 49.25264,
@@ -79,9 +79,9 @@
 "label": "Dolina Kościeliska"
 },
 "dunajec-gorge": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 49.414,
+"lng": 20.415,
+"src": "hand"
 },
 "trzy-korony": {
 "lat": 49.41383,
@@ -98,14 +98,14 @@
 "label": "Niedzica"
 },
 "krynica-zdroj": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 49.422,
+"lng": 20.959,
+"src": "hand"
 },
 "family-home-of-john-paul-ii-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 49.883,
+"lng": 19.493,
+"src": "hand"
 },
 "krakow-barbican": {
 "lat": 50.06546,
@@ -122,9 +122,9 @@
 "label": "Rynek Underground"
 },
 "ghetto-heroes-square": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 50.047,
+"lng": 19.956,
+"src": "hand"
 },
 "czorsztyn-castle": {
 "lat": 49.44352,
@@ -134,9 +134,9 @@
 "label": "Lake Czorsztyn"
 },
 "villa-koliba": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 49.293,
+"lng": 19.962,
+"src": "hand"
 },
 "termy-bukovina": {
 "lat": 49.32518,
@@ -146,9 +146,9 @@
 "label": "Terma Bukovina"
 },
 "chocholow-wooden-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 49.365,
+"lng": 19.817,
+"src": "hand"
 },
 "plac-centralny": {
 "lat": 50.07146,
@@ -158,9 +158,9 @@
 "label": "Plac Centralny imienia Ronalda Reagana"
 },
 "zalipie-painted-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 50.213,
+"lng": 20.856,
+"src": "hand"
 },
 "nowy-wisnicz-castle": {
 "lat": 49.91527,
@@ -170,9 +170,9 @@
 "label": "Nowy Wiśnicz"
 },
 "debno-wooden-church": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 49.469,
+"lng": 20.219,
+"src": "hand"
 },
 "lipnica-murowana-wooden-church": {
 "lat": 49.86046,
@@ -189,14 +189,14 @@
 "label": "Krasnale Filharmonii Wrocławskiej"
 },
 "aula-leopoldina": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 51.114,
+"lng": 17.034,
+"src": "hand"
 },
 "kosciol-pokoju-w-jaworze": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 51.052,
+"lng": 16.19,
+"src": "hand"
 },
 "szczeliniec-wielki": {
 "lat": 50.48481,
@@ -262,14 +262,14 @@
 "label": "Zamek w Mirowie"
 },
 "szyndzielnia-cable-car": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 49.77,
+"lng": 19.028,
+"src": "hand"
 },
 "paczkow-town-walls": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 50.463,
+"lng": 17.004,
+"src": "hand"
 },
 "torun-old-town": {
 "lat": 53.01446,
@@ -279,14 +279,14 @@
 "label": "Muzeum Etnograficzne im. Marii Znamierowskiej-Prufferowskiej"
 },
 "crooked-house": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 54.444,
+"lng": 18.568,
+"src": "hand"
 },
 "swinoujscie-lighthouse": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 53.917,
+"lng": 14.286,
+"src": "hand"
 },
 "mikolajki": {
 "lat": 53.79818,
@@ -310,9 +310,9 @@
 "label": "Krasna Łąka"
 },
 "krutynia-river-kayak-trail": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 53.694,
+"lng": 21.456,
+"src": "hand"
 },
 "swieta-lipka-basilica": {
 "lat": 54.0254,
@@ -385,14 +385,14 @@
 "label": "Gniew"
 },
 "wiezyca": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 54.224,
+"lng": 18.141,
+"src": "hand"
 },
 "upside-down-house": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 54.2283,
+"lng": 18.1133,
+"src": "hand"
 },
 "kashubian-ethnographic-park-in-wdzydze": {
 "lat": 54.0097,
@@ -402,9 +402,9 @@
 "label": "Kashubian Ethnographic Park in Wdzydze Kiszewskie"
 },
 "miedzyzdroje-pier-and-promenade-of-stars": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 53.93,
+"lng": 14.45,
+"src": "hand"
 },
 "kolobrzeg-pier": {
 "lat": 54.17596,
@@ -414,9 +414,9 @@
 "label": "Kołobrzeg"
 },
 "trzesacz-church-ruins-on-the-cliff": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 54.073,
+"lng": 15.018,
+"src": "hand"
 },
 "reszel-castle": {
 "lat": 54.04826,
@@ -440,14 +440,14 @@
 "label": "The Comics and Interactive Narrative Center"
 },
 "nieborow-palace-and-arkadia-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.071,
+"lng": 20.07,
+"src": "hand"
 },
 "miedzyrzecz-fortified-region": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.383,
+"lng": 15.54,
+"src": "hand"
 },
 "palmiarnia-poznanska": {
 "lat": 52.40178,
@@ -457,19 +457,19 @@
 "label": "Palm house"
 },
 "radegast-station": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 51.796,
+"lng": 19.475,
+"src": "hand"
 },
 "lowicz-corpus-christi-procession": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.107,
+"lng": 19.945,
+"src": "hand"
 },
 "uniejow-castle-and-thermal-baths": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 51.974,
+"lng": 18.798,
+"src": "hand"
 },
 "zamosc-old-town": {
 "lat": 50.71762,
@@ -612,9 +612,9 @@
 "label": "Bałtów"
 },
 "bledne-skaly": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 50.47,
+"lng": 16.302,
+"src": "hand"
 },
 "krzeszow-abbey": {
 "lat": 50.73229,
@@ -624,13 +624,43 @@
 "label": "Krzeszów Abbey"
 },
 "chelmno-old-town-and-medieval-walls": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 53.349,
+"lng": 18.425,
+"src": "hand"
 },
 "zielona-gora-wine-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 51.938,
+"lng": 15.506,
+"src": "hand"
+},
+"solina-lake-and-dam": {
+"lat": 49.395,
+"lng": 22.462,
+"src": "hand"
+},
+"haczow-wooden-church": {
+"lat": 49.665,
+"lng": 21.898,
+"src": "hand"
+},
+"paradise-cave": {
+"lat": 50.832,
+"lng": 20.499,
+"src": "hand"
+},
+"krzemionki-flint-mines": {
+"lat": 50.972,
+"lng": 21.496,
+"src": "hand"
+},
+"bieszczady-forest-railway": {
+"lat": 49.211,
+"lng": 22.328,
+"src": "hand"
+},
+"smolnik-tserkva": {
+"lat": 49.196,
+"lng": 22.606,
+"src": "hand"
 }
 }

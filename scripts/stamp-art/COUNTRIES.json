@@ -33,7 +33,7 @@
   "stampable_today": 135,
   "to_promote": 14,
   "to_insert": 194,
-  "pinned": 154
+  "pinned": 194
  },
  "AU": {
   "country": "Australia",
@@ -261,7 +261,7 @@
   "stampable_today": 62,
   "to_promote": 17,
   "to_insert": 211,
-  "pinned": 180
+  "pinned": 211
  },
  "MO": {
   "country": "Macau",
@@ -345,7 +345,7 @@
   "stampable_today": 193,
   "to_promote": 36,
   "to_insert": 106,
-  "pinned": 67
+  "pinned": 106
  },
  "PT": {
   "country": "Portugal",
@@ -369,7 +369,7 @@
   "stampable_today": 32,
   "to_promote": 38,
   "to_insert": 197,
-  "pinned": 171
+  "pinned": 197
  },
  "SG": {
   "country": "Singapore",

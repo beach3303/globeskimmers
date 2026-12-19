@@ -1835,7 +1835,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "iouaridene-dinosaur-footprints.png"
+   "file": "iouaridene-dinosaur-footprints.png",
+   "lat": 31.72,
+   "lng": -7.0,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Aït Benhaddou",
@@ -1960,7 +1964,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "valley-of-the-roses.png"
+   "file": "valley-of-the-roses.png",
+   "lat": 31.237,
+   "lng": -6.129,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Rose Festival of Kelaat M'Gouna",
@@ -2156,7 +2164,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "lakes-isli-and-tislit.png"
+   "file": "lakes-isli-and-tislit.png",
+   "lat": 32.193,
+   "lng": -5.633,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Imilchil Marriage Festival",
@@ -2171,7 +2183,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "imilchil-marriage-festival.png"
+   "file": "imilchil-marriage-festival.png",
+   "lat": 32.156,
+   "lng": -5.636,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tissdrine Hairpin Bends",
@@ -2186,7 +2202,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "tissdrine-hairpin-bends.png"
+   "file": "tissdrine-hairpin-bends.png",
+   "lat": 31.581,
+   "lng": -5.912,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Aït Arbi Kasbahs",
@@ -2255,7 +2275,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "ksar-el-khorbat-oasis-museum.png"
+   "file": "ksar-el-khorbat-oasis-museum.png",
+   "lat": 31.513,
+   "lng": -5.034,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Draa Valley",
@@ -2342,7 +2366,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "tamegroute-green-pottery-workshops.png"
+   "file": "tamegroute-green-pottery-workshops.png",
+   "lat": 30.268,
+   "lng": -5.685,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "M'Hamid El Ghizlane",
@@ -2501,7 +2529,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "ait-ouazik-rock-engravings.png"
+   "file": "ait-ouazik-rock-engravings.png",
+   "lat": 30.78,
+   "lng": -5.56,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Erg Chebbi Dunes",
@@ -2553,7 +2585,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "merzouga-camel-trek-and-desert-camp.png"
+   "file": "merzouga-camel-trek-and-desert-camp.png",
+   "lat": 31.099,
+   "lng": -4.013,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Khamlia Gnaoua Village",
@@ -2676,7 +2712,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "blue-spring-of-meski.png"
+   "file": "blue-spring-of-meski.png",
+   "lat": 31.85,
+   "lng": -4.268,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dayet Srji Lake",
@@ -2709,7 +2749,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "erfoud-date-festival.png"
+   "file": "erfoud-date-festival.png",
+   "lat": 31.431,
+   "lng": -4.234,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Erfoud Fossil Workshops",
@@ -2724,7 +2768,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "erfoud-fossil-workshops.png"
+   "file": "erfoud-fossil-workshops.png",
+   "lat": 31.43,
+   "lng": -4.23,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Taouz Rock Engravings",
@@ -2757,7 +2805,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "ksar-el-fida-museum.png"
+   "file": "ksar-el-fida-museum.png",
+   "lat": 31.279,
+   "lng": -4.265,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Fes el-Bali Medina",
@@ -3082,7 +3134,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "fes-festival-of-world-sacred-music.png"
+   "file": "fes-festival-of-world-sacred-music.png",
+   "lat": 34.058,
+   "lng": -4.983,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Andalusian Mosque",
@@ -3134,7 +3190,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "sidi-harazem-thermal-springs.png"
+   "file": "sidi-harazem-thermal-springs.png",
+   "lat": 34.026,
+   "lng": -4.883,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Volubilis",
@@ -3222,7 +3282,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "heri-es-souani-royal-granaries.png"
+   "file": "heri-es-souani-royal-granaries.png",
+   "lat": 33.883,
+   "lng": -5.552,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Place el-Hedim",
@@ -3382,7 +3446,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "cedar-forest-of-azrou.png"
+   "file": "cedar-forest-of-azrou.png",
+   "lat": 33.409,
+   "lng": -5.188,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Barbary macaques of the Azrou cedars",
@@ -3397,7 +3465,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "barbary-macaques-of-the-azrou-cedars.png"
+   "file": "barbary-macaques-of-the-azrou-cedars.png",
+   "lat": 33.42,
+   "lng": -5.168,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dayet Aoua",
@@ -3466,7 +3538,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "sefrou-cherry-festival.png"
+   "file": "sefrou-cherry-festival.png",
+   "lat": 33.83,
+   "lng": -4.836,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bhalil Troglodyte Houses",
@@ -3481,7 +3557,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "bhalil-troglodyte-houses.png"
+   "file": "bhalil-troglodyte-houses.png",
+   "lat": 33.852,
+   "lng": -4.872,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Aguelmame Sidi Ali",
@@ -3550,7 +3630,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "bin-el-ouidane-lake.png"
+   "file": "bin-el-ouidane-lake.png",
+   "lat": 32.103,
+   "lng": -6.459,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Oum Er-Rbia Springs",
@@ -3619,7 +3703,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "ito-panorama.png"
+   "file": "ito-panorama.png",
+   "lat": 33.57,
+   "lng": -5.39,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kasbah Ras el-Ain",
@@ -3670,7 +3758,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "plaza-uta-el-hammam.png"
+   "file": "plaza-uta-el-hammam.png",
+   "lat": 35.169,
+   "lng": -5.263,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Chefchaouen Kasbah",
@@ -4571,7 +4663,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 255,
-   "file": "gnaoua-world-music-festival.png"
+   "file": "gnaoua-world-music-festival.png",
+   "lat": 31.512,
+   "lng": -9.77,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sidi Kaouki Beach",
@@ -4622,7 +4718,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 258,
-   "file": "tree-climbing-goats-of-the-essaouira-road.png"
+   "file": "tree-climbing-goats-of-the-essaouira-road.png",
+   "lat": 31.43,
+   "lng": -9.62,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Bayt Dakira",
@@ -4943,7 +5043,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 276,
-   "file": "painted-rocks-of-tafraoute.png"
+   "file": "painted-rocks-of-tafraoute.png",
+   "lat": 29.69,
+   "lng": -9.0,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ameln Valley",
@@ -5030,7 +5134,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 281,
-   "file": "saffron-fields-of-taliouine.png"
+   "file": "saffron-fields-of-taliouine.png",
+   "lat": 30.53,
+   "lng": -7.923,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Aït Mansour Gorge",
@@ -5227,7 +5335,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 292,
-   "file": "tan-tan-moussem.png"
+   "file": "tan-tan-moussem.png",
+   "lat": 28.438,
+   "lng": -11.103,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Asnaa Hot Springs",
@@ -5242,7 +5354,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 293,
-   "file": "asnaa-hot-springs.png"
+   "file": "asnaa-hot-springs.png",
+   "lat": 23.83,
+   "lng": -15.85,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Oyster farms of Dakhla",
@@ -5257,7 +5373,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 294,
-   "file": "oyster-farms-of-dakhla.png"
+   "file": "oyster-farms-of-dakhla.png",
+   "lat": 23.78,
+   "lng": -15.87,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Casa del Mar",
@@ -5290,7 +5410,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 296,
-   "file": "spanish-cathedral-of-laayoune.png"
+   "file": "spanish-cathedral-of-laayoune.png",
+   "lat": 27.154,
+   "lng": -13.2,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Boujdour Lighthouse",

@@ -1238,14 +1238,14 @@
 "label": "International Film Festival of Marrakech"
 },
 "iouaridene-dinosaur-footprints": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 31.72,
+"lng": -7.0,
+"src": "hand-approx"
 },
 "valley-of-the-roses": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 31.237,
+"lng": -6.129,
+"src": "hand"
 },
 "cinema-museum-of-ouarzazate": {
 "lat": 30.9213,
@@ -1255,14 +1255,14 @@
 "label": "Cinema Museum of Ouarzazate"
 },
 "lakes-isli-and-tislit": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 32.193,
+"lng": -5.633,
+"src": "hand"
 },
 "imilchil-marriage-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 32.156,
+"lng": -5.636,
+"src": "hand"
 },
 "sacre-coeur-cathedral-of-casablanca": {
 "lat": 33.59118,
@@ -1272,29 +1272,29 @@
 "label": "Cathédrale du Sacré-Coeur"
 },
 "tissdrine-hairpin-bends": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 31.581,
+"lng": -5.912,
+"src": "hand"
 },
 "ksar-el-khorbat-oasis-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 31.513,
+"lng": -5.034,
+"src": "hand"
 },
 "tamegroute-green-pottery-workshops": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 30.268,
+"lng": -5.685,
+"src": "hand"
 },
 "ait-ouazik-rock-engravings": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 30.78,
+"lng": -5.56,
+"src": "hand-approx"
 },
 "merzouga-camel-trek-and-desert-camp": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 31.099,
+"lng": -4.013,
+"src": "hand"
 },
 "dragon-island": {
 "lat": 23.87091,
@@ -1302,5 +1302,115 @@
 "qid": null,
 "src": "osm",
 "label": "L'île Herné, El Argoub ⵄⴰⵔⴳⵓⴱ العركوب, Caïdat d'El Argoub قيادة العركوب, Cercle "
+},
+"blue-spring-of-meski": {
+"lat": 31.85,
+"lng": -4.268,
+"src": "hand"
+},
+"erfoud-date-festival": {
+"lat": 31.431,
+"lng": -4.234,
+"src": "hand"
+},
+"erfoud-fossil-workshops": {
+"lat": 31.43,
+"lng": -4.23,
+"src": "hand"
+},
+"ksar-el-fida-museum": {
+"lat": 31.279,
+"lng": -4.265,
+"src": "hand"
+},
+"fes-festival-of-world-sacred-music": {
+"lat": 34.058,
+"lng": -4.983,
+"src": "hand"
+},
+"sidi-harazem-thermal-springs": {
+"lat": 34.026,
+"lng": -4.883,
+"src": "hand"
+},
+"heri-es-souani-royal-granaries": {
+"lat": 33.883,
+"lng": -5.552,
+"src": "hand"
+},
+"cedar-forest-of-azrou": {
+"lat": 33.409,
+"lng": -5.188,
+"src": "hand"
+},
+"barbary-macaques-of-the-azrou-cedars": {
+"lat": 33.42,
+"lng": -5.168,
+"src": "hand"
+},
+"sefrou-cherry-festival": {
+"lat": 33.83,
+"lng": -4.836,
+"src": "hand"
+},
+"bhalil-troglodyte-houses": {
+"lat": 33.852,
+"lng": -4.872,
+"src": "hand"
+},
+"bin-el-ouidane-lake": {
+"lat": 32.103,
+"lng": -6.459,
+"src": "hand"
+},
+"ito-panorama": {
+"lat": 33.57,
+"lng": -5.39,
+"src": "hand"
+},
+"plaza-uta-el-hammam": {
+"lat": 35.169,
+"lng": -5.263,
+"src": "hand"
+},
+"gnaoua-world-music-festival": {
+"lat": 31.512,
+"lng": -9.77,
+"src": "hand"
+},
+"tree-climbing-goats-of-the-essaouira-road": {
+"lat": 31.43,
+"lng": -9.62,
+"src": "hand-approx"
+},
+"painted-rocks-of-tafraoute": {
+"lat": 29.69,
+"lng": -9.0,
+"src": "hand"
+},
+"saffron-fields-of-taliouine": {
+"lat": 30.53,
+"lng": -7.923,
+"src": "hand"
+},
+"tan-tan-moussem": {
+"lat": 28.438,
+"lng": -11.103,
+"src": "hand"
+},
+"asnaa-hot-springs": {
+"lat": 23.83,
+"lng": -15.85,
+"src": "hand-approx"
+},
+"oyster-farms-of-dakhla": {
+"lat": 23.78,
+"lng": -15.87,
+"src": "hand"
+},
+"spanish-cathedral-of-laayoune": {
+"lat": 27.154,
+"lng": -13.2,
+"src": "hand"
 }
 }

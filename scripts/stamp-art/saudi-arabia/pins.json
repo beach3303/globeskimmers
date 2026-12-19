@@ -979,9 +979,9 @@
 "label": "Najran"
 },
 "najran-dam": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 17.479,
+"lng": 44.01,
+"src": "hand-approx"
 },
 "raum-castle": {
 "lat": 17.46907,
@@ -1123,9 +1123,9 @@
 "label": "Buraida Tower"
 },
 "al-ghadha-national-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 26.06,
+"lng": 43.92,
+"src": "hand-approx"
 },
 "zaabal-castle": {
 "lat": 29.9931,
@@ -1170,24 +1170,24 @@
 "label": "'Uruq Bani Ma'arid"
 },
 "king-abdulaziz-camel-festival": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.57,
+"lng": 47.16,
+"src": "hand"
 },
 "nofa-wildlife-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 24.33,
+"lng": 46.11,
+"src": "hand"
 },
 "al-hair-lakes": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 24.38,
+"lng": 46.83,
+"src": "hand"
 },
 "huraymila-national-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.12,
+"lng": 46.09,
+"src": "hand"
 },
 "masjid-namirah": {
 "lat": 21.35278,
@@ -1197,24 +1197,24 @@
 "label": "Masjid Namirah"
 },
 "taif-cable-car": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 21.369,
+"lng": 40.289,
+"src": "hand"
 },
 "taif-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 21.27,
+"lng": 40.416,
+"src": "hand"
 },
 "masjid-dhul-hulaifah": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 24.4135,
+"lng": 39.543,
+"src": "hand"
 },
 "badr-historic-site": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 23.78,
+"lng": 38.79,
+"src": "hand"
 },
 "maraya": {
 "lat": 20.9251,
@@ -1224,44 +1224,44 @@
 "label": "Maraya"
 },
 "gharameel": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 26.97,
+"lng": 38.05,
+"src": "hand-approx"
 },
 "georgios-g-shipwreck": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 29.246,
+"lng": 34.936,
+"src": "hand"
 },
 "ummahat-islands": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.65,
+"lng": 36.75,
+"src": "hand-approx"
 },
 "ain-musa": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 28.399,
+"lng": 34.751,
+"src": "hand"
 },
 "ithra": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 26.325,
+"lng": 50.127,
+"src": "hand"
 },
 "al-qaisariah-souq": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 25.38,
+"lng": 49.587,
+"src": "hand"
 },
 "jubail-corniche-fanateer-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 27.03,
+"lng": 49.66,
+"src": "hand"
 },
 "jubail-mangrove-park": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 27.06,
+"lng": 49.57,
+"src": "hand"
 },
 "sahood-fort": {
 "lat": 25.4125,
@@ -1271,43 +1271,43 @@
 "label": "Sahood Fort"
 },
 "qatif-al-qalaa-heritage-district": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 26.565,
+"lng": 50.01,
+"src": "hand"
 },
 "darin-castle": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 26.553,
+"lng": 50.073,
+"src": "hand"
 },
 "al-habala-hanging-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 18.039,
+"lng": 42.872,
+"src": "hand"
 },
 "green-mountain": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 18.217,
+"lng": 42.513,
+"src": "hand"
 },
 "farasan-ottoman-fort": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 16.706,
+"lng": 42.122,
+"src": "hand"
 },
 "al-khoubah-hot-springs": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 17.17,
+"lng": 42.9,
+"src": "hand"
 },
 "omar-ibn-al-khattab-mosque": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 29.812,
+"lng": 39.868,
+"src": "hand"
 },
 "sisra-well": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 29.97,
+"lng": 40.206,
+"src": "hand"
 }
 }
