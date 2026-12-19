@@ -155,6 +155,18 @@
   "to_insert": 43,
   "pinned": 43
  },
+ "DK": {
+  "country": "Denmark",
+  "folder": "denmark",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 197,
+  "to_draw": 194,
+  "stampable_today": 103,
+  "to_promote": 29,
+  "to_insert": 62,
+  "pinned": 48
+ },
  "EG": {
   "country": "Egypt",
   "folder": "egypt",
@@ -526,6 +538,18 @@
   "to_promote": 38,
   "to_insert": 197,
   "pinned": 197
+ },
+ "SE": {
+  "country": "Sweden",
+  "folder": "sweden",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 288,
+  "to_draw": 285,
+  "stampable_today": 137,
+  "to_promote": 52,
+  "to_insert": 96,
+  "pinned": 0
  },
  "SG": {
   "country": "Singapore",

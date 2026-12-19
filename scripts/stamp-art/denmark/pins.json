@@ -1,0 +1,373 @@
+{
+"oresund-bridge": {
+"lat": 55.59061,
+"lng": 12.77267,
+"qid": null,
+"src": "photon",
+"label": "Øresund Bridge"
+},
+"torvehallerne": {
+"lat": 55.68387,
+"lng": 12.56955,
+"qid": null,
+"src": "photon",
+"label": "Torvehallerne Street Market"
+},
+"reffen-street-food": {
+"lat": 55.69357,
+"lng": 12.60897,
+"qid": null,
+"src": "photon",
+"label": "Copenhagen Street Food - Reffen"
+},
+"norrebro": {
+"lat": 55.70068,
+"lng": 12.5378,
+"qid": null,
+"src": "photon",
+"label": "Nørrebro"
+},
+"frederiksberg-have": {
+"lat": 55.67471,
+"lng": 12.52502,
+"qid": null,
+"src": "photon",
+"label": "Frederiksberg Have"
+},
+"christianshavn": {
+"lat": 55.67237,
+"lng": 12.58858,
+"qid": null,
+"src": "photon",
+"label": "Christianshavn"
+},
+"dragor-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kodbyen": {
+"lat": 55.6683,
+"lng": 12.57069,
+"qid": null,
+"src": "photon",
+"label": "The City Dune"
+},
+"hornbaek-beach": {
+"lat": 56.08792,
+"lng": 12.45878,
+"qid": null,
+"src": "photon",
+"label": "Hornbæk"
+},
+"gilleleje-harbour": {
+"lat": 56.12442,
+"lng": 12.31245,
+"qid": null,
+"src": "photon",
+"label": "Gilleleje"
+},
+"tisvildeleje": {
+"lat": 56.05323,
+"lng": 12.05251,
+"qid": null,
+"src": "photon",
+"label": "Tisvildeleje Strand"
+},
+"mons-klint": {
+"lat": 54.967,
+"lng": 12.54845,
+"qid": null,
+"src": "photon",
+"label": "Møns Klint"
+},
+"camp-adventure-forest-tower": {
+"lat": 55.25317,
+"lng": 11.97701,
+"qid": null,
+"src": "photon",
+"label": "Camp Adventure forest tower"
+},
+"knuthenborg-safaripark": {
+"lat": 54.82326,
+"lng": 11.50175,
+"qid": null,
+"src": "photon",
+"label": "Knuthenborg Safaripark"
+},
+"roskilde-festival": {
+"lat": 55.62762,
+"lng": 12.08222,
+"qid": null,
+"src": "photon",
+"label": "Roskilde Festival Højskole"
+},
+"geocenter-mons-klint": {
+"lat": 54.96606,
+"lng": 12.54834,
+"qid": null,
+"src": "photon",
+"label": "GeoCenter Møns Klint"
+},
+"koge-old-town": {
+"lat": 55.6777,
+"lng": 12.57286,
+"qid": null,
+"src": "photon",
+"label": "Marking of old town hall"
+},
+"soro-klosterkirke": {
+"lat": 55.4301,
+"lng": 11.55664,
+"qid": null,
+"src": "photon",
+"label": "Sorø Klosterkirke"
+},
+"liselund-park": {
+"lat": 57.11249,
+"lng": 10.04689,
+"qid": null,
+"src": "photon",
+"label": "Liselund"
+},
+"marielyst-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gedser-odde": {
+"lat": 54.55915,
+"lng": 11.96998,
+"qid": null,
+"src": "photon",
+"label": "Gedser Odde"
+},
+"odense-old-town": {
+"lat": 55.37755,
+"lng": 10.41293,
+"qid": null,
+"src": "photon",
+"label": "Tech Town Odense"
+},
+"den-fynske-landsby": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"aeroskobing": {
+"lat": 54.88966,
+"lng": 10.41117,
+"qid": null,
+"src": "photon",
+"label": "Ærøskøbing"
+},
+"svendborg": {
+"lat": 55.06366,
+"lng": 10.60847,
+"qid": null,
+"src": "photon",
+"label": "Svendborg"
+},
+"valdemars-slot": {
+"lat": 55.02302,
+"lng": 10.65284,
+"qid": null,
+"src": "photon",
+"label": "Valdemars Slotspark"
+},
+"ribe-old-town": {
+"lat": 55.32773,
+"lng": 8.76268,
+"qid": null,
+"src": "photon",
+"label": "The Old Townhall"
+},
+"sort-sol": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"givskud-zoo": {
+"lat": 55.80847,
+"lng": 9.35168,
+"qid": null,
+"src": "photon",
+"label": "Givskud Zoo - Zootopia"
+},
+"mando": {
+"lat": 55.28123,
+"lng": 8.55533,
+"qid": null,
+"src": "photon",
+"label": "Mandø"
+},
+"sonderho": {
+"lat": 55.34856,
+"lng": 8.46898,
+"qid": null,
+"src": "photon",
+"label": "Sønderho"
+},
+"blavandshuk-lighthouse": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"fredericia-ramparts": {
+"lat": 55.56848,
+"lng": 9.75274,
+"qid": null,
+"src": "photon",
+"label": "Fredericia Vold"
+},
+"fjordenhus": {
+"lat": 55.70583,
+"lng": 9.55499,
+"qid": null,
+"src": "photon",
+"label": "Fjordenhus"
+},
+"the-infinite-bridge": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"latin-quarter": {
+"lat": 56.15866,
+"lng": 10.20989,
+"qid": null,
+"src": "photon",
+"label": "Latin Quarter"
+},
+"ebeltoft-old-town": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kattegatcentret": {
+"lat": 56.40621,
+"lng": 10.92681,
+"qid": null,
+"src": "photon",
+"label": "Kattegatcentret"
+},
+"hvide-sande": {
+"lat": 56.00579,
+"lng": 8.12884,
+"qid": null,
+"src": "photon",
+"label": "Hvide Sande"
+},
+"bovbjerg-lighthouse": {
+"lat": 56.51393,
+"lng": 8.11805,
+"qid": null,
+"src": "photon",
+"label": "The cliff at Bovbjerg Lighthouse"
+},
+"grenen": {
+"lat": 55.67331,
+"lng": 12.57073,
+"qid": null,
+"src": "photon",
+"label": "The Golden Tower"
+},
+"rabjerg-mile": {
+"lat": 57.64781,
+"lng": 10.40961,
+"qid": null,
+"src": "photon",
+"label": "Råbjerg Mile"
+},
+"lokken-beach": {
+"lat": 57.37049,
+"lng": 9.71125,
+"qid": null,
+"src": "photon",
+"label": "Løkken"
+},
+"klitmoller": {
+"lat": 57.04329,
+"lng": 8.48195,
+"qid": null,
+"src": "osm",
+"label": "Klitmøller (Ørhage / Cold Hawaii), Ørhagevej, Klitmøller, Thisted Kommune, Regio"
+},
+"rebild-bakker": {
+"lat": 56.83299,
+"lng": 9.82983,
+"qid": null,
+"src": "photon",
+"label": "Welcome to Rebild Bakker"
+},
+"lonstrup": {
+"lat": 57.46843,
+"lng": 9.79801,
+"qid": null,
+"src": "photon",
+"label": "Lønstrup"
+},
+"hanklit": {
+"lat": 56.89542,
+"lng": 8.75215,
+"qid": null,
+"src": "photon",
+"label": "Hanklit"
+},
+"laeso": {
+"lat": 57.27198,
+"lng": 10.99321,
+"qid": null,
+"src": "photon",
+"label": "Læsø"
+},
+"gudhjem": {
+"lat": 55.2108,
+"lng": 14.97173,
+"qid": null,
+"src": "photon",
+"label": "Gudhjem Kirke"
+},
+"svaneke": {
+"lat": 55.13427,
+"lng": 15.14242,
+"qid": null,
+"src": "photon",
+"label": "Svaneke Church"
+},
+"dueodde-beach": {
+"lat": 54.9918,
+"lng": 15.07429,
+"qid": null,
+"src": "photon",
+"label": "Dueodde Fyr"
+},
+"helligdomsklipperne": {
+"lat": 55.22511,
+"lng": 14.89738,
+"qid": null,
+"src": "photon",
+"label": "Helligdomsklipperne"
+},
+"opalsoen": {
+"lat": 55.28183,
+"lng": 14.76137,
+"qid": null,
+"src": "photon",
+"label": "Opalsøen"
+},
+"dondalen-waterfall": {
+"lat": 55.22418,
+"lng": 14.88083,
+"qid": null,
+"src": "photon",
+"label": "Døndalen"
+},
+"allinge-sandvig": {
+"lat": 55.28301,
+"lng": 14.79154,
+"qid": null,
+"src": "photon",
+"label": "Allinge-Sandvig"
+}
+}

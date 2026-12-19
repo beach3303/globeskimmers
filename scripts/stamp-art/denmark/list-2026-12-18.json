@@ -220,7 +220,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 12,
-   "file": "oresund-bridge.png"
+   "file": "oresund-bridge.png",
+   "lat": 55.59061,
+   "lng": 12.77267,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The Royal Library (The Black Diamond)",
@@ -343,7 +347,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 19,
-   "file": "torvehallerne.png"
+   "file": "torvehallerne.png",
+   "lat": 55.68387,
+   "lng": 12.56955,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Reffen Street Food",
@@ -358,7 +366,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 20,
-   "file": "reffen-street-food.png"
+   "file": "reffen-street-food.png",
+   "lat": 55.69357,
+   "lng": 12.60897,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nørrebro",
@@ -373,7 +385,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "norrebro.png"
+   "file": "norrebro.png",
+   "lat": 55.70068,
+   "lng": 12.5378,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Superkilen",
@@ -568,7 +584,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 32,
-   "file": "frederiksberg-have.png"
+   "file": "frederiksberg-have.png",
+   "lat": 55.67471,
+   "lng": 12.52502,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Visit Carlsberg / Carlsberg Visitors Centre (Carlsberg Byen)",
@@ -601,7 +621,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 34,
-   "file": "christianshavn.png"
+   "file": "christianshavn.png",
+   "lat": 55.67237,
+   "lng": 12.58858,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gefion Fountain",
@@ -828,7 +852,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "kodbyen.png"
+   "file": "kodbyen.png",
+   "lat": 55.6683,
+   "lng": 12.57069,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Amager Strand (Amager Strandpark)",
@@ -1005,7 +1033,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "hornbaek-beach.png"
+   "file": "hornbaek-beach.png",
+   "lat": 56.08792,
+   "lng": 12.45878,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gilleleje Harbour",
@@ -1020,7 +1052,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "gilleleje-harbour.png"
+   "file": "gilleleje-harbour.png",
+   "lat": 56.12442,
+   "lng": 12.31245,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tisvildeleje",
@@ -1035,7 +1071,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 59,
-   "file": "tisvildeleje.png"
+   "file": "tisvildeleje.png",
+   "lat": 56.05323,
+   "lng": 12.05251,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Troldeskoven (Tisvilde Hegn)",
@@ -1103,7 +1143,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "mons-klint.png"
+   "file": "mons-klint.png",
+   "lat": 54.967,
+   "lng": 12.54845,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Roskilde Cathedral",
@@ -1225,7 +1269,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "camp-adventure-forest-tower.png"
+   "file": "camp-adventure-forest-tower.png",
+   "lat": 55.25317,
+   "lng": 11.97701,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Knuthenborg Safaripark",
@@ -1240,7 +1288,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "knuthenborg-safaripark.png"
+   "file": "knuthenborg-safaripark.png",
+   "lat": 54.82326,
+   "lng": 11.50175,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "BonBon-Land",
@@ -1291,7 +1343,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "roskilde-festival.png"
+   "file": "roskilde-festival.png",
+   "lat": 55.62762,
+   "lng": 12.08222,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "GeoCenter Møns Klint",
@@ -1306,7 +1362,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "geocenter-mons-klint.png"
+   "file": "geocenter-mons-klint.png",
+   "lat": 54.96606,
+   "lng": 12.54834,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Køge Old Town (Torvet)",
@@ -1321,7 +1381,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "koge-old-town.png"
+   "file": "koge-old-town.png",
+   "lat": 55.6777,
+   "lng": 12.57286,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Borgring (Viking ring fortress)",
@@ -1390,7 +1454,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "soro-klosterkirke.png"
+   "file": "soro-klosterkirke.png",
+   "lat": 55.4301,
+   "lng": 11.55664,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dragsholm Slot",
@@ -1423,7 +1491,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "liselund-park.png"
+   "file": "liselund-park.png",
+   "lat": 57.11249,
+   "lng": 10.04689,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marielyst Beach",
@@ -1453,7 +1525,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "gedser-odde.png"
+   "file": "gedser-odde.png",
+   "lat": 54.55915,
+   "lng": 11.96998,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hans Christian Andersen Museum (H.C. Andersens Hus)",
@@ -1504,7 +1580,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "odense-old-town.png"
+   "file": "odense-old-town.png",
+   "lat": 55.37755,
+   "lng": 10.41293,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St. Canute's Cathedral (Odense Domkirke)",
@@ -1570,7 +1650,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "aeroskobing.png"
+   "file": "aeroskobing.png",
+   "lat": 54.88966,
+   "lng": 10.41117,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ladby ship (Ladbyskibet Viking ship burial)",
@@ -1603,7 +1687,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "svendborg.png"
+   "file": "svendborg.png",
+   "lat": 55.06366,
+   "lng": 10.60847,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valdemars Slot",
@@ -1618,7 +1706,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 94,
-   "file": "valdemars-slot.png"
+   "file": "valdemars-slot.png",
+   "lat": 55.02302,
+   "lng": 10.65284,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Faaborg Museum",
@@ -1829,7 +1921,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "ribe-old-town.png"
+   "file": "ribe-old-town.png",
+   "lat": 55.32773,
+   "lng": 8.76268,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wadden Sea National Park",
@@ -2038,7 +2134,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "givskud-zoo.png"
+   "file": "givskud-zoo.png",
+   "lat": 55.80847,
+   "lng": 9.35168,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mandø",
@@ -2053,7 +2153,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "mando.png"
+   "file": "mando.png",
+   "lat": 55.28123,
+   "lng": 8.55533,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sønderho (Fanø)",
@@ -2068,7 +2172,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "sonderho.png"
+   "file": "sonderho.png",
+   "lat": 55.34856,
+   "lng": 8.46898,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Blåvandshuk Lighthouse (Denmark's westernmost point)",
@@ -2206,7 +2314,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "fredericia-ramparts.png"
+   "file": "fredericia-ramparts.png",
+   "lat": 55.56848,
+   "lng": 9.75274,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fjordenhus",
@@ -2221,7 +2333,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "fjordenhus.png"
+   "file": "fjordenhus.png",
+   "lat": 55.70583,
+   "lng": 9.55499,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "ARoS (ARoS Aarhus Art Museum – Your rainbow panorama)",
@@ -2484,7 +2600,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "latin-quarter.png"
+   "file": "latin-quarter.png",
+   "lat": 56.15866,
+   "lng": 10.20989,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ebeltoft Old Town",
@@ -2514,7 +2634,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "kattegatcentret.png"
+   "file": "kattegatcentret.png",
+   "lat": 56.40621,
+   "lng": 10.92681,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hjejlen (the paddle steamer)",
@@ -2670,7 +2794,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "hvide-sande.png"
+   "file": "hvide-sande.png",
+   "lat": 56.00579,
+   "lng": 8.12884,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bovbjerg Lighthouse",
@@ -2685,7 +2813,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "bovbjerg-lighthouse.png"
+   "file": "bovbjerg-lighthouse.png",
+   "lat": 56.51393,
+   "lng": 8.11805,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fængslet (Horsens prison museum)",
@@ -2735,7 +2867,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "grenen.png"
+   "file": "grenen.png",
+   "lat": 55.67331,
+   "lng": 12.57073,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Den Tilsandede Kirke (the Sand-Covered Church)",
@@ -2765,7 +2901,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "rabjerg-mile.png"
+   "file": "rabjerg-mile.png",
+   "lat": 57.64781,
+   "lng": 10.40961,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Skagens Museum",
@@ -2816,7 +2956,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "lokken-beach.png"
+   "file": "lokken-beach.png",
+   "lat": 57.37049,
+   "lng": 9.71125,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Utzon Centre",
@@ -2885,7 +3029,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "klitmoller.png"
+   "file": "klitmoller.png",
+   "lat": 57.04329,
+   "lng": 8.48195,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Rebild Bakker",
@@ -2900,7 +3048,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "rebild-bakker.png"
+   "file": "rebild-bakker.png",
+   "lat": 56.83299,
+   "lng": 9.82983,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fårup Sommerland",
@@ -2987,7 +3139,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "lonstrup.png"
+   "file": "lonstrup.png",
+   "lat": 57.46843,
+   "lng": 9.79801,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aalborghus Castle",
@@ -3127,7 +3283,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "hanklit.png"
+   "file": "hanklit.png",
+   "lat": 56.89542,
+   "lng": 8.75215,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Læsø",
@@ -3142,7 +3302,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "laeso.png"
+   "file": "laeso.png",
+   "lat": 57.27198,
+   "lng": 10.99321,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hammershus",
@@ -3175,7 +3339,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "gudhjem.png"
+   "file": "gudhjem.png",
+   "lat": 55.2108,
+   "lng": 14.97173,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Svaneke",
@@ -3190,7 +3358,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 186,
-   "file": "svaneke.png"
+   "file": "svaneke.png",
+   "lat": 55.13427,
+   "lng": 15.14242,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Østerlars Round Church (Østerlars Rundkirke)",
@@ -3220,7 +3392,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "dueodde-beach.png"
+   "file": "dueodde-beach.png",
+   "lat": 54.9918,
+   "lng": 15.07429,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Christiansø (Ertholmene)",
@@ -3250,7 +3426,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 190,
-   "file": "helligdomsklipperne.png"
+   "file": "helligdomsklipperne.png",
+   "lat": 55.22511,
+   "lng": 14.89738,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rønne Old Town",
@@ -3328,7 +3508,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 195,
-   "file": "opalsoen.png"
+   "file": "opalsoen.png",
+   "lat": 55.28183,
+   "lng": 14.76137,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Døndalen waterfall",
@@ -3343,7 +3527,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 196,
-   "file": "dondalen-waterfall.png"
+   "file": "dondalen-waterfall.png",
+   "lat": 55.22418,
+   "lng": 14.88083,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Allinge-Sandvig",
@@ -3358,7 +3546,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 197,
-   "file": "allinge-sandvig.png"
+   "file": "allinge-sandvig.png",
+   "lat": 55.28301,
+   "lng": 14.79154,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }
