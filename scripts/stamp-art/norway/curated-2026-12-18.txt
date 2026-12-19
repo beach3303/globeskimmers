@@ -1,0 +1,331 @@
+## Oslo and around
+Oslo Opera House | Oslo | Oslo | W | landmark
+Vigeland Sculpture Park | Oslo | Oslo | W | park
+Akershus Fortress | Oslo | Oslo | W | fortress
+Royal Palace | Oslo | Oslo | W | palace
+Munch Museum | Oslo | Oslo | W | museum
+Karl Johans gate | Oslo | Oslo | N | district
+National Museum | Oslo | Oslo | N | museum
+Fram Museum | Bygdøy, Oslo | Oslo | N | museum
+Kon-Tiki Museum | Bygdøy, Oslo | Oslo | N | museum
+Norsk Folkemuseum | Bygdøy, Oslo | Oslo | N | museum
+Museum of the Viking Age (Viking Ship Museum) | Bygdøy, Oslo | Oslo | N | museum
+Holmenkollen Ski Jump | Oslo | Oslo | N | landmark
+Aker Brygge | Oslo | Oslo | N | district
+Oslo City Hall | Oslo | Oslo | N | landmark
+Oslo Cathedral | Oslo | Oslo | N | church
+Stortinget | Oslo | Oslo | N | landmark
+Nobel Peace Centre | Oslo | Oslo | N | museum
+Astrup Fearnley Museet | Tjuvholmen, Oslo | Oslo | N | museum
+Ekebergparken | Oslo | Oslo | N | park
+Grünerløkka | Oslo | Oslo | N | district
+Deichman Bjørvika | Oslo | Oslo | N | landmark
+Gol Stave Church | Bygdøy, Oslo | Oslo | N | church
+Norwegian Maritime Museum | Bygdøy, Oslo | Oslo | R | museum
+Mathallen | Vulkan, Oslo | Oslo | R | market
+Botanical Garden | Tøyen, Oslo | Oslo | R | garden
+Museum of Cultural History | Oslo | Oslo | R | museum
+Gustav Vigeland Museum | Oslo | Oslo | R | museum
+Henrik Ibsen Museum | Oslo | Oslo | R | museum
+Norwegian Museum of Science and Technology | Kjelsås, Oslo | Oslo | R | museum
+Oscarshall | Bygdøy, Oslo | Oslo | R | palace
+Hovedøya | Oslofjord, Oslo | Oslo | R | island
+Sognsvann | Oslo | Oslo | R | lake
+Nordmarka (Oslo forest) | Oslo | Oslo | R | park
+Frognerseteren | Oslo | Oslo | R | viewpoint
+Aker river (Akerselva) | Oslo | Oslo | R | trail
+Oscarsborg Fortress | Drøbak | Akershus | N | fortress
+Tusenfryd Amusement Park | Vinterbro | Akershus | N | theme_park
+Eidsvoll 1814 | Eidsvoll | Akershus | N | heritage
+Kistefos-Museet (The Twist) | Jevnaker | Akershus | N | museum
+Drøbak | Drøbak | Akershus | R | village
+Henie Onstad Kunstsenter | Sandvika | Akershus | R | museum
+Hadeland Glassverk | Jevnaker | Akershus | R | experience
+
+## Oslofjord and eastern Norway
+Gamlebyen (Fredrikstad Old Town) | Fredrikstad | Østfold | N | district
+Fredriksten Fortress | Halden | Østfold | N | fortress
+Ytre Hvaler National Park | Hvaler | Østfold | R | national_park
+Verdens Ende | Tjøme | Vestfold | N | viewpoint
+Midgard Viking Centre | Borre, Horten | Vestfold | N | museum
+Castle Rock Tower (Slottsfjellstårnet) | Tønsberg | Vestfold | R | tower
+The Whaling Museum | Sandefjord | Vestfold | R | museum
+Bøkeskogen | Larvik | Vestfold | R | park
+Kaupang | Larvik | Vestfold | R | heritage
+Færder National Park | Tjøme | Vestfold | R | national_park
+Spiralen | Drammen | Buskerud | R | viewpoint
+Sølvgruvene (Kongsberg Silver Mines) | Kongsberg | Buskerud | N | heritage
+Blaafarveværket | Åmot, Modum | Buskerud | N | heritage
+Krøderen Line | Krøderen | Buskerud | R | experience
+Vikersund ski jump | Vikersund | Buskerud | R | landmark
+Geilo | Geilo | Buskerud | N | village
+Hallingskarvet National Park | Hol | Buskerud | R | national_park
+Torpo stave church | Torpo | Buskerud | R | church
+Finse | Finse | Buskerud | R | village
+Rallarvegen | Finse – Flåm | Buskerud | R | trail
+
+## Bergen and the western fjords
+Bryggen | Bergen | Vestland | W | heritage
+Geirangerfjord | Geiranger | Møre og Romsdal | W | landmark
+Nærøyfjord | Gudvangen, Aurland | Vestland | W | landmark
+Sognefjord | Sogn | Vestland | W | landmark
+Flåm railway | Flåm | Vestland | W | experience
+Trollstigen | Åndalsnes | Møre og Romsdal | W | landmark
+Atlanterhavsveien (Atlantic Ocean Road) | Averøy | Møre og Romsdal | W | landmark
+Jostedalsbreen | Jostedal | Vestland | W | landmark
+Hardangerfjord | Hardanger | Vestland | W | landmark
+Trolltunga | Odda | Vestland | W | viewpoint
+Fløibanen | Bergen | Vestland | N | experience
+Mount Fløyen | Bergen | Vestland | N | viewpoint
+Fish Market (Fisketorget) | Bergen | Vestland | N | market
+Troldhaugen | Paradis, Bergen | Vestland | N | museum
+Bergenhus fortress | Bergen | Vestland | N | fortress
+Fantoft Stave Church | Bergen | Vestland | N | church
+Ulriksbanen (Mount Ulriken) | Bergen | Vestland | N | experience
+St. Mary's Church | Bergen | Vestland | R | church
+Bergen Aquarium | Bergen | Vestland | R | aquarium
+KODE Art museums | Bergen | Vestland | R | museum
+The Hanseatic Museum and Schøtstuene | Bergen | Vestland | R | museum
+Bryggens Museum | Bergen | Vestland | R | museum
+Gamle Bergen | Bergen | Vestland | R | museum
+Lysøen (Ole Bull's villa) | Os | Vestland | R | heritage
+Bergen Railway (Bergensbanen) | Bergen – Oslo | Vestland | N | experience
+Kjosfossen | Flåm | Vestland | N | waterfall
+Stegastein Viewpoint | Aurland | Vestland | N | viewpoint
+Aurlandsfjellet – Aurland mountain road | Aurland – Lærdal | Vestland | R | experience
+Aurlandsfjord | Aurland | Vestland | N | landmark
+Gudvangen | Aurland | Vestland | R | village
+Undredal stave church | Undredal | Vestland | N | church
+Balestrand | Balestrand | Vestland | R | village
+Borgund Stave Church | Borgund, Lærdal | Vestland | W | church
+Urnes Stave Church | Ornes, Luster | Vestland | W | church
+Kaupanger stavkirke | Kaupanger | Vestland | R | church
+Hopperstad Stave Church | Vik | Vestland | R | church
+Lærdalsøyri old town | Lærdal | Vestland | R | district
+Briksdal glacier | Olden, Stryn | Vestland | N | landmark
+Nigardsbreen | Jostedal | Vestland | N | landmark
+Norsk bremuseum | Fjærland | Vestland | R | museum
+Fjærland | Fjærland | Vestland | R | village
+Loen Skylift | Loen, Stryn | Vestland | N | experience
+Lovatnet | Lodalen, Stryn | Vestland | N | lake
+Skålatårnet | Loen | Vestland | R | trail
+Vettisfossen | Øvre Årdal | Vestland | N | waterfall
+Sognefjellet | Luster – Lom | Vestland | N | experience
+Vøringsfossen waterfall and Mabødalen canyon | Eidfjord | Vestland | W | waterfall
+Låtefossen waterfall | Odda | Vestland | N | waterfall
+Steinsdalsfossen | Norheimsund | Vestland | N | waterfall
+Hardanger bridge | Ulvik – Ullensvang | Vestland | R | bridge
+Odda | Odda | Vestland | R | village
+Folgefonna National Park | Ullensvang | Vestland | N | national_park
+Buerbreen (glacier) | Odda | Vestland | R | landmark
+Eidfjord | Eidfjord | Vestland | R | village
+Hardangervidda National Park | Eidfjord – Vinje | Vestland | N | national_park
+Baroniet Rosendal | Rosendal | Vestland | N | palace
+Lofthus | Ullensvang | Vestland | R | village
+Husedalen waterfalls | Kinsarvik | Vestland | R | trail
+Langfoss Waterfall | Etne | Vestland | N | waterfall
+Voss Gondol | Voss | Vestland | R | experience
+Tvindefossen Waterfall | Voss | Vestland | R | waterfall
+Stalheimskleiva | Stalheim | Vestland | R | viewpoint
+Kannesteinen rock | Måløy | Vestland | R | landmark
+West cape (Vestkapp) | Måløy | Vestland | R | viewpoint
+Hoddevik beach | Stadlandet | Vestland | R | beach
+Seven Sisters Waterfall | Geirangerfjord | Møre og Romsdal | N | waterfall
+Dalsnibba | Geiranger | Møre og Romsdal | N | viewpoint
+Flydalsjuvet | Geiranger | Møre og Romsdal | N | viewpoint
+Ørnesvingen (Eagle Bend) | Geiranger | Møre og Romsdal | R | viewpoint
+Geiranger | Geiranger | Møre og Romsdal | N | village
+Trollveggen | Romsdalen | Møre og Romsdal | N | mountain
+Romsdalseggen | Åndalsnes | Møre og Romsdal | N | trail
+Romsdalsgondolen | Åndalsnes | Møre og Romsdal | R | experience
+Kylling railway bridge | Verma, Rauma | Møre og Romsdal | R | bridge
+Ålesund | Ålesund | Møre og Romsdal | N | district
+Mt Aksla and Fjellstua | Ålesund | Møre og Romsdal | N | viewpoint
+Art Nouveau Centre and Art Museum KUBE | Ålesund | Møre og Romsdal | R | museum
+The Atlantic Sea-Park | Ålesund | Møre og Romsdal | R | aquarium
+Runde | Herøy | Møre og Romsdal | R | island
+Storseisundet Bridge | Averøy | Møre og Romsdal | N | bridge
+Kvernes Stave Church | Averøy | Møre og Romsdal | R | church
+Kristiansund | Kristiansund | Møre og Romsdal | R | district
+Grip | Kristiansund | Møre og Romsdal | R | village
+Varden viewpoint | Molde | Møre og Romsdal | N | viewpoint
+Hjørundfjord | Sæbø | Møre og Romsdal | N | landmark
+Mardalsfossen | Eikesdalen | Møre og Romsdal | R | waterfall
+Vinnufossen | Sunndalsøra | Møre og Romsdal | R | waterfall
+Gudbrandsjuvet gorge | Valldal | Møre og Romsdal | R | gorge
+
+## Stavanger and the south
+Preikestolen (Pulpit Rock) | Lysefjord, Strand | Rogaland | W | viewpoint
+Kjeragbolten | Lysefjord, Sandnes | Rogaland | W | landmark
+Lysefjord | Forsand | Rogaland | W | landmark
+Sverd i fjell | Hafrsfjord, Stavanger | Rogaland | N | monument
+Gamle Stavanger | Stavanger | Rogaland | N | district
+Norwegian Oil Museum | Stavanger | Rogaland | N | museum
+Stavanger Cathedral | Stavanger | Rogaland | N | church
+Flor og Fjære | Sør-Hidle, Stavanger | Rogaland | N | garden
+Fargegaten | Stavanger | Rogaland | R | district
+Norwegian Canning Museum | Stavanger | Rogaland | R | museum
+Flørli 4444 steps | Lysefjord | Rogaland | R | trail
+Månafossen | Gjesdal | Rogaland | R | waterfall
+Jæren beaches (Borestranden) | Klepp | Rogaland | R | beach
+Haraldshaugen | Haugesund | Rogaland | N | monument
+St. Olav's Church, Avaldsnes | Avaldsnes, Karmøy | Rogaland | R | church
+Skudeneshavn | Karmøy | Rogaland | R | village
+Kristiansand Dyrepark | Kristiansand | Agder | N | theme_park
+Fiskebrygga | Kristiansand | Agder | N | district
+Posebyen | Kristiansand | Agder | R | district
+Kristiansand Cathedral | Kristiansand | Agder | R | church
+Odderøya | Kristiansand | Agder | R | island
+Christiansholm Fortress | Kristiansand | Agder | R | fortress
+Lindesnes Lighthouse | Lindesnes | Agder | W | landmark
+Under restaurant | Lindesnes | Agder | N | experience
+Sjøsanden | Mandal | Agder | R | beach
+Tyholmen | Arendal | Agder | N | district
+Merdø | Arendal | Agder | R | island
+Raet National Park | Arendal – Grimstad | Agder | R | national_park
+Risør | Risør | Agder | N | village
+Lyngør | Tvedestrand | Agder | N | village
+Hovden ski resort | Bykle | Agder | R | experience
+Setesdal | Valle | Agder | R | district
+Telemark Canal | Skien – Dalen | Telemark | W | experience
+Heddal Stave Church | Notodden | Telemark | W | church
+Mount Gausta | Rjukan | Telemark | N | mountain
+Gaustabanen | Rjukan | Telemark | R | experience
+Norwegian Industrial Workers Museum | Vemork, Rjukan | Telemark | N | museum
+Rjukan sun mirrors | Rjukan | Telemark | R | landmark
+Rjukanfossen | Rjukan | Telemark | R | waterfall
+Dalen Hotel | Dalen | Telemark | N | landmark
+Eidsborg stave church | Dalen | Telemark | R | church
+Bø Sommarland | Bø | Telemark | R | theme_park
+Jomfruland (island) | Kragerø | Telemark | R | island
+
+## Central Norway and Trøndelag
+Jotunheimen National Park | Lom – Vågå | Innlandet | W | national_park
+Besseggen | Jotunheimen | Innlandet | W | trail
+Galdhøpiggen | Jotunheimen | Innlandet | N | mountain
+Lake Gjende | Jotunheimen | Innlandet | N | lake
+Valdresflye | Valdres | Innlandet | N | viewpoint
+Lom Stave Church (Lom Church) | Lom | Innlandet | N | church
+Rondane National Park | Otta | Innlandet | N | national_park
+Dovrefjell–Sunndalsfjella National Park | Dovre | Innlandet | N | national_park
+Musk ox safari, Dovrefjell | Dombås | Innlandet | N | experience
+Snøhetta viewpoint (Tverrfjellhytta) | Hjerkinn | Innlandet | N | viewpoint
+Maihaugen | Lillehammer | Innlandet | N | museum
+Lysgårdsbakkene Ski Jumping Arena | Lillehammer | Innlandet | N | landmark
+Hunderfossen Familiepark | Lillehammer | Innlandet | N | theme_park
+Norwegian Olympic Museum | Lillehammer | Innlandet | R | museum
+Hafjell ski resort | Øyer | Innlandet | R | experience
+Sjoa river rafting | Sjoa | Innlandet | R | experience
+Ringebu Stave Church | Ringebu | Innlandet | R | church
+Vikingskipet | Hamar | Innlandet | R | landmark
+Domkirkeodden (Hamardomen) | Hamar | Innlandet | R | heritage
+Skibladner | Lake Mjøsa | Innlandet | R | experience
+Lake Mjøsa | Hamar – Gjøvik – Lillehammer | Innlandet | R | lake
+Norwegian Forest Museum | Elverum | Innlandet | R | museum
+Røros Mining Town | Røros | Trøndelag | W | heritage
+Røros church | Røros | Trøndelag | R | church
+Olav's mine | Røros | Trøndelag | R | heritage
+Nidaros Cathedral | Trondheim | Trøndelag | W | church
+Archbishop's Palace | Trondheim | Trøndelag | R | museum
+Gamle Bybro (Old Town Bridge) | Trondheim | Trøndelag | N | bridge
+Bakklandet | Trondheim | Trøndelag | N | district
+Rockheim | Trondheim | Trøndelag | N | museum
+Munkholmen island | Trondheim | Trøndelag | N | island
+Kristiansten Fortress | Trondheim | Trøndelag | R | fortress
+Stiftsgården | Trondheim | Trøndelag | R | palace
+Ringve Music Museum | Trondheim | Trøndelag | R | museum
+Sverresborg Trøndelag Folk Museum | Trondheim | Trøndelag | R | museum
+Trampe | Trondheim | Trøndelag | R | experience
+Stiklestad | Verdal | Trøndelag | N | heritage
+Austrått | Ørland | Trøndelag | R | palace
+Hell station | Hell, Stjørdal | Trøndelag | R | landmark
+Trollheimen | Oppdal – Surnadal | Trøndelag | R | mountain
+
+## The north
+Lofoten Islands | Lofoten | Nordland | W | island
+Reine Fishing village | Reine, Moskenes | Nordland | W | village
+Hamnøy | Moskenes | Nordland | N | village
+Henningsvær | Vågan | Nordland | N | village
+Å i Lofoten | Moskenes | Nordland | N | village
+Nusfjord | Flakstad | Nordland | N | village
+Svolvær | Vågan | Nordland | N | district
+Svolværgeita | Svolvær | Nordland | R | mountain
+Haukland Beach | Vestvågøy | Nordland | N | beach
+Uttakleiv Beach | Vestvågøy | Nordland | N | beach
+Kvalvika Beach | Moskenes | Nordland | N | beach
+Reinebringen | Reine | Nordland | N | viewpoint
+Lofotr Viking Museum | Borg, Vestvågøy | Nordland | N | museum
+Trollfjord | Raftsundet | Nordland | N | landmark
+Ryten | Moskenes | Nordland | R | mountain
+Sakrisøy | Moskenes | Nordland | R | village
+Unstad beach | Vestvågøy | Nordland | R | beach
+Værøy | Værøy | Nordland | R | island
+Røst | Røst | Nordland | R | island
+Whale safari, Andenes | Andenes | Nordland | N | experience
+Bleik beach and Bleiksøya | Andøya | Nordland | R | beach
+Nyksund | Øksnes | Nordland | R | village
+Norwegian Coastal Express Museum | Stokmarknes | Nordland | N | museum
+Saltstraumen | Bodø | Nordland | N | landmark
+Norwegian Aviation Museum | Bodø | Nordland | R | museum
+Kjerringøy | Bodø | Nordland | N | village
+Svartisen glacier | Meløy | Nordland | N | landmark
+Torghatten | Brønnøysund | Nordland | N | mountain
+De syv søstre mountains | Sandnessjøen | Nordland | N | mountain
+Vega Archipelago | Vega | Nordland | N | island
+Alstahaug Church | Alstahaug | Nordland | R | church
+Grønligrotta | Mo i Rana | Nordland | R | cave
+Arctic Circle Centre | Saltfjellet | Nordland | N | landmark
+Lovund | Lurøy | Nordland | R | island
+Narvik War Museum | Narvik | Nordland | R | museum
+Ofoten Line (Ofotbanen) | Narvik | Nordland | R | experience
+Stetind | Tysfjord | Nordland | N | mountain
+Hamsun Centre | Hamarøy | Nordland | R | museum
+Polar Park | Bardu | Troms | N | zoo
+Tromsø Northern Lights | Tromsø | Troms | W | experience
+Arctic Cathedral | Tromsø | Troms | W | church
+Fjellheisen cable car | Tromsø | Troms | N | experience
+Polaria | Tromsø | Troms | N | aquarium
+The Polar Museum | Tromsø | Troms | N | museum
+Tromsø Museum | Tromsø | Troms | R | museum
+Mack Brewery | Tromsø | Troms | R | experience
+Tromsø bridge | Tromsø | Troms | R | bridge
+Sommarøy | Tromsø | Troms | N | island
+Lyngen Alps | Lyngen | Troms | N | mountain
+Blåisvatnet | Lyngen | Troms | R | lake
+Segla | Senja | Troms | N | mountain
+Tungeneset | Senja | Troms | N | viewpoint
+Bergsbotn viewpoint | Senja | Troms | R | viewpoint
+Husøy | Senja | Troms | R | village
+Trondenes Church | Harstad | Troms | R | church
+Three-Country Cairn | Storfjord | Troms | R | monument
+World Heritage Rock Art Centre - Alta Museum | Alta | Finnmark | W | heritage
+Northern Lights Cathedral | Alta | Finnmark | N | church
+Sorrisniva Igloo Hotel | Alta | Finnmark | R | experience
+Meridian Column | Hammerfest | Finnmark | N | monument
+North Cape (Nordkapp) | Honningsvåg | Finnmark | W | landmark
+Knivskjellodden | Nordkapp | Finnmark | R | trail
+Gjesværstappan bird cliffs | Gjesvær | Finnmark | R | island
+Kirkenes Snow Hotel | Kirkenes | Finnmark | N | experience
+King crab safari, Kirkenes | Kirkenes | Finnmark | N | experience
+Øvre Pasvik National Park | Sør-Varanger | Finnmark | R | national_park
+Vardøhus Fortress | Vardø | Finnmark | N | fortress
+Steilneset Memorial | Vardø | Finnmark | N | monument
+Hamningberg | Vardø | Finnmark | R | village
+Bugøynes | Sør-Varanger | Finnmark | R | village
+Sámi Parliament (Sametinget) | Karasjok | Finnmark | N | landmark
+Sámi Museum in Karasjok | Karasjok | Finnmark | R | museum
+Juhls Silvergallery | Kautokeino | Finnmark | R | experience
+Slettnes Lighthouse | Gamvik | Finnmark | R | landmark
+
+## Svalbard
+Svalbard | Longyearbyen | Svalbard | W | landmark
+Longyearbyen | Longyearbyen | Svalbard | N | village
+Pyramiden | Billefjorden | Svalbard | N | heritage
+Barentsburg | Isfjorden | Svalbard | N | village
+Svalbard Global Seed Vault | Longyearbyen | Svalbard | N | landmark
+Ny-Ålesund | Kongsfjorden | Svalbard | N | village
+Svalbard Museum | Longyearbyen | Svalbard | R | museum
+Svalbard Church | Longyearbyen | Svalbard | R | church
+Magdalenefjorden | Spitsbergen | Svalbard | R | landmark
+Nordenskiöld Glacier | Billefjorden | Svalbard | R | landmark
+Nordvest-Spitsbergen National Park | Spitsbergen | Svalbard | R | national_park
