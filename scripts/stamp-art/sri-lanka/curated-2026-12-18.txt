@@ -103,7 +103,7 @@ Ramboda Falls | Ramboda | Central | N | waterfall
 St. Clair's Falls | Talawakele | Central | N | waterfall
 Devon Falls | Talawakele | Central | N | waterfall
 Ella Rock | Ella | Uva | N | mountain
-Punchi Sri Pada (Little Adam's Peak) | Ella | Uva | N | mountain
+Little Adam's Peak | Ella | Uva | N | mountain
 Rawana (Ravana) Falls | Ella | Uva | N | waterfall
 Lipton's Seat | Haputale | Uva | N | viewpoint
 Adisham Bungalow | Haputale | Uva | N | heritage

@@ -1696,19 +1696,21 @@
    "file": "ella-rock.png"
   },
   {
-   "name": "Punchi Sri Pada (Little Adam's Peak)",
+   "name": "Little Adam's Peak",
    "where": "Ella",
    "area": "Uva",
    "region": "Kandy and the hill country",
    "tier": "National favorite",
    "category": "mountain",
-   "slug": "punchi-sri-pada",
+   "slug": "little-adams-peak",
    "source": "curated",
-   "row": null,
-   "status": "Not in the database",
+   "row": "wv:ella-little-adam-s-peak",
+   "status": "In the database",
+   "lat": 6.8635341,
+   "lng": 81.0637794,
    "drawn": null,
    "n": 101,
-   "file": "punchi-sri-pada.png"
+   "file": "little-adams-peak.png"
   },
   {
    "name": "Rawana (Ravana) Falls",
