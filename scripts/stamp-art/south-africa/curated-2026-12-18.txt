@@ -1,0 +1,388 @@
+## Cape Town and the Cape Peninsula
+Table Mountain | Cape Town | Western Cape | W | mountain
+V&A Waterfront | Cape Town | Western Cape | W | district
+Robben Island | Cape Town | Western Cape | W | heritage
+Bo-Kaap | Cape Town | Western Cape | W | district
+Kirstenbosch National Botanical Garden | Cape Town | Western Cape | W | garden
+Cape of Good Hope | Cape Town | Western Cape | W | landmark
+Cape Point | Cape Town | Western Cape | W | viewpoint
+Boulders Beach Penguin Colony | Simon's Town | Western Cape | W | beach
+Chapman's Peak Drive | Hout Bay | Western Cape | N | viewpoint
+Camps Bay Beach | Cape Town | Western Cape | N | beach
+Lion's Head | Cape Town | Western Cape | N | mountain
+Signal Hill | Cape Town | Western Cape | N | viewpoint
+Castle of Good Hope – Kasteel de Goede Hoop | Cape Town | Western Cape | N | fortress
+Company's Garden | Cape Town | Western Cape | N | garden
+Muizenberg Beach | Muizenberg | Western Cape | N | beach
+Hout Bay Harbour | Hout Bay | Western Cape | N | landmark
+Simon's Town Jubilee Square | Simon's Town | Western Cape | N | heritage
+Kalk Bay Harbour | Kalk Bay | Western Cape | N | landmark
+Zeitz Museum of Contemporary Art Africa | Cape Town | Western Cape | N | museum
+Two Oceans Aquarium | Cape Town | Western Cape | N | aquarium
+District Six Museum | Cape Town | Western Cape | N | museum
+Groot Constantia | Cape Town | Western Cape | N | heritage
+Clifton 4th Beach | Cape Town | Western Cape | N | beach
+Bloubergstrand Beach | Bloubergstrand | Western Cape | N | beach
+Sea Point Promenade | Cape Town | Western Cape | N | landmark
+Long Street | Cape Town | Western Cape | N | district
+Greenmarket Square | Cape Town | Western Cape | N | market
+Cape Town City Hall | Cape Town | Western Cape | N | landmark
+Iziko South African Museum | Cape Town | Western Cape | N | museum
+Rhodes Memorial | Cape Town | Western Cape | N | monument
+Slave Lodge | Cape Town | Western Cape | R | museum
+South African National Gallery | Cape Town | Western Cape | R | museum
+South African Houses of Parliament | Cape Town | Western Cape | R | landmark
+Twelve Apostles | Cape Town | Western Cape | R | mountain
+Devil's Peak | Cape Town | Western Cape | R | mountain
+Green Point Lighthouse | Cape Town | Western Cape | R | landmark
+Old Biscuit Mill | Cape Town | Western Cape | R | market
+Llandudno Beach | Llandudno | Western Cape | R | beach
+Duiker Island | Hout Bay | Western Cape | R | island
+Noordhoek Beach | Noordhoek | Western Cape | R | beach
+Slangkop Lighthouse | Kommetjie | Western Cape | R | landmark
+Silvermine (Table Mountain National Park) | Cape Town | Western Cape | R | park
+Durbanville Wine Valley | Durbanville | Western Cape | R | experience
+
+## The Cape Winelands and West Coast
+Stellenbosch Cape Winelands | Stellenbosch | Western Cape | W | experience
+Stellenbosch Historic Center (Dorp Street) | Stellenbosch | Western Cape | N | heritage
+Franschhoek Main Street | Franschhoek | Western Cape | N | village
+Huguenot Monument | Franschhoek | Western Cape | N | monument
+Franschhoek Wine Tram | Franschhoek | Western Cape | N | experience
+Babylonstoren | Simondium | Western Cape | N | garden
+Boschendal Wine Estate | Franschhoek | Western Cape | N | heritage
+Afrikaans Language Monument | Paarl | Western Cape | N | monument
+Paarl Rock | Paarl | Western Cape | N | landmark
+Spier Wine Farm | Stellenbosch | Western Cape | N | experience
+Vergelegen Wine Estate | Somerset West | Western Cape | N | garden
+Jonkershoek Valley | Stellenbosch | Western Cape | N | park
+West Coast National Park | Langebaan | Western Cape | N | national_park
+Langebaan Lagoon | Langebaan | Western Cape | N | lake
+Paternoster | Paternoster | Western Cape | N | village
+Cederberg Wilderness Area | Clanwilliam | Western Cape | N | mountain
+Wolfberg Arch | Clanwilliam | Western Cape | N | landmark
+Namaqua National Park | Kamieskroon | Northern Cape | N | national_park
+Bird Island, Lambert's Bay | Lambert's Bay | Western Cape | N | island
+Delaire Graff Estate | Stellenbosch | Western Cape | R | experience
+Helshoogte Pass | Stellenbosch | Western Cape | R | viewpoint
+Rupert Museum | Stellenbosch | Western Cape | R | museum
+The Franschhoek Motor Museum | Franschhoek | Western Cape | R | museum
+Fairview Wine and Cheese | Paarl | Western Cape | R | experience
+Bainskloof Pass | Wellington | Western Cape | R | viewpoint
+Tulbagh Church Street | Tulbagh | Western Cape | R | heritage
+Riebeek Kasteel | Riebeek Kasteel | Western Cape | R | village
+Postberg Flower Reserve | Langebaan | Western Cape | R | park
+Cape Columbine Lighthouse | Paternoster | Western Cape | R | landmark
+!Khwa ttu San Heritage Centre | Yzerfontein | Western Cape | R | heritage
+Evita se Perron | Darling | Western Cape | R | landmark
+Maltese Cross | Clanwilliam | Western Cape | R | landmark
+Stadsaal Caves | Clanwilliam | Western Cape | R | cave
+Sevilla Rock Art Trail | Clanwilliam | Western Cape | R | trail
+Clanwilliam | Clanwilliam | Western Cape | R | village
+Goegap Reserve, Springbok | Springbok | Northern Cape | R | park
+Hantam National Botanical Garden | Nieuwoudtville | Northern Cape | R | garden
+Nieuwoudtville Waterfall | Nieuwoudtville | Northern Cape | R | waterfall
+
+## The Overberg and Garden Route
+Hermanus Cliff Path | Hermanus | Western Cape | W | experience
+Cape Agulhas Lighthouse | L'Agulhas | Western Cape | W | landmark
+Garden Route | Knysna | Western Cape | W | trail
+Bloukrans Bridge | Tsitsikamma | Eastern Cape | W | bridge
+Gansbaai | Gansbaai | Western Cape | N | experience
+Dyer Island | Gansbaai | Western Cape | N | island
+Stony Point Penguin Colony | Betty's Bay | Western Cape | N | beach
+Agulhas National Park | L'Agulhas | Western Cape | N | national_park
+Arniston (Waenhuiskrans) | Arniston | Western Cape | N | village
+De Hoop Reserve | Bredasdorp | Western Cape | N | park
+Bontebok National Park | Swellendam | Western Cape | N | national_park
+Route 62 | Montagu | Western Cape | N | trail
+Cango Caves | Oudtshoorn | Western Cape | N | cave
+Swartberg Pass | Oudtshoorn | Western Cape | N | mountain
+Meiringspoort | De Rust | Western Cape | N | gorge
+Bartholomeu Dias Museum Complex | Mossel Bay | Western Cape | N | museum
+Wilderness Beach | Wilderness | Western Cape | N | beach
+Map of Africa Viewpoint | Wilderness | Western Cape | N | viewpoint
+Knysna Heads | Knysna | Western Cape | N | viewpoint
+Knysna Waterfront | Knysna | Western Cape | N | district
+Robberg Nature and Marine Reserve | Plettenberg Bay | Western Cape | N | park
+Lookout Beach, Plettenberg Bay | Plettenberg Bay | Western Cape | N | beach
+Nature's Valley | Nature's Valley | Western Cape | N | beach
+Tsitsikamma (Garden Route National Park) | Storms River | Eastern Cape | N | national_park
+Storms River Mouth Suspension Bridge | Storms River | Eastern Cape | N | bridge
+Otter Trail | Storms River | Eastern Cape | N | trail
+Old Harbour Museum, Hermanus | Hermanus | Western Cape | R | museum
+Fernkloof Reserve, Hermanus | Hermanus | Western Cape | R | park
+Hemel-en-Aarde Valley | Hermanus | Western Cape | R | experience
+Danger Point Lighthouse | Gansbaai | Western Cape | R | landmark
+Harold Porter National Botanical Garden | Betty's Bay | Western Cape | R | garden
+Clarence Drive | Gordon's Bay | Western Cape | R | viewpoint
+Kogelberg Biosphere Reserve | Kleinmond | Western Cape | R | park
+Swellendam Drostdy Museum | Swellendam | Western Cape | R | museum
+Greyton | Greyton | Western Cape | R | village
+Genadendal Mission | Genadendal | Western Cape | R | heritage
+Montagu Springs | Montagu | Western Cape | R | hot_spring
+Robertson Wine Valley | Robertson | Western Cape | R | experience
+Barrydale | Barrydale | Western Cape | R | village
+Ronnie's Sex Shop | Barrydale | Western Cape | R | landmark
+Calitzdorp | Calitzdorp | Western Cape | R | village
+Cango Wildlife Ranch | Oudtshoorn | Western Cape | R | zoo
+Prince Albert | Prince Albert | Western Cape | R | village
+Gamkaskloof (Die Hel) | Prince Albert | Western Cape | R | trail
+Cape St. Blaize Lighthouse | Mossel Bay | Western Cape | R | landmark
+Pinnacle Point | Mossel Bay | Western Cape | R | heritage
+Outeniqua Pass | George | Western Cape | R | viewpoint
+Outeniqua Transport Museum | George | Western Cape | R | museum
+Featherbed Reserve, Knysna | Knysna | Western Cape | R | park
+Knysna Elephant Park | Knysna | Western Cape | R | zoo
+Thesen Island | Knysna | Western Cape | R | island
+Diepwalle Forest Big Tree | Knysna | Western Cape | R | landmark
+Noetzie Beach | Knysna | Western Cape | R | beach
+Brenton-on-Sea | Knysna | Western Cape | R | beach
+Birds of Eden | Plettenberg Bay | Western Cape | R | zoo
+Monkeyland Primate Sanctuary | Plettenberg Bay | Western Cape | R | zoo
+Big Tree, Tsitsikamma | Storms River | Eastern Cape | R | landmark
+Paul Sauer Bridge | Storms River | Eastern Cape | R | bridge
+
+## The Eastern Cape
+Addo Elephant National Park | Addo | Eastern Cape | N | national_park
+Donkin Reserve | Gqeberha | Eastern Cape | N | heritage
+Hobie Beach and Shark Rock Pier | Gqeberha | Eastern Cape | N | beach
+Supertubes, Jeffreys Bay | Jeffreys Bay | Eastern Cape | W | beach
+Hole in the Wall | Coffee Bay | Eastern Cape | N | landmark
+Coffee Bay | Coffee Bay | Eastern Cape | N | beach
+Port St Johns | Port St Johns | Eastern Cape | N | village
+Nelson Mandela Museum Mathatha | Mthatha | Eastern Cape | N | museum
+Qunu | Qunu | Eastern Cape | N | village
+Valley of Desolation | Graaff-Reinet | Eastern Cape | N | viewpoint
+Camdeboo National Park | Graaff-Reinet | Eastern Cape | N | national_park
+Owl House, Nieu-Bethesda | Nieu-Bethesda | Eastern Cape | N | museum
+Hogsback | Hogsback | Eastern Cape | N | village
+Mountain Zebra National Park | Cradock | Eastern Cape | N | national_park
+The Cape St Francis Lighthouse | Cape St Francis | Eastern Cape | N | landmark
+Steve Biko Centre | Ginsberg | Eastern Cape | N | heritage
+Baviaanskloof | Patensie | Eastern Cape | N | gorge
+National Arts Festival | Makhanda | Eastern Cape | N | festival
+Nelson Mandela Metropolitan Art Museum | Gqeberha | Eastern Cape | R | museum
+Kings Beach | Gqeberha | Eastern Cape | R | beach
+Campanile, Gqeberha | Gqeberha | Eastern Cape | R | tower
+Fort Frederick | Gqeberha | Eastern Cape | R | fortress
+Cape Recife Lighthouse | Gqeberha | Eastern Cape | R | landmark
+Kragga Kamma Game Park | Gqeberha | Eastern Cape | R | park
+Jeffreys Bay Surf Museum | Jeffreys Bay | Eastern Cape | R | museum
+Madonna and Child Falls | Hogsback | Eastern Cape | R | waterfall
+Mkambati Reserve, Wild Coast | Flagstaff | Eastern Cape | R | park
+Waterfall Bluff | Lusikisiki | Eastern Cape | R | waterfall
+Magwa Falls | Lusikisiki | Eastern Cape | R | waterfall
+Morgan Bay Cliffs | Morgan Bay | Eastern Cape | R | viewpoint
+Chintsa Beach | Chintsa | Eastern Cape | R | beach
+The Great Place at Mqhekezweni | Mqhekezweni | Eastern Cape | R | heritage
+Graaff-Reinet Groot Kerk | Graaff-Reinet | Eastern Cape | R | church
+Reinet House | Graaff-Reinet | Eastern Cape | R | museum
+The 1820 Settlers National Monument | Makhanda | Eastern Cape | R | monument
+Cathedral of St Michael and St George | Makhanda | Eastern Cape | R | church
+Observatory Museum, Makhanda | Makhanda | Eastern Cape | R | museum
+Kenton-on-Sea | Kenton-on-Sea | Eastern Cape | R | beach
+East London Museum | East London | Eastern Cape | R | museum
+Nahoon Beach | East London | Eastern Cape | R | beach
+Naudé's Nek Pass | Rhodes | Eastern Cape | R | viewpoint
+
+## KwaZulu-Natal
+uKhahlamba-Drakensberg Amphitheatre | Bergville | KwaZulu-Natal | W | mountain
+Tugela Falls | Bergville | KwaZulu-Natal | W | waterfall
+The Golden Mile | Durban | KwaZulu-Natal | N | beach
+uShaka Marine World | Durban | KwaZulu-Natal | N | theme_park
+Moses Mabhida Stadium (Arch SkyCar) | Durban | KwaZulu-Natal | N | landmark
+Royal Natal National Park | Bergville | KwaZulu-Natal | N | national_park
+Cathedral Peak | Winterton | KwaZulu-Natal | N | mountain
+Giant's Castle Game Reserve | Estcourt | KwaZulu-Natal | N | park
+Sani Pass | Underberg | KwaZulu-Natal | N | trail
+Sentinel Peak Chain Ladders | Phuthaditjhaba | Free State | N | trail
+iSimangaliso Wetland Park | St Lucia | KwaZulu-Natal | N | heritage
+St Lucia Estuary | St Lucia | KwaZulu-Natal | N | lake
+Hluhluwe-iMfolozi Park | Hluhluwe | KwaZulu-Natal | N | national_park
+Sodwana Bay | Sodwana Bay | KwaZulu-Natal | N | beach
+Cape Vidal | St Lucia | KwaZulu-Natal | N | beach
+Kosi Bay | Manguzi | KwaZulu-Natal | N | lake
+Isandlwana Battlefield | Nquthu | KwaZulu-Natal | N | heritage
+Rorke's Drift | Dundee | KwaZulu-Natal | N | heritage
+Blood River Heritage Site | Dundee | KwaZulu-Natal | N | monument
+Spioenkop | Ladysmith | KwaZulu-Natal | N | heritage
+Pietermaritzburg City Hall | Pietermaritzburg | KwaZulu-Natal | N | landmark
+Howick Falls | Howick | KwaZulu-Natal | N | waterfall
+Mandela Capture Site, Howick | Howick | KwaZulu-Natal | N | monument
+Valley of a Thousand Hills | Botha's Hill | KwaZulu-Natal | N | viewpoint
+Midlands Meander | Nottingham Road | KwaZulu-Natal | N | trail
+Umhlanga Beach | Umhlanga | KwaZulu-Natal | N | beach
+uMhlanga Lighthouse | Umhlanga | KwaZulu-Natal | N | landmark
+Durban Botanical Gardens | Durban | KwaZulu-Natal | N | garden
+Victoria Street Market | Durban | KwaZulu-Natal | N | market
+Juma Masjid Mosque | Durban | KwaZulu-Natal | N | mosque
+Mahatma Gandhi Settlement | Inanda | KwaZulu-Natal | N | heritage
+Oribi Gorge | Port Shepstone | KwaZulu-Natal | N | gorge
+Aliwal Shoal | Umkomaas | KwaZulu-Natal | N | experience
+Shakaland | Eshowe | KwaZulu-Natal | R | village
+Champagne Castle | Winterton | KwaZulu-Natal | R | mountain
+Monk's Cowl Nature Reserve | Winterton | KwaZulu-Natal | R | park
+Giant's Cup Hiking Trail | Underberg | KwaZulu-Natal | R | trail
+Kamberg Rock Art Centre | Rosetta | KwaZulu-Natal | R | heritage
+Lake Sibaya | Mbazwana | KwaZulu-Natal | R | lake
+uMkhuze Game Reserve | Mkuze | KwaZulu-Natal | R | park
+Tembe Elephant Park | Manguzi | KwaZulu-Natal | R | park
+Ithala Game Reserve | Louwsburg | KwaZulu-Natal | R | park
+Dlinza Forest Aerial Boardwalk | Eshowe | KwaZulu-Natal | R | trail
+Fort Nongqayi Museum | Eshowe | KwaZulu-Natal | R | museum
+Emakhosini Ophathe Heritage Park | Ulundi | KwaZulu-Natal | R | heritage
+King Shaka Memorial, KwaDukuza | KwaDukuza | KwaZulu-Natal | R | monument
+Talana Museum | Dundee | KwaZulu-Natal | R | museum
+Ladysmith Siege Museum | Ladysmith | KwaZulu-Natal | R | museum
+Majuba Hill | Volksrust | Mpumalanga | R | heritage
+Durban City Hall | Durban | KwaZulu-Natal | R | landmark
+KwaMuhle Museum | Durban | KwaZulu-Natal | R | museum
+Mitchell Park Zoo | Durban | KwaZulu-Natal | R | zoo
+Whalebone Pier | Umhlanga | KwaZulu-Natal | R | landmark
+Ohlange Institute | Inanda | KwaZulu-Natal | R | heritage
+PheZulu Safari Park | Botha's Hill | KwaZulu-Natal | R | village
+Krantzkloof Nature Reserve | Kloof | KwaZulu-Natal | R | park
+Hare Krishna Temple | Chatsworth | KwaZulu-Natal | R | temple
+Margate Beach | Margate | KwaZulu-Natal | R | beach
+Tatham Art Gallery | Pietermaritzburg | KwaZulu-Natal | R | museum
+KwaZulu-Natal National Botanical Garden | Pietermaritzburg | KwaZulu-Natal | R | garden
+Voortrekker / Msunduzi Museum | Pietermaritzburg | KwaZulu-Natal | R | museum
+World's View, Pietermaritzburg | Pietermaritzburg | KwaZulu-Natal | R | viewpoint
+Midmar Nature Reserve | Howick | KwaZulu-Natal | R | lake
+Karkloof Falls | Howick | KwaZulu-Natal | R | waterfall
+
+## Gauteng
+Apartheid Museum | Johannesburg | Gauteng | W | museum
+Vilakazi Street | Soweto | Gauteng | W | district
+Mandela House | Soweto | Gauteng | W | museum
+Cradle of Humankind (Maropeng & Sterkfontein) | Mogale City | Gauteng | W | heritage
+The Union Buildings | Pretoria | Gauteng | W | landmark
+Constitution Hill | Johannesburg | Gauteng | N | museum
+Hector Pietersen Museum | Soweto | Gauteng | N | museum
+Gold Reef City | Johannesburg | Gauteng | N | theme_park
+Maboneng Precinct | Johannesburg | Gauteng | N | district
+Sterkfontein Caves | Mogale City | Gauteng | N | cave
+Voortrekker Monument and Fort Scanskop | Pretoria | Gauteng | N | monument
+Church Square | Pretoria | Gauteng | N | landmark
+//hapo Museum & Freedom Park | Pretoria | Gauteng | N | monument
+Pretoria Jacaranda Streets | Pretoria | Gauteng | N | experience
+Soweto Towers | Soweto | Gauteng | N | landmark
+Regina Mundi Catholic Church | Soweto | Gauteng | N | church
+Walter Sisulu Square | Soweto | Gauteng | N | heritage
+Liliesleaf Farm | Johannesburg | Gauteng | N | museum
+Top of Africa | Johannesburg | Gauteng | N | viewpoint
+Ponte City | Johannesburg | Gauteng | N | landmark
+Nelson Mandela Bridge | Johannesburg | Gauteng | N | bridge
+Mandela Square, Sandton | Johannesburg | Gauteng | N | landmark
+Johannesburg Zoo | Johannesburg | Gauteng | N | zoo
+Walter Sisulu National Botanical Gardens | Roodepoort | Gauteng | N | garden
+Lesedi Cultural Village | Mogale City | Gauteng | N | village
+National Zoological Gardens (The Zoo) | Pretoria | Gauteng | N | zoo
+Cullinan Diamond Mine | Cullinan | Gauteng | N | experience
+Sharpeville Memorial Garden | Sharpeville | Gauteng | N | monument
+Satyagraha House | Johannesburg | Gauteng | R | museum
+Hillbrow Tower | Johannesburg | Gauteng | R | tower
+Johannesburg Art Gallery | Johannesburg | Gauteng | R | museum
+Origins Centre | Johannesburg | Gauteng | R | museum
+Museum Africa | Johannesburg | Gauteng | R | museum
+Sophiatown Heritage & Cultural Centre | Johannesburg | Gauteng | R | museum
+South African National Museum of Military History | Johannesburg | Gauteng | R | museum
+Rhino & Lion Reserve | Mogale City | Gauteng | R | park
+Dinokeng Game Reserve | Hammanskraal | Gauteng | R | park
+Kruger House Museum | Pretoria | Gauteng | R | museum
+Melrose House Museum | Pretoria | Gauteng | R | museum
+Ditsong National Museum of Natural History | Pretoria | Gauteng | R | museum
+Pretoria Botanical Gardens | Pretoria | Gauteng | R | garden
+The Wonderboom | Pretoria | Gauteng | R | landmark
+Fort Klapperkop | Pretoria | Gauteng | R | fortress
+Sammy Marks Museum | Pretoria | Gauteng | R | museum
+Smuts House Museum | Irene | Gauteng | R | museum
+Tswaing Meteorite Crater | Soshanguve | Gauteng | R | landmark
+
+## Mpumalanga and Limpopo
+Kruger National Park | Skukuza | Mpumalanga | W | national_park
+Blyde River Canyon | Graskop | Mpumalanga | W | gorge
+Skukuza Rest Camp | Skukuza | Mpumalanga | N | national_park
+Sabi Sands Game Reserve | Hazyview | Mpumalanga | N | park
+God's Window Viewpoint | Graskop | Mpumalanga | N | viewpoint
+Three Rondavels Viewpoint | Graskop | Mpumalanga | N | viewpoint
+Bourke's Luck Potholes | Graskop | Mpumalanga | N | landmark
+Graskop Gorge Lift Co. | Graskop | Mpumalanga | N | experience
+Pilgrim's Rest | Pilgrim's Rest | Mpumalanga | N | heritage
+Mac Mac Falls | Sabie | Mpumalanga | N | waterfall
+The Pinnacle | Graskop | Mpumalanga | N | landmark
+Berlin Falls | Graskop | Mpumalanga | N | waterfall
+Lisbon Falls | Graskop | Mpumalanga | N | waterfall
+Sudwala Caves | Mbombela | Mpumalanga | N | cave
+Barberton Makhonjwa Mountains | Barberton | Mpumalanga | N | mountain
+Mapungubwe National Park | Musina | Limpopo | N | national_park
+Marakele National Park | Thabazimbi | Limpopo | N | national_park
+Bela-Bela Hot Springs | Bela-Bela | Limpopo | N | hot_spring
+Magoebaskloof | Haenertsburg | Limpopo | N | viewpoint
+Sagole Baobab | Tshipise | Limpopo | N | landmark
+Lower Sabie Rest Camp | Skukuza | Mpumalanga | R | national_park
+Satara Rest Camp | Satara | Mpumalanga | R | national_park
+Olifants Rest Camp | Olifants | Limpopo | R | viewpoint
+Letaba Elephant Hall | Letaba | Limpopo | R | museum
+Thulamela | Pafuri | Limpopo | R | heritage
+Crook's Corner, Pafuri | Pafuri | Limpopo | R | viewpoint
+Timbavati Game Reserve | Hoedspruit | Limpopo | R | park
+Lowveld View | Graskop | Mpumalanga | R | viewpoint
+Lone Creek Falls | Sabie | Mpumalanga | R | waterfall
+Bridal Veil Falls, Sabie | Sabie | Mpumalanga | R | waterfall
+Long Tom Pass | Sabie | Mpumalanga | R | viewpoint
+Echo Caves | Ohrigstad | Limpopo | R | cave
+Dullstroom | Dullstroom | Mpumalanga | R | village
+Kaapsehoop | Kaapsehoop | Mpumalanga | R | village
+Lowveld National Botanical Gardens | Mbombela | Mpumalanga | R | garden
+Jane Goodall Institute Chimp Eden | Mbombela | Mpumalanga | R | zoo
+Bakone Malapa Northern Sotho Open Air Museum | Polokwane | Limpopo | R | museum
+Modjadji Cycad Reserve | Modjadjiskloof | Limpopo | R | garden
+Debengeni Falls | Haenertsburg | Limpopo | R | waterfall
+Lake Fundudzi | Thohoyandou | Limpopo | R | lake
+Makapansgat | Mokopane | Limpopo | R | heritage
+Waterberg Biosphere Reserve | Vaalwater | Limpopo | R | mountain
+
+## North West, Free State and Northern Cape
+Sun City & Valley of the Waves | Sun City | North West | W | theme_park
+Kimberley Mine (The Big Hole) | Kimberley | Northern Cape | W | heritage
+The Palace of the Lost City | Sun City | North West | N | palace
+Pilanesberg National Park | Pilanesberg | North West | N | national_park
+Madikwe Game Reserve | Madikwe | North West | N | park
+Hartbeespoort Dam Wall | Hartbeespoort | North West | N | landmark
+Aerial Cableway Hartbeespoort | Hartbeespoort | North West | N | viewpoint
+Magaliesberg | Magaliesburg | North West | N | mountain
+Lion & Safari Park | Hartbeespoort | North West | N | zoo
+Vredefort Dome | Parys | Free State | N | heritage
+Golden Gate Highlands National Park | Clarens | Free State | N | national_park
+Clarens | Clarens | Free State | N | village
+Anglo Boer War Museum | Bloemfontein | Free State | N | museum
+Naval Hill | Bloemfontein | Free State | N | viewpoint
+Waaihoek Wesleyan Church | Bloemfontein | Free State | N | heritage
+Gariep Dam | Gariep Dam | Free State | N | lake
+Augrabies Falls | Kakamas | Northern Cape | N | waterfall
+Kgalagadi Transfrontier Park | Askham | Northern Cape | N | national_park
+Richtersveld Transfrontier Park | Sendelingsdrif | Northern Cape | N | national_park
+SALT Telescope, Sutherland | Sutherland | Northern Cape | N | landmark
+Tankwa Karoo National Park | Calvinia | Northern Cape | N | national_park
+Karoo National Park | Beaufort West | Western Cape | N | national_park
+Matjiesfontein | Matjiesfontein | Western Cape | N | village
+Mokala National Park | Kimberley | Northern Cape | N | national_park
+Elephant Sanctuary Hartbeespoort | Hartbeespoort | North West | R | zoo
+Ann van Dyk Cheetah Centre | Hartbeespoort | North West | R | zoo
+Mafikeng Museum | Mahikeng | North West | R | museum
+Taung Skull Fossil Site | Taung | North West | R | heritage
+Basotho Cultural Village | Clarens | Free State | R | village
+Oliewenhuis Art Museum | Bloemfontein | Free State | R | museum
+Boyden Observatory | Bloemfontein | Free State | R | landmark
+Ficksburg Cherry Festival | Ficksburg | Free State | R | festival
+William Humphreys Art Gallery | Kimberley | Northern Cape | R | museum
+McGregor Museum | Kimberley | Northern Cape | R | museum
+Magersfontein Battlefield | Kimberley | Northern Cape | R | heritage
+Wildebeest Kuil Rock Art Centre | Kimberley | Northern Cape | R | heritage
+Upington Palm Avenue | Upington | Northern Cape | R | landmark
+Witsand Roaring Dunes | Postmasburg | Northern Cape | R | park
+The Eye of Kuruman | Kuruman | Northern Cape | R | landmark
+Moffat Mission | Kuruman | Northern Cape | R | heritage
+Riemvasmaak Hot Springs | Kakamas | Northern Cape | R | hot_spring
