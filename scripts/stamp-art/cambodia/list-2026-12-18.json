@@ -799,7 +799,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 43,
-   "file": "prek-toal-bird-sanctuary.png"
+   "file": "prek-toal-bird-sanctuary.png",
+   "lat": 13.15,
+   "lng": 103.65,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Psar Chas (Old Market)",
@@ -1187,7 +1191,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 64,
-   "file": "koh-dach.png"
+   "file": "koh-dach.png",
+   "lat": 11.66,
+   "lng": 104.95,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Oudong (Phnom Udong)",
@@ -1350,7 +1358,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 73,
-   "file": "tonle-bati-temple.png"
+   "file": "tonle-bati-temple.png",
+   "lat": 11.315,
+   "lng": 104.812,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Phnom Chisor",
@@ -1532,7 +1544,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "kampot-old-town.png"
+   "file": "kampot-old-town.png",
+   "lat": 10.609,
+   "lng": 104.179,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "La Plantation",
@@ -1623,7 +1639,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 88,
-   "file": "koh-tonsay.png"
+   "file": "koh-tonsay.png",
+   "lat": 10.44,
+   "lng": 104.31,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sok San Beach",
@@ -1789,7 +1809,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "kampot-durian-roundabout.png"
+   "file": "kampot-durian-roundabout.png",
+   "lat": 10.611,
+   "lng": 104.182,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kampot River (Praek Tuek Chhu)",
@@ -2213,7 +2237,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "battambang-old-town.png"
+   "file": "battambang-old-town.png",
+   "lat": 13.103,
+   "lng": 103.199,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Battambang Circus (Phare Ponleu Selpak)",
@@ -2336,7 +2364,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "ondong-rossey-pottery-village.png"
+   "file": "ondong-rossey-pottery-village.png",
+   "lat": 12.28,
+   "lng": 104.65,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Chong Kos Floating Village",
@@ -2632,7 +2664,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "mekong-flooded-forest.png"
+   "file": "mekong-flooded-forest.png",
+   "lat": 13.65,
+   "lng": 105.97,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Yeak Laom Lake",
@@ -2798,7 +2834,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 152,
-   "file": "wat-sorsor-muoy-roy.png"
+   "file": "wat-sorsor-muoy-roy.png",
+   "lat": 12.78,
+   "lng": 105.96,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sopheakmit Waterfall (Preah Nimith)",
@@ -2908,7 +2948,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "sea-forest-viewpoint.png"
+   "file": "sea-forest-viewpoint.png",
+   "lat": 12.48,
+   "lng": 107.14,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Dak Dam Waterfall",

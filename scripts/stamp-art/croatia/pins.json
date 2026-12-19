@@ -133,9 +133,9 @@
 "label": "Varaždin County"
 },
 "spancirfest": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 46.308,
+"lng": 16.337,
+"src": "hand"
 },
 "varazdinske-toplice": {
 "lat": 46.20926,
@@ -173,14 +173,14 @@
 "label": "Stubičke Toplice"
 },
 "church-of-st-mary-of-the-snows-belec": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 46.112,
+"lng": 16.147,
+"src": "hand"
 },
 "strigova-wine-hills": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 46.506,
+"lng": 16.287,
+"src": "hand"
 },
 "daruvar-spa": {
 "lat": 45.59283,
@@ -1140,5 +1140,120 @@
 "qid": null,
 "src": "photon",
 "label": "Dvorac Pejačević"
+},
+"hlebine-gallery-of-naive-art": {
+"lat": 46.157,
+"lng": 16.955,
+"src": "hand"
+},
+"durdevac-old-town": {
+"lat": 46.038,
+"lng": 17.068,
+"src": "hand"
+},
+"aquatika-freshwater-aquarium": {
+"lat": 45.482,
+"lng": 15.548,
+"src": "hand"
+},
+"lighting-giants": {
+"lat": 44.872,
+"lng": 13.839,
+"src": "hand"
+},
+"motovun-forest-truffle-hunting": {
+"lat": 45.32,
+"lng": 13.86,
+"src": "hand-approx"
+},
+"pazin-castle-and-pazin-chasm": {
+"lat": 45.24,
+"lng": 13.937,
+"src": "hand"
+},
+"rab-old-town": {
+"lat": 44.757,
+"lng": 14.76,
+"src": "hand"
+},
+"pag-town": {
+"lat": 44.443,
+"lng": 15.056,
+"src": "hand"
+},
+"sakarun-beach": {
+"lat": 44.137,
+"lng": 14.864,
+"src": "hand"
+},
+"starogradsko-polje": {
+"lat": 43.175,
+"lng": 16.63,
+"src": "hand"
+},
+"hvar-lavender-fields": {
+"lat": 43.162,
+"lng": 16.53,
+"src": "hand"
+},
+"green-cave": {
+"lat": 43.027,
+"lng": 16.218,
+"src": "hand"
+},
+"titos-cave": {
+"lat": 43.031,
+"lng": 16.14,
+"src": "hand"
+},
+"ston-salt-pans": {
+"lat": 42.835,
+"lng": 17.693,
+"src": "hand"
+},
+"moreska-sword-dance": {
+"lat": 42.961,
+"lng": 17.135,
+"src": "hand"
+},
+"narona-archaeological-museum": {
+"lat": 43.082,
+"lng": 17.623,
+"src": "hand"
+},
+"dakovo-state-stud-farm": {
+"lat": 45.308,
+"lng": 18.409,
+"src": "hand"
+},
+"osijek-promenade": {
+"lat": 45.562,
+"lng": 18.69,
+"src": "hand"
+},
+"baranja-wine-road": {
+"lat": 45.803,
+"lng": 18.81,
+"src": "hand"
+},
+"batina-monument": {
+"lat": 45.847,
+"lng": 18.847,
+"src": "hand"
+},
+"ilok-old-town-and-wine-cellars": {
+"lat": 45.222,
+"lng": 19.373,
+"src": "hand"
+},
+"jankovac-forest-park": {
+"lat": 45.519,
+"lng": 17.683,
+"src": "hand"
+},
+"kutjevo-wine-cellar": {
+"lat": 45.426,
+"lng": 17.882,
+"src": "hand"
 }
 }

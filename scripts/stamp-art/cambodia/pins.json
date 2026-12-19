@@ -70,9 +70,9 @@
 "label": "Floating Village Boat Tours"
 },
 "prek-toal-bird-sanctuary": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 13.15,
+"lng": 103.65,
+"src": "hand"
 },
 "psar-chas": {
 "lat": 11.57327,
@@ -131,9 +131,9 @@
 "label": "Independence Monument"
 },
 "koh-dach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 11.66,
+"lng": 104.95,
+"src": "hand"
 },
 "oudong": {
 "lat": 11.79467,
@@ -157,9 +157,9 @@
 "label": "Bassac Lane"
 },
 "tonle-bati-temple": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 11.315,
+"lng": 104.812,
+"src": "hand"
 },
 "long-set-beach": {
 "lat": 10.68268,
@@ -183,9 +183,9 @@
 "label": "Koh Rong Sanloem - Saracen Bay"
 },
 "kampot-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.609,
+"lng": 104.179,
+"src": "hand"
 },
 "la-plantation": {
 "lat": 10.61195,
@@ -209,9 +209,9 @@
 "label": "Kep Sur Mer Restaurant"
 },
 "koh-tonsay": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.44,
+"lng": 104.31,
+"src": "hand"
 },
 "sok-san-beach": {
 "lat": 10.70676,
@@ -263,9 +263,9 @@
 "label": "Koh Ta Kiev"
 },
 "kampot-durian-roundabout": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.611,
+"lng": 104.182,
+"src": "hand"
 },
 "kampot-river": {
 "lat": 10.57567,
@@ -352,9 +352,9 @@
 "label": "Khum Chi Phat"
 },
 "battambang-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 13.103,
+"lng": 103.199,
+"src": "hand"
 },
 "kamping-puoy-lake": {
 "lat": 13.07534,
@@ -378,9 +378,9 @@
 "label": "Chomno Phnom Yat"
 },
 "ondong-rossey-pottery-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 12.28,
+"lng": 104.65,
+"src": "hand-approx"
 },
 "chong-kos-floating-village": {
 "lat": 12.35571,
@@ -460,9 +460,9 @@
 "label": "Dolphin Viewing Beach"
 },
 "mekong-flooded-forest": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 13.65,
+"lng": 105.97,
+"src": "hand-approx"
 },
 "yeak-laom-lake": {
 "lat": 13.72994,
@@ -514,9 +514,9 @@
 "label": "Phnom Sambok"
 },
 "wat-sorsor-muoy-roy": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 12.78,
+"lng": 105.96,
+"src": "hand"
 },
 "sopheakmit-waterfall": {
 "lat": 13.95062,
@@ -554,9 +554,9 @@
 "label": "Sen Monorom Waterfall"
 },
 "sea-forest-viewpoint": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 12.48,
+"lng": 107.14,
+"src": "hand-approx"
 },
 "dak-dam-waterfall": {
 "lat": 12.40982,
