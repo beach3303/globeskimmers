@@ -1,0 +1,219 @@
+## Budapest, the capital
+Hungarian Parliament Building | Budapest | Budapest | W | landmark
+Buda Castle | Budapest | Budapest | W | castle
+Fisherman's Bastion | Budapest | Budapest | W | landmark
+Matthias Church | Budapest | Budapest | W | church
+Széchenyi Chain Bridge | Budapest | Budapest | W | bridge
+St. Stephen's Basilica | Budapest | Budapest | W | church
+Széchenyi Thermal Bath | Budapest | Budapest | W | hot_spring
+Gellért Baths | Budapest | Budapest | W | hot_spring
+Heroes' Square | Budapest | Budapest | W | landmark
+Great Market Hall | Budapest | Budapest | W | market
+Dohány Street Synagogue | Budapest | Budapest | W | heritage
+Shoes on the Danube | Budapest | Budapest | W | monument
+Vajdahunyad Castle | Budapest | Budapest | W | castle
+Margaret Island | Budapest | Budapest | W | island
+Andrássy Avenue | Budapest | Budapest | W | district
+Hungarian State Opera House | Budapest | Budapest | W | landmark
+Danube evening cruise | Budapest | Budapest | W | experience
+House of Terror Museum | Budapest | Budapest | W | museum
+Szimpla Kert | Budapest | Budapest | W | experience
+Sziget Festival | Budapest | Budapest | W | festival
+City Park (Városliget) | Budapest | Budapest | N | park
+Gellért Hill | Budapest | Budapest | N | viewpoint
+Citadella | Budapest | Budapest | N | fortress
+Liberty Statue (Szabadság-szobor) | Budapest | Budapest | N | monument
+Buda Castle Funicular (Budavári Sikló) | Budapest | Budapest | N | experience
+Rudas Thermal Bath | Budapest | Budapest | N | hot_spring
+Váci utca (Váci Street) | Budapest | Budapest | N | district
+Dunakorzó (the Pest riverside promenade) | Budapest | Budapest | N | district
+Hospital in the Rock Nuclear Bunker Museum | Budapest | Budapest | N | museum
+Hungarian National Museum | Budapest | Budapest | N | museum
+Museum of Fine Arts | Budapest | Budapest | N | museum
+Hungarian National Gallery | Budapest | Budapest | N | museum
+Museum of Ethnography | Budapest | Budapest | N | museum
+House of Music Hungary | Budapest | Budapest | N | landmark
+Jewish Quarter (District VII) | Budapest | Budapest | N | district
+New York Palace (New York Café) | Budapest | Budapest | N | experience
+Memento Park | Budapest | Budapest | N | museum
+Budapest Zoo and Botanical Garden | Budapest | Budapest | N | zoo
+Palace of Arts (Müpa) | Budapest | Budapest | N | landmark
+Liberty Bridge | Budapest | Budapest | N | bridge
+Budapest Christmas Fair and Winter Festival | Budapest | Budapest | N | festival
+Király Baths | Budapest | Budapest | R | hot_spring
+Thermal bath Szent Lukács | Budapest | Budapest | R | hot_spring
+Veli Bej Bath | Budapest | Budapest | R | hot_spring
+Vörösmarty Square | Budapest | Budapest | R | landmark
+Castle Museum (Budapest History Museum) | Budapest | Budapest | R | museum
+Hall of Art (Műcsarnok) | Budapest | Budapest | R | museum
+Rumbach Street Synagogue | Budapest | Budapest | R | heritage
+Gerbeaud Café | Budapest | Budapest | R | experience
+Gresham Palace | Budapest | Budapest | R | palace
+Vigadó Concert Hall | Budapest | Budapest | R | landmark
+Sándor Palace | Budapest | Budapest | R | palace
+Castle Garden Bazaar | Budapest | Budapest | R | garden
+Elisabeth Bridge | Budapest | Budapest | R | bridge
+Margaret Bridge | Budapest | Budapest | R | bridge
+Lajos Kossuth Square | Budapest | Budapest | R | landmark
+Szabadság tér (Liberty Square) | Budapest | Budapest | R | landmark
+Little Princess statue | Budapest | Budapest | R | monument
+Tomb of Gül Baba | Budapest | Budapest | R | monument
+Gellért Hill Cave | Budapest | Budapest | R | church
+Aquincum Museum and Archaeological Park | Budapest | Budapest | R | heritage
+Kerepesi Cemetery | Budapest | Budapest | R | heritage
+Elizabeth Lookout (János Hill) | Budapest | Budapest | R | viewpoint
+Children's Railway | Budapest | Budapest | R | experience
+Normafa | Budapest | Budapest | R | park
+
+## The Danube Bend and northern Hungary
+Szentendre Old Town | Szentendre | Pest | W | district
+Castle of Visegrád (the Citadel) | Visegrád | Pest | W | castle
+Esztergom Basilica | Esztergom | Komárom-Esztergom | W | church
+Hollókő | Hollókő | Nógrád | W | village
+Castle of Eger | Eger | Heves | W | castle
+Aggtelek National Park | Aggtelek | Borsod-Abaúj-Zemplén | W | national_park
+Tokaj Wine Region | Tokaj | Borsod-Abaúj-Zemplén | W | experience
+Hortobágy National Park | Hortobágy | Hajdú-Bihar | W | national_park
+Hungarian Open-Air Museum (Skanzen) | Szentendre | Pest | N | museum
+Royal Palace of Visegrád | Visegrád | Pest | N | palace
+Gödöllő Palace (Grassalkovich Palace) | Gödöllő | Pest | N | palace
+Basilica of Eger | Eger | Heves | N | church
+Minaret of Eger | Eger | Heves | N | tower
+Szépasszony Valley (Valley of the Beautiful Women) | Eger | Heves | N | experience
+Egerszalók (salt hill) | Egerszalók | Heves | N | hot_spring
+Bükk National Park | Eger | Heves | N | national_park
+Szilvásvárad (Szalajka Valley) | Szilvásvárad | Heves | N | waterfall
+Mátra (Kékes peak) | Gyöngyös | Heves | N | mountain
+Lillafüred | Miskolc | Borsod-Abaúj-Zemplén | N | village
+Miskolctapolca Cave Bath | Miskolc | Borsod-Abaúj-Zemplén | N | hot_spring
+Castle of Diósgyőr | Miskolc | Borsod-Abaúj-Zemplén | N | castle
+Baradla Cave | Aggtelek | Borsod-Abaúj-Zemplén | N | cave
+Castle of Sárospatak – Rákóczi Museum | Sárospatak | Borsod-Abaúj-Zemplén | N | castle
+Nine-Arch bridge | Hortobágy | Hajdú-Bihar | N | bridge
+Great Church (Reformed Great Church of Debrecen) | Debrecen | Hajdú-Bihar | N | church
+Debrecen Flower Carnival | Debrecen | Hajdú-Bihar | N | festival
+Nyíregyházi Zoo (Sóstó Zoo) | Nyíregyháza | Szabolcs-Szatmár-Bereg | N | zoo
+Lake Tisza (Tisza-tó) | Tiszafüred | Jász-Nagykun-Szolnok | N | lake
+Kovács Margit Ceramics Museum | Szentendre | Pest | R | museum
+Esztergom Castle | Esztergom | Komárom-Esztergom | R | castle
+Mária Valéria Bridge | Esztergom | Komárom-Esztergom | R | bridge
+Vác Cathedral | Vác | Pest | R | church
+Memento Mori (the Vác mummies) | Vác | Pest | R | museum
+Ruins of Premontre Monastery and Church | Zsámbék | Pest | R | heritage
+Dobogókő Lookout | Pilisszentkereszt | Pest | R | viewpoint
+Rám Gorge (Rám-szakadék) | Dömös | Komárom-Esztergom | R | gorge
+Savoyai Castle | Ráckeve | Pest | R | palace
+Hollókő Castle | Hollókő | Nógrád | R | castle
+Ipolytarnóc (fossil footprints) | Ipolytarnóc | Nógrád | R | heritage
+Somoskő Castle | Salgótarján | Nógrád | R | castle
+Salgó Castle | Salgótarján | Nógrád | R | castle
+Eger Lyceum (Camera Obscura) | Eger | Heves | R | landmark
+Cistercian abbey of Bélapátfalva | Bélapátfalva | Heves | R | church
+Rákóczi Cellar, Tokaj | Tokaj | Borsod-Abaúj-Zemplén | R | experience
+Mád | Mád | Borsod-Abaúj-Zemplén | R | village
+Castle of Füzér | Füzér | Borsod-Abaúj-Zemplén | R | castle
+Castle of Boldogkő | Boldogkőváralja | Borsod-Abaúj-Zemplén | R | castle
+Mezőkövesd (Matyó folk art) | Mezőkövesd | Borsod-Abaúj-Zemplén | R | heritage
+Déri Museum | Debrecen | Hajdú-Bihar | R | museum
+Nagyerdő - The City Park (Debrecen Great Forest) | Debrecen | Hajdú-Bihar | R | park
+Open Air Museum of Sóstó | Nyíregyháza | Szabolcs-Szatmár-Bereg | R | museum
+Máriapócs (Greek Catholic shrine) | Máriapócs | Szabolcs-Szatmár-Bereg | R | shrine
+Szatmárcseke Cemetery (boat-shaped grave markers) | Szatmárcseke | Szabolcs-Szatmár-Bereg | R | heritage
+Lake Tisza Ecocentre | Poroszló | Heves | R | aquarium
+
+## Lake Balaton and Transdanubia
+Lake Balaton | Balatonfüred | Veszprém | W | lake
+Tihany Abbey | Tihany | Veszprém | W | church
+Festetics Palace – Aristocratic Lifestyle Exhibition and Helikon Library | Keszthely | Zala | W | palace
+Lake Hévíz | Hévíz | Zala | W | hot_spring
+Pannonhalma Benedictine Archabbey | Pannonhalma | Győr-Moson-Sopron | W | church
+Early Christian monuments (Pécs necropolis) | Pécs | Baranya | W | heritage
+Tihany (lavender fields and peninsula) | Tihany | Veszprém | N | village
+Balatonfüred Tagore Promenade | Balatonfüred | Veszprém | N | district
+Badacsony (wine hill) | Badacsonytomaj | Veszprém | N | mountain
+Szigliget (castle ruins) | Szigliget | Veszprém | N | castle
+Tapolca (Lake Cave) | Tapolca | Veszprém | N | cave
+Veszprém Castle District | Veszprém | Veszprém | N | district
+Herend porcelain manufactory and Museum | Herend | Veszprém | N | museum
+Sümeg Castle | Sümeg | Veszprém | N | castle
+Balaton Uplands National Park | Csopak | Veszprém | N | national_park
+Siófok (Petőfi Promenade and Water Tower) | Siófok | Somogy | N | district
+Győr Baroque Old Town | Győr | Győr-Moson-Sopron | N | district
+Firewatch Tower (Sopron Old Town) | Sopron | Győr-Moson-Sopron | N | tower
+Fertő-Hanság National Park | Sarród | Győr-Moson-Sopron | N | national_park
+Esterházy Palace, Fertőd | Fertőd | Győr-Moson-Sopron | N | palace
+Jurisics Castle (Kőszeg Old Town) | Kőszeg | Vas | N | castle
+Szombathely (Iseum Savariense and Cathedral) | Szombathely | Vas | N | heritage
+Ják (Benedictine abbey church) | Ják | Vas | N | church
+Sárvár (Nádasdy Castle and spa) | Sárvár | Vas | N | castle
+Őrség National Park | Őriszentpéter | Vas | N | national_park
+Bory Castle | Székesfehérvár | Fejér | N | castle
+Medieval Ruin Garden (National Memorial Site, Székesfehérvár) | Székesfehérvár | Fejér | N | heritage
+Tata (castle and Old Lake) | Tata | Komárom-Esztergom | N | castle
+Pécs Cathedral | Pécs | Baranya | N | church
+The Mosque of Pasha Qasim | Pécs | Baranya | N | mosque
+Zsolnay Cultural Quarter | Pécs | Baranya | N | district
+Villány (wine region) | Villány | Baranya | N | experience
+Siklós Castle | Siklós | Baranya | N | castle
+Szigetvár (Zrínyi Castle) | Szigetvár | Baranya | N | castle
+Busójárás of Mohács | Mohács | Baranya | N | festival
+Nagyvázsony (Kinizsi Castle) | Nagyvázsony | Veszprém | R | castle
+Zirc (Cistercian Abbey and arboretum) | Zirc | Veszprém | R | church
+Csesznek (castle) | Csesznek | Veszprém | R | castle
+Káli Basin | Köveskál | Veszprém | R | experience
+Hegyestű Geological Site | Monoszló | Veszprém | R | viewpoint
+Szent György-hegy | Tapolca | Veszprém | R | mountain
+Balaton Museum | Keszthely | Zala | R | museum
+Kis-Balaton Visitor Centre (Kis-Balaton wetland) | Keszthely | Zala | R | national_park
+Thermal Bath of Zalakaros | Zalakaros | Zala | R | hot_spring
+Göcsej Village Museum | Zalaegerszeg | Zala | R | museum
+Balatonboglár Spherical Lookout | Balatonboglár | Somogy | R | viewpoint
+Balaton Sound Festival | Zamárdi | Somogy | R | festival
+Basilica of Győr | Győr | Győr-Moson-Sopron | R | church
+Fertőrákos (quarry and cave theatre) | Fertőrákos | Győr-Moson-Sopron | R | cave
+Pan-European Picnic Memorial Place | Fertőrákos | Győr-Moson-Sopron | R | monument
+Nagycenk (Széchenyi Mansion) | Nagycenk | Győr-Moson-Sopron | R | palace
+Bükfürdő | Bük | Vas | R | hot_spring
+Velemér (medieval church frescoes) | Velemér | Vas | R | church
+Velence Lake | Velence | Fejér | R | lake
+Etyek (wine village) | Etyek | Fejér | R | village
+Komárom (Monostor Fortress) | Komárom | Komárom-Esztergom | R | fortress
+Majk Camaldolese Hermitage | Oroszlány | Komárom-Esztergom | R | heritage
+Tatabánya (Turul monument) | Tatabánya | Komárom-Esztergom | R | monument
+Yakovalı Hasan Paşa Mosque | Pécs | Baranya | R | mosque
+Television tower (Pécs TV Tower on Misina) | Pécs | Baranya | R | tower
+Harkány Spa | Harkány | Baranya | R | hot_spring
+Basilica of Máriagyűd | Máriagyűd | Baranya | R | church
+Abaliget (cave) | Abaliget | Baranya | R | cave
+Orfű (lakes) | Orfű | Baranya | R | lake
+Danube-Drava National Park (Gemenc forest) | Pörböly | Tolna | R | national_park
+Szekszárd (wine region) | Szekszárd | Tolna | R | experience
+
+## The Great Plain and the south
+Cathedral of Our Lady of Hungary (Votive Church of Szeged) | Szeged | Csongrád-Csanád | W | church
+Szeged Synagogue | Szeged | Csongrád-Csanád | N | heritage
+Szeged Open-Air Festival (Dóm Square) | Szeged | Csongrád-Csanád | N | festival
+Ópusztaszer (National Heritage Park) | Ópusztaszer | Csongrád-Csanád | N | heritage
+Kecskeméti Képtár in the Ornamental Palace (Cifrapalota) | Kecskemét | Bács-Kiskun | N | landmark
+Kecskemét Town Hall | Kecskemét | Bács-Kiskun | N | landmark
+Kiskunság National Park | Kecskemét | Bács-Kiskun | N | national_park
+Bugac (puszta horse shows) | Bugac | Bács-Kiskun | N | experience
+Hajdúszoboszló (Hungarospa baths) | Hajdúszoboszló | Hajdú-Bihar | N | hot_spring
+Gyula (castle and castle bath) | Gyula | Békés | N | castle
+Reök Palace | Szeged | Csongrád-Csanád | R | palace
+Pick Salami and Szeged Paprika Museum | Szeged | Csongrád-Csanád | R | museum
+Makó (Hagymatikum Spa) | Makó | Csongrád-Csanád | R | hot_spring
+Hódmezővásárhely (Old Town and Alföld Gallery) | Hódmezővásárhely | Csongrád-Csanád | R | district
+Szentes (thermal baths) | Szentes | Csongrád-Csanád | R | hot_spring
+Kalocsa (paprika museum and cathedral) | Kalocsa | Bács-Kiskun | R | heritage
+Hajós (cellar village) | Hajós | Bács-Kiskun | R | village
+Baja Town Hall (Szentháromság Square) | Baja | Bács-Kiskun | R | landmark
+Kiskőrös (Petőfi birthplace) | Kiskőrös | Bács-Kiskun | R | museum
+Szolnok (Tisza riverside) | Szolnok | Jász-Nagykun-Szolnok | R | district
+Jászberény (Jász Museum and the Lehel Horn) | Jászberény | Jász-Nagykun-Szolnok | R | museum
+Karcag (Great Cumania heritage) | Karcag | Jász-Nagykun-Szolnok | R | heritage
+Békéscsaba Munkácsy Museum | Békéscsaba | Békés | R | museum
+Szarvas (arboretum) | Szarvas | Békés | R | garden
+Szabadkígyós (Wenckheim Palace) | Szabadkígyós | Békés | R | palace
+Mezőhegyes (state stud farm) | Mezőhegyes | Békés | R | heritage
+Körös-Maros National Park | Szarvas | Békés | R | national_park
