@@ -1,0 +1,316 @@
+## Zagreb
+Ban Jelačić Square | Zagreb | Zagreb | W | landmark
+Zagreb Cathedral | Zagreb | Zagreb | W | church
+St. Mark's Church | Zagreb | Zagreb | W | church
+Museum of Broken Relationships | Zagreb | Zagreb | W | museum
+Upper Town (Gornji Grad) | Zagreb | Zagreb | W | district
+Dolac Market | Zagreb | Zagreb | N | market
+Lotrščak Tower | Zagreb | Zagreb | N | tower
+Tkalčićeva Street | Zagreb | Zagreb | N | district
+Zagreb Funicular | Zagreb | Zagreb | N | experience
+Old Town Gate (Stone Gate, Kamenita Vrata) | Zagreb | Zagreb | N | shrine
+Mirogoj Cemetery | Zagreb | Zagreb | N | heritage
+Maksimir Park & Zagreb Zoo | Zagreb | Zagreb | N | park
+Jarun | Zagreb | Zagreb | N | lake
+Medvednica (Sljeme) | Zagreb | Zagreb | N | mountain
+Medvedgrad | Zagreb | Zagreb | N | castle
+Croatian National Theatre in Zagreb | Zagreb | Zagreb | N | landmark
+Art Pavilion in Zagreb | Zagreb | Zagreb | N | museum
+Mimara Museum | Zagreb | Zagreb | N | museum
+Nikola Šubić Zrinski Square (Zrinjevac) | Zagreb | Zagreb | N | park
+King Tomislav Square | Zagreb | Zagreb | N | landmark
+Advent in Zagreb | Zagreb | Zagreb | N | festival
+Zagreb Zoo | Zagreb | Zagreb | N | zoo
+Technical Museum Nikola Tesla | Zagreb | Zagreb | N | museum
+Museum of Contemporary Art | Zagreb | Zagreb | R | museum
+Croatian Museum of Naïve Art | Zagreb | Zagreb | R | museum
+Archaeological Museum of Zagreb | Zagreb | Zagreb | R | museum
+Zagreb City Museum | Zagreb | Zagreb | R | museum
+Klovićevi Dvori Gallery | Zagreb | Zagreb | R | museum
+Museum of Illusions | Zagreb | Zagreb | R | museum
+Zagreb Botanical Garden | Zagreb | Zagreb | R | garden
+Grič Tunnel | Zagreb | Zagreb | R | experience
+Strossmayer Promenade | Zagreb | Zagreb | R | viewpoint
+Flower Square (Cvjetni trg) | Zagreb | Zagreb | R | landmark
+The Grounded Sun | Zagreb | Zagreb | R | landmark
+Bundek | Zagreb | Zagreb | R | park
+## Zagreb surroundings and the north
+Trakošćan Castle | Trakošćan | Varaždin | N | castle
+Varaždin Old Town Castle | Varaždin | Varaždin | N | castle
+Varaždin Baroque Centre | Varaždin | Varaždin | N | heritage
+Varaždin Cemetery | Varaždin | Varaždin | R | garden
+Špancirfest | Varaždin | Varaždin | R | festival
+Varaždinske Toplice | Varaždinske Toplice | Varaždin | R | hot_spring
+Vindija Cave | Donja Voća | Varaždin | R | cave
+Ludbreg Centre of the World | Ludbreg | Varaždin | R | landmark
+Samobor | Samobor | Zagreb | N | village
+Veliki Tabor Castle | Desinić | Krapina-Zagorje | N | castle
+Krapina Neanderthal Museum | Krapina | Krapina-Zagorje | N | museum
+Marija Bistrica Shrine | Marija Bistrica | Krapina-Zagorje | N | shrine
+Kumrovec Old Village Museum | Kumrovec | Krapina-Zagorje | N | village
+Oršić Castle | Gornja Stubica | Krapina-Zagorje | R | castle
+Water Park Aquae Vivae | Krapinske Toplice | Krapina-Zagorje | R | hot_spring
+Terme Tuhelj | Tuheljske Toplice | Krapina-Zagorje | R | hot_spring
+Stubičke Toplice | Stubičke Toplice | Krapina-Zagorje | R | hot_spring
+Church of St. Mary of the Snows, Belec | Belec | Krapina-Zagorje | R | church
+Čakovec Castle | Čakovec | Međimurje | R | castle
+Štrigova Wine Hills | Štrigova | Međimurje | R | experience
+Hlebine Gallery of Naïve Art | Hlebine | Koprivnica-Križevci | R | museum
+Đurđevac Old Town | Đurđevac | Koprivnica-Križevci | R | fortress
+Daruvar Spa | Daruvar | Bjelovar-Bilogora | R | hot_spring
+Lonjsko Polje Nature Park | Sisak | Sisak-Moslavina | N | park
+Čigoć Stork Village | Čigoć | Sisak-Moslavina | R | village
+Jasenovac Memorial Site | Jasenovac | Sisak-Moslavina | N | monument
+Sisak Old Town Fortress | Sisak | Sisak-Moslavina | R | fortress
+Karlovac Star | Karlovac | Karlovac | R | heritage
+Dubovac Castle | Karlovac | Karlovac | R | castle
+Aquatika Freshwater Aquarium | Karlovac | Karlovac | R | aquarium
+Ozalj Castle | Ozalj | Karlovac | R | castle
+Mrežnica River | Duga Resa | Karlovac | R | experience
+## Istria
+Pula Arena | Pula | Istria | W | heritage
+Temple of Augustus | Pula | Istria | N | heritage
+Arch of the Sergii | Pula | Istria | R | monument
+Lighting Giants | Pula | Istria | R | landmark
+Aquarium Pula | Pula | Istria | R | aquarium
+Brijuni National Park | Fažana | Istria | W | national_park
+Fažana | Fažana | Istria | R | village
+Kamenjak Cape | Premantura | Istria | N | park
+Vodnjan | Vodnjan | Istria | R | village
+Rovinj Old Town | Rovinj | Istria | W | heritage
+St. Euphemia's Basilica | Rovinj | Istria | N | church
+Lim Bay | Vrsar | Istria | N | gorge
+Vrsar | Vrsar | Istria | R | village
+Euphrasian Basilica | Poreč | Istria | W | church
+Poreč Old Town | Poreč | Istria | N | heritage
+Baredine Cave | Poreč | Istria | R | cave
+Novigrad Istria | Novigrad | Istria | R | village
+Umag | Umag | Istria | R | village
+Savudrija Lighthouse | Savudrija | Istria | R | landmark
+Motovun | Motovun | Istria | W | village
+Motovun Forest Truffle Hunting | Motovun | Istria | R | experience
+Grožnjan | Grožnjan | Istria | N | village
+Hum | Hum | Istria | N | village
+Buzet | Buzet | Istria | R | village
+Oprtalj | Oprtalj | Istria | R | village
+Pazin Castle and Pazin Chasm | Pazin | Istria | R | castle
+Labin Old Town | Labin | Istria | R | heritage
+Rabac | Rabac | Istria | R | beach
+Dvigrad | Kanfanar | Istria | R | heritage
+Bale | Bale | Istria | R | village
+Učka Nature Park | Učka | Istria | N | mountain
+## Kvarner and Gorski Kotar
+Opatija | Opatija | Primorje-Gorski Kotar | W | heritage
+Lungomare | Opatija | Primorje-Gorski Kotar | N | trail
+Maiden with the Seagull | Opatija | Primorje-Gorski Kotar | N | monument
+Villa Angiolina Park | Opatija | Primorje-Gorski Kotar | R | garden
+Lovran | Lovran | Primorje-Gorski Kotar | R | village
+Mošćenička Draga | Mošćenička Draga | Primorje-Gorski Kotar | R | beach
+Trsat Castle | Rijeka | Primorje-Gorski Kotar | N | castle
+Our Lady of Trsat's Sanctuary | Rijeka | Primorje-Gorski Kotar | R | shrine
+Petar Kružić staircase | Rijeka | Primorje-Gorski Kotar | R | trail
+Rijeka Korzo | Rijeka | Primorje-Gorski Kotar | N | district
+Rijeka Carnival | Rijeka | Primorje-Gorski Kotar | N | festival
+Rijeka City Tower | Rijeka | Primorje-Gorski Kotar | R | tower
+Rijeka Cathedral | Rijeka | Primorje-Gorski Kotar | R | church
+Rijeka Tunnel | Rijeka | Primorje-Gorski Kotar | R | experience
+Kastav | Kastav | Primorje-Gorski Kotar | R | village
+Krk Town | Krk | Primorje-Gorski Kotar | N | heritage
+Krk Bridge | Krk | Primorje-Gorski Kotar | N | bridge
+Baška Vela Plaža | Baška | Primorje-Gorski Kotar | N | beach
+Vrbnik | Vrbnik | Primorje-Gorski Kotar | R | village
+Košljun | Punat | Primorje-Gorski Kotar | R | island
+Biserujka Cave | Rudine | Primorje-Gorski Kotar | R | cave
+Cres Town | Cres | Primorje-Gorski Kotar | N | heritage
+Lubenice | Lubenice | Primorje-Gorski Kotar | R | village
+Beli Griffon Vulture Centre | Beli | Primorje-Gorski Kotar | R | experience
+Mali Lošinj | Mali Lošinj | Primorje-Gorski Kotar | N | heritage
+Veli Lošinj | Veli Lošinj | Primorje-Gorski Kotar | R | village
+Museum of Apoxyomenos | Mali Lošinj | Primorje-Gorski Kotar | R | museum
+Susak | Susak | Primorje-Gorski Kotar | R | island
+Rab Old Town | Rab | Primorje-Gorski Kotar | N | heritage
+Lopar Paradise Beach | Lopar | Primorje-Gorski Kotar | N | beach
+Goli Otok | Rab | Primorje-Gorski Kotar | R | island
+Risnjak National Park | Crni Lug | Primorje-Gorski Kotar | N | national_park
+Zeleni Vir | Skrad | Primorje-Gorski Kotar | R | gorge
+Crikvenica | Crikvenica | Primorje-Gorski Kotar | R | beach
+Novi Vinodolski | Novi Vinodolski | Primorje-Gorski Kotar | R | village
+## Lika and Plitvice
+Plitvice Lakes National Park | Plitvička Jezera | Lika-Senj | W | national_park
+Rastoke | Slunj | Karlovac | N | village
+Barać Caves | Rakovica | Karlovac | R | cave
+Nikola Tesla Memorial Centre | Smiljan | Lika-Senj | N | museum
+Northern Velebit National Park | Krasno | Lika-Senj | N | national_park
+Zavižan | Krasno | Lika-Senj | R | viewpoint
+Premužić Trail | Velebit | Lika-Senj | R | trail
+Paklenica | Starigrad | Zadar | N | national_park
+Velebit Nature Park | Velebit | Lika-Senj | N | mountain
+Cerovac Caves | Gračac | Zadar | R | cave
+Gacka River | Otočac | Lika-Senj | R | experience
+Kuterevo Bear Refuge | Kuterevo | Lika-Senj | R | experience
+Nehaj Fortress | Senj | Lika-Senj | N | fortress
+Zavratnica Bay | Jablanac | Lika-Senj | R | gorge
+Zrće Beach | Novalja | Lika-Senj | N | beach
+Lun Olive Gardens | Lun | Lika-Senj | R | experience
+## Northern Dalmatia
+Morske orgulje (Sea Organ) | Zadar | Zadar | W | landmark
+Pozdrav Suncu (Greeting to the Sun) | Zadar | Zadar | N | landmark
+Crkva svetog Donata (Church of St. Donatus) | Zadar | Zadar | N | church
+Katedrala sv. Stošije (Zadar Cathedral) | Zadar | Zadar | N | church
+Zadar Old Town | Zadar | Zadar | N | heritage
+Forum Romanum (Roman Forum) | Zadar | Zadar | R | heritage
+Kopnena Vrata (Land Gate) | Zadar | Zadar | R | monument
+Five Wells Square | Zadar | Zadar | R | landmark
+Muzej antičkog stakla (Museum of Ancient Glass) | Zadar | Zadar | R | museum
+Nin | Nin | Zadar | N | heritage
+Church of the Holy Cross, Nin | Nin | Zadar | R | church
+Queen's Beach | Nin | Zadar | R | beach
+Pag Town | Pag | Zadar | N | heritage
+Zrmanja Canyon | Obrovac | Zadar | N | gorge
+Tulove Grede | Velebit | Zadar | R | mountain
+Vrana Lake Nature Park | Pakoštane | Zadar | R | lake
+Telašćica Nature Park | Dugi Otok | Zadar | N | park
+Sakarun Beach | Dugi Otok | Zadar | N | beach
+Veli Rat | Sali | Zadar | R | landmark
+Murter | Murter | Šibenik-Knin | R | island
+Biograd na Moru | Biograd na Moru | Zadar | R | village
+National Park Kornati | Murter-Kornati | Šibenik-Knin | W | national_park
+Krka National Park | Skradin | Šibenik-Knin | W | national_park
+Skradinski buk | Krka National Park | Šibenik-Knin | N | waterfall
+Roški slap | Drniš | Šibenik-Knin | R | waterfall
+Visovac | Drniš | Šibenik-Knin | N | island
+Manastir Krka | Krka National Park | Šibenik-Knin | R | temple
+Skradin | Skradin | Šibenik-Knin | R | village
+Katedrala sv. Jakova (Cathedral of St. James) | Šibenik | Šibenik-Knin | W | church
+Tvrđava sv. Mihovila (St. Michael's Fortress) | Šibenik | Šibenik-Knin | N | fortress
+St. Nicholas Fortress | Šibenik | Šibenik-Knin | N | fortress
+Barone Fortress | Šibenik | Šibenik-Knin | R | fortress
+Šibenik Old Town | Šibenik | Šibenik-Knin | N | heritage
+Primošten | Primošten | Šibenik-Knin | N | village
+Krapanj | Krapanj | Šibenik-Knin | R | island
+Zlarin | Zlarin | Šibenik-Knin | R | island
+Vodice | Vodice | Šibenik-Knin | R | beach
+Dragon's Eye Lake | Rogoznica | Šibenik-Knin | R | lake
+Knin Fortress | Knin | Šibenik-Knin | N | fortress
+Dinara | Knin | Šibenik-Knin | R | mountain
+Trogir Old Town | Trogir | Split-Dalmatia | W | heritage
+Crkva sv. Lovre (Cathedral of St. Lawrence) | Trogir | Split-Dalmatia | N | church
+Kamerlengo Castle | Trogir | Split-Dalmatia | N | castle
+## Central Dalmatia and the islands
+Diocletian's Palace | Split | Split-Dalmatia | W | palace
+Peristylium (Peristyle) | Split | Split-Dalmatia | N | landmark
+Katedrala sv. Duje (Cathedral of St. Domnius) | Split | Split-Dalmatia | N | church
+Jupiter temple (Temple of Jupiter) | Split | Split-Dalmatia | R | temple
+Riva Promenade | Split | Split-Dalmatia | N | district
+Marjan (Marjan Hill) | Split | Split-Dalmatia | N | park
+Beach at Bačvice | Split | Split-Dalmatia | N | beach
+Galerija Meštrović (Meštrović Gallery) | Split | Split-Dalmatia | N | museum
+Prokurative | Split | Split-Dalmatia | R | landmark
+Klis Fortress | Klis | Split-Dalmatia | N | fortress
+Salona | Solin | Split-Dalmatia | N | heritage
+Omiš | Omiš | Split-Dalmatia | N | heritage
+Mirabela Fortress | Omiš | Split-Dalmatia | R | fortress
+Starigrad (Fortica) Fortress | Omiš | Split-Dalmatia | R | fortress
+Cetina Canyon | Omiš | Split-Dalmatia | R | gorge
+Makarska | Makarska | Split-Dalmatia | N | beach
+Punta Rata Beach | Brela | Split-Dalmatia | N | beach
+Biokovo Skywalk | Makarska | Split-Dalmatia | N | viewpoint
+Biokovo Nature Park | Makarska | Split-Dalmatia | R | mountain
+Baška Voda | Baška Voda | Split-Dalmatia | R | beach
+Tučepi | Tučepi | Split-Dalmatia | R | beach
+Imotski Lakes | Imotski | Split-Dalmatia | N | lake
+Sinjska Alka | Sinj | Split-Dalmatia | R | festival
+Zlatni Rat Beach | Bol, Brač | Split-Dalmatia | W | beach
+Vidova gora | Bol | Split-Dalmatia | N | mountain
+Pustinja Blaca (Blaca Hermitage) | Nerežišća | Split-Dalmatia | N | heritage
+Bol | Bol | Split-Dalmatia | R | village
+Pučišća | Pučišća | Split-Dalmatia | R | village
+Hvar Town | Hvar | Split-Dalmatia | W | heritage
+Fortica Španjola | Hvar | Split-Dalmatia | N | fortress
+Hvar Arsenal | Hvar | Split-Dalmatia | R | heritage
+Pakleni Islands | Hvar | Split-Dalmatia | W | island
+Stari Grad | Stari Grad | Split-Dalmatia | N | heritage
+Starogradsko polje (Stari Grad Plain) | Stari Grad | Split-Dalmatia | N | heritage
+Jelsa | Jelsa | Split-Dalmatia | R | village
+Vrboska | Vrboska | Split-Dalmatia | R | village
+Humac | Jelsa | Split-Dalmatia | R | village
+Grapčeva cave | Humac | Split-Dalmatia | R | cave
+Dubovica Beach | Hvar | Split-Dalmatia | R | beach
+Hvar Lavender Fields | Velo Grablje | Split-Dalmatia | R | experience
+Vis | Vis | Split-Dalmatia | N | island
+Komiža | Komiža | Split-Dalmatia | N | village
+Stiniva Beach | Vis | Split-Dalmatia | N | beach
+Blue Grotto (Blue Cave, Biševo) | Biševo | Split-Dalmatia | W | cave
+Green Cave | Ravnik | Split-Dalmatia | R | cave
+Tito's Cave | Vis | Split-Dalmatia | R | cave
+Fort George | Vis | Split-Dalmatia | R | fortress
+Šolta | Šolta | Split-Dalmatia | R | island
+## Southern Dalmatia
+Dubrovnik Old Town & City Walls | Dubrovnik | Dubrovnik-Neretva | W | heritage
+Stradun | Dubrovnik | Dubrovnik-Neretva | W | district
+Lokrum | Dubrovnik | Dubrovnik-Neretva | W | island
+Srđ Cable Car | Dubrovnik | Dubrovnik-Neretva | W | experience
+Fort Lovrijenac | Dubrovnik | Dubrovnik-Neretva | W | fortress
+Rector's Palace | Dubrovnik | Dubrovnik-Neretva | N | palace
+Banje Beach | Dubrovnik | Dubrovnik-Neretva | N | beach
+Sponza Palace | Dubrovnik | Dubrovnik-Neretva | N | palace
+Church of Saint Blaise | Dubrovnik | Dubrovnik-Neretva | N | church
+Pile Gate | Dubrovnik | Dubrovnik-Neretva | N | monument
+Dubrovnik Summer Festival | Dubrovnik | Dubrovnik-Neretva | N | festival
+Big Onofrio's Fountain | Dubrovnik | Dubrovnik-Neretva | R | landmark
+Franciscan Monastery | Dubrovnik | Dubrovnik-Neretva | R | heritage
+Dominican Monastery | Dubrovnik | Dubrovnik-Neretva | R | heritage
+Cathedral of the Assumption of the Virgin Mary (Dubrovnik Cathedral) | Dubrovnik | Dubrovnik-Neretva | R | church
+Bell Tower (Dubrovnik) | Dubrovnik | Dubrovnik-Neretva | R | tower
+Fort Imperial | Dubrovnik | Dubrovnik-Neretva | R | fortress
+Trsteno Arboretum | Trsteno | Dubrovnik-Neretva | N | garden
+Cavtat | Cavtat | Dubrovnik-Neretva | N | village
+Mausoleum of the Račić family | Cavtat | Dubrovnik-Neretva | R | monument
+Sokol Grad | Konavle | Dubrovnik-Neretva | R | fortress
+Pasjača Beach | Konavle | Dubrovnik-Neretva | R | beach
+Elaphiti Islands | Dubrovnik | Dubrovnik-Neretva | N | island
+Lopud | Lopud | Dubrovnik-Neretva | R | island
+Šipan | Šipan | Dubrovnik-Neretva | R | island
+Mljet National Park | Mljet | Dubrovnik-Neretva | W | national_park
+St. Mary's Island, Mljet | Mljet | Dubrovnik-Neretva | R | island
+Odysseus Cave | Babino Polje | Dubrovnik-Neretva | R | cave
+Saplunara beaches | Mljet | Dubrovnik-Neretva | R | beach
+Pelješac Bridge | Komarna | Dubrovnik-Neretva | N | bridge
+Walls of Ston | Ston | Dubrovnik-Neretva | W | fortress
+Mali Ston Oyster Beds | Mali Ston | Dubrovnik-Neretva | R | experience
+Ston Salt Pans | Ston | Dubrovnik-Neretva | R | heritage
+Orebić | Orebić | Dubrovnik-Neretva | R | village
+Dingač Vineyards | Potomje | Dubrovnik-Neretva | R | experience
+Korčula | Korčula | Dubrovnik-Neretva | W | heritage
+St Mark's Cathedral Tower (St. Mark's Cathedral, Korčula) | Korčula | Dubrovnik-Neretva | N | church
+Marco Polo's House | Korčula | Dubrovnik-Neretva | R | heritage
+Moreška Sword Dance | Korčula | Dubrovnik-Neretva | R | festival
+Lumbarda | Lumbarda | Dubrovnik-Neretva | R | beach
+Big Cave (Vela Spila) | Vela Luka | Dubrovnik-Neretva | R | cave
+Pupnatska Luka | Pupnat | Dubrovnik-Neretva | R | beach
+Badija | Korčula | Dubrovnik-Neretva | R | island
+Lastovo Nature Park | Lastovo | Dubrovnik-Neretva | N | island
+Neretva Delta | Opuzen | Dubrovnik-Neretva | N | experience
+Narona Archaeological Museum | Vid | Dubrovnik-Neretva | R | museum
+## Slavonia and the east
+Tvrđa (Osijek Old Town fortress) | Osijek | Osijek-Baranja | N | fortress
+Osijek Co-cathedral of St. Peter and Paul | Osijek | Osijek-Baranja | N | church
+Osijek Promenade | Osijek | Osijek-Baranja | R | district
+Osijek Zoo and Aquarium | Osijek | Osijek-Baranja | R | zoo
+Kopački Rit Nature Park | Bilje | Osijek-Baranja | N | park
+Baranja Wine Road | Zmajevac | Osijek-Baranja | R | experience
+Batina Monument | Batina | Osijek-Baranja | R | monument
+Đakovo Cathedral | Đakovo | Osijek-Baranja | N | church
+Đakovo State Stud Farm | Đakovo | Osijek-Baranja | N | experience
+Našice Pejačević Castle | Našice | Osijek-Baranja | R | castle
+Vukovar water tower | Vukovar | Vukovar-Srijem | N | monument
+Ovčara Memorial Centre | Vukovar | Vukovar-Srijem | R | monument
+Eltz Manor and Vukovar City Museum | Vukovar | Vukovar-Srijem | R | museum
+Vučedol Culture Museum | Vukovar | Vukovar-Srijem | R | museum
+Ilok Old Town and Wine Cellars | Ilok | Vukovar-Srijem | R | heritage
+Papuk Nature Park | Velika | Požega-Slavonia | N | park
+Jankovac Forest Park | Velika | Požega-Slavonia | R | waterfall
+Požega Holy Trinity Square | Požega | Požega-Slavonia | R | landmark
+Kutjevo Wine Cellar | Kutjevo | Požega-Slavonia | R | experience
+Brod Fortress | Slavonski Brod | Brod-Posavina | R | fortress
+Virovitica Pejačević Castle | Virovitica | Virovitica-Podravina | R | castle
