@@ -121,7 +121,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 6,
-   "file": "laugavegur-shopping-street.png"
+   "file": "laugavegur-shopping-street.png",
+   "lat": 64.145,
+   "lng": -21.927,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Rainbow Street (Skólavörðustígur)",
@@ -153,7 +157,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 8,
-   "file": "reykjavik-old-harbour.png"
+   "file": "reykjavik-old-harbour.png",
+   "lat": 64.151,
+   "lng": -21.942,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tjörnin",
@@ -244,7 +252,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 13,
-   "file": "arbaer-open-air-museum.png"
+   "file": "arbaer-open-air-museum.png",
+   "lat": 64.116,
+   "lng": -21.796,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "National Museum of Iceland",
@@ -796,7 +808,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 43,
-   "file": "silfra-fissure.png"
+   "file": "silfra-fissure.png",
+   "lat": 64.256,
+   "lng": -21.117,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Almannagjá Gorge",
@@ -811,7 +827,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 44,
-   "file": "almannagja-gorge.png"
+   "file": "almannagja-gorge.png",
+   "lat": 64.256,
+   "lng": -21.13,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Öxarárfoss",
@@ -863,7 +883,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "fridheimar-tomato-farm.png"
+   "file": "fridheimar-tomato-farm.png",
+   "lat": 64.17,
+   "lng": -20.53,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Secret Lagoon, Flúðir",
@@ -1046,7 +1070,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "laugavegur-trail.png"
+   "file": "laugavegur-trail.png",
+   "lat": 63.992,
+   "lng": -19.06,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Þórsmörk",
@@ -1339,7 +1367,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 73,
-   "file": "vatnajokull-crystal-ice-cave.png"
+   "file": "vatnajokull-crystal-ice-cave.png",
+   "lat": 64.09,
+   "lng": -16.34,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Fjallsárlón Glacier Lagoon",
@@ -1447,7 +1479,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "kerlingarfjoll.png"
+   "file": "kerlingarfjoll.png",
+   "lat": 64.64,
+   "lng": -19.28,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Faxi (Vatnsleysufoss)",
@@ -1480,7 +1516,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 81,
-   "file": "hrunalaug-hot-spring.png"
+   "file": "hrunalaug-hot-spring.png",
+   "lat": 64.14,
+   "lng": -20.26,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Urriðafoss",
@@ -1570,7 +1610,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "thjodveldisbaerinn-commonwealth-farm-stong.png"
+   "file": "thjodveldisbaerinn-commonwealth-farm-stong.png",
+   "lat": 64.128,
+   "lng": -19.825,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Caves of Hella (Ægissíðuhellar)",
@@ -1861,7 +1905,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "saeheimar-aquarium.png"
+   "file": "saeheimar-aquarium.png",
+   "lat": 63.441,
+   "lng": -20.274,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Blue Lagoon",
@@ -1895,7 +1943,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "fagradalsfjall-volcano-and-lava-fields.png"
+   "file": "fagradalsfjall-volcano-and-lava-fields.png",
+   "lat": 63.905,
+   "lng": -22.27,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bridge Between Continents",
@@ -2005,7 +2057,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "valahnukamol.png"
+   "file": "valahnukamol.png",
+   "lat": 63.815,
+   "lng": -22.71,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Brimketill",
@@ -2208,7 +2264,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "budakirkja.png"
+   "file": "budakirkja.png",
+   "lat": 64.822,
+   "lng": -23.385,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ytri-Tunga Seal Beach",
@@ -2354,7 +2414,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "vidgelmir-lava-cave.png"
+   "file": "vidgelmir-lava-cave.png",
+   "lat": 64.752,
+   "lng": -20.854,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Glymur",
@@ -2459,7 +2523,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "vatnshellir-lava-cave.png"
+   "file": "vatnshellir-lava-cave.png",
+   "lat": 64.748,
+   "lng": -23.818,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Saxhóll Crater",
@@ -2474,7 +2542,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "saxholl-crater.png"
+   "file": "saxholl-crater.png",
+   "lat": 64.853,
+   "lng": -23.93,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Rauðfeldsgjá Gorge",
@@ -2489,7 +2561,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "raudfeldsgja-gorge.png"
+   "file": "raudfeldsgja-gorge.png",
+   "lat": 64.782,
+   "lng": -23.65,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bjarnarhöfn Shark Museum",
@@ -2615,7 +2691,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "eiriksstadir-viking-longhouse.png"
+   "file": "eiriksstadir-viking-longhouse.png",
+   "lat": 65.076,
+   "lng": -21.53,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dynjandi",
@@ -2705,7 +2785,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "hornstrandir-nature-reserve.png"
+   "file": "hornstrandir-nature-reserve.png",
+   "lat": 66.33,
+   "lng": -22.87,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Museum of Icelandic Sorcery and Witchcraft",
@@ -2851,7 +2935,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "bolafjall-viewing-platform.png"
+   "file": "bolafjall-viewing-platform.png",
+   "lat": 66.168,
+   "lng": -23.29,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ósvör Maritime Museum",
@@ -2866,7 +2954,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "osvor-maritime-museum.png"
+   "file": "osvor-maritime-museum.png",
+   "lat": 66.153,
+   "lng": -23.219,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Arctic Fox Centre",
@@ -2976,7 +3068,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 164,
-   "file": "kolugljufur-canyon-and-kolufossar.png"
+   "file": "kolugljufur-canyon-and-kolufossar.png",
+   "lat": 65.33,
+   "lng": -20.57,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Glaumbær turf house - Folk Museum",
@@ -3008,7 +3104,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "hofsos-swimming-pool.png"
+   "file": "hofsos-swimming-pool.png",
+   "lat": 65.895,
+   "lng": -19.412,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hveravellir",
@@ -3297,7 +3397,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "husavik-harbour.png"
+   "file": "husavik-harbour.png",
+   "lat": 66.047,
+   "lng": -17.343,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Húsavík Whale Museum",
@@ -3330,7 +3434,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 184,
-   "file": "geosea-geothermal-sea-baths.png"
+   "file": "geosea-geothermal-sea-baths.png",
+   "lat": 66.054,
+   "lng": -17.35,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ásbyrgi",
@@ -3513,7 +3621,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "vidimyrarkirkja-turf-church.png"
+   "file": "vidimyrarkirkja-turf-church.png",
+   "lat": 65.53,
+   "lng": -19.47,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hof (Akureyri cultural centre)",
@@ -3661,7 +3773,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "viti-crater-at-krafla.png"
+   "file": "viti-crater-at-krafla.png",
+   "lat": 65.717,
+   "lng": -16.755,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Leirhnjúkur",
@@ -3806,7 +3922,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "seydisfjordur-blue-church-and-rainbow-road.png"
+   "file": "seydisfjordur-blue-church-and-rainbow-road.png",
+   "lat": 65.261,
+   "lng": -14.01,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hengifoss",
@@ -3935,7 +4055,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "eggin-i-gledivik.png"
+   "file": "eggin-i-gledivik.png",
+   "lat": 64.66,
+   "lng": -14.28,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Petra's Stone Collection (Steinasafn Petru)",
@@ -4140,7 +4264,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "bustarfell-turf-farm.png"
+   "file": "bustarfell-turf-farm.png",
+   "lat": 65.63,
+   "lng": -15.09,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Eystrahorn, Hvalnes",
@@ -4155,7 +4283,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 229,
-   "file": "eystrahorn-hvalnes.png"
+   "file": "eystrahorn-hvalnes.png",
+   "lat": 64.41,
+   "lng": -14.54,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mjóifjörður and Klifbrekkufossar",
@@ -4170,7 +4302,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "mjoifjordur-and-klifbrekkufossar.png"
+   "file": "mjoifjordur-and-klifbrekkufossar.png",
+   "lat": 65.19,
+   "lng": -13.92,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Tvísöngur Sound Sculpture",
@@ -4185,7 +4321,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 231,
-   "file": "tvisongur-sound-sculpture.png"
+   "file": "tvisongur-sound-sculpture.png",
+   "lat": 65.263,
+   "lng": -13.99,
+   "pin": "hand",
+   "qid": null
   }
  ]
 }

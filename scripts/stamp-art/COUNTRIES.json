@@ -273,7 +273,7 @@
   "stampable_today": 59,
   "to_promote": 31,
   "to_insert": 133,
-  "pinned": 98
+  "pinned": 133
  },
  "IT": {
   "country": "Italy",
@@ -310,6 +310,18 @@
   "to_promote": 39,
   "to_insert": 239,
   "pinned": 239
+ },
+ "KE": {
+  "country": "Kenya",
+  "folder": "kenya",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 197,
+  "to_draw": 192,
+  "stampable_today": 36,
+  "to_promote": 48,
+  "to_insert": 108,
+  "pinned": 0
  },
  "KH": {
   "country": "Cambodia",

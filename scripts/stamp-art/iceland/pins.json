@@ -7,19 +7,19 @@
 "label": "Sky Lagoon"
 },
 "laugavegur-shopping-street": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 64.145,
+"lng": -21.927,
+"src": "hand"
 },
 "reykjavik-old-harbour": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 64.151,
+"lng": -21.942,
+"src": "hand"
 },
 "arbaer-open-air-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 64.116,
+"lng": -21.796,
+"src": "hand"
 },
 "esja": {
 "lat": 64.24501,
@@ -64,14 +64,14 @@
 "label": "Diamond Beach"
 },
 "silfra-fissure": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 64.256,
+"lng": -21.117,
+"src": "hand"
 },
 "almannagja-gorge": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 64.256,
+"lng": -21.13,
+"src": "hand"
 },
 "kerid-crater": {
 "lat": 64.04179,
@@ -81,9 +81,9 @@
 "label": "Kerið Crater"
 },
 "fridheimar-tomato-farm": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 64.17,
+"lng": -20.53,
+"src": "hand-approx"
 },
 "secret-lagoon-fludir": {
 "lat": 64.13719,
@@ -128,9 +128,9 @@
 "label": "Hekla"
 },
 "laugavegur-trail": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 63.992,
+"lng": -19.06,
+"src": "hand"
 },
 "thorsmork": {
 "lat": 63.69199,
@@ -175,9 +175,9 @@
 "label": "Eldhraun lava field"
 },
 "vatnajokull-crystal-ice-cave": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 64.09,
+"lng": -16.34,
+"src": "hand-approx"
 },
 "fjallsarlon-glacier-lagoon": {
 "lat": 63.90005,
@@ -208,14 +208,14 @@
 "label": "Volcano Exhibition"
 },
 "kerlingarfjoll": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 64.64,
+"lng": -19.28,
+"src": "hand"
 },
 "hrunalaug-hot-spring": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 64.14,
+"lng": -20.26,
+"src": "hand"
 },
 "urridafoss": {
 "lat": 63.9249,
@@ -239,9 +239,9 @@
 "label": "Gjáin í Þjórsárdal"
 },
 "thjodveldisbaerinn-commonwealth-farm-stong": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 64.128,
+"lng": -19.825,
+"src": "hand"
 },
 "caves-of-hella": {
 "lat": 63.83834,
@@ -307,9 +307,9 @@
 "label": "Elephant Rock, Heimaey"
 },
 "saeheimar-aquarium": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 63.441,
+"lng": -20.274,
+"src": "hand"
 },
 "bridge-between-continents": {
 "lat": 63.86822,
@@ -744,5 +744,120 @@
 "qid": null,
 "src": "photon",
 "label": "Hotpot Laugarfell"
+},
+"fagradalsfjall-volcano-and-lava-fields": {
+"lat": 63.905,
+"lng": -22.27,
+"src": "hand"
+},
+"valahnukamol": {
+"lat": 63.815,
+"lng": -22.71,
+"src": "hand"
+},
+"budakirkja": {
+"lat": 64.822,
+"lng": -23.385,
+"src": "hand"
+},
+"vidgelmir-lava-cave": {
+"lat": 64.752,
+"lng": -20.854,
+"src": "hand"
+},
+"vatnshellir-lava-cave": {
+"lat": 64.748,
+"lng": -23.818,
+"src": "hand"
+},
+"saxholl-crater": {
+"lat": 64.853,
+"lng": -23.93,
+"src": "hand"
+},
+"raudfeldsgja-gorge": {
+"lat": 64.782,
+"lng": -23.65,
+"src": "hand"
+},
+"eiriksstadir-viking-longhouse": {
+"lat": 65.076,
+"lng": -21.53,
+"src": "hand"
+},
+"hornstrandir-nature-reserve": {
+"lat": 66.33,
+"lng": -22.87,
+"src": "hand-approx"
+},
+"bolafjall-viewing-platform": {
+"lat": 66.168,
+"lng": -23.29,
+"src": "hand"
+},
+"osvor-maritime-museum": {
+"lat": 66.153,
+"lng": -23.219,
+"src": "hand"
+},
+"kolugljufur-canyon-and-kolufossar": {
+"lat": 65.33,
+"lng": -20.57,
+"src": "hand"
+},
+"hofsos-swimming-pool": {
+"lat": 65.895,
+"lng": -19.412,
+"src": "hand"
+},
+"husavik-harbour": {
+"lat": 66.047,
+"lng": -17.343,
+"src": "hand"
+},
+"geosea-geothermal-sea-baths": {
+"lat": 66.054,
+"lng": -17.35,
+"src": "hand"
+},
+"vidimyrarkirkja-turf-church": {
+"lat": 65.53,
+"lng": -19.47,
+"src": "hand"
+},
+"viti-crater-at-krafla": {
+"lat": 65.717,
+"lng": -16.755,
+"src": "hand"
+},
+"seydisfjordur-blue-church-and-rainbow-road": {
+"lat": 65.261,
+"lng": -14.01,
+"src": "hand"
+},
+"eggin-i-gledivik": {
+"lat": 64.66,
+"lng": -14.28,
+"src": "hand"
+},
+"bustarfell-turf-farm": {
+"lat": 65.63,
+"lng": -15.09,
+"src": "hand"
+},
+"eystrahorn-hvalnes": {
+"lat": 64.41,
+"lng": -14.54,
+"src": "hand"
+},
+"mjoifjordur-and-klifbrekkufossar": {
+"lat": 65.19,
+"lng": -13.92,
+"src": "hand-approx"
+},
+"tvisongur-sound-sculpture": {
+"lat": 65.263,
+"lng": -13.99,
+"src": "hand"
 }
 }
