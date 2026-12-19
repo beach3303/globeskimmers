@@ -93,7 +93,7 @@
   "stampable_today": 129,
   "to_promote": 63,
   "to_insert": 110,
-  "pinned": 0
+  "pinned": 104
  },
  "DE": {
   "country": "Germany",
@@ -449,10 +449,10 @@
   "list": "list-2026-12-18.json",
   "date": "2026-12-18",
   "places": 373,
-  "to_draw": 360,
-  "stampable_today": 69,
-  "to_promote": 83,
-  "to_insert": 208,
+  "to_draw": 361,
+  "stampable_today": 70,
+  "to_promote": 71,
+  "to_insert": 220,
   "pinned": 0
  }
 }

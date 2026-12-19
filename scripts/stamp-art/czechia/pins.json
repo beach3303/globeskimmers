@@ -1,0 +1,760 @@
+{
+"kampa-island": {
+"lat": 50.084,
+"lng": 14.40849,
+"qid": null,
+"src": "photon",
+"label": "Museum Kampa"
+},
+"klementinum": {
+"lat": 50.08665,
+"lng": 14.41612,
+"qid": null,
+"src": "osm",
+"label": "Klementinum, Seminářská, Staré Město, obvod Praha 1, Praha, 116 65, Česko"
+},
+"mala-strana": {
+"lat": 49.96423,
+"lng": 14.45149,
+"qid": null,
+"src": "photon",
+"label": "Malá Strana"
+},
+"naplavka": {
+"lat": 50.09337,
+"lng": 14.42562,
+"qid": null,
+"src": "photon",
+"label": "Staroměstská náplavka"
+},
+"kafka-rotating-head": {
+"lat": 50.08166,
+"lng": 14.42081,
+"qid": null,
+"src": "osm",
+"label": "Franz Kafka, Charvátova, Nové Město, obvod Praha 1, Praha, 110 00, Česko"
+},
+"vrtba-garden": {
+"lat": 50.09305,
+"lng": 14.40217,
+"qid": null,
+"src": "photon",
+"label": "Royal Garden"
+},
+"divoka-sarka": {
+"lat": 50.10149,
+"lng": 14.3106,
+"qid": null,
+"src": "photon",
+"label": "Divoká Šárka"
+},
+"pruhonice-park": {
+"lat": 49.99149,
+"lng": 14.55114,
+"qid": null,
+"src": "photon",
+"label": "Park Průhonice"
+},
+"skoda-museum": {
+"lat": 50.41853,
+"lng": 14.91382,
+"qid": null,
+"src": "photon",
+"label": "Škoda Muzeum"
+},
+"velka-amerika": {
+"lat": 49.95956,
+"lng": 14.19797,
+"qid": null,
+"src": "photon",
+"label": "Velká Amerika"
+},
+"zleby-chateau": {
+"lat": 49.8877,
+"lng": 15.48337,
+"qid": null,
+"src": "photon",
+"label": "Chateau Žleby"
+},
+"kacina-chateau": {
+"lat": 49.98183,
+"lng": 15.34601,
+"qid": null,
+"src": "photon",
+"label": "Kačina Castle"
+},
+"nelahozeves-chateau": {
+"lat": 50.26082,
+"lng": 14.30166,
+"qid": null,
+"src": "photon",
+"label": "Zámek Nelahozeves"
+},
+"slapy-reservoir": {
+"lat": 49.81192,
+"lng": 14.39698,
+"qid": null,
+"src": "photon",
+"label": "Zámek Slapy"
+},
+"lipno-treetop-walk": {
+"lat": 50.63109,
+"lng": 15.75764,
+"qid": null,
+"src": "photon",
+"label": "Treetop Walk Krkonoše"
+},
+"lipno-reservoir": {
+"lat": 48.63874,
+"lng": 14.22959,
+"qid": null,
+"src": "photon",
+"label": "Lipno nad Vltavou"
+},
+"rozmberk-castle": {
+"lat": 48.65585,
+"lng": 14.36504,
+"qid": null,
+"src": "photon",
+"label": "Rožmberk Castle"
+},
+"rozmberk-pond": {
+"lat": 49.04014,
+"lng": 14.78893,
+"qid": null,
+"src": "photon",
+"label": "Rožmberk Pond"
+},
+"klet": {
+"lat": 48.86524,
+"lng": 14.28359,
+"qid": null,
+"src": "photon",
+"label": "Kleť"
+},
+"boubin": {
+"lat": 48.97982,
+"lng": 13.76831,
+"qid": null,
+"src": "photon",
+"label": "Chata Boubín"
+},
+"cerne-jezero": {
+"lat": 49.17914,
+"lng": 13.18228,
+"qid": null,
+"src": "photon",
+"label": "Černé jezero"
+},
+"prachatice": {
+"lat": 49.01291,
+"lng": 13.99777,
+"qid": null,
+"src": "photon",
+"label": "Prachatice"
+},
+"slavonice": {
+"lat": 48.99753,
+"lng": 15.35154,
+"qid": null,
+"src": "photon",
+"label": "Slavonice"
+},
+"landstejn-castle": {
+"lat": 49.02596,
+"lng": 15.23066,
+"qid": null,
+"src": "photon",
+"label": "Landštejn"
+},
+"kratochvile-chateau": {
+"lat": 49.059,
+"lng": 14.16833,
+"qid": null,
+"src": "photon",
+"label": "Zámek Kratochvíle"
+},
+"blatna-chateau": {
+"lat": 50.08574,
+"lng": 13.3478,
+"qid": null,
+"src": "photon",
+"label": "Tis u Blatna"
+},
+"vyssi-brod-monastery": {
+"lat": 48.61542,
+"lng": 14.31204,
+"qid": null,
+"src": "photon",
+"label": "Vyšší Brod"
+},
+"grandhotel-pupp": {
+"lat": 50.21915,
+"lng": 12.87878,
+"qid": null,
+"src": "photon",
+"label": "Grandhotel Pupp"
+},
+"frantiskovy-lazne": {
+"lat": 50.12237,
+"lng": 12.34885,
+"qid": null,
+"src": "photon",
+"label": "Františkovy Lázně"
+},
+"church-of-st-mary-magdalene": {
+"lat": 50.5273,
+"lng": 16.3644,
+"qid": "Q12030640",
+"src": "wikidata",
+"label": "Church of St. Mary Magdalene"
+},
+"moser-glass-museum": {
+"lat": 50.22817,
+"lng": 12.83756,
+"qid": null,
+"src": "photon",
+"label": "Museum of Glass MOSER"
+},
+"svatosske-skaly": {
+"lat": 50.19342,
+"lng": 12.815,
+"qid": null,
+"src": "photon",
+"label": "Svatošské skály"
+},
+"klinovec": {
+"lat": 50.40499,
+"lng": 12.93227,
+"qid": null,
+"src": "photon",
+"label": "Skiregion Fichtelberg-Klínovec"
+},
+"soos-nature-reserve": {
+"lat": 50.14676,
+"lng": 12.40283,
+"qid": null,
+"src": "photon",
+"label": "National nature reserve Soos"
+},
+"kynzvart-chateau": {
+"lat": 50.00916,
+"lng": 12.62563,
+"qid": null,
+"src": "photon",
+"label": "Lázně Kynžvart"
+},
+"spalicek": {
+"lat": 50.07968,
+"lng": 12.37003,
+"qid": null,
+"src": "photon",
+"label": "Špalíček"
+},
+"klatovy-catacombs": {
+"lat": 49.39503,
+"lng": 13.29198,
+"qid": null,
+"src": "photon",
+"label": "Catacombs Klatovy"
+},
+"domazlice": {
+"lat": 49.44035,
+"lng": 12.92975,
+"qid": null,
+"src": "photon",
+"label": "Domažlice"
+},
+"svihov-castle": {
+"lat": 49.47874,
+"lng": 13.28532,
+"qid": null,
+"src": "photon",
+"label": "Švihov Castle"
+},
+"kozel-chateau": {
+"lat": 49.67072,
+"lng": 13.52966,
+"qid": null,
+"src": "photon",
+"label": "Kozel"
+},
+"horsovsky-tyn-chateau": {
+"lat": 49.52651,
+"lng": 12.94241,
+"qid": null,
+"src": "photon",
+"label": "Horšovský Týn"
+},
+"kladruby-monastery": {
+"lat": 49.72723,
+"lng": 14.93877,
+"qid": null,
+"src": "photon",
+"label": "Kladruby"
+},
+"plasy-monastery": {
+"lat": 49.93486,
+"lng": 13.3898,
+"qid": null,
+"src": "photon",
+"label": "Plasy Monastery"
+},
+"bohemian-paradise": {
+"lat": 50.19622,
+"lng": 14.36835,
+"qid": null,
+"src": "photon",
+"label": "Paradise cuisine"
+},
+"litomerice": {
+"lat": 50.53408,
+"lng": 14.1318,
+"qid": null,
+"src": "photon",
+"label": "Litoměřice"
+},
+"rip": {
+"lat": 50.41771,
+"lng": 14.28018,
+"qid": null,
+"src": "photon",
+"label": "Výlet na Říp"
+},
+"machovo-jezero": {
+"lat": 50.58319,
+"lng": 14.65064,
+"qid": null,
+"src": "photon",
+"label": "Máchovo jezero"
+},
+"tiske-steny": {
+"lat": 50.78628,
+"lng": 14.03288,
+"qid": null,
+"src": "photon",
+"label": "Tiské stěny"
+},
+"hazmburk": {
+"lat": 50.43414,
+"lng": 14.01426,
+"qid": null,
+"src": "photon",
+"label": "Hazmburk"
+},
+"strekov-castle": {
+"lat": 50.6442,
+"lng": 14.03909,
+"qid": null,
+"src": "photon",
+"label": "3. View of the Castle Střekov and Masaryk Sluices"
+},
+"bozkov-dolomite-caves": {
+"lat": 50.6474,
+"lng": 15.3384,
+"qid": null,
+"src": "photon",
+"label": "Bozkovské dolomitové jeskyně"
+},
+"sloup-v-cechach-rock-castle": {
+"lat": 50.7359,
+"lng": 14.58058,
+"qid": null,
+"src": "photon",
+"label": "Rock castle Sloup"
+},
+"jizera-mountains": {
+"lat": 50.82611,
+"lng": 15.21317,
+"qid": null,
+"src": "photon",
+"label": "Jizera Mountains"
+},
+"frydlant-castle": {
+"lat": 50.915,
+"lng": 15.08376,
+"qid": null,
+"src": "photon",
+"label": "Frýdlant Castle and Chateau"
+},
+"snezka": {
+"lat": 50.69628,
+"lng": 15.73869,
+"qid": null,
+"src": "photon",
+"label": "Sněžka - penzion & restaurace"
+},
+"adrspach-teplice-rocks": {
+"lat": 50.61522,
+"lng": 16.12293,
+"qid": null,
+"src": "photon",
+"label": "Adršpach Rocks"
+},
+"kuks": {
+"lat": 50.40118,
+"lng": 15.88989,
+"qid": null,
+"src": "photon",
+"label": "Kuks"
+},
+"babiccino-udoli": {
+"lat": 50.41561,
+"lng": 16.05114,
+"qid": null,
+"src": "photon",
+"label": "NS City Walk č. 8: Babiččino údolí"
+},
+"spindleruv-mlyn": {
+"lat": 50.72564,
+"lng": 15.60676,
+"qid": null,
+"src": "photon",
+"label": "Špindlerův Mlýn"
+},
+"pancava-waterfall": {
+"lat": 50.76131,
+"lng": 15.54277,
+"qid": null,
+"src": "photon",
+"label": "Pančava"
+},
+"white-tower": {
+"lat": 50.209,
+"lng": 15.83079,
+"qid": null,
+"src": "photon",
+"label": "White Tower"
+},
+"nachod-castle": {
+"lat": 50.4167,
+"lng": 16.16229,
+"qid": null,
+"src": "photon",
+"label": "Náchod"
+},
+"nove-mesto-nad-metuji-chateau": {
+"lat": 50.34421,
+"lng": 16.1513,
+"qid": null,
+"src": "photon",
+"label": "Nové Město nad Metují"
+},
+"opocno-chateau": {
+"lat": 50.26486,
+"lng": 16.11533,
+"qid": null,
+"src": "photon",
+"label": "Opočno Castle"
+},
+"broumov-monastery": {
+"lat": 49.88943,
+"lng": 12.58154,
+"qid": null,
+"src": "photon",
+"label": "přírodní rezervace Broumovská bučina"
+},
+"josefov-fortress": {
+"lat": 50.33894,
+"lng": 15.93036,
+"qid": null,
+"src": "photon",
+"label": "Josefov"
+},
+"kralicky-sneznik": {
+"lat": 50.20741,
+"lng": 16.84742,
+"qid": null,
+"src": "photon",
+"label": "Králický Sněžník / Śnieżnik"
+},
+"vesely-kopec": {
+"lat": 49.7609,
+"lng": 15.83842,
+"qid": null,
+"src": "photon",
+"label": "Veselý Kopec"
+},
+"trebechovice-museum-of-nativity-scenes": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"telc": {
+"lat": 49.18477,
+"lng": 15.45248,
+"qid": null,
+"src": "photon",
+"label": "Telč"
+},
+"lednice-valtice-cultural-landscape": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"palava-hills": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"vranov-nad-dyji-chateau": {
+"lat": 48.89467,
+"lng": 15.81248,
+"qid": null,
+"src": "photon",
+"label": "Vranov nad Dyjí"
+},
+"slavkov-castle": {
+"lat": 49.15358,
+"lng": 16.87636,
+"qid": null,
+"src": "photon",
+"label": "Slavkov u Brna"
+},
+"cairn-of-peace": {
+"lat": 49.12814,
+"lng": 16.76244,
+"qid": null,
+"src": "photon",
+"label": "(Battle of Austerlitz) Cairn of Peace Memorial"
+},
+"trebic-jewish-quarter": {
+"lat": 50.46316,
+"lng": 13.91333,
+"qid": null,
+"src": "photon",
+"label": "Třebívlice - židovský hřbitov / jewish cemetery"
+},
+"pilgrimage-church-of-st-john-of-nepomuk": {
+"lat": 49.58016,
+"lng": 15.94199,
+"qid": null,
+"src": "photon",
+"label": "Pilgrimage Church of St John of Nepomuk at Zelená Hora"
+},
+"zelny-trh": {
+"lat": 49.19231,
+"lng": 16.60895,
+"qid": null,
+"src": "photon",
+"label": "Zelný trh"
+},
+"brno-reservoir": {
+"lat": 49.19224,
+"lng": 16.61134,
+"qid": null,
+"src": "photon",
+"label": "Brno"
+},
+"holy-hill-mikulov": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"devicky": {
+"lat": 48.87594,
+"lng": 16.6619,
+"qid": null,
+"src": "photon",
+"label": "Děvičky"
+},
+"bitov-castle": {
+"lat": 48.94395,
+"lng": 15.70005,
+"qid": null,
+"src": "photon",
+"label": "Bítov Castle"
+},
+"mikulcice": {
+"lat": 48.81878,
+"lng": 17.05268,
+"qid": null,
+"src": "photon",
+"label": "Park Mikulčice"
+},
+"straznice-open-air-museum": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"jaromerice-nad-rokytnou-chateau": {
+"lat": 49.09435,
+"lng": 15.89326,
+"qid": null,
+"src": "photon",
+"label": "Jaroměřice nad Rokytnou"
+},
+"jeseniky": {
+"lat": 50.2269,
+"lng": 17.22548,
+"qid": null,
+"src": "photon",
+"label": "Jeseníky"
+},
+"praded": {
+"lat": 50.08324,
+"lng": 17.23087,
+"qid": null,
+"src": "photon",
+"label": "Praděd"
+},
+"dlouhe-strane": {
+"lat": 50.07128,
+"lng": 17.15647,
+"qid": null,
+"src": "photon",
+"label": "Dlouhé stráně"
+},
+"kromeriz-flower-garden": {
+"lat": 49.29649,
+"lng": 17.38206,
+"qid": null,
+"src": "photon",
+"label": "Flower Garden"
+},
+"bata-skyscraper": {
+"lat": 49.22092,
+"lng": 17.65765,
+"qid": null,
+"src": "photon",
+"label": "Tomáš Baťa"
+},
+"luhacovice": {
+"lat": 49.09973,
+"lng": 17.7577,
+"qid": null,
+"src": "photon",
+"label": "Luhačovice"
+},
+"velehrad-basilica": {
+"lat": 49.10543,
+"lng": 17.39426,
+"qid": null,
+"src": "photon",
+"label": "Velehrad"
+},
+"pustevny": {
+"lat": 49.48961,
+"lng": 18.26515,
+"qid": null,
+"src": "photon",
+"label": "Pustevny"
+},
+"radhost": {
+"lat": 49.4588,
+"lng": 18.14298,
+"qid": null,
+"src": "photon",
+"label": "Rožnov pod Radhoštěm"
+},
+"stramberk": {
+"lat": 49.59123,
+"lng": 18.11704,
+"qid": null,
+"src": "photon",
+"label": "Štramberk"
+},
+"beskydy": {
+"lat": 49.54867,
+"lng": 18.20866,
+"qid": null,
+"src": "photon",
+"label": "Bike Servis Beskydy"
+},
+"zbrasov-aragonite-caves": {
+"lat": 49.53165,
+"lng": 17.74576,
+"qid": null,
+"src": "photon",
+"label": "Zbrašovské aragonitové jeskyně"
+},
+"helfstyn-castle": {
+"lat": 49.51798,
+"lng": 17.62869,
+"qid": null,
+"src": "photon",
+"label": "Helfštýn Castle"
+},
+"javoricko-caves": {
+"lat": 49.67336,
+"lng": 16.92001,
+"qid": null,
+"src": "photon",
+"label": "Javoříčko"
+},
+"sternberk-castle": {
+"lat": 49.73071,
+"lng": 17.29885,
+"qid": null,
+"src": "photon",
+"label": "Šternberk"
+},
+"karlova-studanka": {
+"lat": 50.07309,
+"lng": 17.30663,
+"qid": null,
+"src": "photon",
+"label": "Karlova Studánka"
+},
+"priessnitz-spa-jesenik": {
+"lat": 50.24156,
+"lng": 17.1885,
+"qid": null,
+"src": "photon",
+"label": "Jeseník,Lázně,Priessnitz"
+},
+"velke-losiny-paper-mill": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"buchlov-castle": {
+"lat": 49.10733,
+"lng": 17.31101,
+"qid": null,
+"src": "photon",
+"label": "Buchlov Castle"
+},
+"buchlovice-chateau": {
+"lat": 49.08293,
+"lng": 17.33896,
+"qid": null,
+"src": "photon",
+"label": "zámecký park Buchlovice"
+},
+"hostyn": {
+"lat": 49.39514,
+"lng": 17.68011,
+"qid": null,
+"src": "photon",
+"label": "Automat na povolenky vjezdu na Hostýn"
+},
+"tatra-museum-koprivnice": {
+"lat": 49.59884,
+"lng": 18.15617,
+"qid": null,
+"src": "photon",
+"label": "Tatra Kopřivnice"
+},
+"lysa-hora": {
+"lat": 49.54167,
+"lng": 18.42423,
+"qid": null,
+"src": "photon",
+"label": "Lysá hora"
+},
+"hukvaldy-castle": {
+"lat": 49.62051,
+"lng": 18.228,
+"qid": null,
+"src": "photon",
+"label": "Hukvaldy"
+},
+"hradec-nad-moravici-chateau": {
+"lat": 49.86396,
+"lng": 17.87411,
+"qid": null,
+"src": "photon",
+"label": "Hradec nad Moravicí Chateau"
+}
+}

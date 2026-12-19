@@ -344,7 +344,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 18,
-   "file": "kampa-island.png"
+   "file": "kampa-island.png",
+   "lat": 50.084,
+   "lng": 14.40849,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Letná Park",
@@ -397,7 +401,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "klementinum.png"
+   "file": "klementinum.png",
+   "lat": 50.08665,
+   "lng": 14.41612,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Powder Tower",
@@ -523,7 +531,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 28,
-   "file": "mala-strana.png"
+   "file": "mala-strana.png",
+   "lat": 49.96423,
+   "lng": 14.45149,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Infant Jesus of Prague",
@@ -745,7 +757,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 40,
-   "file": "naplavka.png"
+   "file": "naplavka.png",
+   "lat": 50.09337,
+   "lng": 14.42562,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mucha Museum",
@@ -835,7 +851,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "kafka-rotating-head.png"
+   "file": "kafka-rotating-head.png",
+   "lat": 50.08166,
+   "lng": 14.42081,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Prague Giant Metronome",
@@ -869,7 +889,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "vrtba-garden.png"
+   "file": "vrtba-garden.png",
+   "lat": 50.09305,
+   "lng": 14.40217,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stromovka",
@@ -922,7 +946,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "divoka-sarka.png"
+   "file": "divoka-sarka.png",
+   "lat": 50.10149,
+   "lng": 14.3106,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museum Kampa",
@@ -1382,7 +1410,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "pruhonice-park.png"
+   "file": "pruhonice-park.png",
+   "lat": 49.99149,
+   "lng": 14.55114,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Český Šternberk Castle",
@@ -1473,7 +1505,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "skoda-museum.png"
+   "file": "skoda-museum.png",
+   "lat": 50.41853,
+   "lng": 14.91382,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hrádek / Silver Mines",
@@ -1599,7 +1635,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "velka-amerika.png"
+   "file": "velka-amerika.png",
+   "lat": 49.95956,
+   "lng": 14.19797,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Žleby Chateau",
@@ -1614,7 +1654,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 88,
-   "file": "zleby-chateau.png"
+   "file": "zleby-chateau.png",
+   "lat": 49.8877,
+   "lng": 15.48337,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kačina Chateau",
@@ -1629,7 +1673,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "kacina-chateau.png"
+   "file": "kacina-chateau.png",
+   "lat": 49.98183,
+   "lng": 15.34601,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nelahozeves Chateau",
@@ -1644,7 +1692,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "nelahozeves-chateau.png"
+   "file": "nelahozeves-chateau.png",
+   "lat": 50.26082,
+   "lng": 14.30166,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Slapy Reservoir",
@@ -1659,7 +1711,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "slapy-reservoir.png"
+   "file": "slapy-reservoir.png",
+   "lat": 49.81192,
+   "lng": 14.39698,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Český Krumlov",
@@ -1818,7 +1874,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "lipno-treetop-walk.png"
+   "file": "lipno-treetop-walk.png",
+   "lat": 50.63109,
+   "lng": 15.75764,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lipno Reservoir",
@@ -1833,7 +1893,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "lipno-reservoir.png"
+   "file": "lipno-reservoir.png",
+   "lat": 48.63874,
+   "lng": 14.22959,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jindřichův Hradec Castle",
@@ -1939,7 +2003,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "rozmberk-castle.png"
+   "file": "rozmberk-castle.png",
+   "lat": 48.65585,
+   "lng": 14.36504,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rožmberk Pond",
@@ -1954,7 +2022,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "rozmberk-pond.png"
+   "file": "rozmberk-pond.png",
+   "lat": 49.04014,
+   "lng": 14.78893,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Schwarzenberg Tomb",
@@ -2093,7 +2165,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "klet.png"
+   "file": "klet.png",
+   "lat": 48.86524,
+   "lng": 14.28359,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Boubín",
@@ -2108,7 +2184,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "boubin.png"
+   "file": "boubin.png",
+   "lat": 48.97982,
+   "lng": 13.76831,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Černé jezero",
@@ -2123,7 +2203,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "cerne-jezero.png"
+   "file": "cerne-jezero.png",
+   "lat": 49.17914,
+   "lng": 13.18228,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Prachatice",
@@ -2138,7 +2222,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "prachatice.png"
+   "file": "prachatice.png",
+   "lat": 49.01291,
+   "lng": 13.99777,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Slavonice",
@@ -2153,7 +2241,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "slavonice.png"
+   "file": "slavonice.png",
+   "lat": 48.99753,
+   "lng": 15.35154,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Landštejn Castle",
@@ -2168,7 +2260,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "landstejn-castle.png"
+   "file": "landstejn-castle.png",
+   "lat": 49.02596,
+   "lng": 15.23066,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kratochvíle Chateau",
@@ -2183,7 +2279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "kratochvile-chateau.png"
+   "file": "kratochvile-chateau.png",
+   "lat": 49.059,
+   "lng": 14.16833,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Blatná Chateau",
@@ -2198,7 +2298,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "blatna-chateau.png"
+   "file": "blatna-chateau.png",
+   "lat": 50.08574,
+   "lng": 13.3478,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vyšší Brod Monastery",
@@ -2213,7 +2317,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "vyssi-brod-monastery.png"
+   "file": "vyssi-brod-monastery.png",
+   "lat": 48.61542,
+   "lng": 14.31204,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Castle Nové Hrady",
@@ -2338,7 +2446,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "grandhotel-pupp.png"
+   "file": "grandhotel-pupp.png",
+   "lat": 50.21915,
+   "lng": 12.87878,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mariánské Lázně Colonnade",
@@ -2388,7 +2500,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "frantiskovy-lazne.png"
+   "file": "frantiskovy-lazne.png",
+   "lat": 50.12237,
+   "lng": 12.34885,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Loket Castle",
@@ -2497,7 +2613,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "church-of-st-mary-magdalene.png"
+   "file": "church-of-st-mary-magdalene.png",
+   "lat": 50.5273,
+   "lng": 16.3644,
+   "pin": "wikidata",
+   "qid": "Q12030640"
   },
   {
    "name": "Jan Becher Museum",
@@ -2529,7 +2649,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "moser-glass-museum.png"
+   "file": "moser-glass-museum.png",
+   "lat": 50.22817,
+   "lng": 12.83756,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Svatošské skály",
@@ -2544,7 +2668,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "svatosske-skaly.png"
+   "file": "svatosske-skaly.png",
+   "lat": 50.19342,
+   "lng": 12.815,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jáchymov Mining Landscape",
@@ -2576,7 +2704,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "klinovec.png"
+   "file": "klinovec.png",
+   "lat": 50.40499,
+   "lng": 12.93227,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Soos Nature Reserve",
@@ -2591,7 +2723,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "soos-nature-reserve.png"
+   "file": "soos-nature-reserve.png",
+   "lat": 50.14676,
+   "lng": 12.40283,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kynžvart Chateau",
@@ -2606,7 +2742,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "kynzvart-chateau.png"
+   "file": "kynzvart-chateau.png",
+   "lat": 50.00916,
+   "lng": 12.62563,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Špalíček",
@@ -2621,7 +2761,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "spalicek.png"
+   "file": "spalicek.png",
+   "lat": 50.07968,
+   "lng": 12.37003,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pilsen Zoo",
@@ -2743,7 +2887,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "klatovy-catacombs.png"
+   "file": "klatovy-catacombs.png",
+   "lat": 49.39503,
+   "lng": 13.29198,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Domažlice",
@@ -2758,7 +2906,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "domazlice.png"
+   "file": "domazlice.png",
+   "lat": 49.44035,
+   "lng": 12.92975,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Švihov Castle",
@@ -2773,7 +2925,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "svihov-castle.png"
+   "file": "svihov-castle.png",
+   "lat": 49.47874,
+   "lng": 13.28532,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kozel Chateau",
@@ -2788,7 +2944,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "kozel-chateau.png"
+   "file": "kozel-chateau.png",
+   "lat": 49.67072,
+   "lng": 13.52966,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Horšovský Týn Chateau",
@@ -2803,7 +2963,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "horsovsky-tyn-chateau.png"
+   "file": "horsovsky-tyn-chateau.png",
+   "lat": 49.52651,
+   "lng": 12.94241,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kladruby Monastery",
@@ -2818,7 +2982,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "kladruby-monastery.png"
+   "file": "kladruby-monastery.png",
+   "lat": 49.72723,
+   "lng": 14.93877,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plasy Monastery",
@@ -2833,7 +3001,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "plasy-monastery.png"
+   "file": "plasy-monastery.png",
+   "lat": 49.93486,
+   "lng": 13.3898,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pravčická Brána",
@@ -2921,7 +3093,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "bohemian-paradise.png"
+   "file": "bohemian-paradise.png",
+   "lat": 50.19622,
+   "lng": 14.36835,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Prachov Rocks",
@@ -3063,7 +3239,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 174,
-   "file": "litomerice.png"
+   "file": "litomerice.png",
+   "lat": 50.53408,
+   "lng": 14.1318,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Říp",
@@ -3078,7 +3258,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "rip.png"
+   "file": "rip.png",
+   "lat": 50.41771,
+   "lng": 14.28018,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bezděz Castle",
@@ -3111,7 +3295,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "machovo-jezero.png"
+   "file": "machovo-jezero.png",
+   "lat": 50.58319,
+   "lng": 14.65064,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Panská Skála",
@@ -3163,7 +3351,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "tiske-steny.png"
+   "file": "tiske-steny.png",
+   "lat": 50.78628,
+   "lng": 14.03288,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hazmburk",
@@ -3178,7 +3370,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 181,
-   "file": "hazmburk.png"
+   "file": "hazmburk.png",
+   "lat": 50.43414,
+   "lng": 14.01426,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Střekov Castle",
@@ -3193,7 +3389,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "strekov-castle.png"
+   "file": "strekov-castle.png",
+   "lat": 50.6442,
+   "lng": 14.03909,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Krupka Mining Landscape",
@@ -3331,7 +3531,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 190,
-   "file": "bozkov-dolomite-caves.png"
+   "file": "bozkov-dolomite-caves.png",
+   "lat": 50.6474,
+   "lng": 15.3384,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sloup v Čechách Rock Castle",
@@ -3346,7 +3550,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "sloup-v-cechach-rock-castle.png"
+   "file": "sloup-v-cechach-rock-castle.png",
+   "lat": 50.7359,
+   "lng": 14.58058,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jizera Mountains",
@@ -3361,7 +3569,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "jizera-mountains.png"
+   "file": "jizera-mountains.png",
+   "lat": 50.82611,
+   "lng": 15.21317,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Frýdlant Castle",
@@ -3376,7 +3588,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "frydlant-castle.png"
+   "file": "frydlant-castle.png",
+   "lat": 50.915,
+   "lng": 15.08376,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mumlava Waterfall",
@@ -3410,7 +3626,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 195,
-   "file": "snezka.png"
+   "file": "snezka.png",
+   "lat": 50.69628,
+   "lng": 15.73869,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Adršpach-Teplice Rocks",
@@ -3425,7 +3645,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 196,
-   "file": "adrspach-teplice-rocks.png"
+   "file": "adrspach-teplice-rocks.png",
+   "lat": 50.61522,
+   "lng": 16.12293,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Krkonoše National Park",
@@ -3458,7 +3682,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "kuks.png"
+   "file": "kuks.png",
+   "lat": 50.40118,
+   "lng": 15.88989,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dvůr Králové Zoo",
@@ -3547,7 +3775,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "babiccino-udoli.png"
+   "file": "babiccino-udoli.png",
+   "lat": 50.41561,
+   "lng": 16.05114,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Špindlerův Mlýn",
@@ -3562,7 +3794,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "spindleruv-mlyn.png"
+   "file": "spindleruv-mlyn.png",
+   "lat": 50.72564,
+   "lng": 15.60676,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pančava Waterfall",
@@ -3577,7 +3813,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "pancava-waterfall.png"
+   "file": "pancava-waterfall.png",
+   "lat": 50.76131,
+   "lng": 15.54277,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "White Tower",
@@ -3592,7 +3832,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "white-tower.png"
+   "file": "white-tower.png",
+   "lat": 50.209,
+   "lng": 15.83079,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Katedrála svatého Ducha",
@@ -3680,7 +3924,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 211,
-   "file": "nachod-castle.png"
+   "file": "nachod-castle.png",
+   "lat": 50.4167,
+   "lng": 16.16229,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nové Město nad Metují Chateau",
@@ -3695,7 +3943,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "nove-mesto-nad-metuji-chateau.png"
+   "file": "nove-mesto-nad-metuji-chateau.png",
+   "lat": 50.34421,
+   "lng": 16.1513,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Opočno Chateau",
@@ -3710,7 +3962,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "opocno-chateau.png"
+   "file": "opocno-chateau.png",
+   "lat": 50.26486,
+   "lng": 16.11533,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Broumov Monastery",
@@ -3725,7 +3981,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "broumov-monastery.png"
+   "file": "broumov-monastery.png",
+   "lat": 49.88943,
+   "lng": 12.58154,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Josefov Fortress",
@@ -3740,7 +4000,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "josefov-fortress.png"
+   "file": "josefov-fortress.png",
+   "lat": 50.33894,
+   "lng": 15.93036,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Králický Sněžník",
@@ -3755,7 +4019,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 216,
-   "file": "kralicky-sneznik.png"
+   "file": "kralicky-sneznik.png",
+   "lat": 50.20741,
+   "lng": 16.84742,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Veselý Kopec",
@@ -3770,7 +4038,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "vesely-kopec.png"
+   "file": "vesely-kopec.png",
+   "lat": 49.7609,
+   "lng": 15.83842,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Třebechovice Museum of Nativity Scenes",
@@ -3837,7 +4109,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 221,
-   "file": "telc.png"
+   "file": "telc.png",
+   "lat": 49.18477,
+   "lng": 15.45248,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Špilberk Castle",
@@ -4087,7 +4363,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "vranov-nad-dyji-chateau.png"
+   "file": "vranov-nad-dyji-chateau.png",
+   "lat": 48.89467,
+   "lng": 15.81248,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Slavkov Castle",
@@ -4102,7 +4382,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 236,
-   "file": "slavkov-castle.png"
+   "file": "slavkov-castle.png",
+   "lat": 49.15358,
+   "lng": 16.87636,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cairn of Peace",
@@ -4117,7 +4401,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 237,
-   "file": "cairn-of-peace.png"
+   "file": "cairn-of-peace.png",
+   "lat": 49.12814,
+   "lng": 16.76244,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pernštejn Castle",
@@ -4187,7 +4475,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 241,
-   "file": "trebic-jewish-quarter.png"
+   "file": "trebic-jewish-quarter.png",
+   "lat": 50.46316,
+   "lng": 13.91333,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pilgrimage Church of St John of Nepomuk",
@@ -4202,7 +4494,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "pilgrimage-church-of-st-john-of-nepomuk.png"
+   "file": "pilgrimage-church-of-st-john-of-nepomuk.png",
+   "lat": 49.58016,
+   "lng": 15.94199,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Freedom Square",
@@ -4253,7 +4549,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 245,
-   "file": "zelny-trh.png"
+   "file": "zelny-trh.png",
+   "lat": 49.19231,
+   "lng": 16.60895,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Capuchin Monastery",
@@ -4323,7 +4623,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 249,
-   "file": "brno-reservoir.png"
+   "file": "brno-reservoir.png",
+   "lat": 49.19224,
+   "lng": 16.61134,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Minaret",
@@ -4444,7 +4748,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "devicky.png"
+   "file": "devicky.png",
+   "lat": 48.87594,
+   "lng": 16.6619,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Znojmo Castle",
@@ -4494,7 +4802,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "bitov-castle.png"
+   "file": "bitov-castle.png",
+   "lat": 48.94395,
+   "lng": 15.70005,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mikulčice",
@@ -4509,7 +4821,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 260,
-   "file": "mikulcice.png"
+   "file": "mikulcice.png",
+   "lat": 48.81878,
+   "lng": 17.05268,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Strážnice Open-Air Museum",
@@ -4574,7 +4890,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 264,
-   "file": "jaromerice-nad-rokytnou-chateau.png"
+   "file": "jaromerice-nad-rokytnou-chateau.png",
+   "lat": 49.09435,
+   "lng": 15.89326,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Holy Trinity Column",
@@ -4717,7 +5037,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "jeseniky.png"
+   "file": "jeseniky.png",
+   "lat": 50.2269,
+   "lng": 17.22548,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Praděd",
@@ -4732,7 +5056,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "praded.png"
+   "file": "praded.png",
+   "lat": 50.08324,
+   "lng": 17.23087,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dlouhé stráně",
@@ -4747,7 +5075,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 274,
-   "file": "dlouhe-strane.png"
+   "file": "dlouhe-strane.png",
+   "lat": 50.07128,
+   "lng": 17.15647,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kroměříž Flower Garden",
@@ -4762,7 +5094,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "kromeriz-flower-garden.png"
+   "file": "kromeriz-flower-garden.png",
+   "lat": 49.29649,
+   "lng": 17.38206,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baťa Skyscraper",
@@ -4777,7 +5113,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 276,
-   "file": "bata-skyscraper.png"
+   "file": "bata-skyscraper.png",
+   "lat": 49.22092,
+   "lng": 17.65765,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zlín Lešná Zoo",
@@ -4809,7 +5149,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 278,
-   "file": "luhacovice.png"
+   "file": "luhacovice.png",
+   "lat": 49.09973,
+   "lng": 17.7577,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Velehrad Basilica",
@@ -4824,7 +5168,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 279,
-   "file": "velehrad-basilica.png"
+   "file": "velehrad-basilica.png",
+   "lat": 49.10543,
+   "lng": 17.39426,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pustevny",
@@ -4839,7 +5187,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 280,
-   "file": "pustevny.png"
+   "file": "pustevny.png",
+   "lat": 49.48961,
+   "lng": 18.26515,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Radhošť",
@@ -4854,7 +5206,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 281,
-   "file": "radhost.png"
+   "file": "radhost.png",
+   "lat": 49.4588,
+   "lng": 18.14298,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wallachian Open Air Museum",
@@ -4887,7 +5243,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 283,
-   "file": "stramberk.png"
+   "file": "stramberk.png",
+   "lat": 49.59123,
+   "lng": 18.11704,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dolní Vítkovice Area",
@@ -4919,7 +5279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 285,
-   "file": "beskydy.png"
+   "file": "beskydy.png",
+   "lat": 49.54867,
+   "lng": 18.20866,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St. Michael's Church",
@@ -4971,7 +5335,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 288,
-   "file": "zbrasov-aragonite-caves.png"
+   "file": "zbrasov-aragonite-caves.png",
+   "lat": 49.53165,
+   "lng": 17.74576,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Helfštýn Castle",
@@ -4986,7 +5354,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 289,
-   "file": "helfstyn-castle.png"
+   "file": "helfstyn-castle.png",
+   "lat": 49.51798,
+   "lng": 17.62869,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Javoříčko Caves",
@@ -5001,7 +5373,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 290,
-   "file": "javoricko-caves.png"
+   "file": "javoricko-caves.png",
+   "lat": 49.67336,
+   "lng": 16.92001,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Šternberk Castle",
@@ -5016,7 +5392,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 291,
-   "file": "sternberk-castle.png"
+   "file": "sternberk-castle.png",
+   "lat": 49.73071,
+   "lng": 17.29885,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karlova Studánka",
@@ -5031,7 +5411,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 292,
-   "file": "karlova-studanka.png"
+   "file": "karlova-studanka.png",
+   "lat": 50.07309,
+   "lng": 17.30663,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Priessnitz Spa Jeseník",
@@ -5046,7 +5430,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 293,
-   "file": "priessnitz-spa-jesenik.png"
+   "file": "priessnitz-spa-jesenik.png",
+   "lat": 50.24156,
+   "lng": 17.1885,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Velké Losiny Paper Mill",
@@ -5076,7 +5464,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 295,
-   "file": "buchlov-castle.png"
+   "file": "buchlov-castle.png",
+   "lat": 49.10733,
+   "lng": 17.31101,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Buchlovice Chateau",
@@ -5091,7 +5483,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 296,
-   "file": "buchlovice-chateau.png"
+   "file": "buchlovice-chateau.png",
+   "lat": 49.08293,
+   "lng": 17.33896,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hostýn",
@@ -5106,7 +5502,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 297,
-   "file": "hostyn.png"
+   "file": "hostyn.png",
+   "lat": 49.39514,
+   "lng": 17.68011,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tatra Museum Kopřivnice",
@@ -5121,7 +5521,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 298,
-   "file": "tatra-museum-koprivnice.png"
+   "file": "tatra-museum-koprivnice.png",
+   "lat": 49.59884,
+   "lng": 18.15617,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lysá hora",
@@ -5136,7 +5540,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 299,
-   "file": "lysa-hora.png"
+   "file": "lysa-hora.png",
+   "lat": 49.54167,
+   "lng": 18.42423,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hukvaldy Castle",
@@ -5151,7 +5559,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 300,
-   "file": "hukvaldy-castle.png"
+   "file": "hukvaldy-castle.png",
+   "lat": 49.62051,
+   "lng": 18.228,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Landek Park Mining Museum",
@@ -5255,7 +5667,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 306,
-   "file": "hradec-nad-moravici-chateau.png"
+   "file": "hradec-nad-moravici-chateau.png",
+   "lat": 49.86396,
+   "lng": 17.87411,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }
