@@ -41,8 +41,9 @@ TRACKER_ART_IGNORE = {"FR": {"pantheon", "notre-dame"}, "TR": {"roman-baths"}, "
 ALIAS = {"IN": {"city-palace": "city-palace-udaipur", "meenakshi-temple": "meenakshi-amman-temple", "kerala-backwaters": "kerala-backwaters-alleppey", "dal-lake": "dal-lake-shikaras"},
          "JP": {"senso-ji-temple": "senso-ji", "great-buddha-of-kamakura": "kamakura-great-buddha", "hakone-lake-ashi": "lake-ashi", "blue-pond": "biei-blue-pond", "kumano-kodo": "kumano-kodo-trail", "shurijo-castle": "shuri-castle"}}
 COUNTRY_NAMES = {"HK": ["HK", "Hong Kong", "Hong Kong (territory)"], "MO": ["MO", "Macau", "Macao", "Macau (territory)"], "TR": ["TR", "Türkiye", "Turkey"], "US": ["US", "United States", "USA"], "IN": ["IN", "India"], "JP": ["JP", "Japan"], "PH": ["PH", "Philippines"], "CN": ["CN", "China"]}
+PLAIN = str.maketrans({"ł": "l", "Ł": "L", "ø": "o", "Ø": "O", "đ": "d", "Đ": "D", "ß": "ss", "æ": "ae", "Æ": "AE", "œ": "oe", "Œ": "OE", "þ": "th", "Þ": "TH", "ð": "d", "Ð": "D", "ı": "i"})  # letters NFKD cannot decompose
 def slug(s):
-    s = "".join(ch for ch in unicodedata.normalize("NFKD", str(s or "")) if not unicodedata.combining(ch))
+    s = "".join(ch for ch in unicodedata.normalize("NFKD", str(s or "").translate(PLAIN)) if not unicodedata.combining(ch))
     s = re.sub(r"\([^)]*\)", " ", s).lower().replace("'", "").replace("’", "")
     return re.sub(r"^-+|-+$", "", re.sub(r"[^a-z0-9]+", "-", s))
 FILLER = {"the", "of", "and", "temple", "shrine", "fort", "fortress", "palace", "park", "national", "beach", "island", "lake", "falls", "garden", "gardens", "museum", "city", "old", "town", "village", "district", "castle", "mount", "mountain", "ji", "jingu", "taisha", "dera", "ruins", "site", "great", "state", "historic", "historical", "memorial"}
