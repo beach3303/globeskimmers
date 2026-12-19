@@ -596,7 +596,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 32,
-   "file": "cojimar.png"
+   "file": "cojimar.png",
+   "lat": 23.162,
+   "lng": -82.297,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Basílica Menor de San Francisco de Asís",
@@ -688,7 +692,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "hotel-ambos-mundos.png"
+   "file": "hotel-ambos-mundos.png",
+   "lat": 23.14,
+   "lng": -82.35,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "El Templete",
@@ -760,7 +768,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "almacenes-san-jose-craft-market.png"
+   "file": "almacenes-san-jose-craft-market.png",
+   "lat": 23.131,
+   "lng": -82.345,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Coppelia ice-cream parlour",
@@ -1183,7 +1195,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 64,
-   "file": "cueva-de-los-portales.png"
+   "file": "cueva-de-los-portales.png",
+   "lat": 22.7,
+   "lng": -83.4,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Cascadas El Salto (Salto de Soroa)",
@@ -1554,7 +1570,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "ermita-de-monserrate-viewpoint.png"
+   "file": "ermita-de-monserrate-viewpoint.png",
+   "lat": 23.04,
+   "lng": -81.57,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Castillo de San Severino (Museo de la Ruta del Esclavo)",
@@ -1569,7 +1589,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "castillo-de-san-severino.png"
+   "file": "castillo-de-san-severino.png",
+   "lat": 23.057,
+   "lng": -81.58,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Museo Farmacéutico (Farmacia Francesa Triolet)",
@@ -1584,7 +1608,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "museo-farmaceutico.png"
+   "file": "museo-farmaceutico.png",
+   "lat": 23.043,
+   "lng": -81.577,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Caleta Buena",
@@ -1637,7 +1665,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "laguna-del-tesoro-and-the-guama-taino-village.png"
+   "file": "laguna-del-tesoro-and-the-guama-taino-village.png",
+   "lat": 22.34,
+   "lng": -81.2,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "San Miguel de los Baños",
@@ -1839,7 +1871,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "palacio-cantero-tower.png"
+   "file": "palacio-cantero-tower.png",
+   "lat": 21.804,
+   "lng": -79.984,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Casa de la Música (the steps)",
@@ -2131,7 +2167,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "parrandas-de-remedios.png"
+   "file": "parrandas-de-remedios.png",
+   "lat": 22.495,
+   "lng": -79.546,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Museo de las Parrandas",
@@ -2308,7 +2348,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "paseo-del-prado-and-the-malecon-of-cienfuegos.png"
+   "file": "paseo-del-prado-and-the-malecon-of-cienfuegos.png",
+   "lat": 22.14,
+   "lng": -80.45,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Playa Rancho Luna",
@@ -2431,7 +2475,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "pedraplen-causeway-to-the-cays.png"
+   "file": "pedraplen-causeway-to-the-cays.png",
+   "lat": 22.56,
+   "lng": -79.35,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Embalse Hanabanilla",
@@ -2541,7 +2589,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "camaguey-historic-centre-and-its-tinajones.png"
+   "file": "camaguey-historic-centre-and-its-tinajones.png",
+   "lat": 21.38,
+   "lng": -77.917,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Plaza San Juan de Dios",
@@ -2575,7 +2627,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "plaza-del-carmen.png"
+   "file": "plaza-del-carmen.png",
+   "lat": 21.383,
+   "lng": -77.922,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Playa Santa Lucía",
@@ -2628,7 +2684,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "gallo-de-moron.png"
+   "file": "gallo-de-moron.png",
+   "lat": 22.11,
+   "lng": -78.63,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Laguna de la Leche",
@@ -3197,7 +3257,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "gibara.png"
+   "file": "gibara.png",
+   "lat": 21.108,
+   "lng": -76.131,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Guardalavaca",
@@ -3249,7 +3313,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "bariay.png"
+   "file": "bariay.png",
+   "lat": 21.09,
+   "lng": -75.93,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Chorro de Maíta (Taíno burial museum and Aldea Taína)",
@@ -3264,7 +3332,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "chorro-de-maita.png"
+   "file": "chorro-de-maita.png",
+   "lat": 21.09,
+   "lng": -75.84,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Cayo Saetía",
@@ -3298,7 +3370,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 181,
-   "file": "finca-las-manacas.png"
+   "file": "finca-las-manacas.png",
+   "lat": 20.73,
+   "lng": -75.89,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Plaza de la Revolución, Bayamo (Parque Céspedes)",
@@ -3388,7 +3464,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 186,
-   "file": "la-demajagua.png"
+   "file": "la-demajagua.png",
+   "lat": 20.31,
+   "lng": -77.16,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Plaza de Marte",
@@ -3765,7 +3845,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "glorieta-morisca-of-manzanillo.png"
+   "file": "glorieta-morisca-of-manzanillo.png",
+   "lat": 20.343,
+   "lng": -77.118,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Presidio Modelo",

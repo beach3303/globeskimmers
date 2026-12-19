@@ -70,9 +70,9 @@
 "label": "Santuario Nacional de San Lázaro"
 },
 "cojimar": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 23.162,
+"lng": -82.297,
+"src": "hand"
 },
 "parque-central": {
 "lat": 23.12561,
@@ -89,9 +89,9 @@
 "label": "Calle Obispo"
 },
 "hotel-ambos-mundos": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 23.14,
+"lng": -82.35,
+"src": "hand"
 },
 "el-templete": {
 "lat": 23.14057,
@@ -115,9 +115,9 @@
 "label": "Chinatown"
 },
 "almacenes-san-jose-craft-market": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 23.131,
+"lng": -82.345,
+"src": "hand"
 },
 "coppelia-ice-cream-parlour": {
 "lat": 23.13985,
@@ -225,9 +225,9 @@
 "label": "San Diego de los Baños"
 },
 "cueva-de-los-portales": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.7,
+"lng": -83.4,
+"src": "hand-approx"
 },
 "banos-del-san-juan": {
 "lat": 22.84695,
@@ -335,19 +335,19 @@
 "label": "Plaza de la Vigía"
 },
 "ermita-de-monserrate-viewpoint": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 23.04,
+"lng": -81.57,
+"src": "hand"
 },
 "castillo-de-san-severino": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 23.057,
+"lng": -81.58,
+"src": "hand"
 },
 "museo-farmaceutico": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 23.043,
+"lng": -81.577,
+"src": "hand"
 },
 "caleta-buena": {
 "lat": 22.06615,
@@ -364,9 +364,9 @@
 "label": "Playa Punta Perdiz"
 },
 "laguna-del-tesoro-and-the-guama-taino-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.34,
+"lng": -81.2,
+"src": "hand"
 },
 "san-miguel-de-los-banos": {
 "lat": 22.85317,
@@ -397,9 +397,9 @@
 "label": "Manaca Iznaga Tower"
 },
 "palacio-cantero-tower": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 21.804,
+"lng": -79.984,
+"src": "hand"
 },
 "salto-del-caburni": {
 "lat": 21.9209,
@@ -465,9 +465,9 @@
 "label": "Monumento Nacional. Parque Leoncio Vidal. Santa Clara 33"
 },
 "parrandas-de-remedios": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.495,
+"lng": -79.546,
+"src": "hand"
 },
 "cayo-santa-maria": {
 "lat": 22.65368,
@@ -498,9 +498,9 @@
 "label": "Catetral de Nuestra Señora de la Purísima Concepción"
 },
 "paseo-del-prado-and-the-malecon-of-cienfuegos": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.14,
+"lng": -80.45,
+"src": "hand"
 },
 "playa-rancho-luna": {
 "lat": 22.03625,
@@ -524,9 +524,9 @@
 "label": "Loma del Capiro"
 },
 "pedraplen-causeway-to-the-cays": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.56,
+"lng": -79.35,
+"src": "hand-approx"
 },
 "embalse-hanabanilla": {
 "lat": 22.02962,
@@ -557,9 +557,9 @@
 "label": "Playa Pilar"
 },
 "camaguey-historic-centre-and-its-tinajones": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 21.38,
+"lng": -77.917,
+"src": "hand"
 },
 "plaza-san-juan-de-dios": {
 "lat": 21.37609,
@@ -569,9 +569,9 @@
 "label": "Plaza San Juan de Dios"
 },
 "plaza-del-carmen": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 21.383,
+"lng": -77.922,
+"src": "hand"
 },
 "playa-santa-lucia": {
 "lat": 21.5563,
@@ -588,9 +588,9 @@
 "label": "Playa Larga"
 },
 "gallo-de-moron": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 22.11,
+"lng": -78.63,
+"src": "hand"
 },
 "laguna-de-la-leche": {
 "lat": 22.16833,
@@ -726,9 +726,9 @@
 "label": "Loma de La Cruz"
 },
 "gibara": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 21.108,
+"lng": -76.131,
+"src": "hand"
 },
 "playa-esmeralda": {
 "lat": 21.11032,
@@ -738,14 +738,14 @@
 "label": "Playa Esmeralda"
 },
 "bariay": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 21.09,
+"lng": -75.93,
+"src": "hand-approx"
 },
 "chorro-de-maita": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 21.09,
+"lng": -75.84,
+"src": "hand-approx"
 },
 "cayo-saetia": {
 "lat": 20.7582,
@@ -755,9 +755,9 @@
 "label": "Cayo Saetía"
 },
 "finca-las-manacas": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 20.73,
+"lng": -75.89,
+"src": "hand-approx"
 },
 "plaza-de-la-revolucion-bayamo": {
 "lat": 20.36926,
@@ -781,9 +781,9 @@
 "label": "La Comandancia de La Plata"
 },
 "la-demajagua": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 20.31,
+"lng": -77.16,
+"src": "hand"
 },
 "calle-padre-pico-steps": {
 "lat": 20.0198,
@@ -849,9 +849,9 @@
 "label": "Playa Las Coloradas"
 },
 "glorieta-morisca-of-manzanillo": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 20.343,
+"lng": -77.118,
+"src": "hand"
 },
 "presidio-modelo": {
 "lat": 21.88137,
