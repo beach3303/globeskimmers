@@ -321,7 +321,7 @@
   "stampable_today": 36,
   "to_promote": 48,
   "to_insert": 108,
-  "pinned": 0
+  "pinned": 93
  },
  "KH": {
   "country": "Cambodia",
@@ -538,6 +538,18 @@
   "to_promote": 95,
   "to_insert": 195,
   "pinned": 195
+ },
+ "TZ": {
+  "country": "Tanzania",
+  "folder": "tanzania",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 188,
+  "to_draw": 181,
+  "stampable_today": 35,
+  "to_promote": 16,
+  "to_insert": 130,
+  "pinned": 0
  },
  "US": {
   "country": "United States",

@@ -1,0 +1,668 @@
+{
+"maasai-market": {
+"lat": -1.31379,
+"lng": 36.84997,
+"qid": null,
+"src": "photon",
+"label": "maasai village = open space"
+},
+"ngong-hills": {
+"lat": -1.37384,
+"lng": 36.6347,
+"qid": null,
+"src": "photon",
+"label": "F.P. F.K. Kibiko church ngong hills"
+},
+"nairobi-snake-park": {
+"lat": -1.27478,
+"lng": 36.81491,
+"qid": null,
+"src": "photon",
+"label": "Nairobi Snake Park"
+},
+"kenya-national-archives": {
+"lat": -1.28499,
+"lng": 36.82595,
+"qid": null,
+"src": "photon",
+"label": "Kenya National Archives"
+},
+"holy-family-basilica": {
+"lat": -1.2872,
+"lng": 36.8207,
+"qid": null,
+"src": "photon",
+"label": "Holy Family Basilica"
+},
+"all-saints-cathedral": {
+"lat": -1.28933,
+"lng": 36.81344,
+"qid": null,
+"src": "photon",
+"label": "All Saints Cathedral"
+},
+"nairobi-safari-walk": {
+"lat": -1.33657,
+"lng": 36.77754,
+"qid": null,
+"src": "photon",
+"label": "Nairobi Safari Walk"
+},
+"oloolua-nature-trail": {
+"lat": -1.36276,
+"lng": 36.71393,
+"qid": null,
+"src": "photon",
+"label": "Oloolua Nature Trail Camping site"
+},
+"nzambani-rock": {
+"lat": -1.42554,
+"lng": 38.0562,
+"qid": null,
+"src": "photon",
+"label": "Nzambani Rock"
+},
+"mara-river-crossing": {
+"lat": -1.62131,
+"lng": 35.16246,
+"qid": null,
+"src": "photon",
+"label": "Sand River Masai Mara"
+},
+"lake-naivasha": {
+"lat": -0.75864,
+"lng": 36.35538,
+"qid": null,
+"src": "photon",
+"label": "Lake Naivasha"
+},
+"mara-triangle": {
+"lat": -1.09592,
+"lng": 35.85661,
+"qid": null,
+"src": "photon",
+"label": "MAASAI MARA SEWERAGE"
+},
+"balloon-safari-over-the-mara": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"crescent-island-game-sanctuary": {
+"lat": -0.77701,
+"lng": 36.40875,
+"qid": null,
+"src": "photon",
+"label": "Crescent Island Widlife Sanctuary"
+},
+"mount-longonot-national-park": {
+"lat": -0.9244,
+"lng": 36.45718,
+"qid": null,
+"src": "photon",
+"label": "Mount Longonot National Park"
+},
+"menengai-crater": {
+"lat": -0.20203,
+"lng": 36.07034,
+"qid": null,
+"src": "photon",
+"label": "Menengai Crater"
+},
+"lake-elementaita": {
+"lat": -0.45201,
+"lng": 36.26169,
+"qid": null,
+"src": "photon",
+"label": "Lake Elementaita Wildlife Sanctuary Pelican Gate"
+},
+"lake-bogoria-national-reserve": {
+"lat": 0.35176,
+"lng": 36.06363,
+"qid": null,
+"src": "photon",
+"label": "Lake Bogoria National Reserve Entry Gate"
+},
+"lake-baringo": {
+"lat": 0.6185,
+"lng": 36.11829,
+"qid": null,
+"src": "photon",
+"label": "Lake Baringo"
+},
+"kerio-valley": {
+"lat": 0.49673,
+"lng": 35.73931,
+"qid": null,
+"src": "photon",
+"label": "Kerio Valley Development Authority"
+},
+"iten-home-of-champions": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"kakamega-forest-national-reserve": {
+"lat": 0.36441,
+"lng": 34.85751,
+"qid": null,
+"src": "photon",
+"label": "Kakamega Forest National Reserve Gate"
+},
+"kericho-tea-plantations": {
+"lat": -0.37737,
+"lng": 35.27894,
+"qid": null,
+"src": "photon",
+"label": "KERICHO TEA BOYS HIGH SCHOOL"
+},
+"oloololo-escarpment": {
+"lat": -1.35361,
+"lng": 34.86698,
+"qid": null,
+"src": "photon",
+"label": "Oloololo Escarpment"
+},
+"talek": {
+"lat": -1.45975,
+"lng": 35.22993,
+"qid": null,
+"src": "photon",
+"label": "Talek River"
+},
+"elsamere": {
+"lat": -0.81496,
+"lng": 36.31619,
+"qid": null,
+"src": "photon",
+"label": "Elsamere Nature Reserve"
+},
+"crater-lake-game-sanctuary": {
+"lat": -0.7866,
+"lng": 36.2563,
+"qid": null,
+"src": "photon",
+"label": "Crater Lake Game Sanctuary"
+},
+"hyrax-hill-prehistoric-site": {
+"lat": -0.2796,
+"lng": 36.1055,
+"qid": "Q15036534",
+"src": "wikidata",
+"label": "Hyrax Hill Prehistoric Site and Museum"
+},
+"kariandusi-prehistoric-site": {
+"lat": -0.45173,
+"lng": 36.28346,
+"qid": null,
+"src": "photon",
+"label": "Kariandusi pre-historic site"
+},
+"soysambu-conservancy": {
+"lat": -0.45135,
+"lng": 36.1778,
+"qid": null,
+"src": "photon",
+"label": "Soysambu Conservancy"
+},
+"lord-egerton-castle": {
+"lat": -0.30616,
+"lng": 35.94806,
+"qid": null,
+"src": "photon",
+"label": "Lord Egerton Academy"
+},
+"crying-stone-of-ilesi": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"dunga-beach": {
+"lat": -0.14462,
+"lng": 34.73668,
+"qid": null,
+"src": "photon",
+"label": "Dunga Beach"
+},
+"hippo-point": {
+"lat": -0.12518,
+"lng": 34.74208,
+"qid": null,
+"src": "photon",
+"label": "Kisumu Hippo Point"
+},
+"ndere-island-national-park": {
+"lat": -0.205,
+"lng": 34.51,
+"qid": "Q12287970",
+"src": "wikidata",
+"label": "Ndere Island National Park"
+},
+"kogelo": {
+"lat": -0.17287,
+"lng": 34.97335,
+"qid": null,
+"src": "photon",
+"label": "Kogelo 'b'"
+},
+"ruma-national-park": {
+"lat": -0.64379,
+"lng": 34.2903,
+"qid": null,
+"src": "photon",
+"label": "Ruma National Park"
+},
+"ol-pejeta-conservancy": {
+"lat": 0.00458,
+"lng": 36.86009,
+"qid": null,
+"src": "photon",
+"label": "Ol Pejeta Conservancy"
+},
+"point-lenana": {
+"lat": -0.15516,
+"lng": 37.31776,
+"qid": null,
+"src": "photon",
+"label": "Point Lenana"
+},
+"treetops-lodge": {
+"lat": -0.36013,
+"lng": 36.90061,
+"qid": null,
+"src": "photon",
+"label": "Treetops Lodge"
+},
+"karuru-falls": {
+"lat": -0.52516,
+"lng": 36.70732,
+"qid": null,
+"src": "photon",
+"label": "Track to Karuru Falls"
+},
+"solio-game-reserve": {
+"lat": -0.19379,
+"lng": 36.91606,
+"qid": null,
+"src": "photon",
+"label": "Solio Game Reserve"
+},
+"karatina-market": {
+"lat": -0.48437,
+"lng": 37.12489,
+"qid": null,
+"src": "photon",
+"label": "Karatina Market"
+},
+"mukurwe-wa-nyagathanga": {
+"lat": -0.72566,
+"lng": 37.16299,
+"qid": null,
+"src": "photon",
+"label": "ACK ST PETERS CHURCH MUKURIA HUNGU"
+},
+"ngare-ndare-forest": {
+"lat": 0.14728,
+"lng": 37.36453,
+"qid": null,
+"src": "photon",
+"label": "Ngare Ndare Forest Trust HQ"
+},
+"lewa-wildlife-conservancy": {
+"lat": 0.21759,
+"lng": 37.42704,
+"qid": null,
+"src": "photon",
+"label": "Lewa Wildlife Conservancy"
+},
+"lake-michaelson": {
+"lat": -0.14581,
+"lng": 37.35148,
+"qid": null,
+"src": "photon",
+"label": "Lake Michaelson"
+},
+"mount-kenya-wildlife-conservancy": {
+"lat": -0.0416,
+"lng": 37.12427,
+"qid": null,
+"src": "photon",
+"label": "Mount Kenya Wildlife conservancy"
+},
+"the-ark-lodge": {
+"lat": -0.34878,
+"lng": 36.81209,
+"qid": null,
+"src": "photon",
+"label": "The Ark"
+},
+"mwea-national-reserve": {
+"lat": -0.8191,
+"lng": 37.61608,
+"qid": null,
+"src": "photon",
+"label": "Mwea National Reserve"
+},
+"borana-conservancy": {
+"lat": 0.23964,
+"lng": 37.29998,
+"qid": null,
+"src": "photon",
+"label": "Borana Conservancy"
+},
+"loisaba-conservancy": {
+"lat": 0.60218,
+"lng": 36.81022,
+"qid": null,
+"src": "photon",
+"label": "Loisaba Conservancy"
+},
+"samburu-national-reserve": {
+"lat": 0.62889,
+"lng": 37.63836,
+"qid": null,
+"src": "photon",
+"label": "Samburu National Reserve Main Gate"
+},
+"lake-turkana": {
+"lat": 2.63592,
+"lng": 36.5967,
+"qid": null,
+"src": "photon",
+"label": "Lake Turkana National Parks"
+},
+"shaba-national-reserve": {
+"lat": 0.66355,
+"lng": 37.82954,
+"qid": null,
+"src": "photon",
+"label": "Shaba National Reserve"
+},
+"mount-ololokwe": {
+"lat": 0.61027,
+"lng": 37.6424,
+"qid": null,
+"src": "photon",
+"label": "Buffalo Springs Ololokwe Lookout Campsite"
+},
+"reteti-elephant-sanctuary": {
+"lat": 1.11559,
+"lng": 37.4601,
+"qid": null,
+"src": "photon",
+"label": "Reteti Elephant Sanctuary"
+},
+"loiyangalani": {
+"lat": 2.75768,
+"lng": 36.71866,
+"qid": null,
+"src": "photon",
+"label": "Loiyangalani"
+},
+"central-island-national-park": {
+"lat": 3.49605,
+"lng": 36.03744,
+"qid": null,
+"src": "photon",
+"label": "Central Island National Park"
+},
+"lake-paradise": {
+"lat": 2.2627,
+"lng": 37.93442,
+"qid": null,
+"src": "photon",
+"label": "Lake Paradise"
+},
+"chalbi-desert": {
+"lat": 3.17052,
+"lng": 37.35015,
+"qid": null,
+"src": "photon",
+"label": "Chalbi Desert"
+},
+"matthews-range": {
+"lat": 1.32291,
+"lng": 37.26105,
+"qid": null,
+"src": "photon",
+"label": "Mathews Range"
+},
+"sera-rhino-sanctuary": {
+"lat": 1.10087,
+"lng": 37.77859,
+"qid": null,
+"src": "photon",
+"label": "Sera Conservancy - Rhino Sanctuary Campsite"
+},
+"south-island-national-park": {
+"lat": 2.63592,
+"lng": 36.5967,
+"qid": null,
+"src": "photon",
+"label": "South Island National Park"
+},
+"eliye-springs": {
+"lat": 3.23744,
+"lng": 36.02282,
+"qid": null,
+"src": "photon",
+"label": "Eliye Springs"
+},
+"kalacha": {
+"lat": 3.12963,
+"lng": 37.42726,
+"qid": null,
+"src": "photon",
+"label": "Kalacha"
+},
+"mudanda-rock": {
+"lat": -3.17726,
+"lng": 38.52574,
+"qid": null,
+"src": "photon",
+"label": "Mudanda Rock"
+},
+"lugard-falls": {
+"lat": -3.04049,
+"lng": 38.6965,
+"qid": null,
+"src": "photon",
+"label": "Lugard Falls"
+},
+"mzima-springs": {
+"lat": -2.98346,
+"lng": 38.02173,
+"qid": null,
+"src": "photon",
+"label": "Mzima Springs"
+},
+"shetani-lava-flows": {
+"lat": -2.91675,
+"lng": 37.99976,
+"qid": null,
+"src": "photon",
+"label": "Shetani Lava Flow"
+},
+"taita-hills-wildlife-sanctuary": {
+"lat": -3.52901,
+"lng": 38.24208,
+"qid": null,
+"src": "photon",
+"label": "Taita Hills Wildlife Sanctuary"
+},
+"salt-lick-safari-lodge": {
+"lat": -3.54782,
+"lng": 38.21721,
+"qid": null,
+"src": "photon",
+"label": "Salt Lick Safari Lodge"
+},
+"lake-chala": {
+"lat": -3.31168,
+"lng": 37.71241,
+"qid": null,
+"src": "photon",
+"label": "Lake Chala Viewpoint"
+},
+"kimana-sanctuary": {
+"lat": -2.73141,
+"lng": 37.54531,
+"qid": null,
+"src": "photon",
+"label": "Kimana Sanctuary"
+},
+"yatta-plateau": {
+"lat": -2.97776,
+"lng": 38.57622,
+"qid": null,
+"src": "photon",
+"label": "Yatta Plateau"
+},
+"chaimu-crater": {
+"lat": -2.95935,
+"lng": 38.08467,
+"qid": null,
+"src": "photon",
+"label": "Chaimu Crater"
+},
+"ngulia-rhino-sanctuary": {
+"lat": -2.9944,
+"lng": 38.24581,
+"qid": null,
+"src": "photon",
+"label": "Ngulia Rhino Viewpoint Platform"
+},
+"leviathan-cave": {
+"lat": -2.59746,
+"lng": 37.84593,
+"qid": null,
+"src": "photon",
+"label": "Grotte de Leviathan"
+},
+"lake-jipe": {
+"lat": -3.60186,
+"lng": 37.76479,
+"qid": null,
+"src": "photon",
+"label": "Lake Jipe"
+},
+"lumo-community-wildlife-sanctuary": {
+"lat": -3.46714,
+"lng": 38.19792,
+"qid": null,
+"src": "photon",
+"label": "Entrance Lumo Community Wildlife Sactuary"
+},
+"nyali-beach": {
+"lat": -4.04725,
+"lng": 39.71058,
+"qid": null,
+"src": "photon",
+"label": "Nyali beach"
+},
+"likoni-ferry": {
+"lat": -4.0783,
+"lng": 39.66559,
+"qid": null,
+"src": "photon",
+"label": "Likoni Ferry"
+},
+"kongo-mosque": {
+"lat": -4.26024,
+"lng": 39.59813,
+"qid": null,
+"src": "photon",
+"label": "Kongo Mosque"
+},
+"sheldrick-falls": {
+"lat": -4.27474,
+"lng": 39.43271,
+"qid": null,
+"src": "photon",
+"label": "Sheldrick nature trail & falls"
+},
+"wasini-island": {
+"lat": -4.65828,
+"lng": 39.36869,
+"qid": null,
+"src": "photon",
+"label": "Wasini Coral Adventure Restaurant"
+},
+"mida-creek": {
+"lat": -3.35554,
+"lng": 39.96986,
+"qid": null,
+"src": "photon",
+"label": "Mida Creek"
+},
+"watamu-marine-national-park": {
+"lat": -3.36099,
+"lng": 39.96633,
+"qid": null,
+"src": "photon",
+"label": "Watamu Marine National Park"
+},
+"kilifi-creek": {
+"lat": -3.86352,
+"lng": 39.52627,
+"qid": null,
+"src": "photon",
+"label": "Tudor Creek"
+},
+"galu-beach": {
+"lat": -4.36494,
+"lng": 39.55993,
+"qid": null,
+"src": "photon",
+"label": "Lantana Galu Beach"
+},
+"chale-island": {
+"lat": -4.44495,
+"lng": 39.53431,
+"qid": null,
+"src": "photon",
+"label": "Chale Island"
+},
+"malindi-museum": {
+"lat": -3.21599,
+"lng": 40.12159,
+"qid": null,
+"src": "photon",
+"label": "Malindi Museum"
+},
+"mnarani-ruins": {
+"lat": -3.64174,
+"lng": 39.84733,
+"qid": null,
+"src": "photon",
+"label": "Mnarani"
+},
+"matondoni": {
+"lat": -2.26857,
+"lng": 40.8388,
+"qid": null,
+"src": "photon",
+"label": "Matondoni"
+},
+"kiwayu-island": {
+"lat": -2.00187,
+"lng": 41.27822,
+"qid": null,
+"src": "photon",
+"label": "Kiwayu Island"
+},
+"kiunga-marine-national-reserve": {
+"lat": -1.8769,
+"lng": 41.39542,
+"qid": null,
+"src": "photon",
+"label": "Kiunga Marine National Reserve"
+},
+"lamu-donkey-sanctuary": {
+"lat": -2.30464,
+"lng": 40.92089,
+"qid": null,
+"src": "photon",
+"label": "Sanctuary"
+}
+}
