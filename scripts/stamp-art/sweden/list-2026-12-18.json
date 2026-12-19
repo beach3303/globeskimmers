@@ -293,7 +293,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 16,
-   "file": "stockholm-metro-art.png"
+   "file": "stockholm-metro-art.png",
+   "lat": 59.331,
+   "lng": 18.06,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Nobel Prize Museum",
@@ -508,7 +512,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 28,
-   "file": "vaxholm.png"
+   "file": "vaxholm.png",
+   "lat": 59.403,
+   "lng": 18.352,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sandhamn",
@@ -598,7 +606,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 33,
-   "file": "sigtuna-old-town.png"
+   "file": "sigtuna-old-town.png",
+   "lat": 59.617,
+   "lng": 17.723,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Uppsala Cathedral",
@@ -921,7 +933,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "konserthuset.png"
+   "file": "konserthuset.png",
+   "lat": 59.335,
+   "lng": 18.063,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Swedish Museum of Natural History",
@@ -1261,7 +1277,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "ystad.png"
+   "file": "ystad.png",
+   "lat": 55.43,
+   "lng": 13.82,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kärnan",
@@ -1461,7 +1481,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 81,
-   "file": "ven.png"
+   "file": "ven.png",
+   "lat": 55.908,
+   "lng": 12.696,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Karlskrona Naval Port",
@@ -1988,7 +2012,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "kristianstads-vattenrike.png"
+   "file": "kristianstads-vattenrike.png",
+   "lat": 56.03,
+   "lng": 14.15,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Skåne Zoo",
@@ -2145,7 +2173,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "orrefors-glassworks.png"
+   "file": "orrefors-glassworks.png",
+   "lat": 56.838,
+   "lng": 15.748,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bullerbyn",
@@ -2212,7 +2244,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "utvandrarnas-hus.png"
+   "file": "utvandrarnas-hus.png",
+   "lat": 56.877,
+   "lng": 14.806,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Linnaeus' Råshult",
@@ -2244,7 +2280,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 125,
-   "file": "eksjo-old-town.png"
+   "file": "eksjo-old-town.png",
+   "lat": 57.666,
+   "lng": 14.972,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "High Chaparral",
@@ -3193,7 +3233,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "norrkoping-industrial-landscape.png"
+   "file": "norrkoping-industrial-landscape.png",
+   "lat": 58.59,
+   "lng": 16.18,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kolmården Wildlife Park",
@@ -3335,7 +3379,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "lake-siljan.png"
+   "file": "lake-siljan.png",
+   "lat": 60.88,
+   "lng": 15.12,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Falun Copper Mine (Falu Gruva)",
@@ -3603,7 +3651,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "decorated-farmhouses-of-halsingland.png"
+   "file": "decorated-farmhouses-of-halsingland.png",
+   "lat": 61.3,
+   "lng": 16.95,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Skuleskogen National Park",
@@ -3876,7 +3928,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "giant-dala-horse-avesta.png"
+   "file": "giant-dala-horse-avesta.png",
+   "lat": 60.146,
+   "lng": 16.207,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Karlstad Cathedral",
@@ -4090,7 +4146,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "stenstaden.png"
+   "file": "stenstaden.png",
+   "lat": 62.39,
+   "lng": 17.307,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Norra Berget Friluftsmuseum",
@@ -5084,7 +5144,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 282,
-   "file": "vindelfjallen-nature-reserve.png"
+   "file": "vindelfjallen-nature-reserve.png",
+   "lat": 65.96,
+   "lng": 16.21,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hemavan Tärnaby",

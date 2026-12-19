@@ -1,8 +1,8 @@
 {
 "stockholm-metro-art": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 59.331,
+"lng": 18.06,
+"src": "hand"
 },
 "nationalmuseum": {
 "lat": 59.32949,
@@ -19,9 +19,9 @@
 "label": "Östermalms Saluhall"
 },
 "vaxholm": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 59.403,
+"lng": 18.352,
+"src": "hand"
 },
 "sandhamn": {
 "lat": 59.28169,
@@ -45,9 +45,9 @@
 "label": "Utö"
 },
 "sigtuna-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 59.617,
+"lng": 17.723,
+"src": "hand"
 },
 "marten-trotzigs-grand": {
 "lat": 59.32295,
@@ -71,9 +71,9 @@
 "label": "Strandvägen"
 },
 "konserthuset": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 59.335,
+"lng": 18.063,
+"src": "hand"
 },
 "mariefred": {
 "lat": 59.25995,
@@ -90,9 +90,9 @@
 "label": "Strängnäsbron"
 },
 "ystad": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 55.43,
+"lng": 13.82,
+"src": "hand"
 },
 "kullaberg-nature-reserve": {
 "lat": 56.28502,
@@ -583,5 +583,60 @@
 "qid": null,
 "src": "photon",
 "label": "Döda fallet"
+},
+"ven": {
+"lat": 55.908,
+"lng": 12.696,
+"src": "hand"
+},
+"kristianstads-vattenrike": {
+"lat": 56.03,
+"lng": 14.15,
+"src": "hand"
+},
+"orrefors-glassworks": {
+"lat": 56.838,
+"lng": 15.748,
+"src": "hand"
+},
+"utvandrarnas-hus": {
+"lat": 56.877,
+"lng": 14.806,
+"src": "hand"
+},
+"eksjo-old-town": {
+"lat": 57.666,
+"lng": 14.972,
+"src": "hand"
+},
+"norrkoping-industrial-landscape": {
+"lat": 58.59,
+"lng": 16.18,
+"src": "hand"
+},
+"lake-siljan": {
+"lat": 60.88,
+"lng": 15.12,
+"src": "hand"
+},
+"decorated-farmhouses-of-halsingland": {
+"lat": 61.3,
+"lng": 16.95,
+"src": "hand-approx"
+},
+"giant-dala-horse-avesta": {
+"lat": 60.146,
+"lng": 16.207,
+"src": "hand"
+},
+"stenstaden": {
+"lat": 62.39,
+"lng": 17.307,
+"src": "hand"
+},
+"vindelfjallen-nature-reserve": {
+"lat": 65.96,
+"lng": 16.21,
+"src": "hand"
 }
 }
