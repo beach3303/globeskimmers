@@ -103,7 +103,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 5,
-   "file": "upper-town.png"
+   "file": "upper-town.png",
+   "lat": 44.24284,
+   "lng": 15.1877,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dolac Market",
@@ -119,7 +123,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 6,
-   "file": "dolac-market.png"
+   "file": "dolac-market.png",
+   "lat": 45.81429,
+   "lng": 15.97724,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lotrščak Tower",
@@ -152,7 +160,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 8,
-   "file": "tkalciceva-street.png"
+   "file": "tkalciceva-street.png",
+   "lat": 45.81603,
+   "lng": 15.97651,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zagreb Funicular",
@@ -167,7 +179,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 9,
-   "file": "zagreb-funicular.png"
+   "file": "zagreb-funicular.png",
+   "lat": 45.8142,
+   "lng": 15.97309,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Old Town Gate (Stone Gate, Kamenita Vrata)",
@@ -252,7 +268,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 14,
-   "file": "medvednica.png"
+   "file": "medvednica.png",
+   "lat": 45.85198,
+   "lng": 15.88115,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Medvedgrad",
@@ -376,7 +396,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "advent-in-zagreb.png"
+   "file": "advent-in-zagreb.png",
+   "lat": 45.80709,
+   "lng": 15.97863,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zagreb Zoo",
@@ -558,7 +582,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 31,
-   "file": "gric-tunnel.png"
+   "file": "gric-tunnel.png",
+   "lat": 45.76901,
+   "lng": 15.44304,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Strossmayer Promenade",
@@ -573,7 +601,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 32,
-   "file": "strossmayer-promenade.png"
+   "file": "strossmayer-promenade.png",
+   "lat": 45.80878,
+   "lng": 15.97855,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Flower Square (Cvjetni trg)",
@@ -588,7 +620,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 33,
-   "file": "flower-square.png"
+   "file": "flower-square.png",
+   "lat": 45.81218,
+   "lng": 15.97412,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The Grounded Sun",
@@ -639,7 +675,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 36,
-   "file": "trakoscan-castle.png"
+   "file": "trakoscan-castle.png",
+   "lat": 46.25795,
+   "lng": 15.94521,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Varaždin Old Town Castle",
@@ -654,7 +694,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "varazdin-old-town-castle.png"
+   "file": "varazdin-old-town-castle.png",
+   "lat": 46.31016,
+   "lng": 16.33389,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Varaždin Baroque Centre",
@@ -669,7 +713,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 38,
-   "file": "varazdin-baroque-centre.png"
+   "file": "varazdin-baroque-centre.png",
+   "lat": 46.31132,
+   "lng": 16.33809,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Samobor",
@@ -684,7 +732,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "samobor.png"
+   "file": "samobor.png",
+   "lat": 45.80186,
+   "lng": 15.70971,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Veliki Tabor Castle",
@@ -717,7 +769,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "krapina-neanderthal-museum.png"
+   "file": "krapina-neanderthal-museum.png",
+   "lat": 46.1647,
+   "lng": 15.86348,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marija Bistrica Shrine",
@@ -732,7 +788,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "marija-bistrica-shrine.png"
+   "file": "marija-bistrica-shrine.png",
+   "lat": 46.00463,
+   "lng": 16.11921,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kumrovec Old Village Museum",
@@ -747,7 +807,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 43,
-   "file": "kumrovec-old-village-museum.png"
+   "file": "kumrovec-old-village-museum.png",
+   "lat": 46.07611,
+   "lng": 15.6775,
+   "pin": "wikidata",
+   "qid": "Q656047"
   },
   {
    "name": "Lonjsko Polje Nature Park",
@@ -762,7 +826,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 44,
-   "file": "lonjsko-polje-nature-park.png"
+   "file": "lonjsko-polje-nature-park.png",
+   "lat": 45.36089,
+   "lng": 16.82089,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jasenovac Memorial Site",
@@ -777,7 +845,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "jasenovac-memorial-site.png"
+   "file": "jasenovac-memorial-site.png",
+   "lat": 45.27722,
+   "lng": 16.92238,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Varaždin Cemetery",
@@ -792,7 +864,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 46,
-   "file": "varazdin-cemetery.png"
+   "file": "varazdin-cemetery.png",
+   "lat": 46.25728,
+   "lng": 16.29009,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Špancirfest",
@@ -822,7 +898,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 48,
-   "file": "varazdinske-toplice.png"
+   "file": "varazdinske-toplice.png",
+   "lat": 46.20926,
+   "lng": 16.42116,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vindija Cave",
@@ -855,7 +935,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "ludbreg-centre-of-the-world.png"
+   "file": "ludbreg-centre-of-the-world.png",
+   "lat": 46.24936,
+   "lng": 16.61803,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oršić Castle",
@@ -870,7 +954,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 51,
-   "file": "orsic-castle.png"
+   "file": "orsic-castle.png",
+   "lat": 45.98445,
+   "lng": 16.00152,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Water Park Aquae Vivae",
@@ -902,7 +990,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "terme-tuhelj.png"
+   "file": "terme-tuhelj.png",
+   "lat": 46.06594,
+   "lng": 15.78361,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stubičke Toplice",
@@ -917,7 +1009,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 54,
-   "file": "stubicke-toplice.png"
+   "file": "stubicke-toplice.png",
+   "lat": 45.97741,
+   "lng": 15.93155,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Church of St. Mary of the Snows, Belec",
@@ -1010,7 +1106,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "daruvar-spa.png"
+   "file": "daruvar-spa.png",
+   "lat": 45.59283,
+   "lng": 17.22376,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Čigoć Stork Village",
@@ -1025,7 +1125,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "cigoc-stork-village.png"
+   "file": "cigoc-stork-village.png",
+   "lat": 45.41615,
+   "lng": 16.62862,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sisak Old Town Fortress",
@@ -1040,7 +1144,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "sisak-old-town-fortress.png"
+   "file": "sisak-old-town-fortress.png",
+   "lat": 45.20024,
+   "lng": 16.28294,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Karlovac Star",
@@ -1055,7 +1163,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "karlovac-star.png"
+   "file": "karlovac-star.png",
+   "lat": 45.11527,
+   "lng": 15.58516,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dubovac Castle",
@@ -1104,7 +1216,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 66,
-   "file": "ozalj-castle.png"
+   "file": "ozalj-castle.png",
+   "lat": 45.61427,
+   "lng": 15.43679,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mrežnica River",
@@ -1119,7 +1235,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "mreznica-river.png"
+   "file": "mreznica-river.png",
+   "lat": 45.46751,
+   "lng": 15.50309,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pula Arena",
@@ -1152,7 +1272,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 69,
-   "file": "brijuni-national-park.png"
+   "file": "brijuni-national-park.png",
+   "lat": 44.91343,
+   "lng": 13.75203,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rovinj Old Town",
@@ -1205,7 +1329,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "motovun.png"
+   "file": "motovun.png",
+   "lat": 45.33671,
+   "lng": 13.82828,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Temple of Augustus",
@@ -1238,7 +1366,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "kamenjak-cape.png"
+   "file": "kamenjak-cape.png",
+   "lat": 44.76789,
+   "lng": 13.92371,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St. Euphemia's Basilica",
@@ -1271,7 +1403,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "lim-bay.png"
+   "file": "lim-bay.png",
+   "lat": 45.13236,
+   "lng": 13.65388,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Poreč Old Town",
@@ -1286,7 +1422,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "porec-old-town.png"
+   "file": "porec-old-town.png",
+   "lat": 45.08243,
+   "lng": 13.63254,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Grožnjan",
@@ -1301,7 +1441,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 78,
-   "file": "groznjan.png"
+   "file": "groznjan.png",
+   "lat": 45.37865,
+   "lng": 13.72245,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hum",
@@ -1316,7 +1460,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "hum.png"
+   "file": "hum.png",
+   "lat": 45.34853,
+   "lng": 14.05036,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Učka Nature Park",
@@ -1331,7 +1479,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "ucka-nature-park.png"
+   "file": "ucka-nature-park.png",
+   "lat": 45.27176,
+   "lng": 14.19481,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Arch of the Sergii",
@@ -1379,7 +1531,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "aquarium-pula.png"
+   "file": "aquarium-pula.png",
+   "lat": 44.83652,
+   "lng": 13.83169,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fažana",
@@ -1394,7 +1550,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "fazana.png"
+   "file": "fazana.png",
+   "lat": 44.92532,
+   "lng": 13.80204,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vodnjan",
@@ -1409,7 +1569,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "vodnjan.png"
+   "file": "vodnjan.png",
+   "lat": 44.96034,
+   "lng": 13.84978,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vrsar",
@@ -1424,7 +1588,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 86,
-   "file": "vrsar.png"
+   "file": "vrsar.png",
+   "lat": 45.14908,
+   "lng": 13.60635,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baredine Cave",
@@ -1439,7 +1607,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "baredine-cave.png"
+   "file": "baredine-cave.png",
+   "lat": 45.26463,
+   "lng": 13.65847,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Novigrad Istria",
@@ -1454,7 +1626,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 88,
-   "file": "novigrad-istria.png"
+   "file": "novigrad-istria.png",
+   "lat": 45.31592,
+   "lng": 13.56303,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Umag",
@@ -1469,7 +1645,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "umag.png"
+   "file": "umag.png",
+   "lat": 45.43236,
+   "lng": 13.52241,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Savudrija Lighthouse",
@@ -1484,7 +1664,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "savudrija-lighthouse.png"
+   "file": "savudrija-lighthouse.png",
+   "lat": 45.49039,
+   "lng": 13.49263,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Motovun Forest Truffle Hunting",
@@ -1514,7 +1698,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "buzet.png"
+   "file": "buzet.png",
+   "lat": 45.40788,
+   "lng": 13.96559,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oprtalj",
@@ -1529,7 +1717,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "oprtalj.png"
+   "file": "oprtalj.png",
+   "lat": 45.38151,
+   "lng": 13.82435,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pazin Castle and Pazin Chasm",
@@ -1559,7 +1751,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 95,
-   "file": "labin-old-town.png"
+   "file": "labin-old-town.png",
+   "lat": 45.08605,
+   "lng": 14.12426,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rabac",
@@ -1574,7 +1770,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "rabac.png"
+   "file": "rabac.png",
+   "lat": 45.08091,
+   "lng": 14.15896,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dvigrad",
@@ -1589,7 +1789,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 97,
-   "file": "dvigrad.png"
+   "file": "dvigrad.png",
+   "lat": 45.12725,
+   "lng": 13.8118,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bale",
@@ -1604,7 +1808,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "bale.png"
+   "file": "bale.png",
+   "lat": 45.04105,
+   "lng": 13.78664,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Opatija",
@@ -1619,7 +1827,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "opatija.png"
+   "file": "opatija.png",
+   "lat": 45.33492,
+   "lng": 14.30678,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lungomare",
@@ -1634,7 +1846,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "lungomare.png"
+   "file": "lungomare.png",
+   "lat": 45.32971,
+   "lng": 14.3015,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maiden with the Seagull",
@@ -1649,7 +1865,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "maiden-with-the-seagull.png"
+   "file": "maiden-with-the-seagull.png",
+   "lat": 45.33326,
+   "lng": 14.30669,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trsat Castle",
@@ -1683,7 +1903,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "rijeka-korzo.png"
+   "file": "rijeka-korzo.png",
+   "lat": 45.32674,
+   "lng": 14.44231,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rijeka Carnival",
@@ -1698,7 +1922,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "rijeka-carnival.png"
+   "file": "rijeka-carnival.png",
+   "lat": 45.32996,
+   "lng": 14.44212,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Krk Town",
@@ -1713,7 +1941,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 105,
-   "file": "krk-town.png"
+   "file": "krk-town.png",
+   "lat": 45.02628,
+   "lng": 14.5762,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Krk Bridge",
@@ -1746,7 +1978,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "baska-vela-plaza.png"
+   "file": "baska-vela-plaza.png",
+   "lat": 44.96491,
+   "lng": 14.74879,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cres Town",
@@ -1761,7 +1997,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "cres-town.png"
+   "file": "cres-town.png",
+   "lat": 44.96182,
+   "lng": 14.40857,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "Mali Lošinj",
@@ -1776,7 +2016,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "mali-losinj.png"
+   "file": "mali-losinj.png",
+   "lat": 44.53161,
+   "lng": 14.46941,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rab Old Town",
@@ -1806,7 +2050,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "lopar-paradise-beach.png"
+   "file": "lopar-paradise-beach.png",
+   "lat": 44.82108,
+   "lng": 14.73744,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Risnjak National Park",
@@ -1839,7 +2087,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "villa-angiolina-park.png"
+   "file": "villa-angiolina-park.png",
+   "lat": 45.33547,
+   "lng": 14.30877,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lovran",
@@ -1854,7 +2106,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "lovran.png"
+   "file": "lovran.png",
+   "lat": 45.29168,
+   "lng": 14.27626,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mošćenička Draga",
@@ -1869,7 +2125,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "moscenicka-draga.png"
+   "file": "moscenicka-draga.png",
+   "lat": 45.23885,
+   "lng": 14.25309,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Our Lady of Trsat's Sanctuary",
@@ -1975,7 +2235,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "kastav.png"
+   "file": "kastav.png",
+   "lat": 45.37317,
+   "lng": 14.34872,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vrbnik",
@@ -1990,7 +2254,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "vrbnik.png"
+   "file": "vrbnik.png",
+   "lat": 45.07573,
+   "lng": 14.67442,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Košljun",
@@ -2005,7 +2273,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "kosljun.png"
+   "file": "kosljun.png",
+   "lat": 45.02658,
+   "lng": 14.6186,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Biserujka Cave",
@@ -2020,7 +2292,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "biserujka-cave.png"
+   "file": "biserujka-cave.png",
+   "lat": 45.18742,
+   "lng": 14.60978,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lubenice",
@@ -2035,7 +2311,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 125,
-   "file": "lubenice.png"
+   "file": "lubenice.png",
+   "lat": 44.88094,
+   "lng": 14.33154,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Beli Griffon Vulture Centre",
@@ -2050,7 +2330,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "beli-griffon-vulture-centre.png"
+   "file": "beli-griffon-vulture-centre.png",
+   "lat": 45.11436,
+   "lng": 14.35123,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Veli Lošinj",
@@ -2065,7 +2349,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "veli-losinj.png"
+   "file": "veli-losinj.png",
+   "lat": 44.52107,
+   "lng": 14.50172,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Museum of Apoxyomenos",
@@ -2080,7 +2368,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "museum-of-apoxyomenos.png"
+   "file": "museum-of-apoxyomenos.png",
+   "lat": 44.53484,
+   "lng": 14.46703,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Susak",
@@ -2095,7 +2387,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 129,
-   "file": "susak.png"
+   "file": "susak.png",
+   "lat": 44.50942,
+   "lng": 14.29959,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Goli Otok",
@@ -2110,7 +2406,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "goli-otok.png"
+   "file": "goli-otok.png",
+   "lat": 44.83924,
+   "lng": 14.82284,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zeleni Vir",
@@ -2125,7 +2425,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "zeleni-vir.png"
+   "file": "zeleni-vir.png",
+   "lat": 45.42343,
+   "lng": 14.89577,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Crikvenica",
@@ -2140,7 +2444,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "crikvenica.png"
+   "file": "crikvenica.png",
+   "lat": 45.1737,
+   "lng": 14.69279,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Novi Vinodolski",
@@ -2155,7 +2463,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "novi-vinodolski.png"
+   "file": "novi-vinodolski.png",
+   "lat": 45.12317,
+   "lng": 14.7975,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Plitvice Lakes National Park",
@@ -2189,7 +2501,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "rastoke.png"
+   "file": "rastoke.png",
+   "lat": 45.11967,
+   "lng": 15.58631,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nikola Tesla Memorial Centre",
@@ -2204,7 +2520,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 136,
-   "file": "nikola-tesla-memorial-centre.png"
+   "file": "nikola-tesla-memorial-centre.png",
+   "lat": 44.55967,
+   "lng": 15.30974,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Northern Velebit National Park",
@@ -2255,7 +2575,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "velebit-nature-park.png"
+   "file": "velebit-nature-park.png",
+   "lat": 44.53384,
+   "lng": 15.16889,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nehaj Fortress",
@@ -2270,7 +2594,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "nehaj-fortress.png"
+   "file": "nehaj-fortress.png",
+   "lat": 44.98655,
+   "lng": 14.9034,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zrće Beach",
@@ -2285,7 +2613,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "zrce-beach.png"
+   "file": "zrce-beach.png",
+   "lat": 44.53924,
+   "lng": 14.91461,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Barać Caves",
@@ -2300,7 +2632,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "barac-caves.png"
+   "file": "barac-caves.png",
+   "lat": 44.98382,
+   "lng": 15.72279,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zavižan",
@@ -2315,7 +2651,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "zavizan.png"
+   "file": "zavizan.png",
+   "lat": 44.8102,
+   "lng": 14.98087,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Premužić Trail",
@@ -2330,7 +2670,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "premuzic-trail.png"
+   "file": "premuzic-trail.png",
+   "lat": 44.76598,
+   "lng": 14.98714,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cerovac Caves",
@@ -2345,7 +2689,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "cerovac-caves.png"
+   "file": "cerovac-caves.png",
+   "lat": 44.2748,
+   "lng": 15.88272,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gacka River",
@@ -2360,7 +2708,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "gacka-river.png"
+   "file": "gacka-river.png",
+   "lat": 44.78798,
+   "lng": 15.36684,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kuterevo Bear Refuge",
@@ -2375,7 +2727,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "kuterevo-bear-refuge.png"
+   "file": "kuterevo-bear-refuge.png",
+   "lat": 44.82317,
+   "lng": 15.14235,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zavratnica Bay",
@@ -2390,7 +2746,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "zavratnica-bay.png"
+   "file": "zavratnica-bay.png",
+   "lat": 44.6958,
+   "lng": 14.91004,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lun Olive Gardens",
@@ -2405,7 +2765,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "lun-olive-gardens.png"
+   "file": "lun-olive-gardens.png",
+   "lat": 44.68222,
+   "lng": 14.75529,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Morske orgulje (Sea Organ)",
@@ -2491,7 +2855,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "trogir-old-town.png"
+   "file": "trogir-old-town.png",
+   "lat": 43.51655,
+   "lng": 16.24967,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pozdrav Suncu (Greeting to the Sun)",
@@ -2563,7 +2931,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "zadar-old-town.png"
+   "file": "zadar-old-town.png",
+   "lat": 44.10476,
+   "lng": 15.23451,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nin",
@@ -2578,7 +2950,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "nin.png"
+   "file": "nin.png",
+   "lat": 44.24307,
+   "lng": 15.18403,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pag Town",
@@ -2608,7 +2984,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "zrmanja-canyon.png"
+   "file": "zrmanja-canyon.png",
+   "lat": 44.19739,
+   "lng": 15.76916,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Telašćica Nature Park",
@@ -2623,7 +3003,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "telascica-nature-park.png"
+   "file": "telascica-nature-park.png",
+   "lat": 43.88829,
+   "lng": 15.18206,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sakarun Beach",
@@ -2726,7 +3110,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "sibenik-old-town.png"
+   "file": "sibenik-old-town.png",
+   "lat": 43.73399,
+   "lng": 15.89204,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Primošten",
@@ -2741,7 +3129,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "primosten.png"
+   "file": "primosten.png",
+   "lat": 43.61501,
+   "lng": 15.92692,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Knin Fortress",
@@ -2848,7 +3240,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "five-wells-square.png"
+   "file": "five-wells-square.png",
+   "lat": 44.11245,
+   "lng": 15.22874,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Muzej antičkog stakla (Museum of Ancient Glass)",
@@ -2881,7 +3277,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "church-of-the-holy-cross-nin.png"
+   "file": "church-of-the-holy-cross-nin.png",
+   "lat": 44.24279,
+   "lng": 15.18446,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Queen's Beach",
@@ -2896,7 +3296,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 178,
-   "file": "queens-beach.png"
+   "file": "queens-beach.png",
+   "lat": 44.2573,
+   "lng": 15.16737,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tulove Grede",
@@ -2911,7 +3315,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "tulove-grede.png"
+   "file": "tulove-grede.png",
+   "lat": 44.26351,
+   "lng": 15.6556,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vrana Lake Nature Park",
@@ -2926,7 +3334,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "vrana-lake-nature-park.png"
+   "file": "vrana-lake-nature-park.png",
+   "lat": 43.89369,
+   "lng": 15.58246,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Veli Rat",
@@ -2960,7 +3372,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 182,
-   "file": "murter.png"
+   "file": "murter.png",
+   "lat": 43.7996,
+   "lng": 15.60858,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Biograd na Moru",
@@ -2975,7 +3391,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "biograd-na-moru.png"
+   "file": "biograd-na-moru.png",
+   "lat": 43.93771,
+   "lng": 15.44776,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Roški slap",
@@ -3026,7 +3446,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 186,
-   "file": "skradin.png"
+   "file": "skradin.png",
+   "lat": 43.81785,
+   "lng": 15.92332,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Barone Fortress",
@@ -3041,7 +3465,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 187,
-   "file": "barone-fortress.png"
+   "file": "barone-fortress.png",
+   "lat": 43.73729,
+   "lng": 15.89637,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Krapanj",
@@ -3056,7 +3484,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "krapanj.png"
+   "file": "krapanj.png",
+   "lat": 43.67344,
+   "lng": 15.91247,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zlarin",
@@ -3071,7 +3503,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "zlarin.png"
+   "file": "zlarin.png",
+   "lat": 43.68498,
+   "lng": 15.85015,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vodice",
@@ -3086,7 +3522,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 190,
-   "file": "vodice.png"
+   "file": "vodice.png",
+   "lat": 43.75881,
+   "lng": 15.77692,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dragon's Eye Lake",
@@ -3101,7 +3541,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "dragons-eye-lake.png"
+   "file": "dragons-eye-lake.png",
+   "lat": 43.53095,
+   "lng": 15.95874,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dinara",
@@ -3116,7 +3560,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "dinara.png"
+   "file": "dinara.png",
+   "lat": 44.06248,
+   "lng": 16.38291,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Diocletian's Palace",
@@ -3187,7 +3635,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 196,
-   "file": "pakleni-islands.png"
+   "file": "pakleni-islands.png",
+   "lat": 43.16121,
+   "lng": 16.41552,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Blue Grotto (Blue Cave, Biševo)",
@@ -3257,7 +3709,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 200,
-   "file": "riva-promenade.png"
+   "file": "riva-promenade.png",
+   "lat": 43.50783,
+   "lng": 16.43829,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marjan (Marjan Hill)",
@@ -3361,7 +3817,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 206,
-   "file": "omis.png"
+   "file": "omis.png",
+   "lat": 43.4435,
+   "lng": 16.69228,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Makarska",
@@ -3376,7 +3836,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "makarska.png"
+   "file": "makarska.png",
+   "lat": 43.29398,
+   "lng": 17.02024,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Punta Rata Beach",
@@ -3391,7 +3855,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 208,
-   "file": "punta-rata-beach.png"
+   "file": "punta-rata-beach.png",
+   "lat": 43.37087,
+   "lng": 16.92269,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Biokovo Skywalk",
@@ -3406,7 +3874,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "biokovo-skywalk.png"
+   "file": "biokovo-skywalk.png",
+   "lat": 43.28547,
+   "lng": 17.08477,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Imotski Lakes",
@@ -3421,7 +3893,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "imotski-lakes.png"
+   "file": "imotski-lakes.png",
+   "lat": 43.44711,
+   "lng": 17.21797,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vidova gora",
@@ -3474,7 +3950,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "fortica-spanjola.png"
+   "file": "fortica-spanjola.png",
+   "lat": 43.17474,
+   "lng": 16.4421,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stari Grad",
@@ -3540,7 +4020,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 217,
-   "file": "komiza.png"
+   "file": "komiza.png",
+   "lat": 43.04051,
+   "lng": 16.09579,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stiniva Beach",
@@ -3555,7 +4039,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "stiniva-beach.png"
+   "file": "stiniva-beach.png",
+   "lat": 43.02143,
+   "lng": 16.17163,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jupiter temple (Temple of Jupiter)",
@@ -3589,7 +4077,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "prokurative.png"
+   "file": "prokurative.png",
+   "lat": 43.50899,
+   "lng": 16.43639,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mirabela Fortress",
@@ -3641,7 +4133,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "cetina-canyon.png"
+   "file": "cetina-canyon.png",
+   "lat": 43.43868,
+   "lng": 16.75142,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Biokovo Nature Park",
@@ -3656,7 +4152,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 224,
-   "file": "biokovo-nature-park.png"
+   "file": "biokovo-nature-park.png",
+   "lat": 43.25781,
+   "lng": 17.08065,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Baška Voda",
@@ -3671,7 +4171,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "baska-voda.png"
+   "file": "baska-voda.png",
+   "lat": 43.35851,
+   "lng": 16.94878,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tučepi",
@@ -3686,7 +4190,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "tucepi.png"
+   "file": "tucepi.png",
+   "lat": 43.25874,
+   "lng": 17.06223,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sinjska Alka",
@@ -3701,7 +4209,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "sinjska-alka.png"
+   "file": "sinjska-alka.png",
+   "lat": 43.70251,
+   "lng": 16.63236,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bol",
@@ -3716,7 +4228,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "bol.png"
+   "file": "bol.png",
+   "lat": 43.26052,
+   "lng": 16.65202,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pučišća",
@@ -3731,7 +4247,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 229,
-   "file": "pucisca.png"
+   "file": "pucisca.png",
+   "lat": 43.34794,
+   "lng": 16.73207,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hvar Arsenal",
@@ -3746,7 +4266,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "hvar-arsenal.png"
+   "file": "hvar-arsenal.png",
+   "lat": 43.1721,
+   "lng": 16.44172,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jelsa",
@@ -3761,7 +4285,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 231,
-   "file": "jelsa.png"
+   "file": "jelsa.png",
+   "lat": 43.1612,
+   "lng": 16.69266,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vrboska",
@@ -3776,7 +4304,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 232,
-   "file": "vrboska.png"
+   "file": "vrboska.png",
+   "lat": 43.18172,
+   "lng": 16.67123,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Humac",
@@ -3829,7 +4361,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "dubovica-beach.png"
+   "file": "dubovica-beach.png",
+   "lat": 43.14593,
+   "lng": 16.53487,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hvar Lavender Fields",
@@ -3889,7 +4425,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "fort-george.png"
+   "file": "fort-george.png",
+   "lat": 43.07394,
+   "lng": 16.19672,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Šolta",
@@ -3904,7 +4444,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "solta.png"
+   "file": "solta.png",
+   "lat": 43.36952,
+   "lng": 16.32498,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dubrovnik Old Town & City Walls",
@@ -4157,7 +4701,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 254,
-   "file": "dubrovnik-summer-festival.png"
+   "file": "dubrovnik-summer-festival.png",
+   "lat": 42.64158,
+   "lng": 18.1081,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Trsteno Arboretum",
@@ -4190,7 +4738,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 256,
-   "file": "cavtat.png"
+   "file": "cavtat.png",
+   "lat": 42.58143,
+   "lng": 18.21775,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Elaphiti Islands",
@@ -4205,7 +4757,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "elaphiti-islands.png"
+   "file": "elaphiti-islands.png",
+   "lat": 42.72777,
+   "lng": 17.88361,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pelješac Bridge",
@@ -4257,7 +4813,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 260,
-   "file": "lastovo-nature-park.png"
+   "file": "lastovo-nature-park.png",
+   "lat": 42.77032,
+   "lng": 16.93751,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Neretva Delta",
@@ -4272,7 +4832,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 261,
-   "file": "neretva-delta.png"
+   "file": "neretva-delta.png",
+   "lat": 43.01725,
+   "lng": 17.56446,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Big Onofrio's Fountain",
@@ -4382,7 +4946,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 267,
-   "file": "fort-imperial.png"
+   "file": "fort-imperial.png",
+   "lat": 42.64991,
+   "lng": 18.11065,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mausoleum of the Račić family",
@@ -4414,7 +4982,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 269,
-   "file": "sokol-grad.png"
+   "file": "sokol-grad.png",
+   "lat": 42.54229,
+   "lng": 18.40909,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pasjača Beach",
@@ -4429,7 +5001,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 270,
-   "file": "pasjaca-beach.png"
+   "file": "pasjaca-beach.png",
+   "lat": 42.51336,
+   "lng": 18.32125,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lopud",
@@ -4444,7 +5020,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 271,
-   "file": "lopud.png"
+   "file": "lopud.png",
+   "lat": 42.68587,
+   "lng": 17.95078,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Šipan",
@@ -4459,7 +5039,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "sipan.png"
+   "file": "sipan.png",
+   "lat": 42.72777,
+   "lng": 17.88361,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St. Mary's Island, Mljet",
@@ -4474,7 +5058,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "st-marys-island-mljet.png"
+   "file": "st-marys-island-mljet.png",
+   "lat": 42.76875,
+   "lng": 17.36017,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Odysseus Cave",
@@ -4524,7 +5112,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 276,
-   "file": "mali-ston-oyster-beds.png"
+   "file": "mali-ston-oyster-beds.png",
+   "lat": 42.84572,
+   "lng": 17.70522,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ston Salt Pans",
@@ -4554,7 +5146,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 278,
-   "file": "orebic.png"
+   "file": "orebic.png",
+   "lat": 42.97613,
+   "lng": 17.1782,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dingač Vineyards",
@@ -4569,7 +5165,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 279,
-   "file": "dingac-vineyards.png"
+   "file": "dingac-vineyards.png",
+   "lat": 42.939,
+   "lng": 17.33821,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Marco Polo's House",
@@ -4616,7 +5216,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 282,
-   "file": "lumbarda.png"
+   "file": "lumbarda.png",
+   "lat": 42.92256,
+   "lng": 17.169,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Big Cave (Vela Spila)",
@@ -4650,7 +5254,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 284,
-   "file": "pupnatska-luka.png"
+   "file": "pupnatska-luka.png",
+   "lat": 42.92991,
+   "lng": 17.01389,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Badija",
@@ -4665,7 +5273,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 285,
-   "file": "badija.png"
+   "file": "badija.png",
+   "lat": 42.95431,
+   "lng": 17.16087,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Narona Archaeological Museum",
@@ -4713,7 +5325,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 288,
-   "file": "osijek-co-cathedral-of-st-peter-and-paul.png"
+   "file": "osijek-co-cathedral-of-st-peter-and-paul.png",
+   "lat": 45.30761,
+   "lng": 18.41096,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kopački Rit Nature Park",
@@ -4728,7 +5344,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 289,
-   "file": "kopacki-rit-nature-park.png"
+   "file": "kopacki-rit-nature-park.png",
+   "lat": 45.65541,
+   "lng": 18.89432,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Đakovo Cathedral",
@@ -4794,7 +5414,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 293,
-   "file": "papuk-nature-park.png"
+   "file": "papuk-nature-park.png",
+   "lat": 45.51455,
+   "lng": 17.69644,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Osijek Promenade",
@@ -4872,7 +5496,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 298,
-   "file": "nasice-pejacevic-castle.png"
+   "file": "nasice-pejacevic-castle.png",
+   "lat": 45.49034,
+   "lng": 18.09945,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ovčara Memorial Centre",
@@ -4887,7 +5515,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 299,
-   "file": "ovcara-memorial-centre.png"
+   "file": "ovcara-memorial-centre.png",
+   "lat": 45.33805,
+   "lng": 19.00468,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Eltz Manor and Vukovar City Museum",
@@ -4921,7 +5553,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 301,
-   "file": "vucedol-culture-museum.png"
+   "file": "vucedol-culture-museum.png",
+   "lat": 45.3362,
+   "lng": 19.05887,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ilok Old Town and Wine Cellars",
@@ -4966,7 +5602,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 304,
-   "file": "pozega-holy-trinity-square.png"
+   "file": "pozega-holy-trinity-square.png",
+   "lat": 45.3311,
+   "lng": 17.67662,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kutjevo Wine Cellar",
@@ -5014,7 +5654,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "virovitica-pejacevic-castle.png"
+   "file": "virovitica-pejacevic-castle.png",
+   "lat": 45.83366,
+   "lng": 17.38549,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

@@ -185,11 +185,11 @@
   "list": "list-2026-12-18.json",
   "date": "2026-12-18",
   "places": 307,
-  "to_draw": 303,
-  "stampable_today": 93,
+  "to_draw": 302,
+  "stampable_today": 92,
   "to_promote": 23,
   "to_insert": 187,
-  "pinned": 0
+  "pinned": 161
  },
  "ID": {
   "country": "Indonesia",
@@ -261,7 +261,7 @@
   "stampable_today": 48,
   "to_promote": 23,
   "to_insert": 85,
-  "pinned": 0
+  "pinned": 74
  },
  "KR": {
   "country": "South Korea",
@@ -477,6 +477,6 @@
   "stampable_today": 70,
   "to_promote": 71,
   "to_insert": 220,
-  "pinned": 206
+  "pinned": 220
  }
 }

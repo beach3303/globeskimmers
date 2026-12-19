@@ -252,9 +252,9 @@
 "label": "Fairview Wine and Cheese"
 },
 "bainskloof-pass": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -33.59,
+"lng": 19.115,
+"src": "hand"
 },
 "tulbagh-church-street": {
 "lat": -33.28228,
@@ -278,9 +278,9 @@
 "label": "Postberg Nature Reserve"
 },
 "khwa-ttu-san-heritage-centre": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -33.28,
+"lng": 18.17,
+"src": "hand"
 },
 "evita-se-perron": {
 "lat": -33.37494,
@@ -451,9 +451,9 @@
 "label": "Storms River Mouth Suspension Bridge"
 },
 "otter-trail": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -34.022,
+"lng": 23.899,
+"src": "hand"
 },
 "old-harbour-museum-hermanus": {
 "lat": -34.42016,
@@ -526,9 +526,9 @@
 "label": "Moravian Mission"
 },
 "montagu-springs": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -33.77,
+"lng": 20.12,
+"src": "hand"
 },
 "robertson-wine-valley": {
 "lat": -33.64501,
@@ -657,9 +657,9 @@
 "label": "Jeffreys Bay"
 },
 "hobie-beach-and-shark-rock-pier": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -33.981,
+"lng": 25.66,
+"src": "hand"
 },
 "hole-in-the-wall": {
 "lat": -32.02222,
@@ -788,9 +788,9 @@
 "label": "Morgan Bay Cliffs"
 },
 "chintsa-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -32.833,
+"lng": 28.115,
+"src": "hand"
 },
 "graaff-reinet-groot-kerk": {
 "lat": -32.25477,
@@ -1470,5 +1470,45 @@
 "qid": null,
 "src": "photon",
 "label": "Riemvasmaak Hot Springs"
+},
+"bela-bela-hot-springs": {
+"lat": -24.888,
+"lng": 28.289,
+"src": "hand"
+},
+"bridal-veil-falls-sabie": {
+"lat": -25.09,
+"lng": 30.75,
+"src": "hand"
+},
+"jane-goodall-institute-chimp-eden": {
+"lat": -25.53,
+"lng": 30.97,
+"src": "hand"
+},
+"kgalagadi-transfrontier-park": {
+"lat": -26.472,
+"lng": 20.612,
+"src": "hand"
+},
+"salt-telescope-sutherland": {
+"lat": -32.376,
+"lng": 20.811,
+"src": "hand"
+},
+"ficksburg-cherry-festival": {
+"lat": -28.872,
+"lng": 27.877,
+"src": "hand"
+},
+"witsand-roaring-dunes": {
+"lat": -28.56,
+"lng": 22.47,
+"src": "hand"
+},
+"moffat-mission": {
+"lat": -27.44,
+"lng": 23.44,
+"src": "hand"
 }
 }

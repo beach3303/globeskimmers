@@ -1280,7 +1280,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 68,
-   "file": "bainskloof-pass.png"
+   "file": "bainskloof-pass.png",
+   "lat": -33.59,
+   "lng": 19.115,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tulbagh Church Street",
@@ -1370,7 +1374,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 73,
-   "file": "khwa-ttu-san-heritage-centre.png"
+   "file": "khwa-ttu-san-heritage-centre.png",
+   "lat": -33.28,
+   "lng": 18.17,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Evita se Perron",
@@ -2003,7 +2011,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "otter-trail.png"
+   "file": "otter-trail.png",
+   "lat": -34.022,
+   "lng": 23.899,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Old Harbour Museum, Hermanus",
@@ -2208,7 +2220,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "montagu-springs.png"
+   "file": "montagu-springs.png",
+   "lat": -33.77,
+   "lng": 20.12,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Robertson Wine Valley",
@@ -2675,7 +2691,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "hobie-beach-and-shark-rock-pier.png"
+   "file": "hobie-beach-and-shark-rock-pier.png",
+   "lat": -33.981,
+   "lng": 25.66,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hole in the Wall",
@@ -3174,7 +3194,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 170,
-   "file": "chintsa-beach.png"
+   "file": "chintsa-beach.png",
+   "lat": -32.833,
+   "lng": 28.115,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "The Great Place at Mqhekezweni",
@@ -5722,7 +5746,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 308,
-   "file": "bela-bela-hot-springs.png"
+   "file": "bela-bela-hot-springs.png",
+   "lat": -24.888,
+   "lng": 28.289,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Magoebaskloof",
@@ -5943,7 +5971,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 320,
-   "file": "bridal-veil-falls-sabie.png"
+   "file": "bridal-veil-falls-sabie.png",
+   "lat": -25.09,
+   "lng": 30.75,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Long Tom Pass",
@@ -6052,7 +6084,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 326,
-   "file": "jane-goodall-institute-chimp-eden.png"
+   "file": "jane-goodall-institute-chimp-eden.png",
+   "lat": -25.53,
+   "lng": 30.97,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bakone Malapa Northern Sotho Open Air Museum",
@@ -6492,7 +6528,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 350,
-   "file": "kgalagadi-transfrontier-park.png"
+   "file": "kgalagadi-transfrontier-park.png",
+   "lat": -26.472,
+   "lng": 20.612,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Richtersveld Transfrontier Park",
@@ -6526,7 +6566,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 352,
-   "file": "salt-telescope-sutherland.png"
+   "file": "salt-telescope-sutherland.png",
+   "lat": -32.376,
+   "lng": 20.811,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tankwa Karoo National Park",
@@ -6742,7 +6786,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 364,
-   "file": "ficksburg-cherry-festival.png"
+   "file": "ficksburg-cherry-festival.png",
+   "lat": -28.872,
+   "lng": 27.877,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "William Humphreys Art Gallery",
@@ -6851,7 +6899,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 370,
-   "file": "witsand-roaring-dunes.png"
+   "file": "witsand-roaring-dunes.png",
+   "lat": -28.56,
+   "lng": 22.47,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "The Eye of Kuruman",
@@ -6885,7 +6937,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 372,
-   "file": "moffat-mission.png"
+   "file": "moffat-mission.png",
+   "lat": -27.44,
+   "lng": 23.44,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Riemvasmaak Hot Springs",

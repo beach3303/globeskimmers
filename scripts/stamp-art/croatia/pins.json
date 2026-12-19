@@ -1,0 +1,1144 @@
+{
+"upper-town": {
+"lat": 44.24284,
+"lng": 15.1877,
+"qid": null,
+"src": "photon",
+"label": "Upper town bridge"
+},
+"dolac-market": {
+"lat": 45.81429,
+"lng": 15.97724,
+"qid": null,
+"src": "photon",
+"label": "Dolac Market"
+},
+"tkalciceva-street": {
+"lat": 45.81603,
+"lng": 15.97651,
+"qid": null,
+"src": "photon",
+"label": "Tkalčićeva Street"
+},
+"zagreb-funicular": {
+"lat": 45.8142,
+"lng": 15.97309,
+"qid": null,
+"src": "photon",
+"label": "Zagreb Funicular"
+},
+"medvednica": {
+"lat": 45.85198,
+"lng": 15.88115,
+"qid": null,
+"src": "photon",
+"label": "The karst and wildlife of Medvednica"
+},
+"advent-in-zagreb": {
+"lat": 45.80709,
+"lng": 15.97863,
+"qid": null,
+"src": "photon",
+"label": "Art pavilion in Zagreb"
+},
+"gric-tunnel": {
+"lat": 45.76901,
+"lng": 15.44304,
+"qid": null,
+"src": "photon",
+"label": "Grič"
+},
+"strossmayer-promenade": {
+"lat": 45.80878,
+"lng": 15.97855,
+"qid": null,
+"src": "photon",
+"label": "Josip Juraj Strossmayer 1815-1905"
+},
+"flower-square": {
+"lat": 45.81218,
+"lng": 15.97412,
+"qid": null,
+"src": "photon",
+"label": "Petar Preradović Square"
+},
+"trakoscan-castle": {
+"lat": 46.25795,
+"lng": 15.94521,
+"qid": null,
+"src": "photon",
+"label": "Trakošćan"
+},
+"varazdin-old-town-castle": {
+"lat": 46.31016,
+"lng": 16.33389,
+"qid": null,
+"src": "photon",
+"label": "Varaždin Old Castle"
+},
+"varazdin-baroque-centre": {
+"lat": 46.31132,
+"lng": 16.33809,
+"qid": null,
+"src": "photon",
+"label": "Urban Baroque"
+},
+"samobor": {
+"lat": 45.80186,
+"lng": 15.70971,
+"qid": null,
+"src": "photon",
+"label": "Samobor"
+},
+"krapina-neanderthal-museum": {
+"lat": 46.1647,
+"lng": 15.86348,
+"qid": null,
+"src": "photon",
+"label": "Muzej krapinskih neandertalaca"
+},
+"marija-bistrica-shrine": {
+"lat": 46.00463,
+"lng": 16.11921,
+"qid": null,
+"src": "photon",
+"label": "Marija Bistrica"
+},
+"kumrovec-old-village-museum": {
+"lat": 46.07611,
+"lng": 15.6775,
+"qid": "Q656047",
+"src": "wikidata",
+"label": "Open air museum Staro selo, Kumrovec"
+},
+"lonjsko-polje-nature-park": {
+"lat": 45.36089,
+"lng": 16.82089,
+"qid": null,
+"src": "photon",
+"label": "Park prirode Lonjsko polje"
+},
+"jasenovac-memorial-site": {
+"lat": 45.27722,
+"lng": 16.92238,
+"qid": null,
+"src": "photon",
+"label": "Memorial museum about the Jasenovac concentration camp"
+},
+"varazdin-cemetery": {
+"lat": 46.25728,
+"lng": 16.29009,
+"qid": null,
+"src": "photon",
+"label": "Varaždin County"
+},
+"spancirfest": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"varazdinske-toplice": {
+"lat": 46.20926,
+"lng": 16.42116,
+"qid": null,
+"src": "photon",
+"label": "Varaždinske Toplice"
+},
+"ludbreg-centre-of-the-world": {
+"lat": 46.24936,
+"lng": 16.61803,
+"qid": null,
+"src": "photon",
+"label": "Center of the World, Ludbreg"
+},
+"orsic-castle": {
+"lat": 45.98445,
+"lng": 16.00152,
+"qid": null,
+"src": "photon",
+"label": "Ulica grofova Oršić"
+},
+"terme-tuhelj": {
+"lat": 46.06594,
+"lng": 15.78361,
+"qid": null,
+"src": "photon",
+"label": "Terme fitness centre"
+},
+"stubicke-toplice": {
+"lat": 45.97741,
+"lng": 15.93155,
+"qid": null,
+"src": "photon",
+"label": "Stubičke Toplice"
+},
+"church-of-st-mary-of-the-snows-belec": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"strigova-wine-hills": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"daruvar-spa": {
+"lat": 45.59283,
+"lng": 17.22376,
+"qid": null,
+"src": "photon",
+"label": "Daruvar"
+},
+"cigoc-stork-village": {
+"lat": 45.41615,
+"lng": 16.62862,
+"qid": null,
+"src": "photon",
+"label": "European Stork Villages"
+},
+"sisak-old-town-fortress": {
+"lat": 45.20024,
+"lng": 16.28294,
+"qid": null,
+"src": "photon",
+"label": "Old ruin of Šamarica museum"
+},
+"karlovac-star": {
+"lat": 45.11527,
+"lng": 15.58516,
+"qid": null,
+"src": "photon",
+"label": "Allianz, Podružnica Karlovac, Zastupstvo Slunj"
+},
+"ozalj-castle": {
+"lat": 45.61427,
+"lng": 15.43679,
+"qid": null,
+"src": "photon",
+"label": "Novaki Ozaljski"
+},
+"mreznica-river": {
+"lat": 45.46751,
+"lng": 15.50309,
+"qid": null,
+"src": "photon",
+"label": "Gornje Mrzlo Polje Mrežničko"
+},
+"brijuni-national-park": {
+"lat": 44.91343,
+"lng": 13.75203,
+"qid": null,
+"src": "photon",
+"label": "Brijuni Islands National Park"
+},
+"motovun": {
+"lat": 45.33671,
+"lng": 13.82828,
+"qid": null,
+"src": "photon",
+"label": "Motovun"
+},
+"kamenjak-cape": {
+"lat": 44.76789,
+"lng": 13.92371,
+"qid": null,
+"src": "photon",
+"label": "Rt Kamenjak"
+},
+"lim-bay": {
+"lat": 45.13236,
+"lng": 13.65388,
+"qid": null,
+"src": "photon",
+"label": "Lim bay"
+},
+"porec-old-town": {
+"lat": 45.08243,
+"lng": 13.63254,
+"qid": null,
+"src": "photon",
+"label": "Ulica Porečka"
+},
+"groznjan": {
+"lat": 45.37865,
+"lng": 13.72245,
+"qid": null,
+"src": "photon",
+"label": "Grožnjan"
+},
+"hum": {
+"lat": 45.34853,
+"lng": 14.05036,
+"qid": null,
+"src": "photon",
+"label": "Hum"
+},
+"ucka-nature-park": {
+"lat": 45.27176,
+"lng": 14.19481,
+"qid": null,
+"src": "photon",
+"label": "Park prirode Učka"
+},
+"aquarium-pula": {
+"lat": 44.83652,
+"lng": 13.83169,
+"qid": null,
+"src": "photon",
+"label": "Aquarium Pula"
+},
+"fazana": {
+"lat": 44.92532,
+"lng": 13.80204,
+"qid": null,
+"src": "photon",
+"label": "Dog Beach Fazana"
+},
+"vodnjan": {
+"lat": 44.96034,
+"lng": 13.84978,
+"qid": null,
+"src": "photon",
+"label": "Vodnjan"
+},
+"vrsar": {
+"lat": 45.14908,
+"lng": 13.60635,
+"qid": null,
+"src": "photon",
+"label": "Vrsar"
+},
+"baredine-cave": {
+"lat": 45.26463,
+"lng": 13.65847,
+"qid": null,
+"src": "photon",
+"label": "Ulica Baredine"
+},
+"novigrad-istria": {
+"lat": 45.31592,
+"lng": 13.56303,
+"qid": null,
+"src": "photon",
+"label": "Novigrad"
+},
+"umag": {
+"lat": 45.43236,
+"lng": 13.52241,
+"qid": null,
+"src": "photon",
+"label": "Umag"
+},
+"savudrija-lighthouse": {
+"lat": 45.49039,
+"lng": 13.49263,
+"qid": null,
+"src": "photon",
+"label": "Lighthouse"
+},
+"buzet": {
+"lat": 45.40788,
+"lng": 13.96559,
+"qid": null,
+"src": "photon",
+"label": "Buzet"
+},
+"oprtalj": {
+"lat": 45.38151,
+"lng": 13.82435,
+"qid": null,
+"src": "photon",
+"label": "Oprtalj"
+},
+"labin-old-town": {
+"lat": 45.08605,
+"lng": 14.12426,
+"qid": null,
+"src": "photon",
+"label": "Labin Public Museum"
+},
+"rabac": {
+"lat": 45.08091,
+"lng": 14.15896,
+"qid": null,
+"src": "photon",
+"label": "Rabac"
+},
+"dvigrad": {
+"lat": 45.12725,
+"lng": 13.8118,
+"qid": null,
+"src": "photon",
+"label": "Dvigrad"
+},
+"bale": {
+"lat": 45.04105,
+"lng": 13.78664,
+"qid": null,
+"src": "photon",
+"label": "Bale"
+},
+"opatija": {
+"lat": 45.33492,
+"lng": 14.30678,
+"qid": null,
+"src": "photon",
+"label": "Opatija"
+},
+"lungomare": {
+"lat": 45.32971,
+"lng": 14.3015,
+"qid": null,
+"src": "photon",
+"label": "Lungomare"
+},
+"maiden-with-the-seagull": {
+"lat": 45.33326,
+"lng": 14.30669,
+"qid": null,
+"src": "photon",
+"label": "Maiden With a Seagull"
+},
+"rijeka-korzo": {
+"lat": 45.32674,
+"lng": 14.44231,
+"qid": null,
+"src": "photon",
+"label": "Korzo"
+},
+"rijeka-carnival": {
+"lat": 45.32996,
+"lng": 14.44212,
+"qid": null,
+"src": "photon",
+"label": "City of Rijeka museum"
+},
+"krk-town": {
+"lat": 45.02628,
+"lng": 14.5762,
+"qid": null,
+"src": "photon",
+"label": "Krk Townhouse"
+},
+"baska-vela-plaza": {
+"lat": 44.96491,
+"lng": 14.74879,
+"qid": null,
+"src": "photon",
+"label": "vela beach"
+},
+"cres-town": {
+"lat": 44.96182,
+"lng": 14.40857,
+"qid": null,
+"src": "osm",
+"label": "Via Apsyrtides: Grad Cres, sjeverni Ulaz, Turion, Cres, Grad Cres, Primorsko-gor"
+},
+"mali-losinj": {
+"lat": 44.53161,
+"lng": 14.46941,
+"qid": null,
+"src": "photon",
+"label": "Mali Lošinj"
+},
+"lopar-paradise-beach": {
+"lat": 44.82108,
+"lng": 14.73744,
+"qid": null,
+"src": "photon",
+"label": "Rajska plaža"
+},
+"villa-angiolina-park": {
+"lat": 45.33547,
+"lng": 14.30877,
+"qid": null,
+"src": "photon",
+"label": "Villa Angiolina"
+},
+"lovran": {
+"lat": 45.29168,
+"lng": 14.27626,
+"qid": null,
+"src": "photon",
+"label": "Lovran"
+},
+"moscenicka-draga": {
+"lat": 45.23885,
+"lng": 14.25309,
+"qid": null,
+"src": "photon",
+"label": "Mošćenička Draga"
+},
+"kastav": {
+"lat": 45.37317,
+"lng": 14.34872,
+"qid": null,
+"src": "photon",
+"label": "Kastav"
+},
+"vrbnik": {
+"lat": 45.07573,
+"lng": 14.67442,
+"qid": null,
+"src": "photon",
+"label": "Vrbnik"
+},
+"kosljun": {
+"lat": 45.02658,
+"lng": 14.6186,
+"qid": null,
+"src": "photon",
+"label": "Archeology Collection and History Museum and Monastery"
+},
+"biserujka-cave": {
+"lat": 45.18742,
+"lng": 14.60978,
+"qid": null,
+"src": "photon",
+"label": "Biserujka cave"
+},
+"lubenice": {
+"lat": 44.88094,
+"lng": 14.33154,
+"qid": null,
+"src": "photon",
+"label": "Lubenice"
+},
+"beli-griffon-vulture-centre": {
+"lat": 45.11436,
+"lng": 14.35123,
+"qid": null,
+"src": "photon",
+"label": "Beli Visitor Center and Rescue Center for Griffon Vultures"
+},
+"veli-losinj": {
+"lat": 44.52107,
+"lng": 14.50172,
+"qid": null,
+"src": "photon",
+"label": "Veli Lošinj"
+},
+"museum-of-apoxyomenos": {
+"lat": 44.53484,
+"lng": 14.46703,
+"qid": null,
+"src": "photon",
+"label": "Apoxyomenos Museum"
+},
+"susak": {
+"lat": 44.50942,
+"lng": 14.29959,
+"qid": null,
+"src": "photon",
+"label": "Susak"
+},
+"goli-otok": {
+"lat": 44.83924,
+"lng": 14.82284,
+"qid": null,
+"src": "photon",
+"label": "Goli Otok"
+},
+"zeleni-vir": {
+"lat": 45.42343,
+"lng": 14.89577,
+"qid": null,
+"src": "photon",
+"label": "Zeleni vir"
+},
+"crikvenica": {
+"lat": 45.1737,
+"lng": 14.69279,
+"qid": null,
+"src": "photon",
+"label": "Crikvenica"
+},
+"novi-vinodolski": {
+"lat": 45.12317,
+"lng": 14.7975,
+"qid": null,
+"src": "photon",
+"label": "Beach Rivica Novi Vinodolski"
+},
+"rastoke": {
+"lat": 45.11967,
+"lng": 15.58631,
+"qid": null,
+"src": "photon",
+"label": "Slunj - Rastoke"
+},
+"nikola-tesla-memorial-centre": {
+"lat": 44.55967,
+"lng": 15.30974,
+"qid": null,
+"src": "photon",
+"label": "Memorial Center \"Nikola Tesla\""
+},
+"velebit-nature-park": {
+"lat": 44.53384,
+"lng": 15.16889,
+"qid": null,
+"src": "photon",
+"label": "Velebit Nature Park"
+},
+"nehaj-fortress": {
+"lat": 44.98655,
+"lng": 14.9034,
+"qid": null,
+"src": "photon",
+"label": "Fortress of Nehaj"
+},
+"zrce-beach": {
+"lat": 44.53924,
+"lng": 14.91461,
+"qid": null,
+"src": "photon",
+"label": "Zrće"
+},
+"barac-caves": {
+"lat": 44.98382,
+"lng": 15.72279,
+"qid": null,
+"src": "photon",
+"label": "Caves of Barać"
+},
+"zavizan": {
+"lat": 44.8102,
+"lng": 14.98087,
+"qid": null,
+"src": "photon",
+"label": "Zavižanska kotlina"
+},
+"premuzic-trail": {
+"lat": 44.76598,
+"lng": 14.98714,
+"qid": null,
+"src": "photon",
+"label": "Planinari, prirodoslovci i znanstvenici koji su nam otkrili "
+},
+"cerovac-caves": {
+"lat": 44.2748,
+"lng": 15.88272,
+"qid": null,
+"src": "photon",
+"label": "Cerovacke Caves"
+},
+"gacka-river": {
+"lat": 44.78798,
+"lng": 15.36684,
+"qid": null,
+"src": "photon",
+"label": "Gacka river waterfall"
+},
+"kuterevo-bear-refuge": {
+"lat": 44.82317,
+"lng": 15.14235,
+"qid": null,
+"src": "photon",
+"label": "Bear Shelter Kuterevo"
+},
+"zavratnica-bay": {
+"lat": 44.6958,
+"lng": 14.91004,
+"qid": null,
+"src": "photon",
+"label": "Zavratnica"
+},
+"lun-olive-gardens": {
+"lat": 44.68222,
+"lng": 14.75529,
+"qid": null,
+"src": "photon",
+"label": "Olive Gardens of Lun"
+},
+"trogir-old-town": {
+"lat": 43.51655,
+"lng": 16.24967,
+"qid": null,
+"src": "photon",
+"label": "Historic City of Trogir"
+},
+"zadar-old-town": {
+"lat": 44.10476,
+"lng": 15.23451,
+"qid": null,
+"src": "photon",
+"label": "Kolovar"
+},
+"nin": {
+"lat": 44.24307,
+"lng": 15.18403,
+"qid": null,
+"src": "photon",
+"label": "Nin"
+},
+"zrmanja-canyon": {
+"lat": 44.19739,
+"lng": 15.76916,
+"qid": null,
+"src": "photon",
+"label": "Food House Zrmanja"
+},
+"telascica-nature-park": {
+"lat": 43.88829,
+"lng": 15.18206,
+"qid": null,
+"src": "photon",
+"label": "Park prirode Telašćica"
+},
+"sibenik-old-town": {
+"lat": 43.73399,
+"lng": 15.89204,
+"qid": null,
+"src": "photon",
+"label": "Šibenik - old town"
+},
+"primosten": {
+"lat": 43.61501,
+"lng": 15.92692,
+"qid": null,
+"src": "photon",
+"label": "Villa Primosten"
+},
+"five-wells-square": {
+"lat": 44.11245,
+"lng": 15.22874,
+"qid": null,
+"src": "photon",
+"label": "Five Wells Square"
+},
+"church-of-the-holy-cross-nin": {
+"lat": 44.24279,
+"lng": 15.18446,
+"qid": null,
+"src": "photon",
+"label": "Church of the Holy Cross"
+},
+"queens-beach": {
+"lat": 44.2573,
+"lng": 15.16737,
+"qid": null,
+"src": "photon",
+"label": "Queen's Beach"
+},
+"tulove-grede": {
+"lat": 44.26351,
+"lng": 15.6556,
+"qid": null,
+"src": "photon",
+"label": "Tulove grede"
+},
+"vrana-lake-nature-park": {
+"lat": 43.89369,
+"lng": 15.58246,
+"qid": null,
+"src": "photon",
+"label": "Nature Park Lake Vrana"
+},
+"murter": {
+"lat": 43.7996,
+"lng": 15.60858,
+"qid": null,
+"src": "photon",
+"label": "Murter"
+},
+"biograd-na-moru": {
+"lat": 43.93771,
+"lng": 15.44776,
+"qid": null,
+"src": "photon",
+"label": "Biograd na Moru"
+},
+"skradin": {
+"lat": 43.81785,
+"lng": 15.92332,
+"qid": null,
+"src": "photon",
+"label": "Skradin"
+},
+"barone-fortress": {
+"lat": 43.73729,
+"lng": 15.89637,
+"qid": null,
+"src": "photon",
+"label": "Barone Fortress"
+},
+"krapanj": {
+"lat": 43.67344,
+"lng": 15.91247,
+"qid": null,
+"src": "photon",
+"label": "Krapanj"
+},
+"zlarin": {
+"lat": 43.68498,
+"lng": 15.85015,
+"qid": null,
+"src": "photon",
+"label": "Zlarin"
+},
+"vodice": {
+"lat": 43.75881,
+"lng": 15.77692,
+"qid": null,
+"src": "photon",
+"label": "Vodice"
+},
+"dragons-eye-lake": {
+"lat": 43.53095,
+"lng": 15.95874,
+"qid": null,
+"src": "photon",
+"label": "Dragon's Eye Lake"
+},
+"dinara": {
+"lat": 44.06248,
+"lng": 16.38291,
+"qid": null,
+"src": "photon",
+"label": "Dinara"
+},
+"pakleni-islands": {
+"lat": 43.16121,
+"lng": 16.41552,
+"qid": null,
+"src": "photon",
+"label": "Pakleni-islands"
+},
+"riva-promenade": {
+"lat": 43.50783,
+"lng": 16.43829,
+"qid": null,
+"src": "photon",
+"label": "Riva"
+},
+"omis": {
+"lat": 43.4435,
+"lng": 16.69228,
+"qid": null,
+"src": "photon",
+"label": "Omiš"
+},
+"makarska": {
+"lat": 43.29398,
+"lng": 17.02024,
+"qid": null,
+"src": "photon",
+"label": "Makarska"
+},
+"punta-rata-beach": {
+"lat": 43.37087,
+"lng": 16.92269,
+"qid": null,
+"src": "photon",
+"label": "Punta Rata"
+},
+"biokovo-skywalk": {
+"lat": 43.28547,
+"lng": 17.08477,
+"qid": null,
+"src": "photon",
+"label": "Skywalk Biokovo"
+},
+"imotski-lakes": {
+"lat": 43.44711,
+"lng": 17.21797,
+"qid": null,
+"src": "photon",
+"label": "Imotski"
+},
+"fortica-spanjola": {
+"lat": 43.17474,
+"lng": 16.4421,
+"qid": null,
+"src": "photon",
+"label": "Fortress Španjola / Fortica"
+},
+"komiza": {
+"lat": 43.04051,
+"lng": 16.09579,
+"qid": null,
+"src": "photon",
+"label": "Gradsko Groblje Komiza"
+},
+"stiniva-beach": {
+"lat": 43.02143,
+"lng": 16.17163,
+"qid": null,
+"src": "photon",
+"label": "Stiniva"
+},
+"prokurative": {
+"lat": 43.50899,
+"lng": 16.43639,
+"qid": null,
+"src": "photon",
+"label": "Republic square"
+},
+"cetina-canyon": {
+"lat": 43.43868,
+"lng": 16.75142,
+"qid": null,
+"src": "photon",
+"label": "Significant landscape \"Cetina River Canyon\""
+},
+"biokovo-nature-park": {
+"lat": 43.25781,
+"lng": 17.08065,
+"qid": null,
+"src": "photon",
+"label": "Biokovo Nature Park"
+},
+"baska-voda": {
+"lat": 43.35851,
+"lng": 16.94878,
+"qid": null,
+"src": "photon",
+"label": "Baška Voda"
+},
+"tucepi": {
+"lat": 43.25874,
+"lng": 17.06223,
+"qid": null,
+"src": "photon",
+"label": "Villa Victoria Tucepi"
+},
+"sinjska-alka": {
+"lat": 43.70251,
+"lng": 16.63236,
+"qid": null,
+"src": "photon",
+"label": "Sinjska tvrđava"
+},
+"bol": {
+"lat": 43.26052,
+"lng": 16.65202,
+"qid": null,
+"src": "photon",
+"label": "Bol"
+},
+"pucisca": {
+"lat": 43.34794,
+"lng": 16.73207,
+"qid": null,
+"src": "photon",
+"label": "Pučišća"
+},
+"hvar-arsenal": {
+"lat": 43.1721,
+"lng": 16.44172,
+"qid": null,
+"src": "photon",
+"label": "Arsenal"
+},
+"jelsa": {
+"lat": 43.1612,
+"lng": 16.69266,
+"qid": null,
+"src": "photon",
+"label": "Jelsa"
+},
+"vrboska": {
+"lat": 43.18172,
+"lng": 16.67123,
+"qid": null,
+"src": "photon",
+"label": "Vrboska"
+},
+"dubovica-beach": {
+"lat": 43.14593,
+"lng": 16.53487,
+"qid": null,
+"src": "photon",
+"label": "Dubovica"
+},
+"fort-george": {
+"lat": 43.07394,
+"lng": 16.19672,
+"qid": null,
+"src": "photon",
+"label": "Fort George"
+},
+"solta": {
+"lat": 43.36952,
+"lng": 16.32498,
+"qid": null,
+"src": "photon",
+"label": "Šolta"
+},
+"dubrovnik-summer-festival": {
+"lat": 42.64158,
+"lng": 18.1081,
+"qid": null,
+"src": "photon",
+"label": "Festival"
+},
+"cavtat": {
+"lat": 42.58143,
+"lng": 18.21775,
+"qid": null,
+"src": "photon",
+"label": "Cavtat"
+},
+"elaphiti-islands": {
+"lat": 42.72777,
+"lng": 17.88361,
+"qid": null,
+"src": "photon",
+"label": "Elaphiti Islands"
+},
+"lastovo-nature-park": {
+"lat": 42.77032,
+"lng": 16.93751,
+"qid": null,
+"src": "photon",
+"label": "Lastovsko Islands Nature Park"
+},
+"neretva-delta": {
+"lat": 43.01725,
+"lng": 17.56446,
+"qid": null,
+"src": "photon",
+"label": "Delta"
+},
+"fort-imperial": {
+"lat": 42.64991,
+"lng": 18.11065,
+"qid": null,
+"src": "photon",
+"label": "Tvrđava Imperial"
+},
+"sokol-grad": {
+"lat": 42.54229,
+"lng": 18.40909,
+"qid": null,
+"src": "photon",
+"label": "Sokol grad"
+},
+"pasjaca-beach": {
+"lat": 42.51336,
+"lng": 18.32125,
+"qid": null,
+"src": "photon",
+"label": "Pasjača"
+},
+"lopud": {
+"lat": 42.68587,
+"lng": 17.95078,
+"qid": null,
+"src": "photon",
+"label": "Lopud"
+},
+"sipan": {
+"lat": 42.72777,
+"lng": 17.88361,
+"qid": null,
+"src": "photon",
+"label": "Šipan"
+},
+"st-marys-island-mljet": {
+"lat": 42.76875,
+"lng": 17.36017,
+"qid": null,
+"src": "photon",
+"label": "Saint Mary"
+},
+"mali-ston-oyster-beds": {
+"lat": 42.84572,
+"lng": 17.70522,
+"qid": null,
+"src": "photon",
+"label": "Bebe oyster shop"
+},
+"orebic": {
+"lat": 42.97613,
+"lng": 17.1782,
+"qid": null,
+"src": "photon",
+"label": "Apartmani Goran Orebic"
+},
+"dingac-vineyards": {
+"lat": 42.939,
+"lng": 17.33821,
+"qid": null,
+"src": "photon",
+"label": "Dingač"
+},
+"lumbarda": {
+"lat": 42.92256,
+"lng": 17.169,
+"qid": null,
+"src": "photon",
+"label": "Lumbarda"
+},
+"pupnatska-luka": {
+"lat": 42.92991,
+"lng": 17.01389,
+"qid": null,
+"src": "photon",
+"label": "Panorama over Pupnatska Luka and Lastovo"
+},
+"badija": {
+"lat": 42.95431,
+"lng": 17.16087,
+"qid": null,
+"src": "photon",
+"label": "Badija"
+},
+"osijek-co-cathedral-of-st-peter-and-paul": {
+"lat": 45.30761,
+"lng": 18.41096,
+"qid": null,
+"src": "photon",
+"label": "Cathedral of St. Peter"
+},
+"kopacki-rit-nature-park": {
+"lat": 45.65541,
+"lng": 18.89432,
+"qid": null,
+"src": "photon",
+"label": "Kopački Rit Nature Park"
+},
+"papuk-nature-park": {
+"lat": 45.51455,
+"lng": 17.69644,
+"qid": null,
+"src": "photon",
+"label": "Nature Park Papuk"
+},
+"nasice-pejacevic-castle": {
+"lat": 45.49034,
+"lng": 18.09945,
+"qid": null,
+"src": "photon",
+"label": "Osnovna škola Dore Pejačević Našice"
+},
+"ovcara-memorial-centre": {
+"lat": 45.33805,
+"lng": 19.00468,
+"qid": null,
+"src": "photon",
+"label": "Homeland War Memorial Center"
+},
+"vucedol-culture-museum": {
+"lat": 45.3362,
+"lng": 19.05887,
+"qid": null,
+"src": "photon",
+"label": "Vučedol Culture Museum"
+},
+"pozega-holy-trinity-square": {
+"lat": 45.3311,
+"lng": 17.67662,
+"qid": null,
+"src": "photon",
+"label": "Holy Trinity Square"
+},
+"virovitica-pejacevic-castle": {
+"lat": 45.83366,
+"lng": 17.38549,
+"qid": null,
+"src": "photon",
+"label": "Dvorac Pejačević"
+}
+}

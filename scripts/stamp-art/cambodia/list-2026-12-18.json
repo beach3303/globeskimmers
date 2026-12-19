@@ -117,7 +117,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 6,
-   "file": "tonle-sap-lake.png"
+   "file": "tonle-sap-lake.png",
+   "lat": 13.36587,
+   "lng": 103.85232,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phnom Bakheng",
@@ -277,7 +281,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 15,
-   "file": "ta-som.png"
+   "file": "ta-som.png",
+   "lat": 13.46455,
+   "lng": 103.91321,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Neak Pean",
@@ -365,7 +373,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 20,
-   "file": "kbal-spean.png"
+   "file": "kbal-spean.png",
+   "lat": 13.68635,
+   "lng": 104.01554,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phnom Kulen",
@@ -488,7 +500,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 27,
-   "file": "terrace-of-the-leper-king.png"
+   "file": "terrace-of-the-leper-king.png",
+   "lat": 13.44768,
+   "lng": 103.85887,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phimeanakas",
@@ -575,7 +591,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 32,
-   "file": "ta-nei.png"
+   "file": "ta-nei.png",
+   "lat": 13.45246,
+   "lng": 103.88557,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Srah Srang",
@@ -590,7 +610,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 33,
-   "file": "srah-srang.png"
+   "file": "srah-srang.png",
+   "lat": 13.43033,
+   "lng": 103.9033,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Prasat Kravan",
@@ -605,7 +629,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 34,
-   "file": "prasat-kravan.png"
+   "file": "prasat-kravan.png",
+   "lat": 13.42048,
+   "lng": 103.90413,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phnom Krom",
@@ -714,7 +742,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 40,
-   "file": "kampong-kdei-bridge.png"
+   "file": "kampong-kdei-bridge.png",
+   "lat": 13.12657,
+   "lng": 104.33928,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chong Khneas Floating Village",
@@ -729,7 +761,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "chong-khneas-floating-village.png"
+   "file": "chong-khneas-floating-village.png",
+   "lat": 13.22531,
+   "lng": 103.82559,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kampong Khleang Floating Village",
@@ -744,7 +780,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "kampong-khleang-floating-village.png"
+   "file": "kampong-khleang-floating-village.png",
+   "lat": 13.14629,
+   "lng": 104.12889,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Prek Toal Bird Sanctuary",
@@ -774,7 +814,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 44,
-   "file": "psar-chas.png"
+   "file": "psar-chas.png",
+   "lat": 11.57327,
+   "lng": 104.92646,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Angkor Night Market",
@@ -789,7 +833,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "angkor-night-market.png"
+   "file": "angkor-night-market.png",
+   "lat": 13.35613,
+   "lng": 103.85203,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "APOPO",
@@ -841,7 +889,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 48,
-   "file": "artisans-angkor.png"
+   "file": "artisans-angkor.png",
+   "lat": 13.43723,
+   "lng": 103.74531,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Angkor Silk Farm",
@@ -856,7 +908,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 49,
-   "file": "angkor-silk-farm.png"
+   "file": "angkor-silk-farm.png",
+   "lat": 13.43723,
+   "lng": 103.74531,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Bo",
@@ -1054,7 +1110,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "central-market.png"
+   "file": "central-market.png",
+   "lat": 11.56958,
+   "lng": 104.92108,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Russian Market (Phsar Toul Tom Poung)",
@@ -1069,7 +1129,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 61,
-   "file": "russian-market.png"
+   "file": "russian-market.png",
+   "lat": 11.54052,
+   "lng": 104.9147,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sisowath Quay",
@@ -1085,7 +1149,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "sisowath-quay.png"
+   "file": "sisowath-quay.png",
+   "lat": 11.57436,
+   "lng": 104.92769,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Independence Monument",
@@ -1100,7 +1168,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "independence-monument.png"
+   "file": "independence-monument.png",
+   "lat": 11.55644,
+   "lng": 104.92819,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Dach (Silk Island)",
@@ -1130,7 +1202,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 65,
-   "file": "oudong.png"
+   "file": "oudong.png",
+   "lat": 11.79467,
+   "lng": 104.76854,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Ounalom",
@@ -1201,7 +1277,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 69,
-   "file": "phnom-penh-night-market.png"
+   "file": "phnom-penh-night-market.png",
+   "lat": 11.57405,
+   "lng": 104.92723,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bassac Lane",
@@ -1216,7 +1296,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "bassac-lane.png"
+   "file": "bassac-lane.png",
+   "lat": 11.55304,
+   "lng": 104.92979,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sosoro Museum",
@@ -1356,7 +1440,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 78,
-   "file": "long-set-beach.png"
+   "file": "long-set-beach.png",
+   "lat": 10.68268,
+   "lng": 103.28524,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sanloem Island (Koh Rong Sanloem)",
@@ -1371,7 +1459,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "sanloem-island.png"
+   "file": "sanloem-island.png",
+   "lat": 10.58152,
+   "lng": 103.33683,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Saracen Bay",
@@ -1386,7 +1478,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "saracen-bay.png"
+   "file": "saracen-bay.png",
+   "lat": 10.58229,
+   "lng": 103.30779,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Otres Beach",
@@ -1451,7 +1547,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "la-plantation.png"
+   "file": "la-plantation.png",
+   "lat": 10.61195,
+   "lng": 104.31607,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phnom Chhngok Cave Temple",
@@ -1466,7 +1566,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "phnom-chhngok-cave-temple.png"
+   "file": "phnom-chhngok-cave-temple.png",
+   "lat": 10.64224,
+   "lng": 104.26964,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bokor Hill Station",
@@ -1500,7 +1604,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "kep-crab-market.png"
+   "file": "kep-crab-market.png",
+   "lat": 10.48713,
+   "lng": 104.28908,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Tonsay (Rabbit Island)",
@@ -1530,7 +1638,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 89,
-   "file": "sok-san-beach.png"
+   "file": "sok-san-beach.png",
+   "lat": 10.70676,
+   "lng": 103.24365,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Touch",
@@ -1545,7 +1657,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "koh-touch.png"
+   "file": "koh-touch.png",
+   "lat": 10.67054,
+   "lng": 103.29191,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lazy Beach",
@@ -1560,7 +1676,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "lazy-beach.png"
+   "file": "lazy-beach.png",
+   "lat": 10.56637,
+   "lng": 103.30453,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "M'Pai Bay",
@@ -1575,7 +1695,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 92,
-   "file": "mpai-bay.png"
+   "file": "mpai-bay.png",
+   "lat": 10.62184,
+   "lng": 103.29372,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ochheuteal Beach",
@@ -1590,7 +1714,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "ochheuteal-beach.png"
+   "file": "ochheuteal-beach.png",
+   "lat": 10.59815,
+   "lng": 103.5319,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Independence Beach",
@@ -1605,7 +1733,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 94,
-   "file": "independence-beach.png"
+   "file": "independence-beach.png",
+   "lat": 10.61478,
+   "lng": 103.49762,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kbal Chhay Waterfall",
@@ -1638,7 +1770,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "koh-ta-kiev.png"
+   "file": "koh-ta-kiev.png",
+   "lat": 10.49198,
+   "lng": 103.59658,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kampot Durian Roundabout",
@@ -1668,7 +1804,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "kampot-river.png"
+   "file": "kampot-river.png",
+   "lat": 10.57567,
+   "lng": 104.20813,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sothy's Pepper Farm",
@@ -1683,7 +1823,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "sothys-pepper-farm.png"
+   "file": "sothys-pepper-farm.png",
+   "lat": 10.59891,
+   "lng": 104.39684,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kampot Salt Fields",
@@ -1698,7 +1842,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "kampot-salt-fields.png"
+   "file": "kampot-salt-fields.png",
+   "lat": 10.56599,
+   "lng": 104.17583,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phnom Sorsia",
@@ -1713,7 +1861,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "phnom-sorsia.png"
+   "file": "phnom-sorsia.png",
+   "lat": 10.64519,
+   "lng": 104.3904,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Secret Lake (Tomnob Tuk)",
@@ -1728,7 +1880,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 102,
-   "file": "secret-lake.png"
+   "file": "secret-lake.png",
+   "lat": 10.60653,
+   "lng": 104.29366,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Teuk Chhou Rapids",
@@ -1743,7 +1899,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "teuk-chhou-rapids.png"
+   "file": "teuk-chhou-rapids.png",
+   "lat": 10.64179,
+   "lng": 104.17043,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Preah Monivong National Park (Bokor)",
@@ -1812,7 +1972,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 107,
-   "file": "popokvil-waterfall.png"
+   "file": "popokvil-waterfall.png",
+   "lat": 10.6592,
+   "lng": 104.05103,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Sampov Pram",
@@ -1827,7 +1991,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "wat-sampov-pram.png"
+   "file": "wat-sampov-pram.png",
+   "lat": 10.63064,
+   "lng": 104.01682,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kep National Park",
@@ -1878,7 +2046,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "kep-crab-statue.png"
+   "file": "kep-crab-statue.png",
+   "lat": 10.47643,
+   "lng": 104.29935,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bamboo Train",
@@ -1984,7 +2156,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "cardamom-mountains.png"
+   "file": "cardamom-mountains.png",
+   "lat": 11.93576,
+   "lng": 103.53097,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tatai Waterfall",
@@ -1999,7 +2175,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "tatai-waterfall.png"
+   "file": "tatai-waterfall.png",
+   "lat": 11.58648,
+   "lng": 103.09752,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chi Phat",
@@ -2014,7 +2194,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "chi-phat.png"
+   "file": "chi-phat.png",
+   "lat": 11.31391,
+   "lng": 103.50896,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Battambang Old Town (Psar Nat)",
@@ -2095,7 +2279,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "kamping-puoy-lake.png"
+   "file": "kamping-puoy-lake.png",
+   "lat": 13.07534,
+   "lng": 103.04753,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kompong Luong Floating Village",
@@ -2110,7 +2298,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 125,
-   "file": "kompong-luong-floating-village.png"
+   "file": "kompong-luong-floating-village.png",
+   "lat": 12.297,
+   "lng": 104.66721,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phnom Yat",
@@ -2125,7 +2317,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 126,
-   "file": "phnom-yat.png"
+   "file": "phnom-yat.png",
+   "lat": 12.84398,
+   "lng": 102.61144,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ondong Rossey Pottery Village",
@@ -2155,7 +2351,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "chong-kos-floating-village.png"
+   "file": "chong-kos-floating-village.png",
+   "lat": 12.35571,
+   "lng": 104.63225,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Botum Sakor National Park",
@@ -2188,7 +2388,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "peam-krasop-wildlife-sanctuary.png"
+   "file": "peam-krasop-wildlife-sanctuary.png",
+   "lat": 11.50787,
+   "lng": 103.06067,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Kong Island (Koh Kong Krao)",
@@ -2203,7 +2407,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "koh-kong-island.png"
+   "file": "koh-kong-island.png",
+   "lat": 11.33227,
+   "lng": 103.01379,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Sdach",
@@ -2218,7 +2426,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "koh-sdach.png"
+   "file": "koh-sdach.png",
+   "lat": 10.93574,
+   "lng": 103.07427,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Areng Valley",
@@ -2233,7 +2445,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "areng-valley.png"
+   "file": "areng-valley.png",
+   "lat": 11.62888,
+   "lng": 103.53013,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Preah Vihear Temple",
@@ -2302,7 +2518,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "prasat-bakan.png"
+   "file": "prasat-bakan.png",
+   "lat": 13.40822,
+   "lng": 104.74858,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phnom Santuk",
@@ -2317,7 +2537,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "phnom-santuk.png"
+   "file": "phnom-santuk.png",
+   "lat": 12.64061,
+   "lng": 105.00014,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tmatboey (Kulen Promtep Wildlife Sanctuary)",
@@ -2332,7 +2556,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "tmatboey.png"
+   "file": "tmatboey.png",
+   "lat": 14.02752,
+   "lng": 104.54981,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Nokor Bachey",
@@ -2347,7 +2575,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "wat-nokor-bachey.png"
+   "file": "wat-nokor-bachey.png",
+   "lat": 11.99994,
+   "lng": 105.43906,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Paen Bamboo Bridge",
@@ -2362,7 +2594,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "koh-paen-bamboo-bridge.png"
+   "file": "koh-paen-bamboo-bridge.png",
+   "lat": 11.97472,
+   "lng": 105.46156,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kampi Dolphin Pool",
@@ -2377,7 +2613,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 142,
-   "file": "kampi-dolphin-pool.png"
+   "file": "kampi-dolphin-pool.png",
+   "lat": 12.60707,
+   "lng": 106.00281,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mekong Flooded Forest (Ramsar site)",
@@ -2407,7 +2647,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "yeak-laom-lake.png"
+   "file": "yeak-laom-lake.png",
+   "lat": 13.72994,
+   "lng": 107.0151,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Virachey National Park",
@@ -2440,7 +2684,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "bou-sra-waterfall.png"
+   "file": "bou-sra-waterfall.png",
+   "lat": 12.56752,
+   "lng": 107.41879,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Elephant Valley Project",
@@ -2455,7 +2703,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 147,
-   "file": "elephant-valley-project.png"
+   "file": "elephant-valley-project.png",
+   "lat": 12.45899,
+   "lng": 107.18653,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phnom Pros and Phnom Srei",
@@ -2470,7 +2722,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "phnom-pros-and-phnom-srei.png"
+   "file": "phnom-pros-and-phnom-srei.png",
+   "lat": 12.03013,
+   "lng": 105.42189,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Hanchey",
@@ -2485,7 +2741,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "wat-hanchey.png"
+   "file": "wat-hanchey.png",
+   "lat": 12.16244,
+   "lng": 105.52833,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Koh Trong",
@@ -2500,7 +2760,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "koh-trong.png"
+   "file": "koh-trong.png",
+   "lat": 12.4968,
+   "lng": 105.99928,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phnom Sambok",
@@ -2515,7 +2779,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "phnom-sambok.png"
+   "file": "phnom-sambok.png",
+   "lat": 12.5623,
+   "lng": 106.02068,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wat Sorsor Muoy Roy (Hundred-Column Pagoda)",
@@ -2545,7 +2813,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 153,
-   "file": "sopheakmit-waterfall.png"
+   "file": "sopheakmit-waterfall.png",
+   "lat": 13.95062,
+   "lng": 105.88716,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cha Ong Waterfall",
@@ -2560,7 +2832,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 154,
-   "file": "cha-ong-waterfall.png"
+   "file": "cha-ong-waterfall.png",
+   "lat": 13.75909,
+   "lng": 106.92991,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ka Tieng Waterfall",
@@ -2575,7 +2851,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 155,
-   "file": "ka-tieng-waterfall.png"
+   "file": "ka-tieng-waterfall.png",
+   "lat": 13.69241,
+   "lng": 106.98944,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Banlung",
@@ -2590,7 +2870,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "banlung.png"
+   "file": "banlung.png",
+   "lat": 13.74148,
+   "lng": 106.98737,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sen Monorom",
@@ -2605,7 +2889,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "sen-monorom.png"
+   "file": "sen-monorom.png",
+   "lat": 12.44202,
+   "lng": 107.15964,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sea Forest Viewpoint (Samot Cheur)",
@@ -2635,7 +2923,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "dak-dam-waterfall.png"
+   "file": "dak-dam-waterfall.png",
+   "lat": 12.40982,
+   "lng": 107.31283,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Phnom Doh Kromom",
@@ -2650,7 +2942,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "phnom-doh-kromom.png"
+   "file": "phnom-doh-kromom.png",
+   "lat": 12.47284,
+   "lng": 107.18705,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }
