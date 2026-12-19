@@ -987,9 +987,9 @@
 "label": "Orvelte"
 },
 "walburgiskerk-and-librije": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 52.139,
+"lng": 6.201,
+"src": "hand"
 },
 "loonse-en-drunense-duinen-national-park": {
 "lat": 51.64778,
@@ -999,13 +999,28 @@
 "label": "Loonse en Drunense Duinen"
 },
 "caves-of-sint-pietersberg": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 50.837,
+"lng": 5.684,
+"src": "hand"
 },
 "andre-rieu-vrijthof-concerts": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 50.849,
+"lng": 5.688,
+"src": "hand"
+},
+"westkapelle-dike": {
+"lat": 51.528,
+"lng": 3.439,
+"src": "hand"
+},
+"oerol-festival": {
+"lat": 53.358,
+"lng": 5.215,
+"src": "hand"
+},
+"camp-westerbork-memorial": {
+"lat": 52.917,
+"lng": 6.608,
+"src": "hand"
 }
 }

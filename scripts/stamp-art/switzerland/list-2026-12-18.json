@@ -892,7 +892,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 47,
-   "file": "eiger-north-face.png"
+   "file": "eiger-north-face.png",
+   "lat": 46.577,
+   "lng": 8.005,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Harder Kulm",
@@ -1355,7 +1359,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 72,
-   "file": "thun-old-town.png"
+   "file": "thun-old-town.png",
+   "lat": 46.758,
+   "lng": 7.628,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Oberhofen Castle",
@@ -1687,7 +1695,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "jesuit-church.png"
+   "file": "jesuit-church.png",
+   "lat": 47.051,
+   "lng": 8.305,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hofkirche St. Leodegar",
@@ -1796,7 +1808,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "lake-lucerne-paddle-steamers.png"
+   "file": "lake-lucerne-paddle-steamers.png",
+   "lat": 47.052,
+   "lng": 8.31,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Vitznau–Rigi Railway",
@@ -1830,7 +1846,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "pilatus-cogwheel-railway.png"
+   "file": "pilatus-cogwheel-railway.png",
+   "lat": 46.957,
+   "lng": 8.282,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Titlis Cliff Walk",
@@ -2016,7 +2036,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "devils-bridge.png"
+   "file": "devils-bridge.png",
+   "lat": 46.648,
+   "lng": 8.59,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Einsiedeln Abbey",
@@ -2087,7 +2111,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "zug-old-town-zytturm.png"
+   "file": "zug-old-town-zytturm.png",
+   "lat": 47.166,
+   "lng": 8.516,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lake Zug",
@@ -2320,7 +2348,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 125,
-   "file": "five-lakes-walk.png"
+   "file": "five-lakes-walk.png",
+   "lat": 46.003,
+   "lng": 7.78,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Gornergrat Railway",
@@ -2372,7 +2404,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "mittelallalin-ice-pavilion.png"
+   "file": "mittelallalin-ice-pavilion.png",
+   "lat": 46.059,
+   "lng": 7.907,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Eggishorn",
@@ -2406,7 +2442,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "rhone-glacier-ice-grotto.png"
+   "file": "rhone-glacier-ice-grotto.png",
+   "lat": 46.574,
+   "lng": 8.388,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Furka Pass",
@@ -3093,7 +3133,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "lavaux-vineyard-terraces.png"
+   "file": "lavaux-vineyard-terraces.png",
+   "lat": 46.492,
+   "lng": 6.752,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Montreux Riviera Promenade",
@@ -3239,7 +3283,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "goldenpass-line.png"
+   "file": "goldenpass-line.png",
+   "lat": 46.436,
+   "lng": 6.91,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "The Fork of Vevey",
@@ -3254,7 +3302,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "the-fork-of-vevey.png"
+   "file": "the-fork-of-vevey.png",
+   "lat": 46.459,
+   "lng": 6.844,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Chaplin's World",
@@ -3381,7 +3433,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 183,
-   "file": "chateau-d-x-hot-air-balloon-festival.png"
+   "file": "chateau-d-x-hot-air-balloon-festival.png",
+   "lat": 46.474,
+   "lng": 7.132,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Nyon Castle",
@@ -3508,7 +3564,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 190,
-   "file": "montreux-christmas-market.png"
+   "file": "montreux-christmas-market.png",
+   "lat": 46.433,
+   "lng": 6.912,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lutry",
@@ -3671,7 +3731,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "fribourg-old-town.png"
+   "file": "fribourg-old-town.png",
+   "lat": 46.806,
+   "lng": 7.162,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "St. Nicholas Cathedral",
@@ -3760,7 +3824,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "neuchatel-old-town-castle.png"
+   "file": "neuchatel-old-town-castle.png",
+   "lat": 46.992,
+   "lng": 6.927,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lake Neuchâtel",
@@ -3962,7 +4030,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "glacier-express.png"
+   "file": "glacier-express.png",
+   "lat": 46.853,
+   "lng": 9.529,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Davos",
@@ -4314,7 +4386,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "chur-old-town.png"
+   "file": "chur-old-town.png",
+   "lat": 46.849,
+   "lng": 9.532,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Arosa",
@@ -4405,7 +4481,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 239,
-   "file": "rhine-gorge.png"
+   "file": "rhine-gorge.png",
+   "lat": 46.795,
+   "lng": 9.33,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Viamala",
@@ -4476,7 +4556,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 243,
-   "file": "lake-toma.png"
+   "file": "lake-toma.png",
+   "lat": 46.633,
+   "lng": 8.678,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Therme Vals",
@@ -4754,7 +4838,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 258,
-   "file": "lugano-old-town.png"
+   "file": "lugano-old-town.png",
+   "lat": 46.004,
+   "lng": 8.951,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Monte Brè",
@@ -5033,7 +5121,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 273,
-   "file": "monte-tamaro-botta-chapel.png"
+   "file": "monte-tamaro-botta-chapel.png",
+   "lat": 46.103,
+   "lng": 8.869,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Gotthard Pass & Sasso San Gottardo",
@@ -5105,7 +5197,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 277,
-   "file": "basel-old-town-marktplatz.png"
+   "file": "basel-old-town-marktplatz.png",
+   "lat": 47.558,
+   "lng": 7.588,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Basel Town Hall",
@@ -5196,7 +5292,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 282,
-   "file": "rhine-swim-with-a-wickelfisch.png"
+   "file": "rhine-swim-with-a-wickelfisch.png",
+   "lat": 47.562,
+   "lng": 7.595,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mittlere Brücke",
@@ -5495,7 +5595,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 298,
-   "file": "aarau-old-town.png"
+   "file": "aarau-old-town.png",
+   "lat": 47.392,
+   "lng": 8.045,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Lenzburg Castle",
@@ -5603,7 +5707,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 304,
-   "file": "biel-bienne-old-town.png"
+   "file": "biel-bienne-old-town.png",
+   "lat": 47.142,
+   "lng": 7.247,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "St. Peter's Island",
@@ -5618,7 +5726,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 305,
-   "file": "st-peters-island.png"
+   "file": "st-peters-island.png",
+   "lat": 47.06,
+   "lng": 7.149,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Verenaschlucht",
@@ -5652,7 +5764,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 307,
-   "file": "rheinfelden-old-town.png"
+   "file": "rheinfelden-old-town.png",
+   "lat": 47.554,
+   "lng": 7.794,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Laufenburg",
@@ -5799,7 +5915,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 315,
-   "file": "aescher-mountain-inn.png"
+   "file": "aescher-mountain-inn.png",
+   "lat": 47.284,
+   "lng": 9.414,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Seealpsee",
@@ -5833,7 +5953,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 317,
-   "file": "lake-constance.png"
+   "file": "lake-constance.png",
+   "lat": 47.478,
+   "lng": 9.493,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Schloss Laufen",
@@ -5886,7 +6010,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 320,
-   "file": "schaffhausen-old-town.png"
+   "file": "schaffhausen-old-town.png",
+   "lat": 47.696,
+   "lng": 8.634,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "St. Gallen Cathedral",
@@ -5920,7 +6048,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 322,
-   "file": "st-gallen-old-town-oriel-windows.png"
+   "file": "st-gallen-old-town-oriel-windows.png",
+   "lat": 47.424,
+   "lng": 9.376,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ebenalp & Wildkirchli Caves",
@@ -5935,7 +6067,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 323,
-   "file": "ebenalp-wildkirchli-caves.png"
+   "file": "ebenalp-wildkirchli-caves.png",
+   "lat": 47.285,
+   "lng": 9.411,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hoher Kasten",
@@ -6062,7 +6198,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 330,
-   "file": "seerenbach-falls-quinten.png"
+   "file": "seerenbach-falls-quinten.png",
+   "lat": 47.125,
+   "lng": 9.212,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Tamina Therme Bad Ragaz",
@@ -6115,7 +6255,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 333,
-   "file": "arenenberg-castle-napoleon-museum.png"
+   "file": "arenenberg-castle-napoleon-museum.png",
+   "lat": 47.664,
+   "lng": 9.059,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Kartause Ittingen",

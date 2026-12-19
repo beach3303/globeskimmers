@@ -81,7 +81,7 @@
   "stampable_today": 106,
   "to_promote": 28,
   "to_insert": 199,
-  "pinned": 163
+  "pinned": 199
  },
  "CZ": {
   "country": "Czechia",
@@ -309,7 +309,7 @@
   "stampable_today": 122,
   "to_promote": 17,
   "to_insert": 150,
-  "pinned": 144
+  "pinned": 150
  },
  "NZ": {
   "country": "New Zealand",
@@ -333,7 +333,7 @@
   "stampable_today": 63,
   "to_promote": 39,
   "to_insert": 219,
-  "pinned": 204
+  "pinned": 219
  },
  "PL": {
   "country": "Poland",
@@ -442,5 +442,17 @@
   "to_promote": 62,
   "to_insert": 261,
   "pinned": 242
+ },
+ "ZA": {
+  "country": "South Africa",
+  "folder": "south-africa",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 373,
+  "to_draw": 360,
+  "stampable_today": 69,
+  "to_promote": 83,
+  "to_insert": 208,
+  "pinned": 0
  }
 }

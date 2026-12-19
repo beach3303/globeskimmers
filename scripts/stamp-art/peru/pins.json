@@ -1416,18 +1416,78 @@
 "label": "Puno Cathedral"
 },
 "churches-of-juli": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -16.214,
+"lng": -69.459,
+"src": "hand"
 },
 "sandboarding-at-huacachina": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -14.087,
+"lng": -75.763,
+"src": "hand"
 },
 "vendimia-festival-of-ica": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": -14.068,
+"lng": -75.729,
+"src": "hand"
+},
+"trujillo-cathedral": {
+"lat": -8.112,
+"lng": -79.029,
+"src": "hand"
+},
+"whale-watching-at-los-organos": {
+"lat": -4.177,
+"lng": -81.13,
+"src": "hand"
+},
+"chaparri-ecological-reserve": {
+"lat": -6.53,
+"lng": -79.45,
+"src": "hand-approx"
+},
+"amazon-river-cruise-from-iquitos": {
+"lat": -3.748,
+"lng": -73.245,
+"src": "hand"
+},
+"yarinacocha-lagoon": {
+"lat": -8.353,
+"lng": -74.583,
+"src": "hand"
+},
+"shipibo-konibo-village": {
+"lat": -8.32,
+"lng": -74.63,
+"src": "hand-approx"
+},
+"lake-valencia": {
+"lat": -12.38,
+"lng": -68.85,
+"src": "hand-approx"
+},
+"san-mateo-hot-springs": {
+"lat": -6.06,
+"lng": -76.95,
+"src": "hand"
+},
+"huacamaillo-waterfall": {
+"lat": -6.39,
+"lng": -76.41,
+"src": "hand-approx"
+},
+"ayacucho-holy-week": {
+"lat": -13.16,
+"lng": -74.225,
+"src": "hand"
+},
+"huayllay-stone-forest": {
+"lat": -10.98,
+"lng": -76.35,
+"src": "hand"
+},
+"villa-rica-coffee-route": {
+"lat": -10.739,
+"lng": -75.269,
+"src": "hand"
 }
 }

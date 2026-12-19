@@ -2836,7 +2836,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 152,
-   "file": "churches-of-juli.png"
+   "file": "churches-of-juli.png",
+   "lat": -16.214,
+   "lng": -69.459,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Santiago Apóstol Church of Pomata",
@@ -2984,7 +2988,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "sandboarding-at-huacachina.png"
+   "file": "sandboarding-at-huacachina.png",
+   "lat": -14.087,
+   "lng": -75.763,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Cahuachi",
@@ -3188,7 +3196,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "vendimia-festival-of-ica.png"
+   "file": "vendimia-festival-of-ica.png",
+   "lat": -14.068,
+   "lng": -75.729,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "El Carmen",
@@ -3444,7 +3456,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 185,
-   "file": "trujillo-cathedral.png"
+   "file": "trujillo-cathedral.png",
+   "lat": -8.112,
+   "lng": -79.029,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Marinera Festival of Trujillo",
@@ -3759,7 +3775,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "whale-watching-at-los-organos.png"
+   "file": "whale-watching-at-los-organos.png",
+   "lat": -4.177,
+   "lng": -81.13,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Punta Sal",
@@ -3961,7 +3981,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "chaparri-ecological-reserve.png"
+   "file": "chaparri-ecological-reserve.png",
+   "lat": -6.53,
+   "lng": -79.45,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Colán",
@@ -5111,7 +5135,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 275,
-   "file": "amazon-river-cruise-from-iquitos.png"
+   "file": "amazon-river-cruise-from-iquitos.png",
+   "lat": -3.748,
+   "lng": -73.245,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Puerto Maldonado",
@@ -5276,7 +5304,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 284,
-   "file": "yarinacocha-lagoon.png"
+   "file": "yarinacocha-lagoon.png",
+   "lat": -8.353,
+   "lng": -74.583,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Shipibo-Konibo Village (San Francisco de Yarinacocha)",
@@ -5291,7 +5323,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 285,
-   "file": "shipibo-konibo-village.png"
+   "file": "shipibo-konibo-village.png",
+   "lat": -8.32,
+   "lng": -74.63,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Tingo María National Park",
@@ -5382,7 +5418,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 290,
-   "file": "lake-valencia.png"
+   "file": "lake-valencia.png",
+   "lat": -12.38,
+   "lng": -68.85,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Castillo de Lamas",
@@ -5435,7 +5475,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 293,
-   "file": "san-mateo-hot-springs.png"
+   "file": "san-mateo-hot-springs.png",
+   "lat": -6.06,
+   "lng": -76.95,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Huacamaillo Waterfall",
@@ -5450,7 +5494,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 294,
-   "file": "huacamaillo-waterfall.png"
+   "file": "huacamaillo-waterfall.png",
+   "lat": -6.39,
+   "lng": -76.41,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Boquerón del Padre Abad (Velo de la Novia)",
@@ -5502,7 +5550,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 297,
-   "file": "ayacucho-holy-week.png"
+   "file": "ayacucho-holy-week.png",
+   "lat": -13.16,
+   "lng": -74.225,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ayacucho Main Square (Plaza Mayor)",
@@ -5802,7 +5854,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 313,
-   "file": "huayllay-stone-forest.png"
+   "file": "huayllay-stone-forest.png",
+   "lat": -10.98,
+   "lng": -76.35,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Saywite (the Saywite Stone)",
@@ -5985,7 +6041,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 323,
-   "file": "villa-rica-coffee-route.png"
+   "file": "villa-rica-coffee-route.png",
+   "lat": -10.739,
+   "lng": -75.269,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Huancavelica",

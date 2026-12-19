@@ -3823,7 +3823,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 202,
-   "file": "walburgiskerk-and-librije.png"
+   "file": "walburgiskerk-and-librije.png",
+   "lat": 52.139,
+   "lng": 6.201,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Elburg",
@@ -4308,7 +4312,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "caves-of-sint-pietersberg.png"
+   "file": "caves-of-sint-pietersberg.png",
+   "lat": 50.837,
+   "lng": 5.684,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sint Servaasbrug",
@@ -4361,7 +4369,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 231,
-   "file": "andre-rieu-vrijthof-concerts.png"
+   "file": "andre-rieu-vrijthof-concerts.png",
+   "lat": 50.849,
+   "lng": 5.688,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Valkenburg Castle Ruins",
@@ -4753,7 +4765,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 252,
-   "file": "westkapelle-dike.png"
+   "file": "westkapelle-dike.png",
+   "lat": 51.528,
+   "lng": 3.439,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Brouwersdam",
@@ -5089,7 +5105,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 270,
-   "file": "oerol-festival.png"
+   "file": "oerol-festival.png",
+   "lat": 53.358,
+   "lng": 5.215,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bornrif Lighthouse",
@@ -5424,7 +5444,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 288,
-   "file": "camp-westerbork-memorial.png"
+   "file": "camp-westerbork-memorial.png",
+   "lat": 52.917,
+   "lng": 6.608,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dwingelderveld National Park",
