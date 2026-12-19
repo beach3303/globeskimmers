@@ -28,9 +28,9 @@
 "label": "Catarata Del Toro"
 },
 "sarchi-oxcart-workshops": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.088,
+"lng": -84.348,
+"src": "hand"
 },
 "zarcero-topiary-garden": {
 "lat": 10.18451,
@@ -68,14 +68,14 @@
 "label": "Catedral Metropolitana Santuario Nacional San José"
 },
 "parque-morazan-and-the-templo-de-la-musica": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 9.936,
+"lng": -84.076,
+"src": "hand"
 },
 "avenida-central-pedestrian-boulevard": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 9.933,
+"lng": -84.079,
+"src": "hand"
 },
 "barrio-escalante": {
 "lat": 9.93535,
@@ -85,9 +85,9 @@
 "label": "Libertario Coffee Roasters Barrio Escalante"
 },
 "museo-de-los-ninos": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 9.941,
+"lng": -84.08,
+"src": "hand"
 },
 "escazu-old-town": {
 "lat": 9.91987,
@@ -104,9 +104,9 @@
 "label": "Entrada del Doka Estate Coffee Tour"
 },
 "else-kientzler-botanical-garden": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.09,
+"lng": -84.34,
+"src": "hand"
 },
 "blue-falls-of-costa-rica": {
 "lat": 10.25676,
@@ -116,24 +116,24 @@
 "label": "Blue Falls of Costa Rica"
 },
 "prusia-forest-trails": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 9.95,
+"lng": -83.87,
+"src": "hand"
 },
 "catie-botanical-garden": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 9.89,
+"lng": -83.65,
+"src": "hand"
 },
 "barva-historic-town-centre": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.088,
+"lng": -84.121,
+"src": "hand"
 },
 "toucan-rescue-ranch": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.03,
+"lng": -84.03,
+"src": "hand-approx"
 },
 "venado-caves": {
 "lat": 10.55366,
@@ -192,9 +192,9 @@
 "label": "Guía turístico para recorridos a cumbre del volcán Miravalle"
 },
 "maleku-indigenous-village": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.67,
+"lng": -84.85,
+"src": "hand-approx"
 },
 "juan-castro-blanco-national-park": {
 "lat": 10.28574,
@@ -239,9 +239,9 @@
 "label": "Reserva Curi Cancha"
 },
 "childrens-eternal-rainforest": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.3,
+"lng": -84.81,
+"src": "hand"
 },
 "monteverde-night-walks": {
 "lat": 10.3234,
@@ -251,14 +251,14 @@
 "label": "Kinkajou Night Walk Tours"
 },
 "monteverde-cheese-factory": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.308,
+"lng": -84.813,
+"src": "hand"
 },
 "the-hollow-ficus-tree": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 10.31,
+"lng": -84.82,
+"src": "hand-approx"
 },
 "monteverde-orchid-garden": {
 "lat": 10.31004,
@@ -714,5 +714,70 @@
 "qid": null,
 "src": "photon",
 "label": "Refugio de Vida Silvestre Barra del Colorado"
+},
+"witchs-rock-playa-naranjo": {
+"lat": 10.78,
+"lng": -85.68,
+"src": "hand"
+},
+"ostional-wildlife-refuge": {
+"lat": 9.99,
+"lng": -85.69,
+"src": "hand"
+},
+"rio-negro-hot-springs": {
+"lat": 10.74,
+"lng": -85.35,
+"src": "hand-approx"
+},
+"las-catalinas": {
+"lat": 10.47,
+"lng": -85.79,
+"src": "hand"
+},
+"guaitil-pottery-village": {
+"lat": 10.32,
+"lng": -85.54,
+"src": "hand"
+},
+"mal-pais-fishing-village": {
+"lat": 9.62,
+"lng": -85.16,
+"src": "hand"
+},
+"isla-san-lucas": {
+"lat": 9.94,
+"lng": -84.9,
+"src": "hand"
+},
+"isla-damas-mangrove-tour": {
+"lat": 9.48,
+"lng": -84.21,
+"src": "hand"
+},
+"hacienda-baru-national-wildlife-refuge": {
+"lat": 9.27,
+"lng": -83.88,
+"src": "hand"
+},
+"boruca-indigenous-village": {
+"lat": 9.0,
+"lng": -83.32,
+"src": "hand"
+},
+"san-gerardo-de-dota": {
+"lat": 9.55,
+"lng": -83.81,
+"src": "hand"
+},
+"la-amistad-international-park": {
+"lat": 9.03,
+"lng": -83.02,
+"src": "hand-approx"
+},
+"salsa-brava-surf-break": {
+"lat": 9.657,
+"lng": -82.754,
+"src": "hand"
 }
 }

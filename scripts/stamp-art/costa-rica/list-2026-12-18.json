@@ -253,7 +253,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 13,
-   "file": "sarchi-oxcart-workshops.png"
+   "file": "sarchi-oxcart-workshops.png",
+   "lat": 10.088,
+   "lng": -84.348,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Zarcero topiary garden (Parque Francisco Alvarado)",
@@ -540,7 +544,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 29,
-   "file": "parque-morazan-and-the-templo-de-la-musica.png"
+   "file": "parque-morazan-and-the-templo-de-la-musica.png",
+   "lat": 9.936,
+   "lng": -84.076,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Avenida Central pedestrian boulevard",
@@ -555,7 +563,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 30,
-   "file": "avenida-central-pedestrian-boulevard.png"
+   "file": "avenida-central-pedestrian-boulevard.png",
+   "lat": 9.933,
+   "lng": -84.079,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Barrio Escalante",
@@ -589,7 +601,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 32,
-   "file": "museo-de-los-ninos.png"
+   "file": "museo-de-los-ninos.png",
+   "lat": 9.941,
+   "lng": -84.08,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Escazú old town (San Miguel de Escazú)",
@@ -695,7 +711,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 38,
-   "file": "else-kientzler-botanical-garden.png"
+   "file": "else-kientzler-botanical-garden.png",
+   "lat": 10.09,
+   "lng": -84.34,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Blue Falls of Costa Rica",
@@ -798,7 +818,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 44,
-   "file": "prusia-forest-trails.png"
+   "file": "prusia-forest-trails.png",
+   "lat": 9.95,
+   "lng": -83.87,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "CATIE botanical garden",
@@ -813,7 +837,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 45,
-   "file": "catie-botanical-garden.png"
+   "file": "catie-botanical-garden.png",
+   "lat": 9.89,
+   "lng": -83.65,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "El Fortín",
@@ -862,7 +890,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 48,
-   "file": "barva-historic-town-centre.png"
+   "file": "barva-historic-town-centre.png",
+   "lat": 10.088,
+   "lng": -84.121,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Monte de la Cruz",
@@ -894,7 +926,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "toucan-rescue-ranch.png"
+   "file": "toucan-rescue-ranch.png",
+   "lat": 10.03,
+   "lng": -84.03,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Arenal Volcano",
@@ -1273,7 +1309,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "maleku-indigenous-village.png"
+   "file": "maleku-indigenous-village.png",
+   "lat": 10.67,
+   "lng": -84.85,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Juan Castro Blanco National Park",
@@ -1438,7 +1478,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "childrens-eternal-rainforest.png"
+   "file": "childrens-eternal-rainforest.png",
+   "lat": 10.3,
+   "lng": -84.81,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Monteverde night walks",
@@ -1489,7 +1533,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "monteverde-cheese-factory.png"
+   "file": "monteverde-cheese-factory.png",
+   "lat": 10.308,
+   "lng": -84.813,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "The Hollow Ficus Tree (El Árbol Hueco)",
@@ -1504,7 +1552,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 84,
-   "file": "the-hollow-ficus-tree.png"
+   "file": "the-hollow-ficus-tree.png",
+   "lat": 10.31,
+   "lng": -84.82,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Monteverde Orchid Garden",
@@ -1708,7 +1760,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 95,
-   "file": "witchs-rock-playa-naranjo.png"
+   "file": "witchs-rock-playa-naranjo.png",
+   "lat": 10.78,
+   "lng": -85.68,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Palo Verde National Park",
@@ -1780,7 +1836,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "ostional-wildlife-refuge.png"
+   "file": "ostional-wildlife-refuge.png",
+   "lat": 9.99,
+   "lng": -85.69,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Playa Sámara",
@@ -1908,7 +1968,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "rio-negro-hot-springs.png"
+   "file": "rio-negro-hot-springs.png",
+   "lat": 10.74,
+   "lng": -85.35,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Playa Hermosa, Guanacaste",
@@ -1942,7 +2006,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "las-catalinas.png"
+   "file": "las-catalinas.png",
+   "lat": 10.47,
+   "lng": -85.79,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Playa Avellanas",
@@ -2106,7 +2174,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "guaitil-pottery-village.png"
+   "file": "guaitil-pottery-village.png",
+   "lat": 10.32,
+   "lng": -85.54,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mal País fishing village",
@@ -2121,7 +2193,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 118,
-   "file": "mal-pais-fishing-village.png"
+   "file": "mal-pais-fishing-village.png",
+   "lat": 9.62,
+   "lng": -85.16,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Curú Wildlife Refuge",
@@ -2155,7 +2231,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "isla-san-lucas.png"
+   "file": "isla-san-lucas.png",
+   "lat": 9.94,
+   "lng": -84.9,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Manuel Antonio National Park",
@@ -2357,7 +2437,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "isla-damas-mangrove-tour.png"
+   "file": "isla-damas-mangrove-tour.png",
+   "lat": 9.48,
+   "lng": -84.21,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Marina Pez Vela",
@@ -2541,7 +2625,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 141,
-   "file": "hacienda-baru-national-wildlife-refuge.png"
+   "file": "hacienda-baru-national-wildlife-refuge.png",
+   "lat": 9.27,
+   "lng": -83.88,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Paseo de los Turistas, Puntarenas",
@@ -2688,7 +2776,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "boruca-indigenous-village.png"
+   "file": "boruca-indigenous-village.png",
+   "lat": 9.0,
+   "lng": -83.32,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "San Gerardo de Dota (the quetzal valley)",
@@ -2703,7 +2795,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 150,
-   "file": "san-gerardo-de-dota.png"
+   "file": "san-gerardo-de-dota.png",
+   "lat": 9.55,
+   "lng": -83.81,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Los Quetzales National Park",
@@ -2888,7 +2984,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "la-amistad-international-park.png"
+   "file": "la-amistad-international-park.png",
+   "lat": 9.03,
+   "lng": -83.02,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Wilson Botanical Garden (Las Cruces)",
@@ -3091,7 +3191,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 171,
-   "file": "salsa-brava-surf-break.png"
+   "file": "salsa-brava-surf-break.png",
+   "lat": 9.657,
+   "lng": -82.754,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Bribri chocolate tours (Talamanca)",
