@@ -396,7 +396,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 21,
-   "file": "kalpitiya.png"
+   "file": "kalpitiya.png",
+   "lat": 8.23,
+   "lng": 79.76,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Wilpattu National Park",
@@ -613,7 +617,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 33,
-   "file": "muthurajawela-marsh.png"
+   "file": "muthurajawela-marsh.png",
+   "lat": 7.08,
+   "lng": 79.89,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dutch Canal, Negombo",
@@ -740,7 +748,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 40,
-   "file": "bar-reef-marine-sanctuary.png"
+   "file": "bar-reef-marine-sanctuary.png",
+   "lat": 8.33,
+   "lng": 79.7,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Kurunegala Elephant Rock (Athugala)",
@@ -755,7 +767,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "kurunegala-elephant-rock.png"
+   "file": "kurunegala-elephant-rock.png",
+   "lat": 7.487,
+   "lng": 80.365,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ridi Viharaya (Silver Temple)",
@@ -770,7 +786,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "ridi-viharaya.png"
+   "file": "ridi-viharaya.png",
+   "lat": 7.53,
+   "lng": 80.46,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Sigiriya Rock Fortress",
@@ -1504,7 +1524,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "kandy-to-ella-train-ride.png"
+   "file": "kandy-to-ella-train-ride.png",
+   "lat": 7.291,
+   "lng": 80.632,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Nuwara Eliya",
@@ -1555,7 +1579,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "worlds-end.png"
+   "file": "worlds-end.png",
+   "lat": 6.785,
+   "lng": 80.795,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Adam's Peak (Sri Pada)",
@@ -2192,7 +2220,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "hanthana-mountain-range.png"
+   "file": "hanthana-mountain-range.png",
+   "lat": 7.26,
+   "lng": 80.62,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Victoria Reservoir",
@@ -2207,7 +2239,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "victoria-reservoir.png"
+   "file": "victoria-reservoir.png",
+   "lat": 7.24,
+   "lng": 80.78,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hunas Falls",
@@ -2605,7 +2641,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 143,
-   "file": "stilt-fishermen-of-koggala.png"
+   "file": "stilt-fishermen-of-koggala.png",
+   "lat": 5.98,
+   "lng": 80.33,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mirissa Beach",
@@ -2883,7 +2923,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 158,
-   "file": "hiriketiya-beach.png"
+   "file": "hiriketiya-beach.png",
+   "lat": 5.965,
+   "lng": 80.702,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hummanaya Blowhole",
@@ -3288,7 +3332,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "dalawella-beach.png"
+   "file": "dalawella-beach.png",
+   "lat": 6.005,
+   "lng": 80.264,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Talpe Beach",
@@ -4093,7 +4141,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 224,
-   "file": "elephant-rock-arugam-bay.png"
+   "file": "elephant-rock-arugam-bay.png",
+   "lat": 6.79,
+   "lng": 81.81,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Muhudu Maha Viharaya",
@@ -4165,7 +4217,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 228,
-   "file": "kalkudah-beach.png"
+   "file": "kalkudah-beach.png",
+   "lat": 7.92,
+   "lng": 81.56,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Batticaloa Lighthouse",
@@ -4269,7 +4325,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "baobab-tree-delft-island.png"
+   "file": "baobab-tree-delft-island.png",
+   "lat": 9.52,
+   "lng": 79.69,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Banyan Tree",

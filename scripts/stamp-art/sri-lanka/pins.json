@@ -56,9 +56,9 @@
 "label": "Kalutara Bodhiya"
 },
 "kalpitiya": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 8.23,
+"lng": 79.76,
+"src": "hand"
 },
 "yapahuwa-rock-fortress": {
 "lat": 7.81965,
@@ -75,9 +75,9 @@
 "label": "Old Parliament"
 },
 "muthurajawela-marsh": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 7.08,
+"lng": 79.89,
+"src": "hand"
 },
 "dutch-canal-negombo": {
 "lat": 7.20866,
@@ -115,19 +115,19 @@
 "label": "Brief Garden"
 },
 "bar-reef-marine-sanctuary": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 8.33,
+"lng": 79.7,
+"src": "hand-approx"
 },
 "kurunegala-elephant-rock": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 7.487,
+"lng": 80.365,
+"src": "hand"
 },
 "ridi-viharaya": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 7.53,
+"lng": 80.46,
+"src": "hand"
 },
 "parakrama-samudra": {
 "lat": 7.91455,
@@ -228,9 +228,9 @@
 "label": "Kandy Esala Perahera"
 },
 "kandy-to-ella-train-ride": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 7.291,
+"lng": 80.632,
+"src": "hand"
 },
 "kandy-lake": {
 "lat": 7.29022,
@@ -700,5 +700,50 @@
 "qid": null,
 "src": "photon",
 "label": "Karanda Oya Campsite"
+},
+"worlds-end": {
+"lat": 6.785,
+"lng": 80.795,
+"src": "hand"
+},
+"hanthana-mountain-range": {
+"lat": 7.26,
+"lng": 80.62,
+"src": "hand"
+},
+"victoria-reservoir": {
+"lat": 7.24,
+"lng": 80.78,
+"src": "hand"
+},
+"stilt-fishermen-of-koggala": {
+"lat": 5.98,
+"lng": 80.33,
+"src": "hand"
+},
+"hiriketiya-beach": {
+"lat": 5.965,
+"lng": 80.702,
+"src": "hand"
+},
+"dalawella-beach": {
+"lat": 6.005,
+"lng": 80.264,
+"src": "hand"
+},
+"elephant-rock-arugam-bay": {
+"lat": 6.79,
+"lng": 81.81,
+"src": "hand"
+},
+"kalkudah-beach": {
+"lat": 7.92,
+"lng": 81.56,
+"src": "hand"
+},
+"baobab-tree-delft-island": {
+"lat": 9.52,
+"lng": 79.69,
+"src": "hand"
 }
 }
