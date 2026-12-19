@@ -268,7 +268,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 14,
-   "file": "companys-garden.png"
+   "file": "companys-garden.png",
+   "lat": -33.92722,
+   "lng": 18.41733,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Muizenberg Beach",
@@ -284,7 +288,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 15,
-   "file": "muizenberg-beach.png"
+   "file": "muizenberg-beach.png",
+   "lat": -34.09738,
+   "lng": 18.50435,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hout Bay Harbour",
@@ -299,7 +307,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 16,
-   "file": "hout-bay-harbour.png"
+   "file": "hout-bay-harbour.png",
+   "lat": -34.04987,
+   "lng": 18.34751,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Simon's Town Jubilee Square",
@@ -314,7 +326,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 17,
-   "file": "simons-town-jubilee-square.png"
+   "file": "simons-town-jubilee-square.png",
+   "lat": -34.19322,
+   "lng": 18.43328,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kalk Bay Harbour",
@@ -329,7 +345,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 18,
-   "file": "kalk-bay-harbour.png"
+   "file": "kalk-bay-harbour.png",
+   "lat": -34.12823,
+   "lng": 18.44969,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Zeitz Museum of Contemporary Art Africa",
@@ -419,7 +439,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 23,
-   "file": "clifton-4th-beach.png"
+   "file": "clifton-4th-beach.png",
+   "lat": -33.94031,
+   "lng": 18.37543,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bloubergstrand Beach",
@@ -434,7 +458,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 24,
-   "file": "bloubergstrand-beach.png"
+   "file": "bloubergstrand-beach.png",
+   "lat": -33.7928,
+   "lng": 18.45653,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sea Point Promenade",
@@ -449,7 +477,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 25,
-   "file": "sea-point-promenade.png"
+   "file": "sea-point-promenade.png",
+   "lat": -33.90984,
+   "lng": 18.39013,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Long Street",
@@ -464,7 +496,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 26,
-   "file": "long-street.png"
+   "file": "long-street.png",
+   "lat": -33.92099,
+   "lng": 18.42075,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Greenmarket Square",
@@ -479,7 +515,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 27,
-   "file": "greenmarket-square.png"
+   "file": "greenmarket-square.png",
+   "lat": -33.92271,
+   "lng": 18.42008,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Town City Hall",
@@ -494,7 +534,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 28,
-   "file": "cape-town-city-hall.png"
+   "file": "cape-town-city-hall.png",
+   "lat": -33.92538,
+   "lng": 18.42367,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Iziko South African Museum",
@@ -509,7 +553,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 29,
-   "file": "iziko-south-african-museum.png"
+   "file": "iziko-south-african-museum.png",
+   "lat": -33.9289,
+   "lng": 18.41492,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rhodes Memorial",
@@ -599,7 +647,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 34,
-   "file": "twelve-apostles.png"
+   "file": "twelve-apostles.png",
+   "lat": -33.98083,
+   "lng": 18.38528,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Devil's Peak",
@@ -614,7 +666,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 35,
-   "file": "devils-peak.png"
+   "file": "devils-peak.png",
+   "lat": -33.95461,
+   "lng": 18.44039,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Green Point Lighthouse",
@@ -629,7 +685,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 36,
-   "file": "green-point-lighthouse.png"
+   "file": "green-point-lighthouse.png",
+   "lat": -33.90142,
+   "lng": 18.39992,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Old Biscuit Mill",
@@ -644,7 +704,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 37,
-   "file": "old-biscuit-mill.png"
+   "file": "old-biscuit-mill.png",
+   "lat": -33.92745,
+   "lng": 18.45758,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Llandudno Beach",
@@ -676,7 +740,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 39,
-   "file": "duiker-island.png"
+   "file": "duiker-island.png",
+   "lat": -34.05838,
+   "lng": 18.32693,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Noordhoek Beach",
@@ -691,7 +759,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 40,
-   "file": "noordhoek-beach.png"
+   "file": "noordhoek-beach.png",
+   "lat": -34.113,
+   "lng": 18.35348,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Slangkop Lighthouse",
@@ -706,7 +778,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
-   "file": "slangkop-lighthouse.png"
+   "file": "slangkop-lighthouse.png",
+   "lat": -34.14864,
+   "lng": 18.31927,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Silvermine (Table Mountain National Park)",
@@ -721,7 +797,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 42,
-   "file": "silvermine.png"
+   "file": "silvermine.png",
+   "lat": -33.96168,
+   "lng": 18.42277,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Durbanville Wine Valley",
@@ -736,7 +816,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 43,
-   "file": "durbanville-wine-valley.png"
+   "file": "durbanville-wine-valley.png",
+   "lat": -33.82417,
+   "lng": 18.56619,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stellenbosch Cape Winelands",
@@ -821,7 +905,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 48,
-   "file": "franschhoek-wine-tram.png"
+   "file": "franschhoek-wine-tram.png",
+   "lat": -33.90187,
+   "lng": 19.10624,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Babylonstoren",
@@ -836,7 +924,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 49,
-   "file": "babylonstoren.png"
+   "file": "babylonstoren.png",
+   "lat": -33.82385,
+   "lng": 18.92641,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Boschendal Wine Estate",
@@ -851,7 +943,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 50,
-   "file": "boschendal-wine-estate.png"
+   "file": "boschendal-wine-estate.png",
+   "lat": -33.89684,
+   "lng": 19.1293,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Afrikaans Language Monument",
@@ -885,7 +981,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 52,
-   "file": "paarl-rock.png"
+   "file": "paarl-rock.png",
+   "lat": -33.7403,
+   "lng": 18.94946,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Spier Wine Farm",
@@ -900,7 +1000,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 53,
-   "file": "spier-wine-farm.png"
+   "file": "spier-wine-farm.png",
+   "lat": -33.97066,
+   "lng": 18.78587,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Vergelegen Wine Estate",
@@ -915,7 +1019,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 54,
-   "file": "vergelegen-wine-estate.png"
+   "file": "vergelegen-wine-estate.png",
+   "lat": -34.07176,
+   "lng": 18.88866,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Jonkershoek Valley",
@@ -930,7 +1038,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 55,
-   "file": "jonkershoek-valley.png"
+   "file": "jonkershoek-valley.png",
+   "lat": -33.9702,
+   "lng": 18.94712,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "West Coast National Park",
@@ -963,7 +1075,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 57,
-   "file": "langebaan-lagoon.png"
+   "file": "langebaan-lagoon.png",
+   "lat": -33.13364,
+   "lng": 18.04996,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paternoster",
@@ -978,7 +1094,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 58,
-   "file": "paternoster.png"
+   "file": "paternoster.png",
+   "lat": -32.80742,
+   "lng": 17.89274,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cederberg Wilderness Area",
@@ -993,7 +1113,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 59,
-   "file": "cederberg-wilderness-area.png"
+   "file": "cederberg-wilderness-area.png",
+   "lat": -32.36504,
+   "lng": 19.11282,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wolfberg Arch",
@@ -1008,7 +1132,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 60,
-   "file": "wolfberg-arch.png"
+   "file": "wolfberg-arch.png",
+   "lat": -32.44346,
+   "lng": 19.25388,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Namaqua National Park",
@@ -1041,7 +1169,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 62,
-   "file": "bird-island-lamberts-bay.png"
+   "file": "bird-island-lamberts-bay.png",
+   "lat": -32.09225,
+   "lng": 18.3018,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Delaire Graff Estate",
@@ -1056,7 +1188,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 63,
-   "file": "delaire-graff-estate.png"
+   "file": "delaire-graff-estate.png",
+   "lat": -33.9218,
+   "lng": 18.92271,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Helshoogte Pass",
@@ -1071,7 +1207,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 64,
-   "file": "helshoogte-pass.png"
+   "file": "helshoogte-pass.png",
+   "lat": -33.92491,
+   "lng": 18.92031,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rupert Museum",
@@ -1121,7 +1261,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 67,
-   "file": "fairview-wine-and-cheese.png"
+   "file": "fairview-wine-and-cheese.png",
+   "lat": -33.7725,
+   "lng": 18.92361,
+   "pin": "wikidata",
+   "qid": "Q5430892"
   },
   {
    "name": "Bainskloof Pass",
@@ -1151,7 +1295,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 69,
-   "file": "tulbagh-church-street.png"
+   "file": "tulbagh-church-street.png",
+   "lat": -33.28228,
+   "lng": 19.14039,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Riebeek Kasteel",
@@ -1166,7 +1314,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 70,
-   "file": "riebeek-kasteel.png"
+   "file": "riebeek-kasteel.png",
+   "lat": -33.38505,
+   "lng": 18.89551,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Postberg Flower Reserve",
@@ -1181,7 +1333,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 71,
-   "file": "postberg-flower-reserve.png"
+   "file": "postberg-flower-reserve.png",
+   "lat": -33.10939,
+   "lng": 17.97062,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Columbine Lighthouse",
@@ -1229,7 +1385,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 74,
-   "file": "evita-se-perron.png"
+   "file": "evita-se-perron.png",
+   "lat": -33.37494,
+   "lng": 18.38263,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Maltese Cross",
@@ -1244,7 +1404,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 75,
-   "file": "maltese-cross.png"
+   "file": "maltese-cross.png",
+   "lat": -32.51234,
+   "lng": 19.1772,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stadsaal Caves",
@@ -1259,7 +1423,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 76,
-   "file": "stadsaal-caves.png"
+   "file": "stadsaal-caves.png",
+   "lat": -32.52278,
+   "lng": 19.31754,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sevilla Rock Art Trail",
@@ -1274,7 +1442,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 77,
-   "file": "sevilla-rock-art-trail.png"
+   "file": "sevilla-rock-art-trail.png",
+   "lat": -32.07759,
+   "lng": 19.08135,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Clanwilliam",
@@ -1289,7 +1461,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 78,
-   "file": "clanwilliam.png"
+   "file": "clanwilliam.png",
+   "lat": -32.17855,
+   "lng": 18.89104,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Goegap Reserve, Springbok",
@@ -1304,7 +1480,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 79,
-   "file": "goegap-reserve-springbok.png"
+   "file": "goegap-reserve-springbok.png",
+   "lat": -29.62551,
+   "lng": 18.0124,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hantam National Botanical Garden",
@@ -1319,7 +1499,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 80,
-   "file": "hantam-national-botanical-garden.png"
+   "file": "hantam-national-botanical-garden.png",
+   "lat": -31.40285,
+   "lng": 19.1692,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nieuwoudtville Waterfall",
@@ -1334,7 +1518,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 81,
-   "file": "nieuwoudtville-waterfall.png"
+   "file": "nieuwoudtville-waterfall.png",
+   "lat": -31.31934,
+   "lng": 19.1197,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hermanus Cliff Path",
@@ -1349,7 +1537,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 82,
-   "file": "hermanus-cliff-path.png"
+   "file": "hermanus-cliff-path.png",
+   "lat": -34.42051,
+   "lng": 19.24339,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Agulhas Lighthouse",
@@ -1399,7 +1591,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 85,
-   "file": "bloukrans-bridge.png"
+   "file": "bloukrans-bridge.png",
+   "lat": -33.96532,
+   "lng": 23.6475,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Gansbaai",
@@ -1432,7 +1628,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 87,
-   "file": "dyer-island.png"
+   "file": "dyer-island.png",
+   "lat": -34.68295,
+   "lng": 19.41719,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Stony Point Penguin Colony",
@@ -1447,7 +1647,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 88,
-   "file": "stony-point-penguin-colony.png"
+   "file": "stony-point-penguin-colony.png",
+   "lat": -34.37374,
+   "lng": 18.89479,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Agulhas National Park",
@@ -1480,7 +1684,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 90,
-   "file": "arniston.png"
+   "file": "arniston.png",
+   "lat": -34.66806,
+   "lng": 20.23111,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "De Hoop Reserve",
@@ -1495,7 +1703,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 91,
-   "file": "de-hoop-reserve.png"
+   "file": "de-hoop-reserve.png",
+   "lat": -34.44636,
+   "lng": 20.60222,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bontebok National Park",
@@ -1528,7 +1740,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 93,
-   "file": "route-62.png"
+   "file": "route-62.png",
+   "lat": -33.78774,
+   "lng": 20.11942,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cango Caves",
@@ -1562,7 +1778,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 95,
-   "file": "swartberg-pass.png"
+   "file": "swartberg-pass.png",
+   "lat": -33.3653,
+   "lng": 22.09922,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Meiringspoort",
@@ -1577,7 +1797,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 96,
-   "file": "meiringspoort.png"
+   "file": "meiringspoort.png",
+   "lat": -33.48959,
+   "lng": 22.53527,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bartholomeu Dias Museum Complex",
@@ -1610,7 +1834,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 98,
-   "file": "wilderness-beach.png"
+   "file": "wilderness-beach.png",
+   "lat": -34.00025,
+   "lng": 22.61458,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Map of Africa Viewpoint",
@@ -1625,7 +1853,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 99,
-   "file": "map-of-africa-viewpoint.png"
+   "file": "map-of-africa-viewpoint.png",
+   "lat": -33.99303,
+   "lng": 22.56081,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Knysna Heads",
@@ -1640,7 +1872,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 100,
-   "file": "knysna-heads.png"
+   "file": "knysna-heads.png",
+   "lat": -34.0394,
+   "lng": 23.04521,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Knysna Waterfront",
@@ -1655,7 +1891,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 101,
-   "file": "knysna-waterfront.png"
+   "file": "knysna-waterfront.png",
+   "lat": -34.0413,
+   "lng": 23.04506,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Robberg Nature and Marine Reserve",
@@ -1687,7 +1927,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 103,
-   "file": "lookout-beach-plettenberg-bay.png"
+   "file": "lookout-beach-plettenberg-bay.png",
+   "lat": -34.08767,
+   "lng": 23.32606,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nature's Valley",
@@ -1702,7 +1946,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 104,
-   "file": "natures-valley.png"
+   "file": "natures-valley.png",
+   "lat": -33.97972,
+   "lng": 23.55667,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tsitsikamma (Garden Route National Park)",
@@ -1736,7 +1984,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 106,
-   "file": "storms-river-mouth-suspension-bridge.png"
+   "file": "storms-river-mouth-suspension-bridge.png",
+   "lat": -34.01954,
+   "lng": 23.90357,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Otter Trail",
@@ -1766,7 +2018,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 108,
-   "file": "old-harbour-museum-hermanus.png"
+   "file": "old-harbour-museum-hermanus.png",
+   "lat": -34.42016,
+   "lng": 19.24381,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fernkloof Reserve, Hermanus",
@@ -1781,7 +2037,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 109,
-   "file": "fernkloof-reserve-hermanus.png"
+   "file": "fernkloof-reserve-hermanus.png",
+   "lat": -34.3913,
+   "lng": 19.27979,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hemel-en-Aarde Valley",
@@ -1796,7 +2056,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 110,
-   "file": "hemel-en-aarde-valley.png"
+   "file": "hemel-en-aarde-valley.png",
+   "lat": -34.41159,
+   "lng": 19.20618,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Danger Point Lighthouse",
@@ -1811,7 +2075,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
-   "file": "danger-point-lighthouse.png"
+   "file": "danger-point-lighthouse.png",
+   "lat": -34.63041,
+   "lng": 19.30249,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Harold Porter National Botanical Garden",
@@ -1826,7 +2094,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 112,
-   "file": "harold-porter-national-botanical-garden.png"
+   "file": "harold-porter-national-botanical-garden.png",
+   "lat": -34.3465,
+   "lng": 18.93168,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Clarence Drive",
@@ -1841,7 +2113,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 113,
-   "file": "clarence-drive.png"
+   "file": "clarence-drive.png",
+   "lat": -34.35347,
+   "lng": 18.9305,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kogelberg Biosphere Reserve",
@@ -1856,7 +2132,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 114,
-   "file": "kogelberg-biosphere-reserve.png"
+   "file": "kogelberg-biosphere-reserve.png",
+   "lat": -34.23622,
+   "lng": 18.99492,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Swellendam Drostdy Museum",
@@ -1871,7 +2151,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 115,
-   "file": "swellendam-drostdy-museum.png"
+   "file": "swellendam-drostdy-museum.png",
+   "lat": -34.01942,
+   "lng": 20.45267,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Greyton",
@@ -1886,7 +2170,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 116,
-   "file": "greyton.png"
+   "file": "greyton.png",
+   "lat": -34.05075,
+   "lng": 19.60817,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Genadendal Mission",
@@ -1901,7 +2189,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
-   "file": "genadendal-mission.png"
+   "file": "genadendal-mission.png",
+   "lat": -34.03371,
+   "lng": 19.55733,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Montagu Springs",
@@ -1931,7 +2223,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 119,
-   "file": "robertson-wine-valley.png"
+   "file": "robertson-wine-valley.png",
+   "lat": -33.64501,
+   "lng": 19.46627,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Barrydale",
@@ -1946,7 +2242,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 120,
-   "file": "barrydale.png"
+   "file": "barrydale.png",
+   "lat": -33.90412,
+   "lng": 20.72136,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ronnie's Sex Shop",
@@ -1961,7 +2261,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 121,
-   "file": "ronnies-sex-shop.png"
+   "file": "ronnies-sex-shop.png",
+   "lat": -33.77915,
+   "lng": 20.9324,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Calitzdorp",
@@ -1976,7 +2280,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 122,
-   "file": "calitzdorp.png"
+   "file": "calitzdorp.png",
+   "lat": -33.53267,
+   "lng": 21.68786,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cango Wildlife Ranch",
@@ -2009,7 +2317,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 124,
-   "file": "prince-albert.png"
+   "file": "prince-albert.png",
+   "lat": -33.22528,
+   "lng": 22.03,
+   "pin": "wikidata",
+   "qid": "Q1533623"
   },
   {
    "name": "Gamkaskloof (Die Hel)",
@@ -2024,7 +2336,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 125,
-   "file": "gamkaskloof.png"
+   "file": "gamkaskloof.png",
+   "lat": -33.36477,
+   "lng": 21.55786,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape St. Blaize Lighthouse",
@@ -2057,7 +2373,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 127,
-   "file": "pinnacle-point.png"
+   "file": "pinnacle-point.png",
+   "lat": -34.20775,
+   "lng": 22.08952,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Outeniqua Pass",
@@ -2072,7 +2392,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 128,
-   "file": "outeniqua-pass.png"
+   "file": "outeniqua-pass.png",
+   "lat": -33.88613,
+   "lng": 22.39935,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Outeniqua Transport Museum",
@@ -2105,7 +2429,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 130,
-   "file": "featherbed-reserve-knysna.png"
+   "file": "featherbed-reserve-knysna.png",
+   "lat": -34.07753,
+   "lng": 23.05382,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Knysna Elephant Park",
@@ -2120,7 +2448,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "knysna-elephant-park.png"
+   "file": "knysna-elephant-park.png",
+   "lat": -34.03669,
+   "lng": 23.27178,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Thesen Island",
@@ -2135,7 +2467,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 132,
-   "file": "thesen-island.png"
+   "file": "thesen-island.png",
+   "lat": -34.04778,
+   "lng": 23.05378,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Diepwalle Forest Big Tree",
@@ -2150,7 +2486,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 133,
-   "file": "diepwalle-forest-big-tree.png"
+   "file": "diepwalle-forest-big-tree.png",
+   "lat": -28.0169,
+   "lng": 32.30798,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Noetzie Beach",
@@ -2165,7 +2505,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 134,
-   "file": "noetzie-beach.png"
+   "file": "noetzie-beach.png",
+   "lat": -34.07784,
+   "lng": 23.12524,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Brenton-on-Sea",
@@ -2180,7 +2524,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 135,
-   "file": "brenton-on-sea.png"
+   "file": "brenton-on-sea.png",
+   "lat": -34.07193,
+   "lng": 23.02506,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Birds of Eden",
@@ -2214,7 +2562,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 137,
-   "file": "monkeyland-primate-sanctuary.png"
+   "file": "monkeyland-primate-sanctuary.png",
+   "lat": -33.963,
+   "lng": 23.4835,
+   "pin": "wikidata",
+   "qid": "Q20981764"
   },
   {
    "name": "Big Tree, Tsitsikamma",
@@ -2229,7 +2581,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "big-tree-tsitsikamma.png"
+   "file": "big-tree-tsitsikamma.png",
+   "lat": -33.96471,
+   "lng": 23.89918,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Paul Sauer Bridge",
@@ -2244,7 +2600,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 139,
-   "file": "paul-sauer-bridge.png"
+   "file": "paul-sauer-bridge.png",
+   "lat": -33.96848,
+   "lng": 23.93174,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Supertubes, Jeffreys Bay",
@@ -2259,7 +2619,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 140,
-   "file": "supertubes-jeffreys-bay.png"
+   "file": "supertubes-jeffreys-bay.png",
+   "lat": -34.05111,
+   "lng": 24.92222,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Addo Elephant National Park",
@@ -2326,7 +2690,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 144,
-   "file": "hole-in-the-wall.png"
+   "file": "hole-in-the-wall.png",
+   "lat": -32.02222,
+   "lng": 29.12287,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Coffee Bay",
@@ -2341,7 +2709,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 145,
-   "file": "coffee-bay.png"
+   "file": "coffee-bay.png",
+   "lat": -31.98195,
+   "lng": 29.1538,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Port St Johns",
@@ -2356,7 +2728,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 146,
-   "file": "port-st-johns.png"
+   "file": "port-st-johns.png",
+   "lat": -31.62045,
+   "lng": 29.54534,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Nelson Mandela Museum Mathatha",
@@ -2388,7 +2764,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 148,
-   "file": "qunu.png"
+   "file": "qunu.png",
+   "lat": -31.79577,
+   "lng": 28.61491,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valley of Desolation",
@@ -2403,7 +2783,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 149,
-   "file": "valley-of-desolation.png"
+   "file": "valley-of-desolation.png",
+   "lat": -32.26718,
+   "lng": 24.49318,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Camdeboo National Park",
@@ -2436,7 +2820,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 151,
-   "file": "owl-house-nieu-bethesda.png"
+   "file": "owl-house-nieu-bethesda.png",
+   "lat": -31.86773,
+   "lng": 24.5536,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hogsback",
@@ -2451,7 +2839,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 152,
-   "file": "hogsback.png"
+   "file": "hogsback.png",
+   "lat": -32.59515,
+   "lng": 26.93801,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mountain Zebra National Park",
@@ -2520,7 +2912,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 156,
-   "file": "baviaanskloof.png"
+   "file": "baviaanskloof.png",
+   "lat": -33.92454,
+   "lng": 18.92502,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "National Arts Festival",
@@ -2535,7 +2931,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 157,
-   "file": "national-arts-festival.png"
+   "file": "national-arts-festival.png",
+   "lat": -33.3195,
+   "lng": 26.5193,
+   "pin": "wikidata",
+   "qid": "Q10990225"
   },
   {
    "name": "Nelson Mandela Metropolitan Art Museum",
@@ -2568,7 +2968,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 159,
-   "file": "kings-beach.png"
+   "file": "kings-beach.png",
+   "lat": -33.9743,
+   "lng": 25.64539,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Campanile, Gqeberha",
@@ -2583,7 +2987,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 160,
-   "file": "campanile-gqeberha.png"
+   "file": "campanile-gqeberha.png",
+   "lat": -33.96089,
+   "lng": 25.62503,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort Frederick",
@@ -2598,7 +3006,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 161,
-   "file": "fort-frederick.png"
+   "file": "fort-frederick.png",
+   "lat": -33.95438,
+   "lng": 25.61374,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Recife Lighthouse",
@@ -2613,7 +3025,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 162,
-   "file": "cape-recife-lighthouse.png"
+   "file": "cape-recife-lighthouse.png",
+   "lat": -34.02902,
+   "lng": 25.70068,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kragga Kamma Game Park",
@@ -2663,7 +3079,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 165,
-   "file": "madonna-and-child-falls.png"
+   "file": "madonna-and-child-falls.png",
+   "lat": -32.60704,
+   "lng": 26.9628,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mkambati Reserve, Wild Coast",
@@ -2678,7 +3098,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 166,
-   "file": "mkambati-reserve-wild-coast.png"
+   "file": "mkambati-reserve-wild-coast.png",
+   "lat": -33.3358,
+   "lng": 18.27336,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Waterfall Bluff",
@@ -2693,7 +3117,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 167,
-   "file": "waterfall-bluff.png"
+   "file": "waterfall-bluff.png",
+   "lat": -31.43346,
+   "lng": 29.82183,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Magwa Falls",
@@ -2708,7 +3136,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 168,
-   "file": "magwa-falls.png"
+   "file": "magwa-falls.png",
+   "lat": -31.45884,
+   "lng": 29.62969,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Morgan Bay Cliffs",
@@ -2723,7 +3155,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 169,
-   "file": "morgan-bay-cliffs.png"
+   "file": "morgan-bay-cliffs.png",
+   "lat": -32.71787,
+   "lng": 28.32914,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Chintsa Beach",
@@ -2770,7 +3206,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 172,
-   "file": "graaff-reinet-groot-kerk.png"
+   "file": "graaff-reinet-groot-kerk.png",
+   "lat": -32.25477,
+   "lng": 24.53449,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Reinet House",
@@ -2785,7 +3225,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 173,
-   "file": "reinet-house.png"
+   "file": "reinet-house.png",
+   "lat": -32.25119,
+   "lng": 24.53879,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The 1820 Settlers National Monument",
@@ -2818,7 +3262,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 175,
-   "file": "cathedral-of-st-michael-and-st-george.png"
+   "file": "cathedral-of-st-michael-and-st-george.png",
+   "lat": -33.31008,
+   "lng": 26.52693,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Observatory Museum, Makhanda",
@@ -2833,7 +3281,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "observatory-museum-makhanda.png"
+   "file": "observatory-museum-makhanda.png",
+   "lat": -33.3099,
+   "lng": 26.52928,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kenton-on-Sea",
@@ -2848,7 +3300,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 177,
-   "file": "kenton-on-sea.png"
+   "file": "kenton-on-sea.png",
+   "lat": -33.68174,
+   "lng": 26.67453,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "East London Museum",
@@ -2881,7 +3337,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 179,
-   "file": "nahoon-beach.png"
+   "file": "nahoon-beach.png",
+   "lat": -32.9992,
+   "lng": 27.94569,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Naudé's Nek Pass",
@@ -2896,7 +3356,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 180,
-   "file": "naudes-nek-pass.png"
+   "file": "naudes-nek-pass.png",
+   "lat": -30.75979,
+   "lng": 28.07315,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "uKhahlamba-Drakensberg Amphitheatre",
@@ -3021,7 +3485,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 187,
-   "file": "cathedral-peak.png"
+   "file": "cathedral-peak.png",
+   "lat": -28.92478,
+   "lng": 29.13374,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Giant's Castle Game Reserve",
@@ -3036,7 +3504,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 188,
-   "file": "giants-castle-game-reserve.png"
+   "file": "giants-castle-game-reserve.png",
+   "lat": -29.18028,
+   "lng": 29.41611,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sani Pass",
@@ -3051,7 +3523,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "sani-pass.png"
+   "file": "sani-pass.png",
+   "lat": -29.79196,
+   "lng": 29.49415,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sentinel Peak Chain Ladders",
@@ -3066,7 +3542,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 190,
-   "file": "sentinel-peak-chain-ladders.png"
+   "file": "sentinel-peak-chain-ladders.png",
+   "lat": -28.74684,
+   "lng": 28.88013,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "iSimangaliso Wetland Park",
@@ -3081,7 +3561,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 191,
-   "file": "isimangaliso-wetland-park.png"
+   "file": "isimangaliso-wetland-park.png",
+   "lat": -28.36238,
+   "lng": 32.41299,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "St Lucia Estuary",
@@ -3096,7 +3580,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 192,
-   "file": "st-lucia-estuary.png"
+   "file": "st-lucia-estuary.png",
+   "lat": -28.37647,
+   "lng": 32.4127,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hluhluwe-iMfolozi Park",
@@ -3111,7 +3599,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 193,
-   "file": "hluhluwe-imfolozi-park.png"
+   "file": "hluhluwe-imfolozi-park.png",
+   "lat": -28.21638,
+   "lng": 31.92689,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sodwana Bay",
@@ -3126,7 +3618,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 194,
-   "file": "sodwana-bay.png"
+   "file": "sodwana-bay.png",
+   "lat": -27.54883,
+   "lng": 32.67118,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Cape Vidal",
@@ -3141,7 +3637,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 195,
-   "file": "cape-vidal.png"
+   "file": "cape-vidal.png",
+   "lat": -28.12734,
+   "lng": 32.55703,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kosi Bay",
@@ -3156,7 +3656,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 196,
-   "file": "kosi-bay.png"
+   "file": "kosi-bay.png",
+   "lat": -26.95912,
+   "lng": 32.82483,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Isandlwana Battlefield",
@@ -3171,7 +3675,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 197,
-   "file": "isandlwana-battlefield.png"
+   "file": "isandlwana-battlefield.png",
+   "lat": -28.35168,
+   "lng": 30.65166,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Rorke's Drift",
@@ -3186,7 +3694,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 198,
-   "file": "rorkes-drift.png"
+   "file": "rorkes-drift.png",
+   "lat": -28.34924,
+   "lng": 30.53238,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Blood River Heritage Site",
@@ -3201,7 +3713,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "blood-river-heritage-site.png"
+   "file": "blood-river-heritage-site.png",
+   "lat": -28.10326,
+   "lng": 30.53657,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Spioenkop",
@@ -3271,7 +3787,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 203,
-   "file": "mandela-capture-site-howick.png"
+   "file": "mandela-capture-site-howick.png",
+   "lat": -29.46886,
+   "lng": 30.1696,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Valley of a Thousand Hills",
@@ -3286,7 +3806,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "valley-of-a-thousand-hills.png"
+   "file": "valley-of-a-thousand-hills.png",
+   "lat": -29.77,
+   "lng": 30.71,
+   "pin": "wikidata",
+   "qid": "Q7912343"
   },
   {
    "name": "Midlands Meander",
@@ -3301,7 +3825,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 205,
-   "file": "midlands-meander.png"
+   "file": "midlands-meander.png",
+   "lat": -29.32385,
+   "lng": 30.11763,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Umhlanga Beach",
@@ -3367,7 +3895,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 209,
-   "file": "victoria-street-market.png"
+   "file": "victoria-street-market.png",
+   "lat": -29.85659,
+   "lng": 31.01486,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Juma Masjid Mosque",
@@ -3382,7 +3914,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 210,
-   "file": "juma-masjid-mosque.png"
+   "file": "juma-masjid-mosque.png",
+   "lat": -29.85726,
+   "lng": 31.0167,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mahatma Gandhi Settlement",
@@ -3414,7 +3950,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 212,
-   "file": "oribi-gorge.png"
+   "file": "oribi-gorge.png",
+   "lat": -30.74243,
+   "lng": 30.45612,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Aliwal Shoal",
@@ -3429,7 +3969,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 213,
-   "file": "aliwal-shoal.png"
+   "file": "aliwal-shoal.png",
+   "lat": -30.22967,
+   "lng": 30.83408,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Shakaland",
@@ -3444,7 +3988,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 214,
-   "file": "shakaland.png"
+   "file": "shakaland.png",
+   "lat": -28.78011,
+   "lng": 31.48101,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Champagne Castle",
@@ -3459,7 +4007,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 215,
-   "file": "champagne-castle.png"
+   "file": "champagne-castle.png",
+   "lat": -29.09364,
+   "lng": 29.33126,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Monk's Cowl Nature Reserve",
@@ -3508,7 +4060,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "kamberg-rock-art-centre.png"
+   "file": "kamberg-rock-art-centre.png",
+   "lat": -29.38839,
+   "lng": 29.66757,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Sibaya",
@@ -3523,7 +4079,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 219,
-   "file": "lake-sibaya.png"
+   "file": "lake-sibaya.png",
+   "lat": -27.34429,
+   "lng": 32.68206,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "uMkhuze Game Reserve",
@@ -3538,7 +4098,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 220,
-   "file": "umkhuze-game-reserve.png"
+   "file": "umkhuze-game-reserve.png",
+   "lat": -27.68136,
+   "lng": 32.26858,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tembe Elephant Park",
@@ -3553,7 +4117,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 221,
-   "file": "tembe-elephant-park.png"
+   "file": "tembe-elephant-park.png",
+   "lat": -26.96505,
+   "lng": 32.46521,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Ithala Game Reserve",
@@ -3568,7 +4136,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 222,
-   "file": "ithala-game-reserve.png"
+   "file": "ithala-game-reserve.png",
+   "lat": -27.54597,
+   "lng": 31.31331,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dlinza Forest Aerial Boardwalk",
@@ -3583,7 +4155,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 223,
-   "file": "dlinza-forest-aerial-boardwalk.png"
+   "file": "dlinza-forest-aerial-boardwalk.png",
+   "lat": -28.89197,
+   "lng": 31.45149,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Fort Nongqayi Museum",
@@ -3616,7 +4192,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 225,
-   "file": "emakhosini-ophathe-heritage-park.png"
+   "file": "emakhosini-ophathe-heritage-park.png",
+   "lat": -28.415,
+   "lng": 31.30278,
+   "pin": "wikidata",
+   "qid": "Q5323662"
   },
   {
    "name": "King Shaka Memorial, KwaDukuza",
@@ -3631,7 +4211,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 226,
-   "file": "king-shaka-memorial-kwadukuza.png"
+   "file": "king-shaka-memorial-kwadukuza.png",
+   "lat": -29.33707,
+   "lng": 31.28572,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Talana Museum",
@@ -3681,7 +4265,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 229,
-   "file": "majuba-hill.png"
+   "file": "majuba-hill.png",
+   "lat": -27.4616,
+   "lng": 29.8613,
+   "pin": "wikidata",
+   "qid": "Q2063236"
   },
   {
    "name": "Durban City Hall",
@@ -3696,7 +4284,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 230,
-   "file": "durban-city-hall.png"
+   "file": "durban-city-hall.png",
+   "lat": -29.85852,
+   "lng": 31.0265,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "KwaMuhle Museum",
@@ -3763,7 +4355,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 234,
-   "file": "ohlange-institute.png"
+   "file": "ohlange-institute.png",
+   "lat": -29.70048,
+   "lng": 30.95294,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "PheZulu Safari Park",
@@ -3778,7 +4374,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 235,
-   "file": "phezulu-safari-park.png"
+   "file": "phezulu-safari-park.png",
+   "lat": -29.75415,
+   "lng": 30.72305,
+   "pin": "wikidata",
+   "qid": "Q31986969"
   },
   {
    "name": "Krantzkloof Nature Reserve",
@@ -3828,7 +4428,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 238,
-   "file": "margate-beach.png"
+   "file": "margate-beach.png",
+   "lat": -30.86233,
+   "lng": 30.37152,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Tatham Art Gallery",
@@ -3860,7 +4464,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 240,
-   "file": "kwazulu-natal-national-botanical-garden.png"
+   "file": "kwazulu-natal-national-botanical-garden.png",
+   "lat": -29.6045,
+   "lng": 30.34535,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Voortrekker / Msunduzi Museum",
@@ -3892,7 +4500,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 242,
-   "file": "worlds-view-pietermaritzburg.png"
+   "file": "worlds-view-pietermaritzburg.png",
+   "lat": -29.56953,
+   "lng": 30.44468,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Midmar Nature Reserve",
@@ -3925,7 +4537,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 244,
-   "file": "karkloof-falls.png"
+   "file": "karkloof-falls.png",
+   "lat": -29.40551,
+   "lng": 30.27694,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Apartheid Museum",
@@ -4091,7 +4707,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 253,
-   "file": "maboneng-precinct.png"
+   "file": "maboneng-precinct.png",
+   "lat": -26.20358,
+   "lng": 28.05995,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sterkfontein Caves",
@@ -4182,7 +4802,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 258,
-   "file": "pretoria-jacaranda-streets.png"
+   "file": "pretoria-jacaranda-streets.png",
+   "lat": -25.79487,
+   "lng": 28.09976,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Soweto Towers",
@@ -4197,7 +4821,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 259,
-   "file": "soweto-towers.png"
+   "file": "soweto-towers.png",
+   "lat": -26.27894,
+   "lng": 27.89112,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Regina Mundi Catholic Church",
@@ -4248,7 +4876,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 262,
-   "file": "liliesleaf-farm.png"
+   "file": "liliesleaf-farm.png",
+   "lat": -26.04401,
+   "lng": 28.0546,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Top of Africa",
@@ -4317,7 +4949,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 266,
-   "file": "mandela-square-sandton.png"
+   "file": "mandela-square-sandton.png",
+   "lat": -26.10727,
+   "lng": 28.05461,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Johannesburg Zoo",
@@ -4332,7 +4968,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 267,
-   "file": "johannesburg-zoo.png"
+   "file": "johannesburg-zoo.png",
+   "lat": -26.16605,
+   "lng": 28.03801,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Walter Sisulu National Botanical Gardens",
@@ -4401,7 +5041,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 271,
-   "file": "cullinan-diamond-mine.png"
+   "file": "cullinan-diamond-mine.png",
+   "lat": -25.67535,
+   "lng": 28.51365,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sharpeville Memorial Garden",
@@ -4561,7 +5205,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 280,
-   "file": "rhino-lion-reserve.png"
+   "file": "rhino-lion-reserve.png",
+   "lat": -25.96016,
+   "lng": 27.78143,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dinokeng Game Reserve",
@@ -4576,7 +5224,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 281,
-   "file": "dinokeng-game-reserve.png"
+   "file": "dinokeng-game-reserve.png",
+   "lat": -25.37235,
+   "lng": 28.37393,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kruger House Museum",
@@ -4684,7 +5336,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 287,
-   "file": "fort-klapperkop.png"
+   "file": "fort-klapperkop.png",
+   "lat": -25.78024,
+   "lng": 28.21013,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sammy Marks Museum",
@@ -4735,7 +5391,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 290,
-   "file": "tswaing-meteorite-crater.png"
+   "file": "tswaing-meteorite-crater.png",
+   "lat": -25.40953,
+   "lng": 28.081,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kruger National Park",
@@ -4804,7 +5464,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 294,
-   "file": "sabi-sands-game-reserve.png"
+   "file": "sabi-sands-game-reserve.png",
+   "lat": -24.93742,
+   "lng": 31.53,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "God's Window Viewpoint",
@@ -4819,7 +5483,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 295,
-   "file": "gods-window-viewpoint.png"
+   "file": "gods-window-viewpoint.png",
+   "lat": -24.87628,
+   "lng": 30.8879,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Three Rondavels Viewpoint",
@@ -4886,7 +5554,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 299,
-   "file": "pilgrims-rest.png"
+   "file": "pilgrims-rest.png",
+   "lat": -24.90437,
+   "lng": 30.75362,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mac Mac Falls",
@@ -4901,7 +5573,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 300,
-   "file": "mac-mac-falls.png"
+   "file": "mac-mac-falls.png",
+   "lat": -25.00052,
+   "lng": 30.8161,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "The Pinnacle",
@@ -4972,7 +5648,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 304,
-   "file": "sudwala-caves.png"
+   "file": "sudwala-caves.png",
+   "lat": -25.36929,
+   "lng": 30.69962,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Barberton Makhonjwa Mountains",
@@ -4987,7 +5667,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 305,
-   "file": "barberton-makhonjwa-mountains.png"
+   "file": "barberton-makhonjwa-mountains.png",
+   "lat": -25.89659,
+   "lng": 31.08256,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mapungubwe National Park",
@@ -5053,7 +5737,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 309,
-   "file": "magoebaskloof.png"
+   "file": "magoebaskloof.png",
+   "lat": -23.93391,
+   "lng": 29.95525,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sagole Baobab",
@@ -5068,7 +5756,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 310,
-   "file": "sagole-baobab.png"
+   "file": "sagole-baobab.png",
+   "lat": -22.49872,
+   "lng": 30.63397,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lower Sabie Rest Camp",
@@ -5083,7 +5775,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 311,
-   "file": "lower-sabie-rest-camp.png"
+   "file": "lower-sabie-rest-camp.png",
+   "lat": -25.12019,
+   "lng": 31.91675,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Satara Rest Camp",
@@ -5098,7 +5794,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 312,
-   "file": "satara-rest-camp.png"
+   "file": "satara-rest-camp.png",
+   "lat": -24.3937,
+   "lng": 31.77756,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Olifants Rest Camp",
@@ -5113,7 +5813,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 313,
-   "file": "olifants-rest-camp.png"
+   "file": "olifants-rest-camp.png",
+   "lat": -24.00506,
+   "lng": 31.7395,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Letaba Elephant Hall",
@@ -5165,7 +5869,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 316,
-   "file": "crooks-corner-pafuri.png"
+   "file": "crooks-corner-pafuri.png",
+   "lat": -22.42607,
+   "lng": 31.30747,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Timbavati Game Reserve",
@@ -5180,7 +5888,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 317,
-   "file": "timbavati-game-reserve.png"
+   "file": "timbavati-game-reserve.png",
+   "lat": -24.44361,
+   "lng": 31.33583,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lowveld View",
@@ -5212,7 +5924,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 319,
-   "file": "lone-creek-falls.png"
+   "file": "lone-creek-falls.png",
+   "lat": -25.10219,
+   "lng": 30.70922,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Bridal Veil Falls, Sabie",
@@ -5242,7 +5958,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 321,
-   "file": "long-tom-pass.png"
+   "file": "long-tom-pass.png",
+   "lat": -25.09896,
+   "lng": 30.55463,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Echo Caves",
@@ -5257,7 +5977,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 322,
-   "file": "echo-caves.png"
+   "file": "echo-caves.png",
+   "lat": -24.56214,
+   "lng": 30.60296,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Dullstroom",
@@ -5272,7 +5996,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 323,
-   "file": "dullstroom.png"
+   "file": "dullstroom.png",
+   "lat": -25.41835,
+   "lng": 30.10462,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Kaapsehoop",
@@ -5287,7 +6015,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 324,
-   "file": "kaapsehoop.png"
+   "file": "kaapsehoop.png",
+   "lat": -25.59,
+   "lng": 30.76722,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lowveld National Botanical Gardens",
@@ -5352,7 +6084,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 328,
-   "file": "modjadji-cycad-reserve.png"
+   "file": "modjadji-cycad-reserve.png",
+   "lat": -23.62665,
+   "lng": 30.36096,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Debengeni Falls",
@@ -5367,7 +6103,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 329,
-   "file": "debengeni-falls.png"
+   "file": "debengeni-falls.png",
+   "lat": -23.81391,
+   "lng": 30.02912,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lake Fundudzi",
@@ -5382,7 +6122,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 330,
-   "file": "lake-fundudzi.png"
+   "file": "lake-fundudzi.png",
+   "lat": -22.85284,
+   "lng": 30.30844,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Makapansgat",
@@ -5415,7 +6159,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 332,
-   "file": "waterberg-biosphere-reserve.png"
+   "file": "waterberg-biosphere-reserve.png",
+   "lat": -23.86625,
+   "lng": 28.33774,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Sun City & Valley of the Waves",
@@ -5468,7 +6216,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 335,
-   "file": "the-palace-of-the-lost-city.png"
+   "file": "the-palace-of-the-lost-city.png",
+   "lat": -25.34132,
+   "lng": 27.09321,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Pilanesberg National Park",
@@ -5483,7 +6235,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 336,
-   "file": "pilanesberg-national-park.png"
+   "file": "pilanesberg-national-park.png",
+   "lat": -25.24574,
+   "lng": 27.09461,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Madikwe Game Reserve",
@@ -5498,7 +6254,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 337,
-   "file": "madikwe-game-reserve.png"
+   "file": "madikwe-game-reserve.png",
+   "lat": -24.75575,
+   "lng": 26.29069,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Hartbeespoort Dam Wall",
@@ -5548,7 +6308,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 340,
-   "file": "magaliesberg.png"
+   "file": "magaliesberg.png",
+   "lat": -26.00022,
+   "lng": 27.54781,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Lion & Safari Park",
@@ -5581,7 +6345,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 342,
-   "file": "vredefort-dome.png"
+   "file": "vredefort-dome.png",
+   "lat": -27.15203,
+   "lng": 27.18087,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Golden Gate Highlands National Park",
@@ -5615,7 +6383,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 344,
-   "file": "clarens.png"
+   "file": "clarens.png",
+   "lat": -28.51374,
+   "lng": 28.41944,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Anglo Boer War Museum",
@@ -5647,7 +6419,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 346,
-   "file": "naval-hill.png"
+   "file": "naval-hill.png",
+   "lat": -29.09496,
+   "lng": 26.22056,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Waaihoek Wesleyan Church",
@@ -5679,7 +6455,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 348,
-   "file": "gariep-dam.png"
+   "file": "gariep-dam.png",
+   "lat": -30.59306,
+   "lng": 25.4925,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Augrabies Falls",
@@ -5727,7 +6507,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 351,
-   "file": "richtersveld-transfrontier-park.png"
+   "file": "richtersveld-transfrontier-park.png",
+   "lat": -28.12273,
+   "lng": 16.89213,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "SALT Telescope, Sutherland",
@@ -5793,7 +6577,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 355,
-   "file": "matjiesfontein.png"
+   "file": "matjiesfontein.png",
+   "lat": -33.23194,
+   "lng": 20.58028,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Mokala National Park",
@@ -5878,7 +6666,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 360,
-   "file": "taung-skull-fossil-site.png"
+   "file": "taung-skull-fossil-site.png",
+   "lat": -27.61859,
+   "lng": 24.63383,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Basotho Cultural Village",
@@ -5893,7 +6685,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 361,
-   "file": "basotho-cultural-village.png"
+   "file": "basotho-cultural-village.png",
+   "lat": -28.48879,
+   "lng": 28.74385,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Oliewenhuis Art Museum",
@@ -5908,7 +6704,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 362,
-   "file": "oliewenhuis-art-museum.png"
+   "file": "oliewenhuis-art-museum.png",
+   "lat": -29.09885,
+   "lng": 26.21995,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Boyden Observatory",
@@ -5975,7 +6775,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 366,
-   "file": "mcgregor-museum.png"
+   "file": "mcgregor-museum.png",
+   "lat": -28.74956,
+   "lng": 24.77966,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Magersfontein Battlefield",
@@ -5990,7 +6794,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 367,
-   "file": "magersfontein-battlefield.png"
+   "file": "magersfontein-battlefield.png",
+   "lat": -28.96877,
+   "lng": 24.69828,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Wildebeest Kuil Rock Art Centre",
@@ -6005,7 +6813,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 368,
-   "file": "wildebeest-kuil-rock-art-centre.png"
+   "file": "wildebeest-kuil-rock-art-centre.png",
+   "lat": -28.66745,
+   "lng": 24.65044,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Upington Palm Avenue",
@@ -6020,7 +6832,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 369,
-   "file": "upington-palm-avenue.png"
+   "file": "upington-palm-avenue.png",
+   "lat": -33.73839,
+   "lng": 25.42237,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Witsand Roaring Dunes",
@@ -6050,7 +6866,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 371,
-   "file": "the-eye-of-kuruman.png"
+   "file": "the-eye-of-kuruman.png",
+   "lat": -27.46321,
+   "lng": 23.43652,
+   "pin": "photon",
+   "qid": null
   },
   {
    "name": "Moffat Mission",
@@ -6080,7 +6900,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 373,
-   "file": "riemvasmaak-hot-springs.png"
+   "file": "riemvasmaak-hot-springs.png",
+   "lat": -28.46433,
+   "lng": 20.28737,
+   "pin": "photon",
+   "qid": null
   }
  ]
 }

@@ -476,9 +476,9 @@
 "label": "Veselý Kopec"
 },
 "trebechovice-museum-of-nativity-scenes": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 50.201,
+"lng": 15.992,
+"src": "hand"
 },
 "telc": {
 "lat": 49.18477,
@@ -488,14 +488,14 @@
 "label": "Telč"
 },
 "lednice-valtice-cultural-landscape": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.801,
+"lng": 16.805,
+"src": "hand"
 },
 "palava-hills": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.868,
+"lng": 16.642,
+"src": "hand"
 },
 "vranov-nad-dyji-chateau": {
 "lat": 48.89467,
@@ -547,9 +547,9 @@
 "label": "Brno"
 },
 "holy-hill-mikulov": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.806,
+"lng": 16.642,
+"src": "hand"
 },
 "devicky": {
 "lat": 48.87594,
@@ -573,9 +573,9 @@
 "label": "Park Mikulčice"
 },
 "straznice-open-air-museum": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 48.904,
+"lng": 17.318,
+"src": "hand"
 },
 "jaromerice-nad-rokytnou-chateau": {
 "lat": 49.09435,
@@ -704,9 +704,9 @@
 "label": "Jeseník,Lázně,Priessnitz"
 },
 "velke-losiny-paper-mill": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 50.031,
+"lng": 17.041,
+"src": "hand"
 },
 "buchlov-castle": {
 "lat": 49.10733,

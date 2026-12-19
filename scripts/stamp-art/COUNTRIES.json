@@ -93,7 +93,7 @@
   "stampable_today": 129,
   "to_promote": 63,
   "to_insert": 110,
-  "pinned": 104
+  "pinned": 110
  },
  "DE": {
   "country": "Germany",
@@ -179,6 +179,18 @@
   "to_insert": 88,
   "pinned": 55
  },
+ "HR": {
+  "country": "Croatia",
+  "folder": "croatia",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 307,
+  "to_draw": 303,
+  "stampable_today": 93,
+  "to_promote": 23,
+  "to_insert": 187,
+  "pinned": 0
+ },
  "ID": {
   "country": "Indonesia",
   "folder": "indonesia",
@@ -238,6 +250,18 @@
   "to_promote": 39,
   "to_insert": 239,
   "pinned": 221
+ },
+ "KH": {
+  "country": "Cambodia",
+  "folder": "cambodia",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 160,
+  "to_draw": 156,
+  "stampable_today": 48,
+  "to_promote": 23,
+  "to_insert": 85,
+  "pinned": 0
  },
  "KR": {
   "country": "South Korea",
@@ -453,6 +477,6 @@
   "stampable_today": 70,
   "to_promote": 71,
   "to_insert": 220,
-  "pinned": 0
+  "pinned": 206
  }
 }

@@ -4057,7 +4057,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 218,
-   "file": "trebechovice-museum-of-nativity-scenes.png"
+   "file": "trebechovice-museum-of-nativity-scenes.png",
+   "lat": 50.201,
+   "lng": 15.992,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Villa Tugendhat",
@@ -4222,7 +4226,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 227,
-   "file": "lednice-valtice-cultural-landscape.png"
+   "file": "lednice-valtice-cultural-landscape.png",
+   "lat": 48.801,
+   "lng": 16.805,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Mikulov Castle",
@@ -4256,7 +4264,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 229,
-   "file": "palava-hills.png"
+   "file": "palava-hills.png",
+   "lat": 48.868,
+   "lng": 16.642,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Moravian Karst",
@@ -4697,7 +4709,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 253,
-   "file": "holy-hill-mikulov.png"
+   "file": "holy-hill-mikulov.png",
+   "lat": 48.806,
+   "lng": 16.642,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Dietrichstein Tomb",
@@ -4840,7 +4856,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 261,
-   "file": "straznice-open-air-museum.png"
+   "file": "straznice-open-air-museum.png",
+   "lat": 48.904,
+   "lng": 17.318,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Jihlava Underground Corridors",
@@ -5449,7 +5469,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 294,
-   "file": "velke-losiny-paper-mill.png"
+   "file": "velke-losiny-paper-mill.png",
+   "lat": 50.031,
+   "lng": 17.041,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Buchlov Castle",

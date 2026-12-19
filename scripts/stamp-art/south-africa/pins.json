@@ -1,0 +1,1474 @@
+{
+"companys-garden": {
+"lat": -33.92722,
+"lng": 18.41733,
+"qid": null,
+"src": "photon",
+"label": "Company's Garden"
+},
+"muizenberg-beach": {
+"lat": -34.09738,
+"lng": 18.50435,
+"qid": null,
+"src": "photon",
+"label": "Muizenberg Beach"
+},
+"hout-bay-harbour": {
+"lat": -34.04987,
+"lng": 18.34751,
+"qid": null,
+"src": "photon",
+"label": "Hout Bay Yacht Club Marina"
+},
+"simons-town-jubilee-square": {
+"lat": -34.19322,
+"lng": 18.43328,
+"qid": null,
+"src": "photon",
+"label": "Jubilee Square"
+},
+"kalk-bay-harbour": {
+"lat": -34.12823,
+"lng": 18.44969,
+"qid": null,
+"src": "photon",
+"label": "Kalk Bay Harbour"
+},
+"clifton-4th-beach": {
+"lat": -33.94031,
+"lng": 18.37543,
+"qid": null,
+"src": "photon",
+"label": "Fourth Beach"
+},
+"bloubergstrand-beach": {
+"lat": -33.7928,
+"lng": 18.45653,
+"qid": null,
+"src": "photon",
+"label": "Big Bay Beach"
+},
+"sea-point-promenade": {
+"lat": -33.90984,
+"lng": 18.39013,
+"qid": null,
+"src": "photon",
+"label": "Sea Point Promenade"
+},
+"long-street": {
+"lat": -33.92099,
+"lng": 18.42075,
+"qid": null,
+"src": "photon",
+"label": "Long Street"
+},
+"greenmarket-square": {
+"lat": -33.92271,
+"lng": 18.42008,
+"qid": null,
+"src": "photon",
+"label": "Greenmarket Square"
+},
+"cape-town-city-hall": {
+"lat": -33.92538,
+"lng": 18.42367,
+"qid": null,
+"src": "photon",
+"label": "Cape Town City Hall"
+},
+"iziko-south-african-museum": {
+"lat": -33.9289,
+"lng": 18.41492,
+"qid": null,
+"src": "photon",
+"label": "Iziko South African Museum"
+},
+"twelve-apostles": {
+"lat": -33.98083,
+"lng": 18.38528,
+"qid": null,
+"src": "photon",
+"label": "Twelve Apostles"
+},
+"devils-peak": {
+"lat": -33.95461,
+"lng": 18.44039,
+"qid": null,
+"src": "photon",
+"label": "Devil's Peak"
+},
+"green-point-lighthouse": {
+"lat": -33.90142,
+"lng": 18.39992,
+"qid": null,
+"src": "photon",
+"label": "Green Point Lighthouse"
+},
+"old-biscuit-mill": {
+"lat": -33.92745,
+"lng": 18.45758,
+"qid": null,
+"src": "photon",
+"label": "Old Biscuit Mill"
+},
+"duiker-island": {
+"lat": -34.05838,
+"lng": 18.32693,
+"qid": null,
+"src": "photon",
+"label": "Duiker Island"
+},
+"noordhoek-beach": {
+"lat": -34.113,
+"lng": 18.35348,
+"qid": null,
+"src": "photon",
+"label": "Noordhoek Beach"
+},
+"slangkop-lighthouse": {
+"lat": -34.14864,
+"lng": 18.31927,
+"qid": null,
+"src": "photon",
+"label": "Slangkop Lighthouse"
+},
+"silvermine": {
+"lat": -33.96168,
+"lng": 18.42277,
+"qid": null,
+"src": "photon",
+"label": "Table Mountain National Park"
+},
+"durbanville-wine-valley": {
+"lat": -33.82417,
+"lng": 18.56619,
+"qid": null,
+"src": "photon",
+"label": "Durbanville Hills Wine Estate"
+},
+"franschhoek-wine-tram": {
+"lat": -33.90187,
+"lng": 19.10624,
+"qid": null,
+"src": "photon",
+"label": "Franschhoek Wine Tram"
+},
+"babylonstoren": {
+"lat": -33.82385,
+"lng": 18.92641,
+"qid": null,
+"src": "photon",
+"label": "Babylonstoren"
+},
+"boschendal-wine-estate": {
+"lat": -33.89684,
+"lng": 19.1293,
+"qid": null,
+"src": "photon",
+"label": "ROCA @ Dieu Donne Wine Estate"
+},
+"paarl-rock": {
+"lat": -33.7403,
+"lng": 18.94946,
+"qid": null,
+"src": "photon",
+"label": "Paarl Rock"
+},
+"spier-wine-farm": {
+"lat": -33.97066,
+"lng": 18.78587,
+"qid": null,
+"src": "photon",
+"label": "Spier Wine Farm"
+},
+"vergelegen-wine-estate": {
+"lat": -34.07176,
+"lng": 18.88866,
+"qid": null,
+"src": "photon",
+"label": "Lourensford Wine Estate"
+},
+"jonkershoek-valley": {
+"lat": -33.9702,
+"lng": 18.94712,
+"qid": null,
+"src": "photon",
+"label": "Jonkershoek Nature Reserve"
+},
+"langebaan-lagoon": {
+"lat": -33.13364,
+"lng": 18.04996,
+"qid": null,
+"src": "photon",
+"label": "Langebaan Lagoon Marine Protected Area"
+},
+"paternoster": {
+"lat": -32.80742,
+"lng": 17.89274,
+"qid": null,
+"src": "photon",
+"label": "Paternoster"
+},
+"cederberg-wilderness-area": {
+"lat": -32.36504,
+"lng": 19.11282,
+"qid": null,
+"src": "photon",
+"label": "Cederberg Wilderness Area"
+},
+"wolfberg-arch": {
+"lat": -32.44346,
+"lng": 19.25388,
+"qid": null,
+"src": "photon",
+"label": "Wolfberg Arch"
+},
+"bird-island-lamberts-bay": {
+"lat": -32.09225,
+"lng": 18.3018,
+"qid": null,
+"src": "photon",
+"label": "Entrance Bird Island, Lamberts Bay"
+},
+"delaire-graff-estate": {
+"lat": -33.9218,
+"lng": 18.92271,
+"qid": null,
+"src": "photon",
+"label": "Delaire Graff Estate"
+},
+"helshoogte-pass": {
+"lat": -33.92491,
+"lng": 18.92031,
+"qid": null,
+"src": "photon",
+"label": "Idas Valley - Botmaskop Link via Upper Helshoogte Pass"
+},
+"fairview-wine-and-cheese": {
+"lat": -33.7725,
+"lng": 18.92361,
+"qid": "Q5430892",
+"src": "wikidata",
+"label": "Fairview Wine and Cheese"
+},
+"bainskloof-pass": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"tulbagh-church-street": {
+"lat": -33.28228,
+"lng": 19.14039,
+"qid": null,
+"src": "photon",
+"label": "Dutch Reformed Church Tulbagh"
+},
+"riebeek-kasteel": {
+"lat": -33.38505,
+"lng": 18.89551,
+"qid": null,
+"src": "photon",
+"label": "Riebeek-Kasteel"
+},
+"postberg-flower-reserve": {
+"lat": -33.10939,
+"lng": 17.97062,
+"qid": null,
+"src": "photon",
+"label": "Postberg Nature Reserve"
+},
+"khwa-ttu-san-heritage-centre": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"evita-se-perron": {
+"lat": -33.37494,
+"lng": 18.38263,
+"qid": null,
+"src": "photon",
+"label": "Evita se Perron"
+},
+"maltese-cross": {
+"lat": -32.51234,
+"lng": 19.1772,
+"qid": null,
+"src": "photon",
+"label": "Maltese Cross"
+},
+"stadsaal-caves": {
+"lat": -32.52278,
+"lng": 19.31754,
+"qid": null,
+"src": "photon",
+"label": "Stadsaal Caves"
+},
+"sevilla-rock-art-trail": {
+"lat": -32.07759,
+"lng": 19.08135,
+"qid": null,
+"src": "photon",
+"label": "Sevilla Rock Art Trail"
+},
+"clanwilliam": {
+"lat": -32.17855,
+"lng": 18.89104,
+"qid": null,
+"src": "photon",
+"label": "Clanwilliam"
+},
+"goegap-reserve-springbok": {
+"lat": -29.62551,
+"lng": 18.0124,
+"qid": null,
+"src": "photon",
+"label": "Goegap Nature Reserve"
+},
+"hantam-national-botanical-garden": {
+"lat": -31.40285,
+"lng": 19.1692,
+"qid": null,
+"src": "photon",
+"label": "Hantam National Botanical Garden"
+},
+"nieuwoudtville-waterfall": {
+"lat": -31.31934,
+"lng": 19.1197,
+"qid": null,
+"src": "photon",
+"label": "Nieuwoudtville Waterfall"
+},
+"hermanus-cliff-path": {
+"lat": -34.42051,
+"lng": 19.24339,
+"qid": null,
+"src": "photon",
+"label": "Hermanus War Memorial"
+},
+"bloukrans-bridge": {
+"lat": -33.96532,
+"lng": 23.6475,
+"qid": null,
+"src": "photon",
+"label": "Bloukrans Bridge Bungy"
+},
+"dyer-island": {
+"lat": -34.68295,
+"lng": 19.41719,
+"qid": null,
+"src": "photon",
+"label": "Dyer Island"
+},
+"stony-point-penguin-colony": {
+"lat": -34.37374,
+"lng": 18.89479,
+"qid": null,
+"src": "photon",
+"label": "Stony Point Penguin Colony"
+},
+"arniston": {
+"lat": -34.66806,
+"lng": 20.23111,
+"qid": null,
+"src": "photon",
+"label": "Arniston"
+},
+"de-hoop-reserve": {
+"lat": -34.44636,
+"lng": 20.60222,
+"qid": null,
+"src": "photon",
+"label": "De Hoop Nature Reserve"
+},
+"route-62": {
+"lat": -33.78774,
+"lng": 20.11942,
+"qid": null,
+"src": "photon",
+"label": "Route 62 Brewing Company"
+},
+"swartberg-pass": {
+"lat": -33.3653,
+"lng": 22.09922,
+"qid": null,
+"src": "photon",
+"label": "Swartberg Pass"
+},
+"meiringspoort": {
+"lat": -33.48959,
+"lng": 22.53527,
+"qid": null,
+"src": "photon",
+"label": "De Rust"
+},
+"wilderness-beach": {
+"lat": -34.00025,
+"lng": 22.61458,
+"qid": null,
+"src": "photon",
+"label": "Wilderness Beach"
+},
+"map-of-africa-viewpoint": {
+"lat": -33.99303,
+"lng": 22.56081,
+"qid": null,
+"src": "photon",
+"label": "Map of Africa"
+},
+"knysna-heads": {
+"lat": -34.0394,
+"lng": 23.04521,
+"qid": null,
+"src": "photon",
+"label": "Knysna Heads Nail Bar"
+},
+"knysna-waterfront": {
+"lat": -34.0413,
+"lng": 23.04506,
+"qid": null,
+"src": "photon",
+"label": "Knysna Waterfront"
+},
+"lookout-beach-plettenberg-bay": {
+"lat": -34.08767,
+"lng": 23.32606,
+"qid": null,
+"src": "photon",
+"label": "Plettenberg Bay Aerodrome"
+},
+"natures-valley": {
+"lat": -33.97972,
+"lng": 23.55667,
+"qid": null,
+"src": "photon",
+"label": "Nature's Valley"
+},
+"storms-river-mouth-suspension-bridge": {
+"lat": -34.01954,
+"lng": 23.90357,
+"qid": null,
+"src": "photon",
+"label": "Storms River Mouth Suspension Bridge"
+},
+"otter-trail": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"old-harbour-museum-hermanus": {
+"lat": -34.42016,
+"lng": 19.24381,
+"qid": null,
+"src": "photon",
+"label": "Old Harbour Museum"
+},
+"fernkloof-reserve-hermanus": {
+"lat": -34.3913,
+"lng": 19.27979,
+"qid": null,
+"src": "photon",
+"label": "Fernkloof Nature Reserve"
+},
+"hemel-en-aarde-valley": {
+"lat": -34.41159,
+"lng": 19.20618,
+"qid": null,
+"src": "photon",
+"label": "Hemel en Aarde"
+},
+"danger-point-lighthouse": {
+"lat": -34.63041,
+"lng": 19.30249,
+"qid": null,
+"src": "photon",
+"label": "Danger Point Lighthouse"
+},
+"harold-porter-national-botanical-garden": {
+"lat": -34.3465,
+"lng": 18.93168,
+"qid": null,
+"src": "photon",
+"label": "Harold Porter National Botanical Garden"
+},
+"clarence-drive": {
+"lat": -34.35347,
+"lng": 18.9305,
+"qid": null,
+"src": "photon",
+"label": "Clarence Drive"
+},
+"kogelberg-biosphere-reserve": {
+"lat": -34.23622,
+"lng": 18.99492,
+"qid": null,
+"src": "photon",
+"label": "Kogelberg Biosphere Reserve"
+},
+"swellendam-drostdy-museum": {
+"lat": -34.01942,
+"lng": 20.45267,
+"qid": null,
+"src": "photon",
+"label": "Drostdy Museum"
+},
+"greyton": {
+"lat": -34.05075,
+"lng": 19.60817,
+"qid": null,
+"src": "photon",
+"label": "Greyton"
+},
+"genadendal-mission": {
+"lat": -34.03371,
+"lng": 19.55733,
+"qid": null,
+"src": "photon",
+"label": "Moravian Mission"
+},
+"montagu-springs": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"robertson-wine-valley": {
+"lat": -33.64501,
+"lng": 19.46627,
+"qid": null,
+"src": "photon",
+"label": "Robertson Street"
+},
+"barrydale": {
+"lat": -33.90412,
+"lng": 20.72136,
+"qid": null,
+"src": "photon",
+"label": "Barrydale"
+},
+"ronnies-sex-shop": {
+"lat": -33.77915,
+"lng": 20.9324,
+"qid": null,
+"src": "photon",
+"label": "Ronnies Sex Shop"
+},
+"calitzdorp": {
+"lat": -33.53267,
+"lng": 21.68786,
+"qid": null,
+"src": "photon",
+"label": "Calitzdorp"
+},
+"prince-albert": {
+"lat": -33.22528,
+"lng": 22.03,
+"qid": "Q1533623",
+"src": "wikidata",
+"label": "Prince Albert"
+},
+"gamkaskloof": {
+"lat": -33.36477,
+"lng": 21.55786,
+"qid": null,
+"src": "photon",
+"label": "Die Hel"
+},
+"pinnacle-point": {
+"lat": -34.20775,
+"lng": 22.08952,
+"qid": null,
+"src": "photon",
+"label": "Pinnacle Point"
+},
+"outeniqua-pass": {
+"lat": -33.88613,
+"lng": 22.39935,
+"qid": null,
+"src": "photon",
+"label": "Outeniqua Pass"
+},
+"featherbed-reserve-knysna": {
+"lat": -34.07753,
+"lng": 23.05382,
+"qid": null,
+"src": "photon",
+"label": "Featherbed Private Nature Reserve"
+},
+"knysna-elephant-park": {
+"lat": -34.03669,
+"lng": 23.27178,
+"qid": null,
+"src": "photon",
+"label": "Knysna Elephant Park"
+},
+"thesen-island": {
+"lat": -34.04778,
+"lng": 23.05378,
+"qid": null,
+"src": "photon",
+"label": "Thesen's Island"
+},
+"diepwalle-forest-big-tree": {
+"lat": -28.0169,
+"lng": 32.30798,
+"qid": null,
+"src": "photon",
+"label": "Fever Tree Forest"
+},
+"noetzie-beach": {
+"lat": -34.07784,
+"lng": 23.12524,
+"qid": null,
+"src": "photon",
+"label": "Noetzie Road"
+},
+"brenton-on-sea": {
+"lat": -34.07193,
+"lng": 23.02506,
+"qid": null,
+"src": "photon",
+"label": "Brenton on Sea"
+},
+"monkeyland-primate-sanctuary": {
+"lat": -33.963,
+"lng": 23.4835,
+"qid": "Q20981764",
+"src": "wikidata",
+"label": "Monkeyland Primate Sanctuary"
+},
+"big-tree-tsitsikamma": {
+"lat": -33.96471,
+"lng": 23.89918,
+"qid": null,
+"src": "photon",
+"label": "The Tsitsikamma Big Tree"
+},
+"paul-sauer-bridge": {
+"lat": -33.96848,
+"lng": 23.93174,
+"qid": null,
+"src": "photon",
+"label": "Paul Sauer Bridge"
+},
+"supertubes-jeffreys-bay": {
+"lat": -34.05111,
+"lng": 24.92222,
+"qid": null,
+"src": "photon",
+"label": "Jeffreys Bay"
+},
+"hobie-beach-and-shark-rock-pier": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"hole-in-the-wall": {
+"lat": -32.02222,
+"lng": 29.12287,
+"qid": null,
+"src": "photon",
+"label": "Baby Hole in the Wall"
+},
+"coffee-bay": {
+"lat": -31.98195,
+"lng": 29.1538,
+"qid": null,
+"src": "photon",
+"label": "Coffee Bay"
+},
+"port-st-johns": {
+"lat": -31.62045,
+"lng": 29.54534,
+"qid": null,
+"src": "photon",
+"label": "Port St Johns"
+},
+"qunu": {
+"lat": -31.79577,
+"lng": 28.61491,
+"qid": null,
+"src": "photon",
+"label": "Qunu"
+},
+"valley-of-desolation": {
+"lat": -32.26718,
+"lng": 24.49318,
+"qid": null,
+"src": "photon",
+"label": "Valley of Desolation"
+},
+"owl-house-nieu-bethesda": {
+"lat": -31.86773,
+"lng": 24.5536,
+"qid": null,
+"src": "photon",
+"label": "Owl House Visitor Centre"
+},
+"hogsback": {
+"lat": -32.59515,
+"lng": 26.93801,
+"qid": null,
+"src": "photon",
+"label": "Hogsback"
+},
+"baviaanskloof": {
+"lat": -33.92454,
+"lng": 18.92502,
+"qid": null,
+"src": "photon",
+"label": "Baviaanskloof"
+},
+"national-arts-festival": {
+"lat": -33.3195,
+"lng": 26.5193,
+"qid": "Q10990225",
+"src": "wikidata",
+"label": "National Arts Festival"
+},
+"kings-beach": {
+"lat": -33.9743,
+"lng": 25.64539,
+"qid": null,
+"src": "photon",
+"label": "Kings Beach Park"
+},
+"campanile-gqeberha": {
+"lat": -33.96089,
+"lng": 25.62503,
+"qid": null,
+"src": "photon",
+"label": "Campanile"
+},
+"fort-frederick": {
+"lat": -33.95438,
+"lng": 25.61374,
+"qid": null,
+"src": "photon",
+"label": "Frederick Street"
+},
+"cape-recife-lighthouse": {
+"lat": -34.02902,
+"lng": 25.70068,
+"qid": null,
+"src": "photon",
+"label": "Cape Recife"
+},
+"madonna-and-child-falls": {
+"lat": -32.60704,
+"lng": 26.9628,
+"qid": null,
+"src": "photon",
+"label": "Madonna and Child Falls"
+},
+"mkambati-reserve-wild-coast": {
+"lat": -33.3358,
+"lng": 18.27336,
+"qid": null,
+"src": "photon",
+"label": "Tinie Versveld Wildflower Reserve"
+},
+"waterfall-bluff": {
+"lat": -31.43346,
+"lng": 29.82183,
+"qid": null,
+"src": "photon",
+"label": "Waterfall Bluff"
+},
+"magwa-falls": {
+"lat": -31.45884,
+"lng": 29.62969,
+"qid": null,
+"src": "photon",
+"label": "Louis at Magwa Falls"
+},
+"morgan-bay-cliffs": {
+"lat": -32.71787,
+"lng": 28.32914,
+"qid": null,
+"src": "photon",
+"label": "Morgan Bay Cliffs"
+},
+"chintsa-beach": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"graaff-reinet-groot-kerk": {
+"lat": -32.25477,
+"lng": 24.53449,
+"qid": null,
+"src": "photon",
+"label": "Gereformeerde Kerk Graaff-Reinet"
+},
+"reinet-house": {
+"lat": -32.25119,
+"lng": 24.53879,
+"qid": null,
+"src": "photon",
+"label": "Reinet House"
+},
+"cathedral-of-st-michael-and-st-george": {
+"lat": -33.31008,
+"lng": 26.52693,
+"qid": null,
+"src": "photon",
+"label": "Cathedral of St. Michael and St. George"
+},
+"observatory-museum-makhanda": {
+"lat": -33.3099,
+"lng": 26.52928,
+"qid": null,
+"src": "photon",
+"label": "Observatory Museum"
+},
+"kenton-on-sea": {
+"lat": -33.68174,
+"lng": 26.67453,
+"qid": null,
+"src": "photon",
+"label": "Kenton-on-Sea"
+},
+"nahoon-beach": {
+"lat": -32.9992,
+"lng": 27.94569,
+"qid": null,
+"src": "photon",
+"label": "Paradise Naturist Beach"
+},
+"naudes-nek-pass": {
+"lat": -30.75979,
+"lng": 28.07315,
+"qid": null,
+"src": "photon",
+"label": "Naude’s nek Pass"
+},
+"cathedral-peak": {
+"lat": -28.92478,
+"lng": 29.13374,
+"qid": null,
+"src": "photon",
+"label": "Cathedral Peak"
+},
+"giants-castle-game-reserve": {
+"lat": -29.18028,
+"lng": 29.41611,
+"qid": null,
+"src": "photon",
+"label": "Giant's Castle Game Reserve"
+},
+"sani-pass": {
+"lat": -29.79196,
+"lng": 29.49415,
+"qid": null,
+"src": "photon",
+"label": "Underberg"
+},
+"sentinel-peak-chain-ladders": {
+"lat": -28.74684,
+"lng": 28.88013,
+"qid": null,
+"src": "photon",
+"label": "Chain Ladder Part Mt. Sentinel"
+},
+"isimangaliso-wetland-park": {
+"lat": -28.36238,
+"lng": 32.41299,
+"qid": null,
+"src": "photon",
+"label": "iSimangaliso Wetland Park Authority Office"
+},
+"st-lucia-estuary": {
+"lat": -28.37647,
+"lng": 32.4127,
+"qid": null,
+"src": "photon",
+"label": "St Lucia Estuary"
+},
+"hluhluwe-imfolozi-park": {
+"lat": -28.21638,
+"lng": 31.92689,
+"qid": null,
+"src": "photon",
+"label": "Hluhluwe-iMfolozi Park"
+},
+"sodwana-bay": {
+"lat": -27.54883,
+"lng": 32.67118,
+"qid": null,
+"src": "photon",
+"label": "Sodwana Bay"
+},
+"cape-vidal": {
+"lat": -28.12734,
+"lng": 32.55703,
+"qid": null,
+"src": "photon",
+"label": "Cape Vidal"
+},
+"kosi-bay": {
+"lat": -26.95912,
+"lng": 32.82483,
+"qid": null,
+"src": "photon",
+"label": "Kosi Bay Rest Camp"
+},
+"isandlwana-battlefield": {
+"lat": -28.35168,
+"lng": 30.65166,
+"qid": null,
+"src": "photon",
+"label": "Isandlwana"
+},
+"rorkes-drift": {
+"lat": -28.34924,
+"lng": 30.53238,
+"qid": null,
+"src": "photon",
+"label": "Rorke's Drift"
+},
+"blood-river-heritage-site": {
+"lat": -28.10326,
+"lng": 30.53657,
+"qid": null,
+"src": "photon",
+"label": "Blood River Heritage Site"
+},
+"mandela-capture-site-howick": {
+"lat": -29.46886,
+"lng": 30.1696,
+"qid": null,
+"src": "photon",
+"label": "Mandela Capture site 1962"
+},
+"valley-of-a-thousand-hills": {
+"lat": -29.77,
+"lng": 30.71,
+"qid": "Q7912343",
+"src": "wikidata",
+"label": "Valley of a Thousand Hills"
+},
+"midlands-meander": {
+"lat": -29.32385,
+"lng": 30.11763,
+"qid": null,
+"src": "photon",
+"label": "Far Away Place - Midlands Meander Airfield"
+},
+"victoria-street-market": {
+"lat": -29.85659,
+"lng": 31.01486,
+"qid": null,
+"src": "photon",
+"label": "Victoria Street Market"
+},
+"juma-masjid-mosque": {
+"lat": -29.85726,
+"lng": 31.0167,
+"qid": null,
+"src": "photon",
+"label": "Grey Street Mosque"
+},
+"oribi-gorge": {
+"lat": -30.74243,
+"lng": 30.45612,
+"qid": null,
+"src": "photon",
+"label": "Oribi Plaza"
+},
+"aliwal-shoal": {
+"lat": -30.22967,
+"lng": 30.83408,
+"qid": null,
+"src": "photon",
+"label": "Aliwal Shoal Offshore Controlled-Pelagic Linefish Zone"
+},
+"shakaland": {
+"lat": -28.78011,
+"lng": 31.48101,
+"qid": null,
+"src": "photon",
+"label": "Shakaland"
+},
+"champagne-castle": {
+"lat": -29.09364,
+"lng": 29.33126,
+"qid": null,
+"src": "photon",
+"label": "Champagne Castle"
+},
+"kamberg-rock-art-centre": {
+"lat": -29.38839,
+"lng": 29.66757,
+"qid": null,
+"src": "photon",
+"label": "Kamberg Rock Art Center"
+},
+"lake-sibaya": {
+"lat": -27.34429,
+"lng": 32.68206,
+"qid": null,
+"src": "photon",
+"label": "Lake Sibaya"
+},
+"umkhuze-game-reserve": {
+"lat": -27.68136,
+"lng": 32.26858,
+"qid": null,
+"src": "photon",
+"label": "uMkhuze Game Reserve"
+},
+"tembe-elephant-park": {
+"lat": -26.96505,
+"lng": 32.46521,
+"qid": null,
+"src": "photon",
+"label": "Tembe Elephant Park"
+},
+"ithala-game-reserve": {
+"lat": -27.54597,
+"lng": 31.31331,
+"qid": null,
+"src": "photon",
+"label": "Ithala Game Reserve Main Gate"
+},
+"dlinza-forest-aerial-boardwalk": {
+"lat": -28.89197,
+"lng": 31.45149,
+"qid": null,
+"src": "photon",
+"label": "Dlinza Forest Aerial Boardwalk"
+},
+"emakhosini-ophathe-heritage-park": {
+"lat": -28.415,
+"lng": 31.30278,
+"qid": "Q5323662",
+"src": "wikidata",
+"label": "eMakhosini Ophathe Heritage Park"
+},
+"king-shaka-memorial-kwadukuza": {
+"lat": -29.33707,
+"lng": 31.28572,
+"qid": null,
+"src": "photon",
+"label": "King Shaka Street"
+},
+"majuba-hill": {
+"lat": -27.4616,
+"lng": 29.8613,
+"qid": "Q2063236",
+"src": "wikidata",
+"label": "Majuba Hill"
+},
+"durban-city-hall": {
+"lat": -29.85852,
+"lng": 31.0265,
+"qid": null,
+"src": "photon",
+"label": "Durban City Hall"
+},
+"ohlange-institute": {
+"lat": -29.70048,
+"lng": 30.95294,
+"qid": null,
+"src": "photon",
+"label": "Ohlange"
+},
+"phezulu-safari-park": {
+"lat": -29.75415,
+"lng": 30.72305,
+"qid": "Q31986969",
+"src": "wikidata",
+"label": "Phezulu Safari Park"
+},
+"margate-beach": {
+"lat": -30.86233,
+"lng": 30.37152,
+"qid": null,
+"src": "photon",
+"label": "Margate Beach"
+},
+"kwazulu-natal-national-botanical-garden": {
+"lat": -29.6045,
+"lng": 30.34535,
+"qid": null,
+"src": "photon",
+"label": "Kwa-Zulu Natal National Botanical Gardens"
+},
+"worlds-view-pietermaritzburg": {
+"lat": -29.56953,
+"lng": 30.44468,
+"qid": null,
+"src": "photon",
+"label": "Valley View Road"
+},
+"karkloof-falls": {
+"lat": -29.40551,
+"lng": 30.27694,
+"qid": null,
+"src": "photon",
+"label": "Karkloof Falls"
+},
+"maboneng-precinct": {
+"lat": -26.20358,
+"lng": 28.05995,
+"qid": null,
+"src": "photon",
+"label": "Maboneng Precinct"
+},
+"pretoria-jacaranda-streets": {
+"lat": -25.79487,
+"lng": 28.09976,
+"qid": null,
+"src": "photon",
+"label": "Jacaranda Park"
+},
+"soweto-towers": {
+"lat": -26.27894,
+"lng": 27.89112,
+"qid": null,
+"src": "photon",
+"label": "Freedom Towers"
+},
+"liliesleaf-farm": {
+"lat": -26.04401,
+"lng": 28.0546,
+"qid": null,
+"src": "photon",
+"label": "Liliesleaf Farm"
+},
+"mandela-square-sandton": {
+"lat": -26.10727,
+"lng": 28.05461,
+"qid": null,
+"src": "photon",
+"label": "Nelson Mandela Square"
+},
+"johannesburg-zoo": {
+"lat": -26.16605,
+"lng": 28.03801,
+"qid": null,
+"src": "photon",
+"label": "Johannesburg Zoo"
+},
+"cullinan-diamond-mine": {
+"lat": -25.67535,
+"lng": 28.51365,
+"qid": null,
+"src": "photon",
+"label": "Premier Diamond Mine"
+},
+"rhino-lion-reserve": {
+"lat": -25.96016,
+"lng": 27.78143,
+"qid": null,
+"src": "photon",
+"label": "Rhino and Lion Nature Reserve"
+},
+"dinokeng-game-reserve": {
+"lat": -25.37235,
+"lng": 28.37393,
+"qid": null,
+"src": "photon",
+"label": "Dinokeng Game Reserve"
+},
+"fort-klapperkop": {
+"lat": -25.78024,
+"lng": 28.21013,
+"qid": null,
+"src": "photon",
+"label": "Fort Klapperkop Museum"
+},
+"tswaing-meteorite-crater": {
+"lat": -25.40953,
+"lng": 28.081,
+"qid": null,
+"src": "photon",
+"label": "Tswaing Meteorite Reserve"
+},
+"sabi-sands-game-reserve": {
+"lat": -24.93742,
+"lng": 31.53,
+"qid": null,
+"src": "photon",
+"label": "Sabi-Sands Game Reserve"
+},
+"gods-window-viewpoint": {
+"lat": -24.87628,
+"lng": 30.8879,
+"qid": null,
+"src": "photon",
+"label": "God’s Window"
+},
+"pilgrims-rest": {
+"lat": -24.90437,
+"lng": 30.75362,
+"qid": null,
+"src": "photon",
+"label": "Pilgrim's Rest"
+},
+"mac-mac-falls": {
+"lat": -25.00052,
+"lng": 30.8161,
+"qid": null,
+"src": "photon",
+"label": "Mac-Mac Falls"
+},
+"sudwala-caves": {
+"lat": -25.36929,
+"lng": 30.69962,
+"qid": null,
+"src": "photon",
+"label": "Sudwala Caves"
+},
+"barberton-makhonjwa-mountains": {
+"lat": -25.89659,
+"lng": 31.08256,
+"qid": null,
+"src": "photon",
+"label": "Barberton Makhonjwa World Heritage Site"
+},
+"magoebaskloof": {
+"lat": -23.93391,
+"lng": 29.95525,
+"qid": null,
+"src": "photon",
+"label": "Magoebaskloof Road"
+},
+"sagole-baobab": {
+"lat": -22.49872,
+"lng": 30.63397,
+"qid": null,
+"src": "photon",
+"label": "Sagole Baobab"
+},
+"lower-sabie-rest-camp": {
+"lat": -25.12019,
+"lng": 31.91675,
+"qid": null,
+"src": "photon",
+"label": "Lower Sabie Rest Camp"
+},
+"satara-rest-camp": {
+"lat": -24.3937,
+"lng": 31.77756,
+"qid": null,
+"src": "photon",
+"label": "Satara Rest Camp"
+},
+"olifants-rest-camp": {
+"lat": -24.00506,
+"lng": 31.7395,
+"qid": null,
+"src": "photon",
+"label": "Olifants Rest Camp"
+},
+"crooks-corner-pafuri": {
+"lat": -22.42607,
+"lng": 31.30747,
+"qid": null,
+"src": "photon",
+"label": "Crooks Corner (Limpopo River Viewpoint)"
+},
+"timbavati-game-reserve": {
+"lat": -24.44361,
+"lng": 31.33583,
+"qid": null,
+"src": "photon",
+"label": "Timbavati Game Reserve"
+},
+"lone-creek-falls": {
+"lat": -25.10219,
+"lng": 30.70922,
+"qid": null,
+"src": "photon",
+"label": "Lone Creek Falls"
+},
+"long-tom-pass": {
+"lat": -25.09896,
+"lng": 30.55463,
+"qid": null,
+"src": "photon",
+"label": "Long Tom Pass Private Nature Reserve"
+},
+"echo-caves": {
+"lat": -24.56214,
+"lng": 30.60296,
+"qid": null,
+"src": "photon",
+"label": "Echo Caves"
+},
+"dullstroom": {
+"lat": -25.41835,
+"lng": 30.10462,
+"qid": null,
+"src": "photon",
+"label": "Dullstroom"
+},
+"kaapsehoop": {
+"lat": -25.59,
+"lng": 30.76722,
+"qid": null,
+"src": "photon",
+"label": "Kaapsehoop"
+},
+"modjadji-cycad-reserve": {
+"lat": -23.62665,
+"lng": 30.36096,
+"qid": null,
+"src": "photon",
+"label": "Modjadji Cycad Reserve"
+},
+"debengeni-falls": {
+"lat": -23.81391,
+"lng": 30.02912,
+"qid": null,
+"src": "photon",
+"label": "Debegeni Falls"
+},
+"lake-fundudzi": {
+"lat": -22.85284,
+"lng": 30.30844,
+"qid": null,
+"src": "photon",
+"label": "Lake Fundudzi"
+},
+"waterberg-biosphere-reserve": {
+"lat": -23.86625,
+"lng": 28.33774,
+"qid": null,
+"src": "photon",
+"label": "Waterberg Biosphere Reserve"
+},
+"the-palace-of-the-lost-city": {
+"lat": -25.34132,
+"lng": 27.09321,
+"qid": null,
+"src": "photon",
+"label": "The Palace of the Lost City"
+},
+"pilanesberg-national-park": {
+"lat": -25.24574,
+"lng": 27.09461,
+"qid": null,
+"src": "photon",
+"label": "Pilanesberg National Park"
+},
+"madikwe-game-reserve": {
+"lat": -24.75575,
+"lng": 26.29069,
+"qid": null,
+"src": "photon",
+"label": "Madikwe Game Reserve"
+},
+"magaliesberg": {
+"lat": -26.00022,
+"lng": 27.54781,
+"qid": null,
+"src": "photon",
+"label": "Magaliesburg"
+},
+"vredefort-dome": {
+"lat": -27.15203,
+"lng": 27.18087,
+"qid": null,
+"src": "photon",
+"label": "Vredefort Dome"
+},
+"clarens": {
+"lat": -28.51374,
+"lng": 28.41944,
+"qid": null,
+"src": "photon",
+"label": "Clarens"
+},
+"naval-hill": {
+"lat": -29.09496,
+"lng": 26.22056,
+"qid": null,
+"src": "photon",
+"label": "Naval Hill Park"
+},
+"gariep-dam": {
+"lat": -30.59306,
+"lng": 25.4925,
+"qid": null,
+"src": "photon",
+"label": "Gariep Dam"
+},
+"richtersveld-transfrontier-park": {
+"lat": -28.12273,
+"lng": 16.89213,
+"qid": null,
+"src": "photon",
+"label": "Richtersveld Nasionale Park"
+},
+"matjiesfontein": {
+"lat": -33.23194,
+"lng": 20.58028,
+"qid": null,
+"src": "photon",
+"label": "Matjiesfontein"
+},
+"taung-skull-fossil-site": {
+"lat": -27.61859,
+"lng": 24.63383,
+"qid": null,
+"src": "photon",
+"label": "Taung Skull Fossil Site"
+},
+"basotho-cultural-village": {
+"lat": -28.48879,
+"lng": 28.74385,
+"qid": null,
+"src": "photon",
+"label": "Basotho Cultural Village"
+},
+"oliewenhuis-art-museum": {
+"lat": -29.09885,
+"lng": 26.21995,
+"qid": null,
+"src": "photon",
+"label": "Art museum"
+},
+"mcgregor-museum": {
+"lat": -28.74956,
+"lng": 24.77966,
+"qid": null,
+"src": "photon",
+"label": "McGregor Museum"
+},
+"magersfontein-battlefield": {
+"lat": -28.96877,
+"lng": 24.69828,
+"qid": null,
+"src": "photon",
+"label": "Magersfontein Battlefield and Museum"
+},
+"wildebeest-kuil-rock-art-centre": {
+"lat": -28.66745,
+"lng": 24.65044,
+"qid": null,
+"src": "photon",
+"label": "Wildebeest Kuil Rock Art Centre"
+},
+"upington-palm-avenue": {
+"lat": -33.73839,
+"lng": 25.42237,
+"qid": null,
+"src": "photon",
+"label": "Upington Avenue"
+},
+"the-eye-of-kuruman": {
+"lat": -27.46321,
+"lng": 23.43652,
+"qid": null,
+"src": "photon",
+"label": "Eye of Kuruman"
+},
+"riemvasmaak-hot-springs": {
+"lat": -28.46433,
+"lng": 20.28737,
+"qid": null,
+"src": "photon",
+"label": "Riemvasmaak Hot Springs"
+}
+}
