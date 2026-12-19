@@ -1,0 +1,346 @@
+## Santiago
+Plaza de Armas de Santiago | Santiago | Santiago | N | landmark
+Metropolitan Cathedral of Santiago | Santiago | Santiago | N | church
+Palacio de La Moneda | Santiago | Santiago | N | palace
+Cerro San Cristóbal | Santiago | Santiago | N | viewpoint
+Cerro Santa Lucía | Santiago | Santiago | N | park
+Sky Costanera | Santiago | Santiago | N | tower
+Barrio Bellavista | Santiago | Santiago | N | district
+La Chascona | Santiago | Santiago | N | museum
+Barrio Lastarria | Santiago | Santiago | N | district
+Mercado Central de Santiago | Santiago | Santiago | N | market
+Vega Central de Santiago | Santiago | Santiago | N | market
+Museo de la Memoria y los Derechos Humanos | Santiago | Santiago | N | museum
+Chilean Museum of Pre-Columbian Art | Santiago | Santiago | N | museum
+Museo Nacional de Bellas Artes | Santiago | Santiago | N | museum
+Museo Histórico Nacional de Chile | Santiago | Santiago | N | museum
+Barrio Italia | Santiago | Santiago | N | district
+Parque Bicentenario | Vitacura | Santiago | N | park
+Templo Bahá'í de Sudamérica | Peñalolén | Santiago | N | temple
+Centro Artesanal Los Dominicos (Pueblito Los Dominicos) | Las Condes | Santiago | N | market
+Basílica Santuario Nacional de Maipú (Templo Votivo) | Maipú | Santiago | N | church
+Teatro Municipal de Santiago | Santiago | Santiago | N | landmark
+Parque Forestal | Santiago | Santiago | N | park
+Cajón del Maipo | San José de Maipo | Santiago | N | gorge
+Embalse El Yeso | San José de Maipo | Santiago | N | lake
+Valle Nevado | Lo Barnechea | Santiago | N | experience
+Viña Concha y Toro (Casillero del Diablo) | Pirque | Santiago | N | experience
+Pomaire | Melipilla | Santiago | N | village
+San Francisco Church and Museum | Santiago | Santiago | R | church
+La Moneda Cultural Center | Santiago | Santiago | R | museum
+Centro Cultural Gabriela Mistral (GAM) | Santiago | Santiago | R | landmark
+Plaza Baquedano (Plaza Italia) | Santiago | Santiago | R | landmark
+Museo de Arte Contemporáneo | Santiago | Santiago | R | museum
+Parque Quinta Normal | Santiago | Santiago | R | park
+Casa Colorada | Santiago | Santiago | R | museum
+Biblioteca Nacional de Chile | Santiago | Santiago | R | landmark
+Palacio Cousiño | Santiago | Santiago | R | palace
+Cementerio General de Santiago | Recoleta | Santiago | R | heritage
+Parque por la Paz Villa Grimaldi | Peñalolén | Santiago | R | heritage
+Barrio Yungay | Santiago | Santiago | R | district
+Parque O'Higgins | Santiago | Santiago | R | park
+Persa Bío Bío (Barrio Franklin) | Santiago | Santiago | R | market
+Zoológico Nacional de Chile | Santiago | Santiago | R | zoo
+Cerro Manquehue | Vitacura | Santiago | R | mountain
+Farellones and El Colorado | Lo Barnechea | Santiago | R | experience
+Monumento Natural El Morado | San José de Maipo | Santiago | R | national_park
+Termas Valle de Colina | San José de Maipo | Santiago | R | hot_spring
+Cascada de las Ánimas | San José de Maipo | Santiago | R | waterfall
+Viña Santa Rita | Alto Jahuel | Santiago | R | experience
+## Valparaíso, the central coast and the Colchagua valley
+Valparaíso Historic Quarter | Valparaíso | Valparaíso | W | heritage
+Cerro Concepción | Valparaíso | Valparaíso | N | district
+Cerro Alegre | Valparaíso | Valparaíso | N | district
+La Sebastiana | Valparaíso | Valparaíso | N | museum
+Ascensor Concepción | Valparaíso | Valparaíso | N | experience
+Ascensor El Peral | Valparaíso | Valparaíso | N | experience
+Ascensor Artillería | Valparaíso | Valparaíso | N | experience
+Paseo 21 de Mayo | Valparaíso | Valparaíso | N | viewpoint
+Plaza Sotomayor | Valparaíso | Valparaíso | N | landmark
+Museo a Cielo Abierto de Valparaíso | Valparaíso | Valparaíso | N | district
+Baburizza Palace | Valparaíso | Valparaíso | N | museum
+Ascensor Polanco | Valparaíso | Valparaíso | R | experience
+Museo Naval y Marítimo de Valparaíso | Valparaíso | Valparaíso | R | museum
+Mercado El Cardonal | Valparaíso | Valparaíso | R | market
+Muelle Prat | Valparaíso | Valparaíso | R | landmark
+Reloj de Flores (Flower Clock) | Viña del Mar | Valparaíso | N | landmark
+Playa Reñaca | Viña del Mar | Valparaíso | N | beach
+Castillo Wulff | Viña del Mar | Valparaíso | N | castle
+Quinta Vergara | Viña del Mar | Valparaíso | N | park
+Museo Fonck | Viña del Mar | Valparaíso | N | museum
+Muelle Vergara | Viña del Mar | Valparaíso | R | landmark
+Casino de Viña del Mar | Viña del Mar | Valparaíso | R | landmark
+Jardín Botánico Nacional | Viña del Mar | Valparaíso | R | garden
+Dunas de Concón | Concón | Valparaíso | N | landmark
+Casa de Isla Negra (Pablo Neruda) | Isla Negra | Valparaíso | N | museum
+San Alfonso del Mar | Algarrobo | Valparaíso | N | landmark
+Zapallar | Zapallar | Valparaíso | N | beach
+Cachagua and Isla de los Pingüinos | Zapallar | Valparaíso | R | beach
+Horcón | Puchuncaví | Valparaíso | R | village
+Viña Emiliana | Casablanca | Valparaíso | R | experience
+Viña Matetic | Casablanca | Valparaíso | R | experience
+Museo Ex Ballenera de Quintay | Quintay | Valparaíso | R | museum
+La Campana National Park | Olmué | Valparaíso | N | national_park
+Christ the Redeemer of the Andes | Los Andes | Valparaíso | N | monument
+Portillo | Los Andes | Valparaíso | N | experience
+Paso Los Libertadores – Paso de Uspallata (Los Caracoles road) | Los Andes | Valparaíso | R | experience
+Punta de Lobos | Pichilemu | O'Higgins | N | beach
+Pichilemu | Pichilemu | O'Higgins | N | beach
+Agustín Ross Cultural Centre and Park | Pichilemu | O'Higgins | R | landmark
+Salinas de Cáhuil | Pichilemu | O'Higgins | R | experience
+Sewell Mining Town | Machalí | O'Higgins | N | heritage
+Colchagua Valley wineries | Santa Cruz | O'Higgins | N | experience
+Museo de Colchagua | Santa Cruz | O'Higgins | N | museum
+Viña Montes | Santa Cruz | O'Higgins | R | experience
+Clos Apalta (Lapostolle) | Santa Cruz | O'Higgins | R | experience
+Reserva Nacional Río de los Cipreses | Machalí | O'Higgins | R | national_park
+## Antofagasta and the Atacama
+Atacama Desert | San Pedro de Atacama | Antofagasta | W | landmark
+Valle de la Luna | San Pedro de Atacama | Antofagasta | W | landmark
+El Tatio (Tatio Geysers) | San Pedro de Atacama | Antofagasta | W | hot_spring
+San Pedro de Atacama | San Pedro de Atacama | Antofagasta | W | village
+Salar de Atacama | San Pedro de Atacama | Antofagasta | W | landmark
+Laguna Chaxa (Los Flamencos National Reserve) | Toconao | Antofagasta | N | lake
+Laguna Cejar | San Pedro de Atacama | Antofagasta | N | lake
+Lagunas Altiplánicas (Miscanti and Miñiques) | Socaire | Antofagasta | N | lake
+Piedras Rojas | Socaire | Antofagasta | N | landmark
+ALMA Observatory | San Pedro de Atacama | Antofagasta | N | landmark
+Valle del Arcoíris | San Pedro de Atacama | Antofagasta | N | landmark
+Pukará de Quitor | San Pedro de Atacama | Antofagasta | N | heritage
+Valle de Marte (Valle de la Muerte) | San Pedro de Atacama | Antofagasta | N | landmark
+Puritama | San Pedro de Atacama | Antofagasta | N | hot_spring
+Lagunas Escondidas de Baltinache | San Pedro de Atacama | Antofagasta | N | lake
+Volcán Licancabur | San Pedro de Atacama | Antofagasta | N | mountain
+Iglesia de San Pedro de Atacama | San Pedro de Atacama | Antofagasta | N | church
+Mirador de Kari (Piedra del Coyote) | San Pedro de Atacama | Antofagasta | N | viewpoint
+Salar de Tara | San Pedro de Atacama | Antofagasta | R | landmark
+Laguna Tebinquiche | San Pedro de Atacama | Antofagasta | R | lake
+Aldea de Tulor | San Pedro de Atacama | Antofagasta | R | heritage
+Museo del Meteorito | San Pedro de Atacama | Antofagasta | R | museum
+Toconao | Toconao | Antofagasta | R | village
+Chuquicamata Mine | Calama | Antofagasta | N | landmark
+Pukará de Lasana | Calama | Antofagasta | R | heritage
+Chiu Chiu church (San Francisco de Chiu Chiu) | Chiu Chiu | Antofagasta | R | church
+La Portada | Antofagasta | Antofagasta | N | landmark
+Mano del Desierto | Antofagasta | Antofagasta | N | monument
+ESO Hotel – Paranal Observatory | Paranal | Antofagasta | N | landmark
+Ruinas de Huanchaca | Antofagasta | Antofagasta | R | heritage
+Llullaillaco National Park | Antofagasta | Antofagasta | R | national_park
+## Tarapacá, Arica and the far north
+Oficina Humberstone | Pozo Almonte | Tarapacá | N | heritage
+Santa Laura Saltpeter Works | Pozo Almonte | Tarapacá | N | heritage
+Playa Cavancha | Iquique | Tarapacá | N | beach
+Cerro Dragón | Iquique | Tarapacá | N | landmark
+Paseo Baquedano | Iquique | Tarapacá | N | district
+Museo Corbeta Esmeralda | Iquique | Tarapacá | N | museum
+Gigante de Atacama | Huara | Tarapacá | N | heritage
+Fiesta de La Tirana | La Tirana | Tarapacá | N | festival
+Palacio Astoreca | Iquique | Tarapacá | R | palace
+Pica | Pica | Tarapacá | R | village
+Geoglifos de Pintados | Pozo Almonte | Tarapacá | R | heritage
+Volcán Isluga National Park | Colchane | Tarapacá | R | national_park
+Lake Chungará | Putre | Arica y Parinacota | W | lake
+Morro de Arica | Arica | Arica y Parinacota | N | viewpoint
+Catedral de San Marcos de Arica | Arica | Arica y Parinacota | N | church
+Museo Arqueológico San Miguel de Azapa (Chinchorro mummies) | Arica | Arica y Parinacota | N | museum
+Lauca National Park | Putre | Arica y Parinacota | N | national_park
+Parinacota | Putre | Arica y Parinacota | N | village
+Parinacota Volcano | Putre | Arica y Parinacota | N | mountain
+Plaza Colón | Arica | Arica y Parinacota | R | landmark
+Ex Aduana de Arica (Casa de la Cultura) | Arica | Arica y Parinacota | R | landmark
+Cuevas de Anzota | Arica | Arica y Parinacota | R | cave
+Putre | Putre | Arica y Parinacota | R | village
+Lagunas de Cotacotani | Putre | Arica y Parinacota | R | lake
+Salar de Surire | Putre | Arica y Parinacota | R | lake
+## Atacama and Coquimbo
+Pan de Azúcar National Park | Chañaral | Atacama | N | national_park
+Bahía Inglesa | Caldera | Atacama | N | beach
+Playa La Virgen | Caldera | Atacama | N | beach
+Desierto Florido (flowering desert) | Vallenar | Atacama | N | experience
+Nevado Tres Cruces National Park | Copiapó | Atacama | N | national_park
+Ojos del Salado | Copiapó | Atacama | N | mountain
+Mina San José (Los 33) | Copiapó | Atacama | N | heritage
+Llanos de Challe National Park | Huasco | Atacama | R | national_park
+Laguna Verde (Atacama) | Copiapó | Atacama | R | lake
+Elqui Valley – Valle de Elqui | Vicuña | Coquimbo | W | landmark
+Pisco Elqui | Paihuano | Coquimbo | N | village
+Mamalluca Observatory | Vicuña | Coquimbo | N | experience
+Museo Gabriela Mistral | Vicuña | Coquimbo | N | museum
+Cerro Tololo Inter-American Observatory | Vicuña | Coquimbo | N | landmark
+Avenida del Mar | La Serena | Coquimbo | N | beach
+Faro Monumental de La Serena | La Serena | Coquimbo | N | landmark
+Cruz del Tercer Milenio | Coquimbo | Coquimbo | N | monument
+Pingüino de Humboldt National Reserve (Isla Damas) | Punta de Choros | Coquimbo | N | island
+Bosque Fray Jorge National Park | Ovalle | Coquimbo | N | national_park
+Puclaro Dam | Vicuña | Coquimbo | R | lake
+Montegrande (Gabriela Mistral's tomb) | Paihuano | Coquimbo | R | heritage
+Cathedral of San Bartolomé de La Serena | La Serena | Coquimbo | R | church
+Archeological Museum of La Serena | La Serena | Coquimbo | R | museum
+La Recova market | La Serena | Coquimbo | R | market
+Barrio Inglés de Coquimbo | Coquimbo | Coquimbo | R | district
+Fuerte de Coquimbo | Coquimbo | Coquimbo | R | fortress
+Tongoy | Coquimbo | Coquimbo | R | beach
+Valle del Encanto | Ovalle | Coquimbo | R | heritage
+Basílica de Andacollo | Andacollo | Coquimbo | R | church
+## Maule, Ñuble and Biobío
+Radal Siete Tazas National Park | Molina | Maule | N | national_park
+Ramal Talca–Constitución | Talca | Maule | N | experience
+Altos de Lircay National Reserve | San Clemente | Maule | R | national_park
+Piedra de la Iglesia | Constitución | Maule | R | landmark
+Lago Vichuquén | Vichuquén | Maule | R | lake
+Nevados de Chillán | Pinto | Ñuble | N | mountain
+Termas de Chillán | Pinto | Ñuble | N | hot_spring
+Murals of the Mexico School | Chillán | Ñuble | N | heritage
+Valle Las Trancas | Pinto | Ñuble | R | village
+Catedral de Chillán | Chillán | Ñuble | R | church
+Mercado de Chillán | Chillán | Ñuble | R | market
+Iglesia de Piedra de Cobquecura | Cobquecura | Ñuble | R | landmark
+Laja Falls | Los Ángeles | Biobío | N | waterfall
+Monitor Huáscar | Talcahuano | Biobío | N | museum
+Parque de Lota (Parque Isidora Cousiño) | Lota | Biobío | N | garden
+Laguna del Laja National Park | Antuco | Biobío | R | national_park
+Nahuelbuta National Park | Angol | Biobío | R | national_park
+Cathedral of the Most Holy Conception | Concepción | Biobío | R | church
+Plaza de la Independencia | Concepción | Biobío | R | landmark
+Museo Mapuche de Cañete | Cañete | Biobío | R | museum
+## Araucanía and Los Ríos
+Villarrica Volcano | Pucón | Araucanía | W | mountain
+Conguillío National Park | Melipeuco | Araucanía | N | national_park
+Huerquehue National Park | Pucón | Araucanía | N | national_park
+Pucón | Pucón | Araucanía | N | village
+Lago Villarrica | Pucón | Araucanía | N | lake
+Lago Caburgua | Pucón | Araucanía | N | lake
+Ojos del Caburgua | Pucón | Araucanía | N | waterfall
+Llaima Volcano | Melipeuco | Araucanía | N | mountain
+Cerro Ñielol | Temuco | Araucanía | N | viewpoint
+Thermal Springs Los Pozones | Pucón | Araucanía | R | hot_spring
+Villarrica National Park | Pucón | Araucanía | R | national_park
+Lican Ray | Villarrica | Araucanía | R | beach
+Tolhuaca National Park | Curacautín | Araucanía | R | national_park
+Lonquimay Volcano | Curacautín | Araucanía | R | mountain
+Museo Regional de la Araucanía | Temuco | Araucanía | R | museum
+Termas Geométricas | Coñaripe | Los Ríos | W | hot_spring
+Huilo Huilo Biological Reserve | Neltume | Los Ríos | N | park
+Mercado Fluvial de Valdivia | Valdivia | Los Ríos | N | market
+Castillo de Niebla | Niebla | Los Ríos | N | fortress
+Cervecería Kunstmann | Valdivia | Los Ríos | N | experience
+Alerce Costero National Park (Gran Abuelo) | La Unión | Los Ríos | N | national_park
+Lago Ranco | Futrono | Los Ríos | N | lake
+Castillo San Sebastián de la Cruz | Corral | Los Ríos | R | fortress
+Isla Mancera | Corral | Los Ríos | R | island
+Santuario de la Naturaleza Carlos Anwandter | Valdivia | Los Ríos | R | park
+Salto del Huilo Huilo | Neltume | Los Ríos | R | waterfall
+Lago Pirihueico | Puerto Fuy | Los Ríos | R | lake
+Panguipulli | Panguipulli | Los Ríos | R | village
+## Los Lagos and Chiloé
+Osorno Volcano | Puerto Varas | Los Lagos | W | mountain
+Saltos del Petrohué | Puerto Varas | Los Lagos | N | waterfall
+Vicente Pérez Rosales National Park | Puerto Varas | Los Lagos | N | national_park
+Lago Todos los Santos | Petrohué | Los Lagos | N | lake
+Puerto Varas | Puerto Varas | Los Lagos | N | village
+Iglesia del Sagrado Corazón de Puerto Varas | Puerto Varas | Los Lagos | N | church
+Lago Llanquihue | Puerto Varas | Los Lagos | N | lake
+Teatro del Lago | Frutillar | Los Lagos | N | landmark
+Frutillar | Frutillar | Los Lagos | N | village
+Angelmó | Puerto Montt | Los Lagos | N | market
+Calbuco Volcano | Puerto Varas | Los Lagos | N | mountain
+Monte Verde | Puerto Montt | Los Lagos | N | heritage
+Termas de Puyehue | Puyehue | Los Lagos | N | hot_spring
+Cochamó Valley | Cochamó | Los Lagos | N | gorge
+Puerto Octay | Puerto Octay | Los Lagos | R | village
+Alerce Andino National Park | Puerto Montt | Los Lagos | R | national_park
+Puyehue National Park | Puyehue | Los Lagos | R | national_park
+Hornopirén National Park | Hornopirén | Los Lagos | R | national_park
+Churches of Chiloé | Castro | Los Lagos | W | heritage
+Iglesia San Francisco de Castro | Castro | Los Lagos | N | church
+Palafitos de Castro | Castro | Los Lagos | N | district
+Muelle de las Almas | Cucao | Los Lagos | N | landmark
+Chiloé National Park | Cucao | Los Lagos | N | national_park
+Pingüineras de Puñihuil | Ancud | Los Lagos | N | experience
+Church of Santa María de Loreto | Achao | Los Lagos | R | church
+Dalcahue | Dalcahue | Los Lagos | R | village
+Fuerte San Antonio de Ancud | Ancud | Los Lagos | R | fortress
+Iglesia de Chonchi | Chonchi | Los Lagos | R | church
+Parque Tantauco | Quellón | Los Lagos | R | park
+Parque Pumalín | Chaitén | Los Lagos | N | national_park
+Futaleufú River | Futaleufú | Los Lagos | N | experience
+Volcán Chaitén | Chaitén | Los Lagos | R | mountain
+Lago Yelcho | Chaitén | Los Lagos | R | lake
+## Aysén and the Carretera Austral
+Marble Caves | Puerto Río Tranquilo | Aysén | W | cave
+Laguna San Rafael | Aysén | Aysén | W | lake
+Carretera Austral | Coyhaique | Aysén | N | experience
+Queulat National Park | Puyuhuapi | Aysén | N | national_park
+Ventisquero Colgante (Queulat hanging glacier) | Puyuhuapi | Aysén | N | landmark
+Cerro Castillo National Park | Villa Cerro Castillo | Aysén | N | national_park
+Lago General Carrera | Puerto Río Tranquilo | Aysén | N | lake
+Glaciar Exploradores | Puerto Río Tranquilo | Aysén | N | landmark
+Patagonia National Park (Valle Chacabuco) | Cochrane | Aysén | N | national_park
+Caleta Tortel | Tortel | Aysén | N | village
+Confluencia Baker–Nef | Cochrane | Aysén | N | landmark
+Puyuhuapi | Puyuhuapi | Aysén | R | village
+Termas de Puyuhuapi | Puyuhuapi | Aysén | R | hot_spring
+Bosque Encantado | Puyuhuapi | Aysén | R | trail
+Reserva Nacional Coyhaique | Coyhaique | Aysén | R | park
+Puerto Río Tranquilo | Puerto Río Tranquilo | Aysén | R | village
+Villa O'Higgins | Villa O'Higgins | Aysén | R | village
+Glaciar O'Higgins | Villa O'Higgins | Aysén | R | landmark
+## Magallanes and Tierra del Fuego
+Torres del Paine National Park | Puerto Natales | Magallanes | W | national_park
+Mirador Base Las Torres | Torres del Paine | Magallanes | W | viewpoint
+Glacier Grey (Grey Glacier) | Torres del Paine | Magallanes | W | landmark
+Lago Pehoé | Torres del Paine | Magallanes | W | lake
+Isla Magdalena Pinguinera (Los Pingüinos Natural Monument) | Punta Arenas | Magallanes | W | island
+Cape Horn – Cabo de Hornos National Park | Cabo de Hornos | Magallanes | W | landmark
+Cuernos del Paine | Torres del Paine | Magallanes | N | mountain
+Salto Grande | Torres del Paine | Magallanes | N | waterfall
+Valle Francés (French Valley) | Torres del Paine | Magallanes | N | trail
+W Trek | Torres del Paine | Magallanes | N | trail
+Puerto Natales | Puerto Natales | Magallanes | N | village
+Cueva del Milodón Natural Monument | Puerto Natales | Magallanes | N | cave
+Balmaceda and Serrano glaciers | Puerto Natales | Magallanes | N | landmark
+Strait of Magellan | Punta Arenas | Magallanes | N | landmark
+Plaza Muñoz Gamero | Punta Arenas | Magallanes | N | landmark
+Palacio Sara Braun | Punta Arenas | Magallanes | N | palace
+Museo Regional de Magallanes | Punta Arenas | Magallanes | N | museum
+Museo Nao Victoria | Punta Arenas | Magallanes | N | museum
+Punta Arenas Cemetery | Punta Arenas | Magallanes | N | heritage
+Fuerte Bulnes | Punta Arenas | Magallanes | N | fortress
+Porvenir | Porvenir | Magallanes | N | village
+Karukinka Natural Park | Timaukel | Magallanes | N | park
+Parque Pingüino Rey | Bahía Inútil | Magallanes | N | experience
+Puerto Williams | Puerto Williams | Magallanes | N | village
+Glacier Alley, Beagle Channel | Cabo de Hornos | Magallanes | N | experience
+Laguna Amarga | Torres del Paine | Magallanes | R | lake
+Lago Sarmiento | Torres del Paine | Magallanes | R | lake
+Bernardo O'Higgins National Park | Puerto Natales | Magallanes | R | national_park
+Puerto Bories | Puerto Natales | Magallanes | R | heritage
+Cerro de la Cruz | Punta Arenas | Magallanes | R | viewpoint
+Museo Naval y Marítimo de Punta Arenas | Punta Arenas | Magallanes | R | museum
+Puerto del Hambre | Punta Arenas | Magallanes | R | heritage
+Reserva Nacional Magallanes | Punta Arenas | Magallanes | R | park
+Pali-Aike National Park | San Gregorio | Magallanes | R | national_park
+Dientes de Navarino | Puerto Williams | Magallanes | R | trail
+Museo Antropológico Martín Gusinde | Puerto Williams | Magallanes | R | museum
+Alberto de Agostini National Park | Cabo de Hornos | Magallanes | R | national_park
+## Easter Island and the Pacific islands
+Easter Island (Rapa Nui Moai) | Hanga Roa | Easter Island | W | heritage
+Rano Raraku | Easter Island | Easter Island | W | heritage
+Ahu Tongariki | Easter Island | Easter Island | W | monument
+Playa Anakena | Easter Island | Easter Island | W | beach
+Robinson Crusoe Island | San Juan Bautista | Valparaíso | W | island
+Orongo | Easter Island | Easter Island | N | heritage
+Rano Kau | Easter Island | Easter Island | N | viewpoint
+Ahu Akivi | Easter Island | Easter Island | N | monument
+Ahu Tahai | Hanga Roa | Easter Island | N | monument
+Hanga Roa | Hanga Roa | Easter Island | N | village
+Tapati festival (Tapati Rapa Nui) | Hanga Roa | Easter Island | N | festival
+Ahu Vinapu | Easter Island | Easter Island | R | heritage
+Puna Pau | Easter Island | Easter Island | R | heritage
+Te Pito Kura | Easter Island | Easter Island | R | heritage
+Ana Kai Tangata | Hanga Roa | Easter Island | R | cave
+Ovahe beach | Easter Island | Easter Island | R | beach
+Motu Nui | Easter Island | Easter Island | R | island
+Maunga Terevaka | Easter Island | Easter Island | R | mountain
+Ahu Aka Hanga | Easter Island | Easter Island | R | heritage
+Museo Antropológico Padre Sebastián Englert | Hanga Roa | Easter Island | R | museum
