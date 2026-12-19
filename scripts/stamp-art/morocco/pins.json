@@ -1295,5 +1295,12 @@
 "lat": null,
 "lng": null,
 "src": null
+},
+"dragon-island": {
+"lat": 23.87091,
+"lng": -15.78565,
+"qid": null,
+"src": "osm",
+"label": "L'île Herné, El Argoub ⵄⴰⵔⴳⵓⴱ العركوب, Caïdat d'El Argoub قيادة العركوب, Cercle "
 }
 }

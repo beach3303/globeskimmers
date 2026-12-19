@@ -1237,5 +1237,25 @@
 "qid": null,
 "src": "photon",
 "label": "Loser Panoramastraße"
+},
+"schlegeis-reservoir": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"timmelsjoch-high-alpine-road": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"zillertalbahn-steam-train": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"gruner-see": {
+"lat": null,
+"lng": null,
+"src": null
 }
 }

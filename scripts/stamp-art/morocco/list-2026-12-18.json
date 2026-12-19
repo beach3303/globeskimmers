@@ -5117,7 +5117,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 286,
-   "file": "dragon-island.png"
+   "file": "dragon-island.png",
+   "lat": 23.87091,
+   "lng": -15.78565,
+   "pin": "osm",
+   "qid": null
   },
   {
    "name": "White Dune of Dakhla",

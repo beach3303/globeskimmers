@@ -610,5 +610,27 @@
 "qid": null,
 "src": "photon",
 "label": "Bałtów"
+},
+"bledne-skaly": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"krzeszow-abbey": {
+"lat": 50.73229,
+"lng": 16.06919,
+"qid": "Q1457087",
+"src": "wikidata",
+"label": "Krzeszów Abbey"
+},
+"chelmno-old-town-and-medieval-walls": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"zielona-gora-wine-festival": {
+"lat": null,
+"lng": null,
+"src": null
 }
 }

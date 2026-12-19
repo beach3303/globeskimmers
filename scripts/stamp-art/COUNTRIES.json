@@ -83,6 +83,18 @@
   "to_insert": 199,
   "pinned": 163
  },
+ "CZ": {
+  "country": "Czechia",
+  "folder": "czechia",
+  "list": "list-2026-12-18.json",
+  "date": "2026-12-18",
+  "places": 306,
+  "to_draw": 302,
+  "stampable_today": 129,
+  "to_promote": 63,
+  "to_insert": 110,
+  "pinned": 0
+ },
  "DE": {
   "country": "Germany",
   "folder": "germany",
@@ -249,7 +261,7 @@
   "stampable_today": 62,
   "to_promote": 17,
   "to_insert": 211,
-  "pinned": 179
+  "pinned": 180
  },
  "MO": {
   "country": "Macau",
@@ -333,7 +345,7 @@
   "stampable_today": 193,
   "to_promote": 36,
   "to_insert": 106,
-  "pinned": 66
+  "pinned": 67
  },
  "PT": {
   "country": "Portugal",

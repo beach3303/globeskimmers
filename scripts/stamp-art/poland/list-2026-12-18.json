@@ -2383,7 +2383,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
-   "file": "krzeszow-abbey.png"
+   "file": "krzeszow-abbey.png",
+   "lat": 50.73229,
+   "lng": 16.06919,
+   "pin": "wikidata",
+   "qid": "Q1457087"
   },
   {
    "name": "Lubiąż Abbey",
