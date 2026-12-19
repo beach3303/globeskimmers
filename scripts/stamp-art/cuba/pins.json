@@ -1,0 +1,898 @@
+{
+"la-bodeguita-del-medio": {
+"lat": 23.14084,
+"lng": -82.35228,
+"qid": null,
+"src": "photon",
+"label": "La Bodeguita del Medio"
+},
+"el-floridita": {
+"lat": 23.13737,
+"lng": -82.35734,
+"qid": null,
+"src": "photon",
+"label": "Floridita"
+},
+"catedral-de-san-cristobal-de-la-habana": {
+"lat": 23.14132,
+"lng": -82.35183,
+"qid": null,
+"src": "photon",
+"label": "Catedral de San Cristobal de La Habana"
+},
+"plaza-de-san-francisco-de-asis": {
+"lat": 23.13711,
+"lng": -82.3485,
+"qid": null,
+"src": "photon",
+"label": "Basilica Menor de San Francisco de Asís"
+},
+"palacio-de-los-capitanes-generales": {
+"lat": 23.13998,
+"lng": -82.35003,
+"qid": null,
+"src": "photon",
+"label": "Museo de la Ciudad"
+},
+"callejon-de-hamel": {
+"lat": 23.13892,
+"lng": -82.37508,
+"qid": null,
+"src": "photon",
+"label": "Callejón de Hamel"
+},
+"finca-vigia": {
+"lat": 23.06777,
+"lng": -82.29641,
+"qid": null,
+"src": "photon",
+"label": "Hemingway House Havana"
+},
+"tropicana-cabaret": {
+"lat": 23.09436,
+"lng": -82.41902,
+"qid": null,
+"src": "photon",
+"label": "Cabaret Tropicana"
+},
+"playas-del-este": {
+"lat": 23.17663,
+"lng": -82.18674,
+"qid": null,
+"src": "photon",
+"label": "Playas del Este: Santa María"
+},
+"santuario-de-san-lazaro": {
+"lat": 22.95123,
+"lng": -82.42221,
+"qid": null,
+"src": "photon",
+"label": "Santuario Nacional de San Lázaro"
+},
+"cojimar": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"parque-central": {
+"lat": 23.12561,
+"lng": -82.30482,
+"qid": null,
+"src": "photon",
+"label": "Parque Central José Martí"
+},
+"calle-obispo": {
+"lat": 23.1398,
+"lng": -82.34962,
+"qid": null,
+"src": "photon",
+"label": "Calle Obispo"
+},
+"hotel-ambos-mundos": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"el-templete": {
+"lat": 23.14057,
+"lng": -82.34894,
+"qid": null,
+"src": "photon",
+"label": "El Templete"
+},
+"edificio-bacardi": {
+"lat": 23.13875,
+"lng": -82.35721,
+"qid": null,
+"src": "photon",
+"label": "Edificio Bacardí"
+},
+"barrio-chino": {
+"lat": 23.13401,
+"lng": -82.36571,
+"qid": null,
+"src": "photon",
+"label": "Chinatown"
+},
+"almacenes-san-jose-craft-market": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"coppelia-ice-cream-parlour": {
+"lat": 23.13985,
+"lng": -82.38445,
+"qid": null,
+"src": "photon",
+"label": "Coppelia Ice Cream"
+},
+"monumento-a-las-victimas-del-maine": {
+"lat": 23.14497,
+"lng": -82.38239,
+"qid": null,
+"src": "photon",
+"label": "Monument to the Victims of the USS Maine"
+},
+"cueva-del-indio": {
+"lat": 22.66854,
+"lng": -83.70706,
+"qid": null,
+"src": "photon",
+"label": "Cueva del Indio"
+},
+"los-jazmines-viewpoint": {
+"lat": 22.59637,
+"lng": -83.72373,
+"qid": null,
+"src": "photon",
+"label": "Mirador de Los Jazmines"
+},
+"cayo-levisa": {
+"lat": 22.8669,
+"lng": -83.46787,
+"qid": null,
+"src": "photon",
+"label": "Cayo Levisa"
+},
+"cayo-jutias": {
+"lat": 22.71487,
+"lng": -84.02252,
+"qid": null,
+"src": "photon",
+"label": "Faro de Cayo Jutías 2"
+},
+"maria-la-gorda": {
+"lat": 21.81914,
+"lng": -84.49623,
+"qid": null,
+"src": "photon",
+"label": "María La Gorda"
+},
+"guanahacabibes-national-park": {
+"lat": 21.92237,
+"lng": -84.47831,
+"qid": null,
+"src": "photon",
+"label": "Parque Nacional Península de Guanahacabibes - Visitor Center"
+},
+"las-terrazas": {
+"lat": 22.84521,
+"lng": -82.94464,
+"qid": null,
+"src": "photon",
+"label": "Las Terrazas"
+},
+"finca-agroecologica-el-paraiso": {
+"lat": 22.62502,
+"lng": -83.69149,
+"qid": null,
+"src": "photon",
+"label": "Ecological Farm El Paraiso"
+},
+"palenque-de-los-cimarrones": {
+"lat": 22.65337,
+"lng": -83.7173,
+"qid": null,
+"src": "photon",
+"label": "Palenque de los cimarrones"
+},
+"cabo-de-san-antonio": {
+"lat": 21.86732,
+"lng": -84.95129,
+"qid": null,
+"src": "photon",
+"label": "Faro Roncali"
+},
+"palacio-de-guasch": {
+"lat": 22.41383,
+"lng": -83.69061,
+"qid": null,
+"src": "photon",
+"label": "Palacio Wash"
+},
+"fabrica-de-tabacos-francisco-donatien": {
+"lat": 22.41575,
+"lng": -83.69983,
+"qid": null,
+"src": "photon",
+"label": "Fábrica de Tabacos Francisco Donatien"
+},
+"san-diego-de-los-banos-hot-springs": {
+"lat": 22.64575,
+"lng": -83.37108,
+"qid": null,
+"src": "photon",
+"label": "San Diego de los Baños"
+},
+"cueva-de-los-portales": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"banos-del-san-juan": {
+"lat": 22.84695,
+"lng": -82.94296,
+"qid": null,
+"src": "photon",
+"label": "Lago del San Juan"
+},
+"cafetal-buenavista": {
+"lat": 22.86198,
+"lng": -82.92722,
+"qid": null,
+"src": "photon",
+"label": "Cafetal Buenavista"
+},
+"cafetal-angerona": {
+"lat": 22.82624,
+"lng": -82.81526,
+"qid": null,
+"src": "photon",
+"label": "Antiguo Cafetal Angerona"
+},
+"cuevas-de-bellamar": {
+"lat": 23.02543,
+"lng": -81.54207,
+"qid": null,
+"src": "photon",
+"label": "Cuevas de Bellamar"
+},
+"museo-giron": {
+"lat": 22.28519,
+"lng": -81.20393,
+"qid": null,
+"src": "photon",
+"label": "Bay of Pigs Invasion Memorial"
+},
+"playa-larga": {
+"lat": 22.28021,
+"lng": -81.20509,
+"qid": null,
+"src": "photon",
+"label": "Playa Larga"
+},
+"cueva-de-los-peces": {
+"lat": 22.16648,
+"lng": -81.13647,
+"qid": null,
+"src": "photon",
+"label": "Cueva de los peces"
+},
+"boca-de-guama-crocodile-farm": {
+"lat": 19.97271,
+"lng": -76.09162,
+"qid": null,
+"src": "photon",
+"label": "Boca Dos Ríos"
+},
+"cienaga-de-zapata-national-park": {
+"lat": 22.19121,
+"lng": -81.51393,
+"qid": null,
+"src": "photon",
+"label": "Zapata Swamp National Park"
+},
+"teatro-sauto": {
+"lat": 23.0461,
+"lng": -81.57381,
+"qid": null,
+"src": "photon",
+"label": "Teatro Sauto"
+},
+"puente-de-bacunayagua-viewpoint": {
+"lat": 23.13293,
+"lng": -81.68151,
+"qid": null,
+"src": "photon",
+"label": "Mirador de Bacunayagua"
+},
+"varahicacos-ecological-reserve": {
+"lat": 23.19396,
+"lng": -81.15307,
+"qid": null,
+"src": "photon",
+"label": "Reserva Ecológica Varahicacos"
+},
+"mansion-xanadu": {
+"lat": 23.17341,
+"lng": -81.21536,
+"qid": null,
+"src": "photon",
+"label": "Mansión Xanadú"
+},
+"cueva-de-saturno": {
+"lat": 23.07063,
+"lng": -81.43663,
+"qid": null,
+"src": "photon",
+"label": "Cueva de Saturno🪐"
+},
+"plaza-de-la-vigia": {
+"lat": 23.04585,
+"lng": -81.5742,
+"qid": null,
+"src": "photon",
+"label": "Plaza de la Vigía"
+},
+"ermita-de-monserrate-viewpoint": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"castillo-de-san-severino": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"museo-farmaceutico": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"caleta-buena": {
+"lat": 22.06615,
+"lng": -81.02397,
+"qid": null,
+"src": "photon",
+"label": "Carretera de Caleta Buena"
+},
+"punta-perdiz": {
+"lat": 22.11457,
+"lng": -81.11668,
+"qid": null,
+"src": "photon",
+"label": "Playa Punta Perdiz"
+},
+"laguna-del-tesoro-and-the-guama-taino-village": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"san-miguel-de-los-banos": {
+"lat": 22.85317,
+"lng": -81.33329,
+"qid": null,
+"src": "photon",
+"label": "San Miguel de los Baños"
+},
+"hershey-electric-railway": {
+"lat": 23.05201,
+"lng": -81.57431,
+"qid": null,
+"src": "photon",
+"label": "Tren Eléctrico de Hershey"
+},
+"playa-jibacoa": {
+"lat": 23.14718,
+"lng": -81.85587,
+"qid": null,
+"src": "photon",
+"label": "Playa Jibacoa"
+},
+"manaca-iznaga-tower": {
+"lat": 21.84235,
+"lng": -79.86653,
+"qid": null,
+"src": "photon",
+"label": "Manaca Iznaga Tower"
+},
+"palacio-cantero-tower": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"salto-del-caburni": {
+"lat": 21.9209,
+"lng": -80.00474,
+"qid": null,
+"src": "photon",
+"label": "Salto del Caburní"
+},
+"puente-yayabo": {
+"lat": 21.92365,
+"lng": -79.44399,
+"qid": null,
+"src": "photon",
+"label": "Mirador Puente Yayabo"
+},
+"cienfuegos-historic-centre-and-parque-marti": {
+"lat": 21.54648,
+"lng": -77.26358,
+"qid": null,
+"src": "photon",
+"label": "Parque Camilo Cienfuegos"
+},
+"palacio-de-valle": {
+"lat": 22.12147,
+"lng": -80.45153,
+"qid": null,
+"src": "photon",
+"label": "Palacio de Valle"
+},
+"punta-gorda": {
+"lat": 22.12883,
+"lng": -80.44864,
+"qid": null,
+"src": "photon",
+"label": "Punta Gorda"
+},
+"el-nicho-waterfalls": {
+"lat": 22.02949,
+"lng": -80.13064,
+"qid": null,
+"src": "photon",
+"label": "El Nicho"
+},
+"jardin-botanico-de-cienfuegos": {
+"lat": 22.12331,
+"lng": -80.32388,
+"qid": null,
+"src": "photon",
+"label": "Jardín Botánico de Cienfuegos"
+},
+"tren-blindado": {
+"lat": 22.40986,
+"lng": -79.96027,
+"qid": null,
+"src": "photon",
+"label": "Monumento al Tren Blindado"
+},
+"parque-vidal": {
+"lat": 22.40658,
+"lng": -79.96502,
+"qid": null,
+"src": "photon",
+"label": "Monumento Nacional. Parque Leoncio Vidal. Santa Clara 33"
+},
+"parrandas-de-remedios": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cayo-santa-maria": {
+"lat": 22.65368,
+"lng": -79.0511,
+"qid": null,
+"src": "photon",
+"label": "Cayo Santa María"
+},
+"cayo-las-brujas": {
+"lat": 22.62126,
+"lng": -79.15413,
+"qid": null,
+"src": "photon",
+"label": "Cayo Las Brujas"
+},
+"parque-el-cubano": {
+"lat": 21.84554,
+"lng": -79.99268,
+"qid": null,
+"src": "photon",
+"label": "Javira Waterfall (El Cubano)"
+},
+"catedral-de-la-purisima-concepcion": {
+"lat": 22.14607,
+"lng": -80.45177,
+"qid": null,
+"src": "photon",
+"label": "Catetral de Nuestra Señora de la Purísima Concepción"
+},
+"paseo-del-prado-and-the-malecon-of-cienfuegos": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"playa-rancho-luna": {
+"lat": 22.03625,
+"lng": -80.42084,
+"qid": null,
+"src": "photon",
+"label": "Playa Rancho Luna"
+},
+"teatro-la-caridad": {
+"lat": 22.40747,
+"lng": -79.96574,
+"qid": null,
+"src": "photon",
+"label": "Teatro La Caridad"
+},
+"loma-del-capiro": {
+"lat": 22.40831,
+"lng": -79.9494,
+"qid": null,
+"src": "photon",
+"label": "Loma del Capiro"
+},
+"pedraplen-causeway-to-the-cays": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"embalse-hanabanilla": {
+"lat": 22.02962,
+"lng": -80.01867,
+"qid": null,
+"src": "photon",
+"label": "Embalse Hanabanilla"
+},
+"cayo-coco": {
+"lat": 22.50782,
+"lng": -78.36701,
+"qid": null,
+"src": "photon",
+"label": "Cayo Coco"
+},
+"cayo-guillermo": {
+"lat": 22.59643,
+"lng": -78.66172,
+"qid": null,
+"src": "photon",
+"label": "Cayo Guillermo"
+},
+"playa-pilar": {
+"lat": 22.61213,
+"lng": -78.70078,
+"qid": null,
+"src": "photon",
+"label": "Playa Pilar"
+},
+"camaguey-historic-centre-and-its-tinajones": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"plaza-san-juan-de-dios": {
+"lat": 21.37609,
+"lng": -77.91796,
+"qid": null,
+"src": "photon",
+"label": "Plaza San Juan de Dios"
+},
+"plaza-del-carmen": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"playa-santa-lucia": {
+"lat": 21.5563,
+"lng": -77.04304,
+"qid": null,
+"src": "photon",
+"label": "Playa Santa Lucía"
+},
+"playa-flamenco": {
+"lat": 22.54344,
+"lng": -78.37069,
+"qid": null,
+"src": "photon",
+"label": "Playa Larga"
+},
+"gallo-de-moron": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"laguna-de-la-leche": {
+"lat": 22.16833,
+"lng": -78.63216,
+"qid": null,
+"src": "photon",
+"label": "Laguna de la Leche"
+},
+"catedral-de-nuestra-senora-de-la-candelaria": {
+"lat": 21.37865,
+"lng": -77.91829,
+"qid": null,
+"src": "photon",
+"label": "Catedral de Nuestra Señora de la Candelaria"
+},
+"casa-natal-de-ignacio-agramonte": {
+"lat": 21.38187,
+"lng": -77.91829,
+"qid": null,
+"src": "photon",
+"label": "Casa Natal de Ignacio Agramonte"
+},
+"cayo-sabinal": {
+"lat": 21.61712,
+"lng": -77.37885,
+"qid": null,
+"src": "photon",
+"label": "Carretera Nuevitas - Cayo Sabinal"
+},
+"las-tunas-city-of-sculptures": {
+"lat": 21.65611,
+"lng": -82.84583,
+"qid": null,
+"src": "photon",
+"label": "Las Tunas"
+},
+"playa-covarrubias": {
+"lat": 21.34989,
+"lng": -76.66146,
+"qid": null,
+"src": "photon",
+"label": "Playa Covarrubias"
+},
+"santa-ifigenia-cemetery": {
+"lat": 20.03613,
+"lng": -75.83904,
+"qid": null,
+"src": "photon",
+"label": "Cementerio Patrimonial «Santa Ifigenia”»"
+},
+"catedral-de-nuestra-senora-de-la-asuncion": {
+"lat": 20.02075,
+"lng": -75.82951,
+"qid": null,
+"src": "photon",
+"label": "Catedral basílica de Nuestra Señora de la Asunción"
+},
+"casa-de-diego-velazquez": {
+"lat": 20.02161,
+"lng": -75.82986,
+"qid": null,
+"src": "photon",
+"label": "Museo de Ambiente Histórico Cubano"
+},
+"cuartel-moncada": {
+"lat": 20.02574,
+"lng": -75.82664,
+"qid": null,
+"src": "photon",
+"label": "Guillermo Moncada"
+},
+"basilica-de-nuestra-senora-de-la-caridad-del-cobre": {
+"lat": 20.05074,
+"lng": -75.94909,
+"qid": null,
+"src": "photon",
+"label": "Basílica Santuario Nacional de Nuestra Señora de la Caridad "
+},
+"baconao-park": {
+"lat": 19.94482,
+"lng": -75.65382,
+"qid": null,
+"src": "photon",
+"label": "Valle de la prehistoria"
+},
+"plaza-de-la-revolucion-antonio-maceo": {
+"lat": 20.03754,
+"lng": -75.81556,
+"qid": null,
+"src": "photon",
+"label": "Plaza de la Revolución Antonio Maceo"
+},
+"carnaval-de-santiago-de-cuba": {
+"lat": 20.02113,
+"lng": -75.82747,
+"qid": null,
+"src": "photon",
+"label": "Museo del Carnaval"
+},
+"baracoa": {
+"lat": 20.33259,
+"lng": -74.48755,
+"qid": null,
+"src": "photon",
+"label": "Baracoa"
+},
+"rio-toa": {
+"lat": 20.37633,
+"lng": -74.58359,
+"qid": null,
+"src": "photon",
+"label": "Río Toa"
+},
+"la-farola-road": {
+"lat": 20.21937,
+"lng": -74.45244,
+"qid": null,
+"src": "photon",
+"label": "Viaducto de La Farola"
+},
+"zoologico-de-piedra": {
+"lat": 20.27493,
+"lng": -75.06839,
+"qid": null,
+"src": "photon",
+"label": "Zoológico de Piedras"
+},
+"loma-de-la-cruz": {
+"lat": 20.9,
+"lng": -76.26561,
+"qid": null,
+"src": "photon",
+"label": "Loma de La Cruz"
+},
+"gibara": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"playa-esmeralda": {
+"lat": 21.11032,
+"lng": -75.87167,
+"qid": null,
+"src": "photon",
+"label": "Playa Esmeralda"
+},
+"bariay": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"chorro-de-maita": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"cayo-saetia": {
+"lat": 20.7582,
+"lng": -75.52873,
+"qid": null,
+"src": "photon",
+"label": "Cayo Saetía"
+},
+"finca-las-manacas": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"plaza-de-la-revolucion-bayamo": {
+"lat": 20.36926,
+"lng": -76.63521,
+"qid": null,
+"src": "photon",
+"label": "Plaza de la Revolución"
+},
+"pico-turquino": {
+"lat": 19.98971,
+"lng": -76.83584,
+"qid": null,
+"src": "photon",
+"label": "Pico Turquino"
+},
+"comandancia-de-la-plata": {
+"lat": 20.01135,
+"lng": -76.90978,
+"qid": null,
+"src": "photon",
+"label": "La Comandancia de La Plata"
+},
+"la-demajagua": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"calle-padre-pico-steps": {
+"lat": 20.0198,
+"lng": -75.83182,
+"qid": null,
+"src": "photon",
+"label": "Padre Pico steps"
+},
+"cafetal-la-isabelica": {
+"lat": 20.0056,
+"lng": -75.61803,
+"qid": null,
+"src": "photon",
+"label": "Cafetal Francés La Isabélica"
+},
+"punta-de-maisi": {
+"lat": 20.30701,
+"lng": -74.28574,
+"qid": null,
+"src": "photon",
+"label": "Silence point viewpoint"
+},
+"parque-calixto-garcia": {
+"lat": 23.145,
+"lng": -82.39593,
+"qid": null,
+"src": "photon",
+"label": "Parque Calixto García"
+},
+"museo-indocubano-bani": {
+"lat": 20.96399,
+"lng": -75.7205,
+"qid": null,
+"src": "photon",
+"label": "Museo Arqueológico Indocubano \"Baní\""
+},
+"salto-del-guayabo": {
+"lat": 20.56899,
+"lng": -75.73581,
+"qid": null,
+"src": "photon",
+"label": "Salto del Guayabo"
+},
+"casa-natal-de-carlos-manuel-de-cespedes": {
+"lat": 20.37399,
+"lng": -76.64982,
+"qid": null,
+"src": "photon",
+"label": "Museum Birth place Carlos Manuel de Céspedes"
+},
+"catedral-del-santisimo-salvador": {
+"lat": 20.37328,
+"lng": -76.65039,
+"qid": null,
+"src": "photon",
+"label": "Catedral del Santísimo Salvador de Bayamo-Manzanillo"
+},
+"playa-las-coloradas": {
+"lat": 19.9268,
+"lng": -77.68449,
+"qid": null,
+"src": "photon",
+"label": "Playa Las Coloradas"
+},
+"glorieta-morisca-of-manzanillo": {
+"lat": null,
+"lng": null,
+"src": null
+},
+"presidio-modelo": {
+"lat": 21.88137,
+"lng": -82.80424,
+"qid": null,
+"src": "photon",
+"label": "Bodega El modelo"
+},
+"punta-frances-marine-park": {
+"lat": 21.56899,
+"lng": -83.14206,
+"qid": null,
+"src": "photon",
+"label": "Parque Nacional Marino Punta Francés"
+},
+"cayo-largo-del-sur": {
+"lat": 21.62469,
+"lng": -81.56403,
+"qid": null,
+"src": "photon",
+"label": "Cayo Largo del Sur"
+},
+"playa-sirena": {
+"lat": 21.60753,
+"lng": -81.57227,
+"qid": null,
+"src": "photon",
+"label": "Playa Sirena"
+},
+"cuevas-de-punta-del-este": {
+"lat": 21.57628,
+"lng": -82.60769,
+"qid": null,
+"src": "photon",
+"label": "Camino de Cuevas de Punta del Este"
+},
+"playa-paraiso": {
+"lat": 21.60054,
+"lng": -81.56111,
+"qid": null,
+"src": "photon",
+"label": "Paraiso"
+}
+}

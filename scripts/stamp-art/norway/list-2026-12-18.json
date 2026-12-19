@@ -209,7 +209,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 11,
-   "file": "museum-of-the-viking-age.png"
+   "file": "museum-of-the-viking-age.png",
+   "lat": 59.905,
+   "lng": 10.684,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Holmenkollen Ski Jump",
@@ -1550,7 +1554,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 83,
-   "file": "bergen-railway.png"
+   "file": "bergen-railway.png",
+   "lat": 60.602,
+   "lng": 7.504,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Kjosfossen",
@@ -2287,7 +2295,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 123,
-   "file": "laerdalsoyri-old-town.png"
+   "file": "laerdalsoyri-old-town.png",
+   "lat": 61.1,
+   "lng": 7.48,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Norsk bremuseum",
@@ -2558,7 +2570,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 138,
-   "file": "hoddevik-beach.png"
+   "file": "hoddevik-beach.png",
+   "lat": 62.13,
+   "lng": 5.17,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Ørnesvingen (Eagle Bend)",
@@ -3258,7 +3274,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 176,
-   "file": "jaeren-beaches.png"
+   "file": "jaeren-beaches.png",
+   "lat": 58.79,
+   "lng": 5.55,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "St. Olav's Church, Avaldsnes",
@@ -3500,7 +3520,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 189,
-   "file": "rjukan-sun-mirrors.png"
+   "file": "rjukan-sun-mirrors.png",
+   "lat": 59.879,
+   "lng": 8.594,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Rjukanfossen",
@@ -3684,7 +3708,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 199,
-   "file": "lake-gjende.png"
+   "file": "lake-gjende.png",
+   "lat": 61.495,
+   "lng": 8.8,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Valdresflye",
@@ -3772,7 +3800,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 204,
-   "file": "musk-ox-safari-dovrefjell.png"
+   "file": "musk-ox-safari-dovrefjell.png",
+   "lat": 62.3,
+   "lng": 9.61,
+   "pin": "hand-approx",
+   "qid": null
   },
   {
    "name": "Snøhetta viewpoint (Tverrfjellhytta)",
@@ -3824,7 +3856,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 207,
-   "file": "lysgardsbakkene-ski-jumping-arena.png"
+   "file": "lysgardsbakkene-ski-jumping-arena.png",
+   "lat": 61.124,
+   "lng": 10.489,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Hunderfossen Familiepark",
@@ -4754,7 +4790,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 257,
-   "file": "de-syv-sostre-mountains.png"
+   "file": "de-syv-sostre-mountains.png",
+   "lat": 65.95,
+   "lng": 12.55,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Vega Archipelago",
@@ -4769,7 +4809,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 258,
-   "file": "vega-archipelago.png"
+   "file": "vega-archipelago.png",
+   "lat": 65.66,
+   "lng": 11.95,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Arctic Circle Centre",
@@ -5024,7 +5068,11 @@
    "status": "Not in the database",
    "drawn": null,
    "n": 272,
-   "file": "king-crab-safari-kirkenes.png"
+   "file": "king-crab-safari-kirkenes.png",
+   "lat": 69.727,
+   "lng": 30.045,
+   "pin": "hand",
+   "qid": null
   },
   {
    "name": "Vardøhus Fortress",

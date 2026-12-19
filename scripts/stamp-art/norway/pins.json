@@ -1,8 +1,8 @@
 {
 "museum-of-the-viking-age": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 59.905,
+"lng": 10.684,
+"src": "hand"
 },
 "aker-brygge": {
 "lat": 59.90993,
@@ -124,9 +124,9 @@
 "label": "Fløyen"
 },
 "bergen-railway": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 60.602,
+"lng": 7.504,
+"src": "hand-approx"
 },
 "stegastein-viewpoint": {
 "lat": 60.90863,
@@ -213,9 +213,9 @@
 "label": "Garmo stave church"
 },
 "laerdalsoyri-old-town": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 61.1,
+"lng": 7.48,
+"src": "hand"
 },
 "fjaerland": {
 "lat": 61.40364,
@@ -253,9 +253,9 @@
 "label": "Husedalen Parkering"
 },
 "hoddevik-beach": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 62.13,
+"lng": 5.17,
+"src": "hand"
 },
 "romsdalsgondolen": {
 "lat": 62.56427,
@@ -370,9 +370,9 @@
 "label": "Månafossen"
 },
 "jaeren-beaches": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 58.79,
+"lng": 5.55,
+"src": "hand"
 },
 "skudeneshavn": {
 "lat": 59.14975,
@@ -410,9 +410,9 @@
 "label": "Gaustabanen"
 },
 "rjukan-sun-mirrors": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 59.879,
+"lng": 8.594,
+"src": "hand"
 },
 "bo-sommarland": {
 "lat": 59.44902,
@@ -436,9 +436,9 @@
 "label": "Røros Mining Town and the Circumference"
 },
 "lake-gjende": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 61.495,
+"lng": 8.8,
+"src": "hand"
 },
 "valdresflye": {
 "lat": 61.40281,
@@ -448,9 +448,9 @@
 "label": "VALDRESFLYE"
 },
 "musk-ox-safari-dovrefjell": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 62.3,
+"lng": 9.61,
+"src": "hand-approx"
 },
 "snohetta-viewpoint": {
 "lat": 62.22386,
@@ -460,9 +460,9 @@
 "label": "Viewpoint Snøhetta"
 },
 "lysgardsbakkene-ski-jumping-arena": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 61.124,
+"lng": 10.489,
+"src": "hand"
 },
 "gamle-bybro": {
 "lat": 63.42824,
@@ -591,14 +591,14 @@
 "label": "Svartisen"
 },
 "de-syv-sostre-mountains": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 65.95,
+"lng": 12.55,
+"src": "hand"
 },
 "vega-archipelago": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 65.66,
+"lng": 11.95,
+"src": "hand"
 },
 "arctic-circle-centre": {
 "lat": 66.5524,
@@ -657,9 +657,9 @@
 "label": "The Struve Geodetic Arc - Hammerfest"
 },
 "king-crab-safari-kirkenes": {
-"lat": null,
-"lng": null,
-"src": null
+"lat": 69.727,
+"lng": 30.045,
+"src": "hand"
 },
 "steilneset-memorial": {
 "lat": 70.36881,
