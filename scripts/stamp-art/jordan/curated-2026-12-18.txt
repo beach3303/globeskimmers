@@ -1,0 +1,142 @@
+## Amman and around
+Amman Citadel | Amman | Amman | N | heritage
+Temple of Herakles | Amman | Amman | N | temple
+Roman Theater | Amman | Amman | N | heritage
+Jordan Museum | Amman | Amman | N | museum
+King Abdullah I Mosque | Amman | Amman | N | mosque
+Rainbow Street | Amman | Amman | N | district
+Al-Balad, Downtown Amman | Amman | Amman | N | district
+Salt (As-Salt old city) | As-Salt | Balqa | N | heritage
+Umayyad Palace | Amman | Amman | R | palace
+Roman Nymphaeum | Amman | Amman | R | heritage
+Jordan National Gallery of Fine Arts | Amman | Amman | R | museum
+Royal Automobile Museum | Amman | Amman | R | museum
+Royal Tank Museum | Amman | Amman | R | museum
+Darat al Funun | Amman | Amman | R | museum
+Abu Darwish Mosque | Amman | Amman | R | mosque
+Al-Husseini Mosque (Grand Husseini Mosque) | Amman | Amman | R | mosque
+King Hussein Bin Talal Mosque | Amman | Amman | R | mosque
+Souk Jara | Amman | Amman | R | market
+Jabal Amman | Amman | Amman | R | district
+Jabal al-Weibdeh | Amman | Amman | R | district
+Abdoun Bridge | Amman | Amman | R | bridge
+King Hussein Park | Amman | Amman | R | park
+Duke's Diwan | Amman | Amman | R | heritage
+Cave of the Seven Sleepers | Amman | Amman | R | cave
+Qasr al-Abd (Iraq al-Amir) | Wadi al-Seer | Amman | R | heritage
+Qasr Mshatta | Amman | Amman | R | palace
+
+## The eastern desert castles
+Qasr Amra | Eastern Desert | Zarqa | N | palace
+Qasr Kharana | Eastern Desert | Amman | N | castle
+Qasr Al-Azraq | Azraq | Zarqa | N | fortress
+Azraq Wetlands | Azraq | Zarqa | N | park
+Umm al-Jimal | Umm al-Jimal | Mafraq | N | heritage
+Shaumari Wildlife Reserve | Azraq | Zarqa | R | park
+Qasr Al-Hallabat | Hallabat | Zarqa | R | castle
+Hammam as-Sarah | Hallabat | Zarqa | R | heritage
+
+## Jerash, Ajloun and the north
+Jerash Roman Ruins | Jerash | Jerash | W | heritage
+Temple of Artemis | Jerash | Jerash | N | temple
+Hadrian's Arch | Jerash | Jerash | N | monument
+Oval Plaza | Jerash | Jerash | N | heritage
+South Theater | Jerash | Jerash | N | heritage
+Ajlun Castle | Ajloun | Ajloun | N | castle
+Ajlun Nature Reserve | Ajloun | Ajloun | N | national_park
+Umm Qais ruins | Umm Qais | Irbid | N | heritage
+Pella | Tabaqat Fahl | Irbid | N | heritage
+The Cardo (Maximus) | Jerash | Jerash | R | heritage
+Temple of Zeus | Jerash | Jerash | R | temple
+Hippodrome | Jerash | Jerash | R | heritage
+Nymphaeum | Jerash | Jerash | R | monument
+Dibeen Forest Reserve | Dibeen | Jerash | R | national_park
+Mar Elias | Ajloun | Ajloun | R | heritage
+Al-Himma Hot Springs | Mukheiba | Irbid | R | hot_spring
+Dar As-Saraya Museum | Irbid | Irbid | R | museum
+
+## The Dead Sea, Madaba and the Jordan Valley
+Dead Sea | Sweimeh | Balqa | W | lake
+Al-Maghtas (Bethany Beyond the Jordan) | Jordan Valley | Balqa | N | heritage
+Mount Nebo | Madaba | Madaba | N | viewpoint
+Basilica of St. George (Church of the Map) | Madaba | Madaba | N | church
+Hammamat Ma'in (Ma'in Hot Springs) | Ma'in | Madaba | N | hot_spring
+Mujib Biosphere Reserve | Dead Sea | Madaba | N | national_park
+Wadi Mujib Siq Trail | Dead Sea | Madaba | N | trail
+Machaerus | Mukawir | Madaba | N | heritage
+Umm ar-Rasas | Umm ar-Rasas | Amman | N | heritage
+Panoramic Complex (Dead Sea Museum) | Dead Sea | Madaba | R | viewpoint
+Amman Beach (Dead Sea) | Sweimeh | Balqa | R | beach
+Madaba Archaeological Park | Madaba | Madaba | R | heritage
+Church of the Apostles | Madaba | Madaba | R | church
+Shrine of the Beheading of Saint John the Baptist | Madaba | Madaba | R | church
+Heshbon (Tell Hesban) | Hesban | Madaba | R | heritage
+Wadi Mujib Viewpoint (King's Highway) | Dhiban | Madaba | R | viewpoint
+Lot's Cave | Ghor al-Safi | Karak | R | heritage
+Museum at the Lowest Place on Earth | Ghor al-Safi | Karak | R | museum
+Wadi Numeira | Dead Sea | Karak | R | gorge
+
+## The King's Highway: Karak, Tafilah and Dana
+Kerak Castle | Al-Karak | Karak | N | castle
+Dana Biosphere Reserve | Dana | Tafilah | N | national_park
+Montréal Castle (Shobak Castle) | Shobak | Ma'an | N | castle
+Mu'tah | Mu'tah | Karak | R | heritage
+El-Lejjun | Al-Lajjun | Karak | R | heritage
+Karak Archaeological Museum | Al-Karak | Karak | R | museum
+Wadi Bin Hammad | Al-Karak | Karak | R | gorge
+Wadi al-Hasa | Tafilah | Tafilah | R | gorge
+Hammamat Afra | Tafilah | Tafilah | R | hot_spring
+Sela (As-Sela) | Busayra | Tafilah | R | heritage
+Dana Village | Dana | Tafilah | R | village
+Feynan Ecolodge | Wadi Feynan | Tafilah | R | experience
+
+## Petra and Wadi Musa
+Petra | Wadi Musa | Ma'an | W | heritage
+Treasury (Al-Khazneh) | Petra | Ma'an | W | monument
+Monastery (Ad Deir) | Petra | Ma'an | W | monument
+Siq | Petra | Ma'an | W | gorge
+Royal Tombs | Petra | Ma'an | N | heritage
+High Place of Sacrifice | Petra | Ma'an | N | viewpoint
+Little Petra (Siq al-Barid) | Wadi Musa | Ma'an | N | heritage
+Petra by Night | Petra | Ma'an | N | experience
+Street of Facades | Petra | Ma'an | R | heritage
+Nabatean Theatre | Petra | Ma'an | R | heritage
+The Great Temple | Petra | Ma'an | R | temple
+Qasr al-Bint | Petra | Ma'an | R | temple
+Byzantine Church (Petra Church) | Petra | Ma'an | R | church
+Tomb of Aaron (Jabal Haroun) | Petra | Ma'an | R | shrine
+Beidha | Wadi Musa | Ma'an | R | heritage
+Wadi Musa | Wadi Musa | Ma'an | R | village
+New Petra Museum | Wadi Musa | Ma'an | R | museum
+
+## Wadi Rum
+Wadi Rum | Wadi Rum | Aqaba | W | landmark
+Lawrence Spring | Wadi Rum | Aqaba | N | landmark
+Khaz'ali Canyon | Wadi Rum | Aqaba | N | gorge
+Umm Fruth Rock Bridge | Wadi Rum | Aqaba | N | landmark
+Burdah Rock Bridge | Wadi Rum | Aqaba | N | landmark
+Seven Pillars of Wisdom | Wadi Rum | Aqaba | N | mountain
+Jabal Umm ad Dami | Wadi Rum | Aqaba | N | mountain
+Mushroom Rock | Wadi Rum | Aqaba | R | landmark
+Lawrence's House | Wadi Rum | Aqaba | R | heritage
+Red Sand Dune (Al Hasany Dunes) | Wadi Rum | Aqaba | R | landmark
+Anfashieh Inscriptions | Wadi Rum | Aqaba | R | heritage
+Jabal Rum | Wadi Rum | Aqaba | R | mountain
+Barrah Canyon | Wadi Rum | Aqaba | R | gorge
+Abu Kashaba Canyon | Wadi Rum | Aqaba | R | gorge
+
+## Aqaba and the Red Sea
+Aqaba Castle | Aqaba | Aqaba | N | fortress
+Aqaba Flagpole (Arab Revolt Plaza) | Aqaba | Aqaba | N | landmark
+Aqaba Marine Park | Aqaba | Aqaba | N | park
+Ayla | Aqaba | Aqaba | R | heritage
+Aqaba Church | Aqaba | Aqaba | R | heritage
+Sharif Hussein bin Ali Mosque | Aqaba | Aqaba | R | mosque
+Aqaba Heritage Museum | Aqaba | Aqaba | R | museum
+Marine Science Center Aquarium | Aqaba | Aqaba | R | aquarium
+Japanese Garden Reef | Aqaba | Aqaba | R | experience
+Cedar Pride Wreck | Aqaba | Aqaba | R | experience
+Underwater Military Museum | Aqaba | Aqaba | R | experience
+Berenice Beach | Aqaba | Aqaba | R | beach
+Aqaba South Beach | Aqaba | Aqaba | R | beach
+Tala Bay | Tala Bay | Aqaba | R | beach
