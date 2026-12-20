@@ -14,7 +14,7 @@ if (!dir || !outDir) { console.error("usage: contact-sheets.mjs <dir> <out dir> 
 const labels = labelsFile ? JSON.parse(fs.readFileSync(labelsFile, "utf8")) : {};
 fs.mkdirSync(outDir, { recursive: true });
 
-const COLS = 4, ROWS = 3, CELL = 500, IMG = 440, LABEL = 60, PER = COLS * ROWS;
+const COLS = +(process.env.SHEET_COLS || 4), ROWS = +(process.env.SHEET_ROWS || 3), CELL = 500, IMG = 440, LABEL = 60, PER = COLS * ROWS;   // SHEET_COLS=5 SHEET_ROWS=4 for 20 a sheet
 const W = COLS * CELL, H = ROWS * (IMG + LABEL);
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
