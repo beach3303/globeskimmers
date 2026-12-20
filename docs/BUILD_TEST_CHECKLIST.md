@@ -5695,3 +5695,17 @@ Founder RAN the 30-country block earlier today (D1 counts confirm). **Activate:*
 (peru austria argentina saudi-arabia ireland poland czechia south-africa croatia cambodia jordan colombia) + the Saudi Edge of the
 World fix; the earlier 30 grew with today's hand pins and are safe to re-run (INSERT OR IGNORE); then "push" → the site Action ships
 site/explore/data/places.json and the globe shows every dot. Research delivered: docs/research/reports/Tourism partnership money plan.md.
+
+### 2026-12-20 — Japan (432) and India (475) stamp art LIVE on R2 + app index — COMMITTED, push + OTA pending
+
+The founder's Grok vintage art from ~/Downloads (japan_vintage_* and india_vintage_*; the textfix folders win; the newest
+Atsuta Shrine and the standalone Kabira Bay). Squared to 1254² with transparency, reviewed on 46 contact sheets, uploaded
+with 360 px thumbs. **Held (park rule 12-01, not uploaded):** ghibli-museum, unicorn-gundam-odaiba, kabukicho-godzilla-head,
+tokyo-disneyland, tokyo-disneysea, universal-studios-japan (in Claude outputs/stamp-ready/hold.json). Kujukushima and Kushiro
+Marsh had an opaque black card → scripts/stamp-art/key-black.mjs. Generic names carry their city on R2:
+national-museum-new-delhi, se-cathedral-goa, marina-beach-chennai, butterfly-beach-goa, magnetic-hill-leh,
+huis-ten-bosch-sasebo (the generic copies were deleted). The worker answers HEAD with 404 — probe with GET.
+App: scripts/stamp-art/country-art.py register/build → scripts/stamp-art/<country>/art-index.json → src/lib/stampArtCountries.js
+(XS_*), read after the PH/CN/world indexes. Gates: build ✓, boot-check ✓, lint ✓ (two errors live only in android/app/build output).
+**Activate:** "push" (site ships the globe dots with art) → "run the OTA" (phones get the index; most stamps already find their
+art by name in the meantime).
