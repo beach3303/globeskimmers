@@ -1,0 +1,6164 @@
+{
+ "cc": "IN",
+ "country": "India",
+ "list": "list-2026-12-16.json",
+ "files": {
+  "humayuns-tomb": {
+   "slug": "humayuns-tomb",
+   "n": 4,
+   "name": "Humayun's Tomb",
+   "id": "wikidata:Q189648",
+   "ids": [
+    "wikidata:Q189648"
+   ],
+   "rownames": [
+    "Humayun's Tomb"
+   ],
+   "art_md5": "9c860c32759992f42b2c364be88e9872"
+  },
+  "jama-masjid": {
+   "slug": "jama-masjid",
+   "n": 6,
+   "name": "Jama Masjid",
+   "id": "wikidata:Q6127147",
+   "ids": [
+    "wikidata:Q6127147"
+   ],
+   "rownames": [
+    "Jama Masjid"
+   ],
+   "art_md5": "67247fdbc296f8757a392848e75bccd3"
+  },
+  "akshardham-temple": {
+   "slug": "akshardham-temple",
+   "n": 7,
+   "name": "Akshardham Temple",
+   "id": "wikidata:Q1852046",
+   "ids": [
+    "wikidata:Q1852046"
+   ],
+   "rownames": [
+    "Akshardham Temple"
+   ],
+   "art_md5": "bf99ff3cd8703342af5b092994a0941c"
+  },
+  "chandni-chowk": {
+   "slug": "chandni-chowk",
+   "n": 8,
+   "name": "Chandni Chowk",
+   "id": "icon:chandni-chowk",
+   "ids": [
+    "icon:chandni-chowk"
+   ],
+   "rownames": [
+    "Chandni Chowk"
+   ],
+   "art_md5": "8ab223ceacd8d7a44edc53ea49f1f34a"
+  },
+  "raj-ghat": {
+   "slug": "raj-ghat",
+   "n": 9,
+   "name": "Raj Ghat",
+   "id": "wikidata:Q1210083",
+   "ids": [
+    "wikidata:Q1210083"
+   ],
+   "rownames": [
+    "Raj Ghat"
+   ],
+   "art_md5": "eddaf72be01bba3c694a46007d33a2d9"
+  },
+  "rashtrapati-bhavan": {
+   "slug": "rashtrapati-bhavan",
+   "n": 10,
+   "name": "Rashtrapati Bhavan",
+   "id": "wikidata:Q677555",
+   "ids": [
+    "wikidata:Q677555"
+   ],
+   "rownames": [
+    "Rashtrapati Bhavan"
+   ],
+   "art_md5": "d9adbbe31129d45bd2580435f5921450"
+  },
+  "connaught-place": {
+   "slug": "connaught-place",
+   "n": 11,
+   "name": "Connaught Place",
+   "id": "icon:Q2341950",
+   "ids": [
+    "icon:Q2341950"
+   ],
+   "rownames": [
+    "Connaught Place"
+   ],
+   "art_md5": "750283a0f670833cc763b06350b6ee1c"
+  },
+  "lodhi-garden": {
+   "slug": "lodhi-garden",
+   "n": 12,
+   "name": "Lodhi Garden",
+   "id": "icon:Q2985076",
+   "ids": [
+    "icon:Q2985076"
+   ],
+   "rownames": [
+    "Lodi Gardens"
+   ],
+   "art_md5": "e252b5aa75d354e5d6eaaceccb1bbe57"
+  },
+  "hauz-khas-village": {
+   "slug": "hauz-khas-village",
+   "n": 13,
+   "name": "Hauz Khas Village",
+   "id": "wikidata:Q4496635",
+   "ids": [
+    "wikidata:Q4496635"
+   ],
+   "rownames": [
+    "Hauz Khas Fort"
+   ],
+   "art_md5": "5fd9637cd1ec2b6ea78de01d91f99fdd"
+  },
+  "gurudwara-bangla-sahib": {
+   "slug": "gurudwara-bangla-sahib",
+   "n": 14,
+   "name": "Gurudwara Bangla Sahib",
+   "id": "wikidata:Q2375435",
+   "ids": [
+    "wikidata:Q2375435"
+   ],
+   "rownames": [
+    "Gurudwara Bangla Sahib"
+   ],
+   "art_md5": "d136b7bb99e988d51e6dfb2ff97c6c87"
+  },
+  "national-museum-new-delhi": {
+   "slug": "national-museum",
+   "n": 15,
+   "name": "National Museum",
+   "id": "wikidata:Q1356138",
+   "ids": [
+    "wikidata:Q1356138"
+   ],
+   "rownames": [
+    "National Museum"
+   ],
+   "art_md5": "f88e9ac3a189258c7d68a29b908a1f8a"
+  },
+  "jantar-mantar-delhi": {
+   "slug": "jantar-mantar-delhi",
+   "n": 16,
+   "name": "Jantar Mantar Delhi",
+   "id": "wikidata:Q2045115",
+   "ids": [
+    "wikidata:Q2045115"
+   ],
+   "rownames": [
+    "Jantar Mantar"
+   ],
+   "art_md5": "9453be35c967d4862110d835392c683f"
+  },
+  "safdarjung-tomb": {
+   "slug": "safdarjung-tomb",
+   "n": 17,
+   "name": "Safdarjung Tomb",
+   "id": "icon:safdarjung-tomb",
+   "ids": [
+    "icon:safdarjung-tomb"
+   ],
+   "rownames": [
+    "Safdarjung Tomb"
+   ],
+   "art_md5": "39e9782041579338bc2e594f6e69b123"
+  },
+  "purana-qila": {
+   "slug": "purana-qila",
+   "n": 18,
+   "name": "Purana Qila",
+   "id": "wikidata:Q1151529",
+   "ids": [
+    "wikidata:Q1151529"
+   ],
+   "rownames": [
+    "Purana Qila"
+   ],
+   "art_md5": "0da4c014d0ad2e3443e2bfa491eb9046"
+  },
+  "agrasen-ki-baoli": {
+   "slug": "agrasen-ki-baoli",
+   "n": 19,
+   "name": "Agrasen ki Baoli",
+   "id": "icon:Q4693773",
+   "ids": [
+    "icon:Q4693773"
+   ],
+   "rownames": [
+    "Agrasen ki Baoli"
+   ],
+   "art_md5": "1f1839e68f91439e6fb03acce2c0111b"
+  },
+  "dilli-haat": {
+   "slug": "dilli-haat",
+   "n": 20,
+   "name": "Dilli Haat",
+   "id": "icon:Q3595641",
+   "ids": [
+    "icon:Q3595641"
+   ],
+   "rownames": [
+    "Dilli Haat"
+   ],
+   "art_md5": "4d0119f1ab79e6078e7401e262c6d258"
+  },
+  "garden-of-five-senses": {
+   "slug": "garden-of-five-senses",
+   "n": 21,
+   "name": "Garden of Five Senses",
+   "id": "wikidata:Q5522390",
+   "ids": [
+    "wikidata:Q5522390"
+   ],
+   "rownames": [
+    "Garden of Five Senses"
+   ],
+   "art_md5": "f9d233eaed4eaafcdc13ff0355bf1607"
+  },
+  "nizamuddin-dargah": {
+   "slug": "nizamuddin-dargah",
+   "n": 22,
+   "name": "Nizamuddin Dargah",
+   "id": "wikidata:Q2983384",
+   "ids": [
+    "wikidata:Q2983384"
+   ],
+   "rownames": [
+    "Hazrat Nizamuddin Dargah"
+   ],
+   "art_md5": "5b336b4d095a22e3b45fe4c378e683fa"
+  },
+  "iskcon-temple-delhi": {
+   "slug": "iskcon-temple-delhi",
+   "n": 23,
+   "name": "ISKCON Temple Delhi",
+   "id": "icon:Q4500907",
+   "ids": [
+    "icon:Q4500907"
+   ],
+   "rownames": [
+    "ISKCON Temple Delhi"
+   ],
+   "art_md5": "04cf74557055bcbe6c5072c4540ebfb8"
+  },
+  "chhatarpur-temple": {
+   "slug": "chhatarpur-temple",
+   "n": 24,
+   "name": "Chhatarpur Temple",
+   "id": "icon:Q12414975",
+   "ids": [
+    "icon:Q12414975"
+   ],
+   "rownames": [
+    "Chhatarpur Temple"
+   ],
+   "art_md5": "96e3613b6169497584f2b64a6ada66c0"
+  },
+  "national-rail-museum": {
+   "slug": "national-rail-museum",
+   "n": 25,
+   "name": "National Rail Museum",
+   "id": "wikidata:Q1138924",
+   "ids": [
+    "wikidata:Q1138924"
+   ],
+   "rownames": [
+    "National Rail Museum"
+   ],
+   "art_md5": "5ed114d257fdc1e608fee593a1382c88"
+  },
+  "tughlaqabad-fort": {
+   "slug": "tughlaqabad-fort",
+   "n": 26,
+   "name": "Tughlaqabad Fort",
+   "id": "icon:Q2511605",
+   "ids": [
+    "icon:Q2511605"
+   ],
+   "rownames": [
+    "Tughlaqabad Fort"
+   ],
+   "art_md5": "283be7447e21e3a1478377627cc894bd"
+  },
+  "jama-masjid-rooftop-karims-lane": {
+   "slug": "jama-masjid-rooftop-karims-lane",
+   "n": 27,
+   "name": "Jama Masjid Rooftop & Karim's Lane",
+   "id": "wikidata:Q233678",
+   "ids": [
+    "wikidata:Q233678"
+   ],
+   "rownames": [
+    "Jama Masjid"
+   ],
+   "art_md5": "99ba5b727be31e8bea6f82b52b2067fc"
+  },
+  "sunder-nursery": {
+   "slug": "sunder-nursery",
+   "n": 28,
+   "name": "Sunder Nursery",
+   "id": "wikidata:Q15628824",
+   "ids": [
+    "wikidata:Q15628824"
+   ],
+   "rownames": [
+    "Sunder Nursery"
+   ],
+   "art_md5": "44b6991ab137f19585d76c3242b78aaf"
+  },
+  "agra-fort": {
+   "slug": "agra-fort",
+   "n": 30,
+   "name": "Agra Fort",
+   "id": "icon:Q171857",
+   "ids": [
+    "icon:Q171857",
+    "wikidata:Q171857"
+   ],
+   "rownames": [
+    "Agra Fort"
+   ],
+   "art_md5": "87fde53716e334db9de5f693ff27af58"
+  },
+  "rishikesh-laxman-jhula": {
+   "slug": "rishikesh-laxman-jhula",
+   "n": 33,
+   "name": "Rishikesh Laxman Jhula",
+   "id": "icon:rishikesh-laxman-jhula",
+   "ids": [
+    "icon:rishikesh-laxman-jhula"
+   ],
+   "rownames": [
+    "Rishikesh Laxman Jhula"
+   ],
+   "art_md5": "17740c5d8aca9628580136a906e01003"
+  },
+  "itmad-ud-daulah": {
+   "slug": "itmad-ud-daulah",
+   "n": 38,
+   "name": "Itmad-ud-Daulah (Baby Taj)",
+   "id": "icon:itmad-ud-daulah-baby-taj",
+   "ids": [
+    "icon:itmad-ud-daulah-baby-taj"
+   ],
+   "rownames": [
+    "Itmad-ud-Daulah Baby Taj"
+   ],
+   "art_md5": "fbd59a913dd17dcd2b3388080f4fadf1"
+  },
+  "kashi-vishwanath-temple": {
+   "slug": "kashi-vishwanath-temple",
+   "n": 39,
+   "name": "Kashi Vishwanath Temple",
+   "id": "wikidata:Q3675",
+   "ids": [
+    "wikidata:Q3675"
+   ],
+   "rownames": [
+    "Kashi Vishwanath Temple"
+   ],
+   "art_md5": "01fba0cb12c31a135b130263cdbfebee"
+  },
+  "sarnath": {
+   "slug": "sarnath",
+   "n": 40,
+   "name": "Sarnath",
+   "id": "wikidata:Q324394",
+   "ids": [
+    "wikidata:Q324394"
+   ],
+   "rownames": [
+    "Sarnath"
+   ],
+   "art_md5": "0de908d318e2e285af8982a44ad76684"
+  },
+  "dashashwamedh-ghat-ganga-aarti": {
+   "slug": "dashashwamedh-ghat-ganga-aarti",
+   "n": 41,
+   "name": "Dashashwamedh Ghat Ganga Aarti",
+   "id": "wikidata:Q3630402",
+   "ids": [
+    "wikidata:Q3630402"
+   ],
+   "rownames": [
+    "Dashashwamedh Ghat"
+   ],
+   "art_md5": "a63f521d88bd08066ad45797b2123b2a"
+  },
+  "bara-imambara": {
+   "slug": "bara-imambara",
+   "n": 42,
+   "name": "Bara Imambara",
+   "id": "wikidata:Q3630998",
+   "ids": [
+    "wikidata:Q3630998"
+   ],
+   "rownames": [
+    "Bara Imambara"
+   ],
+   "art_md5": "6d5aa5b103e43e6049e9347bcd51df67"
+  },
+  "ram-mandir-ayodhya": {
+   "slug": "ram-mandir-ayodhya",
+   "n": 43,
+   "name": "Ram Mandir Ayodhya",
+   "id": "wikidata:Q96401169",
+   "ids": [
+    "wikidata:Q96401169"
+   ],
+   "rownames": [
+    "Ram Mandir"
+   ],
+   "art_md5": "aea7dee36ed596b9409f86d669463619"
+  },
+  "krishna-janmabhoomi": {
+   "slug": "krishna-janmabhoomi",
+   "n": 44,
+   "name": "Krishna Janmabhoomi",
+   "id": "wikidata:Q6394892",
+   "ids": [
+    "wikidata:Q6394892"
+   ],
+   "rownames": [
+    "Krishna Janmabhoomi"
+   ],
+   "art_md5": "21e7ae7a9b6edc86fec382ef6185ef6b"
+  },
+  "prem-mandir": {
+   "slug": "prem-mandir",
+   "n": 45,
+   "name": "Prem Mandir",
+   "id": "icon:Q16609019",
+   "ids": [
+    "icon:Q16609019"
+   ],
+   "rownames": [
+    "Prem Mandir"
+   ],
+   "art_md5": "1476303a1cff2571c14022d9116c6995"
+  },
+  "triveni-sangam": {
+   "slug": "triveni-sangam",
+   "n": 46,
+   "name": "Triveni Sangam",
+   "id": "icon:triveni-sangam",
+   "ids": [
+    "icon:triveni-sangam"
+   ],
+   "rownames": [
+    "Triveni Sangam"
+   ],
+   "art_md5": "299fad0738f913fdc33f5d1dcd954c4f"
+  },
+  "wagah-border-ceremony": {
+   "slug": "wagah-border-ceremony",
+   "n": 47,
+   "name": "Wagah Border Ceremony",
+   "id": "icon:Q7959468",
+   "ids": [
+    "icon:Q7959468"
+   ],
+   "rownames": [
+    "Wagah Border Ceremony"
+   ],
+   "art_md5": "a46efd1f4c0b52ffb380c7bc33f381bb"
+  },
+  "jallianwala-bagh": {
+   "slug": "jallianwala-bagh",
+   "n": 48,
+   "name": "Jallianwala Bagh",
+   "id": "icon:Q10904104",
+   "ids": [
+    "icon:Q10904104"
+   ],
+   "rownames": [
+    "Jallianwala Bagh"
+   ],
+   "art_md5": "6ee16823f46f8f0f2d851df3e1ca2a33"
+  },
+  "rock-garden-of-chandigarh": {
+   "slug": "rock-garden-of-chandigarh",
+   "n": 49,
+   "name": "Rock Garden of Chandigarh",
+   "id": "wikidata:Q3041915",
+   "ids": [
+    "wikidata:Q3041915"
+   ],
+   "rownames": [
+    "Rock Garden of Chandigarh"
+   ],
+   "art_md5": "fc16a2bdf70d09964ce0a91ee8c4734b"
+  },
+  "shimla-mall-road-the-ridge": {
+   "slug": "shimla-mall-road-the-ridge",
+   "n": 50,
+   "name": "Shimla Mall Road & The Ridge",
+   "id": "wv:mussoorie-the-mall-road",
+   "ids": [
+    "wv:mussoorie-the-mall-road"
+   ],
+   "rownames": [
+    "The Mall road"
+   ],
+   "art_md5": "1e8000acfac2592b2d733436dc347f65"
+  },
+  "kalka-shimla-toy-train": {
+   "slug": "kalka-shimla-toy-train",
+   "n": 51,
+   "name": "Kalka-Shimla Toy Train",
+   "id": "wikidata:Q1639512",
+   "ids": [
+    "wikidata:Q1639512"
+   ],
+   "rownames": [
+    "Toy Train"
+   ],
+   "art_md5": "2837513b0ee48388f1010177b2a1ec17"
+  },
+  "manali-old-town-hadimba-temple": {
+   "slug": "manali-old-town-hadimba-temple",
+   "n": 52,
+   "name": "Manali Old Town & Hadimba Temple",
+   "id": "icon:manali-old-town-hadimba-temple",
+   "ids": [
+    "icon:manali-old-town-hadimba-temple"
+   ],
+   "rownames": [],
+   "art_md5": "9189d7b194f6d4e7299d292943c42410"
+  },
+  "rohtang-pass": {
+   "slug": "rohtang-pass",
+   "n": 53,
+   "name": "Rohtang Pass",
+   "id": "wikidata:Q633415",
+   "ids": [
+    "wikidata:Q633415"
+   ],
+   "rownames": [
+    "Rohtang Pass"
+   ],
+   "art_md5": "954d19cb192c886bb848d37d57b7c844"
+  },
+  "solang-valley": {
+   "slug": "solang-valley",
+   "n": 54,
+   "name": "Solang Valley",
+   "id": "wikidata:Q12069422",
+   "ids": [
+    "wikidata:Q12069422"
+   ],
+   "rownames": [
+    "Solang Valley"
+   ],
+   "art_md5": "9ca93bb6d71139681c6d919ad0775515"
+  },
+  "dharamshala-mcleod-ganj": {
+   "slug": "dharamshala-mcleod-ganj",
+   "n": 55,
+   "name": "Dharamshala & McLeod Ganj",
+   "id": "icon:dharamshala-mcleod-ganj",
+   "ids": [
+    "icon:dharamshala-mcleod-ganj"
+   ],
+   "rownames": [
+    "Dharamshala & McLeod Ganj"
+   ],
+   "art_md5": "003e12b3e5b67986a37dda68b3439f9f"
+  },
+  "tsuglagkhang": {
+   "slug": "tsuglagkhang",
+   "n": 56,
+   "name": "Tsuglagkhang (Dalai Lama Temple)",
+   "id": "icon:tsuglagkhang",
+   "ids": [
+    "icon:tsuglagkhang"
+   ],
+   "rownames": [
+    "Tsuglagkhang (Dalai Lama Temple)"
+   ],
+   "art_md5": "8080dd26ae63ee5ff444d1ff57151c20"
+  },
+  "spiti-valley": {
+   "slug": "spiti-valley",
+   "n": 57,
+   "name": "Spiti Valley",
+   "id": "icon:Q2682249",
+   "ids": [
+    "icon:Q2682249"
+   ],
+   "rownames": [
+    "Spiti Valley"
+   ],
+   "art_md5": "5b44133211a6939f71356a1596384739"
+  },
+  "key-monastery": {
+   "slug": "key-monastery",
+   "n": 58,
+   "name": "Key Monastery",
+   "id": "icon:Q1341262",
+   "ids": [
+    "icon:Q1341262"
+   ],
+   "rownames": [
+    "Key Monastery"
+   ],
+   "art_md5": "f797b8f8bd64c4515dacf7abb0ea5c39"
+  },
+  "kasol-parvati-valley": {
+   "slug": "kasol-parvati-valley",
+   "n": 59,
+   "name": "Kasol & Parvati Valley",
+   "id": "icon:kasol-parvati-valley",
+   "ids": [
+    "icon:kasol-parvati-valley"
+   ],
+   "rownames": [
+    "Kasol & Parvati Valley"
+   ],
+   "art_md5": "8bae3ceb42eed7bda944d7f4a92496fd"
+  },
+  "triveni-ghat-ganga-aarti": {
+   "slug": "triveni-ghat-ganga-aarti",
+   "n": 60,
+   "name": "Triveni Ghat Ganga Aarti",
+   "id": "wikidata:Q18354616",
+   "ids": [
+    "wikidata:Q18354616"
+   ],
+   "rownames": [
+    "Triveni Ghat"
+   ],
+   "art_md5": "cc7f00c84738e3ca285b0f586963d1c7"
+  },
+  "rishikesh-river-rafting": {
+   "slug": "rishikesh-river-rafting",
+   "n": 61,
+   "name": "Rishikesh River Rafting",
+   "id": "icon:rishikesh-river-rafting",
+   "ids": [
+    "icon:rishikesh-river-rafting"
+   ],
+   "rownames": [
+    "Rishikesh River Rafting"
+   ],
+   "art_md5": "bcc405c5c96ccc22663eb9d84bf9befa"
+  },
+  "har-ki-pauri": {
+   "slug": "har-ki-pauri",
+   "n": 62,
+   "name": "Har Ki Pauri",
+   "id": "wikidata:Q2721704",
+   "ids": [
+    "wikidata:Q2721704"
+   ],
+   "rownames": [
+    "Har Ki Pauri"
+   ],
+   "art_md5": "fc3ed1af7127a2837e2d58c22bca16b7"
+  },
+  "nainital-naini-lake": {
+   "slug": "nainital-naini-lake",
+   "n": 63,
+   "name": "Nainital Naini Lake",
+   "id": "icon:nainital-naini-lake",
+   "ids": [
+    "icon:nainital-naini-lake"
+   ],
+   "rownames": [
+    "Nainital Naini Lake"
+   ],
+   "art_md5": "377acf24a36ace6eb4cdee5389f577e6"
+  },
+  "mussoorie-mall-road": {
+   "slug": "mussoorie-mall-road",
+   "n": 64,
+   "name": "Mussoorie Mall Road",
+   "id": "wv:mussoorie-the-mall-road",
+   "ids": [
+    "wv:mussoorie-the-mall-road"
+   ],
+   "rownames": [
+    "The Mall road"
+   ],
+   "art_md5": "7dccd669a9d2b0215b605fee446f20de"
+  },
+  "jim-corbett-national-park": {
+   "slug": "jim-corbett-national-park",
+   "n": 65,
+   "name": "Jim Corbett National Park",
+   "id": "icon:Q949297",
+   "ids": [
+    "icon:Q949297"
+   ],
+   "rownames": [
+    "Jim Corbett National Park"
+   ],
+   "art_md5": "03fb410f0769268f8fbd3b8ca7f70d66"
+  },
+  "kedarnath-temple": {
+   "slug": "kedarnath-temple",
+   "n": 66,
+   "name": "Kedarnath Temple",
+   "id": "icon:Q866014",
+   "ids": [
+    "icon:Q866014"
+   ],
+   "rownames": [
+    "Kedarnath Temple"
+   ],
+   "art_md5": "c0badf4604b69321fa86b1501728255d"
+  },
+  "badrinath-temple": {
+   "slug": "badrinath-temple",
+   "n": 67,
+   "name": "Badrinath Temple",
+   "id": "icon:Q799695",
+   "ids": [
+    "icon:Q799695"
+   ],
+   "rownames": [
+    "Badrinath Temple"
+   ],
+   "art_md5": "65e95d9065871c28e6ed911dae8677fe"
+  },
+  "mughal-gardens-srinagar": {
+   "slug": "mughal-gardens-srinagar",
+   "n": 68,
+   "name": "Mughal Gardens Srinagar",
+   "id": "icon:mughal-gardens-srinagar",
+   "ids": [
+    "icon:mughal-gardens-srinagar"
+   ],
+   "rownames": [
+    "Mughal Gardens Srinagar"
+   ],
+   "art_md5": "406fa9ed7ee31fb4ab1fcc2ae0f31dc4"
+  },
+  "gulmarg-gondola": {
+   "slug": "gulmarg-gondola",
+   "n": 69,
+   "name": "Gulmarg Gondola",
+   "id": "icon:Q1554360",
+   "ids": [
+    "icon:Q1554360"
+   ],
+   "rownames": [
+    "Gulmarg Gondola"
+   ],
+   "art_md5": "701f7f12ffea2c2408a871e6d6bdfc9c"
+  },
+  "pahalgam-betaab-valley": {
+   "slug": "pahalgam-betaab-valley",
+   "n": 70,
+   "name": "Pahalgam & Betaab Valley",
+   "id": "icon:pahalgam-betaab-valley",
+   "ids": [
+    "icon:pahalgam-betaab-valley"
+   ],
+   "rownames": [
+    "Pahalgam & Betaab Valley"
+   ],
+   "art_md5": "87ce3a0d74ab305984810fd227cd1eb2"
+  },
+  "sonamarg": {
+   "slug": "sonamarg",
+   "n": 71,
+   "name": "Sonamarg",
+   "id": "icon:Q4379433",
+   "ids": [
+    "icon:Q4379433"
+   ],
+   "rownames": [
+    "Sonamarg"
+   ],
+   "art_md5": "62fe775f225de9363ca9ebb23467c797"
+  },
+  "vaishno-devi-temple": {
+   "slug": "vaishno-devi-temple",
+   "n": 72,
+   "name": "Vaishno Devi Temple",
+   "id": "wikidata:Q611371",
+   "ids": [
+    "wikidata:Q611371"
+   ],
+   "rownames": [
+    "Vaishno Devi Temple"
+   ],
+   "art_md5": "66dcf57f87d96de17856c952bc4a0853"
+  },
+  "leh-palace": {
+   "slug": "leh-palace",
+   "n": 73,
+   "name": "Leh Palace",
+   "id": "icon:Q3043543",
+   "ids": [
+    "icon:Q3043543"
+   ],
+   "rownames": [
+    "Leh Palace"
+   ],
+   "art_md5": "52a1a52068fbf355ffd9ba17126770de"
+  },
+  "shanti-stupa-leh": {
+   "slug": "shanti-stupa-leh",
+   "n": 74,
+   "name": "Shanti Stupa Leh",
+   "id": "wikidata:Q2090440",
+   "ids": [
+    "wikidata:Q2090440"
+   ],
+   "rownames": [
+    "Shanti Stupa"
+   ],
+   "art_md5": "880fb315f7c0aafaae2836509d2c2ee2"
+  },
+  "nubra-valley-hunder-dunes": {
+   "slug": "nubra-valley-hunder-dunes",
+   "n": 75,
+   "name": "Nubra Valley & Hunder Dunes",
+   "id": "icon:nubra-valley-hunder-dunes",
+   "ids": [
+    "icon:nubra-valley-hunder-dunes"
+   ],
+   "rownames": [
+    "Nubra Valley & Hunder Dunes"
+   ],
+   "art_md5": "7270e50f4eb8f7da54a4249435724cfc"
+  },
+  "khardung-la": {
+   "slug": "khardung-la",
+   "n": 76,
+   "name": "Khardung La",
+   "id": "icon:Q866388",
+   "ids": [
+    "icon:Q866388"
+   ],
+   "rownames": [
+    "Khardung La"
+   ],
+   "art_md5": "642fe3bd433a401fafe4e99f46d409e9"
+  },
+  "thiksey-monastery": {
+   "slug": "thiksey-monastery",
+   "n": 77,
+   "name": "Thiksey Monastery",
+   "id": "icon:thiksey-monastery",
+   "ids": [
+    "icon:thiksey-monastery"
+   ],
+   "rownames": [
+    "Thiksey Monastery"
+   ],
+   "art_md5": "309d4b678a5654c36efbca4445d57e48"
+  },
+  "mehtab-bagh": {
+   "slug": "mehtab-bagh",
+   "n": 78,
+   "name": "Mehtab Bagh",
+   "id": "wikidata:Q12061618",
+   "ids": [
+    "wikidata:Q12061618"
+   ],
+   "rownames": [
+    "Mehtab Bagh"
+   ],
+   "art_md5": "14ea3fdd194e07dd4e534b700fff943a"
+  },
+  "rumi-darwaza": {
+   "slug": "rumi-darwaza",
+   "n": 79,
+   "name": "Rumi Darwaza",
+   "id": "wikidata:Q7379279",
+   "ids": [
+    "wikidata:Q7379279"
+   ],
+   "rownames": [
+    "Rumi Darwaza"
+   ],
+   "art_md5": "ccb709ebe3d8b66fa9de1a3c30ae56b2"
+  },
+  "hazratganj": {
+   "slug": "hazratganj",
+   "n": 80,
+   "name": "Hazratganj",
+   "id": "icon:Q5688438",
+   "ids": [
+    "icon:Q5688438"
+   ],
+   "rownames": [
+    "Hazratganj"
+   ],
+   "art_md5": "04470ec67b699a2d40dd5ea7248937b7"
+  },
+  "banke-bihari-temple": {
+   "slug": "banke-bihari-temple",
+   "n": 81,
+   "name": "Banke Bihari Temple",
+   "id": "icon:Q3630572",
+   "ids": [
+    "icon:Q3630572"
+   ],
+   "rownames": [
+    "Banke Bihari Temple"
+   ],
+   "art_md5": "e0a124e075b327448971d71fc02a7d25"
+  },
+  "dudhwa-national-park": {
+   "slug": "dudhwa-national-park",
+   "n": 82,
+   "name": "Dudhwa National Park",
+   "id": "icon:Q253455",
+   "ids": [
+    "icon:Q253455"
+   ],
+   "rownames": [
+    "Dudhwa National Park"
+   ],
+   "art_md5": "3c4068dff063c0047afb901b25f8e2a4"
+  },
+  "partition-museum": {
+   "slug": "partition-museum",
+   "n": 83,
+   "name": "Partition Museum",
+   "id": "wikidata:Q120913042",
+   "ids": [
+    "wikidata:Q120913042"
+   ],
+   "rownames": [
+    "Partition Museum"
+   ],
+   "art_md5": "8b109d8acc63a14d64f6a98043d498f4"
+  },
+  "virasat-e-khalsa": {
+   "slug": "virasat-e-khalsa",
+   "n": 84,
+   "name": "Virasat-e-Khalsa",
+   "id": "icon:Q7933650",
+   "ids": [
+    "icon:Q7933650"
+   ],
+   "rownames": [
+    "Virasat-e-Khalsa"
+   ],
+   "art_md5": "c590d5affda64275ec14f751a3cc1a75"
+  },
+  "sukhna-lake": {
+   "slug": "sukhna-lake",
+   "n": 85,
+   "name": "Sukhna Lake",
+   "id": "wikidata:Q7333197",
+   "ids": [
+    "wikidata:Q7333197"
+   ],
+   "rownames": [
+    "Sukhna Lake"
+   ],
+   "art_md5": "94931844739fb0dcd4afc54467aea9bc"
+  },
+  "rose-garden-chandigarh": {
+   "slug": "rose-garden-chandigarh",
+   "n": 86,
+   "name": "Rose Garden Chandigarh",
+   "id": "icon:rose-garden-chandigarh",
+   "ids": [
+    "icon:rose-garden-chandigarh"
+   ],
+   "rownames": [
+    "Rose Garden Chandigarh"
+   ],
+   "art_md5": "62035d47711a43a51a924b37ac468a66"
+  },
+  "kurukshetra-brahma-sarovar": {
+   "slug": "kurukshetra-brahma-sarovar",
+   "n": 87,
+   "name": "Kurukshetra Brahma Sarovar",
+   "id": "icon:kurukshetra-brahma-sarovar",
+   "ids": [
+    "icon:kurukshetra-brahma-sarovar"
+   ],
+   "rownames": [
+    "Kurukshetra Brahma Sarovar"
+   ],
+   "art_md5": "0c1eaedb9ef628ec692ef1beafc8e4c2"
+  },
+  "sultanpur-bird-sanctuary": {
+   "slug": "sultanpur-bird-sanctuary",
+   "n": 88,
+   "name": "Sultanpur Bird Sanctuary",
+   "id": "icon:sultanpur-bird-sanctuary",
+   "ids": [
+    "icon:sultanpur-bird-sanctuary"
+   ],
+   "rownames": [
+    "Sultanpur Bird Sanctuary"
+   ],
+   "art_md5": "ab23c8f775ebb638d0562227977f5ae9"
+  },
+  "kingdom-of-dreams": {
+   "slug": "kingdom-of-dreams",
+   "n": 89,
+   "name": "Kingdom of Dreams",
+   "id": "icon:Q6412565",
+   "ids": [
+    "icon:Q6412565"
+   ],
+   "rownames": [
+    "Kingdom of Dreams"
+   ],
+   "art_md5": "febe86ff7c860e00b15949c44fafb712"
+  },
+  "kufri": {
+   "slug": "kufri",
+   "n": 90,
+   "name": "Kufri",
+   "id": "icon:Q3595453",
+   "ids": [
+    "icon:Q3595453"
+   ],
+   "rownames": [
+    "Kufri"
+   ],
+   "art_md5": "67f73a38eff5e33a9ce7d36051806a1f"
+  },
+  "jakhoo-temple": {
+   "slug": "jakhoo-temple",
+   "n": 91,
+   "name": "Jakhoo Temple",
+   "id": "wikidata:Q6125155",
+   "ids": [
+    "wikidata:Q6125155"
+   ],
+   "rownames": [
+    "Jakhoo Temple"
+   ],
+   "art_md5": "a17523faa3c189f58ad7f6436ded0cec"
+  },
+  "atal-tunnel": {
+   "slug": "atal-tunnel",
+   "n": 92,
+   "name": "Atal Tunnel",
+   "id": "icon:atal-tunnel",
+   "ids": [
+    "icon:atal-tunnel"
+   ],
+   "rownames": [
+    "Atal Tunnel"
+   ],
+   "art_md5": "30ba049440f95157161ac1fcbfe2c7f9"
+  },
+  "triund-trek": {
+   "slug": "triund-trek",
+   "n": 93,
+   "name": "Triund Trek",
+   "id": "icon:triund-trek",
+   "ids": [
+    "icon:triund-trek"
+   ],
+   "rownames": [
+    "Triund Trek"
+   ],
+   "art_md5": "5db0fbe9a4ebb91bcf69960d6d9babe4"
+  },
+  "bir-billing": {
+   "slug": "bir-billing",
+   "n": 94,
+   "name": "Bir Billing",
+   "id": "icon:bir-billing",
+   "ids": [
+    "icon:bir-billing"
+   ],
+   "rownames": [
+    "Bir Billing"
+   ],
+   "art_md5": "2451fd7e69a5c82e5f0ce72791a6049b"
+  },
+  "chandratal-lake": {
+   "slug": "chandratal-lake",
+   "n": 95,
+   "name": "Chandratal Lake",
+   "id": "icon:chandratal-lake",
+   "ids": [
+    "icon:chandratal-lake"
+   ],
+   "rownames": [
+    "Chandratal Lake"
+   ],
+   "art_md5": "57ce10f3a4ac86d73cee10ba3fbdb186"
+  },
+  "kheerganga-trek": {
+   "slug": "kheerganga-trek",
+   "n": 96,
+   "name": "Kheerganga Trek",
+   "id": "icon:kheerganga-trek",
+   "ids": [
+    "icon:kheerganga-trek"
+   ],
+   "rownames": [],
+   "art_md5": "08b72630cee4168c804a66315c584984"
+  },
+  "dalhousie": {
+   "slug": "dalhousie",
+   "n": 97,
+   "name": "Dalhousie",
+   "id": "icon:Q1925180",
+   "ids": [
+    "icon:Q1925180"
+   ],
+   "rownames": [
+    "Dalhousie"
+   ],
+   "art_md5": "2808f293991c963210062c4c3d5e79f7"
+  },
+  "khajjiar": {
+   "slug": "khajjiar",
+   "n": 98,
+   "name": "Khajjiar",
+   "id": "wikidata:Q6399144",
+   "ids": [
+    "wikidata:Q6399144"
+   ],
+   "rownames": [
+    "Khajjiar"
+   ],
+   "art_md5": "e61aa19bd4fea1c10a4531d31ecd1eca"
+  },
+  "kinnaur-kalpa": {
+   "slug": "kinnaur-kalpa",
+   "n": 99,
+   "name": "Kinnaur Kalpa",
+   "id": "icon:kinnaur-kalpa",
+   "ids": [
+    "icon:kinnaur-kalpa"
+   ],
+   "rownames": [
+    "Kinnaur Kalpa"
+   ],
+   "art_md5": "7af0d82f01b9f0e6da643d596f0b985c"
+  },
+  "chitkul": {
+   "slug": "chitkul",
+   "n": 100,
+   "name": "Chitkul",
+   "id": "icon:Q5102254",
+   "ids": [
+    "icon:Q5102254"
+   ],
+   "rownames": [
+    "Chitkul"
+   ],
+   "art_md5": "9467e4a13675097ec0936dd1eb70b7e0"
+  },
+  "beatles-ashram": {
+   "slug": "beatles-ashram",
+   "n": 101,
+   "name": "Beatles Ashram",
+   "id": "icon:Q55605098",
+   "ids": [
+    "icon:Q55605098"
+   ],
+   "rownames": [
+    "Beatles Ashram"
+   ],
+   "art_md5": "9239917b1651dd9c29296d8222399a9b"
+  },
+  "kempty-falls": {
+   "slug": "kempty-falls",
+   "n": 102,
+   "name": "Kempty Falls",
+   "id": "icon:Q4122030",
+   "ids": [
+    "icon:Q4122030"
+   ],
+   "rownames": [
+    "Kempty Falls"
+   ],
+   "art_md5": "142c8a79d26c22ab05b928c23c203665"
+  },
+  "auli": {
+   "slug": "auli",
+   "n": 103,
+   "name": "Auli",
+   "id": "icon:Q3545462",
+   "ids": [
+    "icon:Q3545462"
+   ],
+   "rownames": [
+    "Auli"
+   ],
+   "art_md5": "ff1f779efae9fb4d80879414fca29c23"
+  },
+  "hemkund-sahib": {
+   "slug": "hemkund-sahib",
+   "n": 104,
+   "name": "Hemkund Sahib",
+   "id": "icon:hemkund-sahib",
+   "ids": [
+    "icon:hemkund-sahib"
+   ],
+   "rownames": [
+    "Hemkund Sahib"
+   ],
+   "art_md5": "796fff933bd76a789a9a113c6ae645a2"
+  },
+  "tungnath-chopta": {
+   "slug": "tungnath-chopta",
+   "n": 105,
+   "name": "Tungnath & Chopta",
+   "id": "icon:tungnath-chopta",
+   "ids": [
+    "icon:tungnath-chopta"
+   ],
+   "rownames": [
+    "Tungnath & Chopta"
+   ],
+   "art_md5": "d001e2ad5d8d9915e22f72fe2ef3e17c"
+  },
+  "ranikhet": {
+   "slug": "ranikhet",
+   "n": 106,
+   "name": "Ranikhet",
+   "id": "icon:Q1923840",
+   "ids": [
+    "icon:Q1923840"
+   ],
+   "rownames": [
+    "Ranikhet"
+   ],
+   "art_md5": "b9cd6f176ee67221ebaa1fc03ac80d46"
+  },
+  "almora-binsar": {
+   "slug": "almora-binsar",
+   "n": 107,
+   "name": "Almora & Binsar",
+   "id": "icon:almora-binsar",
+   "ids": [
+    "icon:almora-binsar"
+   ],
+   "rownames": [
+    "Almora & Binsar"
+   ],
+   "art_md5": "7af351672c33e39db157804b03f53cd5"
+  },
+  "rajaji-national-park": {
+   "slug": "rajaji-national-park",
+   "n": 108,
+   "name": "Rajaji National Park",
+   "id": "wikidata:Q181933",
+   "ids": [
+    "wikidata:Q181933"
+   ],
+   "rownames": [
+    "Rajaji National Park"
+   ],
+   "art_md5": "6fa099d5b5410544bd95e2456514f395"
+  },
+  "shankaracharya-temple": {
+   "slug": "shankaracharya-temple",
+   "n": 109,
+   "name": "Shankaracharya Temple",
+   "id": "icon:Q7488715",
+   "ids": [
+    "icon:Q7488715"
+   ],
+   "rownames": [
+    "Shankaracharya Temple"
+   ],
+   "art_md5": "da2ddd7bc07dc7c8043edaba675da02b"
+  },
+  "patnitop": {
+   "slug": "patnitop",
+   "n": 110,
+   "name": "Patnitop",
+   "id": "icon:Q7145131",
+   "ids": [
+    "icon:Q7145131"
+   ],
+   "rownames": [
+    "Patnitop"
+   ],
+   "art_md5": "b760115446ba0a48395009eb649c147c"
+  },
+  "tulip-garden-srinagar": {
+   "slug": "tulip-garden-srinagar",
+   "n": 111,
+   "name": "Tulip Garden Srinagar",
+   "id": "icon:tulip-garden-srinagar",
+   "ids": [
+    "icon:tulip-garden-srinagar"
+   ],
+   "rownames": [
+    "Tulip Garden Srinagar"
+   ],
+   "art_md5": "b6b0d7e374d767971b4a603e73cac62d"
+  },
+  "hemis-monastery": {
+   "slug": "hemis-monastery",
+   "n": 112,
+   "name": "Hemis Monastery",
+   "id": "wikidata:Q4497698",
+   "ids": [
+    "wikidata:Q4497698"
+   ],
+   "rownames": [
+    "Hemis Monastery"
+   ],
+   "art_md5": "9718b5684dce6de454de0e1dfcdd7eee"
+  },
+  "magnetic-hill-leh": {
+   "slug": "magnetic-hill",
+   "n": 113,
+   "name": "Magnetic Hill",
+   "id": "wikidata:Q2086896",
+   "ids": [
+    "wikidata:Q2086896"
+   ],
+   "rownames": [
+    "Magnetic Hill"
+   ],
+   "art_md5": "3485f6f5806987a170aa01eea433c255"
+  },
+  "diskit-monastery": {
+   "slug": "diskit-monastery",
+   "n": 114,
+   "name": "Diskit Monastery",
+   "id": "icon:Q2088516",
+   "ids": [
+    "icon:Q2088516"
+   ],
+   "rownames": [
+    "Diskit Monastery"
+   ],
+   "art_md5": "b28603154514e1d804ce3d677bfb684d"
+  },
+  "tso-moriri": {
+   "slug": "tso-moriri",
+   "n": 115,
+   "name": "Tso Moriri",
+   "id": "icon:Q2087758",
+   "ids": [
+    "icon:Q2087758"
+   ],
+   "rownames": [
+    "Tso Moriri"
+   ],
+   "art_md5": "a80378f1d802aa837ef169f8f453ba5f"
+  },
+  "zanskar-valley-chadar-trek": {
+   "slug": "zanskar-valley-chadar-trek",
+   "n": 116,
+   "name": "Zanskar Valley & Chadar Trek",
+   "id": "wikidata:Q8066266",
+   "ids": [
+    "wikidata:Q8066266"
+   ],
+   "rownames": [
+    "The Chadar Trek"
+   ],
+   "art_md5": "108d968e65978fa7457c9ea234eb8652"
+  },
+  "lamayuru-monastery": {
+   "slug": "lamayuru-monastery",
+   "n": 117,
+   "name": "Lamayuru Monastery",
+   "id": "wikidata:Q2556336",
+   "ids": [
+    "wikidata:Q2556336"
+   ],
+   "rownames": [
+    "Lamayuru Monastery"
+   ],
+   "art_md5": "8c4bc0b7d7588425419aed0b6efa5a72"
+  },
+  "kargil-war-memorial": {
+   "slug": "kargil-war-memorial",
+   "n": 118,
+   "name": "Kargil War Memorial",
+   "id": "wikidata:Q16962739",
+   "ids": [
+    "wikidata:Q16962739"
+   ],
+   "rownames": [
+    "Kargil War Memorial"
+   ],
+   "art_md5": "1bb9bd2c0c8022d89695d1e9105678d3"
+  },
+  "tomb-of-akbar-sikandra": {
+   "slug": "tomb-of-akbar-sikandra",
+   "n": 119,
+   "name": "Tomb of Akbar Sikandra",
+   "id": "icon:tomb-of-akbar-sikandra",
+   "ids": [
+    "icon:tomb-of-akbar-sikandra"
+   ],
+   "rownames": [],
+   "art_md5": "f7c37d228f7afebce6e301cc93836c2d"
+  },
+  "chunar-fort": {
+   "slug": "chunar-fort",
+   "n": 120,
+   "name": "Chunar Fort",
+   "id": "wikidata:Q5116225",
+   "ids": [
+    "wikidata:Q5116225"
+   ],
+   "rownames": [
+    "Chunar Fort"
+   ],
+   "art_md5": "54d1fba7822c32283a8702ef41ce64f9"
+  },
+  "munsiyari": {
+   "slug": "munsiyari",
+   "n": 121,
+   "name": "Munsiyari",
+   "id": "icon:munsiyari",
+   "ids": [
+    "icon:munsiyari"
+   ],
+   "rownames": [
+    "Munsiyari"
+   ],
+   "art_md5": "3172d37e75268ce8593fdfb4f270b132"
+  },
+  "chakrata": {
+   "slug": "chakrata",
+   "n": 122,
+   "name": "Chakrata",
+   "id": "icon:Q858555",
+   "ids": [
+    "icon:Q858555"
+   ],
+   "rownames": [
+    "Chakrata"
+   ],
+   "art_md5": "83e704bd266dd04f3c0705f698fe025f"
+  },
+  "tirthan-valley": {
+   "slug": "tirthan-valley",
+   "n": 123,
+   "name": "Tirthan Valley",
+   "id": "icon:tirthan-valley",
+   "ids": [
+    "icon:tirthan-valley"
+   ],
+   "rownames": [
+    "Tirthan Valley"
+   ],
+   "art_md5": "a5fd979fb060484c2c5312e6fd4dcd28"
+  },
+  "turtuk-village": {
+   "slug": "turtuk-village",
+   "n": 124,
+   "name": "Turtuk Village",
+   "id": "icon:turtuk-village",
+   "ids": [
+    "icon:turtuk-village"
+   ],
+   "rownames": [
+    "Turtuk Village"
+   ],
+   "art_md5": "5e21019687fe37f177333e6572f97874"
+  },
+  "betaab-valley": {
+   "slug": "betaab-valley",
+   "n": 125,
+   "name": "Betaab Valley",
+   "id": "icon:Q4897311",
+   "ids": [
+    "icon:Q4897311"
+   ],
+   "rownames": [
+    "Betaab Valley"
+   ],
+   "art_md5": "685011e6fc04e83b2c5beac2acfc030f"
+  },
+  "mata-vaishno-devi-bhawan": {
+   "slug": "mata-vaishno-devi-bhawan",
+   "n": 126,
+   "name": "Mata Vaishno Devi Bhawan",
+   "id": "wikidata:Q611371",
+   "ids": [
+    "wikidata:Q611371"
+   ],
+   "rownames": [
+    "Vaishno Devi Temple"
+   ],
+   "art_md5": "b5eefc741ddc6ace09233ecdae0fa27e"
+  },
+  "lake-pichola": {
+   "slug": "lake-pichola",
+   "n": 131,
+   "name": "Lake Pichola",
+   "id": "icon:Q2723483",
+   "ids": [
+    "icon:Q2723483"
+   ],
+   "rownames": [
+    "Lake Pichola"
+   ],
+   "art_md5": "d956dd4157a622cfd9caa768ad1f202f"
+  },
+  "city-palace-jaipur": {
+   "slug": "city-palace-jaipur",
+   "n": 134,
+   "name": "City Palace Jaipur",
+   "id": "icon:city-palace-jaipur",
+   "ids": [
+    "icon:city-palace-jaipur"
+   ],
+   "rownames": [
+    "City Palace Jaipur"
+   ],
+   "art_md5": "4dc59483cfb4ac36aacb90284821d8bf"
+  },
+  "jantar-mantar-jaipur": {
+   "slug": "jantar-mantar-jaipur",
+   "n": 135,
+   "name": "Jantar Mantar Jaipur",
+   "id": "wikidata:Q508634",
+   "ids": [
+    "wikidata:Q508634"
+   ],
+   "rownames": [
+    "Jantar Mantar, Jaipur"
+   ],
+   "art_md5": "20664aacc5748e4cbddee91b08e38d2a"
+  },
+  "nahargarh-fort": {
+   "slug": "nahargarh-fort",
+   "n": 136,
+   "name": "Nahargarh Fort",
+   "id": "wikidata:Q2723401",
+   "ids": [
+    "wikidata:Q2723401"
+   ],
+   "rownames": [
+    "Nahargarh Fort"
+   ],
+   "art_md5": "023d1f7888011a07821047d056941d1a"
+  },
+  "jal-mahal": {
+   "slug": "jal-mahal",
+   "n": 137,
+   "name": "Jal Mahal",
+   "id": "wikidata:Q2757538",
+   "ids": [
+    "wikidata:Q2757538"
+   ],
+   "rownames": [
+    "Jal Mahal"
+   ],
+   "art_md5": "6d6220d8cbcc8b8292693823859b5da7"
+  },
+  "umaid-bhawan-palace": {
+   "slug": "umaid-bhawan-palace",
+   "n": 138,
+   "name": "Umaid Bhawan Palace",
+   "id": "wikidata:Q2307382",
+   "ids": [
+    "wikidata:Q2307382"
+   ],
+   "rownames": [
+    "Umaid Bhawan Palace"
+   ],
+   "art_md5": "8322a13218bffdeb745a97c51079cf99"
+  },
+  "jaswant-thada": {
+   "slug": "jaswant-thada",
+   "n": 139,
+   "name": "Jaswant Thada",
+   "id": "wikidata:Q2757674",
+   "ids": [
+    "wikidata:Q2757674"
+   ],
+   "rownames": [
+    "Jaswant Thada"
+   ],
+   "art_md5": "cd3095e50b1efccbf114b5bc4e3fa371"
+  },
+  "blue-city-jodhpur": {
+   "slug": "blue-city-jodhpur",
+   "n": 140,
+   "name": "Blue City Jodhpur",
+   "id": "icon:blue-city-jodhpur",
+   "ids": [
+    "icon:blue-city-jodhpur"
+   ],
+   "rownames": [
+    "Blue City Jodhpur"
+   ],
+   "art_md5": "17e70bb4a4201e644a6a42b06385914e"
+  },
+  "jag-mandir": {
+   "slug": "jag-mandir",
+   "n": 141,
+   "name": "Jag Mandir",
+   "id": "wikidata:Q3160448",
+   "ids": [
+    "wikidata:Q3160448"
+   ],
+   "rownames": [
+    "Jag Mandir"
+   ],
+   "art_md5": "0242cc16491d29623193a35732a5aeb2"
+  },
+  "sam-sand-dunes": {
+   "slug": "sam-sand-dunes",
+   "n": 142,
+   "name": "Sam Sand Dunes",
+   "id": "wv:jaisalmer-sam-sand-dunes",
+   "ids": [
+    "wv:jaisalmer-sam-sand-dunes"
+   ],
+   "rownames": [
+    "Sam Sand Dunes"
+   ],
+   "art_md5": "3000eae2e361cb85fe97289464eb810f"
+  },
+  "patwon-ki-haveli": {
+   "slug": "patwon-ki-haveli",
+   "n": 143,
+   "name": "Patwon ki Haveli",
+   "id": "icon:Q110831260",
+   "ids": [
+    "icon:Q110831260"
+   ],
+   "rownames": [
+    "Patwon ki Haveli"
+   ],
+   "art_md5": "5a3afab5101eaf8505b42ee9ced3569f"
+  },
+  "pushkar-lake-brahma-temple": {
+   "slug": "pushkar-lake-brahma-temple",
+   "n": 144,
+   "name": "Pushkar Lake & Brahma Temple",
+   "id": "icon:pushkar-lake-brahma-temple",
+   "ids": [
+    "icon:pushkar-lake-brahma-temple"
+   ],
+   "rownames": [
+    "Pushkar Lake & Brahma Temple"
+   ],
+   "art_md5": "8f5854eeae1b2708097bff88cba10eb4"
+  },
+  "pushkar-camel-fair": {
+   "slug": "pushkar-camel-fair",
+   "n": 145,
+   "name": "Pushkar Camel Fair",
+   "id": "icon:Q7261803",
+   "ids": [
+    "icon:Q7261803"
+   ],
+   "rownames": [
+    "Pushkar Camel Fair"
+   ],
+   "art_md5": "91cec37f8d609ace1defbde4c4b12e18"
+  },
+  "ajmer-sharif-dargah": {
+   "slug": "ajmer-sharif-dargah",
+   "n": 146,
+   "name": "Ajmer Sharif Dargah",
+   "id": "wikidata:Q5222593",
+   "ids": [
+    "wikidata:Q5222593"
+   ],
+   "rownames": [
+    "Ajmer Sharif Dargah"
+   ],
+   "art_md5": "13cdc58f2700af5fd556764d4d27de96"
+  },
+  "chittorgarh-fort": {
+   "slug": "chittorgarh-fort",
+   "n": 147,
+   "name": "Chittorgarh Fort",
+   "id": "icon:Q3695769",
+   "ids": [
+    "icon:Q3695769"
+   ],
+   "rownames": [
+    "Chittorgarh Fort"
+   ],
+   "art_md5": "277dd49f62319895268a3d25e8dd310a"
+  },
+  "kumbhalgarh-fort": {
+   "slug": "kumbhalgarh-fort",
+   "n": 148,
+   "name": "Kumbhalgarh Fort",
+   "id": "wikidata:Q1246283",
+   "ids": [
+    "wikidata:Q1246283"
+   ],
+   "rownames": [
+    "Kumbhalgarh Fort"
+   ],
+   "art_md5": "7e95149a27cb756477ce6a97600b21f5"
+  },
+  "ranakpur-jain-temple": {
+   "slug": "ranakpur-jain-temple",
+   "n": 149,
+   "name": "Ranakpur Jain Temple",
+   "id": "icon:Q12448686",
+   "ids": [
+    "icon:Q12448686"
+   ],
+   "rownames": [
+    "Ranakpur Jain Temple"
+   ],
+   "art_md5": "a0647b47e2346c55639c8643b7649a84"
+  },
+  "dilwara-temples": {
+   "slug": "dilwara-temples",
+   "n": 150,
+   "name": "Dilwara Temples",
+   "id": "wikidata:Q2712405",
+   "ids": [
+    "wikidata:Q2712405"
+   ],
+   "rownames": [
+    "Dilwara Jain Temples"
+   ],
+   "art_md5": "c14365fe6094d986ad793fcd0c5900aa"
+  },
+  "junagarh-fort": {
+   "slug": "junagarh-fort",
+   "n": 151,
+   "name": "Junagarh Fort",
+   "id": "wikidata:Q6311597",
+   "ids": [
+    "wikidata:Q6311597"
+   ],
+   "rownames": [
+    "Junagarh Fort"
+   ],
+   "art_md5": "43a2fa8273b9664edc8775c4af9a90a3"
+  },
+  "karni-mata-temple": {
+   "slug": "karni-mata-temple",
+   "n": 152,
+   "name": "Karni Mata Temple",
+   "id": "wikidata:Q15233884",
+   "ids": [
+    "wikidata:Q15233884"
+   ],
+   "rownames": [
+    "Karni Mata Temple"
+   ],
+   "art_md5": "c7573bdffbb6526080048a57f25b95bd"
+  },
+  "keoladeo-national-park": {
+   "slug": "keoladeo-national-park",
+   "n": 153,
+   "name": "Keoladeo National Park",
+   "id": "icon:Q235878",
+   "ids": [
+    "icon:Q235878"
+   ],
+   "rownames": [
+    "Kevladev National Park"
+   ],
+   "art_md5": "e50b7107ae8df1af65d8c38a193a1e31"
+  },
+  "chand-baori": {
+   "slug": "chand-baori",
+   "n": 154,
+   "name": "Chand Baori",
+   "id": "wikidata:Q2273412",
+   "ids": [
+    "wikidata:Q2273412"
+   ],
+   "rownames": [
+    "Chand Baori"
+   ],
+   "art_md5": "741e1af509e9de18992111bac46bbc40"
+  },
+  "albert-hall-museum": {
+   "slug": "albert-hall-museum",
+   "n": 155,
+   "name": "Albert Hall Museum",
+   "id": "wikidata:Q4710411",
+   "ids": [
+    "wikidata:Q4710411"
+   ],
+   "rownames": [
+    "Albert Hall Museum"
+   ],
+   "art_md5": "3bf7a391fba355f0aed4c814a36e2cad"
+  },
+  "jaigarh-fort": {
+   "slug": "jaigarh-fort",
+   "n": 156,
+   "name": "Jaigarh Fort",
+   "id": "wikidata:Q2722759",
+   "ids": [
+    "wikidata:Q2722759"
+   ],
+   "rownames": [
+    "Jaigarh Fort"
+   ],
+   "art_md5": "d26f23a26b0044a9210237cc7a4388fc"
+  },
+  "patrika-gate": {
+   "slug": "patrika-gate",
+   "n": 157,
+   "name": "Patrika Gate",
+   "id": "icon:patrika-gate",
+   "ids": [
+    "icon:patrika-gate"
+   ],
+   "rownames": [
+    "Patrika Gate"
+   ],
+   "art_md5": "eb93748f7050d4462d1c759836d50e8d"
+  },
+  "birla-mandir-jaipur": {
+   "slug": "birla-mandir-jaipur",
+   "n": 158,
+   "name": "Birla Mandir Jaipur",
+   "id": "wikidata:Q4916529",
+   "ids": [
+    "wikidata:Q4916529"
+   ],
+   "rownames": [
+    "Birla Mandir (aka The Marble Temple)"
+   ],
+   "art_md5": "d9dbdab56e865c47ef4da77159d2ee45"
+  },
+  "galtaji-monkey-temple": {
+   "slug": "galtaji-monkey-temple",
+   "n": 159,
+   "name": "Galtaji Monkey Temple",
+   "id": "icon:galtaji-monkey-temple",
+   "ids": [
+    "icon:galtaji-monkey-temple"
+   ],
+   "rownames": [
+    "Galtaji Monkey Temple"
+   ],
+   "art_md5": "45ebc3da303c682b4d03e599fd107519"
+  },
+  "chokhi-dhani": {
+   "slug": "chokhi-dhani",
+   "n": 160,
+   "name": "Chokhi Dhani",
+   "id": "wv:jaipur-chokhi-dhani",
+   "ids": [
+    "wv:jaipur-chokhi-dhani"
+   ],
+   "rownames": [
+    "Chokhi Dhani"
+   ],
+   "art_md5": "20da8895ff4369161b64d2630610c169"
+  },
+  "mandore-gardens": {
+   "slug": "mandore-gardens",
+   "n": 161,
+   "name": "Mandore Gardens",
+   "id": "icon:mandore-gardens",
+   "ids": [
+    "icon:mandore-gardens"
+   ],
+   "rownames": [
+    "Mandore Gardens"
+   ],
+   "art_md5": "27e7881887d05cbf9077cbd7ec468cb5"
+  },
+  "clock-tower-sardar-market": {
+   "slug": "clock-tower-sardar-market",
+   "n": 162,
+   "name": "Clock Tower & Sardar Market",
+   "id": "wikidata:Q28170038",
+   "ids": [
+    "wikidata:Q28170038"
+   ],
+   "rownames": [
+    "Clock Tower"
+   ],
+   "art_md5": "d74317e755d52b65e8c24ba0f157bcd5"
+  },
+  "jagdish-temple": {
+   "slug": "jagdish-temple",
+   "n": 163,
+   "name": "Jagdish Temple",
+   "id": "wikidata:Q6122350",
+   "ids": [
+    "wikidata:Q6122350"
+   ],
+   "rownames": [
+    "Jagdish Temple"
+   ],
+   "art_md5": "4dc4a98265c704ef8fc838ef7e9abdae"
+  },
+  "saheliyon-ki-bari": {
+   "slug": "saheliyon-ki-bari",
+   "n": 164,
+   "name": "Saheliyon ki Bari",
+   "id": "icon:Q7399592",
+   "ids": [
+    "icon:Q7399592"
+   ],
+   "rownames": [
+    "Saheliyon ki Bari"
+   ],
+   "art_md5": "05e41c7d6bde01a43e625cccd2a8d038"
+  },
+  "fateh-sagar-lake": {
+   "slug": "fateh-sagar-lake",
+   "n": 165,
+   "name": "Fateh Sagar Lake",
+   "id": "wikidata:Q5437400",
+   "ids": [
+    "wikidata:Q5437400"
+   ],
+   "rownames": [
+    "Fateh Sagar Lake"
+   ],
+   "art_md5": "2e0b49ffa6a13b20de8a06bb2bf8918a"
+  },
+  "sajjangarh-monsoon-palace": {
+   "slug": "sajjangarh-monsoon-palace",
+   "n": 166,
+   "name": "Sajjangarh Monsoon Palace",
+   "id": "icon:sajjangarh-monsoon-palace",
+   "ids": [
+    "icon:sajjangarh-monsoon-palace"
+   ],
+   "rownames": [
+    "Sajjangarh Monsoon Palace"
+   ],
+   "art_md5": "92d7afa6bce62c25821d3e735cafd676"
+  },
+  "gadisar-lake": {
+   "slug": "gadisar-lake",
+   "n": 167,
+   "name": "Gadisar Lake",
+   "id": "wikidata:Q33254216",
+   "ids": [
+    "wikidata:Q33254216"
+   ],
+   "rownames": [
+    "Gadisar Lake"
+   ],
+   "art_md5": "fbd2d3274c15e80a32cd4239054629ba"
+  },
+  "kuldhara-abandoned-village": {
+   "slug": "kuldhara-abandoned-village",
+   "n": 168,
+   "name": "Kuldhara Abandoned Village",
+   "id": "icon:kuldhara-abandoned-village",
+   "ids": [
+    "icon:kuldhara-abandoned-village"
+   ],
+   "rownames": [
+    "Kuldhara Abandoned Village"
+   ],
+   "art_md5": "ddea35a7ee73347260ed2f6c4bbe4877"
+  },
+  "nakki-lake": {
+   "slug": "nakki-lake",
+   "n": 169,
+   "name": "Nakki Lake",
+   "id": "wikidata:Q7334956",
+   "ids": [
+    "wikidata:Q7334956"
+   ],
+   "rownames": [
+    "Nakki Lake"
+   ],
+   "art_md5": "a3d7ee53f8baa64a520ff1ed550283f1"
+  },
+  "bundi-palace-stepwells": {
+   "slug": "bundi-palace-stepwells",
+   "n": 170,
+   "name": "Bundi Palace & Stepwells",
+   "id": "icon:bundi-palace-stepwells",
+   "ids": [
+    "icon:bundi-palace-stepwells"
+   ],
+   "rownames": [
+    "Bundi Palace & Stepwells"
+   ],
+   "art_md5": "10350c9c97dda847731168c0a16e2c95"
+  },
+  "mandawa-havelis": {
+   "slug": "mandawa-havelis",
+   "n": 171,
+   "name": "Mandawa Havelis",
+   "id": "icon:mandawa-havelis",
+   "ids": [
+    "icon:mandawa-havelis"
+   ],
+   "rownames": [
+    "Mandawa Havelis"
+   ],
+   "art_md5": "3137dd00b0801a6be25bebe46e6f8158"
+  },
+  "bhangarh-fort": {
+   "slug": "bhangarh-fort",
+   "n": 172,
+   "name": "Bhangarh Fort",
+   "id": "wikidata:Q15061692",
+   "ids": [
+    "wikidata:Q15061692"
+   ],
+   "rownames": [
+    "Bhangarh Fort"
+   ],
+   "art_md5": "39e9711c8c1aaaad88c4b385087221c3"
+  },
+  "sariska-tiger-reserve": {
+   "slug": "sariska-tiger-reserve",
+   "n": 173,
+   "name": "Sariska Tiger Reserve",
+   "id": "icon:Q2572177",
+   "ids": [
+    "icon:Q2572177"
+   ],
+   "rownames": [
+    "Sariska Tiger Reserve"
+   ],
+   "art_md5": "5362901410c673c59e3bcd92b00876e7"
+  },
+  "sambhar-salt-lake": {
+   "slug": "sambhar-salt-lake",
+   "n": 174,
+   "name": "Sambhar Salt Lake",
+   "id": "wikidata:Q1141317",
+   "ids": [
+    "wikidata:Q1141317"
+   ],
+   "rownames": [
+    "Sambhar Salt Lake"
+   ],
+   "art_md5": "266d2009e3ff90e22be770221c2e889a"
+  },
+  "jhalana-leopard-reserve": {
+   "slug": "jhalana-leopard-reserve",
+   "n": 175,
+   "name": "Jhalana Leopard Reserve",
+   "id": "wikidata:Q134895939",
+   "ids": [
+    "wikidata:Q134895939"
+   ],
+   "rownames": [
+    "Jhalana–Amagarh Leopard Conservation Reserve"
+   ],
+   "art_md5": "8914f975901eb7772345ab42fa63b4ff"
+  },
+  "nathdwara-shrinathji-temple": {
+   "slug": "nathdwara-shrinathji-temple",
+   "n": 176,
+   "name": "Nathdwara Shrinathji Temple",
+   "id": "icon:nathdwara-shrinathji-temple",
+   "ids": [
+    "icon:nathdwara-shrinathji-temple"
+   ],
+   "rownames": [
+    "Nathdwara Shrinathji Temple"
+   ],
+   "art_md5": "603063eb601476d6c6f26862bd53ee7d"
+  },
+  "osian-temples": {
+   "slug": "osian-temples",
+   "n": 177,
+   "name": "Osian Temples",
+   "id": "icon:osian-temples",
+   "ids": [
+    "icon:osian-temples"
+   ],
+   "rownames": [
+    "Osian Temples"
+   ],
+   "art_md5": "f7b288e5f3430e4e7eafef3034cadc5b"
+  },
+  "jhalawar-gagron-fort": {
+   "slug": "jhalawar-gagron-fort",
+   "n": 178,
+   "name": "Jhalawar Gagron Fort",
+   "id": "icon:jhalawar-gagron-fort",
+   "ids": [
+    "icon:jhalawar-gagron-fort"
+   ],
+   "rownames": [
+    "Jhalawar Gagron Fort"
+   ],
+   "art_md5": "5c8cd36c0ac735cb6937a5e38c606419"
+  },
+  "ranakpur-to-kumbhalgarh-hills": {
+   "slug": "ranakpur-to-kumbhalgarh-hills",
+   "n": 179,
+   "name": "Ranakpur to Kumbhalgarh Hills",
+   "id": "icon:ranakpur-to-kumbhalgarh-hills",
+   "ids": [
+    "icon:ranakpur-to-kumbhalgarh-hills"
+   ],
+   "rownames": [],
+   "art_md5": "0589fa9c18dbae2cd6342d29816de627"
+  },
+  "marine-drive": {
+   "slug": "marine-drive",
+   "n": 181,
+   "name": "Marine Drive",
+   "id": "wikidata:Q985828",
+   "ids": [
+    "wikidata:Q985828"
+   ],
+   "rownames": [
+    "Marine Drive"
+   ],
+   "art_md5": "ec3149a472d795d76b2a62a2b524d939"
+  },
+  "chhatrapati-shivaji-maharaj-terminus": {
+   "slug": "chhatrapati-shivaji-maharaj-terminus",
+   "n": 182,
+   "name": "Chhatrapati Shivaji Maharaj Terminus",
+   "id": "wikidata:Q235884",
+   "ids": [
+    "wikidata:Q235884"
+   ],
+   "rownames": [
+    "Chhatrapati Shivaji Maharaj Terminus"
+   ],
+   "art_md5": "659863c34e73442a567d2f6e018d7fe4"
+  },
+  "statue-of-unity": {
+   "slug": "statue-of-unity",
+   "n": 185,
+   "name": "Statue of Unity",
+   "id": "icon:Q7604504",
+   "ids": [
+    "icon:Q7604504",
+    "wikidata:Q7604504"
+   ],
+   "rownames": [
+    "Statue of Unity"
+   ],
+   "art_md5": "f58ba9fdcb886272848a47907593c22c"
+  },
+  "baga-beach": {
+   "slug": "baga-beach",
+   "n": 187,
+   "name": "Baga Beach",
+   "id": "icon:Q4841379",
+   "ids": [
+    "icon:Q4841379"
+   ],
+   "rownames": [
+    "Baga Beach"
+   ],
+   "art_md5": "0c787c2c3c2ca786dce6e07028c90ca9"
+  },
+  "elephanta-caves": {
+   "slug": "elephanta-caves",
+   "n": 189,
+   "name": "Elephanta Caves",
+   "id": "wikidata:Q649384",
+   "ids": [
+    "wikidata:Q649384"
+   ],
+   "rownames": [
+    "Elephanta Caves"
+   ],
+   "art_md5": "94bee0335f2f6ff7a78ce9e98e37673b"
+  },
+  "haji-ali-dargah": {
+   "slug": "haji-ali-dargah",
+   "n": 190,
+   "name": "Haji Ali Dargah",
+   "id": "wikidata:Q542756",
+   "ids": [
+    "wikidata:Q542756"
+   ],
+   "rownames": [
+    "Haji Ali Dargah"
+   ],
+   "art_md5": "2cdbd1e03a769fe4b315c0e1540ef339"
+  },
+  "siddhivinayak-temple": {
+   "slug": "siddhivinayak-temple",
+   "n": 191,
+   "name": "Siddhivinayak Temple",
+   "id": "icon:Q13115097",
+   "ids": [
+    "icon:Q13115097"
+   ],
+   "rownames": [
+    "Siddhivinayak Temple"
+   ],
+   "art_md5": "a6d218eb4e556764b73349aefea8ca11"
+  },
+  "juhu-beach": {
+   "slug": "juhu-beach",
+   "n": 192,
+   "name": "Juhu Beach",
+   "id": "wikidata:Q54859383",
+   "ids": [
+    "wikidata:Q54859383"
+   ],
+   "rownames": [
+    "Juhu Beach"
+   ],
+   "art_md5": "e4acc613a620d2b58f3d8524a496e5f9"
+  },
+  "bandra-worli-sea-link": {
+   "slug": "bandra-worli-sea-link",
+   "n": 193,
+   "name": "Bandra-Worli Sea Link",
+   "id": "wikidata:Q314572",
+   "ids": [
+    "wikidata:Q314572"
+   ],
+   "rownames": [
+    "Bandra-Worli Sea Link"
+   ],
+   "art_md5": "54198e25dc977a42696fd94f10426044"
+  },
+  "bibi-ka-maqbara": {
+   "slug": "bibi-ka-maqbara",
+   "n": 194,
+   "name": "Bibi Ka Maqbara",
+   "id": "wikidata:Q856259",
+   "ids": [
+    "wikidata:Q856259"
+   ],
+   "rownames": [
+    "Bibi ka Maqbara"
+   ],
+   "art_md5": "dcba7805d8a37317ad11ec08bae2a8cc"
+  },
+  "shirdi-sai-baba-temple": {
+   "slug": "shirdi-sai-baba-temple",
+   "n": 195,
+   "name": "Shirdi Sai Baba Temple",
+   "id": "wikidata:Q7498348",
+   "ids": [
+    "wikidata:Q7498348"
+   ],
+   "rownames": [
+    "Shirdi Sai Baba Temple"
+   ],
+   "art_md5": "4a8bcfce183174d637852caf8e98c417"
+  },
+  "shaniwar-wada": {
+   "slug": "shaniwar-wada",
+   "n": 196,
+   "name": "Shaniwar Wada",
+   "id": "wikidata:Q1351060",
+   "ids": [
+    "wikidata:Q1351060"
+   ],
+   "rownames": [
+    "Shaniwar Wada Fort"
+   ],
+   "art_md5": "c5bebee82bf8694b592a8f988b6aeb1f"
+  },
+  "lonavala-khandala": {
+   "slug": "lonavala-khandala",
+   "n": 197,
+   "name": "Lonavala & Khandala",
+   "id": "icon:lonavala-khandala",
+   "ids": [
+    "icon:lonavala-khandala"
+   ],
+   "rownames": [
+    "Lonavala & Khandala"
+   ],
+   "art_md5": "0b11f5ab353c18378580ad89759b799a"
+  },
+  "mahabaleshwar": {
+   "slug": "mahabaleshwar",
+   "n": 198,
+   "name": "Mahabaleshwar",
+   "id": "icon:Q463273",
+   "ids": [
+    "icon:Q463273"
+   ],
+   "rownames": [
+    "Mahabaleshwar"
+   ],
+   "art_md5": "6a418936e5194490209d7ecf21dac6c9"
+  },
+  "trimbakeshwar-temple": {
+   "slug": "trimbakeshwar-temple",
+   "n": 199,
+   "name": "Trimbakeshwar Temple",
+   "id": "icon:Q2426825",
+   "ids": [
+    "icon:Q2426825"
+   ],
+   "rownames": [
+    "Trimbakeshwar Temple"
+   ],
+   "art_md5": "fc00e3770d1fe6318c9b2ac3560131fc"
+  },
+  "tadoba-tiger-reserve": {
+   "slug": "tadoba-tiger-reserve",
+   "n": 200,
+   "name": "Tadoba Tiger Reserve",
+   "id": "icon:tadoba-tiger-reserve",
+   "ids": [
+    "icon:tadoba-tiger-reserve"
+   ],
+   "rownames": [
+    "Tadoba Tiger Reserve"
+   ],
+   "art_md5": "e6e5bf3cdf6b0a5ecbb19f09d0961b53"
+  },
+  "gir-national-park": {
+   "slug": "gir-national-park",
+   "n": 201,
+   "name": "Gir National Park",
+   "id": "icon:Q337028",
+   "ids": [
+    "icon:Q337028"
+   ],
+   "rownames": [
+    "Gir National Park"
+   ],
+   "art_md5": "a08dc8780974a2c520fbb4a3851311d3"
+  },
+  "somnath-temple": {
+   "slug": "somnath-temple",
+   "n": 202,
+   "name": "Somnath Temple",
+   "id": "icon:Q1143887",
+   "ids": [
+    "icon:Q1143887"
+   ],
+   "rownames": [
+    "Somnath temple"
+   ],
+   "art_md5": "90c7c26dca2642f75d7e23935f4aab20"
+  },
+  "dwarkadhish-temple": {
+   "slug": "dwarkadhish-temple",
+   "n": 203,
+   "name": "Dwarkadhish Temple",
+   "id": "wikidata:Q1268294",
+   "ids": [
+    "wikidata:Q1268294"
+   ],
+   "rownames": [
+    "Dwarkadhish Temple"
+   ],
+   "art_md5": "61b623bffd749c1ae644866201e27821"
+  },
+  "sabarmati-ashram": {
+   "slug": "sabarmati-ashram",
+   "n": 204,
+   "name": "Sabarmati Ashram",
+   "id": "icon:Q1410702",
+   "ids": [
+    "icon:Q1410702"
+   ],
+   "rownames": [
+    "Sabarmati Ashram"
+   ],
+   "art_md5": "6d8a05a4dfb9a3324922969447e429c6"
+  },
+  "adalaj-stepwell": {
+   "slug": "adalaj-stepwell",
+   "n": 205,
+   "name": "Adalaj Stepwell",
+   "id": "icon:Q2722087",
+   "ids": [
+    "icon:Q2722087"
+   ],
+   "rownames": [
+    "Adalaj Stepwell"
+   ],
+   "art_md5": "0c9da3068e30ae93fd8e25a6a10e92ee"
+  },
+  "rani-ki-vav": {
+   "slug": "rani-ki-vav",
+   "n": 206,
+   "name": "Rani ki Vav",
+   "id": "wikidata:Q7293002",
+   "ids": [
+    "wikidata:Q7293002"
+   ],
+   "rownames": [
+    "Rani ki Vav"
+   ],
+   "art_md5": "59a43dc4b20e325fa776b02538c1757a"
+  },
+  "modhera-sun-temple": {
+   "slug": "modhera-sun-temple",
+   "n": 207,
+   "name": "Modhera Sun Temple",
+   "id": "icon:Q2570737",
+   "ids": [
+    "icon:Q2570737"
+   ],
+   "rownames": [
+    "Modhera Sun Temple"
+   ],
+   "art_md5": "3c153e0e17a462bcb8ce79db54c5d3d5"
+  },
+  "palitana-jain-temples": {
+   "slug": "palitana-jain-temples",
+   "n": 208,
+   "name": "Palitana Jain Temples",
+   "id": "wikidata:Q2800980",
+   "ids": [
+    "wikidata:Q2800980"
+   ],
+   "rownames": [
+    "Palitana Jain temples on Mount Shatrunjaya hill"
+   ],
+   "art_md5": "9eca8e3bb3bc30773d3910d08991ed68"
+  },
+  "laxmi-vilas-palace": {
+   "slug": "laxmi-vilas-palace",
+   "n": 209,
+   "name": "Laxmi Vilas Palace",
+   "id": "wikidata:Q3360979",
+   "ids": [
+    "wikidata:Q3360979"
+   ],
+   "rownames": [
+    "Laxmi Vilas Palace"
+   ],
+   "art_md5": "83902aa98b01f050ce92117be03813c3"
+  },
+  "calangute-beach": {
+   "slug": "calangute-beach",
+   "n": 210,
+   "name": "Calangute Beach",
+   "id": "icon:Q111052249",
+   "ids": [
+    "icon:Q111052249"
+   ],
+   "rownames": [
+    "Calangute Beach"
+   ],
+   "art_md5": "3b938103f2e2a4c911d9f36df0df65be"
+  },
+  "palolem-beach": {
+   "slug": "palolem-beach",
+   "n": 211,
+   "name": "Palolem Beach",
+   "id": "icon:Q2048357",
+   "ids": [
+    "icon:Q2048357"
+   ],
+   "rownames": [
+    "Palolem Beach"
+   ],
+   "art_md5": "6b037c9295c13075f71f9c953b13a1ce"
+  },
+  "anjuna-beach-flea-market": {
+   "slug": "anjuna-beach-flea-market",
+   "n": 212,
+   "name": "Anjuna Beach & Flea Market",
+   "id": "icon:anjuna-beach-flea-market",
+   "ids": [
+    "icon:anjuna-beach-flea-market"
+   ],
+   "rownames": [
+    "Anjuna Beach & Flea Market"
+   ],
+   "art_md5": "b0222cd62ada3ce6f17f071d44e4c28d"
+  },
+  "basilica-of-bom-jesus": {
+   "slug": "basilica-of-bom-jesus",
+   "n": 213,
+   "name": "Basilica of Bom Jesus",
+   "id": "wikidata:Q391123",
+   "ids": [
+    "wikidata:Q391123"
+   ],
+   "rownames": [
+    "Basilica of Bom Jesus"
+   ],
+   "art_md5": "8efdbf66dacb985bb8cdcba304390950"
+  },
+  "fort-aguada": {
+   "slug": "fort-aguada",
+   "n": 214,
+   "name": "Fort Aguada",
+   "id": "icon:Q4991900",
+   "ids": [
+    "icon:Q4991900"
+   ],
+   "rownames": [
+    "Fort Aguada"
+   ],
+   "art_md5": "7909adcb8a1b5bb6f8bb4971287b4481"
+  },
+  "chapora-fort": {
+   "slug": "chapora-fort",
+   "n": 215,
+   "name": "Chapora Fort",
+   "id": "icon:Q5073352",
+   "ids": [
+    "icon:Q5073352"
+   ],
+   "rownames": [
+    "Chapora Fort"
+   ],
+   "art_md5": "9fde74444c0b3ca8093f99401585d512"
+  },
+  "dudhsagar-falls": {
+   "slug": "dudhsagar-falls",
+   "n": 216,
+   "name": "Dudhsagar Falls",
+   "id": "wikidata:Q37545",
+   "ids": [
+    "wikidata:Q37545"
+   ],
+   "rownames": [
+    "Dudhsagar Falls"
+   ],
+   "art_md5": "a7d889931e825758181759ad14a1fff9"
+  },
+  "fontainhas-latin-quarter": {
+   "slug": "fontainhas-latin-quarter",
+   "n": 217,
+   "name": "Fontainhas Latin Quarter",
+   "id": "icon:fontainhas-latin-quarter",
+   "ids": [
+    "icon:fontainhas-latin-quarter"
+   ],
+   "rownames": [
+    "Fontainhas Latin Quarter"
+   ],
+   "art_md5": "8cf7c320a3b2e946927f81eb9dea4891"
+  },
+  "sanchi-stupa": {
+   "slug": "sanchi-stupa",
+   "n": 218,
+   "name": "Sanchi Stupa",
+   "id": "icon:Q181123",
+   "ids": [
+    "icon:Q181123"
+   ],
+   "rownames": [
+    "Sanchi Stupa"
+   ],
+   "art_md5": "df8509a8ddc282d871ee5e0ec5d0946d"
+  },
+  "bhimbetka-rock-shelters": {
+   "slug": "bhimbetka-rock-shelters",
+   "n": 219,
+   "name": "Bhimbetka Rock Shelters",
+   "id": "wv:central-india-bhimbetka-rock-shelters",
+   "ids": [
+    "wv:central-india-bhimbetka-rock-shelters"
+   ],
+   "rownames": [
+    "Bhimbetka Rock Shelters"
+   ],
+   "art_md5": "d8d08851962427fca628fd1e2285db9d"
+  },
+  "kanha-national-park": {
+   "slug": "kanha-national-park",
+   "n": 220,
+   "name": "Kanha National Park",
+   "id": "icon:Q1480481",
+   "ids": [
+    "icon:Q1480481"
+   ],
+   "rownames": [
+    "Kanha National Park"
+   ],
+   "art_md5": "aa0fbacf9334cb144cc0d1adbaa379f2"
+  },
+  "bandhavgarh-national-park": {
+   "slug": "bandhavgarh-national-park",
+   "n": 221,
+   "name": "Bandhavgarh National Park",
+   "id": "icon:Q806310",
+   "ids": [
+    "icon:Q806310"
+   ],
+   "rownames": [
+    "Bandhavgarh National Park"
+   ],
+   "art_md5": "bdbcaa85d8da8b0eff7c4702fc268a8e"
+  },
+  "gwalior-fort": {
+   "slug": "gwalior-fort",
+   "n": 222,
+   "name": "Gwalior Fort",
+   "id": "wikidata:Q2487545",
+   "ids": [
+    "wikidata:Q2487545"
+   ],
+   "rownames": [
+    "Gwalior Fort"
+   ],
+   "art_md5": "dda3ce84c205c151edade12a0dfca39e"
+  },
+  "orchha-fort-temples": {
+   "slug": "orchha-fort-temples",
+   "n": 223,
+   "name": "Orchha Fort & Temples",
+   "id": "icon:orchha-fort-temples",
+   "ids": [
+    "icon:orchha-fort-temples"
+   ],
+   "rownames": [
+    "Orchha Fort & Temples"
+   ],
+   "art_md5": "5802538a9c3202d85e9fc718222241df"
+  },
+  "mahakaleshwar-temple": {
+   "slug": "mahakaleshwar-temple",
+   "n": 224,
+   "name": "Mahakaleshwar Temple",
+   "id": "wikidata:Q2721992",
+   "ids": [
+    "wikidata:Q2721992"
+   ],
+   "rownames": [
+    "Mahakaleshwar Temple"
+   ],
+   "art_md5": "069dd10cd5f87044b1837685ecc45e4b"
+  },
+  "marble-rocks-bhedaghat": {
+   "slug": "marble-rocks-bhedaghat",
+   "n": 225,
+   "name": "Marble Rocks Bhedaghat",
+   "id": "wikidata:Q2722748",
+   "ids": [
+    "wikidata:Q2722748"
+   ],
+   "rownames": [
+    "Marble Rocks"
+   ],
+   "art_md5": "6d2bea098d5e56e3df6994573aa68df2"
+  },
+  "chitrakote-falls": {
+   "slug": "chitrakote-falls",
+   "n": 226,
+   "name": "Chitrakote Falls",
+   "id": "icon:chitrakote-falls",
+   "ids": [
+    "icon:chitrakote-falls"
+   ],
+   "rownames": [
+    "Chitrakote Falls"
+   ],
+   "art_md5": "bd08ab1a0000750729dd9d718f52cb62"
+  },
+  "dholavira": {
+   "slug": "dholavira",
+   "n": 227,
+   "name": "Dholavira",
+   "id": "icon:Q9468",
+   "ids": [
+    "icon:Q9468"
+   ],
+   "rownames": [
+    "Dholavira"
+   ],
+   "art_md5": "ee2b98935b1cbb63027ae9fbb66d9795"
+  },
+  "colaba-causeway": {
+   "slug": "colaba-causeway",
+   "n": 228,
+   "name": "Colaba Causeway",
+   "id": "icon:colaba-causeway",
+   "ids": [
+    "icon:colaba-causeway"
+   ],
+   "rownames": [
+    "Colaba Causeway"
+   ],
+   "art_md5": "ada69cffe0d949059650e11ee73ba965"
+  },
+  "chhatrapati-shivaji-maharaj-vastu-sangrahalaya": {
+   "slug": "chhatrapati-shivaji-maharaj-vastu-sangrahalaya",
+   "n": 229,
+   "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+   "id": "wikidata:Q1071500",
+   "ids": [
+    "wikidata:Q1071500"
+   ],
+   "rownames": [
+    "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya"
+   ],
+   "art_md5": "e64e04c59c9b1e068a93cb7df8e3990f"
+  },
+  "sanjay-gandhi-national-park-kanheri-caves": {
+   "slug": "sanjay-gandhi-national-park-kanheri-caves",
+   "n": 230,
+   "name": "Sanjay Gandhi National Park & Kanheri Caves",
+   "id": "icon:Q648907",
+   "ids": [
+    "icon:Q648907"
+   ],
+   "rownames": [
+    "Sanjay Gandhi National Park"
+   ],
+   "art_md5": "83386c1175f91d13b130b4d110d03f11"
+  },
+  "dhobi-ghat": {
+   "slug": "dhobi-ghat",
+   "n": 231,
+   "name": "Dhobi Ghat",
+   "id": "wikidata:Q5269642",
+   "ids": [
+    "wikidata:Q5269642"
+   ],
+   "rownames": [
+    "Dhobi Ghat"
+   ],
+   "art_md5": "b7b06199a694d462a854c1028f5ddad6"
+  },
+  "global-vipassana-pagoda": {
+   "slug": "global-vipassana-pagoda",
+   "n": 232,
+   "name": "Global Vipassana Pagoda",
+   "id": "icon:Q768339",
+   "ids": [
+    "icon:Q768339"
+   ],
+   "rownames": [
+    "Global Vipassana Pagoda"
+   ],
+   "art_md5": "6d1a97648edc4bf46de7fa41a6127a9a"
+  },
+  "mahalaxmi-temple": {
+   "slug": "mahalaxmi-temple",
+   "n": 233,
+   "name": "Mahalaxmi Temple",
+   "id": "wikidata:Q6732910",
+   "ids": [
+    "wikidata:Q6732910"
+   ],
+   "rownames": [
+    "Mahalaxmi Temple"
+   ],
+   "art_md5": "c6f8dc92af54246ea7ae51c1023560b5"
+  },
+  "bandstand-promenade": {
+   "slug": "bandstand-promenade",
+   "n": 234,
+   "name": "Bandstand Promenade",
+   "id": "icon:Q4854721",
+   "ids": [
+    "icon:Q4854721"
+   ],
+   "rownames": [
+    "Bandstand Promenade"
+   ],
+   "art_md5": "3c99aaa95e503f037579de234d02d1f1"
+  },
+  "daulatabad-fort": {
+   "slug": "daulatabad-fort",
+   "n": 235,
+   "name": "Daulatabad Fort",
+   "id": "wikidata:Q88667786",
+   "ids": [
+    "wikidata:Q88667786"
+   ],
+   "rownames": [
+    "Daulatabad Fort"
+   ],
+   "art_md5": "29e447a84173f32d2f6d73a3ad04195d"
+  },
+  "aga-khan-palace": {
+   "slug": "aga-khan-palace",
+   "n": 236,
+   "name": "Aga Khan Palace",
+   "id": "wikidata:Q2344976",
+   "ids": [
+    "wikidata:Q2344976"
+   ],
+   "rownames": [
+    "Aga Khan Palace"
+   ],
+   "art_md5": "56bd06bfb7bae95a8c2d0ab70789b661"
+  },
+  "sinhagad-fort": {
+   "slug": "sinhagad-fort",
+   "n": 237,
+   "name": "Sinhagad Fort",
+   "id": "icon:sinhagad-fort",
+   "ids": [
+    "icon:sinhagad-fort"
+   ],
+   "rownames": [
+    "Sinhagad Fort"
+   ],
+   "art_md5": "3566605f4dd789b09678592096a167b1"
+  },
+  "dagdusheth-halwai-ganpati": {
+   "slug": "dagdusheth-halwai-ganpati",
+   "n": 238,
+   "name": "Dagdusheth Halwai Ganpati",
+   "id": "icon:dagdusheth-halwai-ganpati",
+   "ids": [
+    "icon:dagdusheth-halwai-ganpati"
+   ],
+   "rownames": [
+    "Dagdusheth Halwai Ganpati"
+   ],
+   "art_md5": "cbff6aedd1d4c750b072ccea7f645633"
+  },
+  "pratapgad-fort": {
+   "slug": "pratapgad-fort",
+   "n": 239,
+   "name": "Pratapgad Fort",
+   "id": "icon:pratapgad-fort",
+   "ids": [
+    "icon:pratapgad-fort"
+   ],
+   "rownames": [
+    "Pratapgad Fort"
+   ],
+   "art_md5": "300d09854a1764445627d5217ebd5ec9"
+  },
+  "matheran": {
+   "slug": "matheran",
+   "n": 240,
+   "name": "Matheran",
+   "id": "icon:Q463526",
+   "ids": [
+    "icon:Q463526"
+   ],
+   "rownames": [
+    "Matheran"
+   ],
+   "art_md5": "a49bfc9adfb473a5ee973df98feec915"
+  },
+  "sula-vineyards": {
+   "slug": "sula-vineyards",
+   "n": 241,
+   "name": "Sula Vineyards",
+   "id": "icon:Q17069969",
+   "ids": [
+    "icon:Q17069969"
+   ],
+   "rownames": [
+    "Sula Vineyards"
+   ],
+   "art_md5": "e499924af015bc41e325141e9f6babd1"
+  },
+  "alibaug-beach": {
+   "slug": "alibaug-beach",
+   "n": 242,
+   "name": "Alibaug Beach",
+   "id": "icon:alibaug-beach",
+   "ids": [
+    "icon:alibaug-beach"
+   ],
+   "rownames": [
+    "Alibaug Beach"
+   ],
+   "art_md5": "738174895bc1fe3464b965df32feac34"
+  },
+  "raigad-fort": {
+   "slug": "raigad-fort",
+   "n": 243,
+   "name": "Raigad Fort",
+   "id": "wikidata:Q3626515",
+   "ids": [
+    "wikidata:Q3626515"
+   ],
+   "rownames": [
+    "Raigad Fort"
+   ],
+   "art_md5": "c4d4adab19f016791c88059fb0164528"
+  },
+  "kaas-plateau": {
+   "slug": "kaas-plateau",
+   "n": 244,
+   "name": "Kaas Plateau",
+   "id": "wikidata:Q6343582",
+   "ids": [
+    "wikidata:Q6343582"
+   ],
+   "rownames": [
+    "Kaas Plateau"
+   ],
+   "art_md5": "74b85e208ffa23937725ffcd74da2c55"
+  },
+  "ganpatipule-beach": {
+   "slug": "ganpatipule-beach",
+   "n": 245,
+   "name": "Ganpatipule Beach",
+   "id": "icon:ganpatipule-beach",
+   "ids": [
+    "icon:ganpatipule-beach"
+   ],
+   "rownames": [
+    "Ganpatipule Beach"
+   ],
+   "art_md5": "607f4a28ceaf56140d9bf4488c6e5f8c"
+  },
+  "tarkarli-beach": {
+   "slug": "tarkarli-beach",
+   "n": 246,
+   "name": "Tarkarli Beach",
+   "id": "icon:tarkarli-beach",
+   "ids": [
+    "icon:tarkarli-beach"
+   ],
+   "rownames": [
+    "Tarkarli Beach"
+   ],
+   "art_md5": "bfb1867997b42e8b4490e2defecca808"
+  },
+  "champaner-pavagadh": {
+   "slug": "champaner-pavagadh",
+   "n": 247,
+   "name": "Champaner-Pavagadh",
+   "id": "icon:Q844427",
+   "ids": [
+    "icon:Q844427"
+   ],
+   "rownames": [
+    "Champaner-Pavagadh Archaeological Park"
+   ],
+   "art_md5": "328fab658682f1af2cd9f668fb9d4bcb"
+  },
+  "diu-fort-beaches": {
+   "slug": "diu-fort-beaches",
+   "n": 248,
+   "name": "Diu Fort & Beaches",
+   "id": "icon:diu-fort-beaches",
+   "ids": [
+    "icon:diu-fort-beaches"
+   ],
+   "rownames": [
+    "Diu Fort & Beaches"
+   ],
+   "art_md5": "d55fdf992790d101951b71ad2b1d639a"
+  },
+  "kankaria-lake": {
+   "slug": "kankaria-lake",
+   "n": 249,
+   "name": "Kankaria Lake",
+   "id": "wikidata:Q16384",
+   "ids": [
+    "wikidata:Q16384"
+   ],
+   "rownames": [
+    "Kankaria Lake"
+   ],
+   "art_md5": "3d28b1f7814619d97a6c0e3147d2a2ad"
+  },
+  "sidi-saiyyed-mosque": {
+   "slug": "sidi-saiyyed-mosque",
+   "n": 250,
+   "name": "Sidi Saiyyed Mosque",
+   "id": "wikidata:Q2032778",
+   "ids": [
+    "wikidata:Q2032778"
+   ],
+   "rownames": [
+    "Sidi Saiyyed Mosque"
+   ],
+   "art_md5": "5379d1a2ed035ae2c720e30fc8659eb4"
+  },
+  "akshardham-gandhinagar": {
+   "slug": "akshardham-gandhinagar",
+   "n": 251,
+   "name": "Akshardham Gandhinagar",
+   "id": "icon:Q1852046",
+   "ids": [
+    "icon:Q1852046"
+   ],
+   "rownames": [
+    "Akshardham Gandhinagar"
+   ],
+   "art_md5": "ab9f3a6b4f323194b4363bd0ab8dc647"
+  },
+  "mandvi-beach": {
+   "slug": "mandvi-beach",
+   "n": 252,
+   "name": "Mandvi Beach",
+   "id": "wikidata:Q19833887",
+   "ids": [
+    "wikidata:Q19833887"
+   ],
+   "rownames": [
+    "Mandvi Beach"
+   ],
+   "art_md5": "b0d3f2d1ed2df2bab02016e8ab925dae"
+  },
+  "saputara": {
+   "slug": "saputara",
+   "n": 253,
+   "name": "Saputara",
+   "id": "icon:Q2723578",
+   "ids": [
+    "icon:Q2723578"
+   ],
+   "rownames": [
+    "Saputara"
+   ],
+   "art_md5": "c65bb333538bb0625c610b7bb693e372"
+  },
+  "velavadar-blackbuck-national-park": {
+   "slug": "velavadar-blackbuck-national-park",
+   "n": 254,
+   "name": "Velavadar Blackbuck National Park",
+   "id": "icon:velavadar-blackbuck-national-park",
+   "ids": [
+    "icon:velavadar-blackbuck-national-park"
+   ],
+   "rownames": [
+    "Velavadar Blackbuck National Park"
+   ],
+   "art_md5": "9b7bcf8cfc56842e0c0030944e8ca989"
+  },
+  "se-cathedral-goa": {
+   "slug": "se-cathedral",
+   "n": 255,
+   "name": "Se Cathedral",
+   "id": "wikidata:Q2942482",
+   "ids": [
+    "wikidata:Q2942482"
+   ],
+   "rownames": [
+    "Sé Cathedral Church"
+   ],
+   "art_md5": "d007b74e69acf14bf9899101027d3ddb"
+  },
+  "vagator-beach": {
+   "slug": "vagator-beach",
+   "n": 256,
+   "name": "Vagator Beach",
+   "id": "icon:Q3553247",
+   "ids": [
+    "icon:Q3553247"
+   ],
+   "rownames": [
+    "Vagator Beach"
+   ],
+   "art_md5": "2cad2d9a6b7c97581f354b0804e041e6"
+  },
+  "arambol-beach": {
+   "slug": "arambol-beach",
+   "n": 257,
+   "name": "Arambol Beach",
+   "id": "icon:Q26794355",
+   "ids": [
+    "icon:Q26794355"
+   ],
+   "rownames": [
+    "Arambol Beach"
+   ],
+   "art_md5": "f345829b619b32e88d1c9e025dff2224"
+  },
+  "candolim-beach": {
+   "slug": "candolim-beach",
+   "n": 258,
+   "name": "Candolim Beach",
+   "id": "icon:candolim-beach",
+   "ids": [
+    "icon:candolim-beach"
+   ],
+   "rownames": [
+    "Candolim Beach"
+   ],
+   "art_md5": "2fb6c6c3ac6516cc460363eb14d33bb6"
+  },
+  "morjim-beach": {
+   "slug": "morjim-beach",
+   "n": 259,
+   "name": "Morjim Beach",
+   "id": "icon:Q111052474",
+   "ids": [
+    "icon:Q111052474"
+   ],
+   "rownames": [
+    "Morjim Beach"
+   ],
+   "art_md5": "608073c28f71fe6f78ab030084981f2e"
+  },
+  "agonda-beach": {
+   "slug": "agonda-beach",
+   "n": 260,
+   "name": "Agonda Beach",
+   "id": "icon:Q142642346",
+   "ids": [
+    "icon:Q142642346"
+   ],
+   "rownames": [
+    "Agonda Beach"
+   ],
+   "art_md5": "38461c7f61f754d19bac20ed88e2ae72"
+  },
+  "colva-beach": {
+   "slug": "colva-beach",
+   "n": 261,
+   "name": "Colva Beach",
+   "id": "icon:colva-beach",
+   "ids": [
+    "icon:colva-beach"
+   ],
+   "rownames": [
+    "Colva Beach"
+   ],
+   "art_md5": "230415c3298611a75736fcf3585a48e0"
+  },
+  "cabo-de-rama-fort": {
+   "slug": "cabo-de-rama-fort",
+   "n": 262,
+   "name": "Cabo de Rama Fort",
+   "id": "wikidata:Q5015741",
+   "ids": [
+    "wikidata:Q5015741"
+   ],
+   "rownames": [
+    "Cabo de Rama"
+   ],
+   "art_md5": "b290738fedcc64d30206a47b065d97b3"
+  },
+  "divar-island": {
+   "slug": "divar-island",
+   "n": 263,
+   "name": "Divar Island",
+   "id": "icon:Q31860163",
+   "ids": [
+    "icon:Q31860163"
+   ],
+   "rownames": [
+    "Divar Island"
+   ],
+   "art_md5": "6b1dbd18bea25e4b4301f3d058ccb81c"
+  },
+  "sinquerim-beach": {
+   "slug": "sinquerim-beach",
+   "n": 264,
+   "name": "Sinquerim Beach",
+   "id": "icon:sinquerim-beach",
+   "ids": [
+    "icon:sinquerim-beach"
+   ],
+   "rownames": [
+    "Sinquerim Beach"
+   ],
+   "art_md5": "21259da2fe15cc7abc3c266a9f25d671"
+  },
+  "butterfly-beach-goa": {
+   "slug": "butterfly-beach",
+   "n": 265,
+   "name": "Butterfly Beach",
+   "id": "icon:butterfly-beach",
+   "ids": [
+    "icon:butterfly-beach"
+   ],
+   "rownames": [
+    "Butterfly Beach"
+   ],
+   "art_md5": "dc9ee14693f82a1f8df2ca4994535969"
+  },
+  "shri-mangeshi-temple": {
+   "slug": "shri-mangeshi-temple",
+   "n": 266,
+   "name": "Shri Mangeshi Temple",
+   "id": "icon:shri-mangeshi-temple",
+   "ids": [
+    "icon:shri-mangeshi-temple"
+   ],
+   "rownames": [
+    "Shri Mangeshi Temple"
+   ],
+   "art_md5": "056e5e1af45ff08a6ab65c4c00eeeb7b"
+  },
+  "grand-island-scuba": {
+   "slug": "grand-island-scuba",
+   "n": 267,
+   "name": "Grand Island Scuba",
+   "id": "icon:grand-island-scuba",
+   "ids": [
+    "icon:grand-island-scuba"
+   ],
+   "rownames": [],
+   "art_md5": "90b8288aa24c5f73e62e92831bd270f2"
+  },
+  "pench-national-park": {
+   "slug": "pench-national-park",
+   "n": 268,
+   "name": "Pench National Park",
+   "id": "icon:Q2720864",
+   "ids": [
+    "icon:Q2720864"
+   ],
+   "rownames": [
+    "Pench National Park"
+   ],
+   "art_md5": "1b8e4523c93d42224d249fa37bb0f9b9"
+  },
+  "jai-vilas-palace": {
+   "slug": "jai-vilas-palace",
+   "n": 269,
+   "name": "Jai Vilas Palace",
+   "id": "wikidata:Q6123487",
+   "ids": [
+    "wikidata:Q6123487"
+   ],
+   "rownames": [
+    "Jai Vilas Mahal"
+   ],
+   "art_md5": "96428dc268fd3b85b77de8e9463fc8a7"
+  },
+  "mandu": {
+   "slug": "mandu",
+   "n": 270,
+   "name": "Mandu",
+   "id": "icon:Q147886",
+   "ids": [
+    "icon:Q147886"
+   ],
+   "rownames": [
+    "Mandu"
+   ],
+   "art_md5": "fe9d98f13744042a7b44a7e11e392105"
+  },
+  "omkareshwar": {
+   "slug": "omkareshwar",
+   "n": 271,
+   "name": "Omkareshwar",
+   "id": "icon:Q1093334",
+   "ids": [
+    "icon:Q1093334"
+   ],
+   "rownames": [
+    "Omkareshwar Temple"
+   ],
+   "art_md5": "1cfbf915b69b4c05e6b7ec139f6ca689"
+  },
+  "pachmarhi": {
+   "slug": "pachmarhi",
+   "n": 272,
+   "name": "Pachmarhi",
+   "id": "icon:Q1949041",
+   "ids": [
+    "icon:Q1949041"
+   ],
+   "rownames": [
+    "Pachmarhi"
+   ],
+   "art_md5": "cabe1b32d42c53df8364baed27e4e339"
+  },
+  "upper-lake-bhopal": {
+   "slug": "upper-lake-bhopal",
+   "n": 273,
+   "name": "Upper Lake Bhopal",
+   "id": "icon:upper-lake-bhopal",
+   "ids": [
+    "icon:upper-lake-bhopal"
+   ],
+   "rownames": [
+    "Upper Lake Bhopal"
+   ],
+   "art_md5": "1a678b0ec3ba18980bcdf988264f7f2d"
+  },
+  "taj-ul-masajid": {
+   "slug": "taj-ul-masajid",
+   "n": 274,
+   "name": "Taj-ul-Masajid",
+   "id": "wikidata:Q3514109",
+   "ids": [
+    "wikidata:Q3514109"
+   ],
+   "rownames": [
+    "Taj-ul-Masajid"
+   ],
+   "art_md5": "15d8ac0978128732d5a13a729d7269ce"
+  },
+  "tirathgarh-falls": {
+   "slug": "tirathgarh-falls",
+   "n": 275,
+   "name": "Tirathgarh Falls",
+   "id": "icon:tirathgarh-falls",
+   "ids": [
+    "icon:tirathgarh-falls"
+   ],
+   "rownames": [
+    "Tirathgarh Falls"
+   ],
+   "art_md5": "131de7b4f96773f67c1d9aecbecda0fa"
+  },
+  "sirpur": {
+   "slug": "sirpur",
+   "n": 276,
+   "name": "Sirpur",
+   "id": "wikidata:Q16339939",
+   "ids": [
+    "wikidata:Q16339939"
+   ],
+   "rownames": [
+    "Sirpur"
+   ],
+   "art_md5": "39c5b03e71e6f6a6b5a57d59ce1cd295"
+  },
+  "bhoramdeo-temple": {
+   "slug": "bhoramdeo-temple",
+   "n": 277,
+   "name": "Bhoramdeo Temple",
+   "id": "icon:Q4902046",
+   "ids": [
+    "icon:Q4902046"
+   ],
+   "rownames": [
+    "Bhoramdeo Temple"
+   ],
+   "art_md5": "7d69d0deff8c7c0e925e807943aaff54"
+  },
+  "lonar-crater-lake": {
+   "slug": "lonar-crater-lake",
+   "n": 278,
+   "name": "Lonar Crater Lake",
+   "id": "wv:natural-wonders-of-india-lonar-crater-lake",
+   "ids": [
+    "wv:natural-wonders-of-india-lonar-crater-lake"
+   ],
+   "rownames": [
+    "Lonar Crater Lake"
+   ],
+   "art_md5": "19473915542d7dbf64f7d0d4d2f51fac"
+  },
+  "bhandardara": {
+   "slug": "bhandardara",
+   "n": 279,
+   "name": "Bhandardara",
+   "id": "icon:Q281031",
+   "ids": [
+    "icon:Q281031"
+   ],
+   "rownames": [
+    "Bhandardara"
+   ],
+   "art_md5": "e8ec070b4dc8e259a75fdcccae3ddfa7"
+  },
+  "worli-sea-face": {
+   "slug": "worli-sea-face",
+   "n": 280,
+   "name": "Worli Sea Face",
+   "id": "icon:worli-sea-face",
+   "ids": [
+    "icon:worli-sea-face"
+   ],
+   "rownames": [
+    "Worli Sea Face"
+   ],
+   "art_md5": "f3e9758c55b5725b1e744813ce70a467"
+  },
+  "kolhapur-mahalaxmi-temple": {
+   "slug": "kolhapur-mahalaxmi-temple",
+   "n": 281,
+   "name": "Kolhapur Mahalaxmi Temple",
+   "id": "icon:kolhapur-mahalaxmi-temple",
+   "ids": [
+    "icon:kolhapur-mahalaxmi-temple"
+   ],
+   "rownames": [
+    "Kolhapur Mahalaxmi Temple"
+   ],
+   "art_md5": "9a510911d831529699d01993b889674a"
+  },
+  "lothal": {
+   "slug": "lothal",
+   "n": 282,
+   "name": "Lothal",
+   "id": "icon:Q9443",
+   "ids": [
+    "icon:Q9443"
+   ],
+   "rownames": [
+    "Lothal"
+   ],
+   "art_md5": "e5ef2699f08d3428f5ab6163f8740ef7"
+  },
+  "polo-forest": {
+   "slug": "polo-forest",
+   "n": 283,
+   "name": "Polo Forest",
+   "id": "icon:Q20816980",
+   "ids": [
+    "icon:Q20816980"
+   ],
+   "rownames": [
+    "Polo Forest"
+   ],
+   "art_md5": "cf466bd2c6b454638024c1b6557d9671"
+  },
+  "chanderi": {
+   "slug": "chanderi",
+   "n": 284,
+   "name": "Chanderi",
+   "id": "icon:Q860192",
+   "ids": [
+    "icon:Q860192"
+   ],
+   "rownames": [
+    "Chanderi"
+   ],
+   "art_md5": "9c7e27862a27a4cc3d8ff395b8f3c5d1"
+  },
+  "pachmarhi-bee-falls": {
+   "slug": "pachmarhi-bee-falls",
+   "n": 285,
+   "name": "Pachmarhi Bee Falls",
+   "id": "icon:pachmarhi-bee-falls",
+   "ids": [
+    "icon:pachmarhi-bee-falls"
+   ],
+   "rownames": [
+    "Pachmarhi Bee Falls"
+   ],
+   "art_md5": "05a7585109c036441f23da56e3d2c565"
+  },
+  "mahabalipuram-shore-temple": {
+   "slug": "mahabalipuram-shore-temple",
+   "n": 291,
+   "name": "Mahabalipuram Shore Temple",
+   "id": "icon:mahabalipuram-shore-temple",
+   "ids": [
+    "icon:mahabalipuram-shore-temple"
+   ],
+   "rownames": [
+    "Mahabalipuram Shore Temple"
+   ],
+   "art_md5": "ab2e54b2f5153683ce2be40d9fcf4f05"
+  },
+  "tirumala-venkateswara-temple": {
+   "slug": "tirumala-venkateswara-temple",
+   "n": 292,
+   "name": "Tirumala Venkateswara Temple",
+   "id": "icon:Q9375937",
+   "ids": [
+    "icon:Q9375937"
+   ],
+   "rownames": [
+    "Tirumala Venkateswara Temple"
+   ],
+   "art_md5": "cf88886e1fa37ab57ccf4443eba8b7e5"
+  },
+  "virupaksha-temple": {
+   "slug": "virupaksha-temple",
+   "n": 294,
+   "name": "Virupaksha Temple",
+   "id": "wikidata:Q2502406",
+   "ids": [
+    "wikidata:Q2502406"
+   ],
+   "rownames": [
+    "Virupaksha Temple"
+   ],
+   "art_md5": "2af31be62888d57e8d1fe9fcdb70ae74"
+  },
+  "vittala-temple-stone-chariot": {
+   "slug": "vittala-temple-stone-chariot",
+   "n": 295,
+   "name": "Vittala Temple Stone Chariot",
+   "id": "icon:vittala-temple-stone-chariot",
+   "ids": [
+    "icon:vittala-temple-stone-chariot"
+   ],
+   "rownames": [],
+   "art_md5": "4f2218c7dcba5ec0db827c3319822eab"
+  },
+  "lalbagh-botanical-garden": {
+   "slug": "lalbagh-botanical-garden",
+   "n": 296,
+   "name": "Lalbagh Botanical Garden",
+   "id": "wikidata:Q200711",
+   "ids": [
+    "wikidata:Q200711"
+   ],
+   "rownames": [
+    "Lalbagh Botanical Garden"
+   ],
+   "art_md5": "fc4c9cc23e78b3a27df99fb07e91dee5"
+  },
+  "vidhana-soudha": {
+   "slug": "vidhana-soudha",
+   "n": 297,
+   "name": "Vidhana Soudha",
+   "id": "wikidata:Q283257",
+   "ids": [
+    "wikidata:Q283257"
+   ],
+   "rownames": [
+    "Vidhana Soudha"
+   ],
+   "art_md5": "8c1984bb2301de3284a8f4251b284f0f"
+  },
+  "bangalore-palace": {
+   "slug": "bangalore-palace",
+   "n": 298,
+   "name": "Bangalore Palace",
+   "id": "wikidata:Q3520057",
+   "ids": [
+    "wikidata:Q3520057"
+   ],
+   "rownames": [
+    "Bangalore Palace"
+   ],
+   "art_md5": "053f0baaa4739391ac75fbcaa5a36e70"
+  },
+  "nandi-hills": {
+   "slug": "nandi-hills",
+   "n": 299,
+   "name": "Nandi Hills",
+   "id": "icon:Q3518367",
+   "ids": [
+    "icon:Q3518367"
+   ],
+   "rownames": [
+    "Nandi Hills"
+   ],
+   "art_md5": "28e4d52854233cb343f345475dacaf8c"
+  },
+  "chamundi-hills": {
+   "slug": "chamundi-hills",
+   "n": 300,
+   "name": "Chamundi Hills",
+   "id": "icon:Q5070260",
+   "ids": [
+    "icon:Q5070260"
+   ],
+   "rownames": [
+    "Chamundi Hills"
+   ],
+   "art_md5": "0b67384bcefb3512e5b45d4c6ad99d9f"
+  },
+  "coorg": {
+   "slug": "coorg",
+   "n": 301,
+   "name": "Coorg (Madikeri)",
+   "id": "icon:coorg",
+   "ids": [
+    "icon:coorg"
+   ],
+   "rownames": [
+    "Coorg (Madikeri)"
+   ],
+   "art_md5": "9d9e90247d36b933960c8e0136846681"
+  },
+  "jog-falls": {
+   "slug": "jog-falls",
+   "n": 302,
+   "name": "Jog Falls",
+   "id": "wikidata:Q672241",
+   "ids": [
+    "wikidata:Q672241"
+   ],
+   "rownames": [
+    "Jog Falls"
+   ],
+   "art_md5": "011c3f206f50de7c16ffc36aa0c5aa01"
+  },
+  "gokarna-beaches": {
+   "slug": "gokarna-beaches",
+   "n": 303,
+   "name": "Gokarna Beaches",
+   "id": "icon:gokarna-beaches",
+   "ids": [
+    "icon:gokarna-beaches"
+   ],
+   "rownames": [
+    "Gokarna Beaches"
+   ],
+   "art_md5": "0e64b52f917041e118853e9b3c2ba00c"
+  },
+  "murudeshwar-temple": {
+   "slug": "murudeshwar-temple",
+   "n": 304,
+   "name": "Murudeshwar Temple",
+   "id": "icon:murudeshwar-temple",
+   "ids": [
+    "icon:murudeshwar-temple"
+   ],
+   "rownames": [
+    "Murudeshwar Temple"
+   ],
+   "art_md5": "f92379ca888274f0adb7522298f55bcb"
+  },
+  "belur-chennakeshava-temple": {
+   "slug": "belur-chennakeshava-temple",
+   "n": 305,
+   "name": "Belur Chennakeshava Temple",
+   "id": "icon:belur-chennakeshava-temple",
+   "ids": [
+    "icon:belur-chennakeshava-temple"
+   ],
+   "rownames": [
+    "Belur Chennakeshava Temple"
+   ],
+   "art_md5": "1a11d37fd4fa40e5a91bee28951bd7fe"
+  },
+  "halebidu-hoysaleswara-temple": {
+   "slug": "halebidu-hoysaleswara-temple",
+   "n": 306,
+   "name": "Halebidu Hoysaleswara Temple",
+   "id": "icon:halebidu-hoysaleswara-temple",
+   "ids": [
+    "icon:halebidu-hoysaleswara-temple"
+   ],
+   "rownames": [
+    "Halebidu Hoysaleswara Temple"
+   ],
+   "art_md5": "bb3a6ecfadb345a6f5af29a9f502c17e"
+  },
+  "badami-cave-temples": {
+   "slug": "badami-cave-temples",
+   "n": 307,
+   "name": "Badami Cave Temples",
+   "id": "wikidata:Q825236",
+   "ids": [
+    "wikidata:Q825236"
+   ],
+   "rownames": [
+    "Badami cave temples"
+   ],
+   "art_md5": "b1ca58c2a8fb910c007db82091135344"
+  },
+  "gol-gumbaz": {
+   "slug": "gol-gumbaz",
+   "n": 308,
+   "name": "Gol Gumbaz",
+   "id": "wikidata:Q192295",
+   "ids": [
+    "wikidata:Q192295"
+   ],
+   "rownames": [
+    "Gol Gumbaz"
+   ],
+   "art_md5": "ab5c9ffd7a5aa4273f3cbd0b47839866"
+  },
+  "shravanabelagola": {
+   "slug": "shravanabelagola",
+   "n": 309,
+   "name": "Shravanabelagola",
+   "id": "icon:Q1026193",
+   "ids": [
+    "icon:Q1026193"
+   ],
+   "rownames": [
+    "Shravanabelagola"
+   ],
+   "art_md5": "f606c8bc49f2d5f084e893eddbb3b878"
+  },
+  "fort-kochi-chinese-fishing-nets": {
+   "slug": "fort-kochi-chinese-fishing-nets",
+   "n": 310,
+   "name": "Fort Kochi & Chinese Fishing Nets",
+   "id": "wikidata:Q26794327",
+   "ids": [
+    "wikidata:Q26794327"
+   ],
+   "rownames": [
+    "Chinese Fishing Nets"
+   ],
+   "art_md5": "635392222968843df82587943e096a60"
+  },
+  "kovalam-beach": {
+   "slug": "kovalam-beach",
+   "n": 311,
+   "name": "Kovalam Beach",
+   "id": "wikidata:Q1785641",
+   "ids": [
+    "wikidata:Q1785641"
+   ],
+   "rownames": [
+    "Kovalam Beach"
+   ],
+   "art_md5": "e30916f0923c719a15bbacbb13eec01f"
+  },
+  "varkala-cliff": {
+   "slug": "varkala-cliff",
+   "n": 312,
+   "name": "Varkala Cliff",
+   "id": "icon:varkala-cliff",
+   "ids": [
+    "icon:varkala-cliff"
+   ],
+   "rownames": [
+    "Varkala Cliff"
+   ],
+   "art_md5": "1d8087d96ae454cd956b825b414ddada"
+  },
+  "padmanabhaswamy-temple": {
+   "slug": "padmanabhaswamy-temple",
+   "n": 313,
+   "name": "Padmanabhaswamy Temple",
+   "id": "wikidata:Q1473969",
+   "ids": [
+    "wikidata:Q1473969"
+   ],
+   "rownames": [
+    "Padmanabhaswamy Temple"
+   ],
+   "art_md5": "5b27900411f2b3d3931378697ed28819"
+  },
+  "periyar-tiger-reserve": {
+   "slug": "periyar-tiger-reserve",
+   "n": 314,
+   "name": "Periyar Tiger Reserve",
+   "id": "icon:periyar-tiger-reserve",
+   "ids": [
+    "icon:periyar-tiger-reserve"
+   ],
+   "rownames": [
+    "Periyar Tiger Reserve"
+   ],
+   "art_md5": "5366b4881b0bab5e3e5b0cf309a406ba"
+  },
+  "wayanad": {
+   "slug": "wayanad",
+   "n": 315,
+   "name": "Wayanad",
+   "id": "icon:Q1364427",
+   "ids": [
+    "icon:Q1364427"
+   ],
+   "rownames": [
+    "Wayanad"
+   ],
+   "art_md5": "12f2567d68a2e9b38dcc2e67825b60d9"
+  },
+  "athirappilly-falls": {
+   "slug": "athirappilly-falls",
+   "n": 316,
+   "name": "Athirappilly Falls",
+   "id": "wikidata:Q37563",
+   "ids": [
+    "wikidata:Q37563"
+   ],
+   "rownames": [
+    "Athirappilly Falls"
+   ],
+   "art_md5": "a500c097868f5dd4a35815ed9a1ba99e"
+  },
+  "kumarakom": {
+   "slug": "kumarakom",
+   "n": 317,
+   "name": "Kumarakom",
+   "id": "wikidata:Q3521576",
+   "ids": [
+    "wikidata:Q3521576"
+   ],
+   "rownames": [
+    "Kumarakom"
+   ],
+   "art_md5": "a85995ad191fbd7a49aa8faf68c5da03"
+  },
+  "sabarimala": {
+   "slug": "sabarimala",
+   "n": 318,
+   "name": "Sabarimala",
+   "id": "icon:Q60394786",
+   "ids": [
+    "icon:Q60394786"
+   ],
+   "rownames": [
+    "Sabarimala"
+   ],
+   "art_md5": "e83d77a851271c70d584041fc13a7484"
+  },
+  "brihadeeswarar-temple": {
+   "slug": "brihadeeswarar-temple",
+   "n": 319,
+   "name": "Brihadeeswarar Temple",
+   "id": "icon:Q16953757",
+   "ids": [
+    "icon:Q16953757"
+   ],
+   "rownames": [
+    "Brihadeeswarar Temple"
+   ],
+   "art_md5": "f7a0358890eb8e98213d97c8c26dfaa5"
+  },
+  "marina-beach-chennai": {
+   "slug": "marina-beach",
+   "n": 320,
+   "name": "Marina Beach",
+   "id": "wikidata:Q673659",
+   "ids": [
+    "wikidata:Q673659"
+   ],
+   "rownames": [
+    "Marina Beach"
+   ],
+   "art_md5": "96c0bf2f7b17723e270797843d48c201"
+  },
+  "ooty-nilgiri-mountain-railway": {
+   "slug": "ooty-nilgiri-mountain-railway",
+   "n": 321,
+   "name": "Ooty & Nilgiri Mountain Railway",
+   "id": "wikidata:Q463735",
+   "ids": [
+    "wikidata:Q463735"
+   ],
+   "rownames": [
+    "Nilgiri Mountain Railway"
+   ],
+   "art_md5": "adf0251c2a882be45f2631551130422b"
+  },
+  "kodaikanal-lake": {
+   "slug": "kodaikanal-lake",
+   "n": 322,
+   "name": "Kodaikanal Lake",
+   "id": "icon:Q6425075",
+   "ids": [
+    "icon:Q6425075"
+   ],
+   "rownames": [
+    "Kodaikanal Lake"
+   ],
+   "art_md5": "ba74d591c9e84c3f55baf58dac9f3c5f"
+  },
+  "rameswaram-ramanathaswamy-temple": {
+   "slug": "rameswaram-ramanathaswamy-temple",
+   "n": 323,
+   "name": "Rameswaram Ramanathaswamy Temple",
+   "id": "icon:rameswaram-ramanathaswamy-temple",
+   "ids": [
+    "icon:rameswaram-ramanathaswamy-temple"
+   ],
+   "rownames": [
+    "Rameswaram Ramanathaswamy Temple"
+   ],
+   "art_md5": "d9d3dd7cc821a0ac1ed534976d0099d1"
+  },
+  "pamban-bridge": {
+   "slug": "pamban-bridge",
+   "n": 324,
+   "name": "Pamban Bridge",
+   "id": "icon:Q1854285",
+   "ids": [
+    "icon:Q1854285"
+   ],
+   "rownames": [
+    "Pamban Bridge"
+   ],
+   "art_md5": "649ec36d71ecaccd3412cd3be33d73d7"
+  },
+  "dhanushkodi": {
+   "slug": "dhanushkodi",
+   "n": 325,
+   "name": "Dhanushkodi",
+   "id": "icon:Q1207562",
+   "ids": [
+    "icon:Q1207562"
+   ],
+   "rownames": [
+    "Dhanushkodi"
+   ],
+   "art_md5": "b90b3b36fe9fddba738ab8f7c2fea7b0"
+  },
+  "vivekananda-rock-memorial": {
+   "slug": "vivekananda-rock-memorial",
+   "n": 326,
+   "name": "Vivekananda Rock Memorial",
+   "id": "wikidata:Q3344887",
+   "ids": [
+    "wikidata:Q3344887"
+   ],
+   "rownames": [
+    "Vivekananda Rock Memorial"
+   ],
+   "art_md5": "c4b8f8111a2761492b36e1550de9b683"
+  },
+  "sri-ranganathaswamy-temple": {
+   "slug": "sri-ranganathaswamy-temple",
+   "n": 327,
+   "name": "Sri Ranganathaswamy Temple",
+   "id": "wikidata:Q2671548",
+   "ids": [
+    "wikidata:Q2671548"
+   ],
+   "rownames": [
+    "Sri Ranganathaswamy Temple"
+   ],
+   "art_md5": "c390e4089abc10df9058e86a82f8a709"
+  },
+  "auroville-matrimandir": {
+   "slug": "auroville-matrimandir",
+   "n": 328,
+   "name": "Auroville Matrimandir",
+   "id": "icon:auroville-matrimandir",
+   "ids": [
+    "icon:auroville-matrimandir"
+   ],
+   "rownames": [
+    "Auroville Matrimandir"
+   ],
+   "art_md5": "ad1729570642a563281753bd2c361b52"
+  },
+  "promenade-beach-white-town": {
+   "slug": "promenade-beach-white-town",
+   "n": 329,
+   "name": "Promenade Beach & White Town",
+   "id": "icon:promenade-beach-white-town",
+   "ids": [
+    "icon:promenade-beach-white-town"
+   ],
+   "rownames": [],
+   "art_md5": "79e72a8534cd42d6832f7b6d2bbc17e5"
+  },
+  "araku-valley": {
+   "slug": "araku-valley",
+   "n": 330,
+   "name": "Araku Valley",
+   "id": "icon:Q3536505",
+   "ids": [
+    "icon:Q3536505"
+   ],
+   "rownames": [
+    "Araku Valley"
+   ],
+   "art_md5": "9add73c8481a556cbf9f5c1b8c82166c"
+  },
+  "rk-beach-kailasagiri": {
+   "slug": "rk-beach-kailasagiri",
+   "n": 331,
+   "name": "RK Beach & Kailasagiri",
+   "id": "icon:rk-beach-kailasagiri",
+   "ids": [
+    "icon:rk-beach-kailasagiri"
+   ],
+   "rownames": [
+    "RK Beach & Kailasagiri"
+   ],
+   "art_md5": "61664f66697228acebb9bdf2a2b5de0f"
+  },
+  "golconda-fort": {
+   "slug": "golconda-fort",
+   "n": 332,
+   "name": "Golconda Fort",
+   "id": "icon:Q17986822",
+   "ids": [
+    "icon:Q17986822"
+   ],
+   "rownames": [
+    "Golconda Fort"
+   ],
+   "art_md5": "f0115452d6d3b2b76be55ce8f18231f7"
+  },
+  "ramoji-film-city": {
+   "slug": "ramoji-film-city",
+   "n": 333,
+   "name": "Ramoji Film City",
+   "id": "wikidata:Q1786944",
+   "ids": [
+    "wikidata:Q1786944"
+   ],
+   "rownames": [
+    "Ramoji Film City"
+   ],
+   "art_md5": "5d5e7a9f07bc6a74c2f05f91970690f2"
+  },
+  "hussain-sagar-buddha-statue": {
+   "slug": "hussain-sagar-buddha-statue",
+   "n": 334,
+   "name": "Hussain Sagar & Buddha Statue",
+   "id": "wikidata:Q3275994",
+   "ids": [
+    "wikidata:Q3275994"
+   ],
+   "rownames": [
+    "Hussain Sagar"
+   ],
+   "art_md5": "50b1bc55f8f02a73f7d4dcb3cd61641b"
+  },
+  "ramappa-temple": {
+   "slug": "ramappa-temple",
+   "n": 335,
+   "name": "Ramappa Temple",
+   "id": "wikidata:Q3380656",
+   "ids": [
+    "wikidata:Q3380656"
+   ],
+   "rownames": [
+    "Ramappa Temple"
+   ],
+   "art_md5": "3aa950a6de6c4710b3d11da4b9f7ecfd"
+  },
+  "bangaram-agatti-islands": {
+   "slug": "bangaram-agatti-islands",
+   "n": 336,
+   "name": "Bangaram & Agatti Islands",
+   "id": "icon:bangaram-agatti-islands",
+   "ids": [
+    "icon:bangaram-agatti-islands"
+   ],
+   "rownames": [
+    "Bangaram & Agatti Islands"
+   ],
+   "art_md5": "17af894d4c3a6c50fafc8d8804275826"
+  },
+  "cubbon-park": {
+   "slug": "cubbon-park",
+   "n": 337,
+   "name": "Cubbon Park",
+   "id": "wikidata:Q3633776",
+   "ids": [
+    "wikidata:Q3633776"
+   ],
+   "rownames": [
+    "Cubbon Park"
+   ],
+   "art_md5": "98d27e0036e503200a1ab9db58f11031"
+  },
+  "iskcon-temple-bangalore": {
+   "slug": "iskcon-temple-bangalore",
+   "n": 338,
+   "name": "ISKCON Temple Bangalore",
+   "id": "icon:iskcon-temple-bangalore",
+   "ids": [
+    "icon:iskcon-temple-bangalore"
+   ],
+   "rownames": [
+    "ISKCON Temple Bangalore"
+   ],
+   "art_md5": "1ddebcdab8f8139a9cac9bc69192748d"
+  },
+  "brindavan-gardens": {
+   "slug": "brindavan-gardens",
+   "n": 339,
+   "name": "Brindavan Gardens",
+   "id": "wikidata:Q3520916",
+   "ids": [
+    "wikidata:Q3520916"
+   ],
+   "rownames": [
+    "Brindavan Gardens"
+   ],
+   "art_md5": "1769a4583fa446dd0d750b402d7ef347"
+  },
+  "abbey-falls": {
+   "slug": "abbey-falls",
+   "n": 340,
+   "name": "Abbey Falls",
+   "id": "wikidata:Q673060",
+   "ids": [
+    "wikidata:Q673060"
+   ],
+   "rownames": [
+    "Abbey Falls"
+   ],
+   "art_md5": "9a1aedc318f3a6fbd2dd98aacfc65730"
+  },
+  "dubare-elephant-camp": {
+   "slug": "dubare-elephant-camp",
+   "n": 341,
+   "name": "Dubare Elephant Camp",
+   "id": "wv:kushalnagar-dubare-elephant-camp",
+   "ids": [
+    "wv:kushalnagar-dubare-elephant-camp"
+   ],
+   "rownames": [
+    "Dubare Elephant Camp"
+   ],
+   "art_md5": "50ef528dd0a0d77bade1088d7537f089"
+  },
+  "namdroling-golden-temple": {
+   "slug": "namdroling-golden-temple",
+   "n": 342,
+   "name": "Namdroling Golden Temple",
+   "id": "icon:namdroling-golden-temple",
+   "ids": [
+    "icon:namdroling-golden-temple"
+   ],
+   "rownames": [
+    "Namdroling Golden Temple"
+   ],
+   "art_md5": "83ab1507b4d620f7689ba12e1bcf9b8c"
+  },
+  "pattadakal": {
+   "slug": "pattadakal",
+   "n": 343,
+   "name": "Pattadakal",
+   "id": "icon:Q817250",
+   "ids": [
+    "icon:Q817250"
+   ],
+   "rownames": [
+    "Pattadakal Group of Monuments"
+   ],
+   "art_md5": "9a6afcc5ded0bc525d5704bb6d91416b"
+  },
+  "aihole": {
+   "slug": "aihole",
+   "n": 344,
+   "name": "Aihole",
+   "id": "icon:Q404851",
+   "ids": [
+    "icon:Q404851"
+   ],
+   "rownames": [
+    "Aihole"
+   ],
+   "art_md5": "d98fdca3b300cc5946b5073be53e80ee"
+  },
+  "chikmagalur-mullayanagiri": {
+   "slug": "chikmagalur-mullayanagiri",
+   "n": 345,
+   "name": "Chikmagalur Mullayanagiri",
+   "id": "icon:chikmagalur-mullayanagiri",
+   "ids": [
+    "icon:chikmagalur-mullayanagiri"
+   ],
+   "rownames": [
+    "Chikmagalur Mullayanagiri"
+   ],
+   "art_md5": "d2720b5fff86fff9bbacc44252a8f9c3"
+  },
+  "bandipur-national-park": {
+   "slug": "bandipur-national-park",
+   "n": 346,
+   "name": "Bandipur National Park",
+   "id": "icon:Q665110",
+   "ids": [
+    "icon:Q665110"
+   ],
+   "rownames": [
+    "Bandipur National Park"
+   ],
+   "art_md5": "7a102b03ee0d33122099411728d64090"
+  },
+  "nagarhole-kabini": {
+   "slug": "nagarhole-kabini",
+   "n": 347,
+   "name": "Nagarhole & Kabini",
+   "id": "icon:nagarhole-kabini",
+   "ids": [
+    "icon:nagarhole-kabini"
+   ],
+   "rownames": [
+    "Nagarhole & Kabini"
+   ],
+   "art_md5": "e9c82af3ffcfb2ea6cc2e768fe97a12b"
+  },
+  "udupi-sri-krishna-temple": {
+   "slug": "udupi-sri-krishna-temple",
+   "n": 348,
+   "name": "Udupi Sri Krishna Temple",
+   "id": "icon:udupi-sri-krishna-temple",
+   "ids": [
+    "icon:udupi-sri-krishna-temple"
+   ],
+   "rownames": [
+    "Udupi Sri Krishna Temple"
+   ],
+   "art_md5": "2661c57df1fb351caebee59495a8c4d9"
+  },
+  "st-marys-island": {
+   "slug": "st-marys-island",
+   "n": 349,
+   "name": "St. Mary's Island",
+   "id": "wikidata:Q7594500",
+   "ids": [
+    "wikidata:Q7594500"
+   ],
+   "rownames": [
+    "St Mary's Island"
+   ],
+   "art_md5": "ba1e21a0ec546addc4c481355efe290b"
+  },
+  "dandeli": {
+   "slug": "dandeli",
+   "n": 350,
+   "name": "Dandeli",
+   "id": "icon:Q721378",
+   "ids": [
+    "icon:Q721378"
+   ],
+   "rownames": [
+    "Dandeli"
+   ],
+   "art_md5": "34e6bdda1453462ef99eed9a86f02151"
+  },
+  "mattancherry-palace-jew-town": {
+   "slug": "mattancherry-palace-jew-town",
+   "n": 351,
+   "name": "Mattancherry Palace & Jew Town",
+   "id": "icon:mattancherry-palace-jew-town",
+   "ids": [
+    "icon:mattancherry-palace-jew-town"
+   ],
+   "rownames": [
+    "Mattancherry Palace & Jew Town"
+   ],
+   "art_md5": "c59c789af15ff6525e2f2166ee67decb"
+  },
+  "kathakali-performance": {
+   "slug": "kathakali-performance",
+   "n": 352,
+   "name": "Kathakali Performance",
+   "id": "icon:kathakali-performance",
+   "ids": [
+    "icon:kathakali-performance"
+   ],
+   "rownames": [
+    "Kathakali Performance"
+   ],
+   "art_md5": "e1e60099beb84ba704f238e3b1700325"
+  },
+  "edakkal-caves": {
+   "slug": "edakkal-caves",
+   "n": 353,
+   "name": "Edakkal Caves",
+   "id": "wikidata:Q2372682",
+   "ids": [
+    "wikidata:Q2372682"
+   ],
+   "rownames": [
+    "Edakkal Caves"
+   ],
+   "art_md5": "8f62a92162277f3d530966fcbd307827"
+  },
+  "eravikulam-national-park": {
+   "slug": "eravikulam-national-park",
+   "n": 354,
+   "name": "Eravikulam National Park",
+   "id": "icon:Q1194252",
+   "ids": [
+    "icon:Q1194252",
+    "wv:munnar-eravikulam-rajamalai-national-park"
+   ],
+   "rownames": [
+    "Eravikulam (Rajamalai) National Park",
+    "Eravikulam National Park"
+   ],
+   "art_md5": "0b253c23d6ebae46949360b467025edf"
+  },
+  "top-station": {
+   "slug": "top-station",
+   "n": 355,
+   "name": "Top Station",
+   "id": "wv:munnar-top-station",
+   "ids": [
+    "wv:munnar-top-station"
+   ],
+   "rownames": [
+    "Top Station"
+   ],
+   "art_md5": "34c2fb02242bb7a7a964b8e2013db7e6"
+  },
+  "guruvayur-temple": {
+   "slug": "guruvayur-temple",
+   "n": 356,
+   "name": "Guruvayur Temple",
+   "id": "wikidata:Q2666459",
+   "ids": [
+    "wikidata:Q2666459"
+   ],
+   "rownames": [
+    "Guruvayur Temple"
+   ],
+   "art_md5": "9313537decf9967c0fc3eee914f7ff60"
+  },
+  "bekal-fort": {
+   "slug": "bekal-fort",
+   "n": 357,
+   "name": "Bekal Fort",
+   "id": "wikidata:Q3519346",
+   "ids": [
+    "wikidata:Q3519346"
+   ],
+   "rownames": [
+    "Bekal Fort"
+   ],
+   "art_md5": "bd4748bacf1271518277b8559593a470"
+  },
+  "marari-beach": {
+   "slug": "marari-beach",
+   "n": 358,
+   "name": "Marari Beach",
+   "id": "wv:alappuzha-marari-beach",
+   "ids": [
+    "wv:alappuzha-marari-beach"
+   ],
+   "rownames": [
+    "Marari-beach"
+   ],
+   "art_md5": "8092a553901954e1848c4ab2209f4949"
+  },
+  "thrissur-pooram": {
+   "slug": "thrissur-pooram",
+   "n": 359,
+   "name": "Thrissur Pooram",
+   "id": "icon:thrissur-pooram",
+   "ids": [
+    "icon:thrissur-pooram"
+   ],
+   "rownames": [
+    "Thrissur Pooram"
+   ],
+   "art_md5": "f68a042dd04b2573e7d0be1bf0cb7192"
+  },
+  "vagamon": {
+   "slug": "vagamon",
+   "n": 360,
+   "name": "Vagamon",
+   "id": "wikidata:Q7908452",
+   "ids": [
+    "wikidata:Q7908452"
+   ],
+   "rownames": [
+    "Vagamon"
+   ],
+   "art_md5": "0fbb82601928f7f1689e022678486f9b"
+  },
+  "jatayu-earths-center": {
+   "slug": "jatayu-earths-center",
+   "n": 361,
+   "name": "Jatayu Earth's Center",
+   "id": "icon:Q24939915",
+   "ids": [
+    "icon:Q24939915"
+   ],
+   "rownames": [
+    "Jatayu Earth's Center"
+   ],
+   "art_md5": "8add2dc557af7124e64008d317c0d4a1"
+  },
+  "ponmudi": {
+   "slug": "ponmudi",
+   "n": 362,
+   "name": "Ponmudi",
+   "id": "wikidata:Q2724466",
+   "ids": [
+    "wikidata:Q2724466"
+   ],
+   "rownames": [
+    "Ponmudi"
+   ],
+   "art_md5": "6c00d813204719014836d8b069eadaa3"
+  },
+  "kapaleeshwarar-temple": {
+   "slug": "kapaleeshwarar-temple",
+   "n": 363,
+   "name": "Kapaleeshwarar Temple",
+   "id": "wikidata:Q1587164",
+   "ids": [
+    "wikidata:Q1587164"
+   ],
+   "rownames": [
+    "Kapaleeshwarar Temple"
+   ],
+   "art_md5": "17bcbaf79f6174ab632be07433725f14"
+  },
+  "fort-st-george": {
+   "slug": "fort-st-george",
+   "n": 364,
+   "name": "Fort St. George",
+   "id": "wikidata:Q1438739",
+   "ids": [
+    "wikidata:Q1438739"
+   ],
+   "rownames": [
+    "Fort St. George"
+   ],
+   "art_md5": "823407ef2c60067071d23f9dfd258af4"
+  },
+  "doddabetta-peak": {
+   "slug": "doddabetta-peak",
+   "n": 365,
+   "name": "Doddabetta Peak",
+   "id": "wikidata:Q336749",
+   "ids": [
+    "wikidata:Q336749"
+   ],
+   "rownames": [
+    "Doddabetta Peak"
+   ],
+   "art_md5": "d6f08b8e35e09407dac46eea27251a85"
+  },
+  "ooty-botanical-garden": {
+   "slug": "ooty-botanical-garden",
+   "n": 366,
+   "name": "Ooty Botanical Garden",
+   "id": "wikidata:Q976405",
+   "ids": [
+    "wikidata:Q976405"
+   ],
+   "rownames": [
+    "Ooty Botanical Gardens"
+   ],
+   "art_md5": "79b997c5ae6c034e974907d79034c4c8"
+  },
+  "thiruvalluvar-statue": {
+   "slug": "thiruvalluvar-statue",
+   "n": 367,
+   "name": "Thiruvalluvar Statue",
+   "id": "wikidata:Q1146547",
+   "ids": [
+    "wikidata:Q1146547"
+   ],
+   "rownames": [
+    "Thiruvalluvar Statue"
+   ],
+   "art_md5": "c0b8042b3d6d3fd6246d44bb44cb2bc0"
+  },
+  "rockfort-temple": {
+   "slug": "rockfort-temple",
+   "n": 368,
+   "name": "Rockfort Temple",
+   "id": "icon:rockfort-temple",
+   "ids": [
+    "icon:rockfort-temple"
+   ],
+   "rownames": [
+    "Rockfort Temple"
+   ],
+   "art_md5": "5cbc64567a6f33557044dc9e6ae65547"
+  },
+  "chettinad-mansions": {
+   "slug": "chettinad-mansions",
+   "n": 369,
+   "name": "Chettinad Mansions",
+   "id": "icon:chettinad-mansions",
+   "ids": [
+    "icon:chettinad-mansions"
+   ],
+   "rownames": [
+    "Chettinad Mansions"
+   ],
+   "art_md5": "ca2742a51ff9d934925a90fb9513ed4c"
+  },
+  "velankanni-basilica": {
+   "slug": "velankanni-basilica",
+   "n": 370,
+   "name": "Velankanni Basilica",
+   "id": "icon:velankanni-basilica",
+   "ids": [
+    "icon:velankanni-basilica"
+   ],
+   "rownames": [
+    "Velankanni Basilica"
+   ],
+   "art_md5": "9707d23cccfecb84d6b92a30cc11f147"
+  },
+  "yercaud": {
+   "slug": "yercaud",
+   "n": 371,
+   "name": "Yercaud",
+   "id": "icon:Q9878",
+   "ids": [
+    "icon:Q9878"
+   ],
+   "rownames": [
+    "Yercaud"
+   ],
+   "art_md5": "3b3ba70d29a34f9488760083bb82f910"
+  },
+  "coonoor": {
+   "slug": "coonoor",
+   "n": 372,
+   "name": "Coonoor",
+   "id": "icon:Q278964",
+   "ids": [
+    "icon:Q278964"
+   ],
+   "rownames": [
+    "Coonoor"
+   ],
+   "art_md5": "c8a650dcfb05b934f328d0449d1d4eee"
+  },
+  "hogenakkal-falls": {
+   "slug": "hogenakkal-falls",
+   "n": 373,
+   "name": "Hogenakkal Falls",
+   "id": "icon:Q37729",
+   "ids": [
+    "icon:Q37729"
+   ],
+   "rownames": [
+    "Hogenakkal Falls"
+   ],
+   "art_md5": "745a7c9f3d2337b8960aa6801064b436"
+  },
+  "arunachaleswarar-temple": {
+   "slug": "arunachaleswarar-temple",
+   "n": 374,
+   "name": "Arunachaleswarar Temple",
+   "id": "icon:arunachaleswarar-temple",
+   "ids": [
+    "icon:arunachaleswarar-temple"
+   ],
+   "rownames": [
+    "Arunachaleswarar Temple"
+   ],
+   "art_md5": "7f81219284e711dd25769afeaf5b3fe3"
+  },
+  "pichavaram-mangroves": {
+   "slug": "pichavaram-mangroves",
+   "n": 375,
+   "name": "Pichavaram Mangroves",
+   "id": "icon:pichavaram-mangroves",
+   "ids": [
+    "icon:pichavaram-mangroves"
+   ],
+   "rownames": [
+    "Pichavaram Mangroves"
+   ],
+   "art_md5": "1f46b041f1a4a1c3d1daa1da98935e6a"
+  },
+  "paradise-beach-pondicherry": {
+   "slug": "paradise-beach-pondicherry",
+   "n": 376,
+   "name": "Paradise Beach Pondicherry",
+   "id": "icon:paradise-beach-pondicherry",
+   "ids": [
+    "icon:paradise-beach-pondicherry"
+   ],
+   "rownames": [
+    "Paradise Beach Pondicherry"
+   ],
+   "art_md5": "7ce5c048759ae8626346337c61a5a0e0"
+  },
+  "borra-caves": {
+   "slug": "borra-caves",
+   "n": 377,
+   "name": "Borra Caves",
+   "id": "icon:borra-caves",
+   "ids": [
+    "icon:borra-caves"
+   ],
+   "rownames": [
+    "Borra Caves"
+   ],
+   "art_md5": "ad2541efa8ce870c2b23a477c3f0aea9"
+  },
+  "lepakshi-temple": {
+   "slug": "lepakshi-temple",
+   "n": 378,
+   "name": "Lepakshi Temple",
+   "id": "icon:lepakshi-temple",
+   "ids": [
+    "icon:lepakshi-temple"
+   ],
+   "rownames": [
+    "Lepakshi Temple"
+   ],
+   "art_md5": "915b08ba9f19495a2f22f8f229f7ac5d"
+  },
+  "gandikota-canyon": {
+   "slug": "gandikota-canyon",
+   "n": 379,
+   "name": "Gandikota Canyon",
+   "id": "icon:gandikota-canyon",
+   "ids": [
+    "icon:gandikota-canyon"
+   ],
+   "rownames": [
+    "Gandikota Canyon"
+   ],
+   "art_md5": "2eb550601a0e011c1f7da51c10af2437"
+  },
+  "amaravati-stupa": {
+   "slug": "amaravati-stupa",
+   "n": 380,
+   "name": "Amaravati Stupa",
+   "id": "wikidata:Q17351111",
+   "ids": [
+    "wikidata:Q17351111"
+   ],
+   "rownames": [
+    "Amaravati Stupa"
+   ],
+   "art_md5": "ed7d9959f5d5bd7344e5e3258cb1542e"
+  },
+  "srisailam-temple": {
+   "slug": "srisailam-temple",
+   "n": 381,
+   "name": "Srisailam Temple",
+   "id": "icon:srisailam-temple",
+   "ids": [
+    "icon:srisailam-temple"
+   ],
+   "rownames": [
+    "Srisailam Temple"
+   ],
+   "art_md5": "1dfffa099394565529037d373f84335f"
+  },
+  "salar-jung-museum": {
+   "slug": "salar-jung-museum",
+   "n": 382,
+   "name": "Salar Jung Museum",
+   "id": "wikidata:Q1864572",
+   "ids": [
+    "wikidata:Q1864572"
+   ],
+   "rownames": [
+    "Salar Jung Museum"
+   ],
+   "art_md5": "6d7f3c0880c98f2656f69cd89b1c2687"
+  },
+  "chowmahalla-palace": {
+   "slug": "chowmahalla-palace",
+   "n": 383,
+   "name": "Chowmahalla Palace",
+   "id": "wikidata:Q3380670",
+   "ids": [
+    "wikidata:Q3380670"
+   ],
+   "rownames": [
+    "Chowmahalla Palace"
+   ],
+   "art_md5": "4a8a6694474d279c48e51d8c980fc262"
+  },
+  "qutb-shahi-tombs": {
+   "slug": "qutb-shahi-tombs",
+   "n": 384,
+   "name": "Qutb Shahi Tombs",
+   "id": "wikidata:Q7273006",
+   "ids": [
+    "wikidata:Q7273006"
+   ],
+   "rownames": [
+    "Qutb Shahi Tombs"
+   ],
+   "art_md5": "fa0ac88e62c9e5f2635f44830b10d561"
+  },
+  "birla-mandir-hyderabad": {
+   "slug": "birla-mandir-hyderabad",
+   "n": 385,
+   "name": "Birla Mandir Hyderabad",
+   "id": "wikidata:Q4916532",
+   "ids": [
+    "wikidata:Q4916532"
+   ],
+   "rownames": [
+    "Birla Mandir"
+   ],
+   "art_md5": "bcb75d4960e0140b657de182b05d0f3d"
+  },
+  "laad-bazaar": {
+   "slug": "laad-bazaar",
+   "n": 386,
+   "name": "Laad Bazaar",
+   "id": "icon:laad-bazaar",
+   "ids": [
+    "icon:laad-bazaar"
+   ],
+   "rownames": [
+    "Laad Bazaar"
+   ],
+   "art_md5": "34b3b596bc91cf55e98e3b87fb474bc0"
+  },
+  "warangal-fort-thousand-pillar-temple": {
+   "slug": "warangal-fort-thousand-pillar-temple",
+   "n": 387,
+   "name": "Warangal Fort & Thousand Pillar Temple",
+   "id": "icon:warangal-fort-thousand-pillar-temple",
+   "ids": [
+    "icon:warangal-fort-thousand-pillar-temple"
+   ],
+   "rownames": [],
+   "art_md5": "b81b811bf45795321e87e96198e91474"
+  },
+  "kavaratti": {
+   "slug": "kavaratti",
+   "n": 388,
+   "name": "Kavaratti",
+   "id": "icon:kavaratti",
+   "ids": [
+    "icon:kavaratti"
+   ],
+   "rownames": [
+    "Kavaratti"
+   ],
+   "art_md5": "a1a55384a0467aecd6ead27de1d1db1d"
+  },
+  "belum-caves": {
+   "slug": "belum-caves",
+   "n": 389,
+   "name": "Belum Caves",
+   "id": "wikidata:Q723862",
+   "ids": [
+    "wikidata:Q723862"
+   ],
+   "rownames": [
+    "Belum Caves"
+   ],
+   "art_md5": "da4b5909a0e3d1d2e663cda8327fdde7"
+  },
+  "gingee-fort": {
+   "slug": "gingee-fort",
+   "n": 390,
+   "name": "Gingee Fort",
+   "id": "wikidata:Q3536493",
+   "ids": [
+    "wikidata:Q3536493"
+   ],
+   "rownames": [
+    "Gingee Fort"
+   ],
+   "art_md5": "ee9f55638527f8b5eb77cf55b7ec6628"
+  },
+  "vedanthangal-bird-sanctuary": {
+   "slug": "vedanthangal-bird-sanctuary",
+   "n": 391,
+   "name": "Vedanthangal Bird Sanctuary",
+   "id": "wikidata:Q2253205",
+   "ids": [
+    "wikidata:Q2253205"
+   ],
+   "rownames": [
+    "Vedanthangal Bird Sanctuary"
+   ],
+   "art_md5": "87b925ff79e50a88b42d111ae85987a3"
+  },
+  "kappad-beach": {
+   "slug": "kappad-beach",
+   "n": 392,
+   "name": "Kappad Beach",
+   "id": "wikidata:Q3289099",
+   "ids": [
+    "wikidata:Q3289099"
+   ],
+   "rownames": [
+    "Kappad Beach"
+   ],
+   "art_md5": "450bef14fa230f306da1de3f3dc14422"
+  },
+  "nelliyampathy": {
+   "slug": "nelliyampathy",
+   "n": 393,
+   "name": "Nelliyampathy",
+   "id": "icon:nelliyampathy",
+   "ids": [
+    "icon:nelliyampathy"
+   ],
+   "rownames": [
+    "Nelliyampathy"
+   ],
+   "art_md5": "b3162cb7ec9eae475d1fe60e49c3b234"
+  },
+  "belgaum-fort": {
+   "slug": "belgaum-fort",
+   "n": 394,
+   "name": "Belgaum Fort",
+   "id": "icon:belgaum-fort",
+   "ids": [
+    "icon:belgaum-fort"
+   ],
+   "rownames": [
+    "Belgaum Fort"
+   ],
+   "art_md5": "76293f787add5ab1e019fc529af8f0a0"
+  },
+  "karwar-beaches": {
+   "slug": "karwar-beaches",
+   "n": 395,
+   "name": "Karwar Beaches",
+   "id": "icon:karwar-beaches",
+   "ids": [
+    "icon:karwar-beaches"
+   ],
+   "rownames": [
+    "Karwar Beaches"
+   ],
+   "art_md5": "c89f635b04ebee30b519faf48519742d"
+  },
+  "kudremukh": {
+   "slug": "kudremukh",
+   "n": 396,
+   "name": "Kudremukh",
+   "id": "icon:kudremukh",
+   "ids": [
+    "icon:kudremukh"
+   ],
+   "rownames": [
+    "Kudremukh"
+   ],
+   "art_md5": "3d7501747e8d6688a6984eaa45ff882b"
+  },
+  "papikondalu": {
+   "slug": "papikondalu",
+   "n": 397,
+   "name": "Papikondalu",
+   "id": "icon:papikondalu",
+   "ids": [
+    "icon:papikondalu"
+   ],
+   "rownames": [
+    "Papikondalu"
+   ],
+   "art_md5": "b30fe8de7f6393149acee25304e4c284"
+  },
+  "minicoy-island": {
+   "slug": "minicoy-island",
+   "n": 398,
+   "name": "Minicoy Island",
+   "id": "icon:minicoy-island",
+   "ids": [
+    "icon:minicoy-island"
+   ],
+   "rownames": [
+    "Minicoy Island"
+   ],
+   "art_md5": "a705c66dddd7ae0d54b17147d03cb64f"
+  },
+  "howrah-bridge": {
+   "slug": "howrah-bridge",
+   "n": 400,
+   "name": "Howrah Bridge",
+   "id": "wikidata:Q739641",
+   "ids": [
+    "wikidata:Q739641"
+   ],
+   "rownames": [
+    "Howrah Bridge"
+   ],
+   "art_md5": "950cfa6f40e5bb9239ff155ec93bd7f1"
+  },
+  "mahabodhi-temple": {
+   "slug": "mahabodhi-temple",
+   "n": 403,
+   "name": "Mahabodhi Temple",
+   "id": "icon:Q4513",
+   "ids": [
+    "icon:Q4513",
+    "wikidata:Q4513"
+   ],
+   "rownames": [
+    "Mahabodhi Temple",
+    "Mahabodhi Temple (Bodh Gaya)"
+   ],
+   "art_md5": "e6bcdefeb1179f852652d3993dfba694"
+  },
+  "dakshineswar-kali-temple": {
+   "slug": "dakshineswar-kali-temple",
+   "n": 404,
+   "name": "Dakshineswar Kali Temple",
+   "id": "wikidata:Q1157765",
+   "ids": [
+    "wikidata:Q1157765"
+   ],
+   "rownames": [
+    "Dakshineswar Kali Temple"
+   ],
+   "art_md5": "4af7d2a79d6075643dca3a92b22075a9"
+  },
+  "belur-math": {
+   "slug": "belur-math",
+   "n": 405,
+   "name": "Belur Math",
+   "id": "icon:belur-math",
+   "ids": [
+    "icon:belur-math"
+   ],
+   "rownames": [
+    "Belur Math"
+   ],
+   "art_md5": "b3d7145577ef677adb5e0d62f20ca12e"
+  },
+  "tiger-hill-sunrise": {
+   "slug": "tiger-hill-sunrise",
+   "n": 406,
+   "name": "Tiger Hill Sunrise",
+   "id": "wikidata:Q16901632",
+   "ids": [
+    "wikidata:Q16901632"
+   ],
+   "rownames": [
+    "Tiger Hill"
+   ],
+   "art_md5": "6aa87dd198b4dca62c63732d2388682a"
+  },
+  "darjeeling-tea-gardens": {
+   "slug": "darjeeling-tea-gardens",
+   "n": 407,
+   "name": "Darjeeling Tea Gardens",
+   "id": "icon:darjeeling-tea-gardens",
+   "ids": [
+    "icon:darjeeling-tea-gardens"
+   ],
+   "rownames": [
+    "Darjeeling Tea Gardens"
+   ],
+   "art_md5": "11790a5a6af4bcac83e20f94d855ed1c"
+  },
+  "sundarbans-national-park": {
+   "slug": "sundarbans-national-park",
+   "n": 408,
+   "name": "Sundarbans National Park",
+   "id": "wikidata:Q532440",
+   "ids": [
+    "wikidata:Q532440"
+   ],
+   "rownames": [
+    "Sundarbans National Park"
+   ],
+   "art_md5": "a21195726227b4457c63ab763aa994f5"
+  },
+  "jagannath-temple-puri": {
+   "slug": "jagannath-temple-puri",
+   "n": 409,
+   "name": "Jagannath Temple Puri",
+   "id": "icon:jagannath-temple-puri",
+   "ids": [
+    "icon:jagannath-temple-puri"
+   ],
+   "rownames": [
+    "Jagannath Temple Puri"
+   ],
+   "art_md5": "14ecb48bcc8c24cdfd5fd1f525458f76"
+  },
+  "lingaraj-temple": {
+   "slug": "lingaraj-temple",
+   "n": 410,
+   "name": "Lingaraj Temple",
+   "id": "icon:Q6553781",
+   "ids": [
+    "icon:Q6553781"
+   ],
+   "rownames": [
+    "Lingaraj Temple"
+   ],
+   "art_md5": "1d43cf6ab3d785ebc7a7f3ba252284df"
+  },
+  "chilika-lake": {
+   "slug": "chilika-lake",
+   "n": 411,
+   "name": "Chilika Lake",
+   "id": "icon:chilika-lake",
+   "ids": [
+    "icon:chilika-lake"
+   ],
+   "rownames": [
+    "Chilika Lake"
+   ],
+   "art_md5": "f057189a56f85d785582333d0572453e"
+  },
+  "nalanda-ruins": {
+   "slug": "nalanda-ruins",
+   "n": 412,
+   "name": "Nalanda Ruins",
+   "id": "icon:nalanda-ruins",
+   "ids": [
+    "icon:nalanda-ruins"
+   ],
+   "rownames": [
+    "Nalanda Ruins"
+   ],
+   "art_md5": "b4d0c16f2c6d5c177d7327b50eb1cd5a"
+  },
+  "baidyanath-temple": {
+   "slug": "baidyanath-temple",
+   "n": 413,
+   "name": "Baidyanath Temple",
+   "id": "wikidata:Q1089897",
+   "ids": [
+    "wikidata:Q1089897"
+   ],
+   "rownames": [
+    "Baidyanath Temple"
+   ],
+   "art_md5": "b78b15b79bec12ca24c7e59ae68f5be9"
+  },
+  "kalighat-temple": {
+   "slug": "kalighat-temple",
+   "n": 414,
+   "name": "Kalighat Temple",
+   "id": "icon:kalighat-temple",
+   "ids": [
+    "icon:kalighat-temple"
+   ],
+   "rownames": [
+    "Kalighat Temple"
+   ],
+   "art_md5": "56661fabd3cc6d174873aeed95812cdf"
+  },
+  "indian-museum": {
+   "slug": "indian-museum",
+   "n": 415,
+   "name": "Indian Museum",
+   "id": "wikidata:Q1364900",
+   "ids": [
+    "wikidata:Q1364900"
+   ],
+   "rownames": [
+    "Indian Museum"
+   ],
+   "art_md5": "1c28ca30b2fd6b020468cb420146e55d"
+  },
+  "park-street-new-market": {
+   "slug": "park-street-new-market",
+   "n": 416,
+   "name": "Park Street & New Market",
+   "id": "icon:park-street-new-market",
+   "ids": [
+    "icon:park-street-new-market"
+   ],
+   "rownames": [
+    "Park Street & New Market"
+   ],
+   "art_md5": "bb9a557d38ba3e97dde2f11328bf4bdc"
+  },
+  "eden-gardens": {
+   "slug": "eden-gardens",
+   "n": 417,
+   "name": "Eden Gardens",
+   "id": "wikidata:Q2035004",
+   "ids": [
+    "wikidata:Q2035004"
+   ],
+   "rownames": [
+    "Eden Gardens"
+   ],
+   "art_md5": "cb836c5279cb3e6d54f314003a040d94"
+  },
+  "prinsep-ghat": {
+   "slug": "prinsep-ghat",
+   "n": 418,
+   "name": "Prinsep Ghat",
+   "id": "wikidata:Q7245233",
+   "ids": [
+    "wikidata:Q7245233"
+   ],
+   "rownames": [
+    "Prinsep Ghat"
+   ],
+   "art_md5": "1d3abd74aa301c6251a4b4f663e626ce"
+  },
+  "kumartuli": {
+   "slug": "kumartuli",
+   "n": 419,
+   "name": "Kumartuli",
+   "id": "icon:Q79071969",
+   "ids": [
+    "icon:Q79071969"
+   ],
+   "rownames": [
+    "Kumartuli"
+   ],
+   "art_md5": "e3f46c2da12b86447f4efc5db20ed580"
+  },
+  "science-city-kolkata": {
+   "slug": "science-city-kolkata",
+   "n": 420,
+   "name": "Science City Kolkata",
+   "id": "icon:science-city-kolkata",
+   "ids": [
+    "icon:science-city-kolkata"
+   ],
+   "rownames": [
+    "Science City Kolkata"
+   ],
+   "art_md5": "4ea3dfe80c2e7a4dd6b08d60b9be48b8"
+  },
+  "batasia-loop": {
+   "slug": "batasia-loop",
+   "n": 421,
+   "name": "Batasia Loop",
+   "id": "wikidata:Q4868648",
+   "ids": [
+    "wikidata:Q4868648"
+   ],
+   "rownames": [
+    "Batasia Loop"
+   ],
+   "art_md5": "e727c786d02cb07be93e22e109af51be"
+  },
+  "peace-pagoda-darjeeling": {
+   "slug": "peace-pagoda-darjeeling",
+   "n": 422,
+   "name": "Peace Pagoda Darjeeling",
+   "id": "icon:peace-pagoda-darjeeling",
+   "ids": [
+    "icon:peace-pagoda-darjeeling"
+   ],
+   "rownames": [
+    "Peace Pagoda Darjeeling"
+   ],
+   "art_md5": "6fc40aeb10399ac32f076d381fa63c44"
+  },
+  "kalimpong": {
+   "slug": "kalimpong",
+   "n": 423,
+   "name": "Kalimpong",
+   "id": "icon:kalimpong",
+   "ids": [
+    "icon:kalimpong"
+   ],
+   "rownames": [
+    "Kalimpong"
+   ],
+   "art_md5": "6afd83e522c0d95f9dc8355f5966ae1d"
+  },
+  "digha-beach": {
+   "slug": "digha-beach",
+   "n": 424,
+   "name": "Digha Beach",
+   "id": "icon:digha-beach",
+   "ids": [
+    "icon:digha-beach"
+   ],
+   "rownames": [
+    "Digha Beach"
+   ],
+   "art_md5": "2cdb1d1963a4ff82c5f61d8ca598893a"
+  },
+  "shantiniketan": {
+   "slug": "shantiniketan",
+   "n": 425,
+   "name": "Shantiniketan",
+   "id": "icon:shantiniketan",
+   "ids": [
+    "icon:shantiniketan"
+   ],
+   "rownames": [
+    "Shantiniketan"
+   ],
+   "art_md5": "886ddeafac1037de4a0685392c65a915"
+  },
+  "mandarmani-beach": {
+   "slug": "mandarmani-beach",
+   "n": 426,
+   "name": "Mandarmani Beach",
+   "id": "icon:mandarmani-beach",
+   "ids": [
+    "icon:mandarmani-beach"
+   ],
+   "rownames": [
+    "Mandarmani Beach"
+   ],
+   "art_md5": "9ea7a940e64d86e3b18022d8b7e67569"
+  },
+  "puri-beach": {
+   "slug": "puri-beach",
+   "n": 427,
+   "name": "Puri Beach",
+   "id": "wikidata:Q7261228",
+   "ids": [
+    "wikidata:Q7261228"
+   ],
+   "rownames": [
+    "Puri Beach"
+   ],
+   "art_md5": "fd72284d0f8f308b0e32f92aa381ace8"
+  },
+  "udayagiri-khandagiri-caves": {
+   "slug": "udayagiri-khandagiri-caves",
+   "n": 428,
+   "name": "Udayagiri & Khandagiri Caves",
+   "id": "wikidata:Q3536413",
+   "ids": [
+    "wikidata:Q3536413"
+   ],
+   "rownames": [
+    "Khandagiri and Udayagiri"
+   ],
+   "art_md5": "6317be94467bb23b44841d431453c148"
+  },
+  "dhauli-shanti-stupa": {
+   "slug": "dhauli-shanti-stupa",
+   "n": 429,
+   "name": "Dhauli Shanti Stupa",
+   "id": "wikidata:Q2090440",
+   "ids": [
+    "wikidata:Q2090440"
+   ],
+   "rownames": [
+    "Shanti Stupa"
+   ],
+   "art_md5": "4a3b3039b5b50ff6718815dc1e9a1971"
+  },
+  "mukteshwar-temple": {
+   "slug": "mukteshwar-temple",
+   "n": 430,
+   "name": "Mukteshwar Temple",
+   "id": "icon:mukteshwar-temple",
+   "ids": [
+    "icon:mukteshwar-temple"
+   ],
+   "rownames": [
+    "Mukteshwar Temple"
+   ],
+   "art_md5": "00ac1a0bf4d63f66f8760f2e5cbf9e6b"
+  },
+  "chandipur-beach": {
+   "slug": "chandipur-beach",
+   "n": 431,
+   "name": "Chandipur Beach",
+   "id": "icon:chandipur-beach",
+   "ids": [
+    "icon:chandipur-beach"
+   ],
+   "rownames": [
+    "Chandipur Beach"
+   ],
+   "art_md5": "56ae3abb7d5fb232b64d86b3a276cba6"
+  },
+  "simlipal-national-park": {
+   "slug": "simlipal-national-park",
+   "n": 432,
+   "name": "Simlipal National Park",
+   "id": "icon:Q61529",
+   "ids": [
+    "icon:Q61529"
+   ],
+   "rownames": [
+    "Simlipal National Park"
+   ],
+   "art_md5": "779bb9795708e00ce287611739668dd3"
+  },
+  "rajgir": {
+   "slug": "rajgir",
+   "n": 433,
+   "name": "Rajgir",
+   "id": "wikidata:Q863683",
+   "ids": [
+    "wikidata:Q863683"
+   ],
+   "rownames": [
+    "Rajgir"
+   ],
+   "art_md5": "f972709e3b513c30ddbc6b17face36d4"
+  },
+  "vishwa-shanti-stupa-rajgir": {
+   "slug": "vishwa-shanti-stupa-rajgir",
+   "n": 434,
+   "name": "Vishwa Shanti Stupa Rajgir",
+   "id": "wikidata:Q2090440",
+   "ids": [
+    "wikidata:Q2090440"
+   ],
+   "rownames": [
+    "Shanti Stupa"
+   ],
+   "art_md5": "4d66351590d15b081807716fca4c5596"
+  },
+  "golghar": {
+   "slug": "golghar",
+   "n": 435,
+   "name": "Golghar",
+   "id": "wikidata:Q3630493",
+   "ids": [
+    "wikidata:Q3630493"
+   ],
+   "rownames": [
+    "Golghar"
+   ],
+   "art_md5": "46aaefcb07b3cfe639b9cf577dc272cf"
+  },
+  "takht-sri-patna-sahib": {
+   "slug": "takht-sri-patna-sahib",
+   "n": 436,
+   "name": "Takht Sri Patna Sahib",
+   "id": "wikidata:Q30924",
+   "ids": [
+    "wikidata:Q30924"
+   ],
+   "rownames": [
+    "Takht Sri Patna Sahib"
+   ],
+   "art_md5": "a6bee9a78d8567817401345d55c27f19"
+  },
+  "vaishali": {
+   "slug": "vaishali",
+   "n": 437,
+   "name": "Vaishali",
+   "id": "icon:Q1509463",
+   "ids": [
+    "icon:Q1509463"
+   ],
+   "rownames": [
+    "Vaishali"
+   ],
+   "art_md5": "05d78d09bd6f16a08a8ea061342492d5"
+  },
+  "hundru-falls": {
+   "slug": "hundru-falls",
+   "n": 438,
+   "name": "Hundru Falls",
+   "id": "icon:Q3694612",
+   "ids": [
+    "icon:Q3694612"
+   ],
+   "rownames": [
+    "Hundru Falls"
+   ],
+   "art_md5": "6f05b64712a4dab8d4c0140b64398ea9"
+  },
+  "betla-national-park": {
+   "slug": "betla-national-park",
+   "n": 439,
+   "name": "Betla National Park",
+   "id": "icon:Q2663264",
+   "ids": [
+    "icon:Q2663264"
+   ],
+   "rownames": [
+    "Betla National Park"
+   ],
+   "art_md5": "6883159eda1fe4496061bf93ab30d701"
+  },
+  "dassam-falls": {
+   "slug": "dassam-falls",
+   "n": 440,
+   "name": "Dassam Falls",
+   "id": "icon:dassam-falls",
+   "ids": [
+    "icon:dassam-falls"
+   ],
+   "rownames": [
+    "Dassam Falls"
+   ],
+   "art_md5": "b47bf486161979c0a459c09687cc18e7"
+  },
+  "netarhat": {
+   "slug": "netarhat",
+   "n": 441,
+   "name": "Netarhat",
+   "id": "icon:netarhat",
+   "ids": [
+    "icon:netarhat"
+   ],
+   "rownames": [
+    "Netarhat"
+   ],
+   "art_md5": "1fd2314af38924c3194f4f54180601f3"
+  },
+  "bhitarkanika-national-park": {
+   "slug": "bhitarkanika-national-park",
+   "n": 442,
+   "name": "Bhitarkanika National Park",
+   "id": "icon:Q2580141",
+   "ids": [
+    "icon:Q2580141"
+   ],
+   "rownames": [
+    "Bhitarkanika National Park"
+   ],
+   "art_md5": "e7af5f072cc96d1f5940e9a7fd489854"
+  },
+  "vikramshila-ruins": {
+   "slug": "vikramshila-ruins",
+   "n": 443,
+   "name": "Vikramshila Ruins",
+   "id": "icon:vikramshila-ruins",
+   "ids": [
+    "icon:vikramshila-ruins"
+   ],
+   "rownames": [
+    "Vikramshila Ruins"
+   ],
+   "art_md5": "eaff0a15eb0c6c849a480607801de222"
+  },
+  "dalma-wildlife-sanctuary": {
+   "slug": "dalma-wildlife-sanctuary",
+   "n": 444,
+   "name": "Dalma Wildlife Sanctuary",
+   "id": "icon:dalma-wildlife-sanctuary",
+   "ids": [
+    "icon:dalma-wildlife-sanctuary"
+   ],
+   "rownames": [
+    "Dalma Wildlife Sanctuary"
+   ],
+   "art_md5": "2c89d69e3453788154c4afe4156b5243"
+  },
+  "jaldapara-national-park": {
+   "slug": "jaldapara-national-park",
+   "n": 445,
+   "name": "Jaldapara National Park",
+   "id": "icon:Q3350362",
+   "ids": [
+    "icon:Q3350362"
+   ],
+   "rownames": [
+    "Jaldapara National Park"
+   ],
+   "art_md5": "f1536bbdb6510d0e6239c822a7bba8ee"
+  },
+  "gorumara-national-park": {
+   "slug": "gorumara-national-park",
+   "n": 446,
+   "name": "Gorumara National Park",
+   "id": "icon:Q2985148",
+   "ids": [
+    "icon:Q2985148"
+   ],
+   "rownames": [
+    "Gorumara National Park"
+   ],
+   "art_md5": "97c254d409e3e50a268ec528bd5da971"
+  },
+  "kaziranga-national-park": {
+   "slug": "kaziranga-national-park",
+   "n": 447,
+   "name": "Kaziranga National Park",
+   "id": "icon:Q192764",
+   "ids": [
+    "icon:Q192764"
+   ],
+   "rownames": [
+    "Kaziranga National Park"
+   ],
+   "art_md5": "10fa147481d5a404d224d27f578559ab"
+  },
+  "living-root-bridges": {
+   "slug": "living-root-bridges",
+   "n": 448,
+   "name": "Living Root Bridges",
+   "id": "icon:living-root-bridges",
+   "ids": [
+    "icon:living-root-bridges"
+   ],
+   "rownames": [
+    "Living Root Bridges"
+   ],
+   "art_md5": "af27a7d8f3f8c40e6a1d92c31af20828"
+  },
+  "kamakhya-temple": {
+   "slug": "kamakhya-temple",
+   "n": 449,
+   "name": "Kamakhya Temple",
+   "id": "wikidata:Q3629418",
+   "ids": [
+    "wikidata:Q3629418"
+   ],
+   "rownames": [
+    "Kamakhya Temple"
+   ],
+   "art_md5": "977600ac2ddecd2208c3046ed51ae736"
+  },
+  "majuli-island": {
+   "slug": "majuli-island",
+   "n": 450,
+   "name": "Majuli Island",
+   "id": "wv:natural-wonders-of-india-majuli-island",
+   "ids": [
+    "wv:natural-wonders-of-india-majuli-island"
+   ],
+   "rownames": [
+    "Majuli Island"
+   ],
+   "art_md5": "3fae2553810c758ce0ee593387ab7fe1"
+  },
+  "nohkalikai-falls": {
+   "slug": "nohkalikai-falls",
+   "n": 451,
+   "name": "Nohkalikai Falls",
+   "id": "icon:nohkalikai-falls",
+   "ids": [
+    "icon:nohkalikai-falls"
+   ],
+   "rownames": [
+    "Nohkalikai Falls"
+   ],
+   "art_md5": "e77ad2fe867bfa1d245bb4e7d9acbb83"
+  },
+  "mawlynnong-village": {
+   "slug": "mawlynnong-village",
+   "n": 452,
+   "name": "Mawlynnong Village",
+   "id": "icon:mawlynnong-village",
+   "ids": [
+    "icon:mawlynnong-village"
+   ],
+   "rownames": [
+    "Mawlynnong Village"
+   ],
+   "art_md5": "cfeff647db1c68ee67264000493ce05e"
+  },
+  "dawki-river": {
+   "slug": "dawki-river",
+   "n": 453,
+   "name": "Dawki River",
+   "id": "icon:dawki-river",
+   "ids": [
+    "icon:dawki-river"
+   ],
+   "rownames": [
+    "Dawki River"
+   ],
+   "art_md5": "a62f27016d840728ca90e8500275954a"
+  },
+  "tsomgo-lake": {
+   "slug": "tsomgo-lake",
+   "n": 454,
+   "name": "Tsomgo Lake",
+   "id": "icon:tsomgo-lake",
+   "ids": [
+    "icon:tsomgo-lake"
+   ],
+   "rownames": [
+    "Tsomgo Lake"
+   ],
+   "art_md5": "40c811264932dc737502e8097a68699b"
+  },
+  "nathu-la-pass": {
+   "slug": "nathu-la-pass",
+   "n": 455,
+   "name": "Nathu La Pass",
+   "id": "icon:nathu-la-pass",
+   "ids": [
+    "icon:nathu-la-pass"
+   ],
+   "rownames": [
+    "Nathu La Pass"
+   ],
+   "art_md5": "99fce9e76d6c0b8b683cad37086b72fe"
+  },
+  "mg-marg-gangtok": {
+   "slug": "mg-marg-gangtok",
+   "n": 456,
+   "name": "MG Marg Gangtok",
+   "id": "icon:mg-marg-gangtok",
+   "ids": [
+    "icon:mg-marg-gangtok"
+   ],
+   "rownames": [
+    "MG Marg Gangtok"
+   ],
+   "art_md5": "012034a4b2881801a2737a32404773da"
+  },
+  "pelling-kanchenjunga-viewpoint": {
+   "slug": "pelling-kanchenjunga-viewpoint",
+   "n": 457,
+   "name": "Pelling Kanchenjunga Viewpoint",
+   "id": "icon:pelling-kanchenjunga-viewpoint",
+   "ids": [
+    "icon:pelling-kanchenjunga-viewpoint"
+   ],
+   "rownames": [
+    "Pelling Kanchenjunga Viewpoint"
+   ],
+   "art_md5": "f46ffdcd949ce25a286a38c6b4cef8e7"
+  },
+  "yumthang-valley": {
+   "slug": "yumthang-valley",
+   "n": 458,
+   "name": "Yumthang Valley",
+   "id": "icon:yumthang-valley",
+   "ids": [
+    "icon:yumthang-valley"
+   ],
+   "rownames": [
+    "Yumthang Valley"
+   ],
+   "art_md5": "35553dc33498d0ffc5b07d740fd4024a"
+  },
+  "gurudongmar-lake": {
+   "slug": "gurudongmar-lake",
+   "n": 459,
+   "name": "Gurudongmar Lake",
+   "id": "wikidata:Q2264090",
+   "ids": [
+    "wikidata:Q2264090"
+   ],
+   "rownames": [
+    "Gurudongmar Lake"
+   ],
+   "art_md5": "9ec7b83b25f9f1d355c92f19f7db099b"
+  },
+  "tawang-monastery": {
+   "slug": "tawang-monastery",
+   "n": 460,
+   "name": "Tawang Monastery",
+   "id": "wikidata:Q3349882",
+   "ids": [
+    "wikidata:Q3349882"
+   ],
+   "rownames": [
+    "Tawang Monastery"
+   ],
+   "art_md5": "7e02c6ed6bc9757d3e747acef8582a0b"
+  },
+  "dzukou-valley": {
+   "slug": "dzukou-valley",
+   "n": 461,
+   "name": "Dzukou Valley",
+   "id": "wikidata:Q5320060",
+   "ids": [
+    "wikidata:Q5320060"
+   ],
+   "rownames": [
+    "Dzukou Valley"
+   ],
+   "art_md5": "0469974299d8c962d38ad8930646aac4"
+  },
+  "hornbill-festival": {
+   "slug": "hornbill-festival",
+   "n": 462,
+   "name": "Hornbill Festival",
+   "id": "icon:hornbill-festival",
+   "ids": [
+    "icon:hornbill-festival"
+   ],
+   "rownames": [],
+   "art_md5": "699d15060668a50353f8c8194901ad11"
+  },
+  "loktak-lake": {
+   "slug": "loktak-lake",
+   "n": 463,
+   "name": "Loktak Lake",
+   "id": "icon:loktak-lake",
+   "ids": [
+    "icon:loktak-lake"
+   ],
+   "rownames": [
+    "Loktak Lake"
+   ],
+   "art_md5": "fb591cc58c87f91741ccd7774f83fe8a"
+  },
+  "manas-national-park": {
+   "slug": "manas-national-park",
+   "n": 464,
+   "name": "Manas National Park",
+   "id": "wikidata:Q506511",
+   "ids": [
+    "wikidata:Q506511"
+   ],
+   "rownames": [
+    "Manas National Park"
+   ],
+   "art_md5": "4cef9e19d0a98f9c90d439a7f8df96fd"
+  },
+  "umananda-island": {
+   "slug": "umananda-island",
+   "n": 465,
+   "name": "Umananda Island",
+   "id": "icon:umananda-island",
+   "ids": [
+    "icon:umananda-island"
+   ],
+   "rownames": [
+    "Umananda Island"
+   ],
+   "art_md5": "0600c4093d486e5badf543287ad571ef"
+  },
+  "sivasagar-ahom-monuments": {
+   "slug": "sivasagar-ahom-monuments",
+   "n": 466,
+   "name": "Sivasagar Ahom Monuments",
+   "id": "icon:sivasagar-ahom-monuments",
+   "ids": [
+    "icon:sivasagar-ahom-monuments"
+   ],
+   "rownames": [],
+   "art_md5": "d7e4eac06ea9cfc61971fe59fc2c7d0e"
+  },
+  "haflong": {
+   "slug": "haflong",
+   "n": 467,
+   "name": "Haflong",
+   "id": "icon:haflong",
+   "ids": [
+    "icon:haflong"
+   ],
+   "rownames": [
+    "Haflong"
+   ],
+   "art_md5": "74efc9addabc0743db1cf308ecaaebf3"
+  },
+  "mawsmai-cave": {
+   "slug": "mawsmai-cave",
+   "n": 468,
+   "name": "Mawsmai Cave",
+   "id": "wv:cherrapunji-mawsmai-cave",
+   "ids": [
+    "wv:cherrapunji-mawsmai-cave"
+   ],
+   "rownames": [
+    "Mawsmai Cave"
+   ],
+   "art_md5": "5e1b77e0a9499d393233d71c26822c5f"
+  },
+  "elephant-falls": {
+   "slug": "elephant-falls",
+   "n": 469,
+   "name": "Elephant Falls",
+   "id": "wikidata:Q85758968",
+   "ids": [
+    "wikidata:Q85758968"
+   ],
+   "rownames": [
+    "Elephant Falls"
+   ],
+   "art_md5": "b3a58dfbc8e0a15155936055825c57d0"
+  },
+  "shillong-peak": {
+   "slug": "shillong-peak",
+   "n": 470,
+   "name": "Shillong Peak",
+   "id": "wikidata:Q65328625",
+   "ids": [
+    "wikidata:Q65328625"
+   ],
+   "rownames": [
+    "Shillong Peak"
+   ],
+   "art_md5": "760bd6c5ffc484c34eb045a95378dee5"
+  },
+  "umiam-lake": {
+   "slug": "umiam-lake",
+   "n": 471,
+   "name": "Umiam Lake",
+   "id": "wikidata:Q4475482",
+   "ids": [
+    "wikidata:Q4475482"
+   ],
+   "rownames": [
+    "Umiam Lake"
+   ],
+   "art_md5": "4729f3a8a3e8c026cda0e44c26882590"
+  },
+  "seven-sisters-falls": {
+   "slug": "seven-sisters-falls",
+   "n": 472,
+   "name": "Seven Sisters Falls",
+   "id": "icon:seven-sisters-falls",
+   "ids": [
+    "icon:seven-sisters-falls"
+   ],
+   "rownames": [
+    "Seven Sisters Falls"
+   ],
+   "art_md5": "b2a8b77d8f94321fea74a1d1552650a7"
+  },
+  "laitlum-canyons": {
+   "slug": "laitlum-canyons",
+   "n": 473,
+   "name": "Laitlum Canyons",
+   "id": "icon:laitlum-canyons",
+   "ids": [
+    "icon:laitlum-canyons"
+   ],
+   "rownames": [
+    "Laitlum Canyons"
+   ],
+   "art_md5": "081936fe0cff71c8f169b84fdedfb364"
+  },
+  "wards-lake": {
+   "slug": "wards-lake",
+   "n": 474,
+   "name": "Ward's Lake",
+   "id": "wikidata:Q104833932",
+   "ids": [
+    "wikidata:Q104833932"
+   ],
+   "rownames": [
+    "Wards Lake"
+   ],
+   "art_md5": "e22aa4c572b51109f17da8e49f00af3d"
+  },
+  "rumtek-monastery": {
+   "slug": "rumtek-monastery",
+   "n": 475,
+   "name": "Rumtek Monastery",
+   "id": "wikidata:Q1546234",
+   "ids": [
+    "wikidata:Q1546234"
+   ],
+   "rownames": [
+    "Rumtek Monastery"
+   ],
+   "art_md5": "d2be2d49f010bb5f23bfd6926b1faa35"
+  },
+  "pemayangtse-monastery": {
+   "slug": "pemayangtse-monastery",
+   "n": 476,
+   "name": "Pemayangtse Monastery",
+   "id": "wikidata:Q7161856",
+   "ids": [
+    "wikidata:Q7161856"
+   ],
+   "rownames": [
+    "Pemayangtse Monastery"
+   ],
+   "art_md5": "82c2dbfc691268cb11404007b7e73b07"
+  },
+  "zuluk-silk-route": {
+   "slug": "zuluk-silk-route",
+   "n": 477,
+   "name": "Zuluk Silk Route",
+   "id": "icon:zuluk-silk-route",
+   "ids": [
+    "icon:zuluk-silk-route"
+   ],
+   "rownames": [
+    "Zuluk Silk Route"
+   ],
+   "art_md5": "69908859fb04c8dddcab0d7ed8234e60"
+  },
+  "ravangla-buddha-park": {
+   "slug": "ravangla-buddha-park",
+   "n": 478,
+   "name": "Ravangla Buddha Park",
+   "id": "icon:ravangla-buddha-park",
+   "ids": [
+    "icon:ravangla-buddha-park"
+   ],
+   "rownames": [
+    "Ravangla Buddha Park"
+   ],
+   "art_md5": "03c7fe36598b8ba89ed51527aede2bf3"
+  },
+  "sela-pass": {
+   "slug": "sela-pass",
+   "n": 479,
+   "name": "Sela Pass",
+   "id": "wikidata:Q7447387",
+   "ids": [
+    "wikidata:Q7447387"
+   ],
+   "rownames": [
+    "Sela Pass"
+   ],
+   "art_md5": "663b2f898db3dd526f5effbc0a13074e"
+  },
+  "ziro-valley": {
+   "slug": "ziro-valley",
+   "n": 480,
+   "name": "Ziro Valley",
+   "id": "icon:ziro-valley",
+   "ids": [
+    "icon:ziro-valley"
+   ],
+   "rownames": [
+    "Ziro Valley"
+   ],
+   "art_md5": "da11c37ac5b5c1af8fc434e3d6263217"
+  },
+  "namdapha-national-park": {
+   "slug": "namdapha-national-park",
+   "n": 481,
+   "name": "Namdapha National Park",
+   "id": "icon:Q1815612",
+   "ids": [
+    "icon:Q1815612"
+   ],
+   "rownames": [
+    "Namdapha National Park"
+   ],
+   "art_md5": "3aa6db6032d82e63327f4791f2a8cf3c"
+  },
+  "bomdila": {
+   "slug": "bomdila",
+   "n": 482,
+   "name": "Bomdila",
+   "id": "icon:bomdila",
+   "ids": [
+    "icon:bomdila"
+   ],
+   "rownames": [
+    "Bomdila"
+   ],
+   "art_md5": "b5e0a268719fc8295122a37a0efcc5c6"
+  },
+  "kohima-war-cemetery": {
+   "slug": "kohima-war-cemetery",
+   "n": 483,
+   "name": "Kohima War Cemetery",
+   "id": "wikidata:Q19841008",
+   "ids": [
+    "wikidata:Q19841008"
+   ],
+   "rownames": [
+    "Kohima War Cemetery"
+   ],
+   "art_md5": "4c2729502d81b0a006bebfbfef9860bf"
+  },
+  "kangla-fort": {
+   "slug": "kangla-fort",
+   "n": 484,
+   "name": "Kangla Fort",
+   "id": "wikidata:Q12060953",
+   "ids": [
+    "wikidata:Q12060953"
+   ],
+   "rownames": [
+    "Kangla Fort"
+   ],
+   "art_md5": "8ec3220cc24d93d5ff1e61d583ca7b2c"
+  },
+  "keibul-lamjao-national-park": {
+   "slug": "keibul-lamjao-national-park",
+   "n": 485,
+   "name": "Keibul Lamjao National Park",
+   "id": "icon:Q1737898",
+   "ids": [
+    "icon:Q1737898"
+   ],
+   "rownames": [
+    "Keibul Lamjao National Park"
+   ],
+   "art_md5": "ac278cdf6cc87a97ee9e73e5d01391f8"
+  },
+  "aizawl": {
+   "slug": "aizawl",
+   "n": 486,
+   "name": "Aizawl",
+   "id": "icon:aizawl",
+   "ids": [
+    "icon:aizawl"
+   ],
+   "rownames": [
+    "Aizawl"
+   ],
+   "art_md5": "6706225620fb3f487d87e9ff34aa5820"
+  },
+  "phawngpui-blue-mountain": {
+   "slug": "phawngpui-blue-mountain",
+   "n": 487,
+   "name": "Phawngpui Blue Mountain",
+   "id": "icon:phawngpui-blue-mountain",
+   "ids": [
+    "icon:phawngpui-blue-mountain"
+   ],
+   "rownames": [
+    "Phawngpui Blue Mountain"
+   ],
+   "art_md5": "0e5d621db750112edc1e91f9d57674cd"
+  },
+  "ujjayanta-palace": {
+   "slug": "ujjayanta-palace",
+   "n": 488,
+   "name": "Ujjayanta Palace",
+   "id": "wikidata:Q3360963",
+   "ids": [
+    "wikidata:Q3360963"
+   ],
+   "rownames": [
+    "Ujjayanta Palace"
+   ],
+   "art_md5": "7de424d0839ce6729dfb782df74c0775"
+  },
+  "neermahal": {
+   "slug": "neermahal",
+   "n": 489,
+   "name": "Neermahal",
+   "id": "wikidata:Q3360985",
+   "ids": [
+    "wikidata:Q3360985"
+   ],
+   "rownames": [
+    "Neermahal"
+   ],
+   "art_md5": "8d8d55eb00b5e126f2d3c8ad485e6d7a"
+  },
+  "unakoti": {
+   "slug": "unakoti",
+   "n": 490,
+   "name": "Unakoti",
+   "id": "wikidata:Q7882256",
+   "ids": [
+    "wikidata:Q7882256"
+   ],
+   "rownames": [
+    "Unakoti"
+   ],
+   "art_md5": "772b3623493d8df225b9aa7ede0447ec"
+  },
+  "pobitora-wildlife-sanctuary": {
+   "slug": "pobitora-wildlife-sanctuary",
+   "n": 491,
+   "name": "Pobitora Wildlife Sanctuary",
+   "id": "icon:pobitora-wildlife-sanctuary",
+   "ids": [
+    "icon:pobitora-wildlife-sanctuary"
+   ],
+   "rownames": [
+    "Pobitora Wildlife Sanctuary"
+   ],
+   "art_md5": "f30db6c8ebff5f41c0c491ff5e754e4b"
+  },
+  "nameri-national-park": {
+   "slug": "nameri-national-park",
+   "n": 492,
+   "name": "Nameri National Park",
+   "id": "icon:Q2989157",
+   "ids": [
+    "icon:Q2989157"
+   ],
+   "rownames": [
+    "Nameri National Park"
+   ],
+   "art_md5": "57101e09473c8dc387162175fac79ca2"
+  },
+  "mechuka-valley": {
+   "slug": "mechuka-valley",
+   "n": 493,
+   "name": "Mechuka Valley",
+   "id": "icon:mechuka-valley",
+   "ids": [
+    "icon:mechuka-valley"
+   ],
+   "rownames": [
+    "Mechuka Valley"
+   ],
+   "art_md5": "d27dee717b4156ca0dcf6efb8d61c88b"
+  },
+  "dibru-saikhowa-national-park": {
+   "slug": "dibru-saikhowa-national-park",
+   "n": 494,
+   "name": "Dibru-Saikhowa National Park",
+   "id": "icon:Q1209353",
+   "ids": [
+    "icon:Q1209353"
+   ],
+   "rownames": [
+    "Dibru-Saikhowa National Park"
+   ],
+   "art_md5": "ff9d717c1a5585376154d237ccf87445"
+  },
+  "radhanagar-beach": {
+   "slug": "radhanagar-beach",
+   "n": 495,
+   "name": "Radhanagar Beach",
+   "id": "wikidata:Q132189910",
+   "ids": [
+    "wikidata:Q132189910"
+   ],
+   "rownames": [
+    "Radhanagar Beach"
+   ],
+   "art_md5": "6708af03af5a0d5c866831e7fa0e51e3"
+  },
+  "cellular-jail": {
+   "slug": "cellular-jail",
+   "n": 496,
+   "name": "Cellular Jail",
+   "id": "icon:Q3345501",
+   "ids": [
+    "icon:Q3345501"
+   ],
+   "rownames": [
+    "Cellular Jail"
+   ],
+   "art_md5": "c8e722fac2fc5663b78797bce8399892"
+  },
+  "ross-island": {
+   "slug": "ross-island",
+   "n": 497,
+   "name": "Ross Island",
+   "id": "icon:ross-island",
+   "ids": [
+    "icon:ross-island"
+   ],
+   "rownames": [
+    "Ross Island"
+   ],
+   "art_md5": "86634c2eb02da990616c3c244aad5c11"
+  },
+  "neil-island": {
+   "slug": "neil-island",
+   "n": 498,
+   "name": "Neil Island",
+   "id": "icon:neil-island",
+   "ids": [
+    "icon:neil-island"
+   ],
+   "rownames": [
+    "Neil Island"
+   ],
+   "art_md5": "f22e70b76a412833badf0da833084ebf"
+  },
+  "elephant-beach": {
+   "slug": "elephant-beach",
+   "n": 499,
+   "name": "Elephant Beach",
+   "id": "wv:havelock-island-elephant-beach",
+   "ids": [
+    "wv:havelock-island-elephant-beach"
+   ],
+   "rownames": [
+    "Elephant Beach"
+   ],
+   "art_md5": "0d2f3b8045e8fda4855267f2a0a049f0"
+  },
+  "baratang-limestone-caves": {
+   "slug": "baratang-limestone-caves",
+   "n": 500,
+   "name": "Baratang Limestone Caves",
+   "id": "icon:baratang-limestone-caves",
+   "ids": [
+    "icon:baratang-limestone-caves"
+   ],
+   "rownames": [],
+   "art_md5": "06a70708445fb2cd4c15682c77cf7a55"
+  },
+  "north-bay-island": {
+   "slug": "north-bay-island",
+   "n": 501,
+   "name": "North Bay Island",
+   "id": "icon:north-bay-island",
+   "ids": [
+    "icon:north-bay-island"
+   ],
+   "rownames": [
+    "North Bay Island"
+   ],
+   "art_md5": "784da58247189250ca35125ab79d0d41"
+  },
+  "chidiya-tapu": {
+   "slug": "chidiya-tapu",
+   "n": 502,
+   "name": "Chidiya Tapu",
+   "id": "icon:chidiya-tapu",
+   "ids": [
+    "icon:chidiya-tapu"
+   ],
+   "rownames": [
+    "Chidiya Tapu"
+   ],
+   "art_md5": "2c9268976aadcfc67adc0c678744718e"
+  },
+  "mahatma-gandhi-marine-national-park": {
+   "slug": "mahatma-gandhi-marine-national-park",
+   "n": 503,
+   "name": "Mahatma Gandhi Marine National Park",
+   "id": "wikidata:Q3364527",
+   "ids": [
+    "wikidata:Q3364527"
+   ],
+   "rownames": [
+    "Mahatma Gandhi Marine National Park"
+   ],
+   "art_md5": "6da7c97e252e078af79de2d35a137e48"
+  },
+  "kalapathar-beach": {
+   "slug": "kalapathar-beach",
+   "n": 504,
+   "name": "Kalapathar Beach",
+   "id": "wv:havelock-island-kalapathar-beach",
+   "ids": [
+    "wv:havelock-island-kalapathar-beach"
+   ],
+   "rownames": [
+    "Kalapathar Beach"
+   ],
+   "art_md5": "0a213d72db6f2667481c5e34c8c5432c"
+  },
+  "corbyns-cove": {
+   "slug": "corbyns-cove",
+   "n": 505,
+   "name": "Corbyn's Cove",
+   "id": "icon:corbyns-cove",
+   "ids": [
+    "icon:corbyns-cove"
+   ],
+   "rownames": [
+    "Corbyn's Cove"
+   ],
+   "art_md5": "183cc72b42439c8ef87787523c7e91d2"
+  },
+  "long-island": {
+   "slug": "long-island",
+   "n": 506,
+   "name": "Long Island",
+   "id": "icon:long-island",
+   "ids": [
+    "icon:long-island"
+   ],
+   "rownames": [],
+   "art_md5": "288481e627349d1d437a46995567afcf"
+  }
+ }
+}
