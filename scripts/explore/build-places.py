@@ -63,9 +63,16 @@ for lp in sorted(_g.glob(os.path.join(REPO,'scripts/stamp-art/*/list-*.json'))):
     if not isinstance(doc,dict) or 'places' not in doc or doc.get('cc') in ('PH','CN','US'): continue
     newest=sorted(_g.glob(os.path.join(os.path.dirname(lp),'list-*.json')))[-1]
     if lp!=newest: continue
+    # the founder's art for this country, once it is on the server (scripts/stamp-art/country-art.py register): list slug → file
+    _ai=os.path.join(os.path.dirname(lp),'art-index.json')
+    drawn_here={v['slug']:f for f,v in json.load(open(_ai))['files'].items()} if os.path.exists(_ai) else {}
     for q in doc['places']:
-        if q.get('lat') is None or q['slug'] in seen_slugs: continue
-        places.append({'s':q['slug'],'n':q['name'],'city':q.get('where') or '','cc':doc['cc'],'r':q['n'],'ser':doc['cc'].lower(),'id':q.get('row') or ('pending:'+q['slug']),'q':q.get('qid'),'c':q.get('category') or '',
+        # a place with its own art is keyed by its file (national-museum-new-delhi), so a generic slug another country
+        # already used (national-museum) cannot drop it from the globe
+        if q.get('lat') is None or (drawn_here.get(q['slug']) or q['slug']) in seen_slugs: continue
+        if q['slug'] in drawn_here:
+            q=dict(q,drawn=drawn_here[q['slug']]); seen_slugs.add(q['drawn'])
+        places.append({'s':q['drawn'] if isinstance(q.get('drawn'),str) and q['slug'] in drawn_here else q['slug'],'n':q['name'],'city':q.get('where') or '','cc':doc['cc'],'r':q['n'],'ser':doc['cc'].lower(),'id':q.get('row') or ('pending:'+q['slug']),'q':q.get('qid'),'c':q.get('category') or '',
                        'la':round(q['lat'],4),'lo':round(q['lng'],4),'sc':{'World-famous':'world','National favorite':'national','Regional favorite':'regional'}.get(q['tier'],''),'art':bool(q.get('drawn')),'live':q['status']=='Stampable today','pending':q['status']!='Stampable today'})
         seen_slugs.add(q['slug'])
 # 3. United States list (2,825; the drawn art is still to come — no art flag).
