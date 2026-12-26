@@ -5394,12 +5394,13 @@
    "source": "curated",
    "row": "icon:Q666519",
    "status": "Stampable today",
-   "lat": 9.8634805555556,
-   "lng": 76.3594,
+   "lat": 9.515,
+   "lng": 76.354,
    "qid": "Q666519",
    "drawn": "kerala-backwaters",
    "n": 288,
-   "file": "kerala-backwaters-alleppey.png"
+   "file": "kerala-backwaters-alleppey.png",
+   "src": "hand"
   },
   {
    "name": "Munnar Tea Gardens",
@@ -5942,12 +5943,13 @@
    "dbId": "wikidata:Q3521576",
    "row": "wikidata:Q3521576",
    "status": "Stampable today",
-   "lat": 9.61754,
-   "lng": 76.43429,
+   "lat": 9.5961,
+   "lng": 76.4305,
    "qid": "Q3521576",
    "drawn": null,
    "n": 317,
-   "file": "kumarakom.png"
+   "file": "kumarakom.png",
+   "src": "hand"
   },
   {
    "name": "Sabarimala",

@@ -174,6 +174,11 @@ for p in places:
     if 'la' not in p and 'la' in w: p['la']=w['la']; p['lo']=w['lo']
     for k in ('built','vis','h','unesco','unesco_y','img','desc'):
         if k in w and k not in p: p[k]=w[k]
+# Pins moved in the attractions database by hand, where Wikidata's point is not where a traveler stands
+# (scripts/stamp-art/india/d1-kerala-pins-2026-12-25.sql: the backwaters' point was 39 km north of Alappuzha).
+PIN_FIX={'kerala-backwaters':(9.515,76.354)}
+for p in places:
+    if p.get('s') in PIN_FIX: p['la'],p['lo']=PIN_FIX[p['s']]
 places=[p for p in places if 'la' in p]
 print('places with coords:', len(places), collections.Counter(p['ser'] for p in places))
 json.dump(places,open(os.path.join(REPO,'site','explore','data','places.json'),'w'),ensure_ascii=False,separators=(',',':'))
