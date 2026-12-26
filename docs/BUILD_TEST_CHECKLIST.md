@@ -5753,3 +5753,16 @@ state, five slug pairs share one D1 id (second never inserted, pinned at the fir
 art index. **Next:** a US re-pin pass + D1 UPDATE/INSERT SQL for the founder.
 **Activate:** "push" (site ships the globe) → "run the OTA" (phones get the US index and the city-aware lookup; most stamps
 already find their art by name today).
+
+### 2026-12-25 (later) — 67 held US stamps released, US list re-pinned, rights lines — COMMITTED, founder SQL + push + OTA pending
+
+Founder: keep every drawn stamp except Disney and Universal, fix the wrong ones, keep existing art, place the Hollywood Sign,
+give rights to marks and mascots. **Released 67** (sculptures, the 5 marks/mascots, Mammy's Cupboard, 4 photo-look, Fort Worth
+Zoo) → 2,605 US stamps live. **Still held 7** Disney/Universal park-rule drawings. **80 to redraw** (60 Philippine lagoon incl.
+MLK Memorial and Crazy Horse, 16 other wrong scenes incl. Selena, 4 banner text) — prompts + file names in
+Claude outputs/us-redraws/. **Rights lines:** src/lib/stampCredits.js (196: artists, mark owners, not-affiliated) under the art on
+the stamp page. **Re-pin:** 294 places looked up again (239 exact, 57 town centre, 7 hand); 1 pin outside its state left
+(Block Island, correct). **Activate:** founder runs
+`npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/united-states/d1-united-states-repin-2026-12-25.sql`
+(98 UPDATE, 180 INSERT) → "push" → "run the OTA". Philippines: read-only Supabase query at
+Claude outputs/stamps-relink/02-read-philippines.sql → CSV to Claude → art-stamp grants for members' earlier town stamps.
