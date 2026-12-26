@@ -1,9 +1,9 @@
 {
 "polanco": {
-"lat": 8.53194,
-"lng": 123.36306,
+"lat": 19.43357,
+"lng": -99.19095,
 "qid": "Q132574",
-"src": "wikidata",
+"src": "repin-2026-12-26:osm-name",
 "label": "Polanco"
 },
 "la-condesa": {
@@ -281,10 +281,10 @@
 "label": "Cuetzalan"
 },
 "tepoztlan": {
-"lat": 29.02669,
-"lng": -110.94415,
+"lat": 18.98615,
+"lng": -99.0998,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Templo de Tepoztlan"
 },
 "tepozteco-pyramid": {
@@ -365,10 +365,10 @@
 "label": "Subida al Pípila"
 },
 "valenciana-mine-and-church": {
-"lat": 20.5358,
-"lng": -100.83985,
+"lat": 21.035,
+"lng": -101.255,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:hand-approx",
 "label": "Calle Mina de la Valenciana"
 },
 "festival-internacional-cervantino": {
@@ -435,10 +435,10 @@
 "label": "El Chico National Park Visitor Center"
 },
 "tlaxcala-historic-center": {
-"lat": 19.26213,
-"lng": -103.74626,
+"lat": 19.31671,
+"lng": -98.23861,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Calle Tlaxcala"
 },
 "huamantla": {
@@ -456,10 +456,10 @@
 "label": "Museo Internacional Barroco"
 },
 "mercado-el-parian": {
-"lat": 18.89952,
-"lng": -96.9991,
+"lat": 19.0436,
+"lng": -98.1935,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:hand-approx",
 "label": "Mercado El Parián"
 },
 "san-francisco-acatepec-church": {
@@ -519,10 +519,10 @@
 "label": "Cristo monumental"
 },
 "bernal": {
-"lat": 19.50391,
-"lng": -99.47476,
+"lat": 20.74026,
+"lng": -99.93897,
 "qid": "Q20237232",
-"src": "wikidata",
+"src": "repin-2026-12-26:osm-name",
 "label": "Bernal"
 },
 "jalpan-de-serra": {
@@ -592,10 +592,10 @@
 "label": "Arco Triunfal de la Calzada de los Héroes"
 },
 "yuriria-convent": {
-"lat": 19.52844,
-"lng": -99.22854,
+"lat": 20.2105,
+"lng": -101.133,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:hand-approx",
 "label": "Privada Convento De Yuriria"
 },
 "cozumel": {
@@ -641,10 +641,10 @@
 "label": "Swim with Whale Shark dc Explorer"
 },
 "merida-historic-center": {
-"lat": 21.51232,
-"lng": -104.89271,
+"lat": 20.96708,
+"lng": -89.62374,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-town",
 "label": "Mérida"
 },
 "paseo-de-montejo": {
@@ -1039,10 +1039,10 @@
 "label": "Tapijulapa"
 },
 "cascadas-de-villa-luz": {
-"lat": 22.21151,
-"lng": -100.97269,
+"lat": 17.46031,
+"lng": -92.7788,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-town",
 "label": "Calle Villa de la Cascada"
 },
 "pico-de-orizaba": {
@@ -1053,10 +1053,10 @@
 "label": "Pico de Orizaba"
 },
 "papantla-voladores": {
-"lat": 20.66756,
-"lng": -103.60699,
+"lat": 20.447,
+"lng": -97.3203,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:hand-approx",
 "label": "Puente Voladores De Papantla"
 },
 "veracruz-malecon": {
@@ -1081,17 +1081,17 @@
 "label": "Veracruz City"
 },
 "coatepec": {
-"lat": 20.06146,
-"lng": -97.73176,
+"lat": 19.45431,
+"lng": -96.95964,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Coatepec"
 },
 "xico": {
-"lat": 19.25932,
-"lng": -98.94223,
+"lat": 19.42271,
+"lng": -97.0084,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Xico"
 },
 "cascada-de-texolo": {
@@ -1189,10 +1189,10 @@
 "label": "Sayulita River"
 },
 "ixtapa": {
-"lat": 16.80326,
-"lng": -92.90537,
+"lat": 17.66403,
+"lng": -101.61074,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Ixtapa"
 },
 "zihuatanejo": {
@@ -1217,10 +1217,10 @@
 "label": "Puerto Escondido"
 },
 "mazunte": {
-"lat": 15.88642,
-"lng": -97.11148,
+"lat": 15.66651,
+"lng": -96.55401,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Andador Mazunte"
 },
 "mazatlan-historic-center": {
@@ -1285,10 +1285,10 @@
 "label": "Calle Punta de Mita"
 },
 "bucerias": {
-"lat": 21.81932,
-"lng": -102.27328,
+"lat": 20.75052,
+"lng": -105.32784,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Calle Bucerias"
 },
 "isla-isabel-national-park": {
@@ -1381,10 +1381,10 @@
 "label": "Baby Center Guadalajara"
 },
 "tequila": {
-"lat": 18.72944,
-"lng": -97.07028,
+"lat": 21.11582,
+"lng": -103.81014,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Tequila"
 },
 "monarch-butterfly-biosphere-reserve": {
@@ -1540,10 +1540,10 @@
 "label": "Tapalpa"
 },
 "las-piedrotas": {
-"lat": 20.63903,
-"lng": -103.28009,
+"lat": 19.976,
+"lng": -103.735,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:hand-approx",
 "label": "Parque Las Piedrotas"
 },
 "lagos-de-moreno": {
@@ -1624,10 +1624,10 @@
 "label": "Comala"
 },
 "centro-historico-de-zacatecas": {
-"lat": 21.51198,
-"lng": -104.89083,
+"lat": 22.77539,
+"lng": -102.57227,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Casa de Jerusalén"
 },
 "cerro-de-la-bufa": {
@@ -1736,10 +1736,10 @@
 "label": "Xilitla"
 },
 "cascadas-de-tamasopo": {
-"lat": 22.00494,
-"lng": -98.75711,
+"lat": 21.93914,
+"lng": -99.39719,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Calle Cascadas de Tamasopo"
 },
 "cascada-de-minas-viejas": {
@@ -1790,10 +1790,10 @@
 "label": "Creel"
 },
 "divisadero": {
-"lat": 19.74123,
-"lng": -99.23584,
+"lat": 27.5348,
+"lng": -107.8238,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:hand-approx",
 "label": "C. El Divisadero"
 },
 "basaseachi-falls": {
@@ -2038,10 +2038,10 @@
 "label": "Boulevard Museo del Desierto"
 },
 "arteaga": {
-"lat": 18.38798,
-"lng": -102.17857,
+"lat": 25.45042,
+"lng": -100.85238,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Arteaga"
 },
 "cristo-de-las-noas": {
@@ -2059,10 +2059,10 @@
 "label": "Boquillas del Carmen"
 },
 "paseo-del-viejo-oeste": {
-"lat": 22.63737,
-"lng": -103.00092,
+"lat": 24.1101,
+"lng": -104.69898,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Paseo del Viejo Pozo"
 },
 "teleferico-de-durango": {
@@ -2122,17 +2122,17 @@
 "label": "El Rosario"
 },
 "las-labradas": {
-"lat": 23.53968,
-"lng": -110.29823,
+"lat": 23.786,
+"lng": -106.779,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:hand-approx",
 "label": "San Ignacio de las Playitas"
 },
 "valle-de-guadalupe-wine-country": {
-"lat": 25.65318,
-"lng": -100.26709,
+"lat": 32.09528,
+"lng": -116.57187,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Calle Valle de Moscatel"
 },
 "la-bufadora": {
@@ -2164,10 +2164,10 @@
 "label": "San José del Cabo"
 },
 "todos-santos": {
-"lat": 18.69443,
-"lng": -97.78218,
+"lat": 23.44417,
+"lng": -110.23799,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Xochitlán Todos Santos"
 },
 "la-paz-malecon": {
@@ -2225,10 +2225,10 @@
 "label": "Calle Ojo de Liebre"
 },
 "sierra-de-san-francisco-cave-paintings": {
-"lat": 18.42731,
-"lng": -95.11563,
+"lat": 27.59773,
+"lng": -113.01548,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Capilla San Francisco de Asís"
 },
 "ensenada-malecon": {
@@ -2335,10 +2335,10 @@
 "label": "Hotel California"
 },
 "cerritos-beach-todos-santos": {
-"lat": 19.915,
-"lng": -98.66938,
+"lat": 23.32964,
+"lng": -110.17617,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Iglesia de Todos los Santos"
 },
 "playa-el-tecolote": {
@@ -2382,10 +2382,10 @@
 "label": "Cerro los Barriles"
 },
 "el-triunfo": {
-"lat": 17.92384,
-"lng": -91.17099,
+"lat": 23.80315,
+"lng": -110.10852,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Estación El Triunfo"
 },
 "sierra-de-la-laguna-biosphere-reserve": {

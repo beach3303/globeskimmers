@@ -1,0 +1,25 @@
+-- Italy: pins fixed 2026-12-26 (founder: "put correct stamps to matching correct location"). The list's pins came from
+-- Photon/OpenStreetMap by name, and some sat on a same-named place elsewhere (a Polanco in the Philippines, Merano's baths in
+-- Sicily). Each was checked against its own town and looked up again by its local name. UPDATE moves a row this list created;
+-- INSERT gives a place its own row where it had borrowed another place's. Idempotent; safe to re-run.
+-- Run: npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/italy/d1-italy-pins-2026-12-26.sql
+
+UPDATE attractions SET lat = 41.86843, lng = 12.50236 WHERE id = 'icon:appian-way' AND source_id = 'appian-way' AND country = 'Italy';  -- 034 Appian Way (Via Appia Antica) · Rome, Lazio (osm-local-name; was 40.6411, 17.94674)
+UPDATE attractions SET lat = 43.14941, lng = 11.15532 WHERE id = 'icon:abbey-of-san-galgano' AND source_id = 'abbey-of-san-galgano' AND country = 'Italy';  -- 132 Abbey of San Galgano · Chiusdino, Tuscany (osm-local-name; was 41.85769, 12.47699)
+UPDATE attractions SET lat = 43.35176, lng = 12.5773 WHERE id = 'icon:corsa-dei-ceri' AND source_id = 'corsa-dei-ceri' AND country = 'Italy';  -- 161 Corsa dei Ceri · Gubbio, Umbria (osm-town; was 44.35095, 9.22573)
+UPDATE attractions SET lat = 46.67135, lng = 11.16463 WHERE id = 'icon:merano-thermal-baths' AND source_id = 'merano-thermal-baths' AND country = 'Italy';  -- 240 Merano Thermal Baths · Merano, Trentino-Alto Adige (osm-town; was 38.4161, 14.95939)
+UPDATE attractions SET lat = 46.46767, lng = 10.37747 WHERE id = 'icon:bormio-thermal-baths' AND source_id = 'bormio-thermal-baths' AND country = 'Italy';  -- 284 Bormio Thermal Baths · Bormio, Lombardy (osm-town; was 38.4161, 14.95939)
+UPDATE attractions SET lat = 44.05203, lng = 9.83633 WHERE id = 'icon:portovenere' AND source_id = 'portovenere' AND country = 'Italy';  -- 327 Portovenere · Portovenere, Liguria (osm-name; was 41.85543, 12.20297)
+UPDATE attractions SET lat = 44.416, lng = 12.1985 WHERE id = 'icon:dantes-tomb' AND source_id = 'dantes-tomb' AND country = 'Italy';  -- 356 Dante's Tomb · Ravenna, Emilia-Romagna (hand-approx; was 40.46407, 17.25881)
+UPDATE attractions SET lat = 40.6288, lng = 14.53768 WHERE id = 'icon:path-of-the-gods' AND source_id = 'path-of-the-gods' AND country = 'Italy';  -- 397 Path of the Gods (Sentiero degli Dei) · Agerola, Campania (osm-local-name; was 40.16148, 15.15633)
+UPDATE attractions SET lat = 40.352, lng = 18.1717 WHERE id = 'icon:lecce-cathedral-square' AND source_id = 'lecce-cathedral-square' AND country = 'Italy';  -- 446 Lecce Cathedral Square (Piazza del Duomo) · Lecce, Puglia (hand-approx; was 45.46391, 9.19064)
+UPDATE attractions SET lat = 39.98776, lng = 15.72038 WHERE id = 'icon:christ-the-redeemer-of-maratea' AND source_id = 'christ-the-redeemer-of-maratea' AND country = 'Italy';  -- 458 Christ the Redeemer of Maratea · Maratea, Basilicata (osm-local-name; was 40.32208, 9.36888)
+UPDATE attractions SET lat = 40.62067, lng = 16.56342 WHERE id = 'icon:crypt-of-the-original-sin' AND source_id = 'crypt-of-the-original-sin' AND country = 'Italy';  -- 467 Crypt of the Original Sin · Matera, Basilicata (osm-local-name; was 44.50594, 8.90272)
+UPDATE attractions SET lat = 37.5015, lng = 15.086 WHERE id = 'icon:la-pescheria-fish-market' AND source_id = 'la-pescheria-fish-market' AND country = 'Italy';  -- 511 La Pescheria Fish Market · Catania, Sicily (hand-approx; was 45.58427, 9.27977)
+
+INSERT OR IGNORE INTO attractions (id,name,category,lat,lng,city,country,source,source_id,footprint_radius_m,tier,scope,founder_scope,qid,popularity) VALUES ('icon:monreale-cathedral','Monreale Cathedral','church',38.08203,13.29228,'Monreale','Italy','stamp_art','monreale-cathedral',400,'page','national','national',NULL,200000);  -- 479 Monreale Cathedral · Monreale, Sicily (osm-name; was 39.081944, 13.291944) · had borrowed wikidata:Q1303856
+UPDATE attractions SET lat = 38.08203, lng = 13.29228 WHERE id = 'icon:monreale-cathedral';
+INSERT OR IGNORE INTO attractions (id,name,category,lat,lng,city,country,source,source_id,footprint_radius_m,tier,scope,founder_scope,qid,popularity) VALUES ('icon:quattro-canti','Quattro Canti','landmark',38.11568,13.36146,'Palermo','Italy','stamp_art','quattro-canti',400,'page','national','national',NULL,200000);  -- 488 Quattro Canti · Palermo, Sicily (osm-name; was 37.504986, 15.086819) · had borrowed wikidata:Q610983
+UPDATE attractions SET lat = 38.11568, lng = 13.36146 WHERE id = 'icon:quattro-canti';
+INSERT OR IGNORE INTO attractions (id,name,category,lat,lng,city,country,source,source_id,footprint_radius_m,tier,scope,founder_scope,qid,popularity) VALUES ('icon:devils-bridge-cividale-del-friuli','Devil''s Bridge','bridge',46.09200,13.43400,'Cividale del Friuli','Italy','stamp_art','devils-bridge',400,'page','regional','regional',NULL,100000);  -- 257 Devil's Bridge · Cividale del Friuli (the 12-17 insert was skipped: icon:devils-bridge is Sedona's row in Arizona)
+UPDATE attractions SET lat = 46.09200, lng = 13.43400 WHERE id = 'icon:devils-bridge-cividale-del-friuli';

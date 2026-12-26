@@ -7,10 +7,10 @@
 "label": "The Mouth of Truth"
 },
 "appian-way": {
-"lat": 40.6411,
-"lng": 17.94674,
+"lat": 41.86843,
+"lng": 12.50236,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Roman Columns - Terminal part of Appian way"
 },
 "aventine-keyhole": {
@@ -192,10 +192,10 @@
 "label": "Pitigliano"
 },
 "abbey-of-san-galgano": {
-"lat": 41.85769,
-"lng": 12.47699,
+"lat": 43.14941,
+"lng": 11.15532,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Abbey of Saint Paul Outside the Walls"
 },
 "oltrarno": {
@@ -269,10 +269,10 @@
 "label": "Spello"
 },
 "corsa-dei-ceri": {
-"lat": 44.35095,
-"lng": 9.22573,
+"lat": 43.35176,
+"lng": 12.5773,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-town",
 "label": "Vico dei Cordai"
 },
 "norcia": {
@@ -518,10 +518,10 @@
 "label": "Lake Reschen Bell Tower"
 },
 "merano-thermal-baths": {
-"lat": 38.4161,
-"lng": 14.95939,
+"lat": 46.67135,
+"lng": 11.16463,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-town",
 "label": "Thermal Baths"
 },
 "trauttmansdorff-castle-gardens": {
@@ -621,10 +621,10 @@
 "label": "Infopoint Bergamo - Città Alta"
 },
 "bormio-thermal-baths": {
-"lat": 38.4161,
-"lng": 14.95939,
+"lat": 46.46767,
+"lng": 10.37747,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-town",
 "label": "Thermal Baths"
 },
 "livigno": {
@@ -753,10 +753,10 @@
 "label": "Vernazza"
 },
 "portovenere": {
-"lat": 41.85543,
-"lng": 12.20297,
+"lat": 44.05203,
+"lng": 9.83633,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Via Portovenere"
 },
 "san-fruttuoso-abbey": {
@@ -821,10 +821,10 @@
 "label": "Museo Automobili Lamborghini"
 },
 "dantes-tomb": {
-"lat": 40.46407,
-"lng": 17.25881,
+"lat": 44.416,
+"lng": 12.1985,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:hand-approx",
 "label": "Tomb Magna Grecia"
 },
 "rimini-beach": {
@@ -957,10 +957,10 @@
 "label": "Ravello"
 },
 "path-of-the-gods": {
-"lat": 40.16148,
-"lng": 15.15633,
+"lat": 40.6288,
+"lng": 14.53768,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "The ridge of the gods"
 },
 "gardens-of-augustus": {
@@ -1109,10 +1109,10 @@
 "label": "Piazza Padre Pio"
 },
 "lecce-cathedral-square": {
-"lat": 45.46391,
-"lng": 9.19064,
+"lat": 40.352,
+"lng": 18.1717,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:hand-approx",
 "label": "Cathedral Square"
 },
 "pescoluse": {
@@ -1168,10 +1168,10 @@
 "label": "Volo dell'Angelo"
 },
 "christ-the-redeemer-of-maratea": {
-"lat": 40.32208,
-"lng": 9.36888,
+"lat": 39.98776,
+"lng": 15.72038,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Statue of Christ the Redeemer"
 },
 "craco": {
@@ -1203,10 +1203,10 @@
 "label": "Arcomagno"
 },
 "crypt-of-the-original-sin": {
-"lat": 44.50594,
-"lng": 8.90272,
+"lat": 40.62067,
+"lng": 16.56342,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Crypt of Our Lady of the Mount Carmel and Elijah Frescoes (X"
 },
 "pentedattilo": {
@@ -1341,10 +1341,10 @@
 "label": "Pantelleria"
 },
 "la-pescheria-fish-market": {
-"lat": 45.58427,
-"lng": 9.27977,
+"lat": 37.5015,
+"lng": 15.086,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:hand-approx",
 "label": "Pescheria fish and wine"
 },
 "alcantara-gorges": {

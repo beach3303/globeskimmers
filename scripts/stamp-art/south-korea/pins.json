@@ -49,10 +49,10 @@
 "label": "Dodamsambong"
 },
 "hongdo-island": {
-"lat": 34.53111,
-"lng": 128.73139,
+"lat": 34.69139,
+"lng": 125.20031,
 "qid": "Q12625354",
-"src": "wikidata",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Hongdo Island"
 },
 "gangnam": {
@@ -601,10 +601,10 @@
 "label": "Dasan Memorial Hall"
 },
 "daeheungsa-temple": {
-"lat": 36.84046,
-"lng": 127.42266,
+"lat": 34.47636,
+"lng": 126.61595,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Daeheungsa Temple"
 },
 "omokdae-pavilion": {
@@ -669,10 +669,10 @@
 "label": "Busan X the SKY"
 },
 "songdo-marine-cable-car": {
-"lat": 34.79915,
-"lng": 126.36971,
+"lat": 35.06892,
+"lng": 129.02202,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Mokpo Marine Cable Car"
 },
 "nurimaru-apec-house": {
@@ -725,10 +725,10 @@
 "label": "Samgwangsa Temple"
 },
 "daereungwon-tomb-complex": {
-"lat": 37.74419,
-"lng": 127.08279,
+"lat": 35.83895,
+"lng": 129.21193,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Tomb of Jeong Munbu"
 },
 "hahoe-folk-village": {
@@ -795,10 +795,10 @@
 "label": "Tomb of King Munmu"
 },
 "woryeonggyo-bridge": {
-"lat": 35.80327,
-"lng": 129.42438,
+"lat": 36.57663,
+"lng": 128.76089,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Andong Bridge"
 },
 "bongjeongsa-temple": {
@@ -924,10 +924,10 @@
 "label": "Namhae German Village"
 },
 "gacheon-daraengi-village": {
-"lat": 35.09634,
-"lng": 129.00879,
+"lat": 34.72912,
+"lng": 127.8947,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Gamcheon Culture Village"
 },
 "boriam-hermitage": {
@@ -1051,10 +1051,10 @@
 "label": "Osulloc Tea Museum"
 },
 "dongmun-traditional-market": {
-"lat": 36.7826,
-"lng": 126.45582,
+"lat": 33.51224,
+"lng": 126.52759,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Seosan Dongbu Traditional Market"
 },
 "aqua-planet-jeju": {
@@ -1107,10 +1107,10 @@
 "label": "Jeju Stone Park"
 },
 "eco-land-theme-park": {
-"lat": 37.43524,
-"lng": 126.62934,
+"lat": 33.44757,
+"lng": 126.67207,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Hagik Eco Theme Park"
 },
 "geomunoreum": {

@@ -110,10 +110,10 @@
 "label": "Tham Krasae Bridge"
 },
 "sangkhlaburi-mon-bridge": {
-"lat": 15.01455,
-"lng": 100.14458,
+"lat": 15.14445,
+"lng": 98.45017,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Luang Phophra Bridge"
 },
 "huay-mae-khamin-waterfall": {
@@ -194,10 +194,10 @@
 "label": "Suan Phueng"
 },
 "don-chedi-monument": {
-"lat": 14.05935,
-"lng": 99.67977,
+"lat": 14.63341,
+"lng": 100.02064,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "King Naresuan Monument, Don Chedi, Kanchanaburi"
 },
 "khun-dan-prakan-chon-dam": {
@@ -690,10 +690,10 @@
 "label": "Phra That Phanom"
 },
 "mo-hin-khao": {
-"lat": 12.57212,
-"lng": 99.95062,
+"lat": 16.06393,
+"lng": 101.96649,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-nominatim",
 "label": "Hua Hin - Huay Mongkol 2"
 },
 "pa-hin-ngam-national-park": {
@@ -709,24 +709,24 @@
 "src": "hand"
 },
 "haew-narok-waterfall": {
-"lat": 8.13346,
-"lng": 98.62167,
+"lat": 14.28968,
+"lng": 101.38816,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Thakow Waterfall"
 },
 "haew-suwat-waterfall": {
-"lat": 8.13346,
-"lng": 98.62167,
+"lat": 14.43542,
+"lng": 101.41358,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Thakow Waterfall"
 },
 "sai-ngam-banyan-grove": {
-"lat": 10.09912,
-"lng": 99.83165,
+"lat": 15.21861,
+"lng": 102.49458,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-town",
 "label": "Banyan Bar"
 },
 "wang-nam-khiao": {
@@ -917,10 +917,10 @@
 "label": "Namtok Phlio National Park"
 },
 "bang-bao-fishing-village": {
-"lat": 13.20923,
-"lng": 101.05885,
+"lat": 11.97237,
+"lng": 102.31275,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Fishing Cat"
 },
 "koh-mak": {
@@ -938,10 +938,10 @@
 "label": "Hua Hin Beach"
 },
 "phra-nakhon-khiri": {
-"lat": 15.57796,
-"lng": 100.12569,
+"lat": 13.1053,
+"lng": 99.9475,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:hand-approx",
 "label": "Kiat Somphong Krok Phra 1 Branch (Khao Thong)"
 },
 "khao-luang-cave": {
@@ -1085,17 +1085,17 @@
 "label": "Thung Wua Laen Beach"
 },
 "khiri-wong-village": {
-"lat": 11.46716,
-"lng": 99.62176,
+"lat": 8.43465,
+"lng": 99.78098,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Fishing Village"
 },
 "khao-luang-national-park": {
-"lat": 11.59736,
-"lng": 99.55848,
+"lat": 8.55488,
+"lng": 99.71413,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Khao Lan Waterfall (Hua Yang Waterfall National Park) Touris"
 },
 "karon-beach": {
@@ -1190,10 +1190,10 @@
 "label": "เกาะเฮ, ราไวย์, อำเภอเมืองภูเก็ต, จังหวัดภูเก็ต, ประเทศไทย"
 },
 "koh-racha-yai": {
-"lat": 7.56236,
-"lng": 100.29789,
+"lat": 7.60568,
+"lng": 98.37116,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Koh Yai Grand Canyon"
 },
 "phra-nang-cave-beach": {
@@ -1211,10 +1211,10 @@
 "label": "Emerald Pool"
 },
 "ko-hong": {
-"lat": 7.21282,
-"lng": 99.06932,
+"lat": 8.07814,
+"lng": 98.67726,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Mu Ko Lanta National Park"
 },
 "pileh-lagoon": {
@@ -1281,10 +1281,10 @@
 "label": "Emerald Cave"
 },
 "koh-lipe": {
-"lat": 8.52604,
-"lng": 98.26009,
+"lat": 6.48759,
+"lng": 99.30247,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-nominatim",
 "label": "Ban Koh Nok"
 },
 "koh-phayam": {
@@ -1302,10 +1302,10 @@
 "label": "Beach Poda Ao Nang"
 },
 "ko-mai-phai": {
-"lat": 6.83137,
-"lng": 99.58771,
+"lat": 7.81639,
+"lng": 98.79523,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Ko Bulon Mai Phai"
 },
 "wat-suwan-khuha": {
@@ -1330,10 +1330,10 @@
 "label": "Koh Mook Sivalai Beach Resort"
 },
 "koh-adang": {
-"lat": 8.52604,
-"lng": 98.26009,
+"lat": 6.50924,
+"lng": 99.30268,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-nominatim",
 "label": "Ban Koh Nok"
 },
 "raksawarin-hot-springs": {

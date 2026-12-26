@@ -1,0 +1,19 @@
+-- South Korea: pins fixed 2026-12-26 (founder: "put correct stamps to matching correct location"). The list's pins came from
+-- Photon/OpenStreetMap by name, and some sat on a same-named place elsewhere (a Polanco in the Philippines, Merano's baths in
+-- Sicily). Each was checked against its own town and looked up again by its local name. UPDATE moves a row this list created;
+-- INSERT gives a place its own row where it had borrowed another place's. Idempotent; safe to re-run.
+-- Run: npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/south-korea/d1-south-korea-pins-2026-12-26.sql
+
+UPDATE attractions SET lat = 34.69139, lng = 125.20031 WHERE id = 'icon:Q12625354' AND source_id = 'hongdo-island' AND country = 'South Korea';  -- 213 Hongdo Island · Sinan, South Jeolla (osm-local-name; was 34.53111, 128.73139)
+UPDATE attractions SET lat = 34.47636, lng = 126.61595 WHERE id = 'icon:daeheungsa-temple' AND source_id = 'daeheungsa-temple' AND country = 'South Korea';  -- 240 Daeheungsa Temple · Haenam, South Jeolla (osm-name; was 36.84046, 127.42266)
+UPDATE attractions SET lat = 35.06892, lng = 129.02202 WHERE id = 'icon:songdo-marine-cable-car' AND source_id = 'songdo-marine-cable-car' AND country = 'South Korea';  -- 267 Songdo Marine Cable Car · Seo, Busan (osm-local-name; was 34.79915, 126.36971)
+UPDATE attractions SET lat = 35.83895, lng = 129.21193 WHERE id = 'icon:daereungwon-tomb-complex' AND source_id = 'daereungwon-tomb-complex' AND country = 'South Korea';  -- 285 Daereungwon Tomb Complex · Gyeongju, North Gyeongsang (osm-local-name; was 37.74419, 127.08279)
+UPDATE attractions SET lat = 36.57663, lng = 128.76089 WHERE id = 'icon:woryeonggyo-bridge' AND source_id = 'woryeonggyo-bridge' AND country = 'South Korea';  -- 307 Woryeonggyo Bridge · Andong, North Gyeongsang (osm-local-name; was 35.80327, 129.42438)
+UPDATE attractions SET lat = 34.72912, lng = 127.8947 WHERE id = 'icon:gacheon-daraengi-village' AND source_id = 'gacheon-daraengi-village' AND country = 'South Korea';  -- 333 Gacheon Daraengi Village · Namhae, South Gyeongsang (osm-local-name; was 35.09634, 129.00879)
+UPDATE attractions SET lat = 33.51224, lng = 126.52759 WHERE id = 'icon:dongmun-traditional-market' AND source_id = 'dongmun-traditional-market' AND country = 'South Korea';  -- 376 Dongmun Traditional Market · Jeju City, Jeju (osm-local-name; was 36.7826, 126.45582)
+UPDATE attractions SET lat = 33.44757, lng = 126.67207 WHERE id = 'icon:eco-land-theme-park' AND source_id = 'eco-land-theme-park' AND country = 'South Korea';  -- 388 Eco Land Theme Park · Jeju City, Jeju (osm-local-name; was 37.43524, 126.62934)
+
+INSERT OR IGNORE INTO attractions (id,name,category,lat,lng,city,country,source,source_id,footprint_radius_m,tier,scope,founder_scope,qid,popularity) VALUES ('icon:ganghwa-dolmen-site','Ganghwa Dolmen Site (Bugeun-ri)','heritage',37.77395,126.43716,'Ganghwa','South Korea','stamp_art','ganghwa-dolmen-site',400,'page','national','national',NULL,200000);  -- 086 Ganghwa Dolmen Site (Bugeun-ri) · Ganghwa, Incheon (osm-local-name; was 34.96667, 126.92917) · had borrowed icon:Q495286
+UPDATE attractions SET lat = 37.77395, lng = 126.43716 WHERE id = 'icon:ganghwa-dolmen-site';
+INSERT OR IGNORE INTO attractions (id,name,category,lat,lng,city,country,source,source_id,footprint_radius_m,tier,scope,founder_scope,qid,popularity) VALUES ('icon:gaya-tumuli','Gaya Tumuli (Goryeong Jisan-dong)','heritage',35.7258,128.2632,'Goryeong','South Korea','stamp_art','gaya-tumuli',400,'page','national','national',NULL,200000);  -- 298 Gaya Tumuli (Goryeong Jisan-dong) · Goryeong, North Gyeongsang (osm-town; was 35.23726, 128.87373) · had borrowed icon:Q66201394
+UPDATE attractions SET lat = 35.7258, lng = 128.2632 WHERE id = 'icon:gaya-tumuli';

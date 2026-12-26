@@ -63,10 +63,10 @@
 "label": "Le Touquet-Paris-Plage"
 },
 "avenue-de-champagne": {
-"lat": 48.70312,
-"lng": 2.34399,
+"lat": 49.04275,
+"lng": 3.9618,
 "qid": "Q120494971",
-"src": "wikidata",
+"src": "repin-2026-12-26:osm-name",
 "label": "avenue de Champagne"
 },
 "chateau-chalon": {
@@ -447,10 +447,10 @@
 "label": "Château de Langeais"
 },
 "place-plumereau": {
-"lat": 48.77655,
-"lng": 1.96128,
+"lat": 47.39444,
+"lng": 0.68173,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-name",
 "label": "Place plumereau à Tours"
 },
 "chateau-de-valencay": {
@@ -671,10 +671,10 @@
 "label": "Ribeauvillé"
 },
 "troyes-old-town": {
-"lat": 45.9363,
-"lng": -1.30726,
+"lat": 48.29716,
+"lng": 4.07463,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-town",
 "label": "Troyes Direct"
 },
 "grand-ballon": {
@@ -1375,10 +1375,10 @@
 "label": "Parking de la Forteresse de Salses"
 },
 "canigou": {
-"lat": 42.61741,
-"lng": 2.4279,
+"lat": 42.5189,
+"lng": 2.45656,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:osm-local-name",
 "label": "Rue du Canigou"
 },
 "pont-despagne": {
@@ -1840,10 +1840,10 @@
 "label": "Massif du Piton des Neiges"
 },
 "la-soufriere": {
-"lat": -21.2403,
-"lng": 55.7144,
+"lat": 16.0446,
+"lng": -61.6642,
 "qid": "Q20669795",
-"src": "wikidata",
+"src": "repin-2026-12-26:hand-approx",
 "label": "La Soufrière"
 },
 "carbet-falls": {
@@ -1852,10 +1852,10 @@
 "src": "hand"
 },
 "pointe-des-chateaux": {
-"lat": -21.1496,
-"lng": 55.2718,
+"lat": 16.2479,
+"lng": -61.1775,
 "qid": "Q3393693",
-"src": "wikidata",
+"src": "repin-2026-12-26:hand-approx",
 "label": ""
 },
 "les-saintes": {
@@ -1919,10 +1919,10 @@
 "src": "hand"
 },
 "heart-of-voh": {
-"lat": 48.88681,
-"lng": 2.34302,
+"lat": -20.9446,
+"lng": 164.6552,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26:hand-approx",
 "label": "Basilica of the Sacred Heart of Paris"
 },
 "guiana-space-centre": {

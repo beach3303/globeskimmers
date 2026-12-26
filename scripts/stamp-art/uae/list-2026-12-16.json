@@ -774,15 +774,16 @@
    "category": "island",
    "slug": "delma-island",
    "source": "curated",
-   "row": null,
+   "row": "icon:delma-island",
    "status": "Not in the database",
    "drawn": null,
    "n": 41,
    "file": "delma-island.png",
-   "lat": 24.21351,
-   "lng": 52.59031,
+   "lat": 24.48051,
+   "lng": 52.31463,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-26:osm-local-name"
   },
   {
    "name": "Burj Khalifa",
@@ -2093,15 +2094,16 @@
    "category": "heritage",
    "slug": "ed-dur-archaeological-site",
    "source": "curated",
-   "row": null,
+   "row": "icon:ed-dur-archaeological-site",
    "status": "Not in the database",
    "drawn": null,
    "n": 111,
    "file": "ed-dur-archaeological-site.png",
-   "lat": 25.1966,
-   "lng": 55.24159,
+   "lat": 25.48628,
+   "lng": 55.66318,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-26:osm-local-name"
   },
   {
    "name": "Jebel Jais",
@@ -2204,15 +2206,16 @@
    "category": "experience",
    "slug": "suwaidi-pearl-farm",
    "source": "curated",
-   "row": null,
+   "row": "icon:suwaidi-pearl-farm",
    "status": "Not in the database",
    "drawn": null,
    "n": 117,
    "file": "suwaidi-pearl-farm.png",
-   "lat": 24.44134,
-   "lng": 54.41771,
+   "lat": 25.86822,
+   "lng": 56.01457,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-26:osm-town"
   },
   {
    "name": "Sheba's Palace",
@@ -2469,15 +2472,16 @@
    "category": "market",
    "slug": "masafi-friday-market",
    "source": "curated",
-   "row": null,
+   "row": "icon:masafi-friday-market",
    "status": "Not in the database",
    "drawn": null,
    "n": 131,
    "file": "masafi-friday-market.png",
-   "lat": 25.57757,
-   "lng": 56.26127,
+   "lat": 25.30498,
+   "lng": 56.16502,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-26:osm-town"
   },
   {
    "name": "Bithnah Fort",

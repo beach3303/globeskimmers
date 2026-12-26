@@ -1015,14 +1015,15 @@
    "slug": "jardin-des-plantes",
    "source": "curated",
    "dbId": "wikidata:Q3162568",
-   "row": "wikidata:Q3162568",
+   "row": "icon:jardin-des-plantes",
    "status": "Stampable today",
-   "lat": 49.4221,
-   "lng": 1.0771,
+   "lat": 48.84404,
+   "lng": 2.35973,
    "qid": "Q3162568",
    "drawn": null,
    "n": 54,
-   "file": "jardin-des-plantes.png"
+   "file": "jardin-des-plantes.png",
+   "pin_src": "repin-2026-12-26:osm-name"
   },
   {
    "name": "Grande Mosquée de Paris",
@@ -3305,11 +3306,12 @@
    "source": "curated",
    "row": "icon:place-plumereau",
    "status": "Stampable today",
-   "lat": 48.77655,
-   "lng": 1.96128,
+   "lat": 47.39444,
+   "lng": 0.68173,
    "drawn": null,
    "n": 181,
-   "file": "place-plumereau.png"
+   "file": "place-plumereau.png",
+   "pin_src": "repin-2026-12-26:osm-name"
   },
   {
    "name": "La Cathédrale Sainte-Croix",
@@ -4029,7 +4031,7 @@
    "file": "lhotel-de-ville-le-beffroi-darras.png"
   },
   {
-   "name": "The Hortillonages",
+   "name": "The Hortillonnages",
    "where": "Amiens",
    "area": "Hauts-de-France",
    "region": "Hauts-de-France",
@@ -4479,12 +4481,13 @@
    "source": "curated",
    "row": "icon:Q120494971",
    "status": "Stampable today",
-   "lat": 48.70312,
-   "lng": 2.34399,
+   "lat": 49.04275,
+   "lng": 3.9618,
    "qid": "Q120494971",
    "drawn": null,
    "n": 247,
-   "file": "avenue-de-champagne.png"
+   "file": "avenue-de-champagne.png",
+   "pin_src": "repin-2026-12-26:osm-name"
   },
   {
    "name": "Moët & Chandon Cellars",
@@ -4717,11 +4720,12 @@
    "source": "curated",
    "row": "icon:troyes-old-town",
    "status": "Stampable today",
-   "lat": 45.9363,
-   "lng": -1.30726,
+   "lat": 48.29716,
+   "lng": 4.07463,
    "drawn": null,
    "n": 260,
-   "file": "troyes-old-town.png"
+   "file": "troyes-old-town.png",
+   "pin_src": "repin-2026-12-26:osm-town"
   },
   {
    "name": "Fort Douaumont",
@@ -5140,14 +5144,15 @@
    "category": "monument",
    "slug": "lion-of-belfort",
    "source": "curated",
-   "row": "wikidata:Q3241785",
+   "row": "icon:lion-of-belfort",
    "status": "Stampable today",
-   "lat": 48.8344,
-   "lng": 2.33245,
+   "lat": 47.63666,
+   "lng": 6.86458,
    "qid": "Q3241785",
    "drawn": null,
    "n": 284,
-   "file": "lion-of-belfort.png"
+   "file": "lion-of-belfort.png",
+   "pin_src": "repin-2026-12-26:osm-local-name"
   },
   {
    "name": "Saut du Doubs",
@@ -6349,14 +6354,15 @@
    "slug": "vieux-port",
    "source": "curated",
    "dbId": "wikidata:Q1813",
-   "row": "wikidata:Q1813",
+   "row": "icon:vieux-port",
    "status": "Stampable today",
-   "lat": 43.272112,
-   "lng": 6.638124,
+   "lat": 43.29458,
+   "lng": 5.36928,
    "qid": "Q1813",
    "drawn": null,
    "n": 352,
-   "file": "vieux-port.png"
+   "file": "vieux-port.png",
+   "pin_src": "repin-2026-12-26:osm-name"
   },
   {
    "name": "Basilique Notre Dame de la Garde",
@@ -8347,11 +8353,12 @@
    "source": "curated",
    "row": "icon:canigou",
    "status": "Stampable today",
-   "lat": 42.61741,
-   "lng": 2.4279,
+   "lat": 42.5189,
+   "lng": 2.45656,
    "drawn": null,
    "n": 464,
-   "file": "canigou.png"
+   "file": "canigou.png",
+   "pin_src": "repin-2026-12-26:osm-local-name"
   },
   {
    "name": "Villefranche-de-Conflent",
@@ -9433,14 +9440,15 @@
    "slug": "hermione",
    "source": "curated",
    "dbId": "wikidata:Q659223",
-   "row": "wikidata:Q659223",
+   "row": "icon:hermione",
    "status": "Stampable today",
-   "lat": 43.5092,
-   "lng": -1.4986,
+   "lat": 45.92732,
+   "lng": -0.95493,
    "qid": "Q659223",
    "drawn": null,
    "n": 526,
-   "file": "hermione.png"
+   "file": "hermione.png",
+   "pin_src": "repin-2026-12-26:osm-name"
   },
   {
    "name": "Church of Notre Dame",
@@ -10101,12 +10109,13 @@
    "source": "curated",
    "row": "icon:Q20669795",
    "status": "Stampable today",
-   "lat": -21.2403,
-   "lng": 55.7144,
+   "lat": 16.0446,
+   "lng": -61.6642,
    "qid": "Q20669795",
    "drawn": null,
    "n": 564,
-   "file": "la-soufriere.png"
+   "file": "la-soufriere.png",
+   "pin_src": "repin-2026-12-26:hand-approx"
   },
   {
    "name": "Carbet Falls",
@@ -10138,12 +10147,13 @@
    "source": "curated",
    "row": "icon:Q3393693",
    "status": "Stampable today",
-   "lat": -21.1496,
-   "lng": 55.2718,
+   "lat": 16.2479,
+   "lng": -61.1775,
    "qid": "Q3393693",
    "drawn": null,
    "n": 566,
-   "file": "pointe-des-chateaux.png"
+   "file": "pointe-des-chateaux.png",
+   "pin_src": "repin-2026-12-26:hand-approx"
   },
   {
    "name": "Les Saintes",
@@ -10384,11 +10394,12 @@
    "source": "curated",
    "row": "icon:heart-of-voh",
    "status": "Stampable today",
-   "lat": 48.88681,
-   "lng": 2.34302,
+   "lat": -20.9446,
+   "lng": 164.6552,
    "drawn": null,
    "n": 579,
-   "file": "heart-of-voh.png"
+   "file": "heart-of-voh.png",
+   "pin_src": "repin-2026-12-26:hand-approx"
   },
   {
    "name": "Guiana Space Centre",

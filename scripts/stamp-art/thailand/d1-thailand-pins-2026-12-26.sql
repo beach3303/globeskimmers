@@ -1,0 +1,26 @@
+-- Thailand: pins fixed 2026-12-26 (founder: "put correct stamps to matching correct location"). The list's pins came from
+-- Photon/OpenStreetMap by name, and some sat on a same-named place elsewhere (a Polanco in the Philippines, Merano's baths in
+-- Sicily). Each was checked against its own town and looked up again by its local name. UPDATE moves a row this list created;
+-- INSERT gives a place its own row where it had borrowed another place's. Idempotent; safe to re-run.
+-- Run: npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/thailand/d1-thailand-pins-2026-12-26.sql
+
+UPDATE attractions SET lat = 15.14445, lng = 98.45017 WHERE id = 'icon:sangkhlaburi-mon-bridge' AND source_id = 'sangkhlaburi-mon-bridge' AND country = 'Thailand';  -- 082 Sangkhlaburi Mon Bridge · Sangkhlaburi, Kanchanaburi (osm-local-name; was 15.01455, 100.14458)
+UPDATE attractions SET lat = 14.63341, lng = 100.02064 WHERE id = 'icon:don-chedi-monument' AND source_id = 'don-chedi-monument' AND country = 'Thailand';  -- 116 Don Chedi Monument · Don Chedi, Suphan Buri (osm-name; was 14.05935, 99.67977)
+UPDATE attractions SET lat = 16.06393, lng = 101.96649 WHERE id = 'icon:mo-hin-khao' AND source_id = 'mo-hin-khao' AND country = 'Thailand';  -- 253 Mo Hin Khao · Thep Sathit, Chaiyaphum (osm-nominatim; was 12.57212, 99.95062)
+UPDATE attractions SET lat = 14.28968, lng = 101.38816 WHERE id = 'icon:haew-narok-waterfall' AND source_id = 'haew-narok-waterfall' AND country = 'Thailand';  -- 256 Haew Narok Waterfall · Khao Yai, Nakhon Ratchasima (osm-name; was 8.13346, 98.62167)
+UPDATE attractions SET lat = 14.43542, lng = 101.41358 WHERE id = 'icon:haew-suwat-waterfall' AND source_id = 'haew-suwat-waterfall' AND country = 'Thailand';  -- 257 Haew Suwat Waterfall · Khao Yai, Nakhon Ratchasima (osm-name; was 8.13346, 98.62167)
+UPDATE attractions SET lat = 15.21861, lng = 102.49458 WHERE id = 'icon:sai-ngam-banyan-grove' AND source_id = 'sai-ngam-banyan-grove' AND country = 'Thailand';  -- 258 Sai Ngam Banyan Grove · Phimai, Nakhon Ratchasima (osm-town; was 10.09912, 99.83165)
+UPDATE attractions SET lat = 11.97237, lng = 102.31275 WHERE id = 'icon:bang-bao-fishing-village' AND source_id = 'bang-bao-fishing-village' AND country = 'Thailand';  -- 311 Bang Bao Fishing Village · Ko Chang, Trat (osm-local-name; was 13.20923, 101.05885)
+UPDATE attractions SET lat = 13.1053, lng = 99.9475 WHERE id = 'icon:phra-nakhon-khiri' AND source_id = 'phra-nakhon-khiri' AND country = 'Thailand';  -- 319 Phra Nakhon Khiri (Khao Wang) · Phetchaburi, Phetchaburi (hand-approx; was 15.57796, 100.12569)
+UPDATE attractions SET lat = 8.43465, lng = 99.78098 WHERE id = 'icon:khiri-wong-village' AND source_id = 'khiri-wong-village' AND country = 'Thailand';  -- 357 Khiri Wong Village · Lan Saka, Nakhon Si Thammarat (osm-name; was 11.46716, 99.62176)
+UPDATE attractions SET lat = 8.55488, lng = 99.71413 WHERE id = 'icon:khao-luang-national-park' AND source_id = 'khao-luang-national-park' AND country = 'Thailand';  -- 358 Khao Luang National Park · Lan Saka, Nakhon Si Thammarat (osm-name; was 11.59736, 99.55848)
+UPDATE attractions SET lat = 7.60568, lng = 98.37116 WHERE id = 'icon:koh-racha-yai' AND source_id = 'koh-racha-yai' AND country = 'Thailand';  -- 383 Koh Racha Yai · Rawai, Phuket (osm-name; was 7.56236, 100.29789)
+UPDATE attractions SET lat = 8.07814, lng = 98.67726 WHERE id = 'icon:ko-hong' AND source_id = 'ko-hong' AND country = 'Thailand';  -- 396 Ko Hong · Krabi, Krabi (osm-name; was 7.21282, 99.06932)
+UPDATE attractions SET lat = 6.48759, lng = 99.30247 WHERE id = 'icon:koh-lipe' AND source_id = 'koh-lipe' AND country = 'Thailand';  -- 406 Koh Lipe · La-ngu, Satun (osm-nominatim; was 8.52604, 98.26009)
+UPDATE attractions SET lat = 7.81639, lng = 98.79523 WHERE id = 'icon:ko-mai-phai' AND source_id = 'ko-mai-phai' AND country = 'Thailand';  -- 410 Ko Mai Phai (Bamboo Island) · Ko Phi Phi, Krabi (osm-local-name; was 6.83137, 99.58771)
+UPDATE attractions SET lat = 6.50924, lng = 99.30268 WHERE id = 'icon:koh-adang' AND source_id = 'koh-adang' AND country = 'Thailand';  -- 421 Koh Adang · La-ngu, Satun (osm-nominatim; was 8.52604, 98.26009)
+
+INSERT OR IGNORE INTO attractions (id,name,category,lat,lng,city,country,source,source_id,footprint_radius_m,tier,scope,founder_scope,qid,popularity) VALUES ('icon:wat-mahathat-ayutthaya','Wat Mahathat Ayutthaya','temple',14.35635,100.56853,'Ayutthaya','Thailand','stamp_art','wat-mahathat-ayutthaya',400,'page','national','national',NULL,200000);  -- 072 Wat Mahathat Ayutthaya · Ayutthaya, Ayutthaya (osm-name; was 16.42106, 101.15518) · had borrowed wikidata:Q2552329
+UPDATE attractions SET lat = 14.35635, lng = 100.56853 WHERE id = 'icon:wat-mahathat-ayutthaya';
+INSERT OR IGNORE INTO attractions (id,name,category,lat,lng,city,country,source,source_id,footprint_radius_m,tier,scope,founder_scope,qid,popularity) VALUES ('icon:ban-chiang','Ban Chiang','heritage',17.40716,103.23607,'Nong Han','Thailand','stamp_art','ban-chiang',400,'page','national','national',NULL,200000);  -- 241 Ban Chiang · Nong Han, Udon Thani (osm-name; was 17.548611, 103.358333) · had borrowed wikidata:Q584125
+UPDATE attractions SET lat = 17.40716, lng = 103.23607 WHERE id = 'icon:ban-chiang';
