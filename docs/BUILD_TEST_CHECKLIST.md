@@ -5766,3 +5766,12 @@ the stamp page. **Re-pin:** 294 places looked up again (239 exact, 57 town centr
 `npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/united-states/d1-united-states-repin-2026-12-25.sql`
 (98 UPDATE, 180 INSERT) → "push" → "run the OTA". Philippines: read-only Supabase query at
 Claude outputs/stamps-relink/02-read-philippines.sql → CSV to Claude → art-stamp grants for members' earlier town stamps.
+
+### 2026-12-25 (night) — member art grants DONE in Supabase; Secret Beach pin fix pending
+
+Founder ran the grants in the Supabase SQL editor: @carolina got Kerala Backwaters + El Arco (traveler No. 1 at both);
+seven Philippine art stamps added beside members' earlier town stamps (photo within 2 km of the drawn place):
+@andrewbel Las Casas Filipinas de Acuzar, @jam Bonifacio Global City, @kylaragay Burnham Park, @leilahpercia Manjuyod Sandbar,
+La Trinidad Strawberry Farm, Baguio Cathedral, Picnic Grove — each traveler No. 1. Left for her call: @erikakrista Nasugbu
+(4.9 km), @kamillepercia Siquijor (6.6 km), @leilahpercia San Fernando (11.9 km). All resolve to art on today's phones.
+**Activate:** scripts/stamp-art/philippines/d1-secret-beach-pin-2026-12-25.sql (icon:Q31515417 was pinned in Nasugbu).
