@@ -5775,3 +5775,5 @@ seven Philippine art stamps added beside members' earlier town stamps (photo wit
 La Trinidad Strawberry Farm, Baguio Cathedral, Picnic Grove — each traveler No. 1. Left for her call: @erikakrista Nasugbu
 (4.9 km), @kamillepercia Siquijor (6.6 km), @leilahpercia San Fernando (11.9 km). All resolve to art on today's phones.
 **Activate:** scripts/stamp-art/philippines/d1-secret-beach-pin-2026-12-25.sql (icon:Q31515417 was pinned in Nasugbu).
+Founder decision (12-25 night): NO art stamp for the three farther ones — @erikakrista Nasugbu, @kamillepercia Siquijor town,
+@leilahpercia San Fernando. Their lettered stamps stay as they are.
