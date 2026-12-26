@@ -136,7 +136,7 @@ function StampCard({ stamp, onChanged, onEnlarge, fromName, homeCity, readOnly }
   const localFav = isLocalFavorite(stamp);
   // Bespoke landmark stamp art (falls back to the category emoji if none exists).
   // Country stamps use the flag, not bespoke art.
-  const artUrl = localFav || stamp.kind === "country" || isPlainArt(stamp) ? null : stampArtUrl(stamp.name, { entityId: stamp.entity_id, country: stamp.country });
+  const artUrl = localFav || stamp.kind === "country" || isPlainArt(stamp) ? null : stampArtUrl(stamp.name, { entityId: stamp.entity_id, country: stamp.country, city: stamp.city, region: stamp.region });
   const [artFailed, setArtFailed] = useState(false);
   const showArt = !!artUrl && !artFailed;
   // Country stamps keep the flag; every other kind falls back to a typographic

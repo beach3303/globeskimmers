@@ -64,7 +64,7 @@ export default function StampEarnedSheet({ stamp = null, slug = null, onClose = 
     const text = `I just stamped ${stamp.name}${where ? ` in ${where}` : ""} on GlobeSkimmers 🛂${nth} ${url}`;
     try {
       let artSrc = null;
-      try { artSrc = stampArtUrl(stamp.name, { entityId: stamp.entity_id, country: stamp.country }) || null; } catch { artSrc = null; }
+      try { artSrc = stampArtUrl(stamp.name, { entityId: stamp.entity_id, country: stamp.country, city: stamp.city, region: stamp.region }) || null; } catch { artSrc = null; }
       const card = await stampCard(stamp, { presetId: "story_meta", artSrc, link });
       const files = [new File([card.blob], `globeskimmers-stamp-${String(stamp.name || "stamp").replace(/[^a-z0-9]+/gi, "-").toLowerCase()}.jpg`, { type: "image/jpeg" })];
       if (navigator.canShare && navigator.canShare({ files })) {

@@ -38,7 +38,7 @@ export default function RespectPlaceSheet({ stamp, place, onChoose, onLater }) {
   const [busy, setBusy] = useState(null);
   const [hasArt, setHasArt] = useState(true);
   useDismissable(true, onLater);
-  const art = stampArtUrl(stamp.name, { entityId: stamp.entity_id, country: stamp.country });
+  const art = stampArtUrl(stamp.name, { entityId: stamp.entity_id, country: stamp.country, city: stamp.city, region: stamp.region });
   const worship = place.kind === "worship";
   const choose = async (value) => {
     if (busy) return;

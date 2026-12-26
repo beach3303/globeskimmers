@@ -70,7 +70,7 @@ function planThumb(stamp, feedSafe) {
   if (feedSafe && respectPlaceFor({ name: stamp.name, kind: stamp.kind })) return { kind: 'type', art: null, iata: null };
   const art = stamp.kind === 'country' || isPlainArt(stamp)
     ? null
-    : stampArtUrl(stamp.name, { entityId: stamp.entity_id, country: stamp.country });
+    : stampArtUrl(stamp.name, { entityId: stamp.entity_id, country: stamp.country, city: stamp.city, region: stamp.region });
   return art ? { kind: 'art', art, iata: null } : { kind: 'type', art: null, iata: null };
 }
 

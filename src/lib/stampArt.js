@@ -97,12 +97,15 @@ const isRowId = (id) => /^(wikidata|wv|icon|curated|auto|film|secret):/.test(id)
 
 // The art slug for a stamp, or null. opts.entityId is the stamp's entity_id
 // (the DB row for an iconic stamp), opts.country its country (name or code).
-export function stampArtSlug(name, { entityId, country } = {}) {
+export function stampArtSlug(name, { entityId, country, city, region } = {}) {
   const id = entityId == null ? "" : String(entityId);
   if (id && (PH_BY_ID[id] || CN_BY_ID[id] || ART_BY_ID[id] || XS_BY_ID[id])) return PH_BY_ID[id] || CN_BY_ID[id] || ART_BY_ID[id] || XS_BY_ID[id];
   const s = slug(name);
   if (!s) return null;
-  const art = ALIAS[s] || PH_ALIAS[s] || CN_ALIAS[s] || ART_ALIAS[s] || XS_ALIAS[s] || s;
+  // A US place that shares its name with others carries its city or state on the server (union-station-los-angeles,
+  // ocean-city-boardwalk-maryland, 2026-12-25): a stamp with that name and city finds it; the bare name never points at one city.
+  const named = [city, region].map((c) => (c ? `${s}-${slug(c)}` : null)).find((k) => k && XS_CC[k]);
+  const art = named || ALIAS[s] || PH_ALIAS[s] || CN_ALIAS[s] || ART_ALIAS[s] || XS_ALIAS[s] || s;
   // A row that merely shares the name (Notre-Dame in Lausanne, the Parthenon in
   // Nashville) never borrows the art.
   const only = PH_ONLY[art] || CN_ONLY[art] || ART_ONLY[art] || XS_ONLY[art] || ONLY_HAND[art];

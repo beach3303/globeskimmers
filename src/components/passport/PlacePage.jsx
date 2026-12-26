@@ -62,7 +62,7 @@ export default function PlacePage({ stamp, pages = null, fits = null, readOnly =
 
   // The stamp itself: the drawn art when there is one, else the typographic stamp.
   const isLocalFav = isLocalFavorite(stamp);
-  const art = isLocalFav || stamp.kind === "country" || isPlainArt(stamp) ? null : stampArtUrl(stamp.name, { entityId: stamp.entity_id, country: stamp.country });
+  const art = isLocalFav || stamp.kind === "country" || isPlainArt(stamp) ? null : stampArtUrl(stamp.name, { entityId: stamp.entity_id, country: stamp.country, city: stamp.city, region: stamp.region });
   const [artFail, setArtFail] = useState(false);
   const showArt = !!art && !artFail;
   const place = [stamp.city, stamp.region, stamp.country].filter(Boolean).join(", ");

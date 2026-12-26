@@ -208,7 +208,7 @@ function StampToken({ stamp, idx, onOpen, pageW, frameW = pageW, compact = false
   // the icon art or the typographic stamp, sized like an attraction's.
   const isLocalFav = isLocalFavorite(stamp);
   // A memorial stamp its owner chose to keep as text only prints typographic.
-  const art = isLocalFav || stamp.kind === "country" || isPlainArt(stamp) ? null : stampArtUrl(stamp.name, { entityId: stamp.entity_id, country: stamp.country });
+  const art = isLocalFav || stamp.kind === "country" || isPlainArt(stamp) ? null : stampArtUrl(stamp.name, { entityId: stamp.entity_id, country: stamp.country, city: stamp.city, region: stamp.region });
   const showArt = !!art && !artFail;
   const flag = stamp.kind === "country" && !isLand ? flagFor(stamp.country || stamp.name) : null;
   // No bespoke art and not a country -> the typographic stamp carries its own
