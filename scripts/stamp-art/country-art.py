@@ -22,6 +22,9 @@ OUT = os.path.join(REPO, "src", "lib", "stampArtCountries.js")
 SERVE = "https://globeskimmers-api.maizasimeon.workers.dev/stamp-art/"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/130 Safari/537.36"
 
+# France's overseas regions: a stamp there carries the territory's own code (src/lib/countries.js: "french polynesia" → PF)
+OVERSEAS = {"French Polynesia": "PF", "Réunion": "RE", "Guadeloupe": "GP", "Martinique": "MQ", "New Caledonia": "NC", "French Guiana": "GF"}
+
 def slug(s):  # same rule as src/lib/stampArt.js
     s = unicodedata.normalize("NFKD", str(s or "")); s = "".join(c for c in s if not unicodedata.combining(c))
     s = re.sub(r"\([^)]*\)", " ", s).lower().replace("'", "").replace("’", "").replace("œ", "oe").replace("æ", "ae").strip()
@@ -59,6 +62,13 @@ def register(folder, cc, renames):
     dj = json.load(open(dpath)) if os.path.exists(dpath) else {}
     doubt = set(dj.get("doubt_rows", {}))
     badpin = set(dj.get("pin_outside_state", []))   # never look for same-named rows around a pin that is in the wrong state
+    # rows the DB holds with no country (wikidata:Q482423 Hwaseong Fortress beside the list's own icon:Q482423) never reach a
+    # country's snapshot; they join the same-name scan below, which only takes them within 10 km of the place
+    seen = {r.get("id") for r in db}
+    for snap in glob.glob(os.path.join(S, "*", "db-*.json")):
+        sj = json.load(open(snap)); sj = sj if isinstance(sj, list) else sj.get("rows", [])
+        for r in sj:
+            if not r.get("country") and r.get("id") not in seen: seen.add(r.get("id")); db.append(r)
     todo = [p for p in doc["places"] if not p.get("drawn") and p["slug"] not in hold and file_of(p) not in hold]
     files = {p["n"]: file_of(p) for p in todo}
     with ThreadPoolExecutor(12) as ex: up = dict(zip(files.values(), ex.map(live, files.values())))
@@ -76,7 +86,9 @@ def register(folder, cc, renames):
             rid = inserted[p["slug"]][0][0]
         ids = {rid} if rid else set()
         row = next((r for r in db if r.get("id") == rid), None)
-        lat, lng = (row.get("lat"), row.get("lng")) if row else (p.get("lat"), p.get("lng"))
+        # a re-pinned place (pin_src repin-…) is searched around its corrected pin, never around the row snapshot's old spot
+        repinned = str(p.get("pin_src") or "").startswith("repin")
+        lat, lng = (row.get("lat"), row.get("lng")) if row and not repinned else (p.get("lat"), p.get("lng"))
         names = {slug(p["name"]), p["slug"], f} | ({slug(row["name"])} if row else set())
         if lat is not None and str(p["n"]) not in doubt and str(p["n"]) not in badpin:
             for r in db:
@@ -88,7 +100,9 @@ def register(folder, cc, renames):
         index[f] = {"slug": p["slug"], "n": p["n"], "name": p["name"], "id": rid, "ids": sorted(ids), "rownames": rownames, "art_md5": md5,
                     # a file that carries its city (union-station-los-angeles) names a place that shares its name:
                     # the app finds it by row id or by name + city, never by the bare name
-                    **({"renamed": True, "city": p.get("where") or "", "area": p.get("area") or ""} if f != p["slug"] else {})}
+                    **({"renamed": True, "city": p.get("where") or "", "area": p.get("area") or ""} if f != p["slug"] else {}),
+                    # an overseas region (Tahiti, Réunion…) reads as its own country on a phone: accept both codes
+                    **({"ccs": [cc, OVERSEAS[p.get("area")]]} if p.get("area") in OVERSEAS else {})}
     out = {"cc": cc, "country": doc.get("country"), "list": os.path.basename(sorted(glob.glob(os.path.join(here, "list-*.json")))[-1]), "files": index}
     json.dump(out, open(os.path.join(here, "art-index.json"), "w"), ensure_ascii=False, indent=1)
     noid = [f for f, v in index.items() if not v["ids"]]
@@ -103,8 +117,8 @@ def build():
         for f, v in doc["files"].items():
             for i in v["ids"]: BY_ID.setdefault(i, f)
             if v["ids"]: ONLY[f] = v["ids"]   # an empty list would refuse every row (the guard reads it as "none of these")
-            CC[f] = [cc]
-            if v.get("renamed") and cc == "US": continue   # a shared name (Union Station) never points at one city's art
+            CC[f] = v.get("ccs") or [cc]
+            if v.get("renamed"): continue   # a shared name (Union Station, Hôtel de Ville) never points at one city's art
             for nm in {slug(v["name"]), v["slug"], *[slug(x) for x in v["rownames"]]}:
                 if nm and nm != f: taken.setdefault(nm, set()).add(f)
             ALIAS[f] = f
@@ -115,9 +129,14 @@ def build():
         src = open(os.path.join(REPO, "src", "lib", js)).read()
         for block in re.findall(r"export const \w+_(?:CC|ONLY) = \{(.*?)\n\};", src, re.S):
             older |= set(re.findall(r'^\s*"([^"]+)":', block, re.M))
-    # a name two places share (two Jama Masjids) points at neither; the row id still finds each one
+    # a name two places share (two Jama Masjids) points at neither; the row id still finds each one. Nor does a name the
+    # world's rows share (Cathedral, Aquarium, Chinatown: 3+ rows in the database snapshots) — only a row id finds those
+    common = {}
+    for snap in glob.glob(os.path.join(S, "*", "db-*.json")):
+        sj = json.load(open(snap)); sj = sj if isinstance(sj, list) else sj.get("rows", [])
+        for r in sj: common.setdefault(slug(r.get("name")), set()).add(r.get("id"))
     for nm, fs in taken.items():
-        if len(fs) == 1 and nm not in ALIAS and nm not in older: ALIAS[nm] = next(iter(fs))
+        if len(fs) == 1 and nm not in ALIAS and nm not in older and len(common.get(nm, ())) < 3: ALIAS[nm] = next(iter(fs))
     fmt = lambda o: "\n".join(f"  {json.dumps(k)}: {json.dumps(o[k], ensure_ascii=False)}," for k in sorted(o))
     series = sorted({json.load(open(p))["country"] for p in glob.glob(os.path.join(S, "*", "art-index.json"))})
     js = f"""// GENERATED by scripts/stamp-art/country-art.py build from scripts/stamp-art/*/art-index.json
