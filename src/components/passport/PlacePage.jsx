@@ -15,7 +15,8 @@ import { ChevronLeft, Loader2, Plus, Send, MoreHorizontal, PencilLine } from "lu
 import { showToast } from "@/components/Toast";
 import { callWorker } from "@/lib/callWorker";
 import { fs } from "@/components/redesign/constants";
-import { stampArtUrl } from "@/lib/stampArt";
+import { stampArtUrl, stampArtSlug } from "@/lib/stampArt";
+import { stampCredit } from "@/lib/stampCredits";
 import { travelerLine } from "@/lib/travelerNo";
 import { isPlainArt } from "@/lib/respectPlaces";
 import { isVerified, uploadStampPhoto, setStampNote, socialFollow } from "@/lib/passport";
@@ -65,6 +66,8 @@ export default function PlacePage({ stamp, pages = null, fits = null, readOnly =
   const art = isLocalFav || stamp.kind === "country" || isPlainArt(stamp) ? null : stampArtUrl(stamp.name, { entityId: stamp.entity_id, country: stamp.country, city: stamp.city, region: stamp.region });
   const [artFail, setArtFail] = useState(false);
   const showArt = !!art && !artFail;
+  // The owner's or artist's credit under art that shows a trademark, mascot or artwork (2026-12-25).
+  const credit = showArt ? stampCredit(stampArtSlug(stamp.name, { entityId: stamp.entity_id, country: stamp.country, city: stamp.city, region: stamp.region })) : null;
   const place = [stamp.city, stamp.region, stamp.country].filter(Boolean).join(", ");
 
   // You were here
@@ -155,6 +158,7 @@ export default function PlacePage({ stamp, pages = null, fits = null, readOnly =
           )}
           <h1 className="text-center" style={{ fontFamily: SERIF, fontSize: fs(30), lineHeight: 1.02, color: INK, marginTop: 10, fontWeight: 400 }}>{stamp.name}</h1>
           {place && <p className="text-center" style={{ fontSize: fs(13), color: INK3, marginTop: 4 }}>{place}</p>}
+          {credit && <p className="text-center" style={{ fontSize: fs(10.5), lineHeight: 1.35, color: INK3, marginTop: 8, maxWidth: 280 }}>{credit}</p>}
         </div>
 
         {(loadingStory || story || (facts && (facts.facts?.length || facts.wikipedia))) && (
