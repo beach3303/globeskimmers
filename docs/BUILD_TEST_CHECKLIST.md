@@ -5724,3 +5724,15 @@ the founder runs the country SQL still pending from 12-18 (safe to re-run, INSER
 `npm run ota` from main 6a3d1329 (+ one docs-only commit): build, cap sync both platforms, Capgo upload. `capgo channel list`
 confirms production = 1.0.2612260252; the bundle carries src/lib/stampArtCountries.js (national-museum-new-delhi found in
 dist). Phones pick it up on their next open-and-background. Nothing left to activate for the Japan and India art.
+
+### 2026-12-25 — Kerala Backwaters + Kumarakom re-pinned; @carolina's two first-thousand stamps — COMMITTED, founder SQL pending
+
+Why @carolina's stamps came out typographic (D1 events, 12-16 02:43–02:52 UTC): her four Kumarakom/Kerala photos carried
+NO location and no time (has_gps false: forwarded copies), so Kumarakom failed proof twice and only a region-wide "Kerala"
+passed on the AI check; her live GPS at Finishing Point, Alappuzha (acc < 20 m) was refused Kerala Backwaters twice because
+icon:Q666519 sat 39 km north with 250 m reach. Cabo (10-29): photos had GPS in Cabo San Lucas; El Arco (icon:el-arco) is
+offered only within 400 m of its pin, so she got the town. Fix: icon:Q666519 → Punnamada (9.5150, 76.3540), Kumarakom →
+village centre (9.5961, 76.4305), both 2500 m (the photo search box is ±2.5 km).
+**Activate:** founder runs `npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/india/d1-kerala-pins-2026-12-25.sql`;
+founder pastes `Claude outputs/carolina-stamps/grant-2026-12-25.sql` into the Supabase SQL editor (Kerala Backwaters gps 12-16
++ El Arco with her Cabo stamp's date and proof; guarded by her handle; safe to re-run). Globe ships on the next push.
