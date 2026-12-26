@@ -1,0 +1,4767 @@
+{
+ "cc": "KR",
+ "country": "South Korea",
+ "list": "list-2026-12-16.json",
+ "files": {
+  "myeongdong": {
+   "slug": "myeongdong",
+   "n": 6,
+   "name": "Myeongdong",
+   "id": "icon:Q487036",
+   "ids": [
+    "icon:Q487036",
+    "wikidata:Q484407"
+   ],
+   "rownames": [
+    "Myeongdong"
+   ],
+   "art_md5": "096da4e21971c64813185620825b0c67"
+  },
+  "gwangjang-market": {
+   "slug": "gwangjang-market",
+   "n": 7,
+   "name": "Gwangjang Market",
+   "id": "curated:south-korea-seoul-gwangjang-market",
+   "ids": [
+    "curated:south-korea-seoul-gwangjang-market"
+   ],
+   "rownames": [
+    "Gwangjang Market"
+   ],
+   "art_md5": "3344f5f5ee8bf82714c387793174d09b"
+  },
+  "dongdaemun-design-plaza": {
+   "slug": "dongdaemun-design-plaza",
+   "n": 8,
+   "name": "Dongdaemun Design Plaza",
+   "id": "curated:south-korea-seoul-dongdaemun-design-plaza",
+   "ids": [
+    "curated:south-korea-seoul-dongdaemun-design-plaza",
+    "wv:seoul-dongdaemun-design-plaza-ddp"
+   ],
+   "rownames": [
+    "Dongdaemun Design Plaza",
+    "Dongdaemun Design Plaza (DDP)"
+   ],
+   "art_md5": "d64cd8bfcd6af508ff1ae823bc5fee57"
+  },
+  "hongdae-street": {
+   "slug": "hongdae-street",
+   "n": 9,
+   "name": "Hongdae Street",
+   "id": "icon:hongdae-street",
+   "ids": [
+    "icon:hongdae-street"
+   ],
+   "rownames": [
+    "Hongdae Street"
+   ],
+   "art_md5": "05bde53701e16c05b5bafa460bb86fab"
+  },
+  "gangnam": {
+   "slug": "gangnam",
+   "n": 10,
+   "name": "Gangnam",
+   "id": "icon:gangnam",
+   "ids": [
+    "icon:gangnam"
+   ],
+   "rownames": [
+    "Gangnam"
+   ],
+   "art_md5": "086c8c9afdb68ff83117ddff16e387c1"
+  },
+  "cheonggyecheon-stream": {
+   "slug": "cheonggyecheon-stream",
+   "n": 11,
+   "name": "Cheonggyecheon Stream",
+   "id": "icon:cheonggyecheon-stream",
+   "ids": [
+    "icon:cheonggyecheon-stream"
+   ],
+   "rownames": [
+    "Cheonggyecheon Stream"
+   ],
+   "art_md5": "d116527ff6b08a9e0a30efd4195b0a5f"
+  },
+  "insadong": {
+   "slug": "insadong",
+   "n": 12,
+   "name": "Insadong",
+   "id": "curated:south-korea-seoul-insadong",
+   "ids": [
+    "curated:south-korea-seoul-insadong"
+   ],
+   "rownames": [
+    "Insadong"
+   ],
+   "art_md5": "70b85bc3d91a2ae7df847f05b2b09c8c"
+  },
+  "jongmyo-shrine": {
+   "slug": "jongmyo-shrine",
+   "n": 13,
+   "name": "Jongmyo Shrine",
+   "id": "wikidata:Q490497",
+   "ids": [
+    "wikidata:Q490497"
+   ],
+   "rownames": [
+    "Jongmyo Shrine"
+   ],
+   "art_md5": "b045d65f1ec666080c65d0f640a391b9"
+  },
+  "deoksugung": {
+   "slug": "deoksugung",
+   "n": 14,
+   "name": "Deoksugung",
+   "id": "wikidata:Q482631",
+   "ids": [
+    "wikidata:Q482631"
+   ],
+   "rownames": [
+    "Deoksugung"
+   ],
+   "art_md5": "0211bf96b82d0cdf5be0157776e61205"
+  },
+  "changgyeonggung": {
+   "slug": "changgyeonggung",
+   "n": 15,
+   "name": "Changgyeonggung",
+   "id": "wikidata:Q482852",
+   "ids": [
+    "wikidata:Q482852"
+   ],
+   "rownames": [
+    "Changgyeonggung"
+   ],
+   "art_md5": "e12265082a47b3ea60d280ac7b20b1f8"
+  },
+  "jogyesa-temple": {
+   "slug": "jogyesa-temple",
+   "n": 16,
+   "name": "Jogyesa Temple",
+   "id": "wikidata:Q488824",
+   "ids": [
+    "curated:south-korea-seoul-jogyesa-temple",
+    "wikidata:Q488824"
+   ],
+   "rownames": [
+    "Jogyesa Temple"
+   ],
+   "art_md5": "d41d4f746f70b34139a5f46ca2258798"
+  },
+  "namdaemun-market": {
+   "slug": "namdaemun-market",
+   "n": 17,
+   "name": "Namdaemun Market",
+   "id": "icon:namdaemun-market",
+   "ids": [
+    "icon:namdaemun-market"
+   ],
+   "rownames": [
+    "Namdaemun Market"
+   ],
+   "art_md5": "e80f4585d1b0dea5255f894b26bbf45b"
+  },
+  "namdaemun-gate": {
+   "slug": "namdaemun-gate",
+   "n": 18,
+   "name": "Namdaemun Gate (Sungnyemun)",
+   "id": "wikidata:Q465345",
+   "ids": [
+    "wikidata:Q465345"
+   ],
+   "rownames": [
+    "Namdaemun Gate"
+   ],
+   "art_md5": "420ae9f176ffa4e26c474f0b72ab5f8d"
+  },
+  "dongdaemun-gate": {
+   "slug": "dongdaemun-gate",
+   "n": 19,
+   "name": "Dongdaemun Gate (Heunginjimun)",
+   "id": "wikidata:Q482721",
+   "ids": [
+    "wikidata:Q482721"
+   ],
+   "rownames": [
+    "Dongdaemun Gate"
+   ],
+   "art_md5": "3c564e9188f1a615b58c27bbdca55510"
+  },
+  "gwanghwamun-plaza": {
+   "slug": "gwanghwamun-plaza",
+   "n": 20,
+   "name": "Gwanghwamun Plaza",
+   "id": "wikidata:Q5623300",
+   "ids": [
+    "wikidata:Q5623300"
+   ],
+   "rownames": [
+    "Gwanghwamun Plaza"
+   ],
+   "art_md5": "1ed1f82394e84f8a9882d94e8da3ac92"
+  },
+  "cheong-wa-dae": {
+   "slug": "cheong-wa-dae",
+   "n": 21,
+   "name": "Cheong Wa Dae (Blue House)",
+   "id": "wikidata:Q494577",
+   "ids": [
+    "wikidata:Q494577"
+   ],
+   "rownames": [
+    "Cheong Wa Dae"
+   ],
+   "art_md5": "a09ec08f119536a248b912ace831be5a"
+  },
+  "the-national-museum-of-korea": {
+   "slug": "the-national-museum-of-korea",
+   "n": 22,
+   "name": "The National Museum of Korea",
+   "id": "wikidata:Q494407",
+   "ids": [
+    "wikidata:Q494407"
+   ],
+   "rownames": [
+    "The National Museum of Korea"
+   ],
+   "art_md5": "f5b7717a4aa99f1b4ffb9de99bfbd292"
+  },
+  "war-memorial-of-korea": {
+   "slug": "war-memorial-of-korea",
+   "n": 23,
+   "name": "War Memorial of Korea",
+   "id": "curated:south-korea-seoul-war-memorial-of-korea",
+   "ids": [
+    "curated:south-korea-seoul-war-memorial-of-korea"
+   ],
+   "rownames": [
+    "War Memorial of Korea"
+   ],
+   "art_md5": "c06bbe0fc7f451436ef75842b3b86c34"
+  },
+  "seoul-city-wall": {
+   "slug": "seoul-city-wall",
+   "n": 24,
+   "name": "Seoul City Wall (Hanyangdoseong)",
+   "id": "wikidata:Q5472741",
+   "ids": [
+    "wikidata:Q5472741"
+   ],
+   "rownames": [
+    "Seoul City Wall"
+   ],
+   "art_md5": "47689edc4c2bd428990dd874adb1d438"
+  },
+  "namsan-park": {
+   "slug": "namsan-park",
+   "n": 25,
+   "name": "Namsan Park",
+   "id": "wikidata:Q484448",
+   "ids": [
+    "wikidata:Q484448"
+   ],
+   "rownames": [
+    "Namsan Park"
+   ],
+   "art_md5": "4175db52e2a3191f299152bf678f19ef"
+  },
+  "itaewon": {
+   "slug": "itaewon",
+   "n": 26,
+   "name": "Itaewon",
+   "id": "icon:itaewon",
+   "ids": [
+    "icon:itaewon"
+   ],
+   "rownames": [
+    "Itaewon"
+   ],
+   "art_md5": "65e2707ec1608ee836564b336abf3d3e"
+  },
+  "ikseon-dong-hanok-village": {
+   "slug": "ikseon-dong-hanok-village",
+   "n": 27,
+   "name": "Ikseon-dong Hanok Village",
+   "id": "icon:ikseon-dong-hanok-village",
+   "ids": [
+    "icon:ikseon-dong-hanok-village"
+   ],
+   "rownames": [
+    "Ikseon-dong Hanok Village"
+   ],
+   "art_md5": "c15a2c06eff91eb5833e9ee9df37d265"
+  },
+  "seongsu-dong": {
+   "slug": "seongsu-dong",
+   "n": 28,
+   "name": "Seongsu-dong",
+   "id": "icon:seongsu-dong",
+   "ids": [
+    "icon:seongsu-dong"
+   ],
+   "rownames": [
+    "Seongsu-dong"
+   ],
+   "art_md5": "b28479b5f290fcbd3177dd3cdcdbe616"
+  },
+  "yeouido-hangang-park": {
+   "slug": "yeouido-hangang-park",
+   "n": 29,
+   "name": "Yeouido Hangang Park",
+   "id": "icon:yeouido-hangang-park",
+   "ids": [
+    "icon:yeouido-hangang-park"
+   ],
+   "rownames": [
+    "Yeouido Hangang Park"
+   ],
+   "art_md5": "b736c9b58163e60d8286c8c3bc8112d9"
+  },
+  "banpo-bridge-moonlight-rainbow-fountain": {
+   "slug": "banpo-bridge-moonlight-rainbow-fountain",
+   "n": 30,
+   "name": "Banpo Bridge Moonlight Rainbow Fountain",
+   "id": "icon:Q255506",
+   "ids": [
+    "icon:Q255506"
+   ],
+   "rownames": [
+    "Banpo Bridge"
+   ],
+   "art_md5": "246694bfcc3dc39d16f1fa7d07a79c3a"
+  },
+  "starfield-library-coex": {
+   "slug": "starfield-library-coex",
+   "n": 31,
+   "name": "Starfield Library COEX",
+   "id": "icon:starfield-library-coex",
+   "ids": [
+    "icon:starfield-library-coex"
+   ],
+   "rownames": [
+    "Starfield Library COEX"
+   ],
+   "art_md5": "0aa981ab19eaf3eaf34258f86500679f"
+  },
+  "seoul-forest": {
+   "slug": "seoul-forest",
+   "n": 32,
+   "name": "Seoul Forest",
+   "id": "wikidata:Q483014",
+   "ids": [
+    "wikidata:Q483014"
+   ],
+   "rownames": [
+    "Seoul Forest"
+   ],
+   "art_md5": "b4d829af426b1eb2d70d5d3b6bb29345"
+  },
+  "olympic-park": {
+   "slug": "olympic-park",
+   "n": 33,
+   "name": "Olympic Park",
+   "id": "wikidata:Q486694",
+   "ids": [
+    "wikidata:Q486694"
+   ],
+   "rownames": [
+    "Olympic Park"
+   ],
+   "art_md5": "b6448272bee1afd02d1ed93855d6a5f8"
+  },
+  "lotte-world": {
+   "slug": "lotte-world",
+   "n": 34,
+   "name": "Lotte World",
+   "id": "icon:Q494668",
+   "ids": [
+    "icon:Q494668",
+    "wikidata:Q494668"
+   ],
+   "rownames": [
+    "Lotte World"
+   ],
+   "art_md5": "2671cb19d81fbd97bc840fa254b4e455"
+  },
+  "bukhansan-national-park": {
+   "slug": "bukhansan-national-park",
+   "n": 35,
+   "name": "Bukhansan National Park",
+   "id": "icon:Q707067",
+   "ids": [
+    "icon:Q707067"
+   ],
+   "rownames": [
+    "Bukhansan National Park"
+   ],
+   "art_md5": "9a4b9be31cea84691abcdb4c1c56e862"
+  },
+  "seodaemun-prison-history-hall": {
+   "slug": "seodaemun-prison-history-hall",
+   "n": 36,
+   "name": "Seodaemun Prison History Hall",
+   "id": "wikidata:Q488571",
+   "ids": [
+    "wikidata:Q488571"
+   ],
+   "rownames": [
+    "Seodaemun Prison"
+   ],
+   "art_md5": "0387ca0510c0f68d07ba237749c975e0"
+  },
+  "leeum-museum-of-art": {
+   "slug": "leeum-museum-of-art",
+   "n": 37,
+   "name": "Leeum Museum of Art",
+   "id": "wikidata:Q487498",
+   "ids": [
+    "wikidata:Q487498"
+   ],
+   "rownames": [
+    "Leeum Museum of Art"
+   ],
+   "art_md5": "a3d2b45eba0058c87880ce6751475a65"
+  },
+  "mmca-seoul": {
+   "slug": "mmca-seoul",
+   "n": 38,
+   "name": "MMCA Seoul",
+   "id": "icon:mmca-seoul",
+   "ids": [
+    "icon:mmca-seoul"
+   ],
+   "rownames": [
+    "MMCA Seoul"
+   ],
+   "art_md5": "9b6f2b09a579a55333c144171d979d43"
+  },
+  "myeong-dong-cathedral": {
+   "slug": "myeong-dong-cathedral",
+   "n": 39,
+   "name": "Myeong-dong Cathedral",
+   "id": "wikidata:Q487036",
+   "ids": [
+    "wikidata:Q487036"
+   ],
+   "rownames": [
+    "Myeong-Dong Cathedral"
+   ],
+   "art_md5": "28f7e8e6243c9a69d3b4a78d0f5bf5b2"
+  },
+  "bongeunsa": {
+   "slug": "bongeunsa",
+   "n": 40,
+   "name": "Bongeunsa",
+   "id": "wikidata:Q135709",
+   "ids": [
+    "wikidata:Q135709"
+   ],
+   "rownames": [
+    "Bongeunsa"
+   ],
+   "art_md5": "b02f9f1d98f9afe6a0e3b780fa3efa9e"
+  },
+  "seoul-central-mosque": {
+   "slug": "seoul-central-mosque",
+   "n": 41,
+   "name": "Seoul Central Mosque",
+   "id": "icon:Q496515",
+   "ids": [
+    "icon:Q496515"
+   ],
+   "rownames": [
+    "Seoul Central Mosque"
+   ],
+   "art_md5": "6028b488db626bb4545978898a62025e"
+  },
+  "63-building": {
+   "slug": "63-building",
+   "n": 42,
+   "name": "63 Building",
+   "id": "wikidata:Q22968",
+   "ids": [
+    "wikidata:Q22968"
+   ],
+   "rownames": [
+    "63 Building"
+   ],
+   "art_md5": "8d3f48721a5770cd99766e374c401840"
+  },
+  "seoul-museum-of-art": {
+   "slug": "seoul-museum-of-art",
+   "n": 43,
+   "name": "Seoul Museum of Art",
+   "id": "wikidata:Q7451676",
+   "ids": [
+    "wikidata:Q7451676"
+   ],
+   "rownames": [
+    "Seoul Museum of Art"
+   ],
+   "art_md5": "53527150200393ab326fbb4ed26b39ee"
+  },
+  "unhyeongung": {
+   "slug": "unhyeongung",
+   "n": 44,
+   "name": "Unhyeongung",
+   "id": "wikidata:Q490392",
+   "ids": [
+    "wikidata:Q490392"
+   ],
+   "rownames": [
+    "Unhyeongung"
+   ],
+   "art_md5": "2cfc534ce5f2df529c5b11b4254cfbc1"
+  },
+  "gyeonghui-gung-palace": {
+   "slug": "gyeonghui-gung-palace",
+   "n": 45,
+   "name": "Gyeonghui-gung Palace",
+   "id": "wikidata:Q483291",
+   "ids": [
+    "wikidata:Q483291"
+   ],
+   "rownames": [
+    "Gyeonghui-gung"
+   ],
+   "art_md5": "be1a3b201b0fb774c4c815cd7794138e"
+  },
+  "naksan-park": {
+   "slug": "naksan-park",
+   "n": 46,
+   "name": "Naksan Park",
+   "id": "wikidata:Q12589699",
+   "ids": [
+    "wikidata:Q12589699"
+   ],
+   "rownames": [
+    "Naksan Park"
+   ],
+   "art_md5": "bdc176a8595f44916163e5b184471402"
+  },
+  "ihwa-mural-village": {
+   "slug": "ihwa-mural-village",
+   "n": 47,
+   "name": "Ihwa Mural Village",
+   "id": "icon:ihwa-mural-village",
+   "ids": [
+    "icon:ihwa-mural-village"
+   ],
+   "rownames": [
+    "Ihwa Mural Village"
+   ],
+   "art_md5": "40ae4e722396a1956a8d1148527e73c1"
+  },
+  "inwangsan-mountain": {
+   "slug": "inwangsan-mountain",
+   "n": 48,
+   "name": "Inwangsan Mountain",
+   "id": "wikidata:Q625942",
+   "ids": [
+    "wikidata:Q625942"
+   ],
+   "rownames": [
+    "Inwangsan Mountain"
+   ],
+   "art_md5": "c3ea89886a8b6cc5a9725ea2cf491396"
+  },
+  "namsangol-hanok-village": {
+   "slug": "namsangol-hanok-village",
+   "n": 49,
+   "name": "Namsangol Hanok Village",
+   "id": "icon:namsangol-hanok-village",
+   "ids": [
+    "icon:namsangol-hanok-village"
+   ],
+   "rownames": [
+    "Namsangol Hanok Village"
+   ],
+   "art_md5": "f32c73e5e57182a9782e1314ea31c33c"
+  },
+  "seochon-hanok-village": {
+   "slug": "seochon-hanok-village",
+   "n": 50,
+   "name": "Seochon Hanok Village",
+   "id": "icon:seochon-hanok-village",
+   "ids": [
+    "icon:seochon-hanok-village"
+   ],
+   "rownames": [
+    "Seochon Hanok Village"
+   ],
+   "art_md5": "701b04bdb0bf26ea624a884fcda54ebc"
+  },
+  "samcheong-dong": {
+   "slug": "samcheong-dong",
+   "n": 51,
+   "name": "Samcheong-dong",
+   "id": "icon:Q2681229",
+   "ids": [
+    "icon:Q2681229"
+   ],
+   "rownames": [
+    "Samcheong-dong"
+   ],
+   "art_md5": "b77aabe889c1f79e602fa97e1e01c3ea"
+  },
+  "tongin-market": {
+   "slug": "tongin-market",
+   "n": 52,
+   "name": "Tongin Market",
+   "id": "icon:tongin-market",
+   "ids": [
+    "icon:tongin-market"
+   ],
+   "rownames": [
+    "Tongin Market"
+   ],
+   "art_md5": "c0b77ef92e758cbd3ce7f11d8eaabc1a"
+  },
+  "gyeongui-line-forest-park": {
+   "slug": "gyeongui-line-forest-park",
+   "n": 53,
+   "name": "Gyeongui Line Forest Park",
+   "id": "icon:Q24861751",
+   "ids": [
+    "icon:Q24861751"
+   ],
+   "rownames": [
+    "Gyeongui Line Forest Park"
+   ],
+   "art_md5": "e565a2343cc82164543587f8bb2fae9b"
+  },
+  "seoullo-7017": {
+   "slug": "seoullo-7017",
+   "n": 54,
+   "name": "Seoullo 7017",
+   "id": "wikidata:Q30275918",
+   "ids": [
+    "wikidata:Q30275918"
+   ],
+   "rownames": [
+    "Seoullo 7017"
+   ],
+   "art_md5": "f23dbb0d59162e7171947182a33d8d84"
+  },
+  "culture-station-seoul-284": {
+   "slug": "culture-station-seoul-284",
+   "n": 55,
+   "name": "Culture Station Seoul 284",
+   "id": "wv:seoul-culture-station-seoul-284",
+   "ids": [
+    "wv:seoul-culture-station-seoul-284"
+   ],
+   "rownames": [
+    "Culture Station Seoul 284"
+   ],
+   "art_md5": "9d1c2f14db385a31821ae213c11c4403"
+  },
+  "sinsa-dong-garosu-gil": {
+   "slug": "sinsa-dong-garosu-gil",
+   "n": 56,
+   "name": "Sinsa-dong Garosu-gil",
+   "id": "icon:sinsa-dong-garosu-gil",
+   "ids": [
+    "icon:sinsa-dong-garosu-gil"
+   ],
+   "rownames": [
+    "Sinsa-dong Garosu-gil"
+   ],
+   "art_md5": "f3e3aa33c912a8b729ad6fe8733c465a"
+  },
+  "seonjeongneung-royal-tombs": {
+   "slug": "seonjeongneung-royal-tombs",
+   "n": 57,
+   "name": "Seonjeongneung Royal Tombs",
+   "id": "wikidata:Q625330",
+   "ids": [
+    "wikidata:Q625330"
+   ],
+   "rownames": [
+    "Seonjeongneung Royal Tombs"
+   ],
+   "art_md5": "9ba468f319d19dfe81dce4a6ce12d463"
+  },
+  "seokchon-lake": {
+   "slug": "seokchon-lake",
+   "n": 58,
+   "name": "Seokchon Lake",
+   "id": "wikidata:Q16172386",
+   "ids": [
+    "wikidata:Q16172386"
+   ],
+   "rownames": [
+    "Seokchon Lake"
+   ],
+   "art_md5": "344e56e5e6c9172fa3fb408b81cb3d06"
+  },
+  "childrens-grand-park": {
+   "slug": "childrens-grand-park",
+   "n": 59,
+   "name": "Children's Grand Park",
+   "id": "wikidata:Q485465",
+   "ids": [
+    "wikidata:Q485465"
+   ],
+   "rownames": [
+    "Children's Grand Park"
+   ],
+   "art_md5": "48bd80ddc58d967bf1cb4c2daedeacc7"
+  },
+  "seoul-botanic-park": {
+   "slug": "seoul-botanic-park",
+   "n": 60,
+   "name": "Seoul Botanic Park",
+   "id": "wv:seoul-seoul-botanic-park",
+   "ids": [
+    "wv:seoul-seoul-botanic-park"
+   ],
+   "rownames": [
+    "Seoul Botanic Park"
+   ],
+   "art_md5": "486efdc7609fd32fd827835f1de0f48d"
+  },
+  "haneul-park": {
+   "slug": "haneul-park",
+   "n": 61,
+   "name": "Haneul Park",
+   "id": "icon:haneul-park",
+   "ids": [
+    "icon:haneul-park"
+   ],
+   "rownames": [
+    "Haneul Park"
+   ],
+   "art_md5": "5e0eb1362604a25f815879392c893703"
+  },
+  "noryangjin-fish-market": {
+   "slug": "noryangjin-fish-market",
+   "n": 62,
+   "name": "Noryangjin Fish Market",
+   "id": "icon:noryangjin-fish-market",
+   "ids": [
+    "icon:noryangjin-fish-market"
+   ],
+   "rownames": [
+    "Noryangjin Fish Market"
+   ],
+   "art_md5": "95de60ea1b5c9b7b4caeb1ac6f5d296e"
+  },
+  "some-sevit": {
+   "slug": "some-sevit",
+   "n": 63,
+   "name": "Some Sevit (Sebitseom)",
+   "id": "icon:some-sevit",
+   "ids": [
+    "icon:some-sevit"
+   ],
+   "rownames": [
+    "Some Sevit (Sebitseom)"
+   ],
+   "art_md5": "e4df0c47b46a08673a825a01c8157854"
+  },
+  "korea-furniture-museum": {
+   "slug": "korea-furniture-museum",
+   "n": 64,
+   "name": "Korea Furniture Museum",
+   "id": "wikidata:Q6431636",
+   "ids": [
+    "wikidata:Q6431636"
+   ],
+   "rownames": [
+    "Korea Furniture Museum"
+   ],
+   "art_md5": "e137d98151ce6db76095de4cfcf92e29"
+  },
+  "eunpyeong-hanok-village": {
+   "slug": "eunpyeong-hanok-village",
+   "n": 65,
+   "name": "Eunpyeong Hanok Village",
+   "id": "wv:seoul-eunpyeong-hanok-village",
+   "ids": [
+    "wv:seoul-eunpyeong-hanok-village"
+   ],
+   "rownames": [
+    "Eunpyeong Hanok Village"
+   ],
+   "art_md5": "dcb95fb3512d9b366eacd003af420668"
+  },
+  "amorepacific-museum-of-art": {
+   "slug": "amorepacific-museum-of-art",
+   "n": 66,
+   "name": "AmorePacific Museum of Art",
+   "id": "wikidata:Q137532661",
+   "ids": [
+    "wikidata:Q137532661"
+   ],
+   "rownames": [
+    "AmorePacific Museum of Art"
+   ],
+   "art_md5": "81e3bbf66b38c2b65f593a46b6e95a78"
+  },
+  "national-folk-museum-of-korea": {
+   "slug": "national-folk-museum-of-korea",
+   "n": 67,
+   "name": "National Folk Museum of Korea",
+   "id": "icon:national-folk-museum-of-korea",
+   "ids": [
+    "icon:national-folk-museum-of-korea"
+   ],
+   "rownames": [
+    "National Folk Museum of Korea"
+   ],
+   "art_md5": "9dbee4e2e6e43f970a5d586a23d461dc"
+  },
+  "namsan-cable-car": {
+   "slug": "namsan-cable-car",
+   "n": 68,
+   "name": "Namsan Cable Car",
+   "id": "icon:Q483222",
+   "ids": [
+    "icon:Q483222"
+   ],
+   "rownames": [
+    "Namsan Cable Car"
+   ],
+   "art_md5": "ec3c16866ab83c5f767b896f97bd61c4"
+  },
+  "dmz-joint-security-area": {
+   "slug": "dmz-joint-security-area",
+   "n": 69,
+   "name": "DMZ & Joint Security Area (Panmunjom)",
+   "id": "icon:Q493835",
+   "ids": [
+    "icon:Q493835"
+   ],
+   "rownames": [
+    "DMZ & Joint Security Area"
+   ],
+   "art_md5": "7fbda31b30b3759a62dcd0f843d88dc2"
+  },
+  "everland": {
+   "slug": "everland",
+   "n": 70,
+   "name": "Everland",
+   "id": "icon:Q494673",
+   "ids": [
+    "icon:Q494673"
+   ],
+   "rownames": [
+    "Everland"
+   ],
+   "art_md5": "330cbe27d1be57525624539ec2eaa9aa"
+  },
+  "hwaseong-fortress": {
+   "slug": "hwaseong-fortress",
+   "n": 71,
+   "name": "Hwaseong Fortress",
+   "id": "icon:Q482423",
+   "ids": [
+    "icon:Q482423",
+    "wikidata:Q482423"
+   ],
+   "rownames": [
+    "Hwaseong Fortress"
+   ],
+   "art_md5": "1d87ab5cb2fd4f171f2b70781854929d"
+  },
+  "korean-folk-village": {
+   "slug": "korean-folk-village",
+   "n": 72,
+   "name": "Korean Folk Village",
+   "id": "wikidata:Q494649",
+   "ids": [
+    "wikidata:Q494649"
+   ],
+   "rownames": [
+    "Korean Folk Village"
+   ],
+   "art_md5": "9d25ce756a779872f1fcac8894395ee1"
+  },
+  "third-infiltration-tunnel": {
+   "slug": "third-infiltration-tunnel",
+   "n": 73,
+   "name": "Third Infiltration Tunnel",
+   "id": "wikidata:Q7784991",
+   "ids": [
+    "wikidata:Q7784991"
+   ],
+   "rownames": [
+    "Third Infiltration Tunnel"
+   ],
+   "art_md5": "758b391228608109f3bb47ebec811734"
+  },
+  "dora-observatory": {
+   "slug": "dora-observatory",
+   "n": 75,
+   "name": "Dora Observatory",
+   "id": "wikidata:Q484428",
+   "ids": [
+    "wikidata:Q484428"
+   ],
+   "rownames": [
+    "Dora Observatory"
+   ],
+   "art_md5": "7d1614a797ef6b8c2b6da845ad011f00"
+  },
+  "hwaseong-haenggung": {
+   "slug": "hwaseong-haenggung",
+   "n": 76,
+   "name": "Hwaseong Haenggung",
+   "id": "wikidata:Q12625620",
+   "ids": [
+    "wikidata:Q12625620"
+   ],
+   "rownames": [
+    "Hwaseong Haenggung"
+   ],
+   "art_md5": "0786d7fd3194cb3cb55cd9b8d669f2dc"
+  },
+  "namhansanseong-fortress": {
+   "slug": "namhansanseong-fortress",
+   "n": 77,
+   "name": "Namhansanseong Fortress",
+   "id": "icon:namhansanseong-fortress",
+   "ids": [
+    "icon:namhansanseong-fortress"
+   ],
+   "rownames": [
+    "Namhansanseong Fortress"
+   ],
+   "art_md5": "bda4067cf7a2f3860571d32b6f7e0841"
+  },
+  "petite-france": {
+   "slug": "petite-france",
+   "n": 78,
+   "name": "Petite France",
+   "id": "icon:petite-france",
+   "ids": [
+    "icon:petite-france"
+   ],
+   "rownames": [
+    "Petite France"
+   ],
+   "art_md5": "21e1e4a96db78a60bee560db65e41c3b"
+  },
+  "the-garden-of-morning-calm": {
+   "slug": "the-garden-of-morning-calm",
+   "n": 79,
+   "name": "The Garden of Morning Calm",
+   "id": "icon:the-garden-of-morning-calm",
+   "ids": [
+    "icon:the-garden-of-morning-calm"
+   ],
+   "rownames": [
+    "The Garden of Morning Calm"
+   ],
+   "art_md5": "4763634f3a5dfc31823fc764430be843"
+  },
+  "heyri-art-village": {
+   "slug": "heyri-art-village",
+   "n": 80,
+   "name": "Heyri Art Village",
+   "id": "wikidata:Q12624950",
+   "ids": [
+    "wikidata:Q12624950"
+   ],
+   "rownames": [
+    "Heyri Art Valley"
+   ],
+   "art_md5": "bc05eff09a73f47cbe05544e27b6ddaa"
+  },
+  "pocheon-art-valley": {
+   "slug": "pocheon-art-valley",
+   "n": 81,
+   "name": "Pocheon Art Valley",
+   "id": "wikidata:Q12621928",
+   "ids": [
+    "wikidata:Q12621928"
+   ],
+   "rownames": [
+    "Pocheon Art Valley"
+   ],
+   "art_md5": "51ee70d06bb76ba5ddbc24f3b192cc89"
+  },
+  "seoul-zoo": {
+   "slug": "seoul-zoo",
+   "n": 82,
+   "name": "Seoul Zoo (Seoul Grand Park)",
+   "id": "icon:seoul-zoo",
+   "ids": [
+    "icon:seoul-zoo"
+   ],
+   "rownames": [
+    "Seoul Zoo (Seoul Grand Park)"
+   ],
+   "art_md5": "087e394718e1b8de70f8642274757deb"
+  },
+  "chinatown": {
+   "slug": "chinatown",
+   "n": 83,
+   "name": "Chinatown (Incheon)",
+   "id": "wikidata:Q6014440",
+   "ids": [
+    "wikidata:Q6014440"
+   ],
+   "rownames": [
+    "Chinatown"
+   ],
+   "art_md5": "2d150581d1d627383f1e5fe3c05de9c0"
+  },
+  "songdo-central-park": {
+   "slug": "songdo-central-park",
+   "n": 84,
+   "name": "Songdo Central Park",
+   "id": "wv:songdo-songdo-central-park-flower-deer-garden",
+   "ids": [
+    "wv:songdo-songdo-central-park-flower-deer-garden"
+   ],
+   "rownames": [
+    "Songdo Central Park Flower Deer Garden"
+   ],
+   "art_md5": "023a6dc5bf5d3c56c671eb44adceae6e"
+  },
+  "wolmido-island": {
+   "slug": "wolmido-island",
+   "n": 85,
+   "name": "Wolmido Island",
+   "id": "wikidata:Q623728",
+   "ids": [
+    "wikidata:Q623728"
+   ],
+   "rownames": [
+    "Wolmido Island"
+   ],
+   "art_md5": "9f5175b4199830bb8e2ef485ba0b3e97"
+  },
+  "ganghwa-dolmen-site": {
+   "slug": "ganghwa-dolmen-site",
+   "n": 86,
+   "name": "Ganghwa Dolmen Site (Bugeun-ri)",
+   "id": "icon:ganghwa-dolmen-site",
+   "ids": [
+    "icon:ganghwa-dolmen-site"
+   ],
+   "rownames": [],
+   "art_md5": "98a135b7d7216b5802f14119f90bf50c"
+  },
+  "incheon-bridge": {
+   "slug": "incheon-bridge",
+   "n": 87,
+   "name": "Incheon Bridge",
+   "id": "icon:Q483949",
+   "ids": [
+    "icon:Q483949"
+   ],
+   "rownames": [
+    "Incheon Bridge"
+   ],
+   "art_md5": "0f0d8dc56a4f9021ca3c3a24fa290a59"
+  },
+  "seoul-land": {
+   "slug": "seoul-land",
+   "n": 88,
+   "name": "Seoul Land",
+   "id": "wikidata:Q483663",
+   "ids": [
+    "wikidata:Q483663"
+   ],
+   "rownames": [
+    "Seoul Land"
+   ],
+   "art_md5": "d221c1b6c3b9a0ca3e73b73865146f53"
+  },
+  "odusan-unification-observatory": {
+   "slug": "odusan-unification-observatory",
+   "n": 89,
+   "name": "Odusan Unification Observatory",
+   "id": "wikidata:Q27295265",
+   "ids": [
+    "wikidata:Q27295265",
+    "wv:dmz-korea-odusan-unification-observatory"
+   ],
+   "rownames": [
+    "Odusan Unification Observatory"
+   ],
+   "art_md5": "091e94290b44c3a2750bc50537cf9134"
+  },
+  "dorasan-station": {
+   "slug": "dorasan-station",
+   "n": 90,
+   "name": "Dorasan Station",
+   "id": "wikidata:Q50011",
+   "ids": [
+    "wikidata:Q50011"
+   ],
+   "rownames": [
+    "Dorasan Korail Station"
+   ],
+   "art_md5": "74db9a5100a034e86fa2c7732cf4589c"
+  },
+  "paldalmun": {
+   "slug": "paldalmun",
+   "n": 91,
+   "name": "Paldalmun",
+   "id": "wikidata:Q12621565",
+   "ids": [
+    "wikidata:Q12621565"
+   ],
+   "rownames": [
+    "Paldalmun"
+   ],
+   "art_md5": "393c0761cd0c364ed6fb68d1831347ed"
+  },
+  "yongin-daejanggeum-park": {
+   "slug": "yongin-daejanggeum-park",
+   "n": 92,
+   "name": "Yongin Daejanggeum Park",
+   "id": "wikidata:Q15622253",
+   "ids": [
+    "wikidata:Q15622253"
+   ],
+   "rownames": [
+    "Yongin Daejanggeum Park"
+   ],
+   "art_md5": "3040bc5204d1eafc011a3ccf72b13dfb"
+  },
+  "ho-am-art-museum": {
+   "slug": "ho-am-art-museum",
+   "n": 93,
+   "name": "Ho-Am Art Museum",
+   "id": "wikidata:Q491279",
+   "ids": [
+    "wikidata:Q491279"
+   ],
+   "rownames": [
+    "Ho-Am Art Museum"
+   ],
+   "art_md5": "3a17933ea416e5fa689c8fa84109b22f"
+  },
+  "icheon-ceramics-village": {
+   "slug": "icheon-ceramics-village",
+   "n": 94,
+   "name": "Icheon Ceramics Village",
+   "id": "icon:Q136947704",
+   "ids": [
+    "icon:Q136947704"
+   ],
+   "rownames": [
+    "Icheon Ceramics Village"
+   ],
+   "art_md5": "4d87fbad5834ba8b6da2c9da8e977b6d"
+  },
+  "daebu-island": {
+   "slug": "daebu-island",
+   "n": 95,
+   "name": "Daebu Island",
+   "id": "wikidata:Q509539",
+   "ids": [
+    "wikidata:Q509539"
+   ],
+   "rownames": [
+    "Daebu Island"
+   ],
+   "art_md5": "9300d6b2a0f4ad1e8d1d908908a3d7ce"
+  },
+  "dumulmeori": {
+   "slug": "dumulmeori",
+   "n": 97,
+   "name": "Dumulmeori",
+   "id": "icon:dumulmeori",
+   "ids": [
+    "icon:dumulmeori"
+   ],
+   "rownames": [
+    "Dumulmeori"
+   ],
+   "art_md5": "71f39a22b0ef920c4b32d77e18fccc2f"
+  },
+  "semiwon-garden": {
+   "slug": "semiwon-garden",
+   "n": 98,
+   "name": "Semiwon Garden",
+   "id": "icon:semiwon-garden",
+   "ids": [
+    "icon:semiwon-garden"
+   ],
+   "rownames": [
+    "Semiwon Garden"
+   ],
+   "art_md5": "9328f4be32df84dd2301e6a90e3d2d18"
+  },
+  "hwadam-botanic-garden": {
+   "slug": "hwadam-botanic-garden",
+   "n": 99,
+   "name": "Hwadam Botanic Garden",
+   "id": "icon:hwadam-botanic-garden",
+   "ids": [
+    "icon:hwadam-botanic-garden"
+   ],
+   "rownames": [
+    "Hwadam Botanic Garden"
+   ],
+   "art_md5": "c3c7083a4b7ee957c169974d082cc2a8"
+  },
+  "gwangneung-royal-tomb-national-arboretum": {
+   "slug": "gwangneung-royal-tomb-national-arboretum",
+   "n": 100,
+   "name": "Gwangneung Royal Tomb & National Arboretum",
+   "id": "wikidata:Q6431670",
+   "ids": [
+    "wikidata:Q6431670"
+   ],
+   "rownames": [
+    "National Gwangneung Arboretum"
+   ],
+   "art_md5": "39affc3f77bfe677bf87ed25db83ac34"
+  },
+  "jarasum": {
+   "slug": "jarasum",
+   "n": 101,
+   "name": "Jarasum",
+   "id": "wv:gapyeong-jarasum",
+   "ids": [
+    "wv:gapyeong-jarasum"
+   ],
+   "rownames": [
+    "Jarasum"
+   ],
+   "art_md5": "1f20484f99a4da450affe781566d2ded"
+  },
+  "gapyeong-rail-park": {
+   "slug": "gapyeong-rail-park",
+   "n": 102,
+   "name": "Gapyeong Rail Park",
+   "id": "wv:gapyeong-gapyeong-rail-park",
+   "ids": [
+    "wv:gapyeong-gapyeong-rail-park"
+   ],
+   "rownames": [
+    "Gapyeong Rail Park"
+   ],
+   "art_md5": "2f86dfe768b01ef842164064078769ba"
+  },
+  "sanjeong-lake": {
+   "slug": "sanjeong-lake",
+   "n": 103,
+   "name": "Sanjeong Lake",
+   "id": "wikidata:Q16164911",
+   "ids": [
+    "wikidata:Q16164911"
+   ],
+   "rownames": [
+    "Sanjeong Lake"
+   ],
+   "art_md5": "56e1f90677d28496513e28f48dd43e9b"
+  },
+  "soyosan-mountain": {
+   "slug": "soyosan-mountain",
+   "n": 104,
+   "name": "Soyosan Mountain",
+   "id": "wikidata:Q623938",
+   "ids": [
+    "wikidata:Q623938"
+   ],
+   "rownames": [
+    "Soyosan Mountain"
+   ],
+   "art_md5": "cfb717fd7ff4348a767a1aa2a6057fe9"
+  },
+  "yeongneung": {
+   "slug": "yeongneung",
+   "n": 105,
+   "name": "Yeongneung (King Sejong)",
+   "id": "wikidata:Q107598891",
+   "ids": [
+    "wikidata:Q107598891",
+    "wikidata:Q108239030"
+   ],
+   "rownames": [
+    "Yeongneung (King Hyojong)",
+    "Yeongneung (King Sejong)"
+   ],
+   "art_md5": "c65663fdeddcb32604812c9b1340b27d"
+  },
+  "aegibong-peace-eco-park": {
+   "slug": "aegibong-peace-eco-park",
+   "n": 106,
+   "name": "Aegibong Peace Eco Park",
+   "id": "wikidata:Q137567078",
+   "ids": [
+    "wikidata:Q137567078"
+   ],
+   "rownames": [
+    "Aegibong Peace Eco Park"
+   ],
+   "art_md5": "2eb66b0a545713652a13d7a196562504"
+  },
+  "incheon-grand-park": {
+   "slug": "incheon-grand-park",
+   "n": 107,
+   "name": "Incheon Grand Park",
+   "id": "wikidata:Q7561251",
+   "ids": [
+    "wikidata:Q7561251"
+   ],
+   "rownames": [
+    "Incheon Grand Park"
+   ],
+   "art_md5": "b6d20db7c9ac26ccd82b6935043a6d54"
+  },
+  "incheon-open-port-street": {
+   "slug": "incheon-open-port-street",
+   "n": 108,
+   "name": "Incheon Open Port Street",
+   "id": "icon:incheon-open-port-street",
+   "ids": [
+    "icon:incheon-open-port-street"
+   ],
+   "rownames": [],
+   "art_md5": "6c09e3cfc190bc6b9f008291a405599b"
+  },
+  "sorae-port-fish-market": {
+   "slug": "sorae-port-fish-market",
+   "n": 109,
+   "name": "Sorae Port Fish Market",
+   "id": "wikidata:Q11251782",
+   "ids": [
+    "wikidata:Q11251782"
+   ],
+   "rownames": [
+    "Sorae Port"
+   ],
+   "art_md5": "f1e585d5d5feed0190402369d7def0c3"
+  },
+  "eurwangni-beach": {
+   "slug": "eurwangni-beach",
+   "n": 111,
+   "name": "Eurwangni Beach",
+   "id": "icon:eurwangni-beach",
+   "ids": [
+    "icon:eurwangni-beach"
+   ],
+   "rownames": [
+    "Eurwangni Beach"
+   ],
+   "art_md5": "3f75d7b2a210a0e11ef3952d40f824d0"
+  },
+  "jeondeungsa-temple": {
+   "slug": "jeondeungsa-temple",
+   "n": 112,
+   "name": "Jeondeungsa Temple",
+   "id": "icon:jeondeungsa-temple",
+   "ids": [
+    "icon:jeondeungsa-temple"
+   ],
+   "rownames": [
+    "Jeondeungsa Temple"
+   ],
+   "art_md5": "fafac1448db77942e1b72851fc4681a7"
+  },
+  "manisan-mountain": {
+   "slug": "manisan-mountain",
+   "n": 113,
+   "name": "Manisan Mountain",
+   "id": "icon:manisan-mountain",
+   "ids": [
+    "icon:manisan-mountain"
+   ],
+   "rownames": [
+    "Manisan Mountain"
+   ],
+   "art_md5": "8463feca4a30d3aba63fae13b22c2a9c"
+  },
+  "ganghwa-peace-observatory": {
+   "slug": "ganghwa-peace-observatory",
+   "n": 114,
+   "name": "Ganghwa Peace Observatory",
+   "id": "wv:dmz-korea-ganghwa-peace-observatory",
+   "ids": [
+    "wv:dmz-korea-ganghwa-peace-observatory"
+   ],
+   "rownames": [
+    "Ganghwa Peace Observatory"
+   ],
+   "art_md5": "1d4bbe22cd52fd64299294bd5a60ce78"
+  },
+  "bomunsa": {
+   "slug": "bomunsa",
+   "n": 115,
+   "name": "Bomunsa (Seongmodo)",
+   "id": "wv:ganghwa-island-bomunsa",
+   "ids": [
+    "wv:ganghwa-island-bomunsa"
+   ],
+   "rownames": [
+    "Bomunsa (보문사)"
+   ],
+   "art_md5": "724c83b68617e16e011204973cb99a63"
+  },
+  "baengnyeongdo-island": {
+   "slug": "baengnyeongdo-island",
+   "n": 116,
+   "name": "Baengnyeongdo Island",
+   "id": "icon:baengnyeongdo-island",
+   "ids": [
+    "icon:baengnyeongdo-island"
+   ],
+   "rownames": [
+    "Baengnyeongdo Island"
+   ],
+   "art_md5": "20ae6026fed1dc6de52cb1e46f4a6aba"
+  },
+  "seoraksan-national-park": {
+   "slug": "seoraksan-national-park",
+   "n": 117,
+   "name": "Seoraksan National Park",
+   "id": "icon:Q706310",
+   "ids": [
+    "icon:Q706310"
+   ],
+   "rownames": [
+    "Seoraksan National Park"
+   ],
+   "art_md5": "49746cb0e21d38aa192f5b5fc042259e"
+  },
+  "ulsanbawi-rock": {
+   "slug": "ulsanbawi-rock",
+   "n": 119,
+   "name": "Ulsanbawi Rock",
+   "id": "icon:ulsanbawi-rock",
+   "ids": [
+    "icon:ulsanbawi-rock"
+   ],
+   "rownames": [
+    "Ulsanbawi Rock"
+   ],
+   "art_md5": "24b5f86f42efdf382f6cda267a37deb7"
+  },
+  "sinheungsa-temple": {
+   "slug": "sinheungsa-temple",
+   "n": 120,
+   "name": "Sinheungsa Temple",
+   "id": "wikidata:Q483324",
+   "ids": [
+    "wikidata:Q483324"
+   ],
+   "rownames": [
+    "Sinheungsa Temple"
+   ],
+   "art_md5": "03c568d670d559360c001d23f7c23d66"
+  },
+  "naksansa-temple": {
+   "slug": "naksansa-temple",
+   "n": 121,
+   "name": "Naksansa Temple",
+   "id": "wikidata:Q562760",
+   "ids": [
+    "wikidata:Q562760"
+   ],
+   "rownames": [
+    "Naksansa Temple"
+   ],
+   "art_md5": "4c1ee4d419a18d214025085d9b7a8ddc"
+  },
+  "gyeongpo-beach": {
+   "slug": "gyeongpo-beach",
+   "n": 122,
+   "name": "Gyeongpo Beach",
+   "id": "wv:gangneung-gyeongpo-beach",
+   "ids": [
+    "wv:gangneung-gyeongpo-beach"
+   ],
+   "rownames": [
+    "Gyeongpo Beach"
+   ],
+   "art_md5": "82e6aab2b8ed4c9a9a6a48349b0936b4"
+  },
+  "jeongdongjin-beach": {
+   "slug": "jeongdongjin-beach",
+   "n": 123,
+   "name": "Jeongdongjin Beach",
+   "id": "icon:jeongdongjin-beach",
+   "ids": [
+    "icon:jeongdongjin-beach"
+   ],
+   "rownames": [
+    "Jeongdongjin Beach"
+   ],
+   "art_md5": "2d84fd5c09b8670c4b4259d015ae31ff"
+  },
+  "ojukheon-house": {
+   "slug": "ojukheon-house",
+   "n": 124,
+   "name": "Ojukheon House",
+   "id": "wikidata:Q48090826",
+   "ids": [
+    "wikidata:Q48090826"
+   ],
+   "rownames": [
+    "Ojukheon House & Ojukheon Municipal Museum"
+   ],
+   "art_md5": "053e0c21f917386b62c7590bd32e1168"
+  },
+  "woljeongsa-temple": {
+   "slug": "woljeongsa-temple",
+   "n": 125,
+   "name": "Woljeongsa Temple",
+   "id": "wikidata:Q484158",
+   "ids": [
+    "wikidata:Q484158"
+   ],
+   "rownames": [
+    "Woljeongsa Temple"
+   ],
+   "art_md5": "aa4d585e6511e1a46c516d27b4a77e49"
+  },
+  "odaesan-national-park": {
+   "slug": "odaesan-national-park",
+   "n": 126,
+   "name": "Odaesan National Park",
+   "id": "wikidata:Q7077223",
+   "ids": [
+    "wikidata:Q7077223"
+   ],
+   "rownames": [
+    "Odaesan National Park"
+   ],
+   "art_md5": "b82f9859ba5b23bcfaa281e2659382ab"
+  },
+  "daegwallyeong-samyang-ranch": {
+   "slug": "daegwallyeong-samyang-ranch",
+   "n": 127,
+   "name": "Daegwallyeong Samyang Ranch",
+   "id": "wv:pyeongchang-daegwallyeong-samyang-ranch",
+   "ids": [
+    "wv:pyeongchang-daegwallyeong-samyang-ranch"
+   ],
+   "rownames": [
+    "Daegwallyeong samyang ranch"
+   ],
+   "art_md5": "dc768ac479f85d8d1e2dc7574a4326fa"
+  },
+  "yongpyong-ski-resort": {
+   "slug": "yongpyong-ski-resort",
+   "n": 128,
+   "name": "Yongpyong Ski Resort",
+   "id": "wikidata:Q485409",
+   "ids": [
+    "wikidata:Q485409"
+   ],
+   "rownames": [
+    "Yongpyong (Dragon Valley) Ski Resort"
+   ],
+   "art_md5": "52b88d55c8ffcb4347ed71bfd2d65fe9"
+  },
+  "legoland-korea": {
+   "slug": "legoland-korea",
+   "n": 129,
+   "name": "Legoland Korea",
+   "id": "icon:Q93494499",
+   "ids": [
+    "icon:Q93494499"
+   ],
+   "rownames": [
+    "Legoland Korea"
+   ],
+   "art_md5": "1e8d0dc79e8c69fb6170fcfb723142f6"
+  },
+  "hwanseongul-cave": {
+   "slug": "hwanseongul-cave",
+   "n": 130,
+   "name": "Hwanseongul Cave",
+   "id": "icon:hwanseongul-cave",
+   "ids": [
+    "icon:hwanseongul-cave"
+   ],
+   "rownames": [
+    "Hwanseongul Cave"
+   ],
+   "art_md5": "5f8d4d5b5cf59666e71b756ee5f0b0ea"
+  },
+  "hwacheon-sancheoneo-ice-festival": {
+   "slug": "hwacheon-sancheoneo-ice-festival",
+   "n": 131,
+   "name": "Hwacheon Sancheoneo Ice Festival",
+   "id": "icon:hwacheon-sancheoneo-ice-festival",
+   "ids": [
+    "icon:hwacheon-sancheoneo-ice-festival"
+   ],
+   "rownames": [],
+   "art_md5": "c42dfa2170e3fdd9cb8965c98e1b7047"
+  },
+  "sogeumsan-suspension-bridge": {
+   "slug": "sogeumsan-suspension-bridge",
+   "n": 132,
+   "name": "Sogeumsan Suspension Bridge",
+   "id": "icon:sogeumsan-suspension-bridge",
+   "ids": [
+    "icon:sogeumsan-suspension-bridge"
+   ],
+   "rownames": [
+    "Sogeumsan Suspension Bridge"
+   ],
+   "art_md5": "830b61c8b565d59c52b73f4e4e4db115"
+  },
+  "museum-san": {
+   "slug": "museum-san",
+   "n": 133,
+   "name": "Museum SAN",
+   "id": "icon:museum-san",
+   "ids": [
+    "icon:museum-san"
+   ],
+   "rownames": [],
+   "art_md5": "2b0491583b399729a7896c45950a6b66"
+  },
+  "gwongeumseong-fortress": {
+   "slug": "gwongeumseong-fortress",
+   "n": 134,
+   "name": "Gwongeumseong Fortress",
+   "id": "wv:seoraksan-national-park-gwongeumseong-fortress",
+   "ids": [
+    "wv:seoraksan-national-park-gwongeumseong-fortress"
+   ],
+   "rownames": [
+    "Gwongeumseong Fortress"
+   ],
+   "art_md5": "1a8bd665c1882b994fa70567474cb694"
+  },
+  "sokcho-tourist-fishery-market": {
+   "slug": "sokcho-tourist-fishery-market",
+   "n": 135,
+   "name": "Sokcho Tourist & Fishery Market",
+   "id": "icon:sokcho-tourist-fishery-market",
+   "ids": [
+    "icon:sokcho-tourist-fishery-market"
+   ],
+   "rownames": [
+    "Sokcho Tourist & Fishery Market"
+   ],
+   "art_md5": "9ae96fb3ce97baa62c1afeffd1b83fcf"
+  },
+  "abai-village": {
+   "slug": "abai-village",
+   "n": 136,
+   "name": "Abai Village",
+   "id": "icon:abai-village",
+   "ids": [
+    "icon:abai-village"
+   ],
+   "rownames": [
+    "Abai Village"
+   ],
+   "art_md5": "9701e295564a2828bb846566e9095686"
+  },
+  "baekdamsa-temple": {
+   "slug": "baekdamsa-temple",
+   "n": 137,
+   "name": "Baekdamsa Temple",
+   "id": "icon:baekdamsa-temple",
+   "ids": [
+    "icon:baekdamsa-temple"
+   ],
+   "rownames": [
+    "Baekdamsa Temple"
+   ],
+   "art_md5": "dda282e555396eb00bf3c1655463475f"
+  },
+  "hajodae-scenic-point": {
+   "slug": "hajodae-scenic-point",
+   "n": 138,
+   "name": "Hajodae Scenic Point",
+   "id": "wikidata:Q110118101",
+   "ids": [
+    "wikidata:Q110118101"
+   ],
+   "rownames": [
+    "Hajodae Scenic Point"
+   ],
+   "art_md5": "cb90f70927acad0eeaaebfc7ba4a7c30"
+  },
+  "gyeongpodae-pavilion": {
+   "slug": "gyeongpodae-pavilion",
+   "n": 139,
+   "name": "Gyeongpodae Pavilion",
+   "id": "wv:gangneung-gyeongpodae-pavilion-gyeongpoho-lake",
+   "ids": [
+    "wv:gangneung-gyeongpodae-pavilion-gyeongpoho-lake"
+   ],
+   "rownames": [
+    "Gyeongpodae Pavilion & Gyeongpoho Lake"
+   ],
+   "art_md5": "18fecef7956968a3b373b56950f31674"
+  },
+  "gangneung-anmok-coffee-street": {
+   "slug": "gangneung-anmok-coffee-street",
+   "n": 140,
+   "name": "Gangneung Anmok Coffee Street",
+   "id": "wv:gangneung-gangneung-coffee-street",
+   "ids": [
+    "wv:gangneung-gangneung-coffee-street"
+   ],
+   "rownames": [
+    "Gangneung Coffee Street"
+   ],
+   "art_md5": "4ca3f9fef4f4607fbf558c291d17a012"
+  },
+  "seongyojang-house": {
+   "slug": "seongyojang-house",
+   "n": 141,
+   "name": "Seongyojang House",
+   "id": "wv:gangneung-seongyojang-house",
+   "ids": [
+    "wv:gangneung-seongyojang-house"
+   ],
+   "rownames": [
+    "Seongyojang House"
+   ],
+   "art_md5": "44488e1553c62b3b52801a9955f2bf12"
+  },
+  "jumunjin-beach": {
+   "slug": "jumunjin-beach",
+   "n": 142,
+   "name": "Jumunjin Beach",
+   "id": "icon:jumunjin-beach",
+   "ids": [
+    "icon:jumunjin-beach"
+   ],
+   "rownames": [
+    "Jumunjin Beach"
+   ],
+   "art_md5": "7756b6bd3530baee81f4d6f28ece81d2"
+  },
+  "haslla-art-world": {
+   "slug": "haslla-art-world",
+   "n": 143,
+   "name": "Haslla Art World",
+   "id": "wv:gangneung-haslla-art-world",
+   "ids": [
+    "wv:gangneung-haslla-art-world"
+   ],
+   "rownames": [
+    "Haslla Art World"
+   ],
+   "art_md5": "591025d8398304ef5cab9278bade84da"
+  },
+  "alpensia-resort": {
+   "slug": "alpensia-resort",
+   "n": 144,
+   "name": "Alpensia Resort",
+   "id": "wikidata:Q498303",
+   "ids": [
+    "wikidata:Q498303"
+   ],
+   "rownames": [
+    "Alpensia Resort"
+   ],
+   "art_md5": "7ae2eea22cceaeb0f89ca4cb2b98a429"
+  },
+  "soyang-river-skywalk": {
+   "slug": "soyang-river-skywalk",
+   "n": 145,
+   "name": "Soyang River Skywalk",
+   "id": "wv:chuncheon-soyang-river-skywalk",
+   "ids": [
+    "wv:chuncheon-soyang-river-skywalk"
+   ],
+   "rownames": [
+    "Soyang River Skywalk"
+   ],
+   "art_md5": "a4821a69181ad76a74e4f26324b3e4d9"
+  },
+  "gangchon-rail-park": {
+   "slug": "gangchon-rail-park",
+   "n": 146,
+   "name": "Gangchon Rail Park",
+   "id": "icon:gangchon-rail-park",
+   "ids": [
+    "icon:gangchon-rail-park"
+   ],
+   "rownames": [
+    "Gangchon Rail Park"
+   ],
+   "art_md5": "9823d2503657e968f22f74bd3c8e1b3e"
+  },
+  "chiaksan-national-park": {
+   "slug": "chiaksan-national-park",
+   "n": 147,
+   "name": "Chiaksan National Park",
+   "id": "icon:chiaksan-national-park",
+   "ids": [
+    "icon:chiaksan-national-park"
+   ],
+   "rownames": [
+    "Chiaksan National Park"
+   ],
+   "art_md5": "12090c8259f298c9e417cd127611e317"
+  },
+  "haesindang-park": {
+   "slug": "haesindang-park",
+   "n": 148,
+   "name": "Haesindang Park",
+   "id": "wikidata:Q5638290",
+   "ids": [
+    "wikidata:Q5638290"
+   ],
+   "rownames": [
+    "Haesindang Park"
+   ],
+   "art_md5": "0a222b9424be0f3950cc295a4a986afd"
+  },
+  "jangho-beach": {
+   "slug": "jangho-beach",
+   "n": 149,
+   "name": "Jangho Beach",
+   "id": "wikidata:Q137485648",
+   "ids": [
+    "wikidata:Q137485648"
+   ],
+   "rownames": [
+    "Jangho Beach"
+   ],
+   "art_md5": "83590ca16620f55dde8edbb1efb7d465"
+  },
+  "mureung-valley": {
+   "slug": "mureung-valley",
+   "n": 151,
+   "name": "Mureung Valley",
+   "id": "wv:donghae-mureung-valley",
+   "ids": [
+    "wv:donghae-mureung-valley"
+   ],
+   "rownames": [
+    "Mureung Valley"
+   ],
+   "art_md5": "e324bfc521e6e08ff4f909138f02734d"
+  },
+  "taebaeksan-national-park": {
+   "slug": "taebaeksan-national-park",
+   "n": 152,
+   "name": "Taebaeksan National Park",
+   "id": "icon:Q27306451",
+   "ids": [
+    "icon:Q27306451"
+   ],
+   "rownames": [
+    "Taebaeksan National Park"
+   ],
+   "art_md5": "fee3ce8530b2998a80062f84d4289bea"
+  },
+  "hwaam-cave": {
+   "slug": "hwaam-cave",
+   "n": 153,
+   "name": "Hwaam Cave",
+   "id": "wv:jeongseon-hwaam-cave",
+   "ids": [
+    "wv:jeongseon-hwaam-cave"
+   ],
+   "rownames": [
+    "Hwaam Cave"
+   ],
+   "art_md5": "895b85d75e8075be67c4de8f54b9f31f"
+  },
+  "cheongnyeongpo": {
+   "slug": "cheongnyeongpo",
+   "n": 154,
+   "name": "Cheongnyeongpo",
+   "id": "icon:cheongnyeongpo",
+   "ids": [
+    "icon:cheongnyeongpo"
+   ],
+   "rownames": [
+    "Cheongnyeongpo"
+   ],
+   "art_md5": "9948d1997e7ea6739a5c0f9945afa751"
+  },
+  "seonam-village-korean-peninsula-terrain": {
+   "slug": "seonam-village-korean-peninsula-terrain",
+   "n": 155,
+   "name": "Seonam Village Korean Peninsula Terrain",
+   "id": "icon:seonam-village-korean-peninsula-terrain",
+   "ids": [
+    "icon:seonam-village-korean-peninsula-terrain"
+   ],
+   "rownames": [],
+   "art_md5": "9cf1729ca78cc923838efaedb17d8c7a"
+  },
+  "goseong-unification-observatory": {
+   "slug": "goseong-unification-observatory",
+   "n": 156,
+   "name": "Goseong Unification Observatory",
+   "id": "wv:dmz-korea-goseong-unification-observatory",
+   "ids": [
+    "wv:dmz-korea-goseong-unification-observatory"
+   ],
+   "rownames": [
+    "Goseong Unification Observatory"
+   ],
+   "art_md5": "e83d36ea0faf64d1baa078771c1d5d1e"
+  },
+  "goseokjeong-pavilion": {
+   "slug": "goseokjeong-pavilion",
+   "n": 157,
+   "name": "Goseokjeong Pavilion",
+   "id": "wv:dmz-korea-goseokjeong-pavilion",
+   "ids": [
+    "wv:dmz-korea-goseokjeong-pavilion"
+   ],
+   "rownames": [
+    "Goseokjeong Pavilion"
+   ],
+   "art_md5": "9d8b6e189ba87bd95f4388e681de8692"
+  },
+  "hantangang-jusangjeolli-trail": {
+   "slug": "hantangang-jusangjeolli-trail",
+   "n": 158,
+   "name": "Hantangang Jusangjeolli Trail",
+   "id": "icon:hantangang-jusangjeolli-trail",
+   "ids": [
+    "icon:hantangang-jusangjeolli-trail"
+   ],
+   "rownames": [],
+   "art_md5": "4c4ef2cb2e5e338759bdd06cce5ff177"
+  },
+  "gongsanseong-fortress": {
+   "slug": "gongsanseong-fortress",
+   "n": 159,
+   "name": "Gongsanseong Fortress",
+   "id": "icon:gongsanseong-fortress",
+   "ids": [
+    "icon:gongsanseong-fortress"
+   ],
+   "rownames": [
+    "Gongsanseong Fortress"
+   ],
+   "art_md5": "028f5545c2abe879ecd176b701a10600"
+  },
+  "tomb-of-king-muryeong": {
+   "slug": "tomb-of-king-muryeong",
+   "n": 160,
+   "name": "Tomb of King Muryeong",
+   "id": "wikidata:Q12603173",
+   "ids": [
+    "wikidata:Q12603173"
+   ],
+   "rownames": [
+    "Tomb of King Muryeong and Royal Tombs, Gongju"
+   ],
+   "art_md5": "9e1f9aa0b71ebfc8dcaebad9ff07d504"
+  },
+  "magoksa-temple": {
+   "slug": "magoksa-temple",
+   "n": 161,
+   "name": "Magoksa Temple",
+   "id": "wikidata:Q624128",
+   "ids": [
+    "wikidata:Q624128"
+   ],
+   "rownames": [
+    "Magoksa Temple"
+   ],
+   "art_md5": "5d3d14b0b3c02c3adbcc309f4a991476"
+  },
+  "busosanseong-fortress": {
+   "slug": "busosanseong-fortress",
+   "n": 162,
+   "name": "Busosanseong Fortress",
+   "id": "icon:busosanseong-fortress",
+   "ids": [
+    "icon:busosanseong-fortress"
+   ],
+   "rownames": [
+    "Busosanseong Fortress"
+   ],
+   "art_md5": "ccc79ac982f93e5cdfdad5c03863baf2"
+  },
+  "jeongnimsaji-temple-and-museum": {
+   "slug": "jeongnimsaji-temple-and-museum",
+   "n": 163,
+   "name": "Jeongnimsaji Temple and Museum",
+   "id": "wikidata:Q16094566",
+   "ids": [
+    "wikidata:Q16094566"
+   ],
+   "rownames": [
+    "Jeongnimsaji Temple and Museum"
+   ],
+   "art_md5": "7713587dfb9bc19a99845e05ba3fe19d"
+  },
+  "baekje-cultural-land": {
+   "slug": "baekje-cultural-land",
+   "n": 164,
+   "name": "Baekje Cultural Land",
+   "id": "icon:baekje-cultural-land",
+   "ids": [
+    "icon:baekje-cultural-land"
+   ],
+   "rownames": [
+    "Baekje Cultural Land"
+   ],
+   "art_md5": "063066e4c191328153389d65e9c45c10"
+  },
+  "beopjusa-temple": {
+   "slug": "beopjusa-temple",
+   "n": 165,
+   "name": "Beopjusa Temple",
+   "id": "wikidata:Q484931",
+   "ids": [
+    "wikidata:Q484931"
+   ],
+   "rownames": [
+    "Beopjusa Temple"
+   ],
+   "art_md5": "c304d58db4ff0997fa87f40a7429f550"
+  },
+  "songnisan-national-park": {
+   "slug": "songnisan-national-park",
+   "n": 166,
+   "name": "Songnisan National Park",
+   "id": "icon:songnisan-national-park",
+   "ids": [
+    "icon:songnisan-national-park"
+   ],
+   "rownames": [
+    "Songnisan National Park"
+   ],
+   "art_md5": "57ac16cc81eef4bec7722e957d3328d9"
+  },
+  "dodamsambong": {
+   "slug": "dodamsambong",
+   "n": 167,
+   "name": "Dodamsambong",
+   "id": "icon:Q27267238",
+   "ids": [
+    "icon:Q27267238"
+   ],
+   "rownames": [
+    "Dodamsambong"
+   ],
+   "art_md5": "6965f56fb868034b73b44e0c59c861e6"
+  },
+  "guinsa-temple": {
+   "slug": "guinsa-temple",
+   "n": 168,
+   "name": "Guinsa Temple",
+   "id": "icon:guinsa-temple",
+   "ids": [
+    "icon:guinsa-temple"
+   ],
+   "rownames": [
+    "Guinsa Temple"
+   ],
+   "art_md5": "99ed49d50e5a58ff1e0d968353aebf30"
+  },
+  "gosu-cave": {
+   "slug": "gosu-cave",
+   "n": 169,
+   "name": "Gosu Cave",
+   "id": "icon:gosu-cave",
+   "ids": [
+    "icon:gosu-cave"
+   ],
+   "rownames": [
+    "Gosu Cave"
+   ],
+   "art_md5": "80d917fc32aae59e4ba75e634436f7e6"
+  },
+  "expo-park": {
+   "slug": "expo-park",
+   "n": 171,
+   "name": "Expo Park (Hanbit Tower)",
+   "id": "wikidata:Q624528",
+   "ids": [
+    "wikidata:Q624528"
+   ],
+   "rownames": [
+    "Expo Park"
+   ],
+   "art_md5": "db2b47fef613f780f0d6ed024784fa69"
+  },
+  "yuseong-spa": {
+   "slug": "yuseong-spa",
+   "n": 172,
+   "name": "Yuseong Spa (Hot Springs)",
+   "id": "wv:daejeon-yuseong-spa",
+   "ids": [
+    "wv:daejeon-yuseong-spa"
+   ],
+   "rownames": [
+    "Yuseong Spa"
+   ],
+   "art_md5": "78b81d97189316428d46554007aa5f21"
+  },
+  "sungsimdang": {
+   "slug": "sungsimdang",
+   "n": 173,
+   "name": "Sungsimdang",
+   "id": "wikidata:Q22974149",
+   "ids": [
+    "wikidata:Q22974149"
+   ],
+   "rownames": [
+    "Sungsimdang"
+   ],
+   "art_md5": "7d6ccb8650a3083ee74210f7ee7c4088"
+  },
+  "daecheon-beach": {
+   "slug": "daecheon-beach",
+   "n": 174,
+   "name": "Daecheon Beach",
+   "id": "wikidata:Q12591871",
+   "ids": [
+    "wikidata:Q12591871"
+   ],
+   "rownames": [
+    "Daecheon Beach"
+   ],
+   "art_md5": "d61d39da30c88619735cbd034354e2ce"
+  },
+  "boryeong-mud-festival": {
+   "slug": "boryeong-mud-festival",
+   "n": 175,
+   "name": "Boryeong Mud Festival",
+   "id": "icon:boryeong-mud-festival",
+   "ids": [
+    "icon:boryeong-mud-festival"
+   ],
+   "rownames": [
+    "Boryeong Mud Festival"
+   ],
+   "art_md5": "ce898e7582a5c8ab9907541544189b13"
+  },
+  "anmyeondo-island": {
+   "slug": "anmyeondo-island",
+   "n": 176,
+   "name": "Anmyeondo Island",
+   "id": "icon:anmyeondo-island",
+   "ids": [
+    "icon:anmyeondo-island"
+   ],
+   "rownames": [
+    "Anmyeondo Island"
+   ],
+   "art_md5": "7954d42eaae28aea4e64b5176ab52d8b"
+  },
+  "independence-hall-of-korea": {
+   "slug": "independence-hall-of-korea",
+   "n": 177,
+   "name": "Independence Hall of Korea",
+   "id": "wikidata:Q626811",
+   "ids": [
+    "wikidata:Q626811"
+   ],
+   "rownames": [
+    "Independence Hall of Korea"
+   ],
+   "art_md5": "e49e99a7f51efae18e8a6a75631c6aee"
+  },
+  "sudeoksa": {
+   "slug": "sudeoksa",
+   "n": 178,
+   "name": "Sudeoksa",
+   "id": "wikidata:Q491449",
+   "ids": [
+    "wikidata:Q491449"
+   ],
+   "rownames": [
+    "Sudeoksa"
+   ],
+   "art_md5": "6bbd54069ab3465c1700471894605c5b"
+  },
+  "nakhwaam": {
+   "slug": "nakhwaam",
+   "n": 179,
+   "name": "Nakhwaam",
+   "id": "wikidata:Q12589721",
+   "ids": [
+    "wikidata:Q12589721"
+   ],
+   "rownames": [
+    "Nakhwaam"
+   ],
+   "art_md5": "c40368463a42e117f982b64d28c21c67"
+  },
+  "gungnamji-pond": {
+   "slug": "gungnamji-pond",
+   "n": 180,
+   "name": "Gungnamji Pond",
+   "id": "icon:gungnamji-pond",
+   "ids": [
+    "icon:gungnamji-pond"
+   ],
+   "rownames": [
+    "Gungnamji Pond"
+   ],
+   "art_md5": "c7786a6d287bfe61f2e1d5f328e8ab9b"
+  },
+  "sobaeksan-national-park": {
+   "slug": "sobaeksan-national-park",
+   "n": 181,
+   "name": "Sobaeksan National Park",
+   "id": "wikidata:Q579632",
+   "ids": [
+    "wikidata:Q579632"
+   ],
+   "rownames": [
+    "Sobaeksan National Park"
+   ],
+   "art_md5": "22e78a6c75e0bc61ec75ebfdbef51e85"
+  },
+  "cheongpung-lake-cable-car": {
+   "slug": "cheongpung-lake-cable-car",
+   "n": 183,
+   "name": "Cheongpung Lake Cable Car",
+   "id": "wv:jecheon-cheongpung-lake-cable-car",
+   "ids": [
+    "wv:jecheon-cheongpung-lake-cable-car"
+   ],
+   "rownames": [
+    "Cheongpung Lake Cable Car"
+   ],
+   "art_md5": "be12fa338224f2d25e4ede99fcf6d2bb"
+  },
+  "sangdangsanseong": {
+   "slug": "sangdangsanseong",
+   "n": 184,
+   "name": "Sangdangsanseong",
+   "id": "wikidata:Q11249489",
+   "ids": [
+    "wikidata:Q11249489"
+   ],
+   "rownames": [
+    "Sangdangsanseong"
+   ],
+   "art_md5": "b2c4ffdbf6c70e59d27e53b3f476d3de"
+  },
+  "cheongju-early-printing-museum": {
+   "slug": "cheongju-early-printing-museum",
+   "n": 185,
+   "name": "Cheongju Early Printing Museum",
+   "id": "icon:cheongju-early-printing-museum",
+   "ids": [
+    "icon:cheongju-early-printing-museum"
+   ],
+   "rownames": [
+    "Cheongju Early Printing Museum"
+   ],
+   "art_md5": "b6d1b4a866ce9aaf7bd671bf9c005dfd"
+  },
+  "cheongnamdae": {
+   "slug": "cheongnamdae",
+   "n": 186,
+   "name": "Cheongnamdae",
+   "id": "wikidata:Q11273766",
+   "ids": [
+    "wikidata:Q11273766"
+   ],
+   "rownames": [
+    "Cheongnamdae"
+   ],
+   "art_md5": "8ba7f10f0458b0b7452641b32854145c"
+  },
+  "daecheong-lake": {
+   "slug": "daecheong-lake",
+   "n": 187,
+   "name": "Daecheong Lake",
+   "id": "wv:daejeon-daecheong-lake",
+   "ids": [
+    "wv:daejeon-daecheong-lake"
+   ],
+   "rownames": [
+    "Daecheong Lake"
+   ],
+   "art_md5": "65d80f415d9d5a8e9565dd671c2ad269"
+  },
+  "o-world": {
+   "slug": "o-world",
+   "n": 188,
+   "name": "O-World",
+   "id": "wv:daejeon-o-world",
+   "ids": [
+    "wv:daejeon-o-world"
+   ],
+   "rownames": [
+    "O-World"
+   ],
+   "art_md5": "ec1e0f6b3f23b42d878cabd43c90495c"
+  },
+  "sejong-lake-park": {
+   "slug": "sejong-lake-park",
+   "n": 189,
+   "name": "Sejong Lake Park",
+   "id": "icon:Q64506499",
+   "ids": [
+    "icon:Q64506499"
+   ],
+   "rownames": [
+    "Sejong Lake Park"
+   ],
+   "art_md5": "cf5f353d112d134777cc50aa656a99a7"
+  },
+  "kkotji-beach": {
+   "slug": "kkotji-beach",
+   "n": 190,
+   "name": "Kkotji Beach",
+   "id": "icon:kkotji-beach",
+   "ids": [
+    "icon:kkotji-beach"
+   ],
+   "rownames": [],
+   "art_md5": "949bc9cf75f6a1dc5f5dae62601db18b"
+  },
+  "taeanhaean-national-park": {
+   "slug": "taeanhaean-national-park",
+   "n": 191,
+   "name": "Taeanhaean National Park",
+   "id": "icon:taeanhaean-national-park",
+   "ids": [
+    "icon:taeanhaean-national-park"
+   ],
+   "rownames": [
+    "Taeanhaean National Park"
+   ],
+   "art_md5": "1c03bb9797db31822a79c9c460d65e65"
+  },
+  "oeam-ri-folk-village": {
+   "slug": "oeam-ri-folk-village",
+   "n": 192,
+   "name": "Oeam-ri Folk Village",
+   "id": "wikidata:Q16094218",
+   "ids": [
+    "wikidata:Q16094218"
+   ],
+   "rownames": [
+    "Oeam-ri Folk Village"
+   ],
+   "art_md5": "98a01f600286f5a3ee5206d58023924a"
+  },
+  "hyeonchungsa-shrine": {
+   "slug": "hyeonchungsa-shrine",
+   "n": 193,
+   "name": "Hyeonchungsa Shrine",
+   "id": "wv:asan-hyeonchungsa-shrine",
+   "ids": [
+    "wv:asan-hyeonchungsa-shrine"
+   ],
+   "rownames": [
+    "Hyeonchungsa Shrine"
+   ],
+   "art_md5": "b2074c536fd37a408355c714a6e086ad"
+  },
+  "haemieupseong-castle": {
+   "slug": "haemieupseong-castle",
+   "n": 194,
+   "name": "Haemieupseong Castle",
+   "id": "wikidata:Q625268",
+   "ids": [
+    "wikidata:Q625268"
+   ],
+   "rownames": [
+    "Haemieupseong Castle"
+   ],
+   "art_md5": "b8d1a04f99e71efa9202f5c95771f19e"
+  },
+  "gwanchoksa": {
+   "slug": "gwanchoksa",
+   "n": 196,
+   "name": "Gwanchoksa",
+   "id": "wikidata:Q97009868",
+   "ids": [
+    "wikidata:Q97009868"
+   ],
+   "rownames": [
+    "Gwanchoksa"
+   ],
+   "art_md5": "29a5242915067eb686b7556ef4683c82"
+  },
+  "jeonju-hanok-village": {
+   "slug": "jeonju-hanok-village",
+   "n": 197,
+   "name": "Jeonju Hanok Village",
+   "id": "wikidata:Q11269655",
+   "ids": [
+    "wikidata:Q11269655"
+   ],
+   "rownames": [
+    "Jeonju Hanok Village"
+   ],
+   "art_md5": "e0ff2573f9e52ebfaddba8bc6b6adb7a"
+  },
+  "suncheon-bay": {
+   "slug": "suncheon-bay",
+   "n": 199,
+   "name": "Suncheon Bay (Suncheonman Wetland)",
+   "id": "wikidata:Q7639027",
+   "ids": [
+    "wikidata:Q7639027"
+   ],
+   "rownames": [
+    "Suncheon Bay"
+   ],
+   "art_md5": "ab8d18545407dfe846de60496c827cb3"
+  },
+  "suncheonman-national-garden": {
+   "slug": "suncheonman-national-garden",
+   "n": 200,
+   "name": "Suncheonman National Garden",
+   "id": "icon:suncheonman-national-garden",
+   "ids": [
+    "icon:suncheonman-national-garden"
+   ],
+   "rownames": [
+    "Suncheonman National Garden"
+   ],
+   "art_md5": "1259cafad73d204338dd05a1fbdd6fbc"
+  },
+  "naganeupseong-castle": {
+   "slug": "naganeupseong-castle",
+   "n": 201,
+   "name": "Naganeupseong Castle (Folk Village)",
+   "id": "wv:suncheon-naganeupseong-castle",
+   "ids": [
+    "wv:suncheon-naganeupseong-castle"
+   ],
+   "rownames": [
+    "Naganeupseong Castle"
+   ],
+   "art_md5": "72c915cfd9fb1ffa5d3e89957c09a18c"
+  },
+  "songgwangsa-temple": {
+   "slug": "songgwangsa-temple",
+   "n": 202,
+   "name": "Songgwangsa Temple",
+   "id": "wv:suncheon-songgwangsa-temple",
+   "ids": [
+    "wv:suncheon-songgwangsa-temple"
+   ],
+   "rownames": [
+    "Songgwangsa Temple"
+   ],
+   "art_md5": "dcea453b46d5747cffe6c55ff8c07a1f"
+  },
+  "juknokwon-bamboo-garden": {
+   "slug": "juknokwon-bamboo-garden",
+   "n": 203,
+   "name": "Juknokwon Bamboo Garden",
+   "id": "icon:juknokwon-bamboo-garden",
+   "ids": [
+    "icon:juknokwon-bamboo-garden"
+   ],
+   "rownames": [],
+   "art_md5": "43449cea3d97ad978d8eaaf2e9310c44"
+  },
+  "metasequoia-lined-road": {
+   "slug": "metasequoia-lined-road",
+   "n": 204,
+   "name": "Metasequoia-lined Road",
+   "id": "icon:metasequoia-lined-road",
+   "ids": [
+    "icon:metasequoia-lined-road"
+   ],
+   "rownames": [
+    "Metasequoia-lined Road"
+   ],
+   "art_md5": "c83d04ef8f3b10a97a7c13a03fb5b520"
+  },
+  "mudeungsan-national-park": {
+   "slug": "mudeungsan-national-park",
+   "n": 205,
+   "name": "Mudeungsan National Park",
+   "id": "wikidata:Q17413589",
+   "ids": [
+    "wikidata:Q17413589"
+   ],
+   "rownames": [
+    "Mudeungsan National Park"
+   ],
+   "art_md5": "f1ad5cdf1bd71bb41185b5da0b805d8d"
+  },
+  "may-18th-national-cemetery": {
+   "slug": "may-18th-national-cemetery",
+   "n": 206,
+   "name": "May 18th National Cemetery",
+   "id": "icon:may-18th-national-cemetery",
+   "ids": [
+    "icon:may-18th-national-cemetery"
+   ],
+   "rownames": [
+    "May 18th National Cemetery"
+   ],
+   "art_md5": "4d449cc20639dcababfe49f04201b571"
+  },
+  "odongdo-island": {
+   "slug": "odongdo-island",
+   "n": 207,
+   "name": "Odongdo Island",
+   "id": "icon:odongdo-island",
+   "ids": [
+    "icon:odongdo-island"
+   ],
+   "rownames": [
+    "Odongdo Island"
+   ],
+   "art_md5": "40decd622e7070dbcf51860d59bb1b84"
+  },
+  "hyangiram-hermitage": {
+   "slug": "hyangiram-hermitage",
+   "n": 208,
+   "name": "Hyangiram Hermitage",
+   "id": "wikidata:Q16096104",
+   "ids": [
+    "wikidata:Q16096104"
+   ],
+   "rownames": [
+    "Hyangiram Hermitage"
+   ],
+   "art_md5": "37b1bbea2320044cb8db63f03bf8526e"
+  },
+  "yeosu-maritime-cable-car": {
+   "slug": "yeosu-maritime-cable-car",
+   "n": 209,
+   "name": "Yeosu Maritime Cable Car",
+   "id": "icon:yeosu-maritime-cable-car",
+   "ids": [
+    "icon:yeosu-maritime-cable-car"
+   ],
+   "rownames": [
+    "Yeosu Maritime Cable Car"
+   ],
+   "art_md5": "c10f9b53c562837809b227c27adccf72"
+  },
+  "yudalsan-park": {
+   "slug": "yudalsan-park",
+   "n": 210,
+   "name": "Yudalsan Park",
+   "id": "wikidata:Q8060209",
+   "ids": [
+    "wikidata:Q8060209"
+   ],
+   "rownames": [
+    "Yudalsan Park"
+   ],
+   "art_md5": "30196e4529db0e75e1a77466c7a30cc4"
+  },
+  "mokpo-marine-cable-car": {
+   "slug": "mokpo-marine-cable-car",
+   "n": 211,
+   "name": "Mokpo Marine Cable Car",
+   "id": "wv:mokpo-mokpo-marine-cable-car-north-port-station",
+   "ids": [
+    "wv:mokpo-mokpo-marine-cable-car-north-port-station"
+   ],
+   "rownames": [
+    "Mokpo Marine Cable Car North Port Station"
+   ],
+   "art_md5": "c39ebeec1610b613febfd14128dc5cf9"
+  },
+  "jindo-sea-parting-festival": {
+   "slug": "jindo-sea-parting-festival",
+   "n": 212,
+   "name": "Jindo Sea-Parting Festival",
+   "id": "icon:jindo-sea-parting-festival",
+   "ids": [
+    "icon:jindo-sea-parting-festival"
+   ],
+   "rownames": [],
+   "art_md5": "4fa9459d83230605a161841146ea466a"
+  },
+  "ttangkkeut-village": {
+   "slug": "ttangkkeut-village",
+   "n": 215,
+   "name": "Ttangkkeut Village (Land's End)",
+   "id": "icon:ttangkkeut-village",
+   "ids": [
+    "icon:ttangkkeut-village"
+   ],
+   "rownames": [],
+   "art_md5": "4af3378f62c3d8923099a5246a978805"
+  },
+  "jirisan-national-park": {
+   "slug": "jirisan-national-park",
+   "n": 216,
+   "name": "Jirisan National Park",
+   "id": "icon:Q717804",
+   "ids": [
+    "icon:Q717804"
+   ],
+   "rownames": [
+    "Jirisan National Park"
+   ],
+   "art_md5": "4fe9643b6b51fe4c0e35f8a0f63a62c6"
+  },
+  "hwaeomsa": {
+   "slug": "hwaeomsa",
+   "n": 217,
+   "name": "Hwaeomsa",
+   "id": "wikidata:Q491233",
+   "ids": [
+    "wikidata:Q491233"
+   ],
+   "rownames": [
+    "Hwaeomsa"
+   ],
+   "art_md5": "9ec648b4d39999d3158029692a8c4377"
+  },
+  "gyeonggijeon-shrine": {
+   "slug": "gyeonggijeon-shrine",
+   "n": 218,
+   "name": "Gyeonggijeon Shrine",
+   "id": "icon:gyeonggijeon-shrine",
+   "ids": [
+    "icon:gyeonggijeon-shrine"
+   ],
+   "rownames": [
+    "Gyeonggijeon Shrine"
+   ],
+   "art_md5": "98bb72e47cd7c787f8ee8525677bc363"
+  },
+  "jeondong-cathedral": {
+   "slug": "jeondong-cathedral",
+   "n": 219,
+   "name": "Jeondong Cathedral",
+   "id": "wikidata:Q2942222",
+   "ids": [
+    "wikidata:Q2942222"
+   ],
+   "rownames": [
+    "Jeondong Cathedral"
+   ],
+   "art_md5": "b1c95efb682b8a380485abab4667ca9e"
+  },
+  "mireuksa-temple-site": {
+   "slug": "mireuksa-temple-site",
+   "n": 220,
+   "name": "Mireuksa Temple Site",
+   "id": "wikidata:Q6873175",
+   "ids": [
+    "wikidata:Q6873175"
+   ],
+   "rownames": [
+    "Mireuksa Temple Site"
+   ],
+   "art_md5": "575ba225b3f4c765cd7b641de0f05131"
+  },
+  "naejangsan-national-park": {
+   "slug": "naejangsan-national-park",
+   "n": 221,
+   "name": "Naejangsan National Park",
+   "id": "wikidata:Q6958106",
+   "ids": [
+    "wikidata:Q6958106"
+   ],
+   "rownames": [
+    "Naejangsan National Park"
+   ],
+   "art_md5": "ae3cd9eae481bf526d8609fc74bda31c"
+  },
+  "byeonsan-bando-national-park": {
+   "slug": "byeonsan-bando-national-park",
+   "n": 222,
+   "name": "Byeonsan-bando National Park",
+   "id": "wikidata:Q15206232",
+   "ids": [
+    "wikidata:Q15206232"
+   ],
+   "rownames": [
+    "Byeonsan-Bando National Park"
+   ],
+   "art_md5": "f8a572cb57c5844993d4eff0b05cb68f"
+  },
+  "gwanghalluwon-garden": {
+   "slug": "gwanghalluwon-garden",
+   "n": 223,
+   "name": "Gwanghalluwon Garden",
+   "id": "icon:gwanghalluwon-garden",
+   "ids": [
+    "icon:gwanghalluwon-garden"
+   ],
+   "rownames": [
+    "Gwanghalluwon Garden"
+   ],
+   "art_md5": "fb5875697d53099d834c740c0990bf91"
+  },
+  "deogyusan-national-park": {
+   "slug": "deogyusan-national-park",
+   "n": 224,
+   "name": "Deogyusan National Park",
+   "id": "icon:deogyusan-national-park",
+   "ids": [
+    "icon:deogyusan-national-park"
+   ],
+   "rownames": [
+    "Deogyusan National Park"
+   ],
+   "art_md5": "c546ca1e2757f6dbc1471500c3dd9f31"
+  },
+  "maisan-mountain": {
+   "slug": "maisan-mountain",
+   "n": 225,
+   "name": "Maisan Mountain (Tapsa Temple)",
+   "id": "icon:maisan-mountain",
+   "ids": [
+    "icon:maisan-mountain"
+   ],
+   "rownames": [
+    "Maisan Mountain (Tapsa Temple)"
+   ],
+   "art_md5": "4b0f0c163a54105debc78de57baf10b8"
+  },
+  "gochang-jungnim-ri-dolmens": {
+   "slug": "gochang-jungnim-ri-dolmens",
+   "n": 226,
+   "name": "Gochang Jungnim-ri Dolmens",
+   "id": "icon:gochang-jungnim-ri-dolmens",
+   "ids": [
+    "icon:gochang-jungnim-ri-dolmens"
+   ],
+   "rownames": [
+    "Gochang Jungnim-ri Dolmens"
+   ],
+   "art_md5": "d5e9fd2e66897122a4b73fecaf8a98df"
+  },
+  "seonamsa-temple": {
+   "slug": "seonamsa-temple",
+   "n": 227,
+   "name": "Seonamsa Temple",
+   "id": "wv:suncheon-seonamsa-temple",
+   "ids": [
+    "wv:suncheon-seonamsa-temple"
+   ],
+   "rownames": [
+    "Seonamsa Temple"
+   ],
+   "art_md5": "ee8a2bfce6e7a4d200d67146f4ea2bbe"
+  },
+  "soswaewon-garden": {
+   "slug": "soswaewon-garden",
+   "n": 228,
+   "name": "Soswaewon Garden",
+   "id": "icon:soswaewon-garden",
+   "ids": [
+    "icon:soswaewon-garden"
+   ],
+   "rownames": [
+    "Soswaewon Garden"
+   ],
+   "art_md5": "ab5f8c83c2f7b4672735afe38257a4a9"
+  },
+  "asia-culture-center": {
+   "slug": "asia-culture-center",
+   "n": 229,
+   "name": "Asia Culture Center",
+   "id": "wikidata:Q12585739",
+   "ids": [
+    "wikidata:Q12585739"
+   ],
+   "rownames": [
+    "Asia Culture Center"
+   ],
+   "art_md5": "7c6b6cf2c37615b789bf4e035daf7e4a"
+  },
+  "yangnim-dong-penguin-village": {
+   "slug": "yangnim-dong-penguin-village",
+   "n": 230,
+   "name": "Yangnim-dong Penguin Village",
+   "id": "icon:yangnim-dong-penguin-village",
+   "ids": [
+    "icon:yangnim-dong-penguin-village"
+   ],
+   "rownames": [
+    "Yangnim-dong Penguin Village"
+   ],
+   "art_md5": "a4a1c12bc315969811a344dde6bb3b45"
+  },
+  "1913-songjeong-station-market": {
+   "slug": "1913-songjeong-station-market",
+   "n": 231,
+   "name": "1913 Songjeong Station Market",
+   "id": "icon:1913-songjeong-station-market",
+   "ids": [
+    "icon:1913-songjeong-station-market"
+   ],
+   "rownames": [
+    "1913 Songjeong Station Market"
+   ],
+   "art_md5": "89767586fa457b45f032bb5e5c8b18a8"
+  },
+  "gwangju-national-museum": {
+   "slug": "gwangju-national-museum",
+   "n": 232,
+   "name": "Gwangju National Museum",
+   "id": "wikidata:Q4896461",
+   "ids": [
+    "wikidata:Q4896461"
+   ],
+   "rownames": [
+    "Gwangju National Museum"
+   ],
+   "art_md5": "d2f44055b4f2985ec1b1126a6ad2a8f8"
+  },
+  "jinnamgwan-hall": {
+   "slug": "jinnamgwan-hall",
+   "n": 233,
+   "name": "Jinnamgwan Hall",
+   "id": "icon:jinnamgwan-hall",
+   "ids": [
+    "icon:jinnamgwan-hall"
+   ],
+   "rownames": [
+    "Jinnamgwan Hall"
+   ],
+   "art_md5": "57a8399d3476b2a7edf2408d3146c9e7"
+  },
+  "geomundo-baekdo-islands": {
+   "slug": "geomundo-baekdo-islands",
+   "n": 234,
+   "name": "Geomundo & Baekdo Islands",
+   "id": "icon:geomundo-baekdo-islands",
+   "ids": [
+    "icon:geomundo-baekdo-islands"
+   ],
+   "rownames": [
+    "Geomundo & Baekdo Islands"
+   ],
+   "art_md5": "4d24530f7742d4c0ccbccd87964a7a83"
+  },
+  "gatbawi-mokpo": {
+   "slug": "gatbawi",
+   "n": 235,
+   "name": "Gatbawi (Mokpo)",
+   "id": "wikidata:Q5526958",
+   "ids": [
+    "wikidata:Q5526958"
+   ],
+   "rownames": [
+    "Gatbawi"
+   ],
+   "art_md5": "ff113d4d1500d9a3978f54c20b026edb",
+   "renamed": true,
+   "city": "Mokpo",
+   "area": "South Jeolla"
+  },
+  "mokpo-modern-history-museum": {
+   "slug": "mokpo-modern-history-museum",
+   "n": 236,
+   "name": "Mokpo Modern History Museum",
+   "id": "wikidata:Q12595395",
+   "ids": [
+    "wikidata:Q12595395"
+   ],
+   "rownames": [
+    "Mokpo Modern History Museum – Hall No. 1"
+   ],
+   "art_md5": "26f9ee558fa23329d606dc2813c7e312"
+  },
+  "cheongsando-island": {
+   "slug": "cheongsando-island",
+   "n": 237,
+   "name": "Cheongsando Island",
+   "id": "icon:cheongsando-island",
+   "ids": [
+    "icon:cheongsando-island"
+   ],
+   "rownames": [
+    "Cheongsando Island"
+   ],
+   "art_md5": "8b3bd17f8b40ec8e8f806823c7006d32"
+  },
+  "heuksando-island": {
+   "slug": "heuksando-island",
+   "n": 238,
+   "name": "Heuksando Island",
+   "id": "icon:heuksando-island",
+   "ids": [
+    "icon:heuksando-island"
+   ],
+   "rownames": [
+    "Heuksando Island"
+   ],
+   "art_md5": "a4121df4840e9ed75feb7bf020a38b53"
+  },
+  "dasan-chodang": {
+   "slug": "dasan-chodang",
+   "n": 239,
+   "name": "Dasan Chodang",
+   "id": "icon:dasan-chodang",
+   "ids": [
+    "icon:dasan-chodang"
+   ],
+   "rownames": [
+    "Dasan Chodang"
+   ],
+   "art_md5": "4e7863130fb327dd7cad1ec269f7a2be"
+  },
+  "daeheungsa-temple": {
+   "slug": "daeheungsa-temple",
+   "n": 240,
+   "name": "Daeheungsa Temple",
+   "id": "icon:daeheungsa-temple",
+   "ids": [
+    "icon:daeheungsa-temple"
+   ],
+   "rownames": [
+    "Daeheungsa Temple"
+   ],
+   "art_md5": "be105d666d006b9e12bd5c2d595c39dc"
+  },
+  "omokdae-pavilion": {
+   "slug": "omokdae-pavilion",
+   "n": 241,
+   "name": "Omokdae Pavilion",
+   "id": "icon:omokdae-pavilion",
+   "ids": [
+    "icon:omokdae-pavilion"
+   ],
+   "rownames": [
+    "Omokdae Pavilion"
+   ],
+   "art_md5": "4b186a820fcd00472138dc9d76f510e4"
+  },
+  "jeonju-nambu-market": {
+   "slug": "jeonju-nambu-market",
+   "n": 242,
+   "name": "Jeonju Nambu Market",
+   "id": "icon:jeonju-nambu-market",
+   "ids": [
+    "icon:jeonju-nambu-market"
+   ],
+   "rownames": [
+    "Jeonju Nambu Market"
+   ],
+   "art_md5": "c7d8b6af44669f18a1f04f2e59152e21"
+  },
+  "gunsan-modern-history-museum": {
+   "slug": "gunsan-modern-history-museum",
+   "n": 243,
+   "name": "Gunsan Modern History Museum",
+   "id": "wikidata:Q131763127",
+   "ids": [
+    "wikidata:Q131763127"
+   ],
+   "rownames": [
+    "Gunsan Modern History Museum"
+   ],
+   "art_md5": "f77ff09153d21523afc0aa74f964ebb0"
+  },
+  "seonyudo-island": {
+   "slug": "seonyudo-island",
+   "n": 244,
+   "name": "Seonyudo Island (Gunsan)",
+   "id": "wikidata:Q12601737",
+   "ids": [
+    "wikidata:Q12601737"
+   ],
+   "rownames": [
+    "Seonyudo Island"
+   ],
+   "art_md5": "d0f26ffd70ed5eed95929f4e531dce3f"
+  },
+  "chaeseokgang-cliffs": {
+   "slug": "chaeseokgang-cliffs",
+   "n": 245,
+   "name": "Chaeseokgang Cliffs",
+   "id": "icon:chaeseokgang-cliffs",
+   "ids": [
+    "icon:chaeseokgang-cliffs"
+   ],
+   "rownames": [
+    "Chaeseokgang Cliffs"
+   ],
+   "art_md5": "6e628204f31db0af5b6235f1ade075e3"
+  },
+  "naesosa-temple": {
+   "slug": "naesosa-temple",
+   "n": 246,
+   "name": "Naesosa Temple",
+   "id": "icon:naesosa-temple",
+   "ids": [
+    "icon:naesosa-temple"
+   ],
+   "rownames": [
+    "Naesosa Temple"
+   ],
+   "art_md5": "2f86366b006e5bc8da8d739560b35ce6"
+  },
+  "gochang-eupseong-fortress": {
+   "slug": "gochang-eupseong-fortress",
+   "n": 247,
+   "name": "Gochang-eupseong Fortress",
+   "id": "icon:gochang-eupseong-fortress",
+   "ids": [
+    "icon:gochang-eupseong-fortress"
+   ],
+   "rownames": [
+    "Gochang-eupseong Fortress"
+   ],
+   "art_md5": "ccefe687c6a7385d89fea1a1a70f4ff9"
+  },
+  "seonunsa-temple": {
+   "slug": "seonunsa-temple",
+   "n": 248,
+   "name": "Seonunsa Temple",
+   "id": "icon:seonunsa-temple",
+   "ids": [
+    "icon:seonunsa-temple"
+   ],
+   "rownames": [
+    "Seonunsa Temple"
+   ],
+   "art_md5": "89cd7b889e024e869980ddbe2d14a95f"
+  },
+  "daedunsan-mountain": {
+   "slug": "daedunsan-mountain",
+   "n": 249,
+   "name": "Daedunsan Mountain",
+   "id": "icon:daedunsan-mountain",
+   "ids": [
+    "icon:daedunsan-mountain"
+   ],
+   "rownames": [],
+   "art_md5": "3c3a5d5df57c642093f0a96c061901be"
+  },
+  "haeundae-beach": {
+   "slug": "haeundae-beach",
+   "n": 250,
+   "name": "Haeundae Beach",
+   "id": "icon:Q491203",
+   "ids": [
+    "icon:Q491203",
+    "wikidata:Q491203"
+   ],
+   "rownames": [
+    "Haeundae Beach"
+   ],
+   "art_md5": "37a3231ff5851b72d71e7b3d8385322d"
+  },
+  "gwangalli-beach": {
+   "slug": "gwangalli-beach",
+   "n": 252,
+   "name": "Gwangalli Beach",
+   "id": "wikidata:Q495370",
+   "ids": [
+    "wikidata:Q495370"
+   ],
+   "rownames": [
+    "Gwangalli Beach"
+   ],
+   "art_md5": "d382f35820a0a64c7d75dfc2b278c59b"
+  },
+  "haedong-yonggungsa-temple": {
+   "slug": "haedong-yonggungsa-temple",
+   "n": 253,
+   "name": "Haedong Yonggungsa Temple",
+   "id": "icon:haedong-yonggungsa-temple",
+   "ids": [
+    "icon:haedong-yonggungsa-temple"
+   ],
+   "rownames": [
+    "Haedong Yonggungsa Temple"
+   ],
+   "art_md5": "6ae1e80c565b77f8aa83b03313061f8a"
+  },
+  "jagalchi-fish-market": {
+   "slug": "jagalchi-fish-market",
+   "n": 254,
+   "name": "Jagalchi Fish Market",
+   "id": "wikidata:Q490809",
+   "ids": [
+    "wikidata:Q490809"
+   ],
+   "rownames": [
+    "Jagalchi Fish Market"
+   ],
+   "art_md5": "7b905c277a5b7248b8c3b7beedcb5370"
+  },
+  "taejongdae-park": {
+   "slug": "taejongdae-park",
+   "n": 255,
+   "name": "Taejongdae Park",
+   "id": "icon:taejongdae-park",
+   "ids": [
+    "icon:taejongdae-park"
+   ],
+   "rownames": [
+    "Taejongdae Park"
+   ],
+   "art_md5": "c60219abcf1068c79345c05bcaa8a646"
+  },
+  "yongdusan-park-and-busan-tower": {
+   "slug": "yongdusan-park-and-busan-tower",
+   "n": 256,
+   "name": "Yongdusan Park and Busan Tower",
+   "id": "wikidata:Q483056",
+   "ids": [
+    "wikidata:Q483056"
+   ],
+   "rownames": [
+    "Yongdusan Park and Busan Tower"
+   ],
+   "art_md5": "113a97bc5a44ab799be3354e25dc481a"
+  },
+  "gukje-market": {
+   "slug": "gukje-market",
+   "n": 257,
+   "name": "Gukje Market",
+   "id": "wikidata:Q12585885",
+   "ids": [
+    "wikidata:Q12585885"
+   ],
+   "rownames": [
+    "Gukje Market"
+   ],
+   "art_md5": "e46a67a5027aa0a36268250632d30690"
+  },
+  "beomeosa-temple": {
+   "slug": "beomeosa-temple",
+   "n": 258,
+   "name": "Beomeosa Temple",
+   "id": "wikidata:Q487662",
+   "ids": [
+    "wikidata:Q487662"
+   ],
+   "rownames": [
+    "Beomeosa Temple"
+   ],
+   "art_md5": "46d60a3078eab6e742d7a1c8d4850a87"
+  },
+  "gwangan-bridge": {
+   "slug": "gwangan-bridge",
+   "n": 259,
+   "name": "Gwangan Bridge (Diamond Bridge)",
+   "id": "wikidata:Q485443",
+   "ids": [
+    "wikidata:Q485443"
+   ],
+   "rownames": [
+    "Gwangan Grand Bridge"
+   ],
+   "art_md5": "44b5f664f13adac7de29c7067c14ebb9"
+  },
+  "songdo-beach": {
+   "slug": "songdo-beach",
+   "n": 260,
+   "name": "Songdo Beach (Busan)",
+   "id": "wikidata:Q16178122",
+   "ids": [
+    "wikidata:Q16178122"
+   ],
+   "rownames": [
+    "Songdo Beach"
+   ],
+   "art_md5": "6c62eb2069a7308e0bf903b31e0c9669"
+  },
+  "blueline-park": {
+   "slug": "blueline-park",
+   "n": 261,
+   "name": "Blueline Park (Haeundae)",
+   "id": "wv:busan-blueline-park",
+   "ids": [
+    "wv:busan-blueline-park"
+   ],
+   "rownames": [
+    "Blueline Park"
+   ],
+   "art_md5": "e1bc5365b945eff5160b51ff88b57388"
+  },
+  "dongbaek-island": {
+   "slug": "dongbaek-island",
+   "n": 262,
+   "name": "Dongbaek Island (Dongbaekseom)",
+   "id": "wikidata:Q18999434",
+   "ids": [
+    "wikidata:Q18999434"
+   ],
+   "rownames": [
+    "Dongbaek Island (Dongbaekseom)"
+   ],
+   "art_md5": "89370d3040606fbfb08b1ea2e8187884"
+  },
+  "huinnyeoul-culture-village": {
+   "slug": "huinnyeoul-culture-village",
+   "n": 263,
+   "name": "Huinnyeoul Culture Village",
+   "id": "icon:huinnyeoul-culture-village",
+   "ids": [
+    "icon:huinnyeoul-culture-village"
+   ],
+   "rownames": [
+    "Huinnyeoul Culture Village"
+   ],
+   "art_md5": "0f1728747b24d43275383a197620fe26"
+  },
+  "united-nations-memorial-cemetery": {
+   "slug": "united-nations-memorial-cemetery",
+   "n": 264,
+   "name": "United Nations Memorial Cemetery",
+   "id": "wikidata:Q15465499",
+   "ids": [
+    "wikidata:Q15465499"
+   ],
+   "rownames": [
+    "United Nations Memorial Cemetery (UNMCK)"
+   ],
+   "art_md5": "ba06958999128ac89acf1c6a2a62cb3f"
+  },
+  "busan-x-the-sky": {
+   "slug": "busan-x-the-sky",
+   "n": 265,
+   "name": "Busan X the Sky",
+   "id": "icon:busan-x-the-sky",
+   "ids": [
+    "icon:busan-x-the-sky"
+   ],
+   "rownames": [
+    "Busan X the Sky"
+   ],
+   "art_md5": "13c7c5f823ae6c522a04ae06a7e420f5"
+  },
+  "biff-square": {
+   "slug": "biff-square",
+   "n": 266,
+   "name": "BIFF Square",
+   "id": "wikidata:Q11266014",
+   "ids": [
+    "wikidata:Q11266014"
+   ],
+   "rownames": [
+    "BIFF Square"
+   ],
+   "art_md5": "52535b0a4ac5fa751222a450f6fb962b"
+  },
+  "nurimaru-apec-house": {
+   "slug": "nurimaru-apec-house",
+   "n": 268,
+   "name": "Nurimaru APEC House",
+   "id": "icon:nurimaru-apec-house",
+   "ids": [
+    "icon:nurimaru-apec-house"
+   ],
+   "rownames": [
+    "Nurimaru APEC House"
+   ],
+   "art_md5": "53a1b800f09eb2d3d5c33967ef656a40"
+  },
+  "oryukdo-skywalk": {
+   "slug": "oryukdo-skywalk",
+   "n": 269,
+   "name": "Oryukdo Skywalk",
+   "id": "icon:oryukdo-skywalk",
+   "ids": [
+    "icon:oryukdo-skywalk"
+   ],
+   "rownames": [
+    "Oryukdo Skywalk"
+   ],
+   "art_md5": "05f0f7e014c0d4565b2ae90d88361fcc"
+  },
+  "igidae-coastal-walk": {
+   "slug": "igidae-coastal-walk",
+   "n": 270,
+   "name": "Igidae Coastal Walk",
+   "id": "icon:igidae-coastal-walk",
+   "ids": [
+    "icon:igidae-coastal-walk"
+   ],
+   "rownames": [
+    "Igidae Coastal Walk"
+   ],
+   "art_md5": "fd83f488f9a939fd61b64ea3164415d2"
+  },
+  "songjeong-beach": {
+   "slug": "songjeong-beach",
+   "n": 271,
+   "name": "Songjeong Beach",
+   "id": "wikidata:Q27306502",
+   "ids": [
+    "wikidata:Q27306502"
+   ],
+   "rownames": [
+    "Songjeong Beach"
+   ],
+   "art_md5": "86d0b6422776da6c0e0abefa967216d9"
+  },
+  "dalmaji-hill": {
+   "slug": "dalmaji-hill",
+   "n": 272,
+   "name": "Dalmaji Hill",
+   "id": "wv:busan-dalmaji-hill",
+   "ids": [
+    "wv:busan-dalmaji-hill"
+   ],
+   "rownames": [
+    "Dalmaji Hill"
+   ],
+   "art_md5": "382fb3fdcca490347eca4e552cf15cf5"
+  },
+  "spa-land-centum-city": {
+   "slug": "spa-land-centum-city",
+   "n": 273,
+   "name": "Spa Land Centum City",
+   "id": "icon:spa-land-centum-city",
+   "ids": [
+    "icon:spa-land-centum-city"
+   ],
+   "rownames": [
+    "Spa Land Centum City"
+   ],
+   "art_md5": "e40bd24dc28c9d4da91a09831a52af00"
+  },
+  "busan-cinema-center": {
+   "slug": "busan-cinema-center",
+   "n": 274,
+   "name": "Busan Cinema Center",
+   "id": "wikidata:Q14020347",
+   "ids": [
+    "wikidata:Q14020347"
+   ],
+   "rownames": [
+    "Busan Cinema Center"
+   ],
+   "art_md5": "901ede7c2253eacf7e23dd0ee65acaaf"
+  },
+  "dadaepo-beach": {
+   "slug": "dadaepo-beach",
+   "n": 275,
+   "name": "Dadaepo Beach",
+   "id": "wv:busan-dadaepo-beach",
+   "ids": [
+    "wv:busan-dadaepo-beach"
+   ],
+   "rownames": [
+    "Dadaepo Beach"
+   ],
+   "art_md5": "cbac9312afdeef70d985270ec2d34a71"
+  },
+  "ahopsan-forest": {
+   "slug": "ahopsan-forest",
+   "n": 276,
+   "name": "Ahopsan Forest",
+   "id": "icon:ahopsan-forest",
+   "ids": [
+    "icon:ahopsan-forest"
+   ],
+   "rownames": [
+    "Ahopsan Forest"
+   ],
+   "art_md5": "e31f7f21d3c88839d8c998a6b615b632"
+  },
+  "national-maritime-museum-yeongdo": {
+   "slug": "national-maritime-museum",
+   "n": 277,
+   "name": "National Maritime Museum",
+   "id": "icon:Q130628",
+   "ids": [
+    "icon:Q130628"
+   ],
+   "rownames": [
+    "National Maritime Museum"
+   ],
+   "art_md5": "920d9d4655bd5c3b8f7e982a228ef64a",
+   "renamed": true,
+   "city": "Yeongdo",
+   "area": "Busan"
+  },
+  "ibagu-gil": {
+   "slug": "ibagu-gil",
+   "n": 278,
+   "name": "Ibagu-gil (168 Steps)",
+   "id": "wv:busan-ibagu-gil-and-168-steps",
+   "ids": [
+    "wv:busan-ibagu-gil-and-168-steps"
+   ],
+   "rownames": [
+    "Ibagu-gil and 168 Steps"
+   ],
+   "art_md5": "518a3848d8d4540c06251495b6d5830d"
+  },
+  "geumjeongsanseong-fortress": {
+   "slug": "geumjeongsanseong-fortress",
+   "n": 279,
+   "name": "Geumjeongsanseong Fortress",
+   "id": "icon:geumjeongsanseong-fortress",
+   "ids": [
+    "icon:geumjeongsanseong-fortress"
+   ],
+   "rownames": [
+    "Geumjeongsanseong Fortress"
+   ],
+   "art_md5": "d39385019db2c6ee7f50897c4b20d9d4"
+  },
+  "samgwangsa-temple": {
+   "slug": "samgwangsa-temple",
+   "n": 280,
+   "name": "Samgwangsa Temple",
+   "id": "icon:samgwangsa-temple",
+   "ids": [
+    "icon:samgwangsa-temple"
+   ],
+   "rownames": [
+    "Samgwangsa Temple"
+   ],
+   "art_md5": "f03965264a23e6a27589c1ed01c091e6"
+  },
+  "donggung-palace-and-wolji-pond": {
+   "slug": "donggung-palace-and-wolji-pond",
+   "n": 284,
+   "name": "Donggung Palace and Wolji Pond",
+   "id": "wikidata:Q496454",
+   "ids": [
+    "wikidata:Q496454"
+   ],
+   "rownames": [
+    "Donggung Palace and Wolji Pond"
+   ],
+   "art_md5": "48cfa157aac28304e0611f62de0f3756"
+  },
+  "daereungwon-tomb-complex": {
+   "slug": "daereungwon-tomb-complex",
+   "n": 285,
+   "name": "Daereungwon Tomb Complex",
+   "id": "icon:daereungwon-tomb-complex",
+   "ids": [
+    "icon:daereungwon-tomb-complex"
+   ],
+   "rownames": [
+    "Daereungwon Tomb Complex"
+   ],
+   "art_md5": "e51d7be828a0ba8892f9683d40e01c8a"
+  },
+  "hwangnidan-gil": {
+   "slug": "hwangnidan-gil",
+   "n": 286,
+   "name": "Hwangnidan-gil",
+   "id": "wikidata:Q61092780",
+   "ids": [
+    "wikidata:Q61092780"
+   ],
+   "rownames": [
+    "Hwangnidan-gil"
+   ],
+   "art_md5": "d79c8336b08989c14aca9f3984cabc4b"
+  },
+  "woljeonggyo-bridge": {
+   "slug": "woljeonggyo-bridge",
+   "n": 287,
+   "name": "Woljeonggyo Bridge",
+   "id": "wikidata:Q65235305",
+   "ids": [
+    "wikidata:Q65235305"
+   ],
+   "rownames": [
+    "Woljeonggyo Bridge"
+   ],
+   "art_md5": "a57206903bc5ff0e74773c7690fce6ab"
+  },
+  "national-museum-of-gyeongju": {
+   "slug": "national-museum-of-gyeongju",
+   "n": 288,
+   "name": "National Museum of Gyeongju",
+   "id": "wikidata:Q390124",
+   "ids": [
+    "wikidata:Q390124"
+   ],
+   "rownames": [
+    "National Museum of Gyeongju"
+   ],
+   "art_md5": "4fac1c9cb75f9255bc0065551c4fe848"
+  },
+  "yangdong-folk-village": {
+   "slug": "yangdong-folk-village",
+   "n": 289,
+   "name": "Yangdong Folk Village",
+   "id": "wikidata:Q495266",
+   "ids": [
+    "wikidata:Q495266"
+   ],
+   "rownames": [
+    "Yangdong Folk Village"
+   ],
+   "art_md5": "798c4c781450d0188118745b23500d75"
+  },
+  "hahoe-folk-village": {
+   "slug": "hahoe-folk-village",
+   "n": 290,
+   "name": "Hahoe Folk Village",
+   "id": "icon:Q45865",
+   "ids": [
+    "icon:Q45865"
+   ],
+   "rownames": [
+    "Hahoe Folk Village"
+   ],
+   "art_md5": "da4fbeae446ae3a8e024428b47333513"
+  },
+  "dosan-seowon-confucian-academy": {
+   "slug": "dosan-seowon-confucian-academy",
+   "n": 292,
+   "name": "Dosan Seowon Confucian Academy",
+   "id": "wv:yeongju-dosan-seowon",
+   "ids": [
+    "wv:yeongju-dosan-seowon"
+   ],
+   "rownames": [
+    "Dosan-seowon"
+   ],
+   "art_md5": "f6b2c10cf6b419c668a6e317e7a2fdf8"
+  },
+  "buseoksa-temple": {
+   "slug": "buseoksa-temple",
+   "n": 293,
+   "name": "Buseoksa Temple",
+   "id": "icon:buseoksa-temple",
+   "ids": [
+    "icon:buseoksa-temple"
+   ],
+   "rownames": [
+    "Buseoksa Temple"
+   ],
+   "art_md5": "eb62b417f100bb0c7ba20874e7d85784"
+  },
+  "juwangsan-national-park": {
+   "slug": "juwangsan-national-park",
+   "n": 294,
+   "name": "Juwangsan National Park",
+   "id": "icon:juwangsan-national-park",
+   "ids": [
+    "icon:juwangsan-national-park"
+   ],
+   "rownames": [
+    "Juwangsan National Park"
+   ],
+   "art_md5": "840ff638c756a975fe09a50a99c43401"
+  },
+  "homigot-sunrise-square": {
+   "slug": "homigot-sunrise-square",
+   "n": 296,
+   "name": "Homigot Sunrise Square",
+   "id": "icon:homigot-sunrise-square",
+   "ids": [
+    "icon:homigot-sunrise-square"
+   ],
+   "rownames": [
+    "Homigot Sunrise Square"
+   ],
+   "art_md5": "03526a1e0bf12a3eaff2c2e0ce33f070"
+  },
+  "mungyeongsaejae-pass": {
+   "slug": "mungyeongsaejae-pass",
+   "n": 297,
+   "name": "Mungyeongsaejae Pass",
+   "id": "icon:mungyeongsaejae-pass",
+   "ids": [
+    "icon:mungyeongsaejae-pass"
+   ],
+   "rownames": [
+    "Mungyeongsaejae Pass"
+   ],
+   "art_md5": "710e79784a2f964b46a1c043286f764e"
+  },
+  "gaya-tumuli": {
+   "slug": "gaya-tumuli",
+   "n": 298,
+   "name": "Gaya Tumuli (Goryeong Jisan-dong)",
+   "id": "icon:gaya-tumuli",
+   "ids": [
+    "icon:gaya-tumuli"
+   ],
+   "rownames": [],
+   "art_md5": "fa338ab20241523a45fb8d476b20cf80"
+  },
+  "gyochon-traditional-village": {
+   "slug": "gyochon-traditional-village",
+   "n": 299,
+   "name": "Gyochon Traditional Village",
+   "id": "wikidata:Q56826922",
+   "ids": [
+    "wikidata:Q56826922"
+   ],
+   "rownames": [
+    "Gyochon Traditional Village"
+   ],
+   "art_md5": "9888ddbee6d67b862472bbd87a9ba6bf"
+  },
+  "hwangnyongsa": {
+   "slug": "hwangnyongsa",
+   "n": 301,
+   "name": "Hwangnyongsa",
+   "id": "wikidata:Q491548",
+   "ids": [
+    "wikidata:Q491548"
+   ],
+   "rownames": [
+    "Hwangnyongsa"
+   ],
+   "art_md5": "6bcd3e43da7fc0a2dada3c162e8fe50a"
+  },
+  "gyerim-forest": {
+   "slug": "gyerim-forest",
+   "n": 302,
+   "name": "Gyerim Forest",
+   "id": "wikidata:Q491088",
+   "ids": [
+    "wikidata:Q491088"
+   ],
+   "rownames": [
+    "Gyerim Forest"
+   ],
+   "art_md5": "356125989dc33a520d169b877ebc91d4"
+  },
+  "namsan-mountain": {
+   "slug": "namsan-mountain",
+   "n": 303,
+   "name": "Namsan Mountain (Gyeongju)",
+   "id": "icon:namsan-mountain",
+   "ids": [
+    "icon:namsan-mountain"
+   ],
+   "rownames": [
+    "Namsan Mountain (Gyeongju)"
+   ],
+   "art_md5": "a2d00546e2dd5caa6eea6f61e075cd3c"
+  },
+  "golgulsa-temple": {
+   "slug": "golgulsa-temple",
+   "n": 304,
+   "name": "Golgulsa Temple",
+   "id": "wikidata:Q5580683",
+   "ids": [
+    "wikidata:Q5580683"
+   ],
+   "rownames": [
+    "Golgulsa Temple"
+   ],
+   "art_md5": "2e1ebe29aa2ddf40f7fa9c09e60b5dcb"
+  },
+  "oksan-seowon": {
+   "slug": "oksan-seowon",
+   "n": 306,
+   "name": "Oksan Seowon",
+   "id": "wikidata:Q625744",
+   "ids": [
+    "wikidata:Q625744"
+   ],
+   "rownames": [
+    "Oksan Seowon"
+   ],
+   "art_md5": "91e5f8d37d85560797184bebe04addbc"
+  },
+  "woryeonggyo-bridge": {
+   "slug": "woryeonggyo-bridge",
+   "n": 307,
+   "name": "Woryeonggyo Bridge",
+   "id": "icon:woryeonggyo-bridge",
+   "ids": [
+    "icon:woryeonggyo-bridge"
+   ],
+   "rownames": [
+    "Woryeonggyo Bridge"
+   ],
+   "art_md5": "59c5aaf49ec5a5844db7914a3e5afbc7"
+  },
+  "bongjeongsa-temple": {
+   "slug": "bongjeongsa-temple",
+   "n": 308,
+   "name": "Bongjeongsa Temple",
+   "id": "icon:bongjeongsa-temple",
+   "ids": [
+    "icon:bongjeongsa-temple"
+   ],
+   "rownames": [
+    "Bongjeongsa Temple"
+   ],
+   "art_md5": "4d2b4b3bbec6ba9896059319197d7846"
+  },
+  "andong-mask-dance-festival": {
+   "slug": "andong-mask-dance-festival",
+   "n": 309,
+   "name": "Andong Mask Dance Festival",
+   "id": "icon:andong-mask-dance-festival",
+   "ids": [
+    "icon:andong-mask-dance-festival"
+   ],
+   "rownames": [
+    "Andong Mask Dance Festival"
+   ],
+   "art_md5": "75d02705d7581a3305f7d2956ed6e06f"
+  },
+  "sosu-seowon-confucian-academy": {
+   "slug": "sosu-seowon-confucian-academy",
+   "n": 310,
+   "name": "Sosu Seowon Confucian Academy",
+   "id": "icon:sosu-seowon-confucian-academy",
+   "ids": [
+    "icon:sosu-seowon-confucian-academy"
+   ],
+   "rownames": [
+    "Sosu Seowon Confucian Academy"
+   ],
+   "art_md5": "1955f9490bb6839d23c62bd3c3903634"
+  },
+  "jusanji-pond": {
+   "slug": "jusanji-pond",
+   "n": 311,
+   "name": "Jusanji Pond",
+   "id": "icon:jusanji-pond",
+   "ids": [
+    "icon:jusanji-pond"
+   ],
+   "rownames": [
+    "Jusanji Pond"
+   ],
+   "art_md5": "8e9c0bc598992360e4b99f076db160ce"
+  },
+  "pohang-space-walk": {
+   "slug": "pohang-space-walk",
+   "n": 312,
+   "name": "Pohang Space Walk",
+   "id": "icon:pohang-space-walk",
+   "ids": [
+    "icon:pohang-space-walk"
+   ],
+   "rownames": [
+    "Pohang Space Walk"
+   ],
+   "art_md5": "79755431856880f6968cb65097b64164"
+  },
+  "guryongpo-japanese-house-street": {
+   "slug": "guryongpo-japanese-house-street",
+   "n": 313,
+   "name": "Guryongpo Japanese House Street",
+   "id": "icon:guryongpo-japanese-house-street",
+   "ids": [
+    "icon:guryongpo-japanese-house-street"
+   ],
+   "rownames": [],
+   "art_md5": "95bb676e8a7e1984502b9aec6857e3bf"
+  },
+  "seongnyugul-cave": {
+   "slug": "seongnyugul-cave",
+   "n": 314,
+   "name": "Seongnyugul Cave",
+   "id": "icon:seongnyugul-cave",
+   "ids": [
+    "icon:seongnyugul-cave"
+   ],
+   "rownames": [
+    "Seongnyugul Cave"
+   ],
+   "art_md5": "7571f9c8563cffc12f50df546077fd79"
+  },
+  "jikjisa-temple": {
+   "slug": "jikjisa-temple",
+   "n": 315,
+   "name": "Jikjisa Temple",
+   "id": "wikidata:Q625286",
+   "ids": [
+    "wikidata:Q625286"
+   ],
+   "rownames": [
+    "Jikjisa Temple"
+   ],
+   "art_md5": "3ffc7a58f7e6d0780c3bfd2395f2acd9"
+  },
+  "hoeryongpo-village": {
+   "slug": "hoeryongpo-village",
+   "n": 316,
+   "name": "Hoeryongpo Village",
+   "id": "icon:hoeryongpo-village",
+   "ids": [
+    "icon:hoeryongpo-village"
+   ],
+   "rownames": [
+    "Hoeryongpo Village"
+   ],
+   "art_md5": "bccc34a2bfd163b511e6428ddd74960e"
+  },
+  "seomun-market": {
+   "slug": "seomun-market",
+   "n": 318,
+   "name": "Seomun Market",
+   "id": "icon:seomun-market",
+   "ids": [
+    "icon:seomun-market"
+   ],
+   "rownames": [
+    "Seomun Market"
+   ],
+   "art_md5": "f50f8b6b8026edc5d64e59139d9dc49e"
+  },
+  "mt-palgong": {
+   "slug": "mt-palgong",
+   "n": 319,
+   "name": "Mt. Palgong (Palgongsan)",
+   "id": "wikidata:Q624313",
+   "ids": [
+    "wikidata:Q624313"
+   ],
+   "rownames": [
+    "Mt. Palgong"
+   ],
+   "art_md5": "eb5f6ff7cd55e497c671fefec6ef10ea"
+  },
+  "donghwasa-temple": {
+   "slug": "donghwasa-temple",
+   "n": 320,
+   "name": "Donghwasa Temple",
+   "id": "icon:donghwasa-temple",
+   "ids": [
+    "icon:donghwasa-temple"
+   ],
+   "rownames": [
+    "Donghwasa Temple"
+   ],
+   "art_md5": "59556ad2624c34b06d10073c88e49b02"
+  },
+  "gatbawi-daegu": {
+   "slug": "gatbawi",
+   "n": 321,
+   "name": "Gatbawi (Daegu)",
+   "id": "wikidata:Q5526956",
+   "ids": [
+    "wikidata:Q5526956"
+   ],
+   "rownames": [
+    "Gatbawi"
+   ],
+   "art_md5": "6d5168b0cc67f2c9c92d7b688b63c027",
+   "renamed": true,
+   "city": "Daegu",
+   "area": "Daegu"
+  },
+  "e-world": {
+   "slug": "e-world",
+   "n": 322,
+   "name": "E-World (83 Tower)",
+   "id": "wikidata:Q12612274",
+   "ids": [
+    "wikidata:Q12612274"
+   ],
+   "rownames": [
+    "E-World and 83 Tower"
+   ],
+   "art_md5": "f340d52cc6fc425db185fa2400897bc9"
+  },
+  "daewangam-park": {
+   "slug": "daewangam-park",
+   "n": 323,
+   "name": "Daewangam Park",
+   "id": "icon:daewangam-park",
+   "ids": [
+    "icon:daewangam-park"
+   ],
+   "rownames": [
+    "Daewangam Park"
+   ],
+   "art_md5": "5abd2c5f0d8c54919230637e1d008cdd"
+  },
+  "ganjeolgot-cape": {
+   "slug": "ganjeolgot-cape",
+   "n": 324,
+   "name": "Ganjeolgot Cape",
+   "id": "icon:ganjeolgot-cape",
+   "ids": [
+    "icon:ganjeolgot-cape"
+   ],
+   "rownames": [
+    "Ganjeolgot Cape"
+   ],
+   "art_md5": "a0b86dd8ed4b17ee67cbec56bb5658cc"
+  },
+  "taehwagang-national-garden": {
+   "slug": "taehwagang-national-garden",
+   "n": 325,
+   "name": "Taehwagang National Garden",
+   "id": "icon:taehwagang-national-garden",
+   "ids": [
+    "icon:taehwagang-national-garden"
+   ],
+   "rownames": [
+    "Taehwagang National Garden"
+   ],
+   "art_md5": "3a0951361e8592a0c60dc24af7d4a4d7"
+  },
+  "bangudae-petroglyphs": {
+   "slug": "bangudae-petroglyphs",
+   "n": 326,
+   "name": "Bangudae Petroglyphs",
+   "id": "icon:bangudae-petroglyphs",
+   "ids": [
+    "icon:bangudae-petroglyphs"
+   ],
+   "rownames": [
+    "Bangudae Petroglyphs"
+   ],
+   "art_md5": "50200228570f2410d50e8347a1db7a0a"
+  },
+  "hallyeosudo-viewing-ropeway": {
+   "slug": "hallyeosudo-viewing-ropeway",
+   "n": 327,
+   "name": "Hallyeosudo Viewing Ropeway",
+   "id": "icon:hallyeosudo-viewing-ropeway",
+   "ids": [
+    "icon:hallyeosudo-viewing-ropeway"
+   ],
+   "rownames": [],
+   "art_md5": "37622e0871c9f61e1d70c2f2df28f684"
+  },
+  "dongpirang-mural-village": {
+   "slug": "dongpirang-mural-village",
+   "n": 328,
+   "name": "Dongpirang Mural Village",
+   "id": "wikidata:Q20444179",
+   "ids": [
+    "wikidata:Q20444179"
+   ],
+   "rownames": [
+    "Dongpirang Mural Village"
+   ],
+   "art_md5": "3ec84285b4d1569a57caae7ceff042ee"
+  },
+  "hallyeohaesang-national-park": {
+   "slug": "hallyeohaesang-national-park",
+   "n": 329,
+   "name": "Hallyeohaesang National Park",
+   "id": "icon:hallyeohaesang-national-park",
+   "ids": [
+    "icon:hallyeohaesang-national-park"
+   ],
+   "rownames": [
+    "Hallyeohaesang National Park"
+   ],
+   "art_md5": "6730d9d59adab7030b17c904f96f1732"
+  },
+  "german-village-namhae": {
+   "slug": "german-village",
+   "n": 332,
+   "name": "German Village",
+   "id": "icon:german-village",
+   "ids": [
+    "icon:german-village"
+   ],
+   "rownames": [
+    "German Village"
+   ],
+   "art_md5": "9abcdf79fc428c019b6b3cdca22e93ce",
+   "renamed": true,
+   "city": "Namhae",
+   "area": "South Gyeongsang"
+  },
+  "gacheon-daraengi-village": {
+   "slug": "gacheon-daraengi-village",
+   "n": 333,
+   "name": "Gacheon Daraengi Village",
+   "id": "icon:gacheon-daraengi-village",
+   "ids": [
+    "icon:gacheon-daraengi-village"
+   ],
+   "rownames": [
+    "Gacheon Daraengi Village"
+   ],
+   "art_md5": "9803e1b101153d33ec1572ca959044f7"
+  },
+  "boriam-hermitage": {
+   "slug": "boriam-hermitage",
+   "n": 334,
+   "name": "Boriam Hermitage",
+   "id": "icon:boriam-hermitage",
+   "ids": [
+    "icon:boriam-hermitage"
+   ],
+   "rownames": [
+    "Boriam Hermitage"
+   ],
+   "art_md5": "838d8295f7c81baf35ef6450c5ce93f8"
+  },
+  "jinhae-gunhangje-cherry-blossom-festival": {
+   "slug": "jinhae-gunhangje-cherry-blossom-festival",
+   "n": 335,
+   "name": "Jinhae Gunhangje Cherry Blossom Festival",
+   "id": "wv:changwon-cherry-blossom-festival-gun-hang-jae",
+   "ids": [
+    "wv:changwon-cherry-blossom-festival-gun-hang-jae"
+   ],
+   "rownames": [
+    "Cherry blossom festival(gun-hang-jae)"
+   ],
+   "art_md5": "c2f4e06345e9a87c8f7bc8c3193c6f9b"
+  },
+  "jinju-fortress": {
+   "slug": "jinju-fortress",
+   "n": 336,
+   "name": "Jinju Fortress (Jinjuseong)",
+   "id": "wikidata:Q12618350",
+   "ids": [
+    "wikidata:Q12618350"
+   ],
+   "rownames": [
+    "Jinju Fortress"
+   ],
+   "art_md5": "49b953d57a7aeec31845f33df40d6b33"
+  },
+  "jinju-namgang-yudeung-lantern-festival": {
+   "slug": "jinju-namgang-yudeung-lantern-festival",
+   "n": 337,
+   "name": "Jinju Namgang Yudeung Lantern Festival",
+   "id": "icon:jinju-namgang-yudeung-lantern-festival",
+   "ids": [
+    "icon:jinju-namgang-yudeung-lantern-festival"
+   ],
+   "rownames": [],
+   "art_md5": "a2069480d3825513fbc38be8428cd156"
+  },
+  "tongdosa-temple": {
+   "slug": "tongdosa-temple",
+   "n": 338,
+   "name": "Tongdosa Temple",
+   "id": "wikidata:Q491454",
+   "ids": [
+    "wikidata:Q491454"
+   ],
+   "rownames": [
+    "Tongdosa Temple"
+   ],
+   "art_md5": "eee2575dbcac75ea49cd94d27cbd794f"
+  },
+  "upo-wetland": {
+   "slug": "upo-wetland",
+   "n": 339,
+   "name": "Upo Wetland",
+   "id": "icon:upo-wetland",
+   "ids": [
+    "icon:upo-wetland"
+   ],
+   "rownames": [
+    "Upo Wetland"
+   ],
+   "art_md5": "ae65c70a9569889b6706ffebb16b2c0a"
+  },
+  "suseong-lake": {
+   "slug": "suseong-lake",
+   "n": 340,
+   "name": "Suseong Lake",
+   "id": "wikidata:Q55731190",
+   "ids": [
+    "wikidata:Q55731190"
+   ],
+   "rownames": [
+    "Suseong Lake"
+   ],
+   "art_md5": "2d1b3f86165544381c61323dbe191193"
+  },
+  "apsan-park": {
+   "slug": "apsan-park",
+   "n": 341,
+   "name": "Apsan Park",
+   "id": "wikidata:Q4782147",
+   "ids": [
+    "wikidata:Q4782147"
+   ],
+   "rownames": [
+    "Apsan Park"
+   ],
+   "art_md5": "9d8d40b1b9210a3722105e22a76898a5"
+  },
+  "yangnyeongsi-herbal-medicine-market": {
+   "slug": "yangnyeongsi-herbal-medicine-market",
+   "n": 342,
+   "name": "Yangnyeongsi Herbal Medicine Market",
+   "id": "icon:yangnyeongsi-herbal-medicine-market",
+   "ids": [
+    "icon:yangnyeongsi-herbal-medicine-market"
+   ],
+   "rownames": [],
+   "art_md5": "8242fd7ca54efa0349d4f0296b62aaed"
+  },
+  "the-arc": {
+   "slug": "the-arc",
+   "n": 343,
+   "name": "The Arc (Daegu)",
+   "id": "wikidata:Q398045",
+   "ids": [
+    "wikidata:Q398045"
+   ],
+   "rownames": [
+    "The Arc"
+   ],
+   "art_md5": "f5b0fe2273e0894647248231bb8fb480"
+  },
+  "jangsaengpo-whale-culture-village": {
+   "slug": "jangsaengpo-whale-culture-village",
+   "n": 344,
+   "name": "Jangsaengpo Whale Culture Village",
+   "id": "icon:jangsaengpo-whale-culture-village",
+   "ids": [
+    "icon:jangsaengpo-whale-culture-village"
+   ],
+   "rownames": [],
+   "art_md5": "6684d7da28d0f3cb0aff807c45929474"
+  },
+  "yeongnam-alps": {
+   "slug": "yeongnam-alps",
+   "n": 345,
+   "name": "Yeongnam Alps (Sinbulsan)",
+   "id": "icon:yeongnam-alps",
+   "ids": [
+    "icon:yeongnam-alps"
+   ],
+   "rownames": [
+    "Yeongnam Alps (Sinbulsan)"
+   ],
+   "art_md5": "53eb28498d5feb48ce9ca2658f3e3f93"
+  },
+  "somaemuldo-island": {
+   "slug": "somaemuldo-island",
+   "n": 346,
+   "name": "Somaemuldo Island",
+   "id": "icon:somaemuldo-island",
+   "ids": [
+    "icon:somaemuldo-island"
+   ],
+   "rownames": [
+    "Somaemuldo Island"
+   ],
+   "art_md5": "23fc33c006d9f571cbea26ba91e7b4a7"
+  },
+  "geoje-pow-camp-historic-park": {
+   "slug": "geoje-pow-camp-historic-park",
+   "n": 348,
+   "name": "Geoje POW Camp Historic Park",
+   "id": "icon:geoje-pow-camp-historic-park",
+   "ids": [
+    "icon:geoje-pow-camp-historic-park"
+   ],
+   "rownames": [
+    "Geoje POW Camp Historic Park"
+   ],
+   "art_md5": "0322d6070b17aecb28b25469e8d26b18"
+  },
+  "gyeonghwa-station-cherry-blossom-road": {
+   "slug": "gyeonghwa-station-cherry-blossom-road",
+   "n": 349,
+   "name": "Gyeonghwa Station Cherry Blossom Road",
+   "id": "icon:Q124315902",
+   "ids": [
+    "icon:Q124315902"
+   ],
+   "rownames": [
+    "Gyeonghwa Station Cherry Blossom Road"
+   ],
+   "art_md5": "39e9621d05efc9b173a4744e0fd69055"
+  },
+  "jeodo-skywalk": {
+   "slug": "jeodo-skywalk",
+   "n": 350,
+   "name": "Jeodo Skywalk",
+   "id": "wv:changwon-jeodo-skywalk",
+   "ids": [
+    "wv:changwon-jeodo-skywalk"
+   ],
+   "rownames": [
+    "Jeodo Skywalk"
+   ],
+   "art_md5": "471e3ed3222f3df04cbab3df06f0d720"
+  },
+  "gayasan-national-park": {
+   "slug": "gayasan-national-park",
+   "n": 351,
+   "name": "Gayasan National Park",
+   "id": "wikidata:Q490975",
+   "ids": [
+    "wikidata:Q490975"
+   ],
+   "rownames": [
+    "Gayasan National Park"
+   ],
+   "art_md5": "47299c386864124a38191efe405f64ab"
+  },
+  "hwangmaesan": {
+   "slug": "hwangmaesan",
+   "n": 352,
+   "name": "Hwangmaesan",
+   "id": "wikidata:Q5952045",
+   "ids": [
+    "wikidata:Q5952045"
+   ],
+   "rownames": [
+    "Hwangmaesan"
+   ],
+   "art_md5": "65040d9cd0307552789bb9b496f24871"
+  },
+  "ssanggyesa-temple-hadong": {
+   "slug": "ssanggyesa-temple",
+   "n": 353,
+   "name": "Ssanggyesa Temple",
+   "id": "wikidata:Q623528",
+   "ids": [
+    "wikidata:Q623528"
+   ],
+   "rownames": [
+    "Ssanggyesa Temple"
+   ],
+   "art_md5": "e5a54b08b66b65a9fbddc0c9e86741a8",
+   "renamed": true,
+   "city": "Hadong",
+   "area": "South Gyeongsang"
+  },
+  "hwagae-cherry-blossom-road": {
+   "slug": "hwagae-cherry-blossom-road",
+   "n": 354,
+   "name": "Hwagae Cherry Blossom Road",
+   "id": "icon:hwagae-cherry-blossom-road",
+   "ids": [
+    "icon:hwagae-cherry-blossom-road"
+   ],
+   "rownames": [
+    "Hwagae Cherry Blossom Road"
+   ],
+   "art_md5": "7ded17accb6b1f0dacb6f7818e0bf892"
+  },
+  "yeongnamnu-pavilion": {
+   "slug": "yeongnamnu-pavilion",
+   "n": 355,
+   "name": "Yeongnamnu Pavilion",
+   "id": "icon:yeongnamnu-pavilion",
+   "ids": [
+    "icon:yeongnamnu-pavilion"
+   ],
+   "rownames": [
+    "Yeongnamnu Pavilion"
+   ],
+   "art_md5": "ebf5469cd88a6e23aee6a275f4498cb5"
+  },
+  "tomb-of-king-suro": {
+   "slug": "tomb-of-king-suro",
+   "n": 356,
+   "name": "Tomb of King Suro",
+   "id": "wikidata:Q12603151",
+   "ids": [
+    "wikidata:Q12603151"
+   ],
+   "rownames": [
+    "Tomb of King Suro"
+   ],
+   "art_md5": "aa93dcfa66929dd80aa2c6cc1639e47d"
+  },
+  "hallasan-national-park": {
+   "slug": "hallasan-national-park",
+   "n": 359,
+   "name": "Hallasan National Park",
+   "id": "icon:Q5642786",
+   "ids": [
+    "icon:Q5642786"
+   ],
+   "rownames": [
+    "Hallasan National Park"
+   ],
+   "art_md5": "b073b72f259aaa0a8aa4b7d7dfe6e1a9"
+  },
+  "manjanggul-cave": {
+   "slug": "manjanggul-cave",
+   "n": 360,
+   "name": "Manjanggul Cave",
+   "id": "wikidata:Q6750353",
+   "ids": [
+    "wikidata:Q6750353"
+   ],
+   "rownames": [
+    "Manjanggul Cave"
+   ],
+   "art_md5": "3eb3db0e0ea5ae3a3855d74c7a9d7050"
+  },
+  "cheonjiyeon-waterfall": {
+   "slug": "cheonjiyeon-waterfall",
+   "n": 361,
+   "name": "Cheonjiyeon Waterfall",
+   "id": "wikidata:Q626162",
+   "ids": [
+    "wikidata:Q626162"
+   ],
+   "rownames": [
+    "Cheonjiyeon Waterfall"
+   ],
+   "art_md5": "719de805b261a1c7807ae7b38444e7a8"
+  },
+  "jeongbang-waterfall": {
+   "slug": "jeongbang-waterfall",
+   "n": 362,
+   "name": "Jeongbang Waterfall",
+   "id": "wikidata:Q625993",
+   "ids": [
+    "wikidata:Q625993"
+   ],
+   "rownames": [
+    "Jeongbang waterfall"
+   ],
+   "art_md5": "fbd5bc4c139c5cbc906cc4a9f830d436"
+  },
+  "cheonjeyeon-waterfall": {
+   "slug": "cheonjeyeon-waterfall",
+   "n": 363,
+   "name": "Cheonjeyeon Waterfall",
+   "id": "icon:cheonjeyeon-waterfall",
+   "ids": [
+    "icon:cheonjeyeon-waterfall"
+   ],
+   "rownames": [
+    "Cheonjeyeon Waterfall"
+   ],
+   "art_md5": "49e46582473695397a5785723d635d05"
+  },
+  "jusangjeolli-cliff": {
+   "slug": "jusangjeolli-cliff",
+   "n": 364,
+   "name": "Jusangjeolli Cliff",
+   "id": "wikidata:Q2157711",
+   "ids": [
+    "wikidata:Q2157711"
+   ],
+   "rownames": [
+    "Jungmun·Daepo Coast Jusangjeolli Cliff"
+   ],
+   "art_md5": "0b79416c0738eabb1286f4b8dbda0171"
+  },
+  "seopjikoji": {
+   "slug": "seopjikoji",
+   "n": 365,
+   "name": "Seopjikoji",
+   "id": "wikidata:Q12601839",
+   "ids": [
+    "wikidata:Q12601839"
+   ],
+   "rownames": [
+    "Seopjikoji"
+   ],
+   "art_md5": "7008d4421209c8cafdedf85c534e6f02"
+  },
+  "udo-island": {
+   "slug": "udo-island",
+   "n": 366,
+   "name": "Udo Island",
+   "id": "icon:udo-island",
+   "ids": [
+    "icon:udo-island"
+   ],
+   "rownames": [
+    "Udo Island"
+   ],
+   "art_md5": "14b4241e51fff5ea4d26a9f716ec7313"
+  },
+  "hyeopjae-beach": {
+   "slug": "hyeopjae-beach",
+   "n": 367,
+   "name": "Hyeopjae Beach",
+   "id": "icon:hyeopjae-beach",
+   "ids": [
+    "icon:hyeopjae-beach"
+   ],
+   "rownames": [
+    "Hyeopjae Beach"
+   ],
+   "art_md5": "66e36efe535fab59dadbfc1fe51831f0"
+  },
+  "hamdeok-beach": {
+   "slug": "hamdeok-beach",
+   "n": 368,
+   "name": "Hamdeok Beach",
+   "id": "icon:hamdeok-beach",
+   "ids": [
+    "icon:hamdeok-beach"
+   ],
+   "rownames": [
+    "Hamdeok Beach"
+   ],
+   "art_md5": "2fa145ed280dd36e922d0ad95dd023de"
+  },
+  "hallim-park": {
+   "slug": "hallim-park",
+   "n": 369,
+   "name": "Hallim Park",
+   "id": "wikidata:Q27340793",
+   "ids": [
+    "wikidata:Q27340793"
+   ],
+   "rownames": [
+    "Hallim Park"
+   ],
+   "art_md5": "de6c500cbfc34fd411bd465ca45c27e7"
+  },
+  "sanbang-mountain": {
+   "slug": "sanbang-mountain",
+   "n": 370,
+   "name": "Sanbang Mountain (Sanbangsan)",
+   "id": "wikidata:Q12600001",
+   "ids": [
+    "wikidata:Q12600001"
+   ],
+   "rownames": [
+    "Sanbang Mountain"
+   ],
+   "art_md5": "c727c1346b8a3dd084c4cd65dfa0af39"
+  },
+  "yongmeori-coast": {
+   "slug": "yongmeori-coast",
+   "n": 371,
+   "name": "Yongmeori Coast",
+   "id": "icon:yongmeori-coast",
+   "ids": [
+    "icon:yongmeori-coast"
+   ],
+   "rownames": [
+    "Yongmeori Coast"
+   ],
+   "art_md5": "4050e06bf2a4981021863a41caa60052"
+  },
+  "jeju-olle-trail": {
+   "slug": "jeju-olle-trail",
+   "n": 372,
+   "name": "Jeju Olle Trail",
+   "id": "icon:jeju-olle-trail",
+   "ids": [
+    "icon:jeju-olle-trail"
+   ],
+   "rownames": [
+    "Jeju Olle Trail"
+   ],
+   "art_md5": "1b00f65549ff9c3b2f7e6a0e03d02067"
+  },
+  "seongeup-folklore-village": {
+   "slug": "seongeup-folklore-village",
+   "n": 373,
+   "name": "Seongeup Folklore Village",
+   "id": "wikidata:Q12602071",
+   "ids": [
+    "wikidata:Q12602071"
+   ],
+   "rownames": [
+    "Seongeup Folklore Village"
+   ],
+   "art_md5": "8ad7e67c6b4c3bc15a3fc0552569c5ed"
+  },
+  "camellia-hill": {
+   "slug": "camellia-hill",
+   "n": 374,
+   "name": "Camellia Hill",
+   "id": "wv:seogwipo-camellia-hill",
+   "ids": [
+    "wv:seogwipo-camellia-hill"
+   ],
+   "rownames": [
+    "Camellia Hill"
+   ],
+   "art_md5": "997376fd4f6b022d251a0431d3d1e2a2"
+  },
+  "osulloc-tea-museum": {
+   "slug": "osulloc-tea-museum",
+   "n": 375,
+   "name": "Osulloc Tea Museum",
+   "id": "icon:osulloc-tea-museum",
+   "ids": [
+    "icon:osulloc-tea-museum"
+   ],
+   "rownames": [
+    "Osulloc Tea Museum"
+   ],
+   "art_md5": "92e229c2c730f21ab39ee7acdc88c810"
+  },
+  "dongmun-traditional-market": {
+   "slug": "dongmun-traditional-market",
+   "n": 376,
+   "name": "Dongmun Traditional Market",
+   "id": "icon:dongmun-traditional-market",
+   "ids": [
+    "icon:dongmun-traditional-market"
+   ],
+   "rownames": [
+    "Dongmun Traditional Market"
+   ],
+   "art_md5": "d913b9f96a4720c8758db42c1c0c6450"
+  },
+  "yongduam-rock": {
+   "slug": "yongduam-rock",
+   "n": 377,
+   "name": "Yongduam Rock",
+   "id": "wikidata:Q6647419",
+   "ids": [
+    "wikidata:Q6647419"
+   ],
+   "rownames": [
+    "Yongduam Rock and Yongyeon Pond"
+   ],
+   "art_md5": "ef450eca8f8539b004c458f5b72032de"
+  },
+  "aqua-planet-jeju": {
+   "slug": "aqua-planet-jeju",
+   "n": 378,
+   "name": "Aqua Planet Jeju",
+   "id": "icon:aqua-planet-jeju",
+   "ids": [
+    "icon:aqua-planet-jeju"
+   ],
+   "rownames": [
+    "Aqua Planet Jeju"
+   ],
+   "art_md5": "e5979b81b3ff90a5e5f8663d50ad7eea"
+  },
+  "woljeongri-beach": {
+   "slug": "woljeongri-beach",
+   "n": 379,
+   "name": "Woljeongri Beach",
+   "id": "icon:woljeongri-beach",
+   "ids": [
+    "icon:woljeongri-beach"
+   ],
+   "rownames": [
+    "Woljeongri Beach"
+   ],
+   "art_md5": "03946b5ff0ae5c83b7a39abd44c0f572"
+  },
+  "jungmun-saekdal-beach": {
+   "slug": "jungmun-saekdal-beach",
+   "n": 380,
+   "name": "Jungmun Saekdal Beach",
+   "id": "icon:jungmun-saekdal-beach",
+   "ids": [
+    "icon:jungmun-saekdal-beach"
+   ],
+   "rownames": [
+    "Jungmun Saekdal Beach"
+   ],
+   "art_md5": "397a360cc823c66ddbc05b9e48d328c5"
+  },
+  "iho-tewoo-beach": {
+   "slug": "iho-tewoo-beach",
+   "n": 381,
+   "name": "Iho Tewoo Beach",
+   "id": "wikidata:Q139855779",
+   "ids": [
+    "wikidata:Q139855779"
+   ],
+   "rownames": [
+    "Iho Tewoo Beach"
+   ],
+   "art_md5": "5fe0ae63c02f0438a99bba1104eb1506"
+  },
+  "spirited-garden": {
+   "slug": "spirited-garden",
+   "n": 382,
+   "name": "Spirited Garden",
+   "id": "icon:spirited-garden",
+   "ids": [
+    "icon:spirited-garden"
+   ],
+   "rownames": [
+    "Spirited Garden"
+   ],
+   "art_md5": "8f118facbb900463123681f95cd05e4b"
+  },
+  "love-land": {
+   "slug": "love-land",
+   "n": 383,
+   "name": "Love Land (Jeju Loveland)",
+   "id": "icon:Q495590",
+   "ids": [
+    "icon:Q495590"
+   ],
+   "rownames": [
+    "Love Land"
+   ],
+   "art_md5": "b22149301a9bb21d626328ccc35ca6f6"
+  },
+  "saryeoni-forest-path": {
+   "slug": "saryeoni-forest-path",
+   "n": 384,
+   "name": "Saryeoni Forest Path",
+   "id": "icon:saryeoni-forest-path",
+   "ids": [
+    "icon:saryeoni-forest-path"
+   ],
+   "rownames": [
+    "Saryeoni Forest Path"
+   ],
+   "art_md5": "381bafc74b65e2e456dbd205f99bb779"
+  },
+  "bijarim-forest": {
+   "slug": "bijarim-forest",
+   "n": 385,
+   "name": "Bijarim Forest",
+   "id": "wv:jeju-city-bijarim-forest",
+   "ids": [
+    "wv:jeju-city-bijarim-forest"
+   ],
+   "rownames": [
+    "Bijarim Forest"
+   ],
+   "art_md5": "cb0a1f777bb9727b2a9d7b2749512348"
+  },
+  "oedolgae-rock": {
+   "slug": "oedolgae-rock",
+   "n": 386,
+   "name": "Oedolgae Rock",
+   "id": "icon:oedolgae-rock",
+   "ids": [
+    "icon:oedolgae-rock"
+   ],
+   "rownames": [
+    "Oedolgae Rock"
+   ],
+   "art_md5": "1de356ecc08564bdaa8ee2360cff4855"
+  },
+  "jeju-stone-park": {
+   "slug": "jeju-stone-park",
+   "n": 387,
+   "name": "Jeju Stone Park",
+   "id": "icon:jeju-stone-park",
+   "ids": [
+    "icon:jeju-stone-park"
+   ],
+   "rownames": [
+    "Jeju Stone Park"
+   ],
+   "art_md5": "ca91a7dd2106ef353f01278f577f4131"
+  },
+  "eco-land-theme-park": {
+   "slug": "eco-land-theme-park",
+   "n": 388,
+   "name": "Eco Land Theme Park",
+   "id": "icon:eco-land-theme-park",
+   "ids": [
+    "icon:eco-land-theme-park"
+   ],
+   "rownames": [
+    "Eco Land Theme Park"
+   ],
+   "art_md5": "ee2c7b3eec237a7282d7850285c6fe00"
+  },
+  "geomunoreum": {
+   "slug": "geomunoreum",
+   "n": 389,
+   "name": "Geomunoreum",
+   "id": "icon:geomunoreum",
+   "ids": [
+    "icon:geomunoreum"
+   ],
+   "rownames": [
+    "Geomunoreum"
+   ],
+   "art_md5": "9bc1764e55478e184712a7e9e96a2400"
+  },
+  "darangshi-oreum": {
+   "slug": "darangshi-oreum",
+   "n": 390,
+   "name": "Darangshi Oreum",
+   "id": "icon:darangshi-oreum",
+   "ids": [
+    "icon:darangshi-oreum"
+   ],
+   "rownames": [
+    "Darangshi Oreum"
+   ],
+   "art_md5": "bec3e648e0cb492915305866b2f20f22"
+  },
+  "jeju-april-3rd-peace-park": {
+   "slug": "jeju-april-3rd-peace-park",
+   "n": 391,
+   "name": "Jeju April 3rd Peace Park",
+   "id": "icon:jeju-april-3rd-peace-park",
+   "ids": [
+    "icon:jeju-april-3rd-peace-park"
+   ],
+   "rownames": [],
+   "art_md5": "00c81ea71a7921840925d720518ee1b2"
+  },
+  "arte-museum-jeju": {
+   "slug": "arte-museum-jeju",
+   "n": 392,
+   "name": "Arte Museum Jeju",
+   "id": "wv:jeju-city-arte-museum-jeju",
+   "ids": [
+    "wv:jeju-city-arte-museum-jeju"
+   ],
+   "rownames": [
+    "Arte Museum Jeju"
+   ],
+   "art_md5": "139b3de890c28fe6b0beac8bea652015"
+  },
+  "bunker-de-lumieres": {
+   "slug": "bunker-de-lumieres",
+   "n": 393,
+   "name": "Bunker de Lumières",
+   "id": "icon:bunker-de-lumieres",
+   "ids": [
+    "icon:bunker-de-lumieres"
+   ],
+   "rownames": [
+    "Bunker de Lumières"
+   ],
+   "art_md5": "a26b5bf2595801b877747799472776c5"
+  },
+  "snoopy-garden": {
+   "slug": "snoopy-garden",
+   "n": 394,
+   "name": "Snoopy Garden",
+   "id": "icon:snoopy-garden",
+   "ids": [
+    "icon:snoopy-garden"
+   ],
+   "rownames": [
+    "Snoopy Garden"
+   ],
+   "art_md5": "314500d23df4ec1702237885a711d880"
+  },
+  "seogwipo-maeil-olle-market": {
+   "slug": "seogwipo-maeil-olle-market",
+   "n": 395,
+   "name": "Seogwipo Maeil Olle Market",
+   "id": "icon:seogwipo-maeil-olle-market",
+   "ids": [
+    "icon:seogwipo-maeil-olle-market"
+   ],
+   "rownames": [
+    "Seogwipo Maeil Olle Market"
+   ],
+   "art_md5": "bd5f523ac198d0889e3301ba1b4f8964"
+  },
+  "lee-jung-seop-street": {
+   "slug": "lee-jung-seop-street",
+   "n": 396,
+   "name": "Lee Jung-seop Street",
+   "id": "icon:lee-jung-seop-street",
+   "ids": [
+    "icon:lee-jung-seop-street"
+   ],
+   "rownames": [
+    "Lee Jung-seop Street"
+   ],
+   "art_md5": "53db289bbfecfbcf36849d253fcc2c40"
+  },
+  "marado-island": {
+   "slug": "marado-island",
+   "n": 398,
+   "name": "Marado Island",
+   "id": "icon:marado-island",
+   "ids": [
+    "icon:marado-island"
+   ],
+   "rownames": [
+    "Marado Island"
+   ],
+   "art_md5": "9a602255421a6b7fa7828d69f6fb991e"
+  },
+  "jeju-mokgwana": {
+   "slug": "jeju-mokgwana",
+   "n": 399,
+   "name": "Jeju Mokgwana",
+   "id": "icon:jeju-mokgwana",
+   "ids": [
+    "icon:jeju-mokgwana"
+   ],
+   "rownames": [
+    "Jeju Mokgwana"
+   ],
+   "art_md5": "ee778f25b5900fc295d2affea44f884a"
+  }
+ }
+}

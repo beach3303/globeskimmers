@@ -1,0 +1,6402 @@
+{
+ "cc": "MX",
+ "country": "Mexico",
+ "list": "list-2026-12-16.json",
+ "files": {
+  "frida-kahlo-museum": {
+   "slug": "frida-kahlo-museum",
+   "n": 2,
+   "name": "Frida Kahlo Museum",
+   "id": "icon:Q2663377",
+   "ids": [
+    "icon:Q2663377"
+   ],
+   "rownames": [
+    "Frida Kahlo Museum (Casa Azul)"
+   ],
+   "art_md5": "ff96e69c85de75d6755508cc99674fb1"
+  },
+  "palacio-de-bellas-artes": {
+   "slug": "palacio-de-bellas-artes",
+   "n": 3,
+   "name": "Palacio de Bellas Artes",
+   "id": "wikidata:Q1139081",
+   "ids": [
+    "wikidata:Q1139081"
+   ],
+   "rownames": [
+    "Palacio de Bellas Artes"
+   ],
+   "art_md5": "a041c0d51762e8bad240fb2d4d867f3d"
+  },
+  "chapultepec-castle": {
+   "slug": "chapultepec-castle",
+   "n": 4,
+   "name": "Chapultepec Castle",
+   "id": "icon:Q1072510",
+   "ids": [
+    "icon:Q1072510",
+    "wikidata:Q1072510"
+   ],
+   "rownames": [
+    "Chapultepec Castle"
+   ],
+   "art_md5": "05a93c7ab8b6606538f371682118c19d"
+  },
+  "national-museum-of-anthropology-chapultepec": {
+   "slug": "national-museum-of-anthropology",
+   "n": 5,
+   "name": "National Museum of Anthropology",
+   "id": "icon:Q524249",
+   "ids": [
+    "icon:Q524249"
+   ],
+   "rownames": [
+    "National Museum of Anthropology"
+   ],
+   "art_md5": "64952696b0bf16b2cc9ea57f45c5c600",
+   "renamed": true,
+   "city": "Chapultepec",
+   "area": "Mexico City"
+  },
+  "angel-of-independence": {
+   "slug": "angel-of-independence",
+   "n": 8,
+   "name": "Angel of Independence",
+   "id": "wikidata:Q928541",
+   "ids": [
+    "wikidata:Q928541"
+   ],
+   "rownames": [
+    "Angel of Independence"
+   ],
+   "art_md5": "ba3c6931a4b5e274a79edebf9ba480e4"
+  },
+  "templo-mayor": {
+   "slug": "templo-mayor",
+   "n": 9,
+   "name": "Templo Mayor",
+   "id": "wikidata:Q774021",
+   "ids": [
+    "wikidata:Q774021"
+   ],
+   "rownames": [
+    "Templo Mayor"
+   ],
+   "art_md5": "453385bd2b2b18e6f6e0eb548bd663a6"
+  },
+  "coyoacan-jardin-centenario": {
+   "slug": "coyoacan-jardin-centenario",
+   "n": 10,
+   "name": "Coyoacán Jardín Centenario",
+   "id": "icon:coyoacan-jardin-centenario",
+   "ids": [
+    "icon:coyoacan-jardin-centenario"
+   ],
+   "rownames": [
+    "Coyoacan Jardin Centenario"
+   ],
+   "art_md5": "910db4fbd303bd4314c8f4fe8ac59a0c"
+  },
+  "palacio-nacional": {
+   "slug": "palacio-nacional",
+   "n": 11,
+   "name": "Palacio Nacional",
+   "id": "wikidata:Q1517884",
+   "ids": [
+    "wikidata:Q1517884"
+   ],
+   "rownames": [
+    "Palacio Nacional"
+   ],
+   "art_md5": "32eb600fe666114412eec7c3b7b9121a"
+  },
+  "bosque-de-chapultepec": {
+   "slug": "bosque-de-chapultepec",
+   "n": 12,
+   "name": "Bosque de Chapultepec",
+   "id": "icon:bosque-de-chapultepec",
+   "ids": [
+    "icon:bosque-de-chapultepec"
+   ],
+   "rownames": [
+    "Bosque de Chapultepec"
+   ],
+   "art_md5": "79a84f7016871f7c926564a423274b06"
+  },
+  "torre-latinoamericana": {
+   "slug": "torre-latinoamericana",
+   "n": 13,
+   "name": "Torre Latinoamericana",
+   "id": "wikidata:Q947870",
+   "ids": [
+    "wikidata:Q947870"
+   ],
+   "rownames": [
+    "Torre Latinoamericana"
+   ],
+   "art_md5": "4e5cd84da3f604f592ef473bbcc6e5f0"
+  },
+  "museo-soumaya": {
+   "slug": "museo-soumaya",
+   "n": 14,
+   "name": "Museo Soumaya",
+   "id": "wikidata:Q2097646",
+   "ids": [
+    "wikidata:Q2097646"
+   ],
+   "rownames": [
+    "Museo Soumaya"
+   ],
+   "art_md5": "2fbf30355ef77e60f644707ba43829c5"
+  },
+  "monumento-a-la-revolucion": {
+   "slug": "monumento-a-la-revolucion",
+   "n": 15,
+   "name": "Monumento a la Revolución",
+   "id": "wikidata:Q1389520",
+   "ids": [
+    "wikidata:Q1389520"
+   ],
+   "rownames": [
+    "Monumento a la Revolución"
+   ],
+   "art_md5": "bf54434b0724709369d0e5c17c89f36a"
+  },
+  "paseo-de-la-reforma": {
+   "slug": "paseo-de-la-reforma",
+   "n": 16,
+   "name": "Paseo de la Reforma",
+   "id": "icon:paseo-de-la-reforma",
+   "ids": [
+    "icon:paseo-de-la-reforma"
+   ],
+   "rownames": [
+    "Paseo de la Reforma"
+   ],
+   "art_md5": "385381d817621e2e38ab5e8032ff4c8c"
+  },
+  "house-of-tiles": {
+   "slug": "house-of-tiles",
+   "n": 17,
+   "name": "House of Tiles (Casa de los Azulejos)",
+   "id": "icon:house-of-tiles",
+   "ids": [
+    "icon:house-of-tiles"
+   ],
+   "rownames": [
+    "House of Tiles (Casa de los Azulejos)"
+   ],
+   "art_md5": "770699794d5ad40e6b8d849a56474047"
+  },
+  "palacio-postal": {
+   "slug": "palacio-postal",
+   "n": 18,
+   "name": "Palacio Postal",
+   "id": "wikidata:Q978161",
+   "ids": [
+    "wikidata:Q978161"
+   ],
+   "rownames": [
+    "Palacio Postal"
+   ],
+   "art_md5": "88991c8790f07c3e592cdc08430e6f0e"
+  },
+  "alameda-central": {
+   "slug": "alameda-central",
+   "n": 19,
+   "name": "Alameda Central",
+   "id": "icon:Q3355305",
+   "ids": [
+    "icon:Q3355305"
+   ],
+   "rownames": [
+    "Alameda Central Park"
+   ],
+   "art_md5": "ab8ec5ee280c99f5d23bfbe0e44f5a0a"
+  },
+  "museo-nacional-de-arte": {
+   "slug": "museo-nacional-de-arte",
+   "n": 20,
+   "name": "Museo Nacional de Arte",
+   "id": "wikidata:Q1138147",
+   "ids": [
+    "wikidata:Q1138147"
+   ],
+   "rownames": [
+    "Museo Nacional de Arte"
+   ],
+   "art_md5": "55c3f76294dec328e38e37d48dd23f62"
+  },
+  "polanco": {
+   "slug": "polanco",
+   "n": 21,
+   "name": "Polanco",
+   "id": "icon:Q132574",
+   "ids": [
+    "icon:Q132574"
+   ],
+   "rownames": [
+    "Polanco"
+   ],
+   "art_md5": "0aa86ab1559e23cbd87a1a37d83c9a6c"
+  },
+  "roma-norte": {
+   "slug": "roma-norte",
+   "n": 22,
+   "name": "Roma Norte",
+   "id": "icon:roma-norte",
+   "ids": [
+    "icon:roma-norte"
+   ],
+   "rownames": [
+    "Roma Norte"
+   ],
+   "art_md5": "efe0669b0b7a6ab32d2326634635667c"
+  },
+  "la-condesa": {
+   "slug": "la-condesa",
+   "n": 23,
+   "name": "La Condesa",
+   "id": "icon:Q1020125",
+   "ids": [
+    "icon:Q1020125"
+   ],
+   "rownames": [
+    "La Condesa"
+   ],
+   "art_md5": "5da9b7e5b9f01523b824a8094e4fa6f1"
+  },
+  "plaza-garibaldi": {
+   "slug": "plaza-garibaldi",
+   "n": 24,
+   "name": "Plaza Garibaldi",
+   "id": "icon:plaza-garibaldi",
+   "ids": [
+    "icon:plaza-garibaldi"
+   ],
+   "rownames": [
+    "Plaza Garibaldi"
+   ],
+   "art_md5": "514ca86ac11beb7573da3a21fbab690a"
+  },
+  "san-angel": {
+   "slug": "san-angel",
+   "n": 25,
+   "name": "San Ángel",
+   "id": "icon:san-angel",
+   "ids": [
+    "icon:san-angel"
+   ],
+   "rownames": [
+    "San Ángel"
+   ],
+   "art_md5": "12ea3c6d6e8d2d179e4286972b3d4672"
+  },
+  "luis-barragan-house-and-studio": {
+   "slug": "luis-barragan-house-and-studio",
+   "n": 26,
+   "name": "Luis Barragán House and Studio",
+   "id": "wikidata:Q1046414",
+   "ids": [
+    "wikidata:Q1046414"
+   ],
+   "rownames": [
+    "Luis Barragán House and Studio"
+   ],
+   "art_md5": "2f1d3a19fc157b8a8ca00769e3227bdf"
+  },
+  "tlatelolco": {
+   "slug": "tlatelolco",
+   "n": 27,
+   "name": "Tlatelolco (Plaza de las Tres Culturas)",
+   "id": "icon:tlatelolco",
+   "ids": [
+    "icon:tlatelolco"
+   ],
+   "rownames": [
+    "Tlatelolco (Plaza de las Tres Culturas)"
+   ],
+   "art_md5": "dab166240a46aa31ccce0da0add99f9e"
+  },
+  "island-of-the-dolls": {
+   "slug": "island-of-the-dolls",
+   "n": 28,
+   "name": "Island of the Dolls",
+   "id": "icon:island-of-the-dolls",
+   "ids": [
+    "icon:island-of-the-dolls"
+   ],
+   "rownames": [
+    "Island of the Dolls"
+   ],
+   "art_md5": "032b69b7836baf96c5fc7febe605256a"
+  },
+  "lucha-libre-at-arena-mexico": {
+   "slug": "lucha-libre-at-arena-mexico",
+   "n": 29,
+   "name": "Lucha Libre at Arena México",
+   "id": "wikidata:Q641374",
+   "ids": [
+    "wikidata:Q641374"
+   ],
+   "rownames": [
+    "Arena Mexico"
+   ],
+   "art_md5": "ce6e0ed18d9c2035460d4444870fe672"
+  },
+  "day-of-the-dead-parade": {
+   "slug": "day-of-the-dead-parade",
+   "n": 30,
+   "name": "Day of the Dead Parade",
+   "id": "icon:day-of-the-dead-parade",
+   "ids": [
+    "icon:day-of-the-dead-parade"
+   ],
+   "rownames": [],
+   "art_md5": "128f85795842804c183d43ec8d77b1b0"
+  },
+  "la-merced-market": {
+   "slug": "la-merced-market",
+   "n": 31,
+   "name": "La Merced Market",
+   "id": "icon:Q3377015",
+   "ids": [
+    "icon:Q3377015"
+   ],
+   "rownames": [
+    "La Merced Market"
+   ],
+   "art_md5": "29ce1e85fafa3670ca7640e33d4fbf3b"
+  },
+  "mercado-de-san-juan": {
+   "slug": "mercado-de-san-juan",
+   "n": 32,
+   "name": "Mercado de San Juan",
+   "id": "icon:mercado-de-san-juan",
+   "ids": [
+    "icon:mercado-de-san-juan"
+   ],
+   "rownames": [
+    "Mercado de San Juan"
+   ],
+   "art_md5": "41f215a1d8aecac2a2d62e7b8732374e"
+  },
+  "ciudadela-craft-market": {
+   "slug": "ciudadela-craft-market",
+   "n": 33,
+   "name": "Ciudadela Craft Market",
+   "id": "icon:ciudadela-craft-market",
+   "ids": [
+    "icon:ciudadela-craft-market"
+   ],
+   "rownames": [],
+   "art_md5": "6a1b40aa0793a9b1e0a7b41590e5a922"
+  },
+  "mercado-de-coyoacan": {
+   "slug": "mercado-de-coyoacan",
+   "n": 34,
+   "name": "Mercado de Coyoacán",
+   "id": "icon:mercado-de-coyoacan",
+   "ids": [
+    "icon:mercado-de-coyoacan"
+   ],
+   "rownames": [
+    "Mercado de Coyoacán"
+   ],
+   "art_md5": "95c15bb5ed65056d2b2eeac16a57206e"
+  },
+  "diego-rivera-mural-museum": {
+   "slug": "diego-rivera-mural-museum",
+   "n": 35,
+   "name": "Diego Rivera Mural Museum",
+   "id": "wikidata:Q6033558",
+   "ids": [
+    "wikidata:Q6033558"
+   ],
+   "rownames": [
+    "Museo Mural Diego Rivera"
+   ],
+   "art_md5": "8bf98c1f57f4c19625ed3895a480d183"
+  },
+  "museo-tamayo": {
+   "slug": "museo-tamayo",
+   "n": 36,
+   "name": "Museo Tamayo",
+   "id": "wikidata:Q3330551",
+   "ids": [
+    "wikidata:Q3330551"
+   ],
+   "rownames": [
+    "Museo Rufino Tamayo"
+   ],
+   "art_md5": "c3e0b53139cde8386b195297420a196e"
+  },
+  "museo-de-arte-moderno": {
+   "slug": "museo-de-arte-moderno",
+   "n": 37,
+   "name": "Museo de Arte Moderno",
+   "id": "wikidata:Q3032842",
+   "ids": [
+    "wikidata:Q3032842"
+   ],
+   "rownames": [
+    "Museo de Arte Moderno"
+   ],
+   "art_md5": "6f2cbb1a6f7cbc15826e95d53cc84f0c"
+  },
+  "museo-jumex-polanco": {
+   "slug": "museo-jumex",
+   "n": 38,
+   "name": "Museo Jumex",
+   "id": "icon:museo-jumex",
+   "ids": [
+    "icon:museo-jumex",
+    "wikidata:Q5142722"
+   ],
+   "rownames": [
+    "Museo Jumex"
+   ],
+   "art_md5": "85a88bf0736f2da2ef8c03e0a3b3051e",
+   "renamed": true,
+   "city": "Polanco",
+   "area": "Mexico City"
+  },
+  "leon-trotsky-museum": {
+   "slug": "leon-trotsky-museum",
+   "n": 39,
+   "name": "Leon Trotsky Museum",
+   "id": "wikidata:Q4165221",
+   "ids": [
+    "wikidata:Q4165221"
+   ],
+   "rownames": [
+    "Museo Casa de León Trotsky"
+   ],
+   "art_md5": "e12ab2064c83698adf322fe6abb7e466"
+  },
+  "museo-dolores-olmedo": {
+   "slug": "museo-dolores-olmedo",
+   "n": 41,
+   "name": "Museo Dolores Olmedo",
+   "id": "wikidata:Q1744258",
+   "ids": [
+    "wikidata:Q1744258"
+   ],
+   "rownames": [
+    "Museo Dolores Olmedo"
+   ],
+   "art_md5": "389f6df7ffa71398098fb7a81e9e8228"
+  },
+  "casa-estudio-diego-rivera": {
+   "slug": "casa-estudio-diego-rivera",
+   "n": 42,
+   "name": "Casa Estudio Diego Rivera",
+   "id": "wv:mexico-city-museo-casa-estudio-diego-rivera-y-frida-kahlo",
+   "ids": [
+    "wv:mexico-city-museo-casa-estudio-diego-rivera-y-frida-kahlo"
+   ],
+   "rownames": [
+    "Museo Casa Estudio Diego Rivera y Frida Kahlo"
+   ],
+   "art_md5": "bc7697201f0095dedc74c3e38f2f9232"
+  },
+  "antiguo-colegio-de-san-ildefonso": {
+   "slug": "antiguo-colegio-de-san-ildefonso",
+   "n": 43,
+   "name": "Antiguo Colegio de San Ildefonso",
+   "id": "icon:antiguo-colegio-de-san-ildefonso",
+   "ids": [
+    "icon:antiguo-colegio-de-san-ildefonso"
+   ],
+   "rownames": [
+    "Antiguo Colegio de San Ildefonso"
+   ],
+   "art_md5": "a73d9198eaefdedfcbefc43674e44fce"
+  },
+  "museo-de-arte-popular": {
+   "slug": "museo-de-arte-popular",
+   "n": 44,
+   "name": "Museo de Arte Popular",
+   "id": "wikidata:Q2723096",
+   "ids": [
+    "wikidata:Q2723096"
+   ],
+   "rownames": [
+    "Museo de Arte Popular"
+   ],
+   "art_md5": "7e00586e96659813392b3c6477429a2c"
+  },
+  "plaza-de-santo-domingo": {
+   "slug": "plaza-de-santo-domingo",
+   "n": 45,
+   "name": "Plaza de Santo Domingo",
+   "id": "wikidata:Q9060963",
+   "ids": [
+    "wikidata:Q9060963"
+   ],
+   "rownames": [
+    "Plaza de Santo Domingo"
+   ],
+   "art_md5": "06e8e3de5d34d9fb0093a5cabebcfd8d"
+  },
+  "chapultepec-zoo": {
+   "slug": "chapultepec-zoo",
+   "n": 46,
+   "name": "Chapultepec Zoo",
+   "id": "icon:chapultepec-zoo",
+   "ids": [
+    "icon:chapultepec-zoo"
+   ],
+   "rownames": [
+    "Chapultepec Zoo"
+   ],
+   "art_md5": "5c0dc98d5f190dcd62218830e4523009"
+  },
+  "desierto-de-los-leones-national-park": {
+   "slug": "desierto-de-los-leones-national-park",
+   "n": 47,
+   "name": "Desierto de los Leones National Park",
+   "id": "icon:Q850454",
+   "ids": [
+    "icon:Q850454"
+   ],
+   "rownames": [
+    "Desierto de los Leones National Park"
+   ],
+   "art_md5": "812bcdcde467ea9efbd3c079e31ffaf7"
+  },
+  "ajusco": {
+   "slug": "ajusco",
+   "n": 48,
+   "name": "Ajusco",
+   "id": "icon:ajusco",
+   "ids": [
+    "icon:ajusco"
+   ],
+   "rownames": [
+    "Ajusco"
+   ],
+   "art_md5": "a93ce24d0a881bb2f67b730905a1fab0"
+  },
+  "biblioteca-vasconcelos": {
+   "slug": "biblioteca-vasconcelos",
+   "n": 49,
+   "name": "Biblioteca Vasconcelos",
+   "id": "wikidata:Q6294156",
+   "ids": [
+    "wikidata:Q6294156"
+   ],
+   "rownames": [
+    "Biblioteca Vasconcelos"
+   ],
+   "art_md5": "5b88cf587d32f07fb14848f76623b579"
+  },
+  "parque-mexico": {
+   "slug": "parque-mexico",
+   "n": 50,
+   "name": "Parque México",
+   "id": "wikidata:Q3376971",
+   "ids": [
+    "wikidata:Q3376971"
+   ],
+   "rownames": [
+    "Parque México"
+   ],
+   "art_md5": "fa59f8425196b0196f45c1db14420dac"
+  },
+  "san-andres-mixquic": {
+   "slug": "san-andres-mixquic",
+   "n": 51,
+   "name": "San Andrés Mixquic",
+   "id": "icon:san-andres-mixquic",
+   "ids": [
+    "icon:san-andres-mixquic"
+   ],
+   "rownames": [
+    "San Andrés Mixquic"
+   ],
+   "art_md5": "96cde07c90c8141c3b3844afccf91f95"
+  },
+  "popocatepetl": {
+   "slug": "popocatepetl",
+   "n": 55,
+   "name": "Popocatépetl",
+   "id": "icon:popocatepetl",
+   "ids": [
+    "icon:popocatepetl"
+   ],
+   "rownames": [
+    "Popocatépetl"
+   ],
+   "art_md5": "66b99730999c4f64223bec62d7b9d34b"
+  },
+  "valle-de-bravo": {
+   "slug": "valle-de-bravo",
+   "n": 56,
+   "name": "Valle de Bravo",
+   "id": "icon:valle-de-bravo",
+   "ids": [
+    "icon:valle-de-bravo"
+   ],
+   "rownames": [
+    "Valle de Bravo"
+   ],
+   "art_md5": "9ca2e86b317e64a8e7274f9a49f9fd0b"
+  },
+  "nevado-de-toluca": {
+   "slug": "nevado-de-toluca",
+   "n": 57,
+   "name": "Nevado de Toluca",
+   "id": "icon:nevado-de-toluca",
+   "ids": [
+    "icon:nevado-de-toluca"
+   ],
+   "rownames": [
+    "Nevado de Toluca"
+   ],
+   "art_md5": "4a7c47b88b7a2eb3c387f021d2c90e04"
+  },
+  "cosmovitral-botanical-garden": {
+   "slug": "cosmovitral-botanical-garden",
+   "n": 58,
+   "name": "Cosmovitral Botanical Garden",
+   "id": "icon:cosmovitral-botanical-garden",
+   "ids": [
+    "icon:cosmovitral-botanical-garden"
+   ],
+   "rownames": [
+    "Cosmovitral Botanical Garden"
+   ],
+   "art_md5": "b8a25a7510d4e2f9d12b82cba88506b1"
+  },
+  "malinalco": {
+   "slug": "malinalco",
+   "n": 60,
+   "name": "Malinalco",
+   "id": "icon:malinalco",
+   "ids": [
+    "icon:malinalco"
+   ],
+   "rownames": [
+    "Malinalco"
+   ],
+   "art_md5": "89321c41433cd01c1930552ff3becfc2"
+  },
+  "piedra-herrada-monarch-butterfly-sanctuary": {
+   "slug": "piedra-herrada-monarch-butterfly-sanctuary",
+   "n": 61,
+   "name": "Piedra Herrada Monarch Butterfly Sanctuary",
+   "id": "icon:piedra-herrada-monarch-butterfly-sanctuary",
+   "ids": [
+    "icon:piedra-herrada-monarch-butterfly-sanctuary"
+   ],
+   "rownames": [
+    "Piedra Herrada Monarch Butterfly Sanctuary"
+   ],
+   "art_md5": "dd92128e90417801f535c9e970df9a56"
+  },
+  "izta-popo-national-park": {
+   "slug": "izta-popo-national-park",
+   "n": 62,
+   "name": "Izta-Popo National Park",
+   "id": "icon:izta-popo-national-park",
+   "ids": [
+    "icon:izta-popo-national-park"
+   ],
+   "rownames": [],
+   "art_md5": "6e3df19cf5f0cda101294ce08c4389ae"
+  },
+  "grutas-de-tolantongo": {
+   "slug": "grutas-de-tolantongo",
+   "n": 63,
+   "name": "Grutas de Tolantongo",
+   "id": "wv:ixmiquilpan-grutas-de-tolantongo",
+   "ids": [
+    "wv:ixmiquilpan-grutas-de-tolantongo"
+   ],
+   "rownames": [
+    "Grutas de Tolantongo"
+   ],
+   "art_md5": "b4f6c899b9696cbb8380c6539703bb9c"
+  },
+  "tula-archaeological-site": {
+   "slug": "tula-archaeological-site",
+   "n": 64,
+   "name": "Tula Archaeological Site",
+   "id": "icon:tula-archaeological-site",
+   "ids": [
+    "icon:tula-archaeological-site"
+   ],
+   "rownames": [
+    "Tula Archaeological Site"
+   ],
+   "art_md5": "b605a3fa8c63c0b80ede1ef0d9d193e2"
+  },
+  "prismas-basalticos": {
+   "slug": "prismas-basalticos",
+   "n": 65,
+   "name": "Prismas Basálticos",
+   "id": "icon:prismas-basalticos",
+   "ids": [
+    "icon:prismas-basalticos"
+   ],
+   "rownames": [
+    "Prismas Basálticos"
+   ],
+   "art_md5": "56421fe7743a61aca65b094316ce3251"
+  },
+  "mineral-del-monte": {
+   "slug": "mineral-del-monte",
+   "n": 66,
+   "name": "Mineral del Monte (Real del Monte)",
+   "id": "wikidata:Q2391626",
+   "ids": [
+    "wikidata:Q2391626"
+   ],
+   "rownames": [
+    "Mineral del Monte"
+   ],
+   "art_md5": "4cbd464b52f8aa0c5d9edcff11024a0b"
+  },
+  "cacaxtla": {
+   "slug": "cacaxtla",
+   "n": 67,
+   "name": "Cacaxtla",
+   "id": "icon:Q1024995",
+   "ids": [
+    "icon:Q1024995"
+   ],
+   "rownames": [
+    "Cacaxtla"
+   ],
+   "art_md5": "37c8a8193689219db68f1de177ecb8be"
+  },
+  "puebla-historic-center": {
+   "slug": "puebla-historic-center",
+   "n": 68,
+   "name": "Puebla Historic Center",
+   "id": "icon:puebla-historic-center",
+   "ids": [
+    "icon:puebla-historic-center"
+   ],
+   "rownames": [
+    "Puebla Historic Center"
+   ],
+   "art_md5": "139a2f2319ed58095f2800e77b9b28c4"
+  },
+  "great-pyramid-of-cholula": {
+   "slug": "great-pyramid-of-cholula",
+   "n": 69,
+   "name": "Great Pyramid of Cholula",
+   "id": "wikidata:Q1417475",
+   "ids": [
+    "wikidata:Q1417475"
+   ],
+   "rownames": [
+    "Great Pyramid of Cholula Pirámide Tepanapa"
+   ],
+   "art_md5": "a2757b47ce86562106fa606b0c74766e"
+  },
+  "catedral-de-puebla": {
+   "slug": "catedral-de-puebla",
+   "n": 70,
+   "name": "Catedral de Puebla",
+   "id": "wikidata:Q1994735",
+   "ids": [
+    "wikidata:Q1994735"
+   ],
+   "rownames": [
+    "Catedral de Puebla"
+   ],
+   "art_md5": "ab5e118ff43c113dde49dd5ff09ea276"
+  },
+  "capilla-del-rosario": {
+   "slug": "capilla-del-rosario",
+   "n": 71,
+   "name": "Capilla del Rosario",
+   "id": "wikidata:Q5035380",
+   "ids": [
+    "wikidata:Q5035380"
+   ],
+   "rownames": [
+    "Capilla del Rosario"
+   ],
+   "art_md5": "1d1a9cd894433c4c7d6361086d887709"
+  },
+  "biblioteca-palafoxiana": {
+   "slug": "biblioteca-palafoxiana",
+   "n": 72,
+   "name": "Biblioteca Palafoxiana",
+   "id": "wikidata:Q4903485",
+   "ids": [
+    "wikidata:Q4903485"
+   ],
+   "rownames": [
+    "Biblioteca Palafoxiana"
+   ],
+   "art_md5": "ec8149fb5d3a47967b423bc8abb50ba5"
+  },
+  "fuertes-de-loreto-y-guadalupe": {
+   "slug": "fuertes-de-loreto-y-guadalupe",
+   "n": 73,
+   "name": "Fuertes de Loreto y Guadalupe",
+   "id": "icon:fuertes-de-loreto-y-guadalupe",
+   "ids": [
+    "icon:fuertes-de-loreto-y-guadalupe"
+   ],
+   "rownames": [
+    "Fuertes de Loreto y Guadalupe"
+   ],
+   "art_md5": "62bd1572ea725ddca3581cf0aa1ff953"
+  },
+  "santa-maria-tonantzintla-church": {
+   "slug": "santa-maria-tonantzintla-church",
+   "n": 74,
+   "name": "Santa María Tonantzintla Church",
+   "id": "icon:santa-maria-tonantzintla-church",
+   "ids": [
+    "icon:santa-maria-tonantzintla-church"
+   ],
+   "rownames": [
+    "Santa María Tonantzintla Church"
+   ],
+   "art_md5": "4c1087878c93a91e27f36ba42239d155"
+  },
+  "cuetzalan": {
+   "slug": "cuetzalan",
+   "n": 75,
+   "name": "Cuetzalan",
+   "id": "icon:cuetzalan",
+   "ids": [
+    "icon:cuetzalan"
+   ],
+   "rownames": [
+    "Cuetzalan"
+   ],
+   "art_md5": "494150dc439808848c786f13f2510cdc"
+  },
+  "atlixco": {
+   "slug": "atlixco",
+   "n": 76,
+   "name": "Atlixco",
+   "id": "wikidata:Q757401",
+   "ids": [
+    "wikidata:Q757401"
+   ],
+   "rownames": [
+    "Atlixco"
+   ],
+   "art_md5": "10180044d9e6772ca6d4cc383530c51e"
+  },
+  "tepoztlan": {
+   "slug": "tepoztlan",
+   "n": 77,
+   "name": "Tepoztlán",
+   "id": "icon:tepoztlan",
+   "ids": [
+    "icon:tepoztlan"
+   ],
+   "rownames": [
+    "Tepoztlán"
+   ],
+   "art_md5": "8796c20980598c73f45b3862c1bb7890"
+  },
+  "tepozteco-pyramid": {
+   "slug": "tepozteco-pyramid",
+   "n": 78,
+   "name": "Tepozteco Pyramid",
+   "id": "icon:tepozteco-pyramid",
+   "ids": [
+    "icon:tepozteco-pyramid"
+   ],
+   "rownames": [
+    "Tepozteco Pyramid"
+   ],
+   "art_md5": "e3a0f8797f23ee0bde7f408973877b34"
+  },
+  "xochicalco": {
+   "slug": "xochicalco",
+   "n": 79,
+   "name": "Xochicalco",
+   "id": "icon:Q797120",
+   "ids": [
+    "icon:Q797120"
+   ],
+   "rownames": [
+    "Xochicalco"
+   ],
+   "art_md5": "48c408fd67551c27e156ef6c6130f37d"
+  },
+  "palacio-de-cortes": {
+   "slug": "palacio-de-cortes",
+   "n": 80,
+   "name": "Palacio de Cortés",
+   "id": "icon:palacio-de-cortes",
+   "ids": [
+    "icon:palacio-de-cortes"
+   ],
+   "rownames": [
+    "Palacio de Cortés"
+   ],
+   "art_md5": "1c67755f1fdf91a3878d9e60eb3b505d"
+  },
+  "taxco": {
+   "slug": "taxco",
+   "n": 81,
+   "name": "Taxco",
+   "id": "icon:taxco",
+   "ids": [
+    "icon:taxco"
+   ],
+   "rownames": [
+    "Taxco"
+   ],
+   "art_md5": "7297431c0335c27bf792eedf8ba13d7c"
+  },
+  "santa-prisca-church": {
+   "slug": "santa-prisca-church",
+   "n": 82,
+   "name": "Santa Prisca Church",
+   "id": "icon:santa-prisca-church",
+   "ids": [
+    "icon:santa-prisca-church"
+   ],
+   "rownames": [
+    "Santa Prisca Church"
+   ],
+   "art_md5": "595b06737f1c8100023a0b0108c62215"
+  },
+  "grutas-de-cacahuamilpa": {
+   "slug": "grutas-de-cacahuamilpa",
+   "n": 83,
+   "name": "Grutas de Cacahuamilpa",
+   "id": "icon:grutas-de-cacahuamilpa",
+   "ids": [
+    "icon:grutas-de-cacahuamilpa"
+   ],
+   "rownames": [
+    "Grutas de Cacahuamilpa"
+   ],
+   "art_md5": "94152ae4427dd4f51c319993e59c5023"
+  },
+  "queretaro-historic-center": {
+   "slug": "queretaro-historic-center",
+   "n": 84,
+   "name": "Querétaro Historic Center",
+   "id": "icon:queretaro-historic-center",
+   "ids": [
+    "icon:queretaro-historic-center"
+   ],
+   "rownames": [
+    "Querétaro Historic Center"
+   ],
+   "art_md5": "69f538beb15175bb43993d7f2c2a107a"
+  },
+  "queretaro-aqueduct": {
+   "slug": "queretaro-aqueduct",
+   "n": 85,
+   "name": "Querétaro Aqueduct",
+   "id": "icon:queretaro-aqueduct",
+   "ids": [
+    "icon:queretaro-aqueduct"
+   ],
+   "rownames": [
+    "Querétaro Aqueduct"
+   ],
+   "art_md5": "230bb8a6c47d13b6c13d4a70ec18a7bc"
+  },
+  "pena-de-bernal": {
+   "slug": "pena-de-bernal",
+   "n": 86,
+   "name": "Peña de Bernal",
+   "id": "icon:pena-de-bernal",
+   "ids": [
+    "icon:pena-de-bernal"
+   ],
+   "rownames": [
+    "Peña de Bernal"
+   ],
+   "art_md5": "f433072996ddfcd96398148a2f58c979"
+  },
+  "mision-santiago-de-jalpan": {
+   "slug": "mision-santiago-de-jalpan",
+   "n": 87,
+   "name": "Misión Santiago de Jalpan",
+   "id": "wv:ruta-misiones-de-la-sierra-gorda-mision-santiago-de-jalpan",
+   "ids": [
+    "wv:ruta-misiones-de-la-sierra-gorda-mision-santiago-de-jalpan"
+   ],
+   "rownames": [
+    "Misión Santiago de Jalpan"
+   ],
+   "art_md5": "b0c7ed69864f4cfe2efbbcbf96b45e20"
+  },
+  "san-miguel-arcangel-parish-church": {
+   "slug": "san-miguel-arcangel-parish-church",
+   "n": 88,
+   "name": "San Miguel Arcángel Parish Church",
+   "id": "icon:san-miguel-arcangel-parish-church",
+   "ids": [
+    "icon:san-miguel-arcangel-parish-church"
+   ],
+   "rownames": [
+    "San Miguel Arcángel Parish Church"
+   ],
+   "art_md5": "a75b617029430adee8a208bd5b674f4c"
+  },
+  "callejon-del-beso": {
+   "slug": "callejon-del-beso",
+   "n": 89,
+   "name": "Callejón del Beso",
+   "id": "wv:guanajuato-callejon-del-beso",
+   "ids": [
+    "wv:guanajuato-callejon-del-beso"
+   ],
+   "rownames": [
+    "Callejon del Beso"
+   ],
+   "art_md5": "45144f34dfddf3d4ab09c5c9088ba51a"
+  },
+  "museo-de-las-momias": {
+   "slug": "museo-de-las-momias",
+   "n": 90,
+   "name": "Museo de las Momias",
+   "id": "icon:museo-de-las-momias",
+   "ids": [
+    "icon:museo-de-las-momias"
+   ],
+   "rownames": [
+    "Museo de las Momias"
+   ],
+   "art_md5": "56dd4b452ba3802f82230405c846203c"
+  },
+  "teatro-juarez-guanajuato": {
+   "slug": "teatro-juarez",
+   "n": 91,
+   "name": "Teatro Juárez",
+   "id": "wikidata:Q11704266",
+   "ids": [
+    "wikidata:Q11704266"
+   ],
+   "rownames": [
+    "Teatro Juárez"
+   ],
+   "art_md5": "b0c4e77a4f8def7c11589143686f5d59",
+   "renamed": true,
+   "city": "Guanajuato",
+   "area": "Guanajuato"
+  },
+  "alhondiga-de-granaditas": {
+   "slug": "alhondiga-de-granaditas",
+   "n": 92,
+   "name": "Alhóndiga de Granaditas",
+   "id": "wikidata:Q1889286",
+   "ids": [
+    "wikidata:Q1889286"
+   ],
+   "rownames": [
+    "Alhóndiga de Granaditas"
+   ],
+   "art_md5": "55258a511481eb014bd2b9a654ff7024"
+  },
+  "valenciana-mine-and-church": {
+   "slug": "valenciana-mine-and-church",
+   "n": 94,
+   "name": "Valenciana Mine and Church",
+   "id": "icon:valenciana-mine-and-church",
+   "ids": [
+    "icon:valenciana-mine-and-church"
+   ],
+   "rownames": [
+    "Valenciana Mine and Church"
+   ],
+   "art_md5": "3c2cd3ce207b8914a9e7fc7c00f1689b"
+  },
+  "festival-internacional-cervantino": {
+   "slug": "festival-internacional-cervantino",
+   "n": 95,
+   "name": "Festival Internacional Cervantino",
+   "id": "icon:Q5356879",
+   "ids": [
+    "icon:Q5356879"
+   ],
+   "rownames": [
+    "Festival Internacional Cervantino"
+   ],
+   "art_md5": "e6d555c99141c446f2b1f1eaf0108e90"
+  },
+  "sanctuary-of-atotonilco": {
+   "slug": "sanctuary-of-atotonilco",
+   "n": 96,
+   "name": "Sanctuary of Atotonilco",
+   "id": "wikidata:Q1510389",
+   "ids": [
+    "wikidata:Q1510389"
+   ],
+   "rownames": [
+    "Sanctuary of Atotonilco"
+   ],
+   "art_md5": "824c365bff385ccc3e96064c6938b20c"
+  },
+  "dolores-hidalgo": {
+   "slug": "dolores-hidalgo",
+   "n": 97,
+   "name": "Dolores Hidalgo",
+   "id": "icon:dolores-hidalgo",
+   "ids": [
+    "icon:dolores-hidalgo"
+   ],
+   "rownames": [
+    "Dolores Hidalgo"
+   ],
+   "art_md5": "27bba0aceb7513bf75a5d005467b54e8"
+  },
+  "cerro-del-cubilete": {
+   "slug": "cerro-del-cubilete",
+   "n": 98,
+   "name": "Cerro del Cubilete",
+   "id": "icon:cerro-del-cubilete",
+   "ids": [
+    "icon:cerro-del-cubilete"
+   ],
+   "rownames": [
+    "Cerro del Cubilete"
+   ],
+   "art_md5": "50a7ce3510536d067b19698fda13cca4"
+  },
+  "iztaccihuatl": {
+   "slug": "iztaccihuatl",
+   "n": 99,
+   "name": "Iztaccíhuatl",
+   "id": "icon:Q664059",
+   "ids": [
+    "icon:Q664059"
+   ],
+   "rownames": [
+    "Iztaccíhuatl"
+   ],
+   "art_md5": "b19242ec70f7805523f8f2cee8eb4adf"
+  },
+  "metepec": {
+   "slug": "metepec",
+   "n": 100,
+   "name": "Metepec",
+   "id": "icon:metepec",
+   "ids": [
+    "icon:metepec"
+   ],
+   "rownames": [
+    "Metepec"
+   ],
+   "art_md5": "ae1f2b5cc7485413e96e5057bfe3ceae"
+  },
+  "ixtapan-de-la-sal": {
+   "slug": "ixtapan-de-la-sal",
+   "n": 101,
+   "name": "Ixtapan de la Sal",
+   "id": "icon:ixtapan-de-la-sal",
+   "ids": [
+    "icon:ixtapan-de-la-sal"
+   ],
+   "rownames": [
+    "Ixtapan de la Sal"
+   ],
+   "art_md5": "2c1bac14e9141906071714314f4185b4"
+  },
+  "grutas-de-la-estrella": {
+   "slug": "grutas-de-la-estrella",
+   "n": 102,
+   "name": "Grutas de la Estrella",
+   "id": "icon:Q27790010",
+   "ids": [
+    "icon:Q27790010"
+   ],
+   "rownames": [
+    "Grutas de la Estrella"
+   ],
+   "art_md5": "9e9ee40c6389a60966e32534c1797f53"
+  },
+  "teotenango": {
+   "slug": "teotenango",
+   "n": 103,
+   "name": "Teotenango",
+   "id": "icon:teotenango",
+   "ids": [
+    "icon:teotenango"
+   ],
+   "rownames": [
+    "Teotenango"
+   ],
+   "art_md5": "bbedaae880602ada177f8318875951b9"
+  },
+  "acolman-monastery": {
+   "slug": "acolman-monastery",
+   "n": 104,
+   "name": "Acolman Monastery",
+   "id": "icon:acolman-monastery",
+   "ids": [
+    "icon:acolman-monastery"
+   ],
+   "rownames": [
+    "Acolman Monastery"
+   ],
+   "art_md5": "f532eae5a3373cdbe865aeae17b1635b"
+  },
+  "chalma-sanctuary": {
+   "slug": "chalma-sanctuary",
+   "n": 105,
+   "name": "Chalma Sanctuary",
+   "id": "wv:malinalco-sanctuary-of-chalma",
+   "ids": [
+    "wv:malinalco-sanctuary-of-chalma"
+   ],
+   "rownames": [
+    "Sanctuary of Chalma"
+   ],
+   "art_md5": "56c6387fab51f366afde5f85e77c6df6"
+  },
+  "huasca-de-ocampo": {
+   "slug": "huasca-de-ocampo",
+   "n": 106,
+   "name": "Huasca de Ocampo",
+   "id": "icon:huasca-de-ocampo",
+   "ids": [
+    "icon:huasca-de-ocampo"
+   ],
+   "rownames": [
+    "Huasca de Ocampo"
+   ],
+   "art_md5": "863efc6278486b869183da5a539cf990"
+  },
+  "mineral-del-chico": {
+   "slug": "mineral-del-chico",
+   "n": 107,
+   "name": "Mineral del Chico",
+   "id": "wikidata:Q5935101",
+   "ids": [
+    "wikidata:Q5935101"
+   ],
+   "rownames": [
+    "Mineral del Chico"
+   ],
+   "art_md5": "507c0e170059e50738cb549fa62e0084"
+  },
+  "el-chico-national-park": {
+   "slug": "el-chico-national-park",
+   "n": 108,
+   "name": "El Chico National Park",
+   "id": "icon:el-chico-national-park",
+   "ids": [
+    "icon:el-chico-national-park"
+   ],
+   "rownames": [
+    "El Chico National Park"
+   ],
+   "art_md5": "2b1f472372ef57c4ffc8bb1d0751f157"
+  },
+  "reloj-monumental-de-pachuca": {
+   "slug": "reloj-monumental-de-pachuca",
+   "n": 109,
+   "name": "Reloj Monumental de Pachuca",
+   "id": "wikidata:Q3816228",
+   "ids": [
+    "wikidata:Q3816228"
+   ],
+   "rownames": [
+    "Reloj Monumental de Pachuca"
+   ],
+   "art_md5": "6a7d82543fe47e0e11b4177971301f81"
+  },
+  "macromural-de-pachuca": {
+   "slug": "macromural-de-pachuca",
+   "n": 110,
+   "name": "Macromural de Pachuca",
+   "id": "wv:pachuca-macromural-of-pachuca",
+   "ids": [
+    "wv:pachuca-macromural-of-pachuca"
+   ],
+   "rownames": [
+    "Macromural of Pachuca"
+   ],
+   "art_md5": "71e9adecb9806e1e680edad48f2bfc2f"
+  },
+  "basilica-of-ocotlan": {
+   "slug": "basilica-of-ocotlan",
+   "n": 111,
+   "name": "Basilica of Ocotlán",
+   "id": "wikidata:Q16489558",
+   "ids": [
+    "wikidata:Q16489558"
+   ],
+   "rownames": [
+    "Basilica of Our Lady of Ocotlan"
+   ],
+   "art_md5": "80415d5431bdabbae7ab5c1ef84175d1"
+  },
+  "tlaxcala-historic-center": {
+   "slug": "tlaxcala-historic-center",
+   "n": 112,
+   "name": "Tlaxcala Historic Center",
+   "id": "icon:tlaxcala-historic-center",
+   "ids": [
+    "icon:tlaxcala-historic-center"
+   ],
+   "rownames": [
+    "Tlaxcala Historic Center"
+   ],
+   "art_md5": "cb164f533ca179976dac309952cdfae8"
+  },
+  "huamantla": {
+   "slug": "huamantla",
+   "n": 113,
+   "name": "Huamantla",
+   "id": "icon:huamantla",
+   "ids": [
+    "icon:huamantla"
+   ],
+   "rownames": [
+    "Huamantla"
+   ],
+   "art_md5": "01a59792b84c69d0a757b003f03ca6ff"
+  },
+  "museo-amparo": {
+   "slug": "museo-amparo",
+   "n": 114,
+   "name": "Museo Amparo",
+   "id": "icon:Q3328379",
+   "ids": [
+    "icon:Q3328379"
+   ],
+   "rownames": [
+    "Museo Amparo"
+   ],
+   "art_md5": "1c56227466ddca42d8aeb972c2fecb65"
+  },
+  "museo-internacional-del-barroco": {
+   "slug": "museo-internacional-del-barroco",
+   "n": 115,
+   "name": "Museo Internacional del Barroco",
+   "id": "icon:museo-internacional-del-barroco",
+   "ids": [
+    "icon:museo-internacional-del-barroco"
+   ],
+   "rownames": [
+    "Museo Internacional del Barroco"
+   ],
+   "art_md5": "0f78942666ef683fd175a4698e2d26ab"
+  },
+  "callejon-de-los-sapos": {
+   "slug": "callejon-de-los-sapos",
+   "n": 116,
+   "name": "Callejón de los Sapos",
+   "id": "wikidata:Q61722301",
+   "ids": [
+    "wikidata:Q61722301"
+   ],
+   "rownames": [
+    "Los Sapos"
+   ],
+   "art_md5": "01e0b406d55e13c80fa176310295dfa5"
+  },
+  "mercado-el-parian": {
+   "slug": "mercado-el-parian",
+   "n": 117,
+   "name": "Mercado El Parián",
+   "id": "icon:mercado-el-parian",
+   "ids": [
+    "icon:mercado-el-parian"
+   ],
+   "rownames": [
+    "Mercado El Parián"
+   ],
+   "art_md5": "5b83b99a8ed0d85e7e3aa272f111e2b2"
+  },
+  "san-francisco-acatepec-church": {
+   "slug": "san-francisco-acatepec-church",
+   "n": 118,
+   "name": "San Francisco Acatepec Church",
+   "id": "icon:san-francisco-acatepec-church",
+   "ids": [
+    "icon:san-francisco-acatepec-church"
+   ],
+   "rownames": [
+    "San Francisco Acatepec Church"
+   ],
+   "art_md5": "2981ac1cba8bb49fab31bd5429dceea0"
+  },
+  "zacatlan-de-las-manzanas": {
+   "slug": "zacatlan-de-las-manzanas",
+   "n": 119,
+   "name": "Zacatlán de las Manzanas",
+   "id": "icon:Q20204353",
+   "ids": [
+    "icon:Q20204353"
+   ],
+   "rownames": [
+    "Zacatlán de las Manzanas"
+   ],
+   "art_md5": "1aed29aa73a70c27e6e961551535bca7"
+  },
+  "valle-de-piedras-encimadas": {
+   "slug": "valle-de-piedras-encimadas",
+   "n": 120,
+   "name": "Valle de Piedras Encimadas",
+   "id": "icon:valle-de-piedras-encimadas",
+   "ids": [
+    "icon:valle-de-piedras-encimadas"
+   ],
+   "rownames": [
+    "Valle de Piedras Encimadas"
+   ],
+   "art_md5": "9b726167d54428defbbb82198e2c814b"
+  },
+  "chignahuapan": {
+   "slug": "chignahuapan",
+   "n": 121,
+   "name": "Chignahuapan",
+   "id": "icon:chignahuapan",
+   "ids": [
+    "icon:chignahuapan"
+   ],
+   "rownames": [
+    "Chignahuapan"
+   ],
+   "art_md5": "c83c3cad505017400db96717adc82264"
+  },
+  "tehuacan-cuicatlan-biosphere-reserve": {
+   "slug": "tehuacan-cuicatlan-biosphere-reserve",
+   "n": 122,
+   "name": "Tehuacán-Cuicatlán Biosphere Reserve",
+   "id": "icon:tehuacan-cuicatlan-biosphere-reserve",
+   "ids": [
+    "icon:tehuacan-cuicatlan-biosphere-reserve"
+   ],
+   "rownames": [
+    "Tehuacán-Cuicatlán Biosphere Reserve"
+   ],
+   "art_md5": "bc9138f617699e184f0fc71e1ba75423"
+  },
+  "cuernavaca-cathedral": {
+   "slug": "cuernavaca-cathedral",
+   "n": 123,
+   "name": "Cuernavaca Cathedral",
+   "id": "icon:cuernavaca-cathedral",
+   "ids": [
+    "icon:cuernavaca-cathedral"
+   ],
+   "rownames": [
+    "Cuernavaca Cathedral"
+   ],
+   "art_md5": "10b4f4777954971488369364c92e70d9"
+  },
+  "jardin-borda": {
+   "slug": "jardin-borda",
+   "n": 124,
+   "name": "Jardín Borda",
+   "id": "icon:jardin-borda",
+   "ids": [
+    "icon:jardin-borda"
+   ],
+   "rownames": [
+    "Jardín Borda"
+   ],
+   "art_md5": "c814154ca227e442939c2dcd537a97c8"
+  },
+  "las-estacas": {
+   "slug": "las-estacas",
+   "n": 125,
+   "name": "Las Estacas",
+   "id": "wv:tlaltizapan-las-estacas-parque-natural",
+   "ids": [
+    "wv:tlaltizapan-las-estacas-parque-natural"
+   ],
+   "rownames": [
+    "Las Estacas Parque Natural"
+   ],
+   "art_md5": "f8f0aa58e641eefe72af84063e31b4dd"
+  },
+  "lagunas-de-zempoala-national-park": {
+   "slug": "lagunas-de-zempoala-national-park",
+   "n": 126,
+   "name": "Lagunas de Zempoala National Park",
+   "id": "icon:Q1842907",
+   "ids": [
+    "icon:Q1842907"
+   ],
+   "rownames": [
+    "Lagunas de Zempoala National Park"
+   ],
+   "art_md5": "f91aedd3b5eebf9f7f42f9e789606870"
+  },
+  "tlayacapan": {
+   "slug": "tlayacapan",
+   "n": 127,
+   "name": "Tlayacapan",
+   "id": "icon:tlayacapan",
+   "ids": [
+    "icon:tlayacapan"
+   ],
+   "rownames": [
+    "Tlayacapan"
+   ],
+   "art_md5": "751f15bc6d9749d476c6e7bf29523b70"
+  },
+  "cristo-monumental-de-taxco": {
+   "slug": "cristo-monumental-de-taxco",
+   "n": 128,
+   "name": "Cristo Monumental de Taxco",
+   "id": "icon:cristo-monumental-de-taxco",
+   "ids": [
+    "icon:cristo-monumental-de-taxco"
+   ],
+   "rownames": [
+    "Cristo Monumental de Taxco"
+   ],
+   "art_md5": "d8b18edad4fa9ef85f041c21e159b1c3"
+  },
+  "pozas-azules-de-atzala": {
+   "slug": "pozas-azules-de-atzala",
+   "n": 129,
+   "name": "Pozas Azules de Atzala",
+   "id": "icon:Q124372895",
+   "ids": [
+    "icon:Q124372895"
+   ],
+   "rownames": [
+    "Pozas Azules de Atzala"
+   ],
+   "art_md5": "496efc9bd01a2de2be0e60574a50e55b"
+  },
+  "bernal": {
+   "slug": "bernal",
+   "n": 130,
+   "name": "Bernal",
+   "id": "icon:Q20237232",
+   "ids": [
+    "icon:Q20237232"
+   ],
+   "rownames": [
+    "Bernal"
+   ],
+   "art_md5": "ec1c66a9b70cb4b68c971b05b81fa482"
+  },
+  "jalpan-de-serra": {
+   "slug": "jalpan-de-serra",
+   "n": 131,
+   "name": "Jalpan de Serra",
+   "id": "icon:jalpan-de-serra",
+   "ids": [
+    "icon:jalpan-de-serra"
+   ],
+   "rownames": [
+    "Jalpan de Serra"
+   ],
+   "art_md5": "29e72be8608f3df835837be7e06bf6f8"
+  },
+  "tequisquiapan": {
+   "slug": "tequisquiapan",
+   "n": 132,
+   "name": "Tequisquiapan",
+   "id": "icon:tequisquiapan",
+   "ids": [
+    "icon:tequisquiapan"
+   ],
+   "rownames": [
+    "Tequisquiapan"
+   ],
+   "art_md5": "65d90b3aaf060868fdc6412cb468e424"
+  },
+  "queretaro-wine-and-cheese-route": {
+   "slug": "queretaro-wine-and-cheese-route",
+   "n": 133,
+   "name": "Querétaro Wine and Cheese Route",
+   "id": "icon:queretaro-wine-and-cheese-route",
+   "ids": [
+    "icon:queretaro-wine-and-cheese-route"
+   ],
+   "rownames": [],
+   "art_md5": "dcab260163e447ca3ba2fcc0098c50b2"
+  },
+  "templo-de-santa-rosa-de-viterbo": {
+   "slug": "templo-de-santa-rosa-de-viterbo",
+   "n": 134,
+   "name": "Templo de Santa Rosa de Viterbo",
+   "id": "icon:templo-de-santa-rosa-de-viterbo",
+   "ids": [
+    "icon:templo-de-santa-rosa-de-viterbo"
+   ],
+   "rownames": [
+    "Templo de Santa Rosa de Viterbo"
+   ],
+   "art_md5": "d8788e661c1ac8531bd3fb54aba87d07"
+  },
+  "cerro-de-las-campanas": {
+   "slug": "cerro-de-las-campanas",
+   "n": 135,
+   "name": "Cerro de las Campanas",
+   "id": "wv:queretaro-cerro-de-las-campanas-national-park",
+   "ids": [
+    "wv:queretaro-cerro-de-las-campanas-national-park"
+   ],
+   "rownames": [
+    "Cerro de las Campanas National Park"
+   ],
+   "art_md5": "0ed7bab598700f51f98d3bc8e4ecdb4f"
+  },
+  "puente-de-dios-pinal-de-amoles": {
+   "slug": "puente-de-dios-pinal-de-amoles",
+   "n": 136,
+   "name": "Puente de Dios Pinal de Amoles",
+   "id": "icon:puente-de-dios-pinal-de-amoles",
+   "ids": [
+    "icon:puente-de-dios-pinal-de-amoles"
+   ],
+   "rownames": [
+    "Puente de Dios Pinal de Amoles"
+   ],
+   "art_md5": "f1c6748f26ffd19d06615524b9d1bbee"
+  },
+  "basilica-of-our-lady-of-guanajuato": {
+   "slug": "basilica-of-our-lady-of-guanajuato",
+   "n": 137,
+   "name": "Basilica of Our Lady of Guanajuato",
+   "id": "wikidata:Q24961095",
+   "ids": [
+    "wikidata:Q24961095"
+   ],
+   "rownames": [
+    "Basilica of Our Lady of Guanajuato"
+   ],
+   "art_md5": "e7efac0500de91d8d1b5209275240abd"
+  },
+  "diego-rivera-house-museum": {
+   "slug": "diego-rivera-house-museum",
+   "n": 138,
+   "name": "Diego Rivera House Museum",
+   "id": "icon:diego-rivera-house-museum",
+   "ids": [
+    "icon:diego-rivera-house-museum"
+   ],
+   "rownames": [],
+   "art_md5": "5e94e88952b8bc5d88e2dad2e105c08b"
+  },
+  "jardin-de-la-union": {
+   "slug": "jardin-de-la-union",
+   "n": 139,
+   "name": "Jardín de la Unión",
+   "id": "wv:guanajuato-jardin-de-la-union",
+   "ids": [
+    "wv:guanajuato-jardin-de-la-union"
+   ],
+   "rownames": [
+    "Jardín de la Unión"
+   ],
+   "art_md5": "4f43e788d6678cf0777b8cbf87a891cc"
+  },
+  "el-charco-del-ingenio": {
+   "slug": "el-charco-del-ingenio",
+   "n": 140,
+   "name": "El Charco del Ingenio",
+   "id": "wv:botanical-tourism-el-charco-del-ingenio-jardin-botanico",
+   "ids": [
+    "wv:botanical-tourism-el-charco-del-ingenio-jardin-botanico"
+   ],
+   "rownames": [
+    "El Charco del Ingenio Jardín Botánico"
+   ],
+   "art_md5": "681ed76217c3f027b251e2b411b56a1e"
+  },
+  "fabrica-la-aurora": {
+   "slug": "fabrica-la-aurora",
+   "n": 141,
+   "name": "Fábrica La Aurora",
+   "id": "icon:fabrica-la-aurora",
+   "ids": [
+    "icon:fabrica-la-aurora"
+   ],
+   "rownames": [
+    "Fábrica La Aurora"
+   ],
+   "art_md5": "e3514c234224086c581c9d423db5b68d"
+  },
+  "canada-de-la-virgen": {
+   "slug": "canada-de-la-virgen",
+   "n": 142,
+   "name": "Cañada de la Virgen",
+   "id": "icon:canada-de-la-virgen",
+   "ids": [
+    "icon:canada-de-la-virgen"
+   ],
+   "rownames": [
+    "Cañada de la Virgen"
+   ],
+   "art_md5": "3811aaa5082e523b83b5227491d7b8c3"
+  },
+  "mineral-de-pozos": {
+   "slug": "mineral-de-pozos",
+   "n": 143,
+   "name": "Mineral de Pozos",
+   "id": "icon:mineral-de-pozos",
+   "ids": [
+    "icon:mineral-de-pozos"
+   ],
+   "rownames": [
+    "Mineral de Pozos"
+   ],
+   "art_md5": "c811670575eca9a9c53a30fb2b742607"
+  },
+  "arco-de-la-calzada": {
+   "slug": "arco-de-la-calzada",
+   "n": 144,
+   "name": "Arco de la Calzada",
+   "id": "icon:arco-de-la-calzada",
+   "ids": [
+    "icon:arco-de-la-calzada"
+   ],
+   "rownames": [
+    "Arco de la Calzada"
+   ],
+   "art_md5": "82bd3bafd976cd5143b21d5249768400"
+  },
+  "yuriria-convent": {
+   "slug": "yuriria-convent",
+   "n": 145,
+   "name": "Yuriria Convent",
+   "id": "icon:yuriria-convent",
+   "ids": [
+    "icon:yuriria-convent"
+   ],
+   "rownames": [
+    "Yuriria Convent"
+   ],
+   "art_md5": "8e9354ae1c6f6f1c574cfc009a85b7f9"
+  },
+  "cozumel": {
+   "slug": "cozumel",
+   "n": 151,
+   "name": "Cozumel",
+   "id": "icon:cozumel",
+   "ids": [
+    "icon:cozumel"
+   ],
+   "rownames": [
+    "Cozumel"
+   ],
+   "art_md5": "1b35c102859b3bc3b988c7f5f5aff714"
+  },
+  "isla-mujeres": {
+   "slug": "isla-mujeres",
+   "n": 152,
+   "name": "Isla Mujeres",
+   "id": "icon:playa-norte-isla-mujeres",
+   "ids": [
+    "icon:playa-norte-isla-mujeres"
+   ],
+   "rownames": [
+    "Playa Norte Isla Mujeres"
+   ],
+   "art_md5": "7a7df2920b459d68630222f5f74fbce2"
+  },
+  "bacalar-lagoon": {
+   "slug": "bacalar-lagoon",
+   "n": 155,
+   "name": "Bacalar Lagoon",
+   "id": "icon:bacalar-lagoon",
+   "ids": [
+    "icon:bacalar-lagoon"
+   ],
+   "rownames": [
+    "Bacalar Lagoon"
+   ],
+   "art_md5": "128af4e213a157bfdbda821514f8e752"
+  },
+  "playa-del-carmen-quinta-avenida": {
+   "slug": "playa-del-carmen-quinta-avenida",
+   "n": 156,
+   "name": "Playa del Carmen Quinta Avenida",
+   "id": "icon:quinta-avenida",
+   "ids": [
+    "icon:quinta-avenida"
+   ],
+   "rownames": [
+    "Quinta Avenida"
+   ],
+   "art_md5": "3f54ee1e6dd95ac0bf1576fa614c51bc"
+  },
+  "playa-norte-isla-mujeres": {
+   "slug": "playa-norte",
+   "n": 157,
+   "name": "Playa Norte",
+   "id": "icon:playa-norte",
+   "ids": [
+    "icon:playa-norte",
+    "icon:playa-norte-isla-mujeres"
+   ],
+   "rownames": [
+    "Playa Norte Isla Mujeres"
+   ],
+   "art_md5": "d042a0f8ad2f4c97fea7658f22cd9b82",
+   "renamed": true,
+   "city": "Isla Mujeres",
+   "area": "Quintana Roo"
+  },
+  "xcaret-park-playa-del-carmen": {
+   "slug": "xcaret-park",
+   "n": 158,
+   "name": "Xcaret Park",
+   "id": "icon:Q3570845",
+   "ids": [
+    "auto:united-states-cancun-xcaret-park",
+    "icon:Q3570845"
+   ],
+   "rownames": [
+    "Xcaret Park"
+   ],
+   "art_md5": "c3afbc45cf6db84fa5251c262777bcbb",
+   "renamed": true,
+   "city": "Playa del Carmen",
+   "area": "Quintana Roo"
+  },
+  "xel-ha-park": {
+   "slug": "xel-ha-park",
+   "n": 159,
+   "name": "Xel-Há Park",
+   "id": "icon:xel-ha-park",
+   "ids": [
+    "icon:xel-ha-park"
+   ],
+   "rownames": [
+    "Xel-Há Park"
+   ],
+   "art_md5": "1544f3a4a7d2d64f90827483693283c3"
+  },
+  "coba": {
+   "slug": "coba",
+   "n": 160,
+   "name": "Cobá",
+   "id": "wikidata:Q1104936",
+   "ids": [
+    "wikidata:Q1104936"
+   ],
+   "rownames": [
+    "Coba"
+   ],
+   "art_md5": "5389713629173fefdee1b0ddab789557"
+  },
+  "sian-kaan-biosphere-reserve": {
+   "slug": "sian-kaan-biosphere-reserve",
+   "n": 161,
+   "name": "Sian Ka'an Biosphere Reserve",
+   "id": "wikidata:Q559789",
+   "ids": [
+    "wikidata:Q559789"
+   ],
+   "rownames": [
+    "Sian Ka'an Biosphere Reserve"
+   ],
+   "art_md5": "1dfcb5ad89ec45c0438a28e0e19f612b"
+  },
+  "akumal-bay": {
+   "slug": "akumal-bay",
+   "n": 162,
+   "name": "Akumal Bay",
+   "id": "icon:akumal-bay",
+   "ids": [
+    "icon:akumal-bay"
+   ],
+   "rownames": [
+    "Akumal Bay"
+   ],
+   "art_md5": "c40c3c8c3894001c2b79614433597db9"
+  },
+  "gran-cenote": {
+   "slug": "gran-cenote",
+   "n": 163,
+   "name": "Gran Cenote",
+   "id": "icon:gran-cenote",
+   "ids": [
+    "icon:gran-cenote"
+   ],
+   "rownames": [
+    "Gran Cenote"
+   ],
+   "art_md5": "9d26b345976bbcf188e62a4807df0bd9"
+  },
+  "playa-paraiso-tulum": {
+   "slug": "playa-paraiso-tulum",
+   "n": 164,
+   "name": "Playa Paraíso Tulum",
+   "id": "wikidata:Q2072540",
+   "ids": [
+    "wikidata:Q2072540"
+   ],
+   "rownames": [
+    "Playa Paraiso"
+   ],
+   "art_md5": "4c3c1851265c445112dc32be969fda8f"
+  },
+  "playa-delfines-cancun": {
+   "slug": "playa-delfines",
+   "n": 165,
+   "name": "Playa Delfines",
+   "id": "icon:playa-delfines",
+   "ids": [
+    "icon:playa-delfines"
+   ],
+   "rownames": [
+    "Playa Delfines"
+   ],
+   "art_md5": "edfdc7910b9a59ea40eb76d69f3c9bcc",
+   "renamed": true,
+   "city": "Cancún",
+   "area": "Quintana Roo"
+  },
+  "cancun-underwater-museum": {
+   "slug": "cancun-underwater-museum",
+   "n": 166,
+   "name": "Cancún Underwater Museum (MUSA)",
+   "id": "icon:cancun-underwater-museum",
+   "ids": [
+    "icon:cancun-underwater-museum"
+   ],
+   "rownames": [
+    "Cancún Underwater Museum (MUSA)"
+   ],
+   "art_md5": "e8643e3f9fa4fc0755fab00ad282091e"
+  },
+  "whale-shark-swim-isla-mujeres": {
+   "slug": "whale-shark-swim-isla-mujeres",
+   "n": 168,
+   "name": "Whale Shark Swim Isla Mujeres",
+   "id": "icon:whale-shark-swim-isla-mujeres",
+   "ids": [
+    "icon:whale-shark-swim-isla-mujeres"
+   ],
+   "rownames": [
+    "Whale Shark Swim Isla Mujeres"
+   ],
+   "art_md5": "4cb670758af71d6ee0115986a1b1a594"
+  },
+  "merida-historic-center": {
+   "slug": "merida-historic-center",
+   "n": 169,
+   "name": "Mérida Historic Center",
+   "id": "icon:merida-historic-center",
+   "ids": [
+    "icon:merida-historic-center"
+   ],
+   "rownames": [
+    "Mérida Historic Center"
+   ],
+   "art_md5": "19095792958634f4a0b9a55ef62a435d"
+  },
+  "paseo-de-montejo": {
+   "slug": "paseo-de-montejo",
+   "n": 170,
+   "name": "Paseo de Montejo",
+   "id": "icon:paseo-de-montejo",
+   "ids": [
+    "icon:paseo-de-montejo"
+   ],
+   "rownames": [
+    "Paseo de Montejo"
+   ],
+   "art_md5": "719bf1ac9f68c0f3334a7b7ca1caddf7"
+  },
+  "valladolid": {
+   "slug": "valladolid",
+   "n": 171,
+   "name": "Valladolid",
+   "id": "icon:valladolid",
+   "ids": [
+    "icon:valladolid"
+   ],
+   "rownames": [
+    "Valladolid"
+   ],
+   "art_md5": "39a49f5a79aa2313372d0964029d509b"
+  },
+  "cenote-suytun": {
+   "slug": "cenote-suytun",
+   "n": 172,
+   "name": "Cenote Suytun",
+   "id": "icon:cenote-suytun",
+   "ids": [
+    "icon:cenote-suytun"
+   ],
+   "rownames": [
+    "Cenote Suytun"
+   ],
+   "art_md5": "0571fd89d9417142f0ffba52e19f1886"
+  },
+  "izamal": {
+   "slug": "izamal",
+   "n": 173,
+   "name": "Izamal",
+   "id": "icon:izamal",
+   "ids": [
+    "icon:izamal"
+   ],
+   "rownames": [
+    "Izamal"
+   ],
+   "art_md5": "741ce1c64acd5eaba7a10e6ae65e311c"
+  },
+  "ek-balam": {
+   "slug": "ek-balam",
+   "n": 174,
+   "name": "Ek Balam",
+   "id": "icon:ek-balam",
+   "ids": [
+    "icon:ek-balam"
+   ],
+   "rownames": [
+    "Ek Balam"
+   ],
+   "art_md5": "7b503cb0ccb43ec89f72aa5632d726da"
+  },
+  "rio-lagartos-biosphere-reserve": {
+   "slug": "rio-lagartos-biosphere-reserve",
+   "n": 175,
+   "name": "Río Lagartos Biosphere Reserve",
+   "id": "icon:rio-lagartos-biosphere-reserve",
+   "ids": [
+    "icon:rio-lagartos-biosphere-reserve"
+   ],
+   "rownames": [
+    "Río Lagartos Biosphere Reserve"
+   ],
+   "art_md5": "dd7370a89d116ad843bf884910fa4bed"
+  },
+  "las-coloradas": {
+   "slug": "las-coloradas",
+   "n": 176,
+   "name": "Las Coloradas",
+   "id": "icon:las-coloradas",
+   "ids": [
+    "icon:las-coloradas"
+   ],
+   "rownames": [
+    "Las Coloradas"
+   ],
+   "art_md5": "778fcb047b86d2da7281f1fa898e2f62"
+  },
+  "celestun-biosphere-reserve": {
+   "slug": "celestun-biosphere-reserve",
+   "n": 177,
+   "name": "Celestún Biosphere Reserve",
+   "id": "icon:celestun-biosphere-reserve",
+   "ids": [
+    "icon:celestun-biosphere-reserve"
+   ],
+   "rownames": [
+    "Celestún Biosphere Reserve"
+   ],
+   "art_md5": "be63fda437087458c62f086957087abf"
+  },
+  "city-walls-of-campeche": {
+   "slug": "city-walls-of-campeche",
+   "n": 178,
+   "name": "City Walls of Campeche",
+   "id": "wv:fortifications-city-walls-of-campeche",
+   "ids": [
+    "wv:fortifications-city-walls-of-campeche"
+   ],
+   "rownames": [
+    "City Walls of Campeche"
+   ],
+   "art_md5": "55a531acb991c142ec7a788d461e5017"
+  },
+  "edzna": {
+   "slug": "edzna",
+   "n": 180,
+   "name": "Edzná",
+   "id": "icon:Q774512",
+   "ids": [
+    "icon:Q774512"
+   ],
+   "rownames": [
+    "Edzna"
+   ],
+   "art_md5": "b5d51967af0b728c82e6ebb55fec4751"
+  },
+  "xplor-park-playa-del-carmen": {
+   "slug": "xplor-park",
+   "n": 181,
+   "name": "Xplor Park",
+   "id": "icon:xplor-park",
+   "ids": [
+    "auto:united-states-cancun-xplor-park",
+    "icon:xplor-park"
+   ],
+   "rownames": [
+    "Xplor Park"
+   ],
+   "art_md5": "06ec85320c97e4debff94cf5f9c7ad11",
+   "renamed": true,
+   "city": "Playa del Carmen",
+   "area": "Quintana Roo"
+  },
+  "cenote-calavera": {
+   "slug": "cenote-calavera",
+   "n": 182,
+   "name": "Cenote Calavera",
+   "id": "wv:tulum-cenote-calavera",
+   "ids": [
+    "wv:tulum-cenote-calavera"
+   ],
+   "rownames": [
+    "Cenote Calavera"
+   ],
+   "art_md5": "9d7311bbe89c1a4c55a9ee36cade97c2"
+  },
+  "laguna-kaan-luum": {
+   "slug": "laguna-kaan-luum",
+   "n": 183,
+   "name": "Laguna Kaan Luum",
+   "id": "wv:tulum-laguna-kaan-luum",
+   "ids": [
+    "wv:tulum-laguna-kaan-luum"
+   ],
+   "rownames": [
+    "Laguna Kaan Luum"
+   ],
+   "art_md5": "bd484d4ab560daca49bd185502cfa90e"
+  },
+  "los-rapidos-de-bacalar": {
+   "slug": "los-rapidos-de-bacalar",
+   "n": 185,
+   "name": "Los Rápidos de Bacalar",
+   "id": "wv:bacalar-los-rapidos",
+   "ids": [
+    "wv:bacalar-los-rapidos"
+   ],
+   "rownames": [
+    "Los Rapidos"
+   ],
+   "art_md5": "5263dc61ac632af46f6642e370e7418c"
+  },
+  "fuerte-de-san-felipe-bacalar": {
+   "slug": "fuerte-de-san-felipe-bacalar",
+   "n": 186,
+   "name": "Fuerte de San Felipe Bacalar",
+   "id": "wikidata:Q16569808",
+   "ids": [
+    "wikidata:Q16569808"
+   ],
+   "rownames": [
+    "Fortress de San Felipe Bacalar"
+   ],
+   "art_md5": "ea87784005aca634bec5e03b80e7e943"
+  },
+  "puerto-morelos": {
+   "slug": "puerto-morelos",
+   "n": 187,
+   "name": "Puerto Morelos",
+   "id": "icon:puerto-morelos",
+   "ids": [
+    "icon:puerto-morelos"
+   ],
+   "rownames": [
+    "Puerto Morelos"
+   ],
+   "art_md5": "ce05d227655c243afb53c584a8fa302d"
+  },
+  "punta-sur-eco-beach-park": {
+   "slug": "punta-sur-eco-beach-park",
+   "n": 188,
+   "name": "Punta Sur Eco Beach Park",
+   "id": "wv:cozumel-punta-sur-eco-beach-park",
+   "ids": [
+    "wv:cozumel-punta-sur-eco-beach-park"
+   ],
+   "rownames": [
+    "Punta Sur Eco Beach Park"
+   ],
+   "art_md5": "a5b93c57c73483580689f5e47f7013da"
+  },
+  "san-gervasio": {
+   "slug": "san-gervasio",
+   "n": 189,
+   "name": "San Gervasio",
+   "id": "wikidata:Q1039162",
+   "ids": [
+    "wikidata:Q1039162"
+   ],
+   "rownames": [
+    "San Gervasio"
+   ],
+   "art_md5": "99f6ca4841527f5cb63038fb9c47b69d"
+  },
+  "isla-contoy": {
+   "slug": "isla-contoy",
+   "n": 190,
+   "name": "Isla Contoy",
+   "id": "icon:Q912409",
+   "ids": [
+    "icon:Q912409"
+   ],
+   "rownames": [
+    "Isla Contoy"
+   ],
+   "art_md5": "4a6c50dfd8e7d8399244f805346f5430"
+  },
+  "el-rey-archaeological-zone-cancun": {
+   "slug": "el-rey-archaeological-zone",
+   "n": 191,
+   "name": "El Rey Archaeological Zone",
+   "id": "wv:cancun-el-rey-archaeological-zone",
+   "ids": [
+    "auto:united-states-cancun-el-rey-archaeological-zone",
+    "wv:cancun-el-rey-archaeological-zone"
+   ],
+   "rownames": [
+    "El Rey Archaeological Zone"
+   ],
+   "art_md5": "96321a58d05110ad6e07fc432ec2e39f",
+   "renamed": true,
+   "city": "Cancún",
+   "area": "Quintana Roo"
+  },
+  "punta-mosquito-holbox": {
+   "slug": "punta-mosquito-holbox",
+   "n": 192,
+   "name": "Punta Mosquito Holbox",
+   "id": "icon:punta-mosquito-holbox",
+   "ids": [
+    "icon:punta-mosquito-holbox"
+   ],
+   "rownames": [
+    "Punta Mosquito Holbox"
+   ],
+   "art_md5": "aa4ee50565f9efbe5dfa4a506ebe6bb2"
+  },
+  "mahahual": {
+   "slug": "mahahual",
+   "n": 193,
+   "name": "Mahahual",
+   "id": "icon:mahahual",
+   "ids": [
+    "icon:mahahual"
+   ],
+   "rownames": [
+    "Mahahual"
+   ],
+   "art_md5": "01c61a5e8beda587b74862997323d655"
+  },
+  "banco-chinchorro": {
+   "slug": "banco-chinchorro",
+   "n": 194,
+   "name": "Banco Chinchorro",
+   "id": "icon:banco-chinchorro",
+   "ids": [
+    "icon:banco-chinchorro"
+   ],
+   "rownames": [
+    "Banco Chinchorro"
+   ],
+   "art_md5": "289029bf3dd2343a39649abd8c392379"
+  },
+  "kohunlich": {
+   "slug": "kohunlich",
+   "n": 195,
+   "name": "Kohunlich",
+   "id": "wikidata:Q785823",
+   "ids": [
+    "wikidata:Q785823"
+   ],
+   "rownames": [
+    "Kohunlich"
+   ],
+   "art_md5": "e1d221cb28c6bbe8cce43caa3313939c"
+  },
+  "muyil": {
+   "slug": "muyil",
+   "n": 196,
+   "name": "Muyil",
+   "id": "icon:muyil",
+   "ids": [
+    "icon:muyil"
+   ],
+   "rownames": [
+    "Muyil"
+   ],
+   "art_md5": "59866ffeeab75d5192f7368c23f8ad8c"
+  },
+  "rio-secreto": {
+   "slug": "rio-secreto",
+   "n": 198,
+   "name": "Río Secreto",
+   "id": "icon:rio-secreto",
+   "ids": [
+    "icon:rio-secreto"
+   ],
+   "rownames": [
+    "Río Secreto"
+   ],
+   "art_md5": "ae1346e6218ba5a55f64b842262053ed"
+  },
+  "museo-de-la-cultura-maya": {
+   "slug": "museo-de-la-cultura-maya",
+   "n": 199,
+   "name": "Museo de la Cultura Maya",
+   "id": "wv:maya-civilization-museo-de-la-cultura-maya",
+   "ids": [
+    "wv:maya-civilization-museo-de-la-cultura-maya"
+   ],
+   "rownames": [
+    "Museo de la Cultura Maya"
+   ],
+   "art_md5": "58857e201174c943a1d791b71900332d"
+  },
+  "merida-cathedral": {
+   "slug": "merida-cathedral",
+   "n": 200,
+   "name": "Mérida Cathedral",
+   "id": "icon:Q5758629",
+   "ids": [
+    "icon:Q5758629"
+   ],
+   "rownames": [
+    "Mérida Cathedral"
+   ],
+   "art_md5": "510e7d8334201e7185ff30f3f4e77b5b"
+  },
+  "gran-museo-del-mundo-maya": {
+   "slug": "gran-museo-del-mundo-maya",
+   "n": 201,
+   "name": "Gran Museo del Mundo Maya",
+   "id": "wikidata:Q5884390",
+   "ids": [
+    "wikidata:Q5884390"
+   ],
+   "rownames": [
+    "Gran Museo del Mundo Maya"
+   ],
+   "art_md5": "a858f7821fde9a17d42081b1d4f00aa1"
+  },
+  "mercado-lucas-de-galvez": {
+   "slug": "mercado-lucas-de-galvez",
+   "n": 202,
+   "name": "Mercado Lucas de Gálvez",
+   "id": "icon:mercado-lucas-de-galvez",
+   "ids": [
+    "icon:mercado-lucas-de-galvez"
+   ],
+   "rownames": [
+    "Mercado Lucas de Gálvez"
+   ],
+   "art_md5": "aaca3e9210e98b1e18668c17bd6f6a56"
+  },
+  "convent-of-san-bernardino-de-siena": {
+   "slug": "convent-of-san-bernardino-de-siena",
+   "n": 203,
+   "name": "Convent of San Bernardino de Siena",
+   "id": "wv:valladolid-mexico-convent-de-san-bernardino-de-siena",
+   "ids": [
+    "wv:valladolid-mexico-convent-de-san-bernardino-de-siena"
+   ],
+   "rownames": [
+    "Convent de San Bernardino de Siena"
+   ],
+   "art_md5": "74d33b3c6fb3a41efe8c229568a95fdc"
+  },
+  "cenote-zaci": {
+   "slug": "cenote-zaci",
+   "n": 204,
+   "name": "Cenote Zací",
+   "id": "wikidata:Q110066420",
+   "ids": [
+    "wikidata:Q110066420"
+   ],
+   "rownames": [
+    "Cenote Zací"
+   ],
+   "art_md5": "23f411f28ca8c5e470d0f8d50bccf248"
+  },
+  "cenote-xkeken": {
+   "slug": "cenote-xkeken",
+   "n": 205,
+   "name": "Cenote Xkeken",
+   "id": "icon:cenote-xkeken",
+   "ids": [
+    "icon:cenote-xkeken"
+   ],
+   "rownames": [
+    "Cenote Xkeken"
+   ],
+   "art_md5": "c3e2916b8752fee80490e5521e68ca8f"
+  },
+  "cenote-oxman": {
+   "slug": "cenote-oxman",
+   "n": 206,
+   "name": "Cenote Oxman",
+   "id": "icon:cenote-oxman",
+   "ids": [
+    "icon:cenote-oxman"
+   ],
+   "rownames": [
+    "Cenote Oxman"
+   ],
+   "art_md5": "c7282fc51a4f31bb0013d24a58dc75d7"
+  },
+  "convent-of-san-antonio-de-padua": {
+   "slug": "convent-of-san-antonio-de-padua",
+   "n": 207,
+   "name": "Convent of San Antonio de Padua",
+   "id": "icon:convent-of-san-antonio-de-padua",
+   "ids": [
+    "icon:convent-of-san-antonio-de-padua"
+   ],
+   "rownames": [
+    "Convent of San Antonio de Padua"
+   ],
+   "art_md5": "ff7b493b95f8cd3886ea616200a874c7"
+  },
+  "cenotes-of-cuzama": {
+   "slug": "cenotes-of-cuzama",
+   "n": 208,
+   "name": "Cenotes of Cuzamá",
+   "id": "icon:cenotes-of-cuzama",
+   "ids": [
+    "icon:cenotes-of-cuzama"
+   ],
+   "rownames": [
+    "Cenotes of Cuzamá"
+   ],
+   "art_md5": "7131c8c669215f6ec73246393001a82c"
+  },
+  "cenotes-of-homun": {
+   "slug": "cenotes-of-homun",
+   "n": 209,
+   "name": "Cenotes of Homún",
+   "id": "icon:cenotes-of-homun",
+   "ids": [
+    "icon:cenotes-of-homun"
+   ],
+   "rownames": [
+    "Cenotes of Homún"
+   ],
+   "art_md5": "e51d03c4e0fe65e039c783dd14b5de28"
+  },
+  "progreso-beach-and-pier": {
+   "slug": "progreso-beach-and-pier",
+   "n": 210,
+   "name": "Progreso Beach and Pier",
+   "id": "icon:progreso-beach-and-pier",
+   "ids": [
+    "icon:progreso-beach-and-pier"
+   ],
+   "rownames": [],
+   "art_md5": "8aaf28cb7cf4b7bb3ff2bc8f355711bc"
+  },
+  "dzibilchaltun": {
+   "slug": "dzibilchaltun",
+   "n": 211,
+   "name": "Dzibilchaltún",
+   "id": "wikidata:Q26596",
+   "ids": [
+    "wikidata:Q26596"
+   ],
+   "rownames": [
+    "Dzibilchaltún"
+   ],
+   "art_md5": "1b0ac54d43fddc2f71249eb163d2a7d0"
+  },
+  "mayapan": {
+   "slug": "mayapan",
+   "n": 212,
+   "name": "Mayapán",
+   "id": "wikidata:Q567966",
+   "ids": [
+    "wikidata:Q567966"
+   ],
+   "rownames": [
+    "Mayapan"
+   ],
+   "art_md5": "6d88c4dc18f3d2cbc6ab9c2e3f481525"
+  },
+  "kabah": {
+   "slug": "kabah",
+   "n": 213,
+   "name": "Kabah",
+   "id": "icon:Q325468",
+   "ids": [
+    "icon:Q325468"
+   ],
+   "rownames": [
+    "Kabah"
+   ],
+   "art_md5": "9a59ec90c3a31fc852aad665d0ae3d55"
+  },
+  "labna": {
+   "slug": "labna",
+   "n": 214,
+   "name": "Labná",
+   "id": "icon:Q1522451",
+   "ids": [
+    "icon:Q1522451"
+   ],
+   "rownames": [
+    "Labna"
+   ],
+   "art_md5": "7444e3228c640f5c2af53c623a1550a9"
+  },
+  "loltun-caves": {
+   "slug": "loltun-caves",
+   "n": 215,
+   "name": "Loltún Caves",
+   "id": "icon:loltun-caves",
+   "ids": [
+    "icon:loltun-caves"
+   ],
+   "rownames": [
+    "Loltún Caves"
+   ],
+   "art_md5": "dc95cf5512c596db037bc2986491f676"
+  },
+  "hacienda-sotuta-de-peon": {
+   "slug": "hacienda-sotuta-de-peon",
+   "n": 216,
+   "name": "Hacienda Sotuta de Peón",
+   "id": "wv:merida-mexico-hacienda-sotuta-de-peon",
+   "ids": [
+    "wv:merida-mexico-hacienda-sotuta-de-peon"
+   ],
+   "rownames": [
+    "Hacienda Sotuta de Peón"
+   ],
+   "art_md5": "977eca16b666e7b7d1e1681650a5e914"
+  },
+  "hacienda-yaxcopoil": {
+   "slug": "hacienda-yaxcopoil",
+   "n": 217,
+   "name": "Hacienda Yaxcopoil",
+   "id": "wikidata:Q5891136",
+   "ids": [
+    "wikidata:Q5891136"
+   ],
+   "rownames": [
+    "Hacienda Yaxcopoil"
+   ],
+   "art_md5": "ecbe54817f7c06118c246c0f55f8c2ab"
+  },
+  "fuerte-de-san-miguel": {
+   "slug": "fuerte-de-san-miguel",
+   "n": 218,
+   "name": "Fuerte de San Miguel",
+   "id": "icon:fuerte-de-san-miguel",
+   "ids": [
+    "icon:fuerte-de-san-miguel"
+   ],
+   "rownames": [
+    "Fuerte de San Miguel"
+   ],
+   "art_md5": "c41043d249fb195623c4b155d9e7e5d4"
+  },
+  "puerta-de-tierra": {
+   "slug": "puerta-de-tierra",
+   "n": 219,
+   "name": "Puerta de Tierra",
+   "id": "icon:puerta-de-tierra",
+   "ids": [
+    "icon:puerta-de-tierra"
+   ],
+   "rownames": [
+    "Puerta de Tierra"
+   ],
+   "art_md5": "892a9854037f42fae5b98e61b31e8687"
+  },
+  "malecon-de-campeche": {
+   "slug": "malecon-de-campeche",
+   "n": 220,
+   "name": "Malecón de Campeche",
+   "id": "icon:malecon-de-campeche",
+   "ids": [
+    "icon:malecon-de-campeche"
+   ],
+   "rownames": [
+    "Malecón de Campeche"
+   ],
+   "art_md5": "f2b8ff089a458f5c236fffe54e9788c8"
+  },
+  "becan": {
+   "slug": "becan",
+   "n": 221,
+   "name": "Becán",
+   "id": "icon:Q813784",
+   "ids": [
+    "icon:Q813784"
+   ],
+   "rownames": [
+    "Becan"
+   ],
+   "art_md5": "e0162bcc546da1578fabfdd9bd89759c"
+  },
+  "chicanna": {
+   "slug": "chicanna",
+   "n": 222,
+   "name": "Chicanná",
+   "id": "icon:chicanna",
+   "ids": [
+    "icon:chicanna"
+   ],
+   "rownames": [
+    "Chicanná"
+   ],
+   "art_md5": "aaeece287e6ff8fa3a1c2393b006af9b"
+  },
+  "oaxaca-historic-center": {
+   "slug": "oaxaca-historic-center",
+   "n": 225,
+   "name": "Oaxaca Historic Center",
+   "id": "icon:oaxaca-historic-center",
+   "ids": [
+    "icon:oaxaca-historic-center"
+   ],
+   "rownames": [
+    "Oaxaca Historic Center"
+   ],
+   "art_md5": "cf85c5f72bb6ff42fd3782f5d3e5e44b"
+  },
+  "templo-de-santo-domingo-de-guzman": {
+   "slug": "templo-de-santo-domingo-de-guzman",
+   "n": 226,
+   "name": "Templo de Santo Domingo de Guzmán",
+   "id": "wikidata:Q2779092",
+   "ids": [
+    "wikidata:Q2779092"
+   ],
+   "rownames": [
+    "Templo de Santo Domingo"
+   ],
+   "art_md5": "1b5dc69bcf8b4454f3a08794f052cd45"
+  },
+  "zocalo-de-oaxaca": {
+   "slug": "zocalo-de-oaxaca",
+   "n": 227,
+   "name": "Zócalo de Oaxaca",
+   "id": "icon:zocalo-de-oaxaca",
+   "ids": [
+    "icon:zocalo-de-oaxaca"
+   ],
+   "rownames": [
+    "Zocalo de Oaxaca"
+   ],
+   "art_md5": "d41b9814202f7f3c436fe463cae4953a"
+  },
+  "mercado-20-de-noviembre": {
+   "slug": "mercado-20-de-noviembre",
+   "n": 228,
+   "name": "Mercado 20 de Noviembre",
+   "id": "icon:mercado-20-de-noviembre",
+   "ids": [
+    "icon:mercado-20-de-noviembre"
+   ],
+   "rownames": [
+    "Mercado 20 de Noviembre"
+   ],
+   "art_md5": "b0b332b64582e36172ca856a50934290"
+  },
+  "mitla": {
+   "slug": "mitla",
+   "n": 229,
+   "name": "Mitla",
+   "id": "wikidata:Q1366027",
+   "ids": [
+    "wikidata:Q1366027"
+   ],
+   "rownames": [
+    "Mitla"
+   ],
+   "art_md5": "2fa922b9ccd1d891806ace1bf4fff6d4"
+  },
+  "arbol-del-tule": {
+   "slug": "arbol-del-tule",
+   "n": 230,
+   "name": "Árbol del Tule",
+   "id": "wikidata:Q252182",
+   "ids": [
+    "wikidata:Q252182"
+   ],
+   "rownames": [
+    "Arbol del Tule"
+   ],
+   "art_md5": "32f08e0e0409ff6b944672ebda40bfef"
+  },
+  "santiago-matatlan-mezcal-route": {
+   "slug": "santiago-matatlan-mezcal-route",
+   "n": 231,
+   "name": "Santiago Matatlán Mezcal Route",
+   "id": "wikidata:Q7420321",
+   "ids": [
+    "wikidata:Q7420321"
+   ],
+   "rownames": [
+    "Santiago Matatlán"
+   ],
+   "art_md5": "0458bc7c34ee7334b7c34fc05e45695c"
+  },
+  "guelaguetza": {
+   "slug": "guelaguetza",
+   "n": 232,
+   "name": "Guelaguetza",
+   "id": "icon:guelaguetza",
+   "ids": [
+    "icon:guelaguetza"
+   ],
+   "rownames": [
+    "Guelaguetza"
+   ],
+   "art_md5": "aa37a632360f8b641c8f07e2362215c4"
+  },
+  "day-of-the-dead-in-oaxaca": {
+   "slug": "day-of-the-dead-in-oaxaca",
+   "n": 233,
+   "name": "Day of the Dead in Oaxaca",
+   "id": "icon:day-of-the-dead-in-oaxaca",
+   "ids": [
+    "icon:day-of-the-dead-in-oaxaca"
+   ],
+   "rownames": [],
+   "art_md5": "7a3df0b01bc15083656125d792f5d00a"
+  },
+  "museo-de-las-culturas-de-oaxaca": {
+   "slug": "museo-de-las-culturas-de-oaxaca",
+   "n": 234,
+   "name": "Museo de las Culturas de Oaxaca",
+   "id": "wikidata:Q24531442",
+   "ids": [
+    "wikidata:Q24531442"
+   ],
+   "rownames": [
+    "Museo de las Culturas de Oaxaca"
+   ],
+   "art_md5": "b7262ea7fc8d844e7bd1b5aeb6f1f85d"
+  },
+  "jardin-etnobotanico-de-oaxaca": {
+   "slug": "jardin-etnobotanico-de-oaxaca",
+   "n": 235,
+   "name": "Jardín Etnobotánico de Oaxaca",
+   "id": "wikidata:Q1539251",
+   "ids": [
+    "wikidata:Q1539251"
+   ],
+   "rownames": [
+    "Jardín Etnobotánico"
+   ],
+   "art_md5": "cbf34011ddb8142dece8bdbbc9c84142"
+  },
+  "oaxaca-cathedral": {
+   "slug": "oaxaca-cathedral",
+   "n": 236,
+   "name": "Oaxaca Cathedral",
+   "id": "icon:oaxaca-cathedral",
+   "ids": [
+    "icon:oaxaca-cathedral"
+   ],
+   "rownames": [
+    "Oaxaca Cathedral"
+   ],
+   "art_md5": "abb3e9f141446a877fa56b3adbd764c5"
+  },
+  "basilica-de-la-soledad": {
+   "slug": "basilica-de-la-soledad",
+   "n": 237,
+   "name": "Basílica de la Soledad",
+   "id": "icon:basilica-de-la-soledad",
+   "ids": [
+    "icon:basilica-de-la-soledad"
+   ],
+   "rownames": [
+    "Basílica de la Soledad"
+   ],
+   "art_md5": "0f842d3280a937aca7bab011c5d430a8"
+  },
+  "teotitlan-del-valle": {
+   "slug": "teotitlan-del-valle",
+   "n": 238,
+   "name": "Teotitlán del Valle",
+   "id": "wikidata:Q5990601",
+   "ids": [
+    "wikidata:Q5990601"
+   ],
+   "rownames": [
+    "Teotitlan del Valle"
+   ],
+   "art_md5": "a04f45ecd9aa33b67441c5a253a7ed43"
+  },
+  "yagul": {
+   "slug": "yagul",
+   "n": 239,
+   "name": "Yagul",
+   "id": "wikidata:Q1479363",
+   "ids": [
+    "wikidata:Q1479363"
+   ],
+   "rownames": [
+    "Yagul"
+   ],
+   "art_md5": "52725ebe69f569219277acd20c037e2a"
+  },
+  "tlacolula-sunday-market": {
+   "slug": "tlacolula-sunday-market",
+   "n": 240,
+   "name": "Tlacolula Sunday Market",
+   "id": "wv:oaxaca-city-tlacolula-market",
+   "ids": [
+    "wv:oaxaca-city-tlacolula-market"
+   ],
+   "rownames": [
+    "Tlacolula Market"
+   ],
+   "art_md5": "ad83eac98b4f84c86abe5fa8b086aa04"
+  },
+  "san-bartolo-coyotepec": {
+   "slug": "san-bartolo-coyotepec",
+   "n": 241,
+   "name": "San Bartolo Coyotepec",
+   "id": "icon:san-bartolo-coyotepec",
+   "ids": [
+    "icon:san-bartolo-coyotepec"
+   ],
+   "rownames": [
+    "San Bartolo Coyotepec"
+   ],
+   "art_md5": "b04299c8439aef560e7eb1eef1d722fb"
+  },
+  "san-martin-tilcajete": {
+   "slug": "san-martin-tilcajete",
+   "n": 242,
+   "name": "San Martín Tilcajete",
+   "id": "icon:san-martin-tilcajete",
+   "ids": [
+    "icon:san-martin-tilcajete"
+   ],
+   "rownames": [
+    "San Martín Tilcajete"
+   ],
+   "art_md5": "4c923bffe1e5f60efabfc30e5ca89259"
+  },
+  "cuilapam-monastery": {
+   "slug": "cuilapam-monastery",
+   "n": 243,
+   "name": "Cuilápam Monastery",
+   "id": "icon:cuilapam-monastery",
+   "ids": [
+    "icon:cuilapam-monastery"
+   ],
+   "rownames": [
+    "Cuilápam Monastery"
+   ],
+   "art_md5": "50af1e22aa8f2b4eb7e4ec937a1a83a9"
+  },
+  "pueblos-mancomunados": {
+   "slug": "pueblos-mancomunados",
+   "n": 244,
+   "name": "Pueblos Mancomunados",
+   "id": "icon:pueblos-mancomunados",
+   "ids": [
+    "icon:pueblos-mancomunados"
+   ],
+   "rownames": [],
+   "art_md5": "294c6a6dfc6762c9502fd557a22d228d"
+  },
+  "san-jose-del-pacifico": {
+   "slug": "san-jose-del-pacifico",
+   "n": 245,
+   "name": "San José del Pacífico",
+   "id": "icon:san-jose-del-pacifico",
+   "ids": [
+    "icon:san-jose-del-pacifico"
+   ],
+   "rownames": [
+    "San José del Pacífico"
+   ],
+   "art_md5": "ad4a1567deac571a4f3c714876367035"
+  },
+  "capulalpam-de-mendez": {
+   "slug": "capulalpam-de-mendez",
+   "n": 246,
+   "name": "Capulálpam de Méndez",
+   "id": "icon:capulalpam-de-mendez",
+   "ids": [
+    "icon:capulalpam-de-mendez"
+   ],
+   "rownames": [
+    "Capulálpam de Méndez"
+   ],
+   "art_md5": "135478a621f2e8f40730e254439ae1ad"
+  },
+  "san-cristobal-de-las-casas": {
+   "slug": "san-cristobal-de-las-casas",
+   "n": 249,
+   "name": "San Cristóbal de las Casas",
+   "id": "icon:san-cristobal-de-las-casas",
+   "ids": [
+    "icon:san-cristobal-de-las-casas"
+   ],
+   "rownames": [
+    "San Cristóbal de las Casas"
+   ],
+   "art_md5": "57a896e9c0ad5bb80d43542d86de1379"
+  },
+  "san-juan-chamula-church": {
+   "slug": "san-juan-chamula-church",
+   "n": 251,
+   "name": "San Juan Chamula Church",
+   "id": "icon:san-juan-chamula-church",
+   "ids": [
+    "icon:san-juan-chamula-church"
+   ],
+   "rownames": [
+    "San Juan Chamula Church"
+   ],
+   "art_md5": "0d92b6dc1f9ec8603b4379bde794352c"
+  },
+  "misol-ha-waterfall": {
+   "slug": "misol-ha-waterfall",
+   "n": 252,
+   "name": "Misol-Ha Waterfall",
+   "id": "icon:misol-ha-waterfall",
+   "ids": [
+    "icon:misol-ha-waterfall"
+   ],
+   "rownames": [
+    "Misol-Ha Waterfall"
+   ],
+   "art_md5": "559f929bb46979d348bdb2c9e970f205"
+  },
+  "lagunas-de-montebello-national-park": {
+   "slug": "lagunas-de-montebello-national-park",
+   "n": 253,
+   "name": "Lagunas de Montebello National Park",
+   "id": "icon:Q1968860",
+   "ids": [
+    "icon:Q1968860"
+   ],
+   "rownames": [
+    "Lagunas de Montebello National Park"
+   ],
+   "art_md5": "2380649ba1e1ac5bb99b9ec0ad911400"
+  },
+  "cascadas-el-chiflon": {
+   "slug": "cascadas-el-chiflon",
+   "n": 254,
+   "name": "Cascadas El Chiflón",
+   "id": "icon:cascadas-el-chiflon",
+   "ids": [
+    "icon:cascadas-el-chiflon"
+   ],
+   "rownames": [
+    "Cascadas El Chiflón"
+   ],
+   "art_md5": "c6fcaa77277334d743e310ae4b2dabd7"
+  },
+  "bonampak": {
+   "slug": "bonampak",
+   "n": 255,
+   "name": "Bonampak",
+   "id": "icon:Q605455",
+   "ids": [
+    "icon:Q605455"
+   ],
+   "rownames": [
+    "Bonampak"
+   ],
+   "art_md5": "2cf7e70f832038c642b0fb8915252441"
+  },
+  "yaxchilan": {
+   "slug": "yaxchilan",
+   "n": 256,
+   "name": "Yaxchilán",
+   "id": "icon:Q662263",
+   "ids": [
+    "icon:Q662263"
+   ],
+   "rownames": [
+    "Yaxchilan"
+   ],
+   "art_md5": "7e66c049af91bf46fcb8def920e25767"
+  },
+  "villahermosa-olmec-park-museum": {
+   "slug": "villahermosa-olmec-park-museum",
+   "n": 257,
+   "name": "Villahermosa Olmec Park Museum (Parque-Museo La Venta)",
+   "id": "icon:villahermosa-olmec-park-museum",
+   "ids": [
+    "icon:villahermosa-olmec-park-museum"
+   ],
+   "rownames": [],
+   "art_md5": "2e50d523ca2edd61e59afaeba2a78bcd"
+  },
+  "san-cristobal-cathedral": {
+   "slug": "san-cristobal-cathedral",
+   "n": 258,
+   "name": "San Cristóbal Cathedral",
+   "id": "icon:san-cristobal-cathedral",
+   "ids": [
+    "icon:san-cristobal-cathedral"
+   ],
+   "rownames": [
+    "San Cristóbal Cathedral"
+   ],
+   "art_md5": "e76b6fb355bec1d7b15ec73deb698b53"
+  },
+  "na-bolom": {
+   "slug": "na-bolom",
+   "n": 259,
+   "name": "Na Bolom",
+   "id": "wv:san-cristobal-de-las-casas-museo-na-bolom",
+   "ids": [
+    "wv:san-cristobal-de-las-casas-museo-na-bolom"
+   ],
+   "rownames": [
+    "Museo Na Bolom"
+   ],
+   "art_md5": "1e44b16048c92469097d7e46aa2ec1a9"
+  },
+  "museo-del-ambar": {
+   "slug": "museo-del-ambar",
+   "n": 260,
+   "name": "Museo del Ámbar",
+   "id": "wv:san-cristobal-de-las-casas-museo-del-ambar",
+   "ids": [
+    "wv:san-cristobal-de-las-casas-museo-del-ambar"
+   ],
+   "rownames": [
+    "Museo del Ámbar"
+   ],
+   "art_md5": "4a5e93e477e2a391cda53616f6494aaa"
+  },
+  "el-arcotete": {
+   "slug": "el-arcotete",
+   "n": 261,
+   "name": "El Arcotete",
+   "id": "icon:el-arcotete",
+   "ids": [
+    "icon:el-arcotete"
+   ],
+   "rownames": [
+    "El Arcotete"
+   ],
+   "art_md5": "b372b0baa1851c3d0cb1a6a04df14f5b"
+  },
+  "zinacantan": {
+   "slug": "zinacantan",
+   "n": 262,
+   "name": "Zinacantán",
+   "id": "icon:zinacantan",
+   "ids": [
+    "icon:zinacantan"
+   ],
+   "rownames": [
+    "Zinacantán"
+   ],
+   "art_md5": "c278728ce2398a110b5fbb3fbe902d85"
+  },
+  "chiapa-de-corzo": {
+   "slug": "chiapa-de-corzo",
+   "n": 263,
+   "name": "Chiapa de Corzo",
+   "id": "wv:chiapa-de-corzo-embarcadero-chiapa-de-corzo",
+   "ids": [
+    "wv:chiapa-de-corzo-embarcadero-chiapa-de-corzo"
+   ],
+   "rownames": [
+    "Embarcadero Chiapa de Corzo"
+   ],
+   "art_md5": "06fd8c5b2a93a051c18bc3b87df537b7"
+  },
+  "tonina": {
+   "slug": "tonina",
+   "n": 264,
+   "name": "Toniná",
+   "id": "icon:Q1042074",
+   "ids": [
+    "icon:Q1042074"
+   ],
+   "rownames": [
+    "Toniná"
+   ],
+   "art_md5": "6327da46cea1ffe13ccba0e558d64693"
+  },
+  "lacanja-chansayab": {
+   "slug": "lacanja-chansayab",
+   "n": 265,
+   "name": "Lacanjá Chansayab",
+   "id": "icon:lacanja-chansayab",
+   "ids": [
+    "icon:lacanja-chansayab"
+   ],
+   "rownames": [
+    "Lacanjá Chansayab"
+   ],
+   "art_md5": "874f5a7a2ae829333513b38ad4efc7ec"
+  },
+  "cascada-roberto-barrios": {
+   "slug": "cascada-roberto-barrios",
+   "n": 266,
+   "name": "Cascada Roberto Barrios",
+   "id": "icon:cascada-roberto-barrios",
+   "ids": [
+    "icon:cascada-roberto-barrios"
+   ],
+   "rownames": [
+    "Cascada Roberto Barrios"
+   ],
+   "art_md5": "7ba9e8c956024a8ca5437b3f6c713ed6"
+  },
+  "comitan": {
+   "slug": "comitan",
+   "n": 267,
+   "name": "Comitán",
+   "id": "icon:comitan",
+   "ids": [
+    "icon:comitan"
+   ],
+   "rownames": [
+    "Comitán"
+   ],
+   "art_md5": "77ab5dc5551466a9e9b48d787b660c57"
+  },
+  "zoomat": {
+   "slug": "zoomat",
+   "n": 268,
+   "name": "ZooMAT",
+   "id": "wv:tuxtla-gutierrez-zoomat",
+   "ids": [
+    "wv:tuxtla-gutierrez-zoomat"
+   ],
+   "rownames": [
+    "ZooMat"
+   ],
+   "art_md5": "b5ff82e6cfbf31399c9b4de32e27e99b"
+  },
+  "cristo-de-copoya": {
+   "slug": "cristo-de-copoya",
+   "n": 269,
+   "name": "Cristo de Copoya",
+   "id": "icon:cristo-de-copoya",
+   "ids": [
+    "icon:cristo-de-copoya"
+   ],
+   "rownames": [
+    "Cristo de Copoya"
+   ],
+   "art_md5": "8d269a9030d779aa136bfc57c417b6e9"
+  },
+  "sima-de-las-cotorras": {
+   "slug": "sima-de-las-cotorras",
+   "n": 270,
+   "name": "Sima de las Cotorras",
+   "id": "wikidata:Q16631902",
+   "ids": [
+    "wikidata:Q16631902"
+   ],
+   "rownames": [
+    "Sima de las Cotorras"
+   ],
+   "art_md5": "9241335627d53069af396c4c85c02f04"
+  },
+  "izapa": {
+   "slug": "izapa",
+   "n": 271,
+   "name": "Izapa",
+   "id": "icon:Q2334607",
+   "ids": [
+    "icon:Q2334607"
+   ],
+   "rownames": [
+    "Izapa"
+   ],
+   "art_md5": "b3c4e6777c7ad147ff8b69107b5df8ac"
+  },
+  "puerto-arista": {
+   "slug": "puerto-arista",
+   "n": 272,
+   "name": "Puerto Arista",
+   "id": "icon:puerto-arista",
+   "ids": [
+    "icon:puerto-arista"
+   ],
+   "rownames": [
+    "Puerto Arista"
+   ],
+   "art_md5": "b5325a3dfeaacd63addb1ba0e77bb1e0"
+  },
+  "comalcalco": {
+   "slug": "comalcalco",
+   "n": 273,
+   "name": "Comalcalco",
+   "id": "icon:comalcalco",
+   "ids": [
+    "icon:comalcalco"
+   ],
+   "rownames": [
+    "Comalcalco"
+   ],
+   "art_md5": "4d704217868474da55302816eb7cf360"
+  },
+  "pantanos-de-centla-biosphere-reserve": {
+   "slug": "pantanos-de-centla-biosphere-reserve",
+   "n": 274,
+   "name": "Pantanos de Centla Biosphere Reserve",
+   "id": "icon:pantanos-de-centla-biosphere-reserve",
+   "ids": [
+    "icon:pantanos-de-centla-biosphere-reserve"
+   ],
+   "rownames": [
+    "Pantanos de Centla Biosphere Reserve"
+   ],
+   "art_md5": "93c75626f148faa6ebeac1d27f41e3ed"
+  },
+  "hacienda-la-luz": {
+   "slug": "hacienda-la-luz",
+   "n": 275,
+   "name": "Hacienda La Luz",
+   "id": "wv:comalcalco-hacienda-la-luz",
+   "ids": [
+    "wv:comalcalco-hacienda-la-luz"
+   ],
+   "rownames": [
+    "Hacienda la Luz"
+   ],
+   "art_md5": "633033ed0aac6450986adfde07ba4259"
+  },
+  "tapijulapa": {
+   "slug": "tapijulapa",
+   "n": 276,
+   "name": "Tapijulapa",
+   "id": "icon:tapijulapa",
+   "ids": [
+    "icon:tapijulapa"
+   ],
+   "rownames": [
+    "Tapijulapa"
+   ],
+   "art_md5": "a7922c059e28e4bf31d4763cc723fe93"
+  },
+  "cascadas-de-villa-luz": {
+   "slug": "cascadas-de-villa-luz",
+   "n": 277,
+   "name": "Cascadas de Villa Luz",
+   "id": "icon:cascadas-de-villa-luz",
+   "ids": [
+    "icon:cascadas-de-villa-luz"
+   ],
+   "rownames": [
+    "Cascadas de Villa Luz"
+   ],
+   "art_md5": "aec934bc29a984228da5de62ce8f8ccc"
+  },
+  "pico-de-orizaba": {
+   "slug": "pico-de-orizaba",
+   "n": 279,
+   "name": "Pico de Orizaba",
+   "id": "icon:pico-de-orizaba",
+   "ids": [
+    "icon:pico-de-orizaba"
+   ],
+   "rownames": [
+    "Pico de Orizaba"
+   ],
+   "art_md5": "57f23c25e778cadd9b811b65eb68c851"
+  },
+  "papantla-voladores": {
+   "slug": "papantla-voladores",
+   "n": 280,
+   "name": "Papantla Voladores",
+   "id": "icon:papantla-voladores",
+   "ids": [
+    "icon:papantla-voladores"
+   ],
+   "rownames": [
+    "Papantla Voladores"
+   ],
+   "art_md5": "b1f4563eee1aea050c51b4e75a13754a"
+  },
+  "san-juan-de-ulua": {
+   "slug": "san-juan-de-ulua",
+   "n": 281,
+   "name": "San Juan de Ulúa",
+   "id": "wikidata:Q1696230",
+   "ids": [
+    "wikidata:Q1696230"
+   ],
+   "rownames": [
+    "San Juan de Ulúa"
+   ],
+   "art_md5": "da3941e8f53debf2279b27fca46df6ae"
+  },
+  "veracruz-malecon": {
+   "slug": "veracruz-malecon",
+   "n": 282,
+   "name": "Veracruz Malecón",
+   "id": "icon:veracruz-malecon",
+   "ids": [
+    "icon:veracruz-malecon"
+   ],
+   "rownames": [
+    "Veracruz Malecón"
+   ],
+   "art_md5": "2f9a60cebaeeaa7ec2a10101e4be0c1c"
+  },
+  "xalapa-anthropology-museum": {
+   "slug": "xalapa-anthropology-museum",
+   "n": 283,
+   "name": "Xalapa Anthropology Museum",
+   "id": "wikidata:Q1841655",
+   "ids": [
+    "wikidata:Q1841655"
+   ],
+   "rownames": [
+    "Anthropology Museum of Xalapa"
+   ],
+   "art_md5": "ef1548b1afaac0266f40238900cc1810"
+  },
+  "tlacotalpan": {
+   "slug": "tlacotalpan",
+   "n": 284,
+   "name": "Tlacotalpan",
+   "id": "icon:tlacotalpan",
+   "ids": [
+    "icon:tlacotalpan"
+   ],
+   "rownames": [
+    "Tlacotalpan"
+   ],
+   "art_md5": "00f146b6385af2c15361835543f0c8d9"
+  },
+  "lake-catemaco": {
+   "slug": "lake-catemaco",
+   "n": 285,
+   "name": "Lake Catemaco",
+   "id": "wikidata:Q2613127",
+   "ids": [
+    "wikidata:Q2613127"
+   ],
+   "rownames": [
+    "Lake Catemaco"
+   ],
+   "art_md5": "a7540f2ea349dea0efa7797757856981"
+  },
+  "veracruz-carnival": {
+   "slug": "veracruz-carnival",
+   "n": 286,
+   "name": "Veracruz Carnival",
+   "id": "icon:veracruz-carnival",
+   "ids": [
+    "icon:veracruz-carnival"
+   ],
+   "rownames": [
+    "Veracruz Carnival"
+   ],
+   "art_md5": "5af547046b453f185ee0bb50da775bc9"
+  },
+  "veracruz-aquarium": {
+   "slug": "veracruz-aquarium",
+   "n": 287,
+   "name": "Veracruz Aquarium",
+   "id": "wikidata:Q16301038",
+   "ids": [
+    "wikidata:Q16301038"
+   ],
+   "rownames": [
+    "Aquarium"
+   ],
+   "art_md5": "d4305202262ef4bccbe75e939922d267"
+  },
+  "coatepec": {
+   "slug": "coatepec",
+   "n": 288,
+   "name": "Coatepec",
+   "id": "icon:coatepec",
+   "ids": [
+    "icon:coatepec"
+   ],
+   "rownames": [
+    "Coatepec"
+   ],
+   "art_md5": "e1a46917010006601417d7600c32e34a"
+  },
+  "xico": {
+   "slug": "xico",
+   "n": 289,
+   "name": "Xico",
+   "id": "icon:xico",
+   "ids": [
+    "icon:xico"
+   ],
+   "rownames": [
+    "Xico"
+   ],
+   "art_md5": "cd59bbe78bc08714152c36e1f90f9616"
+  },
+  "cascada-de-texolo": {
+   "slug": "cascada-de-texolo",
+   "n": 290,
+   "name": "Cascada de Texolo",
+   "id": "icon:cascada-de-texolo",
+   "ids": [
+    "icon:cascada-de-texolo"
+   ],
+   "rownames": [
+    "Cascada de Texolo"
+   ],
+   "art_md5": "66f4e7a8152ad0cf39e06f05056b9de1"
+  },
+  "orizaba-historic-center": {
+   "slug": "orizaba-historic-center",
+   "n": 291,
+   "name": "Orizaba Historic Center",
+   "id": "icon:orizaba-historic-center",
+   "ids": [
+    "icon:orizaba-historic-center"
+   ],
+   "rownames": [
+    "Orizaba Historic Center"
+   ],
+   "art_md5": "8b047908ba1fe47b747c5644f1c4e6d1"
+  },
+  "teleferico-de-orizaba": {
+   "slug": "teleferico-de-orizaba",
+   "n": 292,
+   "name": "Teleférico de Orizaba",
+   "id": "icon:teleferico-de-orizaba",
+   "ids": [
+    "icon:teleferico-de-orizaba"
+   ],
+   "rownames": [
+    "Teleférico de Orizaba"
+   ],
+   "art_md5": "cec693793abc2912cdb11bf22e16c698"
+  },
+  "los-tuxtlas-biosphere-reserve": {
+   "slug": "los-tuxtlas-biosphere-reserve",
+   "n": 293,
+   "name": "Los Tuxtlas Biosphere Reserve",
+   "id": "icon:los-tuxtlas-biosphere-reserve",
+   "ids": [
+    "icon:los-tuxtlas-biosphere-reserve"
+   ],
+   "rownames": [
+    "Los Tuxtlas Biosphere Reserve"
+   ],
+   "art_md5": "49db4ee86014aacfa774bf7edaca6b02"
+  },
+  "salto-de-eyipantla": {
+   "slug": "salto-de-eyipantla",
+   "n": 294,
+   "name": "Salto de Eyipantla",
+   "id": "icon:salto-de-eyipantla",
+   "ids": [
+    "icon:salto-de-eyipantla"
+   ],
+   "rownames": [
+    "Salto de Eyipantla"
+   ],
+   "art_md5": "784fc17e6816ea03129a50a00ec39c53"
+  },
+  "cempoala": {
+   "slug": "cempoala",
+   "n": 295,
+   "name": "Cempoala",
+   "id": "icon:cempoala",
+   "ids": [
+    "icon:cempoala"
+   ],
+   "rownames": [
+    "Cempoala"
+   ],
+   "art_md5": "ee7479e4a2ec0609c6156a74bee450d2"
+  },
+  "costa-esmeralda": {
+   "slug": "costa-esmeralda",
+   "n": 296,
+   "name": "Costa Esmeralda",
+   "id": "icon:costa-esmeralda",
+   "ids": [
+    "icon:costa-esmeralda"
+   ],
+   "rownames": [
+    "Costa Esmeralda"
+   ],
+   "art_md5": "47c7224dd1371e02e0a7cbfeb6fac17d"
+  },
+  "la-antigua-veracruz": {
+   "slug": "la-antigua-veracruz",
+   "n": 297,
+   "name": "La Antigua Veracruz (Casa de Cortés)",
+   "id": "icon:la-antigua-veracruz",
+   "ids": [
+    "icon:la-antigua-veracruz"
+   ],
+   "rownames": [
+    "La Antigua Veracruz (Casa de Cortés)"
+   ],
+   "art_md5": "aeec9783394b6d1a992922d176612c31"
+  },
+  "filobobos-river-rafting": {
+   "slug": "filobobos-river-rafting",
+   "n": 298,
+   "name": "Filobobos River Rafting",
+   "id": "icon:filobobos-river-rafting",
+   "ids": [
+    "icon:filobobos-river-rafting"
+   ],
+   "rownames": [],
+   "art_md5": "42dfdc2c6f42f3634e9d34e5a9f3a51c"
+  },
+  "chachalacas-dunes": {
+   "slug": "chachalacas-dunes",
+   "n": 299,
+   "name": "Chachalacas Dunes",
+   "id": "icon:chachalacas-dunes",
+   "ids": [
+    "icon:chachalacas-dunes"
+   ],
+   "rownames": [
+    "Chachalacas Dunes"
+   ],
+   "art_md5": "1987149978cb121687dad076e7dfa08a"
+  },
+  "playa-miramar": {
+   "slug": "playa-miramar",
+   "n": 300,
+   "name": "Playa Miramar",
+   "id": "wv:tampico-playa-miramar",
+   "ids": [
+    "wv:tampico-playa-miramar"
+   ],
+   "rownames": [
+    "Playa Miramar"
+   ],
+   "art_md5": "f1bc827e1edccc8e0d869a9d7f830dbe"
+  },
+  "tampico-historic-center": {
+   "slug": "tampico-historic-center",
+   "n": 301,
+   "name": "Tampico Historic Center",
+   "id": "icon:tampico-historic-center",
+   "ids": [
+    "icon:tampico-historic-center"
+   ],
+   "rownames": [
+    "Tampico Historic Center"
+   ],
+   "art_md5": "e63230ea397b85f5c3e9d55e99ce9504"
+  },
+  "tula-tamaulipas": {
+   "slug": "tula-tamaulipas",
+   "n": 302,
+   "name": "Tula Tamaulipas",
+   "id": "icon:tula-tamaulipas",
+   "ids": [
+    "icon:tula-tamaulipas"
+   ],
+   "rownames": [
+    "Tula Tamaulipas"
+   ],
+   "art_md5": "301d6a4b2332d60daf6ae69058e65535"
+  },
+  "acapulco-bay": {
+   "slug": "acapulco-bay",
+   "n": 304,
+   "name": "Acapulco Bay",
+   "id": "icon:acapulco-bay",
+   "ids": [
+    "icon:acapulco-bay"
+   ],
+   "rownames": [],
+   "art_md5": "96c594e09d9c456a2846b573d40ad081"
+  },
+  "la-quebrada-cliff-divers": {
+   "slug": "la-quebrada-cliff-divers",
+   "n": 305,
+   "name": "La Quebrada Cliff Divers",
+   "id": "wikidata:Q6464712",
+   "ids": [
+    "wikidata:Q6464712"
+   ],
+   "rownames": [
+    "La Quebrada Cliff Divers"
+   ],
+   "art_md5": "f6784e99c85d017f4710d01fc9067e20"
+  },
+  "sayulita": {
+   "slug": "sayulita",
+   "n": 307,
+   "name": "Sayulita",
+   "id": "icon:sayulita",
+   "ids": [
+    "icon:sayulita"
+   ],
+   "rownames": [
+    "Sayulita"
+   ],
+   "art_md5": "4d8e03266425a4921d834179e049ca28"
+  },
+  "puerto-vallarta-zona-romantica": {
+   "slug": "puerto-vallarta-zona-romantica",
+   "n": 308,
+   "name": "Puerto Vallarta Zona Romántica",
+   "id": "icon:zona-romantica",
+   "ids": [
+    "icon:zona-romantica"
+   ],
+   "rownames": [
+    "Zona Romantica"
+   ],
+   "art_md5": "155d26d686f8fc9a9af67b2ca7f18d64"
+  },
+  "playa-los-muertos": {
+   "slug": "playa-los-muertos",
+   "n": 309,
+   "name": "Playa Los Muertos",
+   "id": "icon:playa-los-muertos",
+   "ids": [
+    "icon:playa-los-muertos"
+   ],
+   "rownames": [
+    "Playa Los Muertos"
+   ],
+   "art_md5": "d5d1ba56dd7e4427ed5737dbdc2402f6"
+  },
+  "ixtapa": {
+   "slug": "ixtapa",
+   "n": 310,
+   "name": "Ixtapa",
+   "id": "icon:ixtapa",
+   "ids": [
+    "icon:ixtapa"
+   ],
+   "rownames": [
+    "Ixtapa"
+   ],
+   "art_md5": "dc118ecec9b7631bcabdebb1287575e4"
+  },
+  "zihuatanejo": {
+   "slug": "zihuatanejo",
+   "n": 311,
+   "name": "Zihuatanejo",
+   "id": "icon:zihuatanejo",
+   "ids": [
+    "icon:zihuatanejo"
+   ],
+   "rownames": [
+    "Zihuatanejo"
+   ],
+   "art_md5": "214a5c5ce838c49d660131e8a95693e0"
+  },
+  "huatulco-bays": {
+   "slug": "huatulco-bays",
+   "n": 312,
+   "name": "Huatulco Bays",
+   "id": "icon:huatulco-bays",
+   "ids": [
+    "icon:huatulco-bays"
+   ],
+   "rownames": [
+    "Huatulco Bays"
+   ],
+   "art_md5": "2ccd0ca00dab9ca34252b562c7a16f97"
+  },
+  "puerto-escondido": {
+   "slug": "puerto-escondido",
+   "n": 313,
+   "name": "Puerto Escondido",
+   "id": "icon:puerto-escondido",
+   "ids": [
+    "icon:puerto-escondido"
+   ],
+   "rownames": [
+    "Puerto Escondido"
+   ],
+   "art_md5": "ca27630d35c37cb4642b1d6bfca62e4b"
+  },
+  "playa-zicatela": {
+   "slug": "playa-zicatela",
+   "n": 314,
+   "name": "Playa Zicatela",
+   "id": "wv:puerto-escondido-playa-zicatela",
+   "ids": [
+    "wv:puerto-escondido-playa-zicatela"
+   ],
+   "rownames": [
+    "Playa Zicatela"
+   ],
+   "art_md5": "52945b99ad56ea0e94711e75fb860531"
+  },
+  "mazunte": {
+   "slug": "mazunte",
+   "n": 315,
+   "name": "Mazunte",
+   "id": "icon:mazunte",
+   "ids": [
+    "icon:mazunte"
+   ],
+   "rownames": [
+    "Mazunte"
+   ],
+   "art_md5": "1a309ef34f08d6bbbfca62bdd3a493ac"
+  },
+  "mazatlan-malecon": {
+   "slug": "mazatlan-malecon",
+   "n": 316,
+   "name": "Mazatlán Malecón",
+   "id": "auto:mexico-mazatlán-malec-n-de-mazatl-n",
+   "ids": [
+    "auto:mexico-mazatlán-malec-n-de-mazatl-n"
+   ],
+   "rownames": [
+    "Malecón de Mazatlán"
+   ],
+   "art_md5": "b7711af1a0b80460e67e6f261678329a"
+  },
+  "mazatlan-historic-center": {
+   "slug": "mazatlan-historic-center",
+   "n": 317,
+   "name": "Mazatlán Historic Center",
+   "id": "icon:mazatlan-historic-center",
+   "ids": [
+    "icon:mazatlan-historic-center"
+   ],
+   "rownames": [
+    "Mazatlán Historic Center"
+   ],
+   "art_md5": "5987572ffad1faaed56fd60c9d7280c0"
+  },
+  "el-faro-de-mazatlan": {
+   "slug": "el-faro-de-mazatlan",
+   "n": 318,
+   "name": "El Faro de Mazatlán",
+   "id": "wikidata:Q28375139",
+   "ids": [
+    "wikidata:Q28375139"
+   ],
+   "rownames": [
+    "Faro Mazatlán"
+   ],
+   "art_md5": "fff02ce58793d496485c2011935be8af"
+  },
+  "church-of-our-lady-of-guadalupe-vallarta": {
+   "slug": "church-of-our-lady-of-guadalupe-vallarta",
+   "n": 319,
+   "name": "Church of Our Lady of Guadalupe Vallarta",
+   "id": "icon:church-of-our-lady-of-guadalupe-vallarta",
+   "ids": [
+    "icon:church-of-our-lady-of-guadalupe-vallarta"
+   ],
+   "rownames": [],
+   "art_md5": "b352484161a3c78df29f87381efc0218"
+  },
+  "arcos-de-mismaloya-marine-park": {
+   "slug": "arcos-de-mismaloya-marine-park",
+   "n": 320,
+   "name": "Arcos de Mismaloya Marine Park",
+   "id": "icon:arcos-de-mismaloya-marine-park",
+   "ids": [
+    "icon:arcos-de-mismaloya-marine-park"
+   ],
+   "rownames": [
+    "Arcos de Mismaloya Marine Park"
+   ],
+   "art_md5": "62c7520696f43bad5d48a3e27db0eb5b"
+  },
+  "yelapa": {
+   "slug": "yelapa",
+   "n": 321,
+   "name": "Yelapa",
+   "id": "icon:yelapa",
+   "ids": [
+    "icon:yelapa"
+   ],
+   "rownames": [
+    "Yelapa"
+   ],
+   "art_md5": "6164cdcd9019d3fb97d2ab64a492f437"
+  },
+  "mismaloya-beach": {
+   "slug": "mismaloya-beach",
+   "n": 322,
+   "name": "Mismaloya Beach",
+   "id": "icon:mismaloya-beach",
+   "ids": [
+    "icon:mismaloya-beach"
+   ],
+   "rownames": [
+    "Mismaloya Beach"
+   ],
+   "art_md5": "fed4bc383b739fe1579211c669e1a716"
+  },
+  "vallarta-botanical-garden": {
+   "slug": "vallarta-botanical-garden",
+   "n": 323,
+   "name": "Vallarta Botanical Garden",
+   "id": "icon:vallarta-botanical-garden",
+   "ids": [
+    "icon:vallarta-botanical-garden"
+   ],
+   "rownames": [
+    "Vallarta Botanical Garden"
+   ],
+   "art_md5": "3dcf69b40cf4906b58f252a8376362ad"
+  },
+  "barra-de-navidad": {
+   "slug": "barra-de-navidad",
+   "n": 324,
+   "name": "Barra de Navidad",
+   "id": "icon:barra-de-navidad",
+   "ids": [
+    "icon:barra-de-navidad"
+   ],
+   "rownames": [
+    "Barra de Navidad"
+   ],
+   "art_md5": "8287ae0b56deb57eb2093c54b88ead7d"
+  },
+  "tenacatita-bay": {
+   "slug": "tenacatita-bay",
+   "n": 325,
+   "name": "Tenacatita Bay",
+   "id": "icon:tenacatita-bay",
+   "ids": [
+    "icon:tenacatita-bay"
+   ],
+   "rownames": [
+    "Tenacatita Bay"
+   ],
+   "art_md5": "11ad6836437136e8a282f520d998ab9c"
+  },
+  "san-pancho": {
+   "slug": "san-pancho",
+   "n": 326,
+   "name": "San Pancho",
+   "id": "wv:san-francisco-mexico-playa-san-pancho",
+   "ids": [
+    "wv:san-francisco-mexico-playa-san-pancho"
+   ],
+   "rownames": [
+    "Playa San Pancho"
+   ],
+   "art_md5": "d5aa2f1d005334922558cea174b2b81d"
+  },
+  "punta-de-mita": {
+   "slug": "punta-de-mita",
+   "n": 327,
+   "name": "Punta de Mita",
+   "id": "icon:punta-de-mita",
+   "ids": [
+    "icon:punta-de-mita"
+   ],
+   "rownames": [
+    "Punta de Mita"
+   ],
+   "art_md5": "fe3b5d8ace951d4c228361f99336a1d0"
+  },
+  "bucerias": {
+   "slug": "bucerias",
+   "n": 328,
+   "name": "Bucerías",
+   "id": "icon:bucerias",
+   "ids": [
+    "icon:bucerias"
+   ],
+   "rownames": [
+    "Bucerías"
+   ],
+   "art_md5": "50451aebfd26dc4e773ebc4a1cba3b8f"
+  },
+  "san-blas-nayarit": {
+   "slug": "san-blas",
+   "n": 329,
+   "name": "San Blas",
+   "id": "wv:san-blas-mexico-muelle-de-san-blas",
+   "ids": [
+    "wv:san-blas-mexico-muelle-de-san-blas"
+   ],
+   "rownames": [
+    "Muelle de San Blas"
+   ],
+   "art_md5": "93c0295da685ef8c7bd477b45a5d6917",
+   "renamed": true,
+   "city": "San Blas",
+   "area": "Nayarit"
+  },
+  "la-tovara-mangroves": {
+   "slug": "la-tovara-mangroves",
+   "n": 330,
+   "name": "La Tovara Mangroves",
+   "id": "wv:san-blas-mexico-la-tovara",
+   "ids": [
+    "wv:san-blas-mexico-la-tovara"
+   ],
+   "rownames": [
+    "La Tovara"
+   ],
+   "art_md5": "f3de3c9d1f2491a383ac543942c7a5e5"
+  },
+  "isla-isabel-national-park": {
+   "slug": "isla-isabel-national-park",
+   "n": 331,
+   "name": "Isla Isabel National Park",
+   "id": "icon:Q55074735",
+   "ids": [
+    "icon:Q55074735"
+   ],
+   "rownames": [
+    "Isla Isabel National Park"
+   ],
+   "art_md5": "c67f52d53a03917cde2e768efa93e323"
+  },
+  "mexcaltitan": {
+   "slug": "mexcaltitan",
+   "n": 332,
+   "name": "Mexcaltitán",
+   "id": "icon:mexcaltitan",
+   "ids": [
+    "icon:mexcaltitan"
+   ],
+   "rownames": [
+    "Mexcaltitán"
+   ],
+   "art_md5": "017c64421d810b36d604b7bd521619c0"
+  },
+  "manzanillo": {
+   "slug": "manzanillo",
+   "n": 333,
+   "name": "Manzanillo",
+   "id": "icon:manzanillo",
+   "ids": [
+    "icon:manzanillo"
+   ],
+   "rownames": [
+    "Manzanillo"
+   ],
+   "art_md5": "a0f1756630f7cffad9bba6c6da3da1af"
+  },
+  "fuerte-de-san-diego": {
+   "slug": "fuerte-de-san-diego",
+   "n": 334,
+   "name": "Fuerte de San Diego",
+   "id": "wv:acapulco-fort-san-diego",
+   "ids": [
+    "wv:acapulco-fort-san-diego"
+   ],
+   "rownames": [
+    "Fort San Diego"
+   ],
+   "art_md5": "9af1b50b0a88236a08a0844d03662a34"
+  },
+  "isla-la-roqueta": {
+   "slug": "isla-la-roqueta",
+   "n": 335,
+   "name": "Isla La Roqueta",
+   "id": "wv:acapulco-isla-de-la-roqueta",
+   "ids": [
+    "wv:acapulco-isla-de-la-roqueta"
+   ],
+   "rownames": [
+    "Isla de la Roqueta"
+   ],
+   "art_md5": "c94ef60160cc03f448f21463ba4a1438"
+  },
+  "pie-de-la-cuesta": {
+   "slug": "pie-de-la-cuesta",
+   "n": 336,
+   "name": "Pie de la Cuesta",
+   "id": "wikidata:Q7191333",
+   "ids": [
+    "wikidata:Q7191333"
+   ],
+   "rownames": [
+    "Pie de la Cuesta"
+   ],
+   "art_md5": "09ff92379e27a346c6b2523221ed0179"
+  },
+  "playa-la-ropa": {
+   "slug": "playa-la-ropa",
+   "n": 337,
+   "name": "Playa La Ropa",
+   "id": "icon:playa-la-ropa",
+   "ids": [
+    "icon:playa-la-ropa"
+   ],
+   "rownames": [
+    "Playa La Ropa"
+   ],
+   "art_md5": "3cb6bd05b69ed1526a524ff1234a2c34"
+  },
+  "playa-las-gatas": {
+   "slug": "playa-las-gatas",
+   "n": 338,
+   "name": "Playa Las Gatas",
+   "id": "icon:playa-las-gatas",
+   "ids": [
+    "icon:playa-las-gatas"
+   ],
+   "rownames": [
+    "Playa Las Gatas"
+   ],
+   "art_md5": "e240005fb2742dcb57d347aaa01a2eff"
+  },
+  "isla-ixtapa": {
+   "slug": "isla-ixtapa",
+   "n": 339,
+   "name": "Isla Ixtapa",
+   "id": "icon:isla-ixtapa",
+   "ids": [
+    "icon:isla-ixtapa"
+   ],
+   "rownames": [
+    "Isla Ixtapa"
+   ],
+   "art_md5": "cf4e65dc3078c8bbb142e5dcea61206c"
+  },
+  "playa-carrizalillo": {
+   "slug": "playa-carrizalillo",
+   "n": 340,
+   "name": "Playa Carrizalillo",
+   "id": "wv:puerto-escondido-playa-carrizalillo",
+   "ids": [
+    "wv:puerto-escondido-playa-carrizalillo"
+   ],
+   "rownames": [
+    "Playa Carrizalillo"
+   ],
+   "art_md5": "399d60a023452f017ccf91b17e7bf464"
+  },
+  "punta-cometa": {
+   "slug": "punta-cometa",
+   "n": 341,
+   "name": "Punta Cometa",
+   "id": "icon:punta-cometa",
+   "ids": [
+    "icon:punta-cometa"
+   ],
+   "rownames": [
+    "Punta Cometa"
+   ],
+   "art_md5": "9329689c6b5ca45772cf222f88e4402f"
+  },
+  "mexican-turtle-center": {
+   "slug": "mexican-turtle-center",
+   "n": 342,
+   "name": "Mexican Turtle Center",
+   "id": "icon:mexican-turtle-center",
+   "ids": [
+    "icon:mexican-turtle-center"
+   ],
+   "rownames": [],
+   "art_md5": "359c49d15496fbe92e88e4d142b17b55"
+  },
+  "zipolite": {
+   "slug": "zipolite",
+   "n": 343,
+   "name": "Zipolite",
+   "id": "icon:zipolite",
+   "ids": [
+    "icon:zipolite"
+   ],
+   "rownames": [
+    "Zipolite"
+   ],
+   "art_md5": "4db1bc57b122ac3b6a2ff5b5eb3b557c"
+  },
+  "lagunas-de-chacahua-national-park": {
+   "slug": "lagunas-de-chacahua-national-park",
+   "n": 345,
+   "name": "Lagunas de Chacahua National Park",
+   "id": "icon:lagunas-de-chacahua-national-park",
+   "ids": [
+    "icon:lagunas-de-chacahua-national-park"
+   ],
+   "rownames": [
+    "Lagunas de Chacahua National Park"
+   ],
+   "art_md5": "51146c48f7cb933f39efaa492c8574cf"
+  },
+  "mazatlan-cathedral": {
+   "slug": "mazatlan-cathedral",
+   "n": 346,
+   "name": "Mazatlán Cathedral",
+   "id": "icon:mazatlan-cathedral",
+   "ids": [
+    "icon:mazatlan-cathedral"
+   ],
+   "rownames": [
+    "Mazatlán Cathedral"
+   ],
+   "art_md5": "b78cec7b91eba262f2304fb20c0ae3c4"
+  },
+  "isla-de-la-piedra": {
+   "slug": "isla-de-la-piedra",
+   "n": 347,
+   "name": "Isla de la Piedra",
+   "id": "wv:mazatlan-playa-isla-de-la-piedra",
+   "ids": [
+    "wv:mazatlan-playa-isla-de-la-piedra"
+   ],
+   "rownames": [
+    "Playa Isla De La Piedra"
+   ],
+   "art_md5": "5b1adef8d9b9ffb978297a4f6acfd9e2"
+  },
+  "gran-acuario-mazatlan": {
+   "slug": "gran-acuario-mazatlan",
+   "n": 348,
+   "name": "Gran Acuario Mazatlán",
+   "id": "auto:mexico-mazatlán-gran-acuario-mazatl-n",
+   "ids": [
+    "auto:mexico-mazatlán-gran-acuario-mazatl-n",
+    "wv:mazatlan-gran-acuario-mazatlan"
+   ],
+   "rownames": [
+    "Gran Acuario Mazatlán"
+   ],
+   "art_md5": "a1853d6605601543e90ffe4efdd55ee8"
+  },
+  "guadalajara-historic-center": {
+   "slug": "guadalajara-historic-center",
+   "n": 349,
+   "name": "Guadalajara Historic Center",
+   "id": "icon:guadalajara-historic-center",
+   "ids": [
+    "icon:guadalajara-historic-center"
+   ],
+   "rownames": [
+    "Guadalajara Historic Center"
+   ],
+   "art_md5": "d4de2df02a40d3670320db48282886fa"
+  },
+  "tequila": {
+   "slug": "tequila",
+   "n": 350,
+   "name": "Tequila",
+   "id": "icon:tequila",
+   "ids": [
+    "icon:tequila"
+   ],
+   "rownames": [
+    "Tequila"
+   ],
+   "art_md5": "902b12a8bc661977ab797e0716774a00"
+  },
+  "monarch-butterfly-biosphere-reserve": {
+   "slug": "monarch-butterfly-biosphere-reserve",
+   "n": 351,
+   "name": "Monarch Butterfly Biosphere Reserve",
+   "id": "icon:monarch-butterfly-biosphere-reserve",
+   "ids": [
+    "icon:monarch-butterfly-biosphere-reserve"
+   ],
+   "rownames": [
+    "Monarch Butterfly Biosphere Reserve"
+   ],
+   "art_md5": "cb7a807e317dfc61f258bd4fd2e47565"
+  },
+  "guadalajara-cathedral": {
+   "slug": "guadalajara-cathedral",
+   "n": 352,
+   "name": "Guadalajara Cathedral",
+   "id": "wikidata:Q1706069",
+   "ids": [
+    "wikidata:Q1706069"
+   ],
+   "rownames": [
+    "Guadalajara Cathedral"
+   ],
+   "art_md5": "95b68d1eab2daa058b498cc512c3e681"
+  },
+  "hospicio-cabanas": {
+   "slug": "hospicio-cabanas",
+   "n": 353,
+   "name": "Hospicio Cabañas",
+   "id": "icon:Q28416",
+   "ids": [
+    "icon:Q28416"
+   ],
+   "rownames": [
+    "Hospicio Cabañas"
+   ],
+   "art_md5": "f9dd9059f523d20fd0c7e75ec2b00c38"
+  },
+  "templo-expiatorio-del-santisimo-sacramento": {
+   "slug": "templo-expiatorio-del-santisimo-sacramento",
+   "n": 354,
+   "name": "Templo Expiatorio del Santísimo Sacramento",
+   "id": "icon:templo-expiatorio-del-santisimo-sacramento",
+   "ids": [
+    "icon:templo-expiatorio-del-santisimo-sacramento"
+   ],
+   "rownames": [
+    "Templo Expiatorio del Santísimo Sacramento"
+   ],
+   "art_md5": "df115d48b31825865af883e32cdad3d9"
+  },
+  "mercado-san-juan-de-dios": {
+   "slug": "mercado-san-juan-de-dios",
+   "n": 355,
+   "name": "Mercado San Juan de Dios",
+   "id": "icon:mercado-san-juan-de-dios",
+   "ids": [
+    "icon:mercado-san-juan-de-dios"
+   ],
+   "rownames": [
+    "Mercado San Juan de Dios"
+   ],
+   "art_md5": "f3dfdc2f3b590860970a840b8f75903b"
+  },
+  "tlaquepaque": {
+   "slug": "tlaquepaque",
+   "n": 356,
+   "name": "Tlaquepaque",
+   "id": "icon:tlaquepaque",
+   "ids": [
+    "icon:tlaquepaque"
+   ],
+   "rownames": [
+    "Tlaquepaque"
+   ],
+   "art_md5": "1eddcf5a80bc4f87a8bd363b91d994b5"
+  },
+  "basilica-of-zapopan": {
+   "slug": "basilica-of-zapopan",
+   "n": 357,
+   "name": "Basilica of Zapopan",
+   "id": "wikidata:Q4867367",
+   "ids": [
+    "wikidata:Q4867367"
+   ],
+   "rownames": [
+    "Basilica of Our Lady of Zapopan"
+   ],
+   "art_md5": "1bcc33fcdfd9aee02f04d58560f31766"
+  },
+  "jose-cuervo-la-rojena-distillery": {
+   "slug": "jose-cuervo-la-rojena-distillery",
+   "n": 358,
+   "name": "Jose Cuervo La Rojeña Distillery",
+   "id": "wv:tequila-jose-cuervo-distillery",
+   "ids": [
+    "wv:tequila-jose-cuervo-distillery"
+   ],
+   "rownames": [
+    "José Cuervo Distillery"
+   ],
+   "art_md5": "5930773f5f7fb0d5c8f7a0b71a0eb22b"
+  },
+  "agave-landscape-of-tequila": {
+   "slug": "agave-landscape-of-tequila",
+   "n": 359,
+   "name": "Agave Landscape of Tequila",
+   "id": "icon:Q2104675",
+   "ids": [
+    "icon:Q2104675"
+   ],
+   "rownames": [
+    "Agave Landscape and Ancient Industrial Facilities of Tequila"
+   ],
+   "art_md5": "570870bf9262b1f030f6b4ac47c16c1b"
+  },
+  "ajijic": {
+   "slug": "ajijic",
+   "n": 361,
+   "name": "Ajijic",
+   "id": "icon:ajijic",
+   "ids": [
+    "icon:ajijic"
+   ],
+   "rownames": [
+    "Ajijic"
+   ],
+   "art_md5": "2f6a0e7e1d592e935def4b2c0ab46e3a"
+  },
+  "guachimontones": {
+   "slug": "guachimontones",
+   "n": 362,
+   "name": "Guachimontones",
+   "id": "icon:guachimontones",
+   "ids": [
+    "icon:guachimontones"
+   ],
+   "rownames": [
+    "Guachimontones"
+   ],
+   "art_md5": "4b65b25f6870d1ea8a7302917f3643cb"
+  },
+  "morelia-historic-center": {
+   "slug": "morelia-historic-center",
+   "n": 363,
+   "name": "Morelia Historic Center",
+   "id": "icon:morelia-historic-center",
+   "ids": [
+    "icon:morelia-historic-center"
+   ],
+   "rownames": [
+    "Morelia Historic Center"
+   ],
+   "art_md5": "f263e262b2e4c7c513893bfc17b76dd2"
+  },
+  "morelia-cathedral": {
+   "slug": "morelia-cathedral",
+   "n": 364,
+   "name": "Morelia Cathedral",
+   "id": "wikidata:Q2329558",
+   "ids": [
+    "wikidata:Q2329558"
+   ],
+   "rownames": [
+    "Cathedral"
+   ],
+   "art_md5": "7e61ed0a903d696a1d051c63007afaab"
+  },
+  "patzcuaro": {
+   "slug": "patzcuaro",
+   "n": 365,
+   "name": "Pátzcuaro",
+   "id": "icon:patzcuaro",
+   "ids": [
+    "icon:patzcuaro"
+   ],
+   "rownames": [
+    "Pátzcuaro"
+   ],
+   "art_md5": "b93ecc6f5b9b2fb03851cc71ceaf4038"
+  },
+  "isla-de-janitzio": {
+   "slug": "isla-de-janitzio",
+   "n": 366,
+   "name": "Isla de Janitzio",
+   "id": "icon:isla-de-janitzio",
+   "ids": [
+    "icon:isla-de-janitzio"
+   ],
+   "rownames": [
+    "Isla de Janitzio"
+   ],
+   "art_md5": "d0843ce1a5488cc12be8f3cf823702c4"
+  },
+  "day-of-the-dead-in-patzcuaro": {
+   "slug": "day-of-the-dead-in-patzcuaro",
+   "n": 367,
+   "name": "Day of the Dead in Pátzcuaro",
+   "id": "icon:day-of-the-dead-in-patzcuaro",
+   "ids": [
+    "icon:day-of-the-dead-in-patzcuaro"
+   ],
+   "rownames": [],
+   "art_md5": "3ea1c0d77fbc4ef2a07d7fdde5636822"
+  },
+  "paricutin-volcano": {
+   "slug": "paricutin-volcano",
+   "n": 368,
+   "name": "Paricutín Volcano",
+   "id": "icon:paricutin-volcano",
+   "ids": [
+    "icon:paricutin-volcano"
+   ],
+   "rownames": [
+    "Paricutín Volcano"
+   ],
+   "art_md5": "027bb34f245d7189d46fee13c9fb7cd3"
+  },
+  "san-juan-parangaricutiro-ruins": {
+   "slug": "san-juan-parangaricutiro-ruins",
+   "n": 369,
+   "name": "San Juan Parangaricutiro Ruins",
+   "id": "icon:san-juan-parangaricutiro-ruins",
+   "ids": [
+    "icon:san-juan-parangaricutiro-ruins"
+   ],
+   "rownames": [
+    "San Juan Parangaricutiro Ruins"
+   ],
+   "art_md5": "86409e9b8c44318b491c4088e8032c66"
+  },
+  "barranca-del-cupatitzio-national-park": {
+   "slug": "barranca-del-cupatitzio-national-park",
+   "n": 370,
+   "name": "Barranca del Cupatitzio National Park",
+   "id": "icon:barranca-del-cupatitzio-national-park",
+   "ids": [
+    "icon:barranca-del-cupatitzio-national-park"
+   ],
+   "rownames": [
+    "Barranca del Cupatitzio National Park"
+   ],
+   "art_md5": "54f3c69e31ab8f854cbb578024bad968"
+  },
+  "volcan-de-colima": {
+   "slug": "volcan-de-colima",
+   "n": 371,
+   "name": "Volcán de Colima",
+   "id": "icon:volcan-de-colima",
+   "ids": [
+    "icon:volcan-de-colima"
+   ],
+   "rownames": [
+    "Volcán de Colima"
+   ],
+   "art_md5": "aa66538432c0219d4fac994fae7c5136"
+  },
+  "teatro-degollado": {
+   "slug": "teatro-degollado",
+   "n": 372,
+   "name": "Teatro Degollado",
+   "id": "icon:teatro-degollado",
+   "ids": [
+    "icon:teatro-degollado"
+   ],
+   "rownames": [
+    "Teatro Degollado"
+   ],
+   "art_md5": "d026e6fb7fadc65d658f0963effa3c73"
+  },
+  "plaza-de-los-mariachis": {
+   "slug": "plaza-de-los-mariachis",
+   "n": 373,
+   "name": "Plaza de los Mariachis",
+   "id": "wikidata:Q28517416",
+   "ids": [
+    "wikidata:Q28517416"
+   ],
+   "rownames": [
+    "Plaza de los Mariachis"
+   ],
+   "art_md5": "119017d3d89c249eb6b6a27d02bf680a"
+  },
+  "palacio-de-gobierno-de-jalisco": {
+   "slug": "palacio-de-gobierno-de-jalisco",
+   "n": 374,
+   "name": "Palacio de Gobierno de Jalisco",
+   "id": "icon:palacio-de-gobierno-de-jalisco",
+   "ids": [
+    "icon:palacio-de-gobierno-de-jalisco"
+   ],
+   "rownames": [
+    "Palacio de Gobierno de Jalisco"
+   ],
+   "art_md5": "e643c56462b88b847cdf4445c7d1cce0"
+  },
+  "bosque-los-colomos": {
+   "slug": "bosque-los-colomos",
+   "n": 375,
+   "name": "Bosque Los Colomos",
+   "id": "icon:bosque-los-colomos",
+   "ids": [
+    "icon:bosque-los-colomos"
+   ],
+   "rownames": [
+    "Bosque Los Colomos"
+   ],
+   "art_md5": "e7254e169e11d649ba57ca970ddc4a95"
+  },
+  "barranca-de-huentitan": {
+   "slug": "barranca-de-huentitan",
+   "n": 376,
+   "name": "Barranca de Huentitán",
+   "id": "icon:barranca-de-huentitan",
+   "ids": [
+    "icon:barranca-de-huentitan"
+   ],
+   "rownames": [
+    "Barranca de Huentitán"
+   ],
+   "art_md5": "60b0a0ed6a2a7d50f8356ec3076d4006"
+  },
+  "tonala-market": {
+   "slug": "tonala-market",
+   "n": 377,
+   "name": "Tonalá Market",
+   "id": "icon:tonala-market",
+   "ids": [
+    "icon:tonala-market"
+   ],
+   "rownames": [
+    "Tonalá Market"
+   ],
+   "art_md5": "c464d5f6719f8493f14d4f64e825e6cd"
+  },
+  "mazamitla": {
+   "slug": "mazamitla",
+   "n": 378,
+   "name": "Mazamitla",
+   "id": "icon:mazamitla",
+   "ids": [
+    "icon:mazamitla"
+   ],
+   "rownames": [
+    "Mazamitla"
+   ],
+   "art_md5": "03ef914751f6573dabd059c80269028e"
+  },
+  "tapalpa": {
+   "slug": "tapalpa",
+   "n": 379,
+   "name": "Tapalpa",
+   "id": "icon:tapalpa",
+   "ids": [
+    "icon:tapalpa"
+   ],
+   "rownames": [
+    "Tapalpa"
+   ],
+   "art_md5": "d5f4d604def8a6c01f5cdd958c9b3793"
+  },
+  "las-piedrotas": {
+   "slug": "las-piedrotas",
+   "n": 380,
+   "name": "Las Piedrotas",
+   "id": "icon:las-piedrotas",
+   "ids": [
+    "icon:las-piedrotas"
+   ],
+   "rownames": [
+    "Las Piedrotas"
+   ],
+   "art_md5": "1031af4818b78a21fae114d14a23c817"
+  },
+  "san-sebastian-del-oeste": {
+   "slug": "san-sebastian-del-oeste",
+   "n": 381,
+   "name": "San Sebastián del Oeste",
+   "id": "wv:san-sebastian-del-oeste-mirador-de-san-sebastian-del-oeste",
+   "ids": [
+    "wv:san-sebastian-del-oeste-mirador-de-san-sebastian-del-oeste"
+   ],
+   "rownames": [
+    "Mirador de San Sebastián del Oeste"
+   ],
+   "art_md5": "3214a06541a74725ab7ea28d45a89e71"
+  },
+  "lagos-de-moreno": {
+   "slug": "lagos-de-moreno",
+   "n": 382,
+   "name": "Lagos de Moreno",
+   "id": "icon:lagos-de-moreno",
+   "ids": [
+    "icon:lagos-de-moreno"
+   ],
+   "rownames": [
+    "Lagos de Moreno"
+   ],
+   "art_md5": "b13158d1217f9bba267161f8fb8b3831"
+  },
+  "morelia-aqueduct": {
+   "slug": "morelia-aqueduct",
+   "n": 383,
+   "name": "Morelia Aqueduct",
+   "id": "icon:morelia-aqueduct",
+   "ids": [
+    "icon:morelia-aqueduct"
+   ],
+   "rownames": [
+    "Morelia Aqueduct"
+   ],
+   "art_md5": "4537e5a5015685e47456e87d5ec5f884"
+  },
+  "mercado-de-dulces-de-morelia": {
+   "slug": "mercado-de-dulces-de-morelia",
+   "n": 384,
+   "name": "Mercado de Dulces de Morelia",
+   "id": "icon:mercado-de-dulces-de-morelia",
+   "ids": [
+    "icon:mercado-de-dulces-de-morelia"
+   ],
+   "rownames": [
+    "Mercado de Dulces de Morelia"
+   ],
+   "art_md5": "df65a70f253e63375a4b48e49637be6d"
+  },
+  "tzintzuntzan": {
+   "slug": "tzintzuntzan",
+   "n": 385,
+   "name": "Tzintzuntzan",
+   "id": "icon:tzintzuntzan",
+   "ids": [
+    "icon:tzintzuntzan"
+   ],
+   "rownames": [
+    "Tzintzuntzan"
+   ],
+   "art_md5": "f450831db8bbfe9f7ffd4f3f3eda7ff7"
+  },
+  "santa-clara-del-cobre": {
+   "slug": "santa-clara-del-cobre",
+   "n": 386,
+   "name": "Santa Clara del Cobre",
+   "id": "icon:santa-clara-del-cobre",
+   "ids": [
+    "icon:santa-clara-del-cobre"
+   ],
+   "rownames": [
+    "Santa Clara del Cobre"
+   ],
+   "art_md5": "f18cf04f48214b3b2adac8675a9daeb1"
+  },
+  "sierra-chincua-monarch-sanctuary": {
+   "slug": "sierra-chincua-monarch-sanctuary",
+   "n": 387,
+   "name": "Sierra Chincua Monarch Sanctuary",
+   "id": "icon:sierra-chincua-monarch-sanctuary",
+   "ids": [
+    "icon:sierra-chincua-monarch-sanctuary"
+   ],
+   "rownames": [
+    "Sierra Chincua Monarch Sanctuary"
+   ],
+   "art_md5": "8b2fb70f702917aba4fe2e77c3b6a857"
+  },
+  "angangueo": {
+   "slug": "angangueo",
+   "n": 388,
+   "name": "Angangueo",
+   "id": "icon:angangueo",
+   "ids": [
+    "icon:angangueo"
+   ],
+   "rownames": [
+    "Angangueo"
+   ],
+   "art_md5": "dc45c054aec5ec18061abdb1286e24e7"
+  },
+  "tlalpujahua": {
+   "slug": "tlalpujahua",
+   "n": 389,
+   "name": "Tlalpujahua",
+   "id": "icon:tlalpujahua",
+   "ids": [
+    "icon:tlalpujahua"
+   ],
+   "rownames": [
+    "Tlalpujahua"
+   ],
+   "art_md5": "fd0e6f7dbcbce3be9782f30f3e4d3d3c"
+  },
+  "cascada-la-tzararacua": {
+   "slug": "cascada-la-tzararacua",
+   "n": 390,
+   "name": "Cascada La Tzaráracua",
+   "id": "icon:cascada-la-tzararacua",
+   "ids": [
+    "icon:cascada-la-tzararacua"
+   ],
+   "rownames": [
+    "Cascada La Tzaráracua"
+   ],
+   "art_md5": "8c1bccaec04241efdb385b7ec7d14044"
+  },
+  "los-azufres": {
+   "slug": "los-azufres",
+   "n": 391,
+   "name": "Los Azufres",
+   "id": "icon:los-azufres",
+   "ids": [
+    "icon:los-azufres"
+   ],
+   "rownames": [
+    "Los Azufres"
+   ],
+   "art_md5": "754d872afaa8a1dc189b93c0f7e8a76e"
+  },
+  "comala": {
+   "slug": "comala",
+   "n": 392,
+   "name": "Comala",
+   "id": "icon:comala",
+   "ids": [
+    "icon:comala"
+   ],
+   "rownames": [
+    "Comala"
+   ],
+   "art_md5": "8174eda4cf68df7ef2a7179d827e840c"
+  },
+  "centro-historico-de-zacatecas": {
+   "slug": "centro-historico-de-zacatecas",
+   "n": 393,
+   "name": "Centro Histórico de Zacatecas",
+   "id": "icon:centro-historico-de-zacatecas",
+   "ids": [
+    "icon:centro-historico-de-zacatecas"
+   ],
+   "rownames": [
+    "Centro Histórico de Zacatecas"
+   ],
+   "art_md5": "4e1960e2dd9fe556af98a823807a7570"
+  },
+  "zacatecas-cathedral": {
+   "slug": "zacatecas-cathedral",
+   "n": 394,
+   "name": "Zacatecas Cathedral",
+   "id": "wikidata:Q2942252",
+   "ids": [
+    "wikidata:Q2942252"
+   ],
+   "rownames": [
+    "Cathedral Basilica of Zacatecas"
+   ],
+   "art_md5": "c452a13dafdbae9967c24c4bd23f08af"
+  },
+  "cerro-de-la-bufa": {
+   "slug": "cerro-de-la-bufa",
+   "n": 395,
+   "name": "Cerro de la Bufa",
+   "id": "icon:cerro-de-la-bufa",
+   "ids": [
+    "icon:cerro-de-la-bufa"
+   ],
+   "rownames": [
+    "Cerro de la Bufa"
+   ],
+   "art_md5": "dc13a1bfcc247ad07f500fce5a890709"
+  },
+  "mina-el-eden": {
+   "slug": "mina-el-eden",
+   "n": 396,
+   "name": "Mina El Edén",
+   "id": "auto:mexico-zacatecas-mina-el-ed-n",
+   "ids": [
+    "auto:mexico-zacatecas-mina-el-ed-n",
+    "wv:mining-tourism-mina-el-eden",
+    "wv:zacatecas-mina-el-eden"
+   ],
+   "rownames": [
+    "Mina El Eden",
+    "Mina El Edén"
+   ],
+   "art_md5": "28f4f081d9e828d9af443ee2e098984d"
+  },
+  "feria-nacional-de-san-marcos": {
+   "slug": "feria-nacional-de-san-marcos",
+   "n": 397,
+   "name": "Feria Nacional de San Marcos",
+   "id": "wv:aguascalientes-san-marcos-garden",
+   "ids": [
+    "wv:aguascalientes-san-marcos-garden"
+   ],
+   "rownames": [
+    "San Marcos Garden"
+   ],
+   "art_md5": "14bb67a6d182071cd933aec2e4440bf1"
+  },
+  "tamul-waterfall": {
+   "slug": "tamul-waterfall",
+   "n": 398,
+   "name": "Tamul Waterfall",
+   "id": "icon:tamul-waterfall",
+   "ids": [
+    "icon:tamul-waterfall"
+   ],
+   "rownames": [
+    "Tamul Waterfall"
+   ],
+   "art_md5": "f86ed35202cf8e64ba95521f593067ab"
+  },
+  "sotano-de-las-golondrinas": {
+   "slug": "sotano-de-las-golondrinas",
+   "n": 399,
+   "name": "Sótano de las Golondrinas",
+   "id": "icon:sotano-de-las-golondrinas",
+   "ids": [
+    "icon:sotano-de-las-golondrinas"
+   ],
+   "rownames": [
+    "Sótano de las Golondrinas"
+   ],
+   "art_md5": "d0793bb07b6c6a830155455f8cb71849"
+  },
+  "las-pozas-de-xilitla": {
+   "slug": "las-pozas-de-xilitla",
+   "n": 400,
+   "name": "Las Pozas de Xilitla",
+   "id": "icon:las-pozas-de-xilitla",
+   "ids": [
+    "icon:las-pozas-de-xilitla"
+   ],
+   "rownames": [
+    "Las Pozas de Xilitla"
+   ],
+   "art_md5": "1bed6fe71106e372433f92c6b664df11"
+  },
+  "puente-de-dios-tamasopo": {
+   "slug": "puente-de-dios-tamasopo",
+   "n": 401,
+   "name": "Puente de Dios Tamasopo",
+   "id": "icon:puente-de-dios-tamasopo",
+   "ids": [
+    "icon:puente-de-dios-tamasopo"
+   ],
+   "rownames": [
+    "Puente de Dios Tamasopo"
+   ],
+   "art_md5": "645afc0260250788dbf0e4838c9b656a"
+  },
+  "cascadas-de-micos": {
+   "slug": "cascadas-de-micos",
+   "n": 402,
+   "name": "Cascadas de Micos",
+   "id": "icon:cascadas-de-micos",
+   "ids": [
+    "icon:cascadas-de-micos"
+   ],
+   "rownames": [
+    "Cascadas de Micos"
+   ],
+   "art_md5": "0c371949610cd2e610da67fc582ec8e5"
+  },
+  "real-de-catorce": {
+   "slug": "real-de-catorce",
+   "n": 403,
+   "name": "Real de Catorce",
+   "id": "wv:real-de-catorce-panteon-de-real-de-catorce",
+   "ids": [
+    "wv:real-de-catorce-panteon-de-real-de-catorce"
+   ],
+   "rownames": [
+    "Panteon de Real de Catorce"
+   ],
+   "art_md5": "c72fbdfb4772d2da1d72815c442c452c"
+  },
+  "san-luis-potosi-historic-center": {
+   "slug": "san-luis-potosi-historic-center",
+   "n": 404,
+   "name": "San Luis Potosí Historic Center",
+   "id": "icon:san-luis-potosi-historic-center",
+   "ids": [
+    "icon:san-luis-potosi-historic-center"
+   ],
+   "rownames": [
+    "San Luis Potosí Historic Center"
+   ],
+   "art_md5": "afd747e4d76cc48d6fbd1dd42dccfc26"
+  },
+  "museo-rafael-coronel": {
+   "slug": "museo-rafael-coronel",
+   "n": 405,
+   "name": "Museo Rafael Coronel",
+   "id": "auto:mexico-zacatecas-museo-rafael-coronel",
+   "ids": [
+    "auto:mexico-zacatecas-museo-rafael-coronel",
+    "wv:zacatecas-museo-rafael-coronel"
+   ],
+   "rownames": [
+    "Museo Rafael Coronel"
+   ],
+   "art_md5": "c1b9092ac80e31d904d2a9947bd75bbd"
+  },
+  "zacatecas-aqueduct": {
+   "slug": "zacatecas-aqueduct",
+   "n": 406,
+   "name": "Zacatecas Aqueduct (El Cubo)",
+   "id": "wikidata:Q5657069",
+   "ids": [
+    "wikidata:Q5657069"
+   ],
+   "rownames": [
+    "Zacatecas Aqueduct"
+   ],
+   "art_md5": "2cfed80bac577dc7dedba2b5071056bf"
+  },
+  "la-quemada": {
+   "slug": "la-quemada",
+   "n": 407,
+   "name": "La Quemada",
+   "id": "wikidata:Q2112520",
+   "ids": [
+    "auto:mexico-zacatecas-la-quemada",
+    "wikidata:Q2112520"
+   ],
+   "rownames": [
+    "La Quemada"
+   ],
+   "art_md5": "35f906dfd6f5598e3a788c8e3def3945"
+  },
+  "jerez-de-garcia-salinas": {
+   "slug": "jerez-de-garcia-salinas",
+   "n": 408,
+   "name": "Jerez de García Salinas",
+   "id": "icon:jerez-de-garcia-salinas",
+   "ids": [
+    "icon:jerez-de-garcia-salinas"
+   ],
+   "rownames": [
+    "Jerez de García Salinas"
+   ],
+   "art_md5": "6ae8cfc24d6810fadadd9d1ef55045b5"
+  },
+  "sierra-de-organos-national-park": {
+   "slug": "sierra-de-organos-national-park",
+   "n": 409,
+   "name": "Sierra de Órganos National Park",
+   "id": "icon:sierra-de-organos-national-park",
+   "ids": [
+    "icon:sierra-de-organos-national-park"
+   ],
+   "rownames": [
+    "Sierra de Órganos National Park"
+   ],
+   "art_md5": "08c89d0f442a363cced0b2129e4f487e"
+  },
+  "sombrerete": {
+   "slug": "sombrerete",
+   "n": 410,
+   "name": "Sombrerete",
+   "id": "icon:sombrerete",
+   "ids": [
+    "icon:sombrerete"
+   ],
+   "rownames": [
+    "Sombrerete"
+   ],
+   "art_md5": "f2349bd9efa96bfc1e2dafaec3537557"
+  },
+  "aguascalientes-historic-center": {
+   "slug": "aguascalientes-historic-center",
+   "n": 411,
+   "name": "Aguascalientes Historic Center",
+   "id": "icon:aguascalientes-historic-center",
+   "ids": [
+    "icon:aguascalientes-historic-center"
+   ],
+   "rownames": [
+    "Aguascalientes Historic Center"
+   ],
+   "art_md5": "95d752fdcc27e0359cd0d11eafc697da"
+  },
+  "museo-nacional-de-la-muerte": {
+   "slug": "museo-nacional-de-la-muerte",
+   "n": 412,
+   "name": "Museo Nacional de la Muerte",
+   "id": "icon:museo-nacional-de-la-muerte",
+   "ids": [
+    "icon:museo-nacional-de-la-muerte"
+   ],
+   "rownames": [
+    "Museo Nacional de la Muerte"
+   ],
+   "art_md5": "3396d4e478dba8987f56097b275391c8"
+  },
+  "real-de-asientos": {
+   "slug": "real-de-asientos",
+   "n": 413,
+   "name": "Real de Asientos",
+   "id": "icon:real-de-asientos",
+   "ids": [
+    "icon:real-de-asientos"
+   ],
+   "rownames": [
+    "Real de Asientos"
+   ],
+   "art_md5": "34e3a875d80665a3601f1c37abc9b8a0"
+  },
+  "calvillo": {
+   "slug": "calvillo",
+   "n": 414,
+   "name": "Calvillo",
+   "id": "icon:calvillo",
+   "ids": [
+    "icon:calvillo"
+   ],
+   "rownames": [
+    "Calvillo"
+   ],
+   "art_md5": "286a2e8dc54a9deb219d540f44a72218"
+  },
+  "xilitla": {
+   "slug": "xilitla",
+   "n": 415,
+   "name": "Xilitla",
+   "id": "icon:xilitla",
+   "ids": [
+    "icon:xilitla"
+   ],
+   "rownames": [
+    "Xilitla"
+   ],
+   "art_md5": "b3db85e9a878d40be601bea42a9f949d"
+  },
+  "cascadas-de-tamasopo": {
+   "slug": "cascadas-de-tamasopo",
+   "n": 416,
+   "name": "Cascadas de Tamasopo",
+   "id": "icon:cascadas-de-tamasopo",
+   "ids": [
+    "icon:cascadas-de-tamasopo"
+   ],
+   "rownames": [
+    "Cascadas de Tamasopo"
+   ],
+   "art_md5": "c1c6479f8b163395a382894319cfdcde"
+  },
+  "cascada-de-minas-viejas": {
+   "slug": "cascada-de-minas-viejas",
+   "n": 417,
+   "name": "Cascada de Minas Viejas",
+   "id": "icon:cascada-de-minas-viejas",
+   "ids": [
+    "icon:cascada-de-minas-viejas"
+   ],
+   "rownames": [
+    "Cascada de Minas Viejas"
+   ],
+   "art_md5": "21da7cb8e32d03a2f481cfe4b44a1667"
+  },
+  "tunel-de-ogarrio": {
+   "slug": "tunel-de-ogarrio",
+   "n": 418,
+   "name": "Túnel de Ogarrio",
+   "id": "icon:tunel-de-ogarrio",
+   "ids": [
+    "icon:tunel-de-ogarrio"
+   ],
+   "rownames": [
+    "Túnel de Ogarrio"
+   ],
+   "art_md5": "55dff129fe3f1e3d0035873def7478db"
+  },
+  "templo-del-carmen": {
+   "slug": "templo-del-carmen",
+   "n": 420,
+   "name": "Templo del Carmen",
+   "id": "wikidata:Q110373047",
+   "ids": [
+    "wikidata:Q110373047"
+   ],
+   "rownames": [
+    "Templo de la Nuestra Senora del Carmen"
+   ],
+   "art_md5": "35bb809e2fa3f08463d3e234ec090c97"
+  },
+  "museo-leonora-carrington": {
+   "slug": "museo-leonora-carrington",
+   "n": 421,
+   "name": "Museo Leonora Carrington",
+   "id": "wikidata:Q66257728",
+   "ids": [
+    "wikidata:Q66257728"
+   ],
+   "rownames": [
+    "Museo Leonora Carrington"
+   ],
+   "art_md5": "b510990ca72f6c4a4f4728a523e14b43"
+  },
+  "laguna-de-la-media-luna": {
+   "slug": "laguna-de-la-media-luna",
+   "n": 422,
+   "name": "Laguna de la Media Luna",
+   "id": "icon:laguna-de-la-media-luna",
+   "ids": [
+    "icon:laguna-de-la-media-luna"
+   ],
+   "rownames": [
+    "Laguna de la Media Luna"
+   ],
+   "art_md5": "d850feff2cdab189851c22302b1fd740"
+  },
+  "tamtoc": {
+   "slug": "tamtoc",
+   "n": 423,
+   "name": "Tamtoc",
+   "id": "icon:tamtoc",
+   "ids": [
+    "icon:tamtoc"
+   ],
+   "rownames": [
+    "Tamtoc"
+   ],
+   "art_md5": "149917c570174e6ee972eb8220bb9ddd"
+  },
+  "el-chepe-railway": {
+   "slug": "el-chepe-railway",
+   "n": 425,
+   "name": "El Chepe Railway",
+   "id": "icon:el-chepe-railway",
+   "ids": [
+    "icon:el-chepe-railway"
+   ],
+   "rownames": [],
+   "art_md5": "b86a6369bcf4d8ea9661c343bf88ef2c"
+  },
+  "creel": {
+   "slug": "creel",
+   "n": 426,
+   "name": "Creel",
+   "id": "icon:creel",
+   "ids": [
+    "icon:creel"
+   ],
+   "rownames": [
+    "Creel"
+   ],
+   "art_md5": "f583c02f83a683260fc68b736475ea96"
+  },
+  "divisadero": {
+   "slug": "divisadero",
+   "n": 427,
+   "name": "Divisadero",
+   "id": "icon:divisadero",
+   "ids": [
+    "icon:divisadero"
+   ],
+   "rownames": [
+    "Divisadero"
+   ],
+   "art_md5": "62418590f871ec0ffe4126606b08e7e2"
+  },
+  "basaseachi-falls": {
+   "slug": "basaseachi-falls",
+   "n": 428,
+   "name": "Basaseachi Falls",
+   "id": "icon:basaseachi-falls",
+   "ids": [
+    "icon:basaseachi-falls"
+   ],
+   "rownames": [
+    "Basaseachi Falls"
+   ],
+   "art_md5": "35381fab48e4f907c20794df026e3edd"
+  },
+  "paquime": {
+   "slug": "paquime",
+   "n": 429,
+   "name": "Paquimé",
+   "id": "icon:paquime",
+   "ids": [
+    "icon:paquime"
+   ],
+   "rownames": [
+    "Paquimé"
+   ],
+   "art_md5": "3ff251a57b1f0093f5a099954641db7c"
+  },
+  "quinta-luz": {
+   "slug": "quinta-luz",
+   "n": 430,
+   "name": "Quinta Luz (Pancho Villa Museum)",
+   "id": "icon:quinta-luz",
+   "ids": [
+    "icon:quinta-luz"
+   ],
+   "rownames": [],
+   "art_md5": "60122f4d181ade2cc26621c7b7ef89a9"
+  },
+  "macroplaza": {
+   "slug": "macroplaza",
+   "n": 431,
+   "name": "Macroplaza",
+   "id": "wikidata:Q2265926",
+   "ids": [
+    "wikidata:Q2265926"
+   ],
+   "rownames": [
+    "Macroplaza"
+   ],
+   "art_md5": "d56b227dbc648cc86ee0bf41a1aff08e"
+  },
+  "santa-lucia-riverwalk": {
+   "slug": "santa-lucia-riverwalk",
+   "n": 432,
+   "name": "Santa Lucía Riverwalk (Paseo Santa Lucía)",
+   "id": "wikidata:Q936165",
+   "ids": [
+    "wikidata:Q936165"
+   ],
+   "rownames": [
+    "Santa Lucía Riverwalk"
+   ],
+   "art_md5": "7dc7a49c7334dd21118c10466d6a6efa"
+  },
+  "fundidora-park-monterrey": {
+   "slug": "fundidora-park-monterrey",
+   "n": 433,
+   "name": "Fundidora Park Monterrey",
+   "id": "icon:fundidora-park-monterrey",
+   "ids": [
+    "icon:fundidora-park-monterrey"
+   ],
+   "rownames": [
+    "Fundidora Park Monterrey"
+   ],
+   "art_md5": "5448aa082d63d93183450f5e0116edfe"
+  },
+  "cerro-de-la-silla": {
+   "slug": "cerro-de-la-silla",
+   "n": 434,
+   "name": "Cerro de la Silla",
+   "id": "wikidata:Q1778291",
+   "ids": [
+    "wikidata:Q1778291"
+   ],
+   "rownames": [
+    "Cerro de la Silla"
+   ],
+   "art_md5": "a39677b3fb084f668c54c0aba457032a"
+  },
+  "chipinque": {
+   "slug": "chipinque",
+   "n": 435,
+   "name": "Chipinque",
+   "id": "icon:chipinque",
+   "ids": [
+    "icon:chipinque"
+   ],
+   "rownames": [
+    "Chipinque"
+   ],
+   "art_md5": "23b95fa850954c94e72a1e67f572637a"
+  },
+  "grutas-de-garcia": {
+   "slug": "grutas-de-garcia",
+   "n": 436,
+   "name": "Grutas de García",
+   "id": "icon:grutas-de-garcia",
+   "ids": [
+    "icon:grutas-de-garcia"
+   ],
+   "rownames": [
+    "Grutas de García"
+   ],
+   "art_md5": "6cc311e8e471652554c0090d66b2c05a"
+  },
+  "cola-de-caballo": {
+   "slug": "cola-de-caballo",
+   "n": 437,
+   "name": "Cola de Caballo",
+   "id": "wv:santiago-nuevo-leon-cascadas-cola-de-caballo",
+   "ids": [
+    "wv:santiago-nuevo-leon-cascadas-cola-de-caballo"
+   ],
+   "rownames": [
+    "Cascadas Cola de Caballo"
+   ],
+   "art_md5": "3db311dd71029c6d38c8d3c9db2204e4"
+  },
+  "canon-de-la-huasteca": {
+   "slug": "canon-de-la-huasteca",
+   "n": 438,
+   "name": "Cañón de la Huasteca",
+   "id": "icon:canon-de-la-huasteca",
+   "ids": [
+    "icon:canon-de-la-huasteca"
+   ],
+   "rownames": [
+    "Cañón de la Huasteca"
+   ],
+   "art_md5": "d8b86517b97ca9b548af55e78841152a"
+  },
+  "potrero-chico": {
+   "slug": "potrero-chico",
+   "n": 439,
+   "name": "Potrero Chico",
+   "id": "icon:potrero-chico",
+   "ids": [
+    "icon:potrero-chico"
+   ],
+   "rownames": [
+    "Potrero Chico"
+   ],
+   "art_md5": "d6e587fef74e493341c9f9baa572bb2e"
+  },
+  "cuatro-cienegas": {
+   "slug": "cuatro-cienegas",
+   "n": 440,
+   "name": "Cuatro Ciénegas",
+   "id": "icon:cuatro-cienegas",
+   "ids": [
+    "icon:cuatro-cienegas"
+   ],
+   "rownames": [
+    "Cuatro Ciénegas"
+   ],
+   "art_md5": "a7bb9c33ecca4e7ddb183d348e9ef387"
+  },
+  "parras-de-la-fuente": {
+   "slug": "parras-de-la-fuente",
+   "n": 441,
+   "name": "Parras de la Fuente",
+   "id": "icon:parras-de-la-fuente",
+   "ids": [
+    "icon:parras-de-la-fuente"
+   ],
+   "rownames": [
+    "Parras de la Fuente"
+   ],
+   "art_md5": "3e9a93b5bbce1114643fa3c6a6837eb4"
+  },
+  "durango-historic-center": {
+   "slug": "durango-historic-center",
+   "n": 442,
+   "name": "Durango Historic Center",
+   "id": "icon:durango-historic-center",
+   "ids": [
+    "icon:durango-historic-center"
+   ],
+   "rownames": [],
+   "art_md5": "0c2a3ebadf4a309d949a16793fd2d185"
+  },
+  "zona-del-silencio": {
+   "slug": "zona-del-silencio",
+   "n": 443,
+   "name": "Zona del Silencio",
+   "id": "icon:zona-del-silencio",
+   "ids": [
+    "icon:zona-del-silencio"
+   ],
+   "rownames": [
+    "Zona del Silencio"
+   ],
+   "art_md5": "bbbbc8ce352e5c87a54aa8bc434d89cb"
+  },
+  "puerto-penasco": {
+   "slug": "puerto-penasco",
+   "n": 444,
+   "name": "Puerto Peñasco",
+   "id": "icon:puerto-penasco",
+   "ids": [
+    "icon:puerto-penasco"
+   ],
+   "rownames": [
+    "Puerto Peñasco"
+   ],
+   "art_md5": "1a270a7c12584b8bbed268bafa00b1b5"
+  },
+  "el-pinacate-biosphere-reserve": {
+   "slug": "el-pinacate-biosphere-reserve",
+   "n": 445,
+   "name": "El Pinacate Biosphere Reserve",
+   "id": "icon:el-pinacate-biosphere-reserve",
+   "ids": [
+    "icon:el-pinacate-biosphere-reserve"
+   ],
+   "rownames": [
+    "El Pinacate Biosphere Reserve"
+   ],
+   "art_md5": "7bbcbfc43db6ad06f046c7d8e4ed4276"
+  },
+  "san-carlos-sonora": {
+   "slug": "san-carlos-sonora",
+   "n": 446,
+   "name": "San Carlos Sonora",
+   "id": "icon:san-carlos-sonora",
+   "ids": [
+    "icon:san-carlos-sonora"
+   ],
+   "rownames": [
+    "San Carlos Sonora"
+   ],
+   "art_md5": "c23a695e16ac389b8421467c84159a7e"
+  },
+  "alamos": {
+   "slug": "alamos",
+   "n": 447,
+   "name": "Álamos",
+   "id": "icon:alamos",
+   "ids": [
+    "icon:alamos"
+   ],
+   "rownames": [
+    "Álamos"
+   ],
+   "art_md5": "9365722e6b46343332045df93ddea5b1"
+  },
+  "el-fuerte": {
+   "slug": "el-fuerte",
+   "n": 448,
+   "name": "El Fuerte",
+   "id": "wv:el-fuerte-el-fuerte-museum",
+   "ids": [
+    "wv:el-fuerte-el-fuerte-museum"
+   ],
+   "rownames": [
+    "El Fuerte Museum"
+   ],
+   "art_md5": "814fd5cdfa0b8bf39005d7447582e696"
+  },
+  "parque-de-aventura-barrancas-del-cobre": {
+   "slug": "parque-de-aventura-barrancas-del-cobre",
+   "n": 449,
+   "name": "Parque de Aventura Barrancas del Cobre",
+   "id": "icon:parque-de-aventura-barrancas-del-cobre",
+   "ids": [
+    "icon:parque-de-aventura-barrancas-del-cobre"
+   ],
+   "rownames": [
+    "Parque de Aventura Barrancas del Cobre"
+   ],
+   "art_md5": "865ebef0c1926f08203346997415db96"
+  },
+  "lake-arareko": {
+   "slug": "lake-arareko",
+   "n": 450,
+   "name": "Lake Arareko",
+   "id": "icon:lake-arareko",
+   "ids": [
+    "icon:lake-arareko"
+   ],
+   "rownames": [
+    "Lake Arareko"
+   ],
+   "art_md5": "1eb42f76263e0f7a9a49716327caf668"
+  },
+  "valle-de-los-monjes": {
+   "slug": "valle-de-los-monjes",
+   "n": 451,
+   "name": "Valle de los Monjes",
+   "id": "icon:valle-de-los-monjes",
+   "ids": [
+    "icon:valle-de-los-monjes"
+   ],
+   "rownames": [
+    "Valle de los Monjes"
+   ],
+   "art_md5": "3f8af0d634d0fcc63d6b7a56559143cd"
+  },
+  "cusarare-waterfall": {
+   "slug": "cusarare-waterfall",
+   "n": 452,
+   "name": "Cusárare Waterfall",
+   "id": "icon:cusarare-waterfall",
+   "ids": [
+    "icon:cusarare-waterfall"
+   ],
+   "rownames": [
+    "Cusárare Waterfall"
+   ],
+   "art_md5": "585345a5e0fe2a2c90f3d6d4e117eb86"
+  },
+  "batopilas": {
+   "slug": "batopilas",
+   "n": 453,
+   "name": "Batopilas",
+   "id": "icon:batopilas",
+   "ids": [
+    "icon:batopilas"
+   ],
+   "rownames": [
+    "Batopilas"
+   ],
+   "art_md5": "82e120891ba08b5842370b76eb960f60"
+  },
+  "chihuahua-cathedral": {
+   "slug": "chihuahua-cathedral",
+   "n": 454,
+   "name": "Chihuahua Cathedral",
+   "id": "wikidata:Q10663658",
+   "ids": [
+    "wikidata:Q10663658"
+   ],
+   "rownames": [
+    "Chihuahua Cathedral"
+   ],
+   "art_md5": "787add68f9f96af26d38ed7953c2f5c0"
+  },
+  "mata-ortiz": {
+   "slug": "mata-ortiz",
+   "n": 455,
+   "name": "Mata Ortiz",
+   "id": "icon:mata-ortiz",
+   "ids": [
+    "icon:mata-ortiz"
+   ],
+   "rownames": [
+    "Mata Ortiz"
+   ],
+   "art_md5": "8b865a27d34806c6c897902f405e687e"
+  },
+  "cuarenta-casas": {
+   "slug": "cuarenta-casas",
+   "n": 456,
+   "name": "Cuarenta Casas",
+   "id": "icon:cuarenta-casas",
+   "ids": [
+    "icon:cuarenta-casas"
+   ],
+   "rownames": [
+    "Cuarenta Casas"
+   ],
+   "art_md5": "621efe6b5375332998bff75fccd399c1"
+  },
+  "samalayuca-dunes": {
+   "slug": "samalayuca-dunes",
+   "n": 457,
+   "name": "Samalayuca Dunes",
+   "id": "icon:samalayuca-dunes",
+   "ids": [
+    "icon:samalayuca-dunes"
+   ],
+   "rownames": [
+    "Samalayuca Dunes"
+   ],
+   "art_md5": "2a0505471e81ef5cea86a84ba077285f"
+  },
+  "hidalgo-del-parral": {
+   "slug": "hidalgo-del-parral",
+   "n": 458,
+   "name": "Hidalgo del Parral",
+   "id": "icon:hidalgo-del-parral",
+   "ids": [
+    "icon:hidalgo-del-parral"
+   ],
+   "rownames": [
+    "Hidalgo del Parral"
+   ],
+   "art_md5": "d26cc7e1c150b0d2930b942d08fad2f7"
+  },
+  "barrio-antiguo": {
+   "slug": "barrio-antiguo",
+   "n": 459,
+   "name": "Barrio Antiguo",
+   "id": "icon:barrio-antiguo",
+   "ids": [
+    "icon:barrio-antiguo"
+   ],
+   "rownames": [
+    "Barrio Antiguo"
+   ],
+   "art_md5": "e02e28350d4c4ab8fc6c3e8603df036d"
+  },
+  "museo-marco": {
+   "slug": "museo-marco",
+   "n": 460,
+   "name": "Museo MARCO",
+   "id": "icon:museo-marco",
+   "ids": [
+    "icon:museo-marco"
+   ],
+   "rownames": [
+    "Museo MARCO"
+   ],
+   "art_md5": "ea5b5d87abd4f38fa9258a3143cc3e8a"
+  },
+  "monterrey-cathedral": {
+   "slug": "monterrey-cathedral",
+   "n": 461,
+   "name": "Monterrey Cathedral",
+   "id": "wikidata:Q5758389",
+   "ids": [
+    "wikidata:Q5758389"
+   ],
+   "rownames": [
+    "Monterrey Cathedral"
+   ],
+   "art_md5": "b4b0973e942c00f0d6428386afcacf49"
+  },
+  "palacio-del-obispado": {
+   "slug": "palacio-del-obispado",
+   "n": 462,
+   "name": "Palacio del Obispado",
+   "id": "icon:palacio-del-obispado",
+   "ids": [
+    "icon:palacio-del-obispado"
+   ],
+   "rownames": [
+    "Palacio del Obispado"
+   ],
+   "art_md5": "9f7e06e29bd12068abab96bed8cda62e"
+  },
+  "santiago-nuevo-leon": {
+   "slug": "santiago-nuevo-leon",
+   "n": 463,
+   "name": "Santiago Nuevo León",
+   "id": "icon:santiago-nuevo-leon",
+   "ids": [
+    "icon:santiago-nuevo-leon"
+   ],
+   "rownames": [
+    "Santiago Nuevo León"
+   ],
+   "art_md5": "94fcc398fa1858eed1817b9413860124"
+  },
+  "cumbres-de-monterrey-national-park": {
+   "slug": "cumbres-de-monterrey-national-park",
+   "n": 464,
+   "name": "Cumbres de Monterrey National Park",
+   "id": "wikidata:Q4847102",
+   "ids": [
+    "wikidata:Q4847102"
+   ],
+   "rownames": [
+    "Cumbres of Monterrey National Park"
+   ],
+   "art_md5": "4b31779382474cc7f23bbbcb5e7ca1fa"
+  },
+  "matacanes-canyon": {
+   "slug": "matacanes-canyon",
+   "n": 465,
+   "name": "Matacanes Canyon",
+   "id": "icon:matacanes-canyon",
+   "ids": [
+    "icon:matacanes-canyon"
+   ],
+   "rownames": [
+    "Matacanes Canyon"
+   ],
+   "art_md5": "eab5b1f2d5d6ae4022d909a307d13e9d"
+  },
+  "bioparque-estrella": {
+   "slug": "bioparque-estrella",
+   "n": 466,
+   "name": "Bioparque Estrella",
+   "id": "icon:bioparque-estrella",
+   "ids": [
+    "icon:bioparque-estrella"
+   ],
+   "rownames": [
+    "Bioparque Estrella"
+   ],
+   "art_md5": "d2626c154cb9962ef37e1812fe0e4112"
+  },
+  "dunas-de-yeso": {
+   "slug": "dunas-de-yeso",
+   "n": 467,
+   "name": "Dunas de Yeso",
+   "id": "icon:dunas-de-yeso",
+   "ids": [
+    "icon:dunas-de-yeso"
+   ],
+   "rownames": [
+    "Dunas de Yeso"
+   ],
+   "art_md5": "a183df6e26b9dcc48d596a64d36ccd1c"
+  },
+  "casa-madero-winery": {
+   "slug": "casa-madero-winery",
+   "n": 468,
+   "name": "Casa Madero Winery",
+   "id": "icon:casa-madero-winery",
+   "ids": [
+    "icon:casa-madero-winery"
+   ],
+   "rownames": [
+    "Casa Madero Winery"
+   ],
+   "art_md5": "7e3afd234cbe6d3cded472c5fff0445a"
+  },
+  "saltillo-historic-center": {
+   "slug": "saltillo-historic-center",
+   "n": 469,
+   "name": "Saltillo Historic Center",
+   "id": "icon:saltillo-historic-center",
+   "ids": [
+    "icon:saltillo-historic-center"
+   ],
+   "rownames": [
+    "Saltillo Historic Center"
+   ],
+   "art_md5": "23ae08ed32e2f40782cad5f8e523df94"
+  },
+  "museo-del-desierto": {
+   "slug": "museo-del-desierto",
+   "n": 470,
+   "name": "Museo del Desierto",
+   "id": "icon:museo-del-desierto",
+   "ids": [
+    "icon:museo-del-desierto"
+   ],
+   "rownames": [
+    "Museo del Desierto"
+   ],
+   "art_md5": "95a3990164df7ddf9d66d6f8999a315e"
+  },
+  "arteaga": {
+   "slug": "arteaga",
+   "n": 471,
+   "name": "Arteaga",
+   "id": "icon:arteaga",
+   "ids": [
+    "icon:arteaga"
+   ],
+   "rownames": [
+    "Arteaga"
+   ],
+   "art_md5": "bb1a8809e169197ba78464bb289ebc0a"
+  },
+  "cristo-de-las-noas": {
+   "slug": "cristo-de-las-noas",
+   "n": 472,
+   "name": "Cristo de las Noas",
+   "id": "icon:cristo-de-las-noas",
+   "ids": [
+    "icon:cristo-de-las-noas"
+   ],
+   "rownames": [
+    "Cristo de las Noas"
+   ],
+   "art_md5": "2b0f4a14c5a1ec294ba26afc5ebe52e0"
+  },
+  "catedral-basilica-de-durango": {
+   "slug": "catedral-basilica-de-durango",
+   "n": 474,
+   "name": "Catedral Basílica de Durango",
+   "id": "wikidata:Q5758355",
+   "ids": [
+    "wikidata:Q5758355"
+   ],
+   "rownames": [
+    "Basilica of Durango"
+   ],
+   "art_md5": "56aa93684fded697c1379e5cbca680a6"
+  },
+  "paseo-del-viejo-oeste": {
+   "slug": "paseo-del-viejo-oeste",
+   "n": 475,
+   "name": "Paseo del Viejo Oeste",
+   "id": "icon:paseo-del-viejo-oeste",
+   "ids": [
+    "icon:paseo-del-viejo-oeste"
+   ],
+   "rownames": [
+    "Paseo del Viejo Oeste"
+   ],
+   "art_md5": "13d190f0c11204ed3418b2314bb98161"
+  },
+  "teleferico-de-durango": {
+   "slug": "teleferico-de-durango",
+   "n": 476,
+   "name": "Teleférico de Durango",
+   "id": "icon:teleferico-de-durango",
+   "ids": [
+    "icon:teleferico-de-durango"
+   ],
+   "rownames": [
+    "Teleférico de Durango"
+   ],
+   "art_md5": "a224966e833b3774905da0b6a0f88d4c"
+  },
+  "puente-de-ojuela": {
+   "slug": "puente-de-ojuela",
+   "n": 477,
+   "name": "Puente de Ojuela",
+   "id": "icon:puente-de-ojuela",
+   "ids": [
+    "icon:puente-de-ojuela"
+   ],
+   "rownames": [
+    "Puente de Ojuela"
+   ],
+   "art_md5": "d0282f1b4cc02bf25b3c8dfa63ca238e"
+  },
+  "mexiquillo": {
+   "slug": "mexiquillo",
+   "n": 478,
+   "name": "Mexiquillo",
+   "id": "icon:mexiquillo",
+   "ids": [
+    "icon:mexiquillo"
+   ],
+   "rownames": [
+    "Mexiquillo"
+   ],
+   "art_md5": "a6fb6177e8812cd4ee514a0ae047366b"
+  },
+  "puente-baluarte": {
+   "slug": "puente-baluarte",
+   "n": 479,
+   "name": "Puente Baluarte",
+   "id": "icon:puente-baluarte",
+   "ids": [
+    "icon:puente-baluarte"
+   ],
+   "rownames": [
+    "Puente Baluarte"
+   ],
+   "art_md5": "425fa64f0a85c6dc626d028f67ba8269"
+  },
+  "bahia-de-kino": {
+   "slug": "bahia-de-kino",
+   "n": 480,
+   "name": "Bahía de Kino",
+   "id": "icon:bahia-de-kino",
+   "ids": [
+    "icon:bahia-de-kino"
+   ],
+   "rownames": [
+    "Bahía de Kino"
+   ],
+   "art_md5": "b724229f9e1caeba2fb1c4f00d39e683"
+  },
+  "isla-tiburon": {
+   "slug": "isla-tiburon",
+   "n": 481,
+   "name": "Isla Tiburón",
+   "id": "icon:isla-tiburon",
+   "ids": [
+    "icon:isla-tiburon"
+   ],
+   "rownames": [
+    "Isla Tiburón"
+   ],
+   "art_md5": "40644ec0731c77766b8d290a6756bdd3"
+  },
+  "cosala": {
+   "slug": "cosala",
+   "n": 482,
+   "name": "Cosalá",
+   "id": "icon:cosala",
+   "ids": [
+    "icon:cosala"
+   ],
+   "rownames": [
+    "Cosalá"
+   ],
+   "art_md5": "6afea65d9bf746db83e314cb0da1e36d"
+  },
+  "el-rosario-sinaloa": {
+   "slug": "el-rosario-sinaloa",
+   "n": 483,
+   "name": "El Rosario Sinaloa",
+   "id": "icon:el-rosario-sinaloa",
+   "ids": [
+    "icon:el-rosario-sinaloa"
+   ],
+   "rownames": [
+    "El Rosario Sinaloa"
+   ],
+   "art_md5": "8ed9d2ccdd3691d87005ebf9273636be"
+  },
+  "las-labradas": {
+   "slug": "las-labradas",
+   "n": 484,
+   "name": "Las Labradas",
+   "id": "icon:las-labradas",
+   "ids": [
+    "icon:las-labradas"
+   ],
+   "rownames": [
+    "Las Labradas"
+   ],
+   "art_md5": "5b91f009f211ebb910b918e586c7b143"
+  },
+  "valle-de-guadalupe-wine-country": {
+   "slug": "valle-de-guadalupe-wine-country",
+   "n": 486,
+   "name": "Valle de Guadalupe Wine Country",
+   "id": "icon:valle-de-guadalupe-wine-country",
+   "ids": [
+    "icon:valle-de-guadalupe-wine-country"
+   ],
+   "rownames": [
+    "Valle de Guadalupe Wine Country"
+   ],
+   "art_md5": "8bab735dc83d7176296dfaa541de8d71"
+  },
+  "la-bufadora": {
+   "slug": "la-bufadora",
+   "n": 487,
+   "name": "La Bufadora",
+   "id": "icon:la-bufadora",
+   "ids": [
+    "icon:la-bufadora"
+   ],
+   "rownames": [
+    "La Bufadora"
+   ],
+   "art_md5": "9dfbcc8c7c85c56321e66a007a026fec"
+  },
+  "avenida-revolucion": {
+   "slug": "avenida-revolucion",
+   "n": 488,
+   "name": "Avenida Revolución",
+   "id": "icon:avenida-revolucion",
+   "ids": [
+    "icon:avenida-revolucion"
+   ],
+   "rownames": [
+    "Avenida Revolución"
+   ],
+   "art_md5": "e076814fafa8ac08b4c23b624ba06981"
+  },
+  "rosarito-beach": {
+   "slug": "rosarito-beach",
+   "n": 489,
+   "name": "Rosarito Beach",
+   "id": "icon:rosarito-beach",
+   "ids": [
+    "icon:rosarito-beach"
+   ],
+   "rownames": [
+    "Rosarito Beach"
+   ],
+   "art_md5": "9ddf3101be0489f0368f444574e07759"
+  },
+  "playa-el-medano": {
+   "slug": "playa-el-medano",
+   "n": 490,
+   "name": "Playa El Médano",
+   "id": "icon:playa-el-medano",
+   "ids": [
+    "icon:playa-el-medano"
+   ],
+   "rownames": [
+    "Playa El Medano"
+   ],
+   "art_md5": "10d80bb1b3f05d555c4e08681af942b0"
+  },
+  "playa-del-amor": {
+   "slug": "playa-del-amor",
+   "n": 491,
+   "name": "Playa del Amor",
+   "id": "icon:playa-del-amor",
+   "ids": [
+    "icon:playa-del-amor"
+   ],
+   "rownames": [
+    "Playa del Amor"
+   ],
+   "art_md5": "5af9a9f6ad199b31b1106389747c8dbf"
+  },
+  "san-jose-del-cabo-art-district": {
+   "slug": "san-jose-del-cabo-art-district",
+   "n": 492,
+   "name": "San José del Cabo Art District",
+   "id": "icon:san-jose-del-cabo-art-district",
+   "ids": [
+    "icon:san-jose-del-cabo-art-district"
+   ],
+   "rownames": [
+    "San José del Cabo Art District"
+   ],
+   "art_md5": "ebb6a979cb8d9fc6e446df5d4488ca56"
+  },
+  "cabo-pulmo-national-park": {
+   "slug": "cabo-pulmo-national-park",
+   "n": 493,
+   "name": "Cabo Pulmo National Park",
+   "id": "wikidata:Q3364404",
+   "ids": [
+    "wikidata:Q3364404"
+   ],
+   "rownames": [
+    "Cabo Pulmo National Park"
+   ],
+   "art_md5": "3d6123d68490c49fd5b44a6b443e62d9"
+  },
+  "todos-santos": {
+   "slug": "todos-santos",
+   "n": 494,
+   "name": "Todos Santos",
+   "id": "icon:todos-santos",
+   "ids": [
+    "icon:todos-santos"
+   ],
+   "rownames": [
+    "Todos Santos"
+   ],
+   "art_md5": "a2bf0b681e47da89065473d9992d7d28"
+  },
+  "la-paz-malecon": {
+   "slug": "la-paz-malecon",
+   "n": 495,
+   "name": "La Paz Malecón",
+   "id": "icon:la-paz-malecon",
+   "ids": [
+    "icon:la-paz-malecon"
+   ],
+   "rownames": [
+    "La Paz Malecón"
+   ],
+   "art_md5": "c22aef99622909e23ee9902c71a5cf84"
+  },
+  "balandra-beach": {
+   "slug": "balandra-beach",
+   "n": 496,
+   "name": "Balandra Beach",
+   "id": "icon:balandra-beach",
+   "ids": [
+    "icon:balandra-beach"
+   ],
+   "rownames": [
+    "Balandra Beach"
+   ],
+   "art_md5": "a3c16f5f74e3589b73b352b69494bb20"
+  },
+  "espiritu-santo-island": {
+   "slug": "espiritu-santo-island",
+   "n": 497,
+   "name": "Espíritu Santo Island",
+   "id": "icon:espiritu-santo-island",
+   "ids": [
+    "icon:espiritu-santo-island"
+   ],
+   "rownames": [
+    "Espíritu Santo Island"
+   ],
+   "art_md5": "90817f89da9dfca25ed0c163af359775"
+  },
+  "whale-shark-swim-la-paz": {
+   "slug": "whale-shark-swim-la-paz",
+   "n": 498,
+   "name": "Whale Shark Swim La Paz",
+   "id": "icon:whale-shark-swim-la-paz",
+   "ids": [
+    "icon:whale-shark-swim-la-paz"
+   ],
+   "rownames": [],
+   "art_md5": "1aa73e1402720867110635ae0ebc17eb"
+  },
+  "loreto": {
+   "slug": "loreto",
+   "n": 499,
+   "name": "Loreto",
+   "id": "icon:loreto",
+   "ids": [
+    "icon:loreto"
+   ],
+   "rownames": [
+    "Loreto"
+   ],
+   "art_md5": "0208901aaf85c325e4fdfc7c241ec9f1"
+  },
+  "bahia-concepcion": {
+   "slug": "bahia-concepcion",
+   "n": 500,
+   "name": "Bahía Concepción",
+   "id": "icon:bahia-concepcion",
+   "ids": [
+    "icon:bahia-concepcion"
+   ],
+   "rownames": [
+    "Bahía Concepción"
+   ],
+   "art_md5": "d273f0ce6014d04806e5cab4ad00ac1b"
+  },
+  "laguna-san-ignacio-whale-watching": {
+   "slug": "laguna-san-ignacio-whale-watching",
+   "n": 501,
+   "name": "Laguna San Ignacio Whale Watching",
+   "id": "icon:laguna-san-ignacio-whale-watching",
+   "ids": [
+    "icon:laguna-san-ignacio-whale-watching"
+   ],
+   "rownames": [
+    "Laguna San Ignacio Whale Watching"
+   ],
+   "art_md5": "3965587421a30bab9d9ca3f00c0fa023"
+  },
+  "laguna-ojo-de-liebre": {
+   "slug": "laguna-ojo-de-liebre",
+   "n": 502,
+   "name": "Laguna Ojo de Liebre",
+   "id": "icon:laguna-ojo-de-liebre",
+   "ids": [
+    "icon:laguna-ojo-de-liebre"
+   ],
+   "rownames": [
+    "Laguna Ojo de Liebre"
+   ],
+   "art_md5": "33e08289940eba8cae10adcb21c29835"
+  },
+  "sierra-de-san-francisco-cave-paintings": {
+   "slug": "sierra-de-san-francisco-cave-paintings",
+   "n": 503,
+   "name": "Sierra de San Francisco Cave Paintings",
+   "id": "icon:sierra-de-san-francisco-cave-paintings",
+   "ids": [
+    "icon:sierra-de-san-francisco-cave-paintings"
+   ],
+   "rownames": [
+    "Sierra de San Francisco Cave Paintings"
+   ],
+   "art_md5": "3c4996411248ca8b7d220f6d03e6f561"
+  },
+  "ensenada-malecon": {
+   "slug": "ensenada-malecon",
+   "n": 504,
+   "name": "Ensenada Malecón",
+   "id": "icon:ensenada-malecon",
+   "ids": [
+    "icon:ensenada-malecon"
+   ],
+   "rownames": [
+    "Ensenada Malecón"
+   ],
+   "art_md5": "42b9741e44018ce39f09913e31a9dca3"
+  },
+  "hussongs-cantina": {
+   "slug": "hussongs-cantina",
+   "n": 505,
+   "name": "Hussong's Cantina",
+   "id": "icon:hussongs-cantina",
+   "ids": [
+    "icon:hussongs-cantina"
+   ],
+   "rownames": [
+    "Hussong's Cantina"
+   ],
+   "art_md5": "4a0472e0c9d75a499cfd814a5ec2088b"
+  },
+  "tijuana-cultural-center": {
+   "slug": "tijuana-cultural-center",
+   "n": 506,
+   "name": "Tijuana Cultural Center",
+   "id": "icon:tijuana-cultural-center",
+   "ids": [
+    "icon:tijuana-cultural-center"
+   ],
+   "rownames": [
+    "Tijuana Cultural Center"
+   ],
+   "art_md5": "f0c25bcfb8c79b18b5a13e9de18517d9"
+  },
+  "playas-de-tijuana-friendship-park": {
+   "slug": "playas-de-tijuana-friendship-park",
+   "n": 508,
+   "name": "Playas de Tijuana Friendship Park",
+   "id": "icon:playas-de-tijuana-friendship-park",
+   "ids": [
+    "icon:playas-de-tijuana-friendship-park"
+   ],
+   "rownames": [
+    "Playas de Tijuana Friendship Park"
+   ],
+   "art_md5": "df882f842224a307e365c26950fcde5a"
+  },
+  "puerto-nuevo": {
+   "slug": "puerto-nuevo",
+   "n": 509,
+   "name": "Puerto Nuevo",
+   "id": "icon:puerto-nuevo",
+   "ids": [
+    "icon:puerto-nuevo"
+   ],
+   "rownames": [
+    "Puerto Nuevo"
+   ],
+   "art_md5": "5a1e4d806acd950abb5186b7a5a654a9"
+  },
+  "tecate": {
+   "slug": "tecate",
+   "n": 510,
+   "name": "Tecate",
+   "id": "icon:tecate",
+   "ids": [
+    "icon:tecate"
+   ],
+   "rownames": [
+    "Tecate"
+   ],
+   "art_md5": "764e7538a17483c3ebc3563501b0b55d"
+  },
+  "valle-de-los-gigantes": {
+   "slug": "valle-de-los-gigantes",
+   "n": 512,
+   "name": "Valle de los Gigantes",
+   "id": "icon:valle-de-los-gigantes",
+   "ids": [
+    "icon:valle-de-los-gigantes"
+   ],
+   "rownames": [
+    "Valle de los Gigantes"
+   ],
+   "art_md5": "7ebda512a163449336512467a3bd3341"
+  },
+  "sierra-de-san-pedro-martir-national-park": {
+   "slug": "sierra-de-san-pedro-martir-national-park",
+   "n": 513,
+   "name": "Sierra de San Pedro Mártir National Park",
+   "id": "icon:sierra-de-san-pedro-martir-national-park",
+   "ids": [
+    "icon:sierra-de-san-pedro-martir-national-park"
+   ],
+   "rownames": [
+    "Sierra de San Pedro Mártir National Park"
+   ],
+   "art_md5": "9a17079c20266214930dfeb54f10d1b8"
+  },
+  "bahia-de-los-angeles": {
+   "slug": "bahia-de-los-angeles",
+   "n": 514,
+   "name": "Bahía de los Ángeles",
+   "id": "icon:bahia-de-los-angeles",
+   "ids": [
+    "icon:bahia-de-los-angeles"
+   ],
+   "rownames": [
+    "Bahía de los Ángeles"
+   ],
+   "art_md5": "f06af2b946a9138246782e6e80da2388"
+  },
+  "catavina-boulder-field": {
+   "slug": "catavina-boulder-field",
+   "n": 515,
+   "name": "Cataviña Boulder Field",
+   "id": "icon:catavina-boulder-field",
+   "ids": [
+    "icon:catavina-boulder-field"
+   ],
+   "rownames": [],
+   "art_md5": "a4b9ba5e99b84af8d309f670928e1550"
+  },
+  "playa-santa-maria": {
+   "slug": "playa-santa-maria",
+   "n": 516,
+   "name": "Playa Santa María",
+   "id": "icon:playa-santa-maria",
+   "ids": [
+    "icon:playa-santa-maria"
+   ],
+   "rownames": [
+    "Playa Santa María"
+   ],
+   "art_md5": "2af012c3f64e026197cad2ca8311eaf2"
+  },
+  "playa-chileno": {
+   "slug": "playa-chileno",
+   "n": 517,
+   "name": "Playa Chileno",
+   "id": "icon:playa-chileno",
+   "ids": [
+    "icon:playa-chileno"
+   ],
+   "rownames": [
+    "Playa Chileno"
+   ],
+   "art_md5": "83fa2cc29f934bec1907cefad354a33b"
+  },
+  "hotel-california-todos-santos": {
+   "slug": "hotel-california-todos-santos",
+   "n": 518,
+   "name": "Hotel California Todos Santos",
+   "id": "icon:hotel-california-todos-santos",
+   "ids": [
+    "icon:hotel-california-todos-santos"
+   ],
+   "rownames": [
+    "Hotel California Todos Santos"
+   ],
+   "art_md5": "ddb62634acc86b941471e56a62f5b4a1"
+  },
+  "cerritos-beach-todos-santos": {
+   "slug": "cerritos-beach-todos-santos",
+   "n": 519,
+   "name": "Cerritos Beach Todos Santos",
+   "id": "icon:cerritos-beach-todos-santos",
+   "ids": [
+    "icon:cerritos-beach-todos-santos"
+   ],
+   "rownames": [
+    "Cerritos Beach Todos Santos"
+   ],
+   "art_md5": "74ec1eb6bd81f6441b4ddbb67caa5901"
+  },
+  "playa-el-tecolote": {
+   "slug": "playa-el-tecolote",
+   "n": 520,
+   "name": "Playa El Tecolote",
+   "id": "icon:playa-el-tecolote",
+   "ids": [
+    "icon:playa-el-tecolote"
+   ],
+   "rownames": [
+    "Playa El Tecolote"
+   ],
+   "art_md5": "82349b0ddd2d345b92f8d32fefd5111b"
+  },
+  "mision-san-javier": {
+   "slug": "mision-san-javier",
+   "n": 521,
+   "name": "Misión San Javier",
+   "id": "icon:mision-san-javier",
+   "ids": [
+    "icon:mision-san-javier"
+   ],
+   "rownames": [
+    "Misión San Javier"
+   ],
+   "art_md5": "6e61efc7fc56d46e917c96c093c19302"
+  },
+  "mulege": {
+   "slug": "mulege",
+   "n": 523,
+   "name": "Mulegé",
+   "id": "icon:mulege",
+   "ids": [
+    "icon:mulege"
+   ],
+   "rownames": [
+    "Mulegé"
+   ],
+   "art_md5": "fb1c20be643b36f9e55375289c3ed28e"
+  },
+  "santa-rosalia": {
+   "slug": "santa-rosalia",
+   "n": 524,
+   "name": "Santa Rosalía",
+   "id": "icon:santa-rosalia",
+   "ids": [
+    "icon:santa-rosalia"
+   ],
+   "rownames": [
+    "Santa Rosalía"
+   ],
+   "art_md5": "8892a41864e33955dc928c058c204c64"
+  },
+  "mision-san-ignacio": {
+   "slug": "mision-san-ignacio",
+   "n": 525,
+   "name": "Misión San Ignacio",
+   "id": "wikidata:Q6875731",
+   "ids": [
+    "wikidata:Q6875731"
+   ],
+   "rownames": [
+    "Misión de San Ignacio Kadakaamán"
+   ],
+   "art_md5": "aa8d465cea75349452becb0309fe1991"
+  },
+  "los-barriles": {
+   "slug": "los-barriles",
+   "n": 526,
+   "name": "Los Barriles",
+   "id": "icon:los-barriles",
+   "ids": [
+    "icon:los-barriles"
+   ],
+   "rownames": [
+    "Los Barriles"
+   ],
+   "art_md5": "08a70da3a7b37de0d9bffdf49993d13d"
+  },
+  "el-triunfo": {
+   "slug": "el-triunfo",
+   "n": 527,
+   "name": "El Triunfo",
+   "id": "icon:el-triunfo",
+   "ids": [
+    "icon:el-triunfo"
+   ],
+   "rownames": [
+    "El Triunfo"
+   ],
+   "art_md5": "652a1d73712aca06274ea3106bd586fe"
+  },
+  "sierra-de-la-laguna-biosphere-reserve": {
+   "slug": "sierra-de-la-laguna-biosphere-reserve",
+   "n": 528,
+   "name": "Sierra de la Laguna Biosphere Reserve",
+   "id": "icon:sierra-de-la-laguna-biosphere-reserve",
+   "ids": [
+    "icon:sierra-de-la-laguna-biosphere-reserve"
+   ],
+   "rownames": [
+    "Sierra de la Laguna Biosphere Reserve"
+   ],
+   "art_md5": "c7801f0f3751c495fad765a30e0eeb91"
+  },
+  "bahia-magdalena-whale-watching": {
+   "slug": "bahia-magdalena-whale-watching",
+   "n": 529,
+   "name": "Bahía Magdalena Whale Watching",
+   "id": "icon:bahia-magdalena-whale-watching",
+   "ids": [
+    "icon:bahia-magdalena-whale-watching"
+   ],
+   "rownames": [],
+   "art_md5": "4090533e4b28ad6d1b7fb3724ab8c25b"
+  }
+ }
+}

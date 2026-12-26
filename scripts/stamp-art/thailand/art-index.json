@@ -1,0 +1,5530 @@
+{
+ "cc": "TH",
+ "country": "Thailand",
+ "list": "list-2026-12-16.json",
+ "files": {
+  "khao-san-road": {
+   "slug": "khao-san-road",
+   "n": 4,
+   "name": "Khao San Road",
+   "id": "icon:Q1203550",
+   "ids": [
+    "icon:Q1203550"
+   ],
+   "rownames": [
+    "Khao San Road"
+   ],
+   "art_md5": "742bf423b379763c62cb8caef4284e44"
+  },
+  "chatuchak-weekend-market": {
+   "slug": "chatuchak-weekend-market",
+   "n": 5,
+   "name": "Chatuchak Weekend Market",
+   "id": "icon:Q1068311",
+   "ids": [
+    "icon:Q1068311"
+   ],
+   "rownames": [
+    "Chatuchak Weekend Market"
+   ],
+   "art_md5": "9a792821d68e9eb16c850d5408dd68a1"
+  },
+  "yaowarat-chinatown": {
+   "slug": "yaowarat-chinatown",
+   "n": 6,
+   "name": "Yaowarat Chinatown",
+   "id": "icon:yaowarat-chinatown",
+   "ids": [
+    "icon:yaowarat-chinatown"
+   ],
+   "rownames": [
+    "Yaowarat Chinatown"
+   ],
+   "art_md5": "dd986bac235da97a6031a8052ca637d9"
+  },
+  "wat-traimit": {
+   "slug": "wat-traimit",
+   "n": 8,
+   "name": "Wat Traimit (Golden Buddha)",
+   "id": "wikidata:Q2552433",
+   "ids": [
+    "wikidata:Q2552433"
+   ],
+   "rownames": [
+    "Wat Traimit"
+   ],
+   "art_md5": "d2f66d17a8dc2c8b99958687dc11fba7"
+  },
+  "wat-benchamabophit": {
+   "slug": "wat-benchamabophit",
+   "n": 9,
+   "name": "Wat Benchamabophit (Marble Temple)",
+   "id": "wikidata:Q2165719",
+   "ids": [
+    "wikidata:Q2165719"
+   ],
+   "rownames": [
+    "Wat Benchamabophit"
+   ],
+   "art_md5": "e336e4070e44a816448a4d330181dc21"
+  },
+  "wat-suthat-and-the-giant-swing": {
+   "slug": "wat-suthat-and-the-giant-swing",
+   "n": 10,
+   "name": "Wat Suthat and the Giant Swing",
+   "id": "wikidata:Q2166761",
+   "ids": [
+    "wikidata:Q2166761"
+   ],
+   "rownames": [
+    "Wat Suthat and the Giant Swing"
+   ],
+   "art_md5": "73c0ed066f83b8e8afd046e0c1326497"
+  },
+  "jim-thompson-house": {
+   "slug": "jim-thompson-house",
+   "n": 12,
+   "name": "Jim Thompson House",
+   "id": "curated:thailand-bangkok-jim-thompson-house",
+   "ids": [
+    "curated:thailand-bangkok-jim-thompson-house"
+   ],
+   "rownames": [
+    "Jim Thompson House"
+   ],
+   "art_md5": "4674abfd698941b38cc0c8efe2ecae3d"
+  },
+  "lumphini-park": {
+   "slug": "lumphini-park",
+   "n": 13,
+   "name": "Lumphini Park",
+   "id": "curated:thailand-bangkok-lumphini-park",
+   "ids": [
+    "curated:thailand-bangkok-lumphini-park",
+    "wikidata:Q977437"
+   ],
+   "rownames": [
+    "Lumphini Park"
+   ],
+   "art_md5": "167b9ec3e36d14d8c05d37043ad9fa57"
+  },
+  "mahanakhon-skywalk": {
+   "slug": "mahanakhon-skywalk",
+   "n": 14,
+   "name": "Mahanakhon SkyWalk",
+   "id": "icon:mahanakhon-skywalk",
+   "ids": [
+    "icon:mahanakhon-skywalk"
+   ],
+   "rownames": [
+    "Mahanakhon SkyWalk"
+   ],
+   "art_md5": "74f3f5860e5034518e53ad7b740a5ed8"
+  },
+  "asiatique-the-riverfront": {
+   "slug": "asiatique-the-riverfront",
+   "n": 15,
+   "name": "Asiatique The Riverfront",
+   "id": "curated:thailand-bangkok-asiatique-the-riverfront",
+   "ids": [
+    "curated:thailand-bangkok-asiatique-the-riverfront"
+   ],
+   "rownames": [
+    "Asiatique The Riverfront"
+   ],
+   "art_md5": "82a5e976691723115a6805b906095dda"
+  },
+  "iconsiam": {
+   "slug": "iconsiam",
+   "n": 16,
+   "name": "ICONSIAM",
+   "id": "icon:iconsiam",
+   "ids": [
+    "icon:iconsiam"
+   ],
+   "rownames": [
+    "ICONSIAM"
+   ],
+   "art_md5": "f2b7130f5b887fba0f2855348da0dddf"
+  },
+  "chao-phraya-river": {
+   "slug": "chao-phraya-river",
+   "n": 17,
+   "name": "Chao Phraya River",
+   "id": "curated:thailand-bangkok-chao-phraya-river",
+   "ids": [
+    "curated:thailand-bangkok-chao-phraya-river"
+   ],
+   "rownames": [
+    "Chao Phraya River"
+   ],
+   "art_md5": "d1d3164c06037f704df0f5832d2ddadc"
+  },
+  "wat-ratchanaddaram": {
+   "slug": "wat-ratchanaddaram",
+   "n": 18,
+   "name": "Wat Ratchanaddaram (Loha Prasat)",
+   "id": "wikidata:Q1554856",
+   "ids": [
+    "wikidata:Q1554856"
+   ],
+   "rownames": [
+    "Wat Ratchanaddaram"
+   ],
+   "art_md5": "bae8059dde265a612f78f5e7b5efdd12"
+  },
+  "democracy-monument": {
+   "slug": "democracy-monument",
+   "n": 19,
+   "name": "Democracy Monument",
+   "id": "wikidata:Q1186076",
+   "ids": [
+    "wikidata:Q1186076"
+   ],
+   "rownames": [
+    "Democracy Monument"
+   ],
+   "art_md5": "3716ce5a869b6a97f9362720ee3c9c1a"
+  },
+  "dusit-palace": {
+   "slug": "dusit-palace",
+   "n": 20,
+   "name": "Dusit Palace",
+   "id": "wikidata:Q2089016",
+   "ids": [
+    "wikidata:Q2089016"
+   ],
+   "rownames": [
+    "Dusit Palace"
+   ],
+   "art_md5": "5272704ff8231592fbe8ad7c81269ab6"
+  },
+  "pak-khlong-talat-flower-market": {
+   "slug": "pak-khlong-talat-flower-market",
+   "n": 21,
+   "name": "Pak Khlong Talat Flower Market",
+   "id": "icon:pak-khlong-talat-flower-market",
+   "ids": [
+    "icon:pak-khlong-talat-flower-market"
+   ],
+   "rownames": [
+    "Pak Khlong Talat Flower Market"
+   ],
+   "art_md5": "50da93ca7478c55c2844de72dad8e675"
+  },
+  "siam-square": {
+   "slug": "siam-square",
+   "n": 22,
+   "name": "Siam Square",
+   "id": "icon:siam-square",
+   "ids": [
+    "icon:siam-square"
+   ],
+   "rownames": [
+    "Siam Square"
+   ],
+   "art_md5": "2023fe391d63e32794f1897c2778c0f7"
+  },
+  "national-museum-bangkok": {
+   "slug": "national-museum-bangkok",
+   "n": 23,
+   "name": "National Museum Bangkok",
+   "id": "icon:national-museum-bangkok",
+   "ids": [
+    "icon:national-museum-bangkok"
+   ],
+   "rownames": [
+    "National Museum Bangkok"
+   ],
+   "art_md5": "3a86d468563453a33602389bb3b68d66"
+  },
+  "wat-paknam-phasi-charoen": {
+   "slug": "wat-paknam-phasi-charoen",
+   "n": 24,
+   "name": "Wat Paknam Phasi Charoen",
+   "id": "icon:wat-paknam-phasi-charoen",
+   "ids": [
+    "icon:wat-paknam-phasi-charoen"
+   ],
+   "rownames": [
+    "Wat Paknam Phasi Charoen"
+   ],
+   "art_md5": "5718a8bf99cbddeb640cb6c3fb6157b8"
+  },
+  "ancient-city": {
+   "slug": "ancient-city",
+   "n": 25,
+   "name": "Ancient City",
+   "id": "wikidata:Q257554",
+   "ids": [
+    "wikidata:Q257554"
+   ],
+   "rownames": [
+    "Ancient City"
+   ],
+   "art_md5": "a74fe5524a804463a8bb49f3d9bd10fd"
+  },
+  "erawan-museum": {
+   "slug": "erawan-museum",
+   "n": 26,
+   "name": "Erawan Museum",
+   "id": "wikidata:Q660598",
+   "ids": [
+    "wikidata:Q660598"
+   ],
+   "rownames": [
+    "Erawan Museum"
+   ],
+   "art_md5": "d1ba028a7b64a43e5add72a7a3a6b1d2"
+  },
+  "wat-bowonniwet": {
+   "slug": "wat-bowonniwet",
+   "n": 27,
+   "name": "Wat Bowonniwet",
+   "id": "wikidata:Q1477699",
+   "ids": [
+    "wikidata:Q1477699"
+   ],
+   "rownames": [
+    "Wat Bowonniwet"
+   ],
+   "art_md5": "ec75abadfbc62fc31723d5c483b6b96f"
+  },
+  "wat-ratchabophit": {
+   "slug": "wat-ratchabophit",
+   "n": 28,
+   "name": "Wat Ratchabophit",
+   "id": "wikidata:Q1513232",
+   "ids": [
+    "wikidata:Q1513232"
+   ],
+   "rownames": [
+    "Wat Ratchabophit"
+   ],
+   "art_md5": "51a45938473ab76e6091f6df5ee0423f"
+  },
+  "wat-mangkon-kamalawat": {
+   "slug": "wat-mangkon-kamalawat",
+   "n": 29,
+   "name": "Wat Mangkon Kamalawat",
+   "id": "wikidata:Q2242870",
+   "ids": [
+    "wikidata:Q2242870"
+   ],
+   "rownames": [
+    "Wat Mangkon Kamalawat"
+   ],
+   "art_md5": "6857c20208fe2d8c0a0c39ca0379b959"
+  },
+  "wat-intharawihan": {
+   "slug": "wat-intharawihan",
+   "n": 30,
+   "name": "Wat Intharawihan",
+   "id": "wikidata:Q1545430",
+   "ids": [
+    "wikidata:Q1545430"
+   ],
+   "rownames": [
+    "Wat Intharawihan"
+   ],
+   "art_md5": "970aea34a5d157ac55223445c6373ed6"
+  },
+  "wat-kanlayanamit": {
+   "slug": "wat-kanlayanamit",
+   "n": 31,
+   "name": "Wat Kanlayanamit",
+   "id": "wikidata:Q4919979",
+   "ids": [
+    "wikidata:Q4919979"
+   ],
+   "rownames": [
+    "Wat Kanlayanamit"
+   ],
+   "art_md5": "e4ebda4b73bd4fb4d226ad05c2b30b18"
+  },
+  "wat-pathum-wanaram": {
+   "slug": "wat-pathum-wanaram",
+   "n": 32,
+   "name": "Wat Pathum Wanaram",
+   "id": "wikidata:Q2005446",
+   "ids": [
+    "wikidata:Q2005446"
+   ],
+   "rownames": [
+    "Wat Pathum Wanaram"
+   ],
+   "art_md5": "d72b9f3f86e19aca933f3105bbb11889"
+  },
+  "wat-yan-nawa": {
+   "slug": "wat-yan-nawa",
+   "n": 33,
+   "name": "Wat Yan Nawa",
+   "id": "wikidata:Q1111480",
+   "ids": [
+    "wikidata:Q1111480"
+   ],
+   "rownames": [
+    "Wat Yan Nawa"
+   ],
+   "art_md5": "ecddd10ee958adc8f867dad52c68c73d"
+  },
+  "wat-hua-lamphong": {
+   "slug": "wat-hua-lamphong",
+   "n": 34,
+   "name": "Wat Hua Lamphong",
+   "id": "wikidata:Q649644",
+   "ids": [
+    "wikidata:Q649644"
+   ],
+   "rownames": [
+    "Wat Hua Lamphong"
+   ],
+   "art_md5": "9c07896499b3a8d7a4d2c64bab5e59f3"
+  },
+  "wat-prayoon": {
+   "slug": "wat-prayoon",
+   "n": 35,
+   "name": "Wat Prayoon (Turtle Mountain)",
+   "id": "wv:bangkok-wat-prayoon",
+   "ids": [
+    "wv:bangkok-wat-prayoon"
+   ],
+   "rownames": [
+    "Wat Prayoon"
+   ],
+   "art_md5": "0c473b274d5e211fec0dab3d24ce249a"
+  },
+  "wat-rakhang": {
+   "slug": "wat-rakhang",
+   "n": 36,
+   "name": "Wat Rakhang",
+   "id": "wikidata:Q1395072",
+   "ids": [
+    "wikidata:Q1395072"
+   ],
+   "rownames": [
+    "Wat Rakhang"
+   ],
+   "art_md5": "a7c841087ce4371a3a7862902d189a0d"
+  },
+  "assumption-cathedral": {
+   "slug": "assumption-cathedral",
+   "n": 37,
+   "name": "Assumption Cathedral",
+   "id": "wikidata:Q2495658",
+   "ids": [
+    "wikidata:Q2495658"
+   ],
+   "rownames": [
+    "Assumption Cathedral"
+   ],
+   "art_md5": "1af0039fc84e2d6c2d16bc094a1df1ef"
+  },
+  "holy-rosary-church": {
+   "slug": "holy-rosary-church",
+   "n": 38,
+   "name": "Holy Rosary Church",
+   "id": "wikidata:Q18658070",
+   "ids": [
+    "wikidata:Q18658070"
+   ],
+   "rownames": [
+    "Holy Rosary Church"
+   ],
+   "art_md5": "1355ac8c8c099917a551c6181cd7679b"
+  },
+  "santa-cruz-church-thon-buri": {
+   "slug": "santa-cruz-church",
+   "n": 39,
+   "name": "Santa Cruz Church",
+   "id": "wikidata:Q19884805",
+   "ids": [
+    "wikidata:Q19884805"
+   ],
+   "rownames": [
+    "Santa Cruz Church"
+   ],
+   "art_md5": "5b661b79171e6146192bcf836990e38d",
+   "renamed": true,
+   "city": "Thon Buri",
+   "area": "Bangkok"
+  },
+  "sri-mariamman-hindu-temple": {
+   "slug": "sri-mariamman-hindu-temple",
+   "n": 40,
+   "name": "Sri Mariamman Hindu Temple",
+   "id": "wv:bangkok-sri-mariamman-hindu-temple",
+   "ids": [
+    "wv:bangkok-sri-mariamman-hindu-temple"
+   ],
+   "rownames": [
+    "Sri Mariamman Hindu Temple"
+   ],
+   "art_md5": "1f470b933d45d77655a7fa564c245ebf"
+  },
+  "victory-monument-ratchathewi": {
+   "slug": "victory-monument",
+   "n": 41,
+   "name": "Victory Monument",
+   "id": "wikidata:Q2283128",
+   "ids": [
+    "wikidata:Q2283128"
+   ],
+   "rownames": [
+    "Victory Monument"
+   ],
+   "art_md5": "55cec8eb84077a1722c2b8578c27c633",
+   "renamed": true,
+   "city": "Ratchathewi",
+   "area": "Bangkok"
+  },
+  "sanam-luang": {
+   "slug": "sanam-luang",
+   "n": 42,
+   "name": "Sanam Luang",
+   "id": "wikidata:Q767544",
+   "ids": [
+    "wikidata:Q767544"
+   ],
+   "rownames": [
+    "Sanam Luang"
+   ],
+   "art_md5": "48dc59a2653f89215b74d204e982d4db"
+  },
+  "vimanmek-mansion": {
+   "slug": "vimanmek-mansion",
+   "n": 43,
+   "name": "Vimanmek Mansion",
+   "id": "wikidata:Q1479428",
+   "ids": [
+    "wikidata:Q1479428"
+   ],
+   "rownames": [
+    "Vimanmek Mansion"
+   ],
+   "art_md5": "ab5296a11e8c880156313804443042bc"
+  },
+  "suan-pakkad-palace": {
+   "slug": "suan-pakkad-palace",
+   "n": 44,
+   "name": "Suan Pakkad Palace",
+   "id": "wikidata:Q493505",
+   "ids": [
+    "wikidata:Q493505"
+   ],
+   "rownames": [
+    "Suan Pakkad Palace"
+   ],
+   "art_md5": "b0562eca27a123a1325807bdcc13acef"
+  },
+  "museum-of-siam": {
+   "slug": "museum-of-siam",
+   "n": 45,
+   "name": "Museum of Siam",
+   "id": "wikidata:Q6584164",
+   "ids": [
+    "wikidata:Q6584164"
+   ],
+   "rownames": [
+    "Museum of Siam"
+   ],
+   "art_md5": "f096eb8ba9cac88e819efe91bd6eb089"
+  },
+  "bangkok-art-and-culture-centre": {
+   "slug": "bangkok-art-and-culture-centre",
+   "n": 46,
+   "name": "Bangkok Art and Culture Centre",
+   "id": "wikidata:Q1130188",
+   "ids": [
+    "wikidata:Q1130188"
+   ],
+   "rownames": [
+    "Bangkok Art and Culture Centre"
+   ],
+   "art_md5": "87710329277bf1bb29da19d0d365e8bf"
+  },
+  "royal-barge-national-museum": {
+   "slug": "royal-barge-national-museum",
+   "n": 47,
+   "name": "Royal Barge National Museum",
+   "id": "wikidata:Q4924562",
+   "ids": [
+    "wikidata:Q4924562"
+   ],
+   "rownames": [
+    "Royal Barge National Museum"
+   ],
+   "art_md5": "c6fe7e48a91e3f6f7046972ce3f76d2d"
+  },
+  "benjakiti-park": {
+   "slug": "benjakiti-park",
+   "n": 48,
+   "name": "Benjakiti Park",
+   "id": "wikidata:Q13022388",
+   "ids": [
+    "wikidata:Q13022388"
+   ],
+   "rownames": [
+    "Benjakiti Park"
+   ],
+   "art_md5": "758f3df3c834e23ad947045936a3e35d"
+  },
+  "rama-ix-royal-park": {
+   "slug": "rama-ix-royal-park",
+   "n": 49,
+   "name": "Rama IX Royal Park",
+   "id": "wv:bangkok-rama-ix-royal-park",
+   "ids": [
+    "wv:bangkok-rama-ix-royal-park"
+   ],
+   "rownames": [
+    "Rama IX Royal Park"
+   ],
+   "art_md5": "058a37a6a79d4a6b28fa3c3c8f5553e9"
+  },
+  "rama-viii-bridge": {
+   "slug": "rama-viii-bridge",
+   "n": 50,
+   "name": "Rama VIII Bridge",
+   "id": "icon:Q1092231",
+   "ids": [
+    "icon:Q1092231"
+   ],
+   "rownames": [
+    "Rama VIII Bridge"
+   ],
+   "art_md5": "f534c156c96ada06236f59c10b34beb7"
+  },
+  "baiyoke-tower-ii": {
+   "slug": "baiyoke-tower-ii",
+   "n": 51,
+   "name": "Baiyoke Tower II",
+   "id": "wv:bangkok-baiyoke-tower-ii-observatory-and-revolving-roofdeck",
+   "ids": [
+    "wv:bangkok-baiyoke-tower-ii-observatory-and-revolving-roofdeck"
+   ],
+   "rownames": [
+    "Baiyoke Tower II Observatory and Revolving Roofdeck"
+   ],
+   "art_md5": "faa77a10c0aed436d1e42aa6b7184093"
+  },
+  "bangkok-city-pillar-shrine": {
+   "slug": "bangkok-city-pillar-shrine",
+   "n": 52,
+   "name": "Bangkok City Pillar Shrine",
+   "id": "icon:bangkok-city-pillar-shrine",
+   "ids": [
+    "icon:bangkok-city-pillar-shrine"
+   ],
+   "rownames": [
+    "Bangkok City Pillar Shrine"
+   ],
+   "art_md5": "bf863405dc84b71d844183e219c15e0c"
+  },
+  "phra-sumen-fort": {
+   "slug": "phra-sumen-fort",
+   "n": 53,
+   "name": "Phra Sumen Fort",
+   "id": "wikidata:Q13017018",
+   "ids": [
+    "wikidata:Q13017018"
+   ],
+   "rownames": [
+    "Phra Sumen Fort"
+   ],
+   "art_md5": "297ad46495d8a7d69a537c52dae85e70"
+  },
+  "talat-noi": {
+   "slug": "talat-noi",
+   "n": 54,
+   "name": "Talat Noi",
+   "id": "icon:talat-noi",
+   "ids": [
+    "icon:talat-noi"
+   ],
+   "rownames": [
+    "Talat Noi"
+   ],
+   "art_md5": "66c83d0a8044cf4e9f37bdba41930b34"
+  },
+  "jodd-fairs-night-market": {
+   "slug": "jodd-fairs-night-market",
+   "n": 55,
+   "name": "Jodd Fairs Night Market",
+   "id": "icon:jodd-fairs-night-market",
+   "ids": [
+    "icon:jodd-fairs-night-market"
+   ],
+   "rownames": [],
+   "art_md5": "fe104c614238c4480dece23200188f7c"
+  },
+  "khlong-lat-mayom-floating-market": {
+   "slug": "khlong-lat-mayom-floating-market",
+   "n": 56,
+   "name": "Khlong Lat Mayom Floating Market",
+   "id": "icon:khlong-lat-mayom-floating-market",
+   "ids": [
+    "icon:khlong-lat-mayom-floating-market"
+   ],
+   "rownames": [
+    "Khlong Lat Mayom Floating Market"
+   ],
+   "art_md5": "d3c25f8c310b17a413ecf6e5d04ff706"
+  },
+  "queen-saovabha-snake-farm": {
+   "slug": "queen-saovabha-snake-farm",
+   "n": 57,
+   "name": "Queen Saovabha Snake Farm",
+   "id": "wv:bangkok-queen-saovabha-memorial-institute-snake-farm",
+   "ids": [
+    "wv:bangkok-queen-saovabha-memorial-institute-snake-farm"
+   ],
+   "rownames": [
+    "Queen Saovabha Memorial Institute Snake Farm"
+   ],
+   "art_md5": "692826cb40fed92d444508206845107b"
+  },
+  "safari-world": {
+   "slug": "safari-world",
+   "n": 58,
+   "name": "Safari World",
+   "id": "wikidata:Q2033070",
+   "ids": [
+    "wikidata:Q2033070"
+   ],
+   "rownames": [
+    "Safari World"
+   ],
+   "art_md5": "81fc8f0124fefe75caf015cfe22c91c2"
+  },
+  "siam-park-city": {
+   "slug": "siam-park-city",
+   "n": 59,
+   "name": "Siam Park City",
+   "id": "wikidata:Q1016030",
+   "ids": [
+    "wikidata:Q1016030"
+   ],
+   "rownames": [
+    "Siam Park City"
+   ],
+   "art_md5": "c0c7ff9c79049f1e5181ab40232aead4"
+  },
+  "sea-life-bangkok-ocean-world": {
+   "slug": "sea-life-bangkok-ocean-world",
+   "n": 60,
+   "name": "Sea Life Bangkok Ocean World",
+   "id": "wv:bangkok-bangkok-sea-life-ocean-world",
+   "ids": [
+    "wv:bangkok-bangkok-sea-life-ocean-world"
+   ],
+   "rownames": [
+    "Bangkok Sea Life Ocean World"
+   ],
+   "art_md5": "d51af5b4c572b49c59822baeca2372b4"
+  },
+  "bhumibol-bridge": {
+   "slug": "bhumibol-bridge",
+   "n": 61,
+   "name": "Bhumibol Bridge",
+   "id": "icon:Q855090",
+   "ids": [
+    "icon:Q855090"
+   ],
+   "rownames": [
+    "Bhumibol Bridge"
+   ],
+   "art_md5": "138902cafd3424db1fdc2fde762f3ecf"
+  },
+  "bang-krachao": {
+   "slug": "bang-krachao",
+   "n": 62,
+   "name": "Bang Krachao",
+   "id": "icon:bang-krachao",
+   "ids": [
+    "icon:bang-krachao"
+   ],
+   "rownames": [
+    "Bang Krachao"
+   ],
+   "art_md5": "e77bde684672f08532a506aa6cfbdd13"
+  },
+  "ko-kret-island": {
+   "slug": "ko-kret-island",
+   "n": 63,
+   "name": "Ko Kret Island",
+   "id": "icon:ko-kret-island",
+   "ids": [
+    "icon:ko-kret-island"
+   ],
+   "rownames": [
+    "Ko Kret Island"
+   ],
+   "art_md5": "b33ff828bd96629a07edd011dd6da425"
+  },
+  "wat-phra-dhammakaya": {
+   "slug": "wat-phra-dhammakaya",
+   "n": 64,
+   "name": "Wat Phra Dhammakaya",
+   "id": "icon:wat-phra-dhammakaya",
+   "ids": [
+    "icon:wat-phra-dhammakaya"
+   ],
+   "rownames": [
+    "Wat Phra Dhammakaya"
+   ],
+   "art_md5": "78d6fd2d127d96a8d7145ce0d08bf5d9"
+  },
+  "dream-world": {
+   "slug": "dream-world",
+   "n": 65,
+   "name": "Dream World",
+   "id": "icon:Q3039270",
+   "ids": [
+    "icon:Q3039270"
+   ],
+   "rownames": [
+    "Dream World"
+   ],
+   "art_md5": "f886820dbfade169fff3d4d14a6d144f"
+  },
+  "bridge-on-the-river-kwai": {
+   "slug": "bridge-on-the-river-kwai",
+   "n": 67,
+   "name": "Bridge on the River Kwai",
+   "id": "icon:Q188718",
+   "ids": [
+    "icon:Q188718"
+   ],
+   "rownames": [
+    "Bridge on the River Kwai"
+   ],
+   "art_md5": "7a7a8a9567dc8b532a41712a2fc87ba2"
+  },
+  "maeklong-railway-market": {
+   "slug": "maeklong-railway-market",
+   "n": 69,
+   "name": "Maeklong Railway Market",
+   "id": "icon:maeklong-railway-market",
+   "ids": [
+    "icon:maeklong-railway-market"
+   ],
+   "rownames": [
+    "Maeklong Railway Market"
+   ],
+   "art_md5": "93db7f42852017553be79dc081184618"
+  },
+  "damnoen-saduak-floating-market": {
+   "slug": "damnoen-saduak-floating-market",
+   "n": 70,
+   "name": "Damnoen Saduak Floating Market",
+   "id": "icon:damnoen-saduak-floating-market",
+   "ids": [
+    "icon:damnoen-saduak-floating-market"
+   ],
+   "rownames": [
+    "Damnoen Saduak Floating Market"
+   ],
+   "art_md5": "ad6697de13c568cf42d1cfefa3c1b8e7"
+  },
+  "wat-chaiwatthanaram": {
+   "slug": "wat-chaiwatthanaram",
+   "n": 71,
+   "name": "Wat Chaiwatthanaram",
+   "id": "wikidata:Q2063779",
+   "ids": [
+    "wikidata:Q2063779"
+   ],
+   "rownames": [
+    "Wat Chaiwatthanaram"
+   ],
+   "art_md5": "f34dbd7018bb462f035dfbaa601a6a44"
+  },
+  "wat-mahathat-ayutthaya": {
+   "slug": "wat-mahathat-ayutthaya",
+   "n": 72,
+   "name": "Wat Mahathat Ayutthaya",
+   "id": "icon:wat-mahathat-ayutthaya",
+   "ids": [
+    "icon:wat-mahathat-ayutthaya"
+   ],
+   "rownames": [],
+   "art_md5": "48fce3c8323858c32dedb2b8355755cd"
+  },
+  "wat-phra-si-sanphet": {
+   "slug": "wat-phra-si-sanphet",
+   "n": 73,
+   "name": "Wat Phra Si Sanphet",
+   "id": "wikidata:Q781931",
+   "ids": [
+    "wikidata:Q781931"
+   ],
+   "rownames": [
+    "Wat Phra Si Sanphet"
+   ],
+   "art_md5": "6a76ea34fcb3617719b6b5a1973cbf59"
+  },
+  "wat-yai-chai-mongkhon": {
+   "slug": "wat-yai-chai-mongkhon",
+   "n": 74,
+   "name": "Wat Yai Chai Mongkhon",
+   "id": "icon:wat-yai-chai-mongkhon",
+   "ids": [
+    "icon:wat-yai-chai-mongkhon"
+   ],
+   "rownames": [
+    "Wat Yai Chai Mongkhon"
+   ],
+   "art_md5": "eb138f6547d2a787d004dff8e3a77d62"
+  },
+  "wat-phanan-choeng": {
+   "slug": "wat-phanan-choeng",
+   "n": 75,
+   "name": "Wat Phanan Choeng",
+   "id": "wikidata:Q2552345",
+   "ids": [
+    "wikidata:Q2552345"
+   ],
+   "rownames": [
+    "Wat Phanan Choeng"
+   ],
+   "art_md5": "528889f192dae4759ed811892772fb88"
+  },
+  "wat-ratchaburana-ayutthaya": {
+   "slug": "wat-ratchaburana",
+   "n": 76,
+   "name": "Wat Ratchaburana",
+   "id": "wikidata:Q2552379",
+   "ids": [
+    "wikidata:Q2552379"
+   ],
+   "rownames": [
+    "Wat Ratchaburana"
+   ],
+   "art_md5": "f26dbec9b0a947681edaf5d46f0c0d61",
+   "renamed": true,
+   "city": "Ayutthaya",
+   "area": "Ayutthaya"
+  },
+  "wat-lokaya-sutha": {
+   "slug": "wat-lokaya-sutha",
+   "n": 77,
+   "name": "Wat Lokaya Sutha (Reclining Buddha)",
+   "id": "wikidata:Q663107",
+   "ids": [
+    "wikidata:Q663107"
+   ],
+   "rownames": [
+    "Wat Lokaya Sutha"
+   ],
+   "art_md5": "d0e13620f866b74fada25682f97a0e4f"
+  },
+  "bang-pa-in-palace": {
+   "slug": "bang-pa-in-palace",
+   "n": 78,
+   "name": "Bang Pa-In Palace",
+   "id": "wikidata:Q2522114",
+   "ids": [
+    "wikidata:Q2522114"
+   ],
+   "rownames": [
+    "Bang Pa-In Palace"
+   ],
+   "art_md5": "abe9ce82940e91c073296904b25d7899"
+  },
+  "hellfire-pass-memorial": {
+   "slug": "hellfire-pass-memorial",
+   "n": 79,
+   "name": "Hellfire Pass Memorial",
+   "id": "icon:hellfire-pass-memorial",
+   "ids": [
+    "icon:hellfire-pass-memorial"
+   ],
+   "rownames": [
+    "Hellfire Pass Memorial"
+   ],
+   "art_md5": "cd8f94de5862085994f48f218e36ca84"
+  },
+  "tham-krasae-railway-bridge": {
+   "slug": "tham-krasae-railway-bridge",
+   "n": 80,
+   "name": "Tham Krasae Railway Bridge",
+   "id": "icon:tham-krasae-railway-bridge",
+   "ids": [
+    "icon:tham-krasae-railway-bridge"
+   ],
+   "rownames": [
+    "Tham Krasae Railway Bridge"
+   ],
+   "art_md5": "420b27cc18567a0646eeafe40ce529e9"
+  },
+  "kanchanaburi-war-cemetery": {
+   "slug": "kanchanaburi-war-cemetery",
+   "n": 81,
+   "name": "Kanchanaburi War Cemetery",
+   "id": "wikidata:Q2020595",
+   "ids": [
+    "wikidata:Q2020595"
+   ],
+   "rownames": [
+    "Kanchanaburi War Cemetery"
+   ],
+   "art_md5": "33977d8c8a4d4ba47f9969f759e31ee9"
+  },
+  "sangkhlaburi-mon-bridge": {
+   "slug": "sangkhlaburi-mon-bridge",
+   "n": 82,
+   "name": "Sangkhlaburi Mon Bridge",
+   "id": "icon:sangkhlaburi-mon-bridge",
+   "ids": [
+    "icon:sangkhlaburi-mon-bridge"
+   ],
+   "rownames": [
+    "Sangkhlaburi Mon Bridge"
+   ],
+   "art_md5": "2390f566a5dbd88bd794b0d373f803ff"
+  },
+  "huay-mae-khamin-waterfall": {
+   "slug": "huay-mae-khamin-waterfall",
+   "n": 83,
+   "name": "Huay Mae Khamin Waterfall",
+   "id": "icon:huay-mae-khamin-waterfall",
+   "ids": [
+    "icon:huay-mae-khamin-waterfall"
+   ],
+   "rownames": [
+    "Huay Mae Khamin Waterfall"
+   ],
+   "art_md5": "7c85948b630241557de1bbd7e6a3eb56"
+  },
+  "wat-tham-suea-kanchanaburi": {
+   "slug": "wat-tham-suea-kanchanaburi",
+   "n": 84,
+   "name": "Wat Tham Suea Kanchanaburi",
+   "id": "icon:wat-tham-suea-kanchanaburi",
+   "ids": [
+    "icon:wat-tham-suea-kanchanaburi"
+   ],
+   "rownames": [
+    "Wat Tham Suea Kanchanaburi"
+   ],
+   "art_md5": "dd1672bdf617daf60674087f25214667"
+  },
+  "phra-prang-sam-yot": {
+   "slug": "phra-prang-sam-yot",
+   "n": 85,
+   "name": "Phra Prang Sam Yot",
+   "id": "wikidata:Q660830",
+   "ids": [
+    "wikidata:Q660830"
+   ],
+   "rownames": [
+    "Phra Prang Sam Yot"
+   ],
+   "art_md5": "492bd6faaef872e5779698f188bb1a0a"
+  },
+  "phra-narai-ratchaniwet": {
+   "slug": "phra-narai-ratchaniwet",
+   "n": 86,
+   "name": "Phra Narai Ratchaniwet",
+   "id": "wikidata:Q661271",
+   "ids": [
+    "wikidata:Q661271"
+   ],
+   "rownames": [
+    "Phra Narai Ratchaniwet"
+   ],
+   "art_md5": "c01c1500cc99f29b2f9805f11e907445"
+  },
+  "phra-pathom-chedi": {
+   "slug": "phra-pathom-chedi",
+   "n": 87,
+   "name": "Phra Pathom Chedi",
+   "id": "wikidata:Q1150964",
+   "ids": [
+    "wikidata:Q1150964"
+   ],
+   "rownames": [
+    "Phra Pathom Chedi"
+   ],
+   "art_md5": "8c2d0d7a6dca0888a442cddd397ee9ad"
+  },
+  "wat-samphran": {
+   "slug": "wat-samphran",
+   "n": 88,
+   "name": "Wat Samphran (Dragon Temple)",
+   "id": "wikidata:Q23296514",
+   "ids": [
+    "wikidata:Q23296514"
+   ],
+   "rownames": [
+    "Wat Samphran"
+   ],
+   "art_md5": "5f3d53b2590a0b638331ad0b950b1ec0"
+  },
+  "amphawa-floating-market": {
+   "slug": "amphawa-floating-market",
+   "n": 89,
+   "name": "Amphawa Floating Market",
+   "id": "icon:amphawa-floating-market",
+   "ids": [
+    "icon:amphawa-floating-market"
+   ],
+   "rownames": [
+    "Amphawa Floating Market"
+   ],
+   "art_md5": "353c2056fd284dd644ae8dbc8c39930e"
+  },
+  "phra-phutthabat-temple": {
+   "slug": "phra-phutthabat-temple",
+   "n": 90,
+   "name": "Phra Phutthabat Temple",
+   "id": "wikidata:Q1703293",
+   "ids": [
+    "wikidata:Q1703293"
+   ],
+   "rownames": [
+    "Phra Phutthabat Temple"
+   ],
+   "art_md5": "22493737f9fc67adb4457019a74ff9aa"
+  },
+  "great-buddha-of-thailand": {
+   "slug": "great-buddha-of-thailand",
+   "n": 91,
+   "name": "Great Buddha of Thailand",
+   "id": "wikidata:Q2083114",
+   "ids": [
+    "wikidata:Q2083114"
+   ],
+   "rownames": [
+    "Great Buddha of Thailand"
+   ],
+   "art_md5": "3ac09efb452f0361afb82d0e035e6ccf"
+  },
+  "wat-sothon-wararam": {
+   "slug": "wat-sothon-wararam",
+   "n": 92,
+   "name": "Wat Sothon Wararam",
+   "id": "icon:wat-sothon-wararam",
+   "ids": [
+    "icon:wat-sothon-wararam"
+   ],
+   "rownames": [
+    "Wat Sothon Wararam"
+   ],
+   "art_md5": "43fd0454f5159d825b08439a8d8fa7e9"
+  },
+  "wat-saman-rattanaram": {
+   "slug": "wat-saman-rattanaram",
+   "n": 93,
+   "name": "Wat Saman Rattanaram",
+   "id": "icon:wat-saman-rattanaram",
+   "ids": [
+    "icon:wat-saman-rattanaram"
+   ],
+   "rownames": [
+    "Wat Saman Rattanaram"
+   ],
+   "art_md5": "f6094cc5461ecb98b75b8c734da08cfd"
+  },
+  "viharn-phra-mongkol-bopit": {
+   "slug": "viharn-phra-mongkol-bopit",
+   "n": 94,
+   "name": "Viharn Phra Mongkol Bopit",
+   "id": "wv:ayutthaya-viharn-phra-mongkol-bopit",
+   "ids": [
+    "wv:ayutthaya-viharn-phra-mongkol-bopit"
+   ],
+   "rownames": [
+    "Viharn Phra Mongkol Bopit"
+   ],
+   "art_md5": "2fa71f8463192ac3ae97cf6a0326308e"
+  },
+  "wat-na-phra-mane": {
+   "slug": "wat-na-phra-mane",
+   "n": 95,
+   "name": "Wat Na Phra Mane",
+   "id": "wikidata:Q2552311",
+   "ids": [
+    "wikidata:Q2552311"
+   ],
+   "rownames": [
+    "Wat Na Phra Mane"
+   ],
+   "art_md5": "91187ef92335c9880f3b04a5ac063e33"
+  },
+  "wat-phu-khao-thong": {
+   "slug": "wat-phu-khao-thong",
+   "n": 96,
+   "name": "Wat Phu Khao Thong",
+   "id": "wikidata:Q1471396",
+   "ids": [
+    "wikidata:Q1471396"
+   ],
+   "rownames": [
+    "Wat Phu Khao Thong"
+   ],
+   "art_md5": "c4bac8b318f2d9ff9228db7ecc76ce09"
+  },
+  "wat-phra-ram": {
+   "slug": "wat-phra-ram",
+   "n": 97,
+   "name": "Wat Phra Ram",
+   "id": "wikidata:Q2552349",
+   "ids": [
+    "wikidata:Q2552349"
+   ],
+   "rownames": [
+    "Wat Phra Ram"
+   ],
+   "art_md5": "88d77fbf177405b72b27c8f45da83c56"
+  },
+  "chao-sam-phraya-national-museum": {
+   "slug": "chao-sam-phraya-national-museum",
+   "n": 98,
+   "name": "Chao Sam Phraya National Museum",
+   "id": "wikidata:Q1062477",
+   "ids": [
+    "wikidata:Q1062477"
+   ],
+   "rownames": [
+    "Chao Sam Phraya National Museum"
+   ],
+   "art_md5": "721d237474db59caea4988c43ca903fe"
+  },
+  "ayutthaya-floating-market": {
+   "slug": "ayutthaya-floating-market",
+   "n": 99,
+   "name": "Ayutthaya Floating Market",
+   "id": "wikidata:Q64737962",
+   "ids": [
+    "wikidata:Q64737962"
+   ],
+   "rownames": [
+    "Ayutthaya Floating Market"
+   ],
+   "art_md5": "6a3e2db9c3fb5d1778a41fc58c0c46b4"
+  },
+  "jeath-war-museum": {
+   "slug": "jeath-war-museum",
+   "n": 100,
+   "name": "JEATH War Museum",
+   "id": "wikidata:Q677379",
+   "ids": [
+    "wikidata:Q677379"
+   ],
+   "rownames": [
+    "JEATH War Museum"
+   ],
+   "art_md5": "ba8ae6a1422e550b36cd06508049b342"
+  },
+  "sai-yok-national-park": {
+   "slug": "sai-yok-national-park",
+   "n": 101,
+   "name": "Sai Yok National Park",
+   "id": "icon:Q1969004",
+   "ids": [
+    "icon:Q1969004"
+   ],
+   "rownames": [
+    "Sai Yok National Park"
+   ],
+   "art_md5": "747a1842575c07906e5c510593b6cd46"
+  },
+  "prasat-mueang-sing-historical-park": {
+   "slug": "prasat-mueang-sing-historical-park",
+   "n": 102,
+   "name": "Prasat Mueang Sing Historical Park",
+   "id": "icon:prasat-mueang-sing-historical-park",
+   "ids": [
+    "icon:prasat-mueang-sing-historical-park"
+   ],
+   "rownames": [
+    "Prasat Mueang Sing Historical Park"
+   ],
+   "art_md5": "00e1e77b8e5f87705771f8103c94789b"
+  },
+  "three-pagodas-pass": {
+   "slug": "three-pagodas-pass",
+   "n": 103,
+   "name": "Three Pagodas Pass",
+   "id": "icon:three-pagodas-pass",
+   "ids": [
+    "icon:three-pagodas-pass"
+   ],
+   "rownames": [
+    "Three Pagodas Pass"
+   ],
+   "art_md5": "345a623bf0a54ca8f324156c81d908fa"
+  },
+  "wat-wang-wiwekaram": {
+   "slug": "wat-wang-wiwekaram",
+   "n": 104,
+   "name": "Wat Wang Wiwekaram",
+   "id": "icon:wat-wang-wiwekaram",
+   "ids": [
+    "icon:wat-wang-wiwekaram"
+   ],
+   "rownames": [
+    "Wat Wang Wiwekaram"
+   ],
+   "art_md5": "fb66b9d53005fdb5283857289796206e"
+  },
+  "wat-ban-tham": {
+   "slug": "wat-ban-tham",
+   "n": 105,
+   "name": "Wat Ban Tham",
+   "id": "wv:kanchanaburi-wat-ban-tham",
+   "ids": [
+    "wv:kanchanaburi-wat-ban-tham"
+   ],
+   "rownames": [
+    "Wat Ban Tham"
+   ],
+   "art_md5": "391f913340e3039f1030ea03c25f2900"
+  },
+  "san-phra-kan": {
+   "slug": "san-phra-kan",
+   "n": 106,
+   "name": "San Phra Kan",
+   "id": "wikidata:Q2219940",
+   "ids": [
+    "wikidata:Q2219940"
+   ],
+   "rownames": [
+    "San Phra Kan"
+   ],
+   "art_md5": "1e312a5682ea11b72b9e2d33b9e56db3"
+  },
+  "ban-vichayen": {
+   "slug": "ban-vichayen",
+   "n": 107,
+   "name": "Ban Vichayen",
+   "id": "wikidata:Q736362",
+   "ids": [
+    "wikidata:Q736362"
+   ],
+   "rownames": [
+    "Ban Vichayen"
+   ],
+   "art_md5": "1ececd09cef30f2f0db5c1146484152b"
+  },
+  "sanam-chan-palace": {
+   "slug": "sanam-chan-palace",
+   "n": 108,
+   "name": "Sanam Chan Palace",
+   "id": "wikidata:Q1506670",
+   "ids": [
+    "wikidata:Q1506670"
+   ],
+   "rownames": [
+    "Sanam Chan Palace"
+   ],
+   "art_md5": "3747d00c966819c92ba437184969e921"
+  },
+  "buddhamonthon": {
+   "slug": "buddhamonthon",
+   "n": 109,
+   "name": "Buddhamonthon",
+   "id": "wv:nakhon-pathom-buddhamonthon",
+   "ids": [
+    "wv:nakhon-pathom-buddhamonthon"
+   ],
+   "rownames": [
+    "Buddhamonthon"
+   ],
+   "art_md5": "6763d2de71318d02ec9f0c5defa0e7a3"
+  },
+  "don-whai-market": {
+   "slug": "don-whai-market",
+   "n": 110,
+   "name": "Don Whai Market",
+   "id": "wv:nakhon-pathom-don-whai-market",
+   "ids": [
+    "wv:nakhon-pathom-don-whai-market"
+   ],
+   "rownames": [
+    "Don Whai Market"
+   ],
+   "art_md5": "a520e21eb1eca17a91ee520f082b08d7"
+  },
+  "sampran-riverside": {
+   "slug": "sampran-riverside",
+   "n": 111,
+   "name": "Sampran Riverside",
+   "id": "icon:sampran-riverside",
+   "ids": [
+    "icon:sampran-riverside"
+   ],
+   "rownames": [
+    "Sampran Riverside"
+   ],
+   "art_md5": "575af656b3e7a6433d12b8cd0d50c42e"
+  },
+  "wat-bang-kung": {
+   "slug": "wat-bang-kung",
+   "n": 112,
+   "name": "Wat Bang Kung",
+   "id": "icon:wat-bang-kung",
+   "ids": [
+    "icon:wat-bang-kung"
+   ],
+   "rownames": [
+    "Wat Bang Kung"
+   ],
+   "art_md5": "2181602285721c5dd37a4c0aa77f2378"
+  },
+  "suan-phueng": {
+   "slug": "suan-phueng",
+   "n": 113,
+   "name": "Suan Phueng",
+   "id": "icon:suan-phueng",
+   "ids": [
+    "icon:suan-phueng"
+   ],
+   "rownames": [
+    "Suan Phueng"
+   ],
+   "art_md5": "3a62e0d954e6f8e38e700de70953fe19"
+  },
+  "wat-pa-lelai": {
+   "slug": "wat-pa-lelai",
+   "n": 114,
+   "name": "Wat Pa Lelai",
+   "id": "wikidata:Q2552305",
+   "ids": [
+    "wikidata:Q2552305"
+   ],
+   "rownames": [
+    "Wat Pa Lelai Woraviharn Temple"
+   ],
+   "art_md5": "867987f7366ea9727ab746c916bc4415"
+  },
+  "old-sam-chuk-market": {
+   "slug": "old-sam-chuk-market",
+   "n": 115,
+   "name": "Old Sam Chuk Market",
+   "id": "wv:suphanburi-old-sam-chuk-market",
+   "ids": [
+    "wv:suphanburi-old-sam-chuk-market"
+   ],
+   "rownames": [
+    "Old Sam Chuk Market"
+   ],
+   "art_md5": "9b1a180035104444f15f3e8150733411"
+  },
+  "don-chedi-monument": {
+   "slug": "don-chedi-monument",
+   "n": 116,
+   "name": "Don Chedi Monument",
+   "id": "icon:don-chedi-monument",
+   "ids": [
+    "icon:don-chedi-monument"
+   ],
+   "rownames": [
+    "Don Chedi Monument"
+   ],
+   "art_md5": "2bfebe122c220031e22214c8c39f91ca"
+  },
+  "namtok-chet-sao-noi-national-park": {
+   "slug": "namtok-chet-sao-noi-national-park",
+   "n": 117,
+   "name": "Namtok Chet Sao Noi National Park",
+   "id": "wikidata:Q6652787",
+   "ids": [
+    "wikidata:Q6652787"
+   ],
+   "rownames": [
+    "Namtok Chet Sao Noi National Park"
+   ],
+   "art_md5": "ec5e5549e0bb5bf141082a00d5fbbb76"
+  },
+  "khun-dan-prakan-chon-dam": {
+   "slug": "khun-dan-prakan-chon-dam",
+   "n": 118,
+   "name": "Khun Dan Prakan Chon Dam",
+   "id": "icon:khun-dan-prakan-chon-dam",
+   "ids": [
+    "icon:khun-dan-prakan-chon-dam"
+   ],
+   "rownames": [
+    "Khun Dan Prakan Chon Dam"
+   ],
+   "art_md5": "a30183f3c2c5117b8a3d791da784ab92"
+  },
+  "sarika-waterfall": {
+   "slug": "sarika-waterfall",
+   "n": 119,
+   "name": "Sarika Waterfall",
+   "id": "icon:sarika-waterfall",
+   "ids": [
+    "icon:sarika-waterfall"
+   ],
+   "rownames": [
+    "Sarika Waterfall"
+   ],
+   "art_md5": "8676702e669582bcb28d2c96c3fb11de"
+  },
+  "khai-bang-rachan-park": {
+   "slug": "khai-bang-rachan-park",
+   "n": 120,
+   "name": "Khai Bang Rachan Park",
+   "id": "wv:sing-buri-heroes-of-khai-bang-rachan-monument-and-khai-bang-rachan-par",
+   "ids": [
+    "wv:sing-buri-heroes-of-khai-bang-rachan-monument-and-khai-bang-rachan-par"
+   ],
+   "rownames": [
+    "Heroes of Khai Bang Rachan Monument and Khai Bang Rachan Park"
+   ],
+   "art_md5": "37da1c28a82a43b62996504b8076f4c3"
+  },
+  "wat-si-chum": {
+   "slug": "wat-si-chum",
+   "n": 122,
+   "name": "Wat Si Chum",
+   "id": "icon:wat-si-chum",
+   "ids": [
+    "icon:wat-si-chum"
+   ],
+   "rownames": [
+    "Wat Si Chum"
+   ],
+   "art_md5": "1fc0dfb1adca079108c7f119a0c768df"
+  },
+  "si-satchanalai-historical-park": {
+   "slug": "si-satchanalai-historical-park",
+   "n": 123,
+   "name": "Si Satchanalai Historical Park",
+   "id": "icon:si-satchanalai-historical-park",
+   "ids": [
+    "icon:si-satchanalai-historical-park"
+   ],
+   "rownames": [
+    "Si Satchanalai Historical Park"
+   ],
+   "art_md5": "5c11e035391d7cce45c7fa3895e0ebd8"
+  },
+  "loy-krathong-festival-sukhothai": {
+   "slug": "loy-krathong-festival-sukhothai",
+   "n": 124,
+   "name": "Loy Krathong Festival Sukhothai",
+   "id": "icon:loy-krathong-festival-sukhothai",
+   "ids": [
+    "icon:loy-krathong-festival-sukhothai"
+   ],
+   "rownames": [],
+   "art_md5": "4f6562d90290d4e4304d587fceba2646"
+  },
+  "wat-phra-sri-rattana-mahathat": {
+   "slug": "wat-phra-sri-rattana-mahathat",
+   "n": 125,
+   "name": "Wat Phra Sri Rattana Mahathat",
+   "id": "wv:phitsanulok-wat-phra-sri-rattana-mahathat",
+   "ids": [
+    "wv:phitsanulok-wat-phra-sri-rattana-mahathat"
+   ],
+   "rownames": [
+    "Wat Phra Sri Rattana Mahathat"
+   ],
+   "art_md5": "683a93f952613cc30c53e0b719aa2387"
+  },
+  "kamphaeng-phet-historical-park-aranyik": {
+   "slug": "kamphaeng-phet-historical-park-aranyik",
+   "n": 126,
+   "name": "Kamphaeng Phet Historical Park – Aranyik",
+   "id": "wv:kamphaeng-phet-kamphaeng-phet-national-museum",
+   "ids": [
+    "wv:kamphaeng-phet-kamphaeng-phet-national-museum"
+   ],
+   "rownames": [
+    "Kamphaeng Phet National Museum"
+   ],
+   "art_md5": "b87d149db1173867ee518ee960d90777"
+  },
+  "wat-phra-that-pha-son-kaeo": {
+   "slug": "wat-phra-that-pha-son-kaeo",
+   "n": 127,
+   "name": "Wat Phra That Pha Son Kaeo",
+   "id": "wikidata:Q16025255",
+   "ids": [
+    "wikidata:Q16025255"
+   ],
+   "rownames": [
+    "Wat Phra That Pha Son Kaeo"
+   ],
+   "art_md5": "f6ff2c178a30f77abbc496d9808e8cd7"
+  },
+  "khao-kho": {
+   "slug": "khao-kho",
+   "n": 128,
+   "name": "Khao Kho",
+   "id": "wikidata:Q6400444",
+   "ids": [
+    "wikidata:Q6400444"
+   ],
+   "rownames": [
+    "Khao Kho National Park"
+   ],
+   "art_md5": "2fd85d70990b19137d84ab7b605a6f09"
+  },
+  "phu-thap-boek": {
+   "slug": "phu-thap-boek",
+   "n": 129,
+   "name": "Phu Thap Boek",
+   "id": "icon:phu-thap-boek",
+   "ids": [
+    "icon:phu-thap-boek"
+   ],
+   "rownames": [
+    "Phu Thap Boek"
+   ],
+   "art_md5": "e3e2791ea4cefeafdfbaad5f1d2451f0"
+  },
+  "si-thep-historical-park": {
+   "slug": "si-thep-historical-park",
+   "n": 130,
+   "name": "Si Thep Historical Park",
+   "id": "icon:si-thep-historical-park",
+   "ids": [
+    "icon:si-thep-historical-park"
+   ],
+   "rownames": [
+    "Si Thep Historical Park"
+   ],
+   "art_md5": "049a8376993bab7b93f4aab22ebc50ec"
+  },
+  "thi-lo-su-waterfall": {
+   "slug": "thi-lo-su-waterfall",
+   "n": 131,
+   "name": "Thi Lo Su Waterfall",
+   "id": "icon:thi-lo-su-waterfall",
+   "ids": [
+    "icon:thi-lo-su-waterfall"
+   ],
+   "rownames": [
+    "Thi Lo Su Waterfall"
+   ],
+   "art_md5": "f5c473e9277af8fb57a7420346c4eef5"
+  },
+  "wat-tha-sung": {
+   "slug": "wat-tha-sung",
+   "n": 132,
+   "name": "Wat Tha Sung",
+   "id": "icon:wat-tha-sung",
+   "ids": [
+    "icon:wat-tha-sung"
+   ],
+   "rownames": [
+    "Wat Tha Sung"
+   ],
+   "art_md5": "262b3e8b9a9c754d6dcc866b846ff70e"
+  },
+  "wat-sa-si": {
+   "slug": "wat-sa-si",
+   "n": 133,
+   "name": "Wat Sa Si",
+   "id": "wikidata:Q2552377",
+   "ids": [
+    "wikidata:Q2552377"
+   ],
+   "rownames": [
+    "Wat Sa Si"
+   ],
+   "art_md5": "96d0a450eaff5c27ddc482a968ab8551"
+  },
+  "wat-si-sawai": {
+   "slug": "wat-si-sawai",
+   "n": 134,
+   "name": "Wat Si Sawai",
+   "id": "wikidata:Q1296406",
+   "ids": [
+    "wikidata:Q1296406"
+   ],
+   "rownames": [
+    "Wat Si Sawai"
+   ],
+   "art_md5": "4745e981a516ee6140e831dc232f0e3f"
+  },
+  "ramkhamhaeng-national-museum": {
+   "slug": "ramkhamhaeng-national-museum",
+   "n": 135,
+   "name": "Ramkhamhaeng National Museum",
+   "id": "wikidata:Q13018179",
+   "ids": [
+    "wikidata:Q13018179"
+   ],
+   "rownames": [
+    "Ramkhamhaeng National Museum"
+   ],
+   "art_md5": "05ed4c83567a3a8ccaa3569a301e4702"
+  },
+  "phu-hin-rong-kla-national-park": {
+   "slug": "phu-hin-rong-kla-national-park",
+   "n": 136,
+   "name": "Phu Hin Rong Kla National Park",
+   "id": "icon:Q840904",
+   "ids": [
+    "icon:Q840904"
+   ],
+   "rownames": [
+    "Phu Hin Rong Kla National Park"
+   ],
+   "art_md5": "0af1c40e45bdc5d9d5a92a5a408e11fd"
+  },
+  "nam-nao-national-park": {
+   "slug": "nam-nao-national-park",
+   "n": 137,
+   "name": "Nam Nao National Park",
+   "id": "icon:nam-nao-national-park",
+   "ids": [
+    "icon:nam-nao-national-park"
+   ],
+   "rownames": [
+    "Nam Nao National Park"
+   ],
+   "art_md5": "ddbd4eb8355fc94da7d9a5ddbb7733be"
+  },
+  "bhumibol-dam": {
+   "slug": "bhumibol-dam",
+   "n": 138,
+   "name": "Bhumibol Dam",
+   "id": "wikidata:Q855098",
+   "ids": [
+    "wikidata:Q855098"
+   ],
+   "rownames": [
+    "Bhumibol Dam"
+   ],
+   "art_md5": "2a2ac9bbb5b982d2d5c67e8ef65c7024"
+  },
+  "huai-kha-khaeng-wildlife-sanctuary": {
+   "slug": "huai-kha-khaeng-wildlife-sanctuary",
+   "n": 139,
+   "name": "Huai Kha Khaeng Wildlife Sanctuary",
+   "id": "icon:huai-kha-khaeng-wildlife-sanctuary",
+   "ids": [
+    "icon:huai-kha-khaeng-wildlife-sanctuary"
+   ],
+   "rownames": [
+    "Huai Kha Khaeng Wildlife Sanctuary"
+   ],
+   "art_md5": "6cff7712af5bff1ed8eb483ec6116b84"
+  },
+  "bueng-boraphet": {
+   "slug": "bueng-boraphet",
+   "n": 140,
+   "name": "Bueng Boraphet",
+   "id": "icon:bueng-boraphet",
+   "ids": [
+    "icon:bueng-boraphet"
+   ],
+   "rownames": [
+    "Bueng Boraphet"
+   ],
+   "art_md5": "dd000566906c7ddfe6cb81b3b3ae3222"
+  },
+  "yi-peng-lantern-festival": {
+   "slug": "yi-peng-lantern-festival",
+   "n": 142,
+   "name": "Yi Peng Lantern Festival",
+   "id": "icon:yi-peng-lantern-festival",
+   "ids": [
+    "icon:yi-peng-lantern-festival"
+   ],
+   "rownames": [],
+   "art_md5": "b01873510812f1c778e27451257837d5"
+  },
+  "elephant-nature-park": {
+   "slug": "elephant-nature-park",
+   "n": 143,
+   "name": "Elephant Nature Park",
+   "id": "wikidata:Q5359345",
+   "ids": [
+    "wikidata:Q5359345"
+   ],
+   "rownames": [
+    "Elephant Nature Park"
+   ],
+   "art_md5": "bd8dc7f91864ce42d2e5b1a3ecf55a42"
+  },
+  "tha-phae-gate": {
+   "slug": "tha-phae-gate",
+   "n": 144,
+   "name": "Tha Phae Gate",
+   "id": "icon:tha-phae-gate",
+   "ids": [
+    "icon:tha-phae-gate"
+   ],
+   "rownames": [
+    "Tha Phae Gate"
+   ],
+   "art_md5": "d65d560867ce060b27876a16dbb11954"
+  },
+  "wat-chedi-luang": {
+   "slug": "wat-chedi-luang",
+   "n": 145,
+   "name": "Wat Chedi Luang",
+   "id": "wikidata:Q1454288",
+   "ids": [
+    "wikidata:Q1454288"
+   ],
+   "rownames": [
+    "Wat Chedi Luang"
+   ],
+   "art_md5": "be8601aa6d4ae295ca66fbccf4977363"
+  },
+  "wat-phra-singh": {
+   "slug": "wat-phra-singh",
+   "n": 146,
+   "name": "Wat Phra Singh",
+   "id": "wikidata:Q1657130",
+   "ids": [
+    "wikidata:Q1657130"
+   ],
+   "rownames": [
+    "Wat Phra Singh"
+   ],
+   "art_md5": "753689e3a6a309fd4150b7c99ccea3b2"
+  },
+  "wat-pha-lat": {
+   "slug": "wat-pha-lat",
+   "n": 147,
+   "name": "Wat Pha Lat",
+   "id": "wikidata:Q20642064",
+   "ids": [
+    "wikidata:Q20642064"
+   ],
+   "rownames": [
+    "Wat Pha Lat"
+   ],
+   "art_md5": "a391af62f5ee46fbb52313509de08bf9"
+  },
+  "chiang-mai-night-bazaar": {
+   "slug": "chiang-mai-night-bazaar",
+   "n": 148,
+   "name": "Chiang Mai Night Bazaar",
+   "id": "wikidata:Q1642767",
+   "ids": [
+    "wikidata:Q1642767"
+   ],
+   "rownames": [
+    "Chiang Mai National Museum"
+   ],
+   "art_md5": "9ec20dd4056d0d2b4e27c072ee6c45e3"
+  },
+  "sunday-walking-street-market": {
+   "slug": "sunday-walking-street-market",
+   "n": 149,
+   "name": "Sunday Walking Street Market",
+   "id": "icon:sunday-walking-street-market",
+   "ids": [
+    "icon:sunday-walking-street-market"
+   ],
+   "rownames": [
+    "Sunday Walking Street Market"
+   ],
+   "art_md5": "b42c904ba5af3c7197575abc2bcbbeb5"
+  },
+  "doi-inthanon-national-park": {
+   "slug": "doi-inthanon-national-park",
+   "n": 150,
+   "name": "Doi Inthanon National Park",
+   "id": "icon:Q656576",
+   "ids": [
+    "icon:Q656576"
+   ],
+   "rownames": [
+    "Doi Inthanon National Park"
+   ],
+   "art_md5": "207e9a9e58e77c63eac64e16c4426448"
+  },
+  "doi-inthanon-twin-pagodas": {
+   "slug": "doi-inthanon-twin-pagodas",
+   "n": 151,
+   "name": "Doi Inthanon Twin Pagodas",
+   "id": "icon:doi-inthanon-twin-pagodas",
+   "ids": [
+    "icon:doi-inthanon-twin-pagodas"
+   ],
+   "rownames": [
+    "Doi Inthanon Twin Pagodas"
+   ],
+   "art_md5": "fa1807b104990fa3f191a7c3886ab02a"
+  },
+  "bua-tong-waterfall": {
+   "slug": "bua-tong-waterfall",
+   "n": 152,
+   "name": "Bua Tong Waterfall (Sticky Waterfall)",
+   "id": "wv:mae-rim-bua-tong-waterfall",
+   "ids": [
+    "wv:mae-rim-bua-tong-waterfall"
+   ],
+   "rownames": [
+    "Bua Tong Waterfall"
+   ],
+   "art_md5": "13c2c79b4aa29cd4f70b2229d167bac1"
+  },
+  "doi-luang-chiang-dao": {
+   "slug": "doi-luang-chiang-dao",
+   "n": 153,
+   "name": "Doi Luang Chiang Dao",
+   "id": "wikidata:Q5288588",
+   "ids": [
+    "wikidata:Q5288588"
+   ],
+   "rownames": [
+    "Doi Luang Chiang Dao"
+   ],
+   "art_md5": "19fc48776b3e458acb1191a394a972a2"
+  },
+  "doi-ang-khang": {
+   "slug": "doi-ang-khang",
+   "n": 154,
+   "name": "Doi Ang Khang",
+   "id": "icon:doi-ang-khang",
+   "ids": [
+    "icon:doi-ang-khang"
+   ],
+   "rownames": [
+    "Doi Ang Khang"
+   ],
+   "art_md5": "a5dd915db984c1a403d554bd92dac2fa"
+  },
+  "bo-sang-umbrella-village": {
+   "slug": "bo-sang-umbrella-village",
+   "n": 155,
+   "name": "Bo Sang Umbrella Village",
+   "id": "wv:chiang-mai-bo-sang-umbrella-sankampang-handicrafts-festival",
+   "ids": [
+    "wv:chiang-mai-bo-sang-umbrella-sankampang-handicrafts-festival"
+   ],
+   "rownames": [
+    "Bo Sang Umbrella & Sankampang Handicrafts Festival"
+   ],
+   "art_md5": "edae529a4b4e4f4de39346f71ec07e7d"
+  },
+  "mae-kampong-village": {
+   "slug": "mae-kampong-village",
+   "n": 156,
+   "name": "Mae Kampong Village",
+   "id": "icon:mae-kampong-village",
+   "ids": [
+    "icon:mae-kampong-village"
+   ],
+   "rownames": [
+    "Mae Kampong Village"
+   ],
+   "art_md5": "5b6772b8ac29dac55bed8f32713e0a4c"
+  },
+  "ratchaphruek-park": {
+   "slug": "ratchaphruek-park",
+   "n": 157,
+   "name": "Ratchaphruek Park (Royal Park Rajapruek)",
+   "id": "wv:samoeng-loop-ratchaphruek-park",
+   "ids": [
+    "wv:samoeng-loop-ratchaphruek-park"
+   ],
+   "rownames": [
+    "Ratchaphruek Park"
+   ],
+   "art_md5": "1c1201aa7b59f9fb74e9a4e0efd59e41"
+  },
+  "wat-phra-that-doi-kham": {
+   "slug": "wat-phra-that-doi-kham",
+   "n": 158,
+   "name": "Wat Phra That Doi Kham",
+   "id": "icon:wat-phra-that-doi-kham",
+   "ids": [
+    "icon:wat-phra-that-doi-kham"
+   ],
+   "rownames": [
+    "Wat Phra That Doi Kham"
+   ],
+   "art_md5": "5bf4145db45d365b3f4390b47c9baf33"
+  },
+  "wat-ban-den": {
+   "slug": "wat-ban-den",
+   "n": 159,
+   "name": "Wat Ban Den",
+   "id": "icon:wat-ban-den",
+   "ids": [
+    "icon:wat-ban-den"
+   ],
+   "rownames": [
+    "Wat Ban Den"
+   ],
+   "art_md5": "ab1466851f9e5582a53718f910f1c2e6"
+  },
+  "wat-phra-that-hariphunchai": {
+   "slug": "wat-phra-that-hariphunchai",
+   "n": 160,
+   "name": "Wat Phra That Hariphunchai",
+   "id": "wikidata:Q2552374",
+   "ids": [
+    "wikidata:Q2552374"
+   ],
+   "rownames": [
+    "Wat Phra That Hariphunchai"
+   ],
+   "art_md5": "cad8812adaaac54bae51717319aa99e8"
+  },
+  "wat-phra-that-lampang-luang": {
+   "slug": "wat-phra-that-lampang-luang",
+   "n": 161,
+   "name": "Wat Phra That Lampang Luang",
+   "id": "icon:wat-phra-that-lampang-luang",
+   "ids": [
+    "icon:wat-phra-that-lampang-luang"
+   ],
+   "rownames": [
+    "Wat Phra That Lampang Luang"
+   ],
+   "art_md5": "116d2037cadee40deb34341b15c71a2a"
+  },
+  "wat-chaloem-phra-kiat-phrachomklao-rachanusorn": {
+   "slug": "wat-chaloem-phra-kiat-phrachomklao-rachanusorn",
+   "n": 162,
+   "name": "Wat Chaloem Phra Kiat Phrachomklao Rachanusorn",
+   "id": "icon:wat-chaloem-phra-kiat-phrachomklao-rachanusorn",
+   "ids": [
+    "icon:wat-chaloem-phra-kiat-phrachomklao-rachanusorn"
+   ],
+   "rownames": [
+    "Wat Chaloem Phra Kiat Phrachomklao Rachanusorn"
+   ],
+   "art_md5": "1e7d5b62a09325f189ca94cbfd171a9b"
+  },
+  "pai-town": {
+   "slug": "pai-town",
+   "n": 163,
+   "name": "Pai Town",
+   "id": "icon:pai-town",
+   "ids": [
+    "icon:pai-town"
+   ],
+   "rownames": [
+    "Pai Town"
+   ],
+   "art_md5": "b4ee308bcae190d4acf27c0f0ae8ed64"
+  },
+  "pai-canyon": {
+   "slug": "pai-canyon",
+   "n": 164,
+   "name": "Pai Canyon",
+   "id": "wv:pai-pai-canyon",
+   "ids": [
+    "wv:pai-pai-canyon"
+   ],
+   "rownames": [
+    "Pai Canyon"
+   ],
+   "art_md5": "3dfc1cd86b4dd3217cf57abfc4e63a6e"
+  },
+  "tham-lod-cave": {
+   "slug": "tham-lod-cave",
+   "n": 165,
+   "name": "Tham Lod Cave",
+   "id": "icon:tham-lod-cave",
+   "ids": [
+    "icon:tham-lod-cave"
+   ],
+   "rownames": [
+    "Tham Lod Cave"
+   ],
+   "art_md5": "6f9907e94c6fcdd276eea0ff97b85e29"
+  },
+  "wat-phra-that-doi-kong-mu": {
+   "slug": "wat-phra-that-doi-kong-mu",
+   "n": 166,
+   "name": "Wat Phra That Doi Kong Mu",
+   "id": "icon:wat-phra-that-doi-kong-mu",
+   "ids": [
+    "icon:wat-phra-that-doi-kong-mu"
+   ],
+   "rownames": [
+    "Wat Phra That Doi Kong Mu"
+   ],
+   "art_md5": "5f3513fb9102ff73b6a65d30cb9adb15"
+  },
+  "ban-rak-thai": {
+   "slug": "ban-rak-thai",
+   "n": 167,
+   "name": "Ban Rak Thai",
+   "id": "icon:ban-rak-thai",
+   "ids": [
+    "icon:ban-rak-thai"
+   ],
+   "rownames": [
+    "Ban Rak Thai"
+   ],
+   "art_md5": "cc6c25c50e8f4b258a811b4e06d307ad"
+  },
+  "pang-ung": {
+   "slug": "pang-ung",
+   "n": 168,
+   "name": "Pang Ung",
+   "id": "icon:pang-ung",
+   "ids": [
+    "icon:pang-ung"
+   ],
+   "rownames": [
+    "Pang Ung"
+   ],
+   "art_md5": "977543bf1eaf2f1fdbfca6b288a214f3"
+  },
+  "thung-bua-tong-doi-mae-u-kho": {
+   "slug": "thung-bua-tong-doi-mae-u-kho",
+   "n": 169,
+   "name": "Thung Bua Tong Doi Mae U Kho",
+   "id": "icon:thung-bua-tong-doi-mae-u-kho",
+   "ids": [
+    "icon:thung-bua-tong-doi-mae-u-kho"
+   ],
+   "rownames": [
+    "Thung Bua Tong Doi Mae U Kho"
+   ],
+   "art_md5": "1e850c8b6dcfc044b5104aae43275a31"
+  },
+  "wat-phumin": {
+   "slug": "wat-phumin",
+   "n": 170,
+   "name": "Wat Phumin",
+   "id": "icon:wat-phumin",
+   "ids": [
+    "icon:wat-phumin"
+   ],
+   "rownames": [
+    "Wat Phumin"
+   ],
+   "art_md5": "683ad3915a32163c775ea82a455c4b71"
+  },
+  "wat-phra-that-chae-haeng": {
+   "slug": "wat-phra-that-chae-haeng",
+   "n": 171,
+   "name": "Wat Phra That Chae Haeng",
+   "id": "wikidata:Q6630393",
+   "ids": [
+    "wikidata:Q6630393"
+   ],
+   "rownames": [
+    "Wat Phra That Chae Haeng"
+   ],
+   "art_md5": "927570a6809f83f048da678c3c9cf598"
+  },
+  "wat-chiang-man": {
+   "slug": "wat-chiang-man",
+   "n": 172,
+   "name": "Wat Chiang Man",
+   "id": "wikidata:Q1515582",
+   "ids": [
+    "wikidata:Q1515582"
+   ],
+   "rownames": [
+    "Wat Chiang Man"
+   ],
+   "art_md5": "48ef7a76b976dce63a4b5aed848fb5df"
+  },
+  "wat-suan-dok": {
+   "slug": "wat-suan-dok",
+   "n": 173,
+   "name": "Wat Suan Dok",
+   "id": "wikidata:Q2552404",
+   "ids": [
+    "wikidata:Q2552404"
+   ],
+   "rownames": [
+    "Wat Suan Dok"
+   ],
+   "art_md5": "434d9127bf46973f49e0a34ecee809e6"
+  },
+  "wat-umong": {
+   "slug": "wat-umong",
+   "n": 174,
+   "name": "Wat Umong",
+   "id": "wikidata:Q1369391",
+   "ids": [
+    "wikidata:Q1369391"
+   ],
+   "rownames": [
+    "Wat Umong"
+   ],
+   "art_md5": "a3f906692ce0f7e0cf614472e73f95d3"
+  },
+  "wat-lok-moli": {
+   "slug": "wat-lok-moli",
+   "n": 175,
+   "name": "Wat Lok Moli",
+   "id": "wikidata:Q843027",
+   "ids": [
+    "wikidata:Q843027"
+   ],
+   "rownames": [
+    "Wat Lok Moli"
+   ],
+   "art_md5": "2ae75cb199e054c89b4a659139f83aa5"
+  },
+  "wat-chet-yot": {
+   "slug": "wat-chet-yot",
+   "n": 176,
+   "name": "Wat Chet Yot",
+   "id": "wikidata:Q2552284",
+   "ids": [
+    "wikidata:Q2552284"
+   ],
+   "rownames": [
+    "Wat Chet Yot"
+   ],
+   "art_md5": "f5db213db189a89f2e0ca3cbf36d45f5"
+  },
+  "wat-sri-suphan": {
+   "slug": "wat-sri-suphan",
+   "n": 177,
+   "name": "Wat Sri Suphan (Silver Temple)",
+   "id": "icon:wat-sri-suphan",
+   "ids": [
+    "icon:wat-sri-suphan"
+   ],
+   "rownames": [
+    "Wat Sri Suphan (Silver Temple)"
+   ],
+   "art_md5": "91ab9bcba0c9f8c3d705df82acf8e0e5"
+  },
+  "nimmanhaemin-road": {
+   "slug": "nimmanhaemin-road",
+   "n": 178,
+   "name": "Nimmanhaemin Road",
+   "id": "icon:nimmanhaemin-road",
+   "ids": [
+    "icon:nimmanhaemin-road"
+   ],
+   "rownames": [
+    "Nimmanhaemin Road"
+   ],
+   "art_md5": "98e54379a885a9fe3c9517c9283e2ec0"
+  },
+  "warorot-market": {
+   "slug": "warorot-market",
+   "n": 179,
+   "name": "Warorot Market",
+   "id": "icon:warorot-market",
+   "ids": [
+    "icon:warorot-market"
+   ],
+   "rownames": [
+    "Warorot Market"
+   ],
+   "art_md5": "721be4dfcf0476d311f5dc712f354a83"
+  },
+  "three-kings-monument": {
+   "slug": "three-kings-monument",
+   "n": 180,
+   "name": "Three Kings Monument",
+   "id": "icon:three-kings-monument",
+   "ids": [
+    "icon:three-kings-monument"
+   ],
+   "rownames": [
+    "Three Kings Monument"
+   ],
+   "art_md5": "d4f4c3609c7f7e60100724c98b932364"
+  },
+  "namtok-wachirathan": {
+   "slug": "namtok-wachirathan",
+   "n": 181,
+   "name": "Namtok Wachirathan",
+   "id": "wv:doi-inthanon-national-park-namtok-wachirathan",
+   "ids": [
+    "wv:doi-inthanon-national-park-namtok-wachirathan"
+   ],
+   "rownames": [
+    "Namtok Wachirathan"
+   ],
+   "art_md5": "618457d48338f217baf74c648d5956cd"
+  },
+  "mae-sa-waterfall": {
+   "slug": "mae-sa-waterfall",
+   "n": 182,
+   "name": "Mae Sa Waterfall",
+   "id": "wikidata:Q111449536",
+   "ids": [
+    "wikidata:Q111449536"
+   ],
+   "rownames": [
+    "Mae Sa Waterfall"
+   ],
+   "art_md5": "a7ccc5feb6b7566e99c7e092b64974e8"
+  },
+  "queen-sirikit-botanic-garden": {
+   "slug": "queen-sirikit-botanic-garden",
+   "n": 183,
+   "name": "Queen Sirikit Botanic Garden",
+   "id": "wikidata:Q3162422",
+   "ids": [
+    "wikidata:Q3162422"
+   ],
+   "rownames": [
+    "Queen Sirikit Botanic Garden"
+   ],
+   "art_md5": "710d998f4703ae7a711140224560c52c"
+  },
+  "mon-jam": {
+   "slug": "mon-jam",
+   "n": 184,
+   "name": "Mon Jam",
+   "id": "icon:mon-jam",
+   "ids": [
+    "icon:mon-jam"
+   ],
+   "rownames": [
+    "Mon Jam"
+   ],
+   "art_md5": "92cf6526fb20348113bc430761ecd150"
+  },
+  "huai-tueng-thao-reservoir": {
+   "slug": "huai-tueng-thao-reservoir",
+   "n": 185,
+   "name": "Huai Tueng Thao Reservoir",
+   "id": "wv:mae-rim-huai-tueng-thao-reservoir",
+   "ids": [
+    "wv:mae-rim-huai-tueng-thao-reservoir"
+   ],
+   "rownames": [
+    "Huai Tueng Thao Reservoir"
+   ],
+   "art_md5": "681a37d7bb088366bf5722df4830e221"
+  },
+  "chiang-dao-cave": {
+   "slug": "chiang-dao-cave",
+   "n": 186,
+   "name": "Chiang Dao Cave",
+   "id": "wv:chiang-dao-chiang-dao-cave",
+   "ids": [
+    "wv:chiang-dao-chiang-dao-cave"
+   ],
+   "rownames": [
+    "Chiang Dao Cave"
+   ],
+   "art_md5": "602f3684e5cf2309142a5a7ab31489fb"
+  },
+  "fang-hot-springs": {
+   "slug": "fang-hot-springs",
+   "n": 187,
+   "name": "Fang Hot Springs",
+   "id": "wv:fang-fang-hot-springs",
+   "ids": [
+    "wv:fang-fang-hot-springs"
+   ],
+   "rownames": [
+    "Fang Hot Springs"
+   ],
+   "art_md5": "caf41ddcbc27f762614ef07100ba9cfc"
+  },
+  "san-kamphaeng-hot-springs": {
+   "slug": "san-kamphaeng-hot-springs",
+   "n": 188,
+   "name": "San Kamphaeng Hot Springs",
+   "id": "icon:san-kamphaeng-hot-springs",
+   "ids": [
+    "icon:san-kamphaeng-hot-springs"
+   ],
+   "rownames": [
+    "San Kamphaeng Hot Springs"
+   ],
+   "art_md5": "d4c26f353430b4cdd5cf5889e8588a96"
+  },
+  "wiang-kum-kam": {
+   "slug": "wiang-kum-kam",
+   "n": 189,
+   "name": "Wiang Kum Kam",
+   "id": "wikidata:Q1537210",
+   "ids": [
+    "wikidata:Q1537210"
+   ],
+   "rownames": [
+    "Wiang Kum Kam"
+   ],
+   "art_md5": "3a3e1b9456bcb54e1e55b781e4c8d79b"
+  },
+  "wat-kukut": {
+   "slug": "wat-kukut",
+   "n": 190,
+   "name": "Wat Kukut (Wat Chama Thewi)",
+   "id": "wikidata:Q1799983",
+   "ids": [
+    "wikidata:Q1799983"
+   ],
+   "rownames": [
+    "Wat Kukut"
+   ],
+   "art_md5": "20c8d33d9b42a13a6349a8b9de29c293"
+  },
+  "wat-phra-kaew-don-tao": {
+   "slug": "wat-phra-kaew-don-tao",
+   "n": 191,
+   "name": "Wat Phra Kaew Don Tao",
+   "id": "wv:lampang-wat-phra-kaew-don-tao",
+   "ids": [
+    "wv:lampang-wat-phra-kaew-don-tao"
+   ],
+   "rownames": [
+    "Wat Phra Kaew Don Tao"
+   ],
+   "art_md5": "ab5f1c642d6aa51cb44c21c0688f0e9a"
+  },
+  "thai-elephant-conservation-center": {
+   "slug": "thai-elephant-conservation-center",
+   "n": 192,
+   "name": "Thai Elephant Conservation Center",
+   "id": "icon:thai-elephant-conservation-center",
+   "ids": [
+    "icon:thai-elephant-conservation-center"
+   ],
+   "rownames": [
+    "Thai Elephant Conservation Center"
+   ],
+   "art_md5": "deb161329d4cb97375efbea7ea272978"
+  },
+  "chae-son-national-park": {
+   "slug": "chae-son-national-park",
+   "n": 193,
+   "name": "Chae Son National Park",
+   "id": "icon:chae-son-national-park",
+   "ids": [
+    "icon:chae-son-national-park"
+   ],
+   "rownames": [
+    "Chae Son National Park"
+   ],
+   "art_md5": "3e6ba8052721124418085f6d7513f776"
+  },
+  "wwii-memorial-bridge": {
+   "slug": "wwii-memorial-bridge",
+   "n": 194,
+   "name": "WWII Memorial Bridge",
+   "id": "wv:pai-wwii-memorial-bridge",
+   "ids": [
+    "wv:pai-wwii-memorial-bridge"
+   ],
+   "rownames": [
+    "WWII Memorial Bridge"
+   ],
+   "art_md5": "a3f7a69dde988b1cbd8d6540cb4aa9a4"
+  },
+  "santichon-chinese-village": {
+   "slug": "santichon-chinese-village",
+   "n": 195,
+   "name": "Santichon Chinese Village",
+   "id": "icon:santichon-chinese-village",
+   "ids": [
+    "icon:santichon-chinese-village"
+   ],
+   "rownames": [
+    "Santichon Chinese Village"
+   ],
+   "art_md5": "932f877e6bee8a0d010c4ace70bb7267"
+  },
+  "wat-phra-that-mae-yen": {
+   "slug": "wat-phra-that-mae-yen",
+   "n": 196,
+   "name": "Wat Phra That Mae Yen",
+   "id": "wikidata:Q6729056",
+   "ids": [
+    "wikidata:Q6729056"
+   ],
+   "rownames": [
+    "Mae Yen"
+   ],
+   "art_md5": "6ed0d1f8b13449dc2185833ffb21cbe0"
+  },
+  "tha-pai-hot-springs": {
+   "slug": "tha-pai-hot-springs",
+   "n": 197,
+   "name": "Tha Pai Hot Springs",
+   "id": "wv:pai-tha-pai-hot-springs",
+   "ids": [
+    "wv:pai-tha-pai-hot-springs"
+   ],
+   "rownames": [
+    "Tha Pai Hot Springs"
+   ],
+   "art_md5": "bd520fdaa995da3ce1a9c2080d21e1ea"
+  },
+  "pam-bok": {
+   "slug": "pam-bok",
+   "n": 198,
+   "name": "Pam Bok (Waterfall)",
+   "id": "wv:pai-pam-bok",
+   "ids": [
+    "wv:pai-pam-bok"
+   ],
+   "rownames": [
+    "Pam Bok"
+   ],
+   "art_md5": "2d5e704f9c504726f92a3299c92a2046"
+  },
+  "yun-lai-viewpoint": {
+   "slug": "yun-lai-viewpoint",
+   "n": 199,
+   "name": "Yun Lai Viewpoint",
+   "id": "icon:yun-lai-viewpoint",
+   "ids": [
+    "icon:yun-lai-viewpoint"
+   ],
+   "rownames": [
+    "Yun Lai Viewpoint"
+   ],
+   "art_md5": "35b6b809b74d08380b65a9ef238effb5"
+  },
+  "wat-chong-kham": {
+   "slug": "wat-chong-kham",
+   "n": 200,
+   "name": "Wat Chong Kham",
+   "id": "icon:wat-chong-kham",
+   "ids": [
+    "icon:wat-chong-kham"
+   ],
+   "rownames": [
+    "Wat Chong Kham"
+   ],
+   "art_md5": "cb3efe7b29ac84af6e599f33f23ba75f"
+  },
+  "su-tong-pae-bamboo-bridge": {
+   "slug": "su-tong-pae-bamboo-bridge",
+   "n": 201,
+   "name": "Su Tong Pae Bamboo Bridge",
+   "id": "icon:su-tong-pae-bamboo-bridge",
+   "ids": [
+    "icon:su-tong-pae-bamboo-bridge"
+   ],
+   "rownames": [
+    "Su Tong Pae Bamboo Bridge"
+   ],
+   "art_md5": "f7eb1254724e8a645be1f63a3af68da4"
+  },
+  "wat-phra-that-khao-noi": {
+   "slug": "wat-phra-that-khao-noi",
+   "n": 202,
+   "name": "Wat Phra That Khao Noi",
+   "id": "wikidata:Q13017426",
+   "ids": [
+    "wikidata:Q13017426"
+   ],
+   "rownames": [
+    "Wat Phra That Khao Noi"
+   ],
+   "art_md5": "16ded121494c8c32654d8f87060487c0"
+  },
+  "doi-phu-kha-national-park": {
+   "slug": "doi-phu-kha-national-park",
+   "n": 203,
+   "name": "Doi Phu Kha National Park",
+   "id": "icon:doi-phu-kha-national-park",
+   "ids": [
+    "icon:doi-phu-kha-national-park"
+   ],
+   "rownames": [
+    "Doi Phu Kha National Park"
+   ],
+   "art_md5": "9aab333e6f7de480e56d046214fa4edd"
+  },
+  "bo-kluea-salt-wells": {
+   "slug": "bo-kluea-salt-wells",
+   "n": 204,
+   "name": "Bo Kluea Salt Wells",
+   "id": "icon:bo-kluea-salt-wells",
+   "ids": [
+    "icon:bo-kluea-salt-wells"
+   ],
+   "rownames": [
+    "Bo Kluea Salt Wells"
+   ],
+   "art_md5": "80ce292ab445c3e5bce2c9c9a1e03da9"
+  },
+  "doi-samer-dao": {
+   "slug": "doi-samer-dao",
+   "n": 205,
+   "name": "Doi Samer Dao",
+   "id": "icon:doi-samer-dao",
+   "ids": [
+    "icon:doi-samer-dao"
+   ],
+   "rownames": [
+    "Doi Samer Dao"
+   ],
+   "art_md5": "f355c27a3d423da21179a63639fddfeb"
+  },
+  "wat-phra-that-cho-hae": {
+   "slug": "wat-phra-that-cho-hae",
+   "n": 206,
+   "name": "Wat Phra That Cho Hae",
+   "id": "icon:wat-phra-that-cho-hae",
+   "ids": [
+    "icon:wat-phra-that-cho-hae"
+   ],
+   "rownames": [
+    "Wat Phra That Cho Hae"
+   ],
+   "art_md5": "a80fd55a93f93509e772f7a04c0c8d91"
+  },
+  "phae-mueang-phi-forest-park": {
+   "slug": "phae-mueang-phi-forest-park",
+   "n": 207,
+   "name": "Phae Mueang Phi Forest Park",
+   "id": "icon:phae-mueang-phi-forest-park",
+   "ids": [
+    "icon:phae-mueang-phi-forest-park"
+   ],
+   "rownames": [
+    "Phae Mueang Phi Forest Park"
+   ],
+   "art_md5": "3aa32bf74cb1e91c0e1cc8d4ffc5bc91"
+  },
+  "kwan-phayao": {
+   "slug": "kwan-phayao",
+   "n": 208,
+   "name": "Kwan Phayao",
+   "id": "icon:kwan-phayao",
+   "ids": [
+    "icon:kwan-phayao"
+   ],
+   "rownames": [
+    "Kwan Phayao"
+   ],
+   "art_md5": "c0e3afd16729860d22fe50b6a8d1cfd1"
+  },
+  "phu-langka-forest-park": {
+   "slug": "phu-langka-forest-park",
+   "n": 209,
+   "name": "Phu Langka Forest Park",
+   "id": "wikidata:Q7188245",
+   "ids": [
+    "wikidata:Q7188245"
+   ],
+   "rownames": [
+    "Phu Langka Forest Park"
+   ],
+   "art_md5": "b1baa741af950e16b794a653f63e00b6"
+  },
+  "golden-triangle-sop-ruak": {
+   "slug": "golden-triangle-sop-ruak",
+   "n": 211,
+   "name": "Golden Triangle Sop Ruak",
+   "id": "icon:golden-triangle-sop-ruak",
+   "ids": [
+    "icon:golden-triangle-sop-ruak"
+   ],
+   "rownames": [
+    "Golden Triangle Sop Ruak"
+   ],
+   "art_md5": "07f1ae1d3d7743fcb974260377ea5a78"
+  },
+  "tham-luang-nang-non-cave": {
+   "slug": "tham-luang-nang-non-cave",
+   "n": 212,
+   "name": "Tham Luang Nang Non Cave",
+   "id": "icon:tham-luang-nang-non-cave",
+   "ids": [
+    "icon:tham-luang-nang-non-cave"
+   ],
+   "rownames": [
+    "Tham Luang Nang Non Cave"
+   ],
+   "art_md5": "a37623e373ff3a87d7c14abefeed3273"
+  },
+  "wat-rong-suea-ten": {
+   "slug": "wat-rong-suea-ten",
+   "n": 213,
+   "name": "Wat Rong Suea Ten (Blue Temple)",
+   "id": "icon:wat-rong-suea-ten",
+   "ids": [
+    "icon:wat-rong-suea-ten"
+   ],
+   "rownames": [
+    "Wat Rong Suea Ten (Blue Temple)"
+   ],
+   "art_md5": "21b510583c900c1b3945184321536ca8"
+  },
+  "baan-dam-black-house-museum": {
+   "slug": "baan-dam-black-house-museum",
+   "n": 214,
+   "name": "Baan Dam Black House Museum",
+   "id": "wikidata:Q109941651",
+   "ids": [
+    "wikidata:Q109941651"
+   ],
+   "rownames": [
+    "Baan Dam - Black House Museum"
+   ],
+   "art_md5": "f954579850a3065bfcf28c688e10d412"
+  },
+  "wat-huay-pla-kang": {
+   "slug": "wat-huay-pla-kang",
+   "n": 215,
+   "name": "Wat Huay Pla Kang",
+   "id": "wikidata:Q108486107",
+   "ids": [
+    "wikidata:Q108486107"
+   ],
+   "rownames": [
+    "Wat Huay Pla Kang"
+   ],
+   "art_md5": "2b54ca038838ad543ed4dad86816a1bb"
+  },
+  "mae-fah-luang-garden-doi-tung": {
+   "slug": "mae-fah-luang-garden-doi-tung",
+   "n": 216,
+   "name": "Mae Fah Luang Garden Doi Tung",
+   "id": "icon:mae-fah-luang-garden-doi-tung",
+   "ids": [
+    "icon:mae-fah-luang-garden-doi-tung"
+   ],
+   "rownames": [
+    "Mae Fah Luang Garden Doi Tung"
+   ],
+   "art_md5": "520715b27926d8467010e3ae1b7610fe"
+  },
+  "doi-mae-salong": {
+   "slug": "doi-mae-salong",
+   "n": 217,
+   "name": "Doi Mae Salong",
+   "id": "icon:doi-mae-salong",
+   "ids": [
+    "icon:doi-mae-salong"
+   ],
+   "rownames": [
+    "Doi Mae Salong"
+   ],
+   "art_md5": "60212895804bb771bbcd6d5ee6032ab4"
+  },
+  "phu-chi-fa": {
+   "slug": "phu-chi-fa",
+   "n": 218,
+   "name": "Phu Chi Fa",
+   "id": "icon:phu-chi-fa",
+   "ids": [
+    "icon:phu-chi-fa"
+   ],
+   "rownames": [
+    "Phu Chi Fa"
+   ],
+   "art_md5": "5849122af7193191036bd85818012f1a"
+  },
+  "singha-park": {
+   "slug": "singha-park",
+   "n": 219,
+   "name": "Singha Park",
+   "id": "icon:singha-park",
+   "ids": [
+    "icon:singha-park"
+   ],
+   "rownames": [
+    "Singha Park"
+   ],
+   "art_md5": "98dfe122279e1afc3160e61c83da2577"
+  },
+  "wat-phra-kaew-chiang-rai": {
+   "slug": "wat-phra-kaew-chiang-rai",
+   "n": 220,
+   "name": "Wat Phra Kaew Chiang Rai",
+   "id": "wikidata:Q1045876",
+   "ids": [
+    "wikidata:Q1045876"
+   ],
+   "rownames": [
+    "Wat Phra Kaew"
+   ],
+   "art_md5": "af9c03af1a584f64550b440a26917890"
+  },
+  "hall-of-opium": {
+   "slug": "hall-of-opium",
+   "n": 221,
+   "name": "Hall of Opium",
+   "id": "wv:golden-triangle-thailand-hall-of-opium-golden-triangle-park",
+   "ids": [
+    "wv:golden-triangle-thailand-hall-of-opium-golden-triangle-park"
+   ],
+   "rownames": [
+    "Hall of Opium, Golden Triangle Park"
+   ],
+   "art_md5": "a2e0e8591e43012e9c0d783568a085c3"
+  },
+  "chiang-saen-old-city": {
+   "slug": "chiang-saen-old-city",
+   "n": 222,
+   "name": "Chiang Saen Old City",
+   "id": "icon:chiang-saen-old-city",
+   "ids": [
+    "icon:chiang-saen-old-city"
+   ],
+   "rownames": [],
+   "art_md5": "5cbfc6d0c6f205307a200f5b5e55ff5e"
+  },
+  "doi-tung-royal-villa": {
+   "slug": "doi-tung-royal-villa",
+   "n": 223,
+   "name": "Doi Tung Royal Villa",
+   "id": "icon:doi-tung-royal-villa",
+   "ids": [
+    "icon:doi-tung-royal-villa"
+   ],
+   "rownames": [
+    "Doi Tung Royal Villa"
+   ],
+   "art_md5": "55202c4d57a9ed97fe62dbd6d5ec2c0b"
+  },
+  "wat-phra-that-doi-tung": {
+   "slug": "wat-phra-that-doi-tung",
+   "n": 224,
+   "name": "Wat Phra That Doi Tung",
+   "id": "icon:wat-phra-that-doi-tung",
+   "ids": [
+    "icon:wat-phra-that-doi-tung"
+   ],
+   "rownames": [
+    "Wat Phra That Doi Tung"
+   ],
+   "art_md5": "cd6fcf33dca4078bc0792a36cea1058c"
+  },
+  "choui-fong-tea-plantation": {
+   "slug": "choui-fong-tea-plantation",
+   "n": 225,
+   "name": "Choui Fong Tea Plantation",
+   "id": "icon:choui-fong-tea-plantation",
+   "ids": [
+    "icon:choui-fong-tea-plantation"
+   ],
+   "rownames": [
+    "Choui Fong Tea Plantation"
+   ],
+   "art_md5": "e0e1db254e7e42b5da15e7c2f5125f06"
+  },
+  "chiang-rai-clock-tower": {
+   "slug": "chiang-rai-clock-tower",
+   "n": 226,
+   "name": "Chiang Rai Clock Tower",
+   "id": "wv:chiang-rai-chiang-rai-beach",
+   "ids": [
+    "wv:chiang-rai-chiang-rai-beach"
+   ],
+   "rownames": [
+    "Chiang Rai Beach"
+   ],
+   "art_md5": "fe4acf9ee8819af1225ca8d8c27c82d9"
+  },
+  "chiang-rai-night-bazaar": {
+   "slug": "chiang-rai-night-bazaar",
+   "n": 227,
+   "name": "Chiang Rai Night Bazaar",
+   "id": "wv:chiang-rai-chiang-rai-beach",
+   "ids": [
+    "wv:chiang-rai-chiang-rai-beach"
+   ],
+   "rownames": [
+    "Chiang Rai Beach"
+   ],
+   "art_md5": "001ee51000f74afb14cbbc15423313bb"
+  },
+  "doi-pha-tang": {
+   "slug": "doi-pha-tang",
+   "n": 228,
+   "name": "Doi Pha Tang",
+   "id": "icon:doi-pha-tang",
+   "ids": [
+    "icon:doi-pha-tang"
+   ],
+   "rownames": [
+    "Doi Pha Tang"
+   ],
+   "art_md5": "13d0979458bffb714d3bbc57772cede4"
+  },
+  "namtok-khun-kon-forest-park": {
+   "slug": "namtok-khun-kon-forest-park",
+   "n": 229,
+   "name": "Namtok Khun Kon Forest Park",
+   "id": "wv:chiang-rai-namtok-khun-kon-forest-park",
+   "ids": [
+    "wv:chiang-rai-namtok-khun-kon-forest-park"
+   ],
+   "rownames": [
+    "Namtok Khun Kon Forest Park"
+   ],
+   "art_md5": "0be8b82200009abe47a9eaa980397190"
+  },
+  "mae-sai-border-market": {
+   "slug": "mae-sai-border-market",
+   "n": 230,
+   "name": "Mae Sai Border Market",
+   "id": "icon:mae-sai-border-market",
+   "ids": [
+    "icon:mae-sai-border-market"
+   ],
+   "rownames": [
+    "Mae Sai Border Market"
+   ],
+   "art_md5": "61d3582300e54a9819ba9c2dedaf08a8"
+  },
+  "khao-yai-national-park": {
+   "slug": "khao-yai-national-park",
+   "n": 231,
+   "name": "Khao Yai National Park",
+   "id": "icon:Q386420",
+   "ids": [
+    "icon:Q386420"
+   ],
+   "rownames": [
+    "Khao Yai National Park"
+   ],
+   "art_md5": "e977f3991af51b8af6ce555202f9b20b"
+  },
+  "phimai-historical-park": {
+   "slug": "phimai-historical-park",
+   "n": 232,
+   "name": "Phimai Historical Park",
+   "id": "wikidata:Q1413851",
+   "ids": [
+    "wikidata:Q1413851"
+   ],
+   "rownames": [
+    "Phimai Historical Park"
+   ],
+   "art_md5": "31bad208a93de03eeb677b7bd91e43b5"
+  },
+  "thao-suranari-monument": {
+   "slug": "thao-suranari-monument",
+   "n": 233,
+   "name": "Thao Suranari Monument",
+   "id": "icon:thao-suranari-monument",
+   "ids": [
+    "icon:thao-suranari-monument"
+   ],
+   "rownames": [
+    "Thao Suranari Monument"
+   ],
+   "art_md5": "cdba95b648d532869383238a13c0a181"
+  },
+  "wat-ban-rai": {
+   "slug": "wat-ban-rai",
+   "n": 234,
+   "name": "Wat Ban Rai",
+   "id": "icon:wat-ban-rai",
+   "ids": [
+    "icon:wat-ban-rai"
+   ],
+   "rownames": [
+    "Wat Ban Rai"
+   ],
+   "art_md5": "795988f0e6297ad64eb09d751a697b37"
+  },
+  "phanom-rung-historical-park": {
+   "slug": "phanom-rung-historical-park",
+   "n": 235,
+   "name": "Phanom Rung Historical Park",
+   "id": "icon:phanom-rung-historical-park",
+   "ids": [
+    "icon:phanom-rung-historical-park"
+   ],
+   "rownames": [
+    "Phanom Rung Historical Park"
+   ],
+   "art_md5": "3395b295294ace35825774726f59f8ad"
+  },
+  "prasat-sikhoraphum": {
+   "slug": "prasat-sikhoraphum",
+   "n": 236,
+   "name": "Prasat Sikhoraphum",
+   "id": "wikidata:Q1284947",
+   "ids": [
+    "wikidata:Q1284947"
+   ],
+   "rownames": [
+    "Prasat Sikhoraphum"
+   ],
+   "art_md5": "f14d9fdf447dace03e26d5fc578b8b56"
+  },
+  "sam-phan-bok": {
+   "slug": "sam-phan-bok",
+   "n": 238,
+   "name": "Sam Phan Bok",
+   "id": "icon:sam-phan-bok",
+   "ids": [
+    "icon:sam-phan-bok"
+   ],
+   "rownames": [
+    "Sam Phan Bok"
+   ],
+   "art_md5": "fae2ec5801d8e10408f4e2af919ed2db"
+  },
+  "wat-sirindhorn-wararam-phu-prao": {
+   "slug": "wat-sirindhorn-wararam-phu-prao",
+   "n": 239,
+   "name": "Wat Sirindhorn Wararam Phu Prao",
+   "id": "icon:wat-sirindhorn-wararam-phu-prao",
+   "ids": [
+    "icon:wat-sirindhorn-wararam-phu-prao"
+   ],
+   "rownames": [
+    "Wat Sirindhorn Wararam Phu Prao"
+   ],
+   "art_md5": "960fe24e5d79b6bf50b00fbdeb57d5ac"
+  },
+  "ubon-ratchathani-candle-festival": {
+   "slug": "ubon-ratchathani-candle-festival",
+   "n": 240,
+   "name": "Ubon Ratchathani Candle Festival",
+   "id": "icon:Q3306394",
+   "ids": [
+    "icon:Q3306394"
+   ],
+   "rownames": [
+    "Ubon Ratchathani Candle Festival"
+   ],
+   "art_md5": "e41d90194417b6075525f02016058720"
+  },
+  "ban-chiang": {
+   "slug": "ban-chiang",
+   "n": 241,
+   "name": "Ban Chiang",
+   "id": "icon:ban-chiang",
+   "ids": [
+    "icon:ban-chiang"
+   ],
+   "rownames": [],
+   "art_md5": "25710b2af297ac7ced4ff1ad95ab572d"
+  },
+  "red-lotus-lake": {
+   "slug": "red-lotus-lake",
+   "n": 242,
+   "name": "Red Lotus Lake (Talay Bua Daeng)",
+   "id": "wv:udon-thani-red-lotus-lake",
+   "ids": [
+    "wv:udon-thani-red-lotus-lake"
+   ],
+   "rownames": [
+    "Red Lotus Lake"
+   ],
+   "art_md5": "ccef7f422f8108354554912345ea34df"
+  },
+  "wat-pa-phu-kon": {
+   "slug": "wat-pa-phu-kon",
+   "n": 243,
+   "name": "Wat Pa Phu Kon",
+   "id": "wikidata:Q16935408",
+   "ids": [
+    "wikidata:Q16935408"
+   ],
+   "rownames": [
+    "Wat Pa Phu Kon"
+   ],
+   "art_md5": "64f2c2151492258b95287793ba8714b1"
+  },
+  "sala-kaeo-ku": {
+   "slug": "sala-kaeo-ku",
+   "n": 244,
+   "name": "Sala Kaeo Ku",
+   "id": "icon:sala-kaeo-ku",
+   "ids": [
+    "icon:sala-kaeo-ku"
+   ],
+   "rownames": [
+    "Sala Kaeo Ku"
+   ],
+   "art_md5": "180499e62a273d052e69863c8a15e6c0"
+  },
+  "naga-fireball-festival": {
+   "slug": "naga-fireball-festival",
+   "n": 245,
+   "name": "Naga Fireball Festival",
+   "id": "icon:naga-fireball-festival",
+   "ids": [
+    "icon:naga-fireball-festival"
+   ],
+   "rownames": [
+    "Naga Fireball Festival"
+   ],
+   "art_md5": "ebd5ddf83456c60d77bb4e8bf9a9e6ba"
+  },
+  "phu-kradueng-national-park": {
+   "slug": "phu-kradueng-national-park",
+   "n": 246,
+   "name": "Phu Kradueng National Park",
+   "id": "icon:phu-kradueng-national-park",
+   "ids": [
+    "icon:phu-kradueng-national-park"
+   ],
+   "rownames": [
+    "Phu Kradueng National Park"
+   ],
+   "art_md5": "786b8782cec6b0aec74c2f90d1124964"
+  },
+  "chiang-khan": {
+   "slug": "chiang-khan",
+   "n": 247,
+   "name": "Chiang Khan",
+   "id": "icon:chiang-khan",
+   "ids": [
+    "icon:chiang-khan"
+   ],
+   "rownames": [
+    "Chiang Khan"
+   ],
+   "art_md5": "b4bd12e9670ebad6e0b65be5aa431cfa"
+  },
+  "phi-ta-khon-festival": {
+   "slug": "phi-ta-khon-festival",
+   "n": 248,
+   "name": "Phi Ta Khon Festival",
+   "id": "icon:phi-ta-khon-festival",
+   "ids": [
+    "icon:phi-ta-khon-festival"
+   ],
+   "rownames": [
+    "Phi Ta Khon Festival"
+   ],
+   "art_md5": "2a12d8381c0ddb0123a88e290b160adf"
+  },
+  "phu-thok": {
+   "slug": "phu-thok",
+   "n": 249,
+   "name": "Phu Thok (Wat Phu Tok)",
+   "id": "wikidata:Q25226858",
+   "ids": [
+    "wikidata:Q25226858"
+   ],
+   "rownames": [
+    "Phu Thok"
+   ],
+   "art_md5": "f22da4ac9a21d68c28304b343da59026"
+  },
+  "hin-sam-wan": {
+   "slug": "hin-sam-wan",
+   "n": 250,
+   "name": "Hin Sam Wan (Three Whale Rock)",
+   "id": "icon:hin-sam-wan",
+   "ids": [
+    "icon:hin-sam-wan"
+   ],
+   "rownames": [],
+   "art_md5": "18f2674d735ab2271cba673e76627354"
+  },
+  "phra-mahathat-kaen-nakhon": {
+   "slug": "phra-mahathat-kaen-nakhon",
+   "n": 251,
+   "name": "Phra Mahathat Kaen Nakhon",
+   "id": "wikidata:Q6581483",
+   "ids": [
+    "wikidata:Q6581483"
+   ],
+   "rownames": [
+    "Phra Mahathat Kaen Nakhon (The 9-storey stupa)"
+   ],
+   "art_md5": "071fb1e3303b1fdb23721cb5f695d133"
+  },
+  "phra-that-phanom": {
+   "slug": "phra-that-phanom",
+   "n": 252,
+   "name": "Phra That Phanom",
+   "id": "icon:phra-that-phanom",
+   "ids": [
+    "icon:phra-that-phanom"
+   ],
+   "rownames": [
+    "Phra That Phanom"
+   ],
+   "art_md5": "ba69524712ab1ba22594b9b4631e688d"
+  },
+  "mo-hin-khao": {
+   "slug": "mo-hin-khao",
+   "n": 253,
+   "name": "Mo Hin Khao",
+   "id": "icon:mo-hin-khao",
+   "ids": [
+    "icon:mo-hin-khao"
+   ],
+   "rownames": [
+    "Mo Hin Khao"
+   ],
+   "art_md5": "fdda93afb33607f30d4c96e3186b0130"
+  },
+  "pa-hin-ngam-national-park": {
+   "slug": "pa-hin-ngam-national-park",
+   "n": 254,
+   "name": "Pa Hin Ngam National Park",
+   "id": "icon:pa-hin-ngam-national-park",
+   "ids": [
+    "icon:pa-hin-ngam-national-park"
+   ],
+   "rownames": [
+    "Pa Hin Ngam National Park"
+   ],
+   "art_md5": "a398c4a27d1c0756ab52117a2aa11fd3"
+  },
+  "bun-bang-fai-rocket-festival": {
+   "slug": "bun-bang-fai-rocket-festival",
+   "n": 255,
+   "name": "Bun Bang Fai Rocket Festival",
+   "id": "icon:bun-bang-fai-rocket-festival",
+   "ids": [
+    "icon:bun-bang-fai-rocket-festival"
+   ],
+   "rownames": [],
+   "art_md5": "4d43f4009b7825a23d157ccd412f3b59"
+  },
+  "haew-narok-waterfall": {
+   "slug": "haew-narok-waterfall",
+   "n": 256,
+   "name": "Haew Narok Waterfall",
+   "id": "icon:haew-narok-waterfall",
+   "ids": [
+    "icon:haew-narok-waterfall"
+   ],
+   "rownames": [
+    "Haew Narok Waterfall"
+   ],
+   "art_md5": "a913545cb4008c75fc0dc3d72f3d284d"
+  },
+  "haew-suwat-waterfall": {
+   "slug": "haew-suwat-waterfall",
+   "n": 257,
+   "name": "Haew Suwat Waterfall",
+   "id": "icon:haew-suwat-waterfall",
+   "ids": [
+    "icon:haew-suwat-waterfall"
+   ],
+   "rownames": [
+    "Haew Suwat Waterfall"
+   ],
+   "art_md5": "1ebd5430ec703fcb355d3af550424710"
+  },
+  "sai-ngam-banyan-grove": {
+   "slug": "sai-ngam-banyan-grove",
+   "n": 258,
+   "name": "Sai Ngam Banyan Grove",
+   "id": "icon:sai-ngam-banyan-grove",
+   "ids": [
+    "icon:sai-ngam-banyan-grove"
+   ],
+   "rownames": [
+    "Sai Ngam Banyan Grove"
+   ],
+   "art_md5": "a8e37b04b4ade2cd7e564675a15d86ad"
+  },
+  "wang-nam-khiao": {
+   "slug": "wang-nam-khiao",
+   "n": 259,
+   "name": "Wang Nam Khiao",
+   "id": "icon:wang-nam-khiao",
+   "ids": [
+    "icon:wang-nam-khiao"
+   ],
+   "rownames": [
+    "Wang Nam Khiao"
+   ],
+   "art_md5": "b7755c2bd5c0e775778070fe3d7745cc"
+  },
+  "prasat-hin-mueang-tam": {
+   "slug": "prasat-hin-mueang-tam",
+   "n": 260,
+   "name": "Prasat Hin Mueang Tam",
+   "id": "wv:nang-rong-prasat-hin-mueang-tam",
+   "ids": [
+    "wv:nang-rong-prasat-hin-mueang-tam"
+   ],
+   "rownames": [
+    "Prasat Hin Mueang Tam"
+   ],
+   "art_md5": "6074fc789b2f4a245cf5571a6e2ee87b"
+  },
+  "surin-elephant-round-up": {
+   "slug": "surin-elephant-round-up",
+   "n": 261,
+   "name": "Surin Elephant Round-up",
+   "id": "icon:Q7646298",
+   "ids": [
+    "icon:Q7646298"
+   ],
+   "rownames": [
+    "Surin Elephant Round-up"
+   ],
+   "art_md5": "2f955c0de8b4dc58b3466da5cb7233ef"
+  },
+  "khao-phra-wihan-national-park": {
+   "slug": "khao-phra-wihan-national-park",
+   "n": 262,
+   "name": "Khao Phra Wihan National Park",
+   "id": "icon:Q1536858",
+   "ids": [
+    "icon:Q1536858"
+   ],
+   "rownames": [
+    "Khao Phra Wihan National Park"
+   ],
+   "art_md5": "d8ab6994ee3265a61b0ad8e8247d8544"
+  },
+  "wat-lan-khuat": {
+   "slug": "wat-lan-khuat",
+   "n": 263,
+   "name": "Wat Lan Khuat (Million Bottle Temple)",
+   "id": "icon:wat-lan-khuat",
+   "ids": [
+    "icon:wat-lan-khuat"
+   ],
+   "rownames": [],
+   "art_md5": "d8bb1cd616ab46530a762315532d1496"
+  },
+  "wat-thung-si-muang": {
+   "slug": "wat-thung-si-muang",
+   "n": 264,
+   "name": "Wat Thung Si Muang",
+   "id": "icon:wat-thung-si-muang",
+   "ids": [
+    "icon:wat-thung-si-muang"
+   ],
+   "rownames": [
+    "Wat Thung Si Muang"
+   ],
+   "art_md5": "72f65225f888766d28de1ff6ab554a50"
+  },
+  "wat-nong-pa-phong": {
+   "slug": "wat-nong-pa-phong",
+   "n": 265,
+   "name": "Wat Nong Pa Phong",
+   "id": "icon:wat-nong-pa-phong",
+   "ids": [
+    "icon:wat-nong-pa-phong"
+   ],
+   "rownames": [
+    "Wat Nong Pa Phong"
+   ],
+   "art_md5": "8433ce925aa7193ddaff9f6e9abcabf9"
+  },
+  "phra-that-nong-bua": {
+   "slug": "phra-that-nong-bua",
+   "n": 266,
+   "name": "Phra That Nong Bua",
+   "id": "icon:phra-that-nong-bua",
+   "ids": [
+    "icon:phra-that-nong-bua"
+   ],
+   "rownames": [
+    "Phra That Nong Bua"
+   ],
+   "art_md5": "cc4fa7a9dc01be2871d9063b19e64170"
+  },
+  "phu-phra-bat-historical-park": {
+   "slug": "phu-phra-bat-historical-park",
+   "n": 267,
+   "name": "Phu Phra Bat Historical Park",
+   "id": "wikidata:Q12065790",
+   "ids": [
+    "wikidata:Q12065790"
+   ],
+   "rownames": [
+    "Phu Phra Bat Historical Park"
+   ],
+   "art_md5": "5baef7078949a9c3459fe99696586398"
+  },
+  "kham-chanot": {
+   "slug": "kham-chanot",
+   "n": 268,
+   "name": "Kham Chanot",
+   "id": "icon:kham-chanot",
+   "ids": [
+    "icon:kham-chanot"
+   ],
+   "rownames": [
+    "Kham Chanot"
+   ],
+   "art_md5": "3b4d5763c0ea7873ff6a89285e61dac3"
+  },
+  "luang-por-phra-sai": {
+   "slug": "luang-por-phra-sai",
+   "n": 269,
+   "name": "Luang Por Phra Sai (Wat Pho Chai)",
+   "id": "wv:nong-khai-luang-por-phra-sai",
+   "ids": [
+    "wv:nong-khai-luang-por-phra-sai"
+   ],
+   "rownames": [
+    "Luang Por Phra Sai"
+   ],
+   "art_md5": "147188f14b1173d59c3a426f9e9f1e0a"
+  },
+  "thai-lao-friendship-bridge": {
+   "slug": "thai-lao-friendship-bridge",
+   "n": 270,
+   "name": "Thai-Lao Friendship Bridge",
+   "id": "icon:thai-lao-friendship-bridge",
+   "ids": [
+    "icon:thai-lao-friendship-bridge"
+   ],
+   "rownames": [
+    "Thai-Lao Friendship Bridge"
+   ],
+   "art_md5": "8638cc102940c371f123e804dc72bfbd"
+  },
+  "phu-tok-chiang-khan": {
+   "slug": "phu-tok-chiang-khan",
+   "n": 271,
+   "name": "Phu Tok Chiang Khan",
+   "id": "icon:phu-tok-chiang-khan",
+   "ids": [
+    "icon:phu-tok-chiang-khan"
+   ],
+   "rownames": [
+    "Phu Tok Chiang Khan"
+   ],
+   "art_md5": "bac6ea5a897b0294dffb305e301891dd"
+  },
+  "phu-ruea-national-park": {
+   "slug": "phu-ruea-national-park",
+   "n": 272,
+   "name": "Phu Ruea National Park",
+   "id": "icon:phu-ruea-national-park",
+   "ids": [
+    "icon:phu-ruea-national-park"
+   ],
+   "rownames": [
+    "Phu Ruea National Park"
+   ],
+   "art_md5": "047bf8dc3ece71b743b2a155307ad3c3"
+  },
+  "phra-that-si-song-rak": {
+   "slug": "phra-that-si-song-rak",
+   "n": 273,
+   "name": "Phra That Si Song Rak",
+   "id": "icon:phra-that-si-song-rak",
+   "ids": [
+    "icon:phra-that-si-song-rak"
+   ],
+   "rownames": [
+    "Phra That Si Song Rak"
+   ],
+   "art_md5": "e068e3ee9aaa79311bf1f89ab957337b"
+  },
+  "naka-cave": {
+   "slug": "naka-cave",
+   "n": 274,
+   "name": "Naka Cave",
+   "id": "wv:bueng-kan-naka-cave",
+   "ids": [
+    "wv:bueng-kan-naka-cave"
+   ],
+   "rownames": [
+    "Naka Cave"
+   ],
+   "art_md5": "c307fa7673f80f3b8ef184b9ed2adbfe"
+  },
+  "phu-wiang-national-park": {
+   "slug": "phu-wiang-national-park",
+   "n": 275,
+   "name": "Phu Wiang National Park",
+   "id": "icon:phu-wiang-national-park",
+   "ids": [
+    "icon:phu-wiang-national-park"
+   ],
+   "rownames": [
+    "Phu Wiang National Park"
+   ],
+   "art_md5": "18733c07c208b238ef75774fd0dfebf7"
+  },
+  "phra-that-choeng-chum": {
+   "slug": "phra-that-choeng-chum",
+   "n": 276,
+   "name": "Phra That Choeng Chum",
+   "id": "wikidata:Q2484362",
+   "ids": [
+    "wikidata:Q2484362"
+   ],
+   "rownames": [
+    "Phra That Choeng Chum"
+   ],
+   "art_md5": "b1a70ff09af8318de0f2fbe56cd2b7c1"
+  },
+  "nong-harn-lake": {
+   "slug": "nong-harn-lake",
+   "n": 277,
+   "name": "Nong Harn Lake",
+   "id": "wikidata:Q1936499",
+   "ids": [
+    "wikidata:Q1936499"
+   ],
+   "rownames": [
+    "Nong Harn"
+   ],
+   "art_md5": "2c1fce26bbc3ac567c5a1a6161533046"
+  },
+  "phu-pha-thoep-national-park": {
+   "slug": "phu-pha-thoep-national-park",
+   "n": 278,
+   "name": "Phu Pha Thoep National Park",
+   "id": "icon:phu-pha-thoep-national-park",
+   "ids": [
+    "icon:phu-pha-thoep-national-park"
+   ],
+   "rownames": [
+    "Phu Pha Thoep National Park"
+   ],
+   "art_md5": "0d860d22fdbded22f5e9c61bf7c6e704"
+  },
+  "wat-burapha-phiram": {
+   "slug": "wat-burapha-phiram",
+   "n": 279,
+   "name": "Wat Burapha Phiram",
+   "id": "icon:wat-burapha-phiram",
+   "ids": [
+    "icon:wat-burapha-phiram"
+   ],
+   "rownames": [
+    "Wat Burapha Phiram"
+   ],
+   "art_md5": "672b08b0eb80436da62cbf87d61de5cd"
+  },
+  "sirindhorn-museum": {
+   "slug": "sirindhorn-museum",
+   "n": 280,
+   "name": "Sirindhorn Museum",
+   "id": "icon:sirindhorn-museum",
+   "ids": [
+    "icon:sirindhorn-museum"
+   ],
+   "rownames": [
+    "Sirindhorn Museum"
+   ],
+   "art_md5": "5f5ae45b9180566ebfca2176ff77f290"
+  },
+  "pattaya-walking-street": {
+   "slug": "pattaya-walking-street",
+   "n": 281,
+   "name": "Pattaya Walking Street",
+   "id": "icon:pattaya-walking-street",
+   "ids": [
+    "icon:pattaya-walking-street"
+   ],
+   "rownames": [
+    "Pattaya Walking Street"
+   ],
+   "art_md5": "42056dde7898b178e80455c4d1838a59"
+  },
+  "sanctuary-of-truth": {
+   "slug": "sanctuary-of-truth",
+   "n": 282,
+   "name": "Sanctuary of Truth",
+   "id": "wikidata:Q262459",
+   "ids": [
+    "wikidata:Q262459"
+   ],
+   "rownames": [
+    "Sanctuary of Truth"
+   ],
+   "art_md5": "5a3675a28f5f61386f698e963dde5a12"
+  },
+  "pattaya-beach": {
+   "slug": "pattaya-beach",
+   "n": 283,
+   "name": "Pattaya Beach",
+   "id": "icon:pattaya-beach",
+   "ids": [
+    "icon:pattaya-beach"
+   ],
+   "rownames": [
+    "Pattaya Beach"
+   ],
+   "art_md5": "9334fac15917c082f1051913798b3de4"
+  },
+  "jomtien": {
+   "slug": "jomtien",
+   "n": 284,
+   "name": "Jomtien",
+   "id": "icon:Q2423544",
+   "ids": [
+    "icon:Q2423544"
+   ],
+   "rownames": [
+    "Jomtien"
+   ],
+   "art_md5": "65035523e20c661b8d8918ad65d45b10"
+  },
+  "buddha-hill": {
+   "slug": "buddha-hill",
+   "n": 285,
+   "name": "Buddha Hill (Wat Phra Yai Pattaya)",
+   "id": "wikidata:Q31358377",
+   "ids": [
+    "wikidata:Q31358377"
+   ],
+   "rownames": [
+    "Buddha Hill"
+   ],
+   "art_md5": "c067a76d59de9f6b1faf9fb4e908764f"
+  },
+  "nong-nooch-tropical-garden": {
+   "slug": "nong-nooch-tropical-garden",
+   "n": 286,
+   "name": "Nong Nooch Tropical Garden",
+   "id": "icon:Q2444945",
+   "ids": [
+    "icon:Q2444945"
+   ],
+   "rownames": [
+    "Nong Nooch Tropical Botanical Garden"
+   ],
+   "art_md5": "84d4b108b7fbb1896d8c53725800a1e6"
+  },
+  "koh-larn": {
+   "slug": "koh-larn",
+   "n": 287,
+   "name": "Koh Larn (Coral Island)",
+   "id": "icon:koh-larn",
+   "ids": [
+    "icon:koh-larn"
+   ],
+   "rownames": [
+    "Koh Larn (Coral Island)"
+   ],
+   "art_md5": "47e8456883a04810e54345f8b814c9d5"
+  },
+  "khao-chi-chan-buddha-mountain": {
+   "slug": "khao-chi-chan-buddha-mountain",
+   "n": 288,
+   "name": "Khao Chi Chan Buddha Mountain",
+   "id": "icon:khao-chi-chan-buddha-mountain",
+   "ids": [
+    "icon:khao-chi-chan-buddha-mountain"
+   ],
+   "rownames": [
+    "Khao Chi Chan Buddha Mountain"
+   ],
+   "art_md5": "06b1919788a586ef76dbd53a0ea05d6b"
+  },
+  "bang-saen-beach": {
+   "slug": "bang-saen-beach",
+   "n": 289,
+   "name": "Bang Saen Beach",
+   "id": "icon:bang-saen-beach",
+   "ids": [
+    "icon:bang-saen-beach"
+   ],
+   "rownames": [
+    "Bang Saen Beach"
+   ],
+   "art_md5": "b2529dddf888ff3db6b192cbdf53cfd1"
+  },
+  "ko-samet": {
+   "slug": "ko-samet",
+   "n": 290,
+   "name": "Ko Samet",
+   "id": "wikidata:Q1073840",
+   "ids": [
+    "wikidata:Q1073840"
+   ],
+   "rownames": [
+    "Ko Samet"
+   ],
+   "art_md5": "323c0632e7cf63f2e3946f7d9312e4e0"
+  },
+  "white-sand-beach": {
+   "slug": "white-sand-beach",
+   "n": 292,
+   "name": "White Sand Beach",
+   "id": "wv:ko-chang-white-sand-beach",
+   "ids": [
+    "wv:ko-chang-white-sand-beach"
+   ],
+   "rownames": [
+    "White Sand Beach"
+   ],
+   "art_md5": "5f82be6e305bcebf73ee9c613507d7c3"
+  },
+  "koh-kood": {
+   "slug": "koh-kood",
+   "n": 293,
+   "name": "Koh Kood",
+   "id": "icon:koh-kood",
+   "ids": [
+    "icon:koh-kood"
+   ],
+   "rownames": [
+    "Koh Kood"
+   ],
+   "art_md5": "8b4b48e8ea928d462ee1c79246e9fde4"
+  },
+  "wat-yanasangwararam": {
+   "slug": "wat-yanasangwararam",
+   "n": 294,
+   "name": "Wat Yanasangwararam",
+   "id": "wv:sattahip-wat-yanasangwararam-woramahawihan",
+   "ids": [
+    "wv:sattahip-wat-yanasangwararam-woramahawihan"
+   ],
+   "rownames": [
+    "Wat Yanasangwararam Woramahawihan"
+   ],
+   "art_md5": "207981319799a6736deec2d41361ad17"
+  },
+  "pattaya-floating-market": {
+   "slug": "pattaya-floating-market",
+   "n": 295,
+   "name": "Pattaya Floating Market",
+   "id": "icon:pattaya-floating-market",
+   "ids": [
+    "icon:pattaya-floating-market"
+   ],
+   "rownames": [
+    "Pattaya Floating Market"
+   ],
+   "art_md5": "f3b0f8306fde8a78be9edc95d9060c94"
+  },
+  "tiffanys-show": {
+   "slug": "tiffanys-show",
+   "n": 296,
+   "name": "Tiffany's Show",
+   "id": "wv:pattaya-tiffany-s-show",
+   "ids": [
+    "wv:pattaya-tiffany-s-show"
+   ],
+   "rownames": [
+    "Tiffany's Show"
+   ],
+   "art_md5": "0be8fb3d397226823b959c8a8771c02e"
+  },
+  "ramayana-water-park": {
+   "slug": "ramayana-water-park",
+   "n": 297,
+   "name": "Ramayana Water Park",
+   "id": "wikidata:Q25894317",
+   "ids": [
+    "wikidata:Q25894317"
+   ],
+   "rownames": [
+    "RamaYana Water Park"
+   ],
+   "art_md5": "d53275e0de343f8197db138e27ea090d"
+  },
+  "pratumnak-hill-viewpoint": {
+   "slug": "pratumnak-hill-viewpoint",
+   "n": 298,
+   "name": "Pratumnak Hill Viewpoint",
+   "id": "icon:pratumnak-hill-viewpoint",
+   "ids": [
+    "icon:pratumnak-hill-viewpoint"
+   ],
+   "rownames": [
+    "Pratumnak Hill Viewpoint"
+   ],
+   "art_md5": "7323df9085c409c1e1bd4c25d984d91c"
+  },
+  "mini-siam": {
+   "slug": "mini-siam",
+   "n": 299,
+   "name": "Mini Siam",
+   "id": "wikidata:Q4294192",
+   "ids": [
+    "wikidata:Q4294192"
+   ],
+   "rownames": [
+    "Mini Siam"
+   ],
+   "art_md5": "4f48b3079ba0bb0897b4eaf109d7812a"
+  },
+  "anek-kuson-sala": {
+   "slug": "anek-kuson-sala",
+   "n": 300,
+   "name": "Anek Kuson Sala (Viharn Sien)",
+   "id": "wv:sattahip-anek-kuson-sala-wihan-sian",
+   "ids": [
+    "wv:sattahip-anek-kuson-sala-wihan-sian"
+   ],
+   "rownames": [
+    "Anek Kuson Sala (Wihan Sian)"
+   ],
+   "art_md5": "ce89326009232940d3a2c9693aa6ef82"
+  },
+  "khao-kheow-open-zoo": {
+   "slug": "khao-kheow-open-zoo",
+   "n": 301,
+   "name": "Khao Kheow Open Zoo",
+   "id": "wikidata:Q3576017",
+   "ids": [
+    "wikidata:Q3576017"
+   ],
+   "rownames": [
+    "Khao Kheow Open Zoo"
+   ],
+   "art_md5": "69a2f164da86d98dc8d86f7f4e98670c"
+  },
+  "koh-sichang": {
+   "slug": "koh-sichang",
+   "n": 302,
+   "name": "Koh Sichang",
+   "id": "icon:koh-sichang",
+   "ids": [
+    "icon:koh-sichang"
+   ],
+   "rownames": [
+    "Koh Sichang"
+   ],
+   "art_md5": "3cecf2e879a59248a8371d1e416e717c"
+  },
+  "hat-sai-kaew": {
+   "slug": "hat-sai-kaew",
+   "n": 303,
+   "name": "Hat Sai Kaew",
+   "id": "wv:ko-samet-hat-sai-kaew",
+   "ids": [
+    "wv:ko-samet-hat-sai-kaew"
+   ],
+   "rownames": [
+    "Hat Sai Kaew"
+   ],
+   "art_md5": "f79521d2cb9e5d246509829ad5ac178f"
+  },
+  "suphattra-land": {
+   "slug": "suphattra-land",
+   "n": 304,
+   "name": "Suphattra Land",
+   "id": "wv:rayong-suphattra-land",
+   "ids": [
+    "wv:rayong-suphattra-land"
+   ],
+   "rownames": [
+    "Suphattra Land"
+   ],
+   "art_md5": "1e8c2467d70a8c58140edd18e03fb858"
+  },
+  "chanthaboon-waterfront": {
+   "slug": "chanthaboon-waterfront",
+   "n": 305,
+   "name": "Chanthaboon Waterfront",
+   "id": "icon:chanthaboon-waterfront",
+   "ids": [
+    "icon:chanthaboon-waterfront"
+   ],
+   "rownames": [
+    "Chanthaboon Waterfront"
+   ],
+   "art_md5": "6cdff92e085b048683969d5f35c22ea6"
+  },
+  "cathedral-of-the-immaculate-conception-chanthaburi": {
+   "slug": "cathedral-of-the-immaculate-conception",
+   "n": 306,
+   "name": "Cathedral of the Immaculate Conception",
+   "id": "wikidata:Q19896648",
+   "ids": [
+    "wikidata:Q19896648"
+   ],
+   "rownames": [
+    "Cathedral of the Immaculate Conception"
+   ],
+   "art_md5": "98b295afde015419b8866dd0c108f24f",
+   "renamed": true,
+   "city": "Chanthaburi",
+   "area": "Chanthaburi"
+  },
+  "namtok-phlio-national-park": {
+   "slug": "namtok-phlio-national-park",
+   "n": 307,
+   "name": "Namtok Phlio National Park",
+   "id": "icon:namtok-phlio-national-park",
+   "ids": [
+    "icon:namtok-phlio-national-park"
+   ],
+   "rownames": [
+    "Namtok Phlio National Park"
+   ],
+   "art_md5": "011f9b41d521fea3b793b458902e0ebc"
+  },
+  "lonely-beach": {
+   "slug": "lonely-beach",
+   "n": 308,
+   "name": "Lonely Beach",
+   "id": "wv:ko-chang-lonely-beach",
+   "ids": [
+    "wv:ko-chang-lonely-beach"
+   ],
+   "rownames": [
+    "Lonely Beach"
+   ],
+   "art_md5": "3b7cfb786f81b39ae2e304273f03b359"
+  },
+  "kai-bae-beach": {
+   "slug": "kai-bae-beach",
+   "n": 309,
+   "name": "Kai Bae Beach",
+   "id": "wv:ko-chang-kai-bae-beach",
+   "ids": [
+    "wv:ko-chang-kai-bae-beach"
+   ],
+   "rownames": [
+    "Kai Bae Beach"
+   ],
+   "art_md5": "6e3aca074e2a3aafd2bb62890895329a"
+  },
+  "klong-plu": {
+   "slug": "klong-plu",
+   "n": 310,
+   "name": "Klong Plu (Waterfall)",
+   "id": "wv:ko-chang-klong-plu",
+   "ids": [
+    "wv:ko-chang-klong-plu"
+   ],
+   "rownames": [
+    "Klong Plu"
+   ],
+   "art_md5": "c8381fa1d3e7b44ad7f6a17f4bddd832"
+  },
+  "bang-bao-fishing-village": {
+   "slug": "bang-bao-fishing-village",
+   "n": 311,
+   "name": "Bang Bao Fishing Village",
+   "id": "icon:bang-bao-fishing-village",
+   "ids": [
+    "icon:bang-bao-fishing-village"
+   ],
+   "rownames": [
+    "Bang Bao Fishing Village"
+   ],
+   "art_md5": "46734c625fe2fbf70d0e00b5a8685aff"
+  },
+  "klong-chao-waterfall": {
+   "slug": "klong-chao-waterfall",
+   "n": 312,
+   "name": "Klong Chao Waterfall",
+   "id": "wv:ko-kut-klong-chao-waterfall",
+   "ids": [
+    "wv:ko-kut-klong-chao-waterfall"
+   ],
+   "rownames": [
+    "Klong Chao Waterfall"
+   ],
+   "art_md5": "1dce0b820e9c10bb0956077c6cef25c6"
+  },
+  "koh-mak": {
+   "slug": "koh-mak",
+   "n": 313,
+   "name": "Koh Mak",
+   "id": "icon:koh-mak",
+   "ids": [
+    "icon:koh-mak"
+   ],
+   "rownames": [
+    "Koh Mak"
+   ],
+   "art_md5": "8eec15d730b10639f762d2cd0eacba8f"
+  },
+  "hat-hua-hin": {
+   "slug": "hat-hua-hin",
+   "n": 314,
+   "name": "Hat Hua Hin (Hua Hin Beach)",
+   "id": "icon:hat-hua-hin",
+   "ids": [
+    "icon:hat-hua-hin"
+   ],
+   "rownames": [
+    "Hat Hua Hin (Hua Hin Beach)"
+   ],
+   "art_md5": "0eff8c9cfcfebed61ea4769f6f57a695"
+  },
+  "hua-hin-railway-station": {
+   "slug": "hua-hin-railway-station",
+   "n": 315,
+   "name": "Hua Hin Railway Station",
+   "id": "wikidata:Q6633431",
+   "ids": [
+    "wikidata:Q6633431"
+   ],
+   "rownames": [
+    "Hua Hin Railway Station"
+   ],
+   "art_md5": "86cf0a73aafeb20fbcd9a8dd185cd7cc"
+  },
+  "khao-takiap": {
+   "slug": "khao-takiap",
+   "n": 316,
+   "name": "Khao Takiap",
+   "id": "wv:hua-hin-khao-takiap",
+   "ids": [
+    "wv:hua-hin-khao-takiap"
+   ],
+   "rownames": [
+    "Khao Takiap"
+   ],
+   "art_md5": "6d8985824f0780aebe673ed52a415dc5"
+  },
+  "sam-roi-yot-national-park": {
+   "slug": "sam-roi-yot-national-park",
+   "n": 317,
+   "name": "Sam Roi Yot National Park",
+   "id": "wikidata:Q1760508",
+   "ids": [
+    "wikidata:Q1760508"
+   ],
+   "rownames": [
+    "Sam Roi Yot National Park"
+   ],
+   "art_md5": "b835e7f5ec889b2f0c461fc64da7ae15"
+  },
+  "phaya-nakorn-cave": {
+   "slug": "phaya-nakorn-cave",
+   "n": 318,
+   "name": "Phaya Nakorn Cave (Phraya Nakhon)",
+   "id": "wikidata:Q19730761",
+   "ids": [
+    "wikidata:Q19730761"
+   ],
+   "rownames": [
+    "Phaya Nakorn Cave"
+   ],
+   "art_md5": "c23aa54c10745a25c35f5d92d031d882"
+  },
+  "phra-nakhon-khiri": {
+   "slug": "phra-nakhon-khiri",
+   "n": 319,
+   "name": "Phra Nakhon Khiri (Khao Wang)",
+   "id": "icon:phra-nakhon-khiri",
+   "ids": [
+    "icon:phra-nakhon-khiri"
+   ],
+   "rownames": [
+    "Phra Nakhon Khiri (Khao Wang)"
+   ],
+   "art_md5": "ef39e404a3b713ac69b80eb27c388dca"
+  },
+  "khao-luang-cave": {
+   "slug": "khao-luang-cave",
+   "n": 320,
+   "name": "Khao Luang Cave",
+   "id": "icon:khao-luang-cave",
+   "ids": [
+    "icon:khao-luang-cave"
+   ],
+   "rownames": [
+    "Khao Luang Cave"
+   ],
+   "art_md5": "5c7fa7ebe7d7d9b1cd53925584940d3b"
+  },
+  "kaeng-krachan-national-park": {
+   "slug": "kaeng-krachan-national-park",
+   "n": 321,
+   "name": "Kaeng Krachan National Park",
+   "id": "icon:Q1819232",
+   "ids": [
+    "icon:Q1819232"
+   ],
+   "rownames": [
+    "Kaeng Krachan National Park"
+   ],
+   "art_md5": "4389e6528da68975493f04241521c4d8"
+  },
+  "hat-cha-am": {
+   "slug": "hat-cha-am",
+   "n": 322,
+   "name": "Hat Cha-am (Cha-am Beach)",
+   "id": "icon:hat-cha-am",
+   "ids": [
+    "icon:hat-cha-am"
+   ],
+   "rownames": [
+    "Hat Cha-am (Cha-am Beach)"
+   ],
+   "art_md5": "b976e03c7cf4ce2389df9956694aafde"
+  },
+  "klai-kangwon-palace": {
+   "slug": "klai-kangwon-palace",
+   "n": 323,
+   "name": "Klai Kangwon Palace",
+   "id": "wikidata:Q1423294",
+   "ids": [
+    "wikidata:Q1423294"
+   ],
+   "rownames": [
+    "Klai Kangwon Palace"
+   ],
+   "art_md5": "1bc21d65249ee1a5edfbe405037aa1d1"
+  },
+  "cicada-market": {
+   "slug": "cicada-market",
+   "n": 324,
+   "name": "Cicada Market",
+   "id": "icon:cicada-market",
+   "ids": [
+    "icon:cicada-market"
+   ],
+   "rownames": [
+    "Cicada Market"
+   ],
+   "art_md5": "ead20ed97ed49a315edda0f219e4f7c0"
+  },
+  "hua-hin-night-market": {
+   "slug": "hua-hin-night-market",
+   "n": 325,
+   "name": "Hua Hin Night Market",
+   "id": "icon:hua-hin-night-market",
+   "ids": [
+    "icon:hua-hin-night-market"
+   ],
+   "rownames": [
+    "Hua Hin Night Market"
+   ],
+   "art_md5": "215a07d1d460e0c3c81242e70fbe19f9"
+  },
+  "wat-huay-mongkol": {
+   "slug": "wat-huay-mongkol",
+   "n": 326,
+   "name": "Wat Huay Mongkol",
+   "id": "wv:hua-hin-wat-huay-mongkol",
+   "ids": [
+    "wv:hua-hin-wat-huay-mongkol"
+   ],
+   "rownames": [
+    "Wat Huay Mongkol"
+   ],
+   "art_md5": "d746d06106254edd403d78b463dca5fd"
+  },
+  "rajabhakti-park": {
+   "slug": "rajabhakti-park",
+   "n": 327,
+   "name": "Rajabhakti Park",
+   "id": "wikidata:Q23759382",
+   "ids": [
+    "wikidata:Q23759382"
+   ],
+   "rownames": [
+    "Rajabhakti Park"
+   ],
+   "art_md5": "57a63f5c5d1384891a1a5137ac949c5a"
+  },
+  "namtok-pa-la-u": {
+   "slug": "namtok-pa-la-u",
+   "n": 328,
+   "name": "Namtok Pa La-u",
+   "id": "wv:kaeng-krachan-national-park-namtok-pa-la-u",
+   "ids": [
+    "wv:kaeng-krachan-national-park-namtok-pa-la-u"
+   ],
+   "rownames": [
+    "Namtok Pa La-u"
+   ],
+   "art_md5": "91b06bd45037cd3babdfe3ca582d9b77"
+  },
+  "ao-manao-beach": {
+   "slug": "ao-manao-beach",
+   "n": 329,
+   "name": "Ao Manao Beach",
+   "id": "wv:prachuap-khiri-khan-ao-manao-beach",
+   "ids": [
+    "wv:prachuap-khiri-khan-ao-manao-beach"
+   ],
+   "rownames": [
+    "Ao Manao Beach"
+   ],
+   "art_md5": "bbacf2a56c040b8ecf46cb790706f396"
+  },
+  "khao-chong-krachok": {
+   "slug": "khao-chong-krachok",
+   "n": 330,
+   "name": "Khao Chong Krachok",
+   "id": "icon:khao-chong-krachok",
+   "ids": [
+    "icon:khao-chong-krachok"
+   ],
+   "rownames": [
+    "Khao Chong Krachok"
+   ],
+   "art_md5": "dd3660114b9ae1f0cef223ab2d8bb3c0"
+  },
+  "kui-buri-national-park": {
+   "slug": "kui-buri-national-park",
+   "n": 331,
+   "name": "Kui Buri National Park",
+   "id": "icon:Q4925853",
+   "ids": [
+    "icon:Q4925853"
+   ],
+   "rownames": [
+    "Kui Buri National Park"
+   ],
+   "art_md5": "5cc10a10c8f75ff9b52de43f6a8122cb"
+  },
+  "phra-ram-ratchaniwet": {
+   "slug": "phra-ram-ratchaniwet",
+   "n": 332,
+   "name": "Phra Ram Ratchaniwet",
+   "id": "icon:phra-ram-ratchaniwet",
+   "ids": [
+    "icon:phra-ram-ratchaniwet"
+   ],
+   "rownames": [
+    "Phra Ram Ratchaniwet"
+   ],
+   "art_md5": "b255dff2e0fcf91d55df432efe06327f"
+  },
+  "koh-samui": {
+   "slug": "koh-samui",
+   "n": 333,
+   "name": "Koh Samui",
+   "id": "icon:koh-samui",
+   "ids": [
+    "icon:koh-samui"
+   ],
+   "rownames": [
+    "Koh Samui"
+   ],
+   "art_md5": "8e36a3bc6cb9a7da197d992e7a0191e3"
+  },
+  "koh-phangan": {
+   "slug": "koh-phangan",
+   "n": 334,
+   "name": "Koh Phangan",
+   "id": "icon:koh-phangan",
+   "ids": [
+    "icon:koh-phangan"
+   ],
+   "rownames": [
+    "Koh Phangan"
+   ],
+   "art_md5": "ee5e3f1d0cfe463406961231ba27cf7a"
+  },
+  "ko-tao": {
+   "slug": "ko-tao",
+   "n": 335,
+   "name": "Ko Tao",
+   "id": "icon:ko-tao",
+   "ids": [
+    "icon:ko-tao"
+   ],
+   "rownames": [
+    "Ko Tao"
+   ],
+   "art_md5": "dbf9b60430ec348a9eab63d73cf139aa"
+  },
+  "chaweng-beach": {
+   "slug": "chaweng-beach",
+   "n": 336,
+   "name": "Chaweng Beach",
+   "id": "icon:chaweng-beach",
+   "ids": [
+    "icon:chaweng-beach"
+   ],
+   "rownames": [
+    "Chaweng Beach"
+   ],
+   "art_md5": "7a2382e4aa9af012574ec7b118d83cc9"
+  },
+  "wat-phra-yai": {
+   "slug": "wat-phra-yai",
+   "n": 337,
+   "name": "Wat Phra Yai (Big Buddha Samui)",
+   "id": "wikidata:Q15907894",
+   "ids": [
+    "wikidata:Q15907894"
+   ],
+   "rownames": [
+    "Wat Phra Yai"
+   ],
+   "art_md5": "65ff3f4f9f2836aa19b87a03aacd8f91"
+  },
+  "mu-ko-ang-thong-national-park": {
+   "slug": "mu-ko-ang-thong-national-park",
+   "n": 338,
+   "name": "Mu Ko Ang Thong National Park",
+   "id": "icon:Q1255783",
+   "ids": [
+    "icon:Q1255783"
+   ],
+   "rownames": [
+    "Mu Ko Ang Thong National Park"
+   ],
+   "art_md5": "8accdbfec3a6050c32caaeaa356c56b3"
+  },
+  "haad-rin": {
+   "slug": "haad-rin",
+   "n": 339,
+   "name": "Haad Rin",
+   "id": "icon:haad-rin",
+   "ids": [
+    "icon:haad-rin"
+   ],
+   "rownames": [
+    "Haad Rin"
+   ],
+   "art_md5": "346fc2ef795a762e562b910a9cb0dcd5"
+  },
+  "koh-nang-yuan": {
+   "slug": "koh-nang-yuan",
+   "n": 340,
+   "name": "Koh Nang Yuan",
+   "id": "icon:koh-nang-yuan",
+   "ids": [
+    "icon:koh-nang-yuan"
+   ],
+   "rownames": [
+    "Koh Nang Yuan"
+   ],
+   "art_md5": "a4db73ab45d84cd080f7e882fb17a4bf"
+  },
+  "khao-sok-national-park": {
+   "slug": "khao-sok-national-park",
+   "n": 341,
+   "name": "Khao Sok National Park",
+   "id": "wikidata:Q1760520",
+   "ids": [
+    "wikidata:Q1760520"
+   ],
+   "rownames": [
+    "Khao Sok National Park"
+   ],
+   "art_md5": "e8e3f5b548ebe31c79ca09a03b940971"
+  },
+  "cheow-lan-lake": {
+   "slug": "cheow-lan-lake",
+   "n": 342,
+   "name": "Cheow Lan Lake",
+   "id": "wv:khao-lak-cheow-lan-lake-and-rachaphrapha-dam",
+   "ids": [
+    "wv:khao-lak-cheow-lan-lake-and-rachaphrapha-dam"
+   ],
+   "rownames": [
+    "Cheow Lan Lake and Rachaphrapha Dam"
+   ],
+   "art_md5": "f21e46089a21d96510e0add943b810ab"
+  },
+  "wat-phra-mahathat-nakhon-si-thammarat": {
+   "slug": "wat-phra-mahathat",
+   "n": 343,
+   "name": "Wat Phra Mahathat",
+   "id": "wikidata:Q2552354",
+   "ids": [
+    "wikidata:Q2552354"
+   ],
+   "rownames": [
+    "Wat Phra Mahathat"
+   ],
+   "art_md5": "32f92d49bd14be9225bc587da7cf2bef",
+   "renamed": true,
+   "city": "Nakhon Si Thammarat",
+   "area": "Nakhon Si Thammarat"
+  },
+  "wat-chedi-ai-khai": {
+   "slug": "wat-chedi-ai-khai",
+   "n": 344,
+   "name": "Wat Chedi Ai Khai",
+   "id": "icon:wat-chedi-ai-khai",
+   "ids": [
+    "icon:wat-chedi-ai-khai"
+   ],
+   "rownames": [
+    "Wat Chedi Ai Khai"
+   ],
+   "art_md5": "20713b7d6c177c37b38d4699e4d1d2fa"
+  },
+  "lamai-beach": {
+   "slug": "lamai-beach",
+   "n": 345,
+   "name": "Lamai Beach",
+   "id": "icon:lamai-beach",
+   "ids": [
+    "icon:lamai-beach"
+   ],
+   "rownames": [
+    "Lamai Beach"
+   ],
+   "art_md5": "09fc7337cd1bd0b0829a1373d9249a7e"
+  },
+  "wat-plai-laem": {
+   "slug": "wat-plai-laem",
+   "n": 346,
+   "name": "Wat Plai Laem",
+   "id": "icon:wat-plai-laem",
+   "ids": [
+    "icon:wat-plai-laem"
+   ],
+   "rownames": [
+    "Wat Plai Laem"
+   ],
+   "art_md5": "ce94929402329ccffedffec71a62dd23"
+  },
+  "na-mueang-waterfall": {
+   "slug": "na-mueang-waterfall",
+   "n": 348,
+   "name": "Na Mueang Waterfall",
+   "id": "wv:ko-samui-na-mueang-waterfall",
+   "ids": [
+    "wv:ko-samui-na-mueang-waterfall"
+   ],
+   "rownames": [
+    "Na Mueang Waterfall"
+   ],
+   "art_md5": "36a871ad92e29e007628ecd50340a1b7"
+  },
+  "fishermans-village-bophut": {
+   "slug": "fishermans-village-bophut",
+   "n": 349,
+   "name": "Fisherman's Village Bophut",
+   "id": "icon:fishermans-village-bophut",
+   "ids": [
+    "icon:fishermans-village-bophut"
+   ],
+   "rownames": [
+    "Fisherman's Village Bophut"
+   ],
+   "art_md5": "24e97183954804467995ae65efe7065a"
+  },
+  "wat-khunaram": {
+   "slug": "wat-khunaram",
+   "n": 350,
+   "name": "Wat Khunaram",
+   "id": "wikidata:Q15908032",
+   "ids": [
+    "wikidata:Q15908032"
+   ],
+   "rownames": [
+    "Wat Khunaram"
+   ],
+   "art_md5": "0e1a5e92e34eea5bfbcc999d89f2a4c5"
+  },
+  "bottle-beach": {
+   "slug": "bottle-beach",
+   "n": 351,
+   "name": "Bottle Beach",
+   "id": "icon:bottle-beach",
+   "ids": [
+    "icon:bottle-beach"
+   ],
+   "rownames": [
+    "Bottle Beach"
+   ],
+   "art_md5": "2ffcac90dad6bb05e38ca136cedf9a7e"
+  },
+  "than-sadet-waterfall": {
+   "slug": "than-sadet-waterfall",
+   "n": 352,
+   "name": "Than Sadet Waterfall",
+   "id": "icon:than-sadet-waterfall",
+   "ids": [
+    "icon:than-sadet-waterfall"
+   ],
+   "rownames": [
+    "Than Sadet Waterfall"
+   ],
+   "art_md5": "7c0cfa2bd85f9b95e169e8c5e164080e"
+  },
+  "sairee-beach": {
+   "slug": "sairee-beach",
+   "n": 353,
+   "name": "Sairee Beach",
+   "id": "icon:sairee-beach",
+   "ids": [
+    "icon:sairee-beach"
+   ],
+   "rownames": [
+    "Sairee Beach"
+   ],
+   "art_md5": "7db57bd7147a106feb45802f6ce49be3"
+  },
+  "wat-phra-borommathat-chaiya": {
+   "slug": "wat-phra-borommathat-chaiya",
+   "n": 354,
+   "name": "Wat Phra Borommathat Chaiya",
+   "id": "wikidata:Q6630403",
+   "ids": [
+    "wikidata:Q6630403"
+   ],
+   "rownames": [
+    "Wat Phra Borommathat Chaiya"
+   ],
+   "art_md5": "2aec92a79f27c81cf676aef4ed30201f"
+  },
+  "suan-mokkh": {
+   "slug": "suan-mokkh",
+   "n": 355,
+   "name": "Suan Mokkh",
+   "id": "wikidata:Q9347661",
+   "ids": [
+    "wikidata:Q9347661"
+   ],
+   "rownames": [
+    "Suan Mokkh: The Garden of Liberation"
+   ],
+   "art_md5": "b736feb7d5e29f45e70ac7eabd665384"
+  },
+  "thung-wua-laen-beach": {
+   "slug": "thung-wua-laen-beach",
+   "n": 356,
+   "name": "Thung Wua Laen Beach",
+   "id": "icon:thung-wua-laen-beach",
+   "ids": [
+    "icon:thung-wua-laen-beach"
+   ],
+   "rownames": [
+    "Thung Wua Laen Beach"
+   ],
+   "art_md5": "2736eafef185551d9ebed742f443230b"
+  },
+  "khiri-wong-village": {
+   "slug": "khiri-wong-village",
+   "n": 357,
+   "name": "Khiri Wong Village",
+   "id": "icon:khiri-wong-village",
+   "ids": [
+    "icon:khiri-wong-village"
+   ],
+   "rownames": [
+    "Khiri Wong Village"
+   ],
+   "art_md5": "d5aac647c85e6f1de4c1d8b1d17afa8d"
+  },
+  "khao-luang-national-park": {
+   "slug": "khao-luang-national-park",
+   "n": 358,
+   "name": "Khao Luang National Park",
+   "id": "icon:khao-luang-national-park",
+   "ids": [
+    "icon:khao-luang-national-park"
+   ],
+   "rownames": [
+    "Khao Luang National Park"
+   ],
+   "art_md5": "7caad855d3b14039ec864ec3ebac34ac"
+  },
+  "patong-beach": {
+   "slug": "patong-beach",
+   "n": 359,
+   "name": "Patong Beach",
+   "id": "icon:Q630024",
+   "ids": [
+    "icon:Q630024"
+   ],
+   "rownames": [
+    "Patong Beach"
+   ],
+   "art_md5": "f7200a8b7262f8d50824f3ede064c5b7"
+  },
+  "big-buddha-phuket": {
+   "slug": "big-buddha-phuket",
+   "n": 360,
+   "name": "Big Buddha Phuket",
+   "id": "icon:Q1548655",
+   "ids": [
+    "icon:Q1548655"
+   ],
+   "rownames": [
+    "Big Buddha Phuket"
+   ],
+   "art_md5": "229bd1a57bf9950a0adc36d66837a7ed"
+  },
+  "old-phuket-town": {
+   "slug": "old-phuket-town",
+   "n": 361,
+   "name": "Old Phuket Town",
+   "id": "icon:old-phuket-town",
+   "ids": [
+    "icon:old-phuket-town"
+   ],
+   "rownames": [
+    "Old Phuket Town"
+   ],
+   "art_md5": "0d4e436dd7428bd14eea09a06790eb56"
+  },
+  "wat-chalong": {
+   "slug": "wat-chalong",
+   "n": 362,
+   "name": "Wat Chalong",
+   "id": "curated:thailand-phuket-wat-chalong",
+   "ids": [
+    "curated:thailand-phuket-wat-chalong"
+   ],
+   "rownames": [
+    "Wat Chalong"
+   ],
+   "art_md5": "efcec3e62094bd7d0625ea6361f15775"
+  },
+  "promthep-cape": {
+   "slug": "promthep-cape",
+   "n": 363,
+   "name": "Promthep Cape",
+   "id": "curated:thailand-phuket-promthep-cape",
+   "ids": [
+    "curated:thailand-phuket-promthep-cape"
+   ],
+   "rownames": [
+    "Promthep Cape"
+   ],
+   "art_md5": "0409fb2284d5148132edefa36d08ca0e"
+  },
+  "kata-beach": {
+   "slug": "kata-beach",
+   "n": 364,
+   "name": "Kata Beach",
+   "id": "curated:thailand-phuket-kata-beach",
+   "ids": [
+    "curated:thailand-phuket-kata-beach"
+   ],
+   "rownames": [
+    "Kata Beach"
+   ],
+   "art_md5": "28a394e6a0eaf624f0426e44f59fa8f8"
+  },
+  "karon-beach": {
+   "slug": "karon-beach",
+   "n": 365,
+   "name": "Karon Beach",
+   "id": "icon:karon-beach",
+   "ids": [
+    "icon:karon-beach"
+   ],
+   "rownames": [
+    "Karon Beach"
+   ],
+   "art_md5": "9be0a6e0a06e7f101472996fe1276186"
+  },
+  "nai-harn-beach": {
+   "slug": "nai-harn-beach",
+   "n": 366,
+   "name": "Nai Harn Beach",
+   "id": "icon:nai-harn-beach",
+   "ids": [
+    "icon:nai-harn-beach"
+   ],
+   "rownames": [
+    "Nai Harn Beach"
+   ],
+   "art_md5": "b34fc00559a8c53f31be0cceb3eed3fe"
+  },
+  "bangla-road": {
+   "slug": "bangla-road",
+   "n": 367,
+   "name": "Bangla Road",
+   "id": "curated:thailand-phuket-bangla-road",
+   "ids": [
+    "curated:thailand-phuket-bangla-road"
+   ],
+   "rownames": [
+    "Bangla Road"
+   ],
+   "art_md5": "87575506818bcc0a99ea3f11922ef85f"
+  },
+  "phuket-elephant-sanctuary": {
+   "slug": "phuket-elephant-sanctuary",
+   "n": 368,
+   "name": "Phuket Elephant Sanctuary",
+   "id": "icon:phuket-elephant-sanctuary",
+   "ids": [
+    "icon:phuket-elephant-sanctuary"
+   ],
+   "rownames": [
+    "Phuket Elephant Sanctuary"
+   ],
+   "art_md5": "55d130515a1a4a54e3d21b211c7ff09b"
+  },
+  "karon-viewpoint": {
+   "slug": "karon-viewpoint",
+   "n": 369,
+   "name": "Karon Viewpoint",
+   "id": "curated:thailand-phuket-karon-viewpoint",
+   "ids": [
+    "curated:thailand-phuket-karon-viewpoint"
+   ],
+   "rownames": [
+    "Karon Viewpoint"
+   ],
+   "art_md5": "c5d132a6407aed779e128e70a476fb5e"
+  },
+  "kamala-beach": {
+   "slug": "kamala-beach",
+   "n": 370,
+   "name": "Kamala Beach",
+   "id": "icon:kamala-beach",
+   "ids": [
+    "icon:kamala-beach"
+   ],
+   "rownames": [
+    "Kamala Beach"
+   ],
+   "art_md5": "f59a1b33544fc0b94e6d91eb0dec117b"
+  },
+  "surin-beach": {
+   "slug": "surin-beach",
+   "n": 371,
+   "name": "Surin Beach",
+   "id": "icon:surin-beach",
+   "ids": [
+    "icon:surin-beach"
+   ],
+   "rownames": [
+    "Surin Beach"
+   ],
+   "art_md5": "1498de9c4b89372bbd5cb5cdbae7dc34"
+  },
+  "bang-tao-beach": {
+   "slug": "bang-tao-beach",
+   "n": 372,
+   "name": "Bang Tao Beach",
+   "id": "icon:bang-tao-beach",
+   "ids": [
+    "icon:bang-tao-beach"
+   ],
+   "rownames": [
+    "Bang Tao Beach"
+   ],
+   "art_md5": "a27dad407bf6ef6bd4a0d6533dbd4961"
+  },
+  "mai-khao-beach-phuket": {
+   "slug": "mai-khao-beach-phuket",
+   "n": 373,
+   "name": "Mai Khao Beach Phuket",
+   "id": "icon:mai-khao-beach-phuket",
+   "ids": [
+    "icon:mai-khao-beach-phuket"
+   ],
+   "rownames": [
+    "Mai Khao Beach Phuket"
+   ],
+   "art_md5": "a2c898e0d9a074a74d9c81b7f724fe3b"
+  },
+  "freedom-beach": {
+   "slug": "freedom-beach",
+   "n": 374,
+   "name": "Freedom Beach",
+   "id": "wv:karon-freedom-beach",
+   "ids": [
+    "wv:karon-freedom-beach"
+   ],
+   "rownames": [
+    "Freedom Beach"
+   ],
+   "art_md5": "4a4a7a881e7439b1cc376a76b49eabdd"
+  },
+  "rawai-beach": {
+   "slug": "rawai-beach",
+   "n": 375,
+   "name": "Rawai Beach",
+   "id": "icon:rawai-beach",
+   "ids": [
+    "icon:rawai-beach"
+   ],
+   "rownames": [
+    "Rawai Beach"
+   ],
+   "art_md5": "d94442b1c887675e0a801b6a3b643c5c"
+  },
+  "phuket-weekend-night-market": {
+   "slug": "phuket-weekend-night-market",
+   "n": 376,
+   "name": "Phuket Weekend Night Market",
+   "id": "curated:thailand-phuket-phuket-weekend-night-market",
+   "ids": [
+    "curated:thailand-phuket-phuket-weekend-night-market"
+   ],
+   "rownames": [
+    "Phuket Weekend Night Market"
+   ],
+   "art_md5": "eec8527d60c9e6a7c045318dea5930c3"
+  },
+  "khao-rang-viewpoint": {
+   "slug": "khao-rang-viewpoint",
+   "n": 377,
+   "name": "Khao Rang Viewpoint",
+   "id": "icon:khao-rang-viewpoint",
+   "ids": [
+    "icon:khao-rang-viewpoint"
+   ],
+   "rownames": [
+    "Khao Rang Viewpoint"
+   ],
+   "art_md5": "f3b1e6f4119f3eb9b1144580feba1a8a"
+  },
+  "phuket-fantasea": {
+   "slug": "phuket-fantasea",
+   "n": 378,
+   "name": "Phuket FantaSea",
+   "id": "icon:phuket-fantasea",
+   "ids": [
+    "icon:phuket-fantasea"
+   ],
+   "rownames": [
+    "Phuket FantaSea"
+   ],
+   "art_md5": "5af46c8255487e7a2474c602352f5351"
+  },
+  "wat-phra-thong": {
+   "slug": "wat-phra-thong",
+   "n": 379,
+   "name": "Wat Phra Thong",
+   "id": "curated:thailand-phuket-wat-phra-thong",
+   "ids": [
+    "curated:thailand-phuket-wat-phra-thong"
+   ],
+   "rownames": [
+    "Wat Phra Thong"
+   ],
+   "art_md5": "cfef0453d466f9a6eb3bea6e64d33420"
+  },
+  "jui-tui-shrine": {
+   "slug": "jui-tui-shrine",
+   "n": 380,
+   "name": "Jui Tui Shrine",
+   "id": "icon:jui-tui-shrine",
+   "ids": [
+    "icon:jui-tui-shrine"
+   ],
+   "rownames": [
+    "Jui Tui Shrine"
+   ],
+   "art_md5": "2a9c277485b6c2201fadd797007a000a"
+  },
+  "heroines-monument": {
+   "slug": "heroines-monument",
+   "n": 381,
+   "name": "Heroines Monument",
+   "id": "icon:heroines-monument",
+   "ids": [
+    "icon:heroines-monument"
+   ],
+   "rownames": [
+    "Heroines Monument"
+   ],
+   "art_md5": "b1ce4e10ec08ae398c308c001a01ec0c"
+  },
+  "ko-he": {
+   "slug": "ko-he",
+   "n": 382,
+   "name": "Ko He (Coral Island)",
+   "id": "icon:ko-he",
+   "ids": [
+    "icon:ko-he"
+   ],
+   "rownames": [
+    "Ko He (Coral Island)"
+   ],
+   "art_md5": "2467808be75efd698ebc269c105b7ce5"
+  },
+  "koh-racha-yai": {
+   "slug": "koh-racha-yai",
+   "n": 383,
+   "name": "Koh Racha Yai",
+   "id": "icon:koh-racha-yai",
+   "ids": [
+    "icon:koh-racha-yai"
+   ],
+   "rownames": [
+    "Koh Racha Yai"
+   ],
+   "art_md5": "5f4184736b7786ce25709b9c33c63644"
+  },
+  "maya-bay": {
+   "slug": "maya-bay",
+   "n": 385,
+   "name": "Maya Bay",
+   "id": "icon:Q612821",
+   "ids": [
+    "icon:Q612821"
+   ],
+   "rownames": [
+    "Maya Bay"
+   ],
+   "art_md5": "2612573e771485823e0a388a1c9f145d"
+  },
+  "phang-nga-bay": {
+   "slug": "phang-nga-bay",
+   "n": 387,
+   "name": "Phang Nga Bay",
+   "id": "curated:thailand-phuket-phang-nga-bay",
+   "ids": [
+    "curated:thailand-phuket-phang-nga-bay"
+   ],
+   "rownames": [
+    "Phang Nga Bay"
+   ],
+   "art_md5": "8a059e01776572e8b6f0995a4fbe038e"
+  },
+  "james-bond-island": {
+   "slug": "james-bond-island",
+   "n": 388,
+   "name": "James Bond Island",
+   "id": "icon:Q717765",
+   "ids": [
+    "icon:Q717765"
+   ],
+   "rownames": [
+    "James Bond Island (Phang Nga Bay)"
+   ],
+   "art_md5": "eb08e8431489091d8b7a3a08da8e6271"
+  },
+  "ko-phi-phi-viewpoint": {
+   "slug": "ko-phi-phi-viewpoint",
+   "n": 390,
+   "name": "Ko Phi Phi Viewpoint",
+   "id": "icon:ko-phi-phi-viewpoint",
+   "ids": [
+    "icon:ko-phi-phi-viewpoint"
+   ],
+   "rownames": [
+    "Ko Phi Phi Viewpoint"
+   ],
+   "art_md5": "3e27c44b7cba0516b8cc2a13f78fc661"
+  },
+  "phra-nang-cave-beach": {
+   "slug": "phra-nang-cave-beach",
+   "n": 391,
+   "name": "Phra Nang Cave Beach",
+   "id": "icon:phra-nang-cave-beach",
+   "ids": [
+    "icon:phra-nang-cave-beach"
+   ],
+   "rownames": [
+    "Phra Nang Cave Beach"
+   ],
+   "art_md5": "8a3ad2615771e4f2a1e780fa7e53b7c8"
+  },
+  "ao-nang-beach": {
+   "slug": "ao-nang-beach",
+   "n": 392,
+   "name": "Ao Nang Beach",
+   "id": "icon:ao-nang-beach",
+   "ids": [
+    "icon:ao-nang-beach"
+   ],
+   "rownames": [
+    "Ao Nang Beach"
+   ],
+   "art_md5": "dcd642cf0b771478ffb251808fa72a8b"
+  },
+  "tiger-cave-temple": {
+   "slug": "tiger-cave-temple",
+   "n": 393,
+   "name": "Tiger Cave Temple",
+   "id": "wikidata:Q6710654",
+   "ids": [
+    "wikidata:Q6710654"
+   ],
+   "rownames": [
+    "Tiger Cave Temple"
+   ],
+   "art_md5": "f5ef758fa894a704107f398f575211f5"
+  },
+  "emerald-pool": {
+   "slug": "emerald-pool",
+   "n": 394,
+   "name": "Emerald Pool",
+   "id": "icon:emerald-pool",
+   "ids": [
+    "icon:emerald-pool"
+   ],
+   "rownames": [
+    "Emerald Pool"
+   ],
+   "art_md5": "095237a96cc9d487c019e1d67333a62d"
+  },
+  "ko-lanta": {
+   "slug": "ko-lanta",
+   "n": 395,
+   "name": "Ko Lanta",
+   "id": "wikidata:Q4922606",
+   "ids": [
+    "wikidata:Q4922606"
+   ],
+   "rownames": [
+    "Ko Lanta National Park"
+   ],
+   "art_md5": "21eb6ee8e42f6a0a30629d8acb83c4b4"
+  },
+  "ko-hong": {
+   "slug": "ko-hong",
+   "n": 396,
+   "name": "Ko Hong",
+   "id": "icon:ko-hong",
+   "ids": [
+    "icon:ko-hong"
+   ],
+   "rownames": [
+    "Ko Hong"
+   ],
+   "art_md5": "61778b1c0411b06bdd08310863ad3ba5"
+  },
+  "pileh-lagoon": {
+   "slug": "pileh-lagoon",
+   "n": 397,
+   "name": "Pileh Lagoon",
+   "id": "icon:pileh-lagoon",
+   "ids": [
+    "icon:pileh-lagoon"
+   ],
+   "rownames": [
+    "Pileh Lagoon"
+   ],
+   "art_md5": "134d96620d8fd3f2d66e5c519a765af7"
+  },
+  "ko-panyi": {
+   "slug": "ko-panyi",
+   "n": 398,
+   "name": "Ko Panyi",
+   "id": "icon:ko-panyi",
+   "ids": [
+    "icon:ko-panyi"
+   ],
+   "rownames": [
+    "Ko Panyi"
+   ],
+   "art_md5": "4a7b6a63a2540541113fb33494b5df7c"
+  },
+  "surin-islands": {
+   "slug": "surin-islands",
+   "n": 399,
+   "name": "Surin Islands",
+   "id": "icon:surin-islands",
+   "ids": [
+    "icon:surin-islands"
+   ],
+   "rownames": [
+    "Surin Islands"
+   ],
+   "art_md5": "cc57ff913c106db06d0b402689cac72c"
+  },
+  "nang-thong-beach": {
+   "slug": "nang-thong-beach",
+   "n": 400,
+   "name": "Nang Thong Beach",
+   "id": "icon:nang-thong-beach",
+   "ids": [
+    "icon:nang-thong-beach"
+   ],
+   "rownames": [
+    "Nang Thong Beach"
+   ],
+   "art_md5": "6a35c5ab3edfca81bb584d8a50a105fa"
+  },
+  "koh-yao-noi": {
+   "slug": "koh-yao-noi",
+   "n": 401,
+   "name": "Koh Yao Noi",
+   "id": "icon:koh-yao-noi",
+   "ids": [
+    "icon:koh-yao-noi"
+   ],
+   "rownames": [
+    "Koh Yao Noi"
+   ],
+   "art_md5": "1ae7aa42802127eebecbf8cc2787de90"
+  },
+  "samet-nangshe-viewpoint": {
+   "slug": "samet-nangshe-viewpoint",
+   "n": 402,
+   "name": "Samet Nangshe Viewpoint",
+   "id": "icon:samet-nangshe-viewpoint",
+   "ids": [
+    "icon:samet-nangshe-viewpoint"
+   ],
+   "rownames": [
+    "Samet Nangshe Viewpoint"
+   ],
+   "art_md5": "93d0a8bee06aae5aa4aa76e3145870e8"
+  },
+  "koh-kradan": {
+   "slug": "koh-kradan",
+   "n": 403,
+   "name": "Koh Kradan",
+   "id": "icon:koh-kradan",
+   "ids": [
+    "icon:koh-kradan"
+   ],
+   "rownames": [
+    "Koh Kradan"
+   ],
+   "art_md5": "59ea130bf116619c8241d6f675eed37f"
+  },
+  "koh-mook": {
+   "slug": "koh-mook",
+   "n": 404,
+   "name": "Koh Mook",
+   "id": "icon:koh-mook",
+   "ids": [
+    "icon:koh-mook"
+   ],
+   "rownames": [
+    "Koh Mook"
+   ],
+   "art_md5": "98d549c96986ea3a26cbcd65a16018ad"
+  },
+  "emerald-cave": {
+   "slug": "emerald-cave",
+   "n": 405,
+   "name": "Emerald Cave (Tham Morakot)",
+   "id": "icon:emerald-cave",
+   "ids": [
+    "icon:emerald-cave"
+   ],
+   "rownames": [
+    "Emerald Cave (Tham Morakot)"
+   ],
+   "art_md5": "4816af6604c99f8a7ce8090871449604"
+  },
+  "koh-lipe": {
+   "slug": "koh-lipe",
+   "n": 406,
+   "name": "Koh Lipe",
+   "id": "icon:koh-lipe",
+   "ids": [
+    "icon:koh-lipe"
+   ],
+   "rownames": [
+    "Koh Lipe"
+   ],
+   "art_md5": "36c530ef9baed0eb2a04bd85f3eea199"
+  },
+  "tarutao-national-park": {
+   "slug": "tarutao-national-park",
+   "n": 407,
+   "name": "Tarutao National Park",
+   "id": "icon:Q541725",
+   "ids": [
+    "icon:Q541725"
+   ],
+   "rownames": [
+    "Tarutao National Park"
+   ],
+   "art_md5": "f7c86aab79921d6b4c43453d535e1334"
+  },
+  "koh-phayam": {
+   "slug": "koh-phayam",
+   "n": 408,
+   "name": "Koh Phayam",
+   "id": "icon:koh-phayam",
+   "ids": [
+    "icon:koh-phayam"
+   ],
+   "rownames": [
+    "Koh Phayam"
+   ],
+   "art_md5": "92401c95e9666b624ac0c11b2951ec0f"
+  },
+  "koh-poda": {
+   "slug": "koh-poda",
+   "n": 409,
+   "name": "Koh Poda",
+   "id": "icon:koh-poda",
+   "ids": [
+    "icon:koh-poda"
+   ],
+   "rownames": [
+    "Koh Poda"
+   ],
+   "art_md5": "b08829d692a1b959d49c6cdd77281b09"
+  },
+  "ko-mai-phai": {
+   "slug": "ko-mai-phai",
+   "n": 410,
+   "name": "Ko Mai Phai (Bamboo Island)",
+   "id": "icon:ko-mai-phai",
+   "ids": [
+    "icon:ko-mai-phai"
+   ],
+   "rownames": [
+    "Ko Mai Phai (Bamboo Island)"
+   ],
+   "art_md5": "6c64bf270813cb5f25b6405c35f4449f"
+  },
+  "lanta-old-town": {
+   "slug": "lanta-old-town",
+   "n": 411,
+   "name": "Lanta Old Town",
+   "id": "wikidata:Q55445244",
+   "ids": [
+    "wikidata:Q55445244"
+   ],
+   "rownames": [
+    "Lanta Old Town"
+   ],
+   "art_md5": "b0ff0799ccd861ed9bfacde8f7c54889"
+  },
+  "klong-dao-beach": {
+   "slug": "klong-dao-beach",
+   "n": 412,
+   "name": "Klong Dao Beach",
+   "id": "wikidata:Q54152532",
+   "ids": [
+    "wikidata:Q54152532"
+   ],
+   "rownames": [
+    "Klong Dao"
+   ],
+   "art_md5": "b6a5f2ec7062828d2112b9e99a7b001a"
+  },
+  "kantiang-bay": {
+   "slug": "kantiang-bay",
+   "n": 413,
+   "name": "Kantiang Bay",
+   "id": "wikidata:Q53844658",
+   "ids": [
+    "wikidata:Q53844658"
+   ],
+   "rownames": [
+    "Kantiang Bay"
+   ],
+   "art_md5": "2abe06a6ee4f0b1877d7a2dc25934042"
+  },
+  "khao-kanab-nam": {
+   "slug": "khao-kanab-nam",
+   "n": 414,
+   "name": "Khao Kanab Nam",
+   "id": "wv:krabi-town-khao-kanab-nam",
+   "ids": [
+    "wv:krabi-town-khao-kanab-nam"
+   ],
+   "rownames": [
+    "Khao Kanab Nam"
+   ],
+   "art_md5": "7195bd8ec0afbaa31965f26aaa76da57"
+  },
+  "tab-kak-hang-nak-nature-trail": {
+   "slug": "tab-kak-hang-nak-nature-trail",
+   "n": 415,
+   "name": "Tab Kak Hang Nak Nature Trail",
+   "id": "wv:ao-nang-tab-kak-hang-nak-nature-trail",
+   "ids": [
+    "wv:ao-nang-tab-kak-hang-nak-nature-trail"
+   ],
+   "rownames": [
+    "Tab Kak Hang Nak Nature Trail"
+   ],
+   "art_md5": "a57457a16c787fde5a6b2317876d98ca"
+  },
+  "fossil-shell-beach": {
+   "slug": "fossil-shell-beach",
+   "n": 416,
+   "name": "Fossil Shell Beach",
+   "id": "wv:ao-nang-fossil-shell-beach",
+   "ids": [
+    "wv:ao-nang-fossil-shell-beach"
+   ],
+   "rownames": [
+    "Fossil Shell Beach"
+   ],
+   "art_md5": "0135c182d6cd854e8e5fcf6a6892f3f4"
+  },
+  "takua-pa-old-town": {
+   "slug": "takua-pa-old-town",
+   "n": 417,
+   "name": "Takua Pa Old Town",
+   "id": "wv:khao-lak-takua-pa-old-town",
+   "ids": [
+    "wv:khao-lak-takua-pa-old-town"
+   ],
+   "rownames": [
+    "Takua Pa Old Town"
+   ],
+   "art_md5": "b6d9663d39366cb3aa2711244d56bfb8"
+  },
+  "wat-suwan-khuha": {
+   "slug": "wat-suwan-khuha",
+   "n": 418,
+   "name": "Wat Suwan Khuha",
+   "id": "icon:wat-suwan-khuha",
+   "ids": [
+    "icon:wat-suwan-khuha"
+   ],
+   "rownames": [
+    "Wat Suwan Khuha"
+   ],
+   "art_md5": "f3633aa591d8f010febfab4cad59cca5"
+  },
+  "koh-ngai": {
+   "slug": "koh-ngai",
+   "n": 419,
+   "name": "Koh Ngai",
+   "id": "icon:koh-ngai",
+   "ids": [
+    "icon:koh-ngai"
+   ],
+   "rownames": [
+    "Koh Ngai"
+   ],
+   "art_md5": "1ec0cd207b977d678a371e93d65bf5de"
+  },
+  "koh-libong": {
+   "slug": "koh-libong",
+   "n": 420,
+   "name": "Koh Libong",
+   "id": "icon:koh-libong",
+   "ids": [
+    "icon:koh-libong"
+   ],
+   "rownames": [
+    "Koh Libong"
+   ],
+   "art_md5": "dd2db4ac04cff4e30fb3423fd3e6e830"
+  },
+  "koh-adang": {
+   "slug": "koh-adang",
+   "n": 421,
+   "name": "Koh Adang",
+   "id": "icon:koh-adang",
+   "ids": [
+    "icon:koh-adang"
+   ],
+   "rownames": [
+    "Koh Adang"
+   ],
+   "art_md5": "000d824909d12af237b8e3878d3fd20d"
+  },
+  "raksawarin-hot-springs": {
+   "slug": "raksawarin-hot-springs",
+   "n": 422,
+   "name": "Raksawarin Hot Springs",
+   "id": "icon:raksawarin-hot-springs",
+   "ids": [
+    "icon:raksawarin-hot-springs"
+   ],
+   "rownames": [
+    "Raksawarin Hot Springs"
+   ],
+   "art_md5": "618328bf524bc7e42f7c1c644c4cea09"
+  },
+  "songkhla-old-town": {
+   "slug": "songkhla-old-town",
+   "n": 423,
+   "name": "Songkhla Old Town",
+   "id": "icon:songkhla-old-town",
+   "ids": [
+    "icon:songkhla-old-town"
+   ],
+   "rownames": [
+    "Songkhla Old Town"
+   ],
+   "art_md5": "95e578719bfd05529db8690a1ab39174"
+  },
+  "samila-beach": {
+   "slug": "samila-beach",
+   "n": 424,
+   "name": "Samila Beach",
+   "id": "icon:samila-beach",
+   "ids": [
+    "icon:samila-beach"
+   ],
+   "rownames": [
+    "Samila Beach"
+   ],
+   "art_md5": "c48361b6d5a01dec82d29857b89fda08"
+  },
+  "thale-noi": {
+   "slug": "thale-noi",
+   "n": 425,
+   "name": "Thale Noi",
+   "id": "wv:hat-yai-thale-noi-waterfowl-reserve",
+   "ids": [
+    "wv:hat-yai-thale-noi-waterfowl-reserve"
+   ],
+   "rownames": [
+    "Thale Noi Waterfowl Reserve"
+   ],
+   "art_md5": "699e4b2853fe83d99efc1c26f28b3bdb"
+  },
+  "betong": {
+   "slug": "betong",
+   "n": 426,
+   "name": "Betong",
+   "id": "icon:betong",
+   "ids": [
+    "icon:betong"
+   ],
+   "rownames": [
+    "Betong"
+   ],
+   "art_md5": "e5e3055b48e6130176c680d0ee5f7e28"
+  },
+  "aiyoeweng-skywalk": {
+   "slug": "aiyoeweng-skywalk",
+   "n": 427,
+   "name": "Aiyoeweng Skywalk",
+   "id": "icon:aiyoeweng-skywalk",
+   "ids": [
+    "icon:aiyoeweng-skywalk"
+   ],
+   "rownames": [
+    "Aiyoeweng Skywalk"
+   ],
+   "art_md5": "681601123456f70c9a845c6a504b4d85"
+  },
+  "khao-tang-kuan": {
+   "slug": "khao-tang-kuan",
+   "n": 428,
+   "name": "Khao Tang Kuan",
+   "id": "icon:khao-tang-kuan",
+   "ids": [
+    "icon:khao-tang-kuan"
+   ],
+   "rownames": [
+    "Khao Tang Kuan"
+   ],
+   "art_md5": "f6557e29fd448645cf185fb4182fd778"
+  },
+  "songkhla-lake": {
+   "slug": "songkhla-lake",
+   "n": 429,
+   "name": "Songkhla Lake",
+   "id": "icon:songkhla-lake",
+   "ids": [
+    "icon:songkhla-lake"
+   ],
+   "rownames": [
+    "Songkhla Lake"
+   ],
+   "art_md5": "c6d3ebfffc9342f2604a90c0e4e1e4e1"
+  },
+  "ko-yo": {
+   "slug": "ko-yo",
+   "n": 430,
+   "name": "Ko Yo",
+   "id": "icon:ko-yo",
+   "ids": [
+    "icon:ko-yo"
+   ],
+   "rownames": [
+    "Ko Yo"
+   ],
+   "art_md5": "c633a6dc9809b56215dcab755463153a"
+  },
+  "songkhla-central-mosque": {
+   "slug": "songkhla-central-mosque",
+   "n": 431,
+   "name": "Songkhla Central Mosque",
+   "id": "wv:hat-yai-songkhla-central-mosque",
+   "ids": [
+    "wv:hat-yai-songkhla-central-mosque"
+   ],
+   "rownames": [
+    "Songkhla Central Mosque"
+   ],
+   "art_md5": "84f038b8b1755b105c1c823806de2b5e"
+  },
+  "wat-hat-yai-nai": {
+   "slug": "wat-hat-yai-nai",
+   "n": 432,
+   "name": "Wat Hat Yai Nai",
+   "id": "wv:hat-yai-wat-hat-yai-nai",
+   "ids": [
+    "wv:hat-yai-wat-hat-yai-nai"
+   ],
+   "rownames": [
+    "Wat Hat Yai Nai"
+   ],
+   "art_md5": "8d228ddcd9a7cbb47b9d76ea8d319e2e"
+  },
+  "khlong-hae-floating-market": {
+   "slug": "khlong-hae-floating-market",
+   "n": 433,
+   "name": "Khlong Hae Floating Market",
+   "id": "wikidata:Q64737695",
+   "ids": [
+    "wikidata:Q64737695"
+   ],
+   "rownames": [
+    "Khlong Hae Floating Market"
+   ],
+   "art_md5": "9dbd210989efa4a2e0aa2951ad8a58ef"
+  },
+  "hat-yai-cable-car": {
+   "slug": "hat-yai-cable-car",
+   "n": 434,
+   "name": "Hat Yai Cable Car",
+   "id": "wv:hat-yai-hat-yai-cable-car",
+   "ids": [
+    "wv:hat-yai-hat-yai-cable-car"
+   ],
+   "rownames": [
+    "Hat Yai Cable Car"
+   ],
+   "art_md5": "7fb82bd39c3b9e818252ef7f8b0fe25a"
+  },
+  "kim-yong-market": {
+   "slug": "kim-yong-market",
+   "n": 435,
+   "name": "Kim Yong Market",
+   "id": "icon:kim-yong-market",
+   "ids": [
+    "icon:kim-yong-market"
+   ],
+   "rownames": [
+    "Kim Yong Market"
+   ],
+   "art_md5": "e8194084e67297bbe4519cadcd206d49"
+  },
+  "ton-nga-chang-waterfall": {
+   "slug": "ton-nga-chang-waterfall",
+   "n": 436,
+   "name": "Ton Nga Chang Waterfall",
+   "id": "wv:hat-yai-ton-nga-chang-waterfall",
+   "ids": [
+    "wv:hat-yai-ton-nga-chang-waterfall"
+   ],
+   "rownames": [
+    "Ton Nga Chang Waterfall"
+   ],
+   "art_md5": "8191a69d44f5ccd3d36471527edf4219"
+  },
+  "khao-ok-thalu": {
+   "slug": "khao-ok-thalu",
+   "n": 437,
+   "name": "Khao Ok Thalu",
+   "id": "icon:khao-ok-thalu",
+   "ids": [
+    "icon:khao-ok-thalu"
+   ],
+   "rownames": [
+    "Khao Ok Thalu"
+   ],
+   "art_md5": "35b046c549b53227163440f0cada57c7"
+  },
+  "pattani-central-mosque": {
+   "slug": "pattani-central-mosque",
+   "n": 438,
+   "name": "Pattani Central Mosque",
+   "id": "icon:pattani-central-mosque",
+   "ids": [
+    "icon:pattani-central-mosque"
+   ],
+   "rownames": [
+    "Pattani Central Mosque"
+   ],
+   "art_md5": "f747ccb3b5413e0757b4bdb81d57cdbd"
+  },
+  "krue-se-mosque": {
+   "slug": "krue-se-mosque",
+   "n": 439,
+   "name": "Krue Se Mosque",
+   "id": "icon:krue-se-mosque",
+   "ids": [
+    "icon:krue-se-mosque"
+   ],
+   "rownames": [
+    "Krue Se Mosque"
+   ],
+   "art_md5": "6e58cf6aeba82f5ade85eff2cefb635f"
+  },
+  "piyamit-tunnel": {
+   "slug": "piyamit-tunnel",
+   "n": 440,
+   "name": "Piyamit Tunnel",
+   "id": "icon:piyamit-tunnel",
+   "ids": [
+    "icon:piyamit-tunnel"
+   ],
+   "rownames": [
+    "Piyamit Tunnel"
+   ],
+   "art_md5": "fdac1ea06cf88b210a623800162b5af5"
+  },
+  "wat-chonthara-sing-he": {
+   "slug": "wat-chonthara-sing-he",
+   "n": 441,
+   "name": "Wat Chonthara Sing He",
+   "id": "icon:wat-chonthara-sing-he",
+   "ids": [
+    "icon:wat-chonthara-sing-he"
+   ],
+   "rownames": [
+    "Wat Chonthara Sing He"
+   ],
+   "art_md5": "ebec3418403c9bc7349ccc6ffade619b"
+  }
+ }
+}

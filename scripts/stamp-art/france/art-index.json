@@ -1,0 +1,7264 @@
+{
+ "cc": "FR",
+ "country": "France",
+ "list": "list-2026-12-18.json",
+ "files": {
+  "champs-elysees": {
+   "slug": "champs-elysees",
+   "n": 5,
+   "name": "Champs-Élysées",
+   "id": "curated:france-paris-champs-elysees",
+   "ids": [
+    "curated:france-paris-champs-elysees",
+    "icon:Q726531"
+   ],
+   "rownames": [
+    "Champs-Elysees",
+    "Champs-Élysées"
+   ],
+   "art_md5": "76556669f687327a68eda51d5be472c9"
+  },
+  "montmartre": {
+   "slug": "montmartre",
+   "n": 7,
+   "name": "Montmartre",
+   "id": "icon:montmartre",
+   "ids": [
+    "icon:montmartre"
+   ],
+   "rownames": [
+    "Montmartre"
+   ],
+   "art_md5": "89a0f42463c7f39bf809cb71418fdb4b"
+  },
+  "musee-dorsay": {
+   "slug": "musee-dorsay",
+   "n": 8,
+   "name": "Musée d'Orsay",
+   "id": "curated:france-paris-musee-d-orsay",
+   "ids": [
+    "curated:france-paris-mus-e-d-orsay",
+    "curated:france-paris-musee-d-orsay",
+    "wikidata:Q23402"
+   ],
+   "rownames": [
+    "Musee d'Orsay",
+    "Musée d'Orsay"
+   ],
+   "art_md5": "85d6ff1edff1d0227abb0cac6c275217"
+  },
+  "place-de-la-concorde": {
+   "slug": "place-de-la-concorde",
+   "n": 11,
+   "name": "Place de la Concorde",
+   "id": "wikidata:Q189503",
+   "ids": [
+    "curated:france-paris-place-de-la-concorde",
+    "wikidata:Q189503"
+   ],
+   "rownames": [
+    "Place de la Concorde"
+   ],
+   "art_md5": "2fd4f693736274bfd3b82105932aeb0e"
+  },
+  "centre-pompidou-paris": {
+   "slug": "centre-pompidou",
+   "n": 12,
+   "name": "Centre Pompidou",
+   "id": "curated:france-paris-centre-pompidou",
+   "ids": [
+    "curated:france-paris-centre-pompidou"
+   ],
+   "rownames": [
+    "Centre Pompidou"
+   ],
+   "art_md5": "0820a25da72f59446c368513c3f185d6",
+   "renamed": true,
+   "city": "Paris",
+   "area": "Île-de-France"
+  },
+  "catacombs-of-paris": {
+   "slug": "catacombs-of-paris",
+   "n": 13,
+   "name": "Catacombs of Paris",
+   "id": "wikidata:Q28924",
+   "ids": [
+    "curated:france-paris-catacombs-of-paris",
+    "wikidata:Q28924"
+   ],
+   "rownames": [
+    "Catacombs of Paris"
+   ],
+   "art_md5": "3c3fca08b3f76b9712d7edb71fb377c7"
+  },
+  "jardin-du-luxembourg": {
+   "slug": "jardin-du-luxembourg",
+   "n": 14,
+   "name": "Jardin du Luxembourg",
+   "id": "curated:france-paris-jardin-du-luxembourg",
+   "ids": [
+    "curated:france-paris-jardin-du-luxembourg"
+   ],
+   "rownames": [
+    "Jardin du Luxembourg"
+   ],
+   "art_md5": "bab66868f151aacb1ce8d274c77d0d94"
+  },
+  "seine-river-cruise": {
+   "slug": "seine-river-cruise",
+   "n": 16,
+   "name": "Seine River Cruise",
+   "id": "icon:seine-river-cruise",
+   "ids": [
+    "icon:seine-river-cruise"
+   ],
+   "rownames": [
+    "Seine River Cruise"
+   ],
+   "art_md5": "ac1c8fdb93dc104438e6cef5ec601697"
+  },
+  "pantheon-paris": {
+   "slug": "pantheon",
+   "n": 17,
+   "name": "Panthéon",
+   "id": "wikidata:Q188856",
+   "ids": [
+    "curated:france-paris-panth-on",
+    "wikidata:Q188856"
+   ],
+   "rownames": [
+    "Panthéon"
+   ],
+   "art_md5": "32d5a54b2a762c64328d7a0271759fe6",
+   "renamed": true,
+   "city": "Paris",
+   "area": "Île-de-France"
+  },
+  "hotel-des-invalides": {
+   "slug": "hotel-des-invalides",
+   "n": 18,
+   "name": "Hôtel des Invalides",
+   "id": "wikidata:Q188977",
+   "ids": [
+    "wikidata:Q188977"
+   ],
+   "rownames": [
+    "Hôtel des Invalides"
+   ],
+   "art_md5": "d86c89e058258d5bb95224a3df3274a0"
+  },
+  "musee-rodin": {
+   "slug": "musee-rodin",
+   "n": 19,
+   "name": "Musée Rodin",
+   "id": "wikidata:Q650519",
+   "ids": [
+    "curated:france-paris-mus-e-rodin",
+    "wikidata:Q650519"
+   ],
+   "rownames": [
+    "Musée Rodin"
+   ],
+   "art_md5": "8709bb418b3b9ac160ae019522156c47"
+  },
+  "musee-de-lorangerie": {
+   "slug": "musee-de-lorangerie",
+   "n": 20,
+   "name": "Musée de l'Orangerie",
+   "id": "curated:france-paris-mus-e-de-l-orangerie",
+   "ids": [
+    "curated:france-paris-mus-e-de-l-orangerie"
+   ],
+   "rownames": [
+    "Musée de l'Orangerie"
+   ],
+   "art_md5": "46eb5c0547cefb3c5cc5cfce13ae207d"
+  },
+  "musee-picasso": {
+   "slug": "musee-picasso",
+   "n": 21,
+   "name": "Musée Picasso",
+   "id": "wikidata:Q743206",
+   "ids": [
+    "wikidata:Q743206"
+   ],
+   "rownames": [
+    "Musée Picasso"
+   ],
+   "art_md5": "d7fba42b1da59cf8d598b0b846679598"
+  },
+  "musee-marmottan-monet": {
+   "slug": "musee-marmottan-monet",
+   "n": 22,
+   "name": "Musée Marmottan Monet",
+   "id": "curated:france-paris-mus-e-marmottan-monet",
+   "ids": [
+    "curated:france-paris-mus-e-marmottan-monet",
+    "wv:paris-musee-marmottan-monet"
+   ],
+   "rownames": [
+    "Musée Marmottan Monet",
+    "Musée Marmottan-Monet"
+   ],
+   "art_md5": "721327cd477aa1be0a27615d347d0988"
+  },
+  "musee-carnavalet": {
+   "slug": "musee-carnavalet",
+   "n": 23,
+   "name": "Musée Carnavalet",
+   "id": "wikidata:Q640447",
+   "ids": [
+    "wikidata:Q640447"
+   ],
+   "rownames": [
+    "Musée Carnavalet"
+   ],
+   "art_md5": "ad906189c2867f1b12a8f9d5c06e952f"
+  },
+  "musee-du-quai-branly": {
+   "slug": "musee-du-quai-branly",
+   "n": 24,
+   "name": "Musée du quai Branly",
+   "id": "wikidata:Q167863",
+   "ids": [
+    "wikidata:Q167863"
+   ],
+   "rownames": [
+    "Musée du quai Branly"
+   ],
+   "art_md5": "460b85531302bc56cc736b8795e079c2"
+  },
+  "musee-de-cluny": {
+   "slug": "musee-de-cluny",
+   "n": 25,
+   "name": "Musée de Cluny",
+   "id": "curated:france-paris-mus-e-de-cluny",
+   "ids": [
+    "curated:france-paris-mus-e-de-cluny"
+   ],
+   "rownames": [
+    "Musée de Cluny"
+   ],
+   "art_md5": "c37694569cf9793d51531e9a8c28bba0"
+  },
+  "musee-jacquemart-andre": {
+   "slug": "musee-jacquemart-andre",
+   "n": 26,
+   "name": "Musée Jacquemart-André",
+   "id": "wikidata:Q1165526",
+   "ids": [
+    "curated:france-paris-mus-e-jacquemart-andr",
+    "wikidata:Q1165526"
+   ],
+   "rownames": [
+    "Musée Jacquemart-André"
+   ],
+   "art_md5": "150bc2b97c2fbfde7c47d7c14f0cfa38"
+  },
+  "fondation-louis-vuitton": {
+   "slug": "fondation-louis-vuitton",
+   "n": 27,
+   "name": "Fondation Louis Vuitton",
+   "id": "wikidata:Q3075489",
+   "ids": [
+    "wikidata:Q3075489"
+   ],
+   "rownames": [
+    "Fondation Louis Vuitton"
+   ],
+   "art_md5": "738f223c9e69b3fee3ad86ea0d7e13d3"
+  },
+  "grand-palais": {
+   "slug": "grand-palais",
+   "n": 28,
+   "name": "Grand Palais",
+   "id": "curated:france-paris-grand-palais",
+   "ids": [
+    "curated:france-paris-grand-palais"
+   ],
+   "rownames": [
+    "Grand Palais"
+   ],
+   "art_md5": "2e181fbf2b3dfb8026dabce0ad00c2a7"
+  },
+  "petit-palais": {
+   "slug": "petit-palais",
+   "n": 29,
+   "name": "Petit Palais",
+   "id": "curated:france-paris-petit-palais",
+   "ids": [
+    "curated:france-paris-petit-palais"
+   ],
+   "rownames": [
+    "Petit Palais"
+   ],
+   "art_md5": "9648fb669ce3ef86e6afecb17b37edff"
+  },
+  "pont-alexandre-iii": {
+   "slug": "pont-alexandre-iii",
+   "n": 30,
+   "name": "Pont Alexandre III",
+   "id": "wikidata:Q390418",
+   "ids": [
+    "wikidata:Q390418"
+   ],
+   "rownames": [
+    "Pont Alexandre III"
+   ],
+   "art_md5": "185177b2cba928816ae12c7b4891a11b"
+  },
+  "pont-neuf": {
+   "slug": "pont-neuf",
+   "n": 31,
+   "name": "Pont Neuf",
+   "id": "icon:Q335277",
+   "ids": [
+    "icon:Q335277"
+   ],
+   "rownames": [
+    "Pont Neuf"
+   ],
+   "art_md5": "0f0174546cf31450b0d68ab113dc3289"
+  },
+  "tuileries-garden": {
+   "slug": "tuileries-garden",
+   "n": 32,
+   "name": "Tuileries Garden",
+   "id": "curated:france-paris-tuileries-garden",
+   "ids": [
+    "curated:france-paris-tuileries-garden"
+   ],
+   "rownames": [
+    "Tuileries Garden"
+   ],
+   "art_md5": "8080eb5d987750ead3ef62796098fe8a"
+  },
+  "place-vendome": {
+   "slug": "place-vendome",
+   "n": 33,
+   "name": "Place Vendôme",
+   "id": "curated:france-paris-place-vend-me",
+   "ids": [
+    "curated:france-paris-place-vend-me"
+   ],
+   "rownames": [
+    "Place Vendôme"
+   ],
+   "art_md5": "e027821919fa0fd574b4e81b3ebd942a"
+  },
+  "place-des-vosges": {
+   "slug": "place-des-vosges",
+   "n": 34,
+   "name": "Place des Vosges",
+   "id": "wikidata:Q898629",
+   "ids": [
+    "wikidata:Q898629"
+   ],
+   "rownames": [
+    "Place des Vosges"
+   ],
+   "art_md5": "19b51c9095e39bc56207091c65bc4faa"
+  },
+  "le-marais": {
+   "slug": "le-marais",
+   "n": 35,
+   "name": "Le Marais",
+   "id": "wikidata:Q749573",
+   "ids": [
+    "wikidata:Q749573"
+   ],
+   "rownames": [
+    "Le Marais"
+   ],
+   "art_md5": "6149213963953e4aa58b72065ad36288"
+  },
+  "ile-de-la-cite": {
+   "slug": "ile-de-la-cite",
+   "n": 36,
+   "name": "Île de la Cité",
+   "id": "curated:france-paris-le-de-la-cit",
+   "ids": [
+    "curated:france-paris-le-de-la-cit"
+   ],
+   "rownames": [
+    "Île de la Cité"
+   ],
+   "art_md5": "b8d3ed931d51a59b13e1fd362bdfd973"
+  },
+  "ile-saint-louis": {
+   "slug": "ile-saint-louis",
+   "n": 37,
+   "name": "Île Saint-Louis",
+   "id": "wikidata:Q211034",
+   "ids": [
+    "wikidata:Q211034"
+   ],
+   "rownames": [
+    "Île Saint-Louis"
+   ],
+   "art_md5": "5cb78a391cf3ba236baca9e5cc2816ea"
+  },
+  "la-conciergerie": {
+   "slug": "la-conciergerie",
+   "n": 38,
+   "name": "La Conciergerie",
+   "id": "wikidata:Q138101",
+   "ids": [
+    "wikidata:Q138101"
+   ],
+   "rownames": [
+    "La Conciergerie"
+   ],
+   "art_md5": "ed9f25292ff96501525ce6ac33534ff5"
+  },
+  "palais-royal": {
+   "slug": "palais-royal",
+   "n": 39,
+   "name": "Palais-Royal",
+   "id": "curated:france-paris-palais-royal",
+   "ids": [
+    "curated:france-paris-palais-royal"
+   ],
+   "rownames": [
+    "Palais-Royal"
+   ],
+   "art_md5": "30f3316402232f8f8341f4d94a3fc071"
+  },
+  "opera-bastille": {
+   "slug": "opera-bastille",
+   "n": 40,
+   "name": "Opéra Bastille",
+   "id": "wikidata:Q638423",
+   "ids": [
+    "wikidata:Q638423"
+   ],
+   "rownames": [
+    "Opéra Bastille"
+   ],
+   "art_md5": "24f377316101ddc7b9fa23387e1860ea"
+  },
+  "place-de-la-bastille": {
+   "slug": "place-de-la-bastille",
+   "n": 41,
+   "name": "Place de la Bastille",
+   "id": "wikidata:Q778784",
+   "ids": [
+    "wikidata:Q778784"
+   ],
+   "rownames": [
+    "Place de la Bastille"
+   ],
+   "art_md5": "46b9e64c8228f031bf4c8baa950e9300"
+  },
+  "cimetiere-du-pere-lachaise": {
+   "slug": "cimetiere-du-pere-lachaise",
+   "n": 42,
+   "name": "Cimetière du Père Lachaise",
+   "id": "wikidata:Q311",
+   "ids": [
+    "wikidata:Q311"
+   ],
+   "rownames": [
+    "Cimetière du Père Lachaise"
+   ],
+   "art_md5": "752b7a5d41ffacf09f537f518551dc1e"
+  },
+  "trocadero": {
+   "slug": "trocadero",
+   "n": 43,
+   "name": "Trocadéro",
+   "id": "icon:trocad-ro",
+   "ids": [
+    "icon:trocad-ro"
+   ],
+   "rownames": [
+    "Trocadéro"
+   ],
+   "art_md5": "0325e0b6a53f880dcdc889824453ff81"
+  },
+  "tour-montparnasse": {
+   "slug": "tour-montparnasse",
+   "n": 44,
+   "name": "Tour Montparnasse",
+   "id": "wikidata:Q323767",
+   "ids": [
+    "wikidata:Q323767"
+   ],
+   "rownames": [
+    "Tour Montparnasse"
+   ],
+   "art_md5": "1d7a6e43d934c35cef1e2f29b42d8393"
+  },
+  "bois-de-boulogne": {
+   "slug": "bois-de-boulogne",
+   "n": 45,
+   "name": "Bois de Boulogne",
+   "id": "wikidata:Q209626",
+   "ids": [
+    "curated:france-paris-bois-de-boulogne",
+    "wikidata:Q209626"
+   ],
+   "rownames": [
+    "Bois de Boulogne"
+   ],
+   "art_md5": "bcb9aace69237f355338e6cecd3e1ea9"
+  },
+  "bois-de-vincennes": {
+   "slug": "bois-de-vincennes",
+   "n": 46,
+   "name": "Bois de Vincennes",
+   "id": "wikidata:Q271639",
+   "ids": [
+    "wikidata:Q271639"
+   ],
+   "rownames": [
+    "Bois de Vincennes"
+   ],
+   "art_md5": "8f87932c89415f1322f5410a02d1271f"
+  },
+  "chateau-de-vincennes": {
+   "slug": "chateau-de-vincennes",
+   "n": 47,
+   "name": "Château de Vincennes",
+   "id": "wikidata:Q663673",
+   "ids": [
+    "wikidata:Q663673"
+   ],
+   "rownames": [
+    "Château de Vincennes"
+   ],
+   "art_md5": "a5c28a82108dd9bca80ea0c6a16f3957"
+  },
+  "parc-des-buttes-chaumont": {
+   "slug": "parc-des-buttes-chaumont",
+   "n": 48,
+   "name": "Parc des Buttes Chaumont",
+   "id": "curated:france-paris-parc-des-buttes-chaumont",
+   "ids": [
+    "curated:france-paris-parc-des-buttes-chaumont"
+   ],
+   "rownames": [
+    "Parc des Buttes Chaumont"
+   ],
+   "art_md5": "2df726b6d6d857598849a591b90c338d"
+  },
+  "canal-saint-martin": {
+   "slug": "canal-saint-martin",
+   "n": 49,
+   "name": "Canal Saint-Martin",
+   "id": "curated:france-paris-canal-saint-martin",
+   "ids": [
+    "curated:france-paris-canal-saint-martin"
+   ],
+   "rownames": [
+    "Canal Saint-Martin"
+   ],
+   "art_md5": "ea5a3c57d52249e3c7adf25f9158c7b0"
+  },
+  "cafe-de-flore": {
+   "slug": "cafe-de-flore",
+   "n": 51,
+   "name": "Café de Flore",
+   "id": "film:Q1025686",
+   "ids": [
+    "film:Q1025686"
+   ],
+   "rownames": [
+    "Café de Flore"
+   ],
+   "art_md5": "af9ef5217225956ad825fff6c8de2211"
+  },
+  "shakespeare-and-company": {
+   "slug": "shakespeare-and-company",
+   "n": 52,
+   "name": "Shakespeare and Company",
+   "id": "icon:shakespeare-and-company",
+   "ids": [
+    "icon:shakespeare-and-company"
+   ],
+   "rownames": [
+    "Shakespeare and Company"
+   ],
+   "art_md5": "fca27b0a3eae6ad21e483087736bd957"
+  },
+  "rue-mouffetard": {
+   "slug": "rue-mouffetard",
+   "n": 53,
+   "name": "Rue Mouffetard",
+   "id": "icon:rue-mouffetard",
+   "ids": [
+    "icon:rue-mouffetard"
+   ],
+   "rownames": [
+    "Rue Mouffetard"
+   ],
+   "art_md5": "371dc144a2919cb1331c0abe8eca212b"
+  },
+  "jardin-des-plantes-paris": {
+   "slug": "jardin-des-plantes",
+   "n": 54,
+   "name": "Jardin des Plantes",
+   "id": "icon:jardin-des-plantes",
+   "ids": [
+    "curated:france-paris-jardin-des-plantes",
+    "icon:jardin-des-plantes",
+    "wikidata:Q730948"
+   ],
+   "rownames": [
+    "Jardin des Plantes"
+   ],
+   "art_md5": "c7163e3a9be5fb2cf279bf8263671c34",
+   "renamed": true,
+   "city": "Paris",
+   "area": "Île-de-France"
+  },
+  "grande-mosquee-de-paris": {
+   "slug": "grande-mosquee-de-paris",
+   "n": 55,
+   "name": "Grande Mosquée de Paris",
+   "id": "wikidata:Q392564",
+   "ids": [
+    "wikidata:Q392564"
+   ],
+   "rownames": [
+    "Grande Mosquée de Paris"
+   ],
+   "art_md5": "e196cd665e07829d7728746f056dd30b"
+  },
+  "eglise-de-la-madeleine": {
+   "slug": "eglise-de-la-madeleine",
+   "n": 56,
+   "name": "Église de la Madeleine",
+   "id": "wikidata:Q330564",
+   "ids": [
+    "wikidata:Q330564"
+   ],
+   "rownames": [
+    "Église de la Madeleine"
+   ],
+   "art_md5": "8ab96f9d041fef2780b51d8fe8655837"
+  },
+  "eglise-saint-eustache": {
+   "slug": "eglise-saint-eustache",
+   "n": 57,
+   "name": "Église Saint-Eustache",
+   "id": "wikidata:Q1338207",
+   "ids": [
+    "wikidata:Q1338207"
+   ],
+   "rownames": [
+    "Église Saint-Eustache"
+   ],
+   "art_md5": "6fd7024decda969bdbacdc4704e1756f"
+  },
+  "saint-sulpice": {
+   "slug": "saint-sulpice",
+   "n": 58,
+   "name": "Saint-Sulpice",
+   "id": "curated:france-paris-saint-sulpice-paris",
+   "ids": [
+    "curated:france-paris-saint-sulpice-paris"
+   ],
+   "rownames": [
+    "Saint-Sulpice, Paris"
+   ],
+   "art_md5": "b58809edc714898c1db2813a5ec10200"
+  },
+  "pont-des-arts": {
+   "slug": "pont-des-arts",
+   "n": 59,
+   "name": "Pont des Arts",
+   "id": "icon:Q1329141",
+   "ids": [
+    "icon:Q1329141"
+   ],
+   "rownames": [
+    "Pont des Arts"
+   ],
+   "art_md5": "07534a2ba0f1b7cea1cc2571f9aa4118"
+  },
+  "galeries-lafayette-haussmann": {
+   "slug": "galeries-lafayette-haussmann",
+   "n": 60,
+   "name": "Galeries Lafayette Haussmann",
+   "id": "icon:galeries-lafayette-haussmann",
+   "ids": [
+    "icon:galeries-lafayette-haussmann"
+   ],
+   "rownames": [
+    "Galeries Lafayette Haussmann"
+   ],
+   "art_md5": "f8adba1bb2966bfc3951aef4f6dd59e6"
+  },
+  "musee-grevin": {
+   "slug": "musee-grevin",
+   "n": 61,
+   "name": "Musée Grévin",
+   "id": "wikidata:Q1265070",
+   "ids": [
+    "curated:france-paris-mus-e-gr-vin",
+    "wikidata:Q1265070"
+   ],
+   "rownames": [
+    "Musée Grévin"
+   ],
+   "art_md5": "852c923cd80510cab4903c004cf47afd"
+  },
+  "cite-des-sciences-et-de-lindustrie": {
+   "slug": "cite-des-sciences-et-de-lindustrie",
+   "n": 62,
+   "name": "Cité des Sciences et de l'Industrie",
+   "id": "wikidata:Q1094338",
+   "ids": [
+    "curated:france-paris-cit-des-sciences-et-de-l-industrie",
+    "wikidata:Q1094338"
+   ],
+   "rownames": [
+    "Cité des Sciences et de l'Industrie"
+   ],
+   "art_md5": "2767f3762bc950dce5d88ad1ecca9df0"
+  },
+  "palais-de-chaillot": {
+   "slug": "palais-de-chaillot",
+   "n": 63,
+   "name": "Palais de Chaillot",
+   "id": "wikidata:Q13360213",
+   "ids": [
+    "curated:france-paris-palais-de-chaillot",
+    "wikidata:Q13360213"
+   ],
+   "rownames": [
+    "Palais de Chaillot"
+   ],
+   "art_md5": "00d735f84e8ad5ab9860a0eb4f7f3c07"
+  },
+  "musee-des-arts-et-metiers": {
+   "slug": "musee-des-arts-et-metiers",
+   "n": 64,
+   "name": "Musée des Arts et Métiers",
+   "id": "wikidata:Q1538826",
+   "ids": [
+    "curated:france-paris-mus-e-des-arts-et-m-tiers",
+    "wikidata:Q1538826"
+   ],
+   "rownames": [
+    "Musée des Arts et Métiers"
+   ],
+   "art_md5": "c8ae2f201481db06d95ea1395844eb33"
+  },
+  "place-du-tertre": {
+   "slug": "place-du-tertre",
+   "n": 65,
+   "name": "Place du Tertre",
+   "id": "icon:Q526595",
+   "ids": [
+    "icon:Q526595"
+   ],
+   "rownames": [
+    "Place du Tertre"
+   ],
+   "art_md5": "71776b2aa41c418fb400ad7a276bcd16"
+  },
+  "bourse-de-commerce-pinault-collection": {
+   "slug": "bourse-de-commerce-pinault-collection",
+   "n": 66,
+   "name": "Bourse de Commerce - Pinault Collection",
+   "id": "icon:Q108740128",
+   "ids": [
+    "icon:Q108740128"
+   ],
+   "rownames": [
+    "Bourse de Commerce - Pinault Collection"
+   ],
+   "art_md5": "3c1aa48b270a792d260fe54a2fa929c2"
+  },
+  "hotel-de-ville-paris": {
+   "slug": "hotel-de-ville",
+   "n": 67,
+   "name": "Hôtel de Ville",
+   "id": "wikidata:Q640968",
+   "ids": [
+    "wikidata:Q640968"
+   ],
+   "rownames": [
+    "Hôtel de Ville"
+   ],
+   "art_md5": "826c7775c32675a97920c9d845ab3b12",
+   "renamed": true,
+   "city": "Paris",
+   "area": "Île-de-France"
+  },
+  "guimet-museum": {
+   "slug": "guimet-museum",
+   "n": 68,
+   "name": "Guimet Museum",
+   "id": "wikidata:Q860994",
+   "ids": [
+    "wikidata:Q860994"
+   ],
+   "rownames": [
+    "Guimet Museum"
+   ],
+   "art_md5": "1f31c58e3152964ca9366a16e6522742"
+  },
+  "marche-aux-puces-de-saint-ouen": {
+   "slug": "marche-aux-puces-de-saint-ouen",
+   "n": 69,
+   "name": "Marché aux Puces de Saint-Ouen",
+   "id": "icon:marche-aux-puces-de-saint-ouen",
+   "ids": [
+    "icon:marche-aux-puces-de-saint-ouen"
+   ],
+   "rownames": [
+    "Marché aux Puces de Saint-Ouen"
+   ],
+   "art_md5": "51cf84842b11257ea9a2baa6b1a09c50"
+  },
+  "paris-zoological-park": {
+   "slug": "paris-zoological-park",
+   "n": 70,
+   "name": "Paris Zoological Park",
+   "id": "icon:Q1969385",
+   "ids": [
+    "icon:Q1969385"
+   ],
+   "rownames": [
+    "Paris Zoological Park"
+   ],
+   "art_md5": "16391b79c3449b2d081529660f01b84b"
+  },
+  "parc-de-la-villette": {
+   "slug": "parc-de-la-villette",
+   "n": 71,
+   "name": "Parc de la Villette",
+   "id": "curated:france-paris-parc-de-la-villette",
+   "ids": [
+    "curated:france-paris-parc-de-la-villette"
+   ],
+   "rownames": [
+    "Parc de la Villette"
+   ],
+   "art_md5": "31b73824be93c77eb3777b8a238128fb"
+  },
+  "palais-de-tokyo": {
+   "slug": "palais-de-tokyo",
+   "n": 72,
+   "name": "Palais de Tokyo",
+   "id": "wikidata:Q1535247",
+   "ids": [
+    "curated:france-paris-palais-de-tokyo",
+    "wikidata:Q1535247"
+   ],
+   "rownames": [
+    "Palais de Tokyo"
+   ],
+   "art_md5": "507c9d08cc50910a891f491963536649"
+  },
+  "place-pigalle": {
+   "slug": "place-pigalle",
+   "n": 73,
+   "name": "Place Pigalle",
+   "id": "wikidata:Q602107",
+   "ids": [
+    "wikidata:Q602107"
+   ],
+   "rownames": [
+    "Place Pigalle"
+   ],
+   "art_md5": "af76809eaf8080477a4b0b4a9c9470fd"
+  },
+  "vigne-du-clos-montmartre": {
+   "slug": "vigne-du-clos-montmartre",
+   "n": 74,
+   "name": "Vigne du Clos Montmartre",
+   "id": "wv:paris-vigne-du-clos-montmartre",
+   "ids": [
+    "wv:paris-vigne-du-clos-montmartre"
+   ],
+   "rownames": [
+    "Vigne du Clos Montmartre"
+   ],
+   "art_md5": "9356f07e3e17bf1f3f298df0e5478949"
+  },
+  "le-mur-des-je-taime": {
+   "slug": "le-mur-des-je-taime",
+   "n": 75,
+   "name": "Le Mur des Je t'aime",
+   "id": "icon:le-mur-des-je-taime",
+   "ids": [
+    "icon:le-mur-des-je-taime"
+   ],
+   "rownames": [
+    "Le Mur des Je t'aime"
+   ],
+   "art_md5": "69098414cde0b8a31fd15f3b61e934b0"
+  },
+  "promenade-plantee": {
+   "slug": "promenade-plantee",
+   "n": 76,
+   "name": "Promenade Plantée",
+   "id": "wikidata:Q2060889",
+   "ids": [
+    "wikidata:Q2060889"
+   ],
+   "rownames": [
+    "Promenade Plantée"
+   ],
+   "art_md5": "1a3e0b0f9e10dd06400fe3fddda3b833"
+  },
+  "parc-monceau": {
+   "slug": "parc-monceau",
+   "n": 77,
+   "name": "Parc Monceau",
+   "id": "wikidata:Q1414059",
+   "ids": [
+    "curated:france-paris-parc-monceau",
+    "wikidata:Q1414059"
+   ],
+   "rownames": [
+    "Parc Monceau"
+   ],
+   "art_md5": "62aaeb27e8c441ab624d16c3fc664602"
+  },
+  "jardin-dacclimatation": {
+   "slug": "jardin-dacclimatation",
+   "n": 78,
+   "name": "Jardin d'Acclimatation",
+   "id": "wikidata:Q3090513",
+   "ids": [
+    "curated:france-paris-jardin-d-acclimatation",
+    "wikidata:Q3090513"
+   ],
+   "rownames": [
+    "Jardin d'Acclimatation"
+   ],
+   "art_md5": "a7a923a1b3e7a352fb67d1e94b2764fa"
+  },
+  "pont-de-bir-hakeim": {
+   "slug": "pont-de-bir-hakeim",
+   "n": 79,
+   "name": "Pont de Bir-Hakeim",
+   "id": "wikidata:Q290355",
+   "ids": [
+    "wikidata:Q290355"
+   ],
+   "rownames": [
+    "Pont de Bir-Hakeim"
+   ],
+   "art_md5": "e24291efa55430a5f7c7223c0cd16a44"
+  },
+  "maison-de-victor-hugo": {
+   "slug": "maison-de-victor-hugo",
+   "n": 80,
+   "name": "Maison de Victor Hugo",
+   "id": "wikidata:Q2599177",
+   "ids": [
+    "wikidata:Q2599177"
+   ],
+   "rownames": [
+    "Maison de Victor Hugo"
+   ],
+   "art_md5": "af1a98901fa0dd4f04fa5c064328f2c8"
+  },
+  "musee-de-montmartre": {
+   "slug": "musee-de-montmartre",
+   "n": 81,
+   "name": "Musée de Montmartre",
+   "id": "wikidata:Q2919066",
+   "ids": [
+    "wikidata:Q2919066"
+   ],
+   "rownames": [
+    "Musée de Montmartre"
+   ],
+   "art_md5": "d02f127c9f67b06b27769e768d54ccf6"
+  },
+  "arenes-de-lutece": {
+   "slug": "arenes-de-lutece",
+   "n": 82,
+   "name": "Arènes de Lutèce",
+   "id": "wikidata:Q641548",
+   "ids": [
+    "wikidata:Q641548"
+   ],
+   "rownames": [
+    "Arènes de Lutèce"
+   ],
+   "art_md5": "1cd656add5282859fd1e5cdc480bd45c"
+  },
+  "galerie-vivienne": {
+   "slug": "galerie-vivienne",
+   "n": 83,
+   "name": "Galerie Vivienne",
+   "id": "icon:galerie-vivienne",
+   "ids": [
+    "icon:galerie-vivienne"
+   ],
+   "rownames": [
+    "Galerie Vivienne"
+   ],
+   "art_md5": "5b43966806c7b594e30ca31abf2cffe6"
+  },
+  "passage-des-panoramas": {
+   "slug": "passage-des-panoramas",
+   "n": 84,
+   "name": "Passage des Panoramas",
+   "id": "icon:passage-des-panoramas",
+   "ids": [
+    "icon:passage-des-panoramas"
+   ],
+   "rownames": [
+    "Passage des Panoramas"
+   ],
+   "art_md5": "691d86583f1071b075c37474721856a9"
+  },
+  "place-dauphine": {
+   "slug": "place-dauphine",
+   "n": 85,
+   "name": "Place Dauphine",
+   "id": "icon:Q1810430",
+   "ids": [
+    "icon:Q1810430"
+   ],
+   "rownames": [
+    "place Dauphine"
+   ],
+   "art_md5": "f2bcfe7b34ab39addc166399e0d50009"
+  },
+  "marche-des-enfants-rouges": {
+   "slug": "marche-des-enfants-rouges",
+   "n": 86,
+   "name": "Marché des Enfants Rouges",
+   "id": "icon:Q3289922",
+   "ids": [
+    "icon:Q3289922"
+   ],
+   "rownames": [
+    "Marché des Enfants Rouges"
+   ],
+   "art_md5": "bb53ba3c6199804d90e67ed7b70cd484"
+  },
+  "cafe-des-2-moulins": {
+   "slug": "cafe-des-2-moulins",
+   "n": 87,
+   "name": "Café des 2 Moulins",
+   "id": "film:Q2593762",
+   "ids": [
+    "film:Q2593762"
+   ],
+   "rownames": [
+    "Café des 2 Moulins"
+   ],
+   "art_md5": "27109e170eb00cc2d7c37c9afc8e20aa"
+  },
+  "the-grand-trianon-castle": {
+   "slug": "the-grand-trianon-castle",
+   "n": 91,
+   "name": "The Grand Trianon Castle",
+   "id": "wikidata:Q8049",
+   "ids": [
+    "wikidata:Q8049"
+   ],
+   "rownames": [
+    "The Grand Trianon Castle"
+   ],
+   "art_md5": "828c65f1194e764d54622796ea196c3e"
+  },
+  "hameau-de-la-reine": {
+   "slug": "hameau-de-la-reine",
+   "n": 92,
+   "name": "Hameau de la Reine",
+   "id": "wikidata:Q8051",
+   "ids": [
+    "wikidata:Q8051"
+   ],
+   "rownames": [
+    "Hameau de la Reine"
+   ],
+   "art_md5": "bb23dc88727a6d4da0a1e591ab7211f6"
+  },
+  "chateau-de-vaux-le-vicomte": {
+   "slug": "chateau-de-vaux-le-vicomte",
+   "n": 94,
+   "name": "Château de Vaux-le-Vicomte",
+   "id": "wikidata:Q739976",
+   "ids": [
+    "wikidata:Q739976"
+   ],
+   "rownames": [
+    "Château de Vaux-le-Vicomte"
+   ],
+   "art_md5": "c94e02236624b549fbb3027b25fbe1b9"
+  },
+  "basilica-of-saint-denis": {
+   "slug": "basilica-of-saint-denis",
+   "n": 95,
+   "name": "Basilica of Saint-Denis",
+   "id": "icon:Q184407",
+   "ids": [
+    "icon:Q184407"
+   ],
+   "rownames": [
+    "Basilica of Saint-Denis"
+   ],
+   "art_md5": "8630915aeaca6d19fb3f00f775fc0b70"
+  },
+  "provins-medieval-town": {
+   "slug": "provins-medieval-town",
+   "n": 96,
+   "name": "Provins Medieval Town",
+   "id": "icon:provins-medieval-town",
+   "ids": [
+    "icon:provins-medieval-town"
+   ],
+   "rownames": [],
+   "art_md5": "0ab19a41d070858888d9934435c2bcff"
+  },
+  "chateau-de-malmaison": {
+   "slug": "chateau-de-malmaison",
+   "n": 97,
+   "name": "Château de Malmaison",
+   "id": "wikidata:Q684846",
+   "ids": [
+    "wikidata:Q684846"
+   ],
+   "rownames": [
+    "Château de Malmaison"
+   ],
+   "art_md5": "118bd877c2718e76778c1da2b863d2da"
+  },
+  "grande-arche-de-la-defense": {
+   "slug": "grande-arche-de-la-defense",
+   "n": 98,
+   "name": "Grande Arche de la Defense",
+   "id": "wikidata:Q216357",
+   "ids": [
+    "wikidata:Q216357",
+    "wv:paris-grande-arche-de-la-defense"
+   ],
+   "rownames": [
+    "Grande Arche de la Defense",
+    "Grande Arche de la Défense"
+   ],
+   "art_md5": "85a6c9cd7f75ed80967c1f45d6734085"
+  },
+  "auvers-sur-oise": {
+   "slug": "auvers-sur-oise",
+   "n": 99,
+   "name": "Auvers-sur-Oise",
+   "id": "icon:auvers-sur-oise",
+   "ids": [
+    "icon:auvers-sur-oise"
+   ],
+   "rownames": [
+    "Auvers-sur-Oise"
+   ],
+   "art_md5": "d34d589e707b00b56f3ffaf98cbb7802"
+  },
+  "villa-savoye": {
+   "slug": "villa-savoye",
+   "n": 100,
+   "name": "Villa Savoye",
+   "id": "wikidata:Q940746",
+   "ids": [
+    "wikidata:Q940746"
+   ],
+   "rownames": [
+    "Villa Savoye et loge du jardiner"
+   ],
+   "art_md5": "373cdb0c1092b4b85cd5b138777f426a"
+  },
+  "chateau-de-saint-germain-en-laye": {
+   "slug": "chateau-de-saint-germain-en-laye",
+   "n": 101,
+   "name": "Château de Saint-Germain-en-Laye",
+   "id": "wikidata:Q1520841",
+   "ids": [
+    "wikidata:Q1520841"
+   ],
+   "rownames": [
+    "Château de Saint-Germain-en-Laye"
+   ],
+   "art_md5": "79d28ab9cf10b78a432a06054f2dc623"
+  },
+  "chateau-de-rambouillet": {
+   "slug": "chateau-de-rambouillet",
+   "n": 102,
+   "name": "Château de Rambouillet",
+   "id": "wikidata:Q648534",
+   "ids": [
+    "wikidata:Q648534"
+   ],
+   "rownames": [
+    "Château de Rambouillet"
+   ],
+   "art_md5": "35a15dc40d7fb42cb358b626e16da7d0"
+  },
+  "barbizon": {
+   "slug": "barbizon",
+   "n": 103,
+   "name": "Barbizon",
+   "id": "icon:barbizon",
+   "ids": [
+    "icon:barbizon"
+   ],
+   "rownames": [
+    "Barbizon"
+   ],
+   "art_md5": "2e17584c32ef061f8646b63454bf947c"
+  },
+  "forest-of-fontainebleau": {
+   "slug": "forest-of-fontainebleau",
+   "n": 104,
+   "name": "Forest of Fontainebleau",
+   "id": "icon:forest-of-fontainebleau",
+   "ids": [
+    "icon:forest-of-fontainebleau"
+   ],
+   "rownames": [
+    "Forest of Fontainebleau"
+   ],
+   "art_md5": "f990f1e181abff3035679a0c3075ecad"
+  },
+  "france-miniature": {
+   "slug": "france-miniature",
+   "n": 105,
+   "name": "France Miniature",
+   "id": "wikidata:Q627915",
+   "ids": [
+    "wikidata:Q627915"
+   ],
+   "rownames": [
+    "France Miniature"
+   ],
+   "art_md5": "4c70fb3362f6e8f2081523c9188c6a64"
+  },
+  "national-museum-of-the-renaissance": {
+   "slug": "national-museum-of-the-renaissance",
+   "n": 106,
+   "name": "National Museum of the Renaissance",
+   "id": "wikidata:Q1817122",
+   "ids": [
+    "wikidata:Q1817122"
+   ],
+   "rownames": [
+    "National Museum of the Renaissance"
+   ],
+   "art_md5": "6e547d661b90629f480641261c8779d5"
+  },
+  "manufacture-nationale-de-sevres": {
+   "slug": "manufacture-nationale-de-sevres",
+   "n": 107,
+   "name": "Manufacture nationale de Sèvres",
+   "id": "icon:Q653307",
+   "ids": [
+    "icon:Q653307"
+   ],
+   "rownames": [
+    "Manufacture nationale de Sèvres"
+   ],
+   "art_md5": "88cc6eef3b58cd9b96cf29b6e2ac990a"
+  },
+  "chateau-et-parc-de-thoiry": {
+   "slug": "chateau-et-parc-de-thoiry",
+   "n": 108,
+   "name": "Château et Parc de Thoiry",
+   "id": "icon:chateau-et-parc-de-thoiry",
+   "ids": [
+    "icon:chateau-et-parc-de-thoiry"
+   ],
+   "rownames": [
+    "Château et Parc de Thoiry"
+   ],
+   "art_md5": "c55bc005ac6ee7137a0fb8c770c66be6"
+  },
+  "d-day-landing-beaches": {
+   "slug": "d-day-landing-beaches",
+   "n": 111,
+   "name": "D-Day Landing Beaches (Omaha Beach)",
+   "id": "icon:Q464257",
+   "ids": [
+    "icon:Q464257"
+   ],
+   "rownames": [
+    "D-Day Landing Beaches (Omaha Beach)"
+   ],
+   "art_md5": "842942f7fcd3161ece60761fe0a7c65b"
+  },
+  "monets-house": {
+   "slug": "monets-house",
+   "n": 112,
+   "name": "Monet's House",
+   "id": "wikidata:Q1473446",
+   "ids": [
+    "wikidata:Q1473446"
+   ],
+   "rownames": [
+    "Monet's House"
+   ],
+   "art_md5": "a898162c5e1a69a22e1a8263b0b1373f"
+  },
+  "bayeux-tapestry": {
+   "slug": "bayeux-tapestry",
+   "n": 113,
+   "name": "Bayeux Tapestry",
+   "id": "wikidata:Q187483",
+   "ids": [
+    "wikidata:Q187483"
+   ],
+   "rownames": [
+    "Bayeux Tapestry"
+   ],
+   "art_md5": "65984842e272949c41f2330e690a72ad"
+  },
+  "normandy-american-cemetery": {
+   "slug": "normandy-american-cemetery",
+   "n": 114,
+   "name": "Normandy American Cemetery",
+   "id": "wikidata:Q2134416",
+   "ids": [
+    "wikidata:Q2134416"
+   ],
+   "rownames": [
+    "Normandy American Cemetery"
+   ],
+   "art_md5": "d80be2b00d0243115f10736574f2d9cc"
+  },
+  "pointe-du-hoc": {
+   "slug": "pointe-du-hoc",
+   "n": 115,
+   "name": "Pointe du Hoc",
+   "id": "icon:pointe-du-hoc",
+   "ids": [
+    "icon:pointe-du-hoc"
+   ],
+   "rownames": [
+    "Pointe du Hoc"
+   ],
+   "art_md5": "090c924bf2f61bc2d2144bc71e9f822e"
+  },
+  "arromanches-mulberry-harbour": {
+   "slug": "arromanches-mulberry-harbour",
+   "n": 116,
+   "name": "Arromanches Mulberry Harbour",
+   "id": "icon:arromanches-mulberry-harbour",
+   "ids": [
+    "icon:arromanches-mulberry-harbour"
+   ],
+   "rownames": [
+    "Arromanches Mulberry Harbour"
+   ],
+   "art_md5": "33d32577f9e0a30ef77db9aadf196234"
+  },
+  "caen-memorial-for-peace": {
+   "slug": "caen-memorial-for-peace",
+   "n": 117,
+   "name": "Caen Memorial for Peace",
+   "id": "wikidata:Q390677",
+   "ids": [
+    "wikidata:Q390677"
+   ],
+   "rownames": [
+    "Memorial for peace"
+   ],
+   "art_md5": "5ef93aee007be7047bd716f1e4ca1ce1"
+  },
+  "honfleur-vieux-bassin": {
+   "slug": "honfleur-vieux-bassin",
+   "n": 118,
+   "name": "Honfleur Vieux Bassin",
+   "id": "icon:honfleur-vieux-bassin",
+   "ids": [
+    "icon:honfleur-vieux-bassin"
+   ],
+   "rownames": [
+    "Honfleur Vieux Bassin"
+   ],
+   "art_md5": "135d13dfdc81de4fa8db4f8b73e54392"
+  },
+  "deauville-les-planches": {
+   "slug": "deauville-les-planches",
+   "n": 119,
+   "name": "Deauville Les Planches",
+   "id": "icon:deauville-les-planches",
+   "ids": [
+    "icon:deauville-les-planches"
+   ],
+   "rownames": [
+    "Deauville Les Planches"
+   ],
+   "art_md5": "c11732187915ee23b60319e8413b0aa6"
+  },
+  "rouen-cathedral": {
+   "slug": "rouen-cathedral",
+   "n": 120,
+   "name": "Rouen Cathedral",
+   "id": "wikidata:Q476516",
+   "ids": [
+    "wikidata:Q476516"
+   ],
+   "rownames": [
+    "Rouen Cathedral"
+   ],
+   "art_md5": "217110e039a6f6cf2835916ab325ac03"
+  },
+  "gros-horloge": {
+   "slug": "gros-horloge",
+   "n": 121,
+   "name": "Gros-Horloge",
+   "id": "wikidata:Q3116957",
+   "ids": [
+    "wikidata:Q3116957"
+   ],
+   "rownames": [
+    "La Gros-Horloge"
+   ],
+   "art_md5": "a2464a950ed118ed02072a1cecf8e092"
+  },
+  "bayeux-cathedral": {
+   "slug": "bayeux-cathedral",
+   "n": 122,
+   "name": "Bayeux Cathedral",
+   "id": "wikidata:Q1636244",
+   "ids": [
+    "wikidata:Q1636244"
+   ],
+   "rownames": [
+    "Bayeux Cathedral"
+   ],
+   "art_md5": "6d21c86f0963f368b2f67432d72c5fd4"
+  },
+  "basilica-of-st-therese-lisieux": {
+   "slug": "basilica-of-st-therese-lisieux",
+   "n": 123,
+   "name": "Basilica of St. Thérèse, Lisieux",
+   "id": "wikidata:Q810098",
+   "ids": [
+    "wikidata:Q810098"
+   ],
+   "rownames": [
+    "Basilica of St. Thérèse, Lisieux"
+   ],
+   "art_md5": "f7e581912c4278e76f995a2725ffc84b"
+  },
+  "pont-de-normandie": {
+   "slug": "pont-de-normandie",
+   "n": 124,
+   "name": "Pont de Normandie",
+   "id": "wv:honfleur-pont-de-normandie",
+   "ids": [
+    "wv:honfleur-pont-de-normandie"
+   ],
+   "rownames": [
+    "Pont de Normandie"
+   ],
+   "art_md5": "fbe7f5d198b0ef7849f45d2bf72d8684"
+  },
+  "sainte-mere-eglise-airborne-museum": {
+   "slug": "sainte-mere-eglise-airborne-museum",
+   "n": 125,
+   "name": "Sainte-Mère-Église Airborne Museum",
+   "id": "icon:sainte-mere-eglise-airborne-museum",
+   "ids": [
+    "icon:sainte-mere-eglise-airborne-museum"
+   ],
+   "rownames": [
+    "Sainte-Mère-Église Airborne Museum"
+   ],
+   "art_md5": "c5fc2330876bdad90a288602aafbe59c"
+  },
+  "utah-beach": {
+   "slug": "utah-beach",
+   "n": 126,
+   "name": "Utah Beach",
+   "id": "icon:Q757273",
+   "ids": [
+    "icon:Q757273"
+   ],
+   "rownames": [
+    "Utah Beach"
+   ],
+   "art_md5": "bd3ed51aab2080036829f9e837f801a3"
+  },
+  "juno-beach": {
+   "slug": "juno-beach",
+   "n": 127,
+   "name": "Juno Beach",
+   "id": "icon:Q832409",
+   "ids": [
+    "icon:Q832409"
+   ],
+   "rownames": [
+    "Juno Beach"
+   ],
+   "art_md5": "6072f408f642fe4eda16c889144f2824"
+  },
+  "pegasus-bridge": {
+   "slug": "pegasus-bridge",
+   "n": 128,
+   "name": "Pegasus Bridge",
+   "id": "icon:Q594779",
+   "ids": [
+    "icon:Q594779"
+   ],
+   "rownames": [
+    "Pegasus Bridge"
+   ],
+   "art_md5": "646eadeca8dbe47af20d547fc9edb306"
+  },
+  "chateau-gaillard": {
+   "slug": "chateau-gaillard",
+   "n": 129,
+   "name": "Château Gaillard",
+   "id": "wikidata:Q1090492",
+   "ids": [
+    "wikidata:Q1090492"
+   ],
+   "rownames": [
+    "Château Gaillard"
+   ],
+   "art_md5": "aa60cedbaa6048583d84e048f77fdc88"
+  },
+  "la-cite-de-la-mer": {
+   "slug": "la-cite-de-la-mer",
+   "n": 130,
+   "name": "La Cité de la Mer",
+   "id": "wikidata:Q2974764",
+   "ids": [
+    "wikidata:Q2974764"
+   ],
+   "rownames": [
+    "La Cité de la Mer"
+   ],
+   "art_md5": "5568eb20cd827d36c26b4df74ea2ee87"
+  },
+  "christian-dior-museum": {
+   "slug": "christian-dior-museum",
+   "n": 131,
+   "name": "Christian Dior Museum",
+   "id": "icon:christian-dior-museum",
+   "ids": [
+    "icon:christian-dior-museum"
+   ],
+   "rownames": [
+    "Christian Dior Museum"
+   ],
+   "art_md5": "d1bde9d09ea4cf0c5a073dbbc73fdce9"
+  },
+  "iles-chausey": {
+   "slug": "iles-chausey",
+   "n": 132,
+   "name": "Îles Chausey",
+   "id": "icon:iles-chausey",
+   "ids": [
+    "icon:iles-chausey"
+   ],
+   "rownames": [
+    "Îles Chausey"
+   ],
+   "art_md5": "77ef64bc05f5bb702d2f26cd009efba1"
+  },
+  "jumieges-abbey": {
+   "slug": "jumieges-abbey",
+   "n": 133,
+   "name": "Jumièges Abbey",
+   "id": "icon:Q333980",
+   "ids": [
+    "icon:Q333980"
+   ],
+   "rownames": [
+    "Royal Saint-Peter's abbey of Jumièges"
+   ],
+   "art_md5": "d9227304ac3979bcadf05656b9a8ac81"
+  },
+  "chateau-guillaume-le-conquerant-de-falaise": {
+   "slug": "chateau-guillaume-le-conquerant-de-falaise",
+   "n": 134,
+   "name": "Château Guillaume-le-Conquérant de Falaise",
+   "id": "wikidata:Q1011692",
+   "ids": [
+    "wikidata:Q1011692"
+   ],
+   "rownames": [
+    "Château Guillaume-le-Conquérant de Falaise"
+   ],
+   "art_md5": "63db159353f9008a9a2ac8410cf665bf"
+  },
+  "camembert": {
+   "slug": "camembert",
+   "n": 135,
+   "name": "Camembert",
+   "id": "icon:camembert",
+   "ids": [
+    "icon:camembert"
+   ],
+   "rownames": [
+    "Camembert"
+   ],
+   "art_md5": "4c3be0064221b48e15c05e1df7a6f14e"
+  },
+  "le-havre-perret-city-centre": {
+   "slug": "le-havre-perret-city-centre",
+   "n": 136,
+   "name": "Le Havre Perret City Centre",
+   "id": "icon:le-havre-perret-city-centre",
+   "ids": [
+    "icon:le-havre-perret-city-centre"
+   ],
+   "rownames": [
+    "Le Havre Perret City Centre"
+   ],
+   "art_md5": "44bb65d25bbe0d038182166b4af87419"
+  },
+  "palais-benedictine": {
+   "slug": "palais-benedictine",
+   "n": 137,
+   "name": "Palais Bénédictine",
+   "id": "icon:palais-benedictine",
+   "ids": [
+    "icon:palais-benedictine"
+   ],
+   "rownames": [
+    "Palais Bénédictine"
+   ],
+   "art_md5": "5a8f4fbb504b88f65bb4779ced5cdf06"
+  },
+  "veules-les-roses": {
+   "slug": "veules-les-roses",
+   "n": 138,
+   "name": "Veules-les-Roses",
+   "id": "icon:veules-les-roses",
+   "ids": [
+    "icon:veules-les-roses"
+   ],
+   "rownames": [
+    "Veules-les-Roses"
+   ],
+   "art_md5": "04fd0066267b9260589eb5a650bd45f1"
+  },
+  "saint-malo-ramparts": {
+   "slug": "saint-malo-ramparts",
+   "n": 139,
+   "name": "Saint-Malo Ramparts",
+   "id": "icon:saint-malo-ramparts",
+   "ids": [
+    "icon:saint-malo-ramparts"
+   ],
+   "rownames": [
+    "Saint-Malo Ramparts"
+   ],
+   "art_md5": "2f3af9f0e1b785c1dda01fc831774f5d"
+  },
+  "carnac-stones": {
+   "slug": "carnac-stones",
+   "n": 140,
+   "name": "Carnac Stones",
+   "id": "icon:Q833850",
+   "ids": [
+    "icon:Q833850"
+   ],
+   "rownames": [
+    "Carnac stones"
+   ],
+   "art_md5": "5ff63b6141adac6b0dd3ef396ec513d5"
+  },
+  "dinan": {
+   "slug": "dinan",
+   "n": 141,
+   "name": "Dinan",
+   "id": "icon:dinan",
+   "ids": [
+    "icon:dinan"
+   ],
+   "rownames": [
+    "Dinan"
+   ],
+   "art_md5": "6d02abd3a15def5eb21102eb3e6bfea8"
+  },
+  "pointe-du-raz": {
+   "slug": "pointe-du-raz",
+   "n": 142,
+   "name": "Pointe du Raz",
+   "id": "icon:pointe-du-raz",
+   "ids": [
+    "icon:pointe-du-raz"
+   ],
+   "rownames": [
+    "Pointe du Raz"
+   ],
+   "art_md5": "7ac0a5c4ce7719a6a9b5d210c59d3eda"
+  },
+  "pink-granite-coast": {
+   "slug": "pink-granite-coast",
+   "n": 143,
+   "name": "Pink Granite Coast",
+   "id": "icon:pink-granite-coast",
+   "ids": [
+    "icon:pink-granite-coast"
+   ],
+   "rownames": [],
+   "art_md5": "cb565e052661f45a8e4f65b8fa6c93bb"
+  },
+  "belle-ile-en-mer": {
+   "slug": "belle-ile-en-mer",
+   "n": 144,
+   "name": "Belle-Île-en-Mer",
+   "id": "icon:belle-ile-en-mer",
+   "ids": [
+    "icon:belle-ile-en-mer"
+   ],
+   "rownames": [
+    "Belle-Île-en-Mer"
+   ],
+   "art_md5": "914d15df6151fc7694d3f437b2796fcc"
+  },
+  "gulf-of-morbihan": {
+   "slug": "gulf-of-morbihan",
+   "n": 145,
+   "name": "Gulf of Morbihan",
+   "id": "icon:gulf-of-morbihan",
+   "ids": [
+    "icon:gulf-of-morbihan"
+   ],
+   "rownames": [
+    "Gulf of Morbihan"
+   ],
+   "art_md5": "0ebde1472c41afe3e5cdd7251fe6d751"
+  },
+  "fort-la-latte": {
+   "slug": "fort-la-latte",
+   "n": 146,
+   "name": "Fort La Latte",
+   "id": "icon:fort-la-latte",
+   "ids": [
+    "icon:fort-la-latte"
+   ],
+   "rownames": [
+    "Fort La Latte"
+   ],
+   "art_md5": "28614f3c9e891f98e9f8ac0261f0293b"
+  },
+  "cap-frehel": {
+   "slug": "cap-frehel",
+   "n": 147,
+   "name": "Cap Fréhel",
+   "id": "icon:Q175676",
+   "ids": [
+    "icon:Q175676"
+   ],
+   "rownames": [
+    "Cap Fréhel"
+   ],
+   "art_md5": "844f9a16432e624008caa09ae3fb8db0"
+  },
+  "concarneau-ville-close": {
+   "slug": "concarneau-ville-close",
+   "n": 148,
+   "name": "Concarneau Ville Close",
+   "id": "icon:concarneau-ville-close",
+   "ids": [
+    "icon:concarneau-ville-close"
+   ],
+   "rownames": [
+    "Concarneau Ville Close"
+   ],
+   "art_md5": "d12169f826f69b71aff5ba61b1c889cc"
+  },
+  "oceanopolis": {
+   "slug": "oceanopolis",
+   "n": 149,
+   "name": "Océanopolis",
+   "id": "wv:brest-france-oceanopolis",
+   "ids": [
+    "wv:brest-france-oceanopolis"
+   ],
+   "rownames": [
+    "Océanopolis"
+   ],
+   "art_md5": "aaaa18ba8bd84534a362bdf3690e8f8a"
+  },
+  "parliament-of-brittany": {
+   "slug": "parliament-of-brittany",
+   "n": 150,
+   "name": "Parliament of Brittany",
+   "id": "icon:parliament-of-brittany",
+   "ids": [
+    "icon:parliament-of-brittany"
+   ],
+   "rownames": [
+    "Parliament of Brittany"
+   ],
+   "art_md5": "4662b68805aa57f73765ca8a0c4e8f9f"
+  },
+  "festival-interceltique-de-lorient": {
+   "slug": "festival-interceltique-de-lorient",
+   "n": 151,
+   "name": "Festival Interceltique de Lorient",
+   "id": "icon:festival-interceltique-de-lorient",
+   "ids": [
+    "icon:festival-interceltique-de-lorient"
+   ],
+   "rownames": [
+    "Festival Interceltique de Lorient"
+   ],
+   "art_md5": "3bbd6b60dcd296759bced16cd6cab18d"
+  },
+  "quimper-cathedral": {
+   "slug": "quimper-cathedral",
+   "n": 152,
+   "name": "Quimper Cathedral",
+   "id": "icon:Q2419151",
+   "ids": [
+    "icon:Q2419151"
+   ],
+   "rownames": [
+    "Quimper Cathedral"
+   ],
+   "art_md5": "4a4d65179d42277ed3e0c46339030930"
+  },
+  "vannes-old-town": {
+   "slug": "vannes-old-town",
+   "n": 153,
+   "name": "Vannes Old Town",
+   "id": "icon:vannes-old-town",
+   "ids": [
+    "icon:vannes-old-town"
+   ],
+   "rownames": [],
+   "art_md5": "14ab43303a2b8e66e4c6bab58dbf6fb1"
+  },
+  "ile-de-brehat": {
+   "slug": "ile-de-brehat",
+   "n": 154,
+   "name": "Île de Bréhat",
+   "id": "icon:Q272373",
+   "ids": [
+    "icon:Q272373"
+   ],
+   "rownames": [
+    "Île de Bréhat"
+   ],
+   "art_md5": "0d1ee0040b07ace35f19722a50b9f1c5"
+  },
+  "locronan": {
+   "slug": "locronan",
+   "n": 155,
+   "name": "Locronan",
+   "id": "icon:Q272369",
+   "ids": [
+    "icon:Q272369"
+   ],
+   "rownames": [
+    "Locronan"
+   ],
+   "art_md5": "5d023b4342831b77571295f0d6a12863"
+  },
+  "pont-aven": {
+   "slug": "pont-aven",
+   "n": 156,
+   "name": "Pont-Aven",
+   "id": "icon:pont-aven",
+   "ids": [
+    "icon:pont-aven"
+   ],
+   "rownames": [
+    "Pont-Aven"
+   ],
+   "art_md5": "9d8bb0f67f9e557cf9938836791caaa4"
+  },
+  "broceliande-forest": {
+   "slug": "broceliande-forest",
+   "n": 157,
+   "name": "Brocéliande Forest",
+   "id": "icon:broceliande-forest",
+   "ids": [
+    "icon:broceliande-forest"
+   ],
+   "rownames": [
+    "Brocéliande Forest"
+   ],
+   "art_md5": "821cc1da57435341b7536cf4665794c7"
+  },
+  "josselin-castle": {
+   "slug": "josselin-castle",
+   "n": 158,
+   "name": "Josselin Castle",
+   "id": "icon:Q1451798",
+   "ids": [
+    "icon:Q1451798"
+   ],
+   "rownames": [
+    "Josselin Castle"
+   ],
+   "art_md5": "7ed7657815ef95cc65dbfd0c58046cce"
+  },
+  "rochefort-en-terre": {
+   "slug": "rochefort-en-terre",
+   "n": 159,
+   "name": "Rochefort-en-Terre",
+   "id": "icon:rochefort-en-terre",
+   "ids": [
+    "icon:rochefort-en-terre"
+   ],
+   "rownames": [
+    "Rochefort-en-Terre"
+   ],
+   "art_md5": "b40495bcb8766a436e49dbaee6e2b69e"
+  },
+  "ouessant": {
+   "slug": "ouessant",
+   "n": 160,
+   "name": "Ouessant",
+   "id": "icon:ouessant",
+   "ids": [
+    "icon:ouessant"
+   ],
+   "rownames": [
+    "Ouessant"
+   ],
+   "art_md5": "4dd80c6327e5cda336c1fc9333fedb33"
+  },
+  "iles-de-glenan": {
+   "slug": "iles-de-glenan",
+   "n": 161,
+   "name": "Îles de Glénan",
+   "id": "icon:iles-de-glenan",
+   "ids": [
+    "icon:iles-de-glenan"
+   ],
+   "rownames": [
+    "Îles de Glénan"
+   ],
+   "art_md5": "513534aac882e776cb0f70102420ee98"
+  },
+  "cote-sauvage-de-quiberon": {
+   "slug": "cote-sauvage-de-quiberon",
+   "n": 162,
+   "name": "Côte Sauvage de Quiberon",
+   "id": "icon:cote-sauvage-de-quiberon",
+   "ids": [
+    "icon:cote-sauvage-de-quiberon"
+   ],
+   "rownames": [
+    "Côte Sauvage de Quiberon"
+   ],
+   "art_md5": "bf581a280b4cea52bd652f1428f94c58"
+  },
+  "fougeres-castle": {
+   "slug": "fougeres-castle",
+   "n": 163,
+   "name": "Fougères Castle",
+   "id": "icon:fougeres-castle",
+   "ids": [
+    "icon:fougeres-castle"
+   ],
+   "rownames": [
+    "Fougères Castle"
+   ],
+   "art_md5": "2400b4c50be96a6c6e2ab7bc440a55b3"
+  },
+  "cancale-oyster-beds": {
+   "slug": "cancale-oyster-beds",
+   "n": 164,
+   "name": "Cancale Oyster Beds",
+   "id": "icon:cancale-oyster-beds",
+   "ids": [
+    "icon:cancale-oyster-beds"
+   ],
+   "rownames": [],
+   "art_md5": "7d373322cef9c8b73a64fa2d85bc8af3"
+  },
+  "chartres-cathedral": {
+   "slug": "chartres-cathedral",
+   "n": 167,
+   "name": "Chartres Cathedral",
+   "id": "wikidata:Q180274",
+   "ids": [
+    "wikidata:Q180274"
+   ],
+   "rownames": [
+    "Chartres Cathedral"
+   ],
+   "art_md5": "db68ebb79e4fd15c3871cce08a777b92"
+  },
+  "chateau-damboise": {
+   "slug": "chateau-damboise",
+   "n": 168,
+   "name": "Château d'Amboise",
+   "id": "icon:chateau-damboise",
+   "ids": [
+    "icon:chateau-damboise"
+   ],
+   "rownames": [
+    "Château d'Amboise"
+   ],
+   "art_md5": "ca856882597f875bf766e55dd7fba91c"
+  },
+  "chateau-du-clos-luce": {
+   "slug": "chateau-du-clos-luce",
+   "n": 169,
+   "name": "Château du Clos Lucé",
+   "id": "icon:chateau-du-clos-luce",
+   "ids": [
+    "icon:chateau-du-clos-luce"
+   ],
+   "rownames": [
+    "Château du Clos Lucé"
+   ],
+   "art_md5": "77323b56293e5d6e8a517632c432fb8c"
+  },
+  "chateau-royal-de-blois": {
+   "slug": "chateau-royal-de-blois",
+   "n": 170,
+   "name": "Château Royal de Blois",
+   "id": "wikidata:Q4055",
+   "ids": [
+    "wikidata:Q4055"
+   ],
+   "rownames": [
+    "Château Royal de Blois"
+   ],
+   "art_md5": "ec2d52111359404664fc54bfda0fc4ec"
+  },
+  "chateau-de-cheverny": {
+   "slug": "chateau-de-cheverny",
+   "n": 171,
+   "name": "Château de Cheverny",
+   "id": "icon:chateau-de-cheverny",
+   "ids": [
+    "icon:chateau-de-cheverny"
+   ],
+   "rownames": [
+    "Château de Cheverny"
+   ],
+   "art_md5": "426b54597d0ef6e2e8254037f91cc8b7"
+  },
+  "chateau-dazay-le-rideau": {
+   "slug": "chateau-dazay-le-rideau",
+   "n": 172,
+   "name": "Château d'Azay-le-Rideau",
+   "id": "icon:chateau-dazay-le-rideau",
+   "ids": [
+    "icon:chateau-dazay-le-rideau"
+   ],
+   "rownames": [
+    "Château d'Azay-le-Rideau"
+   ],
+   "art_md5": "55bc4de2ac3f4ab9a8536ea405b4e919"
+  },
+  "chateau-de-villandry": {
+   "slug": "chateau-de-villandry",
+   "n": 173,
+   "name": "Château de Villandry",
+   "id": "icon:chateau-de-villandry",
+   "ids": [
+    "icon:chateau-de-villandry"
+   ],
+   "rownames": [
+    "Château de Villandry"
+   ],
+   "art_md5": "992c2edb2ec826369aa17bea7acf2637"
+  },
+  "chateau-dusse": {
+   "slug": "chateau-dusse",
+   "n": 174,
+   "name": "Château d'Ussé",
+   "id": "icon:chateau-dusse",
+   "ids": [
+    "icon:chateau-dusse"
+   ],
+   "rownames": [
+    "Château d'Ussé"
+   ],
+   "art_md5": "a669f203a9598746ca2f467c39ce8527"
+  },
+  "chateau-de-chaumont-sur-loire": {
+   "slug": "chateau-de-chaumont-sur-loire",
+   "n": 175,
+   "name": "Château de Chaumont-sur-Loire",
+   "id": "icon:chateau-de-chaumont-sur-loire",
+   "ids": [
+    "icon:chateau-de-chaumont-sur-loire"
+   ],
+   "rownames": [
+    "Château de Chaumont-sur-Loire"
+   ],
+   "art_md5": "2f6ab83c3f1fa94d60a9e8ac19e34199"
+  },
+  "bourges-cathedral": {
+   "slug": "bourges-cathedral",
+   "n": 176,
+   "name": "Bourges Cathedral",
+   "id": "icon:Q207985",
+   "ids": [
+    "icon:Q207985"
+   ],
+   "rownames": [
+    "Bourges Cathedral"
+   ],
+   "art_md5": "7c2fc991f67632ffca20edbd72983967"
+  },
+  "zooparc-de-beauval": {
+   "slug": "zooparc-de-beauval",
+   "n": 177,
+   "name": "ZooParc de Beauval",
+   "id": "icon:Q3576007",
+   "ids": [
+    "icon:Q3576007"
+   ],
+   "rownames": [
+    "ZooParc de Beauval"
+   ],
+   "art_md5": "88339344998fc19a5fbff17f04693326"
+  },
+  "chateau-de-chinon": {
+   "slug": "chateau-de-chinon",
+   "n": 178,
+   "name": "Château de Chinon",
+   "id": "wikidata:Q912447",
+   "ids": [
+    "wikidata:Q912447"
+   ],
+   "rownames": [
+    "Château de Chinon"
+   ],
+   "art_md5": "8cb07e7c15bf9a9e9e8538857b31a199"
+  },
+  "chateau-de-langeais": {
+   "slug": "chateau-de-langeais",
+   "n": 179,
+   "name": "Château de Langeais",
+   "id": "icon:chateau-de-langeais",
+   "ids": [
+    "icon:chateau-de-langeais"
+   ],
+   "rownames": [
+    "Château de Langeais"
+   ],
+   "art_md5": "3311123aee2297c1d5bd82e2d4e151a2"
+  },
+  "chateau-de-loches": {
+   "slug": "chateau-de-loches",
+   "n": 180,
+   "name": "Château de Loches",
+   "id": "icon:Q1061061",
+   "ids": [
+    "icon:Q1061061"
+   ],
+   "rownames": [
+    "Château de Loches"
+   ],
+   "art_md5": "83a101af9764612f0ab4f308250bd2f1"
+  },
+  "place-plumereau": {
+   "slug": "place-plumereau",
+   "n": 181,
+   "name": "Place Plumereau",
+   "id": "icon:place-plumereau",
+   "ids": [
+    "icon:place-plumereau"
+   ],
+   "rownames": [
+    "Place Plumereau"
+   ],
+   "art_md5": "19841e978df0a3efd8cb91ba93385890"
+  },
+  "la-cathedrale-sainte-croix": {
+   "slug": "la-cathedrale-sainte-croix",
+   "n": 182,
+   "name": "La Cathédrale Sainte-Croix",
+   "id": "wikidata:Q1366553",
+   "ids": [
+    "wikidata:Q1366553"
+   ],
+   "rownames": [
+    "La Cathédrale Sainte-Croix"
+   ],
+   "art_md5": "dfa0a79ff11e3713be5773b96ba1e867"
+  },
+  "chateau-de-valencay": {
+   "slug": "chateau-de-valencay",
+   "n": 183,
+   "name": "Château de Valençay",
+   "id": "icon:chateau-de-valencay",
+   "ids": [
+    "icon:chateau-de-valencay"
+   ],
+   "rownames": [
+    "Château de Valençay"
+   ],
+   "art_md5": "1ae49c16e0ecfc9ff5b79218573c6bc0"
+  },
+  "chateau-de-sully-sur-loire": {
+   "slug": "chateau-de-sully-sur-loire",
+   "n": 184,
+   "name": "Château de Sully-sur-Loire",
+   "id": "icon:chateau-de-sully-sur-loire",
+   "ids": [
+    "icon:chateau-de-sully-sur-loire"
+   ],
+   "rownames": [
+    "Château de Sully-sur-Loire"
+   ],
+   "art_md5": "0203f51c1946a706f62d6f208d4c0819"
+  },
+  "sancerre": {
+   "slug": "sancerre",
+   "n": 185,
+   "name": "Sancerre",
+   "id": "icon:sancerre",
+   "ids": [
+    "icon:sancerre"
+   ],
+   "rownames": [
+    "Sancerre"
+   ],
+   "art_md5": "88092b684eb3733195cb6d75d5bae7b3"
+  },
+  "puy-du-fou": {
+   "slug": "puy-du-fou",
+   "n": 186,
+   "name": "Puy du Fou",
+   "id": "icon:Q3411109",
+   "ids": [
+    "icon:Q3411109"
+   ],
+   "rownames": [
+    "Puy du Fou"
+   ],
+   "art_md5": "c3e9007ffb6f420436ffb0fe12d37ec7"
+  },
+  "les-machines-de-lile": {
+   "slug": "les-machines-de-lile",
+   "n": 187,
+   "name": "Les Machines de l'Île",
+   "id": "wv:nantes-les-machines-de-l-ile",
+   "ids": [
+    "wv:nantes-les-machines-de-l-ile"
+   ],
+   "rownames": [
+    "Les Machines de l'Île"
+   ],
+   "art_md5": "c44f9076ad93476b8d3256221dcd56a4"
+  },
+  "chateau-des-ducs-de-bretagne": {
+   "slug": "chateau-des-ducs-de-bretagne",
+   "n": 188,
+   "name": "Château des ducs de Bretagne",
+   "id": "wikidata:Q1289258",
+   "ids": [
+    "wikidata:Q1289258"
+   ],
+   "rownames": [
+    "Château des ducs de Bretagne"
+   ],
+   "art_md5": "4fdd0dd76694d92014a320b2c60795a0"
+  },
+  "fontevraud-abbey": {
+   "slug": "fontevraud-abbey",
+   "n": 189,
+   "name": "Fontevraud Abbey",
+   "id": "wikidata:Q283254",
+   "ids": [
+    "wikidata:Q283254"
+   ],
+   "rownames": [
+    "Fontevraud Abbey"
+   ],
+   "art_md5": "ca6c7dd2fc3e5bb734be69a77adfeedf"
+  },
+  "chateau-de-saumur": {
+   "slug": "chateau-de-saumur",
+   "n": 190,
+   "name": "Château de Saumur",
+   "id": "wikidata:Q1150222",
+   "ids": [
+    "wikidata:Q1150222"
+   ],
+   "rownames": [
+    "Château de Saumur"
+   ],
+   "art_md5": "7448d2e4cc613742fad547adf938bdab"
+  },
+  "chateau-dangers": {
+   "slug": "chateau-dangers",
+   "n": 191,
+   "name": "Château d'Angers",
+   "id": "icon:chateau-dangers",
+   "ids": [
+    "icon:chateau-dangers"
+   ],
+   "rownames": [
+    "Château d'Angers"
+   ],
+   "art_md5": "386e95b8abad286a127b20d428415878"
+  },
+  "apocalypse-tapestry": {
+   "slug": "apocalypse-tapestry",
+   "n": 192,
+   "name": "Apocalypse Tapestry",
+   "id": "wikidata:Q618856",
+   "ids": [
+    "wikidata:Q618856"
+   ],
+   "rownames": [
+    "Apocalypse Tapestry"
+   ],
+   "art_md5": "e0f77bad0f697349634eb24dedc855d9"
+  },
+  "24-hours-of-le-mans": {
+   "slug": "24-hours-of-le-mans",
+   "n": 193,
+   "name": "24 Hours of Le Mans",
+   "id": "icon:24-hours-of-le-mans",
+   "ids": [
+    "icon:24-hours-of-le-mans"
+   ],
+   "rownames": [
+    "24 Hours of Le Mans"
+   ],
+   "art_md5": "732fad889a4a0230ca803d9c5f0ffe6a"
+  },
+  "passage-du-gois": {
+   "slug": "passage-du-gois",
+   "n": 194,
+   "name": "Passage du Gois",
+   "id": "icon:Q1753212",
+   "ids": [
+    "icon:Q1753212"
+   ],
+   "rownames": [
+    "Passage du Gois"
+   ],
+   "art_md5": "56322b0198caa4f6525faf8f975e8763"
+  },
+  "la-baule-beach": {
+   "slug": "la-baule-beach",
+   "n": 195,
+   "name": "La Baule Beach",
+   "id": "icon:la-baule-beach",
+   "ids": [
+    "icon:la-baule-beach"
+   ],
+   "rownames": [
+    "La Baule Beach"
+   ],
+   "art_md5": "b9dab2f21c7ce2f3bc1e110d30f81e6e"
+  },
+  "castle-of-brissac": {
+   "slug": "castle-of-brissac",
+   "n": 196,
+   "name": "Castle of Brissac",
+   "id": "wikidata:Q786075",
+   "ids": [
+    "wikidata:Q786075"
+   ],
+   "rownames": [
+    "Castle of Brissac"
+   ],
+   "art_md5": "2fb95fe522486674a840b47f69a9ee65"
+  },
+  "chateau-de-montsoreau": {
+   "slug": "chateau-de-montsoreau",
+   "n": 197,
+   "name": "Château de Montsoreau",
+   "id": "icon:Q1143049",
+   "ids": [
+    "icon:Q1143049"
+   ],
+   "rownames": [
+    "Château de Montsoreau"
+   ],
+   "art_md5": "b00dda04baa91305346316274b5ab9b9"
+  },
+  "troglodyte-villages-of-saumur": {
+   "slug": "troglodyte-villages-of-saumur",
+   "n": 198,
+   "name": "Troglodyte Villages of Saumur",
+   "id": "icon:troglodyte-villages-of-saumur",
+   "ids": [
+    "icon:troglodyte-villages-of-saumur"
+   ],
+   "rownames": [
+    "Troglodyte Villages of Saumur"
+   ],
+   "art_md5": "8f8e5977444d95bde6f762d891339197"
+  },
+  "passage-pommeraye": {
+   "slug": "passage-pommeraye",
+   "n": 199,
+   "name": "Passage Pommeraye",
+   "id": "icon:passage-pommeraye",
+   "ids": [
+    "icon:passage-pommeraye"
+   ],
+   "rownames": [
+    "Passage Pommeraye"
+   ],
+   "art_md5": "50b5a485949cc6de059834b6b8e4de73"
+  },
+  "les-sables-dolonne": {
+   "slug": "les-sables-dolonne",
+   "n": 200,
+   "name": "Les Sables-d'Olonne",
+   "id": "icon:les-sables-dolonne",
+   "ids": [
+    "icon:les-sables-dolonne"
+   ],
+   "rownames": [
+    "Les Sables-d'Olonne"
+   ],
+   "art_md5": "0a6efa72b8c930e3cb8bfde4f6e4a20d"
+  },
+  "ile-dyeu": {
+   "slug": "ile-dyeu",
+   "n": 201,
+   "name": "Île d'Yeu",
+   "id": "icon:ile-dyeu",
+   "ids": [
+    "icon:ile-dyeu"
+   ],
+   "rownames": [
+    "Île d'Yeu"
+   ],
+   "art_md5": "03ffeba1a8da44ae238e979d08dc076b"
+  },
+  "guerande-salt-marshes": {
+   "slug": "guerande-salt-marshes",
+   "n": 202,
+   "name": "Guérande Salt Marshes",
+   "id": "icon:guerande-salt-marshes",
+   "ids": [
+    "icon:guerande-salt-marshes"
+   ],
+   "rownames": [
+    "Guérande Salt Marshes"
+   ],
+   "art_md5": "a60f7573005c87eabb08a5029d0ee34e"
+  },
+  "saint-nazaire-submarine-base": {
+   "slug": "saint-nazaire-submarine-base",
+   "n": 203,
+   "name": "Saint-Nazaire Submarine Base",
+   "id": "icon:saint-nazaire-submarine-base",
+   "ids": [
+    "icon:saint-nazaire-submarine-base"
+   ],
+   "rownames": [
+    "Saint-Nazaire Submarine Base"
+   ],
+   "art_md5": "e0e0c4f038b352ce8ee291d7a9aa9a33"
+  },
+  "amiens-cathedral": {
+   "slug": "amiens-cathedral",
+   "n": 204,
+   "name": "Amiens Cathedral",
+   "id": "icon:amiens-cathedral",
+   "ids": [
+    "icon:amiens-cathedral"
+   ],
+   "rownames": [
+    "Amiens Cathedral"
+   ],
+   "art_md5": "23e6f977f23939458ea9b5aacef5c6fc"
+  },
+  "lille-grand-place": {
+   "slug": "lille-grand-place",
+   "n": 205,
+   "name": "Lille Grand Place",
+   "id": "icon:lille-grand-place",
+   "ids": [
+    "icon:lille-grand-place"
+   ],
+   "rownames": [
+    "Lille Grand Place"
+   ],
+   "art_md5": "c6f37327e3b96a11e6458681bc35a15e"
+  },
+  "la-vieille-bourse": {
+   "slug": "la-vieille-bourse",
+   "n": 206,
+   "name": "La Vieille Bourse",
+   "id": "wikidata:Q3557929",
+   "ids": [
+    "wikidata:Q3557929"
+   ],
+   "rownames": [
+    "La Vieille Bourse"
+   ],
+   "art_md5": "ff3bd1ed35a1d304d6e3bc75f4d7543b"
+  },
+  "palais-des-beaux-arts": {
+   "slug": "palais-des-beaux-arts",
+   "n": 207,
+   "name": "Palais des Beaux-Arts",
+   "id": "wikidata:Q2628596",
+   "ids": [
+    "wikidata:Q2628596"
+   ],
+   "rownames": [
+    "Palais des Beaux-Arts"
+   ],
+   "art_md5": "2b024c2c37bb8a9b23f0c931fd25c388"
+  },
+  "la-braderie": {
+   "slug": "la-braderie",
+   "n": 208,
+   "name": "La Braderie",
+   "id": "wikidata:Q896919",
+   "ids": [
+    "wikidata:Q896919"
+   ],
+   "rownames": [
+    "La Braderie"
+   ],
+   "art_md5": "21a33cd42a9cf16664855a047997aed3"
+  },
+  "chateau-de-chantilly": {
+   "slug": "chateau-de-chantilly",
+   "n": 209,
+   "name": "Château de Chantilly",
+   "id": "wikidata:Q766938",
+   "ids": [
+    "wikidata:Q766938"
+   ],
+   "rownames": [
+    "Château de Chantilly"
+   ],
+   "art_md5": "db174c72aee747dc2e35bae7471d844b"
+  },
+  "parc-asterix": {
+   "slug": "parc-asterix",
+   "n": 210,
+   "name": "Parc Astérix",
+   "id": "icon:Q377592",
+   "ids": [
+    "icon:Q377592",
+    "wikidata:Q377592"
+   ],
+   "rownames": [
+    "Parc Astérix"
+   ],
+   "art_md5": "77dfa707fe1b4e82aa53fb6ac16791ec"
+  },
+  "vimy-monument": {
+   "slug": "vimy-monument",
+   "n": 211,
+   "name": "Vimy Monument",
+   "id": "wikidata:Q2561040",
+   "ids": [
+    "wikidata:Q2561040"
+   ],
+   "rownames": [
+    "Vimy Monument"
+   ],
+   "art_md5": "d9ba73aaa712c0753b4201db630c2b76"
+  },
+  "thiepval-memorial": {
+   "slug": "thiepval-memorial",
+   "n": 212,
+   "name": "Thiepval Memorial",
+   "id": "icon:thiepval-memorial",
+   "ids": [
+    "icon:thiepval-memorial"
+   ],
+   "rownames": [
+    "Thiepval Memorial"
+   ],
+   "art_md5": "b812afb040d9d679ab24e018e2f206d5"
+  },
+  "baie-de-somme": {
+   "slug": "baie-de-somme",
+   "n": 213,
+   "name": "Baie de Somme",
+   "id": "icon:baie-de-somme",
+   "ids": [
+    "icon:baie-de-somme"
+   ],
+   "rownames": [
+    "Baie de Somme"
+   ],
+   "art_md5": "0c09c3d11510532e46747b3823e9cf8f"
+  },
+  "cap-blanc-nez": {
+   "slug": "cap-blanc-nez",
+   "n": 214,
+   "name": "Cap Blanc-Nez",
+   "id": "icon:Q1034143",
+   "ids": [
+    "icon:Q1034143"
+   ],
+   "rownames": [
+    "Cap Blanc-Nez"
+   ],
+   "art_md5": "bec1550710e709ea4c8a2fec173c3fd5"
+  },
+  "nausicaa": {
+   "slug": "nausicaa",
+   "n": 215,
+   "name": "Nausicaá",
+   "id": "wikidata:Q3337173",
+   "ids": [
+    "wikidata:Q3337173"
+   ],
+   "rownames": [
+    "Nausicaa"
+   ],
+   "art_md5": "01f402def5a7e9c7a534218643a039fe"
+  },
+  "louvre-lens": {
+   "slug": "louvre-lens",
+   "n": 216,
+   "name": "Louvre-Lens",
+   "id": "icon:Q405543",
+   "ids": [
+    "icon:Q405543"
+   ],
+   "rownames": [
+    "Louvre-Lens"
+   ],
+   "art_md5": "cf89687d7b0d80edc3069d98ad6af018"
+  },
+  "castle-of-pierrefonds": {
+   "slug": "castle-of-pierrefonds",
+   "n": 217,
+   "name": "Castle of Pierrefonds",
+   "id": "icon:Q376699",
+   "ids": [
+    "icon:Q376699"
+   ],
+   "rownames": [
+    "Castle of Pierrefonds"
+   ],
+   "art_md5": "7d11bbe1ac2e3037a6c8787bc91f9503"
+  },
+  "armistice-clearing": {
+   "slug": "armistice-clearing",
+   "n": 218,
+   "name": "Armistice Clearing",
+   "id": "icon:armistice-clearing",
+   "ids": [
+    "icon:armistice-clearing"
+   ],
+   "rownames": [
+    "Armistice Clearing"
+   ],
+   "art_md5": "700b41c1e67e5f0de81618903c9e59b5"
+  },
+  "cathedrale-notre-dame-de-laon": {
+   "slug": "cathedrale-notre-dame-de-laon",
+   "n": 219,
+   "name": "Cathédrale Notre-Dame de Laon",
+   "id": "wikidata:Q585947",
+   "ids": [
+    "wikidata:Q585947"
+   ],
+   "rownames": [
+    "Cathédrale Notre-Dame de Laon"
+   ],
+   "art_md5": "94c4e6be57f7c5c7b0f5718a7e01666c"
+  },
+  "le-touquet-paris-plage": {
+   "slug": "le-touquet-paris-plage",
+   "n": 220,
+   "name": "Le Touquet-Paris-Plage",
+   "id": "icon:Q323164",
+   "ids": [
+    "icon:Q323164"
+   ],
+   "rownames": [
+    "Le Touquet-Paris-Plage"
+   ],
+   "art_md5": "cbd5176d4d26be424164a541eea7099f"
+  },
+  "lhotel-de-ville-le-beffroi-darras": {
+   "slug": "lhotel-de-ville-le-beffroi-darras",
+   "n": 221,
+   "name": "L'Hôtel de Ville & Le Beffroi d'Arras",
+   "id": "wikidata:Q17347075",
+   "ids": [
+    "wikidata:Q17347075"
+   ],
+   "rownames": [
+    "L'Hôtel de Ville & Le Beffroi d'Arras"
+   ],
+   "art_md5": "5747dc9c19569f6c43fb203d2ee94ac3"
+  },
+  "citadelle-lille": {
+   "slug": "citadelle",
+   "n": 223,
+   "name": "Citadelle",
+   "id": "wikidata:Q206252",
+   "ids": [
+    "wikidata:Q206252"
+   ],
+   "rownames": [
+    "Citadelle"
+   ],
+   "art_md5": "805d7b8dbfad5463534ecbcacaef0d20",
+   "renamed": true,
+   "city": "Lille",
+   "area": "Hauts-de-France"
+  },
+  "lochnagar-crater": {
+   "slug": "lochnagar-crater",
+   "n": 224,
+   "name": "Lochnagar crater",
+   "id": "wikidata:Q24739",
+   "ids": [
+    "wikidata:Q24739"
+   ],
+   "rownames": [
+    "Lochnagar crater"
+   ],
+   "art_md5": "955ef07e12b46fb0e2c7b75ff4b7a8db"
+  },
+  "wellington-quarry": {
+   "slug": "wellington-quarry",
+   "n": 225,
+   "name": "Wellington Quarry",
+   "id": "icon:wellington-quarry",
+   "ids": [
+    "icon:wellington-quarry"
+   ],
+   "rownames": [
+    "Wellington Quarry"
+   ],
+   "art_md5": "838ece07c85d897f6febdfe2601afd67"
+  },
+  "chateau-de-compiegne": {
+   "slug": "chateau-de-compiegne",
+   "n": 226,
+   "name": "Château de Compiègne",
+   "id": "icon:Q516697",
+   "ids": [
+    "icon:Q516697"
+   ],
+   "rownames": [
+    "Château de Compiègne"
+   ],
+   "art_md5": "34b4eb49ca9a9586a2937b73f3fe9bc5"
+  },
+  "cap-gris-nez": {
+   "slug": "cap-gris-nez",
+   "n": 227,
+   "name": "Cap Gris-Nez",
+   "id": "icon:cap-gris-nez",
+   "ids": [
+    "icon:cap-gris-nez"
+   ],
+   "rownames": [
+    "Cap Gris-Nez"
+   ],
+   "art_md5": "bacd9092b47c40c311d012843eb3b1d1"
+  },
+  "les-bourgeois-de-calais": {
+   "slug": "les-bourgeois-de-calais",
+   "n": 228,
+   "name": "Les Bourgeois de Calais",
+   "id": "wikidata:Q978987",
+   "ids": [
+    "wikidata:Q978987"
+   ],
+   "rownames": [
+    "Les Bourgeois de Calais"
+   ],
+   "art_md5": "58602663d93e6bd6656b202ca9a1fcd1"
+  },
+  "terrils-du-11-19": {
+   "slug": "terrils-du-11-19",
+   "n": 229,
+   "name": "Terrils du 11/19",
+   "id": "icon:terrils-du-11-19",
+   "ids": [
+    "icon:terrils-du-11-19"
+   ],
+   "rownames": [
+    "Terrils du 11/19"
+   ],
+   "art_md5": "970925b36fd0cb4d847ba9873911c77f"
+  },
+  "gerberoy": {
+   "slug": "gerberoy",
+   "n": 230,
+   "name": "Gerberoy",
+   "id": "icon:gerberoy",
+   "ids": [
+    "icon:gerberoy"
+   ],
+   "rownames": [
+    "Gerberoy"
+   ],
+   "art_md5": "ea31b1080965c00703a2dde3e0b4160b"
+  },
+  "historial-of-the-great-war-peronne": {
+   "slug": "historial-of-the-great-war-peronne",
+   "n": 231,
+   "name": "Historial of the Great War Péronne",
+   "id": "wikidata:Q1620783",
+   "ids": [
+    "wikidata:Q1620783"
+   ],
+   "rownames": [
+    "Historial of the Great War Péronne"
+   ],
+   "art_md5": "189251c66f5c2c168413cc281f939768"
+  },
+  "strasbourg-christmas-market": {
+   "slug": "strasbourg-christmas-market",
+   "n": 235,
+   "name": "Strasbourg Christmas Market",
+   "id": "icon:strasbourg-christmas-market",
+   "ids": [
+    "icon:strasbourg-christmas-market"
+   ],
+   "rownames": [
+    "Strasbourg Christmas Market"
+   ],
+   "art_md5": "b8cb02a73a168755f6aee99db779ce22"
+  },
+  "la-petite-france": {
+   "slug": "la-petite-france",
+   "n": 236,
+   "name": "La Petite France",
+   "id": "icon:la-petite-france",
+   "ids": [
+    "icon:la-petite-france"
+   ],
+   "rownames": [
+    "La Petite France"
+   ],
+   "art_md5": "9e3f647f27c95151f278a94f09f7cd0d"
+  },
+  "little-venice-colmar": {
+   "slug": "little-venice",
+   "n": 237,
+   "name": "Little Venice",
+   "id": "wikidata:Q3377391",
+   "ids": [
+    "wikidata:Q3377391"
+   ],
+   "rownames": [
+    "Little Venice"
+   ],
+   "art_md5": "3603982cc093eded7c998af76a2e1f6a",
+   "renamed": true,
+   "city": "Colmar",
+   "area": "Grand Est"
+  },
+  "riquewihr": {
+   "slug": "riquewihr",
+   "n": 238,
+   "name": "Riquewihr",
+   "id": "icon:riquewihr",
+   "ids": [
+    "icon:riquewihr"
+   ],
+   "rownames": [
+    "Riquewihr"
+   ],
+   "art_md5": "bc8cb6279249f3c02f1bee12e471b068"
+  },
+  "eguisheim": {
+   "slug": "eguisheim",
+   "n": 239,
+   "name": "Eguisheim",
+   "id": "icon:eguisheim",
+   "ids": [
+    "icon:eguisheim"
+   ],
+   "rownames": [
+    "Eguisheim"
+   ],
+   "art_md5": "47d7fb9f9a8261662ea7587c0721d80d"
+  },
+  "alsace-wine-route": {
+   "slug": "alsace-wine-route",
+   "n": 240,
+   "name": "Alsace Wine Route",
+   "id": "icon:alsace-wine-route",
+   "ids": [
+    "icon:alsace-wine-route"
+   ],
+   "rownames": [
+    "Alsace Wine Route"
+   ],
+   "art_md5": "ba5f7343d6eaea7804e6643e4f82f8bb"
+  },
+  "chateau-du-haut-koenigsbourg": {
+   "slug": "chateau-du-haut-koenigsbourg",
+   "n": 241,
+   "name": "Château du Haut-Kœnigsbourg",
+   "id": "wikidata:Q1552366",
+   "ids": [
+    "wikidata:Q1552366"
+   ],
+   "rownames": [
+    "Château du Haut-Kœnigsbourg"
+   ],
+   "art_md5": "aaeecae9ec95de4a2d9c1968f6b7ca19"
+  },
+  "mont-sainte-odile": {
+   "slug": "mont-sainte-odile",
+   "n": 242,
+   "name": "Mont Sainte-Odile",
+   "id": "icon:mont-sainte-odile",
+   "ids": [
+    "icon:mont-sainte-odile"
+   ],
+   "rownames": [
+    "Mont Sainte-Odile"
+   ],
+   "art_md5": "a030a654ad883af7e45418ef7985691e"
+  },
+  "place-stanislas": {
+   "slug": "place-stanislas",
+   "n": 243,
+   "name": "Place Stanislas",
+   "id": "wikidata:Q426064",
+   "ids": [
+    "wikidata:Q426064"
+   ],
+   "rownames": [
+    "Place Stanislas"
+   ],
+   "art_md5": "50def0cc40e48b6c0cc4b6f0ffa865a9"
+  },
+  "metz-cathedral": {
+   "slug": "metz-cathedral",
+   "n": 244,
+   "name": "Metz Cathedral",
+   "id": "icon:Q671066",
+   "ids": [
+    "icon:Q671066"
+   ],
+   "rownames": [
+    "Metz Cathedral"
+   ],
+   "art_md5": "2a5f4ec5e4d9f304248f59b6455ca73a"
+  },
+  "centre-pompidou-metz": {
+   "slug": "centre-pompidou-metz",
+   "n": 245,
+   "name": "Centre Pompidou-Metz",
+   "id": "icon:Q1054169",
+   "ids": [
+    "icon:Q1054169"
+   ],
+   "rownames": [
+    "Centre Pompidou-Metz"
+   ],
+   "art_md5": "f279284be7f638bf2e16e4a7185d3945"
+  },
+  "douaumont-ossuary": {
+   "slug": "douaumont-ossuary",
+   "n": 246,
+   "name": "Douaumont Ossuary",
+   "id": "icon:douaumont-ossuary",
+   "ids": [
+    "icon:douaumont-ossuary"
+   ],
+   "rownames": [
+    "Douaumont Ossuary"
+   ],
+   "art_md5": "2225e713527eedeaaa02b66219125a6d"
+  },
+  "avenue-de-champagne": {
+   "slug": "avenue-de-champagne",
+   "n": 247,
+   "name": "Avenue de Champagne",
+   "id": "icon:Q120494971",
+   "ids": [
+    "icon:Q120494971"
+   ],
+   "rownames": [
+    "Avenue de Champagne"
+   ],
+   "art_md5": "b8b348f05179f7bde07fce2f7deab341"
+  },
+  "moet-chandon-cellars": {
+   "slug": "moet-chandon-cellars",
+   "n": 248,
+   "name": "Moët & Chandon Cellars",
+   "id": "icon:moet-chandon-cellars",
+   "ids": [
+    "icon:moet-chandon-cellars"
+   ],
+   "rownames": [
+    "Moët & Chandon Cellars"
+   ],
+   "art_md5": "3386b95ce0815b18203cf2d33d7b3fcc"
+  },
+  "unterlinden-museum": {
+   "slug": "unterlinden-museum",
+   "n": 249,
+   "name": "Unterlinden Museum",
+   "id": "wikidata:Q1851283",
+   "ids": [
+    "wikidata:Q1851283"
+   ],
+   "rownames": [
+    "Unterlinden Museum"
+   ],
+   "art_md5": "909fd3d1da292f2469cefcbd35cb9569"
+  },
+  "cite-de-lautomobile-collection-schlumpf": {
+   "slug": "cite-de-lautomobile-collection-schlumpf",
+   "n": 250,
+   "name": "Cité de l'Automobile - Collection Schlumpf",
+   "id": "wikidata:Q867719",
+   "ids": [
+    "wikidata:Q867719"
+   ],
+   "rownames": [
+    "Cité de l'Automobile - Collection Schlumpf"
+   ],
+   "art_md5": "b7b900e20d3b2c2b0af6e48af151bed2"
+  },
+  "natzweiler-struthof-concentration-camp": {
+   "slug": "natzweiler-struthof-concentration-camp",
+   "n": 251,
+   "name": "Natzweiler-Struthof concentration camp",
+   "id": "icon:Q639319",
+   "ids": [
+    "icon:Q639319"
+   ],
+   "rownames": [
+    "Natzweiler-Struthof concentration camp"
+   ],
+   "art_md5": "a6b9a5edd8beb01ed9a4cedb5ad6259a"
+  },
+  "european-parliament": {
+   "slug": "european-parliament",
+   "n": 252,
+   "name": "European Parliament",
+   "id": "wikidata:Q2423937",
+   "ids": [
+    "wikidata:Q2423937"
+   ],
+   "rownames": [
+    "European Parliament"
+   ],
+   "art_md5": "37a6e79d40597f95b964ad9b0b4e41ea"
+  },
+  "kaysersberg": {
+   "slug": "kaysersberg",
+   "n": 253,
+   "name": "Kaysersberg",
+   "id": "icon:kaysersberg",
+   "ids": [
+    "icon:kaysersberg"
+   ],
+   "rownames": [
+    "Kaysersberg"
+   ],
+   "art_md5": "f66762d0567f05b6c5926fe5246b2522"
+  },
+  "ribeauville": {
+   "slug": "ribeauville",
+   "n": 254,
+   "name": "Ribeauvillé",
+   "id": "icon:ribeauville",
+   "ids": [
+    "icon:ribeauville"
+   ],
+   "rownames": [
+    "Ribeauvillé"
+   ],
+   "art_md5": "2e4520593a3b9d0006a0165d768cf47c"
+  },
+  "cite-du-train": {
+   "slug": "cite-du-train",
+   "n": 255,
+   "name": "Cité du Train",
+   "id": "wikidata:Q728562",
+   "ids": [
+    "wikidata:Q728562"
+   ],
+   "rownames": [
+    "Cité du Train"
+   ],
+   "art_md5": "3fbed9862461866983d0e035e35fe3c7"
+  },
+  "neuf-brisach": {
+   "slug": "neuf-brisach",
+   "n": 256,
+   "name": "Neuf-Brisach",
+   "id": "icon:Q150039",
+   "ids": [
+    "icon:Q150039"
+   ],
+   "rownames": [
+    "Neuf-Brisach"
+   ],
+   "art_md5": "5d3e13094bd98c788f19b0b4518e4a1a"
+  },
+  "palace-of-tau": {
+   "slug": "palace-of-tau",
+   "n": 257,
+   "name": "Palace of Tau",
+   "id": "wikidata:Q578771",
+   "ids": [
+    "wikidata:Q578771"
+   ],
+   "rownames": [
+    "Palace of Tau"
+   ],
+   "art_md5": "05defacbd95e7deef4df7afa9a08807d"
+  },
+  "taittinger": {
+   "slug": "taittinger",
+   "n": 259,
+   "name": "Taittinger",
+   "id": "wikidata:Q204901",
+   "ids": [
+    "wikidata:Q204901"
+   ],
+   "rownames": [
+    "Taittinger"
+   ],
+   "art_md5": "a2997677825676000c8d8b24f89e01fb"
+  },
+  "troyes-old-town": {
+   "slug": "troyes-old-town",
+   "n": 260,
+   "name": "Troyes Old Town",
+   "id": "icon:troyes-old-town",
+   "ids": [
+    "icon:troyes-old-town"
+   ],
+   "rownames": [
+    "Troyes Old Town"
+   ],
+   "art_md5": "4f3951d518a3de2228cfe24faddc3fea"
+  },
+  "fort-douaumont": {
+   "slug": "fort-douaumont",
+   "n": 261,
+   "name": "Fort Douaumont",
+   "id": "icon:Q186536",
+   "ids": [
+    "icon:Q186536"
+   ],
+   "rownames": [
+    "Fort Douaumont"
+   ],
+   "art_md5": "cbee2969a4eb8e1c7b0c3c4e32a95f10"
+  },
+  "memorial-de-verdun": {
+   "slug": "memorial-de-verdun",
+   "n": 262,
+   "name": "Mémorial de Verdun",
+   "id": "wikidata:Q3333143",
+   "ids": [
+    "wikidata:Q3333143"
+   ],
+   "rownames": [
+    "Mémorial de Verdun"
+   ],
+   "art_md5": "7129caad78ca1998557727c05688cd76"
+  },
+  "place-ducale": {
+   "slug": "place-ducale",
+   "n": 263,
+   "name": "Place Ducale",
+   "id": "wikidata:Q2097842",
+   "ids": [
+    "wikidata:Q2097842"
+   ],
+   "rownames": [
+    "Place Ducale"
+   ],
+   "art_md5": "6f77df17fa3f411e15188577126002d4"
+  },
+  "grand-ballon": {
+   "slug": "grand-ballon",
+   "n": 264,
+   "name": "Grand Ballon",
+   "id": "icon:grand-ballon",
+   "ids": [
+    "icon:grand-ballon"
+   ],
+   "rownames": [
+    "Grand Ballon"
+   ],
+   "art_md5": "bb8854d0cbc9cf4ed23b3c21513c2394"
+  },
+  "lac-de-gerardmer": {
+   "slug": "lac-de-gerardmer",
+   "n": 265,
+   "name": "Lac de Gérardmer",
+   "id": "icon:lac-de-gerardmer",
+   "ids": [
+    "icon:lac-de-gerardmer"
+   ],
+   "rownames": [
+    "Lac de Gérardmer"
+   ],
+   "art_md5": "565b486e982b3d55f2ef42bec536ae3c"
+  },
+  "maison-natale-de-jeanne-darc": {
+   "slug": "maison-natale-de-jeanne-darc",
+   "n": 266,
+   "name": "Maison natale de Jeanne d'Arc",
+   "id": "icon:maison-natale-de-jeanne-darc",
+   "ids": [
+    "icon:maison-natale-de-jeanne-darc"
+   ],
+   "rownames": [
+    "Maison natale de Jeanne d'Arc"
+   ],
+   "art_md5": "ab5a28a0605c2f61def4f7b0fb361841"
+  },
+  "chateau-de-fleckenstein": {
+   "slug": "chateau-de-fleckenstein",
+   "n": 267,
+   "name": "Château de Fleckenstein",
+   "id": "icon:chateau-de-fleckenstein",
+   "ids": [
+    "icon:chateau-de-fleckenstein"
+   ],
+   "rownames": [
+    "Château de Fleckenstein"
+   ],
+   "art_md5": "27429f7f180a3f263e485bea64518692"
+  },
+  "fort-de-schoenenbourg": {
+   "slug": "fort-de-schoenenbourg",
+   "n": 268,
+   "name": "Fort de Schoenenbourg",
+   "id": "icon:fort-de-schoenenbourg",
+   "ids": [
+    "icon:fort-de-schoenenbourg"
+   ],
+   "rownames": [
+    "Fort de Schoenenbourg"
+   ],
+   "art_md5": "5385bed40b23b468d43b1ecb970874d0"
+  },
+  "hartmannswillerkopf-national-monument": {
+   "slug": "hartmannswillerkopf-national-monument",
+   "n": 269,
+   "name": "Hartmannswillerkopf National Monument",
+   "id": "icon:hartmannswillerkopf-national-monument",
+   "ids": [
+    "icon:hartmannswillerkopf-national-monument"
+   ],
+   "rownames": [
+    "Hartmannswillerkopf National Monument"
+   ],
+   "art_md5": "0474902a81edb2b0f40c697a7b19049e"
+  },
+  "hospices-de-beaune": {
+   "slug": "hospices-de-beaune",
+   "n": 270,
+   "name": "Hospices de Beaune",
+   "id": "icon:hospices-de-beaune",
+   "ids": [
+    "icon:hospices-de-beaune"
+   ],
+   "rownames": [
+    "Hospices de Beaune"
+   ],
+   "art_md5": "61e0b3c8682d0062381b55036e48c4a0"
+  },
+  "route-des-grands-crus": {
+   "slug": "route-des-grands-crus",
+   "n": 271,
+   "name": "Route des Grands Crus",
+   "id": "icon:route-des-grands-crus",
+   "ids": [
+    "icon:route-des-grands-crus"
+   ],
+   "rownames": [
+    "Route des Grands Crus"
+   ],
+   "art_md5": "e006795f5b7761c3a818df27b225c27b"
+  },
+  "chateau-du-clos-de-vougeot": {
+   "slug": "chateau-du-clos-de-vougeot",
+   "n": 272,
+   "name": "Château du Clos de Vougeot",
+   "id": "icon:chateau-du-clos-de-vougeot",
+   "ids": [
+    "icon:chateau-du-clos-de-vougeot"
+   ],
+   "rownames": [
+    "Château du Clos de Vougeot"
+   ],
+   "art_md5": "ee343131f707f4dae2ab1b8a47ff11d2"
+  },
+  "palace-of-the-dukes-of-burgundy": {
+   "slug": "palace-of-the-dukes-of-burgundy",
+   "n": 273,
+   "name": "Palace of the Dukes of Burgundy",
+   "id": "icon:Q2111621",
+   "ids": [
+    "icon:Q2111621"
+   ],
+   "rownames": [
+    "Palace of the Dukes of Burgundy"
+   ],
+   "art_md5": "1e7e72785f5dd156abcd38f57613a636"
+  },
+  "the-basilica-sainte-marie-madeleine": {
+   "slug": "the-basilica-sainte-marie-madeleine",
+   "n": 274,
+   "name": "The Basilica Sainte-Marie-Madeleine",
+   "id": "wikidata:Q217452",
+   "ids": [
+    "wikidata:Q217452"
+   ],
+   "rownames": [
+    "The Basilica Sainte-Marie-Madeleine"
+   ],
+   "art_md5": "5e295cdc998d35542910fe35188b6263"
+  },
+  "abbey-of-fontenay": {
+   "slug": "abbey-of-fontenay",
+   "n": 275,
+   "name": "Abbey of Fontenay",
+   "id": "icon:Q464918",
+   "ids": [
+    "icon:Q464918"
+   ],
+   "rownames": [
+    "Abbey of Fontenay"
+   ],
+   "art_md5": "24b655419899848918a1c2c8f1220df2"
+  },
+  "cluny-abbey": {
+   "slug": "cluny-abbey",
+   "n": 276,
+   "name": "Cluny Abbey",
+   "id": "icon:Q220301",
+   "ids": [
+    "icon:Q220301"
+   ],
+   "rownames": [
+    "Cluny Abbey"
+   ],
+   "art_md5": "9962839bf2bf53906b9dd6a4cea443dd"
+  },
+  "guedelon-castle": {
+   "slug": "guedelon-castle",
+   "n": 277,
+   "name": "Guédelon Castle",
+   "id": "icon:Q1557685",
+   "ids": [
+    "icon:Q1557685"
+   ],
+   "rownames": [
+    "Guédelon Castle"
+   ],
+   "art_md5": "9eb8a40bc027208dc21c418a0789973b"
+  },
+  "royal-saltworks-at-arc-et-senans": {
+   "slug": "royal-saltworks-at-arc-et-senans",
+   "n": 278,
+   "name": "Royal Saltworks at Arc-et-Senans",
+   "id": "wikidata:Q649055",
+   "ids": [
+    "wikidata:Q649055"
+   ],
+   "rownames": [
+    "Royal Saltworks at Arc-et-Senans"
+   ],
+   "art_md5": "69ff427a1147a203ce6eba3f1cd54c44"
+  },
+  "the-citadel-besancon": {
+   "slug": "the-citadel",
+   "n": 279,
+   "name": "The Citadel",
+   "id": "wikidata:Q1329976",
+   "ids": [
+    "wikidata:Q1329976"
+   ],
+   "rownames": [
+    "The Citadel"
+   ],
+   "art_md5": "4280bcf4a6aa6750646df6658b103714",
+   "renamed": true,
+   "city": "Besançon",
+   "area": "Burgundy-Franche-Comté"
+  },
+  "rock-of-solutre": {
+   "slug": "rock-of-solutre",
+   "n": 281,
+   "name": "Rock of Solutré",
+   "id": "icon:rock-of-solutre",
+   "ids": [
+    "icon:rock-of-solutre"
+   ],
+   "rownames": [
+    "Rock of Solutré"
+   ],
+   "art_md5": "b78477af66734d1f27a3583e46a0aa07"
+  },
+  "cascades-du-herisson": {
+   "slug": "cascades-du-herisson",
+   "n": 282,
+   "name": "Cascades du Hérisson",
+   "id": "icon:cascades-du-herisson",
+   "ids": [
+    "icon:cascades-du-herisson"
+   ],
+   "rownames": [
+    "Cascades du Hérisson"
+   ],
+   "art_md5": "dd643a3f1e945a1cc3377b68885cf19b"
+  },
+  "baume-les-messieurs": {
+   "slug": "baume-les-messieurs",
+   "n": 283,
+   "name": "Baume-les-Messieurs",
+   "id": "icon:baume-les-messieurs",
+   "ids": [
+    "icon:baume-les-messieurs"
+   ],
+   "rownames": [
+    "Baume-les-Messieurs"
+   ],
+   "art_md5": "e968e8d432d7cc12bca505aad13d4ebc"
+  },
+  "lion-of-belfort": {
+   "slug": "lion-of-belfort",
+   "n": 284,
+   "name": "Lion of Belfort",
+   "id": "icon:lion-of-belfort",
+   "ids": [
+    "icon:lion-of-belfort"
+   ],
+   "rownames": [],
+   "art_md5": "7b622f0ea6c5cc24cbc1cf2e47cf7b4c"
+  },
+  "saut-du-doubs-villers-le-lac": {
+   "slug": "saut-du-doubs",
+   "n": 285,
+   "name": "Saut du Doubs",
+   "id": "icon:saut-du-doubs",
+   "ids": [
+    "icon:saut-du-doubs"
+   ],
+   "rownames": [
+    "Saut du Doubs"
+   ],
+   "art_md5": "abdf76e19c5947e8fbf95908f0e2e0a0",
+   "renamed": true,
+   "city": "Villers-le-Lac",
+   "area": "Burgundy-Franche-Comté"
+  },
+  "dijon-owl-trail": {
+   "slug": "dijon-owl-trail",
+   "n": 286,
+   "name": "Dijon Owl Trail",
+   "id": "icon:dijon-owl-trail",
+   "ids": [
+    "icon:dijon-owl-trail"
+   ],
+   "rownames": [],
+   "art_md5": "007a4ce594cc7f77db3a988a3bd5dad0"
+  },
+  "musee-des-beaux-arts-de-dijon": {
+   "slug": "musee-des-beaux-arts-de-dijon",
+   "n": 287,
+   "name": "Musée des Beaux-Arts de Dijon",
+   "id": "icon:Q1955739",
+   "ids": [
+    "icon:Q1955739"
+   ],
+   "rownames": [
+    "Musée des Beaux-Arts de Dijon"
+   ],
+   "art_md5": "19215824f04d145b4d1dabb2038c95b0"
+  },
+  "museoparc-alesia": {
+   "slug": "museoparc-alesia",
+   "n": 288,
+   "name": "MuséoParc Alésia",
+   "id": "wikidata:Q3330857",
+   "ids": [
+    "wikidata:Q3330857"
+   ],
+   "rownames": [
+    "MuséoParc Alésia"
+   ],
+   "art_md5": "037a27e08a6137a6b26662ab31c47103"
+  },
+  "chablis": {
+   "slug": "chablis",
+   "n": 289,
+   "name": "Chablis",
+   "id": "icon:chablis",
+   "ids": [
+    "icon:chablis"
+   ],
+   "rownames": [
+    "Chablis"
+   ],
+   "art_md5": "fc1da608fbb6704df49d7d19293d7779"
+  },
+  "noyers-sur-serein": {
+   "slug": "noyers-sur-serein",
+   "n": 290,
+   "name": "Noyers-sur-Serein",
+   "id": "icon:noyers-sur-serein",
+   "ids": [
+    "icon:noyers-sur-serein"
+   ],
+   "rownames": [
+    "Noyers-sur-Serein"
+   ],
+   "art_md5": "f62d5064ff8a8a101c17d415df77f684"
+  },
+  "semur-en-auxois": {
+   "slug": "semur-en-auxois",
+   "n": 291,
+   "name": "Semur-en-Auxois",
+   "id": "icon:semur-en-auxois",
+   "ids": [
+    "icon:semur-en-auxois"
+   ],
+   "rownames": [
+    "Semur-en-Auxois"
+   ],
+   "art_md5": "bdc5d3bf8693b3d4e3f7d1c71ca1f689"
+  },
+  "flavigny-sur-ozerain": {
+   "slug": "flavigny-sur-ozerain",
+   "n": 292,
+   "name": "Flavigny-sur-Ozerain",
+   "id": "icon:flavigny-sur-ozerain",
+   "ids": [
+    "icon:flavigny-sur-ozerain"
+   ],
+   "rownames": [
+    "Flavigny-sur-Ozerain"
+   ],
+   "art_md5": "3a3a9fe3770aa19bd76194ecd107432f"
+  },
+  "chateau-de-joux": {
+   "slug": "chateau-de-joux",
+   "n": 293,
+   "name": "Château de Joux",
+   "id": "icon:chateau-de-joux",
+   "ids": [
+    "icon:chateau-de-joux"
+   ],
+   "rownames": [
+    "Château de Joux"
+   ],
+   "art_md5": "26b7b257d06ab92f0f479500938d334e"
+  },
+  "chateau-chalon": {
+   "slug": "chateau-chalon",
+   "n": 294,
+   "name": "Château-Chalon",
+   "id": "icon:Q680238",
+   "ids": [
+    "icon:Q680238"
+   ],
+   "rownames": [
+    "Château-Chalon"
+   ],
+   "art_md5": "2f37f78ba54921417a657cc7333af75a"
+  },
+  "arbois": {
+   "slug": "arbois",
+   "n": 295,
+   "name": "Arbois",
+   "id": "icon:Q330888",
+   "ids": [
+    "icon:Q330888"
+   ],
+   "rownames": [
+    "Arbois"
+   ],
+   "art_md5": "85b3ca0165a7d3405e070b08bc871284"
+  },
+  "chamonix": {
+   "slug": "chamonix",
+   "n": 298,
+   "name": "Chamonix",
+   "id": "icon:chamonix",
+   "ids": [
+    "icon:chamonix"
+   ],
+   "rownames": [
+    "Chamonix"
+   ],
+   "art_md5": "cdc77ef238a18f41002b9e31dd9b2249"
+  },
+  "lac-dannecy": {
+   "slug": "lac-dannecy",
+   "n": 299,
+   "name": "Lac d'Annecy",
+   "id": "icon:lac-dannecy",
+   "ids": [
+    "icon:lac-dannecy"
+   ],
+   "rownames": [
+    "Lac d'Annecy"
+   ],
+   "art_md5": "1fc925e30deac816da6b5dad642b9ac3"
+  },
+  "mer-de-glace": {
+   "slug": "mer-de-glace",
+   "n": 301,
+   "name": "Mer de Glace",
+   "id": "wikidata:Q583591",
+   "ids": [
+    "wikidata:Q583591"
+   ],
+   "rownames": [
+    "Mer de Glace"
+   ],
+   "art_md5": "d01e6c96fd528e4c47e0aa46e7896378"
+  },
+  "vieux-lyon": {
+   "slug": "vieux-lyon",
+   "n": 302,
+   "name": "Vieux Lyon",
+   "id": "icon:vieux-lyon",
+   "ids": [
+    "icon:vieux-lyon"
+   ],
+   "rownames": [
+    "Vieux Lyon"
+   ],
+   "art_md5": "48cb9889a8570729fed23a21f412fb58"
+  },
+  "fourviere-basilica": {
+   "slug": "fourviere-basilica",
+   "n": 303,
+   "name": "Fourvière basilica",
+   "id": "wikidata:Q1516",
+   "ids": [
+    "wikidata:Q1516"
+   ],
+   "rownames": [
+    "Fourvière basilica"
+   ],
+   "art_md5": "4530f0451e0d82614a7c6e300c3592ad"
+  },
+  "place-bellecour": {
+   "slug": "place-bellecour",
+   "n": 304,
+   "name": "Place Bellecour",
+   "id": "wikidata:Q614",
+   "ids": [
+    "wikidata:Q614"
+   ],
+   "rownames": [
+    "Place Bellecour"
+   ],
+   "art_md5": "d476a5644f520b607b742cfa525ba831"
+  },
+  "parc-de-la-tete-dor": {
+   "slug": "parc-de-la-tete-dor",
+   "n": 305,
+   "name": "Parc de la Tête d'or",
+   "id": "wikidata:Q3991",
+   "ids": [
+    "wikidata:Q3991"
+   ],
+   "rownames": [
+    "Parc de la Tête d'or"
+   ],
+   "art_md5": "cc4f4a02071cbf499ce3a34d94450ee2"
+  },
+  "musee-des-confluences": {
+   "slug": "musee-des-confluences",
+   "n": 306,
+   "name": "Musée des Confluences",
+   "id": "wikidata:Q8352",
+   "ids": [
+    "wikidata:Q8352"
+   ],
+   "rownames": [
+    "Musée des Confluences"
+   ],
+   "art_md5": "4baefce6d0f8facaff2bc9b163633094"
+  },
+  "fete-des-lumieres": {
+   "slug": "fete-des-lumieres",
+   "n": 307,
+   "name": "Fête des Lumières",
+   "id": "icon:fete-des-lumieres",
+   "ids": [
+    "icon:fete-des-lumieres"
+   ],
+   "rownames": [
+    "Fête des Lumières"
+   ],
+   "art_md5": "422cc4d84dbd7eb039a8c3bc5ddf0ec6"
+  },
+  "halles-paul-bocuse": {
+   "slug": "halles-paul-bocuse",
+   "n": 308,
+   "name": "Halles Paul Bocuse",
+   "id": "icon:halles-paul-bocuse",
+   "ids": [
+    "icon:halles-paul-bocuse"
+   ],
+   "rownames": [
+    "Halles Paul Bocuse"
+   ],
+   "art_md5": "11172d58c3f2b486396dcfa00a3db7db"
+  },
+  "perouges": {
+   "slug": "perouges",
+   "n": 309,
+   "name": "Pérouges",
+   "id": "icon:perouges",
+   "ids": [
+    "icon:perouges"
+   ],
+   "rownames": [
+    "Pérouges"
+   ],
+   "art_md5": "9c12a7a3e554578a36f085ed650ef43c"
+  },
+  "bastille-de-grenoble": {
+   "slug": "bastille-de-grenoble",
+   "n": 310,
+   "name": "Bastille de Grenoble",
+   "id": "icon:bastille-de-grenoble",
+   "ids": [
+    "icon:bastille-de-grenoble"
+   ],
+   "rownames": [
+    "Bastille de Grenoble"
+   ],
+   "art_md5": "e1da3c0fb38ffec268ca1bce4472cf54"
+  },
+  "vulcania": {
+   "slug": "vulcania",
+   "n": 311,
+   "name": "Vulcania",
+   "id": "wikidata:Q1475214",
+   "ids": [
+    "wikidata:Q1475214"
+   ],
+   "rownames": [
+    "Vulcania"
+   ],
+   "art_md5": "3cceb3bbc3493027718090e5761fb8d5"
+  },
+  "puy-de-dome": {
+   "slug": "puy-de-dome",
+   "n": 312,
+   "name": "Puy de Dôme",
+   "id": "icon:puy-de-dome",
+   "ids": [
+    "icon:puy-de-dome"
+   ],
+   "rownames": [
+    "Puy de Dôme"
+   ],
+   "art_md5": "9f61d92a42553a04e9b3fa62c5e3d641"
+  },
+  "le-puy-cathedral": {
+   "slug": "le-puy-cathedral",
+   "n": 313,
+   "name": "Le Puy Cathedral",
+   "id": "wikidata:Q1537302",
+   "ids": [
+    "wikidata:Q1537302"
+   ],
+   "rownames": [
+    "Le Puy Cathedral"
+   ],
+   "art_md5": "f1bb05659da2a55a2ae1110bd202e2ba"
+  },
+  "saint-michel-daiguilhe": {
+   "slug": "saint-michel-daiguilhe",
+   "n": 314,
+   "name": "Saint Michel d'Aiguilhe",
+   "id": "wikidata:Q3129160",
+   "ids": [
+    "wikidata:Q3129160"
+   ],
+   "rownames": [
+    "Saint Michel d'Aiguilhe"
+   ],
+   "art_md5": "76fdd827d09f807ac5dd81a7a478a7a1"
+  },
+  "pont-darc": {
+   "slug": "pont-darc",
+   "n": 315,
+   "name": "Pont d'Arc",
+   "id": "wikidata:Q1062180",
+   "ids": [
+    "wikidata:Q1062180"
+   ],
+   "rownames": [
+    "Pont d'Arc"
+   ],
+   "art_md5": "c27e43f47374c8197312cc991227b68d"
+  },
+  "caverne-du-pont-darc": {
+   "slug": "caverne-du-pont-darc",
+   "n": 316,
+   "name": "Caverne du Pont-d'Arc",
+   "id": "wikidata:Q19951965",
+   "ids": [
+    "wikidata:Q19951965"
+   ],
+   "rownames": [
+    "Caverne du Pont-d'Arc"
+   ],
+   "art_md5": "65a97e89115f376fc765720b2aebd615"
+  },
+  "aven-dorgnac": {
+   "slug": "aven-dorgnac",
+   "n": 317,
+   "name": "Aven d'Orgnac",
+   "id": "icon:aven-dorgnac",
+   "ids": [
+    "icon:aven-dorgnac"
+   ],
+   "rownames": [
+    "Aven d'Orgnac"
+   ],
+   "art_md5": "32f436a147f23efbf0f48afa5a5534a8"
+  },
+  "yvoire": {
+   "slug": "yvoire",
+   "n": 318,
+   "name": "Yvoire",
+   "id": "icon:yvoire",
+   "ids": [
+    "icon:yvoire"
+   ],
+   "rownames": [
+    "Yvoire"
+   ],
+   "art_md5": "dc4d6c35d2a0c0ea52c774edc3a72f62"
+  },
+  "val-disere": {
+   "slug": "val-disere",
+   "n": 319,
+   "name": "Val d'Isère",
+   "id": "icon:val-disere",
+   "ids": [
+    "icon:val-disere"
+   ],
+   "rownames": [
+    "Val d'Isère"
+   ],
+   "art_md5": "8e3762184ea629bc8ce93b31d523c373"
+  },
+  "courchevel": {
+   "slug": "courchevel",
+   "n": 320,
+   "name": "Courchevel",
+   "id": "icon:courchevel",
+   "ids": [
+    "icon:courchevel"
+   ],
+   "rownames": [
+    "Courchevel"
+   ],
+   "art_md5": "fbccf9f933bff738dcab07df3281e875"
+  },
+  "vanoise-national-park": {
+   "slug": "vanoise-national-park",
+   "n": 321,
+   "name": "Vanoise National Park",
+   "id": "icon:Q174250",
+   "ids": [
+    "icon:Q174250"
+   ],
+   "rownames": [
+    "Vanoise National Park"
+   ],
+   "art_md5": "c4bbe5f0a63660dba9e106b7fdcf8a71"
+  },
+  "ecrins-national-park": {
+   "slug": "ecrins-national-park",
+   "n": 322,
+   "name": "Écrins National Park",
+   "id": "icon:Q476446",
+   "ids": [
+    "icon:Q476446"
+   ],
+   "rownames": [
+    "Écrins National Park"
+   ],
+   "art_md5": "7d6d7866ad76d22b13571465a592c729"
+  },
+  "vichy": {
+   "slug": "vichy",
+   "n": 323,
+   "name": "Vichy",
+   "id": "icon:vichy",
+   "ids": [
+    "icon:vichy"
+   ],
+   "rownames": [
+    "Vichy"
+   ],
+   "art_md5": "ce4448eda790394c1cf6519295882164"
+  },
+  "palais-de-lisle": {
+   "slug": "palais-de-lisle",
+   "n": 325,
+   "name": "Palais de l'Isle",
+   "id": "wikidata:Q1406850",
+   "ids": [
+    "wikidata:Q1406850"
+   ],
+   "rownames": [
+    "Palais de l'Isle"
+   ],
+   "art_md5": "5fd9b397465406a04f448394c1cd506d"
+  },
+  "chateau-de-menthon-saint-bernard": {
+   "slug": "chateau-de-menthon-saint-bernard",
+   "n": 326,
+   "name": "Château de Menthon-Saint-Bernard",
+   "id": "wikidata:Q2700205",
+   "ids": [
+    "wikidata:Q2700205"
+   ],
+   "rownames": [
+    "Château de Menthon-Saint-Bernard"
+   ],
+   "art_md5": "46c2f111d57214f6c47b86778178b3af"
+  },
+  "traboules-of-lyon": {
+   "slug": "traboules-of-lyon",
+   "n": 327,
+   "name": "Traboules of Lyon",
+   "id": "icon:traboules-of-lyon",
+   "ids": [
+    "icon:traboules-of-lyon"
+   ],
+   "rownames": [
+    "Traboules of Lyon"
+   ],
+   "art_md5": "a0ba5b5b37e6c623ffa274579b027439"
+  },
+  "place-des-terreaux": {
+   "slug": "place-des-terreaux",
+   "n": 328,
+   "name": "Place des Terreaux",
+   "id": "wikidata:Q1506",
+   "ids": [
+    "wikidata:Q1506"
+   ],
+   "rownames": [
+    "Place des Terreaux"
+   ],
+   "art_md5": "da3c7945ef034563f392b60405f28510"
+  },
+  "la-croix-rousse": {
+   "slug": "la-croix-rousse",
+   "n": 329,
+   "name": "La Croix-Rousse",
+   "id": "icon:la-croix-rousse",
+   "ids": [
+    "icon:la-croix-rousse"
+   ],
+   "rownames": [
+    "La Croix-Rousse"
+   ],
+   "art_md5": "a3c366b25a0e617853fbe81a4ebeda63"
+  },
+  "beaujolais-vineyards": {
+   "slug": "beaujolais-vineyards",
+   "n": 330,
+   "name": "Beaujolais Vineyards",
+   "id": "icon:beaujolais-vineyards",
+   "ids": [
+    "icon:beaujolais-vineyards"
+   ],
+   "rownames": [
+    "Beaujolais Vineyards"
+   ],
+   "art_md5": "b357f701d23e30035148871f53d60e83"
+  },
+  "puy-de-sancy": {
+   "slug": "puy-de-sancy",
+   "n": 331,
+   "name": "Puy de Sancy",
+   "id": "icon:puy-de-sancy",
+   "ids": [
+    "icon:puy-de-sancy"
+   ],
+   "rownames": [
+    "Puy de Sancy"
+   ],
+   "art_md5": "9db7e7badac6787afb202bbc376507d7"
+  },
+  "clermont-ferrand-cathedral": {
+   "slug": "clermont-ferrand-cathedral",
+   "n": 332,
+   "name": "Clermont-Ferrand Cathedral",
+   "id": "icon:Q1032205",
+   "ids": [
+    "icon:Q1032205"
+   ],
+   "rownames": [
+    "Clermont-Ferrand Cathedral"
+   ],
+   "art_md5": "bae27c4c799c95c6936a59a1223bc244"
+  },
+  "balazuc": {
+   "slug": "balazuc",
+   "n": 333,
+   "name": "Balazuc",
+   "id": "icon:balazuc",
+   "ids": [
+    "icon:balazuc"
+   ],
+   "rownames": [
+    "Balazuc"
+   ],
+   "art_md5": "d8f787c01fcd3a0fb86f8120ec322ad5"
+  },
+  "evian-les-bains": {
+   "slug": "evian-les-bains",
+   "n": 334,
+   "name": "Évian-les-Bains",
+   "id": "icon:evian-les-bains",
+   "ids": [
+    "icon:evian-les-bains"
+   ],
+   "rownames": [
+    "Évian-les-Bains"
+   ],
+   "art_md5": "378d66334001289e9cf9e3a7ce91ec1d"
+  },
+  "lac-du-bourget": {
+   "slug": "lac-du-bourget",
+   "n": 335,
+   "name": "Lac du Bourget",
+   "id": "wikidata:Q23426",
+   "ids": [
+    "wikidata:Q23426"
+   ],
+   "rownames": [
+    "Lac du Bourget"
+   ],
+   "art_md5": "81518b2d868c7905082bb21e41a774f4"
+  },
+  "hautecombe": {
+   "slug": "hautecombe",
+   "n": 336,
+   "name": "Hautecombe",
+   "id": "wikidata:Q63524",
+   "ids": [
+    "wikidata:Q63524"
+   ],
+   "rownames": [
+    "Hautecombe"
+   ],
+   "art_md5": "e22b2669e5fe8527e976deebf1e06820"
+  },
+  "megeve": {
+   "slug": "megeve",
+   "n": 337,
+   "name": "Megève",
+   "id": "icon:megeve",
+   "ids": [
+    "icon:megeve"
+   ],
+   "rownames": [
+    "Megève"
+   ],
+   "art_md5": "f455bee71bae5a1ffc0a7a53b60d41a8"
+  },
+  "alpe-dhuez": {
+   "slug": "alpe-dhuez",
+   "n": 338,
+   "name": "Alpe d'Huez",
+   "id": "icon:alpe-dhuez",
+   "ids": [
+    "icon:alpe-dhuez"
+   ],
+   "rownames": [
+    "Alpe d'Huez"
+   ],
+   "art_md5": "c11824991d92dc485b43f603b527dec5"
+  },
+  "col-du-galibier": {
+   "slug": "col-du-galibier",
+   "n": 339,
+   "name": "Col du Galibier",
+   "id": "icon:col-du-galibier",
+   "ids": [
+    "icon:col-du-galibier"
+   ],
+   "rownames": [
+    "Col du Galibier"
+   ],
+   "art_md5": "6ab2aa3fbbf9014d90e7132f15412c61"
+  },
+  "grande-chartreuse": {
+   "slug": "grande-chartreuse",
+   "n": 340,
+   "name": "Grande Chartreuse",
+   "id": "icon:Q180709",
+   "ids": [
+    "icon:Q180709"
+   ],
+   "rownames": [
+    "Grande Chartreuse"
+   ],
+   "art_md5": "069895fb57d8e46fa47625238a274455"
+  },
+  "salers": {
+   "slug": "salers",
+   "n": 341,
+   "name": "Salers",
+   "id": "icon:salers",
+   "ids": [
+    "icon:salers"
+   ],
+   "rownames": [
+    "Salers"
+   ],
+   "art_md5": "620c669c08d8eb086df5d439fa8e6c90"
+  },
+  "lac-pavin": {
+   "slug": "lac-pavin",
+   "n": 342,
+   "name": "Lac Pavin",
+   "id": "icon:lac-pavin",
+   "ids": [
+    "icon:lac-pavin"
+   ],
+   "rownames": [
+    "Lac Pavin"
+   ],
+   "art_md5": "3a3fb52a9cf834729115f49b232fc0cd"
+  },
+  "chateau-de-murol": {
+   "slug": "chateau-de-murol",
+   "n": 343,
+   "name": "Château de Murol",
+   "id": "icon:chateau-de-murol",
+   "ids": [
+    "icon:chateau-de-murol"
+   ],
+   "rownames": [
+    "Château de Murol"
+   ],
+   "art_md5": "68852b8920aa4abef3d88f10b71bb20f"
+  },
+  "garabit-viaduct": {
+   "slug": "garabit-viaduct",
+   "n": 344,
+   "name": "Garabit Viaduct",
+   "id": "icon:Q1333442",
+   "ids": [
+    "icon:Q1333442"
+   ],
+   "rownames": [
+    "Garabit Viaduct"
+   ],
+   "art_md5": "26b7417f08b4c0f24a715d4caf0605f5"
+  },
+  "promenade-des-anglais": {
+   "slug": "promenade-des-anglais",
+   "n": 346,
+   "name": "Promenade des Anglais",
+   "id": "icon:Q1849491",
+   "ids": [
+    "icon:Q1849491"
+   ],
+   "rownames": [
+    "Promenade des Anglais"
+   ],
+   "art_md5": "0255a8e6712a64f988f9422abb1d3547"
+  },
+  "valensole-lavender-fields": {
+   "slug": "valensole-lavender-fields",
+   "n": 349,
+   "name": "Valensole Lavender Fields",
+   "id": "icon:valensole-lavender-fields",
+   "ids": [
+    "icon:valensole-lavender-fields"
+   ],
+   "rownames": [],
+   "art_md5": "9f3b321150892caa48cfb1fdc32bbbb9"
+  },
+  "la-croisette": {
+   "slug": "la-croisette",
+   "n": 350,
+   "name": "La Croisette",
+   "id": "icon:la-croisette",
+   "ids": [
+    "icon:la-croisette"
+   ],
+   "rownames": [
+    "La Croisette"
+   ],
+   "art_md5": "2f18e40930f12554fc71c19c387a2d2d"
+  },
+  "saint-tropez-harbour": {
+   "slug": "saint-tropez-harbour",
+   "n": 351,
+   "name": "Saint-Tropez Harbour",
+   "id": "icon:saint-tropez-harbour",
+   "ids": [
+    "icon:saint-tropez-harbour"
+   ],
+   "rownames": [],
+   "art_md5": "09605cd84ab1e790c60a22b3ddbb69dd"
+  },
+  "vieux-port-marseille": {
+   "slug": "vieux-port",
+   "n": 352,
+   "name": "Vieux Port",
+   "id": "icon:vieux-port",
+   "ids": [
+    "icon:vieux-port",
+    "wikidata:Q437959"
+   ],
+   "rownames": [
+    "Vieux Port"
+   ],
+   "art_md5": "cc4a70f3411e95aee520b453d9887338",
+   "renamed": true,
+   "city": "Marseille",
+   "area": "Provence-Alpes-Côte d'Azur"
+  },
+  "musee-des-civilisations-de-leurope-et-de-la-mediterranee": {
+   "slug": "musee-des-civilisations-de-leurope-et-de-la-mediterranee",
+   "n": 354,
+   "name": "Musée des Civilisations de l'Europe et de la Méditerranée",
+   "id": "wikidata:Q2808698",
+   "ids": [
+    "wikidata:Q2808698"
+   ],
+   "rownames": [
+    "Musée des Civilisations de l'Europe et de la Méditerranée"
+   ],
+   "art_md5": "fdcf636a9101041e184c9f1e6396dc0d"
+  },
+  "chateau-dif-marseille": {
+   "slug": "chateau-dif",
+   "n": 355,
+   "name": "Château d'If",
+   "id": "icon:chateau-dif",
+   "ids": [
+    "icon:chateau-dif",
+    "wikidata:Q622500"
+   ],
+   "rownames": [
+    "Château d'If"
+   ],
+   "art_md5": "862ecfe24a5ff661e80034a385884f82",
+   "renamed": true,
+   "city": "Marseille",
+   "area": "Provence-Alpes-Côte d'Azur"
+  },
+  "pont-saint-benezet": {
+   "slug": "pont-saint-benezet",
+   "n": 356,
+   "name": "Pont Saint-Bénezet",
+   "id": "wikidata:Q284444",
+   "ids": [
+    "wikidata:Q284444"
+   ],
+   "rownames": [
+    "Pont Saint-Bénezet"
+   ],
+   "art_md5": "cfaf5d74a42e59797d09c6b9801d2ef4"
+  },
+  "vieux-nice": {
+   "slug": "vieux-nice",
+   "n": 357,
+   "name": "Vieux Nice",
+   "id": "icon:vieux-nice",
+   "ids": [
+    "icon:vieux-nice"
+   ],
+   "rownames": [
+    "Vieux Nice"
+   ],
+   "art_md5": "7f5532d32901b03f4efb07c7bbdbea38"
+  },
+  "colline-du-chateau": {
+   "slug": "colline-du-chateau",
+   "n": 358,
+   "name": "Colline du Château",
+   "id": "wv:nice-colline-du-chateau",
+   "ids": [
+    "wv:nice-colline-du-chateau"
+   ],
+   "rownames": [
+    "Colline du Château"
+   ],
+   "art_md5": "535427e96335ab7c5fbb281b1eff3b50"
+  },
+  "nice-carnival": {
+   "slug": "nice-carnival",
+   "n": 359,
+   "name": "Nice Carnival",
+   "id": "icon:Q35253",
+   "ids": [
+    "icon:Q35253"
+   ],
+   "rownames": [
+    "Nice Carnival"
+   ],
+   "art_md5": "8a8de1f11795e81b93062658d300d857"
+  },
+  "eze": {
+   "slug": "eze",
+   "n": 360,
+   "name": "Èze",
+   "id": "icon:eze",
+   "ids": [
+    "icon:eze"
+   ],
+   "rownames": [
+    "Èze"
+   ],
+   "art_md5": "4b953082718d6c2ff467391ff0a9de92"
+  },
+  "saint-paul-de-vence": {
+   "slug": "saint-paul-de-vence",
+   "n": 361,
+   "name": "Saint-Paul-de-Vence",
+   "id": "icon:Q208260",
+   "ids": [
+    "icon:Q208260"
+   ],
+   "rownames": [
+    "Saint-Paul-de-Vence"
+   ],
+   "art_md5": "c4a8f29fe37d290d093080518436820c"
+  },
+  "cannes-film-festival": {
+   "slug": "cannes-film-festival",
+   "n": 362,
+   "name": "Cannes Film Festival",
+   "id": "icon:cannes-film-festival",
+   "ids": [
+    "icon:cannes-film-festival"
+   ],
+   "rownames": [
+    "Cannes Film Festival"
+   ],
+   "art_md5": "a2a4816226655c66505793476ac79fde"
+  },
+  "iles-de-lerins": {
+   "slug": "iles-de-lerins",
+   "n": 363,
+   "name": "Îles de Lérins",
+   "id": "icon:iles-de-lerins",
+   "ids": [
+    "icon:iles-de-lerins"
+   ],
+   "rownames": [
+    "Îles de Lérins"
+   ],
+   "art_md5": "4bd8efa4972e76993bb24305c2b02da8"
+  },
+  "pampelonne-beach": {
+   "slug": "pampelonne-beach",
+   "n": 364,
+   "name": "Pampelonne Beach",
+   "id": "wikidata:Q7400834",
+   "ids": [
+    "wikidata:Q7400834"
+   ],
+   "rownames": [
+    "Pampelonne Beach"
+   ],
+   "art_md5": "ad1a6fce1b3dbf8bea97f7605b95194c"
+  },
+  "cours-mirabeau": {
+   "slug": "cours-mirabeau",
+   "n": 365,
+   "name": "Cours Mirabeau",
+   "id": "icon:cours-mirabeau",
+   "ids": [
+    "icon:cours-mirabeau"
+   ],
+   "rownames": [
+    "Cours Mirabeau"
+   ],
+   "art_md5": "5cc8661aee7bad7821d32c3b466131ce"
+  },
+  "montagne-sainte-victoire": {
+   "slug": "montagne-sainte-victoire",
+   "n": 366,
+   "name": "Montagne Sainte-Victoire",
+   "id": "icon:montagne-sainte-victoire",
+   "ids": [
+    "icon:montagne-sainte-victoire"
+   ],
+   "rownames": [
+    "Montagne Sainte-Victoire"
+   ],
+   "art_md5": "2aafe1dec22a979f911caab46ea44ff3"
+  },
+  "moustiers-sainte-marie": {
+   "slug": "moustiers-sainte-marie",
+   "n": 368,
+   "name": "Moustiers-Sainte-Marie",
+   "id": "icon:moustiers-sainte-marie",
+   "ids": [
+    "icon:moustiers-sainte-marie"
+   ],
+   "rownames": [
+    "Moustiers-Sainte-Marie"
+   ],
+   "art_md5": "3837438910f68f6aaa8f65b49ba3091b"
+  },
+  "abbaye-de-senanque": {
+   "slug": "abbaye-de-senanque",
+   "n": 369,
+   "name": "Abbaye de Sénanque",
+   "id": "wikidata:Q1245463",
+   "ids": [
+    "wikidata:Q1245463"
+   ],
+   "rownames": [
+    "Abbaye de Sénanque"
+   ],
+   "art_md5": "bf3501eef6bcfd95f9fa1feaf1c5def2"
+  },
+  "gordes": {
+   "slug": "gordes",
+   "n": 370,
+   "name": "Gordes",
+   "id": "icon:gordes",
+   "ids": [
+    "icon:gordes"
+   ],
+   "rownames": [
+    "Gordes"
+   ],
+   "art_md5": "9eb5bff39bb94cb59926d6a091c04344"
+  },
+  "roussillon-ochre-trail": {
+   "slug": "roussillon-ochre-trail",
+   "n": 371,
+   "name": "Roussillon Ochre Trail",
+   "id": "icon:roussillon-ochre-trail",
+   "ids": [
+    "icon:roussillon-ochre-trail"
+   ],
+   "rownames": [
+    "Roussillon Ochre Trail"
+   ],
+   "art_md5": "f8a1497a3f6cabfd517a51b519260cdb"
+  },
+  "mont-ventoux": {
+   "slug": "mont-ventoux",
+   "n": 372,
+   "name": "Mont Ventoux",
+   "id": "icon:mont-ventoux",
+   "ids": [
+    "icon:mont-ventoux"
+   ],
+   "rownames": [
+    "Mont Ventoux"
+   ],
+   "art_md5": "b8c6d16ebe88fe3d424c91858a378e17"
+  },
+  "les-baux-de-provence": {
+   "slug": "les-baux-de-provence",
+   "n": 373,
+   "name": "Les Baux-de-Provence",
+   "id": "icon:les-baux-de-provence",
+   "ids": [
+    "icon:les-baux-de-provence"
+   ],
+   "rownames": [
+    "Les Baux-de-Provence"
+   ],
+   "art_md5": "6c7bf02a6b74db77ffbbf77380915180"
+  },
+  "carrieres-de-lumieres": {
+   "slug": "carrieres-de-lumieres",
+   "n": 374,
+   "name": "Carrières de Lumières",
+   "id": "wikidata:Q2796346",
+   "ids": [
+    "wikidata:Q2796346"
+   ],
+   "rownames": [
+    "Carrières de Lumières"
+   ],
+   "art_md5": "8a406152f58530c9e2a9dfa9d3f859e6"
+  },
+  "arenes-darles": {
+   "slug": "arenes-darles",
+   "n": 375,
+   "name": "Arènes d'Arles",
+   "id": "wikidata:Q181189",
+   "ids": [
+    "wikidata:Q181189"
+   ],
+   "rownames": [
+    "Arènes d'Arles"
+   ],
+   "art_md5": "dfe500617101d6035da66050317acd7a"
+  },
+  "camargue": {
+   "slug": "camargue",
+   "n": 376,
+   "name": "Camargue",
+   "id": "wikidata:Q218151",
+   "ids": [
+    "wikidata:Q218151"
+   ],
+   "rownames": [
+    "Camargue"
+   ],
+   "art_md5": "16ef1d81819822c557e10de94f92ce35"
+  },
+  "theatre-antique": {
+   "slug": "theatre-antique",
+   "n": 377,
+   "name": "Théâtre Antique",
+   "id": "wikidata:Q958961",
+   "ids": [
+    "wikidata:Q958961"
+   ],
+   "rownames": [
+    "Théâtre Antique"
+   ],
+   "art_md5": "8d38631ed731b4a490a33bb1bb01460f"
+  },
+  "antibes-old-town": {
+   "slug": "antibes-old-town",
+   "n": 378,
+   "name": "Antibes Old Town",
+   "id": "icon:antibes-old-town",
+   "ids": [
+    "icon:antibes-old-town"
+   ],
+   "rownames": [],
+   "art_md5": "af7c551e4f9531c731defc2bf0f05499"
+  },
+  "picasso-museum-antibes": {
+   "slug": "picasso-museum-antibes",
+   "n": 379,
+   "name": "Picasso Museum Antibes",
+   "id": "icon:picasso-museum-antibes",
+   "ids": [
+    "icon:picasso-museum-antibes"
+   ],
+   "rownames": [
+    "Picasso Museum Antibes"
+   ],
+   "art_md5": "24a0bfe019350583968e5035164af824"
+  },
+  "parfumerie-fragonard-the-history-factory": {
+   "slug": "parfumerie-fragonard-the-history-factory",
+   "n": 380,
+   "name": "Parfumerie Fragonard - The History Factory",
+   "id": "wikidata:Q2407783",
+   "ids": [
+    "wikidata:Q2407783"
+   ],
+   "rownames": [
+    "Parfumerie Fragonard - The History Factory"
+   ],
+   "art_md5": "c7321f20006d2dc36a81d6ac0503315c"
+  },
+  "menton-old-town": {
+   "slug": "menton-old-town",
+   "n": 381,
+   "name": "Menton Old Town",
+   "id": "icon:menton-old-town",
+   "ids": [
+    "icon:menton-old-town"
+   ],
+   "rownames": [],
+   "art_md5": "799a6f3f43af25d50706a39c7a85f1f6"
+  },
+  "villa-ephrussi-de-rothschild": {
+   "slug": "villa-ephrussi-de-rothschild",
+   "n": 382,
+   "name": "Villa Ephrussi de Rothschild",
+   "id": "icon:villa-ephrussi-de-rothschild",
+   "ids": [
+    "icon:villa-ephrussi-de-rothschild"
+   ],
+   "rownames": [
+    "Villa Ephrussi de Rothschild"
+   ],
+   "art_md5": "3709cad633c51f0f48938d787bbb30a8"
+  },
+  "porquerolles": {
+   "slug": "porquerolles",
+   "n": 383,
+   "name": "Porquerolles",
+   "id": "icon:porquerolles",
+   "ids": [
+    "icon:porquerolles"
+   ],
+   "rownames": [
+    "Porquerolles"
+   ],
+   "art_md5": "eb5a76b86ef7bb36977fe6499a251f63"
+  },
+  "mercantour-national-park": {
+   "slug": "mercantour-national-park",
+   "n": 384,
+   "name": "Mercantour National Park",
+   "id": "icon:Q1535042",
+   "ids": [
+    "icon:Q1535042"
+   ],
+   "rownames": [
+    "Mercantour National Park"
+   ],
+   "art_md5": "4dd130c64dcf28105f1e981d537020a2"
+  },
+  "briancon-vauban-fortifications": {
+   "slug": "briancon-vauban-fortifications",
+   "n": 385,
+   "name": "Briançon Vauban Fortifications",
+   "id": "icon:briancon-vauban-fortifications",
+   "ids": [
+    "icon:briancon-vauban-fortifications"
+   ],
+   "rownames": [
+    "Briançon Vauban Fortifications"
+   ],
+   "art_md5": "019b90b0cb5f7d090975d2d4241300c7"
+  },
+  "saint-paul-de-mausole": {
+   "slug": "saint-paul-de-mausole",
+   "n": 386,
+   "name": "Saint-Paul de Mausole",
+   "id": "wikidata:Q334199",
+   "ids": [
+    "wikidata:Q334199"
+   ],
+   "rownames": [
+    "Saint-Paul de Mausole"
+   ],
+   "art_md5": "0ee5a4a1c7fc2285d6545bb9d22436e5"
+  },
+  "glanum": {
+   "slug": "glanum",
+   "n": 387,
+   "name": "Glanum",
+   "id": "wikidata:Q674543",
+   "ids": [
+    "wikidata:Q674543"
+   ],
+   "rownames": [
+    "Glanum"
+   ],
+   "art_md5": "c47467e1a4a11e2588977fac0ff9bd2b"
+  },
+  "le-panier": {
+   "slug": "le-panier",
+   "n": 388,
+   "name": "Le Panier",
+   "id": "wikidata:Q2426692",
+   "ids": [
+    "wikidata:Q2426692"
+   ],
+   "rownames": [
+    "Le Panier"
+   ],
+   "art_md5": "b9a4e62152e405b7a84dabcf8a90003e"
+  },
+  "palais-longchamp": {
+   "slug": "palais-longchamp",
+   "n": 389,
+   "name": "Palais Longchamp",
+   "id": "wikidata:Q1619084",
+   "ids": [
+    "wikidata:Q1619084"
+   ],
+   "rownames": [
+    "Palais Longchamp"
+   ],
+   "art_md5": "29314c35e1077a8b213c0b9de128eb93"
+  },
+  "cassis": {
+   "slug": "cassis",
+   "n": 390,
+   "name": "Cassis",
+   "id": "icon:cassis",
+   "ids": [
+    "icon:cassis"
+   ],
+   "rownames": [
+    "Cassis"
+   ],
+   "art_md5": "4e5c799bdbffbc248d3aad9f389efaab"
+  },
+  "atelier-cezanne": {
+   "slug": "atelier-cezanne",
+   "n": 391,
+   "name": "Atelier Cézanne",
+   "id": "wikidata:Q754053",
+   "ids": [
+    "wikidata:Q754053"
+   ],
+   "rownames": [
+    "Atelier Cézanne"
+   ],
+   "art_md5": "e4a9e8b65db0da7588988f2caebb1269"
+  },
+  "lisle-sur-la-sorgue-antiques-market": {
+   "slug": "lisle-sur-la-sorgue-antiques-market",
+   "n": 393,
+   "name": "L'Isle-sur-la-Sorgue Antiques Market",
+   "id": "icon:lisle-sur-la-sorgue-antiques-market",
+   "ids": [
+    "icon:lisle-sur-la-sorgue-antiques-market"
+   ],
+   "rownames": [
+    "L'Isle-sur-la-Sorgue Antiques Market"
+   ],
+   "art_md5": "9468c867c4dd5aae9cc9313c64d9c3c8"
+  },
+  "lourmarin": {
+   "slug": "lourmarin",
+   "n": 394,
+   "name": "Lourmarin",
+   "id": "icon:lourmarin",
+   "ids": [
+    "icon:lourmarin"
+   ],
+   "rownames": [
+    "Lourmarin"
+   ],
+   "art_md5": "ef647975c27f8c802246ec0c9c76c7b7"
+  },
+  "avignon-festival": {
+   "slug": "avignon-festival",
+   "n": 395,
+   "name": "Avignon Festival",
+   "id": "icon:avignon-festival",
+   "ids": [
+    "icon:avignon-festival"
+   ],
+   "rownames": [
+    "Avignon Festival"
+   ],
+   "art_md5": "b60c92c213b5a8541de3ebb803d51243"
+  },
+  "saintes-maries-de-la-mer": {
+   "slug": "saintes-maries-de-la-mer",
+   "n": 396,
+   "name": "Saintes-Maries-de-la-Mer",
+   "id": "icon:saintes-maries-de-la-mer",
+   "ids": [
+    "icon:saintes-maries-de-la-mer"
+   ],
+   "rownames": [
+    "Saintes-Maries-de-la-Mer"
+   ],
+   "art_md5": "003c0ff2ad629af14e6421ef34155bb0"
+  },
+  "vaison-la-romaine": {
+   "slug": "vaison-la-romaine",
+   "n": 397,
+   "name": "Vaison-la-Romaine",
+   "id": "icon:vaison-la-romaine",
+   "ids": [
+    "icon:vaison-la-romaine"
+   ],
+   "rownames": [
+    "Vaison-la-Romaine"
+   ],
+   "art_md5": "d1ef5f8bd3e26813723fad270ddd5a6f"
+  },
+  "chateauneuf-du-pape": {
+   "slug": "chateauneuf-du-pape",
+   "n": 398,
+   "name": "Châteauneuf-du-Pape",
+   "id": "icon:chateauneuf-du-pape",
+   "ids": [
+    "icon:chateauneuf-du-pape"
+   ],
+   "rownames": [
+    "Châteauneuf-du-Pape"
+   ],
+   "art_md5": "1e6b955875f1b8543ae20b6cc2c3ce00"
+  },
+  "cours-saleya-market": {
+   "slug": "cours-saleya-market",
+   "n": 399,
+   "name": "Cours Saleya Market",
+   "id": "icon:cours-saleya-market",
+   "ids": [
+    "icon:cours-saleya-market"
+   ],
+   "rownames": [
+    "Cours Saleya Market"
+   ],
+   "art_md5": "dc950a9dfa5fa3381ab9546c2ff8eb70"
+  },
+  "musee-matisse": {
+   "slug": "musee-matisse",
+   "n": 400,
+   "name": "Musée Matisse",
+   "id": "wikidata:Q1211926",
+   "ids": [
+    "wikidata:Q1211926"
+   ],
+   "rownames": [
+    "Musée Matisse"
+   ],
+   "art_md5": "299b1461482c64f27606185e5cde8716"
+  },
+  "musee-marc-chagall": {
+   "slug": "musee-marc-chagall",
+   "n": 401,
+   "name": "Musée Marc Chagall",
+   "id": "wikidata:Q3329265",
+   "ids": [
+    "wikidata:Q3329265"
+   ],
+   "rownames": [
+    "Musée Marc Chagall"
+   ],
+   "art_md5": "176dda816c65d521190bbfbc9bec2e20"
+  },
+  "cap-dantibes": {
+   "slug": "cap-dantibes",
+   "n": 403,
+   "name": "Cap d'Antibes",
+   "id": "wv:antibes-le-sentier-du-littoral-cap-d-antibes",
+   "ids": [
+    "wv:antibes-le-sentier-du-littoral-cap-d-antibes"
+   ],
+   "rownames": [
+    "Le Sentier Du Littoral, Cap D'antibes"
+   ],
+   "art_md5": "5ed6482b0670bb181d9b6b1a87464a10"
+  },
+  "port-grimaud": {
+   "slug": "port-grimaud",
+   "n": 404,
+   "name": "Port Grimaud",
+   "id": "icon:port-grimaud",
+   "ids": [
+    "icon:port-grimaud"
+   ],
+   "rownames": [
+    "Port Grimaud"
+   ],
+   "art_md5": "ea7c821dcc75a68b33c4b54b574b5b87"
+  },
+  "villefranche-sur-mer": {
+   "slug": "villefranche-sur-mer",
+   "n": 405,
+   "name": "Villefranche-sur-Mer",
+   "id": "icon:villefranche-sur-mer",
+   "ids": [
+    "icon:villefranche-sur-mer"
+   ],
+   "rownames": [
+    "Villefranche-sur-Mer"
+   ],
+   "art_md5": "77ef105858a735b17cf70c504a27ac29"
+  },
+  "port-cros-national-park": {
+   "slug": "port-cros-national-park",
+   "n": 406,
+   "name": "Port-Cros National Park",
+   "id": "icon:Q388279",
+   "ids": [
+    "icon:Q388279"
+   ],
+   "rownames": [
+    "Port-Cros National Park"
+   ],
+   "art_md5": "f4dd1257b18c34d4888e833802d5ae91"
+  },
+  "bormes-les-mimosas": {
+   "slug": "bormes-les-mimosas",
+   "n": 407,
+   "name": "Bormes-les-Mimosas",
+   "id": "icon:bormes-les-mimosas",
+   "ids": [
+    "icon:bormes-les-mimosas"
+   ],
+   "rownames": [
+    "Bormes-les-Mimosas"
+   ],
+   "art_md5": "5f72c8d4f8c8e414d4716f38bc0a6129"
+  },
+  "basilica-of-saint-mary-magdalene": {
+   "slug": "basilica-of-saint-mary-magdalene",
+   "n": 408,
+   "name": "Basilica of Saint Mary Magdalene",
+   "id": "wikidata:Q2335164",
+   "ids": [
+    "wikidata:Q2335164"
+   ],
+   "rownames": [
+    "Basilica of Saint Mary Magdalene"
+   ],
+   "art_md5": "f766bdaea772792347ccda668bee6e65"
+  },
+  "vallee-des-merveilles": {
+   "slug": "vallee-des-merveilles",
+   "n": 409,
+   "name": "Vallée des Merveilles",
+   "id": "wikidata:Q736943",
+   "ids": [
+    "wikidata:Q736943"
+   ],
+   "rownames": [
+    "Vallée des Merveilles"
+   ],
+   "art_md5": "ad3fbef3e57e8588a3fed594f1e98af5"
+  },
+  "lac-de-serre-poncon": {
+   "slug": "lac-de-serre-poncon",
+   "n": 410,
+   "name": "Lac de Serre-Ponçon",
+   "id": "icon:lac-de-serre-poncon",
+   "ids": [
+    "icon:lac-de-serre-poncon"
+   ],
+   "rownames": [
+    "Lac de Serre-Ponçon"
+   ],
+   "art_md5": "8db792178547857971e73f569b8c1c95"
+  },
+  "sisteron-citadel": {
+   "slug": "sisteron-citadel",
+   "n": 411,
+   "name": "Sisteron Citadel",
+   "id": "wikidata:Q206260",
+   "ids": [
+    "wikidata:Q206260"
+   ],
+   "rownames": [
+    "Sisteron Citadel"
+   ],
+   "art_md5": "41a8e6085495ce394b51cb41509acfdc"
+  },
+  "entrevaux": {
+   "slug": "entrevaux",
+   "n": 412,
+   "name": "Entrevaux",
+   "id": "icon:entrevaux",
+   "ids": [
+    "icon:entrevaux"
+   ],
+   "rownames": [
+    "Entrevaux"
+   ],
+   "art_md5": "feef1ec68544d3d676644c4eb960f291"
+  },
+  "martigues": {
+   "slug": "martigues",
+   "n": 414,
+   "name": "Martigues",
+   "id": "icon:martigues",
+   "ids": [
+    "icon:martigues"
+   ],
+   "rownames": [
+    "Martigues"
+   ],
+   "art_md5": "fcec099ebec9c0cd48335b2cfbed7ff6"
+  },
+  "thoronet-abbey": {
+   "slug": "thoronet-abbey",
+   "n": 415,
+   "name": "Thoronet Abbey",
+   "id": "icon:thoronet-abbey",
+   "ids": [
+    "icon:thoronet-abbey"
+   ],
+   "rownames": [
+    "Thoronet Abbey"
+   ],
+   "art_md5": "5eda9693f69abc825295cd53ff5d9c25"
+  },
+  "millau-viaduct": {
+   "slug": "millau-viaduct",
+   "n": 419,
+   "name": "Millau Viaduct",
+   "id": "icon:Q99236",
+   "ids": [
+    "icon:Q99236"
+   ],
+   "rownames": [
+    "Millau Viaduct"
+   ],
+   "art_md5": "57a4180b2367199eec2fc661c25df835"
+  },
+  "sanctuary-of-lourdes": {
+   "slug": "sanctuary-of-lourdes",
+   "n": 420,
+   "name": "Sanctuary of Lourdes",
+   "id": "icon:Q7709620",
+   "ids": [
+    "icon:Q7709620"
+   ],
+   "rownames": [
+    "Sanctuary of Lourdes"
+   ],
+   "art_md5": "01fbf226770de06094fa0cdce8abccf2"
+  },
+  "canal-du-midi": {
+   "slug": "canal-du-midi",
+   "n": 421,
+   "name": "Canal du Midi",
+   "id": "icon:canal-du-midi",
+   "ids": [
+    "icon:canal-du-midi"
+   ],
+   "rownames": [
+    "Canal du Midi"
+   ],
+   "art_md5": "3fcb3a8e89b5f5533b0fb74fd67e9ccb"
+  },
+  "capitole": {
+   "slug": "capitole",
+   "n": 422,
+   "name": "Capitole",
+   "id": "wikidata:Q2351013",
+   "ids": [
+    "wikidata:Q2351013"
+   ],
+   "rownames": [
+    "Capitole"
+   ],
+   "art_md5": "49f146f0d820b7128fd264f29fdbc6f5"
+  },
+  "basilique-saint-sernin": {
+   "slug": "basilique-saint-sernin",
+   "n": 423,
+   "name": "Basilique Saint-Sernin",
+   "id": "wikidata:Q1010268",
+   "ids": [
+    "wikidata:Q1010268"
+   ],
+   "rownames": [
+    "Basilique Saint-Sernin"
+   ],
+   "art_md5": "0d885110b2403a272f171198b1e55618"
+  },
+  "cite-de-lespace": {
+   "slug": "cite-de-lespace",
+   "n": 424,
+   "name": "Cité de l'Espace",
+   "id": "wikidata:Q1094325",
+   "ids": [
+    "wikidata:Q1094325"
+   ],
+   "rownames": [
+    "Cité de l'Espace"
+   ],
+   "art_md5": "b7284a8b0b6c0ab04e8b19daddafa46c"
+  },
+  "la-place-de-la-comedie": {
+   "slug": "la-place-de-la-comedie",
+   "n": 425,
+   "name": "La Place de la Comédie",
+   "id": "wikidata:Q1065164",
+   "ids": [
+    "wikidata:Q1065164"
+   ],
+   "rownames": [
+    "La Place de la Comédie"
+   ],
+   "art_md5": "168690adb51b81d709dd8faead41015f"
+  },
+  "les-arenes": {
+   "slug": "les-arenes",
+   "n": 426,
+   "name": "Les Arènes",
+   "id": "wikidata:Q179656",
+   "ids": [
+    "wikidata:Q179656"
+   ],
+   "rownames": [
+    "Les Arènes"
+   ],
+   "art_md5": "e52df94b62086165deff41b9a9ef6e32"
+  },
+  "maison-carree": {
+   "slug": "maison-carree",
+   "n": 427,
+   "name": "Maison Carrée",
+   "id": "icon:Q677659",
+   "ids": [
+    "icon:Q677659"
+   ],
+   "rownames": [
+    "Maison Carrée"
+   ],
+   "art_md5": "376cbce07b43d3257fceb8485b8c739f"
+  },
+  "aigues-mortes": {
+   "slug": "aigues-mortes",
+   "n": 428,
+   "name": "Aigues-Mortes",
+   "id": "icon:aigues-mortes",
+   "ids": [
+    "icon:aigues-mortes"
+   ],
+   "rownames": [
+    "Aigues-Mortes"
+   ],
+   "art_md5": "61802a0d7de3942da182d2e62fcf0eef"
+  },
+  "albi-cathedral": {
+   "slug": "albi-cathedral",
+   "n": 429,
+   "name": "Albi Cathedral",
+   "id": "icon:Q94744",
+   "ids": [
+    "icon:Q94744"
+   ],
+   "rownames": [
+    "Albi Cathedral"
+   ],
+   "art_md5": "d7ee600e0c025c43931b0ed167156360"
+  },
+  "cordes-sur-ciel-bastide": {
+   "slug": "cordes-sur-ciel-bastide",
+   "n": 430,
+   "name": "Cordes-sur-Ciel Bastide",
+   "id": "icon:cordes-sur-ciel-bastide",
+   "ids": [
+    "icon:cordes-sur-ciel-bastide"
+   ],
+   "rownames": [
+    "Cordes-sur-Ciel Bastide"
+   ],
+   "art_md5": "3a95701048455d35e6f1b079ff9b308e"
+  },
+  "saint-guilhem-le-desert": {
+   "slug": "saint-guilhem-le-desert",
+   "n": 432,
+   "name": "Saint-Guilhem-le-Désert",
+   "id": "icon:saint-guilhem-le-desert",
+   "ids": [
+    "icon:saint-guilhem-le-desert"
+   ],
+   "rownames": [
+    "Saint-Guilhem-le-Désert"
+   ],
+   "art_md5": "17a565bc0f78e084c12ea937068151f9"
+  },
+  "collioure": {
+   "slug": "collioure",
+   "n": 433,
+   "name": "Collioure",
+   "id": "icon:collioure",
+   "ids": [
+    "icon:collioure"
+   ],
+   "rownames": [
+    "Collioure"
+   ],
+   "art_md5": "26472dae75500a3d2b1595a952067846"
+  },
+  "cirque-de-gavarnie": {
+   "slug": "cirque-de-gavarnie",
+   "n": 434,
+   "name": "Cirque de Gavarnie",
+   "id": "wikidata:Q1093112",
+   "ids": [
+    "wikidata:Q1093112"
+   ],
+   "rownames": [
+    "Cirque de Gavarnie"
+   ],
+   "art_md5": "6b5079775c13ea444e7755960f85b750"
+  },
+  "pic-du-midi-de-bigorre": {
+   "slug": "pic-du-midi-de-bigorre",
+   "n": 435,
+   "name": "Pic du Midi de Bigorre",
+   "id": "icon:pic-du-midi-de-bigorre",
+   "ids": [
+    "icon:pic-du-midi-de-bigorre"
+   ],
+   "rownames": [
+    "Pic du Midi de Bigorre"
+   ],
+   "art_md5": "2a3bab4a6dbf72fb83a113251ce759dd"
+  },
+  "col-du-tourmalet": {
+   "slug": "col-du-tourmalet",
+   "n": 436,
+   "name": "Col du Tourmalet",
+   "id": "icon:col-du-tourmalet",
+   "ids": [
+    "icon:col-du-tourmalet"
+   ],
+   "rownames": [
+    "Col du Tourmalet"
+   ],
+   "art_md5": "b701566e22d6c72c91f132b62bdec949"
+  },
+  "pyrenees-national-park": {
+   "slug": "pyrenees-national-park",
+   "n": 437,
+   "name": "Pyrénées National Park",
+   "id": "icon:Q738435",
+   "ids": [
+    "icon:Q738435"
+   ],
+   "rownames": [
+    "Pyrénées National Park"
+   ],
+   "art_md5": "7fce0ca6a877d5f9242b31439f23fee7"
+  },
+  "chateau-de-foix": {
+   "slug": "chateau-de-foix",
+   "n": 438,
+   "name": "Château de Foix",
+   "id": "icon:Q1011806",
+   "ids": [
+    "icon:Q1011806"
+   ],
+   "rownames": [
+    "Château de Foix"
+   ],
+   "art_md5": "535544ba49973b4d1d6c33c3a3c118f8"
+  },
+  "chateau-de-montsegur": {
+   "slug": "chateau-de-montsegur",
+   "n": 439,
+   "name": "Château de Montségur",
+   "id": "icon:Q1013191",
+   "ids": [
+    "icon:Q1013191"
+   ],
+   "rownames": [
+    "Château de Montségur"
+   ],
+   "art_md5": "2cb7199706983ced2ead7d87c7a0cdf6"
+  },
+  "chateau-de-peyrepertuse": {
+   "slug": "chateau-de-peyrepertuse",
+   "n": 440,
+   "name": "Château de Peyrepertuse",
+   "id": "wikidata:Q944597",
+   "ids": [
+    "wikidata:Q944597"
+   ],
+   "rownames": [
+    "Château de Peyrepertuse"
+   ],
+   "art_md5": "e76f01df04afd27023cea928511102f8"
+  },
+  "cevennes-national-park": {
+   "slug": "cevennes-national-park",
+   "n": 441,
+   "name": "Cévennes National Park",
+   "id": "icon:Q1368807",
+   "ids": [
+    "icon:Q1368807"
+   ],
+   "rownames": [
+    "Cévennes National Park"
+   ],
+   "art_md5": "0fadadfee4cad751357c6a24cbf7bb9a"
+  },
+  "la-bambouseraie-en-cevennes": {
+   "slug": "la-bambouseraie-en-cevennes",
+   "n": 442,
+   "name": "La Bambouseraie en Cévennes",
+   "id": "icon:la-bambouseraie-en-cevennes",
+   "ids": [
+    "icon:la-bambouseraie-en-cevennes"
+   ],
+   "rownames": [
+    "La Bambouseraie en Cévennes"
+   ],
+   "art_md5": "1824440678c6fe68cc15996cffa75747"
+  },
+  "uzes": {
+   "slug": "uzes",
+   "n": 443,
+   "name": "Uzès",
+   "id": "icon:uzes",
+   "ids": [
+    "icon:uzes"
+   ],
+   "rownames": [
+    "Uzès"
+   ],
+   "art_md5": "83f332b74d8a83e7b5a8e2ac9f2ab662"
+  },
+  "abbey-of-sainte-foy": {
+   "slug": "abbey-of-sainte-foy",
+   "n": 444,
+   "name": "Abbey of Sainte-Foy",
+   "id": "wikidata:Q670092",
+   "ids": [
+    "wikidata:Q670092"
+   ],
+   "rownames": [
+    "Abbey of Sainte-Foy"
+   ],
+   "art_md5": "a2a753267105816546d059bc383c105d"
+  },
+  "soulages-museum": {
+   "slug": "soulages-museum",
+   "n": 445,
+   "name": "Soulages Museum",
+   "id": "wikidata:Q3329349",
+   "ids": [
+    "wikidata:Q3329349"
+   ],
+   "rownames": [
+    "Soulages Museum"
+   ],
+   "art_md5": "41156030ef452425efedd1413718f258"
+  },
+  "roquefort-cheese-caves": {
+   "slug": "roquefort-cheese-caves",
+   "n": 446,
+   "name": "Roquefort Cheese Caves",
+   "id": "icon:roquefort-cheese-caves",
+   "ids": [
+    "icon:roquefort-cheese-caves"
+   ],
+   "rownames": [
+    "Roquefort Cheese Caves"
+   ],
+   "art_md5": "7038fef7ac933cc0b54704bb2a63d153"
+  },
+  "saint-cirq-lapopie": {
+   "slug": "saint-cirq-lapopie",
+   "n": 447,
+   "name": "Saint-Cirq-Lapopie",
+   "id": "icon:saint-cirq-lapopie",
+   "ids": [
+    "icon:saint-cirq-lapopie"
+   ],
+   "rownames": [
+    "Saint-Cirq-Lapopie"
+   ],
+   "art_md5": "bebe76e4e35ede584b01ffd681579f8b"
+  },
+  "pont-valentre": {
+   "slug": "pont-valentre",
+   "n": 448,
+   "name": "Pont Valentré",
+   "id": "wikidata:Q1816823",
+   "ids": [
+    "wikidata:Q1816823"
+   ],
+   "rownames": [
+    "Pont Valentré"
+   ],
+   "art_md5": "c517d8231bffe6e433963663e26bb8f9"
+  },
+  "padirac-cave": {
+   "slug": "padirac-cave",
+   "n": 449,
+   "name": "Padirac Cave",
+   "id": "icon:Q1540116",
+   "ids": [
+    "icon:Q1540116"
+   ],
+   "rownames": [
+    "Padirac Cave"
+   ],
+   "art_md5": "7195cbf49bbab83e3ec1a808305af74a"
+  },
+  "pech-merle-cave": {
+   "slug": "pech-merle-cave",
+   "n": 450,
+   "name": "Pech Merle cave",
+   "id": "icon:Q1758359",
+   "ids": [
+    "icon:Q1758359"
+   ],
+   "rownames": [
+    "Pech Merle cave"
+   ],
+   "art_md5": "5ae76522cb3ac09ff10fa37951004b48"
+  },
+  "moissac-abbey": {
+   "slug": "moissac-abbey",
+   "n": 451,
+   "name": "Moissac Abbey",
+   "id": "icon:moissac-abbey",
+   "ids": [
+    "icon:moissac-abbey"
+   ],
+   "rownames": [
+    "Moissac Abbey"
+   ],
+   "art_md5": "1465643c65eb613f6d853fe255e149bf"
+  },
+  "train-jaune": {
+   "slug": "train-jaune",
+   "n": 452,
+   "name": "Train Jaune",
+   "id": "icon:train-jaune",
+   "ids": [
+    "icon:train-jaune"
+   ],
+   "rownames": [
+    "Train Jaune"
+   ],
+   "art_md5": "2793d1825a858470e000458ec2a691da"
+  },
+  "sete-canals": {
+   "slug": "sete-canals",
+   "n": 453,
+   "name": "Sète Canals",
+   "id": "icon:sete-canals",
+   "ids": [
+    "icon:sete-canals"
+   ],
+   "rownames": [
+    "Sète Canals"
+   ],
+   "art_md5": "426e27ac8057feb6d64b2e95f1830338"
+  },
+  "the-grotto-of-massabielle": {
+   "slug": "the-grotto-of-massabielle",
+   "n": 454,
+   "name": "The Grotto of Massabielle",
+   "id": "wikidata:Q1918916",
+   "ids": [
+    "wikidata:Q1918916"
+   ],
+   "rownames": [
+    "The Grotto of Massabielle"
+   ],
+   "art_md5": "0f0dca9b0c8cf2ebf0a344950cbf1ae4"
+  },
+  "couvent-des-jacobins-toulouse": {
+   "slug": "couvent-des-jacobins",
+   "n": 455,
+   "name": "Couvent des Jacobins",
+   "id": "wikidata:Q2759640",
+   "ids": [
+    "wikidata:Q2759640"
+   ],
+   "rownames": [
+    "Couvent des Jacobins"
+   ],
+   "art_md5": "eac488b650a80988e394139cf87a3721",
+   "renamed": true,
+   "city": "Toulouse",
+   "area": "Occitanie"
+  },
+  "promenade-du-peyrou": {
+   "slug": "promenade-du-peyrou",
+   "n": 456,
+   "name": "Promenade du Peyrou",
+   "id": "wikidata:Q3407377",
+   "ids": [
+    "wikidata:Q3407377"
+   ],
+   "rownames": [
+    "La promenade du Peyrou"
+   ],
+   "art_md5": "b09dfe68cc3270345ec0382e5f1bb695"
+  },
+  "musee-fabre": {
+   "slug": "musee-fabre",
+   "n": 457,
+   "name": "Musee Fabre",
+   "id": "wikidata:Q1519002",
+   "ids": [
+    "wikidata:Q1519002"
+   ],
+   "rownames": [
+    "Musee Fabre"
+   ],
+   "art_md5": "f6c95731272a01d5c5655379a9a34cf8"
+  },
+  "jardins-de-la-fontaine": {
+   "slug": "jardins-de-la-fontaine",
+   "n": 458,
+   "name": "Jardins de la Fontaine",
+   "id": "icon:jardins-de-la-fontaine",
+   "ids": [
+    "icon:jardins-de-la-fontaine"
+   ],
+   "rownames": [
+    "Jardins de la Fontaine"
+   ],
+   "art_md5": "0afef978c10824c5d7c3e4a3e5b28bd6"
+  },
+  "musee-toulouse-lautrec": {
+   "slug": "musee-toulouse-lautrec",
+   "n": 459,
+   "name": "Musée Toulouse-Lautrec",
+   "id": "icon:Q2538129",
+   "ids": [
+    "icon:Q2538129"
+   ],
+   "rownames": [
+    "Musée Toulouse-Lautrec"
+   ],
+   "art_md5": "495fd0f764f26c5749eee58c451a207c"
+  },
+  "cirque-de-navacelles": {
+   "slug": "cirque-de-navacelles",
+   "n": 460,
+   "name": "Cirque de Navacelles",
+   "id": "wikidata:Q2182798",
+   "ids": [
+    "wikidata:Q2182798"
+   ],
+   "rownames": [
+    "Cirque de Navacelles"
+   ],
+   "art_md5": "1b63ebe193b3bd8187871afcc2c3a9f1"
+  },
+  "grotte-des-demoiselles": {
+   "slug": "grotte-des-demoiselles",
+   "n": 461,
+   "name": "Grotte des Demoiselles",
+   "id": "icon:grotte-des-demoiselles",
+   "ids": [
+    "icon:grotte-des-demoiselles"
+   ],
+   "rownames": [
+    "Grotte des Demoiselles"
+   ],
+   "art_md5": "886be2aa216599edc66416c20b9c0c7a"
+  },
+  "palais-des-rois-de-majorque": {
+   "slug": "palais-des-rois-de-majorque",
+   "n": 462,
+   "name": "Palais des Rois de Majorque",
+   "id": "wikidata:Q507020",
+   "ids": [
+    "wikidata:Q507020"
+   ],
+   "rownames": [
+    "Palais des Rois de Majorque"
+   ],
+   "art_md5": "50adb468e87fbb9710749db577de9caf"
+  },
+  "forteresse-de-salses": {
+   "slug": "forteresse-de-salses",
+   "n": 463,
+   "name": "Forteresse de Salses",
+   "id": "icon:forteresse-de-salses",
+   "ids": [
+    "icon:forteresse-de-salses"
+   ],
+   "rownames": [
+    "Forteresse de Salses"
+   ],
+   "art_md5": "cb7e16d1526118d9f090437ee382835a"
+  },
+  "canigou": {
+   "slug": "canigou",
+   "n": 464,
+   "name": "Canigou",
+   "id": "icon:canigou",
+   "ids": [
+    "icon:canigou"
+   ],
+   "rownames": [
+    "Canigou"
+   ],
+   "art_md5": "5b56d55423db69587199a61b368c2bbe"
+  },
+  "villefranche-de-conflent": {
+   "slug": "villefranche-de-conflent",
+   "n": 465,
+   "name": "Villefranche-de-Conflent",
+   "id": "wv:fortifications-of-vauban-villefranche-de-conflent-city-walls-fort-liberia-and-cova-ba",
+   "ids": [
+    "wv:fortifications-of-vauban-villefranche-de-conflent-city-walls-fort-liberia-and-cova-ba"
+   ],
+   "rownames": [
+    "Villefranche-de-Conflent City walls, Fort Libéria and Cova Bastera"
+   ],
+   "art_md5": "34032b31f173a47dde215e909446abd6"
+  },
+  "pont-despagne": {
+   "slug": "pont-despagne",
+   "n": 466,
+   "name": "Pont d'Espagne",
+   "id": "icon:pont-despagne",
+   "ids": [
+    "icon:pont-despagne"
+   ],
+   "rownames": [
+    "Pont d'Espagne"
+   ],
+   "art_md5": "d916611067dab4fd69222a534bb2b7e2"
+  },
+  "cathedral-of-st-bertrand-de-comminges": {
+   "slug": "cathedral-of-st-bertrand-de-comminges",
+   "n": 467,
+   "name": "Cathedral of St. Bertrand de Comminges",
+   "id": "wikidata:Q2942289",
+   "ids": [
+    "wikidata:Q2942289"
+   ],
+   "rownames": [
+    "Cathedral of St. Bertrand de Comminges"
+   ],
+   "art_md5": "2a484600953bc31218d856babc2a7497"
+  },
+  "mirepoix": {
+   "slug": "mirepoix",
+   "n": 468,
+   "name": "Mirepoix",
+   "id": "icon:mirepoix",
+   "ids": [
+    "icon:mirepoix"
+   ],
+   "rownames": [
+    "Mirepoix"
+   ],
+   "art_md5": "ef12648cebb52ec3146f531220fc315b"
+  },
+  "chateau-de-queribus": {
+   "slug": "chateau-de-queribus",
+   "n": 469,
+   "name": "Château de Quéribus",
+   "id": "wikidata:Q667763",
+   "ids": [
+    "wikidata:Q667763"
+   ],
+   "rownames": [
+    "Château de Quéribus"
+   ],
+   "art_md5": "3a275e73a96f7063e2d70656379b6be0"
+  },
+  "chateaux-de-lastours": {
+   "slug": "chateaux-de-lastours",
+   "n": 470,
+   "name": "Châteaux de Lastours",
+   "id": "wikidata:Q370664",
+   "ids": [
+    "wikidata:Q370664"
+   ],
+   "rownames": [
+    "Châteaux de Lastours"
+   ],
+   "art_md5": "71c9021d366752d39195bec99ac54b95"
+  },
+  "minerve": {
+   "slug": "minerve",
+   "n": 471,
+   "name": "Minerve",
+   "id": "icon:minerve",
+   "ids": [
+    "icon:minerve"
+   ],
+   "rownames": [
+    "Minerve"
+   ],
+   "art_md5": "463c5a0ef996bc5d1a940c71c22d6d53"
+  },
+  "abbaye-de-fontfroide": {
+   "slug": "abbaye-de-fontfroide",
+   "n": 472,
+   "name": "Abbaye de Fontfroide",
+   "id": "wikidata:Q334263",
+   "ids": [
+    "wikidata:Q334263"
+   ],
+   "rownames": [
+    "Abbaye de Fontfroide"
+   ],
+   "art_md5": "411525a6f78fe94c6602a9b8b3467eb9"
+  },
+  "9-locks-of-fonseranes": {
+   "slug": "9-locks-of-fonseranes",
+   "n": 473,
+   "name": "9 Locks of Fonseranes",
+   "id": "wikidata:Q586271",
+   "ids": [
+    "wikidata:Q586271"
+   ],
+   "rownames": [
+    "9 Locks of Fonseranes"
+   ],
+   "art_md5": "34b06ea25e436073e8282e1478802e2b"
+  },
+  "pezenas": {
+   "slug": "pezenas",
+   "n": 474,
+   "name": "Pézenas",
+   "id": "icon:pezenas",
+   "ids": [
+    "icon:pezenas"
+   ],
+   "rownames": [
+    "Pézenas"
+   ],
+   "art_md5": "f9e0ff0ddefd22072a72f683bf235120"
+  },
+  "train-a-vapeur-des-cevennes": {
+   "slug": "train-a-vapeur-des-cevennes",
+   "n": 475,
+   "name": "Train à Vapeur des Cévennes",
+   "id": "icon:train-a-vapeur-des-cevennes",
+   "ids": [
+    "icon:train-a-vapeur-des-cevennes"
+   ],
+   "rownames": [
+    "Train à Vapeur des Cévennes"
+   ],
+   "art_md5": "5f5b3246e10235d7bddc8d62c6d44657"
+  },
+  "najac": {
+   "slug": "najac",
+   "n": 476,
+   "name": "Najac",
+   "id": "icon:najac",
+   "ids": [
+    "icon:najac"
+   ],
+   "rownames": [
+    "Najac"
+   ],
+   "art_md5": "98d6ef4ebd16cff625e33a7d3be8ac03"
+  },
+  "la-couvertoirade": {
+   "slug": "la-couvertoirade",
+   "n": 477,
+   "name": "La Couvertoirade",
+   "id": "icon:la-couvertoirade",
+   "ids": [
+    "icon:la-couvertoirade"
+   ],
+   "rownames": [
+    "La Couvertoirade"
+   ],
+   "art_md5": "347bc7bfb4f5d6d17bb4403eecd99352"
+  },
+  "figeac": {
+   "slug": "figeac",
+   "n": 478,
+   "name": "Figeac",
+   "id": "icon:figeac",
+   "ids": [
+    "icon:figeac"
+   ],
+   "rownames": [
+    "Figeac"
+   ],
+   "art_md5": "72c6065ec9fae794657f8a1a82b9c118"
+  },
+  "jazz-in-marciac": {
+   "slug": "jazz-in-marciac",
+   "n": 479,
+   "name": "Jazz in Marciac",
+   "id": "icon:jazz-in-marciac",
+   "ids": [
+    "icon:jazz-in-marciac"
+   ],
+   "rownames": [
+    "Jazz in Marciac"
+   ],
+   "art_md5": "65bf4bfa3f902dafddd12692fb840625"
+  },
+  "rennes-le-chateau": {
+   "slug": "rennes-le-chateau",
+   "n": 480,
+   "name": "Rennes-le-Chateau",
+   "id": "wikidata:Q332622",
+   "ids": [
+    "wikidata:Q332622"
+   ],
+   "rownames": [
+    "Rennes-le-Chateau"
+   ],
+   "art_md5": "1c1ce47d311b995bde470fd9093e25b3"
+  },
+  "lagrasse": {
+   "slug": "lagrasse",
+   "n": 481,
+   "name": "Lagrasse",
+   "id": "icon:lagrasse",
+   "ids": [
+    "icon:lagrasse"
+   ],
+   "rownames": [
+    "Lagrasse"
+   ],
+   "art_md5": "01f4d9995c438085840b749be2a4fa4b"
+  },
+  "chaos-de-montpellier-le-vieux": {
+   "slug": "chaos-de-montpellier-le-vieux",
+   "n": 482,
+   "name": "Chaos de Montpellier-le-Vieux",
+   "id": "icon:chaos-de-montpellier-le-vieux",
+   "ids": [
+    "icon:chaos-de-montpellier-le-vieux"
+   ],
+   "rownames": [
+    "Chaos de Montpellier-le-Vieux"
+   ],
+   "art_md5": "35099a5ae13e1998dad0b9f0be5f9cb6"
+  },
+  "place-de-la-bourse": {
+   "slug": "place-de-la-bourse",
+   "n": 483,
+   "name": "Place de la Bourse",
+   "id": "icon:place-de-la-bourse",
+   "ids": [
+    "icon:place-de-la-bourse"
+   ],
+   "rownames": [
+    "Place de la Bourse"
+   ],
+   "art_md5": "6a0c1829fb4a8bc2939907737cc1deb7"
+  },
+  "lascaux": {
+   "slug": "lascaux",
+   "n": 485,
+   "name": "Lascaux",
+   "id": "icon:Q172125",
+   "ids": [
+    "icon:Q172125"
+   ],
+   "rownames": [
+    "Lascaux"
+   ],
+   "art_md5": "67b6572e7ba70f509834a9e8738ff033"
+  },
+  "saint-emilion": {
+   "slug": "saint-emilion",
+   "n": 486,
+   "name": "Saint-Émilion",
+   "id": "icon:saint-emilion",
+   "ids": [
+    "icon:saint-emilion"
+   ],
+   "rownames": [
+    "Saint-Émilion"
+   ],
+   "art_md5": "9d21ed3d895311c261ef6e28ffe9cb7b"
+  },
+  "biarritz-grande-plage": {
+   "slug": "biarritz-grande-plage",
+   "n": 487,
+   "name": "Biarritz Grande Plage",
+   "id": "icon:biarritz-grande-plage",
+   "ids": [
+    "icon:biarritz-grande-plage"
+   ],
+   "rownames": [
+    "Biarritz Grande Plage"
+   ],
+   "art_md5": "dad71a84f26829fa0ac17eb639533833"
+  },
+  "rocher-de-la-vierge": {
+   "slug": "rocher-de-la-vierge",
+   "n": 488,
+   "name": "Rocher de la Vierge",
+   "id": "icon:rocher-de-la-vierge",
+   "ids": [
+    "icon:rocher-de-la-vierge"
+   ],
+   "rownames": [
+    "Rocher de la Vierge"
+   ],
+   "art_md5": "4ecf119e2120feeea4364339fb1a3343"
+  },
+  "la-cite-du-vin": {
+   "slug": "la-cite-du-vin",
+   "n": 489,
+   "name": "La Cité du Vin",
+   "id": "icon:la-cite-du-vin",
+   "ids": [
+    "icon:la-cite-du-vin"
+   ],
+   "rownames": [
+    "La Cité du Vin"
+   ],
+   "art_md5": "b57434cc289edc43a8ac1325c1629625"
+  },
+  "medoc-wine-route": {
+   "slug": "medoc-wine-route",
+   "n": 490,
+   "name": "Médoc Wine Route",
+   "id": "icon:medoc-wine-route",
+   "ids": [
+    "icon:medoc-wine-route"
+   ],
+   "rownames": [
+    "Médoc Wine Route"
+   ],
+   "art_md5": "0c0ca0c93e47aa1172bcbe0d12fb3aae"
+  },
+  "cap-ferret-lighthouse": {
+   "slug": "cap-ferret-lighthouse",
+   "n": 491,
+   "name": "Cap-Ferret lighthouse",
+   "id": "wikidata:Q3378513",
+   "ids": [
+    "wikidata:Q3378513"
+   ],
+   "rownames": [
+    "Cap-Ferret lighthouse"
+   ],
+   "art_md5": "4e7446f31aafd439b42bf856bcb90748"
+  },
+  "sarlat-la-caneda": {
+   "slug": "sarlat-la-caneda",
+   "n": 492,
+   "name": "Sarlat-la-Canéda",
+   "id": "icon:sarlat-la-caneda",
+   "ids": [
+    "icon:sarlat-la-caneda"
+   ],
+   "rownames": [
+    "Sarlat-la-Canéda"
+   ],
+   "art_md5": "205bebf1668829e3fbdf87d8cfc8beea"
+  },
+  "chateau-de-beynac": {
+   "slug": "chateau-de-beynac",
+   "n": 493,
+   "name": "Chateau de Beynac",
+   "id": "wikidata:Q1011026",
+   "ids": [
+    "wikidata:Q1011026"
+   ],
+   "rownames": [
+    "Chateau de Beynac"
+   ],
+   "art_md5": "cb5d111b159c467e3b0239505e2f8569"
+  },
+  "chateau-de-castelnaud-la-chapelle": {
+   "slug": "chateau-de-castelnaud-la-chapelle",
+   "n": 494,
+   "name": "Château de Castelnaud-la-Chapelle",
+   "id": "icon:Q1011357",
+   "ids": [
+    "icon:Q1011357"
+   ],
+   "rownames": [
+    "Château de Castelnaud-la-Chapelle"
+   ],
+   "art_md5": "5b86e7c02d9063f969936b3779a0c053"
+  },
+  "la-roque-gageac": {
+   "slug": "la-roque-gageac",
+   "n": 495,
+   "name": "La Roque-Gageac",
+   "id": "icon:la-roque-gageac",
+   "ids": [
+    "icon:la-roque-gageac"
+   ],
+   "rownames": [
+    "La Roque-Gageac"
+   ],
+   "art_md5": "d248381dac31c5fd4ff428f228824096"
+  },
+  "jardins-de-marqueyssac": {
+   "slug": "jardins-de-marqueyssac",
+   "n": 496,
+   "name": "Jardins de Marqueyssac",
+   "id": "icon:jardins-de-marqueyssac",
+   "ids": [
+    "icon:jardins-de-marqueyssac"
+   ],
+   "rownames": [
+    "Jardins de Marqueyssac"
+   ],
+   "art_md5": "85a686c4fe597147b091b02aa5f28700"
+  },
+  "collonges-la-rouge": {
+   "slug": "collonges-la-rouge",
+   "n": 497,
+   "name": "Collonges-la-Rouge",
+   "id": "icon:collonges-la-rouge",
+   "ids": [
+    "icon:collonges-la-rouge"
+   ],
+   "rownames": [
+    "Collonges-la-Rouge"
+   ],
+   "art_md5": "389d66ddb65e440e2ad51dcb817142bb"
+  },
+  "st-jean-de-luz": {
+   "slug": "st-jean-de-luz",
+   "n": 498,
+   "name": "St-Jean-de-Luz",
+   "id": "icon:st-jean-de-luz",
+   "ids": [
+    "icon:st-jean-de-luz"
+   ],
+   "rownames": [
+    "St-Jean-de-Luz"
+   ],
+   "art_md5": "e307d4c3f97b3d3177d034fc961b325a"
+  },
+  "fetes-de-bayonne": {
+   "slug": "fetes-de-bayonne",
+   "n": 499,
+   "name": "Fêtes de Bayonne",
+   "id": "icon:fetes-de-bayonne",
+   "ids": [
+    "icon:fetes-de-bayonne"
+   ],
+   "rownames": [
+    "Fêtes de Bayonne"
+   ],
+   "art_md5": "e7dbb91a5df5aecd177463c7c0f94b35"
+  },
+  "le-train-de-la-rhune": {
+   "slug": "le-train-de-la-rhune",
+   "n": 500,
+   "name": "Le Train de la Rhune",
+   "id": "wikidata:Q36695",
+   "ids": [
+    "wikidata:Q36695"
+   ],
+   "rownames": [
+    "Le Train de la Rhune"
+   ],
+   "art_md5": "3555483a988e825e34f2bc90a5d542f9"
+  },
+  "st-jean-pied-de-port": {
+   "slug": "st-jean-pied-de-port",
+   "n": 501,
+   "name": "St-Jean-Pied-de-Port",
+   "id": "icon:st-jean-pied-de-port",
+   "ids": [
+    "icon:st-jean-pied-de-port"
+   ],
+   "rownames": [
+    "St-Jean-Pied-de-Port"
+   ],
+   "art_md5": "0e282c08850a497191626c196e9d0515"
+  },
+  "la-rochelle-old-port": {
+   "slug": "la-rochelle-old-port",
+   "n": 502,
+   "name": "La Rochelle Old Port",
+   "id": "icon:la-rochelle-old-port",
+   "ids": [
+    "icon:la-rochelle-old-port"
+   ],
+   "rownames": [
+    "La Rochelle Old Port"
+   ],
+   "art_md5": "36a02eb384ca852067ead95263fecd49"
+  },
+  "aquarium-la-rochelle": {
+   "slug": "aquarium-la-rochelle",
+   "n": 503,
+   "name": "Aquarium La Rochelle",
+   "id": "wikidata:Q2859173",
+   "ids": [
+    "wikidata:Q2859173"
+   ],
+   "rownames": [
+    "Aquarium de La Rochelle"
+   ],
+   "art_md5": "4c4d93666174424e9963fec9a919407f"
+  },
+  "ile-de-re": {
+   "slug": "ile-de-re",
+   "n": 504,
+   "name": "Île de Ré",
+   "id": "icon:ile-de-re",
+   "ids": [
+    "icon:ile-de-re"
+   ],
+   "rownames": [
+    "Île de Ré"
+   ],
+   "art_md5": "e65b4759763c3df30eed82e47024eb1b"
+  },
+  "fort-boyard": {
+   "slug": "fort-boyard",
+   "n": 505,
+   "name": "Fort Boyard",
+   "id": "icon:Q92089",
+   "ids": [
+    "icon:Q92089"
+   ],
+   "rownames": [
+    "Fort Boyard"
+   ],
+   "art_md5": "4c651e5e6fe3972de39c2e46cf0f75fa"
+  },
+  "futuroscope": {
+   "slug": "futuroscope",
+   "n": 506,
+   "name": "Futuroscope",
+   "id": "wikidata:Q1475660",
+   "ids": [
+    "wikidata:Q1475660"
+   ],
+   "rownames": [
+    "Futuroscope"
+   ],
+   "art_md5": "a019f21a3772e647306591357dc54413"
+  },
+  "marais-poitevin": {
+   "slug": "marais-poitevin",
+   "n": 507,
+   "name": "Marais Poitevin",
+   "id": "icon:marais-poitevin",
+   "ids": [
+    "icon:marais-poitevin"
+   ],
+   "rownames": [
+    "Marais Poitevin"
+   ],
+   "art_md5": "dd0679e8daf4fcc8a5cb8b2a3ac70097"
+  },
+  "cognac-houses": {
+   "slug": "cognac-houses",
+   "n": 509,
+   "name": "Cognac Houses",
+   "id": "icon:cognac-houses",
+   "ids": [
+    "icon:cognac-houses"
+   ],
+   "rownames": [
+    "Cognac Houses"
+   ],
+   "art_md5": "3a8bee2c1f0d30f6a311d6fa2135498f"
+  },
+  "boulevard-des-pyrenees": {
+   "slug": "boulevard-des-pyrenees",
+   "n": 511,
+   "name": "Boulevard des Pyrénées",
+   "id": "icon:boulevard-des-pyrenees",
+   "ids": [
+    "icon:boulevard-des-pyrenees"
+   ],
+   "rownames": [
+    "Boulevard des Pyrénées"
+   ],
+   "art_md5": "21f92bd4553354c41f9fd60f51dcaa7f"
+  },
+  "bordeaux-cathedral": {
+   "slug": "bordeaux-cathedral",
+   "n": 512,
+   "name": "Bordeaux Cathedral",
+   "id": "icon:Q656738",
+   "ids": [
+    "icon:Q656738"
+   ],
+   "rownames": [
+    "Bordeaux Cathedral"
+   ],
+   "art_md5": "b8a72fad83f0c925437a744394371413"
+  },
+  "grand-theatre-de-bordeaux": {
+   "slug": "grand-theatre-de-bordeaux",
+   "n": 513,
+   "name": "Grand Théâtre de Bordeaux",
+   "id": "icon:Q1541186",
+   "ids": [
+    "icon:Q1541186"
+   ],
+   "rownames": [
+    "Grand Théâtre de Bordeaux"
+   ],
+   "art_md5": "be05f2c1e2934793872094fabd478586"
+  },
+  "font-de-gaume-cave": {
+   "slug": "font-de-gaume-cave",
+   "n": 514,
+   "name": "Font-de-Gaume cave",
+   "id": "icon:Q914743",
+   "ids": [
+    "icon:Q914743"
+   ],
+   "rownames": [
+    "Font-de-Gaume cave"
+   ],
+   "art_md5": "be5d5aae2d1bea77fdc6ae83fd929645"
+  },
+  "musee-national-de-prehistoire": {
+   "slug": "musee-national-de-prehistoire",
+   "n": 515,
+   "name": "Musée national de Préhistoire",
+   "id": "icon:musee-national-de-prehistoire",
+   "ids": [
+    "icon:musee-national-de-prehistoire"
+   ],
+   "rownames": [
+    "Musée national de Préhistoire"
+   ],
+   "art_md5": "a279121ef306dbb680a9aa5d3f9c2599"
+  },
+  "domme": {
+   "slug": "domme",
+   "n": 516,
+   "name": "Domme",
+   "id": "icon:domme",
+   "ids": [
+    "icon:domme"
+   ],
+   "rownames": [
+    "Domme"
+   ],
+   "art_md5": "b490cd124d2c11d9d21af53563fec42a"
+  },
+  "chateau-des-milandes": {
+   "slug": "chateau-des-milandes",
+   "n": 517,
+   "name": "Château des Milandes",
+   "id": "icon:Q2007231",
+   "ids": [
+    "icon:Q2007231"
+   ],
+   "rownames": [
+    "Château des Milandes"
+   ],
+   "art_md5": "f33d8f377c8d9f94643541f69660d85a"
+  },
+  "brantome": {
+   "slug": "brantome",
+   "n": 518,
+   "name": "Brantôme",
+   "id": "icon:brantome",
+   "ids": [
+    "icon:brantome"
+   ],
+   "rownames": [
+    "Brantôme"
+   ],
+   "art_md5": "e474fce22691598cbf314cb12194ab16"
+  },
+  "rouffignac-cave": {
+   "slug": "rouffignac-cave",
+   "n": 519,
+   "name": "Rouffignac Cave",
+   "id": "icon:Q550252",
+   "ids": [
+    "icon:Q550252"
+   ],
+   "rownames": [
+    "Rouffignac Cave"
+   ],
+   "art_md5": "0cde730816f0c225196e93cb8dd4a7f1"
+  },
+  "monpazier": {
+   "slug": "monpazier",
+   "n": 520,
+   "name": "Monpazier",
+   "id": "icon:monpazier",
+   "ids": [
+    "icon:monpazier"
+   ],
+   "rownames": [
+    "Monpazier"
+   ],
+   "art_md5": "68dbe190d57e64fb6c4826bd6ff943a5"
+  },
+  "espelette": {
+   "slug": "espelette",
+   "n": 521,
+   "name": "Espelette",
+   "id": "icon:espelette",
+   "ids": [
+    "icon:espelette"
+   ],
+   "rownames": [
+    "Espelette"
+   ],
+   "art_md5": "7f83489f444396e61c33e707b5523544"
+  },
+  "cathedrale-sainte-marie": {
+   "slug": "cathedrale-sainte-marie",
+   "n": 522,
+   "name": "Cathédrale Sainte-Marie",
+   "id": "wikidata:Q1736171",
+   "ids": [
+    "wikidata:Q1736171"
+   ],
+   "rownames": [
+    "Cathédrale Sainte-Marie"
+   ],
+   "art_md5": "0752c35bce2f662dbc52d64e1065be89"
+  },
+  "hossegor": {
+   "slug": "hossegor",
+   "n": 523,
+   "name": "Hossegor",
+   "id": "icon:hossegor",
+   "ids": [
+    "icon:hossegor"
+   ],
+   "rownames": [
+    "Hossegor"
+   ],
+   "art_md5": "eced1d3cb579b6d5eab2ab83f96a0e59"
+  },
+  "dax-thermal-baths": {
+   "slug": "dax-thermal-baths",
+   "n": 524,
+   "name": "Dax Thermal Baths",
+   "id": "icon:dax-thermal-baths",
+   "ids": [
+    "icon:dax-thermal-baths"
+   ],
+   "rownames": [
+    "Dax Thermal Baths"
+   ],
+   "art_md5": "077ded9fdbf65fb2c69fe6d7a421f2b4"
+  },
+  "ile-doleron": {
+   "slug": "ile-doleron",
+   "n": 525,
+   "name": "Île d'Oléron",
+   "id": "icon:ile-doleron",
+   "ids": [
+    "icon:ile-doleron"
+   ],
+   "rownames": [
+    "Île d'Oléron"
+   ],
+   "art_md5": "84eaea113e0e82be3fe361dacff582c7"
+  },
+  "hermione": {
+   "slug": "hermione",
+   "n": 526,
+   "name": "Hermione",
+   "id": "icon:hermione",
+   "ids": [
+    "icon:hermione"
+   ],
+   "rownames": [],
+   "art_md5": "e64d2214ffeb6a77a50b25bc5ffb8211"
+  },
+  "church-of-notre-dame": {
+   "slug": "church-of-notre-dame",
+   "n": 527,
+   "name": "Church of Notre Dame",
+   "id": "wikidata:Q939114",
+   "ids": [
+    "wikidata:Q939114"
+   ],
+   "rownames": [
+    "Church of Notre Dame"
+   ],
+   "art_md5": "f82e453584a90e6edcc2b0627f538c00"
+  },
+  "angouleme-comics-festival": {
+   "slug": "angouleme-comics-festival",
+   "n": 528,
+   "name": "Angoulême Comics Festival",
+   "id": "icon:angouleme-comics-festival",
+   "ids": [
+    "icon:angouleme-comics-festival"
+   ],
+   "rownames": [
+    "Angoulême Comics Festival"
+   ],
+   "art_md5": "481bcd0a5902c0605a112b016c1e6584"
+  },
+  "chateau-de-pau": {
+   "slug": "chateau-de-pau",
+   "n": 529,
+   "name": "Château de Pau",
+   "id": "icon:chateau-de-pau",
+   "ids": [
+    "icon:chateau-de-pau"
+   ],
+   "rownames": [
+    "Château de Pau"
+   ],
+   "art_md5": "2d5e9d28ebdd7b5c9e42ce57c8e53060"
+  },
+  "gorges-de-kakuetta": {
+   "slug": "gorges-de-kakuetta",
+   "n": 530,
+   "name": "Gorges de Kakuetta",
+   "id": "icon:gorges-de-kakuetta",
+   "ids": [
+    "icon:gorges-de-kakuetta"
+   ],
+   "rownames": [
+    "Gorges de Kakuetta"
+   ],
+   "art_md5": "1bc59eac02e9bee4e721bc65a35238e6"
+  },
+  "pic-du-midi-dossau": {
+   "slug": "pic-du-midi-dossau",
+   "n": 531,
+   "name": "Pic du Midi d'Ossau",
+   "id": "icon:pic-du-midi-dossau",
+   "ids": [
+    "icon:pic-du-midi-dossau"
+   ],
+   "rownames": [
+    "Pic du Midi d'Ossau"
+   ],
+   "art_md5": "1c132a78d6a0258f7ac8403725de6ead"
+  },
+  "talmont-sur-gironde": {
+   "slug": "talmont-sur-gironde",
+   "n": 532,
+   "name": "Talmont-sur-Gironde",
+   "id": "icon:talmont-sur-gironde",
+   "ids": [
+    "icon:talmont-sur-gironde"
+   ],
+   "rownames": [
+    "Talmont-sur-Gironde"
+   ],
+   "art_md5": "144ec29968bc9d6dd12bf6fa22daaad1"
+  },
+  "citadelle-de-blaye": {
+   "slug": "citadelle-de-blaye",
+   "n": 533,
+   "name": "Citadelle de Blaye",
+   "id": "icon:citadelle-de-blaye",
+   "ids": [
+    "icon:citadelle-de-blaye"
+   ],
+   "rownames": [
+    "Citadelle de Blaye"
+   ],
+   "art_md5": "0eb4ca54f0b1bf54d5ea948d806b0bec"
+  },
+  "abbey-church-of-saint-savin-sur-gartempe": {
+   "slug": "abbey-church-of-saint-savin-sur-gartempe",
+   "n": 534,
+   "name": "Abbey Church of Saint-Savin-sur-Gartempe",
+   "id": "icon:Q1774129",
+   "ids": [
+    "icon:Q1774129"
+   ],
+   "rownames": [
+    "Abbey Church of Saint-Savin-sur-Gartempe"
+   ],
+   "art_md5": "29127ab0bce7c60ac44f8be56ca386ec"
+  },
+  "abbadia-castle": {
+   "slug": "abbadia-castle",
+   "n": 535,
+   "name": "Abbadia Castle",
+   "id": "icon:Q2093924",
+   "ids": [
+    "icon:Q2093924"
+   ],
+   "rownames": [
+    "Abbadia Castle"
+   ],
+   "art_md5": "4ee2b59b9b934c22f4e39fb78942fb8f"
+  },
+  "bonifacio-citadel": {
+   "slug": "bonifacio-citadel",
+   "n": 538,
+   "name": "Bonifacio Citadel",
+   "id": "icon:bonifacio-citadel",
+   "ids": [
+    "icon:bonifacio-citadel"
+   ],
+   "rownames": [],
+   "art_md5": "f35d81cb04e8a737c920aaa1abf3b694"
+  },
+  "aiguilles-de-bavella": {
+   "slug": "aiguilles-de-bavella",
+   "n": 539,
+   "name": "Aiguilles de Bavella",
+   "id": "icon:aiguilles-de-bavella",
+   "ids": [
+    "icon:aiguilles-de-bavella"
+   ],
+   "rownames": [
+    "Aiguilles de Bavella"
+   ],
+   "art_md5": "91239cf3629d781f112dfee88ad3fae6"
+  },
+  "palombaggia-beach": {
+   "slug": "palombaggia-beach",
+   "n": 540,
+   "name": "Palombaggia Beach",
+   "id": "icon:palombaggia-beach",
+   "ids": [
+    "icon:palombaggia-beach"
+   ],
+   "rownames": [
+    "Palombaggia Beach"
+   ],
+   "art_md5": "b05cc61a63e610ac792d565c925f9d29"
+  },
+  "lavezzi-islands": {
+   "slug": "lavezzi-islands",
+   "n": 541,
+   "name": "Lavezzi Islands",
+   "id": "icon:lavezzi-islands",
+   "ids": [
+    "icon:lavezzi-islands"
+   ],
+   "rownames": [
+    "Lavezzi Islands"
+   ],
+   "art_md5": "b1073db118fa917bd64f570c4427a4d3"
+  },
+  "gr20": {
+   "slug": "gr20",
+   "n": 542,
+   "name": "GR20",
+   "id": "icon:gr20",
+   "ids": [
+    "icon:gr20"
+   ],
+   "rownames": [
+    "GR20"
+   ],
+   "art_md5": "d3f0d77640f24c86d27795a3674d98ec"
+  },
+  "calvi-citadel": {
+   "slug": "calvi-citadel",
+   "n": 543,
+   "name": "Calvi Citadel",
+   "id": "icon:calvi-citadel",
+   "ids": [
+    "icon:calvi-citadel"
+   ],
+   "rownames": [
+    "Calvi Citadel"
+   ],
+   "art_md5": "da5fe12d8df7ee77c70fb38bc4820ce4"
+  },
+  "iles-sanguinaires": {
+   "slug": "iles-sanguinaires",
+   "n": 544,
+   "name": "Îles Sanguinaires",
+   "id": "icon:iles-sanguinaires",
+   "ids": [
+    "icon:iles-sanguinaires"
+   ],
+   "rownames": [
+    "Îles Sanguinaires"
+   ],
+   "art_md5": "5ce1e41587dced546c79831f813d885a"
+  },
+  "napoleons-house": {
+   "slug": "napoleons-house",
+   "n": 545,
+   "name": "Napoleon's house",
+   "id": "wikidata:Q3124818",
+   "ids": [
+    "wikidata:Q3124818"
+   ],
+   "rownames": [
+    "Napoleon's house"
+   ],
+   "art_md5": "3c2d5351e955b6619a7f32a654a95bd6"
+  },
+  "corte-citadel": {
+   "slug": "corte-citadel",
+   "n": 546,
+   "name": "Corte Citadel",
+   "id": "icon:corte-citadel",
+   "ids": [
+    "icon:corte-citadel"
+   ],
+   "rownames": [
+    "Corte Citadel"
+   ],
+   "art_md5": "efed8a8dde8b838dd661f46503f119f0"
+  },
+  "restonica-gorge": {
+   "slug": "restonica-gorge",
+   "n": 547,
+   "name": "Restonica Gorge",
+   "id": "icon:restonica-gorge",
+   "ids": [
+    "icon:restonica-gorge"
+   ],
+   "rownames": [
+    "Restonica Gorge"
+   ],
+   "art_md5": "9d111dd5f8e0ed17a03a67524cd6ce47"
+  },
+  "cap-corse": {
+   "slug": "cap-corse",
+   "n": 548,
+   "name": "Cap Corse",
+   "id": "icon:cap-corse",
+   "ids": [
+    "icon:cap-corse"
+   ],
+   "rownames": [
+    "Cap Corse"
+   ],
+   "art_md5": "27f070dbcb872427d69d17341b40d09a"
+  },
+  "saint-florent": {
+   "slug": "saint-florent",
+   "n": 549,
+   "name": "Saint-Florent",
+   "id": "icon:saint-florent",
+   "ids": [
+    "icon:saint-florent"
+   ],
+   "rownames": [
+    "Saint-Florent"
+   ],
+   "art_md5": "87356d6ab495fa36da4ad9d08ce53d44"
+  },
+  "porto-vecchio-old-town": {
+   "slug": "porto-vecchio-old-town",
+   "n": 550,
+   "name": "Porto-Vecchio Old Town",
+   "id": "icon:porto-vecchio-old-town",
+   "ids": [
+    "icon:porto-vecchio-old-town"
+   ],
+   "rownames": [
+    "Porto-Vecchio Old Town"
+   ],
+   "art_md5": "a9acebdb307ed868b622adf297146599"
+  },
+  "sartene": {
+   "slug": "sartene",
+   "n": 552,
+   "name": "Sartène",
+   "id": "icon:sartene",
+   "ids": [
+    "icon:sartene"
+   ],
+   "rownames": [
+    "Sartène"
+   ],
+   "art_md5": "61c31f41530b85b148c8b6850424a4a5"
+  },
+  "plage-de-saleccia": {
+   "slug": "plage-de-saleccia",
+   "n": 553,
+   "name": "Plage de Saleccia",
+   "id": "icon:plage-de-saleccia",
+   "ids": [
+    "icon:plage-de-saleccia"
+   ],
+   "rownames": [
+    "Plage de Saleccia"
+   ],
+   "art_md5": "8eda885da6f786b10bd2ff00b5f67e97"
+  },
+  "santantonino": {
+   "slug": "santantonino",
+   "n": 554,
+   "name": "Sant'Antonino",
+   "id": "icon:santantonino",
+   "ids": [
+    "icon:santantonino"
+   ],
+   "rownames": [
+    "Sant'Antonino"
+   ],
+   "art_md5": "e7f656403bf85af2f8d2dcbe48be11a7"
+  },
+  "desert-des-agriates": {
+   "slug": "desert-des-agriates",
+   "n": 555,
+   "name": "Désert des Agriates",
+   "id": "icon:desert-des-agriates",
+   "ids": [
+    "icon:desert-des-agriates"
+   ],
+   "rownames": [
+    "Désert des Agriates"
+   ],
+   "art_md5": "4a320eae66c11d4122d0f6f02d7c3c62"
+  },
+  "lion-de-roccapina": {
+   "slug": "lion-de-roccapina",
+   "n": 556,
+   "name": "Lion de Roccapina",
+   "id": "icon:lion-de-roccapina",
+   "ids": [
+    "icon:lion-de-roccapina"
+   ],
+   "rownames": [
+    "Lion de Roccapina"
+   ],
+   "art_md5": "5ce231f4bf5458015b9440f032a7acfd"
+  },
+  "escalier-du-roi-daragon": {
+   "slug": "escalier-du-roi-daragon",
+   "n": 557,
+   "name": "Escalier du Roi d'Aragon",
+   "id": "wikidata:Q1162474",
+   "ids": [
+    "wikidata:Q1162474"
+   ],
+   "rownames": [
+    "Escalier du Roi d'Aragon"
+   ],
+   "art_md5": "880be0785603abc1bfe0d9b7ac29e310"
+  },
+  "musee-fesch": {
+   "slug": "musee-fesch",
+   "n": 558,
+   "name": "Musee Fesch",
+   "id": "wikidata:Q2483597",
+   "ids": [
+    "wikidata:Q2483597"
+   ],
+   "rownames": [
+    "Musee Fesch"
+   ],
+   "art_md5": "aec6722b48b395f4ff5c6f29e94ef56d"
+  },
+  "cirque-de-mafate": {
+   "slug": "cirque-de-mafate",
+   "n": 561,
+   "name": "Cirque de Mafate",
+   "id": "icon:cirque-de-mafate",
+   "ids": [
+    "icon:cirque-de-mafate"
+   ],
+   "rownames": [
+    "Cirque de Mafate"
+   ],
+   "art_md5": "bac31bd2159153316ca176412086c673",
+   "ccs": [
+    "FR",
+    "RE"
+   ]
+  },
+  "piton-des-neiges": {
+   "slug": "piton-des-neiges",
+   "n": 562,
+   "name": "Piton des Neiges",
+   "id": "icon:piton-des-neiges",
+   "ids": [
+    "icon:piton-des-neiges"
+   ],
+   "rownames": [
+    "Piton des Neiges"
+   ],
+   "art_md5": "c25149347c94902625a79ec189c91a41",
+   "ccs": [
+    "FR",
+    "RE"
+   ]
+  },
+  "reunion-national-park": {
+   "slug": "reunion-national-park",
+   "n": 563,
+   "name": "Réunion National Park",
+   "id": "icon:Q550389",
+   "ids": [
+    "icon:Q550389"
+   ],
+   "rownames": [
+    "Réunion National Park"
+   ],
+   "art_md5": "bd3cdbd768d014ca42acdedc902dc6b6",
+   "ccs": [
+    "FR",
+    "RE"
+   ]
+  },
+  "la-soufriere": {
+   "slug": "la-soufriere",
+   "n": 564,
+   "name": "La Soufrière",
+   "id": "icon:Q20669795",
+   "ids": [
+    "icon:Q20669795"
+   ],
+   "rownames": [
+    "La Soufrière"
+   ],
+   "art_md5": "fd531115db88609881e33de75a7fabbc",
+   "ccs": [
+    "FR",
+    "GP"
+   ]
+  },
+  "carbet-falls": {
+   "slug": "carbet-falls",
+   "n": 565,
+   "name": "Carbet Falls",
+   "id": "icon:carbet-falls",
+   "ids": [
+    "icon:carbet-falls"
+   ],
+   "rownames": [],
+   "art_md5": "884ec2c830721275412bc89215c730e4",
+   "ccs": [
+    "FR",
+    "GP"
+   ]
+  },
+  "pointe-des-chateaux": {
+   "slug": "pointe-des-chateaux",
+   "n": 566,
+   "name": "Pointe des Châteaux",
+   "id": "icon:Q3393693",
+   "ids": [
+    "icon:Q3393693"
+   ],
+   "rownames": [
+    "Pointe des Châteaux"
+   ],
+   "art_md5": "37ae891b8a18c94159d84878dea998fb",
+   "ccs": [
+    "FR",
+    "GP"
+   ]
+  },
+  "memorial-acte-pointe-a-pitre": {
+   "slug": "memorial-acte",
+   "n": 568,
+   "name": "Mémorial ACTe",
+   "id": "icon:memorial-acte",
+   "ids": [
+    "icon:memorial-acte"
+   ],
+   "rownames": [],
+   "art_md5": "52dcd0af2204014049b3563b385dc243",
+   "renamed": true,
+   "city": "Pointe-à-Pitre",
+   "area": "Guadeloupe",
+   "ccs": [
+    "FR",
+    "GP"
+   ]
+  },
+  "mont-pelee": {
+   "slug": "mont-pelee",
+   "n": 569,
+   "name": "Mont Pelée",
+   "id": "icon:mont-pelee",
+   "ids": [
+    "icon:mont-pelee"
+   ],
+   "rownames": [],
+   "art_md5": "33dfdfb13e89ffc1b34846e71285437c",
+   "ccs": [
+    "FR",
+    "MQ"
+   ]
+  },
+  "les-salines": {
+   "slug": "les-salines",
+   "n": 570,
+   "name": "Les Salines",
+   "id": "icon:les-salines",
+   "ids": [
+    "icon:les-salines"
+   ],
+   "rownames": [],
+   "art_md5": "0124ab246746f9079d3eaaa0fe202722",
+   "ccs": [
+    "FR",
+    "MQ"
+   ]
+  },
+  "jardin-de-balata": {
+   "slug": "jardin-de-balata",
+   "n": 571,
+   "name": "Jardin de Balata",
+   "id": "icon:jardin-de-balata",
+   "ids": [
+    "icon:jardin-de-balata"
+   ],
+   "rownames": [],
+   "art_md5": "cc2e90d664cc9329ed5e26b19256ba00",
+   "ccs": [
+    "FR",
+    "MQ"
+   ]
+  },
+  "rocher-du-diamant": {
+   "slug": "rocher-du-diamant",
+   "n": 572,
+   "name": "Rocher du Diamant",
+   "id": "icon:rocher-du-diamant",
+   "ids": [
+    "icon:rocher-du-diamant"
+   ],
+   "rownames": [],
+   "art_md5": "877f338053d1b3230cf2db70bbc945fb",
+   "ccs": [
+    "FR",
+    "MQ"
+   ]
+  },
+  "mount-otemanu": {
+   "slug": "mount-otemanu",
+   "n": 573,
+   "name": "Mount Otemanu",
+   "id": "icon:mount-otemanu",
+   "ids": [
+    "icon:mount-otemanu"
+   ],
+   "rownames": [],
+   "art_md5": "02bb56c30497d50ead282dbdf1806f7c",
+   "ccs": [
+    "FR",
+    "PF"
+   ]
+  },
+  "teahupoo": {
+   "slug": "teahupoo",
+   "n": 575,
+   "name": "Teahupo'o",
+   "id": "icon:teahupoo",
+   "ids": [
+    "icon:teahupoo"
+   ],
+   "rownames": [],
+   "art_md5": "d63cf604568f1f7c37fa55dac21da223",
+   "ccs": [
+    "FR",
+    "PF"
+   ]
+  },
+  "marae-taputapuatea": {
+   "slug": "marae-taputapuatea",
+   "n": 576,
+   "name": "Marae Taputapuatea",
+   "id": "icon:marae-taputapuatea",
+   "ids": [
+    "icon:marae-taputapuatea"
+   ],
+   "rownames": [],
+   "art_md5": "6413a38f68672a839f4b7dd5c77d2016",
+   "ccs": [
+    "FR",
+    "PF"
+   ]
+  },
+  "lagoons-of-new-caledonia": {
+   "slug": "lagoons-of-new-caledonia",
+   "n": 577,
+   "name": "Lagoons of New Caledonia",
+   "id": "icon:lagoons-of-new-caledonia",
+   "ids": [
+    "icon:lagoons-of-new-caledonia"
+   ],
+   "rownames": [],
+   "art_md5": "52b682914524e4ff5e5d162b77f9ada8",
+   "ccs": [
+    "FR",
+    "NC"
+   ]
+  },
+  "ile-des-pins": {
+   "slug": "ile-des-pins",
+   "n": 578,
+   "name": "Île des Pins",
+   "id": "icon:ile-des-pins",
+   "ids": [
+    "icon:ile-des-pins"
+   ],
+   "rownames": [],
+   "art_md5": "78636406aed3f03d5b8d9f976d907901",
+   "ccs": [
+    "FR",
+    "NC"
+   ]
+  },
+  "heart-of-voh": {
+   "slug": "heart-of-voh",
+   "n": 579,
+   "name": "Heart of Voh",
+   "id": "icon:heart-of-voh",
+   "ids": [
+    "icon:heart-of-voh"
+   ],
+   "rownames": [
+    "Heart of Voh"
+   ],
+   "art_md5": "e96d5da31a1baac83fc8468422f78fda",
+   "ccs": [
+    "FR",
+    "NC"
+   ]
+  },
+  "guiana-space-centre": {
+   "slug": "guiana-space-centre",
+   "n": 580,
+   "name": "Guiana Space Centre",
+   "id": "icon:guiana-space-centre",
+   "ids": [
+    "icon:guiana-space-centre"
+   ],
+   "rownames": [
+    "Guiana Space Centre"
+   ],
+   "art_md5": "9863be6e1173735077ddcbb430f2dcb8",
+   "ccs": [
+    "FR",
+    "GF"
+   ]
+  },
+  "iles-du-salut": {
+   "slug": "iles-du-salut",
+   "n": 581,
+   "name": "Îles du Salut",
+   "id": "icon:iles-du-salut",
+   "ids": [
+    "icon:iles-du-salut"
+   ],
+   "rownames": [
+    "Îles du Salut"
+   ],
+   "art_md5": "c64d9019db614c326df1ccce74dbe1b9",
+   "ccs": [
+    "FR",
+    "GF"
+   ]
+  },
+  "cirque-de-cilaos": {
+   "slug": "cirque-de-cilaos",
+   "n": 582,
+   "name": "Cirque de Cilaos",
+   "id": "icon:cirque-de-cilaos",
+   "ids": [
+    "icon:cirque-de-cilaos"
+   ],
+   "rownames": [
+    "Cirque de Cilaos"
+   ],
+   "art_md5": "9c6023e7c94883bbb7503c9de73f538c",
+   "ccs": [
+    "FR",
+    "RE"
+   ]
+  },
+  "hell-bourg": {
+   "slug": "hell-bourg",
+   "n": 583,
+   "name": "Hell-Bourg",
+   "id": "icon:hell-bourg",
+   "ids": [
+    "icon:hell-bourg"
+   ],
+   "rownames": [
+    "Hell-Bourg"
+   ],
+   "art_md5": "7e6e1cd7d953f70eecde3720e41476a7",
+   "ccs": [
+    "FR",
+    "RE"
+   ]
+  },
+  "trou-de-fer": {
+   "slug": "trou-de-fer",
+   "n": 584,
+   "name": "Trou de Fer",
+   "id": "icon:trou-de-fer",
+   "ids": [
+    "icon:trou-de-fer"
+   ],
+   "rownames": [
+    "Trou de Fer"
+   ],
+   "art_md5": "5e9578500b46f8da1d07914b9630aad2",
+   "ccs": [
+    "FR",
+    "RE"
+   ]
+  },
+  "plage-de-grande-anse": {
+   "slug": "plage-de-grande-anse",
+   "n": 585,
+   "name": "Plage de Grande-Anse",
+   "id": "icon:plage-de-grande-anse",
+   "ids": [
+    "icon:plage-de-grande-anse"
+   ],
+   "rownames": [],
+   "art_md5": "6f652ab76113c0f1a4b89f37dd8a2e54",
+   "ccs": [
+    "FR",
+    "GP"
+   ]
+  },
+  "marie-galante": {
+   "slug": "marie-galante",
+   "n": 586,
+   "name": "Marie-Galante",
+   "id": "icon:marie-galante",
+   "ids": [
+    "icon:marie-galante"
+   ],
+   "rownames": [],
+   "art_md5": "c51507a06bea765f04850c64b4a2ccc5",
+   "ccs": [
+    "FR",
+    "GP"
+   ]
+  },
+  "reserve-cousteau": {
+   "slug": "reserve-cousteau",
+   "n": 587,
+   "name": "Réserve Cousteau",
+   "id": "icon:reserve-cousteau",
+   "ids": [
+    "icon:reserve-cousteau"
+   ],
+   "rownames": [],
+   "art_md5": "04d7c4eb0b695887df7e66c1dbdf3085",
+   "ccs": [
+    "FR",
+    "GP"
+   ]
+  },
+  "saint-pierre-ruins-martinique": {
+   "slug": "saint-pierre-ruins-martinique",
+   "n": 588,
+   "name": "Saint-Pierre Ruins, Martinique",
+   "id": "icon:saint-pierre-ruins-martinique",
+   "ids": [
+    "icon:saint-pierre-ruins-martinique"
+   ],
+   "rownames": [],
+   "art_md5": "78e79b49045aa9b673d8c0c7263e5154",
+   "ccs": [
+    "FR",
+    "MQ"
+   ]
+  },
+  "bibliotheque-schoelcher": {
+   "slug": "bibliotheque-schoelcher",
+   "n": 589,
+   "name": "Bibliothèque Schoelcher",
+   "id": "icon:bibliotheque-schoelcher",
+   "ids": [
+    "icon:bibliotheque-schoelcher"
+   ],
+   "rownames": [],
+   "art_md5": "3647b996c36fe444c8559519daf590b8",
+   "ccs": [
+    "FR",
+    "MQ"
+   ]
+  },
+  "matira-beach": {
+   "slug": "matira-beach",
+   "n": 590,
+   "name": "Matira Beach",
+   "id": "icon:matira-beach",
+   "ids": [
+    "icon:matira-beach"
+   ],
+   "rownames": [],
+   "art_md5": "113be6c2e24a0834a8e6b5ea6606955b",
+   "ccs": [
+    "FR",
+    "PF"
+   ]
+  },
+  "rangiroa-lagoon": {
+   "slug": "rangiroa-lagoon",
+   "n": 591,
+   "name": "Rangiroa Lagoon",
+   "id": "icon:rangiroa-lagoon",
+   "ids": [
+    "icon:rangiroa-lagoon"
+   ],
+   "rownames": [],
+   "art_md5": "5632f647be9fd5b0866a9ec3bf431801",
+   "ccs": [
+    "FR",
+    "PF"
+   ]
+  },
+  "fakarava": {
+   "slug": "fakarava",
+   "n": 592,
+   "name": "Fakarava",
+   "id": "icon:fakarava",
+   "ids": [
+    "icon:fakarava"
+   ],
+   "rownames": [],
+   "art_md5": "de932cdc7d8fd417031f024ec9561aea",
+   "ccs": [
+    "FR",
+    "PF"
+   ]
+  },
+  "marche-de-papeete": {
+   "slug": "marche-de-papeete",
+   "n": 593,
+   "name": "Marché de Papeete",
+   "id": "icon:marche-de-papeete",
+   "ids": [
+    "icon:marche-de-papeete"
+   ],
+   "rownames": [],
+   "art_md5": "f909fd0faa3832b527c8a9ea984aabd6",
+   "ccs": [
+    "FR",
+    "PF"
+   ]
+  },
+  "tjibaou-cultural-centre": {
+   "slug": "tjibaou-cultural-centre",
+   "n": 594,
+   "name": "Tjibaou Cultural Centre",
+   "id": "icon:tjibaou-cultural-centre",
+   "ids": [
+    "icon:tjibaou-cultural-centre"
+   ],
+   "rownames": [],
+   "art_md5": "77c2315be717966fb6c5b819c611e83d",
+   "ccs": [
+    "FR",
+    "NC"
+   ]
+  },
+  "amedee-lighthouse": {
+   "slug": "amedee-lighthouse",
+   "n": 595,
+   "name": "Amédée Lighthouse",
+   "id": "icon:amedee-lighthouse",
+   "ids": [
+    "icon:amedee-lighthouse"
+   ],
+   "rownames": [],
+   "art_md5": "7f662c35a8462e108a74c8102673615d",
+   "ccs": [
+    "FR",
+    "NC"
+   ]
+  },
+  "ouvea": {
+   "slug": "ouvea",
+   "n": 596,
+   "name": "Ouvéa",
+   "id": "icon:ouvea",
+   "ids": [
+    "icon:ouvea"
+   ],
+   "rownames": [],
+   "art_md5": "0080e06f5c3dfcab16ea2c1ba0acc121",
+   "ccs": [
+    "FR",
+    "NC"
+   ]
+  },
+  "guiana-amazonian-park": {
+   "slug": "guiana-amazonian-park",
+   "n": 597,
+   "name": "Guiana Amazonian Park",
+   "id": "icon:Q665459",
+   "ids": [
+    "icon:Q665459"
+   ],
+   "rownames": [
+    "Guiana Amazonian Park"
+   ],
+   "art_md5": "e38fcfaba680a0c44fd3abe1f829547a",
+   "ccs": [
+    "FR",
+    "GF"
+   ]
+  }
+ }
+}

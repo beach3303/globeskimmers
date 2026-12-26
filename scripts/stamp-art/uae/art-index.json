@@ -1,0 +1,1558 @@
+{
+ "cc": "AE",
+ "country": "United Arab Emirates",
+ "list": "list-2026-12-16.json",
+ "files": {
+  "ferrari-world": {
+   "slug": "ferrari-world",
+   "n": 3,
+   "name": "Ferrari World",
+   "id": "icon:Q673656",
+   "ids": [
+    "icon:Q673656"
+   ],
+   "rownames": [
+    "Ferrari World"
+   ],
+   "art_md5": "9766d3450cd5250da08d067ae4f1c635"
+  },
+  "qasr-al-watan": {
+   "slug": "qasr-al-watan",
+   "n": 4,
+   "name": "Qasr Al Watan",
+   "id": "wikidata:Q61973220",
+   "ids": [
+    "wikidata:Q61973220"
+   ],
+   "rownames": [
+    "Qasr Al Watan"
+   ],
+   "art_md5": "0437298d5e087d8f2350ac20d22e308e"
+  },
+  "emirates-palace": {
+   "slug": "emirates-palace",
+   "n": 5,
+   "name": "Emirates Palace",
+   "id": "film:Q1337845",
+   "ids": [
+    "film:Q1337845"
+   ],
+   "rownames": [
+    "Emirates Palace"
+   ],
+   "art_md5": "0cd1cb0ee9f165a5d2c1754bc256169e"
+  },
+  "corniche-beach": {
+   "slug": "corniche-beach",
+   "n": 6,
+   "name": "Corniche Beach",
+   "id": "icon:corniche-beach",
+   "ids": [
+    "icon:corniche-beach"
+   ],
+   "rownames": [
+    "Corniche Beach"
+   ],
+   "art_md5": "7cc9f6fb83aa55fb5fbb272df14fc822"
+  },
+  "yas-island": {
+   "slug": "yas-island",
+   "n": 7,
+   "name": "Yas Island",
+   "id": "wikidata:Q1274177",
+   "ids": [
+    "wikidata:Q1274177"
+   ],
+   "rownames": [
+    "Yas Island"
+   ],
+   "art_md5": "66f54ebb0e76da761b60471877fae2ed"
+  },
+  "warner-bros-world-abu-dhabi": {
+   "slug": "warner-bros-world-abu-dhabi",
+   "n": 8,
+   "name": "Warner Bros. World Abu Dhabi",
+   "id": "icon:Q30590075",
+   "ids": [
+    "icon:Q30590075",
+    "icon:warner-bros-world"
+   ],
+   "rownames": [
+    "Warner Bros World",
+    "Warner Bros. World"
+   ],
+   "art_md5": "ea57fb5aa28342f2909c5269c3ed72ae"
+  },
+  "yas-waterworld": {
+   "slug": "yas-waterworld",
+   "n": 9,
+   "name": "Yas Waterworld",
+   "id": "wikidata:Q21995365",
+   "ids": [
+    "wikidata:Q21995365"
+   ],
+   "rownames": [
+    "Yas Waterworld"
+   ],
+   "art_md5": "8e727584e2a5df074cd5db1ceae33026"
+  },
+  "seaworld-abu-dhabi": {
+   "slug": "seaworld-abu-dhabi",
+   "n": 10,
+   "name": "SeaWorld Abu Dhabi",
+   "id": "wikidata:Q28004709",
+   "ids": [
+    "wikidata:Q28004709"
+   ],
+   "rownames": [
+    "SeaWorld Abu Dhabi"
+   ],
+   "art_md5": "9e751f4d2985a8cbe6cda5d499a05f7c"
+  },
+  "yas-marina-circuit": {
+   "slug": "yas-marina-circuit",
+   "n": 11,
+   "name": "Yas Marina Circuit",
+   "id": "icon:Q172869",
+   "ids": [
+    "icon:Q172869",
+    "wikidata:Q172869"
+   ],
+   "rownames": [
+    "Yas Marina Circuit"
+   ],
+   "art_md5": "63def94836eb5f743b649e3770338e4c"
+  },
+  "qasr-al-hosn": {
+   "slug": "qasr-al-hosn",
+   "n": 12,
+   "name": "Qasr Al Hosn",
+   "id": "icon:qasr-al-hosn",
+   "ids": [
+    "icon:qasr-al-hosn"
+   ],
+   "rownames": [
+    "Qasr Al Hosn"
+   ],
+   "art_md5": "4a42d7fe49823b0e2e1e31b5d122f526"
+  },
+  "abrahamic-family-house": {
+   "slug": "abrahamic-family-house",
+   "n": 13,
+   "name": "Abrahamic Family House",
+   "id": "wikidata:Q108084797",
+   "ids": [
+    "wikidata:Q108084797"
+   ],
+   "rownames": [
+    "Abrahamic Family House"
+   ],
+   "art_md5": "63a7921f789b54c8e80d32660e291326"
+  },
+  "zayed-national-museum": {
+   "slug": "zayed-national-museum",
+   "n": 14,
+   "name": "Zayed National Museum",
+   "id": "icon:zayed-national-museum",
+   "ids": [
+    "icon:zayed-national-museum"
+   ],
+   "rownames": [
+    "Zayed National Museum"
+   ],
+   "art_md5": "eddb43e6ed3086068c5ac34302cc3e32"
+  },
+  "founders-memorial": {
+   "slug": "founders-memorial",
+   "n": 15,
+   "name": "Founder's Memorial",
+   "id": "icon:founders-memorial",
+   "ids": [
+    "icon:founders-memorial"
+   ],
+   "rownames": [
+    "Founder's Memorial"
+   ],
+   "art_md5": "980a10b9186255d3d299dec02b3fb3da"
+  },
+  "jubail-mangrove-park-jubail-island": {
+   "slug": "jubail-mangrove-park",
+   "n": 16,
+   "name": "Jubail Mangrove Park",
+   "id": "icon:jubail-mangrove-park",
+   "ids": [
+    "icon:jubail-mangrove-park"
+   ],
+   "rownames": [
+    "Jubail Mangrove Park"
+   ],
+   "art_md5": "88678674260991c9d2ad2f7d500e5559",
+   "renamed": true,
+   "city": "Jubail Island",
+   "area": "Abu Dhabi"
+  },
+  "al-wathba-fossil-dunes": {
+   "slug": "al-wathba-fossil-dunes",
+   "n": 17,
+   "name": "Al Wathba Fossil Dunes",
+   "id": "icon:al-wathba-fossil-dunes",
+   "ids": [
+    "icon:al-wathba-fossil-dunes"
+   ],
+   "rownames": [
+    "Al Wathba Fossil Dunes"
+   ],
+   "art_md5": "e3707c69c249cc0544de1c8e77a5593f"
+  },
+  "teamlab-phenomena-abu-dhabi": {
+   "slug": "teamlab-phenomena-abu-dhabi",
+   "n": 18,
+   "name": "teamLab Phenomena Abu Dhabi",
+   "id": "icon:teamlab-phenomena-abu-dhabi",
+   "ids": [
+    "icon:teamlab-phenomena-abu-dhabi"
+   ],
+   "rownames": [
+    "teamLab Phenomena Abu Dhabi"
+   ],
+   "art_md5": "a8c78b2f020cd41b04709f8548ee6e60"
+  },
+  "observation-deck-at-300": {
+   "slug": "observation-deck-at-300",
+   "n": 19,
+   "name": "Observation Deck at 300",
+   "id": "icon:observation-deck-at-300",
+   "ids": [
+    "icon:observation-deck-at-300"
+   ],
+   "rownames": [
+    "Observation Deck at 300"
+   ],
+   "art_md5": "6dd15ee6ab33d02096445137c57f280e"
+  },
+  "wahat-al-karama": {
+   "slug": "wahat-al-karama",
+   "n": 20,
+   "name": "Wahat Al Karama",
+   "id": "icon:wahat-al-karama",
+   "ids": [
+    "icon:wahat-al-karama"
+   ],
+   "rownames": [
+    "Wahat Al Karama"
+   ],
+   "art_md5": "dbd415225293cf52c47ddc74fed31600"
+  },
+  "heritage-village-abu-dhabi": {
+   "slug": "heritage-village-abu-dhabi",
+   "n": 21,
+   "name": "Heritage Village Abu Dhabi",
+   "id": "icon:heritage-village-abu-dhabi",
+   "ids": [
+    "icon:heritage-village-abu-dhabi"
+   ],
+   "rownames": [
+    "Heritage Village Abu Dhabi"
+   ],
+   "art_md5": "80d5b2c5e096eae8d8ee45f6ffc6d5f0"
+  },
+  "emirates-park-zoo": {
+   "slug": "emirates-park-zoo",
+   "n": 22,
+   "name": "Emirates Park Zoo",
+   "id": "icon:emirates-park-zoo",
+   "ids": [
+    "icon:emirates-park-zoo"
+   ],
+   "rownames": [
+    "Emirates Park Zoo"
+   ],
+   "art_md5": "00fdd584a0360a98708816dd34c1de31"
+  },
+  "the-national-aquarium-abu-dhabi": {
+   "slug": "the-national-aquarium-abu-dhabi",
+   "n": 23,
+   "name": "The National Aquarium Abu Dhabi",
+   "id": "wikidata:Q111464720",
+   "ids": [
+    "wikidata:Q111464720"
+   ],
+   "rownames": [
+    "The National Aquarium Abu Dhabi"
+   ],
+   "art_md5": "eeee938449b09cd747933515193fa97e"
+  },
+  "al-wathba-wetland-reserve": {
+   "slug": "al-wathba-wetland-reserve",
+   "n": 24,
+   "name": "Al Wathba Wetland Reserve",
+   "id": "icon:al-wathba-wetland-reserve",
+   "ids": [
+    "icon:al-wathba-wetland-reserve"
+   ],
+   "rownames": [
+    "Al Wathba Wetland Reserve"
+   ],
+   "art_md5": "5dacb5c01b4c728e66d2ab1386336993"
+  },
+  "capital-gate": {
+   "slug": "capital-gate",
+   "n": 25,
+   "name": "Capital Gate",
+   "id": "icon:Q1034660",
+   "ids": [
+    "icon:Q1034660"
+   ],
+   "rownames": [
+    "Capital Gate"
+   ],
+   "art_md5": "8512972b26bd4987e2266c5cd0131f4b"
+  },
+  "saadiyat-beach": {
+   "slug": "saadiyat-beach",
+   "n": 26,
+   "name": "Saadiyat Beach",
+   "id": "icon:Q18434849",
+   "ids": [
+    "icon:Q18434849"
+   ],
+   "rownames": [
+    "Saadiyat Beach"
+   ],
+   "art_md5": "9254aec1c3d459881d2636645a7859d4"
+  },
+  "al-ain-oasis": {
+   "slug": "al-ain-oasis",
+   "n": 27,
+   "name": "Al Ain Oasis",
+   "id": "wikidata:Q4703456",
+   "ids": [
+    "wikidata:Q4703456"
+   ],
+   "rownames": [
+    "Al Ain Oasis"
+   ],
+   "art_md5": "ad96e1f18aa79b0827375bb56f643d52"
+  },
+  "jebel-hafeet": {
+   "slug": "jebel-hafeet",
+   "n": 28,
+   "name": "Jebel Hafeet",
+   "id": "wikidata:Q1261870",
+   "ids": [
+    "wikidata:Q1261870"
+   ],
+   "rownames": [
+    "Jebel Hafeet"
+   ],
+   "art_md5": "817790474c0cd0b181b57d32e7d2b7ed"
+  },
+  "al-jahili-fort": {
+   "slug": "al-jahili-fort",
+   "n": 29,
+   "name": "Al Jahili Fort",
+   "id": "icon:Q20399848",
+   "ids": [
+    "icon:Q20399848"
+   ],
+   "rownames": [
+    "Al Jahili Fort"
+   ],
+   "art_md5": "3f5aa119a6b5c6ade95c4af58382629a"
+  },
+  "al-ain-zoo": {
+   "slug": "al-ain-zoo",
+   "n": 30,
+   "name": "Al Ain Zoo",
+   "id": "icon:Q3845012",
+   "ids": [
+    "icon:Q3845012"
+   ],
+   "rownames": [
+    "Al Ain Zoo"
+   ],
+   "art_md5": "4c31d36a18d1d9b08b9c19dd8d3bcd83"
+  },
+  "hili-archaeological-park": {
+   "slug": "hili-archaeological-park",
+   "n": 31,
+   "name": "Hili Archaeological Park",
+   "id": "wikidata:Q16892306",
+   "ids": [
+    "wikidata:Q16892306"
+   ],
+   "rownames": [
+    "Hili Archaeological Park"
+   ],
+   "art_md5": "0a3cbb1910ddfbcde46cce1883f30e81"
+  },
+  "zayed-palace-museum": {
+   "slug": "zayed-palace-museum",
+   "n": 32,
+   "name": "Zayed Palace Museum",
+   "id": "icon:zayed-palace-museum",
+   "ids": [
+    "icon:zayed-palace-museum"
+   ],
+   "rownames": [
+    "Zayed Palace Museum"
+   ],
+   "art_md5": "20925598266cb04a69f2ddd53bd116e7"
+  },
+  "qasr-al-muwaiji": {
+   "slug": "qasr-al-muwaiji",
+   "n": 33,
+   "name": "Qasr Al Muwaiji",
+   "id": "icon:qasr-al-muwaiji",
+   "ids": [
+    "icon:qasr-al-muwaiji"
+   ],
+   "rownames": [
+    "Qasr Al Muwaiji"
+   ],
+   "art_md5": "6b853a2af421f66578a84dee1dafc361"
+  },
+  "camel-market": {
+   "slug": "camel-market",
+   "n": 35,
+   "name": "Camel Market (Al Ain)",
+   "id": "icon:camel-market",
+   "ids": [
+    "icon:camel-market"
+   ],
+   "rownames": [
+    "Camel Market (Al Ain)"
+   ],
+   "art_md5": "7633430f066d6c1018abc538c19d9801"
+  },
+  "liwa-oasis": {
+   "slug": "liwa-oasis",
+   "n": 36,
+   "name": "Liwa Oasis",
+   "id": "film:Q615949",
+   "ids": [
+    "film:Q615949"
+   ],
+   "rownames": [
+    "Liwa Oasis"
+   ],
+   "art_md5": "264df3c8ad7af2b77dbb94f55f9982e8"
+  },
+  "tal-moreeb": {
+   "slug": "tal-moreeb",
+   "n": 37,
+   "name": "Tal Moreeb",
+   "id": "icon:tal-moreeb",
+   "ids": [
+    "icon:tal-moreeb"
+   ],
+   "rownames": [
+    "Tal Moreeb"
+   ],
+   "art_md5": "1257497b82c659fe38ace53e9433277b"
+  },
+  "sir-bani-yas-island": {
+   "slug": "sir-bani-yas-island",
+   "n": 38,
+   "name": "Sir Bani Yas Island",
+   "id": "icon:sir-bani-yas-island",
+   "ids": [
+    "icon:sir-bani-yas-island"
+   ],
+   "rownames": [
+    "Sir Bani Yas Island"
+   ],
+   "art_md5": "711cd083666be07684c068568e106483"
+  },
+  "qasr-al-sarab": {
+   "slug": "qasr-al-sarab",
+   "n": 39,
+   "name": "Qasr Al Sarab",
+   "id": "icon:qasr-al-sarab",
+   "ids": [
+    "icon:qasr-al-sarab"
+   ],
+   "rownames": [
+    "Qasr Al Sarab"
+   ],
+   "art_md5": "c5593274bfc4505b9798c19d4df72e5a"
+  },
+  "arabian-wildlife-park": {
+   "slug": "arabian-wildlife-park",
+   "n": 40,
+   "name": "Arabian Wildlife Park",
+   "id": "icon:arabian-wildlife-park",
+   "ids": [
+    "icon:arabian-wildlife-park"
+   ],
+   "rownames": [],
+   "art_md5": "b49b477599a65ad3f1f71908b4bceac7"
+  },
+  "delma-island": {
+   "slug": "delma-island",
+   "n": 41,
+   "name": "Delma Island",
+   "id": "icon:delma-island",
+   "ids": [
+    "icon:delma-island"
+   ],
+   "rownames": [
+    "Delma Island"
+   ],
+   "art_md5": "fe476ae6fe3b6ab7e444355b5d70c157"
+  },
+  "dubai-mall": {
+   "slug": "dubai-mall",
+   "n": 43,
+   "name": "Dubai Mall",
+   "id": "icon:Q2384491",
+   "ids": [
+    "icon:Q2384491"
+   ],
+   "rownames": [
+    "Dubai Mall & Dubai Fountain"
+   ],
+   "art_md5": "57d24f058f4eded60ab05bfaa62b4975"
+  },
+  "dubai-fountain": {
+   "slug": "dubai-fountain",
+   "n": 44,
+   "name": "Dubai Fountain",
+   "id": "wikidata:Q2384491",
+   "ids": [
+    "wikidata:Q2384491"
+   ],
+   "rownames": [
+    "Dubai Fountain"
+   ],
+   "art_md5": "5b6433c8eaccd665aba9f5199eefb0a3"
+  },
+  "burj-al-arab": {
+   "slug": "burj-al-arab",
+   "n": 45,
+   "name": "Burj Al Arab",
+   "id": "icon:Q62939",
+   "ids": [
+    "icon:Q62939"
+   ],
+   "rownames": [
+    "Burj Al Arab"
+   ],
+   "art_md5": "6428c8bc565489795a9410804aa4c5b6"
+  },
+  "atlantis-the-palm": {
+   "slug": "atlantis-the-palm",
+   "n": 47,
+   "name": "Atlantis The Palm",
+   "id": "icon:atlantis-the-palm",
+   "ids": [
+    "icon:atlantis-the-palm"
+   ],
+   "rownames": [
+    "Atlantis The Palm"
+   ],
+   "art_md5": "db8eb8461ab7bf61b25089c4f49d095b"
+  },
+  "dubai-marina": {
+   "slug": "dubai-marina",
+   "n": 50,
+   "name": "Dubai Marina",
+   "id": "curated:united-arab-emirates-dubai-dubai-marina",
+   "ids": [
+    "curated:united-arab-emirates-dubai-dubai-marina",
+    "wikidata:Q1135647"
+   ],
+   "rownames": [
+    "Dubai Marina"
+   ],
+   "art_md5": "c5879add695b625ba0e6f615f4b411b7"
+  },
+  "dubai-gold-souk": {
+   "slug": "dubai-gold-souk",
+   "n": 51,
+   "name": "Dubai Gold Souk",
+   "id": "icon:dubai-gold-souk",
+   "ids": [
+    "icon:dubai-gold-souk"
+   ],
+   "rownames": [
+    "Dubai Gold Souk"
+   ],
+   "art_md5": "35d3504ea79cd22540d65dede15e2709"
+  },
+  "dubai-creek": {
+   "slug": "dubai-creek",
+   "n": 52,
+   "name": "Dubai Creek",
+   "id": "curated:united-arab-emirates-dubai-dubai-creek",
+   "ids": [
+    "curated:united-arab-emirates-dubai-dubai-creek"
+   ],
+   "rownames": [
+    "Dubai Creek"
+   ],
+   "art_md5": "81ffc71d406c2cc95f30e335099a60e5"
+  },
+  "jumeirah-mosque": {
+   "slug": "jumeirah-mosque",
+   "n": 54,
+   "name": "Jumeirah Mosque",
+   "id": "curated:united-arab-emirates-dubai-jumeirah-mosque",
+   "ids": [
+    "curated:united-arab-emirates-dubai-jumeirah-mosque",
+    "wikidata:Q2298717"
+   ],
+   "rownames": [
+    "Jumeirah Mosque"
+   ],
+   "art_md5": "7c63d26188ea7926d6571604fdbda37c"
+  },
+  "madinat-jumeirah": {
+   "slug": "madinat-jumeirah",
+   "n": 55,
+   "name": "Madinat Jumeirah",
+   "id": "icon:madinat-jumeirah",
+   "ids": [
+    "icon:madinat-jumeirah"
+   ],
+   "rownames": [
+    "Madinat Jumeirah"
+   ],
+   "art_md5": "5e1df1844c827feae2bea9471516639b"
+  },
+  "jbr-beach": {
+   "slug": "jbr-beach",
+   "n": 56,
+   "name": "JBR Beach",
+   "id": "icon:jbr-beach",
+   "ids": [
+    "icon:jbr-beach"
+   ],
+   "rownames": [
+    "JBR Beach"
+   ],
+   "art_md5": "b58e5d7fb87ae4793d0c1c18a80ef74a"
+  },
+  "ain-dubai": {
+   "slug": "ain-dubai",
+   "n": 57,
+   "name": "Ain Dubai",
+   "id": "icon:ain-dubai",
+   "ids": [
+    "icon:ain-dubai"
+   ],
+   "rownames": [
+    "Ain Dubai"
+   ],
+   "art_md5": "71661f1a76a7cfcc8770544dcffe937c"
+  },
+  "kite-beach": {
+   "slug": "kite-beach",
+   "n": 58,
+   "name": "Kite Beach",
+   "id": "icon:kite-beach",
+   "ids": [
+    "icon:kite-beach"
+   ],
+   "rownames": [
+    "Kite Beach"
+   ],
+   "art_md5": "90aa75df39e1f0568923082fc0528148"
+  },
+  "dubai-miracle-garden": {
+   "slug": "dubai-miracle-garden",
+   "n": 59,
+   "name": "Dubai Miracle Garden",
+   "id": "wikidata:Q21036724",
+   "ids": [
+    "wikidata:Q21036724"
+   ],
+   "rownames": [
+    "Dubai Miracle Garden"
+   ],
+   "art_md5": "959da9b5c8f7de28ce152c0ea2e362dd"
+  },
+  "global-village": {
+   "slug": "global-village",
+   "n": 60,
+   "name": "Global Village",
+   "id": "wikidata:Q5570759",
+   "ids": [
+    "wikidata:Q5570759"
+   ],
+   "rownames": [
+    "Global Village"
+   ],
+   "art_md5": "f79170759a9818308dd2e25c9fce2f79"
+  },
+  "ski-dubai": {
+   "slug": "ski-dubai",
+   "n": 61,
+   "name": "Ski Dubai",
+   "id": "wikidata:Q1067672",
+   "ids": [
+    "wikidata:Q1067672"
+   ],
+   "rownames": [
+    "Ski Dubai"
+   ],
+   "art_md5": "78de96252a5e557516d8a55da440958b"
+  },
+  "dubai-aquarium-and-underwater-zoo": {
+   "slug": "dubai-aquarium-and-underwater-zoo",
+   "n": 62,
+   "name": "Dubai Aquarium and Underwater Zoo",
+   "id": "wikidata:Q1133309",
+   "ids": [
+    "wikidata:Q1133309"
+   ],
+   "rownames": [
+    "Dubai Aquarium and Underwater Zoo"
+   ],
+   "art_md5": "0ae7bc44da3578659fb030294c58faeb"
+  },
+  "aquaventure-waterpark": {
+   "slug": "aquaventure-waterpark",
+   "n": 63,
+   "name": "Aquaventure Waterpark",
+   "id": "wikidata:Q56071912",
+   "ids": [
+    "wikidata:Q56071912"
+   ],
+   "rownames": [
+    "Aquaventure Waterpark"
+   ],
+   "art_md5": "0575f81c33722b0b847f20d44686b1b3"
+  },
+  "expo-city-dubai": {
+   "slug": "expo-city-dubai",
+   "n": 64,
+   "name": "Expo City Dubai",
+   "id": "icon:Q106848201",
+   "ids": [
+    "icon:Q106848201"
+   ],
+   "rownames": [
+    "Expo City Dubai"
+   ],
+   "art_md5": "3a832933bb3115c96e228f3cce6150c3"
+  },
+  "ras-al-khor-wildlife-sanctuary": {
+   "slug": "ras-al-khor-wildlife-sanctuary",
+   "n": 65,
+   "name": "Ras Al Khor Wildlife Sanctuary",
+   "id": "icon:ras-al-khor-wildlife-sanctuary",
+   "ids": [
+    "icon:ras-al-khor-wildlife-sanctuary"
+   ],
+   "rownames": [
+    "Ras Al Khor Wildlife Sanctuary"
+   ],
+   "art_md5": "a58afbb843e6d1456686c001354d4727"
+  },
+  "al-qudra-lakes": {
+   "slug": "al-qudra-lakes",
+   "n": 66,
+   "name": "Al Qudra Lakes",
+   "id": "icon:al-qudra-lakes",
+   "ids": [
+    "icon:al-qudra-lakes"
+   ],
+   "rownames": [
+    "Al Qudra Lakes"
+   ],
+   "art_md5": "9868f34369c2b738412ed9a79e3ab29c"
+  },
+  "dubai-desert-conservation-reserve": {
+   "slug": "dubai-desert-conservation-reserve",
+   "n": 67,
+   "name": "Dubai Desert Conservation Reserve",
+   "id": "icon:Q5310531",
+   "ids": [
+    "icon:Q5310531"
+   ],
+   "rownames": [
+    "Dubai Desert Conservation Reserve"
+   ],
+   "art_md5": "0190595060c7843e25742243779df1c8"
+  },
+  "spice-souk": {
+   "slug": "spice-souk",
+   "n": 68,
+   "name": "Spice Souk",
+   "id": "icon:spice-souk",
+   "ids": [
+    "icon:spice-souk"
+   ],
+   "rownames": [
+    "Spice Souk"
+   ],
+   "art_md5": "6d6bb6ba8731d9e412dd649b146da4ab"
+  },
+  "dubai-museum": {
+   "slug": "dubai-museum",
+   "n": 69,
+   "name": "Dubai Museum",
+   "id": "wikidata:Q2125281",
+   "ids": [
+    "wikidata:Q2125281"
+   ],
+   "rownames": [
+    "Dubai Museum"
+   ],
+   "art_md5": "6140db6399864418ac03ff9ee55fd21f"
+  },
+  "al-seef": {
+   "slug": "al-seef",
+   "n": 70,
+   "name": "Al Seef",
+   "id": "icon:al-seef",
+   "ids": [
+    "icon:al-seef"
+   ],
+   "rownames": [
+    "Al Seef"
+   ],
+   "art_md5": "115be138e58bc4cb2a9348afbe8a9626"
+  },
+  "jumeirah-beach": {
+   "slug": "jumeirah-beach",
+   "n": 71,
+   "name": "Jumeirah Beach",
+   "id": "wikidata:Q6310943",
+   "ids": [
+    "wikidata:Q6310943"
+   ],
+   "rownames": [
+    "Jumeirah Beach"
+   ],
+   "art_md5": "71c567f7c6c367fe8ad8b43a40d86cfe"
+  },
+  "la-mer": {
+   "slug": "la-mer",
+   "n": 72,
+   "name": "La Mer",
+   "id": "icon:la-mer",
+   "ids": [
+    "icon:la-mer"
+   ],
+   "rownames": [
+    "La Mer"
+   ],
+   "art_md5": "1af182434b7baaa6fd29e0458549d858"
+  },
+  "wild-wadi-waterpark": {
+   "slug": "wild-wadi-waterpark",
+   "n": 73,
+   "name": "Wild Wadi Waterpark",
+   "id": "wikidata:Q200856",
+   "ids": [
+    "wikidata:Q200856"
+   ],
+   "rownames": [
+    "Wild Wadi Waterpark"
+   ],
+   "art_md5": "720e43b8842847eb1f0ebe8471d77c83"
+  },
+  "img-worlds-of-adventure": {
+   "slug": "img-worlds-of-adventure",
+   "n": 74,
+   "name": "IMG Worlds of Adventure",
+   "id": "wikidata:Q18206594",
+   "ids": [
+    "wikidata:Q18206594"
+   ],
+   "rownames": [
+    "IMG Worlds of Adventure"
+   ],
+   "art_md5": "5aae9156d04890d2148d62aa41a0ebca"
+  },
+  "legoland-dubai": {
+   "slug": "legoland-dubai",
+   "n": 75,
+   "name": "Legoland Dubai",
+   "id": "icon:Q28041086",
+   "ids": [
+    "icon:Q28041086"
+   ],
+   "rownames": [
+    "Legoland Dubai"
+   ],
+   "art_md5": "7fdfc31ff649b29a4ba7d7d65a1af27d"
+  },
+  "dubai-opera": {
+   "slug": "dubai-opera",
+   "n": 76,
+   "name": "Dubai Opera",
+   "id": "icon:Q2913336",
+   "ids": [
+    "icon:Q2913336"
+   ],
+   "rownames": [
+    "Dubai Opera House"
+   ],
+   "art_md5": "e94a04401970a6c297d3602dc1154774"
+  },
+  "al-shindagha-museum": {
+   "slug": "al-shindagha-museum",
+   "n": 77,
+   "name": "Al Shindagha Museum",
+   "id": "icon:al-shindagha-museum",
+   "ids": [
+    "icon:al-shindagha-museum"
+   ],
+   "rownames": [
+    "Al Shindagha Museum"
+   ],
+   "art_md5": "da4f69bd1e249b21fedd5d4bed32497c"
+  },
+  "etihad-museum": {
+   "slug": "etihad-museum",
+   "n": 78,
+   "name": "Etihad Museum",
+   "id": "wikidata:Q28736367",
+   "ids": [
+    "wikidata:Q28736367"
+   ],
+   "rownames": [
+    "Etihad Museum"
+   ],
+   "art_md5": "161e9ee750ae9e2f21163ec49e651bcf"
+  },
+  "dubai-safari-park": {
+   "slug": "dubai-safari-park",
+   "n": 79,
+   "name": "Dubai Safari Park",
+   "id": "wikidata:Q48809735",
+   "ids": [
+    "wikidata:Q48809735"
+   ],
+   "rownames": [
+    "Dubai Safari Park"
+   ],
+   "art_md5": "9dc5d2727e7d01fe2a6773e780f810dc"
+  },
+  "skydive-dubai": {
+   "slug": "skydive-dubai",
+   "n": 80,
+   "name": "Skydive Dubai",
+   "id": "wv:dubai-skydive-dubai",
+   "ids": [
+    "wv:dubai-skydive-dubai"
+   ],
+   "rownames": [
+    "Skydive Dubai"
+   ],
+   "art_md5": "fa7ed5f8c7ebebab72f6399bdfa8d760"
+  },
+  "hatta-heritage-village": {
+   "slug": "hatta-heritage-village",
+   "n": 82,
+   "name": "Hatta Heritage Village",
+   "id": "wikidata:Q16948738",
+   "ids": [
+    "wikidata:Q16948738"
+   ],
+   "rownames": [
+    "Hatta Heritage Village"
+   ],
+   "art_md5": "df6e8aef4ab201437aa4cd8ffd6b54af"
+  },
+  "hatta-wadi-hub": {
+   "slug": "hatta-wadi-hub",
+   "n": 83,
+   "name": "Hatta Wadi Hub",
+   "id": "icon:hatta-wadi-hub",
+   "ids": [
+    "icon:hatta-wadi-hub"
+   ],
+   "rownames": [
+    "Hatta Wadi Hub"
+   ],
+   "art_md5": "492e65cabac0055d33daecf83b1b6a59"
+  },
+  "sharjah-museum-of-islamic-civilization": {
+   "slug": "sharjah-museum-of-islamic-civilization",
+   "n": 84,
+   "name": "Sharjah Museum of Islamic Civilization",
+   "id": "icon:sharjah-museum-of-islamic-civilization",
+   "ids": [
+    "icon:sharjah-museum-of-islamic-civilization"
+   ],
+   "rownames": [
+    "Sharjah Museum of Islamic Civilization"
+   ],
+   "art_md5": "3e9571e139913455a79c57b3f32fa789"
+  },
+  "al-noor-mosque": {
+   "slug": "al-noor-mosque",
+   "n": 85,
+   "name": "Al Noor Mosque",
+   "id": "icon:al-noor-mosque",
+   "ids": [
+    "icon:al-noor-mosque"
+   ],
+   "rownames": [
+    "Al Noor Mosque"
+   ],
+   "art_md5": "0e30408dd81bc84779d9719f951a9877"
+  },
+  "heart-of-sharjah": {
+   "slug": "heart-of-sharjah",
+   "n": 86,
+   "name": "Heart of Sharjah",
+   "id": "icon:heart-of-sharjah",
+   "ids": [
+    "icon:heart-of-sharjah"
+   ],
+   "rownames": [
+    "Heart of Sharjah"
+   ],
+   "art_md5": "2e74c399c82a1463b74e23ffca01e68e"
+  },
+  "mleiha-archaeological-centre": {
+   "slug": "mleiha-archaeological-centre",
+   "n": 89,
+   "name": "Mleiha Archaeological Centre",
+   "id": "icon:Q24964896",
+   "ids": [
+    "icon:Q24964896"
+   ],
+   "rownames": [
+    "Mleiha Archaeological Centre"
+   ],
+   "art_md5": "7e26783651ad5029de16d334ce0b0dae"
+  },
+  "khor-fakkan-beach": {
+   "slug": "khor-fakkan-beach",
+   "n": 90,
+   "name": "Khor Fakkan Beach",
+   "id": "icon:khor-fakkan-beach",
+   "ids": [
+    "icon:khor-fakkan-beach"
+   ],
+   "rownames": [
+    "Khor Fakkan Beach"
+   ],
+   "art_md5": "3144a53a0c877bb32b4b990db528581f"
+  },
+  "big-red-dune": {
+   "slug": "big-red-dune",
+   "n": 91,
+   "name": "Big Red Dune",
+   "id": "icon:big-red-dune",
+   "ids": [
+    "icon:big-red-dune"
+   ],
+   "rownames": [
+    "Big Red Dune"
+   ],
+   "art_md5": "ff01bb740ed818663f386a5776efa2f9"
+  },
+  "rain-room-sharjah": {
+   "slug": "rain-room-sharjah",
+   "n": 92,
+   "name": "Rain Room Sharjah",
+   "id": "icon:rain-room-sharjah",
+   "ids": [
+    "icon:rain-room-sharjah"
+   ],
+   "rownames": [
+    "Rain Room Sharjah"
+   ],
+   "art_md5": "9e38cdf591b27156e681b6c6097e9a7c"
+  },
+  "sharjah-aquarium": {
+   "slug": "sharjah-aquarium",
+   "n": 93,
+   "name": "Sharjah Aquarium",
+   "id": "wv:sharjah-sharjah-aquarium",
+   "ids": [
+    "wv:sharjah-sharjah-aquarium"
+   ],
+   "rownames": [
+    "Sharjah Aquarium"
+   ],
+   "art_md5": "8feb0968ca05abd89a7b90f04a13876b"
+  },
+  "al-majaz-waterfront": {
+   "slug": "al-majaz-waterfront",
+   "n": 94,
+   "name": "Al Majaz Waterfront",
+   "id": "icon:Q137798857",
+   "ids": [
+    "icon:Q137798857"
+   ],
+   "rownames": [
+    "Al Majaz Waterfront"
+   ],
+   "art_md5": "a8b53e5fd21435533d86584cbe761bac"
+  },
+  "sharjah-fort": {
+   "slug": "sharjah-fort",
+   "n": 95,
+   "name": "Sharjah Fort",
+   "id": "icon:sharjah-fort",
+   "ids": [
+    "icon:sharjah-fort"
+   ],
+   "rownames": [
+    "Sharjah Fort"
+   ],
+   "art_md5": "384933a52369050d8d68502c9e4b6aaf"
+  },
+  "arabias-wildlife-centre": {
+   "slug": "arabias-wildlife-centre",
+   "n": 96,
+   "name": "Arabia's Wildlife Centre",
+   "id": "icon:arabias-wildlife-centre",
+   "ids": [
+    "icon:arabias-wildlife-centre"
+   ],
+   "rownames": [
+    "Arabia's Wildlife Centre"
+   ],
+   "art_md5": "84935b6c0457cc94445275d76c209a4c"
+  },
+  "sharjah-safari": {
+   "slug": "sharjah-safari",
+   "n": 97,
+   "name": "Sharjah Safari",
+   "id": "icon:sharjah-safari",
+   "ids": [
+    "icon:sharjah-safari"
+   ],
+   "rownames": [
+    "Sharjah Safari"
+   ],
+   "art_md5": "cd332c133dbedd9c322fba281019ce72"
+  },
+  "fossil-rock": {
+   "slug": "fossil-rock",
+   "n": 98,
+   "name": "Fossil Rock",
+   "id": "icon:fossil-rock",
+   "ids": [
+    "icon:fossil-rock"
+   ],
+   "rownames": [
+    "Fossil Rock"
+   ],
+   "art_md5": "7e3571a42bfd3e40ca199d698c4c5c1e"
+  },
+  "khor-fakkan-amphitheatre": {
+   "slug": "khor-fakkan-amphitheatre",
+   "n": 99,
+   "name": "Khor Fakkan Amphitheatre",
+   "id": "icon:khor-fakkan-amphitheatre",
+   "ids": [
+    "icon:khor-fakkan-amphitheatre"
+   ],
+   "rownames": [
+    "Khor Fakkan Amphitheatre"
+   ],
+   "art_md5": "8a7907568e82508530f693f9e49cee58"
+  },
+  "al-rafisah-dam": {
+   "slug": "al-rafisah-dam",
+   "n": 100,
+   "name": "Al Rafisah Dam",
+   "id": "icon:al-rafisah-dam",
+   "ids": [
+    "icon:al-rafisah-dam"
+   ],
+   "rownames": [
+    "Al Rafisah Dam"
+   ],
+   "art_md5": "f507ab1a2ba138a70cd03dc410835541"
+  },
+  "al-suhub-rest-house": {
+   "slug": "al-suhub-rest-house",
+   "n": 101,
+   "name": "Al Suhub Rest House",
+   "id": "icon:Q117253044",
+   "ids": [
+    "icon:Q117253044"
+   ],
+   "rownames": [
+    "Al Suhub Rest House"
+   ],
+   "art_md5": "70337f75367fd63507b49e8e294db83b"
+  },
+  "khor-kalba-mangrove-centre": {
+   "slug": "khor-kalba-mangrove-centre",
+   "n": 102,
+   "name": "Khor Kalba Mangrove Centre",
+   "id": "icon:khor-kalba-mangrove-centre",
+   "ids": [
+    "icon:khor-kalba-mangrove-centre"
+   ],
+   "rownames": [
+    "Khor Kalba Mangrove Centre"
+   ],
+   "art_md5": "d3d7c5db289498a8841eb8d0a4e32010"
+  },
+  "ajman-museum": {
+   "slug": "ajman-museum",
+   "n": 103,
+   "name": "Ajman Museum",
+   "id": "wikidata:Q12238661",
+   "ids": [
+    "wikidata:Q12238661"
+   ],
+   "rownames": [
+    "Ajman Museum"
+   ],
+   "art_md5": "e4533712c081071fa67480226eed3e8e"
+  },
+  "ajman-corniche": {
+   "slug": "ajman-corniche",
+   "n": 104,
+   "name": "Ajman Corniche",
+   "id": "icon:ajman-corniche",
+   "ids": [
+    "icon:ajman-corniche"
+   ],
+   "rownames": [
+    "Ajman Corniche"
+   ],
+   "art_md5": "0091da29abe00173ef50a1fd2b4cf460"
+  },
+  "al-zorah-nature-reserve": {
+   "slug": "al-zorah-nature-reserve",
+   "n": 105,
+   "name": "Al Zorah Nature Reserve",
+   "id": "icon:al-zorah-nature-reserve",
+   "ids": [
+    "icon:al-zorah-nature-reserve"
+   ],
+   "rownames": [
+    "Al Zorah Nature Reserve"
+   ],
+   "art_md5": "566ef44fd1feda7db7d06888dc930d84"
+  },
+  "ajman-dhow-yard": {
+   "slug": "ajman-dhow-yard",
+   "n": 106,
+   "name": "Ajman Dhow Yard",
+   "id": "icon:ajman-dhow-yard",
+   "ids": [
+    "icon:ajman-dhow-yard"
+   ],
+   "rownames": [],
+   "art_md5": "84a3a93f97fb65cc00f7620f573e641d"
+  },
+  "masfout": {
+   "slug": "masfout",
+   "n": 107,
+   "name": "Masfout",
+   "id": "icon:Q3133042",
+   "ids": [
+    "icon:Q3133042"
+   ],
+   "rownames": [
+    "Masfout"
+   ],
+   "art_md5": "0df0fbd99dd17c67b1b03d20db9b1226"
+  },
+  "umm-al-quwain-fort": {
+   "slug": "umm-al-quwain-fort",
+   "n": 108,
+   "name": "Umm Al Quwain Fort",
+   "id": "icon:umm-al-quwain-fort",
+   "ids": [
+    "icon:umm-al-quwain-fort"
+   ],
+   "rownames": [
+    "Umm Al Quwain Fort"
+   ],
+   "art_md5": "673ec2baa2589331b1809d813068cc51"
+  },
+  "dreamland-aqua-park": {
+   "slug": "dreamland-aqua-park",
+   "n": 109,
+   "name": "Dreamland Aqua Park",
+   "id": "icon:dreamland-aqua-park",
+   "ids": [
+    "icon:dreamland-aqua-park"
+   ],
+   "rownames": [
+    "Dreamland Aqua Park"
+   ],
+   "art_md5": "6dbb7961768b4e468cd44563752b472f"
+  },
+  "al-sinniyah-island": {
+   "slug": "al-sinniyah-island",
+   "n": 110,
+   "name": "Al Sinniyah Island",
+   "id": "icon:al-sinniyah-island",
+   "ids": [
+    "icon:al-sinniyah-island"
+   ],
+   "rownames": [
+    "Al Sinniyah Island"
+   ],
+   "art_md5": "ff829ce356e69b57e9db947cead3a3f5"
+  },
+  "ed-dur-archaeological-site": {
+   "slug": "ed-dur-archaeological-site",
+   "n": 111,
+   "name": "Ed-Dur Archaeological Site",
+   "id": "icon:ed-dur-archaeological-site",
+   "ids": [
+    "icon:ed-dur-archaeological-site"
+   ],
+   "rownames": [
+    "Ed-Dur Archaeological Site"
+   ],
+   "art_md5": "1240e29a1144be52c24243cbf9d47466"
+  },
+  "jais-flight-zipline": {
+   "slug": "jais-flight-zipline",
+   "n": 113,
+   "name": "Jais Flight Zipline",
+   "id": "icon:jais-flight-zipline",
+   "ids": [
+    "icon:jais-flight-zipline"
+   ],
+   "rownames": [
+    "Jais Flight Zipline"
+   ],
+   "art_md5": "ca2e74e1fb947321d9d473bc42403ac3"
+  },
+  "dhayah-fort": {
+   "slug": "dhayah-fort",
+   "n": 114,
+   "name": "Dhayah Fort",
+   "id": "wikidata:Q5243010",
+   "ids": [
+    "wikidata:Q5243010"
+   ],
+   "rownames": [
+    "Dhayah Fort"
+   ],
+   "art_md5": "2482541c6f8aab821cded2c246f16f7e"
+  },
+  "al-jazirah-al-hamra": {
+   "slug": "al-jazirah-al-hamra",
+   "n": 115,
+   "name": "Al Jazirah Al Hamra",
+   "id": "wv:ras-al-khaimah-al-jazirah-al-hamra-heritage-village",
+   "ids": [
+    "wv:ras-al-khaimah-al-jazirah-al-hamra-heritage-village"
+   ],
+   "rownames": [
+    "Al Jazirah al Hamra Heritage Village"
+   ],
+   "art_md5": "873952a9848250657b27eba82bcfdcf3"
+  },
+  "national-museum-of-ras-al-khaimah": {
+   "slug": "national-museum-of-ras-al-khaimah",
+   "n": 116,
+   "name": "National Museum of Ras Al Khaimah",
+   "id": "wikidata:Q109795428",
+   "ids": [
+    "wikidata:Q109795428"
+   ],
+   "rownames": [
+    "Ras al Khaimah National Museum"
+   ],
+   "art_md5": "e140b8525cbd8e6a94b1b6d27e152068"
+  },
+  "suwaidi-pearl-farm": {
+   "slug": "suwaidi-pearl-farm",
+   "n": 117,
+   "name": "Suwaidi Pearl Farm",
+   "id": "icon:suwaidi-pearl-farm",
+   "ids": [
+    "icon:suwaidi-pearl-farm"
+   ],
+   "rownames": [
+    "Suwaidi Pearl Farm"
+   ],
+   "art_md5": "de38026970ebf134b0c7f31656b900df"
+  },
+  "shebas-palace": {
+   "slug": "shebas-palace",
+   "n": 118,
+   "name": "Sheba's Palace",
+   "id": "icon:shebas-palace",
+   "ids": [
+    "icon:shebas-palace"
+   ],
+   "rownames": [
+    "Sheba's Palace"
+   ],
+   "art_md5": "7ec1650ff78fbf20feecc896eabd8cbb"
+  },
+  "wadi-shawka": {
+   "slug": "wadi-shawka",
+   "n": 119,
+   "name": "Wadi Shawka",
+   "id": "icon:wadi-shawka",
+   "ids": [
+    "icon:wadi-shawka"
+   ],
+   "rownames": [
+    "Wadi Shawka"
+   ],
+   "art_md5": "5ac181bc3aa7c8c799461d95247cae4a"
+  },
+  "al-marjan-island": {
+   "slug": "al-marjan-island",
+   "n": 121,
+   "name": "Al Marjan Island",
+   "id": "icon:al-marjan-island",
+   "ids": [
+    "icon:al-marjan-island"
+   ],
+   "rownames": [
+    "Al Marjan Island"
+   ],
+   "art_md5": "4437b5eaa32bb2476428c7bfade425e5"
+  },
+  "al-bidya-mosque": {
+   "slug": "al-bidya-mosque",
+   "n": 122,
+   "name": "Al Bidya Mosque",
+   "id": "wikidata:Q4115363",
+   "ids": [
+    "wikidata:Q4115363"
+   ],
+   "rownames": [
+    "Al Bidya Mosque"
+   ],
+   "art_md5": "65e864a8d086d032f45d77b2c878dffd"
+  },
+  "fujairah-fort": {
+   "slug": "fujairah-fort",
+   "n": 123,
+   "name": "Fujairah Fort",
+   "id": "icon:fujairah-fort",
+   "ids": [
+    "icon:fujairah-fort"
+   ],
+   "rownames": [
+    "Fujairah Fort"
+   ],
+   "art_md5": "6c3505d2e38d125b5d5dd649e3bd5bf7"
+  },
+  "snoopy-island": {
+   "slug": "snoopy-island",
+   "n": 124,
+   "name": "Snoopy Island",
+   "id": "icon:snoopy-island",
+   "ids": [
+    "icon:snoopy-island"
+   ],
+   "rownames": [
+    "Snoopy Island"
+   ],
+   "art_md5": "8701b2c6047415b041c0fb78ce65136d"
+  },
+  "al-aqah-beach": {
+   "slug": "al-aqah-beach",
+   "n": 125,
+   "name": "Al Aqah Beach",
+   "id": "icon:al-aqah-beach",
+   "ids": [
+    "icon:al-aqah-beach"
+   ],
+   "rownames": [
+    "Al Aqah Beach"
+   ],
+   "art_md5": "11363a2a6d93f11682954fc6ed6b66b4"
+  },
+  "fujairah-museum": {
+   "slug": "fujairah-museum",
+   "n": 126,
+   "name": "Fujairah Museum",
+   "id": "icon:fujairah-museum",
+   "ids": [
+    "icon:fujairah-museum"
+   ],
+   "rownames": [
+    "Fujairah Museum"
+   ],
+   "art_md5": "46ed8fe8f50a4a684f65c8e1d9a4bc7a"
+  },
+  "sheikh-zayed-mosque-fujairah": {
+   "slug": "sheikh-zayed-mosque-fujairah",
+   "n": 127,
+   "name": "Sheikh Zayed Mosque Fujairah",
+   "id": "icon:sheikh-zayed-mosque-fujairah",
+   "ids": [
+    "icon:sheikh-zayed-mosque-fujairah"
+   ],
+   "rownames": [
+    "Sheikh Zayed Mosque Fujairah"
+   ],
+   "art_md5": "d103739c30ad9f1c6871b6d8851c1051"
+  },
+  "wadi-wurayah-national-park": {
+   "slug": "wadi-wurayah-national-park",
+   "n": 128,
+   "name": "Wadi Wurayah National Park",
+   "id": "wikidata:Q2538723",
+   "ids": [
+    "wikidata:Q2538723"
+   ],
+   "rownames": [
+    "Wadi Wurayah"
+   ],
+   "art_md5": "9b06dd4346422c24f84a2b72967a32b2"
+  },
+  "al-hayl-castle": {
+   "slug": "al-hayl-castle",
+   "n": 129,
+   "name": "Al Hayl Castle",
+   "id": "icon:Q21737892",
+   "ids": [
+    "icon:Q21737892"
+   ],
+   "rownames": [
+    "Al Hayl Castle"
+   ],
+   "art_md5": "45ce3bc592719e53bdd884a303bf42d4"
+  },
+  "fujairah-heritage-village": {
+   "slug": "fujairah-heritage-village",
+   "n": 130,
+   "name": "Fujairah Heritage Village",
+   "id": "icon:fujairah-heritage-village",
+   "ids": [
+    "icon:fujairah-heritage-village"
+   ],
+   "rownames": [
+    "Fujairah Heritage Village"
+   ],
+   "art_md5": "47cf0328b88e8d155748f51e5fe44327"
+  },
+  "masafi-friday-market": {
+   "slug": "masafi-friday-market",
+   "n": 131,
+   "name": "Masafi Friday Market",
+   "id": "icon:masafi-friday-market",
+   "ids": [
+    "icon:masafi-friday-market"
+   ],
+   "rownames": [
+    "Masafi Friday Market"
+   ],
+   "art_md5": "d28483569099fc5389e3c2cb17569fce"
+  },
+  "bithnah-fort": {
+   "slug": "bithnah-fort",
+   "n": 132,
+   "name": "Bithnah Fort",
+   "id": "icon:bithnah-fort",
+   "ids": [
+    "icon:bithnah-fort"
+   ],
+   "rownames": [
+    "Bithnah Fort"
+   ],
+   "art_md5": "24aa0a35c5cceeae5b1b7d98622b6f0f"
+  }
+ }
+}

@@ -1,0 +1,3866 @@
+{
+ "cc": "IT",
+ "country": "Italy",
+ "list": "list-2026-12-17.json",
+ "files": {
+  "palatine-hill": {
+   "slug": "palatine-hill",
+   "n": 3,
+   "name": "Palatine Hill",
+   "id": "wikidata:Q200642",
+   "ids": [
+    "curated:italy-rome-palatine-hill",
+    "wikidata:Q200642"
+   ],
+   "rownames": [
+    "Palatine Hill"
+   ],
+   "art_md5": "02f1bfcfd3e8bc6a5cf12025da62babe"
+  },
+  "piazza-navona": {
+   "slug": "piazza-navona",
+   "n": 7,
+   "name": "Piazza Navona",
+   "id": "curated:italy-rome-piazza-navona",
+   "ids": [
+    "curated:italy-rome-piazza-navona",
+    "wikidata:Q463400"
+   ],
+   "rownames": [
+    "Piazza Navona"
+   ],
+   "art_md5": "8394a42e3163caa56f8c1227e6d0e368"
+  },
+  "vatican-museums": {
+   "slug": "vatican-museums",
+   "n": 9,
+   "name": "Vatican Museums",
+   "id": "curated:italy-rome-vatican-museums",
+   "ids": [
+    "curated:italy-rome-vatican-museums"
+   ],
+   "rownames": [
+    "Vatican Museums"
+   ],
+   "art_md5": "35ac7bddcff555ea10af4329104c5a07"
+  },
+  "castel-santangelo": {
+   "slug": "castel-santangelo",
+   "n": 11,
+   "name": "Castel Sant'Angelo",
+   "id": "wikidata:Q486382",
+   "ids": [
+    "curated:italy-rome-castel-sant-angelo",
+    "wikidata:Q486382"
+   ],
+   "rownames": [
+    "Castel Sant'Angelo"
+   ],
+   "art_md5": "445ebdaa14eea52a570399bc69392e4d"
+  },
+  "trastevere": {
+   "slug": "trastevere",
+   "n": 12,
+   "name": "Trastevere",
+   "id": "curated:italy-rome-trastevere",
+   "ids": [
+    "curated:italy-rome-trastevere"
+   ],
+   "rownames": [
+    "Trastevere"
+   ],
+   "art_md5": "2d65dbe70dc4290495ee93e96e91abe5"
+  },
+  "st-peters-square": {
+   "slug": "st-peters-square",
+   "n": 13,
+   "name": "St. Peter's Square",
+   "id": "wikidata:Q83425",
+   "ids": [
+    "wikidata:Q83425"
+   ],
+   "rownames": [
+    "St. Peter's Square"
+   ],
+   "art_md5": "c922e071c061c0f64aae412488fba8b5"
+  },
+  "galleria-borghese": {
+   "slug": "galleria-borghese",
+   "n": 14,
+   "name": "Galleria Borghese",
+   "id": "curated:italy-rome-galleria-borghese",
+   "ids": [
+    "curated:italy-rome-galleria-borghese"
+   ],
+   "rownames": [
+    "Galleria Borghese"
+   ],
+   "art_md5": "ca0744149d84f1217b6eea0ab76259ae"
+  },
+  "mouth-of-truth": {
+   "slug": "mouth-of-truth",
+   "n": 15,
+   "name": "Mouth of Truth (Bocca della Verità)",
+   "id": "icon:mouth-of-truth",
+   "ids": [
+    "icon:mouth-of-truth"
+   ],
+   "rownames": [
+    "Mouth of Truth (Bocca della Verità)"
+   ],
+   "art_md5": "bed2cb875631c73304c7507bc4c3a3f7"
+  },
+  "villa-deste": {
+   "slug": "villa-deste",
+   "n": 16,
+   "name": "Villa d'Este",
+   "id": "wikidata:Q746063",
+   "ids": [
+    "wikidata:Q746063"
+   ],
+   "rownames": [
+    "Villa d'Este"
+   ],
+   "art_md5": "620dcebaeca6df73249aaafce03b7771"
+  },
+  "villa-borghese-gardens": {
+   "slug": "villa-borghese-gardens",
+   "n": 17,
+   "name": "Villa Borghese Gardens",
+   "id": "curated:italy-rome-villa-borghese-gardens",
+   "ids": [
+    "curated:italy-rome-villa-borghese-gardens"
+   ],
+   "rownames": [
+    "Villa Borghese gardens"
+   ],
+   "art_md5": "3921e21d0b525c7d4ad8f591424930f8"
+  },
+  "piazza-del-popolo-rome": {
+   "slug": "piazza-del-popolo",
+   "n": 18,
+   "name": "Piazza del Popolo",
+   "id": "wikidata:Q824997",
+   "ids": [
+    "curated:italy-rome-piazza-del-popolo",
+    "wikidata:Q824997"
+   ],
+   "rownames": [
+    "Piazza del Popolo"
+   ],
+   "art_md5": "17e8690e221e0171dcdbd5f606ed6681",
+   "renamed": true,
+   "city": "Rome",
+   "area": "Lazio"
+  },
+  "campo-de-fiori": {
+   "slug": "campo-de-fiori",
+   "n": 19,
+   "name": "Campo de' Fiori",
+   "id": "wikidata:Q28303",
+   "ids": [
+    "wikidata:Q28303"
+   ],
+   "rownames": [
+    "Campo de' Fiori"
+   ],
+   "art_md5": "657ade9621911f2cdf0e992f89b79dc6"
+  },
+  "vittorio-emanuele-monument": {
+   "slug": "vittorio-emanuele-monument",
+   "n": 20,
+   "name": "Vittorio Emanuele Monument (Vittoriano, Altare della Patria)",
+   "id": "wikidata:Q506234",
+   "ids": [
+    "wikidata:Q506234"
+   ],
+   "rownames": [
+    "Vittorio Emanuele Monument"
+   ],
+   "art_md5": "200cc49aa54e225b50933df239e91127"
+  },
+  "piazza-del-campidoglio": {
+   "slug": "piazza-del-campidoglio",
+   "n": 21,
+   "name": "Piazza del Campidoglio",
+   "id": "curated:italy-rome-piazza-del-campidoglio",
+   "ids": [
+    "curated:italy-rome-piazza-del-campidoglio",
+    "wikidata:Q34921"
+   ],
+   "rownames": [
+    "Piazza del Campidoglio"
+   ],
+   "art_md5": "d8ba579eaf2c7d554cbaaf6fd8a4cb23"
+  },
+  "musei-capitolini": {
+   "slug": "musei-capitolini",
+   "n": 22,
+   "name": "Musei Capitolini (Capitoline Museums)",
+   "id": "wikidata:Q333906",
+   "ids": [
+    "wikidata:Q333906"
+   ],
+   "rownames": [
+    "Musei Capitolini"
+   ],
+   "art_md5": "a4be0f45f96fcc97d8fa910482ab1a54"
+  },
+  "circus-maximus": {
+   "slug": "circus-maximus",
+   "n": 23,
+   "name": "Circus Maximus",
+   "id": "wikidata:Q207808",
+   "ids": [
+    "curated:italy-rome-circus-maximus",
+    "wikidata:Q207808"
+   ],
+   "rownames": [
+    "Circus Maximus"
+   ],
+   "art_md5": "241c3295c76a73eab8f8ea1968f89a37"
+  },
+  "terme-di-caracalla": {
+   "slug": "terme-di-caracalla",
+   "n": 24,
+   "name": "Terme di Caracalla (Baths of Caracalla)",
+   "id": "wikidata:Q502098",
+   "ids": [
+    "wikidata:Q502098"
+   ],
+   "rownames": [
+    "Terme di Caracalla"
+   ],
+   "art_md5": "e65ff845bc83a4ed522b880af9d3faca"
+  },
+  "san-giovanni-in-laterano": {
+   "slug": "san-giovanni-in-laterano",
+   "n": 25,
+   "name": "San Giovanni in Laterano (Basilica of St. John Lateran)",
+   "id": "wikidata:Q84090",
+   "ids": [
+    "wikidata:Q84090"
+   ],
+   "rownames": [
+    "San Giovanni in Laterano"
+   ],
+   "art_md5": "f955f4886b229894575d4a1befc92c3e"
+  },
+  "basilica-of-santa-maria-maggiore": {
+   "slug": "basilica-of-santa-maria-maggiore",
+   "n": 26,
+   "name": "Basilica of Santa Maria Maggiore",
+   "id": "wikidata:Q186282",
+   "ids": [
+    "wikidata:Q186282"
+   ],
+   "rownames": [
+    "Santa Maria Maggiore"
+   ],
+   "art_md5": "ee6f5965214c976c4e1efa57eb48bf91"
+  },
+  "san-paolo-fuori-le-mura": {
+   "slug": "san-paolo-fuori-le-mura",
+   "n": 27,
+   "name": "San Paolo fuori le Mura (St. Paul Outside the Walls)",
+   "id": "wikidata:Q231699",
+   "ids": [
+    "wikidata:Q231699"
+   ],
+   "rownames": [
+    "San Paolo fuori le Mura"
+   ],
+   "art_md5": "81bd9afb479d4d11c19558b315cc36a1"
+  },
+  "santa-maria-in-trastevere": {
+   "slug": "santa-maria-in-trastevere",
+   "n": 28,
+   "name": "Santa Maria in Trastevere",
+   "id": "wikidata:Q1137391",
+   "ids": [
+    "wikidata:Q1137391"
+   ],
+   "rownames": [
+    "Santa Maria in Trastevere"
+   ],
+   "art_md5": "59474735ea94aed54e2ec74dccbb1354"
+  },
+  "san-luigi-dei-francesi": {
+   "slug": "san-luigi-dei-francesi",
+   "n": 29,
+   "name": "San Luigi dei Francesi",
+   "id": "wikidata:Q638283",
+   "ids": [
+    "wikidata:Q638283"
+   ],
+   "rownames": [
+    "San Luigi dei Francesi"
+   ],
+   "art_md5": "31d50a88746bed90e7bf17607d661d26"
+  },
+  "san-pietro-in-vincoli": {
+   "slug": "san-pietro-in-vincoli",
+   "n": 30,
+   "name": "San Pietro in Vincoli",
+   "id": "wikidata:Q542070",
+   "ids": [
+    "wikidata:Q542070"
+   ],
+   "rownames": [
+    "San Pietro in Vincoli"
+   ],
+   "art_md5": "6dd856651bd8840a952608b5de92ea56"
+  },
+  "basilica-of-san-clemente": {
+   "slug": "basilica-of-san-clemente",
+   "n": 31,
+   "name": "Basilica of San Clemente",
+   "id": "wikidata:Q385910",
+   "ids": [
+    "wikidata:Q385910"
+   ],
+   "rownames": [
+    "San Clemente"
+   ],
+   "art_md5": "f8098f27921274a88c5980f87d903f0c"
+  },
+  "capuchin-monastery-rome": {
+   "slug": "capuchin-monastery",
+   "n": 32,
+   "name": "Capuchin Monastery (Capuchin Crypt)",
+   "id": "wikidata:Q546141",
+   "ids": [
+    "wikidata:Q546141"
+   ],
+   "rownames": [
+    "Capuchin Monastery"
+   ],
+   "art_md5": "3293cd387a633a06b209ba2f0de43ad0",
+   "renamed": true,
+   "city": "Rome",
+   "area": "Lazio"
+  },
+  "catacombs-of-san-callisto": {
+   "slug": "catacombs-of-san-callisto",
+   "n": 33,
+   "name": "Catacombs of San Callisto",
+   "id": "wikidata:Q1027069",
+   "ids": [
+    "wikidata:Q1027069"
+   ],
+   "rownames": [
+    "The Catacombs of San Callisto"
+   ],
+   "art_md5": "e7cf36f4279824ec765108d0679a71e9"
+  },
+  "appian-way": {
+   "slug": "appian-way",
+   "n": 34,
+   "name": "Appian Way (Via Appia Antica)",
+   "id": "icon:appian-way",
+   "ids": [
+    "icon:appian-way"
+   ],
+   "rownames": [
+    "Appian Way (Via Appia Antica)"
+   ],
+   "art_md5": "771c9f9f2d91aa3f37b6b2ce2c6d3469"
+  },
+  "ara-pacis": {
+   "slug": "ara-pacis",
+   "n": 35,
+   "name": "Ara Pacis",
+   "id": "wikidata:Q623612",
+   "ids": [
+    "curated:italy-rome-ara-pacis",
+    "wikidata:Q623612"
+   ],
+   "rownames": [
+    "Ara Pacis"
+   ],
+   "art_md5": "abf2d527152e61e7951d381df459ddc3"
+  },
+  "colonna-traiana": {
+   "slug": "colonna-traiana",
+   "n": 36,
+   "name": "Colonna Traiana (Trajan's Column)",
+   "id": "wikidata:Q192784",
+   "ids": [
+    "wikidata:Q192784"
+   ],
+   "rownames": [
+    "Colonna Traiana"
+   ],
+   "art_md5": "38da535bde83fc60fcba09465da6cf34"
+  },
+  "trajans-markets": {
+   "slug": "trajans-markets",
+   "n": 37,
+   "name": "Trajan's Markets",
+   "id": "wikidata:Q478642",
+   "ids": [
+    "wikidata:Q478642"
+   ],
+   "rownames": [
+    "Trajan's Markets"
+   ],
+   "art_md5": "81e3feb97e4acf8ec77d797570ee4d21"
+  },
+  "imperial-fora": {
+   "slug": "imperial-fora",
+   "n": 38,
+   "name": "Imperial Fora",
+   "id": "icon:Q216568",
+   "ids": [
+    "icon:Q216568"
+   ],
+   "rownames": [
+    "Imperial fora"
+   ],
+   "art_md5": "c67a9d005ae933a7c530771e4a6163fb"
+  },
+  "theatre-of-marcellus": {
+   "slug": "theatre-of-marcellus",
+   "n": 39,
+   "name": "Theatre of Marcellus",
+   "id": "wikidata:Q659138",
+   "ids": [
+    "curated:italy-rome-theatre-of-marcellus",
+    "wikidata:Q659138"
+   ],
+   "rownames": [
+    "Theatre of Marcellus"
+   ],
+   "art_md5": "ec433313b87d7af38345ebfe1433ac96"
+  },
+  "tiber-island": {
+   "slug": "tiber-island",
+   "n": 40,
+   "name": "Tiber Island",
+   "id": "curated:italy-rome-tiber-island",
+   "ids": [
+    "curated:italy-rome-tiber-island"
+   ],
+   "rownames": [
+    "Tiber Island"
+   ],
+   "art_md5": "1cba580665dceb9a83d97b2640da6b05"
+  },
+  "ponte-santangelo": {
+   "slug": "ponte-santangelo",
+   "n": 41,
+   "name": "Ponte Sant'Angelo",
+   "id": "wikidata:Q870476",
+   "ids": [
+    "wikidata:Q870476"
+   ],
+   "rownames": [
+    "Ponte Sant'Angelo"
+   ],
+   "art_md5": "371b6e435cf79615b1b0be397fdaaa37"
+  },
+  "il-gianicolo": {
+   "slug": "il-gianicolo",
+   "n": 42,
+   "name": "Il Gianicolo (Janiculum Hill)",
+   "id": "wikidata:Q303001",
+   "ids": [
+    "wikidata:Q303001"
+   ],
+   "rownames": [
+    "Il Gianicolo"
+   ],
+   "art_md5": "b89501975d94487f6696cb53393cd6e8"
+  },
+  "pincian-hill": {
+   "slug": "pincian-hill",
+   "n": 43,
+   "name": "Pincian Hill (Pincio Terrace)",
+   "id": "curated:italy-rome-pincian-hill",
+   "ids": [
+    "curated:italy-rome-pincian-hill"
+   ],
+   "rownames": [
+    "Pincian Hill"
+   ],
+   "art_md5": "f707e472fe6f4efa2203154652312244"
+  },
+  "aventine-keyhole": {
+   "slug": "aventine-keyhole",
+   "n": 44,
+   "name": "Aventine Keyhole",
+   "id": "icon:aventine-keyhole",
+   "ids": [
+    "icon:aventine-keyhole"
+   ],
+   "rownames": [
+    "Aventine Keyhole"
+   ],
+   "art_md5": "c674b9ece76f6dbe27afe30502bd0910"
+  },
+  "parco-savello": {
+   "slug": "parco-savello",
+   "n": 45,
+   "name": "Parco Savello (Orange Garden)",
+   "id": "wikidata:Q3763895",
+   "ids": [
+    "wikidata:Q3763895"
+   ],
+   "rownames": [
+    "Parco Savello"
+   ],
+   "art_md5": "2195ccef2602eba8252bef85ae83f6fc"
+  },
+  "palazzo-del-quirinale": {
+   "slug": "palazzo-del-quirinale",
+   "n": 46,
+   "name": "Palazzo del Quirinale (Quirinal Palace)",
+   "id": "wikidata:Q223079",
+   "ids": [
+    "wikidata:Q223079"
+   ],
+   "rownames": [
+    "Palazzo del Quirinale"
+   ],
+   "art_md5": "4958862820761c198f24b25797c4aa14"
+  },
+  "palazzo-barberini": {
+   "slug": "palazzo-barberini",
+   "n": 47,
+   "name": "Palazzo Barberini",
+   "id": "wikidata:Q1136614",
+   "ids": [
+    "curated:italy-rome-palazzo-barberini",
+    "wikidata:Q1136614"
+   ],
+   "rownames": [
+    "Palazzo Barberini"
+   ],
+   "art_md5": "817a583e0a2b14cc305e808421af0516"
+  },
+  "palazzo-doria-pamphilj": {
+   "slug": "palazzo-doria-pamphilj",
+   "n": 48,
+   "name": "Palazzo Doria Pamphilj",
+   "id": "wikidata:Q1203458",
+   "ids": [
+    "wikidata:Q1203458"
+   ],
+   "rownames": [
+    "Palazzo Doria Pamphilj"
+   ],
+   "art_md5": "77b7ca06298776eb6aa15e027a409d62"
+  },
+  "palazzo-massimo-alle-terme": {
+   "slug": "palazzo-massimo-alle-terme",
+   "n": 49,
+   "name": "Palazzo Massimo alle Terme",
+   "id": "wikidata:Q3890451",
+   "ids": [
+    "wikidata:Q3890451"
+   ],
+   "rownames": [
+    "Palazzo Massimo"
+   ],
+   "art_md5": "581d1524ec0932a965e898f04f4fcb03"
+  },
+  "maxxi": {
+   "slug": "maxxi",
+   "n": 50,
+   "name": "MAXXI",
+   "id": "wikidata:Q1881229",
+   "ids": [
+    "wikidata:Q1881229"
+   ],
+   "rownames": [
+    "MAXXI"
+   ],
+   "art_md5": "f863a8f01e48072d9684c4ce27452878"
+  },
+  "the-ghetto": {
+   "slug": "the-ghetto",
+   "n": 51,
+   "name": "The Ghetto (Jewish Ghetto of Rome)",
+   "id": "wikidata:Q527647",
+   "ids": [
+    "wikidata:Q527647"
+   ],
+   "rownames": [
+    "The Ghetto"
+   ],
+   "art_md5": "efcb4f550e8bb41f8e91f4477371bf2c"
+  },
+  "square-colosseum": {
+   "slug": "square-colosseum",
+   "n": 52,
+   "name": "Square Colosseum (Palazzo della Civiltà Italiana)",
+   "id": "wikidata:Q1283476",
+   "ids": [
+    "wikidata:Q1283476"
+   ],
+   "rownames": [
+    "Square Colosseum"
+   ],
+   "art_md5": "0c9ec25b2598244a0969e46253b7f442"
+  },
+  "domus-aurea": {
+   "slug": "domus-aurea",
+   "n": 53,
+   "name": "Domus Aurea",
+   "id": "icon:Q622438",
+   "ids": [
+    "icon:Q622438"
+   ],
+   "rownames": [
+    "Domus Aurea"
+   ],
+   "art_md5": "202b480f2a559892fc7afa65bd9fe17e"
+  },
+  "ostia-antica": {
+   "slug": "ostia-antica",
+   "n": 54,
+   "name": "Ostia Antica",
+   "id": "wikidata:Q1012797",
+   "ids": [
+    "wikidata:Q1012797"
+   ],
+   "rownames": [
+    "Ostia Antica"
+   ],
+   "art_md5": "3fd76b3b5da62870b2b0958fc5842616"
+  },
+  "vatican-gardens": {
+   "slug": "vatican-gardens",
+   "n": 55,
+   "name": "Vatican Gardens",
+   "id": "icon:vatican-gardens",
+   "ids": [
+    "icon:vatican-gardens"
+   ],
+   "rownames": [
+    "Vatican Gardens"
+   ],
+   "art_md5": "f71bb9f1bf38d47df5c2c1ecffd7b9f9"
+  },
+  "papal-palace-of-castel-gandolfo": {
+   "slug": "papal-palace-of-castel-gandolfo",
+   "n": 56,
+   "name": "Papal Palace of Castel Gandolfo",
+   "id": "wikidata:Q2739100",
+   "ids": [
+    "wikidata:Q2739100"
+   ],
+   "rownames": [
+    "Papal Palace of Castel Gandolfo"
+   ],
+   "art_md5": "460f7e869e65adc3a999ea5ccf316932"
+  },
+  "villa-adriana": {
+   "slug": "villa-adriana",
+   "n": 57,
+   "name": "Villa Adriana (Hadrian's Villa)",
+   "id": "wikidata:Q272777",
+   "ids": [
+    "wikidata:Q272777"
+   ],
+   "rownames": [
+    "Villa Adriana"
+   ],
+   "art_md5": "2a9a3b680a34742ebe5725477206c377"
+  },
+  "civita-di-bagnoregio": {
+   "slug": "civita-di-bagnoregio",
+   "n": 58,
+   "name": "Civita di Bagnoregio",
+   "id": "icon:civita-di-bagnoregio",
+   "ids": [
+    "icon:civita-di-bagnoregio"
+   ],
+   "rownames": [
+    "Civita di Bagnoregio"
+   ],
+   "art_md5": "e6a081c4785a072a69765a55c27f6bc6"
+  },
+  "sacro-bosco": {
+   "slug": "sacro-bosco",
+   "n": 59,
+   "name": "Sacro Bosco (Monster Park of Bomarzo)",
+   "id": "wikidata:Q574740",
+   "ids": [
+    "wikidata:Q574740"
+   ],
+   "rownames": [
+    "Sacro Bosco"
+   ],
+   "art_md5": "f3f7faeab0fff50fc17191bd42292d29"
+  },
+  "monte-cassino-abbey": {
+   "slug": "monte-cassino-abbey",
+   "n": 60,
+   "name": "Monte Cassino Abbey",
+   "id": "wikidata:Q154372",
+   "ids": [
+    "wikidata:Q154372"
+   ],
+   "rownames": [
+    "Monte Cassino Abbey"
+   ],
+   "art_md5": "4fd4eaed8e3905851144155fa02a9396"
+  },
+  "sperlonga": {
+   "slug": "sperlonga",
+   "n": 61,
+   "name": "Sperlonga",
+   "id": "icon:sperlonga",
+   "ids": [
+    "icon:sperlonga"
+   ],
+   "rownames": [
+    "Sperlonga"
+   ],
+   "art_md5": "1b5a02886348b4ff78bb98f43c2a19f5"
+  },
+  "ponza": {
+   "slug": "ponza",
+   "n": 62,
+   "name": "Ponza",
+   "id": "icon:ponza",
+   "ids": [
+    "icon:ponza"
+   ],
+   "rownames": [
+    "Ponza"
+   ],
+   "art_md5": "069ad07a3c1d6abe4573183737f857b7"
+  },
+  "garden-of-ninfa": {
+   "slug": "garden-of-ninfa",
+   "n": 63,
+   "name": "Garden of Ninfa",
+   "id": "icon:garden-of-ninfa",
+   "ids": [
+    "icon:garden-of-ninfa"
+   ],
+   "rownames": [
+    "Garden of Ninfa"
+   ],
+   "art_md5": "b541a92f78330adfec9a17ebe8cce9ac"
+  },
+  "necropolis-of-monterozzi": {
+   "slug": "necropolis-of-monterozzi",
+   "n": 64,
+   "name": "Necropolis of Monterozzi (Tarquinia)",
+   "id": "icon:Q2564175",
+   "ids": [
+    "icon:Q2564175"
+   ],
+   "rownames": [
+    "Necropolis of Monterozzi"
+   ],
+   "art_md5": "44acb2d800efe5b33ba7e26aca1144a7"
+  },
+  "banditaccia-necropolis-of-cerveteri": {
+   "slug": "banditaccia-necropolis-of-cerveteri",
+   "n": 65,
+   "name": "Banditaccia Necropolis of Cerveteri",
+   "id": "icon:Q859735",
+   "ids": [
+    "icon:Q859735"
+   ],
+   "rownames": [
+    "Necropolis Banditaccia"
+   ],
+   "art_md5": "1e789268db9fa800610d30750527c779"
+  },
+  "santa-maria-del-popolo": {
+   "slug": "santa-maria-del-popolo",
+   "n": 66,
+   "name": "Santa Maria del Popolo",
+   "id": "wikidata:Q869513",
+   "ids": [
+    "curated:italy-rome-santa-maria-del-popolo",
+    "wikidata:Q869513"
+   ],
+   "rownames": [
+    "Santa Maria del Popolo"
+   ],
+   "art_md5": "987f0e86e15ac1a53fe3678b85af06a6"
+  },
+  "santignazio": {
+   "slug": "santignazio",
+   "n": 67,
+   "name": "Sant'Ignazio (Church of St. Ignatius of Loyola)",
+   "id": "wikidata:Q1465674",
+   "ids": [
+    "wikidata:Q1465674"
+   ],
+   "rownames": [
+    "Sant'Ignazio"
+   ],
+   "art_md5": "56adb99fdaf392e1f02d83b3845f494f"
+  },
+  "chiesa-del-gesu": {
+   "slug": "chiesa-del-gesu",
+   "n": 68,
+   "name": "Chiesa del Gesù (Church of the Gesù)",
+   "id": "wikidata:Q719794",
+   "ids": [
+    "wikidata:Q719794"
+   ],
+   "rownames": [
+    "Chiesa del Gesù"
+   ],
+   "art_md5": "8a43482bdaba5664bf49d9baccc763ec"
+  },
+  "santa-maria-della-vittoria": {
+   "slug": "santa-maria-della-vittoria",
+   "n": 69,
+   "name": "Santa Maria della Vittoria",
+   "id": "wikidata:Q863593",
+   "ids": [
+    "wikidata:Q863593"
+   ],
+   "rownames": [
+    "Santa Maria della Vittoria"
+   ],
+   "art_md5": "563cbe350be9dfe8479ddbbf38880c33"
+  },
+  "santa-maria-sopra-minerva": {
+   "slug": "santa-maria-sopra-minerva",
+   "n": 70,
+   "name": "Santa Maria sopra Minerva",
+   "id": "wikidata:Q823685",
+   "ids": [
+    "wikidata:Q823685"
+   ],
+   "rownames": [
+    "Santa Maria sopra Minerva"
+   ],
+   "art_md5": "538628d2c4960bb6669fbae694d4c322"
+  },
+  "tomb-of-cecilia-metella": {
+   "slug": "tomb-of-cecilia-metella",
+   "n": 71,
+   "name": "Tomb of Cecilia Metella",
+   "id": "wikidata:Q1540920",
+   "ids": [
+    "wikidata:Q1540920"
+   ],
+   "rownames": [
+    "Tomb of Cecilia Metella"
+   ],
+   "art_md5": "fafd558b28e5d5790a62c5471de34fa8"
+  },
+  "parco-degli-acquedotti": {
+   "slug": "parco-degli-acquedotti",
+   "n": 72,
+   "name": "Parco degli Acquedotti (Aqueduct Park)",
+   "id": "wikidata:Q3895477",
+   "ids": [
+    "wikidata:Q3895477"
+   ],
+   "rownames": [
+    "Parco degli Acquedotti (Aqueduct Park)"
+   ],
+   "art_md5": "a21c3db44a2a4c4eee18cb586dcdf7d9"
+  },
+  "ponte-milvio": {
+   "slug": "ponte-milvio",
+   "n": 73,
+   "name": "Ponte Milvio",
+   "id": "wikidata:Q1127325",
+   "ids": [
+    "wikidata:Q1127325"
+   ],
+   "rownames": [
+    "Ponte Milvio"
+   ],
+   "art_md5": "a6403929c8229425ed0715a30e43a562"
+  },
+  "galleria-nazionale-darte-moderna": {
+   "slug": "galleria-nazionale-darte-moderna",
+   "n": 74,
+   "name": "Galleria Nazionale d'Arte Moderna (GNAM)",
+   "id": "wikidata:Q1492387",
+   "ids": [
+    "curated:italy-rome-galleria-nazionale-d-arte-moderna",
+    "wikidata:Q1492387"
+   ],
+   "rownames": [
+    "Galleria Nazionale d'Arte Moderna",
+    "Galleria Nazionale d'Arte Moderna (GNAM)"
+   ],
+   "art_md5": "3ffb06bcf234d3ec4681295dddff1094"
+  },
+  "villa-farnesina": {
+   "slug": "villa-farnesina",
+   "n": 75,
+   "name": "Villa Farnesina",
+   "id": "wikidata:Q1126723",
+   "ids": [
+    "wikidata:Q1126723"
+   ],
+   "rownames": [
+    "Villa Farnesina"
+   ],
+   "art_md5": "e856101d583c1c5ffb3d7c52cd7f1691"
+  },
+  "piazza-barberini": {
+   "slug": "piazza-barberini",
+   "n": 76,
+   "name": "Piazza Barberini (Triton Fountain)",
+   "id": "wikidata:Q947037",
+   "ids": [
+    "wikidata:Q947037"
+   ],
+   "rownames": [
+    "Piazza Barberini"
+   ],
+   "art_md5": "55e9dd9660a21a1c11c0aa75ab967d67"
+  },
+  "fontana-delle-tartarughe": {
+   "slug": "fontana-delle-tartarughe",
+   "n": 77,
+   "name": "Fontana delle Tartarughe (Turtle Fountain)",
+   "id": "wikidata:Q936296",
+   "ids": [
+    "wikidata:Q936296"
+   ],
+   "rownames": [
+    "Fontana delle Tartarughe"
+   ],
+   "art_md5": "415b7b4a5c529515048e732f7b14b4ff"
+  },
+  "lago-albano": {
+   "slug": "lago-albano",
+   "n": 78,
+   "name": "Lago Albano (Lake Albano)",
+   "id": "wikidata:Q849448",
+   "ids": [
+    "wikidata:Q849448"
+   ],
+   "rownames": [
+    "Lago Albano"
+   ],
+   "art_md5": "854d3c3fdd798e0fc6fc83cfc85ec02e"
+  },
+  "frascati": {
+   "slug": "frascati",
+   "n": 79,
+   "name": "Frascati",
+   "id": "icon:frascati",
+   "ids": [
+    "icon:frascati"
+   ],
+   "rownames": [
+    "Frascati"
+   ],
+   "art_md5": "65807c7fab2979843205ae8762ee528c"
+  },
+  "villa-gregoriana": {
+   "slug": "villa-gregoriana",
+   "n": 80,
+   "name": "Villa Gregoriana",
+   "id": "wikidata:Q625312",
+   "ids": [
+    "wikidata:Q625312"
+   ],
+   "rownames": [
+    "Villa Gregoriana"
+   ],
+   "art_md5": "169150d6ffd970364408bb5c35ed80d5"
+  },
+  "lake-bracciano": {
+   "slug": "lake-bracciano",
+   "n": 81,
+   "name": "Lake Bracciano (Odescalchi Castle)",
+   "id": "icon:lake-bracciano",
+   "ids": [
+    "icon:lake-bracciano"
+   ],
+   "rownames": [
+    "Lake Bracciano (Odescalchi Castle)"
+   ],
+   "art_md5": "e75fe3e9b6924ec28a774514adf6b69f"
+  },
+  "villa-lante": {
+   "slug": "villa-lante",
+   "n": 82,
+   "name": "Villa Lante",
+   "id": "wikidata:Q2165810",
+   "ids": [
+    "wikidata:Q2165810"
+   ],
+   "rownames": [
+    "Villa Lante"
+   ],
+   "art_md5": "9b3ecc18397c6ef87e788fde516afd17"
+  },
+  "palazzo-dei-papi": {
+   "slug": "palazzo-dei-papi",
+   "n": 83,
+   "name": "Palazzo dei Papi",
+   "id": "wikidata:Q1639175",
+   "ids": [
+    "wikidata:Q1639175"
+   ],
+   "rownames": [
+    "Palazzo dei Papi"
+   ],
+   "art_md5": "8fa3a3e5ab00a86681def2b2002f29dc"
+  },
+  "circeo-national-park": {
+   "slug": "circeo-national-park",
+   "n": 84,
+   "name": "Circeo National Park",
+   "id": "icon:Q2738134",
+   "ids": [
+    "icon:Q2738134"
+   ],
+   "rownames": [
+    "Circeo National Park"
+   ],
+   "art_md5": "9d9be40eae98383231ecbe3f8746579b"
+  },
+  "sacro-speco-of-subiaco": {
+   "slug": "sacro-speco-of-subiaco",
+   "n": 85,
+   "name": "Sacro Speco of Subiaco",
+   "id": "icon:sacro-speco-of-subiaco",
+   "ids": [
+    "icon:sacro-speco-of-subiaco"
+   ],
+   "rownames": [
+    "Sacro Speco of Subiaco"
+   ],
+   "art_md5": "337d45f76f245c1f84a5bbc61ec52bed"
+  },
+  "uffizi-gallery": {
+   "slug": "uffizi-gallery",
+   "n": 87,
+   "name": "Uffizi Gallery",
+   "id": "icon:Q51252",
+   "ids": [
+    "icon:Q51252"
+   ],
+   "rownames": [
+    "Uffizi Gallery"
+   ],
+   "art_md5": "f22f53fde7a9baf4169853df5200bb8a"
+  },
+  "accademia-gallery": {
+   "slug": "accademia-gallery",
+   "n": 88,
+   "name": "Accademia Gallery (Michelangelo's David)",
+   "id": "icon:Q179900",
+   "ids": [
+    "icon:Q179900"
+   ],
+   "rownames": [
+    "Accademia Gallery (Statue of David)"
+   ],
+   "art_md5": "0df46b09072435c694070a78adb17c76"
+  },
+  "ponte-vecchio": {
+   "slug": "ponte-vecchio",
+   "n": 89,
+   "name": "Ponte Vecchio",
+   "id": "wikidata:Q208633",
+   "ids": [
+    "wikidata:Q208633"
+   ],
+   "rownames": [
+    "Ponte Vecchio"
+   ],
+   "art_md5": "4277a733c202585355a469bd3dc59280"
+  },
+  "piazza-del-campo": {
+   "slug": "piazza-del-campo",
+   "n": 91,
+   "name": "Piazza del Campo",
+   "id": "icon:Q1061229",
+   "ids": [
+    "icon:Q1061229"
+   ],
+   "rownames": [
+    "piazza del Campo"
+   ],
+   "art_md5": "564786ec2a497b041650fa058e131ef8"
+  },
+  "san-gimignano": {
+   "slug": "san-gimignano",
+   "n": 92,
+   "name": "San Gimignano",
+   "id": "icon:san-gimignano",
+   "ids": [
+    "icon:san-gimignano"
+   ],
+   "rownames": [
+    "San Gimignano"
+   ],
+   "art_md5": "eb85c0ae8765b3530ec852d9e29cb7ed"
+  },
+  "piazza-della-signoria": {
+   "slug": "piazza-della-signoria",
+   "n": 94,
+   "name": "Piazza della Signoria",
+   "id": "wikidata:Q849846",
+   "ids": [
+    "wikidata:Q849846"
+   ],
+   "rownames": [
+    "Piazza della Signoria"
+   ],
+   "art_md5": "ed39ec41d6fbea8799949c09de615b64"
+  },
+  "piazzale-michelangelo": {
+   "slug": "piazzale-michelangelo",
+   "n": 95,
+   "name": "Piazzale Michelangelo",
+   "id": "wikidata:Q1348158",
+   "ids": [
+    "wikidata:Q1348158"
+   ],
+   "rownames": [
+    "Piazzale Michelangelo"
+   ],
+   "art_md5": "130836aae28e509f8598e051ecf95884"
+  },
+  "duomo-di-siena": {
+   "slug": "duomo-di-siena",
+   "n": 96,
+   "name": "Duomo di Siena (Siena Cathedral)",
+   "id": "wikidata:Q282554",
+   "ids": [
+    "wikidata:Q282554"
+   ],
+   "rownames": [
+    "Duomo di Siena"
+   ],
+   "art_md5": "055413a94843e5cf636e8b736d9413c3"
+  },
+  "chianti-wine-country": {
+   "slug": "chianti-wine-country",
+   "n": 97,
+   "name": "Chianti Wine Country",
+   "id": "icon:chianti-wine-country",
+   "ids": [
+    "icon:chianti-wine-country"
+   ],
+   "rownames": [
+    "Chianti Wine Country"
+   ],
+   "art_md5": "21a3c34e1a1cb35fd1f9db70e4cbe531"
+  },
+  "saturnia-hot-springs": {
+   "slug": "saturnia-hot-springs",
+   "n": 98,
+   "name": "Saturnia Hot Springs (Cascate del Mulino)",
+   "id": "icon:saturnia-hot-springs",
+   "ids": [
+    "icon:saturnia-hot-springs"
+   ],
+   "rownames": [
+    "Saturnia Hot Springs (Cascate del Mulino)"
+   ],
+   "art_md5": "170777d2ff58f6ad8618c616172efac3"
+  },
+  "campanile-di-giotto": {
+   "slug": "campanile-di-giotto",
+   "n": 99,
+   "name": "Campanile di Giotto (Giotto's Bell Tower)",
+   "id": "wikidata:Q1140023",
+   "ids": [
+    "wikidata:Q1140023"
+   ],
+   "rownames": [
+    "Campanile di Giotto"
+   ],
+   "art_md5": "2399f45381ef98535ef226118bc9924b"
+  },
+  "florence-baptistery": {
+   "slug": "florence-baptistery",
+   "n": 100,
+   "name": "Florence Baptistery",
+   "id": "wikidata:Q732511",
+   "ids": [
+    "wikidata:Q732511"
+   ],
+   "rownames": [
+    "Florence Baptistery"
+   ],
+   "art_md5": "a5c54568d5a676ed4686ca16d1a4d528"
+  },
+  "palazzo-vecchio": {
+   "slug": "palazzo-vecchio",
+   "n": 101,
+   "name": "Palazzo Vecchio",
+   "id": "wikidata:Q271928",
+   "ids": [
+    "wikidata:Q271928"
+   ],
+   "rownames": [
+    "Palazzo Vecchio"
+   ],
+   "art_md5": "a4d578e7b2bfc91e8d7571e82642db77"
+  },
+  "palazzo-pitti": {
+   "slug": "palazzo-pitti",
+   "n": 102,
+   "name": "Palazzo Pitti (Pitti Palace)",
+   "id": "wikidata:Q29286",
+   "ids": [
+    "wikidata:Q29286"
+   ],
+   "rownames": [
+    "Palazzo Pitti"
+   ],
+   "art_md5": "f2d8eae42d0ebe5200df9d00e63d6f22"
+  },
+  "boboli-gardens": {
+   "slug": "boboli-gardens",
+   "n": 103,
+   "name": "Boboli Gardens",
+   "id": "wikidata:Q888825",
+   "ids": [
+    "wikidata:Q888825"
+   ],
+   "rownames": [
+    "Boboli Gardens"
+   ],
+   "art_md5": "849b01bc1346d7b29b3a9b9a46a541a4"
+  },
+  "basilica-of-santa-croce": {
+   "slug": "basilica-of-santa-croce",
+   "n": 104,
+   "name": "Basilica of Santa Croce",
+   "id": "wikidata:Q51177",
+   "ids": [
+    "wikidata:Q51177"
+   ],
+   "rownames": [
+    "Santa Croce"
+   ],
+   "art_md5": "37c6b7389206cb407eeceb601f03e030"
+  },
+  "basilica-of-santa-maria-novella": {
+   "slug": "basilica-of-santa-maria-novella",
+   "n": 105,
+   "name": "Basilica of Santa Maria Novella",
+   "id": "wikidata:Q51175",
+   "ids": [
+    "wikidata:Q51175"
+   ],
+   "rownames": [
+    "Santa Maria Novella"
+   ],
+   "art_md5": "1ec9d1147fe088d618a91b76345c1808"
+  },
+  "bargello": {
+   "slug": "bargello",
+   "n": 107,
+   "name": "Bargello (Bargello Museum)",
+   "id": "wikidata:Q388448",
+   "ids": [
+    "wikidata:Q388448"
+   ],
+   "rownames": [
+    "Bargello"
+   ],
+   "art_md5": "24892c19e7b2588d327e210b911dffa3"
+  },
+  "san-miniato-al-monte": {
+   "slug": "san-miniato-al-monte",
+   "n": 108,
+   "name": "San Miniato al Monte",
+   "id": "wikidata:Q844337",
+   "ids": [
+    "wikidata:Q844337"
+   ],
+   "rownames": [
+    "San Miniato al Monte"
+   ],
+   "art_md5": "1a18d348b6bf1feea98a3502d2ad59fb"
+  },
+  "mercato-centrale": {
+   "slug": "mercato-centrale",
+   "n": 109,
+   "name": "Mercato Centrale",
+   "id": "icon:mercato-centrale",
+   "ids": [
+    "icon:mercato-centrale"
+   ],
+   "rownames": [
+    "Mercato Centrale"
+   ],
+   "art_md5": "e572809b435a1b17028622b4740fd40e"
+  },
+  "piazza-dei-miracoli": {
+   "slug": "piazza-dei-miracoli",
+   "n": 110,
+   "name": "Piazza dei Miracoli",
+   "id": "icon:piazza-dei-miracoli",
+   "ids": [
+    "icon:piazza-dei-miracoli"
+   ],
+   "rownames": [
+    "Piazza dei Miracoli"
+   ],
+   "art_md5": "c7f701f6d43114c8733640f9e1db5998"
+  },
+  "duomo-di-pisa": {
+   "slug": "duomo-di-pisa",
+   "n": 111,
+   "name": "Duomo di Pisa (Pisa Cathedral)",
+   "id": "wikidata:Q1754247",
+   "ids": [
+    "wikidata:Q1754247"
+   ],
+   "rownames": [
+    "Duomo di Pisa"
+   ],
+   "art_md5": "23015f2cb88ce9f961486a8deac739ec"
+  },
+  "battistero-di-san-giovanni-pisa": {
+   "slug": "battistero-di-san-giovanni",
+   "n": 112,
+   "name": "Battistero di San Giovanni (Pisa Baptistery)",
+   "id": "wikidata:Q1278477",
+   "ids": [
+    "wikidata:Q1278477"
+   ],
+   "rownames": [
+    "Battistero di San Giovanni"
+   ],
+   "art_md5": "b7d3111e024eb1b7b1fa4162a05e0cf8",
+   "renamed": true,
+   "city": "Pisa",
+   "area": "Tuscany"
+  },
+  "torre-del-mangia": {
+   "slug": "torre-del-mangia",
+   "n": 113,
+   "name": "Torre del Mangia",
+   "id": "icon:Q2472396",
+   "ids": [
+    "icon:Q2472396"
+   ],
+   "rownames": [
+    "Torre del Mangia"
+   ],
+   "art_md5": "3cd976eaa0ab5deda0f30f95612caed9"
+  },
+  "palazzo-pubblico": {
+   "slug": "palazzo-pubblico",
+   "n": 114,
+   "name": "Palazzo Pubblico",
+   "id": "wikidata:Q1190961",
+   "ids": [
+    "wikidata:Q1190961"
+   ],
+   "rownames": [
+    "Palazzo Pubblico"
+   ],
+   "art_md5": "3e8d7e336622708f933aca3cbfbae7f3"
+  },
+  "palio-di-siena": {
+   "slug": "palio-di-siena",
+   "n": 115,
+   "name": "Palio di Siena",
+   "id": "icon:palio-di-siena",
+   "ids": [
+    "icon:palio-di-siena"
+   ],
+   "rownames": [
+    "Palio di Siena"
+   ],
+   "art_md5": "ea5c1993e3922a85ec3f4a65adf11b55"
+  },
+  "pienza": {
+   "slug": "pienza",
+   "n": 116,
+   "name": "Pienza",
+   "id": "icon:pienza",
+   "ids": [
+    "icon:pienza"
+   ],
+   "rownames": [
+    "Pienza"
+   ],
+   "art_md5": "2caafc60fcc1ca9cd3519645a08a9ee0"
+  },
+  "montalcino": {
+   "slug": "montalcino",
+   "n": 117,
+   "name": "Montalcino",
+   "id": "icon:montalcino",
+   "ids": [
+    "icon:montalcino"
+   ],
+   "rownames": [
+    "Montalcino"
+   ],
+   "art_md5": "b783e9a89de236ca75cfc9aa923584dc"
+  },
+  "montepulciano": {
+   "slug": "montepulciano",
+   "n": 118,
+   "name": "Montepulciano",
+   "id": "icon:montepulciano",
+   "ids": [
+    "icon:montepulciano"
+   ],
+   "rownames": [
+    "Montepulciano"
+   ],
+   "art_md5": "a7e11c0bacd29fc6a13d06df9aca4a75"
+  },
+  "bagno-vignoni": {
+   "slug": "bagno-vignoni",
+   "n": 119,
+   "name": "Bagno Vignoni",
+   "id": "icon:bagno-vignoni",
+   "ids": [
+    "icon:bagno-vignoni"
+   ],
+   "rownames": [
+    "Bagno Vignoni"
+   ],
+   "art_md5": "5bee89758a3c5614360f05436202885b"
+  },
+  "monteriggioni": {
+   "slug": "monteriggioni",
+   "n": 120,
+   "name": "Monteriggioni",
+   "id": "icon:Q91228",
+   "ids": [
+    "icon:Q91228"
+   ],
+   "rownames": [
+    "Monteriggioni"
+   ],
+   "art_md5": "b91c2c76aa785d9c9d7c980c6ac05a7d"
+  },
+  "volterra": {
+   "slug": "volterra",
+   "n": 121,
+   "name": "Volterra",
+   "id": "icon:volterra",
+   "ids": [
+    "icon:volterra"
+   ],
+   "rownames": [
+    "Volterra"
+   ],
+   "art_md5": "099e8cceff6ddf02ca2a72e2b5a74efe"
+  },
+  "cortona": {
+   "slug": "cortona",
+   "n": 122,
+   "name": "Cortona",
+   "id": "icon:cortona",
+   "ids": [
+    "icon:cortona"
+   ],
+   "rownames": [
+    "Cortona"
+   ],
+   "art_md5": "4a64dbe21022502773dc736683efb036"
+  },
+  "arezzo-old-town": {
+   "slug": "arezzo-old-town",
+   "n": 123,
+   "name": "Arezzo Old Town (Piazza Grande)",
+   "id": "icon:arezzo-old-town",
+   "ids": [
+    "icon:arezzo-old-town"
+   ],
+   "rownames": [],
+   "art_md5": "9b47b13a17caad9a88c5f0cbb4f01e4c"
+  },
+  "lucca-city-walls": {
+   "slug": "lucca-city-walls",
+   "n": 124,
+   "name": "Lucca City Walls",
+   "id": "icon:lucca-city-walls",
+   "ids": [
+    "icon:lucca-city-walls"
+   ],
+   "rownames": [],
+   "art_md5": "405149117395edfc2c28895edc1d547f"
+  },
+  "piazza-dellanfiteatro": {
+   "slug": "piazza-dellanfiteatro",
+   "n": 125,
+   "name": "Piazza dell'Anfiteatro",
+   "id": "wikidata:Q1067038",
+   "ids": [
+    "wikidata:Q1067038"
+   ],
+   "rownames": [
+    "Piazza dell'Anfiteatro"
+   ],
+   "art_md5": "5f89dd5dff2a1133637ed6a68c4f9e9e"
+  },
+  "torre-guinigi": {
+   "slug": "torre-guinigi",
+   "n": 126,
+   "name": "Torre Guinigi (Guinigi Tower)",
+   "id": "wikidata:Q2265902",
+   "ids": [
+    "wikidata:Q2265902"
+   ],
+   "rownames": [
+    "Torre Guinigi"
+   ],
+   "art_md5": "8e3bdb99ef6edaae02fa9105929d2532"
+  },
+  "elba-island": {
+   "slug": "elba-island",
+   "n": 127,
+   "name": "Elba Island",
+   "id": "icon:Q45328",
+   "ids": [
+    "icon:Q45328"
+   ],
+   "rownames": [
+    "Elba Island"
+   ],
+   "art_md5": "fb9879377bb1296fc7716d98135e591a"
+  },
+  "viareggio-carnival": {
+   "slug": "viareggio-carnival",
+   "n": 128,
+   "name": "Viareggio Carnival",
+   "id": "icon:viareggio-carnival",
+   "ids": [
+    "icon:viareggio-carnival"
+   ],
+   "rownames": [
+    "Viareggio Carnival"
+   ],
+   "art_md5": "7585d3da057895d406f5ff659b124608"
+  },
+  "forte-dei-marmi": {
+   "slug": "forte-dei-marmi",
+   "n": 129,
+   "name": "Forte dei Marmi",
+   "id": "icon:forte-dei-marmi",
+   "ids": [
+    "icon:forte-dei-marmi"
+   ],
+   "rownames": [
+    "Forte dei Marmi"
+   ],
+   "art_md5": "4281a7344814a8325933c5ba040e0399"
+  },
+  "carrara-marble-quarries": {
+   "slug": "carrara-marble-quarries",
+   "n": 130,
+   "name": "Carrara Marble Quarries",
+   "id": "icon:carrara-marble-quarries",
+   "ids": [
+    "icon:carrara-marble-quarries"
+   ],
+   "rownames": [
+    "Carrara Marble Quarries"
+   ],
+   "art_md5": "829324746b89208e559c17f58969f5df"
+  },
+  "pitigliano": {
+   "slug": "pitigliano",
+   "n": 131,
+   "name": "Pitigliano",
+   "id": "icon:pitigliano",
+   "ids": [
+    "icon:pitigliano"
+   ],
+   "rownames": [
+    "Pitigliano"
+   ],
+   "art_md5": "60f43b3e01c1eb79421330187ec05cc9"
+  },
+  "abbey-of-san-galgano": {
+   "slug": "abbey-of-san-galgano",
+   "n": 132,
+   "name": "Abbey of San Galgano",
+   "id": "icon:abbey-of-san-galgano",
+   "ids": [
+    "icon:abbey-of-san-galgano"
+   ],
+   "rownames": [
+    "Abbey of San Galgano"
+   ],
+   "art_md5": "9a180755f01ea990dfde6f6149332097"
+  },
+  "oltrarno": {
+   "slug": "oltrarno",
+   "n": 133,
+   "name": "Oltrarno",
+   "id": "icon:oltrarno",
+   "ids": [
+    "icon:oltrarno"
+   ],
+   "rownames": [
+    "Oltrarno"
+   ],
+   "art_md5": "af7244c82366833acd68c7a82fec2ce4"
+  },
+  "brancacci-chapel": {
+   "slug": "brancacci-chapel",
+   "n": 134,
+   "name": "Brancacci Chapel",
+   "id": "icon:Q1996075",
+   "ids": [
+    "icon:Q1996075"
+   ],
+   "rownames": [
+    "Brancacci Chapel"
+   ],
+   "art_md5": "5364d081ce94ac5bfa1d1cfa07d00fd8"
+  },
+  "museo-galileo": {
+   "slug": "museo-galileo",
+   "n": 135,
+   "name": "Museo Galileo",
+   "id": "wikidata:Q1668196",
+   "ids": [
+    "wikidata:Q1668196"
+   ],
+   "rownames": [
+    "Museo Galileo"
+   ],
+   "art_md5": "fb14e1f87689b2eef5c3a8ea586ad3fa"
+  },
+  "palazzo-medici-riccardi": {
+   "slug": "palazzo-medici-riccardi",
+   "n": 136,
+   "name": "Palazzo Medici Riccardi",
+   "id": "icon:Q911047",
+   "ids": [
+    "icon:Q911047"
+   ],
+   "rownames": [
+    "Palazzo Medici Riccardi"
+   ],
+   "art_md5": "dba7ba5b1fd574afc38cc5ef22060740"
+  },
+  "san-marco-convent": {
+   "slug": "san-marco-convent",
+   "n": 137,
+   "name": "San Marco Convent (Museo di San Marco)",
+   "id": "wikidata:Q13453137",
+   "ids": [
+    "wikidata:Q13453137"
+   ],
+   "rownames": [
+    "San Marco Convent"
+   ],
+   "art_md5": "b68a63b5281686aac55d129f0eaf8776"
+  },
+  "fiesole": {
+   "slug": "fiesole",
+   "n": 138,
+   "name": "Fiesole",
+   "id": "icon:fiesole",
+   "ids": [
+    "icon:fiesole"
+   ],
+   "rownames": [
+    "Fiesole"
+   ],
+   "art_md5": "26330a1cb9ffe19803f2c5f3344fbffd"
+  },
+  "abbey-of-santantimo": {
+   "slug": "abbey-of-santantimo",
+   "n": 139,
+   "name": "Abbey of Sant'Antimo",
+   "id": "wikidata:Q334276",
+   "ids": [
+    "wikidata:Q334276"
+   ],
+   "rownames": [
+    "Abbey of Sant'Antimo"
+   ],
+   "art_md5": "98366b885231d940097a311de2723fac"
+  },
+  "church-of-san-francesco-arezzo": {
+   "slug": "church-of-san-francesco",
+   "n": 140,
+   "name": "Church of San Francesco (Piero della Francesca frescoes)",
+   "id": "wikidata:Q1677980",
+   "ids": [
+    "wikidata:Q1677980"
+   ],
+   "rownames": [
+    "Church of San Francesco"
+   ],
+   "art_md5": "3f85bcde513e28633608230d6f38e25e",
+   "renamed": true,
+   "city": "Arezzo",
+   "area": "Tuscany"
+  },
+  "duomo-di-san-martino": {
+   "slug": "duomo-di-san-martino",
+   "n": 141,
+   "name": "Duomo di San Martino (Lucca Cathedral)",
+   "id": "wikidata:Q1282278",
+   "ids": [
+    "wikidata:Q1282278"
+   ],
+   "rownames": [
+    "Duomo di San Martino"
+   ],
+   "art_md5": "ef7ee329ee58991cbc62aefcb1eef14f"
+  },
+  "maremma-regional-park": {
+   "slug": "maremma-regional-park",
+   "n": 142,
+   "name": "Maremma Regional Park",
+   "id": "icon:maremma-regional-park",
+   "ids": [
+    "icon:maremma-regional-park"
+   ],
+   "rownames": [
+    "Maremma Regional Park"
+   ],
+   "art_md5": "6d7aee563f633b603cf3a7a2dbab69d3"
+  },
+  "giglio-island": {
+   "slug": "giglio-island",
+   "n": 143,
+   "name": "Giglio Island",
+   "id": "icon:giglio-island",
+   "ids": [
+    "icon:giglio-island"
+   ],
+   "rownames": [
+    "Giglio Island"
+   ],
+   "art_md5": "0809d5ad707adc708bbe25aaf2b32992"
+  },
+  "pinocchio-park": {
+   "slug": "pinocchio-park",
+   "n": 144,
+   "name": "Pinocchio Park",
+   "id": "icon:pinocchio-park",
+   "ids": [
+    "icon:pinocchio-park"
+   ],
+   "rownames": [
+    "Pinocchio Park"
+   ],
+   "art_md5": "5788558c1ee43aed184a6ca62d620fde"
+  },
+  "abbazia-di-monte-oliveto-maggiore": {
+   "slug": "abbazia-di-monte-oliveto-maggiore",
+   "n": 145,
+   "name": "Abbazia di Monte Oliveto Maggiore",
+   "id": "wikidata:Q1247143",
+   "ids": [
+    "wikidata:Q1247143"
+   ],
+   "rownames": [
+    "Abbazia di Monte Oliveto Maggiore"
+   ],
+   "art_md5": "5ff285e8982c182a833227369280e9a6"
+  },
+  "basilica-of-san-francesco-dassisi": {
+   "slug": "basilica-of-san-francesco-dassisi",
+   "n": 146,
+   "name": "Basilica of San Francesco d'Assisi",
+   "id": "wikidata:Q207486",
+   "ids": [
+    "wikidata:Q207486"
+   ],
+   "rownames": [
+    "Basilica of San Francesco d'Assisi"
+   ],
+   "art_md5": "efae998d353f87a56f09bf4fffbc78b7"
+  },
+  "assisi": {
+   "slug": "assisi",
+   "n": 147,
+   "name": "Assisi",
+   "id": "icon:assisi",
+   "ids": [
+    "icon:assisi"
+   ],
+   "rownames": [
+    "Assisi"
+   ],
+   "art_md5": "8fb75d35c0b99aa2b3693cb3c7e6ec10"
+  },
+  "basilica-of-santa-maria-degli-angeli": {
+   "slug": "basilica-of-santa-maria-degli-angeli",
+   "n": 148,
+   "name": "Basilica of Santa Maria degli Angeli (Porziuncola)",
+   "id": "icon:Q4706745",
+   "ids": [
+    "icon:Q4706745"
+   ],
+   "rownames": [
+    "Basilica of Santa Maria degli Angeli"
+   ],
+   "art_md5": "019017d41f83d8e1993a41d5ac7cdece"
+  },
+  "fontana-maggiore": {
+   "slug": "fontana-maggiore",
+   "n": 149,
+   "name": "Fontana Maggiore",
+   "id": "wikidata:Q1435815",
+   "ids": [
+    "wikidata:Q1435815"
+   ],
+   "rownames": [
+    "Fontana Maggiore"
+   ],
+   "art_md5": "ba700a85847fd76e29dbcb831db95ad4"
+  },
+  "palazzo-dei-priori-perugia": {
+   "slug": "palazzo-dei-priori",
+   "n": 150,
+   "name": "Palazzo dei Priori",
+   "id": "wikidata:Q2004573",
+   "ids": [
+    "wikidata:Q2004573"
+   ],
+   "rownames": [
+    "Palazzo dei Priori"
+   ],
+   "art_md5": "8299f161b2e85d08931914cd12a55018",
+   "renamed": true,
+   "city": "Perugia",
+   "area": "Umbria"
+  },
+  "orvieto-cathedral": {
+   "slug": "orvieto-cathedral",
+   "n": 151,
+   "name": "Orvieto Cathedral",
+   "id": "icon:Q10924",
+   "ids": [
+    "icon:Q10924"
+   ],
+   "rownames": [
+    "Orvieto Cathedral"
+   ],
+   "art_md5": "8abc1ff2b149cee4b56bde81dbfa66f0"
+  },
+  "saint-patricks-well": {
+   "slug": "saint-patricks-well",
+   "n": 152,
+   "name": "Saint Patrick's Well",
+   "id": "wikidata:Q671850",
+   "ids": [
+    "wikidata:Q671850"
+   ],
+   "rownames": [
+    "Saint Patrick's Well"
+   ],
+   "art_md5": "7089b0803e8130621c75f599e4a93c84"
+  },
+  "ponte-delle-torri": {
+   "slug": "ponte-delle-torri",
+   "n": 153,
+   "name": "Ponte delle Torri",
+   "id": "icon:ponte-delle-torri",
+   "ids": [
+    "icon:ponte-delle-torri"
+   ],
+   "rownames": [
+    "Ponte delle Torri"
+   ],
+   "art_md5": "e772a7a09311f381084833082f932276"
+  },
+  "palazzo-dei-consoli": {
+   "slug": "palazzo-dei-consoli",
+   "n": 154,
+   "name": "Palazzo dei Consoli",
+   "id": "wikidata:Q3361073",
+   "ids": [
+    "wikidata:Q3361073"
+   ],
+   "rownames": [
+    "Palazzo dei Consoli"
+   ],
+   "art_md5": "c871234d1d673d3cbe8e0b10596555e7"
+  },
+  "cascate-delle-marmore": {
+   "slug": "cascate-delle-marmore",
+   "n": 155,
+   "name": "Cascate delle Marmore (Marmore Falls)",
+   "id": "wikidata:Q38580",
+   "ids": [
+    "wikidata:Q38580"
+   ],
+   "rownames": [
+    "Cascate delle Marmore"
+   ],
+   "art_md5": "051991bc3258a2a3106fb67d779ea277"
+  },
+  "lake-trasimeno": {
+   "slug": "lake-trasimeno",
+   "n": 156,
+   "name": "Lake Trasimeno",
+   "id": "icon:lake-trasimeno",
+   "ids": [
+    "icon:lake-trasimeno"
+   ],
+   "rownames": [
+    "Lake Trasimeno"
+   ],
+   "art_md5": "9670af73a9c249d0d53dd37e4a9ce1bf"
+  },
+  "castelluccio-di-norcia": {
+   "slug": "castelluccio-di-norcia",
+   "n": 157,
+   "name": "Castelluccio di Norcia",
+   "id": "icon:castelluccio-di-norcia",
+   "ids": [
+    "icon:castelluccio-di-norcia"
+   ],
+   "rownames": [
+    "Castelluccio di Norcia"
+   ],
+   "art_md5": "2236cc91612b2601d17d4ccf8ed4769c"
+  },
+  "spello": {
+   "slug": "spello",
+   "n": 158,
+   "name": "Spello",
+   "id": "icon:spello",
+   "ids": [
+    "icon:spello"
+   ],
+   "rownames": [
+    "Spello"
+   ],
+   "art_md5": "53be9fb9e1a57ba4627acdd8fabc1426"
+  },
+  "rocca-maggiore": {
+   "slug": "rocca-maggiore",
+   "n": 159,
+   "name": "Rocca Maggiore",
+   "id": "wikidata:Q1594614",
+   "ids": [
+    "wikidata:Q1594614"
+   ],
+   "rownames": [
+    "Rocca Maggiore"
+   ],
+   "art_md5": "6a3b28588e0c85210af7c67a4fe69ad8"
+  },
+  "eremo-delle-carceri": {
+   "slug": "eremo-delle-carceri",
+   "n": 160,
+   "name": "Eremo delle Carceri",
+   "id": "wikidata:Q1000040",
+   "ids": [
+    "wikidata:Q1000040"
+   ],
+   "rownames": [
+    "Eremo delle Carceri"
+   ],
+   "art_md5": "2f1736b3c368283481f5dde482bfbd78"
+  },
+  "corsa-dei-ceri": {
+   "slug": "corsa-dei-ceri",
+   "n": 161,
+   "name": "Corsa dei Ceri",
+   "id": "icon:corsa-dei-ceri",
+   "ids": [
+    "icon:corsa-dei-ceri"
+   ],
+   "rownames": [
+    "Corsa dei Ceri"
+   ],
+   "art_md5": "cb98b8f2576689ee6f0d5884f0011f8a"
+  },
+  "norcia": {
+   "slug": "norcia",
+   "n": 162,
+   "name": "Norcia",
+   "id": "icon:norcia",
+   "ids": [
+    "icon:norcia"
+   ],
+   "rownames": [
+    "Norcia"
+   ],
+   "art_md5": "74fbaa9d9a65d3d2df82065b7687c5b1"
+  },
+  "todi": {
+   "slug": "todi",
+   "n": 163,
+   "name": "Todi",
+   "id": "icon:todi",
+   "ids": [
+    "icon:todi"
+   ],
+   "rownames": [
+    "Todi"
+   ],
+   "art_md5": "aaa6fb5e6cf52056f098abb376f30ccf"
+  },
+  "basilica-of-santa-rita": {
+   "slug": "basilica-of-santa-rita",
+   "n": 164,
+   "name": "Basilica of Santa Rita",
+   "id": "icon:basilica-of-santa-rita",
+   "ids": [
+    "icon:basilica-of-santa-rita"
+   ],
+   "rownames": [
+    "Basilica of Santa Rita"
+   ],
+   "art_md5": "72279006540d3f8840bb5e0ccd2368d6"
+  },
+  "ducal-palace-of-urbino": {
+   "slug": "ducal-palace-of-urbino",
+   "n": 165,
+   "name": "Ducal Palace of Urbino",
+   "id": "icon:ducal-palace-of-urbino",
+   "ids": [
+    "icon:ducal-palace-of-urbino"
+   ],
+   "rownames": [],
+   "art_md5": "5df87e35a765b31a10ea159c56c28b1a"
+  },
+  "frasassi-caves": {
+   "slug": "frasassi-caves",
+   "n": 166,
+   "name": "Frasassi Caves",
+   "id": "icon:Q1994964",
+   "ids": [
+    "icon:Q1994964"
+   ],
+   "rownames": [
+    "Frasassi Caves"
+   ],
+   "art_md5": "7f54df274e9b735098f004b102df19a9"
+  },
+  "spiaggia-delle-due-sorelle": {
+   "slug": "spiaggia-delle-due-sorelle",
+   "n": 167,
+   "name": "Spiaggia delle Due Sorelle",
+   "id": "icon:spiaggia-delle-due-sorelle",
+   "ids": [
+    "icon:spiaggia-delle-due-sorelle"
+   ],
+   "rownames": [
+    "Spiaggia delle Due Sorelle"
+   ],
+   "art_md5": "804e2817900146532550971ccf06de9a"
+  },
+  "ascoli-piceno-old-town": {
+   "slug": "ascoli-piceno-old-town",
+   "n": 168,
+   "name": "Ascoli Piceno Old Town (Piazza del Popolo)",
+   "id": "icon:ascoli-piceno-old-town",
+   "ids": [
+    "icon:ascoli-piceno-old-town"
+   ],
+   "rownames": [
+    "Ascoli Piceno Old Town (Piazza del Popolo)"
+   ],
+   "art_md5": "d1ca58af37b4162860af11ebed78a9d2"
+  },
+  "basilica-of-the-holy-house": {
+   "slug": "basilica-of-the-holy-house",
+   "n": 169,
+   "name": "Basilica of the Holy House",
+   "id": "icon:Q654996",
+   "ids": [
+    "icon:Q654996"
+   ],
+   "rownames": [
+    "Pontifical basilica of the Holy House of Loreto"
+   ],
+   "art_md5": "084e64b309ac1349faed22e0e30fa306"
+  },
+  "gradara-castle": {
+   "slug": "gradara-castle",
+   "n": 170,
+   "name": "Gradara Castle",
+   "id": "icon:gradara-castle",
+   "ids": [
+    "icon:gradara-castle"
+   ],
+   "rownames": [
+    "Gradara Castle"
+   ],
+   "art_md5": "79893336bf78ca326987c590b374e58e"
+  },
+  "recanati": {
+   "slug": "recanati",
+   "n": 171,
+   "name": "Recanati",
+   "id": "icon:recanati",
+   "ids": [
+    "icon:recanati"
+   ],
+   "rownames": [
+    "Recanati"
+   ],
+   "art_md5": "da1c971ee03ee46dfa1a71b90e3e9325"
+  },
+  "velvet-beach-of-senigallia": {
+   "slug": "velvet-beach-of-senigallia",
+   "n": 172,
+   "name": "Velvet Beach of Senigallia",
+   "id": "icon:velvet-beach-of-senigallia",
+   "ids": [
+    "icon:velvet-beach-of-senigallia"
+   ],
+   "rownames": [],
+   "art_md5": "c4365178fdb93459f50493387e7544d3"
+  },
+  "grand-canal": {
+   "slug": "grand-canal",
+   "n": 176,
+   "name": "Grand Canal",
+   "id": "icon:grand-canal",
+   "ids": [
+    "icon:grand-canal"
+   ],
+   "rownames": [
+    "Grand Canal"
+   ],
+   "art_md5": "f3cc85fb275ea63d1ed627330b2fbefb"
+  },
+  "bridge-of-sighs": {
+   "slug": "bridge-of-sighs",
+   "n": 177,
+   "name": "Bridge of Sighs",
+   "id": "icon:bridge-of-sighs",
+   "ids": [
+    "icon:bridge-of-sighs"
+   ],
+   "rownames": [
+    "Bridge of Sighs"
+   ],
+   "art_md5": "1bf05ccc1a34293c6621fcb608a6158b"
+  },
+  "burano": {
+   "slug": "burano",
+   "n": 178,
+   "name": "Burano",
+   "id": "icon:burano",
+   "ids": [
+    "icon:burano"
+   ],
+   "rownames": [
+    "Burano"
+   ],
+   "art_md5": "060c72385b617fc5ed28f2a9d02e1ebf"
+  },
+  "venice-carnival": {
+   "slug": "venice-carnival",
+   "n": 179,
+   "name": "Venice Carnival",
+   "id": "icon:venice-carnival",
+   "ids": [
+    "icon:venice-carnival"
+   ],
+   "rownames": [
+    "Venice Carnival"
+   ],
+   "art_md5": "f93a948a75bd95620fc9aa591d30a16b"
+  },
+  "gondola-ride": {
+   "slug": "gondola-ride",
+   "n": 183,
+   "name": "Gondola Ride",
+   "id": "icon:gondola-ride",
+   "ids": [
+    "icon:gondola-ride"
+   ],
+   "rownames": [
+    "Gondola Ride"
+   ],
+   "art_md5": "94ecf9f2d9fc30cf57d50da653593685"
+  },
+  "casa-di-giulietta": {
+   "slug": "casa-di-giulietta",
+   "n": 184,
+   "name": "Casa di Giulietta (Juliet's House)",
+   "id": "wikidata:Q3661293",
+   "ids": [
+    "wikidata:Q3661293"
+   ],
+   "rownames": [
+    "Casa di Giulietta"
+   ],
+   "art_md5": "000d4c9dd32936202b8ed78b133af997"
+  },
+  "scaliger-castle-of-sirmione": {
+   "slug": "scaliger-castle-of-sirmione",
+   "n": 185,
+   "name": "Scaliger Castle of Sirmione",
+   "id": "icon:scaliger-castle-of-sirmione",
+   "ids": [
+    "icon:scaliger-castle-of-sirmione"
+   ],
+   "rownames": [
+    "Scaliger Castle of Sirmione"
+   ],
+   "art_md5": "626a9dbc588d04aff61ca6a85a477b82"
+  },
+  "campanile-di-san-marco": {
+   "slug": "campanile-di-san-marco",
+   "n": 186,
+   "name": "Campanile di San Marco (St. Mark's Campanile)",
+   "id": "wikidata:Q754194",
+   "ids": [
+    "wikidata:Q754194"
+   ],
+   "rownames": [
+    "Campanile di San Marco"
+   ],
+   "art_md5": "85396431942f11daca84f5d0a161ac69"
+  },
+  "peggy-guggenheim-collection": {
+   "slug": "peggy-guggenheim-collection",
+   "n": 188,
+   "name": "Peggy Guggenheim Collection",
+   "id": "wikidata:Q1049033",
+   "ids": [
+    "wikidata:Q1049033"
+   ],
+   "rownames": [
+    "The Peggy Guggenheim Museum"
+   ],
+   "art_md5": "0d9b2fe7d2cfcc84b00a32ce46ca1ebe"
+  },
+  "s-maria-della-salute": {
+   "slug": "s-maria-della-salute",
+   "n": 189,
+   "name": "S. Maria della Salute (Basilica of Santa Maria della Salute)",
+   "id": "wikidata:Q52531",
+   "ids": [
+    "wikidata:Q52531"
+   ],
+   "rownames": [
+    "S. Maria della Salute"
+   ],
+   "art_md5": "db38818756bbc29201f1ff28d7cf8712"
+  },
+  "la-fenice-theatre": {
+   "slug": "la-fenice-theatre",
+   "n": 190,
+   "name": "La Fenice Theatre (Teatro La Fenice)",
+   "id": "wikidata:Q223942",
+   "ids": [
+    "wikidata:Q223942"
+   ],
+   "rownames": [
+    "La Fenice Theatre"
+   ],
+   "art_md5": "8decd1b35acfcebe3ba3a06c2ac2838f"
+  },
+  "rialto-market": {
+   "slug": "rialto-market",
+   "n": 191,
+   "name": "Rialto Market",
+   "id": "icon:rialto-market",
+   "ids": [
+    "icon:rialto-market"
+   ],
+   "rownames": [
+    "Rialto Market"
+   ],
+   "art_md5": "4669aa9a1a5cd6f9cec876267bc54f93"
+  },
+  "san-giorgio-maggiore": {
+   "slug": "san-giorgio-maggiore",
+   "n": 192,
+   "name": "San Giorgio Maggiore",
+   "id": "wikidata:Q713558",
+   "ids": [
+    "wikidata:Q713558"
+   ],
+   "rownames": [
+    "Basilica San Giorgio Maggiore"
+   ],
+   "art_md5": "9949d8336fa488f2f67e5a831c0a4b14"
+  },
+  "libreria-acqua-alta": {
+   "slug": "libreria-acqua-alta",
+   "n": 193,
+   "name": "Libreria Acqua Alta",
+   "id": "icon:libreria-acqua-alta",
+   "ids": [
+    "icon:libreria-acqua-alta"
+   ],
+   "rownames": [
+    "Libreria Acqua Alta"
+   ],
+   "art_md5": "4caf1f3bb04024f76e617a06da1691ee"
+  },
+  "venice-biennale": {
+   "slug": "venice-biennale",
+   "n": 194,
+   "name": "Venice Biennale",
+   "id": "icon:venice-biennale",
+   "ids": [
+    "icon:venice-biennale"
+   ],
+   "rownames": [
+    "Venice Biennale"
+   ],
+   "art_md5": "a0b93c726f78a92b0850dc778ec6d9a5"
+  },
+  "piazza-delle-erbe-verona": {
+   "slug": "piazza-delle-erbe-verona",
+   "n": 195,
+   "name": "Piazza delle Erbe, Verona",
+   "id": "wikidata:Q2717102",
+   "ids": [
+    "wikidata:Q2717102"
+   ],
+   "rownames": [
+    "Piazza delle Erbe"
+   ],
+   "art_md5": "f43a9a93a49628d894636eadfd7f9155"
+  },
+  "lamberti-tower": {
+   "slug": "lamberti-tower",
+   "n": 196,
+   "name": "Lamberti Tower (Torre dei Lamberti)",
+   "id": "wikidata:Q1819804",
+   "ids": [
+    "wikidata:Q1819804"
+   ],
+   "rownames": [
+    "Lamberti Tower"
+   ],
+   "art_md5": "6b402fb49e8ded1b692afa8a6edc8f0f"
+  },
+  "castelvecchio": {
+   "slug": "castelvecchio",
+   "n": 197,
+   "name": "Castelvecchio",
+   "id": "wikidata:Q2518724",
+   "ids": [
+    "wikidata:Q2518724"
+   ],
+   "rownames": [
+    "Castelvecchio"
+   ],
+   "art_md5": "894fe3d3d3f1f2c7431d47a4bdfa3260"
+  },
+  "ponte-pietra": {
+   "slug": "ponte-pietra",
+   "n": 198,
+   "name": "Ponte Pietra",
+   "id": "icon:Q540546",
+   "ids": [
+    "icon:Q540546"
+   ],
+   "rownames": [
+    "Ponte Pietra"
+   ],
+   "art_md5": "6740c4c33d9931f7e8d580fe2e3a00a2"
+  },
+  "castel-san-pietro": {
+   "slug": "castel-san-pietro",
+   "n": 199,
+   "name": "Castel San Pietro",
+   "id": "wikidata:Q67872",
+   "ids": [
+    "wikidata:Q67872"
+   ],
+   "rownames": [
+    "Castel San Pietro"
+   ],
+   "art_md5": "6476c61388cddec0bcb2a70c21de434b"
+  },
+  "scrovegni-chapel": {
+   "slug": "scrovegni-chapel",
+   "n": 200,
+   "name": "Scrovegni Chapel",
+   "id": "wikidata:Q963954",
+   "ids": [
+    "wikidata:Q963954"
+   ],
+   "rownames": [
+    "Scrovegni Chapel"
+   ],
+   "art_md5": "8355736e9bb92b0197383e80cc84f649"
+  },
+  "basilica-of-st-anthony": {
+   "slug": "basilica-of-st-anthony",
+   "n": 201,
+   "name": "Basilica of St. Anthony",
+   "id": "icon:basilica-of-st-anthony",
+   "ids": [
+    "icon:basilica-of-st-anthony"
+   ],
+   "rownames": [],
+   "art_md5": "f5addd3f3c00d7c7f19d3012051f7133"
+  },
+  "prato-della-valle": {
+   "slug": "prato-della-valle",
+   "n": 202,
+   "name": "Prato della Valle",
+   "id": "icon:Q2636862",
+   "ids": [
+    "icon:Q2636862"
+   ],
+   "rownames": [
+    "Prato della Valle"
+   ],
+   "art_md5": "de2ce33bb38e251b66424edd0e96ce6d"
+  },
+  "teatro-olimpico": {
+   "slug": "teatro-olimpico",
+   "n": 203,
+   "name": "Teatro Olimpico",
+   "id": "wikidata:Q902532",
+   "ids": [
+    "wikidata:Q902532"
+   ],
+   "rownames": [
+    "Teatro Olimpico"
+   ],
+   "art_md5": "4d092f921defd0466a77c36d7f6ee7d4"
+  },
+  "basilica-palladiana": {
+   "slug": "basilica-palladiana",
+   "n": 204,
+   "name": "Basilica Palladiana",
+   "id": "wikidata:Q284719",
+   "ids": [
+    "wikidata:Q284719"
+   ],
+   "rownames": [
+    "Basilica Palladiana"
+   ],
+   "art_md5": "dbb0f4782d8e4d4d6f824db9892d37f8"
+  },
+  "villa-capra": {
+   "slug": "villa-capra",
+   "n": 205,
+   "name": "Villa Capra (La Rotonda)",
+   "id": "wikidata:Q505574",
+   "ids": [
+    "wikidata:Q505574"
+   ],
+   "rownames": [
+    "Villa Capra or the Rotonda"
+   ],
+   "art_md5": "d2143be14bd7a297fa1967d7eea56a6e"
+  },
+  "gardaland": {
+   "slug": "gardaland",
+   "n": 206,
+   "name": "Gardaland",
+   "id": "icon:Q1144922",
+   "ids": [
+    "icon:Q1144922",
+    "wikidata:Q1144922"
+   ],
+   "rownames": [
+    "Gardaland"
+   ],
+   "art_md5": "ab3f4c379f2d08469078896c7dc7e2fc"
+  },
+  "funivia-malcesine-monte-baldo": {
+   "slug": "funivia-malcesine-monte-baldo",
+   "n": 207,
+   "name": "Funivia Malcesine Monte Baldo (Monte Baldo Cable Car)",
+   "id": "wv:malcesine-funivia-malcesine-monte-baldo",
+   "ids": [
+    "wv:malcesine-funivia-malcesine-monte-baldo"
+   ],
+   "rownames": [
+    "Funivia Malcesine Monte Baldo"
+   ],
+   "art_md5": "117debd2278ba2918f71abc6720b2a85"
+  },
+  "grotte-di-catullo": {
+   "slug": "grotte-di-catullo",
+   "n": 208,
+   "name": "Grotte di Catullo",
+   "id": "wv:sirmione-grotte-di-catullo",
+   "ids": [
+    "wv:sirmione-grotte-di-catullo"
+   ],
+   "rownames": [
+    "Grotte di Catullo"
+   ],
+   "art_md5": "3950505b4bbf14a764bcb2d58c2565f1"
+  },
+  "riva-del-garda": {
+   "slug": "riva-del-garda",
+   "n": 209,
+   "name": "Riva del Garda",
+   "id": "icon:riva-del-garda",
+   "ids": [
+    "icon:riva-del-garda"
+   ],
+   "rownames": [
+    "Riva del Garda"
+   ],
+   "art_md5": "df1918b1ba9140a4940a5bd3d7bb4a27"
+  },
+  "limone-sul-garda": {
+   "slug": "limone-sul-garda",
+   "n": 210,
+   "name": "Limone sul Garda",
+   "id": "icon:limone-sul-garda",
+   "ids": [
+    "icon:limone-sul-garda"
+   ],
+   "rownames": [
+    "Limone sul Garda"
+   ],
+   "art_md5": "f2ba4068e42320e90c2a985a48fe7537"
+  },
+  "prosecco-hills": {
+   "slug": "prosecco-hills",
+   "n": 211,
+   "name": "Prosecco Hills",
+   "id": "icon:prosecco-hills",
+   "ids": [
+    "icon:prosecco-hills"
+   ],
+   "rownames": [
+    "Prosecco Hills"
+   ],
+   "art_md5": "689396fe5d599197dfb8229ea65ed0c9"
+  },
+  "ponte-degli-alpini": {
+   "slug": "ponte-degli-alpini",
+   "n": 212,
+   "name": "Ponte degli Alpini",
+   "id": "icon:ponte-degli-alpini",
+   "ids": [
+    "icon:ponte-degli-alpini"
+   ],
+   "rownames": [
+    "Ponte degli Alpini"
+   ],
+   "art_md5": "b446b8cb0af44c5c997e4225a31f2959"
+  },
+  "cortina-dampezzo": {
+   "slug": "cortina-dampezzo",
+   "n": 213,
+   "name": "Cortina d'Ampezzo",
+   "id": "icon:cortina-dampezzo",
+   "ids": [
+    "icon:cortina-dampezzo"
+   ],
+   "rownames": [
+    "Cortina d'Ampezzo"
+   ],
+   "art_md5": "faf64a5ae797a7e4ffffe344a8db3047"
+  },
+  "sorapiss-lake": {
+   "slug": "sorapiss-lake",
+   "n": 214,
+   "name": "Sorapiss Lake (Lago di Sorapis)",
+   "id": "wikidata:Q15410555",
+   "ids": [
+    "wikidata:Q15410555"
+   ],
+   "rownames": [
+    "Sorapiss Lake"
+   ],
+   "art_md5": "4b46a35938d7169b7a4b87d5a5f7ba9b"
+  },
+  "cadini-di-misurina": {
+   "slug": "cadini-di-misurina",
+   "n": 216,
+   "name": "Cadini di Misurina",
+   "id": "icon:cadini-di-misurina",
+   "ids": [
+    "icon:cadini-di-misurina"
+   ],
+   "rownames": [
+    "Cadini di Misurina"
+   ],
+   "art_md5": "25a12097845eded152f3fc073a62529e"
+  },
+  "marmolada": {
+   "slug": "marmolada",
+   "n": 217,
+   "name": "Marmolada",
+   "id": "icon:marmolada",
+   "ids": [
+    "icon:marmolada"
+   ],
+   "rownames": [
+    "Marmolada"
+   ],
+   "art_md5": "b4de14dce518ff2f63a9810690a39f4f"
+  },
+  "santa-maria-gloriosa-dei-frari": {
+   "slug": "santa-maria-gloriosa-dei-frari",
+   "n": 218,
+   "name": "Santa Maria Gloriosa dei Frari",
+   "id": "wikidata:Q224961",
+   "ids": [
+    "wikidata:Q224961"
+   ],
+   "rownames": [
+    "Santa Maria Gloriosa dei Frari"
+   ],
+   "art_md5": "52781584f56784f260612ecb5116b82e"
+  },
+  "scuola-grande-di-san-rocco": {
+   "slug": "scuola-grande-di-san-rocco",
+   "n": 219,
+   "name": "Scuola Grande di San Rocco",
+   "id": "wikidata:Q1270723",
+   "ids": [
+    "wikidata:Q1270723"
+   ],
+   "rownames": [
+    "Scuola Grande di San Rocco"
+   ],
+   "art_md5": "65701e811ffbec7637f8dc0f69bb2937"
+  },
+  "scala-contarini-del-bovolo": {
+   "slug": "scala-contarini-del-bovolo",
+   "n": 221,
+   "name": "Scala Contarini del Bovolo",
+   "id": "wikidata:Q1585745",
+   "ids": [
+    "wikidata:Q1585745"
+   ],
+   "rownames": [
+    "Scala Contarini del Bovolo"
+   ],
+   "art_md5": "8c635ae1dac3024514a942bdb128f6fe"
+  },
+  "torcello": {
+   "slug": "torcello",
+   "n": 222,
+   "name": "Torcello",
+   "id": "icon:torcello",
+   "ids": [
+    "icon:torcello"
+   ],
+   "rownames": [
+    "Torcello"
+   ],
+   "art_md5": "569bcbe5780a4347bd05ae96081e7bcd"
+  },
+  "punta-della-dogana": {
+   "slug": "punta-della-dogana",
+   "n": 223,
+   "name": "Punta della Dogana",
+   "id": "wikidata:Q2931413",
+   "ids": [
+    "wikidata:Q2931413"
+   ],
+   "rownames": [
+    "Punta della Dogana"
+   ],
+   "art_md5": "2a870cfee360caaad6528407d60f51f0"
+  },
+  "jewish-ghetto-of-venice": {
+   "slug": "jewish-ghetto-of-venice",
+   "n": 224,
+   "name": "Jewish Ghetto of Venice",
+   "id": "icon:jewish-ghetto-of-venice",
+   "ids": [
+    "icon:jewish-ghetto-of-venice"
+   ],
+   "rownames": [],
+   "art_md5": "b7da5ee0e5ad8dca8e655db63f00293f"
+  },
+  "basilica-of-st-zeno": {
+   "slug": "basilica-of-st-zeno",
+   "n": 225,
+   "name": "Basilica of St Zeno",
+   "id": "wikidata:Q1763642",
+   "ids": [
+    "wikidata:Q1763642"
+   ],
+   "rownames": [
+    "Basilica of St Zeno"
+   ],
+   "art_md5": "d1e6062360d7a394358d4efcc69473f4"
+  },
+  "giardino-giusti": {
+   "slug": "giardino-giusti",
+   "n": 226,
+   "name": "Giardino Giusti",
+   "id": "wikidata:Q3891638",
+   "ids": [
+    "wikidata:Q3891638"
+   ],
+   "rownames": [
+    "Giardino Giusti"
+   ],
+   "art_md5": "4010f296e2c96caf4519224667565766"
+  },
+  "orto-botanico-di-padova": {
+   "slug": "orto-botanico-di-padova",
+   "n": 227,
+   "name": "Orto Botanico di Padova",
+   "id": "icon:orto-botanico-di-padova",
+   "ids": [
+    "icon:orto-botanico-di-padova"
+   ],
+   "rownames": [
+    "Orto Botanico di Padova"
+   ],
+   "art_md5": "aec6d8ae344d7de17c102d6f908056c2"
+  },
+  "bardolino": {
+   "slug": "bardolino",
+   "n": 228,
+   "name": "Bardolino",
+   "id": "icon:bardolino",
+   "ids": [
+    "icon:bardolino"
+   ],
+   "rownames": [
+    "Bardolino"
+   ],
+   "art_md5": "3fed6f267b6017bb8c2702dd944fb5b3"
+  },
+  "asolo": {
+   "slug": "asolo",
+   "n": 229,
+   "name": "Asolo",
+   "id": "icon:asolo",
+   "ids": [
+    "icon:asolo"
+   ],
+   "rownames": [
+    "Asolo"
+   ],
+   "art_md5": "39dbb601b92eba2e180412d8c2082412"
+  },
+  "marostica-chess-square": {
+   "slug": "marostica-chess-square",
+   "n": 230,
+   "name": "Marostica Chess Square",
+   "id": "icon:marostica-chess-square",
+   "ids": [
+    "icon:marostica-chess-square"
+   ],
+   "rownames": [],
+   "art_md5": "3b91b4427b0fda7264689fab6520bc49"
+  },
+  "cinque-torri": {
+   "slug": "cinque-torri",
+   "n": 231,
+   "name": "Cinque Torri",
+   "id": "wikidata:Q933666",
+   "ids": [
+    "wikidata:Q933666"
+   ],
+   "rownames": [
+    "Cinque Torri"
+   ],
+   "art_md5": "f6ae822c079a79b733969b87894f24c7"
+  },
+  "lago-di-braies": {
+   "slug": "lago-di-braies",
+   "n": 232,
+   "name": "Lago di Braies (Pragser Wildsee)",
+   "id": "icon:lago-di-braies",
+   "ids": [
+    "icon:lago-di-braies"
+   ],
+   "rownames": [
+    "Lago di Braies (Pragser Wildsee)"
+   ],
+   "art_md5": "ea8edd2306f5423f299270d4c5172ee4"
+  },
+  "seceda": {
+   "slug": "seceda",
+   "n": 233,
+   "name": "Seceda",
+   "id": "icon:seceda",
+   "ids": [
+    "icon:seceda"
+   ],
+   "rownames": [
+    "Seceda"
+   ],
+   "art_md5": "9874644cbdb165cb173389cbf49bbb6b"
+  },
+  "alpe-di-siusi": {
+   "slug": "alpe-di-siusi",
+   "n": 234,
+   "name": "Alpe di Siusi (Seiser Alm)",
+   "id": "icon:alpe-di-siusi",
+   "ids": [
+    "icon:alpe-di-siusi"
+   ],
+   "rownames": [
+    "Alpe di Siusi (Seiser Alm)"
+   ],
+   "art_md5": "d39ffe871f59993b7b603e5003f54392"
+  },
+  "val-gardena": {
+   "slug": "val-gardena",
+   "n": 235,
+   "name": "Val Gardena",
+   "id": "wv:sankt-ulrich-museum-val-gardena",
+   "ids": [
+    "wv:sankt-ulrich-museum-val-gardena"
+   ],
+   "rownames": [
+    "Museum Val Gardena"
+   ],
+   "art_md5": "bceed47a30977dde589c254ff2915fd8"
+  },
+  "val-di-funes": {
+   "slug": "val-di-funes",
+   "n": 236,
+   "name": "Val di Funes (Santa Maddalena)",
+   "id": "icon:val-di-funes",
+   "ids": [
+    "icon:val-di-funes"
+   ],
+   "rownames": [
+    "Val di Funes (Santa Maddalena)"
+   ],
+   "art_md5": "361ce2b98ce0699b05351a8f811a1664"
+  },
+  "lago-di-carezza": {
+   "slug": "lago-di-carezza",
+   "n": 237,
+   "name": "Lago di Carezza",
+   "id": "icon:lago-di-carezza",
+   "ids": [
+    "icon:lago-di-carezza"
+   ],
+   "rownames": [
+    "Lago di Carezza"
+   ],
+   "art_md5": "f0f4c9aa10d7b530fe7760feb9ed4ce3"
+  },
+  "sella-pass": {
+   "slug": "sella-pass",
+   "n": 238,
+   "name": "Sella Pass",
+   "id": "icon:sella-pass",
+   "ids": [
+    "icon:sella-pass"
+   ],
+   "rownames": [
+    "Sella Pass"
+   ],
+   "art_md5": "14e50b950d933c6653d0c1edbf08dcb1"
+  },
+  "lago-di-resia": {
+   "slug": "lago-di-resia",
+   "n": 239,
+   "name": "Lago di Resia (Submerged Bell Tower)",
+   "id": "icon:lago-di-resia",
+   "ids": [
+    "icon:lago-di-resia"
+   ],
+   "rownames": [
+    "Lago di Resia (Submerged Bell Tower)"
+   ],
+   "art_md5": "a09630b67ec63b3b5af6cc6a72a35c42"
+  },
+  "merano-thermal-baths": {
+   "slug": "merano-thermal-baths",
+   "n": 240,
+   "name": "Merano Thermal Baths",
+   "id": "icon:merano-thermal-baths",
+   "ids": [
+    "icon:merano-thermal-baths"
+   ],
+   "rownames": [
+    "Merano Thermal Baths"
+   ],
+   "art_md5": "47a5e361f3f2ea1932b9afa5f6803aa1"
+  },
+  "trauttmansdorff-castle-gardens": {
+   "slug": "trauttmansdorff-castle-gardens",
+   "n": 241,
+   "name": "Trauttmansdorff Castle Gardens",
+   "id": "icon:trauttmansdorff-castle-gardens",
+   "ids": [
+    "icon:trauttmansdorff-castle-gardens"
+   ],
+   "rownames": [
+    "Trauttmansdorff Castle Gardens"
+   ],
+   "art_md5": "97b9ae22976d5371391dfdebe0e428ac"
+  },
+  "south-tyrol-museum-of-archaeology": {
+   "slug": "south-tyrol-museum-of-archaeology",
+   "n": 242,
+   "name": "South Tyrol Museum of Archaeology (Ötzi)",
+   "id": "wikidata:Q1755973",
+   "ids": [
+    "wikidata:Q1755973"
+   ],
+   "rownames": [
+    "South Tyrol Museum of Archaeology"
+   ],
+   "art_md5": "61ec29612858a6ba790786ad6b451f87"
+  },
+  "madonna-di-campiglio": {
+   "slug": "madonna-di-campiglio",
+   "n": 244,
+   "name": "Madonna di Campiglio",
+   "id": "icon:madonna-di-campiglio",
+   "ids": [
+    "icon:madonna-di-campiglio"
+   ],
+   "rownames": [
+    "Madonna di Campiglio"
+   ],
+   "art_md5": "e0412ea0af51859dda60a8fd8ae1f274"
+  },
+  "castello-del-buonconsiglio": {
+   "slug": "castello-del-buonconsiglio",
+   "n": 245,
+   "name": "Castello del Buonconsiglio",
+   "id": "wikidata:Q247451",
+   "ids": [
+    "wikidata:Q247451"
+   ],
+   "rownames": [
+    "Castello del Buonconsiglio"
+   ],
+   "art_md5": "14f25e599ddaf94c9bbacbf06ee5481e"
+  },
+  "muse-science-museum": {
+   "slug": "muse-science-museum",
+   "n": 246,
+   "name": "MUSE Science Museum",
+   "id": "wv:trento-muse-museum-of-science",
+   "ids": [
+    "wv:trento-muse-museum-of-science"
+   ],
+   "rownames": [
+    "MUSE - Museum of Science"
+   ],
+   "art_md5": "a797c622262c9e6f59aa8e11eae470c9"
+  },
+  "plan-de-corones": {
+   "slug": "plan-de-corones",
+   "n": 247,
+   "name": "Plan de Corones (Kronplatz)",
+   "id": "icon:plan-de-corones",
+   "ids": [
+    "icon:plan-de-corones"
+   ],
+   "rownames": [
+    "Plan de Corones (Kronplatz)"
+   ],
+   "art_md5": "ec2fab511bf132e5b4a4cb00cb80a6f5"
+  },
+  "messner-mountain-museum-firmian": {
+   "slug": "messner-mountain-museum-firmian",
+   "n": 248,
+   "name": "Messner Mountain Museum Firmian",
+   "id": "wikidata:Q2243533",
+   "ids": [
+    "wikidata:Q2243533"
+   ],
+   "rownames": [
+    "Messner Mountain Museum Firmian"
+   ],
+   "art_md5": "9eaf4035317872ffc46bebc386dd2b7c"
+  },
+  "renon-earth-pyramids": {
+   "slug": "renon-earth-pyramids",
+   "n": 249,
+   "name": "Renon Earth Pyramids",
+   "id": "icon:renon-earth-pyramids",
+   "ids": [
+    "icon:renon-earth-pyramids"
+   ],
+   "rownames": [
+    "Renon Earth Pyramids"
+   ],
+   "art_md5": "f609f6edc3fe5c4b7e4c112cc8c978f6"
+  },
+  "mart": {
+   "slug": "mart",
+   "n": 250,
+   "name": "MART",
+   "id": "wikidata:Q354988",
+   "ids": [
+    "wikidata:Q354988"
+   ],
+   "rownames": [
+    "MART"
+   ],
+   "art_md5": "39232b15039f531f1998938dd77e0412"
+  },
+  "sass-pordoi": {
+   "slug": "sass-pordoi",
+   "n": 251,
+   "name": "Sass Pordoi",
+   "id": "icon:sass-pordoi",
+   "ids": [
+    "icon:sass-pordoi"
+   ],
+   "rownames": [
+    "Sass Pordoi"
+   ],
+   "art_md5": "eadc69821dc8e70055c19876bca92df3"
+  },
+  "miramare-castle": {
+   "slug": "miramare-castle",
+   "n": 252,
+   "name": "Miramare Castle",
+   "id": "wikidata:Q165069",
+   "ids": [
+    "wikidata:Q165069"
+   ],
+   "rownames": [
+    "Miramare Castle"
+   ],
+   "art_md5": "c7e85a05412c580d0ba5850ba2b7cd84"
+  },
+  "piazza-unita-ditalia": {
+   "slug": "piazza-unita-ditalia",
+   "n": 253,
+   "name": "Piazza Unità d'Italia",
+   "id": "icon:Q1645600",
+   "ids": [
+    "icon:Q1645600"
+   ],
+   "rownames": [
+    "piazza Unità d'Italia"
+   ],
+   "art_md5": "35532b9cc18b2722a70320f28304f9f7"
+  },
+  "basilica-of-aquileia": {
+   "slug": "basilica-of-aquileia",
+   "n": 254,
+   "name": "Basilica of Aquileia",
+   "id": "icon:basilica-of-aquileia",
+   "ids": [
+    "icon:basilica-of-aquileia"
+   ],
+   "rownames": [
+    "Basilica of Aquileia"
+   ],
+   "art_md5": "9f598849b108a866ccf14c9f3801bba8"
+  },
+  "grotta-gigante": {
+   "slug": "grotta-gigante",
+   "n": 255,
+   "name": "Grotta Gigante",
+   "id": "wikidata:Q1547628",
+   "ids": [
+    "wikidata:Q1547628"
+   ],
+   "rownames": [
+    "Grotta Gigante"
+   ],
+   "art_md5": "7bb5200127577f9bee0de21d13cdd9bb"
+  },
+  "grado": {
+   "slug": "grado",
+   "n": 256,
+   "name": "Grado",
+   "id": "icon:grado",
+   "ids": [
+    "icon:grado"
+   ],
+   "rownames": [
+    "Grado"
+   ],
+   "art_md5": "5e89f9fd90896d48102692b861bb906c"
+  },
+  "devils-bridge-cividale-del-friuli": {
+   "slug": "devils-bridge",
+   "n": 257,
+   "name": "Devil's Bridge",
+   "id": "icon:devils-bridge-cividale-del-friuli",
+   "ids": [
+    "icon:devils-bridge-cividale-del-friuli"
+   ],
+   "rownames": [],
+   "art_md5": "2c3f1487b402fb9df80c609570b77f1e",
+   "renamed": true,
+   "city": "Cividale del Friuli",
+   "area": "Friuli-Venezia Giulia"
+  },
+  "piazza-della-liberta": {
+   "slug": "piazza-della-liberta",
+   "n": 258,
+   "name": "Piazza della Libertà",
+   "id": "icon:piazza-della-liberta",
+   "ids": [
+    "icon:piazza-della-liberta"
+   ],
+   "rownames": [
+    "Piazza della Libertà"
+   ],
+   "art_md5": "1ee9e424e02a0efa64c5ce44081e99c0"
+  },
+  "san-giusto-castle": {
+   "slug": "san-giusto-castle",
+   "n": 259,
+   "name": "San Giusto Castle",
+   "id": "wv:trieste-san-giusto-cathedral-and-castle",
+   "ids": [
+    "wv:trieste-san-giusto-cathedral-and-castle"
+   ],
+   "rownames": [
+    "San Giusto Cathedral and Castle"
+   ],
+   "art_md5": "48e33700ae9685518334c7f81429cca4"
+  },
+  "galleria-vittorio-emanuele-ii": {
+   "slug": "galleria-vittorio-emanuele-ii",
+   "n": 261,
+   "name": "Galleria Vittorio Emanuele II",
+   "id": "curated:italy-milan-galleria-vittorio-emanuele-ii",
+   "ids": [
+    "curated:italy-milan-galleria-vittorio-emanuele-ii"
+   ],
+   "rownames": [
+    "Galleria Vittorio Emanuele II"
+   ],
+   "art_md5": "237919dad994923abe88312604e5829d"
+  },
+  "the-last-supper": {
+   "slug": "the-last-supper",
+   "n": 262,
+   "name": "The Last Supper (Santa Maria delle Grazie)",
+   "id": "icon:Q244952",
+   "ids": [
+    "icon:Q244952"
+   ],
+   "rownames": [
+    "The Last Supper (Santa Maria delle Grazie)"
+   ],
+   "art_md5": "852d796a26cb4ddedddfde59b5d9f4c6"
+  },
+  "teatro-alla-scala": {
+   "slug": "teatro-alla-scala",
+   "n": 263,
+   "name": "Teatro alla Scala",
+   "id": "curated:italy-milan-teatro-alla-scala",
+   "ids": [
+    "curated:italy-milan-teatro-alla-scala",
+    "wikidata:Q5471"
+   ],
+   "rownames": [
+    "Teatro alla Scala"
+   ],
+   "art_md5": "4c97613bd7a222ccd0a3d378ee7cc7b3"
+  },
+  "castello-sforzesco": {
+   "slug": "castello-sforzesco",
+   "n": 265,
+   "name": "Castello Sforzesco (Sforza Castle)",
+   "id": "wikidata:Q23354",
+   "ids": [
+    "wikidata:Q23354"
+   ],
+   "rownames": [
+    "Castello Sforzesco"
+   ],
+   "art_md5": "372fc271f3ceead52e0cc8a1f43c7c48"
+  },
+  "bellagio": {
+   "slug": "bellagio",
+   "n": 266,
+   "name": "Bellagio",
+   "id": "icon:bellagio",
+   "ids": [
+    "icon:bellagio"
+   ],
+   "rownames": [
+    "Bellagio"
+   ],
+   "art_md5": "5ed9d4467426c8284e7205c65fa72763"
+  },
+  "pinacoteca-di-brera": {
+   "slug": "pinacoteca-di-brera",
+   "n": 267,
+   "name": "Pinacoteca di Brera",
+   "id": "curated:italy-milan-pinacoteca-di-brera",
+   "ids": [
+    "curated:italy-milan-pinacoteca-di-brera"
+   ],
+   "rownames": [
+    "Pinacoteca di Brera"
+   ],
+   "art_md5": "9109ac264258fe4e92e7e4240f32fd34"
+  },
+  "navigli-district": {
+   "slug": "navigli-district",
+   "n": 268,
+   "name": "Navigli District",
+   "id": "curated:italy-milan-navigli-district",
+   "ids": [
+    "curated:italy-milan-navigli-district"
+   ],
+   "rownames": [
+    "Navigli District"
+   ],
+   "art_md5": "ab75352e576b9186b86642240480ec67"
+  },
+  "parco-sempione": {
+   "slug": "parco-sempione",
+   "n": 269,
+   "name": "Parco Sempione",
+   "id": "curated:italy-milan-parco-sempione",
+   "ids": [
+    "curated:italy-milan-parco-sempione"
+   ],
+   "rownames": [
+    "Parco Sempione"
+   ],
+   "art_md5": "114d7eb2df91234d351a4f08ebac4ec6"
+  },
+  "bosco-verticale": {
+   "slug": "bosco-verticale",
+   "n": 270,
+   "name": "Bosco Verticale",
+   "id": "curated:italy-milan-bosco-verticale",
+   "ids": [
+    "curated:italy-milan-bosco-verticale",
+    "wikidata:Q2501413"
+   ],
+   "rownames": [
+    "Bosco Verticale"
+   ],
+   "art_md5": "abf4db4846dce941e4e853069c900c82"
+  },
+  "basilica-di-santambrogio": {
+   "slug": "basilica-di-santambrogio",
+   "n": 271,
+   "name": "Basilica di Sant'Ambrogio",
+   "id": "curated:italy-milan-basilica-di-sant-ambrogio",
+   "ids": [
+    "curated:italy-milan-basilica-di-sant-ambrogio",
+    "wikidata:Q1071570"
+   ],
+   "rownames": [
+    "Basilica di Sant'Ambrogio"
+   ],
+   "art_md5": "5f645af31bb91b17c85a71eebb1697d6"
+  },
+  "quadrilatero-della-moda": {
+   "slug": "quadrilatero-della-moda",
+   "n": 272,
+   "name": "Quadrilatero della Moda",
+   "id": "curated:italy-milan-quadrilatero-della-moda",
+   "ids": [
+    "curated:italy-milan-quadrilatero-della-moda"
+   ],
+   "rownames": [
+    "Quadrilatero della Moda"
+   ],
+   "art_md5": "0c48fb431da611dddbbfb7c39a0a244c"
+  },
+  "leonardo-da-vinci-museum-of-science-and-technology": {
+   "slug": "leonardo-da-vinci-museum-of-science-and-technology",
+   "n": 273,
+   "name": "Leonardo da Vinci Museum of Science and Technology",
+   "id": "wikidata:Q947082",
+   "ids": [
+    "wikidata:Q947082"
+   ],
+   "rownames": [
+    "Leonardo da Vinci Museum of Science and Technology"
+   ],
+   "art_md5": "9086e4ebfb552a6d251bf4a788d96365"
+  },
+  "varenna": {
+   "slug": "varenna",
+   "n": 274,
+   "name": "Varenna",
+   "id": "icon:varenna",
+   "ids": [
+    "icon:varenna"
+   ],
+   "rownames": [
+    "Varenna"
+   ],
+   "art_md5": "3f40e8627a71842f3d34dc312aeb3a4e"
+  },
+  "villa-del-balbianello": {
+   "slug": "villa-del-balbianello",
+   "n": 275,
+   "name": "Villa del Balbianello",
+   "id": "wikidata:Q1759446",
+   "ids": [
+    "wikidata:Q1759446"
+   ],
+   "rownames": [
+    "Villa del Balbianello"
+   ],
+   "art_md5": "9588748abcea30d363333af87e685cc8"
+  },
+  "villa-carlotta": {
+   "slug": "villa-carlotta",
+   "n": 276,
+   "name": "Villa Carlotta",
+   "id": "wikidata:Q533156",
+   "ids": [
+    "wikidata:Q533156"
+   ],
+   "rownames": [
+    "Villa Carlotta"
+   ],
+   "art_md5": "400daa5f95b6fb30ffd4d630d874e692"
+  },
+  "monte-isola": {
+   "slug": "monte-isola",
+   "n": 277,
+   "name": "Monte Isola",
+   "id": "icon:monte-isola",
+   "ids": [
+    "icon:monte-isola"
+   ],
+   "rownames": [
+    "Monte Isola"
+   ],
+   "art_md5": "76c7d4850b879abcc512d3b7e86afef4"
+  },
+  "bergamo-citta-alta": {
+   "slug": "bergamo-citta-alta",
+   "n": 278,
+   "name": "Bergamo Città Alta",
+   "id": "icon:bergamo-citta-alta",
+   "ids": [
+    "icon:bergamo-citta-alta"
+   ],
+   "rownames": [
+    "Bergamo Città Alta"
+   ],
+   "art_md5": "b55a4ed1434361d2bbc3b7965839a3df"
+  },
+  "santa-giulia-museum": {
+   "slug": "santa-giulia-museum",
+   "n": 279,
+   "name": "Santa Giulia Museum",
+   "id": "wikidata:Q3860542",
+   "ids": [
+    "wikidata:Q3860542"
+   ],
+   "rownames": [
+    "Monastero di Santa Giulia"
+   ],
+   "art_md5": "49b38a00bbbc362af7f4e409580bcc18"
+  },
+  "palazzo-ducale-di-mantova": {
+   "slug": "palazzo-ducale-di-mantova",
+   "n": 280,
+   "name": "Palazzo Ducale di Mantova",
+   "id": "wikidata:Q1635704",
+   "ids": [
+    "wikidata:Q1635704"
+   ],
+   "rownames": [
+    "Palazzo Ducale"
+   ],
+   "art_md5": "4152325fd0f921434d5b7c552ed1880a"
+  },
+  "palazzo-te": {
+   "slug": "palazzo-te",
+   "n": 281,
+   "name": "Palazzo Te",
+   "id": "wikidata:Q1261544",
+   "ids": [
+    "wikidata:Q1261544"
+   ],
+   "rownames": [
+    "Palazzo Te"
+   ],
+   "art_md5": "a1d7e156bbf53432a0a20190fbcc51da"
+  },
+  "torrazzo-di-cremona": {
+   "slug": "torrazzo-di-cremona",
+   "n": 282,
+   "name": "Torrazzo di Cremona",
+   "id": "icon:Q2368198",
+   "ids": [
+    "icon:Q2368198"
+   ],
+   "rownames": [
+    "Torrazzo of Cremona"
+   ],
+   "art_md5": "d12215bd3515d102e4f8bf5d0743c03b"
+  },
+  "certosa-di-pavia": {
+   "slug": "certosa-di-pavia",
+   "n": 283,
+   "name": "Certosa di Pavia",
+   "id": "wikidata:Q654443",
+   "ids": [
+    "wikidata:Q654443"
+   ],
+   "rownames": [
+    "Certosa di Pavia"
+   ],
+   "art_md5": "b5818343b0b8f8df312f40f65b8b1270"
+  },
+  "bormio-thermal-baths": {
+   "slug": "bormio-thermal-baths",
+   "n": 284,
+   "name": "Bormio Thermal Baths",
+   "id": "icon:bormio-thermal-baths",
+   "ids": [
+    "icon:bormio-thermal-baths"
+   ],
+   "rownames": [
+    "Bormio Thermal Baths"
+   ],
+   "art_md5": "89bcde043b2ca5aea0be6e8c55a4041f"
+  },
+  "livigno": {
+   "slug": "livigno",
+   "n": 285,
+   "name": "Livigno",
+   "id": "icon:livigno",
+   "ids": [
+    "icon:livigno"
+   ],
+   "rownames": [
+    "Livigno"
+   ],
+   "art_md5": "08b98c3c91fddf21a9a7dee86daab403"
+  },
+  "stelvio-pass": {
+   "slug": "stelvio-pass",
+   "n": 286,
+   "name": "Stelvio Pass",
+   "id": "icon:stelvio-pass",
+   "ids": [
+    "icon:stelvio-pass"
+   ],
+   "rownames": [
+    "Stelvio Pass"
+   ],
+   "art_md5": "60e21d1a574b25b4deefd8ae0ed7198a"
+  },
+  "bernina-express-tirano": {
+   "slug": "bernina-express",
+   "n": 287,
+   "name": "Bernina Express",
+   "id": "icon:bernina-express",
+   "ids": [
+    "icon:bernina-express"
+   ],
+   "rownames": [
+    "Bernina Express"
+   ],
+   "art_md5": "a30156cd99167fa1ba6a9b5aa4ad5fe5",
+   "renamed": true,
+   "city": "Tirano",
+   "area": "Lombardy"
+  },
+  "arco-della-pace": {
+   "slug": "arco-della-pace",
+   "n": 288,
+   "name": "Arco della Pace",
+   "id": "wikidata:Q776576",
+   "ids": [
+    "wikidata:Q776576"
+   ],
+   "rownames": [
+    "Arco della Pace"
+   ],
+   "art_md5": "fb9a131c2dd3dbc481e25a2c388d6ef1"
+  },
+  "cimitero-monumentale": {
+   "slug": "cimitero-monumentale",
+   "n": 289,
+   "name": "Cimitero Monumentale",
+   "id": "wikidata:Q608405",
+   "ids": [
+    "wikidata:Q608405"
+   ],
+   "rownames": [
+    "Cimitero Monumentale"
+   ],
+   "art_md5": "f759e43c845384815bc8d2606c95ea46"
+  },
+  "fondazione-prada": {
+   "slug": "fondazione-prada",
+   "n": 290,
+   "name": "Fondazione Prada",
+   "id": "icon:fondazione-prada",
+   "ids": [
+    "icon:fondazione-prada"
+   ],
+   "rownames": [
+    "Fondazione Prada"
+   ],
+   "art_md5": "767037ebb3456b08bd430916f9a94f91"
+  },
+  "villa-monastero": {
+   "slug": "villa-monastero",
+   "n": 291,
+   "name": "Villa Monastero",
+   "id": "wikidata:Q17494386",
+   "ids": [
+    "wikidata:Q17494386"
+   ],
+   "rownames": [
+    "Villa Monastero"
+   ],
+   "art_md5": "af856b1823a3c1857f79466d6d2a703b"
+  },
+  "cattedrale-di-santa-maria-assunta-como": {
+   "slug": "cattedrale-di-santa-maria-assunta",
+   "n": 292,
+   "name": "Cattedrale di Santa Maria Assunta (Como Cathedral)",
+   "id": "wikidata:Q1101730",
+   "ids": [
+    "wikidata:Q1101730"
+   ],
+   "rownames": [
+    "Cattedrale di Santa Maria Assunta"
+   ],
+   "art_md5": "c8aecce006d53115e713ea20390985d2",
+   "renamed": true,
+   "city": "Como",
+   "area": "Lombardy"
+  },
+  "villa-melzi-gardens": {
+   "slug": "villa-melzi-gardens",
+   "n": 293,
+   "name": "Villa Melzi Gardens",
+   "id": "wikidata:Q650088",
+   "ids": [
+    "wikidata:Q650088"
+   ],
+   "rownames": [
+    "Villa Melzi"
+   ],
+   "art_md5": "4b8025682904f4ad310b7f7c54f54e71"
+  },
+  "piazza-vecchia": {
+   "slug": "piazza-vecchia",
+   "n": 294,
+   "name": "Piazza Vecchia",
+   "id": "wikidata:Q55830893",
+   "ids": [
+    "wikidata:Q55830893"
+   ],
+   "rownames": [
+    "Piazza Vecchia"
+   ],
+   "art_md5": "4dde7a236dd66834d9243a359890d1d4"
+  },
+  "colleoni-chapel": {
+   "slug": "colleoni-chapel",
+   "n": 295,
+   "name": "Colleoni Chapel (Cappella Colleoni)",
+   "id": "wikidata:Q1034843",
+   "ids": [
+    "wikidata:Q1034843"
+   ],
+   "rownames": [
+    "Colleoni Chapel"
+   ],
+   "art_md5": "9b148ca8ae824f3770cbe35d737dc13f"
+  },
+  "sabbioneta": {
+   "slug": "sabbioneta",
+   "n": 296,
+   "name": "Sabbioneta",
+   "id": "icon:sabbioneta",
+   "ids": [
+    "icon:sabbioneta"
+   ],
+   "rownames": [
+    "Sabbioneta"
+   ],
+   "art_md5": "7780f900eb88f6067dc94963a602a238"
+  },
+  "museo-del-violino": {
+   "slug": "museo-del-violino",
+   "n": 297,
+   "name": "Museo del Violino",
+   "id": "wikidata:Q28727449",
+   "ids": [
+    "wikidata:Q28727449"
+   ],
+   "rownames": [
+    "Museo del Violino"
+   ],
+   "art_md5": "b6521d05c3d6048c3f271e35acf680c1"
+  },
+  "ponte-coperto": {
+   "slug": "ponte-coperto",
+   "n": 298,
+   "name": "Ponte Coperto",
+   "id": "wikidata:Q1053846",
+   "ids": [
+    "wikidata:Q1053846"
+   ],
+   "rownames": [
+    "Ponte Coperto"
+   ],
+   "art_md5": "c2e587f07d16956b386e1b48b0bff147"
+  },
+  "mole-antonelliana": {
+   "slug": "mole-antonelliana",
+   "n": 299,
+   "name": "Mole Antonelliana",
+   "id": "wikidata:Q201902",
+   "ids": [
+    "wikidata:Q201902"
+   ],
+   "rownames": [
+    "Mole Antonelliana"
+   ],
+   "art_md5": "c8b83119bb40229c059c0579ce18942b"
+  },
+  "turin-egyptian-museum": {
+   "slug": "turin-egyptian-museum",
+   "n": 300,
+   "name": "Turin Egyptian Museum (Museo Egizio)",
+   "id": "wikidata:Q19877",
+   "ids": [
+    "wikidata:Q19877"
+   ],
+   "rownames": [
+    "Turin Egyptian Museum"
+   ],
+   "art_md5": "864ccaed0b1a7966d5a9684d9565aaf1"
+  },
+  "borromean-islands": {
+   "slug": "borromean-islands",
+   "n": 301,
+   "name": "Borromean Islands (Isola Bella and Isola Madre)",
+   "id": "icon:borromean-islands",
+   "ids": [
+    "icon:borromean-islands"
+   ],
+   "rownames": [],
+   "art_md5": "28878920486d1553c0b5b8a427edac18"
+  },
+  "skyway-monte-bianco": {
+   "slug": "skyway-monte-bianco",
+   "n": 302,
+   "name": "Skyway Monte Bianco",
+   "id": "icon:skyway-monte-bianco",
+   "ids": [
+    "icon:skyway-monte-bianco"
+   ],
+   "rownames": [
+    "Skyway Monte Bianco"
+   ],
+   "art_md5": "a195d7bf8790cfd2c401aac59dae993b"
+  },
+  "palazzo-madama-turin": {
+   "slug": "palazzo-madama-turin",
+   "n": 303,
+   "name": "Palazzo Madama, Turin",
+   "id": "icon:Q19826",
+   "ids": [
+    "icon:Q19826"
+   ],
+   "rownames": [
+    "Palazzo Madama and Casaforte degli Acaja, Turin"
+   ],
+   "art_md5": "72f6241ad5588a9764ff5b47b01f4e93"
+  },
+  "piazza-san-carlo": {
+   "slug": "piazza-san-carlo",
+   "n": 304,
+   "name": "Piazza San Carlo",
+   "id": "icon:piazza-san-carlo",
+   "ids": [
+    "icon:piazza-san-carlo"
+   ],
+   "rownames": [
+    "Piazza San Carlo"
+   ],
+   "art_md5": "35a9be01875a8e441ee03d92d510d87e"
+  },
+  "royal-palace-of-turin": {
+   "slug": "royal-palace-of-turin",
+   "n": 305,
+   "name": "Royal Palace of Turin",
+   "id": "icon:Q19824",
+   "ids": [
+    "icon:Q19824"
+   ],
+   "rownames": [
+    "Royal Palace of Turin"
+   ],
+   "art_md5": "866a09a5cec4fef6387d5899dfc0dfde"
+  },
+  "cathedral-of-saint-john-the-baptist-turin": {
+   "slug": "cathedral-of-saint-john-the-baptist",
+   "n": 306,
+   "name": "Cathedral of Saint John the Baptist (Turin Cathedral, Shroud of Turin)",
+   "id": "wikidata:Q958699",
+   "ids": [
+    "wikidata:Q958699"
+   ],
+   "rownames": [
+    "Cathedral of Saint John the Baptist"
+   ],
+   "art_md5": "84a13a576881b68f5dcccdf42e13bb2b",
+   "renamed": true,
+   "city": "Turin",
+   "area": "Piedmont"
+  },
+  "basilica-of-superga": {
+   "slug": "basilica-of-superga",
+   "n": 307,
+   "name": "Basilica of Superga",
+   "id": "wikidata:Q1145261",
+   "ids": [
+    "wikidata:Q1145261"
+   ],
+   "rownames": [
+    "Basilica of Superga"
+   ],
+   "art_md5": "2595ab5bdb4abb2d1301df9caa26568b"
+  },
+  "la-venaria-reale": {
+   "slug": "la-venaria-reale",
+   "n": 308,
+   "name": "La Venaria Reale (Reggia di Venaria)",
+   "id": "wikidata:Q19838",
+   "ids": [
+    "wikidata:Q19838"
+   ],
+   "rownames": [
+    "La Venaria Reale"
+   ],
+   "art_md5": "292676a71a11a6d95a9dfad3b4973877"
+  },
+  "museo-nazionale-dellautomobile": {
+   "slug": "museo-nazionale-dellautomobile",
+   "n": 309,
+   "name": "Museo Nazionale dell'Automobile",
+   "id": "wikidata:Q2836365",
+   "ids": [
+    "wikidata:Q2836365"
+   ],
+   "rownames": [
+    "Museo Nazionale dell'Automobile"
+   ],
+   "art_md5": "4d4456644540608d71517ec76bf0894d"
+  },
+  "sacra-di-san-michele": {
+   "slug": "sacra-di-san-michele",
+   "n": 310,
+   "name": "Sacra di San Michele",
+   "id": "icon:Q19881",
+   "ids": [
+    "icon:Q19881"
+   ],
+   "rownames": [
+    "Sacra di San Michele"
+   ],
+   "art_md5": "2a2157f0dc9b97cc4202f0232c476278"
+  },
+  "langhe-and-barolo-wine-country": {
+   "slug": "langhe-and-barolo-wine-country",
+   "n": 311,
+   "name": "Langhe and Barolo Wine Country",
+   "id": "icon:langhe-and-barolo-wine-country",
+   "ids": [
+    "icon:langhe-and-barolo-wine-country"
+   ],
+   "rownames": [],
+   "art_md5": "bc1703ab19226e34e78f03598f934fd8"
+  },
+  "alba-white-truffle-fair": {
+   "slug": "alba-white-truffle-fair",
+   "n": 312,
+   "name": "Alba White Truffle Fair",
+   "id": "icon:alba-white-truffle-fair",
+   "ids": [
+    "icon:alba-white-truffle-fair"
+   ],
+   "rownames": [],
+   "art_md5": "839655bf851607b240cb1d604fcf054b"
+  },
+  "lake-orta": {
+   "slug": "lake-orta",
+   "n": 313,
+   "name": "Lake Orta (Orta San Giulio)",
+   "id": "icon:lake-orta",
+   "ids": [
+    "icon:lake-orta"
+   ],
+   "rownames": [
+    "Lake Orta (Orta San Giulio)"
+   ],
+   "art_md5": "3e5c601dd382481b3b3ea82c5c91b522"
+  },
+  "lake-maggiore-stresa": {
+   "slug": "lake-maggiore",
+   "n": 314,
+   "name": "Lake Maggiore",
+   "id": "icon:lake-maggiore",
+   "ids": [
+    "icon:lake-maggiore"
+   ],
+   "rownames": [
+    "Lake Maggiore"
+   ],
+   "art_md5": "6c261c8e006dea78d8064f3e15bcbfdc",
+   "renamed": true,
+   "city": "Stresa",
+   "area": "Piedmont"
+  },
+  "gran-paradiso-national-park": {
+   "slug": "gran-paradiso-national-park",
+   "n": 315,
+   "name": "Gran Paradiso National Park",
+   "id": "icon:Q847690",
+   "ids": [
+    "icon:Q847690"
+   ],
+   "rownames": [
+    "Gran Paradiso National Park"
+   ],
+   "art_md5": "01dd534c25cc6af93bf572405068469a"
+  },
+  "courmayeur": {
+   "slug": "courmayeur",
+   "n": 316,
+   "name": "Courmayeur",
+   "id": "icon:courmayeur",
+   "ids": [
+    "icon:courmayeur"
+   ],
+   "rownames": [
+    "Courmayeur"
+   ],
+   "art_md5": "157fe2efa7a7f754d03d19035a0af0b6"
+  },
+  "fort-bard": {
+   "slug": "fort-bard",
+   "n": 317,
+   "name": "Fort Bard",
+   "id": "icon:Q2255867",
+   "ids": [
+    "icon:Q2255867"
+   ],
+   "rownames": [
+    "Fort Bard"
+   ],
+   "art_md5": "136959788e6285b133614e42127e419e"
+  },
+  "breuil-cervinia": {
+   "slug": "breuil-cervinia",
+   "n": 318,
+   "name": "Breuil-Cervinia (Matterhorn)",
+   "id": "icon:breuil-cervinia",
+   "ids": [
+    "icon:breuil-cervinia"
+   ],
+   "rownames": [
+    "Breuil-Cervinia (Matterhorn)"
+   ],
+   "art_md5": "546da249d6d92f61ff710cc2533ca0fa"
+  }
+ }
+}
