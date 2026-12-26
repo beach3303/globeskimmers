@@ -45,28 +45,50 @@ def register(folder, cc, renames):
     db = json.load(open(sorted(glob.glob(os.path.join(here, "db-*.json")))[-1]))
     db = db if isinstance(db, list) else db.get("rows", [])
     sql = "\n".join(open(f).read() for f in sorted(glob.glob(os.path.join(here, "d1-*.sql"))))
-    inserted = {m.group(2): m.group(1) for m in re.finditer(r"INSERT OR IGNORE INTO attractions .*? VALUES \('([^']+)',.*?'stamp_art','([^']+)'", sql)}
+    # every row the country SQL inserts: source_id (the list slug) → [(id, lat, lng)]. A list can name two places alike
+    # (the US has two State Streets); each place takes the inserted row nearest to its own pin, never a row 10 km off.
+    inserted = {}
+    for m in re.finditer(r"INSERT OR IGNORE INTO attractions .*? VALUES \('([^']+)','(?:[^']|'')*','[^']*',(-?[\d.]+),(-?[\d.]+),.*?'stamp_art','([^']+)'", sql):
+        inserted.setdefault(m.group(4), []).append((m.group(1), float(m.group(2)), float(m.group(3))))
     hold = set(json.load(open(os.path.join(READY, "hold.json")))) if os.path.exists(os.path.join(READY, "hold.json")) else set()
-    todo = [p for p in doc["places"] if not p.get("drawn") and p["slug"] not in hold]
-    files = {p["slug"]: renames.get(p["slug"], p["slug"]) for p in todo}
+    # --rename takes slug=file, or n:<list number>=file when the list uses one slug for two places
+    file_of = lambda p: renames.get(f"n:{p['n']}") or renames.get(p["slug"]) or p["slug"]
+    # row-doubts.json (an audit of the list's pins and rows): a place whose matched row is another place's never takes a row id;
+    # its art is found by name only, until the pins are fixed
+    dpath = os.path.join(here, "row-doubts.json")
+    dj = json.load(open(dpath)) if os.path.exists(dpath) else {}
+    doubt = set(dj.get("doubt_rows", {}))
+    badpin = set(dj.get("pin_outside_state", []))   # never look for same-named rows around a pin that is in the wrong state
+    todo = [p for p in doc["places"] if not p.get("drawn") and p["slug"] not in hold and file_of(p) not in hold]
+    files = {p["n"]: file_of(p) for p in todo}
     with ThreadPoolExecutor(12) as ex: up = dict(zip(files.values(), ex.map(live, files.values())))
     index, missing = {}, []
     for p in todo:
-        f = files[p["slug"]]
+        f = files[p["n"]]
         if not up.get(f): missing.append(f); continue
-        rid = p.get("row") or inserted.get(p["slug"])
+        rid = None if str(p["n"]) in doubt else p.get("row")
+        if str(p["n"]) in doubt: pass
+        elif not rid and p.get("lat") is not None:
+            near = [(km(float(p["lat"]), float(p["lng"]), la, lo), i) for i, la, lo in inserted.get(p["slug"], [])]
+            near = sorted(x for x in near if x[0] <= 10)
+            rid = near[0][1] if near else None
+        elif not rid and len(inserted.get(p["slug"], [])) == 1:
+            rid = inserted[p["slug"]][0][0]
         ids = {rid} if rid else set()
         row = next((r for r in db if r.get("id") == rid), None)
         lat, lng = (row.get("lat"), row.get("lng")) if row else (p.get("lat"), p.get("lng"))
         names = {slug(p["name"]), p["slug"], f} | ({slug(row["name"])} if row else set())
-        if lat is not None:
+        if lat is not None and str(p["n"]) not in doubt and str(p["n"]) not in badpin:
             for r in db:
                 if r.get("id") in ids or r.get("lat") is None or slug(r.get("name")) not in names: continue
                 if km(float(lat), float(lng), float(r["lat"]), float(r["lng"])) <= 10: ids.add(r["id"])
         rownames = sorted({r["name"] for r in db if r.get("id") in ids and r.get("name")})
         src = os.path.join(READY, f + ".png")   # the uploaded bytes (the server's etag equals this md5) — the protected record
         md5 = hashlib.md5(open(src, "rb").read()).hexdigest() if os.path.exists(src) else None
-        index[f] = {"slug": p["slug"], "n": p["n"], "name": p["name"], "id": rid, "ids": sorted(ids), "rownames": rownames, "art_md5": md5}
+        index[f] = {"slug": p["slug"], "n": p["n"], "name": p["name"], "id": rid, "ids": sorted(ids), "rownames": rownames, "art_md5": md5,
+                    # a file that carries its city (union-station-los-angeles) names a place that shares its name:
+                    # the app finds it by row id or by name + city, never by the bare name
+                    **({"renamed": True, "city": p.get("where") or "", "area": p.get("area") or ""} if f != p["slug"] else {})}
     out = {"cc": cc, "country": doc.get("country"), "list": os.path.basename(sorted(glob.glob(os.path.join(here, "list-*.json")))[-1]), "files": index}
     json.dump(out, open(os.path.join(here, "art-index.json"), "w"), ensure_ascii=False, indent=1)
     noid = [f for f, v in index.items() if not v["ids"]]
@@ -82,6 +104,7 @@ def build():
             for i in v["ids"]: BY_ID.setdefault(i, f)
             if v["ids"]: ONLY[f] = v["ids"]   # an empty list would refuse every row (the guard reads it as "none of these")
             CC[f] = [cc]
+            if v.get("renamed") and cc == "US": continue   # a shared name (Union Station) never points at one city's art
             for nm in {slug(v["name"]), v["slug"], *[slug(x) for x in v["rownames"]]}:
                 if nm and nm != f: taken.setdefault(nm, set()).add(f)
             ALIAS[f] = f
