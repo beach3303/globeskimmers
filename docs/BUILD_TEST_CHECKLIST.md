@@ -5718,3 +5718,9 @@ their art (Kabira Bay, Huis Ten Bosch, National Museum New Delhi checked). Gates
 boot-check ✓, eslint on src/lib/stampArt.js ✓. **Activate:** "run the OTA" (phones get src/lib/stampArtCountries.js);
 the founder runs the country SQL still pending from 12-18 (safe to re-run, INSERT OR IGNORE). Belgium and Oman lists unfinished
 (only db snapshots saved; credits ran out).
+
+### 2026-12-25 — OTA 1.0.2612260252 LIVE on the production channel (Japan/India art index on phones)
+
+`npm run ota` from main 6a3d1329 (+ one docs-only commit): build, cap sync both platforms, Capgo upload. `capgo channel list`
+confirms production = 1.0.2612260252; the bundle carries src/lib/stampArtCountries.js (national-museum-new-delhi found in
+dist). Phones pick it up on their next open-and-background. Nothing left to activate for the Japan and India art.
