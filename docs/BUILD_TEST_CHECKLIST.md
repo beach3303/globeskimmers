@@ -5709,3 +5709,12 @@ App: scripts/stamp-art/country-art.py register/build → scripts/stamp-art/<coun
 (XS_*), read after the PH/CN/world indexes. Gates: build ✓, boot-check ✓, lint ✓ (two errors live only in android/app/build output).
 **Activate:** "push" (site ships the globe dots with art) → "run the OTA" (phones get the index; most stamps already find their
 art by name in the meantime).
+
+### 2026-12-25 — PUSHED main 6a3d1329 (120 commits): every country list through Finland, the Japan/India art index, the globe — site DEPLOYED, OTA pending
+
+Fast-forward of stamping-v2 to main. No worker, wrangler, migration or workflow file in the range, so only the site Action ran
+(Deploy website: success). Verified live: globeskimmers.io/explore/data/places.json = 20,846 places, Japan and India dots carry
+their art (Kabira Bay, Huis Ten Bosch, National Museum New Delhi checked). Gates before the push: node --check ✓, build ✓,
+boot-check ✓, eslint on src/lib/stampArt.js ✓. **Activate:** "run the OTA" (phones get src/lib/stampArtCountries.js);
+the founder runs the country SQL still pending from 12-18 (safe to re-run, INSERT OR IGNORE). Belgium and Oman lists unfinished
+(only db snapshots saved; credits ran out).
