@@ -75,21 +75,25 @@ for lp in sorted(_g.glob(os.path.join(REPO,'scripts/stamp-art/*/list-*.json'))):
         places.append({'s':q['drawn'] if isinstance(q.get('drawn'),str) and q['slug'] in drawn_here else q['slug'],'n':q['name'],'city':q.get('where') or '','cc':doc['cc'],'r':q['n'],'ser':doc['cc'].lower(),'id':q.get('row') or ('pending:'+q['slug']),'q':q.get('qid'),'c':q.get('category') or '',
                        'la':round(q['lat'],4),'lo':round(q['lng'],4),'sc':{'World-famous':'world','National favorite':'national','Regional favorite':'regional'}.get(q['tier'],''),'art':bool(q.get('drawn')),'live':q['status']=='Stampable today','pending':q['status']!='Stampable today'})
         seen_slugs.add(q['slug'])
-# 3. United States list (2,825). The founder's US vintage series (2026-12-25) is on the server: a place with its own art is
-#    keyed by its file (union-station-los-angeles), matched by list number — the 2026-11-22 and 2026-12-16 lists share them.
+# 3. United States list (2,825). Pins and rows from the 2026-12-16 list as re-pinned on 2026-12-25 (every pin inside its own
+#    state); the 2026-11-22 list still carries the region, kind and visitor counts, matched by list number (both share it). A place
+#    with the founder's vintage art is keyed by its file (union-station-los-angeles).
 _usai=os.path.join(REPO,'scripts/stamp-art/united-states/art-index.json')
 us_art={v['n']:f for f,v in json.load(open(_usai))['files'].items()} if os.path.exists(_usai) else {}
-for u in us_list:
-    rid=u.get('dbId'); row=us_db.get(rid) if rid else None
-    if not row or row.get('lat') is None: continue
-    slug=us_art.get(u.get('n')) or (u.get('file') or '').replace('.png','') or None
-    if rid in seen_ids or (slug and slug in seen_slugs):
+us_old={u['n']:u for u in us_list}
+us_new=json.load(open(os.path.join(REPO,'scripts/stamp-art/united-states/list-2026-12-16.json')))['places']
+for p in us_new:
+    if p.get('lat') is None: continue
+    u=us_old.get(p['n'],{}); rid=p.get('row'); slug=us_art.get(p['n']) or p.get('drawn') or p['slug']
+    if (rid and rid in seen_ids) or slug in seen_slugs:
         for q in places:
-            if q.get('id')==rid or q['s']==slug: q['also']='us'; q['st']=u.get('stateName'); q['reg']=u.get('region'); q['kind']=u.get('kind'); q['vis']=u.get('visitors') or None
+            if (rid and q.get('id')==rid) or q['s']==slug: q['also']='us'; q['st']=u.get('stateName') or p.get('area'); q['reg']=u.get('region') or p.get('region'); q['kind']=u.get('kind'); q['vis']=u.get('visitors') or None
         continue
-    places.append({'s':slug,'n':u['name'],'city':u.get('where') or row.get('city') or '','cc':'US','r':u['n'],'ser':'us','id':rid,'q':row.get('qid'),'c':u.get('category') or row.get('category') or '',
-                   'la':round(row['lat'],4),'lo':round(row['lng'],4),'st':u.get('stateName'),'reg':u.get('region'),'kind':u.get('kind'),'vis':u.get('visitors') or None,'art':u.get('n') in us_art,'live':u.get('status','').startswith('Stampable')})
-    seen_ids.add(rid)
+    places.append({'s':slug,'n':p['name'],'city':p.get('where') or '','cc':'US','r':p['n'],'ser':'us','id':rid or ('pending:'+p['slug']),'q':p.get('qid'),'c':p.get('category') or '',
+                   'la':round(p['lat'],4),'lo':round(p['lng'],4),'st':u.get('stateName') or p.get('area'),'reg':u.get('region') or p.get('region'),'kind':u.get('kind'),'vis':u.get('visitors') or None,
+                   'art':p['n'] in us_art,'live':p.get('status')=='Stampable today','pending':p.get('status')!='Stampable today'})
+    if rid: seen_ids.add(rid)
+    seen_slugs.add(slug)
 # 3b. Rows that the JSON snapshots predate: take them from the series' own INSERT lines (name, category, lat/lng, city, qid).
 import re
 sql_rows={}
