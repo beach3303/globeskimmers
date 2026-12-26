@@ -5789,3 +5789,18 @@ new pins. Pushed 18 commits (no worker/config/migration): Deploy website success
 `npm run ota` from main b1194aaf (+ docs-only commits): build, cap sync both platforms, Capgo upload; `capgo channel list`
 confirms production = 1.0.2612260631. The bundle carries the US art index (union-station-los-angeles found in dist), the
 city-aware lookup and the rights lines. Nothing left to activate for the US series except the 80 redraws.
+
+### 2026-12-26 — Stamp art: seven countries (UAE, France, Vietnam, South Korea, Mexico, Thailand, Italy 3–318) — UPLOADED, COMMITTED, NOT PUSHED
+- Founder: "i have downloaded all these zip files … take the png files inside each folder so you can upload?" — 35 zips, 2,706 drawings.
+  Squared, framed-checked, reviewed on contact sheets; **2,604 live on R2** with thumbs (5,208/5,208 verified). **98 held for redraws**
+  (prompts in `Claude outputs/intl-redraws/`) + the two Paris Disney parks (park rule). Bora Bora, Moorea, Sacré-Cœur keep first-thousand art.
+- Pins: 128 wrong pins fixed before indexing (Polanco sat in the Philippines, Merano/Bormio baths in Sicily, La Soufrière on Réunion,
+  Heart of Voh on the Sacré-Cœur…); 27 hand pins marked approximate. Italy's Devil's Bridge never had a row (icon:devils-bridge is Sedona's).
+- Commits: 847c5188 (indexer: overseas codes, no shared-name aliases), ce5ca64e (pins + SQL), a8e21938 (index), 6ae5e8aa (76 rights lines),
+  9ec353b8 (globe: 8,012 dots with art). Gates: src lint clean (2 errors only in android/app/build output), build ✓, boot-check ✓.
+  Regression over 98,301 rows: 195 gain art by id; the rest refuse same-named places elsewhere.
+- **Activate (founder, in order):**
+  1. The seven countries' 12-18 stamp SQL again — 122 rows from the 12-18 hand pins were never run (France's 37 overseas rows among them);
+     insert-only, safe to re-run: `for c in uae france vietnam south-korea mexico thailand italy; do npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/$c/d1-$c-stamps.sql; done`
+  2. The pin fixes: `for c in uae france vietnam south-korea mexico thailand italy; do npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/$c/d1-$c-pins-2026-12-26.sql; done`
+  3. "push" (site globe deploys) → "run the OTA" (phones get the index).
