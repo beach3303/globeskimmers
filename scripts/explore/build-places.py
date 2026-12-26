@@ -75,17 +75,20 @@ for lp in sorted(_g.glob(os.path.join(REPO,'scripts/stamp-art/*/list-*.json'))):
         places.append({'s':q['drawn'] if isinstance(q.get('drawn'),str) and q['slug'] in drawn_here else q['slug'],'n':q['name'],'city':q.get('where') or '','cc':doc['cc'],'r':q['n'],'ser':doc['cc'].lower(),'id':q.get('row') or ('pending:'+q['slug']),'q':q.get('qid'),'c':q.get('category') or '',
                        'la':round(q['lat'],4),'lo':round(q['lng'],4),'sc':{'World-famous':'world','National favorite':'national','Regional favorite':'regional'}.get(q['tier'],''),'art':bool(q.get('drawn')),'live':q['status']=='Stampable today','pending':q['status']!='Stampable today'})
         seen_slugs.add(q['slug'])
-# 3. United States list (2,825; the drawn art is still to come — no art flag).
+# 3. United States list (2,825). The founder's US vintage series (2026-12-25) is on the server: a place with its own art is
+#    keyed by its file (union-station-los-angeles), matched by list number — the 2026-11-22 and 2026-12-16 lists share them.
+_usai=os.path.join(REPO,'scripts/stamp-art/united-states/art-index.json')
+us_art={v['n']:f for f,v in json.load(open(_usai))['files'].items()} if os.path.exists(_usai) else {}
 for u in us_list:
     rid=u.get('dbId'); row=us_db.get(rid) if rid else None
     if not row or row.get('lat') is None: continue
-    slug=(u.get('file') or '').replace('.png','') or None
+    slug=us_art.get(u.get('n')) or (u.get('file') or '').replace('.png','') or None
     if rid in seen_ids or (slug and slug in seen_slugs):
         for q in places:
             if q.get('id')==rid or q['s']==slug: q['also']='us'; q['st']=u.get('stateName'); q['reg']=u.get('region'); q['kind']=u.get('kind'); q['vis']=u.get('visitors') or None
         continue
     places.append({'s':slug,'n':u['name'],'city':u.get('where') or row.get('city') or '','cc':'US','r':u['n'],'ser':'us','id':rid,'q':row.get('qid'),'c':u.get('category') or row.get('category') or '',
-                   'la':round(row['lat'],4),'lo':round(row['lng'],4),'st':u.get('stateName'),'reg':u.get('region'),'kind':u.get('kind'),'vis':u.get('visitors') or None,'art':False,'live':u.get('status','').startswith('Stampable')})
+                   'la':round(row['lat'],4),'lo':round(row['lng'],4),'st':u.get('stateName'),'reg':u.get('region'),'kind':u.get('kind'),'vis':u.get('visitors') or None,'art':u.get('n') in us_art,'live':u.get('status','').startswith('Stampable')})
     seen_ids.add(rid)
 # 3b. Rows that the JSON snapshots predate: take them from the series' own INSERT lines (name, category, lat/lng, city, qid).
 import re
