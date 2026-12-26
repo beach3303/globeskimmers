@@ -5777,3 +5777,9 @@ La Trinidad Strawberry Farm, Baguio Cathedral, Picnic Grove — each traveler No
 **Activate:** scripts/stamp-art/philippines/d1-secret-beach-pin-2026-12-25.sql (icon:Q31515417 was pinned in Nasugbu).
 Founder decision (12-25 night): NO art stamp for the three farther ones — @erikakrista Nasugbu, @kamillepercia Siquijor town,
 @leilahpercia San Fernando. Their lettered stamps stay as they are.
+
+### 2026-12-25 (night) — D1 pin fixes RUN by founder; PUSHED main b1194aaf; site DEPLOYED — OTA pending
+
+Founder ran d1-kerala-pins, d1-united-states-repin (1,499 US stamp_art rows now) and d1-secret-beach-pin; D1 reads confirm the
+new pins. Pushed 18 commits (no worker/config/migration): Deploy website success; live globe = 22,193 places, 2,771 US dots,
+2,665 with art, pins at their own places. **Activate:** "run the OTA" (US art index, city matching, rights lines).
