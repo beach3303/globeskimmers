@@ -5736,3 +5736,20 @@ village centre (9.5961, 76.4305), both 2500 m (the photo search box is ±2.5 km)
 **Activate:** founder runs `npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/india/d1-kerala-pins-2026-12-25.sql`;
 founder pastes `Claude outputs/carolina-stamps/grant-2026-12-25.sql` into the Supabase SQL editor (Kerala Backwaters gps 12-16
 + El Arco with her Cabo stamp's date and proof; guarded by her handle; safe to re-run). Globe ships on the next push.
+
+### 2026-12-25 — US vintage stamp art: 2,538 LIVE on R2 + app index + globe — COMMITTED, push + OTA pending
+
+The founder's 28 usa_vintage_* folders (2,705 PNGs = every undrawn place on united-states/list-2026-12-16.json), matched per
+folder by list number. Squared with pad (never crop), 360 px thumbs, uploaded 2,538 + 2,538 thumbs (all 5,076 answer GET).
+**Held 154** (Claude outputs/stamp-ready/hold.json; artifact "US Stamps on Hold"): 7 park rule, 5 trademark/mascot, 60 modern
+sculpture or memorial art (Gaylord v. US 2010), 58 Philippine limestone-lagoon reuse + 15 other wrong scenes, 4 text, 4 photo
+look, Mammy's Cupboard for her call. **13 kept older live art** (12 national parks + Rodeo Drive). 90 generic names renamed
+with city/state (tower-bridge / thousand-islands / green-lake-park / st-michaels-cathedral would have overwritten live art).
+Four black frames cleared with key-black. App: stampArtSlug takes city/region (name-city file first); US renamed files never
+alias the bare name; no alias on another series' file name. Resolver: 2,912 older stamps unchanged except Tottori Sand Dunes
+(fixed). Gates: eslint ✓, build ✓, boot-check ✓.
+**Found, not fixed:** the US list's pins/rows were matched by name — 215 pins outside their own state, 110 rows in another
+state, five slug pairs share one D1 id (second never inserted, pinned at the first). row-doubts.json keeps those rows off the
+art index. **Next:** a US re-pin pass + D1 UPDATE/INSERT SQL for the founder.
+**Activate:** "push" (site ships the globe) → "run the OTA" (phones get the US index and the city-aware lookup; most stamps
+already find their art by name today).
