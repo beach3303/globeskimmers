@@ -5783,3 +5783,9 @@ Founder decision (12-25 night): NO art stamp for the three farther ones — @eri
 Founder ran d1-kerala-pins, d1-united-states-repin (1,499 US stamp_art rows now) and d1-secret-beach-pin; D1 reads confirm the
 new pins. Pushed 18 commits (no worker/config/migration): Deploy website success; live globe = 22,193 places, 2,771 US dots,
 2,665 with art, pins at their own places. **Activate:** "run the OTA" (US art index, city matching, rights lines).
+
+### 2026-12-25 (night) — OTA 1.0.2612260631 LIVE on the production channel
+
+`npm run ota` from main b1194aaf (+ docs-only commits): build, cap sync both platforms, Capgo upload; `capgo channel list`
+confirms production = 1.0.2612260631. The bundle carries the US art index (union-station-los-angeles found in dist), the
+city-aware lookup and the rights lines. Nothing left to activate for the US series except the 80 redraws.
