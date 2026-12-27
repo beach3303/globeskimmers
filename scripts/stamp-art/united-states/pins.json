@@ -8422,10 +8422,10 @@
 "label": "Whidbey Island Health Paramedics"
 },
 "lake-chelan": {
-"lat": 48.34852,
-"lng": -120.69037,
+"lat": 47.84335,
+"lng": -120.02545,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-26",
 "label": "Lake Chelan National Recreation Area"
 },
 "winthrop": {

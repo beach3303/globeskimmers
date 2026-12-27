@@ -29004,14 +29004,15 @@
    "source": "prior",
    "dbId": null,
    "visitors": "",
-   "row": "wikidata:Q4906430",
+   "row": "icon:big-spring",
    "status": "In the database",
-   "lat": 36.86892,
-   "lng": -94.37186,
+   "lat": 36.95219,
+   "lng": -90.99432,
    "qid": "Q4906430",
    "drawn": null,
    "n": 1412,
-   "file": "big-spring.png"
+   "file": "big-spring.png",
+   "pin_src": "repin-2026-12-26:osm"
   },
   {
    "name": "St. Charles Main Street",
@@ -30902,14 +30903,15 @@
    "source": "prior",
    "dbId": "wikidata:Q4921274",
    "visitors": "",
-   "row": "wikidata:Q4921274",
+   "row": "icon:black-mesa",
    "status": "In the database",
-   "lat": 36.84204,
-   "lng": -102.88261,
+   "lat": 36.9319,
+   "lng": -102.99761,
    "qid": "Q4921274",
    "drawn": null,
    "n": 1504,
-   "file": "black-mesa.png"
+   "file": "black-mesa.png",
+   "pin_src": "repin-2026-12-26:osm"
   },
   {
    "name": "Gloss Mountain State Park",
@@ -32156,14 +32158,15 @@
    "source": "prior",
    "dbId": null,
    "visitors": "",
-   "row": "wikidata:Q68078694",
+   "row": "icon:sam-houston-statue",
    "status": "In the database",
-   "lat": 30.715586,
-   "lng": -95.551969,
+   "lat": 30.66119,
+   "lng": -95.51071,
    "qid": "Q68078694",
    "drawn": null,
    "n": 1565,
-   "file": "sam-houston-statue.png"
+   "file": "sam-houston-statue.png",
+   "pin_src": "repin-2026-12-26:osm"
   },
   {
    "name": "Texas Prison Museum",
@@ -35260,12 +35263,13 @@
    "visitors": "",
    "row": "wikidata:Q1226698",
    "status": "Stampable today",
-   "lat": 40.533333,
-   "lng": -108.983333,
+   "lat": 40.44055,
+   "lng": -109.30125,
    "qid": "Q1226698",
    "drawn": null,
    "n": 1717,
-   "file": "dinosaur-national-monument.png"
+   "file": "dinosaur-national-monument.png",
+   "pin_src": "repin-2026-12-26:osm"
   },
   {
    "name": "Meow Wolf House of Eternal Return",
@@ -52914,15 +52918,16 @@
    "source": "prior",
    "dbId": null,
    "visitors": "",
-   "row": null,
+   "row": "icon:lake-chelan",
    "status": "Not in the database",
    "drawn": null,
    "n": 2576,
    "file": "lake-chelan.png",
-   "lat": 48.34852,
-   "lng": -120.69037,
+   "lat": 47.84335,
+   "lng": -120.02545,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-26:osm"
   },
   {
    "name": "Winthrop",
