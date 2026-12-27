@@ -5804,3 +5804,19 @@ city-aware lookup and the rights lines. Nothing left to activate for the US seri
      insert-only, safe to re-run: `for c in uae france vietnam south-korea mexico thailand italy; do npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/$c/d1-$c-stamps.sql; done`
   2. The pin fixes: `for c in uae france vietnam south-korea mexico thailand italy; do npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/$c/d1-$c-pins-2026-12-26.sql; done`
   3. "push" (site globe deploys) → "run the OTA" (phones get the index).
+
+### 2026-12-26 — Stamp art: the 80 US redraws — UPLOADED, COMMITTED, NOT PUSHED
+- Founder: "i downloaded usa vintage redraw 80.zip … upload those redrawn png files". All 80 names matched the 12-25 redraw list.
+  Squared (padded, clear), reviewed on 7 contact sheets: every Philippine-lagoon scene is gone, Año Nuevo has its tilde. Old held
+  versions backed up to `Claude outputs/stamp-ready-backup-2026-12-26-us-redraw/`. **80 + 80 thumbs live on R2, verified byte for byte**;
+  released from hold.json (210 → 130). Three small slips left as drawn, optional prompts in `Claude outputs/us-redraws/us-touchups-2026-12-26.md`
+  (Mount Constitution's tower has clocks, a garbled shop sign in Philippe's window, Horsetooth Rock drawn as a spire).
+- Town check of the 80 found five wrong pins inside their own state: Big Spring on Neosho's park (300 km), Sam Houston Statue on the
+  museum (7 km), Black Mesa on the state park lake (14 km), Lake Chelan at Stehekin (75 km), Dinosaur NM in its empty middle.
+- Indexer: never claims a first-thousand row by name (the US Thousand Islands drawing had taken the Canadian first-thousand row;
+  Half Dome's row had shown the US drawing instead of first-thousand No. 174 Yosemite since the 12-25 OTA).
+- Commits: 5b1041e6 (indexer), dc4ea3ea (pins + SQL), d5351241 (index: 6,196 files), 7cfd584b (11 rights lines), 46ba55d5 (globe 8,092
+  with art). Regression over 98,301 rows: 5 gain their own art, Half Dome back to Yosemite, nothing else moves. Gates: src lint clean,
+  build ✓, boot-check ✓.
+- **Activate (founder):** `npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/united-states/d1-united-states-pins-2026-12-26.sql`
+  (with the seven-country SQL above), then "push" → "run the OTA".
