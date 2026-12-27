@@ -6,7 +6,7 @@ changes; keep dates absolute. Item-level to-dos live in the pinned Launch Ledger
 (https://claude.ai/code/artifact/c1a784c9-8694-46df-b0e0-f4bffeb00843); IDs like G11 or N7
 point there.
 
-Last updated: 2026-12-18 (partnership money plan delivered; 34 country lists; earlier: 2026-12-16 PH 136–186 vintage + 3 new LIVE on R2; stamp audit + protected lists; the Founding stamp built; 12-13 course change played back; YC W27 declined 12-11; earlier: 2026-10-30 night (stores: 1.0.6 (17) + 1.0.10 (13) in review; luggage retired; onboarding country+keyboard fixes; follow pills undo; City Boards shelf upload-first; Virtual Passport tab → page)
+Last updated: 2026-12-27 (YouTube channel plan recorded + the Grok brief written; earlier: 2026-12-18 partnership money plan delivered; 34 country lists; earlier: 2026-12-16 PH 136–186 vintage + 3 new LIVE on R2; stamp audit + protected lists; the Founding stamp built; 12-13 course change played back; YC W27 declined 12-11; earlier: 2026-10-30 night (stores: 1.0.6 (17) + 1.0.10 (13) in review; luggage retired; onboarding country+keyboard fixes; follow pills undo; City Boards shelf upload-first; Virtual Passport tab → page)
 
 ## Course change — founder, 2026-12-13 late night (played back for her yes; nothing below is built yet)
 
@@ -1958,3 +1958,36 @@ to extend) with pins and a SQL file each (4,481 rows, 1,406 promotions; 332 hand
 Singapore, Hong Kong & Macau stopped by the usage limit, resumed 06:00. Next on my call: Greece, Portugal, Germany, Switzerland,
 Austria, Netherlands, Egypt, Morocco, Australia, New Zealand, Canada, Peru, Argentina, then the rest by visitor volume.
 
+## 2026-12-27 — The YouTube channel and the Grok brief (founder's plan; brief written, nothing published yet)
+
+Founder: "I have this for a plan with grok bot. Could you give Grok all the information it needs about the business and all the
+information about the app Globeskimmers in order to succeed? … It would be nice to give it the website address."
+
+**Her plan** (her own Claude doc, "Globeskimmers YouTube and marketing plan"): a faceless channel of top-10 country countdowns.
+One long video (8–12 min) every two weeks, three to five Shorts cut from each and reposted to TikTok and Reels; every place ends
+with its stamp landing on a demo Virtual Passport. Two jobs: YouTube income (fan funding at 500 subscribers; ads at 1,000
+subscribers + 8,000 watch hours from 2027-02-01; Viator and GetYourGuide links) and downloads through labelled links. First ten:
+Italy, France, California, India, Norway, Thailand, South Korea, Sweden, Finland, Denmark. Grok researches and writes; she
+approves every video; 6–8 of her hours per episode.
+
+**The brief (written 2026-12-27):** "Globeskimmers brief for Grok", https://claude.ai/artifact/Nh66aiXo8M1R7pNw9uaMZc — the
+business, how the app works, what is in the app (5,408 places with art on phones today, 8,092 after the pending update), the
+brand core lines, the rules (no Disney or Universal, the held stamps, no member data, no size claims, no booking), the links
+(`globeskimmers.io/get?src=yt-<episode>`; the /get page already files yt/tiktok/ig/fb as social), and eight corrections to the
+plan. It is dated: refresh it whenever a country goes live.
+
+**What the check against the app found:**
+- The plan's "Stampable today" numbers are the lists' `db` column, which only records what could be stamped when each list was
+  written. Ignore it: once a country's SQL has run, every place with art can be stamped.
+- The first-thousand icons (Colosseum, Trevi, Pisa, Eiffel Tower…) are all in the app; the plan thought their files were missing.
+- Norway, Sweden, Finland, Denmark, Cuba, Tanzania, Costa Rica and Kenya are drawn but NOT uploaded (no art-index) — episodes
+  5, 8, 9 and 10 wait for an upload.
+- Five lineup places have no art in the app: Disneyland and Disneyland Paris (held), Sainte-Chapelle, Wat Saket and Seokguram
+  Grotto (three of the 98 international redraws). Italy and India lineups: all ten confirmed.
+- The airport stamp is a ring only for US/CA/GB/IE/AU/NZ/ZA; Schengen = rectangle with a plane, East and Southeast Asia = oval.
+
+**Open, hers:** (1) the closing line — the plan says "There's a stamp for that. Make memories. Collect your world.", the brand
+core's signature is "Go collect your world."; the brief ends on the signature until she says; (2) the spelling in videos — the
+brief says Globeskimmers, as both stores and the site wordmark do (X and the Facebook Page say GlobeSkimmers); (3) "There's a
+stamp for that" in App Store screenshots echoes Apple's own registered line "There's an app for that" — her call.
+**Offered:** a folder of each episode's stamp files pulled from the server; uploading the Nordic sets when she says.
