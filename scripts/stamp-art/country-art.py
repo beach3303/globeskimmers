@@ -69,6 +69,10 @@ def register(folder, cc, renames):
         sj = json.load(open(snap)); sj = sj if isinstance(sj, list) else sj.get("rows", [])
         for r in sj:
             if not r.get("country") and r.get("id") not in seen: seen.add(r.get("id")); db.append(r)
+    # first-thousand rows (art-matches.json "same" + "insert") keep their own art: the same-name scan never claims one
+    # (2026-12-26: the US Thousand Islands drawing took icon:Q1050549, the Canadian first-thousand row, 9 km off)
+    am = json.load(open(os.path.join(S, "art-matches.json")))["places"]
+    first = {i for m in am if m.get("art") for i in (m.get("same") or []) + ([m["insert"]["id"]] if isinstance(m.get("insert"), dict) and m["insert"].get("id") else [])}
     todo = [p for p in doc["places"] if not p.get("drawn") and p["slug"] not in hold and file_of(p) not in hold]
     files = {p["n"]: file_of(p) for p in todo}
     with ThreadPoolExecutor(12) as ex: up = dict(zip(files.values(), ex.map(live, files.values())))
@@ -92,7 +96,7 @@ def register(folder, cc, renames):
         names = {slug(p["name"]), p["slug"], f} | ({slug(row["name"])} if row else set())
         if lat is not None and str(p["n"]) not in doubt and str(p["n"]) not in badpin:
             for r in db:
-                if r.get("id") in ids or r.get("lat") is None or slug(r.get("name")) not in names: continue
+                if r.get("id") in ids or r.get("id") in first or r.get("lat") is None or slug(r.get("name")) not in names: continue
                 if km(float(lat), float(lng), float(r["lat"]), float(r["lng"])) <= 10: ids.add(r["id"])
         rownames = sorted({r["name"] for r in db if r.get("id") in ids and r.get("name")})
         src = os.path.join(READY, f + ".png")   # the uploaded bytes (the server's etag equals this md5) — the protected record
