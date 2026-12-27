@@ -274,6 +274,18 @@ export const STAMP_CREDITS = {
   "warner-bros-world-abu-dhabi": "Warner Bros. World is a trademark of Warner Bros. Entertainment. Drawn for identification only; not affiliated with or endorsed by the owner.",
   "wat-rong-suea-ten": "Wat Rong Suea Ten by Phuttha Kabkaew. Drawn as a travel memento; not affiliated with the artist or owner.",
   "world-coffee-museum": "Trung Nguyen Legend is a trademark of its owner. Drawn for identification only; not affiliated with or endorsed by the owner.",
+  // US redraws, 2026-12-26
+  "crazy-horse-memorial": "Artwork: Crazy Horse Memorial, begun by Korczak Ziolkowski (1948) and carried on by the Crazy Horse Memorial Foundation. Drawn as a travel memento; not affiliated with the artist or owner.",
+  "east-jesus": "Artwork: East Jesus, the art installation founded by Charlie Russell (2007), and its contributing artists. Drawn as a travel memento; not affiliated with the artist.",
+  "enchanted-highway": "Artwork: Geese in Flight by Gary Greff (2001). Drawn as a travel memento; not affiliated with the artist.",
+  "martin-luther-king-jr-memorial": "Artwork: Stone of Hope by Lei Yixin (2011). Drawn as a travel memento; not affiliated with the artist.",
+  "mike-the-headless-chicken-statue": "Artwork: Mike the Headless Chicken by Lyle Nichols. Drawn as a travel memento; not affiliated with the artist.",
+  "sam-houston-statue": "Artwork: A Tribute to Courage by David Adickes (1994). Drawn as a travel memento; not affiliated with the artist.",
+  "selena-memorial": "Artwork: Mirador de la Flor, with Selena's statue by H. W. \"Buddy\" Tatum (1997). Drawn as a travel memento; not affiliated with the artist.",
+  "sitting-bull-monument": "Artwork: Sitting Bull by Korczak Ziolkowski (1953). Drawn as a travel memento; not affiliated with the artist.",
+  "mcmenamins-kennedy-school": "McMenamins is a trademark of McMenamins, Inc. Drawn for identification only; not affiliated or endorsed.",
+  "philippe-the-original": "Philippe The Original is a trademark of its owner. Drawn for identification only; not affiliated or endorsed.",
+  "radio-city-music-hall": "Radio City Music Hall is a trademark of MSG Entertainment. Drawn for identification only; not affiliated or endorsed.",
 };
 
 export const stampCredit = (art) => (art && STAMP_CREDITS[art]) || null;
