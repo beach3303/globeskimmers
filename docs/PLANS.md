@@ -91,14 +91,17 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
      in the same SQL file). Fixed: 15 pins on the wrong spot (Douro Valley in Spain, Puerto Princesa Underground River in the
      city, Cliffs of Moher, Twelve Apostles, Erawan Falls, Ise…), 9 twin rows retired, reach for Yellowstone, Galápagos, Taal,
      Mayon and El Nido, and the Coron / Boracay / Kawasan Falls doubles.
-     **Still to design (reach): about 35 large first-thousand places pinned mid-lake or mid-desert with a 250 m–1.8 km reach,**
-     so they cannot be earned where travellers stand: Lake Titicaca, Lake Baikal, Atacama, Pantanal, Okavango, Black Forest,
-     Lake Toba, Ningaloo, Raja Ampat, Bay of Islands, Atitlán, Ohrid, Bazaruto, Matobo, Daintree, Wahiba Sands, Serengeti,
-     Li River (pinned at Guilin; Yangshuo is outside), Jeju Island (lives on the Seongsan row, 20 km reach: Jeju City is
-     outside), Lake Manyara, Rann of Kutch, Issyk-Kul, Doubtful Sound, Roatán, Varanasi Ghats, Santorini (Oia), Cappadocia
-     (Göreme), Königssee, Nazca Lines, Mamanuca, San Blas, Península Valdés. Each needs the visitor hub and a radius
-     (precedents: Matterhorn 12 km, Chocolate Hills 12 km, Yosemite 20 km). Also unchecked: 84 the name search did not find.
-     Then the Philippine (443) and China (580) series by name.
+     **Reach of the large places — FILE READY 2026-12-28, awaiting her word:** `scripts/stamp-art/d1-reach-2026-12-28.sql`
+     (65 statements, twice clean on a copy). 49 straightforward (a row with no reach could only be earned within 250 m of one
+     point: Lake Bled 2 km, Santorini the island, Milford Sound moved to the terminal, Titicaca to Puno, Everest to Base Camp…)
+     and 16 region-size choices shown to her in a table: Amazon (Manaus, 150 km), Pantanal (230 km), Okavango (110 km), Black
+     Forest (Triberg, 35 km), Atacama (San Pedro, 70 km), Serengeti (100 km), Li River (70 km), Baikal (Listvyanka; Olkhon
+     outside), Como (Bellagio 14 km; Como town outside, a wider circle takes in Lugano), Lofoten (Leknes, 75 km), Ningaloo,
+     Raja Ampat, San Blas, Valdés, Wahiba, and Jeju Island (pin to the island's centre, 45 km, row renamed from "Seongsan
+     Ilchulbong (Sunrise Peak)"). Principle: as tight as still lets a visitor earn it, and the next big city left outside.
+     After her "done": verify_sql.py, add the moved pins to PIN_FIX, rebuild the globe, "push" (no OTA needed).
+     Not in the file: about 40 smaller first-thousand rows with no reach (Trakai, Meteor Crater, Stone Forest…), the 84 the
+     name search did not find, then the Philippine (443) and China (580) series by name.
 11f. **List places tied to retired rows.** The 12-16/18 lists matched rows without seeing `class_ban` (the db snapshots do
      not carry it): 82 list places point at a row already retired as a duplicate. The 28 with drawings are fixed (12-28).
      The rest have no art yet: re-point each to its live twin when that country's SQL is prepared (item 12), and make
