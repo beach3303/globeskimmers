@@ -80,6 +80,17 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
 11d. **Millennium Park's US drawing shows Cloud Gate (the Bean)**, front and centre — the same sculpture as the held
     first-thousand Cloud Gate. Live and not held. Hold it with Cloud Gate? (found 2026-12-28)
 
+11g. **"Stamp where I am" gives nothing when no famous place is near (founder 2026-12-28; her brother in Japan).** How it
+    works today: the button opens the Stamp-a-place form; the city is filled in from GPS, but GPS alone only proves a SPOT the
+    traveler searches for and picks; a city with no spot needs a photo ("Stamps need proof"), and the form lists no nearby
+    places. Until 2026-10-03 a city could be stamped by typing it (no proof). The events log shows no attempt from Japan in six
+    days (the form was opened and left) and the same dead end at Big Bear Lake on 12-26 (refused 250 m from a lake, then three
+    city tries with photos that carried no location). **Claude's proposal:** the city you are standing in is always stampable by
+    GPS alone, as a plain ink stamp with the green check; "Stamp where I am" opens on choices (the city · famous places you
+    are at · famous places near, with the distance) instead of an empty form; guardrails: only where the phone is today, once
+    per city per trip (30 days), never the home city, restaurants/hotels/shops stay on cards, art stays for the famous places.
+    Awaiting her yes, and her call on how often a city can be stamped again.
+
 **Claude's**
 11b. ~~Town check of India's and Japan's live pins~~ — **DONE 2026-12-28** (commits b021b54a + globe df83fb27; SQL is item 0).
     44 of 956 places were wrong: tied to a same-named place in another city (Delhi's Jama Masjid on Agra's, Kyoto's Gion on
