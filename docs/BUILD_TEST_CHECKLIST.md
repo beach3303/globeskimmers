@@ -5840,3 +5840,8 @@ city-aware lookup and the rights lines. Nothing left to activate for the US seri
 - **Activate (founder, in order):** (1) the seven stamps loop and (2) the seven pins loop from the 12-26 entry above; (3) the US pin
   file `scripts/stamp-art/united-states/d1-united-states-pins-2026-12-26.sql`; (4) `npx wrangler d1 execute globeskimmers-attractions
   --remote --yes --file=scripts/stamp-art/d1-art-rows-2026-12-27.sql`; then "push" → "run the OTA".
+- **2026-12-27, after the founder's "done":** D1 checked row by row. In: the US pin file (3 rows, 5 pins, 3 demotions), the 45 art
+  rows, and Vietnam's stamps + pins (261/261, 43/43). NOT in: the same two loops for UAE, France, South Korea, Mexico, Thailand and
+  Italy (103 rows, 86 pin moves, 12 own-rows) — the files themselves run clean on a local copy of the table, so the loops did not
+  reach them. Gathered as ONE command: `npx wrangler d1 execute globeskimmers-attractions --remote --yes
+  --file=scripts/stamp-art/d1-six-countries-2026-12-27.sql` (201 statements; safe twice). Push and OTA wait on it.
