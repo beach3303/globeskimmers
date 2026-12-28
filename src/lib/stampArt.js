@@ -108,11 +108,20 @@ export function stampArtSlug(name, { entityId, country, city, region } = {}) {
   const art = named || ALIAS[s] || PH_ALIAS[s] || CN_ALIAS[s] || ART_ALIAS[s] || XS_ALIAS[s] || s;
   // A row that merely shares the name (Notre-Dame in Lausanne, the Parthenon in
   // Nashville) never borrows the art.
-  const only = PH_ONLY[art] || CN_ONLY[art] || ART_ONLY[art] || XS_ONLY[art] || ONLY_HAND[art];
-  if (only && isRowId(id) && !only.includes(id) && !(ONLY_ALSO[art] || []).includes(id)) return null;
-  const ccs = PH_CC[art] || CN_CC[art] || ART_CC[art] || XS_CC[art] || CC_ALSO[art], cc = ccOf(country);
-  if (ccs && cc && !ccs.includes(cc)) return null;
-  return art;
+  const cc = ccOf(country);
+  const allowed = (a) => {
+    const only = PH_ONLY[a] || CN_ONLY[a] || ART_ONLY[a] || XS_ONLY[a] || ONLY_HAND[a];
+    if (only && isRowId(id) && !only.includes(id) && !(ONLY_ALSO[a] || []).includes(id)) return false;
+    const ccs = PH_CC[a] || CN_CC[a] || ART_CC[a] || XS_CC[a] || CC_ALSO[a];
+    return !(ccs && cc && !ccs.includes(cc));
+  };
+  if (allowed(art)) return art;
+  // Two places, one name (2026-12-28): the China series calls Ürümqi's bazaar "Grand Bazaar", so the name went to that
+  // file first, was refused for Istanbul's row, and the first-thousand Grand Bazaar showed no drawing at all. When a
+  // newer series' answer is refused, the first thousand's own answer for the name gets its turn — and only a
+  // first-thousand file, behind its own guards, so nothing that was refused on purpose slips through.
+  const first = ART_ALIAS[s] || s;
+  return first !== art && ART_CC[first] && allowed(first) ? first : null;
 }
 
 // Art is cached on phones for 30 days, so a redrawn file gets a new URL.
