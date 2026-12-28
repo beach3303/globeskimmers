@@ -986,14 +986,16 @@
    "slug": "cappadocia",
    "source": "curated",
    "dbId": "wikidata:Q217265",
-   "row": "wikidata:Q217265",
+   "row": "icon:Q6710593",
    "status": "Stampable today",
    "lat": 38.658333,
    "lng": 34.853611,
    "qid": "Q217265",
    "drawn": "cappadocia",
    "n": 52,
-   "file": "cappadocia.png"
+   "file": "cappadocia.png",
+   "borrowed": "wikidata:Q217265",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Göreme Open-Air Museum",

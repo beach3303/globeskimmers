@@ -5937,12 +5937,13 @@
    "dbId": "icon:Q187197",
    "row": "icon:Q187197",
    "status": "Stampable today",
-   "lat": -44.61666666666667,
-   "lng": 167.86666666666667,
+   "lat": -44.6682,
+   "lng": 167.92698,
    "qid": "Q187197",
    "drawn": "milford-sound",
    "n": 317,
-   "file": "milford-sound.png"
+   "file": "milford-sound.png",
+   "pin_src": "repin-2026-12-28:first-thousand"
   },
   {
    "name": "Doubtful Sound",

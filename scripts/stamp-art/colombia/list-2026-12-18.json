@@ -1803,12 +1803,13 @@
    "dbId": "icon:Q965776",
    "row": "icon:Q965776",
    "status": "Stampable today",
-   "lat": 4.6411111111111,
-   "lng": -75.541388888889,
+   "lat": 4.63711,
+   "lng": -75.47833,
    "qid": "Q965776",
    "drawn": "cocora-valley",
    "n": 96,
-   "file": "cocora-valley.png"
+   "file": "cocora-valley.png",
+   "pin_src": "repin-2026-12-28:first-thousand"
   },
   {
    "name": "Salento",

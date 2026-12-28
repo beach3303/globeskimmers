@@ -3509,12 +3509,13 @@
    "dbId": "wikidata:Q4026866",
    "row": "wikidata:Q4026866",
    "status": "Stampable today",
-   "lat": 24.04543,
-   "lng": 70.14558,
+   "lat": 23.75849,
+   "lng": 69.51056,
    "qid": "Q4026866",
    "drawn": "rann-of-kutch",
    "n": 186,
-   "file": "rann-of-kutch.png"
+   "file": "rann-of-kutch.png",
+   "pin_src": "repin-2026-12-28:first-thousand"
   },
   {
    "name": "Baga Beach",

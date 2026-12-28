@@ -1195,12 +1195,13 @@
    "dbId": "icon:Q193989",
    "row": "icon:Q193989",
    "status": "Stampable today",
-   "lat": 62.094444444444,
-   "lng": 7.0805555555556,
+   "lat": 62.10063,
+   "lng": 7.2059,
    "qid": "Q193989",
    "drawn": "geirangerfjord",
    "n": 64,
-   "file": "geirangerfjord.png"
+   "file": "geirangerfjord.png",
+   "pin_src": "repin-2026-12-28:first-thousand"
   },
   {
    "name": "Nærøyfjord",
@@ -4357,12 +4358,13 @@
    "dbId": "icon:Q186822",
    "row": "icon:Q186822",
    "status": "Stampable today",
-   "lat": 68.33305555555556,
-   "lng": 14.66638888888889,
+   "lat": 68.14746,
+   "lng": 13.61153,
    "qid": "Q186822",
    "drawn": "lofoten-islands",
    "n": 234,
-   "file": "lofoten-islands.png"
+   "file": "lofoten-islands.png",
+   "pin_src": "repin-2026-12-28:first-thousand"
   },
   {
    "name": "Reine Fishing village",

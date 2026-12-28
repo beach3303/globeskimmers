@@ -6659,7 +6659,9 @@
    "qid": "Q122225",
    "drawn": "jeju-island",
    "n": 358,
-   "file": "seongsan-ilchulbong.png"
+   "file": "seongsan-ilchulbong.png",
+   "dup_of": 257,
+   "note": "2026-12-28: the row is now Jeju Island (first thousand No. 257), island-wide; this sight needs its own row when it has a drawing"
   },
   {
    "name": "Hallasan National Park",

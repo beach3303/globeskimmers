@@ -1771,12 +1771,13 @@
    "dbId": "icon:Q47141",
    "row": "icon:Q47141",
    "status": "Stampable today",
-   "lat": -24.5,
-   "lng": -69.25,
+   "lat": -22.91083,
+   "lng": -68.20014,
    "qid": "Q47141",
    "drawn": "atacama-desert",
    "n": 95,
-   "file": "atacama-desert.png"
+   "file": "atacama-desert.png",
+   "pin_src": "repin-2026-12-28:first-thousand"
   },
   {
    "name": "Valle de la Luna",

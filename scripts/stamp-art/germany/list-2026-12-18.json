@@ -3350,12 +3350,13 @@
    "dbId": "icon:Q4204",
    "row": "icon:Q4204",
    "status": "Stampable today",
-   "lat": 48.3,
-   "lng": 8.15,
+   "lat": 48.1298,
+   "lng": 8.23227,
    "qid": "Q4204",
    "drawn": "black-forest",
    "n": 186,
-   "file": "black-forest.png"
+   "file": "black-forest.png",
+   "pin_src": "repin-2026-12-28:first-thousand"
   },
   {
    "name": "Hohenzollern Castle",

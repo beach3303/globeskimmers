@@ -5103,12 +5103,13 @@
    "dbId": "icon:Q707427",
    "row": "icon:Q707427",
    "status": "Stampable today",
-   "lat": 24.166667,
-   "lng": 121.333333,
+   "lat": 24.17585,
+   "lng": 121.56745,
    "qid": "Q707427",
    "drawn": "taroko-gorge",
    "n": 274,
-   "file": "taroko-gorge.png"
+   "file": "taroko-gorge.png",
+   "pin_src": "repin-2026-12-28:first-thousand"
   },
   {
    "name": "Qingshui Cliff",

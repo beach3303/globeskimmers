@@ -2606,12 +2606,13 @@
    "dbId": "icon:Q35342",
    "row": "icon:Q35342",
    "status": "Stampable today",
-   "lat": -15.825,
-   "lng": -69.325,
+   "lat": -15.83951,
+   "lng": -70.02413,
    "qid": "Q35342",
    "drawn": "lake-titicaca",
    "n": 140,
-   "file": "lake-titicaca.png"
+   "file": "lake-titicaca.png",
+   "pin_src": "repin-2026-12-28:first-thousand"
   },
   {
    "name": "Uros Floating Islands",
