@@ -18,9 +18,14 @@ short: the long tail lives further down this file and in the Launch Ledger. The 
 
 **Daily check log.** 2026-12-28 09:30 — nothing new in Downloads or on the Desktop since 12-26 (no redraw zip, no country
 zips); nothing closed overnight; three notes-only commits wait for a "push" (no app change in them); the events log shows
-one new account in December (first seen 12-10), four between 11-15 and 11-30.
+one new account in December (first seen 12-10), four between 11-15 and 11-30. Same day: duplicates listed and asked (11c),
+India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the memory index trimmed so standing orders load.
 
 **Hers — to do**
+0. **Run the pins file (one command), then "push", then "run the OTA".** `npx wrangler d1 execute globeskimmers-attractions
+   --remote --yes --file=scripts/stamp-art/d1-pins-2026-12-28.sql` — 43 updates + 10 inserts: India 25 places, Japan 19,
+   Doi Suthep, Banaue. On her "done" Claude checks every row in D1; "push" ships the globe; "run the OTA" gives phones the
+   re-tied drawings and the Grand Bazaar fix. Given 2026-12-28.
 1. Redraw the 98 international stamps (Vietnam 26, France 21, South Korea 21, Mexico 14, UAE 6, Thailand 5, Italy 5); prompts in
    `Claude outputs/intl-redraws/intl-redraw-prompts-2026-12-26.md`. Download the zip, tell Claude, Claude uploads.
 2. Download the zips for Norway, Sweden, Finland, Denmark, Cuba, Tanzania, Costa Rica, Kenya and Italy 319–422 (drawn, not on
@@ -61,15 +66,49 @@ one new account in December (first seen 12-10), four between 11-15 and 11-30.
     Disney Springs, Universal Studios Lot (no castle, globe or characters drawn). Hold them like the other seven? (found
     2026-12-27 while building the episode lists; left out of everything given to Grok.)
 
+11c. **First-thousand doubles (asked 2026-12-28).** A newer country drawing doubles a first-thousand stamp at the same
+    spot, so a member collects two stamps for one sight: (1) Vietnam "Son Doong Cave" ↔ No. 380 Son Doong / Phong Nha
+    Caves; (2) Japan "Aoi Ike Winter Illumination" ↔ No. 725 Blue Pond; (3) US "Art Deco Historic District" ↔ No. 452
+    South Beach (Art Deco); (4) US "One World Observatory" ↔ No. 868 One World Trade Center. Close call: (5) Mexico
+    "San Miguel Arcángel Parish Church" ↔ No. 465 San Miguel de Allende (the town's stamp draws the same church).
+    Claude recommends the Half Dome answer (A: the first thousand stays, the newer drawing is held, the extra row
+    retired) for 1–4, and keeping both for 5 under the Fort Santiago rule (a named sight inside a first-thousand town is
+    its own stamp).
+11d. **Millennium Park's US drawing shows Cloud Gate (the Bean)**, front and centre — the same sculpture as the held
+    first-thousand Cloud Gate. Live and not held. Hold it with Cloud Gate? (found 2026-12-28)
+
 **Claude's**
-11b. Town check of India's and Japan's live pins (907 places; never checked), then one SQL file for her.
+11b. ~~Town check of India's and Japan's live pins~~ — **DONE 2026-12-28** (commits b021b54a + globe df83fb27; SQL is item 0).
+    44 of 956 places were wrong: tied to a same-named place in another city (Delhi's Jama Masjid on Agra's, Kyoto's Gion on
+    Fukuoka's, Shirdi's temple on one in Chennai), or pinned far off (Jagannath Temple Puri in Visakhapatnam, Zenko-ji in
+    Tokyo, Wajima's market in Hakodate). Method and tools: `scratchpad/injp/` (towncheck → by-hand read → targeted look-ups →
+    decisions.json → apply.py). Two Tokyo drawings (Metropolitan Government Building, Zojo-ji) showed on no live row; fixed.
+    Noted, not changed: India's list has Vaishno Devi twice (Nos. 72 and 126), two drawings on one row, so one never shows.
+11e. **First-thousand pin check by name** (running 2026-12-28; found Banaue on Batad). Read the flags by hand, then one SQL file.
+     Then the Philippine (443) and China (580) series the same way; then the eight drawn countries below.
 12. Town check of the 26 no-art countries' rows that never ran, then ONE single-file command per batch (never a `for` loop).
+    Order: the eight with art drawn first (Norway, Sweden, Finland, Denmark, Cuba, Tanzania, Costa Rica, Kenya: 1,837 places,
+    script ready in `scratchpad/eight/`), so they are right the day she downloads the zips.
 13. On her word: episode 1's passport pages and the MNL arrival stamp rendered from the real app; the YouTube setup pack
     (name, handle, About, banner, icon).
 14. Refresh the Grok brief (doc + `Claude outputs/grok-brief/` + the Desktop folder "Globeskimmers for Grok") whenever a country
     goes live.
-15. First-thousand duplicates in the newer series, Half Dome style: Son Doong (first thousand "Son Doong / Phong Nha Caves" and
-    Vietnam's "Son Doong Cave"); Blue Pond and Japan's "Aoi Ike Winter Illumination". List them all, then ask her once.
+15. ~~First-thousand duplicates in the newer series~~ — **LISTED and ASKED 2026-12-28** (every live row run through the
+    app's resolver, 35,390 rows; every drawn series place within 1 km of a first-thousand place read by eye; both drawings
+    of each pair viewed). Sheet: Desktop folder **Globeskimmers duplicates to decide**. Awaiting her one answer (item 11c).
+    Fixed the same day without a decision (her rule, "the first thousand are sacred"):
+    - **Istanbul's Grand Bazaar (No. 343) showed no drawing at all** since the China index (11-24): China's Ürümqi bazaar
+      is also named "Grand Bazaar" and took the name first. Resolver fix, commit 6c2f87a7 (one row changes in 35,390 live
+      rows and the 98,301-row corpus). Needs push + OTA.
+    - **Tottori Sand Dunes (No. 726) shows Japan's Sand Museum drawing**: the Japan list tied the museum to the dunes'
+      row. The museum gets its own row; in the Japan pins file (see 11b).
+    - **Doi Suthep (No. 741) is two live rows with one drawing** (a member can collect it twice under two names):
+      the extra row is retired in the same file.
+    Left alone, told to her: Wulingyuan (No. 365) and Mount Pinatubo (No. 769) no longer show their first-thousand
+    drawings because her own China and Philippine series replaced them on their rows (Tianzi Mountain; the crater lake);
+    India's Ganga Aarti drawing has no live place (its row was already retired under Varanasi Ghats).
+    Still to review: 169 first-thousand drawings sit on two or more live rows (most on purpose: Great Wall sections,
+    a park and its landmark). Doubles like "Statue of Liberty National Monument" pinned on Ellis Island need a pass.
 
 **Dates coming up**
 - 2027-01-15 — Play Console EU trader status (deadline Feb 2027); the early-2027 accelerator windows (see Dated reminders).

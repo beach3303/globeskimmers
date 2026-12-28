@@ -5872,3 +5872,25 @@ city-aware lookup and the rights lines. Nothing left to activate for the US seri
   stamp already made on that row; the row itself can no longer be stamped).
 - **OTA 1.0.2612280122 LIVE (2026-12-27 night)** on the founder's "run the ota": production channel, iOS + Android (`capgo channel
   list`). Phones now carry the index without the US Half Dome drawing. Nothing pending for Half Dome or the sign-off.
+
+### 2026-12-28 — daily check; first-thousand doubles listed; India + Japan pins fixed; Grand Bazaar restored — COMMITTED, nothing pushed
+- **Daily list** sent 09:30 with a phone notification. Nothing new in Downloads; nothing closed overnight. Found: the Sign in with
+  Apple secret generator dates from 2026-06-12 and signs for 180 days, and Apple sign-in uses the web flow on every platform, so
+  a lapsed secret fails every "Continue with Apple" (asked her; read-only query given). Bios and banners put in the Desktop folder
+  "Globeskimmers new bios and banners".
+- **First-thousand doubles** (PLANS 11c). Every live row (35,390) run through the app's resolver; every drawn series place within
+  1 km of a first-thousand place read by eye; both drawings of each pair viewed. Four true doubles + one close call, on one sheet
+  (Desktop folder "Globeskimmers duplicates to decide"; sent to her phone). Awaiting her answer; nothing changed for them.
+- **Grand Bazaar (No. 343)** showed no drawing since 2026-11-24: China's Ürümqi bazaar has the same name and took it first.
+  `src/lib/stampArt.js` now gives the first thousand's own answer its turn when a newer series' answer is refused (6c2f87a7).
+  Regression: one row changes in 35,390 live rows and in the 98,301-row corpus.
+- **India + Japan pins** (b021b54a, globe df83fb27): 44 places put right, plus Doi Suthep (two live rows, one drawing) and
+  Banaue Rice Terraces (pinned on Batad, 8 km away, 250 m reach). Index rebuilt: 6,195 files · 6,412 row ids · 6,560 names.
+  SQL `scripts/stamp-art/d1-pins-2026-12-28.sql` run twice clean on a local copy of the 36,105 scoped rows. Resolver regression on
+  the rows as they will be after the SQL: 17 change drawing, 10 new, 9 no longer stampable, each read. Globe: 22,203 dots, 8,091
+  with art, 44 moved, none added or removed. `manifest.py verify philippines`: 443 checked, 0 problems.
+- Gates: worker `node --check` ✓, `npx eslint --quiet src/` clean, build ✓, boot-check ✓ (7,879 chars, no uncaught errors).
+- **Activate:** (1) she runs `npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/d1-pins-2026-12-28.sql`;
+  (2) Claude verifies in D1; (3) "push" (site Action ships the globe; no worker change); (4) "run the OTA" (index + resolver fix).
+  Until the OTA the nine new rows show no drawing (the old index ties those drawings to the borrowed rows).
+
