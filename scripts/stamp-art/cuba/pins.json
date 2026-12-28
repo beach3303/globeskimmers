@@ -258,10 +258,10 @@
 "label": "Cuevas de Bellamar"
 },
 "museo-giron": {
-"lat": 22.28519,
-"lng": -81.20393,
+"lat": 22.06788,
+"lng": -81.03337,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Bay of Pigs Invasion Memorial"
 },
 "playa-larga": {
@@ -279,10 +279,10 @@
 "label": "Cueva de los peces"
 },
 "boca-de-guama-crocodile-farm": {
-"lat": 19.97271,
-"lng": -76.09162,
+"lat": 22.2852,
+"lng": -81.2039,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:hand",
 "label": "Boca Dos Ríos"
 },
 "cienaga-de-zapata-national-park": {
@@ -416,10 +416,10 @@
 "label": "Mirador Puente Yayabo"
 },
 "cienfuegos-historic-centre-and-parque-marti": {
-"lat": 21.54648,
-"lng": -77.26358,
+"lat": 22.14596,
+"lng": -80.45308,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Parque Camilo Cienfuegos"
 },
 "palacio-de-valle": {
@@ -621,10 +621,10 @@
 "label": "Carretera Nuevitas - Cayo Sabinal"
 },
 "las-tunas-city-of-sculptures": {
-"lat": 21.65611,
-"lng": -82.84583,
+"lat": 20.95665,
+"lng": -76.95318,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Las Tunas"
 },
 "playa-covarrubias": {
@@ -807,10 +807,10 @@
 "label": "Silence point viewpoint"
 },
 "parque-calixto-garcia": {
-"lat": 23.145,
-"lng": -82.39593,
+"lat": 20.88693,
+"lng": -76.2592,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Parque Calixto García"
 },
 "museo-indocubano-bani": {

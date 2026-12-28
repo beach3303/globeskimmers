@@ -110,10 +110,10 @@
 "label": "GeoCenter Møns Klint"
 },
 "koge-old-town": {
-"lat": 55.6777,
-"lng": 12.57286,
+"lat": 55.45631,
+"lng": 12.18196,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Marking of old town hall"
 },
 "soro-klosterkirke": {
@@ -124,10 +124,10 @@
 "label": "Sorø Klosterkirke"
 },
 "liselund-park": {
-"lat": 57.11249,
-"lng": 10.04689,
+"lat": 54.9996,
+"lng": 12.52394,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Liselund"
 },
 "marielyst-beach": {
@@ -266,10 +266,10 @@
 "label": "The cliff at Bovbjerg Lighthouse"
 },
 "grenen": {
-"lat": 55.67331,
-"lng": 12.57073,
+"lat": 57.74624,
+"lng": 10.65017,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "The Golden Tower"
 },
 "rabjerg-mile": {

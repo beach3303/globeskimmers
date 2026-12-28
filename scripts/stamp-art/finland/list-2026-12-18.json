@@ -3154,10 +3154,11 @@
    "drawn": null,
    "n": 174,
    "file": "kvarken-archipelago.png",
-   "lat": 63.33594,
-   "lng": 20.79199,
-   "pin": "photon",
-   "qid": null
+   "lat": 63.35792,
+   "lng": 21.29129,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Replot bridge",
@@ -3625,10 +3626,11 @@
    "drawn": null,
    "n": 200,
    "file": "kierikki-stone-age-centre.png",
-   "lat": 62.66573,
-   "lng": 25.33984,
-   "pin": "photon",
-   "qid": null
+   "lat": 65.36064,
+   "lng": 25.94796,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Vuokatti",
@@ -3968,10 +3970,11 @@
    "drawn": null,
    "n": 219,
    "file": "saariselka-fell-resort.png",
-   "lat": 68.18782,
-   "lng": 23.86734,
-   "pin": "photon",
-   "qid": null
+   "lat": 68.4214,
+   "lng": 27.41776,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Siida",

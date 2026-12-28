@@ -196,10 +196,11 @@
    "drawn": null,
    "n": 10,
    "file": "grumeti-river-crossing.png",
-   "lat": -1.79312,
-   "lng": 35.24086,
-   "pin": "photon",
-   "qid": null
+   "lat": -2.18565,
+   "lng": 34.16834,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Lake Ndutu",
@@ -441,10 +442,11 @@
    "drawn": null,
    "n": 23,
    "file": "moru-kopjes.png",
-   "lat": -2.47519,
-   "lng": 34.91687,
-   "pin": "photon",
-   "qid": null
+   "lat": -2.67,
+   "lng": 34.75,
+   "pin": "hand",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:hand-approx"
   },
   {
    "name": "Lobo Valley",
@@ -553,10 +555,11 @@
    "drawn": null,
    "n": 29,
    "file": "ngare-sero-waterfalls.png",
-   "lat": -2.021,
-   "lng": 35.2116,
-   "pin": "photon",
-   "qid": null
+   "lat": -2.60639,
+   "lng": 35.87853,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Momella Lakes",
@@ -2807,10 +2810,11 @@
    "drawn": null,
    "n": 149,
    "file": "matema-beach.png",
-   "lat": -2.51744,
-   "lng": 32.90035,
-   "pin": "photon",
-   "qid": null
+   "lat": -9.50207,
+   "lng": 34.01071,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Rufiji River",
@@ -3213,10 +3217,11 @@
    "drawn": null,
    "n": 171,
    "file": "lake-victoria.png",
-   "lat": -1.26594,
-   "lng": 32.86852,
-   "pin": "photon",
-   "qid": null
+   "lat": -2.51885,
+   "lng": 32.89472,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Mwalimu Nyerere Museum",

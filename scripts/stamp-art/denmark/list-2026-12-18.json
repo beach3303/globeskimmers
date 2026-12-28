@@ -1386,10 +1386,11 @@
    "drawn": null,
    "n": 76,
    "file": "koge-old-town.png",
-   "lat": 55.6777,
-   "lng": 12.57286,
-   "pin": "photon",
-   "qid": null
+   "lat": 55.45631,
+   "lng": 12.18196,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Borgring (Viking ring fortress)",
@@ -1496,10 +1497,11 @@
    "drawn": null,
    "n": 82,
    "file": "liselund-park.png",
-   "lat": 57.11249,
-   "lng": 10.04689,
-   "pin": "photon",
-   "qid": null
+   "lat": 54.9996,
+   "lng": 12.52394,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Marielyst Beach",
@@ -2900,10 +2902,11 @@
    "drawn": null,
    "n": 159,
    "file": "grenen.png",
-   "lat": 55.67331,
-   "lng": 12.57073,
-   "pin": "photon",
-   "qid": null
+   "lat": 57.74624,
+   "lng": 10.65017,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Den Tilsandede Kirke (the Sand-Covered Church)",

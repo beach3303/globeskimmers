@@ -2277,10 +2277,11 @@
    "drawn": null,
    "n": 122,
    "file": "hopperstad-stave-church.png",
-   "lat": 61.11093,
-   "lng": 10.47637,
-   "pin": "photon",
-   "qid": null
+   "lat": 61.07748,
+   "lng": 6.56907,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Lærdalsøyri old town",
@@ -5618,10 +5619,11 @@
    "drawn": null,
    "n": 301,
    "file": "gjesvaerstappan-bird-cliffs.png",
-   "lat": 78.36199,
-   "lng": 16.11525,
-   "pin": "photon",
-   "qid": null
+   "lat": 71.13765,
+   "lng": 25.34523,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Øvre Pasvik National Park",

@@ -239,10 +239,10 @@
 "label": "Ndere Island National Park"
 },
 "kogelo": {
-"lat": -0.17287,
-"lng": 34.97335,
+"lat": -0.00495,
+"lng": 34.34161,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Kogelo 'b'"
 },
 "ruma-national-park": {
@@ -603,10 +603,10 @@
 "label": "Watamu Marine National Park"
 },
 "kilifi-creek": {
-"lat": -3.86352,
-"lng": 39.52627,
+"lat": -3.6362,
+"lng": 39.84848,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Tudor Creek"
 },
 "galu-beach": {

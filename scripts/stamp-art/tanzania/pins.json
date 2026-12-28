@@ -21,10 +21,10 @@
 "label": "Seronera"
 },
 "grumeti-river-crossing": {
-"lat": -1.79312,
-"lng": 35.24086,
+"lat": -2.18565,
+"lng": 34.16834,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Grumeti River"
 },
 "lake-ndutu": {
@@ -91,10 +91,10 @@
 "label": "Cultural Heritage Centre"
 },
 "moru-kopjes": {
-"lat": -2.47519,
-"lng": 34.91687,
+"lat": -2.67,
+"lng": 34.75,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:hand-approx",
 "label": "Nyamara Kopjes"
 },
 "lobo-valley": {
@@ -124,10 +124,10 @@
 "label": "Engaruka"
 },
 "ngare-sero-waterfalls": {
-"lat": -2.021,
-"lng": 35.2116,
+"lat": -2.60639,
+"lng": 35.87853,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Ngare Naironya"
 },
 "momella-lakes": {
@@ -673,10 +673,10 @@
 "label": "Ngozi Crater Lake"
 },
 "matema-beach": {
-"lat": -2.51744,
-"lng": 32.90035,
+"lat": -9.50207,
+"lng": 34.01071,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Matema Boutique"
 },
 "rufiji-river": {
@@ -764,10 +764,10 @@
 "label": "Dr. Livingstone Memorial"
 },
 "lake-victoria": {
-"lat": -1.26594,
-"lng": 32.86852,
+"lat": -2.51885,
+"lng": 32.89472,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Lake Victoria"
 },
 "mwalimu-nyerere-museum": {

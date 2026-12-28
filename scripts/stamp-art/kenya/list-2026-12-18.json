@@ -1380,10 +1380,11 @@
    "drawn": null,
    "n": 74,
    "file": "kogelo.png",
-   "lat": -0.17287,
-   "lng": 34.97335,
-   "pin": "photon",
-   "qid": null
+   "lat": -0.00495,
+   "lng": 34.34161,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Ruma National Park",
@@ -1434,11 +1435,12 @@
    "source": "curated",
    "row": "wv:kericho-chagaik-arboretum",
    "status": "In the database",
-   "lat": 0.3344855,
+   "lat": -0.3344855,
    "lng": 35.342396,
    "drawn": null,
    "n": 77,
-   "file": "chagaik-arboretum.png"
+   "file": "chagaik-arboretum.png",
+   "pin_src": "repin-2026-12-28:sign"
   },
   {
    "name": "Mount Kenya",
@@ -3147,10 +3149,11 @@
    "drawn": null,
    "n": 169,
    "file": "kilifi-creek.png",
-   "lat": -3.86352,
-   "lng": 39.52627,
-   "pin": "photon",
-   "qid": null
+   "lat": -3.6362,
+   "lng": 39.84848,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Masjid Riyadha",

@@ -249,10 +249,10 @@
 "label": "Lake Hornborga"
 },
 "vrango": {
-"lat": 56.81425,
-"lng": 13.67393,
+"lat": 57.57565,
+"lng": 11.78513,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Vrångö"
 },
 "styrso": {
@@ -368,10 +368,10 @@
 "label": "Skuleskogen"
 },
 "ulvon": {
-"lat": 56.96823,
-"lng": 15.16324,
+"lat": 63.02215,
+"lng": 18.64844,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Ulvön"
 },
 "omberg": {
@@ -417,10 +417,10 @@
 "label": "Lake Mellan Fryken"
 },
 "klaralven-timber-rafting": {
-"lat": 64.39387,
-"lng": 15.14227,
+"lat": 60.41005,
+"lng": 13.26975,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Remnants of timber rafting"
 },
 "skuleberget": {
@@ -494,10 +494,10 @@
 "label": "Kebnekaise sydtoppen"
 },
 "jokkmokk-winter-market": {
-"lat": 67.24031,
-"lng": 16.59111,
+"lat": 66.60585,
+"lng": 19.83793,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "winter shelter and emergency telephone"
 },
 "laponia": {

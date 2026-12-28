@@ -206,10 +206,10 @@
 "label": "Balestrand"
 },
 "hopperstad-stave-church": {
-"lat": 61.11093,
-"lng": 10.47637,
+"lat": 61.07748,
+"lng": 6.56907,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Garmo stave church"
 },
 "laerdalsoyri-old-town": {
@@ -795,10 +795,10 @@
 "label": "Knivskjellodden"
 },
 "gjesvaerstappan-bird-cliffs": {
-"lat": 78.36199,
-"lng": 16.11525,
+"lat": 71.13765,
+"lng": 25.34523,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Bird cliffs"
 },
 "longyearbyen": {

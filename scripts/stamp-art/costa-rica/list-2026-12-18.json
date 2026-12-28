@@ -2740,10 +2740,11 @@
    "drawn": null,
    "n": 147,
    "file": "pavones-surf-break.png",
-   "lat": 9.90629,
-   "lng": -83.6214,
-   "pin": "photon",
-   "qid": null
+   "lat": 8.39482,
+   "lng": -83.13478,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Stone spheres of Costa Rica (Finca 6, Palmar Sur)",

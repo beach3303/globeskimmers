@@ -1362,10 +1362,11 @@
    "drawn": null,
    "n": 73,
    "file": "museo-giron.png",
-   "lat": 22.28519,
-   "lng": -81.20393,
-   "pin": "photon",
-   "qid": null
+   "lat": 22.06788,
+   "lng": -81.03337,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Playa Larga",
@@ -1419,10 +1420,11 @@
    "drawn": null,
    "n": 76,
    "file": "boca-de-guama-crocodile-farm.png",
-   "lat": 19.97271,
-   "lng": -76.09162,
-   "pin": "photon",
-   "qid": null
+   "lat": 22.2852,
+   "lng": -81.2039,
+   "pin": "hand",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:hand"
   },
   {
    "name": "Ciénaga de Zapata National Park (Las Salinas)",
@@ -1982,10 +1984,11 @@
    "drawn": null,
    "n": 106,
    "file": "cienfuegos-historic-centre-and-parque-marti.png",
-   "lat": 21.54648,
-   "lng": -77.26358,
-   "pin": "photon",
-   "qid": null
+   "lat": 22.14596,
+   "lng": -80.45308,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Tomás Terry Theatre (Teatro Tomás Terry)",
@@ -2848,10 +2851,11 @@
    "drawn": null,
    "n": 153,
    "file": "las-tunas-city-of-sculptures.png",
-   "lat": 21.65611,
-   "lng": -82.84583,
-   "pin": "photon",
-   "qid": null
+   "lat": 20.95665,
+   "lng": -76.95318,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Playa Covarrubias",
@@ -3714,10 +3718,11 @@
    "drawn": null,
    "n": 200,
    "file": "parque-calixto-garcia.png",
-   "lat": 23.145,
-   "lng": -82.39593,
-   "pin": "photon",
-   "qid": null
+   "lat": 20.88693,
+   "lng": -76.2592,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "St. Isidore Cathedral (Catedral de San Isidoro)",

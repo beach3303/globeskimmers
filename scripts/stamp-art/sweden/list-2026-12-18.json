@@ -2775,10 +2775,11 @@
    "drawn": null,
    "n": 152,
    "file": "vrango.png",
-   "lat": 56.81425,
-   "lng": 13.67393,
-   "pin": "photon",
-   "qid": null
+   "lat": 57.57565,
+   "lng": 11.78513,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Styrsö",
@@ -3726,10 +3727,11 @@
    "drawn": null,
    "n": 204,
    "file": "ulvon.png",
-   "lat": 56.96823,
-   "lng": 15.16324,
-   "pin": "photon",
-   "qid": null
+   "lat": 63.02215,
+   "lng": 18.64844,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Omberg",
@@ -4020,10 +4022,11 @@
    "drawn": null,
    "n": 220,
    "file": "klaralven-timber-rafting.png",
-   "lat": 64.39387,
-   "lng": 15.14227,
-   "pin": "photon",
-   "qid": null
+   "lat": 60.41005,
+   "lng": 13.26975,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Erik Anders, Askesta",
@@ -4689,10 +4692,11 @@
    "drawn": null,
    "n": 257,
    "file": "jokkmokk-winter-market.png",
-   "lat": 67.24031,
-   "lng": 16.59111,
-   "pin": "photon",
-   "qid": null
+   "lat": 66.60585,
+   "lng": 19.83793,
+   "pin": "osm",
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Ájtte (Swedish Mountain and Sámi Museum)",
