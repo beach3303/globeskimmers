@@ -5931,3 +5931,13 @@ city-aware lookup and the rights lines. Nothing left to activate for the US seri
   series by name, the 18 other no-art countries, the list places still tied to retired rows, the first-thousand drawings on two
   or more live rows.
 
+### 2026-12-28 evening — the reach of 65 large first-thousand places — SQL RUN, PUSHED
+- `scripts/stamp-art/d1-reach-2026-12-28.sql`: every row had no reach (or one too small), so its stamp could only be earned within
+  250 m of one point. 8 points moved to where travellers stand, 41 got a reach, 16 region-size choices were shown to the founder
+  in a table and run as proposed. `verify_sql.py`: 65 statements, 65 applied; twelve rows read back directly.
+- Globe and lists (752eeefa): PIN_FIX carries the 14 moved points; 22,203 dots, 8,091 with art, 14 moved, none added or removed.
+- **Pushed** `3bfaf841..752eeefa` (4 commits) on her "push". Gates: worker `node --check` ✓, eslint clean, build ✓, boot-check ✓.
+  Deploy website ✓ (run 52391098454); no worker deploy. Live `places.json` identical to the pushed file. No OTA needed (no app change).
+- One follow-up offered: Li River (the 70 km circle around Guilin takes in the Longji Rice Terraces) →
+  `scripts/stamp-art/d1-li-river-2026-12-28.sql`, one statement, twice clean on a copy. Not run yet.
+

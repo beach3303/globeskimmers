@@ -99,7 +99,11 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
      outside), Como (Bellagio 14 km; Como town outside, a wider circle takes in Lugano), Lofoten (Leknes, 75 km), Ningaloo,
      Raja Ampat, San Blas, Valdés, Wahiba, and Jeju Island (pin to the island's centre, 45 km, row renamed from "Seongsan
      Ilchulbong (Sunrise Peak)"). Principle: as tight as still lets a visitor earn it, and the next big city left outside.
-     After her "done": verify_sql.py, add the moved pins to PIN_FIX, rebuild the globe, "push" (no OTA needed).
+     **RUN by her 2026-12-28 ("done"): verify_sql.py 65 of 65; PIN_FIX + lists + globe committed 752eeefa; PUSHED on her "push"
+     (`3bfaf841..752eeefa`, Deploy website ✓, live globe identical to the pushed file).** She then asked whether any of the 16
+     should change: one, the Li River — 70 km around Guilin also takes in the Longji Rice Terraces; fix ready in
+     `scripts/stamp-art/d1-li-river-2026-12-28.sql` (point to Xingping, 47 km). After she runs it: update the row in
+     `china/db-cn-2026-12-16.json`, rebuild the globe, next push.
      Not in the file: about 40 smaller first-thousand rows with no reach (Trakai, Meteor Crater, Stone Forest…), the 84 the
      name search did not find, then the Philippine (443) and China (580) series by name.
 11f. **List places tied to retired rows.** The 12-16/18 lists matched rows without seeing `class_ban` (the db snapshots do
