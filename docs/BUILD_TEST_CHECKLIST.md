@@ -5917,4 +5917,9 @@ city-aware lookup and the rights lines. Nothing left to activate for the US seri
   reach; the Underground River at the river; Mayon 16 km and Taal 14 km; Gion in Kyoto; Zenko-ji in Nagano; Monument Valley,
   Coron, Boracay's second row, Doi Suthep's and Puri's misplaced row retired; Phang Nga Bay, Myeong-dong Cathedral and Grand
   Palais live again. **Activate:** "push" (16 commits; website Action only) → "run the OTA".
+- **PUSHED 2026-12-28 on the founder's "push":** `9aafa372..3bfaf841` (17 commits) to main and stamping-v2. Gates before the push:
+  worker `node --check` ✓, `npx eslint --quiet src/` clean, build ✓, boot-check ✓. Actions: Deploy website ✓ (run 52383083870);
+  no worker or migration workflow ran. Verified live: `globeskimmers.io/explore/data/places.json` is identical to the pushed
+  file (22,203 dots, 8,091 with art; Banaue, the Underground River, Zenko-ji, Gion, Puri, Grenen, Holguín and the Cliffs of Moher
+  read back at their new spots); the worker serves stamp art (200). **Activate:** "run the OTA".
 
