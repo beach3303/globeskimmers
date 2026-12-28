@@ -5845,3 +5845,12 @@ city-aware lookup and the rights lines. Nothing left to activate for the US seri
   Italy (103 rows, 86 pin moves, 12 own-rows) — the files themselves run clean on a local copy of the table, so the loops did not
   reach them. Gathered as ONE command: `npx wrangler d1 execute globeskimmers-attractions --remote --yes
   --file=scripts/stamp-art/d1-six-countries-2026-12-27.sql` (201 statements; safe twice). Push and OTA wait on it.
+- **SHIPPED 2026-12-27 evening.** Founder ran the one six-country file; D1 re-checked: all 16 files ALL RUN (UAE 77/77, France 37/37 +
+  4 own-rows, South Korea 174/174, Mexico 349/349, Thailand 207/207, Italy 229/229, every pin move applied). Pushed
+  `stamping-v2 → main` b1194aaf..389deb30 (19 commits; no worker, wrangler or migration file — only the site Action ran, success).
+  Live globe verified: 22,204 dots, 8,092 with art (US 2,745 · FR 567 · MX 504 · TH 434 · KR 374 · VN 372 · IT 311 · AE 124).
+  **OTA 1.0.2612280052** uploaded; `capgo channel list` shows production = 1.0.2612280052, iOS + Android. Phones now have the
+  seven countries' index, the 80 US redraws (6 needed the index: Atlanta Botanical Garden, Center of the Universe, Blue Hole,
+  Old Faithful Geyser of California, St. Michael's Cathedral, Koko Head), the 87 rights lines, and 45 newly stampable art places.
+- Still open after this ship: 98 international redraws (her art); Norway, Sweden, Finland, Denmark, Cuba, Tanzania, Costa Rica,
+  Kenya and Italy 319–422 (zips not on this Mac); the town check of India's and Japan's live pins; the 26 no-art countries' rows.
