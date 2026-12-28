@@ -6,7 +6,7 @@ changes; keep dates absolute. Item-level to-dos live in the pinned Launch Ledger
 (https://claude.ai/code/artifact/c1a784c9-8694-46df-b0e0-f4bffeb00843); IDs like G11 or N7
 point there.
 
-Last updated: 2026-12-27 (the daily open list added; seven countries + 80 US redraws shipped, OTA 1.0.2612280052; YouTube channel plan recorded + the Grok brief written; earlier: 2026-12-18 partnership money plan delivered; 34 country lists; earlier: 2026-12-16 PH 136–186 vintage + 3 new LIVE on R2; stamp audit + protected lists; the Founding stamp built; 12-13 course change played back; YC W27 declined 12-11; earlier: 2026-10-30 night (stores: 1.0.6 (17) + 1.0.10 (13) in review; luggage retired; onboarding country+keyboard fixes; follow pills undo; City Boards shelf upload-first; Virtual Passport tab → page)
+Last updated: 2026-12-28 (daily check: Apple secret finding + bios folder; earlier 12-27: the daily open list added; seven countries + 80 US redraws shipped, OTA 1.0.2612280052; YouTube channel plan recorded + the Grok brief written; earlier: 2026-12-18 partnership money plan delivered; 34 country lists; earlier: 2026-12-16 PH 136–186 vintage + 3 new LIVE on R2; stamp audit + protected lists; the Founding stamp built; 12-13 course change played back; YC W27 declined 12-11; earlier: 2026-10-30 night (stores: 1.0.6 (17) + 1.0.10 (13) in review; luggage retired; onboarding country+keyboard fixes; follow pills undo; City Boards shelf upload-first; Virtual Passport tab → page)
 
 ## Open now — the daily list (founder 2026-12-27: "remind me of what's still open on a daily basis and ask if completed")
 
@@ -15,6 +15,10 @@ each day, and by a scheduled nudge in the working session (a session cron, re-ar
 open). Before asking, Claude checks whatever the repo, the database or Downloads can confirm, so she is never asked about something
 that can be seen. A completed item is struck here the same day with its date; a new open item is added the day it opens. Keep it
 short: the long tail lives further down this file and in the Launch Ledger. The held stamps stay in the "Still held" line.
+
+**Daily check log.** 2026-12-28 09:30 — nothing new in Downloads or on the Desktop since 12-26 (no redraw zip, no country
+zips); nothing closed overnight; three notes-only commits wait for a "push" (no app change in them); the events log shows
+one new account in December (first seen 12-10), four between 11-15 and 11-30.
 
 **Hers — to do**
 1. Redraw the 98 international stamps (Vietnam 26, France 21, South Korea 21, Mexico 14, UAE 6, Thailand 5, Italy 5); prompts in
@@ -28,6 +32,15 @@ short: the long tail lives further down this file and in the Launch Ledger. The 
 4. Create the YouTube channel and the TikTok account with one handle (@globeskimmers, else @GlobeSkimmersHQ); give the names to
    Grok and Claude.
 5. Sign in with Apple: regenerate the client secret (was due ~2026-12-09, six-month limit) — status unknown, ask.
+   **Checked 2026-12-28:** the generator (`scripts/generate-apple-client-secret.mjs`) dates from 2026-06-12 and signs for
+   180 days, so the secret lapsed about 2026-12-09 unless she made a new one. Apple sign-in runs through the web flow on
+   every platform, iPhone included (`src/lib/nativeAuth.js`), so a lapsed secret fails EVERY "Continue with Apple", and a
+   failure is shown on screen only (nothing is logged). Not visible from here; the read-only query that tells (Supabase SQL
+   editor): `select count(*) as apple_accounts, max(last_sign_in_at) as latest_apple_sign_in from auth.identities where
+   provider = 'apple';` — a date after Dec 10 means it works. Asked 12-28.
+5b. Re-paste the bios and upload the new banners (the sign-off changed 12-27): everything is in the Desktop folder
+   **Globeskimmers new bios and banners** (file 1 = five bios with where each goes: X, Instagram, Facebook Page, LinkedIn
+   Page, App Store promotional text; files 2–4 = X header, LinkedIn page banner, LinkedIn personal cover). Added 12-28.
 6. Optional: redraw Intramuros in the vintage style (episode 1's only odd stamp after the swap); the three US touch-ups
    (`Claude outputs/us-redraws/us-touchups-2026-12-26.md`).
 
