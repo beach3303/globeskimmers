@@ -22,12 +22,11 @@ one new account in December (first seen 12-10), four between 11-15 and 11-30. Sa
 India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the memory index trimmed so standing orders load.
 
 **Hers — to do**
-0. **Run the pins file (one command), then "push", then "run the OTA".** `npx wrangler d1 execute globeskimmers-attractions
-   --remote --yes --file=scripts/stamp-art/d1-pins-2026-12-28.sql` — 89 updates + 16 inserts: India 25 places, Japan 19, the
-   first thousand 31 (wrong pins, doubles, reach), and 11 country drawings whose row had been retired or never made. On her
-   "done" Claude runs `python3 scripts/stamp-art/pin-audit/verify_sql.py scripts/stamp-art/d1-pins-2026-12-28.sql`; "push" ships
-   the globe; "run the OTA" gives phones the re-tied drawings and the Grand Bazaar fix. Given 2026-12-28 (part two added the
-   same afternoon, before she ran it).
+0. **Say "push", then "run the OTA".** ~~Run the pins file~~ — **she ran `scripts/stamp-art/d1-pins-2026-12-28.sql` on 2026-12-28
+   ("done"); `verify_sql.py` shows 105 of 105 statements applied, and twenty rows were read back directly.** Still hers, in so
+   many words: "push" (16 commits; only the website Action runs, shipping the globe) and "run the OTA" (phones get the re-tied
+   drawings, the rebuilt index and the Grand Bazaar fix). Until the OTA about twenty corrected places show a plain stamp
+   without their drawing.
 1. Redraw the 98 international stamps (Vietnam 26, France 21, South Korea 21, Mexico 14, UAE 6, Thailand 5, Italy 5); prompts in
    `Claude outputs/intl-redraws/intl-redraw-prompts-2026-12-26.md`. Download the zip, tell Claude, Claude uploads.
 2. Download the zips for Norway, Sweden, Finland, Denmark, Cuba, Tanzania, Costa Rica, Kenya and Italy 319–422 (drawn, not on

@@ -5912,4 +5912,9 @@ city-aware lookup and the rights lines. Nothing left to activate for the US seri
   Zenko-ji-style same-name matches throughout); Kenya's file gains one UPDATE (Chagaik Arboretum's row sat north of the equator).
   Each of the eight files runs clean on an empty local database. Globe: 26 dots moved, 22,203 dots, 8,091 with art.
   Nothing for the founder to run for these until their art is uploaded.
+- **SQL RUN by the founder 2026-12-28 ("done").** `python3 scripts/stamp-art/pin-audit/verify_sql.py scripts/stamp-art/d1-pins-2026-12-28.sql`:
+  105 statements, 105 applied, 0 guarded, 0 not applied. Twenty rows read back directly: Banaue at 16.923, 121.0616 with a 3 km
+  reach; the Underground River at the river; Mayon 16 km and Taal 14 km; Gion in Kyoto; Zenko-ji in Nagano; Monument Valley,
+  Coron, Boracay's second row, Doi Suthep's and Puri's misplaced row retired; Phang Nga Bay, Myeong-dong Cathedral and Grand
+  Palais live again. **Activate:** "push" (16 commits; website Action only) → "run the OTA".
 
