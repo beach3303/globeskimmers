@@ -5820,3 +5820,23 @@ city-aware lookup and the rights lines. Nothing left to activate for the US seri
   build ✓, boot-check ✓.
 - **Activate (founder):** `npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/united-states/d1-united-states-pins-2026-12-26.sql`
   (with the seven-country SQL above), then "push" → "run the OTA".
+
+### 2026-12-27 — Ship audit: every stamp SQL file checked against D1; 45 art rows that never ran — COMMITTED, NOT PUSHED
+- Founder: "have you uploaded all the countries ? then let's help everything ship". Art is in the app for twelve countries plus the
+  first thousand. Norway, Sweden, Finland, Denmark, Cuba, Tanzania, Costa Rica, Kenya and Italy 319–422 are drawn but their files
+  are NOT on this Mac (nothing in Downloads, nothing Spotlight finds) — upload waits for the zips.
+- All 77 `d1-*.sql` files compared with the live database, read-only (`scratchpad/ship/audit_sql.py`). Not run: the seven
+  countries' pin files and the US pin file of 12-26; France's stamps file; and the stamps files of 21 countries with no art yet
+  (Argentina, Austria, Cambodia, Chile, Costa Rica, Croatia, Cuba, Czechia, Denmark, Finland, Germany, Hungary, Ireland, Kenya,
+  Nepal, Norway, Peru, Poland, South Africa, Sri Lanka, Sweden; Colombia, Iceland, Jordan, Saudi Arabia and Tanzania have one row
+  each). Those 26 have NOT had the town check that found 4% wrong pins in the seven — check before running them.
+- **45 places had art on phones and no row:** India 12, Japan 18, United States 15 (12-18 hand pins added after the founder ran the
+  stamps files). Twenty pins tightened on OpenStreetMap / Wikidata first; three footprints widened to 3 km; Cross Garden unverified.
+  One file: `scripts/stamp-art/d1-art-rows-2026-12-27.sql`. Do NOT re-run the full India/Japan/US stamps files: their promotion
+  lines would re-promote rows the later pin fixes demoted.
+- Other countries' stamps files are also a few hand-pin rows short (Australia 18, Canada 25, Egypt 23, Hong Kong 33, Indonesia 36,
+  Malaysia 28, Morocco 40, Switzerland 38, Taiwan 29, Türkiye 68 of the sampled inserts) — no art there yet; same town check first.
+- Commits: the 45 rows + pins, the globe. No app code changed.
+- **Activate (founder, in order):** (1) the seven stamps loop and (2) the seven pins loop from the 12-26 entry above; (3) the US pin
+  file `scripts/stamp-art/united-states/d1-united-states-pins-2026-12-26.sql`; (4) `npx wrangler d1 execute globeskimmers-attractions
+  --remote --yes --file=scripts/stamp-art/d1-art-rows-2026-12-27.sql`; then "push" → "run the OTA".
