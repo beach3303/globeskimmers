@@ -44639,7 +44639,7 @@
    "source": "prior",
    "dbId": "wikidata:Q925252",
    "visitors": "",
-   "row": "icon:half-dome",
+   "row": "icon:Q180402",
    "status": "Not in the database",
    "drawn": null,
    "n": 2172,
@@ -44648,7 +44648,8 @@
    "lng": -119.53325,
    "pin": "photon",
    "qid": null,
-   "pin_src": "repin-2026-12-25:nominatim"
+   "pin_src": "repin-2026-12-25:nominatim",
+   "dup_of": 174
   },
   {
    "name": "Yosemite Falls",

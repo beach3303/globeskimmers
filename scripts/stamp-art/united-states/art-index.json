@@ -26881,19 +26881,6 @@
    ],
    "art_md5": "19668b59e3e77f63f4ef4f1befa712b7"
   },
-  "half-dome": {
-   "slug": "half-dome",
-   "n": 2172,
-   "name": "Half Dome",
-   "id": "icon:half-dome",
-   "ids": [
-    "icon:half-dome"
-   ],
-   "rownames": [
-    "Half Dome"
-   ],
-   "art_md5": "6f195b96776e6a3e84e1d8747991953e"
-  },
   "glacier-point": {
    "slug": "glacier-point",
    "n": 2174,
