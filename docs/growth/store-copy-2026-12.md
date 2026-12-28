@@ -66,7 +66,7 @@ Nearby restaurants ranked for how authentic they are, coffee, ATMs and restrooms
 PRIVACY
 We never sell your data and never track you across other apps. Anything public passes review first; every profile can be blocked and every item reported. Travelers under 18 get extra protection: their passports stay private and new followers need their approval.
 
-Free. Nobody can buy a stamp. Go collect your world.
+Free. Nobody can buy a stamp. Collect your world.
 ```
 *1992 / 4000*
 

@@ -30,12 +30,13 @@ short: the long tail lives further down this file and in the Launch Ledger. The 
    (`Claude outputs/us-redraws/us-touchups-2026-12-26.md`).
 
 **Hers — to decide**
-7. Half Dome: remove the US "Half Dome" stamp that duplicates first-thousand No. 174 Yosemite (Half Dome)? Side-by-side shown
-   2026-12-27 (`Claude outputs/half-dome-compare-2026-12-27.jpg`); three rows sit there (the park row and a Half Dome row with
-   No. 174's art, the US row with its own) — whichever she picks, one SQL file leaves one stamp per picture.
+7. ~~Half Dome~~ — **DECIDED 2026-12-27: A** ("let's do A"): only first-thousand No. 174 stays, on the Yosemite National Park
+   row; the US drawing is held and out of the index; the US row and the older Half Dome row are retired by
+   `scripts/stamp-art/united-states/d1-half-dome-2026-12-27.sql` — **she runs it** (one command), then push + OTA.
 8. ~~The video closing line~~ — **DECIDED 2026-12-27: "let's use Collect your world."** Every video and Short ends
    "There's a stamp for that. Make memories. Collect your world."; descriptions and pinned comments end "Collect your world."
-   The site, bios and posts keep the brand-core signature "Go collect your world." (in the brief).
+   Then, same evening: **yes to the website and bios too** — "Collect your world." is the signature everywhere (site, the
+   Philippines page, the worker's seat page, store copy, the brand core, the per-channel sheet; she re-pastes the bios).
 9. ~~The spelling in videos~~ — **DECIDED 2026-12-27: Globeskimmers** ("number 9 we use Globeskimmers").
 10. ~~"There's a stamp for that" in App Store screenshots~~ — **DECIDED 2026-12-27: yes** ("sure yes"), told that it echoes
     Apple's registered "There's an app for that". Goes into the screenshots with the next store build.
