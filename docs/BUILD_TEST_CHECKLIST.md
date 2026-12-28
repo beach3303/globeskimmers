@@ -5922,4 +5922,12 @@ city-aware lookup and the rights lines. Nothing left to activate for the US seri
   no worker or migration workflow ran. Verified live: `globeskimmers.io/explore/data/places.json` is identical to the pushed
   file (22,203 dots, 8,091 with art; Banaue, the Underground River, Zenko-ji, Gion, Puri, Grenen, Holguín and the Cliffs of Moher
   read back at their new spots); the worker serves stamp art (200). **Activate:** "run the OTA".
+- **OTA 1.0.2612282053 LIVE (2026-12-28) on the founder's "run the OTA":** `npm run ota` (build + sync both platforms + upload);
+  `capgo channel list` shows production = 1.0.2612282053, iOS + Android, public. Phones now carry the rebuilt index (6,195 files ·
+  6,439 row ids · 6,576 names) and the resolver fix: India's and Japan's re-tied drawings, the 28 country drawings that showed
+  nowhere, Tottori Sand Dunes' own drawing, Istanbul's Grand Bazaar. Nothing pending for the 12-28 pins work.
+- Still open after this ship: the founder's answers (Sign in with Apple secret; the five first-thousand doubles; Millennium
+  Park's drawing of the Bean); Claude's: the reach list for about 35 large first-thousand places, the Philippine and China
+  series by name, the 18 other no-art countries, the list places still tied to retired rows, the first-thousand drawings on two
+  or more live rows.
 
