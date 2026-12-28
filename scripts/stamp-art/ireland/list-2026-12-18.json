@@ -3452,12 +3452,13 @@
    "dbId": "icon:Q239477",
    "row": "icon:Q239477",
    "status": "Stampable today",
-   "lat": 52.936111111111,
-   "lng": -9.4708333333333,
+   "lat": 52.97192,
+   "lng": -9.42582,
    "qid": "Q239477",
    "drawn": "cliffs-of-moher",
    "n": 184,
-   "file": "cliffs-of-moher.png"
+   "file": "cliffs-of-moher.png",
+   "pin_src": "repin-2026-12-28:first-thousand"
   },
   {
    "name": "Burren National Park",

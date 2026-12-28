@@ -3306,12 +3306,13 @@
    "dbId": "icon:Q475623",
    "row": "icon:Q475623",
    "status": "Stampable today",
-   "lat": -38.64055556,
-   "lng": 143.04944444,
+   "lat": -38.66214,
+   "lng": 143.10513,
    "qid": "Q475623",
    "drawn": "twelve-apostles",
    "n": 176,
-   "file": "twelve-apostles.png"
+   "file": "twelve-apostles.png",
+   "pin_src": "repin-2026-12-28:first-thousand"
   },
   {
    "name": "Great Ocean Road",

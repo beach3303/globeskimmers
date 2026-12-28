@@ -2703,14 +2703,16 @@
    "source": "prior",
    "dbId": "wikidata:Q160236",
    "visitors": "5.4M · TEA 2023",
-   "row": "wikidata:Q160236",
+   "row": "icon:Q160236",
    "status": "Stampable today",
-   "lat": 40.77891,
-   "lng": -73.96367,
+   "lat": 40.779444444444444,
+   "lng": -73.96333333333334,
    "qid": "Q160236",
    "drawn": null,
    "n": 131,
-   "file": "metropolitan-museum-of-art.png"
+   "file": "metropolitan-museum-of-art.png",
+   "borrowed": "wikidata:Q160236",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Museum of Modern Art",
@@ -3141,14 +3143,16 @@
    "source": "prior",
    "dbId": "curated:united-states-new-york-solomon-r-guggenheim-museum",
    "visitors": "",
-   "row": "curated:united-states-new-york-solomon-r-guggenheim-museum",
+   "row": "wikidata:Q201469",
    "status": "Stampable today",
-   "lat": 40.783018,
-   "lng": -73.959125,
+   "lat": 40.783056,
+   "lng": -73.958889,
    "qid": "Q201469",
    "drawn": null,
    "n": 153,
-   "file": "solomon-r-guggenheim-museum.png"
+   "file": "solomon-r-guggenheim-museum.png",
+   "borrowed": "curated:united-states-new-york-solomon-r-guggenheim-museum",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Staten Island Ferry",
@@ -20624,15 +20628,17 @@
    "source": "prior",
    "dbId": null,
    "visitors": "",
-   "row": null,
+   "row": "icon:worlds-largest-sycamore-stump",
    "status": "Not in the database",
    "drawn": null,
    "n": 1005,
    "file": "worlds-largest-sycamore-stump.png",
-   "lat": 40.481,
-   "lng": -86.126,
+   "lat": 40.46649,
+   "lng": -86.14103,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "borrowed": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Superdawg Drive-In",
@@ -21140,7 +21146,7 @@
    "source": "prior",
    "dbId": null,
    "visitors": "",
-   "row": null,
+   "row": "icon:german-village-columbus",
    "status": "Not in the database",
    "drawn": null,
    "n": 1030,
@@ -21148,7 +21154,9 @@
    "lat": 39.9464,
    "lng": -82.99285,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "borrowed": null,
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Ohio Statehouse",
@@ -27185,15 +27193,17 @@
    "source": "prior",
    "dbId": null,
    "visitors": "",
-   "row": null,
+   "row": "icon:worlds-largest-hand-dug-well",
    "status": "Not in the database",
    "drawn": null,
    "n": 1324,
    "file": "worlds-largest-hand-dug-well.png",
-   "lat": 37.603,
-   "lng": -99.292,
+   "lat": 37.60343,
+   "lng": -99.29445,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "borrowed": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Geographic Center of the Contiguous United States",
@@ -27416,15 +27426,17 @@
    "source": "prior",
    "dbId": null,
    "visitors": "",
-   "row": null,
+   "row": "icon:worlds-largest-porch-swing",
    "status": "Not in the database",
    "drawn": null,
    "n": 1335,
    "file": "worlds-largest-porch-swing.png",
-   "lat": 40.166,
-   "lng": -97.586,
+   "lat": 40.16573,
+   "lng": -97.5896,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "borrowed": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Kool-Aid Exhibit at Hastings Museum",
@@ -33831,15 +33843,17 @@
    "source": "prior",
    "dbId": "icon:Q192017",
    "visitors": "",
-   "row": "icon:monument-valley",
+   "row": "icon:Q192017",
    "status": "Stampable today",
-   "lat": 36.98106,
-   "lng": -110.21669,
+   "lat": 36.983333333333,
+   "lng": -110.1,
    "qid": "Q192017",
    "drawn": "monument-valley",
    "n": 1646,
    "file": "monument-valley.png",
-   "pin_src": "repin-2026-12-25:nominatim"
+   "pin_src": "repin-2026-12-28:row",
+   "borrowed": "icon:monument-valley",
+   "dup_of": 176
   },
   {
    "name": "Saguaro National Park",
@@ -55501,14 +55515,16 @@
    "source": "prior",
    "dbId": "auto:united-states-honolulu-national-memorial-cemetery-of-the-pacific",
    "visitors": "",
-   "row": "auto:united-states-honolulu-national-memorial-cemetery-of-the-pacific",
+   "row": "wikidata:Q2891136",
    "status": "In the database",
    "lat": 21.3130733,
    "lng": -157.84264679999998,
    "qid": "Q2891136",
    "drawn": null,
    "n": 2701,
-   "file": "national-memorial-cemetery-of-the-pacific.png"
+   "file": "national-memorial-cemetery-of-the-pacific.png",
+   "borrowed": "auto:united-states-honolulu-national-memorial-cemetery-of-the-pacific",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Battleship Missouri Memorial",

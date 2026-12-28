@@ -45,14 +45,16 @@
    "slug": "louvre-abu-dhabi",
    "source": "curated",
    "dbId": "icon:Q1519",
-   "row": "icon:Q1519",
+   "row": "wikidata:Q3176133",
    "status": "Stampable today",
-   "lat": 24.45111111111111,
-   "lng": 54.39694444444444,
+   "lat": 24.533,
+   "lng": 54.40001,
    "qid": "Q1519",
    "drawn": "louvre-abu-dhabi",
    "n": 2,
-   "file": "louvre-abu-dhabi.png"
+   "file": "louvre-abu-dhabi.png",
+   "borrowed": "icon:Q1519",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Ferrari World",
@@ -832,14 +834,16 @@
    "slug": "dubai-fountain",
    "source": "curated",
    "dbId": "wikidata:Q2384491",
-   "row": "wikidata:Q2384491",
+   "row": "icon:dubai-fountain-viewpoint",
    "status": "Stampable today",
-   "lat": 25.195186,
-   "lng": 55.275061,
+   "lat": 25.1953,
+   "lng": 55.2762,
    "qid": "Q2384491",
    "drawn": null,
    "n": 44,
-   "file": "dubai-fountain.png"
+   "file": "dubai-fountain.png",
+   "borrowed": "wikidata:Q2384491",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Burj Al Arab",

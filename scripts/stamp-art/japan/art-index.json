@@ -75,7 +75,8 @@
    "name": "Shinjuku Gyoen",
    "id": "curated:japan-tokyo-shinjuku-gyoen-national-garden",
    "ids": [
-    "curated:japan-tokyo-shinjuku-gyoen-national-garden"
+    "curated:japan-tokyo-shinjuku-gyoen-national-garden",
+    "wikidata:Q776863"
    ],
    "rownames": [
     "Shinjuku Gyoen National Garden"
@@ -194,7 +195,8 @@
    "name": "Tokyo Metropolitan Government Building",
    "id": "wikidata:Q111973",
    "ids": [
-    "wikidata:Q111973"
+    "wikidata:Q111973",
+    "curated:japan-tokyo-tokyo-metropolitan-government-building"
    ],
    "rownames": [
     "Tokyo Metropolitan Government Center"
@@ -246,7 +248,8 @@
    "name": "Zojo-ji",
    "id": "wikidata:Q249139",
    "ids": [
-    "wikidata:Q249139"
+    "wikidata:Q249139",
+    "curated:japan-tokyo-z-j-ji"
    ],
    "rownames": [
     "Zōjō-ji Temple"

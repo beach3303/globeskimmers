@@ -2802,12 +2802,12 @@
    "slug": "chiang-rai-clock-tower",
    "n": 226,
    "name": "Chiang Rai Clock Tower",
-   "id": "wv:chiang-rai-chiang-rai-beach",
+   "id": "icon:chiang-rai-clock-tower",
    "ids": [
-    "wv:chiang-rai-chiang-rai-beach"
+    "icon:chiang-rai-clock-tower"
    ],
    "rownames": [
-    "Chiang Rai Beach"
+    "Chiang Rai Clock Tower"
    ],
    "art_md5": "fe4acf9ee8819af1225ca8d8c27c82d9"
   },
@@ -2815,12 +2815,12 @@
    "slug": "chiang-rai-night-bazaar",
    "n": 227,
    "name": "Chiang Rai Night Bazaar",
-   "id": "wv:chiang-rai-chiang-rai-beach",
+   "id": "icon:chiang-rai-night-bazaar",
    "ids": [
-    "wv:chiang-rai-chiang-rai-beach"
+    "icon:chiang-rai-night-bazaar"
    ],
    "rownames": [
-    "Chiang Rai Beach"
+    "Chiang Rai Night Bazaar"
    ],
    "art_md5": "001ee51000f74afb14cbbc15423313bb"
   },

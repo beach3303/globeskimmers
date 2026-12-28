@@ -75,8 +75,9 @@
    "slug": "st-peters-square",
    "n": 13,
    "name": "St. Peter's Square",
-   "id": "wikidata:Q83425",
+   "id": "icon:Q83425",
    "ids": [
+    "icon:Q83425",
     "wikidata:Q83425"
    ],
    "rownames": [
@@ -88,12 +89,13 @@
    "slug": "galleria-borghese",
    "n": 14,
    "name": "Galleria Borghese",
-   "id": "curated:italy-rome-galleria-borghese",
+   "id": "wikidata:Q841506",
    "ids": [
+    "wikidata:Q841506",
     "curated:italy-rome-galleria-borghese"
    ],
    "rownames": [
-    "Galleria Borghese"
+    "Villa Borghese"
    ],
    "art_md5": "ca0744149d84f1217b6eea0ab76259ae"
   },
@@ -127,12 +129,13 @@
    "slug": "villa-borghese-gardens",
    "n": 17,
    "name": "Villa Borghese Gardens",
-   "id": "curated:italy-rome-villa-borghese-gardens",
+   "id": "wikidata:Q678313",
    "ids": [
+    "wikidata:Q678313",
     "curated:italy-rome-villa-borghese-gardens"
    ],
    "rownames": [
-    "Villa Borghese gardens"
+    "Borghese Gardens"
    ],
    "art_md5": "3921e21d0b525c7d4ad8f591424930f8"
   },
@@ -437,12 +440,13 @@
    "slug": "tiber-island",
    "n": 40,
    "name": "Tiber Island",
-   "id": "curated:italy-rome-tiber-island",
+   "id": "wikidata:Q545404",
    "ids": [
+    "wikidata:Q545404",
     "curated:italy-rome-tiber-island"
    ],
    "rownames": [
-    "Tiber Island"
+    "Isola Tiberina"
    ],
    "art_md5": "1cba580665dceb9a83d97b2640da6b05"
   },
@@ -476,12 +480,13 @@
    "slug": "pincian-hill",
    "n": 43,
    "name": "Pincian Hill (Pincio Terrace)",
-   "id": "curated:italy-rome-pincian-hill",
+   "id": "wikidata:Q550215",
    "ids": [
+    "wikidata:Q550215",
     "curated:italy-rome-pincian-hill"
    ],
    "rownames": [
-    "Pincian Hill"
+    "Pincio"
    ],
    "art_md5": "f707e472fe6f4efa2203154652312244"
   },

@@ -518,12 +518,13 @@
    "slug": "dubai-fountain",
    "n": 44,
    "name": "Dubai Fountain",
-   "id": "wikidata:Q2384491",
+   "id": "icon:dubai-fountain-viewpoint",
    "ids": [
+    "icon:dubai-fountain-viewpoint",
     "wikidata:Q2384491"
    ],
    "rownames": [
-    "Dubai Fountain"
+    "Dubai Fountain Viewpoint"
    ],
    "art_md5": "5b6433c8eaccd665aba9f5199eefb0a3"
   },

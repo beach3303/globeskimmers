@@ -1577,13 +1577,14 @@
    "slug": "metropolitan-museum-of-art",
    "n": 131,
    "name": "Metropolitan Museum of Art",
-   "id": "wikidata:Q160236",
+   "id": "icon:Q160236",
    "ids": [
+    "icon:Q160236",
     "curated:united-states-new-york-metropolitan-museum-of-art",
     "wikidata:Q160236"
    ],
    "rownames": [
-    "Metropolitan Museum of Art"
+    "The Metropolitan Museum of Art"
    ],
    "art_md5": "33fa40c7eb39b3f67e6c0aee09880fe4"
   },
@@ -1879,12 +1880,13 @@
    "slug": "solomon-r-guggenheim-museum",
    "n": 153,
    "name": "Solomon R. Guggenheim Museum",
-   "id": "curated:united-states-new-york-solomon-r-guggenheim-museum",
+   "id": "wikidata:Q201469",
    "ids": [
+    "wikidata:Q201469",
     "curated:united-states-new-york-solomon-r-guggenheim-museum"
    ],
    "rownames": [
-    "Solomon R. Guggenheim Museum"
+    "Guggenheim"
    ],
    "art_md5": "a7f7169a3e05c57ed144083f195d307c"
   },
@@ -12495,9 +12497,13 @@
    "slug": "worlds-largest-sycamore-stump",
    "n": 1005,
    "name": "World's Largest Sycamore Stump",
-   "id": null,
-   "ids": [],
-   "rownames": [],
+   "id": "icon:worlds-largest-sycamore-stump",
+   "ids": [
+    "icon:worlds-largest-sycamore-stump"
+   ],
+   "rownames": [
+    "World's Largest Sycamore Stump"
+   ],
    "art_md5": "cdeb594c215acc17df9460d613f748b5"
   },
   "superdawg-drive-in": {
@@ -12822,9 +12828,9 @@
    "slug": "german-village",
    "n": 1030,
    "name": "German Village",
-   "id": "icon:german-village",
+   "id": "icon:german-village-columbus",
    "ids": [
-    "icon:german-village"
+    "icon:german-village-columbus"
    ],
    "rownames": [
     "German Village"
@@ -16570,9 +16576,13 @@
    "slug": "worlds-largest-hand-dug-well",
    "n": 1324,
    "name": "World's Largest Hand-Dug Well",
-   "id": null,
-   "ids": [],
-   "rownames": [],
+   "id": "icon:worlds-largest-hand-dug-well",
+   "ids": [
+    "icon:worlds-largest-hand-dug-well"
+   ],
+   "rownames": [
+    "World's Largest Hand-Dug Well"
+   ],
    "art_md5": "9ea621462e558904a6e0861414045700"
   },
   "geographic-center-of-the-contiguous-united-states": {
@@ -16705,9 +16715,13 @@
    "slug": "worlds-largest-porch-swing",
    "n": 1335,
    "name": "World's Largest Porch Swing",
-   "id": null,
-   "ids": [],
-   "rownames": [],
+   "id": "icon:worlds-largest-porch-swing",
+   "ids": [
+    "icon:worlds-largest-porch-swing"
+   ],
+   "rownames": [
+    "World's Largest Porch Swing"
+   ],
    "art_md5": "92cbe5c7a7dbb33bd372ef4092c15917"
   },
   "kool-aid-exhibit-at-hastings-museum": {
@@ -33448,12 +33462,13 @@
    "slug": "national-memorial-cemetery-of-the-pacific",
    "n": 2701,
    "name": "National Memorial Cemetery of the Pacific",
-   "id": "auto:united-states-honolulu-national-memorial-cemetery-of-the-pacific",
+   "id": "wikidata:Q2891136",
    "ids": [
+    "wikidata:Q2891136",
     "auto:united-states-honolulu-national-memorial-cemetery-of-the-pacific"
    ],
    "rownames": [
-    "National Memorial Cemetery of the Pacific"
+    "The National Memorial Cemetery of the Pacific"
    ],
    "art_md5": "c0e37b15a2329a139b79aab82e2a1aae"
   },

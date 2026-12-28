@@ -2216,12 +2216,13 @@
    "dbId": "icon:Q2441670",
    "row": "icon:Q2441670",
    "status": "Stampable today",
-   "lat": -39.07394,
-   "lng": 175.6638,
+   "lat": -39.13547,
+   "lng": 175.65034,
    "qid": "Q2441670",
    "drawn": "tongariro-alpine-crossing",
    "n": 117,
-   "file": "tongariro-alpine-crossing.png"
+   "file": "tongariro-alpine-crossing.png",
+   "pin_src": "repin-2026-12-28:first-thousand"
   },
   {
    "name": "Tongariro National Park",
@@ -4118,12 +4119,13 @@
    "dbId": "icon:Q1194022",
    "row": "icon:Q1194022",
    "status": "Stampable today",
-   "lat": -43.9,
-   "lng": 170.525,
+   "lat": -44.00335,
+   "lng": 170.48247,
    "qid": "Q1194022",
    "drawn": "lake-tekapo",
    "n": 219,
-   "file": "lake-tekapo.png"
+   "file": "lake-tekapo.png",
+   "pin_src": "repin-2026-12-28:first-thousand"
   },
   {
    "name": "Lake Pukaki",

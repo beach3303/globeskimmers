@@ -258,14 +258,16 @@
    "category": "landmark",
    "slug": "st-peters-square",
    "source": "curated",
-   "row": "wikidata:Q83425",
+   "row": "icon:Q83425",
    "status": "Stampable today",
-   "lat": 41.902222,
-   "lng": 12.457265,
+   "lat": 41.902183055555554,
+   "lng": 12.457238888888888,
    "qid": "Q83425",
    "drawn": null,
    "n": 13,
-   "file": "st-peters-square.png"
+   "file": "st-peters-square.png",
+   "borrowed": "wikidata:Q83425",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Galleria Borghese",
@@ -276,14 +278,16 @@
    "category": "museum",
    "slug": "galleria-borghese",
    "source": "curated",
-   "row": "curated:italy-rome-galleria-borghese",
+   "row": "wikidata:Q841506",
    "status": "Stampable today",
-   "lat": 41.914144,
-   "lng": 12.492075,
+   "lat": 41.914,
+   "lng": 12.492,
    "qid": "Q841506",
    "drawn": null,
    "n": 14,
-   "file": "galleria-borghese.png"
+   "file": "galleria-borghese.png",
+   "borrowed": "curated:italy-rome-galleria-borghese",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Mouth of Truth (Bocca della Verità)",
@@ -332,14 +336,16 @@
    "category": "park",
    "slug": "villa-borghese-gardens",
    "source": "curated",
-   "row": "curated:italy-rome-villa-borghese-gardens",
+   "row": "wikidata:Q678313",
    "status": "Stampable today",
-   "lat": 41.912889,
-   "lng": 12.485206,
+   "lat": 41.91349,
+   "lng": 12.48639,
    "qid": "Q678313",
    "drawn": null,
    "n": 17,
-   "file": "villa-borghese-gardens.png"
+   "file": "villa-borghese-gardens.png",
+   "borrowed": "curated:italy-rome-villa-borghese-gardens",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Piazza del Popolo",
@@ -765,14 +771,16 @@
    "category": "island",
    "slug": "tiber-island",
    "source": "curated",
-   "row": "curated:italy-rome-tiber-island",
+   "row": "wikidata:Q545404",
    "status": "In the database",
    "lat": 41.890833,
    "lng": 12.477222,
    "qid": "Q545404",
    "drawn": null,
    "n": 40,
-   "file": "tiber-island.png"
+   "file": "tiber-island.png",
+   "borrowed": "curated:italy-rome-tiber-island",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Ponte Sant'Angelo",
@@ -821,14 +829,16 @@
    "category": "viewpoint",
    "slug": "pincian-hill",
    "source": "curated",
-   "row": "curated:italy-rome-pincian-hill",
+   "row": "wikidata:Q550215",
    "status": "Stampable today",
-   "lat": 41.911763,
-   "lng": 12.479653,
+   "lat": 41.91125,
+   "lng": 12.47872,
    "qid": "Q550215",
    "drawn": null,
    "n": 43,
-   "file": "pincian-hill.png"
+   "file": "pincian-hill.png",
+   "borrowed": "curated:italy-rome-pincian-hill",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Aventine Keyhole",

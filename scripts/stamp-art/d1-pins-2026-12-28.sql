@@ -2,6 +2,7 @@
 -- India and Japan (907 live places) had never had the town check the other countries got. Each live pin was measured against its own
 -- town, every flag was read by hand, and each corrected spot was confirmed on OpenStreetMap, Wikidata or Wikipedia.
 --   India: 25 of 506 places.  Japan: 19 of 450.  Plus two first-thousand fixes (Doi Suthep, Banaue Rice Terraces).
+--   PART TWO, further down: the first thousand (31 places) and the country drawings that showed nowhere.
 -- Three kinds of fix. UPDATE … lat/lng moves a row this list created to where the place is. INSERT gives a place its own row where
 -- the list had tied it to a same-named place in another city (Delhi's Jama Masjid on Agra's, Kyoto's Gion on Fukuoka's). Where the
 -- right row already existed, nothing moves: the drawing is re-tied to it in the app (scripts/stamp-art/<country>/art-index.json).
@@ -88,3 +89,72 @@ UPDATE attractions SET footprint_radius_m = 400 WHERE id = 'icon:Q1517698' AND f
 -- No. 66 Banaue Rice Terraces sat on Wikidata's point, which is Batad (8 km east, a separate stamp), with a 250 m reach: it could
 -- not be earned at Banaue at all. Moved to the terraces beside Banaue town (OpenStreetMap), with a 3 km reach for the viewpoints.
 UPDATE attractions SET lat = 16.92301, lng = 121.06161, footprint_radius_m = 3000 WHERE id = 'icon:Q826551' AND country = 'Philippines';  -- was 16.934722, 121.134722
+
+-- ══ PART TWO (added the same day, before the file was run) ══
+-- The first thousand were then looked up by name on OpenStreetMap (994 places); each flag was read by hand and each corrected
+-- spot confirmed. A stamp must be earnable where travellers stand: a pin on the wrong spot, or a reach of 250 m around the
+-- middle of a volcano, makes a famous stamp impossible to collect.
+
+-- ── FIRST THOUSAND ── the pin sat somewhere else (15)
+UPDATE attractions SET lat = 41.19105, lng = -7.546, footprint_radius_m = 25000 WHERE id = 'icon:Q14299';  -- No. 326 Douro Valley: was 41.9833, -2.9, the river's source in Spain, 408 km away → Pinhão; the reach takes in Régua
+UPDATE attractions SET lat = -14.04387, lng = -171.56232, footprint_radius_m = 400, qid = NULL WHERE id = 'icon:Q683';  -- No. 422 To Sua Ocean Trench: was the middle of Savai'i, 78 km away (the row carried Samoa's own Wikidata number)
+UPDATE attractions SET lat = -13.99865, lng = 34.85299, footprint_radius_m = 6000 WHERE id = 'icon:Q5532';  -- No. 668 Lake Malawi (Cape Maclear): was mid-lake, 213 km north of Cape Maclear
+UPDATE attractions SET lat = 10.18228, lng = 118.93932, footprint_radius_m = 6000 WHERE id = 'icon:Q111739';  -- No. 262 Puerto Princesa Underground River: was the city centre, 52 km from the river; the reach takes in Sabang wharf
+UPDATE attractions SET lat = -38.66214, lng = 143.10513, footprint_radius_m = 1500 WHERE id = 'icon:Q475623';  -- No. 167 Twelve Apostles: was 4.4 km west of the lookout
+UPDATE attractions SET lat = 52.97192, lng = -9.42582, footprint_radius_m = 3000 WHERE id = 'icon:Q239477';  -- No. 303 Cliffs of Moher: was Hag's Head, 4.8 km from the visitor centre
+UPDATE attractions SET lat = -50.46926, lng = -73.03307, footprint_radius_m = 6000 WHERE id = 'icon:Q367943';  -- No. 191 Perito Moreno Glacier: was out on the ice, 6.6 km from the walkways
+UPDATE attractions SET lat = 8.99724, lng = -79.59093, footprint_radius_m = 800 WHERE id = 'icon:Q2388548';  -- No. 287 Panama Canal (Miraflores Locks): was Pedro Miguel Locks, 3 km away
+UPDATE attractions SET lat = 17.34694, lng = -62.83638, footprint_radius_m = 500 WHERE id = 'icon:Q204989';  -- No. 938 Brimstone Hill Fortress: was 10 km east of the fortress
+UPDATE attractions SET lat = -9.1202, lng = 147.6122, footprint_radius_m = 32000 WHERE id = 'icon:Q1424748';  -- No. 865 Kokoda Track: was 100 km east of the track → its midpoint; the reach takes in Owers' Corner and Kokoda
+UPDATE attractions SET lat = 14.36829, lng = 99.1443, footprint_radius_m = 1800 WHERE id = 'icon:Q990128';  -- No. 742 Erawan Falls: was 3.4 km from the falls
+UPDATE attractions SET lat = 34.45689, lng = 136.72298, footprint_radius_m = 4500 WHERE id = 'wikidata:Q687168';  -- No. 728 Ise Grand Shrine: was the Outer Shrine only → the Inner Shrine; the reach takes in both
+UPDATE attractions SET lat = -42.15494, lng = 148.29357, footprint_radius_m = 5000 WHERE id = 'wikidata:Q930677';  -- No. 415 Wineglass Bay (the Freycinet park row): was 11 km north of the lookout
+UPDATE attractions SET lat = -39.13547, lng = 175.65034, footprint_radius_m = 9000 WHERE id = 'icon:Q2441670';  -- No. 417 Tongariro Alpine Crossing: was one end of the track → Red Crater; the reach takes in both car parks
+UPDATE attractions SET lat = -44.00335, lng = 170.48247, footprint_radius_m = 4000 WHERE id = 'icon:Q1194022';  -- No. 266 Lake Tekapo: was mid-lake, 12 km from the village and the Church of the Good Shepherd
+
+-- ── FIRST THOUSAND ── two rows for one place: the wrongly placed or art-less twin is retired, the right one stays (nothing deleted) (9)
+UPDATE attractions SET class_ban = 'duplicate' WHERE id = 'icon:monument-valley' AND name = 'Monument Valley' AND (class_ban IS NULL OR class_ban = '');  -- No. 176: this row sat 9 km west of the valley with a 400 m reach; icon:Q192017 is at the visitor centre
+UPDATE attractions SET class_ban = 'duplicate' WHERE id = 'icon:Q1519' AND name = 'Louvre Abu Dhabi' AND (class_ban IS NULL OR class_ban = '');  -- No. 232: this row sat in downtown Abu Dhabi, 9 km away, under the city's own number; wikidata:Q3176133 is the museum
+UPDATE attractions SET class_ban = 'duplicate' WHERE id = 'icon:Q834893' AND name = 'Kinabalu Park' AND (class_ban IS NULL OR class_ban = '');  -- No. 764 Mount Kinabalu: this row sat 13 km from the summit; icon:Q60967 is on it
+UPDATE attractions SET class_ban = 'duplicate' WHERE id = 'wikidata:Q48821' AND name = 'Kennedy Space Center' AND (class_ban IS NULL OR class_ban = '');  -- No. 280: this row sat at the launch area, 7 km from the Visitor Complex row, which shows the same drawing
+UPDATE attractions SET class_ban = 'duplicate' WHERE id = 'icon:glaciar-perito-moreno' AND name = 'Glaciar Perito Moreno' AND (class_ban IS NULL OR class_ban = '');  -- No. 191: a second row for the glacier
+UPDATE attractions SET class_ban = 'duplicate' WHERE id = 'icon:esclusas-de-miraflores' AND name = 'Esclusas de Miraflores' AND (class_ban IS NULL OR class_ban = '');  -- No. 287: an art-less second row at Miraflores
+UPDATE attractions SET class_ban = 'duplicate' WHERE id = 'icon:Q200521' AND name = 'Brimstone Hill Fortress National Park' AND (class_ban IS NULL OR class_ban = '');  -- No. 938: an art-less second row at the fortress
+UPDATE attractions SET class_ban = 'duplicate' WHERE id = 'wikidata:Q10825651' AND name = 'The Erawan Falls' AND (class_ban IS NULL OR class_ban = '');  -- No. 742: a second row at the falls
+UPDATE attractions SET class_ban = 'duplicate' WHERE id = 'wikidata:Q824602' AND name = 'Puerto Princesa Subterranean River National Park' AND (class_ban IS NULL OR class_ban = '');  -- No. 262: an art-less second row at the river
+UPDATE attractions SET footprint_radius_m = 10000 WHERE id = 'icon:Q192017' AND footprint_radius_m IS NULL;  -- Monument Valley: the valley drive and Goulding's
+UPDATE attractions SET footprint_radius_m = 1000 WHERE id = 'icon:Q6389687' AND footprint_radius_m IS NULL;  -- Kennedy Space Center Visitor Complex
+
+-- ── FIRST THOUSAND ── the pin is right but the reach was 250 m to 6 km around a place nobody stands at (5)
+UPDATE attractions SET footprint_radius_m = 50000 WHERE id = 'icon:Q351' AND footprint_radius_m IS NULL;  -- No. 83 Yellowstone: the park's centre point; Old Faithful and Grand Prismatic are 28-30 km away
+UPDATE attractions SET footprint_radius_m = 120000 WHERE id = 'icon:Q38095' AND footprint_radius_m IS NULL;  -- No. 98 Galápagos: the middle of the archipelago; Santa Cruz, Isabela and San Cristóbal are 28-107 km away
+UPDATE attractions SET footprint_radius_m = 14000 WHERE id = 'wikidata:Q818475' AND footprint_radius_m IS NULL;  -- No. 263 Taal Volcano: the island is closed; it is seen from Tagaytay ridge, 11-13 km away
+UPDATE attractions SET footprint_radius_m = 16000 WHERE id = 'icon:Q1484' AND footprint_radius_m IS NULL;  -- No. 65 Mayon Volcano: the summit is off limits; Cagsawa, Daraga, Ligñon Hill and Legazpi are 10-15 km away
+UPDATE attractions SET footprint_radius_m = 8000 WHERE id = 'icon:Q111483' AND footprint_radius_m IS NULL;  -- No. 152 El Nido: the town centre only; Corong-Corong and Lio are 2-5 km away
+
+-- ── FIRST THOUSAND, PHILIPPINES ── three stamps a member could collect twice (two live rows, one drawing)
+UPDATE attractions SET lat = 11.975, lng = 120.215, footprint_radius_m = 15000 WHERE id = 'icon:Q1134477';  -- No. 768 Coron: this row (island centre, 4.8 km reach) takes the other's place: between town and island, 15 km reach
+UPDATE attractions SET class_ban = 'duplicate' WHERE id = 'icon:Q111414' AND name = 'Coron' AND (class_ban IS NULL OR class_ban = '');  -- the second Coron row
+UPDATE attractions SET class_ban = 'duplicate' WHERE id = 'icon:white-beach' AND name = 'White Beach' AND (class_ban IS NULL OR class_ban = '');  -- No. 153 Boracay: the second row; icon:Q855235 stays
+UPDATE attractions SET class_ban = 'duplicate' WHERE id = 'icon:kawasan-falls' AND name = 'Kawasan Falls' AND (class_ban IS NULL OR class_ban = '');  -- No. 394 Kawasan Falls: the second row, 590 m from the falls; icon:Q113639810 is on them
+UPDATE attractions SET footprint_radius_m = 800 WHERE id = 'icon:Q113639810' AND footprint_radius_m IS NULL;
+
+-- ── COUNTRY DRAWINGS THAT SHOWED NOWHERE ── the list had tied 33 drawings to rows already retired as duplicates. 21 are re-tied
+-- in the app with no database change (the Met, the Guggenheim, Centre Pompidou, the Tuileries…). These need the database:
+UPDATE attractions SET founder_scope = 'national' WHERE id = 'wikidata:Q457318' AND (founder_scope IS NULL OR founder_scope = 'local');  -- Grand Palais (Paris): the row that survived the duplicate pass was never made stampable
+UPDATE attractions SET founder_scope = 'regional' WHERE id = 'wikidata:Q2891136' AND (founder_scope IS NULL OR founder_scope = 'local');  -- National Memorial Cemetery of the Pacific (Honolulu): the same
+UPDATE attractions SET class_ban = NULL WHERE id = 'wikidata:Q1133309' AND class_ban = 'duplicate';  -- Dubai Aquarium: retired under The Dubai Mall, a row that carried the aquarium's Wikidata number
+UPDATE attractions SET qid = NULL WHERE id = 'curated:united-arab-emirates-dubai-the-dubai-mall' AND qid = 'Q1133309';
+UPDATE attractions SET class_ban = NULL WHERE id = 'wikidata:Q487036' AND class_ban = 'duplicate';  -- Myeong-dong Cathedral (Seoul): retired under the Myeongdong shopping district, which carried the cathedral's number
+UPDATE attractions SET qid = NULL WHERE id = 'icon:Q487036' AND name = 'Myeongdong' AND qid = 'Q487036';
+UPDATE attractions SET class_ban = NULL, qid = NULL, founder_scope = 'national' WHERE id = 'wikidata:Q1045876' AND city = 'Chiang Rai';  -- Wat Phra Kaew, Chiang Rai: carried Bangkok's number and was retired under Bangkok's temple
+UPDATE attractions SET class_ban = NULL, footprint_radius_m = 16000 WHERE id = 'curated:thailand-phuket-phang-nga-bay' AND class_ban = 'duplicate';  -- Phang Nga Bay: retired under James Bond Island, which carried the bay's number
+UPDATE attractions SET lat = 8.27463, lng = 98.50092, footprint_radius_m = 800, qid = NULL WHERE id = 'icon:Q717765';  -- James Bond Island: was the bay's centre point, 11 km from the island, 250 m reach
+INSERT OR IGNORE INTO attractions (id,name,category,lat,lng,city,country,source,source_id,footprint_radius_m,tier,scope,founder_scope,qid,popularity) VALUES ('icon:chiang-rai-night-bazaar','Chiang Rai Night Bazaar','market',19.90524,99.83407,'Chiang Rai','Thailand','stamp_art','chiang-rai-night-bazaar',400,'page','regional','regional',NULL,100000);  -- had been tied to a river beach 4 km away
+UPDATE attractions SET founder_scope = NULL WHERE id = 'wv:chiang-rai-chiang-rai-beach' AND founder_scope = 'regional';  -- that beach, made stampable by mistake
+INSERT OR IGNORE INTO attractions (id,name,category,lat,lng,city,country,source,source_id,footprint_radius_m,tier,scope,founder_scope,qid,popularity) VALUES ('icon:german-village-columbus','German Village','district',39.9464,-82.99285,'Columbus','United States','stamp_art','german-village',1200,'page','regional','regional',NULL,100000);  -- Columbus, Ohio: its row was never created (South Korea's German Village already had the id)
+INSERT OR IGNORE INTO attractions (id,name,category,lat,lng,city,country,source,source_id,footprint_radius_m,tier,scope,founder_scope,qid,popularity) VALUES ('icon:chiang-rai-clock-tower','Chiang Rai Clock Tower','landmark',19.90716,99.83099,'Chiang Rai','Thailand','stamp_art','chiang-rai-clock-tower',300,'page','regional','regional',NULL,100000);  -- had been tied to the same river beach
+-- Three US roadside stamps were drawn but never given a row:
+INSERT OR IGNORE INTO attractions (id,name,category,lat,lng,city,country,source,source_id,footprint_radius_m,tier,scope,founder_scope,qid,popularity) VALUES ('icon:worlds-largest-sycamore-stump','World''s Largest Sycamore Stump','landmark',40.46649,-86.14103,'Kokomo','United States','stamp_art','worlds-largest-sycamore-stump',500,'page','regional','regional',NULL,100000);  -- Highland Park, Kokomo, Indiana
+INSERT OR IGNORE INTO attractions (id,name,category,lat,lng,city,country,source,source_id,footprint_radius_m,tier,scope,founder_scope,qid,popularity) VALUES ('icon:worlds-largest-hand-dug-well','World''s Largest Hand-Dug Well','landmark',37.60343,-99.29445,'Greensburg','United States','stamp_art','worlds-largest-hand-dug-well',300,'page','regional','regional',NULL,100000);  -- the Big Well Museum, Greensburg, Kansas
+INSERT OR IGNORE INTO attractions (id,name,category,lat,lng,city,country,source,source_id,footprint_radius_m,tier,scope,founder_scope,qid,popularity) VALUES ('icon:worlds-largest-porch-swing','World''s Largest Porch Swing','landmark',40.16573,-97.5896,'Hebron','United States','stamp_art','worlds-largest-porch-swing',300,'page','regional','regional',NULL,100000);  -- Roosevelt Park, Hebron, Nebraska

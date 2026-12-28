@@ -1275,12 +1275,13 @@
    "dbId": "icon:Q990128",
    "row": "icon:Q990128",
    "status": "Stampable today",
-   "lat": 14.383333333333,
-   "lng": 99.116666666667,
+   "lat": 14.36829,
+   "lng": 99.1443,
    "qid": "Q990128",
    "drawn": "erawan-falls",
    "n": 68,
-   "file": "erawan-falls.png"
+   "file": "erawan-falls.png",
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Maeklong Railway Market",
@@ -4197,13 +4198,15 @@
    "category": "landmark",
    "slug": "chiang-rai-clock-tower",
    "source": "curated",
-   "row": "wv:chiang-rai-chiang-rai-beach",
+   "row": "icon:chiang-rai-clock-tower",
    "status": "In the database",
-   "lat": 19.91782,
-   "lng": 99.79341,
+   "lat": 19.90716,
+   "lng": 99.83099,
    "drawn": null,
    "n": 226,
-   "file": "chiang-rai-clock-tower.png"
+   "file": "chiang-rai-clock-tower.png",
+   "borrowed": "wv:chiang-rai-chiang-rai-beach",
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Chiang Rai Night Bazaar",
@@ -4214,13 +4217,15 @@
    "category": "market",
    "slug": "chiang-rai-night-bazaar",
    "source": "curated",
-   "row": "wv:chiang-rai-chiang-rai-beach",
+   "row": "icon:chiang-rai-night-bazaar",
    "status": "In the database",
-   "lat": 19.91782,
-   "lng": 99.79341,
+   "lat": 19.90524,
+   "lng": 99.83407,
    "drawn": null,
    "n": 227,
-   "file": "chiang-rai-night-bazaar.png"
+   "file": "chiang-rai-night-bazaar.png",
+   "borrowed": "wv:chiang-rai-chiang-rai-beach",
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Doi Pha Tang",
@@ -7208,12 +7213,13 @@
    "dbId": "icon:Q717765",
    "row": "icon:Q717765",
    "status": "Stampable today",
-   "lat": 8.283333,
-   "lng": 98.6,
+   "lat": 8.27463,
+   "lng": 98.50092,
    "qid": "Q717765",
    "drawn": null,
    "n": 388,
-   "file": "james-bond-island.png"
+   "file": "james-bond-island.png",
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Similan Islands",

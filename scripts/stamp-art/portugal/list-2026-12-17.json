@@ -2280,12 +2280,13 @@
    "dbId": "icon:Q14299",
    "row": "icon:Q14299",
    "status": "Stampable today",
-   "lat": 41.983333333333334,
-   "lng": -2.9,
+   "lat": 41.19105,
+   "lng": -7.546,
    "qid": "Q14299",
    "drawn": "douro-valley",
    "n": 121,
-   "file": "douro-valley.png"
+   "file": "douro-valley.png",
+   "pin_src": "repin-2026-12-28:first-thousand"
   },
   {
    "name": "Bom Jesus do Monte",

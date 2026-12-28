@@ -5954,12 +5954,13 @@
    "dbId": "icon:Q367943",
    "row": "icon:Q367943",
    "status": "Stampable today",
-   "lat": -50.49321938689202,
-   "lng": -73.12798244937426,
+   "lat": -50.46926,
+   "lng": -73.03307,
    "qid": "Q367943",
    "drawn": "perito-moreno-glacier",
    "n": 319,
-   "file": "perito-moreno-glacier.png"
+   "file": "perito-moreno-glacier.png",
+   "pin_src": "repin-2026-12-28:first-thousand"
   },
   {
    "name": "Los Glaciares National Park",

@@ -65,12 +65,13 @@
    "slug": "centre-pompidou",
    "n": 12,
    "name": "Centre Pompidou",
-   "id": "curated:france-paris-centre-pompidou",
+   "id": "wikidata:Q178065",
    "ids": [
+    "wikidata:Q178065",
     "curated:france-paris-centre-pompidou"
    ],
    "rownames": [
-    "Centre Pompidou"
+    "Centre Georges Pompidou"
    ],
    "art_md5": "0820a25da72f59446c368513c3f185d6",
    "renamed": true,
@@ -95,12 +96,13 @@
    "slug": "jardin-du-luxembourg",
    "n": 14,
    "name": "Jardin du Luxembourg",
-   "id": "curated:france-paris-jardin-du-luxembourg",
+   "id": "curated:france-paris-luxembourg-gardens",
    "ids": [
+    "curated:france-paris-luxembourg-gardens",
     "curated:france-paris-jardin-du-luxembourg"
    ],
    "rownames": [
-    "Jardin du Luxembourg"
+    "Luxembourg Gardens"
    ],
    "art_md5": "bab66868f151aacb1ce8d274c77d0d94"
   },
@@ -165,12 +167,13 @@
    "slug": "musee-de-lorangerie",
    "n": 20,
    "name": "Musée de l'Orangerie",
-   "id": "curated:france-paris-mus-e-de-l-orangerie",
+   "id": "wikidata:Q726781",
    "ids": [
+    "wikidata:Q726781",
     "curated:france-paris-mus-e-de-l-orangerie"
    ],
    "rownames": [
-    "Musée de l'Orangerie"
+    "L'Orangerie"
    ],
    "art_md5": "46eb5c0547cefb3c5cc5cfce13ae207d"
   },
@@ -191,14 +194,14 @@
    "slug": "musee-marmottan-monet",
    "n": 22,
    "name": "Musée Marmottan Monet",
-   "id": "curated:france-paris-mus-e-marmottan-monet",
+   "id": "wikidata:Q1327886",
    "ids": [
+    "wikidata:Q1327886",
     "curated:france-paris-mus-e-marmottan-monet",
     "wv:paris-musee-marmottan-monet"
    ],
    "rownames": [
-    "Musée Marmottan Monet",
-    "Musée Marmottan-Monet"
+    "Musée Marmottan"
    ],
    "art_md5": "721327cd477aa1be0a27615d347d0988"
   },
@@ -232,12 +235,13 @@
    "slug": "musee-de-cluny",
    "n": 25,
    "name": "Musée de Cluny",
-   "id": "curated:france-paris-mus-e-de-cluny",
+   "id": "wikidata:Q1124095",
    "ids": [
+    "wikidata:Q1124095",
     "curated:france-paris-mus-e-de-cluny"
    ],
    "rownames": [
-    "Musée de Cluny"
+    "Musée National Du Moyen Âge"
    ],
    "art_md5": "c37694569cf9793d51531e9a8c28bba0"
   },
@@ -272,12 +276,13 @@
    "slug": "grand-palais",
    "n": 28,
    "name": "Grand Palais",
-   "id": "curated:france-paris-grand-palais",
+   "id": "wikidata:Q457318",
    "ids": [
+    "wikidata:Q457318",
     "curated:france-paris-grand-palais"
    ],
    "rownames": [
-    "Grand Palais"
+    "Le Grand Palais"
    ],
    "art_md5": "2e181fbf2b3dfb8026dabce0ad00c2a7"
   },
@@ -285,12 +290,13 @@
    "slug": "petit-palais",
    "n": 29,
    "name": "Petit Palais",
-   "id": "curated:france-paris-petit-palais",
+   "id": "wikidata:Q820892",
    "ids": [
+    "wikidata:Q820892",
     "curated:france-paris-petit-palais"
    ],
    "rownames": [
-    "Petit Palais"
+    "Musée du Petit Palais"
    ],
    "art_md5": "9648fb669ce3ef86e6afecb17b37edff"
   },
@@ -324,12 +330,13 @@
    "slug": "tuileries-garden",
    "n": 32,
    "name": "Tuileries Garden",
-   "id": "curated:france-paris-tuileries-garden",
+   "id": "wikidata:Q818517",
    "ids": [
+    "wikidata:Q818517",
     "curated:france-paris-tuileries-garden"
    ],
    "rownames": [
-    "Tuileries Garden"
+    "Jardin des Tuileries"
    ],
    "art_md5": "8080eb5d987750ead3ef62796098fe8a"
   },
@@ -546,12 +553,13 @@
    "slug": "canal-saint-martin",
    "n": 49,
    "name": "Canal Saint-Martin",
-   "id": "curated:france-paris-canal-saint-martin",
+   "id": "wikidata:Q860172",
    "ids": [
+    "wikidata:Q860172",
     "curated:france-paris-canal-saint-martin"
    ],
    "rownames": [
-    "Canal Saint-Martin"
+    "Promenade Canal St. Martin"
    ],
    "art_md5": "ea5a3c57d52249e3c7adf25f9158c7b0"
   },
@@ -655,12 +663,13 @@
    "slug": "saint-sulpice",
    "n": 58,
    "name": "Saint-Sulpice",
-   "id": "curated:france-paris-saint-sulpice-paris",
+   "id": "wikidata:Q295844",
    "ids": [
+    "wikidata:Q295844",
     "curated:france-paris-saint-sulpice-paris"
    ],
    "rownames": [
-    "Saint-Sulpice, Paris"
+    "Eglise de Saint Sulpice"
    ],
    "art_md5": "b58809edc714898c1db2813a5ec10200"
   },
