@@ -399,10 +399,10 @@
 "label": "Pushkar Fair"
 },
 "ranakpur-jain-temple": {
-"lat": 25.135,
-"lng": 73.447,
+"lat": 25.11602,
+"lng": 73.47194,
 "qid": "Q12448686",
-"src": "wikidata",
+"src": "repin-2026-12-28:osm",
 "label": "Ranakpur Jain Temple"
 },
 "keoladeo-national-park": {
@@ -929,9 +929,9 @@
 "label": "Trek Registration & Permit Office"
 },
 "kheerganga-trek": {
-"lat": 32.01,
-"lng": 77.44,
-"src": "hand-approx"
+"lat": 31.99187,
+"lng": 77.50974,
+"src": "repin-2026-12-28:wikidata"
 },
 "hemkund-sahib": {
 "lat": 30.69875,
@@ -981,10 +981,10 @@
 "label": "Tickets Sajjan Garh - Monsoon Palace"
 },
 "kuldhara-abandoned-village": {
-"lat": 15.59113,
-"lng": 74.29888,
+"lat": 26.86988,
+"lng": 70.78512,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Kalavanti Abandoned Village"
 },
 "bundi-palace-stepwells": {
@@ -995,10 +995,10 @@
 "label": "Daulat Niwas Bundi"
 },
 "mandawa-havelis": {
-"lat": 18.803,
-"lng": 72.88074,
+"lat": 28.05584,
+"lng": 75.14839,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Mandawa"
 },
 "nathdwara-shrinathji-temple": {
@@ -1122,10 +1122,10 @@
 "src": "hand"
 },
 "murudeshwar-temple": {
-"lat": 12.92725,
-"lng": 77.5734,
+"lat": 14.09362,
+"lng": 74.48383,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:wikipedia",
 "label": "Murudeshwar Mansion"
 },
 "belur-chennakeshava-temple": {
@@ -1204,10 +1204,10 @@
 "label": "Rockfort Honda"
 },
 "chettinad-mansions": {
-"lat": 10.07384,
-"lng": 77.06217,
+"lat": 10.17441,
+"lng": 78.77982,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Sri Ashvini Karaikudi Chettinad Restaurant"
 },
 "velankanni-basilica": {
@@ -1307,10 +1307,10 @@
 "label": "Karwar"
 },
 "kudremukh": {
-"lat": 13.25397,
-"lng": 75.18309,
+"lat": 13.12557,
+"lng": 75.27482,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Kudremukh National Park"
 },
 "papikondalu": {
@@ -1335,10 +1335,10 @@
 "label": "Belur Math"
 },
 "darjeeling-tea-gardens": {
-"lat": 23.23543,
-"lng": 77.40111,
+"lat": 27.0511,
+"lng": 88.25853,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Premlata Darjeeling Tea House"
 },
 "jagannath-temple-puri": {
@@ -1377,10 +1377,10 @@
 "label": "New Market"
 },
 "kumartuli": {
-"lat": 26.51639,
-"lng": 88.24278,
+"lat": 22.6,
+"lng": 88.3614,
 "qid": "Q79071969",
-"src": "wikidata",
+"src": "repin-2026-12-28:wikipedia",
 "label": "Kumartuli Primary School"
 },
 "science-city-kolkata": {
@@ -1461,10 +1461,10 @@
 "label": "Vikramshila Gangetic Dolphin WLS"
 },
 "dalma-wildlife-sanctuary": {
-"lat": 21.12989,
-"lng": 70.95722,
+"lat": 22.90417,
+"lng": 86.21639,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:wikidata",
 "label": "Gir Wildlife Sanctuary"
 },
 "living-root-bridges": {
@@ -1576,10 +1576,10 @@
 "label": "Laitlum Grand Canyon"
 },
 "zuluk-silk-route": {
-"lat": 21.23634,
-"lng": 81.68602,
+"lat": 27.25257,
+"lng": 88.77726,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Silk route"
 },
 "ravangla-buddha-park": {

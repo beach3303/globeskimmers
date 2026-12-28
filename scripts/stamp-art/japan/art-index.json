@@ -73,10 +73,9 @@
    "slug": "shinjuku-gyoen",
    "n": 10,
    "name": "Shinjuku Gyoen",
-   "id": "wikidata:Q776863",
+   "id": "curated:japan-tokyo-shinjuku-gyoen-national-garden",
    "ids": [
-    "curated:japan-tokyo-shinjuku-gyoen-national-garden",
-    "wikidata:Q776863"
+    "curated:japan-tokyo-shinjuku-gyoen-national-garden"
    ],
    "rownames": [
     "Shinjuku Gyoen National Garden"
@@ -193,12 +192,12 @@
    "slug": "tokyo-metropolitan-government-building",
    "n": 20,
    "name": "Tokyo Metropolitan Government Building",
-   "id": "curated:japan-tokyo-tokyo-metropolitan-government-building",
+   "id": "wikidata:Q111973",
    "ids": [
-    "curated:japan-tokyo-tokyo-metropolitan-government-building"
+    "wikidata:Q111973"
    ],
    "rownames": [
-    "Tokyo Metropolitan Government Building"
+    "Tokyo Metropolitan Government Center"
    ],
    "art_md5": "d30e08dd2f2725731957707e7a3e1ff3"
   },
@@ -245,12 +244,12 @@
    "slug": "zojo-ji",
    "n": 26,
    "name": "Zojo-ji",
-   "id": "curated:japan-tokyo-z-j-ji",
+   "id": "wikidata:Q249139",
    "ids": [
-    "curated:japan-tokyo-z-j-ji"
+    "wikidata:Q249139"
    ],
    "rownames": [
-    "Zōjō-ji"
+    "Zōjō-ji Temple"
    ],
    "art_md5": "e049ac8f2b06fd3c8ba4fce3e43f882b"
   },
@@ -613,12 +612,12 @@
    "slug": "hase-dera",
    "n": 58,
    "name": "Hase-dera",
-   "id": "icon:Q1457787",
+   "id": "wikidata:Q1457787",
    "ids": [
-    "icon:Q1457787"
+    "wikidata:Q1457787"
    ],
    "rownames": [
-    "Hase-dera"
+    "Hasedera"
    ],
    "art_md5": "83b993b26dc1c1ab7b6756c6f5eb8baa"
   },
@@ -1283,9 +1282,9 @@
    "slug": "shiraito-falls",
    "n": 111,
    "name": "Shiraito Falls",
-   "id": "wikidata:Q11580293",
+   "id": "icon:shiraito-falls",
    "ids": [
-    "wikidata:Q11580293"
+    "icon:shiraito-falls"
    ],
    "rownames": [
     "Shiraito Falls"
@@ -2072,9 +2071,9 @@
    "slug": "gion",
    "n": 172,
    "name": "Gion",
-   "id": "wikidata:Q926312",
+   "id": "icon:gion",
    "ids": [
-    "wikidata:Q926312"
+    "icon:gion"
    ],
    "rownames": [
     "Gion"
@@ -3457,12 +3456,12 @@
    "slug": "sand-museum-tottori",
    "n": 281,
    "name": "Sand Museum Tottori",
-   "id": "wikidata:Q780905",
+   "id": "icon:sand-museum-tottori",
    "ids": [
-    "wikidata:Q780905"
+    "icon:sand-museum-tottori"
    ],
    "rownames": [
-    "Tottori Sand Dunes"
+    "Sand Museum Tottori"
    ],
    "art_md5": "81ed1f36089959c121a2fddc5ca24f85"
   },

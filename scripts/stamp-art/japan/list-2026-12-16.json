@@ -192,14 +192,16 @@
    "category": "garden",
    "slug": "shinjuku-gyoen",
    "source": "curated",
-   "row": "wikidata:Q776863",
+   "row": "curated:japan-tokyo-shinjuku-gyoen-national-garden",
    "status": "Stampable today",
-   "lat": 35.687258,
-   "lng": 139.713791,
+   "lat": 35.6852,
+   "lng": 139.71,
    "qid": "Q776863",
    "drawn": null,
    "n": 10,
-   "file": "shinjuku-gyoen.png"
+   "file": "shinjuku-gyoen.png",
+   "borrowed": "wikidata:Q776863",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Ueno Park",
@@ -378,14 +380,16 @@
    "category": "tower",
    "slug": "tokyo-metropolitan-government-building",
    "source": "curated",
-   "row": "curated:japan-tokyo-tokyo-metropolitan-government-building",
-   "status": "In the database",
-   "lat": 35.689509,
-   "lng": 139.691813,
+   "row": "wikidata:Q111973",
+   "status": "Stampable today",
+   "lat": 35.68951,
+   "lng": 139.69171,
    "qid": "Q111973",
    "drawn": null,
    "n": 20,
-   "file": "tokyo-metropolitan-government-building.png"
+   "file": "tokyo-metropolitan-government-building.png",
+   "borrowed": "curated:japan-tokyo-tokyo-metropolitan-government-building",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Shibuya Sky",
@@ -491,14 +495,16 @@
    "category": "temple",
    "slug": "zojo-ji",
    "source": "curated",
-   "row": "curated:japan-tokyo-z-j-ji",
-   "status": "In the database",
+   "row": "wikidata:Q249139",
+   "status": "Stampable today",
    "lat": 35.657479,
    "lng": 139.748376,
    "qid": "Q249139",
    "drawn": null,
    "n": 26,
-   "file": "zojo-ji.png"
+   "file": "zojo-ji.png",
+   "borrowed": "curated:japan-tokyo-z-j-ji",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Hamarikyu Gardens",
@@ -853,10 +859,11 @@
    "drawn": null,
    "n": 45,
    "file": "ogasawara-islands.png",
-   "lat": 24.78033,
-   "lng": 141.32059,
+   "lat": 27.08476,
+   "lng": 142.19864,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Asakusa Shrine",
@@ -1086,15 +1093,17 @@
    "category": "temple",
    "slug": "hase-dera",
    "source": "curated",
-   "row": null,
-   "status": "Not in the database",
+   "row": "wikidata:Q1457787",
+   "status": "Stampable today",
    "drawn": null,
    "n": 58,
    "file": "hase-dera.png",
-   "lat": 34.53583,
-   "lng": 135.90694,
+   "lat": 35.312985,
+   "lng": 139.533931,
    "pin": "wikidata",
-   "qid": "Q1457787"
+   "qid": "Q1457787",
+   "borrowed": null,
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Tsurugaoka Hachimangu",
@@ -1872,10 +1881,11 @@
    "drawn": null,
    "n": 100,
    "file": "mount-asama-onioshidashi.png",
-   "lat": 35.72005,
-   "lng": 139.10226,
+   "lat": 36.44383,
+   "lng": 138.53249,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Kitain Temple",
@@ -2071,14 +2081,17 @@
    "category": "waterfall",
    "slug": "shiraito-falls",
    "source": "curated",
-   "row": "wikidata:Q11580293",
-   "status": "In the database",
-   "lat": 36.410172,
-   "lng": 138.592677,
-   "qid": "Q11580293",
+   "row": null,
+   "status": "Not in the database",
+   "lat": 35.31299,
+   "lng": 138.58722,
+   "qid": null,
    "drawn": null,
    "n": 111,
-   "file": "shiraito-falls.png"
+   "file": "shiraito-falls.png",
+   "borrowed": "wikidata:Q11580293",
+   "pin": "hand",
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Zenko-ji",
@@ -2094,10 +2107,11 @@
    "drawn": null,
    "n": 112,
    "file": "zenko-ji.png",
-   "lat": 35.71229,
-   "lng": 139.74919,
+   "lat": 36.66142,
+   "lng": 138.18766,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Kamikochi",
@@ -2808,10 +2822,11 @@
    "drawn": null,
    "n": 150,
    "file": "wajima-morning-market.png",
-   "lat": 41.77224,
-   "lng": 140.72482,
+   "lat": 37.39554,
+   "lng": 136.90359,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Toyama Glass Art Museum",
@@ -3213,14 +3228,17 @@
    "slug": "gion",
    "source": "curated",
    "dbId": "wikidata:Q926312",
-   "row": "wikidata:Q926312",
-   "status": "Stampable today",
-   "lat": 33.593807,
-   "lng": 130.413587,
-   "qid": "Q926312",
+   "row": null,
+   "status": "Not in the database",
+   "lat": 35.00469,
+   "lng": 135.7784,
+   "qid": null,
    "drawn": null,
    "n": 172,
-   "file": "gion.png"
+   "file": "gion.png",
+   "borrowed": "wikidata:Q926312",
+   "pin": "hand",
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Nijo Castle",
@@ -4293,10 +4311,11 @@
    "drawn": null,
    "n": 229,
    "file": "shirahama-beach.png",
-   "lat": 35.18915,
-   "lng": 139.01197,
+   "lat": 33.68162,
+   "lng": 135.34469,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Okunoin Cemetery Koyasan",
@@ -5252,10 +5271,11 @@
    "drawn": null,
    "n": 280,
    "file": "mount-daisen.png",
-   "lat": 35.08109,
-   "lng": 138.97341,
+   "lat": 35.37119,
+   "lng": 133.54317,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Sand Museum Tottori",
@@ -5266,14 +5286,17 @@
    "category": "museum",
    "slug": "sand-museum-tottori",
    "source": "curated",
-   "row": "wikidata:Q780905",
-   "status": "Stampable today",
-   "lat": 35.54,
-   "lng": 134.2275,
-   "qid": "Q780905",
+   "row": null,
+   "status": "Not in the database",
+   "lat": 35.53965,
+   "lng": 134.23834,
+   "qid": null,
    "drawn": null,
    "n": 281,
-   "file": "sand-museum-tottori.png"
+   "file": "sand-museum-tottori.png",
+   "borrowed": "wikidata:Q780905",
+   "pin": "hand",
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Mizuki Shigeru Road",
@@ -5326,10 +5349,11 @@
    "drawn": null,
    "n": 284,
    "file": "oki-islands.png",
-   "lat": 26.52,
-   "lng": 128.053,
+   "lat": 36.21349,
+   "lng": 133.31151,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Hagi Castle Town",
@@ -5721,10 +5745,11 @@
    "drawn": null,
    "n": 305,
    "file": "mount-tsurugi.png",
-   "lat": 42.84871,
-   "lng": 142.88506,
+   "lat": 33.85358,
+   "lng": 134.09429,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Katsurahama Beach",
@@ -5816,10 +5841,11 @@
    "drawn": null,
    "n": 310,
    "file": "tokushima-castle-site.png",
-   "lat": 33.63468,
-   "lng": 134.37568,
+   "lat": 34.07506,
+   "lng": 134.55457,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Ozu Castle",
@@ -6854,10 +6880,11 @@
    "drawn": null,
    "n": 365,
    "file": "kirishima-open-air-museum.png",
-   "lat": 35.24428,
-   "lng": 139.05208,
+   "lat": 31.94041,
+   "lng": 130.78002,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Churaumi Aquarium",
@@ -7952,10 +7979,11 @@
    "drawn": null,
    "n": 424,
    "file": "chuson-ji-golden-hall.png",
-   "lat": 35.05504,
-   "lng": 135.66963,
+   "lat": 39.001361,
+   "lng": 141.099889,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:wikidata"
   },
   {
    "name": "Zao Fox Village",
@@ -8199,10 +8227,11 @@
    "drawn": null,
    "n": 437,
    "file": "morioka-castle-site.png",
-   "lat": 33.16098,
-   "lng": 130.40118,
+   "lat": 39.69995,
+   "lng": 141.15001,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:wikipedia"
   },
   {
    "name": "Zuigan-ji",

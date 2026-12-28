@@ -280,10 +280,10 @@
 "label": "Shinshu-Rikugien-hi"
 },
 "ogasawara-islands": {
-"lat": 24.78033,
-"lng": 141.32059,
+"lat": 27.08476,
+"lng": 142.19864,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Bonin Islands"
 },
 "asakusa-shrine": {
@@ -416,10 +416,10 @@
 "label": "Rinnō-ji Treasure House (Homotsuden)"
 },
 "mount-asama-onioshidashi": {
-"lat": 35.72005,
-"lng": 139.10226,
+"lat": 36.44383,
+"lng": 138.53249,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Asama Mountain"
 },
 "fuji-five-lakes-kawaguchiko": {
@@ -442,10 +442,10 @@
 "label": "Tateyama Kurobe Alpine Route"
 },
 "zenko-ji": {
-"lat": 35.71229,
-"lng": 139.74919,
+"lat": 36.66142,
+"lng": 138.18766,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Zenko-ji"
 },
 "kamikochi": {
@@ -580,10 +580,10 @@
 "label": "Noto-Satoyama Airport IC"
 },
 "wajima-morning-market": {
-"lat": 41.77224,
-"lng": 140.72482,
+"lat": 37.39554,
+"lng": 136.90359,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Hakodate Morning Market"
 },
 "naeba-yuzawa-ski": {
@@ -793,10 +793,10 @@
 "label": "Kinosaki-Onsen"
 },
 "shirahama-beach": {
-"lat": 35.18915,
-"lng": 139.01197,
+"lat": 33.68162,
+"lng": 135.34469,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Shirahama  Beach"
 },
 "lake-biwa": {
@@ -953,10 +953,10 @@
 "label": "縮景園, 11, 中区, 広島市, 広島県, 730-0014, 日本"
 },
 "mount-daisen": {
-"lat": 35.08109,
-"lng": 138.97341,
+"lat": 35.37119,
+"lng": 133.54317,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Mount Daisen"
 },
 "mizuki-shigeru-road": {
@@ -967,10 +967,10 @@
 "label": "Shigeru Mizuki Road Guide Map"
 },
 "oki-islands": {
-"lat": 26.52,
-"lng": 128.053,
+"lat": 36.21349,
+"lng": 133.31151,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Ryukyu Islands"
 },
 "ruriko-ji-pagoda": {
@@ -1033,10 +1033,10 @@
 "label": "Teshima Art Museum"
 },
 "mount-tsurugi": {
-"lat": 42.84871,
-"lng": 142.88506,
+"lat": 33.85358,
+"lng": 134.09429,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Mount Tsurugi"
 },
 "katsurahama-beach": {
@@ -1068,10 +1068,10 @@
 "label": "Hirome market"
 },
 "tokushima-castle-site": {
-"lat": 33.63468,
-"lng": 134.37568,
+"lat": 34.07506,
+"lng": 134.55457,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Site of Kashima Castle"
 },
 "zentsu-ji": {
@@ -1274,10 +1274,10 @@
 "label": "Yatai Neo-Nakasu Area"
 },
 "kirishima-open-air-museum": {
-"lat": 35.24428,
-"lng": 139.05208,
+"lat": 31.94041,
+"lng": 130.78002,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:osm",
 "label": "Hakone Open-Air Museum"
 },
 "yonaha-maehama-beach": {
@@ -1501,10 +1501,10 @@
 "label": "Oirase Keiryu Onsen Ski Area"
 },
 "chuson-ji-golden-hall": {
-"lat": 35.05504,
-"lng": 135.66963,
+"lat": 39.001361,
+"lng": 141.099889,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:wikidata",
 "label": "Golden Hall"
 },
 "kakunodate-samurai-district": {
@@ -1569,10 +1569,10 @@
 "label": "Jōdogahama"
 },
 "morioka-castle-site": {
-"lat": 33.16098,
-"lng": 130.40118,
+"lat": 39.69995,
+"lng": 141.15001,
 "qid": null,
-"src": "photon",
+"src": "repin-2026-12-28:wikipedia",
 "label": "The site of Yanagawa Castle Donjon foundation"
 },
 "zuigan-ji": {

@@ -117,14 +117,16 @@
    "slug": "jama-masjid",
    "source": "curated",
    "dbId": "wikidata:Q6127147",
-   "row": "wikidata:Q6127147",
+   "row": "wikidata:Q233678",
    "status": "Stampable today",
-   "lat": 27.181944,
-   "lng": 78.016111,
-   "qid": "Q6127147",
+   "lat": 28.650833,
+   "lng": 77.233056,
+   "qid": "Q233678",
    "drawn": null,
    "n": 6,
-   "file": "jama-masjid.png"
+   "file": "jama-masjid.png",
+   "borrowed": "wikidata:Q6127147",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Akshardham Temple",
@@ -136,14 +138,16 @@
    "slug": "akshardham-temple",
    "source": "curated",
    "dbId": "wikidata:Q1852046",
-   "row": "wikidata:Q1852046",
+   "row": "wikidata:Q1849858",
    "status": "Stampable today",
-   "lat": 23.229167,
-   "lng": 72.674167,
-   "qid": "Q1852046",
+   "lat": 28.6125,
+   "lng": 77.2773,
+   "qid": "Q1849858",
    "drawn": null,
    "n": 7,
-   "file": "akshardham-temple.png"
+   "file": "akshardham-temple.png",
+   "borrowed": "wikidata:Q1852046",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Chandni Chowk",
@@ -510,14 +514,17 @@
    "category": "district",
    "slug": "jama-masjid-rooftop-karims-lane",
    "source": "curated",
-   "row": "wikidata:Q233678",
-   "status": "Stampable today",
-   "lat": 28.650833,
-   "lng": 77.233056,
-   "qid": "Q233678",
+   "row": null,
+   "status": "Not in the database",
+   "lat": 28.64943,
+   "lng": 77.23374,
+   "qid": null,
    "drawn": null,
    "n": 27,
-   "file": "jama-masjid-rooftop-karims-lane.png"
+   "file": "jama-masjid-rooftop-karims-lane.png",
+   "borrowed": "wikidata:Q233678",
+   "pin": "hand",
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Sunder Nursery",
@@ -930,13 +937,16 @@
    "category": "district",
    "slug": "shimla-mall-road-the-ridge",
    "source": "curated",
-   "row": "wv:mussoorie-the-mall-road",
-   "status": "In the database",
-   "lat": 30.454893,
-   "lng": 78.08378,
+   "row": "wikidata:Q437425",
+   "status": "Stampable today",
+   "lat": 31.10444,
+   "lng": 77.17372,
    "drawn": null,
    "n": 50,
-   "file": "shimla-mall-road-the-ridge.png"
+   "file": "shimla-mall-road-the-ridge.png",
+   "borrowed": "wv:mussoorie-the-mall-road",
+   "qid": "Q437425",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Kalka-Shimla Toy Train",
@@ -947,14 +957,17 @@
    "category": "experience",
    "slug": "kalka-shimla-toy-train",
    "source": "curated",
-   "row": "wikidata:Q1639512",
-   "status": "Stampable today",
-   "lat": 12.33395,
-   "lng": 76.65354,
-   "qid": "Q1639512",
+   "row": null,
+   "status": "Not in the database",
+   "lat": 31.10247,
+   "lng": 77.16006,
+   "qid": null,
    "drawn": null,
    "n": 51,
-   "file": "kalka-shimla-toy-train.png"
+   "file": "kalka-shimla-toy-train.png",
+   "borrowed": "wikidata:Q1639512",
+   "pin": "hand",
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Manali Old Town & Hadimba Temple",
@@ -1545,14 +1558,17 @@
    "category": "museum",
    "slug": "partition-museum",
    "source": "curated",
-   "row": "wikidata:Q120913042",
-   "status": "In the database",
-   "lat": 28.663,
-   "lng": 77.233,
-   "qid": "Q120913042",
+   "row": null,
+   "status": "Not in the database",
+   "lat": 31.6257,
+   "lng": 74.87905,
+   "qid": null,
    "drawn": null,
    "n": 83,
-   "file": "partition-museum.png"
+   "file": "partition-museum.png",
+   "borrowed": "wikidata:Q120913042",
+   "pin": "hand",
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Virasat-e-Khalsa",
@@ -1796,10 +1812,11 @@
    "drawn": null,
    "n": 96,
    "file": "kheerganga-trek.png",
-   "lat": 32.01,
-   "lng": 77.44,
+   "lat": 31.99187,
+   "lng": 77.50974,
    "pin": "hand-approx",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:wikidata"
   },
   {
    "name": "Dalhousie",
@@ -2638,14 +2655,17 @@
    "slug": "jag-mandir",
    "source": "curated",
    "dbId": "wikidata:Q3160448",
-   "row": "wikidata:Q3160448",
-   "status": "Stampable today",
-   "lat": 25.18301,
-   "lng": 75.84936,
-   "qid": "Q3160448",
+   "row": null,
+   "status": "Not in the database",
+   "lat": 24.56748,
+   "lng": 73.67807,
+   "qid": null,
    "drawn": null,
    "n": 141,
-   "file": "jag-mandir.png"
+   "file": "jag-mandir.png",
+   "borrowed": "wikidata:Q3160448",
+   "pin": "hand",
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Sam Sand Dunes",
@@ -2792,10 +2812,11 @@
    "drawn": null,
    "n": 149,
    "file": "ranakpur-jain-temple.png",
-   "lat": 25.135,
-   "lng": 73.447,
+   "lat": 25.11602,
+   "lng": 73.47194,
    "pin": "wikidata",
-   "qid": "Q12448686"
+   "qid": "Q12448686",
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Dilwara Temples",
@@ -3028,14 +3049,17 @@
    "category": "market",
    "slug": "clock-tower-sardar-market",
    "source": "curated",
-   "row": "wikidata:Q28170038",
-   "status": "In the database",
-   "lat": 14.681141,
-   "lng": 77.596248,
-   "qid": "Q28170038",
+   "row": null,
+   "status": "Not in the database",
+   "lat": 26.29481,
+   "lng": 73.02386,
+   "qid": null,
    "drawn": null,
    "n": 162,
-   "file": "clock-tower-sardar-market.png"
+   "file": "clock-tower-sardar-market.png",
+   "borrowed": "wikidata:Q28170038",
+   "pin": "hand",
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Jagdish Temple",
@@ -3146,10 +3170,11 @@
    "drawn": null,
    "n": 168,
    "file": "kuldhara-abandoned-village.png",
-   "lat": 15.59113,
-   "lng": 74.29888,
+   "lat": 26.86988,
+   "lng": 70.78512,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Nakki Lake",
@@ -3203,10 +3228,11 @@
    "drawn": null,
    "n": 171,
    "file": "mandawa-havelis.png",
-   "lat": 18.803,
-   "lng": 72.88074,
+   "lat": 28.05584,
+   "lng": 75.14839,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Bhangarh Fort",
@@ -3650,14 +3676,17 @@
    "category": "temple",
    "slug": "shirdi-sai-baba-temple",
    "source": "curated",
-   "row": "wikidata:Q7498348",
-   "status": "In the database",
-   "lat": 12.98881,
-   "lng": 80.19428,
-   "qid": "Q7498348",
+   "row": null,
+   "status": "Not in the database",
+   "lat": 19.76681,
+   "lng": 74.47544,
+   "qid": null,
    "drawn": null,
    "n": 195,
-   "file": "shirdi-sai-baba-temple.png"
+   "file": "shirdi-sai-baba-temple.png",
+   "borrowed": "wikidata:Q7498348",
+   "pin": "hand",
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Shaniwar Wada",
@@ -4359,14 +4388,16 @@
    "category": "temple",
    "slug": "mahalaxmi-temple",
    "source": "curated",
-   "row": "wikidata:Q6732910",
-   "status": "In the database",
-   "lat": 16.694677,
-   "lng": 74.222388,
-   "qid": "Q6732910",
+   "row": "wikidata:Q6732911",
+   "status": "Stampable today",
+   "lat": 18.97771,
+   "lng": 72.80676,
+   "qid": "Q6732911",
    "drawn": null,
    "n": 233,
-   "file": "mahalaxmi-temple.png"
+   "file": "mahalaxmi-temple.png",
+   "borrowed": "wikidata:Q6732910",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Bandstand Promenade",
@@ -5700,10 +5731,11 @@
    "drawn": null,
    "n": 304,
    "file": "murudeshwar-temple.png",
-   "lat": 12.92725,
-   "lng": 77.5734,
+   "lat": 14.09362,
+   "lng": 74.48383,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:wikipedia"
   },
   {
    "name": "Belur Chennakeshava Temple",
@@ -6920,10 +6952,11 @@
    "drawn": null,
    "n": 369,
    "file": "chettinad-mansions.png",
-   "lat": 10.07384,
-   "lng": 77.06217,
+   "lat": 10.17441,
+   "lng": 78.77982,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Velankanni Basilica",
@@ -7143,15 +7176,17 @@
    "category": "temple",
    "slug": "srisailam-temple",
    "source": "curated",
-   "row": null,
-   "status": "Not in the database",
+   "row": "wikidata:Q2767976",
+   "status": "Stampable today",
    "drawn": null,
    "n": 381,
    "file": "srisailam-temple.png",
-   "lat": 9.67194,
-   "lng": 76.56124,
+   "lat": 16.07407,
+   "lng": 78.868149,
    "pin": "photon",
-   "qid": null
+   "qid": "Q2767976",
+   "borrowed": null,
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Salar Jung Museum",
@@ -7433,10 +7468,11 @@
    "drawn": null,
    "n": 396,
    "file": "kudremukh.png",
-   "lat": 13.25397,
-   "lng": 75.18309,
+   "lat": 13.12557,
+   "lng": 75.27482,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Papikondalu",
@@ -7640,10 +7676,11 @@
    "drawn": null,
    "n": 407,
    "file": "darjeeling-tea-gardens.png",
-   "lat": 23.23543,
-   "lng": 77.40111,
+   "lat": 27.0511,
+   "lng": 88.25853,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Sundarbans National Park",
@@ -7673,15 +7710,17 @@
    "category": "temple",
    "slug": "jagannath-temple-puri",
    "source": "curated",
-   "row": null,
-   "status": "Not in the database",
+   "row": "wikidata:Q1678260",
+   "status": "Stampable today",
    "drawn": null,
    "n": 409,
    "file": "jagannath-temple-puri.png",
-   "lat": 17.64789,
-   "lng": 83.13829,
+   "lat": 19.804722,
+   "lng": 85.818333,
    "pin": "photon",
-   "qid": null
+   "qid": "Q1678260",
+   "borrowed": null,
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Lingaraj Temple",
@@ -7867,10 +7906,11 @@
    "drawn": null,
    "n": 419,
    "file": "kumartuli.png",
-   "lat": 26.51639,
-   "lng": 88.24278,
+   "lat": 22.6,
+   "lng": 88.3614,
    "pin": "wikidata",
-   "qid": "Q79071969"
+   "qid": "Q79071969",
+   "pin_src": "repin-2026-12-28:wikipedia"
   },
   {
    "name": "Science City Kolkata",
@@ -8050,14 +8090,16 @@
    "category": "monument",
    "slug": "dhauli-shanti-stupa",
    "source": "curated",
-   "row": "wikidata:Q2090440",
+   "row": "wikidata:Q3498218",
    "status": "Stampable today",
-   "lat": 34.17374,
-   "lng": 77.57472,
-   "qid": "Q2090440",
+   "lat": 20.1923,
+   "lng": 85.8392,
+   "qid": "Q3498218",
    "drawn": null,
    "n": 429,
-   "file": "dhauli-shanti-stupa.png"
+   "file": "dhauli-shanti-stupa.png",
+   "borrowed": "wikidata:Q2090440",
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Mukteshwar Temple",
@@ -8142,14 +8184,17 @@
    "category": "monument",
    "slug": "vishwa-shanti-stupa-rajgir",
    "source": "curated",
-   "row": "wikidata:Q2090440",
-   "status": "Stampable today",
-   "lat": 34.17374,
-   "lng": 77.57472,
-   "qid": "Q2090440",
+   "row": null,
+   "status": "Not in the database",
+   "lat": 25.00451,
+   "lng": 85.44453,
+   "qid": null,
    "drawn": null,
    "n": 434,
-   "file": "vishwa-shanti-stupa-rajgir.png"
+   "file": "vishwa-shanti-stupa-rajgir.png",
+   "borrowed": "wikidata:Q2090440",
+   "pin": "hand",
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Golghar",
@@ -8332,10 +8377,11 @@
    "drawn": null,
    "n": 444,
    "file": "dalma-wildlife-sanctuary.png",
-   "lat": 21.12989,
-   "lng": 70.95722,
+   "lat": 22.90417,
+   "lng": 86.21639,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:wikidata"
   },
   {
    "name": "Jaldapara National Park",
@@ -8949,10 +8995,11 @@
    "drawn": null,
    "n": 477,
    "file": "zuluk-silk-route.png",
-   "lat": 21.23634,
-   "lng": 81.68602,
+   "lat": 27.25257,
+   "lng": 88.77726,
    "pin": "photon",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-28:osm"
   },
   {
    "name": "Ravangla Buddha Park",

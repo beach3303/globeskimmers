@@ -20,9 +20,9 @@
    "slug": "jama-masjid",
    "n": 6,
    "name": "Jama Masjid",
-   "id": "wikidata:Q6127147",
+   "id": "wikidata:Q233678",
    "ids": [
-    "wikidata:Q6127147"
+    "wikidata:Q233678"
    ],
    "rownames": [
     "Jama Masjid"
@@ -33,12 +33,12 @@
    "slug": "akshardham-temple",
    "n": 7,
    "name": "Akshardham Temple",
-   "id": "wikidata:Q1852046",
+   "id": "wikidata:Q1849858",
    "ids": [
-    "wikidata:Q1852046"
+    "wikidata:Q1849858"
    ],
    "rownames": [
-    "Akshardham Temple"
+    "Akshardham"
    ],
    "art_md5": "bf99ff3cd8703342af5b092994a0941c"
   },
@@ -293,12 +293,12 @@
    "slug": "jama-masjid-rooftop-karims-lane",
    "n": 27,
    "name": "Jama Masjid Rooftop & Karim's Lane",
-   "id": "wikidata:Q233678",
+   "id": "icon:jama-masjid-rooftop-karims-lane",
    "ids": [
-    "wikidata:Q233678"
+    "icon:jama-masjid-rooftop-karims-lane"
    ],
    "rownames": [
-    "Jama Masjid"
+    "Jama Masjid Rooftop & Karim's Lane"
    ],
    "art_md5": "99ba5b727be31e8bea6f82b52b2067fc"
   },
@@ -502,12 +502,12 @@
    "slug": "shimla-mall-road-the-ridge",
    "n": 50,
    "name": "Shimla Mall Road & The Ridge",
-   "id": "wv:mussoorie-the-mall-road",
+   "id": "wikidata:Q437425",
    "ids": [
-    "wv:mussoorie-the-mall-road"
+    "wikidata:Q437425"
    ],
    "rownames": [
-    "The Mall road"
+    "The Mall"
    ],
    "art_md5": "1e8000acfac2592b2d733436dc347f65"
   },
@@ -515,12 +515,12 @@
    "slug": "kalka-shimla-toy-train",
    "n": 51,
    "name": "Kalka-Shimla Toy Train",
-   "id": "wikidata:Q1639512",
+   "id": "icon:kalka-shimla-toy-train",
    "ids": [
-    "wikidata:Q1639512"
+    "icon:kalka-shimla-toy-train"
    ],
    "rownames": [
-    "Toy Train"
+    "Kalka-Shimla Toy Train"
    ],
    "art_md5": "2837513b0ee48388f1010177b2a1ec17"
   },
@@ -929,9 +929,9 @@
    "slug": "partition-museum",
    "n": 83,
    "name": "Partition Museum",
-   "id": "wikidata:Q120913042",
+   "id": "icon:partition-museum",
    "ids": [
-    "wikidata:Q120913042"
+    "icon:partition-museum"
    ],
    "rownames": [
     "Partition Museum"
@@ -1601,9 +1601,9 @@
    "slug": "jag-mandir",
    "n": 141,
    "name": "Jag Mandir",
-   "id": "wikidata:Q3160448",
+   "id": "icon:jag-mandir",
    "ids": [
-    "wikidata:Q3160448"
+    "icon:jag-mandir"
    ],
    "rownames": [
     "Jag Mandir"
@@ -1874,12 +1874,12 @@
    "slug": "clock-tower-sardar-market",
    "n": 162,
    "name": "Clock Tower & Sardar Market",
-   "id": "wikidata:Q28170038",
+   "id": "icon:clock-tower-sardar-market",
    "ids": [
-    "wikidata:Q28170038"
+    "icon:clock-tower-sardar-market"
    ],
    "rownames": [
-    "Clock Tower"
+    "Clock Tower & Sardar Market"
    ],
    "art_md5": "d74317e755d52b65e8c24ba0f157bcd5"
   },
@@ -2237,9 +2237,9 @@
    "slug": "shirdi-sai-baba-temple",
    "n": 195,
    "name": "Shirdi Sai Baba Temple",
-   "id": "wikidata:Q7498348",
+   "id": "icon:shirdi-sai-baba-temple",
    "ids": [
-    "wikidata:Q7498348"
+    "icon:shirdi-sai-baba-temple"
    ],
    "rownames": [
     "Shirdi Sai Baba Temple"
@@ -2731,12 +2731,12 @@
    "slug": "mahalaxmi-temple",
    "n": 233,
    "name": "Mahalaxmi Temple",
-   "id": "wikidata:Q6732910",
+   "id": "wikidata:Q6732911",
    "ids": [
-    "wikidata:Q6732910"
+    "wikidata:Q6732911"
    ],
    "rownames": [
-    "Mahalaxmi Temple"
+    "Mahalakshmi Temple"
    ],
    "art_md5": "c6f8dc92af54246ea7ae51c1023560b5"
   },
@@ -4573,12 +4573,12 @@
    "slug": "srisailam-temple",
    "n": 381,
    "name": "Srisailam Temple",
-   "id": "icon:srisailam-temple",
+   "id": "wikidata:Q2767976",
    "ids": [
-    "icon:srisailam-temple"
+    "wikidata:Q2767976"
    ],
    "rownames": [
-    "Srisailam Temple"
+    "Sri Brahmarambika Mallikarjuna Swamy Temple"
    ],
    "art_md5": "1dfffa099394565529037d373f84335f"
   },
@@ -4898,12 +4898,12 @@
    "slug": "jagannath-temple-puri",
    "n": 409,
    "name": "Jagannath Temple Puri",
-   "id": "icon:jagannath-temple-puri",
+   "id": "wikidata:Q1678260",
    "ids": [
-    "icon:jagannath-temple-puri"
+    "wikidata:Q1678260"
    ],
    "rownames": [
-    "Jagannath Temple Puri"
+    "Jagannath Temple"
    ],
    "art_md5": "14ecb48bcc8c24cdfd5fd1f525458f76"
   },
@@ -5158,12 +5158,12 @@
    "slug": "dhauli-shanti-stupa",
    "n": 429,
    "name": "Dhauli Shanti Stupa",
-   "id": "wikidata:Q2090440",
+   "id": "wikidata:Q3498218",
    "ids": [
-    "wikidata:Q2090440"
+    "wikidata:Q3498218"
    ],
    "rownames": [
-    "Shanti Stupa"
+    "Dhauli Giri"
    ],
    "art_md5": "4a3b3039b5b50ff6718815dc1e9a1971"
   },
@@ -5223,12 +5223,12 @@
    "slug": "vishwa-shanti-stupa-rajgir",
    "n": 434,
    "name": "Vishwa Shanti Stupa Rajgir",
-   "id": "wikidata:Q2090440",
+   "id": "icon:vishwa-shanti-stupa-rajgir",
    "ids": [
-    "wikidata:Q2090440"
+    "icon:vishwa-shanti-stupa-rajgir"
    ],
    "rownames": [
-    "Shanti Stupa"
+    "Vishwa Shanti Stupa Rajgir"
    ],
    "art_md5": "4d66351590d15b081807716fca4c5596"
   },

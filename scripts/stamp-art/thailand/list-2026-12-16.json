@@ -2623,13 +2623,15 @@
    "category": "temple",
    "slug": "wat-phra-that-doi-suthep",
    "source": "curated",
-   "row": "icon:wat-phra-that-doi-suthep",
+   "row": "icon:Q1517698",
    "status": "Stampable today",
    "lat": 18.8047,
    "lng": 98.9217,
    "drawn": "doi-suthep",
    "n": 141,
-   "file": "wat-phra-that-doi-suthep.png"
+   "file": "wat-phra-that-doi-suthep.png",
+   "dup_of": 741,
+   "pin_src": "repin-2026-12-28:row"
   },
   {
    "name": "Yi Peng Lantern Festival",
