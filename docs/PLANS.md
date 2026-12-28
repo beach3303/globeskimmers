@@ -6,7 +6,47 @@ changes; keep dates absolute. Item-level to-dos live in the pinned Launch Ledger
 (https://claude.ai/code/artifact/c1a784c9-8694-46df-b0e0-f4bffeb00843); IDs like G11 or N7
 point there.
 
-Last updated: 2026-12-27 (YouTube channel plan recorded + the Grok brief written; earlier: 2026-12-18 partnership money plan delivered; 34 country lists; earlier: 2026-12-16 PH 136–186 vintage + 3 new LIVE on R2; stamp audit + protected lists; the Founding stamp built; 12-13 course change played back; YC W27 declined 12-11; earlier: 2026-10-30 night (stores: 1.0.6 (17) + 1.0.10 (13) in review; luggage retired; onboarding country+keyboard fixes; follow pills undo; City Boards shelf upload-first; Virtual Passport tab → page)
+Last updated: 2026-12-27 (the daily open list added; seven countries + 80 US redraws shipped, OTA 1.0.2612280052; YouTube channel plan recorded + the Grok brief written; earlier: 2026-12-18 partnership money plan delivered; 34 country lists; earlier: 2026-12-16 PH 136–186 vintage + 3 new LIVE on R2; stamp audit + protected lists; the Founding stamp built; 12-13 course change played back; YC W27 declined 12-11; earlier: 2026-10-30 night (stores: 1.0.6 (17) + 1.0.10 (13) in review; luggage retired; onboarding country+keyboard fixes; follow pills undo; City Boards shelf upload-first; Virtual Passport tab → page)
+
+## Open now — the daily list (founder 2026-12-27: "remind me of what's still open on a daily basis and ask if completed")
+
+**The rule.** Once a day, Claude shows this list and asks the founder which of her items are completed: at the first reply of
+each day, and by a scheduled nudge in the working session (a session cron, re-armed weekly; it only fires while that session is
+open). Before asking, Claude checks whatever the repo, the database or Downloads can confirm, so she is never asked about something
+that can be seen. A completed item is struck here the same day with its date; a new open item is added the day it opens. Keep it
+short: the long tail lives further down this file and in the Launch Ledger. The held stamps stay in the "Still held" line.
+
+**Hers — to do**
+1. Redraw the 98 international stamps (Vietnam 26, France 21, South Korea 21, Mexico 14, UAE 6, Thailand 5, Italy 5); prompts in
+   `Claude outputs/intl-redraws/intl-redraw-prompts-2026-12-26.md`. Download the zip, tell Claude, Claude uploads.
+2. Download the zips for Norway, Sweden, Finland, Denmark, Cuba, Tanzania, Costa Rica, Kenya and Italy 319–422 (drawn, not on
+   this Mac). Tell Claude, Claude uploads.
+3. Grok, episode 1 (Philippines): paste the lineup reply (Kawasan Falls in for Binondo; keep Mayon) and "the update has shipped";
+   get the script back.
+4. Create the YouTube channel and the TikTok account with one handle (@globeskimmers, else @GlobeSkimmersHQ); give the names to
+   Grok and Claude.
+5. Sign in with Apple: regenerate the client secret (was due ~2026-12-09, six-month limit) — status unknown, ask.
+6. Optional: redraw Intramuros in the vintage style (episode 1's only odd stamp after the swap); the three US touch-ups
+   (`Claude outputs/us-redraws/us-touchups-2026-12-26.md`).
+
+**Hers — to decide**
+7. Half Dome: remove the US "Half Dome" stamp that duplicates first-thousand No. 174 Yosemite (Half Dome)?
+8. The video closing line: "There's a stamp for that. Make memories. Go collect your world." (in the brief now) or her original
+   ending "Collect your world."
+9. The spelling in videos: Globeskimmers (stores, site wordmark; in the brief now) or GlobeSkimmers (X, Facebook).
+10. "There's a stamp for that" in App Store screenshots (it echoes Apple's registered "There's an app for that").
+
+**Claude's**
+11. Town check of India's and Japan's live pins (907 places; never checked), then one SQL file for her.
+12. Town check of the 26 no-art countries' rows that never ran, then ONE single-file command per batch (never a `for` loop).
+13. On her word: episode 1's passport pages and the MNL arrival stamp rendered from the real app; the YouTube setup pack
+    (name, handle, About, banner, icon).
+14. Refresh the Grok brief (doc + `Claude outputs/grok-brief/`) whenever a country goes live.
+
+**Dates coming up**
+- 2027-01-15 — Play Console EU trader status (deadline Feb 2027); the early-2027 accelerator windows (see Dated reminders).
+- 2027-01-22 — STA Cohort 9 closes (partnership money plan).
+- early Feb 2027 — YC Spring reapply.
 
 ## Course change — founder, 2026-12-13 late night (played back for her yes; nothing below is built yet)
 
