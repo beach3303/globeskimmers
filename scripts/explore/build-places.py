@@ -184,7 +184,9 @@ for p in places:
         if k in w and k not in p: p[k]=w[k]
 # Pins moved in the attractions database by hand, where Wikidata's point is not where a traveler stands
 # (scripts/stamp-art/india/d1-kerala-pins-2026-12-25.sql: the backwaters' point was 39 km north of Alappuzha).
-PIN_FIX={'kerala-backwaters':(9.515,76.354)}
+PIN_FIX={'kerala-backwaters':(9.515,76.354),
+         # 2026-12-28, the first-thousand pin check (scripts/stamp-art/d1-pins-2026-12-28.sql, part two)
+         'douro-valley':(41.19105,-7.546), 'to-sua-ocean-trench':(-14.04387,-171.56232), 'lake-malawi':(-13.99865,34.85299), 'twelve-apostles':(-38.66214,143.10513), 'cliffs-of-moher':(52.97192,-9.42582), 'perito-moreno-glacier':(-50.46926,-73.03307), 'panama-canal':(8.99724,-79.59093), 'brimstone-hill-fortress':(17.34694,-62.83638), 'kokoda-track':(-9.1202,147.6122), 'erawan-falls':(14.36829,99.1443), 'ise-grand-shrine':(34.45689,136.72298), 'wineglass-bay':(-42.15494,148.29357), 'tongariro-alpine-crossing':(-39.13547,175.65034), 'lake-tekapo':(-44.00335,170.48247), 'louvre-abu-dhabi':(24.533,54.40001), 'kennedy-space-center':(28.5233,-80.6819)}
 for p in places:
     if p.get('s') in PIN_FIX: p['la'],p['lo']=PIN_FIX[p['s']]
 places=[p for p in places if 'la' in p]
