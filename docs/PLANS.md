@@ -107,8 +107,11 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
      `country-list.py` read `class_ban` so it cannot happen again. Seven have no live twin at all (St. Stephen's Cathedral
      in Vienna, Dolmabahçe Palace, one each in Canada and Hong Kong…): look at each.
 12. Town check of the 26 no-art countries' rows that never ran, then ONE single-file command per batch (never a `for` loop).
-    Order: the eight with art drawn first (Norway, Sweden, Finland, Denmark, Cuba, Tanzania, Costa Rica, Kenya: 1,837 places,
-    script ready in `scratchpad/eight/`), so they are right the day she downloads the zips.
+    **The eight with art drawn are DONE (2026-12-28, commit cb51b37f):** Norway, Sweden, Finland, Denmark, Cuba, Tanzania,
+    Costa Rica, Kenya — 1,837 places, 168 flags read, 26 pins corrected in place in each `d1-<country>-stamps.sql` (never run;
+    each runs clean on an empty database). They are ready for the day she downloads the zips: one single-file command per
+    country then. Still to do before she runs them: re-point their two places on retired rows (Bryggen, Suomenlinna → the
+    first-thousand rows) and look at `district` reaches of 3 km. The other 18 no-art countries are still unchecked.
 13. On her word: episode 1's passport pages and the MNL arrival stamp rendered from the real app; the YouTube setup pack
     (name, handle, About, banner, icon).
 14. Refresh the Grok brief (doc + `Claude outputs/grok-brief/` + the Desktop folder "Globeskimmers for Grok") whenever a country

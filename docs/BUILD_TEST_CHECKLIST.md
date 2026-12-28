@@ -5906,4 +5906,10 @@ city-aware lookup and the rights lines. Nothing left to activate for the US seri
 - The audit tools now live in `scripts/stamp-art/pin-audit/` (pull_rows, towncheck, namecheck, targeted, apply, regress, verify_sql).
 - Running in the background at the end of the day: the town check of the eight drawn countries (Norway, Sweden, Finland,
   Denmark, Cuba, Tanzania, Costa Rica, Kenya; 1,837 places).
+- **Evening: the eight drawn countries** (cb51b37f, globe 0fe38858). Town check of Norway, Sweden, Finland, Denmark, Cuba,
+  Tanzania, Costa Rica and Kenya (1,837 places): 168 flags and 37 unmeasured places read by hand; 26 pins corrected in the lists
+  and in the INSERT lines of their never-run SQL files (Grenen and Køge were pinned in Copenhagen, Holguín's square in Havana,
+  Zenko-ji-style same-name matches throughout); Kenya's file gains one UPDATE (Chagaik Arboretum's row sat north of the equator).
+  Each of the eight files runs clean on an empty local database. Globe: 26 dots moved, 22,203 dots, 8,091 with art.
+  Nothing for the founder to run for these until their art is uploaded.
 
