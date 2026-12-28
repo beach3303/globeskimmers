@@ -30,11 +30,15 @@ short: the long tail lives further down this file and in the Launch Ledger. The 
    (`Claude outputs/us-redraws/us-touchups-2026-12-26.md`).
 
 **Hers — to decide**
-7. Half Dome: remove the US "Half Dome" stamp that duplicates first-thousand No. 174 Yosemite (Half Dome)?
-8. The video closing line: "There's a stamp for that. Make memories. Go collect your world." (in the brief now) or her original
-   ending "Collect your world."
-9. The spelling in videos: Globeskimmers (stores, site wordmark; in the brief now) or GlobeSkimmers (X, Facebook).
-10. "There's a stamp for that" in App Store screenshots (it echoes Apple's registered "There's an app for that").
+7. Half Dome: remove the US "Half Dome" stamp that duplicates first-thousand No. 174 Yosemite (Half Dome)? Side-by-side shown
+   2026-12-27 (`Claude outputs/half-dome-compare-2026-12-27.jpg`); three rows sit there (the park row and a Half Dome row with
+   No. 174's art, the US row with its own) — whichever she picks, one SQL file leaves one stamp per picture.
+8. ~~The video closing line~~ — **DECIDED 2026-12-27: "let's use Collect your world."** Every video and Short ends
+   "There's a stamp for that. Make memories. Collect your world."; descriptions and pinned comments end "Collect your world."
+   The site, bios and posts keep the brand-core signature "Go collect your world." (in the brief).
+9. ~~The spelling in videos~~ — **DECIDED 2026-12-27: Globeskimmers** ("number 9 we use Globeskimmers").
+10. ~~"There's a stamp for that" in App Store screenshots~~ — **DECIDED 2026-12-27: yes** ("sure yes"), told that it echoes
+    Apple's registered "There's an app for that". Goes into the screenshots with the next store build.
 
 **Claude's**
 11. Town check of India's and Japan's live pins (907 places; never checked), then one SQL file for her.
