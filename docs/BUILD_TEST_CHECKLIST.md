@@ -5870,3 +5870,5 @@ city-aware lookup and the rights lines. Nothing left to activate for the US seri
   serves stamp art (200). Gates before the push: worker `node --check` ✓, src lint clean, build ✓, boot-check ✓.
 - **Activate:** "run the OTA" — phones still carry the index that maps `icon:half-dome` to the US drawing (only matters for a
   stamp already made on that row; the row itself can no longer be stamped).
+- **OTA 1.0.2612280122 LIVE (2026-12-27 night)** on the founder's "run the ota": production channel, iOS + Android (`capgo channel
+  list`). Phones now carry the index without the US Half Dome drawing. Nothing pending for Half Dome or the sign-off.
