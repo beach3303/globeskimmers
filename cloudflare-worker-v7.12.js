@@ -19988,7 +19988,7 @@ ${hasEmail ? '' : `<form class="reserve" id="rsv" autocomplete="on">
 })();
 </script>
 <div class="from">From ${esc(first)}${handle ? ` <span>@${esc(handle)}</span>` : ''}, who drew it for the passport</div>
-<div class="foot">Go collect your world.</div>
+<div class="foot">Collect your world.</div>
 </main></body></html>`;
 }
 async function handleLinkLanding(request, env, ctx) {
