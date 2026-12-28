@@ -5940,4 +5940,7 @@ city-aware lookup and the rights lines. Nothing left to activate for the US seri
   Deploy website ✓ (run 52391098454); no worker deploy. Live `places.json` identical to the pushed file. No OTA needed (no app change).
 - One follow-up offered: Li River (the 70 km circle around Guilin takes in the Longji Rice Terraces) →
   `scripts/stamp-art/d1-li-river-2026-12-28.sql`, one statement, twice clean on a copy. Not run yet.
+- **Li River fix RUN by the founder ("done"):** `verify_sql.py` 1 of 1 applied (point at Xingping 24.91985, 110.52784, reach 47 km).
+  `china/db-cn-2026-12-16.json` carries the new point; globe rebuilt (one dot moved, 22,203 dots, 8,091 with art);
+  `manifest.py verify china`: 611 checked, 0 problems. **Activate:** her next "push" ships the globe dot (website only).
 
