@@ -5893,4 +5893,17 @@ city-aware lookup and the rights lines. Nothing left to activate for the US seri
 - **Activate:** (1) she runs `npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/d1-pins-2026-12-28.sql`;
   (2) Claude verifies in D1; (3) "push" (site Action ships the globe; no worker change); (4) "run the OTA" (index + resolver fix).
   Until the OTA the nine new rows show no drawing (the old index ties those drawings to the borrowed rows).
+- **Part two, the same afternoon (88a915a2, globe b048fa46, checker 2d64b138), added to the same SQL file before she ran it.**
+  The first thousand looked up by name (994 places, 135 flags read): 15 pins on the wrong spot, 9 twin rows retired, reach for
+  Yellowstone, Galápagos, Taal, Mayon, El Nido; Coron, Boracay and Kawasan Falls were each two live rows with one drawing.
+  33 country drawings showed on no stampable row because the lists had matched rows already retired as duplicates: 21 re-tied in
+  the index (old row kept beside the new so existing stamps keep their drawing), 11 through the database, 5 left on purpose
+  (each under a first-thousand stamp, or a list duplicate). Index: 6,195 files · 6,439 row ids · 6,576 names. The file is now
+  89 updates + 16 inserts; twice clean on a local copy. Resolver regression, rows after the whole file against phones this
+  morning: 35 change drawing, 22 newly stampable, 22 no longer stampable. Globe 22,203 dots, 8,091 with art, 83 moved, none
+  added or removed; `manifest.py verify`: philippines 443 and china 611 checked, 0 problems. Gates all pass.
+  `verify_sql.py` before her run: 105 statements, 0 applied.
+- The audit tools now live in `scripts/stamp-art/pin-audit/` (pull_rows, towncheck, namecheck, targeted, apply, regress, verify_sql).
+- Running in the background at the end of the day: the town check of the eight drawn countries (Norway, Sweden, Finland,
+  Denmark, Cuba, Tanzania, Costa Rica, Kenya; 1,837 places).
 

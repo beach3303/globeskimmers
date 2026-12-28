@@ -23,9 +23,11 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
 
 **Hers — to do**
 0. **Run the pins file (one command), then "push", then "run the OTA".** `npx wrangler d1 execute globeskimmers-attractions
-   --remote --yes --file=scripts/stamp-art/d1-pins-2026-12-28.sql` — 43 updates + 10 inserts: India 25 places, Japan 19,
-   Doi Suthep, Banaue. On her "done" Claude checks every row in D1; "push" ships the globe; "run the OTA" gives phones the
-   re-tied drawings and the Grand Bazaar fix. Given 2026-12-28.
+   --remote --yes --file=scripts/stamp-art/d1-pins-2026-12-28.sql` — 89 updates + 16 inserts: India 25 places, Japan 19, the
+   first thousand 31 (wrong pins, doubles, reach), and 11 country drawings whose row had been retired or never made. On her
+   "done" Claude runs `python3 scripts/stamp-art/pin-audit/verify_sql.py scripts/stamp-art/d1-pins-2026-12-28.sql`; "push" ships
+   the globe; "run the OTA" gives phones the re-tied drawings and the Grand Bazaar fix. Given 2026-12-28 (part two added the
+   same afternoon, before she ran it).
 1. Redraw the 98 international stamps (Vietnam 26, France 21, South Korea 21, Mexico 14, UAE 6, Thailand 5, Italy 5); prompts in
    `Claude outputs/intl-redraws/intl-redraw-prompts-2026-12-26.md`. Download the zip, tell Claude, Claude uploads.
 2. Download the zips for Norway, Sweden, Finland, Denmark, Cuba, Tanzania, Costa Rica, Kenya and Italy 319–422 (drawn, not on
@@ -74,6 +76,9 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
     Claude recommends the Half Dome answer (A: the first thousand stays, the newer drawing is held, the extra row
     retired) for 1–4, and keeping both for 5 under the Fort Santiago rule (a named sight inside a first-thousand town is
     its own stamp).
+    Already settled the Half Dome way without anyone deciding (the newer drawing is tied to no live row, so only the first
+    thousand shows): France "Little Venice" under Colmar Old Town, Italy "Vatican Museums" under the Sistine Chapel, US
+    "Liberty Bell" under Independence Hall, India "Dashashwamedh Ghat Ganga Aarti" under Varanasi Ghats.
 11d. **Millennium Park's US drawing shows Cloud Gate (the Bean)**, front and centre — the same sculpture as the held
     first-thousand Cloud Gate. Live and not held. Hold it with Cloud Gate? (found 2026-12-28)
 
@@ -84,8 +89,23 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
     Tokyo, Wajima's market in Hakodate). Method and tools: `scratchpad/injp/` (towncheck → by-hand read → targeted look-ups →
     decisions.json → apply.py). Two Tokyo drawings (Metropolitan Government Building, Zojo-ji) showed on no live row; fixed.
     Noted, not changed: India's list has Vaishno Devi twice (Nos. 72 and 126), two drawings on one row, so one never shows.
-11e. **First-thousand pin check by name** (running 2026-12-28; found Banaue on Batad). Read the flags by hand, then one SQL file.
-     Then the Philippine (443) and China (580) series the same way; then the eight drawn countries below.
+11e. ~~First-thousand pin check by name~~ — **first pass DONE 2026-12-28** (994 looked up, 135 flags read; commit 88a915a2,
+     in the same SQL file). Fixed: 15 pins on the wrong spot (Douro Valley in Spain, Puerto Princesa Underground River in the
+     city, Cliffs of Moher, Twelve Apostles, Erawan Falls, Ise…), 9 twin rows retired, reach for Yellowstone, Galápagos, Taal,
+     Mayon and El Nido, and the Coron / Boracay / Kawasan Falls doubles.
+     **Still to design (reach): about 35 large first-thousand places pinned mid-lake or mid-desert with a 250 m–1.8 km reach,**
+     so they cannot be earned where travellers stand: Lake Titicaca, Lake Baikal, Atacama, Pantanal, Okavango, Black Forest,
+     Lake Toba, Ningaloo, Raja Ampat, Bay of Islands, Atitlán, Ohrid, Bazaruto, Matobo, Daintree, Wahiba Sands, Serengeti,
+     Li River (pinned at Guilin; Yangshuo is outside), Jeju Island (lives on the Seongsan row, 20 km reach: Jeju City is
+     outside), Lake Manyara, Rann of Kutch, Issyk-Kul, Doubtful Sound, Roatán, Varanasi Ghats, Santorini (Oia), Cappadocia
+     (Göreme), Königssee, Nazca Lines, Mamanuca, San Blas, Península Valdés. Each needs the visitor hub and a radius
+     (precedents: Matterhorn 12 km, Chocolate Hills 12 km, Yosemite 20 km). Also unchecked: 84 the name search did not find.
+     Then the Philippine (443) and China (580) series by name.
+11f. **List places tied to retired rows.** The 12-16/18 lists matched rows without seeing `class_ban` (the db snapshots do
+     not carry it): 82 list places point at a row already retired as a duplicate. The 28 with drawings are fixed (12-28).
+     The rest have no art yet: re-point each to its live twin when that country's SQL is prepared (item 12), and make
+     `country-list.py` read `class_ban` so it cannot happen again. Seven have no live twin at all (St. Stephen's Cathedral
+     in Vienna, Dolmabahçe Palace, one each in Canada and Hong Kong…): look at each.
 12. Town check of the 26 no-art countries' rows that never ran, then ONE single-file command per batch (never a `for` loop).
     Order: the eight with art drawn first (Norway, Sweden, Finland, Denmark, Cuba, Tanzania, Costa Rica, Kenya: 1,837 places,
     script ready in `scratchpad/eight/`), so they are right the day she downloads the zips.
