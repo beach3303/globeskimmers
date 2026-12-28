@@ -3492,10 +3492,11 @@
    "drawn": null,
    "n": 170,
    "file": "cardiff-giant.png",
-   "lat": 42.713,
-   "lng": -74.925,
+   "lat": 42.71236,
+   "lng": -74.92972,
    "pin": "hand-approx",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Jell-O Gallery",
@@ -10818,10 +10819,11 @@
    "drawn": null,
    "n": 528,
    "file": "shell-shaped-shell-station.png",
-   "lat": 36.089,
-   "lng": -80.216,
+   "lat": 36.06768,
+   "lng": -80.21495,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "World's Largest Chest of Drawers",
@@ -26913,10 +26915,11 @@
    "drawn": null,
    "n": 1311,
    "file": "vacuum-cleaner-museum.png",
-   "lat": 37.997,
-   "lng": -91.615,
+   "lat": 38.01126,
+   "lng": -91.59837,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "World's Largest Rocking Chair",
@@ -27439,10 +27442,11 @@
    "drawn": null,
    "n": 1336,
    "file": "kool-aid-exhibit-at-hastings-museum.png",
-   "lat": 40.602,
-   "lng": -98.388,
+   "lat": 40.60006,
+   "lng": -98.39141,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Ogallala Front Street",
@@ -27585,10 +27589,11 @@
    "drawn": null,
    "n": 1343,
    "file": "cosmos-mystery-area.png",
-   "lat": 43.93,
-   "lng": -103.35,
+   "lat": 43.92566,
+   "lng": -103.42465,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Porter Sculpture Park",
@@ -50359,10 +50364,11 @@
    "drawn": null,
    "n": 2452,
    "file": "keep-portland-weird-sign.png",
-   "lat": 45.522,
-   "lng": -122.673,
+   "lat": 45.52294,
+   "lng": -122.67369,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Portlandia",

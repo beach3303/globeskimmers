@@ -1534,10 +1534,11 @@
    "drawn": null,
    "n": 82,
    "file": "ikaho-onsen-stone-steps.png",
-   "lat": 36.495,
-   "lng": 138.917,
+   "lat": 36.49766,
+   "lng": 138.91639,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Oze National Park",
@@ -3196,10 +3197,11 @@
    "drawn": null,
    "n": 171,
    "file": "yokkaichi-industrial-night-view.png",
-   "lat": 34.97,
-   "lng": 136.64,
+   "lat": 34.99334,
+   "lng": 136.65757,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Gion",
@@ -5586,10 +5588,11 @@
    "drawn": null,
    "n": 298,
    "file": "iya-valley-kazurabashi-vine-bridge.png",
-   "lat": 33.882,
-   "lng": 133.838,
+   "lat": 33.87509,
+   "lng": 133.83542,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Awa Odori Festival",
@@ -5643,10 +5646,11 @@
    "drawn": null,
    "n": 301,
    "file": "angel-road-shodoshima.png",
-   "lat": 34.479,
-   "lng": 134.18,
+   "lat": 34.47761,
+   "lng": 134.18865,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Teshima Art Museum",
@@ -6150,10 +6154,11 @@
    "drawn": null,
    "n": 328,
    "file": "mount-inasa-night-view.png",
-   "lat": 32.761,
-   "lng": 129.852,
+   "lat": 32.75343,
+   "lng": 129.84934,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Mount Aso",
@@ -6568,10 +6573,11 @@
    "drawn": null,
    "n": 350,
    "file": "amakusa-dolphin-watching.png",
-   "lat": 32.53,
-   "lng": 130.03,
+   "lat": 32.55111,
+   "lng": 130.11489,
    "pin": "hand-approx",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Usuki Stone Buddhas",
@@ -7814,10 +7820,11 @@
    "drawn": null,
    "n": 417,
    "file": "aoi-ike-winter-illumination.png",
-   "lat": 43.495,
-   "lng": 142.618,
+   "lat": 43.49349,
+   "lng": 142.6141,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Matsushima Bay",
@@ -8058,10 +8065,11 @@
    "drawn": null,
    "n": 430,
    "file": "mount-haguro-five-story-pagoda.png",
-   "lat": 38.705,
-   "lng": 139.983,
+   "lat": 38.70478,
+   "lng": 139.9676,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Ouchi-juku",
@@ -8305,10 +8313,11 @@
    "drawn": null,
    "n": 443,
    "file": "goshikinuma-ponds.png",
-   "lat": 37.65,
-   "lng": 140.07,
+   "lat": 37.65164,
+   "lng": 140.08895,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Hanamiyama Park",

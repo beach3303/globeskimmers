@@ -5005,10 +5005,11 @@
    "drawn": null,
    "n": 267,
    "file": "grand-island-scuba.png",
-   "lat": 15.36,
-   "lng": 73.77,
+   "lat": 15.35195,
+   "lng": 73.77723,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Pench National Park",
@@ -7260,10 +7261,11 @@
    "drawn": null,
    "n": 387,
    "file": "warangal-fort-thousand-pillar-temple.png",
-   "lat": 17.957,
-   "lng": 79.6,
+   "lat": 17.95649,
+   "lng": 79.61543,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Kavaratti",
@@ -8666,10 +8668,11 @@
    "drawn": null,
    "n": 462,
    "file": "hornbill-festival.png",
-   "lat": 25.62,
-   "lng": 94.1,
+   "lat": 25.61571,
+   "lng": 94.11398,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Loktak Lake",
@@ -8742,10 +8745,11 @@
    "drawn": null,
    "n": 466,
    "file": "sivasagar-ahom-monuments.png",
-   "lat": 26.983,
-   "lng": 94.637,
+   "lat": 26.97789,
+   "lng": 94.62608,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "Haflong",
@@ -9373,10 +9377,11 @@
    "drawn": null,
    "n": 500,
    "file": "baratang-limestone-caves.png",
-   "lat": 12.13,
-   "lng": 92.75,
+   "lat": 12.09307,
+   "lng": 92.74504,
    "pin": "hand",
-   "qid": null
+   "qid": null,
+   "pin_src": "repin-2026-12-27:osm"
   },
   {
    "name": "North Bay Island",

@@ -460,8 +460,8 @@
 "label": "Boldt Castle"
 },
 "cardiff-giant": {
-"lat": 42.713,
-"lng": -74.925,
+"lat": 42.71236,
+"lng": -74.92972,
 "src": "hand-approx"
 },
 "kazoo-museum": {
@@ -1485,8 +1485,8 @@
 "label": "Dorothy's House and Land of Oz"
 },
 "shell-shaped-shell-station": {
-"lat": 36.089,
-"lng": -80.216,
+"lat": 36.06768,
+"lng": -80.21495,
 "src": "hand"
 },
 "worlds-largest-chest-of-drawers": {
@@ -4154,8 +4154,8 @@
 "label": "Uranus Fudge Factory"
 },
 "vacuum-cleaner-museum": {
-"lat": 37.997,
-"lng": -91.615,
+"lat": 38.01126,
+"lng": -91.59837,
 "src": "hand"
 },
 "lamberts-cafe": {
@@ -4281,8 +4281,8 @@
 "src": "hand"
 },
 "kool-aid-exhibit-at-hastings-museum": {
-"lat": 40.602,
-"lng": -98.388,
+"lat": 40.60006,
+"lng": -98.39141,
 "src": "hand"
 },
 "ogallala-front-street": {
@@ -4314,8 +4314,8 @@
 "label": "1880 Town"
 },
 "cosmos-mystery-area": {
-"lat": 43.93,
-"lng": -103.35,
+"lat": 43.92566,
+"lng": -103.42465,
 "src": "hand"
 },
 "porter-sculpture-park": {
@@ -7922,8 +7922,8 @@
 "label": "Voodoo Doughnut"
 },
 "keep-portland-weird-sign": {
-"lat": 45.522,
-"lng": -122.673,
+"lat": 45.52294,
+"lng": -122.67369,
 "src": "hand"
 },
 "shanghai-tunnels": {
