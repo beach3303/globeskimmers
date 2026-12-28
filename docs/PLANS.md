@@ -32,7 +32,8 @@ short: the long tail lives further down this file and in the Launch Ledger. The 
 **Hers — to decide**
 7. ~~Half Dome~~ — **DECIDED 2026-12-27: A** ("let's do A"): only first-thousand No. 174 stays, on the Yosemite National Park
    row; the US drawing is held and out of the index; the US row and the older Half Dome row are retired by
-   `scripts/stamp-art/united-states/d1-half-dome-2026-12-27.sql` — **she runs it** (one command), then push + OTA.
+   `scripts/stamp-art/united-states/d1-half-dome-2026-12-27.sql` — **run by her and verified in D1 2026-12-27; pushed 9aafa372;
+   the OTA for the index is the last step ("run the OTA").**
 8. ~~The video closing line~~ — **DECIDED 2026-12-27: "let's use Collect your world."** Every video and Short ends
    "There's a stamp for that. Make memories. Collect your world."; descriptions and pinned comments end "Collect your world."
    Then, same evening: **yes to the website and bios too** — "Collect your world." is the signature everywhere (site, the

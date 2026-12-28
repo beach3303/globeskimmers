@@ -5854,3 +5854,19 @@ city-aware lookup and the rights lines. Nothing left to activate for the US seri
   Old Faithful Geyser of California, St. Michael's Cathedral, Koko Head), the 87 rights lines, and 45 newly stampable art places.
 - Still open after this ship: 98 international redraws (her art); Norway, Sweden, Finland, Denmark, Cuba, Tanzania, Costa Rica,
   Kenya and Italy 319–422 (zips not on this Mac); the town check of India's and Japan's live pins; the 26 no-art countries' rows.
+
+### 2026-12-27 night — Half Dome (A), the sign-off "Collect your world." everywhere, the daily open list — PUSHED, OTA pending
+- **Half Dome.** Founder saw both drawings side by side (`Claude outputs/half-dome-compare-2026-12-27.jpg`) and chose A: only
+  first-thousand No. 174 "Yosemite (Half Dome)". US `half-dome.png` held (hold.json 131) and out of the index (2,684 US files;
+  6,195 in all); list place 2172 points at the park row. She ran `d1-half-dome-2026-12-27.sql`: D1 shows `icon:half-dome` and
+  `wikidata:Q925252` as class_ban 'duplicate', the park row `icon:Q180402` untouched. Regression over 98,301 rows: nothing else moves.
+- **Sign-off.** Founder: "let's use Collect your world." for the videos, then "yes" to the website and bios. Replaced in
+  `site/index.html` (hero + og), the Philippines page and its builder, `site/sotd/queue.json` (14), the worker's seat page footer
+  (one line), `docs/growth/store-copy-2026-12.md`, `docs/BRAND_CORE.md`, the per-channel sheet; X and LinkedIn banners re-rendered
+  to `Claude outputs/x-account/new-2026-12-27/`. Hers: re-paste the bios (X, Instagram, Facebook about, LinkedIn, App Store promo
+  text) and upload the banners.
+- **Pushed** `5d3811e9..9aafa372` (7 commits). Actions: Deploy website ✓, Deploy Cloudflare Workers ✓. Verified live: home page
+  and /philippines/ carry the new line and none of the old; globe 22,203 dots, 8,091 with art, one Half Dome dot; the worker
+  serves stamp art (200). Gates before the push: worker `node --check` ✓, src lint clean, build ✓, boot-check ✓.
+- **Activate:** "run the OTA" — phones still carry the index that maps `icon:half-dome` to the US drawing (only matters for a
+  stamp already made on that row; the row itself can no longer be stamped).
