@@ -21,8 +21,10 @@ short: the long tail lives further down this file and in the Launch Ledger. The 
    `Claude outputs/intl-redraws/intl-redraw-prompts-2026-12-26.md`. Download the zip, tell Claude, Claude uploads.
 2. Download the zips for Norway, Sweden, Finland, Denmark, Cuba, Tanzania, Costa Rica, Kenya and Italy 319–422 (drawn, not on
    this Mac). Tell Claude, Claude uploads.
-3. Grok, episode 1 (Philippines): paste the lineup reply (Kawasan Falls in for Binondo; keep Mayon) and "the update has shipped";
-   get the script back.
+3. Grok, episode 1 (Philippines): paste the brief into the Grok chat (option A there) and get the script back. Everything is in
+   the Desktop folder **Globeskimmers for Grok** (file 1 is the paste; 2 and 3 are optional attachments). From 2026-12-27 the
+   brief lists the famous stamped places for all ten episodes and tells Grok to choose lineups and write on its own — she no
+   longer relays lineup checks.
 4. Create the YouTube channel and the TikTok account with one handle (@globeskimmers, else @GlobeSkimmersHQ); give the names to
    Grok and Claude.
 5. Sign in with Apple: regenerate the client secret (was due ~2026-12-09, six-month limit) — status unknown, ask.
@@ -42,12 +44,19 @@ short: the long tail lives further down this file and in the Launch Ledger. The 
 10. ~~"There's a stamp for that" in App Store screenshots~~ — **DECIDED 2026-12-27: yes** ("sure yes"), told that it echoes
     Apple's registered "There's an app for that". Goes into the screenshots with the next store build.
 
+11. Four Disney/Universal drawings are LIVE and not on the held list: Disney California Adventure, Universal Studios Florida,
+    Disney Springs, Universal Studios Lot (no castle, globe or characters drawn). Hold them like the other seven? (found
+    2026-12-27 while building the episode lists; left out of everything given to Grok.)
+
 **Claude's**
-11. Town check of India's and Japan's live pins (907 places; never checked), then one SQL file for her.
+11b. Town check of India's and Japan's live pins (907 places; never checked), then one SQL file for her.
 12. Town check of the 26 no-art countries' rows that never ran, then ONE single-file command per batch (never a `for` loop).
 13. On her word: episode 1's passport pages and the MNL arrival stamp rendered from the real app; the YouTube setup pack
     (name, handle, About, banner, icon).
-14. Refresh the Grok brief (doc + `Claude outputs/grok-brief/`) whenever a country goes live.
+14. Refresh the Grok brief (doc + `Claude outputs/grok-brief/` + the Desktop folder "Globeskimmers for Grok") whenever a country
+    goes live.
+15. First-thousand duplicates in the newer series, Half Dome style: Son Doong (first thousand "Son Doong / Phong Nha Caves" and
+    Vietnam's "Son Doong Cave"); Blue Pond and Japan's "Aoi Ike Winter Illumination". List them all, then ask her once.
 
 **Dates coming up**
 - 2027-01-15 — Play Console EU trader status (deadline Feb 2027); the early-2027 accelerator windows (see Dated reminders).
