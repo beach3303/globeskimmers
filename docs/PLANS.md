@@ -24,6 +24,16 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
 `967b426f`, the worker and the website deployed and checked (item 11g); the OTA for it is hers to call; the home-city choice
 (11h) was drawn as a mock-up at her request; she started a six-month HeyCatch trial (item 4b). Later the same morning:
 "Run the ota" (1.0.2612291618 live) and "i choose A." for the home city.
+**The count, 2026-12-29** (she asked to "brag about how many art stamps … travelers can collect", for HeyCatch): the app's own
+matcher run over every stampable row in D1 (36,117 read, 35,277 offered nearby) against the drawings on file (8,197):
+**8,148 drawn stamps can be collected today, in 156 countries and 12 territories.** United States 2,761 · China 606 · France
+571 · Mexico 514 · India 497 · Japan 460 · Philippines 442 · Thailand 434 · South Korea 373 · Vietnam 369 · Italy 316 · UAE
+126. Copy says "more than 8,100 … in more than 150 countries" so it stays true as holds and uploads move it. 49 drawings
+sit on no offered row: three Philippine ones retired as duplicates by mistake (`scripts/stamp-art/d1-cebu-three-2026-12-29.sql`,
+hers to run; then the Philippines' 444 is fully true), ten first-thousand (London Eye and Singapore Flyer `banned:ride`,
+Darjeeling Himalayan Railway `banned:work`, Fatehpur Sikri, Coober Pedy and Umm Qais `wrong-match:city`, Montevideo Rambla and
+Maldives Overwater Villas with no row, Wulingyuan and Mount Pinatubo replaced by her own series), five China, thirty-one in
+the country series — Claude's to go through.
 
 **Hers — to do**
 0. ~~The pins file, the push, the OTA~~ — **ALL DONE 2026-12-28:** she ran `scripts/stamp-art/d1-pins-2026-12-28.sql` (verified
