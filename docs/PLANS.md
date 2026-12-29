@@ -20,6 +20,9 @@ short: the long tail lives further down this file and in the Launch Ledger. The 
 zips); nothing closed overnight; three notes-only commits wait for a "push" (no app change in them); the events log shows
 one new account in December (first seen 12-10), four between 11-15 and 11-30. Same day: duplicates listed and asked (11c),
 India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the memory index trimmed so standing orders load.
+2026-12-29 08:30 — no new zips (the newest is the 12-26 US redraw set, already uploaded); she said "Push." at 7:56: main
+`967b426f`, the worker and the website deployed and checked (item 11g); the OTA for it is hers to call; the home-city choice
+(11h) was drawn as a mock-up at her request; she started a six-month HeyCatch trial (item 4b).
 
 **Hers — to do**
 0. ~~The pins file, the push, the OTA~~ — **ALL DONE 2026-12-28:** she ran `scripts/stamp-art/d1-pins-2026-12-28.sql` (verified
@@ -36,6 +39,13 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
    longer relays lineup checks.
 4. Create the YouTube channel and the TikTok account with one handle (@globeskimmers, else @GlobeSkimmersHQ); give the names to
    Grok and Claude.
+4b. **HeyCatch AI — six-month trial started 2026-12-29** ("let's give it a try while we do our own thing lets let them run
+   their thing"). By one directory listing it is an "AI marketing co-founder" for solo founders, organic growth only, no paid
+   ads (not confirmed on its own site). Product link given to it: **globeskimmers.io**. Any link it posts for people to tap:
+   **globeskimmers.io/get?src=heycatch**, so its installs show under "heycatch" in App Store Connect campaigns and Play
+   Console. No passwords to it, ever; accounts connect only through each platform's own sign-in screen. Brand rules it must
+   keep: "Collect your world.", Globeskimmers, notifications not alerts, the words in docs/BRAND_CORE.md.
+4c. **"run the OTA"** for the 12-28 build (the city stamp, the inks, the signature): the server side went live 12-29 8:09 am.
 5. Sign in with Apple: regenerate the client secret (was due ~2026-12-09, six-month limit) — status unknown, ask.
    **Checked 2026-12-28:** the generator (`scripts/generate-apple-client-secret.mjs`) dates from 2026-06-12 and signs for
    180 days, so the secret lapsed about 2026-12-09 unless she made a new one. Apple sign-in runs through the web flow on
@@ -80,7 +90,7 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
 11d. **Millennium Park's US drawing shows Cloud Gate (the Bean)**, front and centre — the same sculpture as the held
     first-thousand Cloud Gate. Live and not held. Hold it with Cloud Gate? (found 2026-12-28)
 
-11g. **"Stamp where I am": the city stamp, a new ink every time, "I was here" everywhere — BUILT 2026-12-28, waiting for her "push" then "run the OTA".**
+11g. **"Stamp where I am": the city stamp, a new ink every time, "I was here" everywhere — BUILT 2026-12-28, PUSHED 2026-12-29 (worker + website live, checked); waiting for her "run the OTA".**
     Her brother in Japan got nothing from "Stamp where I am" (the form lists no places; GPS alone only proves a searched spot;
     a city needs a photo). Founder, same day: "I like that we allow people to stamp where they are"; "wherever people stamp,
     let's put I was here as our own signature brand"; "a different color of stamp each time, even typographical cities";
@@ -96,8 +106,11 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
     Shown to her: three pictures, Desktop folder "Globeskimmers stamp where I am (28 Dec)".
     Spots stay as now: searched and proven, "I was here @ <spot>". Not copied from Instagram: unproven tags and a list of
     every nearby business (cost, and the September fame rule; those go on cards). The 30-day idea is dropped at her word.
-    **Open with her:** the city you live in — today it stamps once a day like any city; Claude's pick is one stamp ever, as
-    the origin; her call. **Known limit:** an airport stamped from the near-you list (no arrival or departure) is one stamp per
+    **Open with her (11h):** the city you live in — A, as built: it stamps once a day like any city; B, Claude's pick: home is
+    page one, stamped once (the meaning model already says so: "Home-city onboarding stamp is page ONE, not an achievement",
+    and every member has that stamp from sign-up); "Stamp where I am" at home would say "<City> is your home. It is on page
+    one." Mock-up of one traveler's January both ways sent 12-29 (Desktop folder, file 4): 31 stamps with 24 of them home,
+    against 7 stamps that are all trips. Her call. **Known limit:** an airport stamped from the near-you list (no arrival or departure) is one stamp per
     airport for life, so it never draws a second ink; the airport sheet (arrival/departure) is the path that does.
     Next after that: famous places near you listed in the same sheet.
 

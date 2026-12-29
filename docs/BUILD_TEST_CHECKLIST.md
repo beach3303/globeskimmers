@@ -5970,3 +5970,14 @@ Founder the same day: "I like that we allow people to stamp where they are"; "wh
 - **To test on a phone after the OTA:** Stamp → Stamp where I am → the card names the city → one tap → the stamp is in
   the passport with a green check and "I was here!". At an airport: the sheet's stamp color is the color that lands.
 - **Not built, her call:** a limit on stamping the city you live in.
+- **PUSHED 2026-12-29 08:08** on her "Push.": `752eeefa..967b426f` (11 commits). Gates re-run first: worker `node --check` ✓,
+  eslint clean, build ✓, boot-check ✓. Nothing new upstream. **Deploy Cloudflare Workers ✓** (run 52560170515, API and TTS;
+  the API worker's deployment is dated 16:09:16Z, 100%) and **Deploy website ✓** (run 52560170387).
+- **Checked live, nothing saved:** before and after the deploy the stamp route was sent a stamp with no proof as the demo
+  account (an NRT arrival three times, a city once). It answers 409 "Stamps need proof" both before and after; after the
+  deploy that request runs the new ink rule on its way to the refusal, so the rule does not break stamping. The prefix
+  read the rule uses (`entity_id=like.NRT*`) parses in PostgREST (tried with a member token: refused for lack of rights,
+  not for syntax). Airport lookup 200. Live `places.json` identical to the pushed file (the Li River dot).
+- **Not yet seen:** a real new stamp carrying its ink. The first real stamp after the deploy shows it (`meta.ink` on the row).
+- **Activate:** her "run the OTA" (app side: the city card, the inks on screen, the signature). Until then phones on the
+  old bundle keep stamping as before; their new stamps already get an ink saved, which shows once the OTA lands.
