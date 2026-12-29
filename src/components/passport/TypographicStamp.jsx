@@ -165,10 +165,16 @@ export default function TypographicStamp({
         frame: (<>
           {TOP && <text fontFamily={SERIF} {...ft(12.5, 3.2, `${TOP}${REGION ? ` · ${REGION}` : ""}`, 300)} fontWeight="700" fill="currentColor"><textPath href={`#${arcT}`} startOffset="50%" textAnchor="middle">{TOP}{REGION ? ` · ${REGION}` : ""}</textPath></text>}
           <text fontFamily={SERIF} {...ft(11.5, 4.5, `★ ${CTRY || "VISITED"} ★`, 300)} fontWeight="700" fill="currentColor"><textPath href={`#${arcB}`} startOffset="50%" textAnchor="middle">★ {CTRY || "VISITED"} ★</textPath></text>
-          {dateStr && <>
-            <rect x="104" y="188" width="92" height="20" rx="1.5" fill="none" stroke="currentColor" strokeWidth="1.4" />
-            <text x="150" y="202" textAnchor="middle" fontFamily={SERIF} {...ft(11.5, 1.6, `${dateStr}`, 262)} fontWeight="700" fill="currentColor">{dateStr}</text>
-          </>}
+          {dateStr && (() => {
+            // The box is cut to the date (2026-12-28): at the clearer ink strengths the date had outgrown
+            // the fixed 92-wide box and printed across its sides ("2[8 DEC 202]6").
+            const f = ft(11.5, 1.6, `${dateStr}`, 150);
+            const w = Math.max(92, Math.ceil(dateStr.length * 0.62 * f.fontSize + f.letterSpacing * (dateStr.length - 1) + 16));
+            return (<>
+              <rect x={150 - w / 2} y="188" width={w} height="20" rx="1.5" fill="none" stroke="currentColor" strokeWidth="1.4" />
+              <text x="150" y="202" textAnchor="middle" fontFamily={SERIF} {...f} fontWeight="700" fill="currentColor">{dateStr}</text>
+            </>);
+          })()}
         </>),
       };
     })(),
