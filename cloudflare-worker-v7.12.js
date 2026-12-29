@@ -15068,6 +15068,65 @@ function ppSensitivePlace(name, types) {
   return (PP_SENSITIVE_NAME.test(n) || PP_SENSITIVE_CJK.test(n) || PP_SENSITIVE_INTL.test(n)) && !PP_SENSITIVE_NOT.test(n);
 }
 
+// The eight stamp-pad inks (the app's src/lib/stampInks.js). Founder, 2026-12-28: "a different color of stamp
+// each time, even typographical cities", and an airport or a border must come out "a different color from
+// the last time I was in or out". Every new stamp draws one, in a different colour family from the member's
+// last stamp at the same place and from their most recent stamp (navy and indigo count as one family, forest
+// and teal as one). The app's own draw is kept when it already clears both. A stamp made before this keeps
+// the ink its country or name gave it; an airport's old ink (one per country) is read for the comparison.
+const PP_INKS = ['#274268', '#7E1C28', '#2E5A3A', '#24316B', '#5A3A1E', '#232323', '#4B2E62', '#1E5556'];
+const PP_INK_FAMILY = { '#274268': 'blue', '#24316B': 'blue', '#7E1C28': 'red', '#2E5A3A': 'green', '#1E5556': 'green', '#5A3A1E': 'brown', '#232323': 'black', '#4B2E62': 'purple' };
+// src/lib/airportStamp.js, as it stood: the airport stamp's one ink per country, else a hash of the code.
+const PP_AIRPORT_INK = { JP: '#8E1F2B', FR: '#274268', CU: '#232323', DE: '#33302B', TH: '#24316B', PE: '#7E1C28', US: '#1F3A63', GB: '#2A2A2A', IT: '#2E5A3A', ES: '#7E1C28', NL: '#1F3A63', AU: '#1F3A63',
+  BR: '#2E5A3A', MX: '#2E5A3A', CA: '#7E1C28', CN: '#7E1C28', KR: '#1F3A63', IN: '#2A2A2A', AE: '#2E5A3A', TR: '#7E1C28', GR: '#274268', PT: '#2E5A3A', CH: '#7E1C28', SE: '#24316B',
+  IE: '#2E5A3A', AT: '#7E1C28', EG: '#5A3A1E', ZA: '#2E5A3A', PH: '#1F3A63', ID: '#7E1C28', VN: '#7E1C28', SG: '#7E1C28', MY: '#24316B', NZ: '#1F3A63', AR: '#274268', CL: '#7E1C28',
+  MA: '#7E1C28', KE: '#232323', QA: '#5A3A1E', NO: '#274268', DK: '#7E1C28', FI: '#274268', RU: '#274268', KZ: '#24316B', GE: '#7E1C28', UA: '#274268', IL: '#274268' };
+const PP_AIRPORT_INKS_OLD = ['#232323', '#274268', '#7E1C28', '#2E5A3A', '#24316B', '#5A3A1E'];
+function ppInkFamily(hex) {
+  const m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(String(hex || ''));
+  if (!m) return null;
+  const c = [parseInt(m[1], 16), parseInt(m[2], 16), parseInt(m[3], 16)];
+  let best = null, bd = Infinity;
+  for (const k of PP_INKS) {
+    const d = (parseInt(k.slice(1, 3), 16) - c[0]) ** 2 + (parseInt(k.slice(3, 5), 16) - c[1]) ** 2 + (parseInt(k.slice(5, 7), 16) - c[2]) ** 2;
+    if (d < bd) { bd = d; best = k; }
+  }
+  return PP_INK_FAMILY[best];
+}
+// The place a stamp's colour is compared at: an airport, a border or a state line whatever the day and the
+// direction ("NRT:2026-12-28:arr" → "NRT"), a visit whatever the day ("visit:kamakura::2026-12-28" → "visit:kamakura:").
+const ppInkPlace = (id) => { const t = String(id || ''); return t.startsWith('visit:') ? t.split(':').slice(0, 3).join(':') : /:\d{4}-\d{2}-\d{2}:(arr|dep)$/.test(t) ? t.split(':')[0] : t; };
+function ppOldInk(r) {
+  if (r?.meta?.ink) return r.meta.ink;
+  if (r?.kind !== 'airport') return null;   // other old stamps took a region's ink, outside these eight
+  const cc = String(r.country || '').toUpperCase().slice(0, 2);
+  if (PP_AIRPORT_INK[cc]) return PP_AIRPORT_INK[cc];
+  let h = 0; for (let i = 0; i < cc.length; i++) h = (h * 31 + cc.charCodeAt(i)) >>> 0;
+  return cc ? PP_AIRPORT_INKS_OLD[h % PP_AIRPORT_INKS_OLD.length] : null;
+}
+async function ppDrawInk(env, userId, entityId, asked) {
+  const place = ppInkPlace(entityId);
+  let recent = null, here = [];
+  try {
+    // The member's most recent stamp, and their stamps at this place however long ago (a prefix read: every
+    // "NRT:<day>:<arr|dep>" for NRT, every "visit:kamakura:…" day for Kamakura; the exact match is below).
+    const sel = 'select=kind,entity_id,country,meta';
+    const [q1, q2] = await Promise.all([
+      gbRest(env, `passport_stamps?user_id=eq.${userId}&order=created_at.desc&limit=1&${sel}`, {}),
+      place ? gbRest(env, `passport_stamps?user_id=eq.${userId}&entity_id=like.${encodeURIComponent(place)}*&order=created_at.desc&limit=20&${sel}`, {}) : null,
+    ]);
+    recent = (q1.ok ? await q1.json() : [])[0] || null;
+    here = q2 && q2.ok ? await q2.json() : [];
+  } catch { recent = null; here = []; }
+  const same = entityId ? here.find((r) => r.entity_id === entityId && r.meta?.ink) : null;
+  if (same) return same.meta.ink;   // the same stamp pressed again keeps its ink
+  const lastHere = place ? here.find((r) => ppInkPlace(r.entity_id) === place) : null;
+  const avoid = new Set([ppInkFamily(ppOldInk(lastHere)), ppInkFamily(ppOldInk(recent))].filter(Boolean));
+  let pool = PP_INKS.filter((c) => !avoid.has(PP_INK_FAMILY[c]));
+  if (!pool.length) pool = PP_INKS.slice();
+  return asked && pool.includes(asked) ? asked : pool[Math.floor(Math.random() * pool.length)];
+}
+
 // Create or update a stamp (idempotent per user+kind+entity). Keeps the STRONGEST
 // verification when re-stamping (gps > photo > self).
 async function handlePassportStamp(request, env, ctx) {
@@ -15345,10 +15404,11 @@ async function handlePassportStamp(request, env, ctx) {
     // itself origin:true — the app renders it as the cover page, not a brag.
     // The place's own name in its own alphabet, beside the English one ("東京都").
     const localName = ppLocalName(name, b.local_name);
-    // The stamp-pad ink the app drew when a crossing stamp was pressed (2026-11-05, founder: friends crossing
-    // together should see different colours on their stamps): kept with state lines and checkpoints only,
-    // as a hex colour the app validates against its own pads.
-    const ink = (kind === 'state' || (kind === 'country' && b.entity_type === 'border')) && /^#[0-9A-Fa-f]{6}$/.test(String(b.ink || '')) ? String(b.ink).toUpperCase() : null;
+    // The stamp-pad ink (2026-11-05, founder: friends crossing together should see different colours on
+    // their stamps): first kept with state lines and checkpoints only, as the hex colour the app drew.
+    // Every stamp carries its ink since 2026-12-28 (ppDrawInk above): a city, an airport, a border, a place.
+    const askedInk = /^#[0-9A-Fa-f]{6}$/.test(String(b.ink || '')) ? String(b.ink).toUpperCase() : null;
+    const ink = await ppDrawInk(env, user.id, entityId, askedInk);
     // The port of entry a caught crossing was named with (2026-11-06): "Ehrenberg · I-10", kept with the stamp.
     const post = (kind === 'state' || (kind === 'country' && b.entity_type === 'border')) && b.post ? String(b.post).replace(/\s+/g, ' ').trim().slice(0, 60) : null;
     const meta = { ...(film ? { film } : {}), ...(b.origin === true ? { origin: true } : {}), ...(b.birthday === true ? { birthday: true } : {}), ...(direction ? { direction } : {}), ...(mode ? { mode } : {}), ...(ink ? { ink } : {}), ...(post ? { post } : {}), ...(presence ? { presence } : {}),
@@ -15439,7 +15499,7 @@ async function handlePassportStamp(request, env, ctx) {
         await founderAlert(env, `📍 ${who} stamped ${what}${gbWhereLine(request)}`, 'bell', n ? { click: gbMemberLink(n) } : {});
       })().catch(() => {}));
     }
-    return jsonResponse({ id: result.id, created: !!result.created, updated: !!result.updated, verified: result.verified, reported: reporting, private: !!(result.created && startPrivate) });
+    return jsonResponse({ id: result.id, created: !!result.created, updated: !!result.updated, verified: result.verified, reported: reporting, private: !!(result.created && startPrivate), ...(result.created && ink ? { ink } : {}) });
   } catch (e) { return jsonResponse({ error: e.message }, 500); }
 }
 
