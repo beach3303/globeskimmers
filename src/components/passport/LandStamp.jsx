@@ -48,8 +48,12 @@ export default function LandStamp({ template = "country", name, sub = null, coun
     return isNaN(d) ? "" : d.toLocaleDateString("en-US", { day: "2-digit", month: "short", year: "numeric" }).replace(",", "").toUpperCase();
   })();
   const NAME = String(name || "").toUpperCase();
-  // Long names step down so they stay inside the frame (MASSACHUSETTS and UNITED STATES ran over).
-  const nameSize = NAME.length > 16 ? 20 : NAME.length > 12 ? 26 : NAME.length > 10 ? 32 : 38;
+  // Long names step down so they stay inside the frame (MASSACHUSETTS and UNITED STATES ran over), and the
+  // longest are cut to the frame by their own width (2026-12-28: UNITED ARAB EMIRATES, BOSNIA AND
+  // HERZEGOVINA and PAPUA NEW GUINEA still ran over the sides). Widths are Georgia bold capitals', in em.
+  const nameEm = [...NAME].reduce((w, ch) => w + (ch === " " ? 0.25 : "IJ.,'’-".includes(ch) ? 0.4 : "MW".includes(ch) ? 0.93 : 0.76), 0);
+  const nameStep = NAME.length > 16 ? 20 : NAME.length > 12 ? 26 : NAME.length > 10 ? 32 : 38;
+  const nameSize = Math.min(nameStep, Math.floor(((268 - Math.max(0, NAME.length - 1)) / Math.max(1, nameEm)) * 10) / 10);
   const info = template === "state" ? stateInfo(name) : null;
   // A country's own line (2026-11-05), like a state's nickname: its motto or the name it calls itself by.
   const claim = sub || info?.nickname || (template === "country" ? countryClaim(cc) : null);
