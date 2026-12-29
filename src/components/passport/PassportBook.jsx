@@ -215,8 +215,11 @@ function StampToken({ stamp, idx, onOpen, pageW, frameW = pageW, compact = false
   // date and "I was here!" strike, so the duplicate lines below are suppressed.
   const showTypo = !showArt && !flag;
   const venue = isCity && stamp.name && stamp.name !== stamp.city ? stamp.name : null;
-  const cityInk = CITY_INKS[hashStr(stamp.id || stamp.entity_id || stamp.name) % CITY_INKS.length];
-  const placeInk = STAMP_INKS[hashStr(stamp.id || stamp.entity_id || stamp.name) % STAMP_INKS.length];
+  // The stamp's own ink since 2026-12-28 (founder: "a different color of stamp each time, even typographical
+  // cities"): drawn when it was pressed and kept with it. An older stamp keeps the ink its id always gave it.
+  const ownInk = /^#[0-9a-f]{6}$/i.test(String(stamp.meta?.ink || "")) ? stamp.meta.ink : null;
+  const cityInk = ownInk || CITY_INKS[hashStr(stamp.id || stamp.entity_id || stamp.name) % CITY_INKS.length];
+  const placeInk = ownInk || STAMP_INKS[hashStr(stamp.id || stamp.entity_id || stamp.name) % STAMP_INKS.length];
   const iconicInk = showArt ? STAMP : placeInk; // "I was here!"/date matches the placeholder ink
   const bigDate = stamp.visited_on
     ? new Date(stamp.visited_on + "T00:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })
@@ -226,7 +229,7 @@ function StampToken({ stamp, idx, onOpen, pageW, frameW = pageW, compact = false
   // caption's under the art, the stamp's own under a typographic stamp.
   const localName = isCity && stamp.meta?.local_name ? (
     <div style={{ fontFamily: SERIF, fontSize: fs(17 * t), marginTop: 4 * t, lineHeight: 1.15,
-      color: showArt ? cityInk : typographicStampConfig({ entityId: stamp.entity_id || stamp.id, name: stamp.name, country: stamp.country }).ink }}>
+      color: showArt ? cityInk : (ownInk || typographicStampConfig({ entityId: stamp.entity_id || stamp.id, name: stamp.name, country: stamp.country }).ink) }}>
       {stamp.meta.local_name}
     </div>
   ) : null;
@@ -258,7 +261,7 @@ function StampToken({ stamp, idx, onOpen, pageW, frameW = pageW, compact = false
       )}
       {isAirport ? (
         <div className="flex flex-col items-center">
-          <AirportStamp iata={String(stamp.entity_id || "").split(":")[0]} city={stamp.city} country={stamp.country} countryCode={stamp.country} date={stamp.visited_on} direction={stamp.meta?.direction || null} width={airportW} />
+          <AirportStamp ink={stamp.meta?.ink || null} iata={String(stamp.entity_id || "").split(":")[0]} city={stamp.city} country={stamp.country} countryCode={stamp.country} date={stamp.visited_on} direction={stamp.meta?.direction || null} width={airportW} />
         </div>
       ) : isLand ? (
         <div className="flex flex-col items-center">
@@ -305,7 +308,7 @@ function StampToken({ stamp, idx, onOpen, pageW, frameW = pageW, compact = false
             <TypographicStamp
               name={stamp.name} city={stamp.city} region={stamp.region}
               country={stamp.country} date={stamp.visited_on}
-              entityId={stamp.entity_id || stamp.id} width={artW} overprint strength={STAMP_INK_STRENGTH} film={stamp.meta?.film || null}
+              entityId={stamp.entity_id || stamp.id} width={artW} overprint strength={STAMP_INK_STRENGTH} film={stamp.meta?.film || null} ink={ownInk || undefined}
             />
           )}
           {showArt ? (
@@ -355,7 +358,7 @@ function StampToken({ stamp, idx, onOpen, pageW, frameW = pageW, compact = false
             <TypographicStamp
               name={stamp.name} city={stamp.city} region={stamp.region}
               country={stamp.country} date={stamp.visited_on}
-              entityId={stamp.entity_id || stamp.id} width={artW} overprint strength={STAMP_INK_STRENGTH} film={stamp.meta?.film || null}
+              entityId={stamp.entity_id || stamp.id} width={artW} overprint strength={STAMP_INK_STRENGTH} film={stamp.meta?.film || null} ink={ownInk || undefined}
             />
           )}
           {!showTypo && (<>
@@ -452,7 +455,7 @@ function PhotoFirstToken({ stamp, onOpen, pageW, onPhoto = null }) {
         {isLocalFavorite(stamp)
           ? <LocalFavoriteStamp name={stamp.name} city={stamp.city} country={stamp.country} date={stamp.visited_on} width={stampW} strength={STAMP_INK_STRENGTH} />
           : <TypographicStamp name={stamp.name} city={stamp.city} region={stamp.region} country={stamp.country} date={stamp.visited_on}
-              entityId={stamp.entity_id || stamp.id} width={stampW} overprint strength={STAMP_INK_STRENGTH} film={stamp.meta?.film || null} />}
+              entityId={stamp.entity_id || stamp.id} width={stampW} overprint strength={STAMP_INK_STRENGTH} film={stamp.meta?.film || null} ink={/^#[0-9a-f]{6}$/i.test(String(stamp.meta?.ink || "")) ? stamp.meta.ink : undefined} />}
       </div>
       {verified && (
         <span title={stamp.verified === "gps" ? "Verified visit" : "Verified by photo"} style={{ position: "absolute", top: 4, left: 4, background: "#2E6B4E", color: "#fff", fontSize: 13, fontWeight: 700, width: 26, height: 26, borderRadius: 999, display: "grid", placeItems: "center", border: "2px solid #fff" }}>✓</span>

@@ -154,7 +154,7 @@ export default function PlacePage({ stamp, pages = null, fits = null, readOnly =
           ) : isLocalFav ? (
             <LocalFavoriteStamp name={stamp.name} city={stamp.city} country={stamp.country} date={stamp.visited_on} width={150} />
           ) : (
-            <TypographicStamp name={stamp.name} city={stamp.city} region={stamp.region} country={stamp.country} date={stamp.visited_on} entityId={stamp.entity_id || stamp.id} width={150} overprint film={stamp.meta?.film || null} />
+            <TypographicStamp name={stamp.name} city={stamp.city} region={stamp.region} country={stamp.country} date={stamp.visited_on} entityId={stamp.entity_id || stamp.id} width={150} overprint film={stamp.meta?.film || null} ink={/^#[0-9a-f]{6}$/i.test(String(stamp.meta?.ink || "")) ? stamp.meta.ink : undefined} />
           )}
           <h1 className="text-center" style={{ fontFamily: SERIF, fontSize: fs(30), lineHeight: 1.02, color: INK, marginTop: 10, fontWeight: 400 }}>{stamp.name}</h1>
           {place && <p className="text-center" style={{ fontSize: fs(13), color: INK3, marginTop: 4 }}>{place}</p>}

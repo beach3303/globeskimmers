@@ -13,7 +13,7 @@ import { loadStates, stateAt, stateName, lineAhead, bearing, kmBetween } from "@
 import { portFor, postLabel } from "@/lib/portsOfEntry";
 import { regionInfo } from "@/lib/stateNicknames";
 import { openWindow, setBaseline, suggestionsOn } from "@/lib/crossings";
-import { pickInk } from "@/lib/stampInks";
+import { drawInk } from "@/lib/stampInks";
 import LandStamp from "@/components/passport/LandStamp";
 
 const MONO = '"JetBrains Mono",ui-monospace,monospace';
@@ -165,7 +165,7 @@ export default function LineAhead() {
         const port = portFor(o.from, here, lat, lng, 25);
         const post = postLabel(port, here);
         const spot = { at: Date.now(), lat: rough(lat), lng: rough(lng), near: port?.near?.[here] || null };
-        const ink = pickInk();
+        const ink = drawInk(info?.abbr || here);   // never the last ink at this line, nor the last stamp's
         buzz(); if (audioRef.current) thump(audioRef.current);
         setSlam({ name, abbr: here, post, ink, nickname: info?.nickname || null });
         setBaseline({ cc: "US", region: name, lat, lng, at: spot.at, near: spot.near });

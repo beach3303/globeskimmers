@@ -129,7 +129,7 @@ export default function StampThumb({
     body = <LocalFavoriteStamp name={stamp.name} city={stamp.city} country={stamp.country} date={date} width={w} />;
   } else if (kind === 'airport') {
     body = (
-      <AirportStamp iata={plan.iata} city={stamp.city} country={stamp.country} countryCode={stamp.country}
+      <AirportStamp ink={stamp.meta?.ink || null} iata={plan.iata} city={stamp.city} country={stamp.country} countryCode={stamp.country}
         date={date} direction={direction} width={w} />
     );
   } else if (kind === 'land') {
@@ -154,7 +154,7 @@ export default function StampThumb({
     body = (
       <TypographicStamp name={name} city={stamp.city} region={stamp.region} country={stamp.country} date={date}
         entityId={stamp.entity_id || stamp.id} width={w} strength={strength} film={stamp.meta?.film || null}
-        design={undefined} ink={undefined} />
+        design={undefined} ink={/^#[0-9a-f]{6}$/i.test(String(stamp.meta?.ink || "")) ? stamp.meta.ink : undefined} />
     );
   }
 

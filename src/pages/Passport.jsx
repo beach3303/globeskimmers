@@ -262,7 +262,7 @@ function StampCard({ stamp, onChanged, onEnlarge, fromName, homeCity, readOnly }
   if (stamp.kind === "airport") {
     return (
       <div className="bg-white rounded-[20px] p-3 flex flex-col items-center" style={{ boxShadow: SHADOW_CARD_SOFT, border: `1px solid ${RULE}` }}>
-        <AirportStamp iata={String(stamp.entity_id || "").split(":")[0]} city={stamp.city} country={stamp.country} countryCode={stamp.country} date={stamp.visited_on} width={264}  direction={stamp.meta?.direction || null} />
+        <AirportStamp ink={stamp.meta?.ink || null} iata={String(stamp.entity_id || "").split(":")[0]} city={stamp.city} country={stamp.country} countryCode={stamp.country} date={stamp.visited_on} width={264}  direction={stamp.meta?.direction || null} />
         <div className="flex items-center gap-2 mt-1.5">
           <VerifiedBadge verified={stamp.verified} />
           {!readOnly && (confirmDel ? (
@@ -321,6 +321,7 @@ function StampCard({ stamp, onChanged, onEnlarge, fromName, homeCity, readOnly }
             name={stamp.name} city={stamp.city} region={stamp.region}
             country={stamp.country} date={stamp.visited_on}
             entityId={stamp.entity_id || stamp.id} width={138} overprint strength={STAMP_INK_STRENGTH} film={stamp.meta?.film || null}
+            ink={/^#[0-9a-f]{6}$/i.test(String(stamp.meta?.ink || "")) ? stamp.meta.ink : undefined}
           />
         </div>
       )}

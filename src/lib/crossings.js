@@ -12,7 +12,7 @@
 //
 // Kept on the phone (localStorage); the stamp itself goes to the worker only when tapped.
 import { useEffect, useState } from "react";
-import { pickInk } from "@/lib/stampInks";
+import { drawInk, INKS_EVENT } from "@/lib/stampInks";
 
 // The one line every sensed card carries (founder, 2026-11-06: "short and sweet … tell them their location is
 // private and the app only wants to offer the opportunity to get a stamp … make words matter").
@@ -62,6 +62,23 @@ export function windows() {
 }
 export const windowById = (id) => read().windows.find((w) => w.id === id) || null;
 
+// The id a window's stamp will carry, which its ink is compared at (stampInks.js): the airport's code, the
+// state's, the country's; a flight's ink is its arrival airport's.
+const inkIdOf = (w) => (w?.kind === "airport" ? w.iata : w?.kind === "region" ? w.info?.abbr : w?.kind === "flight" ? w.to?.airports?.[0]?.iata : w?.cc) || null;
+// A window keeps the ink it was offered in unless a stamp pressed since took that colour: then it draws
+// again, so the stamp on the sheet is still the stamp the passport will get (founder, 2026-12-28).
+function settleInks() {
+  const s = read();
+  let changed = false;
+  for (const w of s.windows) {
+    if (!w || w.status !== "open" || !w.ink || !inkIdOf(w)) continue;
+    const k = drawInk(inkIdOf(w), w.ink);
+    if (k !== String(w.ink).toUpperCase()) { w.ink = k; changed = true; }
+  }
+  if (changed) write(s);
+}
+try { window.addEventListener(INKS_EVENT, settleInks); } catch { /* no window */ }
+
 // Open a window, unless one with this key is already open (then the caught crossing, if new, joins it)
 // or was closed — stamped or declined — within its 48 hours (then nothing reopens). Returns the window
 // or null.
@@ -75,7 +92,7 @@ export function openWindow(w) {
     return same;
   }
   const at = w.firstSeen?.at || now;
-  const win = { ...w, id: `${w.key}:${at.toString(36)}`, status: "open", ink: w.ink || pickInk(), openedAt: now, expiresAt: at + WINDOW_MS };
+  const win = { ...w, id: `${w.key}:${at.toString(36)}`, status: "open", ink: w.ink || drawInk(inkIdOf(w)), openedAt: now, expiresAt: at + WINDOW_MS };
   s.windows.push(win);
   write(s);
   return win;

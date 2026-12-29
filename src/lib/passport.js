@@ -6,6 +6,7 @@ import { callWorker } from '@/lib/callWorker';
 import { requirePassport } from '@/lib/passportGate';
 import { appInfo } from '@/lib/appInfo';
 import { announceAgeGate, BIRTHDAY_SAVED } from '@/lib/ageGate';
+import { rememberInk, seedInks } from '@/lib/stampInks';
 
 // Great-circle metres between two coords (for GPS-verify: am I really here?).
 export function metersBetween(aLat, aLng, bLat, bLng) {
@@ -35,6 +36,8 @@ function announceStamp(place) {
 export async function addStamp(opts) {
   if (!(await requirePassport())) return { data: null, error: 'finish_passport' };
   const { data, error } = await callWorker('passport/stamp', opts || {});
+  // The ink the worker pressed a NEW stamp with (2026-12-28), so the next prompt's draw differs from it.
+  if (!error && data?.id && data.ink) rememberInk(opts?.entity_id, data.ink);
   const city = String(opts?.city || '').trim();
   const country = String(opts?.country || '').trim();
   if (!error && data?.id && city && country) {
@@ -62,6 +65,7 @@ export const STAMP_REFUSALS = ['not_here', 'unlocatable', 'proof_needed'];
 // The user's whole passport: { stamps:[{...,photos:[]}], stats:{...} }.
 export async function listPassport() {
   const { data, error } = await callWorker('passport/list', {});
+  if (!error && Array.isArray(data?.stamps)) seedInks(data.stamps);   // the inks last pressed, for the next draw
   return { stamps: data?.stamps || [], stats: data?.stats || {}, booklet: data?.booklet || null, collectibles: data?.collectibles || [], founding: data?.founding || null, error };
 }
 

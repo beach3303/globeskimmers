@@ -18,12 +18,17 @@ import { airportStampConfig, fmtStampDate } from "@/lib/airportStamp";
  * dotted inner border on departures. No direction = the pre-2026-10 look,
  * pixel-identical, so old stamps never change.
  *
- * Props: iata, city, country, countryCode, date (ISO string|Date), width, direction.
+ * Props: iata, city, country, countryCode, date (ISO string|Date), width, direction, ink (the stamp's own,
+ * when it has one).
  */
-export default function AirportStamp({ iata, city, country, countryCode, date, width = 320, direction = null }) {
+export default function AirportStamp({ iata, city, country, countryCode, date, width = 320, direction = null, ink: inkProp = null }) {
   const raw = useId();
   const uid = String(raw).replace(/[:]/g, "");
-  const { template, ink } = airportStampConfig(countryCode);
+  const cfg = airportStampConfig(countryCode);
+  const template = cfg.template;
+  // The stamp's own ink since 2026-12-28 (founder: "a different color from the last time I was in or out"):
+  // drawn when it was pressed and kept with it (meta.ink). An older stamp keeps its country's ink.
+  const ink = /^#[0-9a-f]{6}$/i.test(String(inkProp || "")) ? inkProp : cfg.ink;
 
   const CITY = String(city || "").toUpperCase();
   const CTRY = String(country || countryCode || "").toUpperCase();   // callers may pass only countryCode

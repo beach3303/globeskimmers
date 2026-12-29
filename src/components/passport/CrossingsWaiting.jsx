@@ -13,8 +13,8 @@ const SERIF = '"Instrument Serif",Georgia,serif';
 function Preview({ w }) {
   const spot = w.crossing || w.firstSeen;
   const date = localISODate(new Date(spot?.at || Date.now()));
-  if (w.kind === "airport") return <AirportStamp iata={w.iata} city={w.city} countryCode={w.cc} date={date} direction="arrival" width={118} />;
-  if (w.kind === "flight") { const t = w.to?.airports?.[0]; return t ? <AirportStamp iata={t.iata} city={t.city} countryCode={t.cc} date={date} direction="arrival" width={118} /> : null; }
+  if (w.kind === "airport") return <AirportStamp iata={w.iata} city={w.city} countryCode={w.cc} date={date} direction="arrival" ink={w.ink || null} width={118} />;
+  if (w.kind === "flight") { const t = w.to?.airports?.[0]; return t ? <AirportStamp iata={t.iata} city={t.city} countryCode={t.cc} date={date} direction="arrival" ink={w.ink || null} width={118} /> : null; }
   if (w.kind === "region") return <LandStamp template="state" name={w.region} sub={w.info?.nickname} date={date} direction="arrival" ink={w.ink} width={118} />;
   return <LandStamp template="country" name={w.country} countryCode={w.cc} date={date} direction="arrival" ink={w.ink} width={118} />;
 }

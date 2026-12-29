@@ -6,6 +6,7 @@ import { showToast } from "@/components/Toast";
 import { airportAt, markAirportVisit } from "@/lib/airports";
 import { localISODate } from "@/lib/localDate";
 import AirportStamp from "@/components/passport/AirportStamp";
+import { drawInk } from "@/lib/stampInks";
 import LandStamp from "@/components/passport/LandStamp";
 import { useCrossings, openWindow, closeWindow, deferWindow, isDeferred, hoursLeft, seenLabel, windowById, OPEN_EVENT, PRIVACY_LINE, suggestionsOn, setSuggestions } from "@/lib/crossings";
 
@@ -134,7 +135,7 @@ export default function AirportArrivalPrompt() {
       kind: "airport", tier: "page", entity_type: "airport", entity_id: pending.iata,
       name: `${pending.city} (${pending.iata})`, city: pending.city, country: pending.countryCode,
       cc: pending.countryCode, lat: pending.lat, lng: pending.lng, visited_on: today, verified: "gps",
-      local_hour: seen.getHours(), direction,
+      local_hour: seen.getHours(), direction, ink: pending.ink || undefined,
     });
     setBusy(false);
     const city = pending.city;
@@ -144,7 +145,8 @@ export default function AirportArrivalPrompt() {
     showToast(`✈️ ${city} (${pending.iata}) ${direction} stamped 🛂${data?.verified === "gps" ? " ✓" : ""}`, "success");
     // An international airport: the country's stamp next, then the trip note.
     if (pending.intl && pending.countryCode) {
-      setCountryFor({ direction, iata: pending.iata, city, cc: pending.countryCode, country: regionName(pending.countryCode), lat: pending.lat, lng: pending.lng, noteId: data?.id || null, ink: pending.ink, seenAt: pending.seenAt });
+      // The country's stamp is pressed right after the airport's, so it draws its own ink (a new one every time, 2026-12-28).
+      setCountryFor({ direction, iata: pending.iata, city, cc: pending.countryCode, country: regionName(pending.countryCode), lat: pending.lat, lng: pending.lng, noteId: data?.id || null, ink: drawInk(pending.countryCode, null, data?.ink || pending.ink), seenAt: pending.seenAt });
       return;
     }
     if (data?.id) setNoteFor({ id: data.id, city });
@@ -195,7 +197,7 @@ export default function AirportArrivalPrompt() {
   const choice = (direction, label, sub) => (
     <button onClick={() => add(direction)} disabled={!!busy}
       style={{ flex: 1, minWidth: 0, borderRadius: 16, padding: "10px 6px 9px", background: "#fff", border: "1.5px solid rgba(22,17,13,.16)", display: "flex", flexDirection: "column", alignItems: "center", gap: 4, opacity: busy && busy !== direction ? 0.55 : 1 }}>
-      <AirportStamp iata={pending.iata} city={pending.city} countryCode={pending.countryCode} date={today} direction={direction} width={128} />
+      <AirportStamp iata={pending.iata} city={pending.city} countryCode={pending.countryCode} date={today} direction={direction} ink={pending.ink || null} width={128} />
       <span style={{ fontWeight: 700, fontSize: 15, color: "#16110D" }}>{busy === direction ? "Stamping…" : label}</span>
       <span style={{ fontFamily: '"JetBrains Mono",ui-monospace,monospace', fontSize: 10, color: "#736657" }}>{sub}</span>
     </button>

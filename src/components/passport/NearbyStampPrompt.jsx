@@ -23,6 +23,7 @@ import { STAMP_INK_STRENGTH } from "@/lib/stampDesign";
 import { showToast } from "@/components/Toast";
 import TypographicStamp from "@/components/passport/TypographicStamp";
 import AirportStamp from "@/components/passport/AirportStamp";
+import { drawInk } from "@/lib/stampInks";
 
 const SERIF = '"Instrument Serif", "Iowan Old Style", Georgia, serif';
 const MONO = '"JetBrains Mono", ui-monospace, Menlo, monospace';
@@ -106,7 +107,7 @@ export default function NearbyStampPrompt({ stamps, onStamped }) {
       const dismissed = readSet();
       const list = [];
       if (ap && ap.iata && !have.has(String(ap.iata).toLowerCase()) && !dismissed.has(`airport:${ap.iata}`)) {
-        list.push({ key: `airport:${ap.iata}`, kind: "airport", ap, name: `${ap.city || ap.name} (${ap.iata})`, meters: null });
+        list.push({ key: `airport:${ap.iata}`, kind: "airport", ap, name: `${ap.city || ap.name} (${ap.iata})`, meters: null, ink: drawInk(ap.iata) });
       }
       for (const a of (Array.isArray(near?.data?.attractions) ? near.data.attractions : [])) {
         const meters = Number.isFinite(a.distanceKm) ? a.distanceKm * 1000 : Infinity;
@@ -147,7 +148,7 @@ export default function NearbyStampPrompt({ stamps, onStamped }) {
       res = await addStamp({
         kind: "airport", tier: "page", entity_type: "airport", entity_id: ap.iata,
         name: `${ap.city || ap.name} (${ap.iata})`, city: ap.city || ap.name, country: ap.cc, cc: ap.cc,
-        lat: ap.lat, lng: ap.lng, visited_on: localISODate(), verified: "gps", local_hour: new Date().getHours(),
+        lat: ap.lat, lng: ap.lng, visited_on: localISODate(), verified: "gps", local_hour: new Date().getHours(), ink: c.ink || undefined,
       });
     } else {
       // A fresh best-of-readings fix at the tap — never the one taken when the
@@ -220,7 +221,7 @@ export default function NearbyStampPrompt({ stamps, onStamped }) {
         {one ? (
           <div className="flex flex-col items-center mt-3">
             {one.kind === "airport"
-              ? <AirportStamp iata={one.ap.iata} city={one.ap.city || one.ap.name} countryCode={one.ap.cc} date={localISODate()} width={240} />
+              ? <AirportStamp iata={one.ap.iata} city={one.ap.city || one.ap.name} countryCode={one.ap.cc} date={localISODate()} ink={one.ink || null} width={240} />
               : <PlaceArt name={one.name} city={one.a.city} country={one.a.country} id={one.a.id} width={150} film={one.a.film} />}
             {one.kind === "place" && filmLabel(one.a.film) && <p style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: fs(15), color: INK, marginTop: 8, textAlign: "center" }}>{filmLabel(one.a.film)}</p>}
             {one.kind === "place" && one.a.film?.scene && <p style={{ color: INK2, fontSize: fs(12.5), lineHeight: 1.4, marginTop: 4, textAlign: "center", maxWidth: 320 }}>{one.a.film.scene}</p>}

@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import { useLocation, isLiveFix } from "@/components/location/LocationContext";
 import { useAuth } from "@/lib/AuthContext";
 import { addStamp, metersBetween } from "@/lib/passport";
@@ -12,6 +12,7 @@ import { localISODate } from "@/lib/localDate";
 import { baseline, setBaseline, openWindow, closeWindow, deferWindow, isDeferred, hoursLeft, seenLabel, useCrossings, windowById, OPEN_EVENT, PRIVACY_LINE, suggestionsOn, setSuggestions } from "@/lib/crossings";
 import LandStamp from "@/components/passport/LandStamp";
 import AirportStamp from "@/components/passport/AirportStamp";
+import { drawInk } from "@/lib/stampInks";
 import { portNearSegment, postLabel } from "@/lib/portsOfEntry";
 import { App } from "@capacitor/app";
 import { drainCrossings, available as watchAvailable, useBorderWatch, untilLabel as watchUntil } from "@/lib/borderWatch";
@@ -215,6 +216,15 @@ export default function BorderCrossingPrompt() {
     setFromIata(x?.from?.airports?.[0]?.iata || null); setToIata(x?.to?.airports?.[0]?.iata || null);
   }, [wid]);
 
+  // A flight's two stamps in the inks the passport will get (a new ink every time, 2026-12-28): the arrival's
+  // is the window's own while it suits the airport picked; the departure's is drawn clear of it, since
+  // "Stamp both" presses the departure first.
+  const depIata = w?.kind === "flight" ? (w.from.airports.find((a) => a.iata === fromIata) || w.from.airports[0])?.iata || null : null;
+  const arrIata = w?.kind === "flight" ? (w.to.airports.find((a) => a.iata === toIata) || w.to.airports[0])?.iata || null : null;
+  const winInk = w?.ink || null;
+  const arrInk = useMemo(() => (arrIata ? drawInk(arrIata, winInk) : null), [arrIata, winInk]);
+  const depInk = useMemo(() => (depIata ? drawInk(depIata, null, arrInk) : null), [depIata, arrInk]);
+
   if (!w) return null;
   if (w.kind === "flight") {
     const f = w.from.airports.find((a) => a.iata === fromIata) || w.from.airports[0];
@@ -226,13 +236,13 @@ export default function BorderCrossingPrompt() {
     const stampFlight = async (which) => {
       if (busy) return;
       setBusy(which);
-      const one = (a, at, direction) => addStamp({
+      const one = (a, at, direction, ink) => addStamp({
         kind: "airport", tier: "page", entity_type: "airport", entity_id: a.iata, name: `${a.city} (${a.iata})`, city: a.city,
         country: a.cc, cc: a.cc, lat: a.lat, lng: a.lng, visited_on: localISODate(new Date(at)), verified: "self",
-        local_hour: new Date(at).getHours(), direction,
+        local_hour: new Date(at).getHours(), direction, ink: ink || undefined,
       });
-      const dep = which !== "arr" ? await one(f, w.from.at, "departure") : null;
-      const arr = which !== "dep" ? await one(t, w.to.at, "arrival") : null;
+      const dep = which !== "arr" ? await one(f, w.from.at, "departure", depInk) : null;
+      const arr = which !== "dep" ? await one(t, w.to.at, "arrival", arrInk) : null;
       setBusy(false);
       const failed = [dep, arr].filter((r) => r && r.error);
       const done = [dep, arr].filter((r) => r && !r.error).length;
@@ -265,8 +275,8 @@ export default function BorderCrossingPrompt() {
             {w.to.airports.map((a) => pill(a, a.iata === t.iata, setToIata))}
           </div>
           <div style={{ display: "flex", gap: 8, marginTop: 12 }}>
-            {pick("dep", "Departure only", `${f.iata} · ${seenLabel(w.from.at)}`, <AirportStamp iata={f.iata} city={f.city} countryCode={f.cc} date={localISODate(new Date(w.from.at))} direction="departure" width={124} />)}
-            {pick("arr", "Arrival only", `${t.iata} · ${seenLabel(w.to.at)}`, <AirportStamp iata={t.iata} city={t.city} countryCode={t.cc} date={localISODate(new Date(w.to.at))} direction="arrival" width={124} />)}
+            {pick("dep", "Departure only", `${f.iata} · ${seenLabel(w.from.at)}`, <AirportStamp iata={f.iata} city={f.city} countryCode={f.cc} date={localISODate(new Date(w.from.at))} direction="departure" ink={depInk} width={124} />)}
+            {pick("arr", "Arrival only", `${t.iata} · ${seenLabel(w.to.at)}`, <AirportStamp iata={t.iata} city={t.city} countryCode={t.cc} date={localISODate(new Date(w.to.at))} direction="arrival" ink={arrInk} width={124} />)}
           </div>
           <div style={{ display: "flex", gap: 8, marginTop: 10 }}>
             <button type="button" onClick={() => stampFlight("both")} disabled={!!busy} style={{ flex: 1, minHeight: 44, borderRadius: 999, border: "none", background: "#B0472F", color: "#fff", fontFamily: "inherit", fontWeight: 700, fontSize: 14, cursor: "pointer" }}>{busy === "both" ? "Stamping…" : "Stamp both"}</button>
