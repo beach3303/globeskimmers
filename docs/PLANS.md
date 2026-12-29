@@ -34,6 +34,12 @@ hers to run; then the Philippines' 444 is fully true), ten first-thousand (Londo
 Darjeeling Himalayan Railway `banned:work`, Fatehpur Sikri, Coober Pedy and Umm Qais `wrong-match:city`, Montevideo Rambla and
 Maldives Overwater Villas with no row, Wulingyuan and Mount Pinatubo replaced by her own series), five China, thirty-one in
 the country series — Claude's to go through.
+Same day, for the same HeyCatch list ("brag about … New York City, the Eiffel Tower, Statue of Liberty … Golden Gate Bridge,
+Hong Kong, Japan"): every place named in the two feature lines given to her was checked collectible with a drawing (New York
+City 60 drawn stamps, Paris 88, Japan 460, South Korea 373, Thailand 434, Vietnam 369). **Gap worth her call:** the places
+Filipino travelers go most are the thinnest — Hong Kong has 2 drawn stamps (Big Buddha; Victoria Harbour & Star Ferry),
+Singapore 4, Taiwan 6 — while their lists sit ready and undrawn: Hong Kong 156 places, Singapore 137, Taiwan 350, Malaysia
+343, Macau 67. Claude's suggestion: draw Hong Kong and Singapore next. No theme park is named in any copy.
 
 **Hers — to do**
 0. ~~The pins file, the push, the OTA~~ — **ALL DONE 2026-12-28:** she ran `scripts/stamp-art/d1-pins-2026-12-28.sql` (verified
