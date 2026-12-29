@@ -135,8 +135,15 @@ export default function LandStamp({ template = "country", name, sub = null, coun
               {air ? `IMMIGRATION${CODE ? ` · ${CODE}` : ""}` : `BORDER CROSSING${cc ? ` · ${String(cc).toUpperCase()}` : ""}`}
             </text>
             {WORD && <text x="170" y={claim ? 150 : 146} textAnchor="middle" fontFamily={serif} fontSize="15" fontWeight="700" letterSpacing="4" fill="currentColor">★ {WORD} ★</text>}
-            <text x="196" y="186" textAnchor="middle" fontFamily={serif} fontSize="12" fontWeight="700" letterSpacing="1.5" fill="currentColor">{dateStr}</text>
-            {POST ? <text x="196" y="172" textAnchor="middle" fontFamily={serif} fontSize="7.5" fontWeight="700" letterSpacing="1.2" fill="currentColor">{POST}</text> : null}
+            {/* The date and the post sit a little right of centre since 2026-12-28, to berth the signature beside the flag. */}
+            <text x="214" y="186" textAnchor="middle" fontFamily={serif} fontSize="12" fontWeight="700" letterSpacing="1.5" fill="currentColor">{dateStr}</text>
+            {POST ? <text x="214" y="172" textAnchor="middle" fontFamily={serif} fontSize="7.5" fontWeight="700" letterSpacing="1.2" fill="currentColor">{POST}</text> : null}
+          </g>
+          {/* The signature (founder, 2026-12-28: "wherever people stamp, let's put I was here"): the crimson
+              second strike, in the bottom band between the flag and the date. The state sign prints its own above. */}
+          <g filter={`url(#${press})`} style={{ color: "#B0472F" }} transform="rotate(-6 121 188)" opacity="0.92">
+            <text x="121" y="188" textAnchor="middle" fontFamily={serif} fontStyle="italic" fontSize="11" fontWeight="700" letterSpacing="0.3" fill="currentColor">I was here!</text>
+            <path d="M90,192 L152,192" stroke="currentColor" strokeWidth="1.1" />
           </g>
           {/* The country's flag in the bottom-left corner (2026-10-24), bigger since 2026-11-05. */}
           {flagText ? <text x="58" y="196" textAnchor="middle" fontSize="34">{flagText}</text> : null}

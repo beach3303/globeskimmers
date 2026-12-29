@@ -19,9 +19,9 @@ import { airportStampConfig, fmtStampDate } from "@/lib/airportStamp";
  * pixel-identical, so old stamps never change.
  *
  * Props: iata, city, country, countryCode, date (ISO string|Date), width, direction, ink (the stamp's own,
- * when it has one).
+ * when it has one), signature (the "I was here!" strike; on by default).
  */
-export default function AirportStamp({ iata, city, country, countryCode, date, width = 320, direction = null, ink: inkProp = null }) {
+export default function AirportStamp({ iata, city, country, countryCode, date, width = 320, direction = null, ink: inkProp = null, signature = true }) {
   const raw = useId();
   const uid = String(raw).replace(/[:]/g, "");
   const cfg = airportStampConfig(countryCode);
@@ -246,6 +246,15 @@ export default function AirportStamp({ iata, city, country, countryCode, date, w
       <g filter={`url(#${worn})`}>{body[template].frame}</g>
       <g filter={`url(#${press})`}>{body[template].text}</g>
       <g>{body[template].crisp}</g>
+      {/* The signature strike (founder, 2026-12-28: "wherever people stamp, let's put I was here as our own
+          signature brand"): the same crimson second strike the place stamps carry, berthed under the frame's
+          bottom-right corner, where it touches none of the six frames. */}
+      {signature && (
+        <g filter={`url(#${press})`} style={{ color: "#B0472F" }} transform="rotate(-6 284 213)" opacity="0.92">
+          <text x="284" y="213" textAnchor="middle" fontFamily={serif} fontStyle="italic" fontSize="14.5" fontWeight="700" letterSpacing="0.4" fill="currentColor">I was here!</text>
+          <path d="M250,218.5 L318,218.5" stroke="currentColor" strokeWidth="1.3" />
+        </g>
+      )}
     </svg>
   );
 }

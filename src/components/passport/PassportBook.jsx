@@ -283,6 +283,8 @@ function StampToken({ stamp, idx, onOpen, pageW, frameW = pageW, compact = false
             <LocalFavoriteStamp name={stamp.name} city={stamp.city} country={stamp.country} date={stamp.visited_on} width={artW} strength={STAMP_INK_STRENGTH} />
             {tick}
           </div>
+          {/* The signature on every stamp (founder, 2026-12-28), as under a drawn place. */}
+          <div style={{ fontFamily: SERIF, fontStyle: "italic", color: STAMP, fontSize: fs(19 * t), marginTop: 6 * t, lineHeight: 1 }}>I was here!</div>
           <div style={{ fontFamily: SANS, fontWeight: 600, color: LF_INK, fontSize: compact ? fs(10 * t) : lfShareSize(frameW), letterSpacing: ".01em", lineHeight: 1.25, marginTop: 6 * t }}>
             {localFavoriteLine(stamp)}
           </div>
@@ -317,7 +319,8 @@ function StampToken({ stamp, idx, onOpen, pageW, frameW = pageW, compact = false
               <div style={{ fontFamily: SANS, fontWeight: 800, textTransform: "uppercase", letterSpacing: ".012em", color: cityInk, fontSize: fs(15 * t), lineHeight: 1.08, marginTop: 8 * t }}>
                 Visited {stamp.city || stamp.name}{stamp.country ? `, ${stamp.country}` : ""}
               </div>
-              {venue && <div style={{ fontFamily: SERIF, fontStyle: "italic", color: cityInk, fontSize: fs(17 * t), marginTop: 4 * t, lineHeight: 1.1 }}>I was here @ {venue}</div>}
+              {/* The signature on every stamp (founder, 2026-12-28): with a spot, "I was here @ <spot>"; a city alone, "I was here!". */}
+              <div style={{ fontFamily: SERIF, fontStyle: "italic", color: cityInk, fontSize: fs(17 * t), marginTop: 4 * t, lineHeight: 1.1 }}>{venue ? `I was here @ ${venue}` : "I was here!"}</div>
               {localName}
               {bigDate && <div style={{ fontFamily: MONO, color: cityInk, opacity: 0.7, fontSize: fs(11.5 * t), letterSpacing: ".03em", marginTop: 6 * t }}>{bigDate}</div>}
               {travelerLine(stamp) && <div style={{ fontFamily: MONO, color: cityInk, opacity: 0.85, fontSize: fs(10.5 * t), letterSpacing: ".08em", textTransform: "uppercase", marginTop: 4 * t }}>{travelerLine(stamp)}</div>}
