@@ -22,7 +22,8 @@ one new account in December (first seen 12-10), four between 11-15 and 11-30. Sa
 India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the memory index trimmed so standing orders load.
 2026-12-29 08:30 — no new zips (the newest is the 12-26 US redraw set, already uploaded); she said "Push." at 7:56: main
 `967b426f`, the worker and the website deployed and checked (item 11g); the OTA for it is hers to call; the home-city choice
-(11h) was drawn as a mock-up at her request; she started a six-month HeyCatch trial (item 4b).
+(11h) was drawn as a mock-up at her request; she started a six-month HeyCatch trial (item 4b). Later the same morning:
+"Run the ota" (1.0.2612291618 live) and "i choose A." for the home city.
 
 **Hers — to do**
 0. ~~The pins file, the push, the OTA~~ — **ALL DONE 2026-12-28:** she ran `scripts/stamp-art/d1-pins-2026-12-28.sql` (verified
@@ -91,7 +92,7 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
 11d. **Millennium Park's US drawing shows Cloud Gate (the Bean)**, front and centre — the same sculpture as the held
     first-thousand Cloud Gate. Live and not held. Hold it with Cloud Gate? (found 2026-12-28)
 
-11g. **"Stamp where I am": the city stamp, a new ink every time, "I was here" everywhere — BUILT 2026-12-28, PUSHED 2026-12-29 (worker + website live, checked), ON PHONES 2026-12-29 (OTA 1.0.2612291618). Open: 11h, and a first real stamp to look at.**
+11g. **"Stamp where I am": the city stamp, a new ink every time, "I was here" everywhere — BUILT 2026-12-28, PUSHED 2026-12-29 (worker + website live, checked), ON PHONES 2026-12-29 (OTA 1.0.2612291618). 11h DECIDED: A. Open: a first real stamp to look at.**
     Her brother in Japan got nothing from "Stamp where I am" (the form lists no places; GPS alone only proves a searched spot;
     a city needs a photo). Founder, same day: "I like that we allow people to stamp where they are"; "wherever people stamp,
     let's put I was here as our own signature brand"; "a different color of stamp each time, even typographical cities";
@@ -107,7 +108,8 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
     Shown to her: three pictures, Desktop folder "Globeskimmers stamp where I am (28 Dec)".
     Spots stay as now: searched and proven, "I was here @ <spot>". Not copied from Instagram: unproven tags and a list of
     every nearby business (cost, and the September fame rule; those go on cards). The 30-day idea is dropped at her word.
-    **Open with her (11h):** the city you live in — A, as built: it stamps once a day like any city; B, Claude's pick: home is
+    **11h — DECIDED 2026-12-29: A** ("i choose A."), after the mock-up: the city you live in stamps once a day like any other
+    city. That is what is live; nothing to build. The page-one home stamp from sign-up stays as it is. Not chosen: B, home is
     page one, stamped once (the meaning model already says so: "Home-city onboarding stamp is page ONE, not an achievement",
     and every member has that stamp from sign-up); "Stamp where I am" at home would say "<City> is your home. It is on page
     one." Mock-up of one traveler's January both ways sent 12-29 (Desktop folder, file 4): 31 stamps with 24 of them home,
