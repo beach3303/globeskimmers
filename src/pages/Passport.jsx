@@ -605,7 +605,7 @@ function StampPlaceModal({ onClose, onDone, preset = null, sharedPhotos = null, 
   // enough for the 400 m photo-location proof and Verify I'm here.
   // "Where you are" is a live GPS reading from this app run — never the place
   // you are browsing or an old restored fix (founder, 2026-10-11).
-  const { currentGpsLocation, activeLocation } = useLocation();
+  const { currentGpsLocation, activeLocation, getCurrentLocation } = useLocation();
   const units = useDistanceUnit(activeLocation);
   const rough = (v) => (Number.isFinite(+v) ? Math.round(+v * 1000) / 1000 : null);
   const live = isLiveFix(currentGpsLocation, 60 * 60 * 1000) ? currentGpsLocation : null;
@@ -653,6 +653,55 @@ function StampPlaceModal({ onClose, onDone, preset = null, sharedPhotos = null, 
   // What Stamping… is doing right now ("Sending photo 2 of 3…"), under the buttons.
   const [busyMsg, setBusyMsg] = useState(null);
   const fileRef = useRef(null);
+
+  // "Stamp where I am" with no reading yet (founder, 2026-12-28: her brother in Japan opened this and "there
+  // were nothing popping out"): ask the phone once on open, so the city it is in can be offered at the top.
+  const [sensing, setSensing] = useState(false);
+  useEffect(() => {
+    if (preset || sharedPhotos?.length || sensed || typeof getCurrentLocation !== "function") return undefined;
+    let off = false;
+    setSensing(true);
+    Promise.resolve().then(() => getCurrentLocation()).catch(() => null).finally(() => { if (!off) setSensing(false); });
+    return () => { off = true; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  // When the reading arrives and nothing was typed, the form takes it.
+  useEffect(() => {
+    if (!sensed?.city || city || cityQ) return;
+    setCity(sensed.city); setCityQ(sensed.city); setCountry(sensed.country || "");
+    if (Number.isFinite(+sensed.lat) && Number.isFinite(+sensed.lng)) setCoords({ lat: +sensed.lat, lng: +sensed.lng });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [sensed?.city, sensed?.lat, sensed?.lng]);
+  // The city itself, stamped where the phone is (founder, 2026-12-28: "I like that we allow people to stamp
+  // where they are"). No spot and no photo: one fresh reading, in or near the city the phone was sensed in,
+  // is the proof. Once a day per city (the stamp's id carries the date; three days later is a new stamp);
+  // the worker draws its ink, never the one this city or the last stamp had.
+  const CITY_HERE_M = 25000;
+  const stampHere = async () => {
+    if (!sensed?.city || busy) return;
+    setBusy(true); setBusyMsg("Checking your GPS…");
+    const fix = await getStampFix().catch(() => null);
+    const near = fix && Number.isFinite(+sensed.lat) && Number.isFinite(+sensed.lng)
+      && metersBetween(fix.lat, fix.lng, +sensed.lat, +sensed.lng) <= CITY_HERE_M + Math.min(fix.acc ?? 0, 100);
+    if (!near) {
+      setBusy(false); setBusyMsg(null);
+      showToast(fix ? "Your phone has moved since we found this city. Close this and tap Stamp where I am again." : "We couldn’t read your location. Turn on location for GlobeSkimmers and try again.", "error");
+      return;
+    }
+    const sl = (t) => String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    const day = localISODate();
+    setBusyMsg("Placing your stamp…");
+    const { data, error } = await addStamp({
+      kind: "city", entity_type: "visit", entity_id: `visit:${sl(sensed.city)}::${day}`,
+      name: sensed.city, city: sensed.city, region: null, country: sensed.country || null,
+      lat: +sensed.lat, lng: +sensed.lng, visited_on: day, local_hour: new Date().getHours(), verified: "gps",
+    });
+    setBusy(false); setBusyMsg(null);
+    if (error || !data?.id) { showToast(error || "Could not add stamp", "error"); return; }
+    showToast(data.updated ? `${sensed.city} is already in your passport for today` : `✓ I was here: ${sensed.city} 🛂`, "success");
+    onDone({ ...data, kind: "city", entity_type: "visit", entity_id: `visit:${sl(sensed.city)}::${day}`, meta: data.ink ? { ink: data.ink } : undefined,
+      name: sensed.city, city: sensed.city, country: sensed.country || null, visited_on: day });
+  };
 
   const runSearch = async (which) => {
     const q = which === "city" ? cityQ : venue;
@@ -864,7 +913,8 @@ function StampPlaceModal({ onClose, onDone, preset = null, sharedPhotos = null, 
     }
     setBusy(false); showToast(data.verified === "gps" ? "✓ Verified — place stamped 🛂" : (proofToast(proof) || "Place stamped 🛂"), "success");
     // The stamp as made, for the stamp-earned sheet (2026-10-19): the worker's row plus what the form knew.
-    onDone({ ...data, name: venue.trim() || cityName, city: cityName, country: country || null, visited_on: dateVal });
+    onDone({ ...data, kind: "city", entity_type: "visit", entity_id, meta: data.ink ? { ink: data.ink } : undefined,
+      name: venue.trim() || cityName, city: cityName, country: country || null, visited_on: dateVal });
   };
 
   const inputStyle = { width: "100%", border: `1px solid ${RULE}`, borderRadius: 12, padding: "10px 12px", fontSize: fs(14), color: INK, fontFamily: SANS, background: "#fff" };
@@ -882,6 +932,23 @@ function StampPlaceModal({ onClose, onDone, preset = null, sharedPhotos = null, 
         )}
         <p style={{ fontFamily: SERIF, fontSize: fs(24), color: INK }}>Stamp a place</p>
         <p style={{ color: INK3, fontSize: fs(12.5), lineHeight: 1.4, marginTop: 2 }}>A quick ink stamp for a city or spot you visited — with your own photos.</p>
+
+        {/* Where you are, first (founder, 2026-12-28): the city the phone is in, one tap, proven by its location. */}
+        {!preset && !queue && photos.length === 0 && sensed?.city ? (
+          <div className="rounded-2xl mt-4" style={{ padding: 14, border: `1.5px solid ${TEAL_DEEP}`, background: "#F1F8F6" }}>
+            <span style={{ fontFamily: MONO, fontSize: fs(10), letterSpacing: ".08em", textTransform: "uppercase", color: TEAL_DEEP, display: "block" }}>You are in</span>
+            <span style={{ display: "block", fontFamily: SERIF, fontSize: fs(22), color: INK, lineHeight: 1.15, marginTop: 2 }}>{sensed.city}{sensed.country ? `, ${sensed.country}` : ""}</span>
+            <span style={{ display: "block", fontSize: fs(12), color: INK2, marginTop: 4, lineHeight: 1.35 }}>Your phone’s location is the proof. A plain ink stamp with today’s date: “I was here!”</span>
+            <button type="button" onClick={stampHere} disabled={busy} className="w-full rounded-xl font-semibold" style={{ marginTop: 10, minHeight: 46, background: TEAL_DEEP, color: "#fff", fontSize: fs(15), opacity: busy ? 0.6 : 1 }}>
+              {busy ? "Stamping…" : `Stamp ${sensed.city}`}
+            </button>
+          </div>
+        ) : !preset && !queue && photos.length === 0 && sensing ? (
+          <p role="status" style={{ color: INK3, fontSize: fs(12.5), marginTop: 12 }}>Finding where you are…</p>
+        ) : null}
+        {!preset && !queue && photos.length === 0 && sensed?.city ? (
+          <p style={{ ...labelStyle, marginTop: 18 }}>Or a place from a trip</p>
+        ) : null}
 
         {/* Photo first (founder, 2026-10-14): a photo from the trip says where and when. */}
         {photos.length === 0 ? (
@@ -995,7 +1062,7 @@ function StampPlaceModal({ onClose, onDone, preset = null, sharedPhotos = null, 
         {dateFromPhoto ? <p style={{ color: INK3, fontSize: fs(12), lineHeight: 1.4, margin: "4px 0 0" }}>From your photo. Change it if that’s not the day you went.</p> : null}
         {photos.length === 0 ? (
           <p style={{ color: INK3, fontSize: fs(11.5), lineHeight: 1.45, marginTop: 8 }}>
-            Stamping today, at the place? Search for it above: your GPS is the proof. Stamps go back to January 1, 2026.
+            Stamping today, at a spot? Search for it above: your GPS is the proof. Stamps go back to January 1, 2020.
           </p>
         ) : null}
 
