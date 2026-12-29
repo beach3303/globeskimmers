@@ -5981,3 +5981,7 @@ Founder the same day: "I like that we allow people to stamp where they are"; "wh
 - **Not yet seen:** a real new stamp carrying its ink. The first real stamp after the deploy shows it (`meta.ink` on the row).
 - **Activate:** her "run the OTA" (app side: the city card, the inks on screen, the signature). Until then phones on the
   old bundle keep stamping as before; their new stamps already get an ink saved, which shows once the OTA lands.
+- **OTA 2026-12-29 08:18** on her "Run the ota": `npm run ota` → **1.0.2612291618** on the production channel, iOS Yes, Android
+  Yes (`capgo channel list`). The uploaded bundle carries the new code (the ink memory key, the "You are in" card). Built from
+  `9526a3d6` (the pushed tree plus notes). **Still to see on a real phone:** Stamp → Stamp where I am → the card names the
+  city → one tap → a verified stamp in a new ink with "I was here!"; at an airport, the sheet's color is the color that lands.

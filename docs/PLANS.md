@@ -45,7 +45,8 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
    **globeskimmers.io/get?src=heycatch**, so its installs show under "heycatch" in App Store Connect campaigns and Play
    Console. No passwords to it, ever; accounts connect only through each platform's own sign-in screen. Brand rules it must
    keep: "Collect your world.", Globeskimmers, notifications not alerts, the words in docs/BRAND_CORE.md.
-4c. **"run the OTA"** for the 12-28 build (the city stamp, the inks, the signature): the server side went live 12-29 8:09 am.
+4c. ~~"run the OTA" for the 12-28 build~~ — **DONE 2026-12-29:** she said "Run the ota"; **1.0.2612291618 on production, iOS +
+   Android.** Phones now have the city card in "Stamp where I am", each stamp's own ink and the signature on every stamp.
 5. Sign in with Apple: regenerate the client secret (was due ~2026-12-09, six-month limit) — status unknown, ask.
    **Checked 2026-12-28:** the generator (`scripts/generate-apple-client-secret.mjs`) dates from 2026-06-12 and signs for
    180 days, so the secret lapsed about 2026-12-09 unless she made a new one. Apple sign-in runs through the web flow on
@@ -90,7 +91,7 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
 11d. **Millennium Park's US drawing shows Cloud Gate (the Bean)**, front and centre — the same sculpture as the held
     first-thousand Cloud Gate. Live and not held. Hold it with Cloud Gate? (found 2026-12-28)
 
-11g. **"Stamp where I am": the city stamp, a new ink every time, "I was here" everywhere — BUILT 2026-12-28, PUSHED 2026-12-29 (worker + website live, checked); waiting for her "run the OTA".**
+11g. **"Stamp where I am": the city stamp, a new ink every time, "I was here" everywhere — BUILT 2026-12-28, PUSHED 2026-12-29 (worker + website live, checked), ON PHONES 2026-12-29 (OTA 1.0.2612291618). Open: 11h, and a first real stamp to look at.**
     Her brother in Japan got nothing from "Stamp where I am" (the form lists no places; GPS alone only proves a searched spot;
     a city needs a photo). Founder, same day: "I like that we allow people to stamp where they are"; "wherever people stamp,
     let's put I was here as our own signature brand"; "a different color of stamp each time, even typographical cities";
