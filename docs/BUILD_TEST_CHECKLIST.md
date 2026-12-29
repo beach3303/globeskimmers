@@ -5944,3 +5944,29 @@ city-aware lookup and the rights lines. Nothing left to activate for the US seri
   `china/db-cn-2026-12-16.json` carries the new point; globe rebuilt (one dot moved, 22,203 dots, 8,091 with art);
   `manifest.py verify china`: 611 checked, 0 problems. **Activate:** her next "push" ships the globe dot (website only).
 
+
+## 2026-12-28 (evening) — Stamp where I am: the city stamp, a new ink every time, "I was here!" on every stamp
+
+Founder the same day: "I like that we allow people to stamp where they are"; "wherever people stamp, let's put, I was here";
+"I'd like for it to be a different color every single time and what's changing is the date and the color".
+
+- **Committed locally, NOT pushed, NOT on phones:** `37154c3c` worker ink rule · `d064e236` the app draws and prints each
+  stamp's ink · `b7b6a953` the signature on airports, country stamps, Local favorites, a city alone · `51a0569c` the one-tap
+  city stamp · `7a2e9a6d` the ring stamp's date box · `d9314eff` long country and state names. On top of the four earlier
+  local commits (Li River globe dot, notes).
+- **Gates on the final tree:** worker `node --check` ✓ · `npx eslint --quiet src/` clean · `npm run build` ✓ ·
+  `npm run boot-check` ✓ (#root 7879 chars).
+- **Ink rule tested** (scratch harness, the worker's own functions against the app's `stampInks.js`): 6,000 simulated
+  stamps on two phones plus 500 flights. Every new stamp differed in color family from the last at its place and from the
+  stamp before it; the worker kept every draw from a phone in step, and from a new phone seeded by the passport list alone.
+  An old app sending a random ink is corrected by the worker about one time in five.
+- **Seen in the real app** (built bundle, demo account, stand-in replies; nothing written to production): the form's
+  "You are in Kamakura, Japan" card; the tap sends `visit:kamakura::2026-12-28`, verified gps, no photo; the stamp-earned
+  sheet in the ink the reply carried; the booklet pages; the Narita arrival sheet in the window's ink and the "Welcome to
+  Japan" country stamp in another. Pictures: Desktop "Globeskimmers stamp where I am (28 Dec)".
+- **Activate:** her "push" deploys the API worker (the first worker deploy since 12-27, 5:20 pm Pacific; the worker's
+  whole difference from what is live is this one commit: ppDrawInk and the ink line in handlePassportStamp) and the website (the Li River dot). Then her "run the OTA" puts the app side on phones,
+  iOS and Android. Push first, OTA second: a new app on the old worker simply prints old colors.
+- **To test on a phone after the OTA:** Stamp → Stamp where I am → the card names the city → one tap → the stamp is in
+  the passport with a green check and "I was here!". At an airport: the sheet's stamp color is the color that lands.
+- **Not built, her call:** a limit on stamping the city you live in.

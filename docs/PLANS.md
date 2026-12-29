@@ -80,18 +80,25 @@ India + Japan pins fixed (item 0), Istanbul's Grand Bazaar drawing restored, the
 11d. **Millennium Park's US drawing shows Cloud Gate (the Bean)**, front and centre — the same sculpture as the held
     first-thousand Cloud Gate. Live and not held. Hold it with Cloud Gate? (found 2026-12-28)
 
-11g. **"Stamp where I am": the city stamp, a new ink every time, "I was here" everywhere — DECIDED 2026-12-28, BUILDING.**
+11g. **"Stamp where I am": the city stamp, a new ink every time, "I was here" everywhere — BUILT 2026-12-28, waiting for her "push" then "run the OTA".**
     Her brother in Japan got nothing from "Stamp where I am" (the form lists no places; GPS alone only proves a searched spot;
     a city needs a photo). Founder, same day: "I like that we allow people to stamp where they are"; "wherever people stamp,
     let's put I was here as our own signature brand"; "a different color of stamp each time, even typographical cities";
     an airport or a border must come out "a different color from the last time I was in or out".
-    **Build:** (1) the city the phone is in is stampable by GPS alone, one tap, plain ink, green check; (2) every new city,
-    airport and border stamp draws one of the eight inks (src/lib/stampInks.js), never the ink of the member's last stamp at
-    that place nor of their most recent stamp; kept in meta.ink; old stamps and drawn art unchanged; (3) "I was here!" on
-    airport stamps and on city stamps with no spot (today "Visited"). Once a day per city (the 30-day idea is dropped: "what
-    if in three days they're back"). Spots stay as now: searched and proven, "I was here @ <spot>". Not copied from
-    Instagram: unproven tags and a list of every nearby business (cost, and the September fame rule; those go on cards).
-    **Open with her:** the home city — one stamp ever as the origin (Claude's pick) or no limit.
+    **Built (six commits, 37154c3c..d9314eff, local):** (1) the form reads the phone's location on open and leads with
+    "You are in <City> — Stamp <City>": one tap, a fresh reading within 25 km of the sensed point, verified by GPS, plain ink,
+    one per city per day; (2) every NEW stamp draws one of the eight inks in the worker (ppDrawInk), never the color family of
+    the member's last stamp at that place (found however long ago) nor of their most recent stamp; kept in meta.ink; the app
+    remembers the last inks (src/lib/stampInks.js) so a prompt shows the color the passport gets; old stamps and drawn art
+    unchanged; (3) "I was here!" now also on airport stamps (old ones too), country stamps by land and air, Local favorites
+    (a line under the stamp) and a city alone. Two flaws found on the way and fixed: the ring stamp's date ran across its
+    box; UNITED ARAB EMIRATES and other long names ran over the country stamp's frame.
+    Shown to her: three pictures, Desktop folder "Globeskimmers stamp where I am (28 Dec)".
+    Spots stay as now: searched and proven, "I was here @ <spot>". Not copied from Instagram: unproven tags and a list of
+    every nearby business (cost, and the September fame rule; those go on cards). The 30-day idea is dropped at her word.
+    **Open with her:** the city you live in — today it stamps once a day like any city; Claude's pick is one stamp ever, as
+    the origin; her call. **Known limit:** an airport stamped from the near-you list (no arrival or departure) is one stamp per
+    airport for life, so it never draws a second ink; the airport sheet (arrival/departure) is the path that does.
     Next after that: famous places near you listed in the same sheet.
 
 **Claude's**
