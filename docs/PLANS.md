@@ -120,6 +120,17 @@ only her words "unlock the photo location rule" change it.
     Disney Springs, Universal Studios Lot (no castle, globe or characters drawn). Hold them like the other seven? (found
     2026-12-27 while building the episode lists; left out of everything given to Grok.)
 
+11k. **THE WORLDWIDE LENIENCY AUDIT (her word 2026-12-30: "audit globally and check if we have given sufficient leniency …
+    the entire lake or the entire mountain … at the foot of the mountain … at the temple outside the temple"). IN PROGRESS.**
+    Measured 12-30: of 35,277 stampable places 17,987 reached 250 m or less and 10,827 reached 251–600 m; 2,866 are named
+    like a wide place (Mount Whitney, Makoshika State Park, Vân Long Nature Reserve) yet reached 600 m or less.
+    Done: the floor is 400 m (commit 599b497c, not pushed). Running: the real size of the 2,092 DRAWN wide places from
+    OpenStreetMap (scratchpad `count/extent.py` → `extent-drawn.jsonl`, about two hours at one a second), then
+    `count/reach_sql.py` writes the reach file (only ever wider; a place with a real outline takes its own size plus a tenth
+    and 500 m; a point on the map takes its kind's least: mountain 5 km, lake/park/island/valley 3 km, falls/beach 1.5 km;
+    capped by kind). Next: read the widest and a sample by hand, give her the file; then the 4,079 wide places with no
+    drawing; then the famous mountains by hand (Fuji, Kilimanjaro, Matterhorn…). Big Bear Lake is to go to 9 km (the whole
+    lake, the city along the shore, both ski hills).
 11j. **A photo with no location in it: stamp anyway?** (her question 2026-12-30: "what if people want to manually stamp and
     you couldn't read the location are we gonna allow them to stamp where they said they took the photo?") Today: the app
     looks for the place in the picture; if it cannot tell, no stamp. Claude's pick: let it stamp WITHOUT the green check and
