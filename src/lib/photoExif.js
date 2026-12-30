@@ -1,4 +1,4 @@
-// photoExif — read a photo's own location tag and capture time from the
+// photoExif — read a photo's (or a clip's) own location tag and capture time from the
 // ORIGINAL file, before resizePhoto strips all metadata (founder, 2026-09-28:
 // photo proof for passport stamps). Returns { lat, lng, taken_at } or null.
 // Only these three values ever leave the device, and the worker uses them for
@@ -14,19 +14,137 @@ export async function readPhotoExif(file) {
     if (!file || typeof file.slice !== "function") return null;
     const buf = await file.slice(0, 256 * 1024).arrayBuffer();
     const v = new DataView(buf);
-    if (v.byteLength >= 12 && v.getUint32(4) === 0x66747970) return await readHeifExif(file);   // "ftyp": HEIC, HEIF, AVIF
-    if (v.byteLength < 12 || v.getUint16(0) !== 0xffd8) return null;
+    if (v.byteLength < 12) return null;
+    // Every kind of file that can say where it was taken (founder, 2026-12-30: "read location from all types
+    // of files that's possible"): JPEG, HEIC/HEIF/AVIF, PNG, WebP, TIFF/DNG, and MP4/MOV clips. A screenshot,
+    // a forwarded copy or a PDF carries no location: that stays "none".
+    const kind = String(file.type || "");
+    const brand = v.getUint32(4) === 0x66747970 ? ascii4(v, 8) : "";
+    const movieAtom = ["moov", "mdat", "wide", "free", "skip"].includes(ascii4(v, 4));
+    if (kind.startsWith("video/") || movieAtom || (brand && !/^(hei[cxms]|hev[cxms]|mif1|msf1|avif|avis)$/.test(brand) && !kind.startsWith("image/"))) return await readMovieWhere(file);
+    if (brand) return await readHeifExif(file);
+    if (v.getUint32(0) === 0x89504e47) return await readPngWhere(file);
+    if (v.getUint32(0) === 0x52494646 && ascii4(v, 8) === "WEBP") return await readWebpWhere(file);
+    if (v.getUint32(0) === 0x49492a00 || v.getUint32(0) === 0x4d4d002a) return parseTiff(new DataView(await file.slice(0, 1024 * 1024).arrayBuffer()), 0);
+    if (v.getUint16(0) !== 0xffd8) return scanWhere(new DataView(await file.slice(0, 1024 * 1024).arrayBuffer()));
+    // JPEG: the Exif segment, and the XMP segment for what Exif does not say (an export from an editor).
+    let exif = null, xmp = null;
     let off = 2;
     while (off + 10 < v.byteLength) {
       const marker = v.getUint16(off);
       if ((marker & 0xff00) !== 0xff00) break;
       const len = v.getUint16(off + 2);
-      if (marker === 0xffe1 && v.getUint32(off + 4) === 0x45786966) return parseTiff(v, off + 10);
-      if (marker === 0xffda) break; // start of image data — no EXIF ahead
+      if (marker === 0xffe1 && v.getUint32(off + 4) === 0x45786966 && !exif) { try { exif = parseTiff(v, off + 10); } catch { exif = null; } }
+      else if (marker === 0xffe1 && !xmp && latin1(v, off + 4, 28).startsWith("http://ns.adobe.com/xap/1.0/")) xmp = parseXmp(latin1(v, off + 4, len - 2));
+      if (marker === 0xffda) break; // start of image data — nothing ahead
       off += 2 + len;
     }
-    return null;
+    return merge(exif, xmp);
   } catch { return null; }
+}
+
+const ascii4 = (v, o) => (o + 4 <= v.byteLength ? String.fromCharCode(v.getUint8(o), v.getUint8(o + 1), v.getUint8(o + 2), v.getUint8(o + 3)) : "");
+const latin1 = (v, o, n) => { let t = ""; const end = Math.min(v.byteLength, o + Math.max(0, n)); for (let i = o; i < end; i++) t += String.fromCharCode(v.getUint8(i)); return t; };
+// What one block says first, the other for what it leaves out.
+function merge(a, b) {
+  if (!a) return b || null;
+  if (!b) return a;
+  const out = { lat: a.lat ?? b.lat ?? null, lng: a.lat != null ? a.lng : b.lng ?? null, taken_at: a.taken_at || b.taken_at || null };
+  return out.lat == null && !out.taken_at ? null : out;
+}
+
+// XMP (the text block editors and some cameras write): exif:GPSLatitude="34,14.634N" or 34,14,38.04N or a
+// plain decimal; the capture time under one of three names.
+function parseXmp(s) {
+  const pick = (name) => { const m = new RegExp(`${name}\\s*=\\s*["']([^"']+)["']|<${name}[^>]*>([^<]+)<`).exec(s); return m ? String(m[1] || m[2]).trim() : null; };
+  const coord = (t) => {
+    const m = /^([+-]?\d+(?:\.\d+)?)(?:,\s*(\d+(?:\.\d+)?))?(?:,\s*(\d+(?:\.\d+)?))?\s*([NSEW])?$/i.exec(String(t || "").trim());
+    if (!m) return null;
+    const val = Math.abs(Number(m[1])) + (Number(m[2]) || 0) / 60 + (Number(m[3]) || 0) / 3600;
+    return /[SW]/i.test(m[4] || "") || Number(m[1]) < 0 ? -val : val;
+  };
+  const lat = coord(pick("exif:GPSLatitude")), lng = coord(pick("exif:GPSLongitude"));
+  const d = pick("exif:DateTimeOriginal") || pick("xmp:CreateDate") || pick("photoshop:DateCreated");
+  const takenAt = d && /^\d{4}-\d{2}-\d{2}/.test(d) ? `${d.slice(0, 10)}T${/T\d{2}:\d{2}:\d{2}/.test(d) ? d.slice(11, 19) : "00:00:00"}` : null;
+  const ok = Number.isFinite(lat) && Number.isFinite(lng) && Math.abs(lat) <= 90 && Math.abs(lng) <= 180 && !(lat === 0 && lng === 0);
+  return ok || takenAt ? { lat: ok ? lat : null, lng: ok ? lng : null, taken_at: takenAt } : null;
+}
+
+// A file of some other kind: an Exif block or an XMP block anywhere in its first megabyte.
+function scanWhere(v) {
+  let exif = null;
+  for (let i = 0; i + 12 < v.byteLength && !exif; i++) {
+    if (v.getUint8(i) !== 0x45 || v.getUint32(i) !== 0x45786966 || v.getUint16(i + 4) !== 0) continue;
+    const order = v.getUint16(i + 6), magic = v.getUint16(i + 8);
+    if (!((order === 0x4d4d && magic === 0x002a) || (order === 0x4949 && magic === 0x2a00))) continue;
+    try { exif = parseTiff(v, i + 6); } catch { exif = null; }
+  }
+  if (exif && exif.lat != null && exif.taken_at) return exif;
+  const text = latin1(v, 0, v.byteLength);
+  const x = text.indexOf("<x:xmpmeta");
+  return merge(exif, x >= 0 ? parseXmp(text.slice(x, x + 262144)) : null);
+}
+
+// PNG: an "eXIf" chunk holds the Exif block as it is; an "iTXt" chunk named XML:com.adobe.xmp holds XMP.
+// The chunks are walked by their own lengths, so one after the picture data is found too.
+async function readPngWhere(file) {
+  let exif = null, xmp = null;
+  for (let off = 8, n = 0; off + 12 <= file.size && n < 4000 && !(exif && xmp); n++) {
+    const h = new DataView(await file.slice(off, off + 8).arrayBuffer());
+    if (h.byteLength < 8) break;
+    const len = h.getUint32(0), type = ascii4(h, 4);
+    if (type === "eXIf" || type === "iTXt") {
+      const d = new DataView(await file.slice(off + 8, off + 8 + Math.min(len, 1024 * 1024)).arrayBuffer());
+      if (type === "eXIf") { try { exif = parseTiff(d, 0); } catch { exif = null; } }
+      else if (latin1(d, 0, 17) === "XML:com.adobe.xmp") xmp = parseXmp(latin1(d, 0, d.byteLength));
+    }
+    if (type === "IEND") break;
+    off += 12 + len;
+  }
+  return merge(exif, xmp);
+}
+
+// WebP: a RIFF file whose "EXIF" chunk is the Exif block (with or without its six-byte header) and whose
+// "XMP " chunk is XMP. Chunk sizes are little-endian and padded to an even length.
+async function readWebpWhere(file) {
+  let exif = null, xmp = null;
+  for (let off = 12, n = 0; off + 8 <= file.size && n < 4000 && !(exif && xmp); n++) {
+    const h = new DataView(await file.slice(off, off + 8).arrayBuffer());
+    if (h.byteLength < 8) break;
+    const type = ascii4(h, 0), len = h.getUint32(4, true);
+    if (type === "EXIF" || type === "XMP ") {
+      const d = new DataView(await file.slice(off + 8, off + 8 + Math.min(len, 1024 * 1024)).arrayBuffer());
+      if (type === "EXIF") { try { exif = parseTiff(d, d.byteLength > 6 && d.getUint32(0) === 0x45786966 ? 6 : 0); } catch { exif = null; } }
+      else xmp = parseXmp(latin1(d, 0, d.byteLength));
+    }
+    off += 8 + len + (len % 2);
+  }
+  return merge(exif, xmp);
+}
+
+// MP4 and MOV clips: the camera writes where it was as one line, "+34.2439-116.9114+2058.000/", and when as
+// "2026-12-25T14:03:11-0800", in the clip's index, which sits at the start or the end of the file
+// (src/lib/clips.js reads a picked clip the same way; the phone's own picker reads it natively).
+async function readMovieWhere(file) {
+  const MAX = 4 * 1024 * 1024;
+  const parts = file.size > 2 * MAX ? [file.slice(0, MAX), file.slice(file.size - MAX)] : [file];
+  let lat = null, lng = null, takenAt = null;
+  for (const part of parts) {
+    const b = new Uint8Array(await part.arrayBuffer());
+    let t = "";
+    for (let i = 0; i < b.length; i += 65536) t += String.fromCharCode.apply(null, b.subarray(i, i + 65536));
+    if (lat == null) {
+      const m = /([+-]\d{1,2}\.\d{2,})([+-]\d{1,3}\.\d{2,})(?:[+-]\d+(?:\.\d+)?)?\//.exec(t);
+      if (m) { lat = Number(m[1]); lng = Number(m[2]); }
+    }
+    if (!takenAt) {
+      const d = /(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})(?:\.\d+)?[+-]\d{2}:?\d{2}/.exec(t);
+      if (d) takenAt = d[1];
+    }
+    if (lat != null && takenAt) break;
+  }
+  const ok = Number.isFinite(lat) && Number.isFinite(lng) && Math.abs(lat) <= 90 && Math.abs(lng) <= 180 && !(lat === 0 && lng === 0);
+  return ok || takenAt ? { lat: ok ? lat : null, lng: ok ? lng : null, taken_at: takenAt } : null;
 }
 
 // HEIC / HEIF: the Exif block is an item of the file's "meta" box. The item typed "Exif" is named in
@@ -95,14 +213,7 @@ async function readHeifExif(file) {
       }
     }
   } catch { /* an odd layout: look for the header below */ }
-  // "Exif\0\0" followed by a TIFF header, anywhere in the first megabyte.
-  for (let i = 0; i + 12 < v.byteLength; i++) {
-    if (v.getUint8(i) !== 0x45 || v.getUint32(i) !== 0x45786966 || v.getUint16(i + 4) !== 0) continue;
-    const order = v.getUint16(i + 6), magic = v.getUint16(i + 8);
-    if (!((order === 0x4d4d && magic === 0x002a) || (order === 0x4949 && magic === 0x2a00))) continue;
-    try { const r = parseTiff(v, i + 6); if (r) return r; } catch { /* keep looking */ }
-  }
-  return null;
+  return scanWhere(v);   // an Exif or XMP block anywhere in the first megabyte
 }
 
 function parseTiff(v, t) {
