@@ -14,6 +14,7 @@ import MapAppSelector from "@/components/MapAppSelector";
 import AttractionAIDetails from "@/components/AttractionAIDetails";
 import AttractionExtras, { HereStamp } from "@/components/attraction/AttractionExtras";
 import CityCardStampButton from "@/components/citycards/CityCardStampButton";
+import StampThumb from "@/components/passport/StampThumb";
 import { stampRadiusFor } from "@/lib/stampRadius";
 import { metersBetween, listPassport } from "@/lib/passport";
 import NameLanguageHelp from "@/components/NameLanguageHelp";
@@ -318,20 +319,34 @@ function makeMarks(stamps,stampable){
     if(st.entity_id) byId.set(String(st.entity_id),d);
     if(st.name&&st.city) byName.push({n:normName(st.name),c:normName(st.city),d});
   }
-  const stampIds=new Set((stampable||[]).map((x)=>String(x.id)));
-  const stampNames=(stampable||[]).filter((x)=>x.name&&Number.isFinite(+x.lat)&&Number.isFinite(+x.lng)).map((x)=>({n:normName(x.name),lat:+x.lat,lng:+x.lng}));
+  const rows=(stampable||[]).filter((x)=>x&&x.id);
+  const named=rows.filter((x)=>x.name&&Number.isFinite(+x.lat)&&Number.isFinite(+x.lng)).map((x)=>({n:normName(x.name),lat:+x.lat,lng:+x.lng,row:x}));
   return (a,here)=>{
     const ids=[a.id,a.placeId].filter(Boolean).map(String);
     const n=normName(a.displayName?.text||a.name);
     let d=ids.map((i)=>byId.get(i)).find(Boolean)||null;
     if(!d&&n){const addr=normName(a.formattedAddress);const hit=byName.find((x)=>x.n===n&&x.c&&addr.includes(x.c));if(hit)d=hit.d;}
     const date=d?shortDate(d):null;
-    if(date) return {kind:"collected",date};
-    if(here) return {kind:"here"};
-    if(ids.some((i)=>stampIds.has(i))) return {kind:"stamp"};
-    if(n&&Number.isFinite(a.lat)&&Number.isFinite(a.lng)&&stampNames.some((x)=>x.n===n&&metersBetween(a.lat,a.lng,x.lat,x.lng)<=2000)) return {kind:"stamp"};
+    // The place's official stamp, when it has one: by its id, or the same name within 2 km. It rides on the
+    // mark as `row` so the card can show it small beside the name (the baby stamp).
+    const row=rows.find((x)=>ids.includes(String(x.id)))
+      ||(n&&Number.isFinite(a.lat)&&Number.isFinite(a.lng)?(named.find((x)=>x.n===n&&metersBetween(a.lat,a.lng,x.lat,x.lng)<=2000)||{}).row:null)
+      ||a.stamp||null;
+    if(date) return {kind:"collected",date,row};
+    if(here) return {kind:"here",row};
+    if(row&&row!==a.stamp) return {kind:"stamp",row};
     return null;
   };
+}
+
+// The baby stamp (founder, 2026-12-30: "a very very baby mini stamp next to the name of the place", then "are we able
+// to do the baby stamps for places that allow stamps?"). A place with an official stamp shows that stamp small on its
+// card: its own drawing when it has one, its typographic stamp otherwise, faint until it is collected. Decorative: the
+// mark on the photo already says "Stamp here", "You're here" or "Collected".
+function BabyStamp({row,collected=false,size=44,style=undefined}){
+  if(!row||!row.name) return null;
+  return <StampThumb stamp={{name:row.name,city:row.city,region:row.region,country:row.country,kind:"attraction",entity_id:row.id}}
+    size={size} tilt={-5} strength={collected?undefined:0} style={{flexShrink:0,...style}}/>;
 }
 
 function PassportMark({mark,side="left"}){
@@ -387,9 +402,12 @@ function StripCard({a,photos,isTablet,mark,isLocal,fmt,onOpen,cardRef}){
         {mark&&<PassportMark mark={mark}/>}
         <PosterBand kicker={kicker} name={name}/>
       </PhotoOrIcon>
-      <div style={{flex:1,padding:"10px 12px 12px"}}>
-        <FactsLine world="todo" place={a} isLocal={isLocal} items={[rating]}/>
-        {tag&&<TagRow max={1} style={{marginTop:8}}><WorldTag world="todo">{tag}</WorldTag></TagRow>}
+      <div style={{flex:1,display:"flex",alignItems:"flex-start",justifyContent:"space-between",gap:8,padding:"10px 12px 12px"}}>
+        <div style={{minWidth:0,flex:1}}>
+          <FactsLine world="todo" place={a} isLocal={isLocal} items={[rating]}/>
+          {tag&&<TagRow max={1} style={{marginTop:8}}><WorldTag world="todo">{tag}</WorldTag></TagRow>}
+        </div>
+        <BabyStamp row={mark?.row||a.stamp||null} collected={mark?.kind==="collected"} size={40}/>
       </div>
     </button>
   );
@@ -512,8 +530,13 @@ function FullCard({a,n,photos,mark,isLocal,fmt,onOpen,onMap,onDirections,onPhoto
       <div style={{padding:16}}>
         <div style={{position:"relative"}}>
           {pinnedLabel&&<div style={{marginBottom:6,fontFamily:MONO,fontSize:fsx(10),lineHeight:1.4,letterSpacing:".12em",textTransform:"uppercase",color:NEUTRAL.ink3}}>{pinnedLabel}</div>}
-          <CardKicker world="todo">{kindOf(a)}</CardKicker>
-          <CardName world="todo" as="h3">{name}</CardName>
+          <div style={{display:"flex",alignItems:"flex-start",justifyContent:"space-between",gap:10}}>
+            <div style={{minWidth:0,flex:1}}>
+              <CardKicker world="todo">{kindOf(a)}</CardKicker>
+              <CardName world="todo" as="h3">{name}</CardName>
+            </div>
+            <BabyStamp row={mark?.row||a.stamp||null} collected={mark?.kind==="collected"} size={46} style={{marginTop:-2}}/>
+          </div>
           <FactsLine world="todo" place={a} isLocal={isLocal} items={[dist,ratingOf(a)]} style={{marginTop:6}}/>
           {a.formattedAddress&&<p style={{margin:"4px 0 0",fontSize:fsx(13),lineHeight:1.4,color:NEUTRAL.ink3,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{a.formattedAddress}</p>}
           <button type="button" onClick={onOpen} aria-label={`Open ${name}`}

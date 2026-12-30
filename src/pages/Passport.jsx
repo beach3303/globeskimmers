@@ -1050,14 +1050,24 @@ function StampPlaceModal({ onClose, onDone, preset = null, sharedPhotos = null, 
               <div className="mt-2 rounded-xl overflow-hidden" style={{ border: `1px solid ${RULE}` }}>
                 {results.length === 0 ? (
                   <p style={{ color: INK3, fontSize: fs(12.5), padding: 10 }}>No matches — just type it above and tap Stamp it.</p>
-                ) : results.map((r, i) => (
-                  <button key={i} onClick={() => pick(r)} className="w-full text-left" style={{ padding: "9px 12px", borderTop: i ? `1px solid ${RULE}` : "none", background: "#fff" }}>
-                    <div style={{ fontSize: fs(13.5), color: INK, fontFamily: SANS, fontWeight: 600 }}>
-                      {r.name}{r.local ? <span style={{ fontWeight: 400, color: INK2, marginLeft: 6 }}>{r.local}</span> : null}
-                    </div>
-                    <div className="truncate" style={{ fontSize: fs(11), color: INK3 }}>{r.display}</div>
-                  </button>
-                ))}
+                ) : results.map((r, i) => {
+                  // The baby stamp beside a result that has a drawn stamp (founder, 2026-12-30), as in the photo's
+                  // choices above; a result with no drawing shows none.
+                  let mini = null;
+                  try { mini = stampArtUrl(r.name, { country: r.country, city: r.city, region: r.region }); } catch { mini = null; }
+                  return (
+                    <button key={i} onClick={() => pick(r)} className="w-full text-left flex items-center gap-3" style={{ padding: "9px 12px", borderTop: i ? `1px solid ${RULE}` : "none", background: "#fff" }}>
+                      <span className="min-w-0 flex-1">
+                        <span style={{ display: "block", fontSize: fs(13.5), color: INK, fontFamily: SANS, fontWeight: 600 }}>
+                          {r.name}{r.local ? <span style={{ fontWeight: 400, color: INK2, marginLeft: 6 }}>{r.local}</span> : null}
+                        </span>
+                        <span className="truncate" style={{ display: "block", fontSize: fs(11), color: INK3 }}>{r.display}</span>
+                      </span>
+                      {mini ? <img src={mini} alt="" aria-hidden="true" loading="lazy" onError={(e) => { e.currentTarget.style.display = "none"; }}
+                        style={{ width: 40, height: 40, objectFit: "contain", flexShrink: 0, transform: "rotate(-5deg)" }} /> : null}
+                    </button>
+                  );
+                })}
               </div>
             )}
           </>
