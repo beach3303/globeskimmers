@@ -6023,3 +6023,7 @@ app answered "This photo has no location" and then "We couldn't confirm this pla
   `verify_sql.py` 2 of 2 applied; `icon:big-bear-lake` reads back (34.25336, -116.93217, reach 6500, regional); the
   Discovery Center is a listing again; `idx_attractions_bigreach` exists.
 - **Still to do:** the worker deploy to land (then the live checks), her "run the OTA", the member's retry.
+- **OTA 2026-12-30 13:10** on her "Run the ota": **1.0.2612302110** on production, iOS Yes, Android Yes. The bundle carries the
+  HEIC reader, the `covering` flag and the Big Bear Lake index entry. At that moment the worker deploy was still queued at
+  GitHub (40 minutes; Actions degraded), so big places are not yet found by reach on the live server; the photo fix does
+  not depend on it. The member can retry her photo now.

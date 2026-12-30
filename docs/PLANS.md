@@ -55,7 +55,7 @@ audience screens are answered.
 0c. **HeyCatch:** carry on with its setup; send each next screen.
 0d. **Big Bear Lake and iPhone photos (found and fixed 2026-12-30, waiting for her):** (1) "push" then "run the OTA" — the
    app now reads the location and date of iPhone HEIC photos, and a big place's reach counts around the phone and around a
-   photo — **pushed 12-30 12:28 (main 5911a9aa); the worker deploy is queued at GitHub**; the OTA is still hers to call;
+   photo — **pushed 12-30 12:28 (main 5911a9aa); the worker deploy is queued at GitHub**; **OTA 1.0.2612302110 on production 12-30 13:10**;
    (2) ~~run the Big Bear Lake file~~ — **RUN 12-30 by Claude at her word (she was away from the Mac), verified 2 of 2**;
    (3) @carolina picks her Big Bear photo again after the OTA.
    If her photo still reads "no location", plan B is a grant: the events log has her phone at the lake on 2026-12-26 11:15.
