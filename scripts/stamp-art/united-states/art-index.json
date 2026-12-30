@@ -28750,11 +28750,13 @@
    "slug": "big-bear-lake",
    "n": 2319,
    "name": "Big Bear Lake",
-   "id": "wikidata:Q14681600",
+   "id": "icon:big-bear-lake",
    "ids": [
+    "icon:big-bear-lake",
     "wikidata:Q14681600"
    ],
    "rownames": [
+    "Big Bear Lake",
     "Big Bear Discovery Center"
    ],
    "art_md5": "132cb64406400274b36612fa5884b5a7"

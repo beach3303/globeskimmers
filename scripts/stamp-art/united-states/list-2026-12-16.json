@@ -47648,14 +47648,15 @@
    "source": "prior",
    "dbId": null,
    "visitors": "",
-   "row": "wikidata:Q14681600",
+   "row": "icon:big-bear-lake",
    "status": "In the database",
-   "lat": 34.263333,
-   "lng": -116.905556,
-   "qid": "Q14681600",
+   "lat": 34.25336,
+   "lng": -116.93217,
+   "qid": null,
    "drawn": null,
    "n": 2319,
-   "file": "big-bear-lake.png"
+   "file": "big-bear-lake.png",
+   "pin_src": "hand-2026-12-30:osm-reservoir"
   },
   {
    "name": "Lake Arrowhead",
