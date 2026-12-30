@@ -41,7 +41,18 @@ Filipino travelers go most are the thinnest — Hong Kong has 2 drawn stamps (Bi
 Singapore 4, Taiwan 6 — while their lists sit ready and undrawn: Hong Kong 156 places, Singapore 137, Taiwan 350, Malaysia
 343, Macau 67. Claude's suggestion: draw Hong Kong and Singapore next. No theme park is named in any copy.
 
+2026-12-30 09:30 — no new zips; five local commits wait for a push (notes and the Cebu file, nothing for phones); the Cebu
+file is not run (0 of 5 in D1); the events log shows no stamp by anyone since the 12-29 deploy, so the new city stamp has
+not been tried on a real phone yet. Closed 12-29: the push, the OTA, the home-city choice (A). HeyCatch: the product and
+audience screens are answered.
+
 **Hers — to do**
+0a. **Run the Cebu file (given 2026-12-29):** `npx wrangler d1 execute globeskimmers-attractions --remote --yes
+   --file=scripts/stamp-art/d1-cebu-three-2026-12-29.sql` — five rows; brings back Cebu Ocean Park, Cebu Taoist Temple and
+   the Heritage of Cebu Monument. No push or OTA needed after it.
+0b. **Try "Stamp where I am" on her phone** (open, close fully, open again to get OTA 1.0.2612291618) and send a screenshot
+   of the first stamp: the first real stamp carrying its new ink.
+0c. **HeyCatch:** carry on with its setup; send each next screen.
 0. ~~The pins file, the push, the OTA~~ — **ALL DONE 2026-12-28:** she ran `scripts/stamp-art/d1-pins-2026-12-28.sql` (verified
    105 of 105), said "push" (main `3bfaf841`, website Action only, live globe identical to the pushed file) and "run the OTA"
    (**1.0.2612282053 on production, iOS + Android**). Phones now have the corrected pins' drawings, the 28 re-tied drawings and
@@ -94,6 +105,9 @@ Singapore 4, Taiwan 6 — while their lists sit ready and undrawn: Hong Kong 156
     Disney Springs, Universal Studios Lot (no castle, globe or characters drawn). Hold them like the other seven? (found
     2026-12-27 while building the episode lists; left out of everything given to Grok.)
 
+11i. **Draw Hong Kong and Singapore next?** (Claude's suggestion 2026-12-29.) Filipino travelers' favourite trips are the
+    thinnest: Hong Kong 2 drawn stamps, Singapore 4, Taiwan 6; their lists are ready (156, 137, 350 places; Malaysia 343,
+    Macau 67).
 11c. **First-thousand doubles (asked 2026-12-28).** A newer country drawing doubles a first-thousand stamp at the same
     spot, so a member collects two stamps for one sight: (1) Vietnam "Son Doong Cave" ↔ No. 380 Son Doong / Phong Nha
     Caves; (2) Japan "Aoi Ike Winter Illumination" ↔ No. 725 Blue Pond; (3) US "Art Deco Historic District" ↔ No. 452
