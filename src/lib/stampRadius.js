@@ -46,6 +46,6 @@ export function stampRadiusFor(place) {
   ].filter(Boolean).join(" ").toLowerCase();
 
   if (!hay) return GPS_VERIFY_RADIUS_M;
-  for (const [pattern, metres] of FOOTPRINTS) if (pattern.test(hay)) return metres;
+  for (const [pattern, metres] of FOOTPRINTS) if (pattern.test(hay)) return Math.max(GPS_VERIFY_RADIUS_M, metres);   // never under the floor (400 m since 2026-12-30)
   return GPS_VERIFY_RADIUS_M;
 }

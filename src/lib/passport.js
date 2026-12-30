@@ -17,7 +17,7 @@ export function metersBetween(aLat, aLng, bLat, bLng) {
   return 2 * R * Math.asin(Math.min(1, Math.sqrt(s)));
 }
 // Within this radius (m) of the place, with GPS on → a trusted ✓ verified visit.
-export const GPS_VERIFY_RADIUS_M = 250;
+export const GPS_VERIFY_RADIUS_M = 400;   // 250 until 2026-12-30 (founder: "a little bit of room of leniency"); the worker's PP_REACH_FLOOR_M
 
 // Create/update a stamp. opts: { kind, entity_type, entity_id, name, city, region,
 // country, lat, lng, visited_on(YYYY-MM-DD), verified('gps'|'photo'|'self') }.

@@ -111,7 +111,7 @@ export default function NearbyStampPrompt({ stamps, onStamped }) {
       }
       for (const a of (Array.isArray(near?.data?.attractions) ? near.data.attractions : [])) {
         const meters = Number.isFinite(a.distanceKm) ? a.distanceKm * 1000 : Infinity;
-        const radius = a.footprint_radius_m || stampRadiusFor({ name: a.name, category: a.category }) || 250;
+        const radius = a.footprint_radius_m || stampRadiusFor({ name: a.name, category: a.category }) || 400;
         if (meters > radius) continue;
         const variant = resolveStampVariant({ name: a.name, lat, lng, country: a.country, verified: "gps" });
         const entityId = String(variant ? variant.entity_id : a.id || "").toLowerCase();

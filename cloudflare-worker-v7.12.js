@@ -14908,6 +14908,11 @@ function ppCcForCountryName(name) {
 
 // Server copy of src/lib/stampRadius.js (keep the two in step): metres within
 // which a GPS fix counts as "you were there", by footprint, else by category.
+// The least any place reaches when its row sets no reach of its own (founder, 2026-12-30: "give a little bit of
+// room of leniency … at the temple, outside the temple … when they're close enough and they made that travel").
+// It was 250 m; 400 m is what a photo's location has always been allowed, so the two proofs now agree. A row's
+// own footprint_radius_m still wins, smaller or larger. Keep src/lib/passport.js GPS_VERIFY_RADIUS_M in step.
+const PP_REACH_FLOOR_M = 400;
 const PP_FOOTPRINTS = [
   [/national_park|national_forest|nature_reserve|wildlife_refuge/, 6000],
   [/ski_resort|state_park|regional_park|botanical_garden|arboretum/, 2500],
@@ -14924,8 +14929,8 @@ function ppStampRadius(place) {
   const explicit = Number(place?.footprint_radius_m);
   if (Number.isFinite(explicit) && explicit > 0) return explicit;
   const hay = String(place?.category || '').toLowerCase();
-  if (hay) for (const [pattern, metres] of PP_FOOTPRINTS) if (pattern.test(hay)) return metres;
-  return 250;
+  if (hay) for (const [pattern, metres] of PP_FOOTPRINTS) if (pattern.test(hay)) return Math.max(PP_REACH_FLOOR_M, metres);
+  return PP_REACH_FLOOR_M;
 }
 
 // Shaped stamp places (founder, 2026-10-10). A pin and a circle can't hold a
