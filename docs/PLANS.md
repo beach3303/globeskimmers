@@ -131,6 +131,21 @@ only her words "unlock the photo location rule" change it.
     capped by kind). Next: read the widest and a sample by hand, give her the file; then the 4,079 wide places with no
     drawing; then the famous mountains by hand (Fuji, Kilimanjaro, Matterhorn…). Big Bear Lake is to go to 9 km (the whole
     lake, the city along the shore, both ski hills).
+11l. **THE OUTLINE RULE (her word 2026-12-30, same evening): a place is "stampable on the outside radius of it that surrounds
+    the entire place geographically … if it's a circle then 400 m outside the entire circle … if it's a weird shape it should
+    cover on the outside of the entire place".** So the test becomes: the phone is inside the place's real outline, or within
+    400 m of its edge, anywhere around it — not a circle from one point. Sketch sent (Desktop folder, file 6: Big Bear Lake's
+    own outline with the band). The measuring job now fetches each drawn wide place's outline from OpenStreetMap
+    (`count/extent.py` → `outline-drawn.jsonl`, rings as [lat, lng]). To build: an outline table in D1, the worker's
+    distance-to-outline test in the stamp handler, the covering list and /photo-place, and the app trusting the server's
+    "covers". Until it ships, the circle file (11k) keeps anyone around a place from being refused.
+11m. **SUMMIT STAMPS (her idea 2026-12-30): "reward them … top of Mount Everest … when they reach the top of each mountain
+    globally … like a trophy or a medal".** A second stamp, a medal, earned only on top: the phone within about 150 m of the
+    summit point (wider for a flat top, set per mountain) AND, when the phone gives a height, within about 100 m of the
+    summit's height; a summit photo carrying its location and height can prove it later. The mountain's own stamp is still
+    earned around it. Needs: each mountain's summit point and height (Wikidata/OpenStreetMap; 729 stampable mountains, 290
+    drawn), the height read from the phone and from photos, the medal design (sketch sent, file 7: Everest, Fuji, Pulag).
+    Waiting for her go-ahead and her word on the look.
 11j. **A photo with no location in it: stamp anyway?** (her question 2026-12-30: "what if people want to manually stamp and
     you couldn't read the location are we gonna allow them to stamp where they said they took the photo?") Today: the app
     looks for the place in the picture; if it cannot tell, no stamp. Claude's pick: let it stamp WITHOUT the green check and
