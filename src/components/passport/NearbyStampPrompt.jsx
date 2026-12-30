@@ -98,7 +98,7 @@ export default function NearbyStampPrompt({ stamps, onStamped }) {
       const lat = pos.coords.latitude, lng = pos.coords.longitude, acc = pos.coords.accuracy;
       setFix({ lat, lng, acc });
       const [near, ap] = await Promise.all([
-        callWorker("attractions/nearby", { latitude: lat, longitude: lng, radiusKm: 2, limit: 12, includeSecrets: true, stampsOnly: true }).catch(() => ({ data: null })),
+        callWorker("attractions/nearby", { latitude: lat, longitude: lng, radiusKm: 2, limit: 12, includeSecrets: true, stampsOnly: true, covering: true }).catch(() => ({ data: null })),
         airportAt(lat, lng, acc),
       ]);
       if (ap) markAirportVisit();   // a flight, for the border-crossing prompt

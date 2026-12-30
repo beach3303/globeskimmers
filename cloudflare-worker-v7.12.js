@@ -6857,6 +6857,9 @@ async function handleAttractionsNearby(request, env, ctx) {
     // reverse-geocode has resolved.
     cityName = '',
     countryName = '',
+    // Passport proximity path only (2026-12-30): also return the big places whose own reach covers the
+    // phone although their point is farther than radiusKm (a lake, a national park). See ppBigReach.
+    covering = false,
   } = body || {};
 
   if (typeof latitude !== 'number' || typeof longitude !== 'number') {
@@ -6947,6 +6950,18 @@ async function handleAttractionsNearby(request, env, ctx) {
     });
   }
 
+  // The big places whose reach covers this point from outside the box (asked for by the passport only).
+  const coveringIds = new Set();
+  if (covering === true && stampsOnly === true) {
+    try {
+      const ids = (await ppCoveringIds(env, latitude, longitude)).filter((id) => !rows.some((r) => String(r.id) === id));
+      if (ids.length) {
+        const more = await env.ATTRACTIONS_DB.prepare(`SELECT * FROM attractions WHERE id IN (${ids.map(() => '?').join(',')})`).bind(...ids).all();
+        for (const r of (more.results || [])) { rows.push(r); coveringIds.add(String(r.id)); }
+      }
+    } catch (err) { console.error('attractions/nearby covering failed:', err?.message); }
+  }
+
   // Haversine pass — refine the bounding-box prefilter to a true
   // circular radius and compute distance miles for each row.
   const R_KM = 6371;
@@ -6993,7 +7008,7 @@ async function handleAttractionsNearby(request, env, ctx) {
   // corners up to ~1.4x the radius). Re-sort by marquee-first +
   // rating + distance — stable so distance ties preserve the D1
   // ordering.
-  const within = enriched.filter((r) => r.distanceKm <= radiusKm);
+  const within = enriched.filter((r) => r.distanceKm <= radiusKm || coveringIds.has(String(r.id)));
   within.sort((a, b) => {
     if (a.isMarquee !== b.isMarquee) return a.isMarquee ? -1 : 1;
     const pa = a.popularity ?? -1, pb = b.popularity ?? -1;   // seed ranking first, unranked last
@@ -15596,9 +15611,18 @@ async function ppRowKeyFor(env, name, lat, lng) {
         WHERE lat BETWEEN ?1 AND ?2 AND lng BETWEEN ?3 AND ?4
           AND coalesce(founder_scope, scope) IN ('world','national','regional')
         LIMIT 200`).bind(lat - d, lat + d, lng - d, lng + d).all();
+    const cands = q.results || [];
+    // A big place counts from anywhere inside its reach, not only the 4 km around its point (2026-12-30).
+    const far = (await ppCoveringIds(env, lat, lng).catch(() => [])).filter((id) => !cands.some((r) => String(r.id) === id));
+    if (far.length) {
+      const more = await env.ATTRACTIONS_DB.prepare(
+        `SELECT id, name, category, lat, lng, footprint_radius_m, popularity, coalesce(founder_scope, scope) AS sc FROM attractions WHERE id IN (${far.map(() => '?').join(',')})`)
+        .bind(...far).all().catch(() => ({ results: [] }));
+      cands.push(...(more.results || []));
+    }
     const rank = { world: 3, national: 2, regional: 1 };
     let best = null;
-    for (const r of (q.results || [])) {
+    for (const r of cands) {
       const have = ppSlug(r.name);
       if (!have) continue;
       const exact = have === want;
@@ -16575,6 +16599,39 @@ async function handlePhotoPlace(request, env) {
   } catch (e) { return jsonResponse({ error: e.message, places: [], cities: [] }, 500); }
 }
 
+// The big places: every stampable row whose own reach is over 2 km, as [id, lat, lng, reach_m]. A lake, a
+// national park or a whole coast is stamped far from its one point, but the two ways a stamp is FOUND looked
+// only a couple of kilometres around the phone (the "stampable around you" list, 2 km) or the photo (2.5 km):
+// a member stood at Big Bear Lake on 2026-12-26 and was offered nothing. Read once an hour and kept in KV.
+async function ppBigReach(env) {
+  const key = 'bigreach:v1';
+  try {
+    const hit = env.GLOBESKIMMERS_KV ? await env.GLOBESKIMMERS_KV.get(key, { type: 'json' }) : null;
+    if (Array.isArray(hit)) return hit;
+  } catch { /* read it from the database below */ }
+  if (!env.ATTRACTIONS_DB) return [];
+  const rs = await env.ATTRACTIONS_DB.prepare(
+    `SELECT id, lat, lng, footprint_radius_m AS fp FROM attractions
+      WHERE footprint_radius_m > 2000
+        AND (class_ban IS NULL OR class_ban = '' OR class_ban LIKE 'review:%')
+        AND (tier IS NULL OR tier != 'secret')
+        AND coalesce(founder_scope, scope) IN ('world','national','regional')`).all().catch(() => ({ results: [] }));
+  const rows = (rs.results || []).filter((r) => Number.isFinite(+r.lat) && Number.isFinite(+r.lng)).map((r) => [String(r.id), +r.lat, +r.lng, +r.fp]);
+  if (env.GLOBESKIMMERS_KV && rows.length) await env.GLOBESKIMMERS_KV.put(key, JSON.stringify(rows), { expirationTtl: 3600 }).catch(() => {});
+  return rows;
+}
+// The ids of the big places whose reach covers (lat, lng), nearest first, at most `max`.
+async function ppCoveringIds(env, lat, lng, max = 12) {
+  const big = await ppBigReach(env).catch(() => []);
+  const out = [];
+  for (const [id, la, lo, fp] of big) {
+    if (Math.abs(la - lat) > fp / 111000 + 0.01) continue;   // a cheap latitude cut before the real distance
+    const m = haversineMilesLoc(lat, lng, la, lo) * 1609.34;
+    if (m <= fp) out.push([id, m]);
+  }
+  return out.sort((a, b) => a[1] - b[1]).slice(0, max).map((x) => x[0]);
+}
+
 // Up to 3 stamp-worthy places whose reach covers the point, nearest first: each place's own
 // footprint, and never less than the 400 m a photo's location proves. No secret stamps:
 // those are found by being there now.
@@ -16588,7 +16645,16 @@ async function ppPlacesNear(env, lat, lng) {
         AND (tier IS NULL OR tier != 'secret')
         AND coalesce(founder_scope, scope) IN ('world','national','regional')
       LIMIT 200`).bind(lat - dLat, lat + dLat, lng - dLng, lng + dLng).all().catch(() => ({ results: [] }));
-  return (rs.results || [])
+  // And the big places whose reach covers the photo from farther than that box (2026-12-30).
+  const near = rs.results || [];
+  const farIds = (await ppCoveringIds(env, lat, lng).catch(() => [])).filter((id) => !near.some((r) => String(r.id) === id));
+  if (farIds.length) {
+    const more = await env.ATTRACTIONS_DB.prepare(
+      `SELECT id, name, category, city, country, lat, lng, footprint_radius_m FROM attractions WHERE id IN (${farIds.map(() => '?').join(',')})`)
+      .bind(...farIds).all().catch(() => ({ results: [] }));
+    near.push(...(more.results || []));
+  }
+  return near
     .map((r) => ({ r, m: haversineMilesLoc(lat, lng, r.lat, r.lng) * 1609.34 }))
     .filter(({ r, m }) => m <= Math.max(400, ppStampRadius(r)))
     .sort((x, y) => x.m - y.m)
