@@ -6952,12 +6952,21 @@ async function handleAttractionsNearby(request, env, ctx) {
 
   // The big places whose reach covers this point from outside the box (asked for by the passport only).
   const coveringIds = new Set();
+  // …and the places one of whose other stampable spots holds this point (its outline and band, the town of its
+  // name, a classic viewpoint): place id → { kind, name, meters }. See ppSpotCover.
+  let spotVia = new Map();
   if (covering === true && stampsOnly === true) {
     try {
-      const ids = (await ppCoveringIds(env, latitude, longitude)).filter((id) => !rows.some((r) => String(r.id) === id));
+      spotVia = await ppSpotCover(env, latitude, longitude).catch(() => new Map());
+      const all = [...new Set([...(await ppCoveringIds(env, latitude, longitude)), ...spotVia.keys()])];
+      // Every covering place is kept, also one the box below already holds: the box is square, so a place in its
+      // corner is farther than radiusKm and was dropped by the circle (Big Bear Lake from its own village, 2.2 km
+      // from the lake's point, was offered nothing on 2026-12-30).
+      for (const id of all) coveringIds.add(id);
+      const ids = all.filter((id) => !rows.some((r) => String(r.id) === id));
       if (ids.length) {
         const more = await env.ATTRACTIONS_DB.prepare(`SELECT * FROM attractions WHERE id IN (${ids.map(() => '?').join(',')})`).bind(...ids).all();
-        for (const r of (more.results || [])) { rows.push(r); coveringIds.add(String(r.id)); }
+        for (const r of (more.results || [])) rows.push(r);
       }
     } catch (err) { console.error('attractions/nearby covering failed:', err?.message); }
   }
@@ -7009,6 +7018,12 @@ async function handleAttractionsNearby(request, env, ctx) {
   // rating + distance — stable so distance ties preserve the D1
   // ordering.
   const within = enriched.filter((r) => r.distanceKm <= radiusKm || coveringIds.has(String(r.id)));
+  // The app measures from a place's one point: these it takes at the server's word (`covers`), with the spot
+  // that holds the phone (`via`: { kind, name, meters }).
+  for (const r of within) {
+    const via = spotVia.get(String(r.id));
+    if (via) { r.covers = true; r.via = via; } else if (coveringIds.has(String(r.id))) r.covers = true;
+  }
   within.sort((a, b) => {
     if (a.isMarquee !== b.isMarquee) return a.isMarquee ? -1 : 1;
     const pa = a.popularity ?? -1, pb = b.popularity ?? -1;   // seed ranking first, unranked last
@@ -7504,7 +7519,7 @@ async function ttdPlaceTruth(env, entityId, origin) {
   const k = ttdIdKind(entityId);
   if (k === 'd1' && env.ATTRACTIONS_DB) {
     const r = await env.ATTRACTIONS_DB.prepare('SELECT * FROM attractions WHERE id = ?1 LIMIT 1').bind(entityId).first().catch(() => null);
-    if (r && Number.isFinite(+r.lat) && Number.isFinite(+r.lng)) return { lat: +r.lat, lng: +r.lng, radius: ppStampRadius(r), shape: ppShapeFor(entityId, null) || ppShapeNear(r.name, +r.lat, +r.lng), name: r.name || null };
+    if (r && Number.isFinite(+r.lat) && Number.isFinite(+r.lng)) return { id: String(r.id), lat: +r.lat, lng: +r.lng, radius: ppStampRadius(r), shape: ppShapeFor(entityId, null) || ppShapeNear(r.name, +r.lat, +r.lng), name: r.name || null };
     return null;
   }
   let gid = String(entityId).startsWith('places:') ? String(entityId).slice(7) : String(entityId).startsWith('owned:') ? await ttdGidFor(env, entityId) : null;
@@ -15005,18 +15020,42 @@ function ppMetersToShape(shape, lat, lng) {
   return best;
 }
 
+// A PLACE'S OTHER STAMPABLE SPOTS, beside its own circle (founder, 2026-12-30). Three kinds, kept in the D1 table
+// stamp_spots (scripts/stamp-art/d1-stamp-spots-*.sql):
+//   'outline'  the place's real outline, a ring of [lat, lng], and a band outside it: "stampable on the outside
+//              radius of it that surrounds the entire place … 400 m outside … if it's a weird shape it should cover
+//              on the outside of the entire place"
+//   'town'     the outline of the town that carries the place's name: "some of the cities might be called Big Bear
+//              Lake also … people should stamp if they were inside the city"
+//   'view'     a classic viewpoint, a circle with its own name (the Trocadéro for the Eiffel Tower): "lenient enough
+//              for fuji and mayon and all other viewpoints out there … you could see the lake at a distance and
+//              that itself earns stamp because people took a journey to get there"
+// A phone, or a photo's location, inside ANY of them is at the place. reach_m is a circle's radius, or the band
+// outside a ring; cover_m is the quick cut: nothing farther than that from (lat, lng) can be inside the spot.
+const ppSpotMeters = (s, lat, lng) => (s.ring ? ppMetersToShape({ polygon: s.ring }, lat, lng) : haversineMilesLoc(s.lat, s.lng, lat, lng) * 1609.34);
+// The kindest spot for a point: the one it is deepest inside, or least outside. → { spot, meters, reach } | null
+function ppSpotBest(spots, lat, lng) {
+  let best = null;
+  for (const s of spots || []) {
+    if (haversineMilesLoc(s.lat, s.lng, lat, lng) * 1609.34 > s.cover_m + 150) continue;   // 150 m: room for the GPS slack
+    const meters = ppSpotMeters(s, lat, lng);
+    if (!best || meters - s.reach_m < best.meters - best.reach) best = { spot: s, meters, reach: s.reach_m };
+  }
+  return best;
+}
+
 // The rough zone a stamp keeps (founder, 2026-10-10: "rough zone only"): where
 // the person stood relative to the place, in bands, never the exact spot.
 // zone: on_site (inside the circle or shape) · nearby (only within GPS slack) ·
 // reported (granted through "I'm here, but the app is saying I'm not").
 const PP_ZONE_RANK = { reported: 0, nearby: 1, on_site: 2, inside: 3 };
 const ppBand = (v, cuts) => (Number.isFinite(v) && v >= 0 ? (cuts.find((c) => v < c) ? `<${cuts.find((c) => v < c)}` : `>${cuts[cuts.length - 1]}`) : null);
-function ppPresence(zone, meters, acc, truth) {
+function ppPresence(zone, meters, acc, truth, spot = null) {
   return {
     zone,
     d: ppBand(meters, [50, 150, 500, 1500, 5000]),
     acc: ppBand(acc, [20, 65, 100, 300]),
-    src: truth?.shape ? 'shape' : truth ? 'circle' : null,
+    src: spot ? spot.kind : truth?.shape ? 'shape' : truth ? 'circle' : null,   // 'outline' | 'town' | 'view': one of its other spots
   };
 }
 
@@ -15295,12 +15334,21 @@ async function handlePassportStamp(request, env, ctx) {
         // A shaped place measures to its nearest line; everything else to its pin.
         meters = truth.shape ? ppMetersToShape(truth.shape, fix.lat, fix.lng) : haversineMilesLoc(truth.lat, truth.lng, fix.lat, fix.lng) * 1609.34;
         reach = truth.shape ? truth.shape.buffer_m : truth.radius;
+        // Outside its own circle: the place's other stampable spots (its outline and the band around it, the town
+        // that carries its name, a classic viewpoint; founder 2026-12-30). The kindest one counts. A Google listing
+        // takes the spots of the stamp it is tied to. Never for an inside-only place.
+        let spot = null;
+        if (meters > reach && !truth.shape?.inside_only) {
+          const spotsId = truth.id || (truth.gid ? (await ttdStampFor(env, truth.gid, truth.name || name, truth.lat, truth.lng).catch(() => null))?.id : null);
+          const hit = spotsId ? ppSpotBest((await ppSpotsOf(env, [spotsId])).get(String(spotsId)), fix.lat, fix.lng) : null;
+          if (hit && hit.meters - hit.reach < meters - reach) { meters = hit.meters; reach = hit.reach; spot = hit.spot; }
+        }
         if (meters > reach + slack) refusal = 'not_here';
         // One parent can hold several parks or rims (a Grand Canyon footprint
         // covers both rims): Verify I'm here sends which one the reading
         // resolves to, and a different one is not this stamp. Only ever stricter.
         else if (k1 === 'variant' && typeof b.fix_variant === 'string' && b.fix_variant && b.fix_variant !== entityId) refusal = 'other_variant';
-        else presence = ppPresence(meters <= reach ? 'on_site' : 'nearby', meters, fix.acc, truth);
+        else presence = ppPresence(meters <= reach ? 'on_site' : 'nearby', meters, fix.acc, truth, spot);
       }
       // The anti-spoof checks above can still have taken the \u2713 away.
       if (!refusal && verified !== 'gps') refusal = 'unconfirmed';
@@ -15618,7 +15666,8 @@ async function ppRowKeyFor(env, name, lat, lng) {
         LIMIT 200`).bind(lat - d, lat + d, lng - d, lng + d).all();
     const cands = q.results || [];
     // A big place counts from anywhere inside its reach, not only the 4 km around its point (2026-12-30).
-    const far = (await ppCoveringIds(env, lat, lng).catch(() => [])).filter((id) => !cands.some((r) => String(r.id) === id));
+    const viaSpot = await ppSpotCover(env, lat, lng).catch(() => new Map());   // and from any of its other stampable spots
+    const far = [...new Set([...(await ppCoveringIds(env, lat, lng).catch(() => [])), ...viaSpot.keys()])].filter((id) => !cands.some((r) => String(r.id) === id));
     if (far.length) {
       const more = await env.ATTRACTIONS_DB.prepare(
         `SELECT id, name, category, lat, lng, footprint_radius_m, popularity, coalesce(founder_scope, scope) AS sc FROM attractions WHERE id IN (${far.map(() => '?').join(',')})`)
@@ -15634,7 +15683,7 @@ async function ppRowKeyFor(env, name, lat, lng) {
       const near = !exact && (have.length >= 6 && want.length >= 6) && (have.includes(want) || want.includes(have));
       if (!exact && !near) continue;
       const m = haversineMilesLoc(+r.lat, +r.lng, lat, lng) * 1609.34;
-      if (m > ppStampRadius(r) + 150) continue;
+      if (m > ppStampRadius(r) + 150 && !viaSpot.has(String(r.id))) continue;
       const score = (exact ? 100 : 0) + (rank[r.sc] || 0) * 10 + Math.min(9, Math.log10((+r.popularity || 1) + 1));
       if (!best || score > best.score) best = { id: r.id, score };
     }
@@ -16287,14 +16336,20 @@ function ppBytesToB64(bytes) {
   for (let i = 0; i < bytes.length; i += 0x8000) binary += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
   return btoa(binary);
 }
-function ppPhotoLocProves(stamp, exif) {
+// `place` is the stamp's own place when it is one of our rows ({ radius, spots }, see ppStampPlace): a photo taken
+// anywhere a phone could have stamped the place proves it (2026-12-30), and never less than the 400 m below.
+function ppPhotoLocProves(stamp, exif, place = null) {
   if (!exif || !Number.isFinite(+stamp?.lat) || !Number.isFinite(+stamp?.lng)) return false;
   const lat = +exif.lat, lng = +exif.lng;
   if (!Number.isFinite(lat) || !Number.isFinite(lng) || (lat === 0 && lng === 0)) return false;
   // An inside-only place: the photo was taken inside its outline, or it proves nothing.
   const inside = ppShapeNear(stamp.name, +stamp.lat, +stamp.lng);
   const meters = inside?.inside_only ? ppMetersToShape(inside, lat, lng) : haversineMilesLoc(+stamp.lat, +stamp.lng, lat, lng) * 1609.34;
-  if (inside?.inside_only ? meters > 0 : meters > (stamp.kind === 'airport' ? 3000 : 400)) return false;
+  if (inside?.inside_only) { if (meters > 0) return false; }
+  else if (meters > (stamp.kind === 'airport' ? 3000 : Math.max(400, Number(place?.radius) || 0))) {
+    const hit = ppSpotBest(place?.spots, lat, lng);   // one of the place's other stampable spots, or it proves nothing
+    if (!hit || hit.meters > hit.reach) return false;
+  }
   const d = String(exif.taken_at || '').slice(0, 10);
   if (stamp.visited_on && /^\d{4}-\d{2}-\d{2}$/.test(d)) {
     if (Math.abs(Date.parse(d) - Date.parse(stamp.visited_on)) / 86400000 > 2) return false;
@@ -16416,7 +16471,8 @@ async function handlePassportPhotoUpload(request, env, ctx) {
     const takenDay = String(exif?.taken_at || '').slice(0, 10);
     const tooOld = /^\d{4}-\d{2}-\d{2}$/.test(takenDay) && takenDay < PP_EARLIEST;
     let proof = null, ai = null;
-    if (!tooOld && rankOf(stamp.verified) < rankOf('photo_loc') && ppPhotoLocProves(forCheck, exif)) proof = 'photo_loc';
+    const place = exif && !tooOld && rankOf(stamp.verified) < rankOf('photo_loc') ? await ppStampPlace(env, stamp).catch(() => null) : null;
+    if (!tooOld && rankOf(stamp.verified) < rankOf('photo_loc') && ppPhotoLocProves(forCheck, exif, place)) proof = 'photo_loc';
     // Recognition can't tell inside from outside (a facade photo is taken from the street), so an
     // inside-only place is proven by the photo's location tag alone.
     const insideOnly = !!ppShapeNear(stamp.name, +stamp.lat, +stamp.lng)?.inside_only;
@@ -16593,7 +16649,9 @@ async function handlePhotoPlace(request, env) {
     const lat = Math.round(Number(b.lat) * 1000) / 1000;
     const lng = Math.round(Number(b.lng) * 1000) / 1000;
     if (!Number.isFinite(lat) || !Number.isFinite(lng) || Math.abs(lat) > 90 || Math.abs(lng) > 180 || (lat === 0 && lng === 0)) return jsonResponse({ error: 'lat and lng required' }, 400);
-    const key = `photoplace:v1:${lat}_${lng}`;
+    // v2 (2026-12-30): a place is also offered from its outline, its town and its viewpoints. The number of spots
+    // is in the key, so a new spots file is seen within the hour and not after the seven days an answer is kept.
+    const key = `photoplace:v2:${(await ppSpotIndex(env).catch(() => [])).length}:${lat}_${lng}`;
     if (env.GLOBESKIMMERS_KV) {
       const hit = await env.GLOBESKIMMERS_KV.get(key, { type: 'json' }).catch(() => null);
       if (hit) return jsonResponse({ ...hit, cached: true });
@@ -16636,6 +16694,73 @@ async function ppCoveringIds(env, lat, lng, max = 12) {
   }
   return out.sort((a, b) => a[1] - b[1]).slice(0, max).map((x) => x[0]);
 }
+// The other stampable spots of some places (see ppSpotBest): Map place id → [{ kind, name, lat, lng, reach_m,
+// cover_m, ring }]. Until the table exists there are none.
+async function ppSpotsOf(env, ids) {
+  const out = new Map();
+  const list = [...new Set((ids || []).map((x) => String(x || '')).filter(Boolean))].slice(0, 40);
+  if (!env.ATTRACTIONS_DB || !list.length) return out;
+  const rs = await env.ATTRACTIONS_DB.prepare(
+    `SELECT place_id, kind, name, lat, lng, reach_m, cover_m, ring FROM stamp_spots WHERE place_id IN (${list.map(() => '?').join(',')}) ORDER BY place_id, n`)
+    .bind(...list).all().catch(() => ({ results: [] }));
+  for (const r of rs.results || []) {
+    let ring = null;
+    if (r.ring) {
+      try { const g = JSON.parse(r.ring); if (Array.isArray(g) && g.length >= 3) ring = g; } catch { /* a ring that does not read is no spot */ }
+      if (!ring) continue;
+    }
+    if (!Number.isFinite(+r.lat) || !Number.isFinite(+r.lng) || !(+r.reach_m >= 0)) continue;
+    const id = String(r.place_id);
+    if (!out.has(id)) out.set(id, []);
+    out.get(id).push({ kind: String(r.kind || 'view'), name: r.name || null, lat: +r.lat, lng: +r.lng, reach_m: +r.reach_m, cover_m: Math.max(+r.cover_m || 0, +r.reach_m), ring });
+  }
+  return out;
+}
+// Every spot of a stampable place by its quick cut, as [place_id, lat, lng, cover_m]: kept an hour in KV like the
+// big places. No table yet reads as no spots, and that answer is kept ten minutes only.
+async function ppSpotIndex(env) {
+  const key = 'spotidx:v1';
+  try {
+    const hit = env.GLOBESKIMMERS_KV ? await env.GLOBESKIMMERS_KV.get(key, { type: 'json' }) : null;
+    if (Array.isArray(hit)) return hit;
+  } catch { /* read it from the database below */ }
+  if (!env.ATTRACTIONS_DB) return [];
+  const rs = await env.ATTRACTIONS_DB.prepare(
+    `SELECT s.place_id, s.lat, s.lng, s.cover_m FROM stamp_spots s JOIN attractions a ON a.id = s.place_id
+      WHERE (a.class_ban IS NULL OR a.class_ban = '' OR a.class_ban LIKE 'review:%')
+        AND (a.tier IS NULL OR a.tier != 'secret')
+        AND coalesce(a.founder_scope, a.scope) IN ('world','national','regional')`).all().catch(() => ({ results: [] }));
+  const rows = (rs.results || []).filter((r) => Number.isFinite(+r.lat) && Number.isFinite(+r.lng) && +r.cover_m > 0).map((r) => [String(r.place_id), +r.lat, +r.lng, +r.cover_m]);
+  if (env.GLOBESKIMMERS_KV) await env.GLOBESKIMMERS_KV.put(key, JSON.stringify(rows), { expirationTtl: rows.length ? 3600 : 600 }).catch(() => {});
+  return rows;
+}
+// The places one of whose spots holds (lat, lng), measured for real (the rings are read): Map place id →
+// { kind, name, meters } for the kindest spot. At most 40 places are looked at.
+async function ppSpotCover(env, lat, lng) {
+  const out = new Map();
+  const idx = await ppSpotIndex(env).catch(() => []);
+  const ids = [];
+  for (const [id, la, lo, cover] of idx) {
+    if (Math.abs(la - lat) > cover / 111000 + 0.01) continue;   // a cheap latitude cut before the real distance
+    if (ids.includes(id) || haversineMilesLoc(lat, lng, la, lo) * 1609.34 > cover) continue;
+    ids.push(id);
+    if (ids.length >= 40) break;
+  }
+  if (!ids.length) return out;
+  for (const [id, spots] of await ppSpotsOf(env, ids)) {
+    const hit = ppSpotBest(spots, lat, lng);
+    if (hit && hit.meters <= hit.reach) out.set(id, { kind: hit.spot.kind, name: hit.spot.name || null, meters: Math.round(hit.meters) });
+  }
+  return out;
+}
+// The reach of the place a stamp is of, for the photo proof: { radius, spots }, or null when it is not one of our rows.
+async function ppStampPlace(env, stamp) {
+  const id = String(stamp?.entity_id || '');
+  if (!id || !env.ATTRACTIONS_DB || /^(visit|lf|c|places|owned):/.test(id) || ttdIdKind(id) !== 'd1') return null;
+  const r = await env.ATTRACTIONS_DB.prepare('SELECT id, category, footprint_radius_m FROM attractions WHERE id = ?1 LIMIT 1').bind(id).first().catch(() => null);
+  if (!r) return null;
+  return { radius: ppStampRadius(r), spots: (await ppSpotsOf(env, [id])).get(id) || [] };
+}
 
 // Up to 3 stamp-worthy places whose reach covers the point, nearest first: each place's own
 // footprint, and never less than the 400 m a photo's location proves. No secret stamps:
@@ -16652,7 +16777,9 @@ async function ppPlacesNear(env, lat, lng) {
       LIMIT 200`).bind(lat - dLat, lat + dLat, lng - dLng, lng + dLng).all().catch(() => ({ results: [] }));
   // And the big places whose reach covers the photo from farther than that box (2026-12-30).
   const near = rs.results || [];
-  const farIds = (await ppCoveringIds(env, lat, lng).catch(() => [])).filter((id) => !near.some((r) => String(r.id) === id));
+  // …and the places one of whose other spots holds the photo (outline and band, the town of its name, a viewpoint).
+  const viaSpot = await ppSpotCover(env, lat, lng).catch(() => new Map());
+  const farIds = [...new Set([...(await ppCoveringIds(env, lat, lng).catch(() => [])), ...viaSpot.keys()])].filter((id) => !near.some((r) => String(r.id) === id));
   if (farIds.length) {
     const more = await env.ATTRACTIONS_DB.prepare(
       `SELECT id, name, category, city, country, lat, lng, footprint_radius_m FROM attractions WHERE id IN (${farIds.map(() => '?').join(',')})`)
@@ -16661,7 +16788,7 @@ async function ppPlacesNear(env, lat, lng) {
   }
   return near
     .map((r) => ({ r, m: haversineMilesLoc(lat, lng, r.lat, r.lng) * 1609.34 }))
-    .filter(({ r, m }) => m <= Math.max(400, ppStampRadius(r)))
+    .filter(({ r, m }) => m <= Math.max(400, ppStampRadius(r)) || viaSpot.has(String(r.id)))
     .sort((x, y) => x.m - y.m)
     .slice(0, 3)
     .map(({ r, m }) => ({ id: String(r.id), name: r.name, city: r.city || '', country: r.country || '', lat: r.lat, lng: r.lng, meters: Math.round(m) }));

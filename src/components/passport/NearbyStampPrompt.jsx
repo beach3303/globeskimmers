@@ -25,6 +25,9 @@ import TypographicStamp from "@/components/passport/TypographicStamp";
 import AirportStamp from "@/components/passport/AirportStamp";
 import { drawInk } from "@/lib/stampInks";
 
+// Where the traveler stands when it is one of the place's other stampable spots: a classic viewpoint ("At the
+// Trocadéro"), the town that carries the place's name ("In Big Bear Lake"), or its outline ("Right here").
+const viaLine = (via) => (!via ? null : via.kind === "view" && via.name ? `At ${via.name}` : via.kind === "town" && via.name ? `In ${via.name}` : "Right here");
 const SERIF = '"Instrument Serif", "Iowan Old Style", Georgia, serif';
 const MONO = '"JetBrains Mono", ui-monospace, Menlo, monospace';
 const INK = "#16110D", INK2 = "#3A3128", INK3 = "#736657", RULE = "rgba(22,17,13,.12)";
@@ -112,11 +115,14 @@ export default function NearbyStampPrompt({ stamps, onStamped }) {
       for (const a of (Array.isArray(near?.data?.attractions) ? near.data.attractions : [])) {
         const meters = Number.isFinite(a.distanceKm) ? a.distanceKm * 1000 : Infinity;
         const radius = a.footprint_radius_m || stampRadiusFor({ name: a.name, category: a.category }) || 400;
-        if (meters > radius) continue;
+        // `covers`: the server found the phone inside one of the place's other stampable spots (its outline and
+        // the band around it, the town that carries its name, a classic viewpoint; founder 2026-12-30), farther
+        // from the place's one point than its circle reaches. The stamp itself is still checked by the server.
+        if (!a.covers && meters > radius) continue;
         const variant = resolveStampVariant({ name: a.name, lat, lng, country: a.country, verified: "gps" });
         const entityId = String(variant ? variant.entity_id : a.id || "").toLowerCase();
         if (!entityId || have.has(entityId) || have.has(String(a.id || "").toLowerCase()) || dismissed.has(`place:${a.id}`)) continue;
-        list.push({ key: `place:${a.id}`, kind: "place", a, variant, name: variant ? variant.name : a.name, meters });
+        list.push({ key: `place:${a.id}`, kind: "place", a, variant, name: variant ? variant.name : a.name, meters, via: a.via || null });
       }
       list.sort((x, y) => (x.kind === "airport" ? 0 : 1) - (y.kind === "airport" ? 0 : 1) || (x.meters ?? 0) - (y.meters ?? 0));
       setCands(list.slice(0, 5));
@@ -226,7 +232,7 @@ export default function NearbyStampPrompt({ stamps, onStamped }) {
             {one.kind === "place" && filmLabel(one.a.film) && <p style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: fs(15), color: INK, marginTop: 8, textAlign: "center" }}>{filmLabel(one.a.film)}</p>}
             {one.kind === "place" && one.a.film?.scene && <p style={{ color: INK2, fontSize: fs(12.5), lineHeight: 1.4, marginTop: 4, textAlign: "center", maxWidth: 320 }}>{one.a.film.scene}</p>}
             {one.kind === "airport" && one.ap.cc && <p style={{ fontFamily: MONO, fontSize: fs(11), color: INK3, marginTop: 6 }}>{regionName(one.ap.cc)}</p>}
-            {one.kind === "place" && one.meters != null && <p style={{ fontFamily: MONO, fontSize: fs(11), color: INK3, marginTop: 6 }}>{distance(one.meters)}</p>}
+            {one.kind === "place" && one.meters != null && <p style={{ fontFamily: MONO, fontSize: fs(11), color: INK3, marginTop: 6 }}>{viaLine(one.via) || distance(one.meters)}</p>}
             {one.kind === "place" && nearbyLine(one.a.travelers) && <p style={{ fontFamily: MONO, fontSize: fs(11), color: STAMP, marginTop: 4, letterSpacing: ".02em" }}>{nearbyLine(one.a.travelers)}</p>}
             <div className="flex gap-2 mt-4 w-full">
               <button type="button" onClick={dismissAll} disabled={!!busy} className="flex-1 rounded-xl py-3 font-semibold" style={{ background: "#fff", color: INK2, border: `1px solid ${RULE}`, fontSize: fs(14), fontFamily: "inherit" }}>Not now</button>
@@ -247,7 +253,7 @@ export default function NearbyStampPrompt({ stamps, onStamped }) {
                 <div className="min-w-0 flex-1">
                   <p className="truncate" style={{ fontFamily: SERIF, fontSize: fs(17), color: INK, lineHeight: 1.15 }}>{c.name}</p>
                   {c.kind === "place" && filmLabel(c.a.film) && <p className="truncate" style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: fs(12.5), color: INK2, marginTop: 1 }}>{filmLabel(c.a.film)}</p>}
-                  <p style={{ fontFamily: MONO, fontSize: fs(10.5), color: INK3, marginTop: 2 }}>{c.kind === "airport" ? "Airport · you're inside" : (distance(c.meters) || "Right here")}</p>
+                  <p style={{ fontFamily: MONO, fontSize: fs(10.5), color: INK3, marginTop: 2 }}>{c.kind === "airport" ? "Airport · you're inside" : (viaLine(c.via) || distance(c.meters) || "Right here")}</p>
                   {c.kind === "place" && nearbyLine(c.a.travelers) && <p className="truncate" style={{ fontFamily: MONO, fontSize: fs(10.5), color: STAMP, marginTop: 1 }}>{nearbyLine(c.a.travelers)}</p>}
                 </div>
                 <button type="button" onClick={() => stampOne(c)} disabled={!!busy} className="flex-none rounded-lg px-3 py-2 font-bold" style={{ background: STAMP, color: "#fff", border: "none", fontSize: fs(12.5), fontFamily: "inherit" }}>{busy === c.key ? "…" : "Stamp"}</button>
