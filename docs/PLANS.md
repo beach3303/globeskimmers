@@ -53,6 +53,11 @@ audience screens are answered.
 0b. **Try "Stamp where I am" on her phone** (open, close fully, open again to get OTA 1.0.2612291618) and send a screenshot
    of the first stamp: the first real stamp carrying its new ink.
 0c. **HeyCatch:** carry on with its setup; send each next screen.
+0d. **Big Bear Lake and iPhone photos (found and fixed 2026-12-30, waiting for her):** (1) "push" then "run the OTA" — the
+   app now reads the location and date of iPhone HEIC photos, and a big place's reach counts around the phone and around a
+   photo; (2) run `npx wrangler d1 execute globeskimmers-attractions --remote --yes
+   --file=scripts/stamp-art/d1-big-bear-lake-2026-12-30.sql`; (3) @carolina picks her Big Bear photo again after the OTA.
+   If her photo still reads "no location", plan B is a grant: the events log has her phone at the lake on 2026-12-26 11:15.
 0. ~~The pins file, the push, the OTA~~ — **ALL DONE 2026-12-28:** she ran `scripts/stamp-art/d1-pins-2026-12-28.sql` (verified
    105 of 105), said "push" (main `3bfaf841`, website Action only, live globe identical to the pushed file) and "run the OTA"
    (**1.0.2612282053 on production, iOS + Android**). Phones now have the corrected pins' drawings, the 28 re-tied drawings and

@@ -5985,3 +5985,30 @@ Founder the same day: "I like that we allow people to stamp where they are"; "wh
   Yes (`capgo channel list`). The uploaded bundle carries the new code (the ink memory key, the "You are in" card). Built from
   `9526a3d6` (the pushed tree plus notes). **Still to see on a real phone:** Stamp → Stamp where I am → the card names the
   city → one tap → a verified stamp in a new ink with "I was here!"; at an airport, the sheet's color is the color that lands.
+
+## 2026-12-30 — Big Bear Lake: why a member at the lake, and then her photo, got no stamp
+
+The founder: her friend went to Big Bear Lake at Christmas; the photo "has an address … that says big bear lake" but the
+app answered "This photo has no location" and then "We couldn't confirm this place from those photos".
+
+- **Events log (member 5796ca50):** 12-26 11:15 `passport_stamp_refused not_here` on the Google place "Big Bear Lake"
+  (within 5 km, reach 250 m, GPS good to 65 m); then three city tries on 12-26 and four on 12-30, every photo
+  `has_gps:false, has_time:false`, the picture judged "unsure" or "yes" at 0.72–0.75 (the bar is 0.8).
+- **Cause 1, the photos:** `src/lib/photoExif.js` read JPEG only; the phone's picker hands over iPhone originals, which
+  are HEIC. Since November 399 of 579 photos in the log arrived with no location and no date. **Fixed** (`4a7392db`):
+  HEIC/HEIF is read through the file's own index. Tested on a HEIC made here with a known location (reads back exactly),
+  on files with no location and cut-off files (none, no error), and on 19 real iPhone photos on this Mac: location found
+  0 before, 17 after; date 19 of 19.
+- **Cause 2, the place:** the US list had tied the Big Bear Lake drawing to "Big Bear Discovery Center" by name, so the
+  lake was stampable only within 250 m of that building. **File for her:** `scripts/stamp-art/d1-big-bear-lake-2026-12-30.sql`
+  (own row at the reservoir's centre, 6.5 km reach; the Discovery Center back to a listing; an index). Drawing index
+  updated (`ee894e30`).
+- **Cause 3, finding big places:** the "stampable around you" list looked 2 km around the phone and a photo was matched
+  in a 2.5 km box, whatever a place's reach (4,985 stampable rows reach past 2 km, yesterday's 65 among them). **Fixed**
+  (`b48cf915`): the worker returns the big places whose reach covers the point. Tested with stand-in rows.
+- **Gates on the final tree:** worker `node --check` ✓ · eslint clean · build ✓ · boot-check ✓.
+- **Not pushed, not on phones. Activate:** her "push" (deploys the API worker; no website change), "run the OTA", and
+  the Big Bear Lake file (any order). **After the deploy, check live:** `/attractions/nearby` with `covering:true` at a
+  Lake Como shore point returns Lake Como; after her file, at Big Bear's dam returns Big Bear Lake.
+- **For the member:** after the OTA she picks the photo again; the stamp should land verified by the photo's location,
+  dated by the photo. Plan B if the photo truly carries no location: a grant by SQL (her phone was logged at the lake).
