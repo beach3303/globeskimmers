@@ -162,6 +162,23 @@ only her words "unlock the photo location rule" change it.
     the base town, the classic viewpoint and the legal volcano viewpoint really are, so a place is stampable where people
     actually stand, and nobody is asked into a danger zone. When the notes are in: start the report writer, send her the
     report, then turn its numbers into the rule (11k, 11l) and the medals (11m, 11n).
+11p. **THE VIEW COUNTS (her word 2026-12-30, after the notes on famous views): "i agree i also want to be lenient enough for
+    fuji and mayon and all other viewpoints out there … id like to honor leniency on situations like these" and "I want to be
+    lenient enough for taal lake. View points are far but you could see the lake at a distance and that itself earns stamp
+    because people took a journey to get there".** DECIDED: (1) the 400 m band around a place's outline stays (11l);
+    (2) a famous landmark's classic viewpoints become extra stampable spots, by name, each with its own small circle
+    (the study: a 400 m circle holds the classic photo spot of only 35% of built landmarks, 1 km 76%, 2 km 96%);
+    (3) a natural wonder is stampable from where people really see it: its reach is set from its measured classic viewpoints
+    (typically about 9 km away, 91% within 20 km); a viewpoint farther than about 20 km gets its own circle, not a wider ring.
+    Measured 12-30 from our own rows: Mount Fuji reaches 20 km already (Chureito Pagoda 17.0 km and Lake Kawaguchi 17.7 km
+    are inside). Mayon reaches 16 km (Cagsawa 10.2 km inside; Legazpi Boulevard about 16 km and Kawa-Kawa Hill 19.7 km are
+    not): 20 km holds all seventeen official viewing sites. Taal Volcano reaches 14 km (Tagaytay Ridge 11.2 km and Sky Ranch
+    11.5 km inside; Picnic Grove 14.0 km on the edge; People's Park in the Sky 16.4 km REFUSED): 18 km holds the whole ridge.
+    There is no Taal Lake stamp of its own: the Taal Volcano drawing is the stamp for the lake and its island (to ask her:
+    draw a Taal Lake stamp too?). Building: a view-distance file for the measured wonders (hers to run or to name), then the
+    viewpoint spots with the outline engine (11l). My suggestion, awaiting her word: no stamp from INSIDE a volcano's closed
+    danger zone (Mayon's 6 km, Taal's island): the stamp is earned from the lawful viewpoints, never by going where it is
+    forbidden.
 11j. **A photo with no location in it: stamp anyway?** (her question 2026-12-30: "what if people want to manually stamp and
     you couldn't read the location are we gonna allow them to stamp where they said they took the photo?") Today: the app
     looks for the place in the picture; if it cannot tell, no stamp. Claude's pick: let it stamp WITHOUT the green check and
