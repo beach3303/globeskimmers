@@ -6017,3 +6017,9 @@ app answered "This photo has no location" and then "We couldn't confirm this pla
   block in the first megabyte (a PDF holding the original photo reads this way). 18 made-up cases pass; the 19 real
   iPhone photos read as before. Gates re-run on the final tree: all four ✓. The app's pickers still take pictures and
   clips only; a PDF is not offered as a photo. Clips on a phone were already read natively.
+- **PUSHED 2026-12-30 12:28** on her "Push": `967b426f..5911a9aa` (12 commits); gates re-run first, all four ✓. The
+  worker deploy (run 52833762207) sat queued at GitHub (their status page: Actions degraded, run start delays).
+- **The Big Bear Lake file RUN 2026-12-30** by Claude at her word ("Run npx wrangler d1 execute … since I am remote"):
+  `verify_sql.py` 2 of 2 applied; `icon:big-bear-lake` reads back (34.25336, -116.93217, reach 6500, regional); the
+  Discovery Center is a listing again; `idx_attractions_bigreach` exists.
+- **Still to do:** the worker deploy to land (then the live checks), her "run the OTA", the member's retry.
