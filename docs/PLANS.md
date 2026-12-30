@@ -47,7 +47,11 @@ not been tried on a real phone yet. Closed 12-29: the push, the OTA, the home-ci
 audience screens are answered.
 
 **Hers — to do**
-0a. **Run the Cebu file (given 2026-12-29):** `npx wrangler d1 execute globeskimmers-attractions --remote --yes
+0a. **Run the Cebu file (given 2026-12-29) — REMIND HER ON 2027-01-02, MORNING AND AFTERNOON** (her word 12-30: "remind me …
+   cebu … on January 2 am and pm since i work until january 1"; she works through Jan 1, so do not press it before then).
+   Session reminders set for Jan 2 at 9:07 am (73b30634) and 5:07 pm (a805d98a); they fire only while that session is
+   open, so a new session on Jan 2 leads with this. She may say "run the Cebu file" for Claude to run and check it.
+   The file: `npx wrangler d1 execute globeskimmers-attractions --remote --yes
    --file=scripts/stamp-art/d1-cebu-three-2026-12-29.sql` — five rows; brings back Cebu Ocean Park, Cebu Taoist Temple and
    the Heritage of Cebu Monument. No push or OTA needed after it.
 0b. **Try "Stamp where I am" on her phone** (open, close fully, open again to get OTA 1.0.2612291618) and send a screenshot
