@@ -146,6 +146,15 @@ only her words "unlock the photo location rule" change it.
     earned around it. Needs: each mountain's summit point and height (Wikidata/OpenStreetMap; 729 stampable mountains, 290
     drawn), the height read from the phone and from photos, the medal design (sketch sent, file 7: Everest, Fuji, Pulag).
     Waiting for her go-ahead and her word on the look.
+11n. **"TOP OF THE ROCK" MEDALS (her word 2026-12-30): a medal or trophy "for all of the most popular rock climbing places in
+    the world … even if they are thousands", signed "I was here!".** A research agent is building the list (famous rocks
+    travelers go up, and the well-known climbing areas; Philippines included): `scratchpad/rocks/rocks.json`, each with the
+    top's point and height, how the top is reached, and whether climbing is allowed or the site is sacred (those are
+    flagged and left out: Uluru, Shiprock…). Same engine as the summit medals (11m). To tell her: "Top of the Rock" is also
+    the name of Rockefeller Center's observation deck in New York.
+    **A town with the place's name counts too (same message):** "some of the cities might be called Big Bear Lake also … people
+    should stamp if they were inside the city". The outline fetch keeps every outlined result of the same name (the lake AND
+    the town); the stampable area is their union, each with the 400 m band. She confirmed the 400 m band and loves the medals.
 11j. **A photo with no location in it: stamp anyway?** (her question 2026-12-30: "what if people want to manually stamp and
     you couldn't read the location are we gonna allow them to stamp where they said they took the photo?") Today: the app
     looks for the place in the picture; if it cannot tell, no stamp. Claude's pick: let it stamp WITHOUT the green check and
