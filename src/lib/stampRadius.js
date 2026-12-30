@@ -34,10 +34,11 @@ const FOOTPRINTS = [
 export function stampRadiusFor(place) {
   if (!place) return GPS_VERIFY_RADIUS_M;
 
-  // An explicit per-row footprint always wins — this is the escape hatch for the
-  // handful of places the category heuristic gets wrong.
+  // An explicit per-row footprint wins when it is larger than the floor; a smaller one is lifted to it
+  // (2026-12-30: 2,597 famous places still held 60 to 350 m of their own, most of them a blanket 300 m
+  // from the first seeding, so the 400 m floor did not reach them). Same rule as the worker.
   const explicit = Number(place.footprint_radius_m ?? place.footprintRadiusM);
-  if (Number.isFinite(explicit) && explicit > 0) return explicit;
+  if (Number.isFinite(explicit) && explicit > 0) return Math.max(GPS_VERIFY_RADIUS_M, explicit);
 
   const hay = [
     place.category, place.activityCategory, place.primaryType, place.type,

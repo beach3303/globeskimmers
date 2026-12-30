@@ -114,7 +114,7 @@ export default function NearbyStampPrompt({ stamps, onStamped }) {
       }
       for (const a of (Array.isArray(near?.data?.attractions) ? near.data.attractions : [])) {
         const meters = Number.isFinite(a.distanceKm) ? a.distanceKm * 1000 : Infinity;
-        const radius = a.footprint_radius_m || stampRadiusFor({ name: a.name, category: a.category }) || 400;
+        const radius = stampRadiusFor({ name: a.name, category: a.category, footprint_radius_m: a.footprint_radius_m }) || 400;   // never under the 400 m floor
         // `covers`: the server found the phone inside one of the place's other stampable spots (its outline and
         // the band around it, the town that carries its name, a classic viewpoint; founder 2026-12-30), farther
         // from the place's one point than its circle reaches. The stamp itself is still checked by the server.

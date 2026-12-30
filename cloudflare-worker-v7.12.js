@@ -14926,7 +14926,11 @@ function ppCcForCountryName(name) {
 // The least any place reaches when its row sets no reach of its own (founder, 2026-12-30: "give a little bit of
 // room of leniency … at the temple, outside the temple … when they're close enough and they made that travel").
 // It was 250 m; 400 m is what a photo's location has always been allowed, so the two proofs now agree. A row's
-// own footprint_radius_m still wins, smaller or larger. Keep src/lib/passport.js GPS_VERIFY_RADIUS_M in step.
+// own footprint_radius_m wins when it is larger; a smaller one is lifted to the floor: on 2026-12-30, 2,597
+// stampable rows still held 60 to 350 m of their own (the Leaning Tower 200 m, the Acropolis 200 m, Burj Khalifa
+// 150 m; 1,687 of them a blanket 300 m from the first seeding), so the floor did not reach the most famous
+// places. An inside-only place is a shape, not a radius, and keeps its walls. Keep src/lib/passport.js
+// GPS_VERIFY_RADIUS_M and src/lib/stampRadius.js in step.
 const PP_REACH_FLOOR_M = 400;
 const PP_FOOTPRINTS = [
   [/national_park|national_forest|nature_reserve|wildlife_refuge/, 6000],
@@ -14942,7 +14946,7 @@ const PP_FOOTPRINTS = [
 ];
 function ppStampRadius(place) {
   const explicit = Number(place?.footprint_radius_m);
-  if (Number.isFinite(explicit) && explicit > 0) return explicit;
+  if (Number.isFinite(explicit) && explicit > 0) return Math.max(PP_REACH_FLOOR_M, explicit);
   const hay = String(place?.category || '').toLowerCase();
   if (hay) for (const [pattern, metres] of PP_FOOTPRINTS) if (pattern.test(hay)) return Math.max(PP_REACH_FLOOR_M, metres);
   return PP_REACH_FLOOR_M;
