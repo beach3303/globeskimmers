@@ -120,6 +120,11 @@ only her words "unlock the photo location rule" change it.
     Disney Springs, Universal Studios Lot (no castle, globe or characters drawn). Hold them like the other seven? (found
     2026-12-27 while building the episode lists; left out of everything given to Grok.)
 
+11j. **A photo with no location in it: stamp anyway?** (her question 2026-12-30: "what if people want to manually stamp and
+    you couldn't read the location are we gonna allow them to stamp where they said they took the photo?") Today: the app
+    looks for the place in the picture; if it cannot tell, no stamp. Claude's pick: let it stamp WITHOUT the green check and
+    file it for her to look at, exactly as "I'm here, but the app is saying I'm not" already does for GPS; the other choice
+    is to keep refusing. Not built; her call.
 11i. **Draw Hong Kong and Singapore next?** (Claude's suggestion 2026-12-29.) Filipino travelers' favourite trips are the
     thinnest: Hong Kong 2 drawn stamps, Singapore 4, Taiwan 6; their lists are ready (156, 137, 350 places; Malaysia 343,
     Macau 67).
