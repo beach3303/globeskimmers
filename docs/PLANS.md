@@ -155,6 +155,13 @@ only her words "unlock the photo location rule" change it.
     **A town with the place's name counts too (same message):** "some of the cities might be called Big Bear Lake also … people
     should stamp if they were inside the city". The outline fetch keeps every outlined result of the same name (the lake AND
     the town); the stampable area is their union, each with the 400 m band. She confirmed the 400 m band and loves the medals.
+11o. **THE STUDY (her word 2026-12-30): "Study human behavior how close they can get to mountains and patagonia and ruins and
+    popular views globally. Even on volcanos."** Five researchers at once (mountains, Patagonia, ruins, famous views,
+    volcanoes; notes in `docs/research/research_notes/How close travelers really get/`), then one report in
+    `docs/research/reports/How close travelers really get.md`. It sets the numbers for the leniency rule: how far the foot,
+    the base town, the classic viewpoint and the legal volcano viewpoint really are, so a place is stampable where people
+    actually stand, and nobody is asked into a danger zone. When the notes are in: start the report writer, send her the
+    report, then turn its numbers into the rule (11k, 11l) and the medals (11m, 11n).
 11j. **A photo with no location in it: stamp anyway?** (her question 2026-12-30: "what if people want to manually stamp and
     you couldn't read the location are we gonna allow them to stamp where they said they took the photo?") Today: the app
     looks for the place in the picture; if it cannot tell, no stamp. Claude's pick: let it stamp WITHOUT the green check and
