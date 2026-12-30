@@ -5,6 +5,7 @@
 // (`PUT /board/video/<id>`) only once that passes. Nothing here needs a native plugin; the
 // shrinking step (a native export to 720p H.264) comes before `contributeClip` when it lands.
 import { callWorker, workerUpload } from "@/lib/callWorker";
+import { readMovieWhere } from "@/lib/photoExif";
 
 export const CLIP_SECONDS = 20;
 // 40 MB (was 25 until 2026-11-03): an iPhone 720p export runs ~10 Mbps, so 20 seconds is ~26 MB; the native
@@ -57,23 +58,9 @@ export async function clipStills(file, duration) {
 // iPhones and most Android cameras write ("+34.1016-118.3267+045.000/"), and the creation date
 // iPhones write. Read from the file's head and tail only (the index can sit at either end).
 export async function readClipLocation(file) {
-  const MAX = 4 * 1024 * 1024;
-  const parts = file.size > 2 * MAX ? [file.slice(0, MAX), file.slice(file.size - MAX)] : [file];
-  const dec = new TextDecoder("latin1");
-  let lat = null, lng = null, taken_at = null;
-  for (const p of parts) {
-    const s = dec.decode(new Uint8Array(await p.arrayBuffer()));
-    if (lat == null) {
-      const m = /([+-]\d{1,2}\.\d{2,})([+-]\d{1,3}\.\d{2,})(?:[+-]\d+(?:\.\d+)?)?\//.exec(s);
-      if (m) { lat = Number(m[1]); lng = Number(m[2]); }
-    }
-    if (!taken_at) {
-      const t = /(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})(?:\.\d+)?[+-]\d{2}:?\d{2}/.exec(s);
-      if (t) taken_at = t[1];
-    }
-    if (lat != null && taken_at) break;
-  }
-  return Number.isFinite(lat) && Number.isFinite(lng) && !(lat === 0 && lng === 0) ? { lat, lng, taken_at } : { lat: null, lng: null, taken_at };
+  // One reader for every clip (locked 2026-12-30, see src/lib/photoExif.js): the camera's location and
+  // date lines, at the start or the end of the file.
+  return (await readMovieWhere(file).catch(() => null)) || { lat: null, lng: null, taken_at: null };
 }
 
 // A clip as a stamp memory (founder, 2026-11-03: "i like a clip to earn a stamp"): its poster goes up

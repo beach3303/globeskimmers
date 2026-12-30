@@ -1,3 +1,9 @@
+// LOCKED by the founder, 2026-12-30: "we should be able to read all the location of all photo files and
+// movie files moving forward … nobody's able to change it even myself". Every kind of file read below must
+// keep reading. `npm run photo-check` (scripts/checks/photo-where.mjs) proves it on real files and runs
+// before EVERY build, so an app that cannot read one of them cannot be built or sent to phones. Add kinds
+// freely; never remove one, and never loosen that check, unless she says "unlock the photo location rule".
+//
 // photoExif — read a photo's (or a clip's) own location tag and capture time from the
 // ORIGINAL file, before resizePhoto strips all metadata (founder, 2026-09-28:
 // photo proof for passport stamps). Returns { lat, lng, taken_at } or null.
@@ -125,7 +131,7 @@ async function readWebpWhere(file) {
 // MP4 and MOV clips: the camera writes where it was as one line, "+34.2439-116.9114+2058.000/", and when as
 // "2026-12-25T14:03:11-0800", in the clip's index, which sits at the start or the end of the file
 // (src/lib/clips.js reads a picked clip the same way; the phone's own picker reads it natively).
-async function readMovieWhere(file) {
+export async function readMovieWhere(file) {
   const MAX = 4 * 1024 * 1024;
   const parts = file.size > 2 * MAX ? [file.slice(0, MAX), file.slice(file.size - MAX)] : [file];
   let lat = null, lng = null, takenAt = null;

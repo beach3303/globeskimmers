@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "photo-check": "node scripts/checks/photo-where.mjs",
+    "prebuild": "npm run photo-check",
     "build": "vite build",
     "lint": "eslint . --quiet",
     "lint:fix": "eslint . --fix",

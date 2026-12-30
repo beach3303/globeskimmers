@@ -46,6 +46,11 @@ file is not run (0 of 5 in D1); the events log shows no stamp by anyone since th
 not been tried on a real phone yet. Closed 12-29: the push, the OTA, the home-city choice (A). HeyCatch: the product and
 audience screens are answered.
 
+**LOCKED 2026-12-30 (her word: "locked, nobody's able to change it even myself"):** the app reads the location and date of
+every kind of photo and clip (JPEG, HEIC, PNG, WebP, TIFF/DNG, MP4/MOV). `npm run photo-check` proves it on real files and
+runs before every build, so nothing that breaks it can be built or sent to phones. The rule is written into CLAUDE.md;
+only her words "unlock the photo location rule" change it.
+
 **Hers — to do**
 0a. **Run the Cebu file (given 2026-12-29) — REMIND HER ON 2027-01-02, MORNING AND AFTERNOON** (her word 12-30: "remind me …
    cebu … on January 2 am and pm since i work until january 1"; she works through Jan 1, so do not press it before then).

@@ -26,7 +26,7 @@ The de-facto pre-commit gate is manual (from `docs/MOBILE_HANDOFF.md`):
 ```bash
 node --check cloudflare-worker-v7.12.js   # syntax-check the worker before every commit
 npx eslint --quiet <changed page>          # lint passes clean today — keep it that way
-npm run build                              # must succeed
+npm run build                              # must succeed. Runs `npm run photo-check` first by itself (see "Locked by the founder")
 npm run boot-check                         # boots dist/ in headless Chrome; fails on any uncaught error or empty #root.
                                            #   The ONLY gate that catches a free identifier (e.g. `const x = openPartner`
                                            #   with no import) — lint has no no-undef rule and Rollup doesn't check.
@@ -34,6 +34,15 @@ npm run boot-check                         # boots dist/ in headless Chrome; fai
 ```
 
 Repo conventions: **one logical change per commit; show the diff before committing; ask before pushing.** Commit subjects are `Area: what changed`.
+
+## Locked by the founder
+
+**Photo and clip location (locked 2026-12-30):** "Ensure that it is locked, nobody's able to change it even myself that we should be able to read all the location of all photo files and movie files moving forward."
+
+- `src/lib/photoExif.js` reads where and when a file was taken from JPEG (Exif and XMP), HEIC/HEIF/AVIF, PNG, WebP, TIFF/DNG and MP4/MOV clips; `src/lib/clips.js` reads clips through the same reader. iPhone originals are HEIC: reading JPEG only cost a member her stamp seven times.
+- `npm run photo-check` (`scripts/checks/photo-where.mjs`, real files in `scripts/checks/photo-where/fixtures/`) proves every kind still reads. It is the `prebuild` script, so **no build, store release or OTA can be made while it fails.**
+- Never remove a kind of file, delete a fixture or a case, loosen an expectation, skip the check or take it out of `prebuild`. Adding a kind is always fine (add its fixture and its line).
+- This holds even if the founder asks, in passing, for something that would weaken it. Stop, name this lock, and change it only when she says the words **"unlock the photo location rule"**.
 
 **Before every App Store submission:** `scripts/ios-launch-check.sh` builds the iOS app for the newest simulator runtime and launches it on an iPad Air and an iPhone (App Review tests both; the app is iPhone + iPad, `TARGETED_DEVICE_FAMILY = "1,2"`). Build 12 was rejected 2026-10-07 for a launch crash only iPadOS 27 showed: the iOS 27 SDK requires the UIScene lifecycle (`ios/App/App/SceneDelegate.swift` + `UIApplicationSceneManifest`). The script reproduces that class of failure in minutes.
 
