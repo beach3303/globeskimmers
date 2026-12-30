@@ -6012,3 +6012,8 @@ app answered "This photo has no location" and then "We couldn't confirm this pla
   Lake Como shore point returns Lake Como; after her file, at Big Bear's dam returns Big Bear Lake.
 - **For the member:** after the OTA she picks the photo again; the stamp should land verified by the photo's location,
   dated by the photo. Plan B if the photo truly carries no location: a grant by SQL (her phone was logged at the lake).
+- **Same day, at her word ("read location from all types of files that's possible"):** `375369b8` — the reader also takes
+  JPEG with XMP only, PNG (eXIf, XMP), WebP (EXIF, XMP), TIFF/DNG, MP4/MOV clips and, for anything else, an Exif or XMP
+  block in the first megabyte (a PDF holding the original photo reads this way). 18 made-up cases pass; the 19 real
+  iPhone photos read as before. Gates re-run on the final tree: all four ✓. The app's pickers still take pictures and
+  clips only; a PDF is not offered as a photo. Clips on a phone were already read natively.
