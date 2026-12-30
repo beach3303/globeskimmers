@@ -16766,14 +16766,17 @@ async function ppStampPlace(env, stamp) {
   return { radius: ppStampRadius(r), spots: (await ppSpotsOf(env, [id])).get(id) || [] };
 }
 
-// Up to 3 stamp-worthy places whose reach covers the point, nearest first: each place's own
-// footprint, and never less than the 400 m a photo's location proves. No secret stamps:
-// those are found by being there now.
+// Up to 3 stamp-worthy places whose reach covers the point: each place's own footprint, and never less
+// than the 400 m a photo's location proves. No secret stamps: those are found by being there now.
+// Order (2026-12-30): first a landmark whose classic viewpoint holds the point (a photo taken on the
+// Trocadéro is a photo of the Eiffel Tower, and three nearer places used to push the tower off the list),
+// then the most famous (world, national, regional), then the nearest: a photo at Chureito Pagoda must
+// not lose Mount Fuji, 17 km away, to three small places beside it.
 async function ppPlacesNear(env, lat, lng) {
   if (!env.ATTRACTIONS_DB) return [];
   const dLat = 2.5 / 111, dLng = 2.5 / (111 * Math.cos(lat * Math.PI / 180) || 1);
   const rs = await env.ATTRACTIONS_DB.prepare(
-    `SELECT id, name, category, city, country, lat, lng, footprint_radius_m FROM attractions
+    `SELECT id, name, category, city, country, lat, lng, footprint_radius_m, coalesce(founder_scope, scope) AS sc FROM attractions
       WHERE lat BETWEEN ?1 AND ?2 AND lng BETWEEN ?3 AND ?4
         AND (class_ban IS NULL OR class_ban = '' OR class_ban LIKE 'review:%')
         AND (tier IS NULL OR tier != 'secret')
@@ -16786,14 +16789,15 @@ async function ppPlacesNear(env, lat, lng) {
   const farIds = [...new Set([...(await ppCoveringIds(env, lat, lng).catch(() => [])), ...viaSpot.keys()])].filter((id) => !near.some((r) => String(r.id) === id));
   if (farIds.length) {
     const more = await env.ATTRACTIONS_DB.prepare(
-      `SELECT id, name, category, city, country, lat, lng, footprint_radius_m FROM attractions WHERE id IN (${farIds.map(() => '?').join(',')})`)
+      `SELECT id, name, category, city, country, lat, lng, footprint_radius_m, coalesce(founder_scope, scope) AS sc FROM attractions WHERE id IN (${farIds.map(() => '?').join(',')})`)
       .bind(...farIds).all().catch(() => ({ results: [] }));
     near.push(...(more.results || []));
   }
+  const rank = (r) => (viaSpot.get(String(r.id))?.kind === 'view' ? 0 : 1) * 10 + ({ world: 0, national: 1, regional: 2 }[r.sc] ?? 3);
   return near
     .map((r) => ({ r, m: haversineMilesLoc(lat, lng, r.lat, r.lng) * 1609.34 }))
     .filter(({ r, m }) => m <= Math.max(400, ppStampRadius(r)) || viaSpot.has(String(r.id)))
-    .sort((x, y) => x.m - y.m)
+    .sort((x, y) => rank(x.r) - rank(y.r) || x.m - y.m)
     .slice(0, 3)
     .map(({ r, m }) => ({ id: String(r.id), name: r.name, city: r.city || '', country: r.country || '', lat: r.lat, lng: r.lng, meters: Math.round(m) }));
 }

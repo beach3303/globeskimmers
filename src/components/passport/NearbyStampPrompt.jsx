@@ -124,7 +124,10 @@ export default function NearbyStampPrompt({ stamps, onStamped }) {
         if (!entityId || have.has(entityId) || have.has(String(a.id || "").toLowerCase()) || dismissed.has(`place:${a.id}`)) continue;
         list.push({ key: `place:${a.id}`, kind: "place", a, variant, name: variant ? variant.name : a.name, meters, via: a.via || null });
       }
-      list.sort((x, y) => (x.kind === "airport" ? 0 : 1) - (y.kind === "airport" ? 0 : 1) || (x.meters ?? 0) - (y.meters ?? 0));
+      // The airport first, then a landmark whose classic viewpoint you are standing on (at the Trocadéro the
+      // Eiffel Tower leads, not the five nearer places), then the nearest.
+      const order = (c) => (c.kind === "airport" ? 0 : c.via?.kind === "view" ? 1 : 2);
+      list.sort((x, y) => order(x) - order(y) || (x.meters ?? 0) - (y.meters ?? 0));
       setCands(list.slice(0, 5));
     })();
     return () => { cancelled = true; };
