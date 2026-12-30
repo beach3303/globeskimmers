@@ -29,9 +29,9 @@ UPDATE attractions SET footprint_radius_m = 17000 WHERE id = 'icon:Q187197' AND 
 UPDATE attractions SET footprint_radius_m = 1500 WHERE id = 'icon:Q17541' AND (footprint_radius_m IS NULL OR footprint_radius_m < 1500);
 -- Mayon Volcano: 16000 m -> 20500 m. Holds Cagsawa Ruins (10.22 km); Ligñon Hill (11.68 km); Daraga Church (12.23 km); Kawa-Kawa Hill (14.66 km); Legazpi Boulevard, north end (16.15 km); Legazpi Boulevard, south end (17.37 km). the tourism office lists 17 viewing sites, the farthest given as 19.7 km; Legazpi Boulevard (16.2 to 17.4 km) is outside today.
 UPDATE attractions SET footprint_radius_m = 20500 WHERE id = 'icon:Q1484' AND (footprint_radius_m IS NULL OR footprint_radius_m < 20500);
--- Mount Kanlaon: 3000 m -> 12500 m. Holds Canlaon City (9.88 km); Mambukal Resort (11.45 km). reached 3 km: only ground inside the 4 km closed zone (6 km since 22 Dec 2026).
+-- Mount Kanlaon: 3000 m -> 12500 m. Holds Canlaon City (9.88 km); Mambukal Resort (11.45 km). reached 3 km, all of it inside the 4 km closed zone (6 km since 22 Dec 2026); the lawful towns now count.
 UPDATE attractions SET footprint_radius_m = 12500 WHERE id = 'icon:Q1723814' AND (footprint_radius_m IS NULL OR footprint_radius_m < 12500);
--- Bulusan Volcano: 3000 m -> 10500 m. Holds Bulusan Lake (5.12 km); Irosin (7.61 km); Bulusan (9.46 km). reached 3 km: only ground inside the 4 km closed zone.
+-- Bulusan Volcano: 3000 m -> 10500 m. Holds Bulusan Lake (5.12 km); Irosin (7.61 km); Bulusan (9.46 km). reached 3 km, all of it inside the 4 km closed zone; the lake and the towns now count.
 UPDATE attractions SET footprint_radius_m = 10500 WHERE id = 'icon:Q473435' AND (footprint_radius_m IS NULL OR footprint_radius_m < 10500);
 -- Sakurajima: 400 m -> 10000 m. Holds Arimura Lava Observatory (3.46 km); Sakurajima Ferry Terminal (9.2 km). reached 400 m at the crater; nobody may come within 2 km. The ferry terminal is the Kagoshima side.
 UPDATE attractions SET footprint_radius_m = 10000 WHERE id = 'wikidata:Q128841' AND (footprint_radius_m IS NULL OR footprint_radius_m < 10000);
@@ -63,7 +63,7 @@ UPDATE attractions SET footprint_radius_m = 9500 WHERE id = 'icon:Q5642786' AND 
 UPDATE attractions SET footprint_radius_m = 14500 WHERE id = 'icon:Q215138' AND (footprint_radius_m IS NULL OR footprint_radius_m < 14500);
 -- Mount Bromo: 5000 m -> 6500 m. Holds Penanjakan sunrise viewpoint (5.53 km). two measurements, 4.4 and 5.5 km; the larger is used.
 UPDATE attractions SET footprint_radius_m = 6500 WHERE id = 'icon:Q679590' AND (footprint_radius_m IS NULL OR footprint_radius_m < 6500);
--- Kīlauea: 400 m -> 4500 m. Holds Uēkahuna (1.61 km); Keanakakoi Crater (2.07 km); Volcano House (3.51 km); Kilauea Visitor Center (3.67 km). Halemaʻumaʻu crater; our pin sat about 20 km away in the Kaʻū desert, so nobody at the crater could stamp it.
+-- Kīlauea: 400 m -> 4500 m. Holds Uēkahuna (1.61 km); Keanakakoi Crater (2.07 km); Volcano House (3.51 km); Kilauea Visitor Center (3.67 km). Halemaʻumaʻu crater; our pin sat 18 km to the south-west, so nobody at the crater could stamp it.
 UPDATE attractions SET lat = 19.40649, lng = -155.2821, footprint_radius_m = 4500 WHERE id = 'icon:kilauea';
 -- Pikes Peak: 400 m -> 12000 m. Holds Cascade, where our pin was (9.24 km); Manitou Springs (11.1 km). the summit; our pin sat 9 km away in Cascade, so the summit house was out of reach.
 UPDATE attractions SET lat = 38.8404, lng = -105.04395, footprint_radius_m = 12000 WHERE id = 'wikidata:Q665321';

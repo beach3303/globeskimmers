@@ -19,7 +19,7 @@
   "icon:kilauea": {
    "lat": 19.40649,
    "lng": -155.2821,
-   "why": "Halemaʻumaʻu crater; our pin sat about 20 km away in the Kaʻū desert, so nobody at the crater could stamp it",
+   "why": "Halemaʻumaʻu crater; our pin sat 18 km to the south-west, so nobody at the crater could stamp it",
    "name": "Kīlauea",
    "was": [
     19.26083,
@@ -264,7 +264,7 @@
      11.45
     ]
    ],
-   "note": "reached 3 km: only ground inside the 4 km closed zone (6 km since 22 Dec 2026)"
+   "note": "reached 3 km, all of it inside the 4 km closed zone (6 km since 22 Dec 2026); the lawful towns now count"
   },
   {
    "id": "icon:Q473435",
@@ -285,7 +285,7 @@
      9.46
     ]
    ],
-   "note": "reached 3 km: only ground inside the 4 km closed zone"
+   "note": "reached 3 km, all of it inside the 4 km closed zone; the lake and the towns now count"
   },
   {
    "id": "wikidata:Q128841",
@@ -569,7 +569,7 @@
      3.67
     ]
    ],
-   "note": "Halemaʻumaʻu crater; our pin sat about 20 km away in the Kaʻū desert, so nobody at the crater could stamp it"
+   "note": "Halemaʻumaʻu crater; our pin sat 18 km to the south-west, so nobody at the crater could stamp it"
   },
   {
    "id": "wikidata:Q665321",

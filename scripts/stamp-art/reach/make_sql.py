@@ -27,7 +27,7 @@ def today(rid):
     return 400   # the rows named below without a reach of their own are 'landmark' / 'historic': the floor
 # ---------- pins put right (OpenStreetMap positions, fetched 2026-12-30)
 PINS = {'curated:italy-rome-colosseum': (41.89019, 12.49242, 'the centre of the arena; our pin sat 302 m to the south-east, so the Forum side was out of reach'),
-        'icon:kilauea': (19.40649, -155.2821, 'Halemaʻumaʻu crater; our pin sat about 20 km away in the Kaʻū desert, so nobody at the crater could stamp it'),
+        'icon:kilauea': (19.40649, -155.2821, 'Halemaʻumaʻu crater; our pin sat 18 km to the south-west, so nobody at the crater could stamp it'),
         'wikidata:Q665321': (38.8404, -105.04395, 'the summit; our pin sat 9 km away in Cascade, so the summit house was out of reach')}
 def at(rid): return PINS[rid][:2] if rid in PINS else pin(rid)
 # ---------- reach
@@ -55,8 +55,8 @@ def st(rid, *names):   # standing points looked up on OpenStreetMap for this row
     for n in names:
         v = ST[rid + '|' + n]; assert v, (rid, n); out.append((n.split(',')[0], v['lat'], v['lng']))
     return out
-add_reach('icon:Q1723814', st('icon:Q1723814', 'Canlaon City, Negros Oriental', 'Mambukal Resort, Murcia, Negros Occidental'), 'reached 3 km: only ground inside the 4 km closed zone (6 km since 22 Dec 2026)')
-add_reach('icon:Q473435', st('icon:Q473435', 'Bulusan Lake, Sorsogon', 'Irosin, Sorsogon', 'Bulusan, Sorsogon'), 'reached 3 km: only ground inside the 4 km closed zone')
+add_reach('icon:Q1723814', st('icon:Q1723814', 'Canlaon City, Negros Oriental', 'Mambukal Resort, Murcia, Negros Occidental'), 'reached 3 km, all of it inside the 4 km closed zone (6 km since 22 Dec 2026); the lawful towns now count')
+add_reach('icon:Q473435', st('icon:Q473435', 'Bulusan Lake, Sorsogon', 'Irosin, Sorsogon', 'Bulusan, Sorsogon'), 'reached 3 km, all of it inside the 4 km closed zone; the lake and the towns now count')
 add_reach('wikidata:Q128841', st('wikidata:Q128841', 'Arimura Lava Observatory', 'Sakurajima Ferry Terminal'), 'reached 400 m at the crater; nobody may come within 2 km. The ferry terminal is the Kagoshima side')
 add_reach('icon:mount-merapi', st('icon:mount-merapi', 'Kaliurang, Sleman', 'Ketep Pass'), 'trails to the top shut since 2018')
 add_reach('icon:mount-aso', st('icon:mount-aso', 'Kusasenri', 'Aso Volcano Museum', 'Daikanbo, Aso'), 'crater closed in 2026; Daikanbo is the classic lookout on the rim of the caldera')
