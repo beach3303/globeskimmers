@@ -1,0 +1,1343 @@
+{
+ "left_out": [
+  "Arc de Triomphe <- Rond-Point des Champs-Élysées",
+  "Christ the Redeemer <- Sugarloaf summit",
+  "N Seoul Tower <- Myeong-dong station",
+  "Tokyo Skytree <- Senso-ji, Asakusa"
+ ],
+ "pins": {
+  "curated:italy-rome-colosseum": {
+   "lat": 41.89019,
+   "lng": 12.49242,
+   "why": "the centre of the arena; our pin sat 302 m to the south-east, so the Forum side was out of reach",
+   "name": "Colosseum",
+   "was": [
+    41.888688,
+    12.495464
+   ]
+  },
+  "icon:kilauea": {
+   "lat": 19.40649,
+   "lng": -155.2821,
+   "why": "Halemaʻumaʻu crater; our pin sat about 20 km away in the Kaʻū desert, so nobody at the crater could stamp it",
+   "name": "Kīlauea",
+   "was": [
+    19.26083,
+    -155.35787
+   ]
+  },
+  "wikidata:Q665321": {
+   "lat": 38.8404,
+   "lng": -105.04395,
+   "why": "the summit; our pin sat 9 km away in Cascade, so the summit house was out of reach",
+   "name": "Pikes Peak",
+   "was": [
+    38.907866,
+    -104.981575
+   ]
+  }
+ },
+ "reach": [
+  {
+   "id": "wikidata:Q818475",
+   "name": "Taal Volcano",
+   "today": 14000,
+   "new": 18000,
+   "holds": [
+    [
+     "Tagaytay rotunda",
+     12.96
+    ],
+    [
+     "Tagaytay Picnic Grove",
+     13.99
+    ],
+    [
+     "People's Park in the Sky",
+     16.44
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "id": "icon:Q213360",
+   "name": "Table Mountain",
+   "today": 3000,
+   "new": 7500,
+   "holds": [
+    [
+     "Signal Hill",
+     5.03
+    ],
+    [
+     "V&A Waterfront",
+     6.63
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "id": "icon:mount-agung",
+   "name": "Mount Agung",
+   "today": 3000,
+   "new": 16000,
+   "holds": [
+    [
+     "Lempuyang temple gate",
+     14.61
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "id": "icon:Q33910",
+   "name": "Uluru (Ayers Rock)",
+   "today": 400,
+   "new": 4500,
+   "holds": [
+    [
+     "Cultural Centre",
+     2.5
+    ],
+    [
+     "Car sunset viewing area",
+     3.35
+    ],
+    [
+     "Talinguru Nyakunytjaku",
+     3.84
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "id": "icon:uluru",
+   "name": "Uluru",
+   "today": 2000,
+   "new": 4500,
+   "holds": [
+    [
+     "Cultural Centre",
+     2.6
+    ],
+    [
+     "Car sunset viewing area",
+     3.41
+    ],
+    [
+     "Talinguru Nyakunytjaku",
+     3.84
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "id": "icon:Q858794",
+   "name": "Old Faithful",
+   "today": 400,
+   "new": 1000,
+   "holds": [
+    [
+     "Old Faithful Inn",
+     0.25
+    ],
+    [
+     "Observation Point",
+     0.56
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "id": "icon:Q977422",
+   "name": "Chocolate Hills",
+   "today": 12000,
+   "new": 14500,
+   "holds": [
+    [
+     "Chocolate Hills Complex, Carmen",
+     13.11
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "id": "icon:Q111483",
+   "name": "El Nido (Bacuit Bay)",
+   "today": 8000,
+   "new": 13000,
+   "holds": [
+    [
+     "Small Lagoon, Miniloc Island",
+     7.94
+    ],
+    [
+     "Big Lagoon, Miniloc Island",
+     8.11
+    ],
+    [
+     "Matinloc Island",
+     11.88
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "id": "icon:Q187197",
+   "name": "Milford Sound",
+   "today": 14000,
+   "new": 17000,
+   "holds": [
+    [
+     "Stirling Falls",
+     7.91
+    ],
+    [
+     "Dale Point (fiord narrows)",
+     11.53
+    ],
+    [
+     "St Anne Point (Tasman Sea entrance)",
+     15.62
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "id": "icon:Q17541",
+   "name": "Victoria Peak",
+   "today": 400,
+   "new": 1500,
+   "holds": [
+    [
+     "the Peak Tower",
+     0.79
+    ]
+   ],
+   "note": "our pin is the summit, which is fenced off; everyone goes to the Peak Tower"
+  },
+  {
+   "id": "icon:Q1484",
+   "name": "Mayon Volcano",
+   "today": 16000,
+   "new": 20500,
+   "holds": [
+    [
+     "Cagsawa Ruins",
+     10.22
+    ],
+    [
+     "Ligñon Hill",
+     11.68
+    ],
+    [
+     "Daraga Church",
+     12.23
+    ],
+    [
+     "Kawa-Kawa Hill",
+     14.66
+    ],
+    [
+     "Legazpi Boulevard, north end",
+     16.15
+    ],
+    [
+     "Legazpi Boulevard, south end",
+     17.37
+    ]
+   ],
+   "note": "the tourism office lists 17 viewing sites, the farthest given as 19.7 km; Legazpi Boulevard (16.2 to 17.4 km) is outside today"
+  },
+  {
+   "id": "icon:Q1723814",
+   "name": "Mount Kanlaon",
+   "today": 3000,
+   "new": 12500,
+   "holds": [
+    [
+     "Canlaon City",
+     9.88
+    ],
+    [
+     "Mambukal Resort",
+     11.45
+    ]
+   ],
+   "note": "reached 3 km: only ground inside the 4 km closed zone (6 km since 22 Dec 2026)"
+  },
+  {
+   "id": "icon:Q473435",
+   "name": "Bulusan Volcano",
+   "today": 3000,
+   "new": 10500,
+   "holds": [
+    [
+     "Bulusan Lake",
+     5.12
+    ],
+    [
+     "Irosin",
+     7.61
+    ],
+    [
+     "Bulusan",
+     9.46
+    ]
+   ],
+   "note": "reached 3 km: only ground inside the 4 km closed zone"
+  },
+  {
+   "id": "wikidata:Q128841",
+   "name": "Sakurajima",
+   "today": 400,
+   "new": 10000,
+   "holds": [
+    [
+     "Arimura Lava Observatory",
+     3.46
+    ],
+    [
+     "Sakurajima Ferry Terminal",
+     9.2
+    ]
+   ],
+   "note": "reached 400 m at the crater; nobody may come within 2 km. The ferry terminal is the Kagoshima side"
+  },
+  {
+   "id": "icon:mount-merapi",
+   "name": "Mount Merapi",
+   "today": 3000,
+   "new": 10000,
+   "holds": [
+    [
+     "Kaliurang",
+     4.55
+    ],
+    [
+     "Ketep Pass",
+     8.97
+    ]
+   ],
+   "note": "trails to the top shut since 2018"
+  },
+  {
+   "id": "icon:mount-aso",
+   "name": "Mount Aso",
+   "today": 3000,
+   "new": 14000,
+   "holds": [
+    [
+     "Aso Volcano Museum",
+     3.99
+    ],
+    [
+     "Kusasenri",
+     4.16
+    ],
+    [
+     "Daikanbo",
+     12.9
+    ]
+   ],
+   "note": "crater closed in 2026; Daikanbo is the classic lookout on the rim of the caldera"
+  },
+  {
+   "id": "icon:mount-batur",
+   "name": "Mount Batur",
+   "today": 3000,
+   "new": 6000,
+   "holds": [
+    [
+     "Penelokan",
+     5.17
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "id": "wikidata:Q235539",
+   "name": "Mount Whitney",
+   "today": 400,
+   "new": 20500,
+   "holds": [
+    [
+     "Whitney Portal",
+     5.91
+    ],
+    [
+     "Lone Pine",
+     19.08
+    ]
+   ],
+   "note": "reached 400 m at the summit"
+  },
+  {
+   "id": "icon:Q39739",
+   "name": "Aconcagua",
+   "today": 400,
+   "new": 21500,
+   "holds": [
+    [
+     "Plaza de Mulas",
+     4.36
+    ],
+    [
+     "Horcones visitor centre",
+     20.08
+    ]
+   ],
+   "note": "reached 400 m at the summit (6,961 m)"
+  },
+  {
+   "id": "icon:Q503433",
+   "name": "Mount Toubkal",
+   "today": 400,
+   "new": 10000,
+   "holds": [
+    [
+     "Refuge du Toubkal",
+     2.05
+    ],
+    [
+     "Aroumd",
+     7.09
+    ],
+    [
+     "Imlil",
+     9.13
+    ]
+   ],
+   "note": "reached 400 m at the summit"
+  },
+  {
+   "id": "wikidata:Q1465660",
+   "name": "Jade Dragon Snow Mountain",
+   "today": 400,
+   "new": 11500,
+   "holds": [
+    [
+     "Blue Moon Valley",
+     7.47
+    ],
+    [
+     "Yak Meadow",
+     10.37
+    ]
+   ],
+   "note": "reached 400 m at the summit"
+  },
+  {
+   "id": "icon:Q524",
+   "name": "Mount Vesuvius",
+   "today": 400,
+   "new": 11000,
+   "holds": [
+    [
+     "Herculaneum archaeological site",
+     7.17
+    ],
+    [
+     "Pompeii archaeological park",
+     9.6
+    ]
+   ],
+   "note": "reached 400 m at the crater"
+  },
+  {
+   "id": "wikidata:Q455963",
+   "name": "Mount Apo",
+   "today": 400,
+   "new": 11500,
+   "holds": [
+    [
+     "Lake Agco",
+     6.23
+    ],
+    [
+     "Kapatagan",
+     10.31
+    ]
+   ],
+   "note": "reached 400 m at the summit"
+  },
+  {
+   "id": "icon:Q60967",
+   "name": "Kinabalu Park (Mount Kinabalu)",
+   "today": 10000,
+   "new": 13000,
+   "holds": [
+    [
+     "Kundasang",
+     10.08
+    ],
+    [
+     "Pekan Nabalu",
+     11.79
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "id": "icon:yushan",
+   "name": "Yushan",
+   "today": 3000,
+   "new": 15500,
+   "holds": [
+    [
+     "Tataka",
+     7.17
+    ],
+    [
+     "Zhushan Station",
+     14.4
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "id": "icon:Q5642786",
+   "name": "Hallasan National Park",
+   "today": 2500,
+   "new": 9500,
+   "holds": [
+    [
+     "Eorimok",
+     4.49
+    ],
+    [
+     "Yeongsil",
+     5.75
+    ],
+    [
+     "Gwaneumsa",
+     6.3
+    ],
+    [
+     "Seongpanak",
+     8.34
+    ]
+   ],
+   "note": "the four trailheads"
+  },
+  {
+   "id": "icon:Q215138",
+   "name": "Mount Fitz Roy",
+   "today": 12000,
+   "new": 14500,
+   "holds": [
+    [
+     "El Chaltén",
+     13.24
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "id": "icon:Q679590",
+   "name": "Mount Bromo",
+   "today": 5000,
+   "new": 6500,
+   "holds": [
+    [
+     "Penanjakan sunrise viewpoint",
+     5.53
+    ]
+   ],
+   "note": "two measurements, 4.4 and 5.5 km; the larger is used"
+  },
+  {
+   "id": "icon:kilauea",
+   "name": "Kīlauea",
+   "today": 400,
+   "new": 4500,
+   "holds": [
+    [
+     "Uēkahuna",
+     1.61
+    ],
+    [
+     "Keanakakoi Crater",
+     2.07
+    ],
+    [
+     "Volcano House",
+     3.51
+    ],
+    [
+     "Kilauea Visitor Center",
+     3.67
+    ]
+   ],
+   "note": "Halemaʻumaʻu crater; our pin sat about 20 km away in the Kaʻū desert, so nobody at the crater could stamp it"
+  },
+  {
+   "id": "wikidata:Q665321",
+   "name": "Pikes Peak",
+   "today": 400,
+   "new": 12000,
+   "holds": [
+    [
+     "Cascade, where our pin was",
+     9.24
+    ],
+    [
+     "Manitou Springs",
+     11.1
+    ]
+   ],
+   "note": "the summit; our pin sat 9 km away in Cascade, so the summit house was out of reach"
+  },
+  {
+   "id": "icon:Q130958",
+   "name": "Pyramids of Giza & Great Sphinx",
+   "today": 400,
+   "new": 2000,
+   "holds": [
+    [
+     "Panorama Point II (desert viewpoint)",
+     1.36
+    ]
+   ],
+   "note": "reached 400 m from a pin near the Sphinx: the Great Pyramid entrance, 660 m away, was out of reach"
+  },
+  {
+   "id": "icon:Q47476",
+   "name": "Alhambra",
+   "today": 400,
+   "new": 700,
+   "holds": [
+    [
+     "Mirador de San Nicolás",
+     0.65
+    ]
+   ],
+   "note": "the palaces and gardens run 740 m end to end"
+  },
+  {
+   "id": "icon:Q42798",
+   "name": "Borobudur",
+   "today": 400,
+   "new": 700,
+   "holds": [
+    [
+     "Museum Borobudur, inside the temple park",
+     0.45
+    ]
+   ],
+   "note": "the temple park is wider than 400 m"
+  }
+ ],
+ "spots": [
+  {
+   "place_id": "curated:france-paris-eiffel-tower",
+   "place": "Eiffel Tower",
+   "name": "the Trocadéro gardens",
+   "lat": 48.86083,
+   "lng": 2.29,
+   "reach_m": 300,
+   "d_km": 0.43,
+   "src": "wikipedia:Jardins_du_Trocad%C3%A9ro"
+  },
+  {
+   "place_id": "curated:france-paris-eiffel-tower",
+   "place": "Eiffel Tower",
+   "name": "the Pont de Bir-Hakeim",
+   "lat": 48.85567,
+   "lng": 2.28758,
+   "reach_m": 300,
+   "d_km": 0.58,
+   "src": "osm:way/183602168"
+  },
+  {
+   "place_id": "curated:france-paris-eiffel-tower",
+   "place": "Eiffel Tower",
+   "name": "the Trocadéro",
+   "lat": 48.86212,
+   "lng": 2.28847,
+   "reach_m": 250,
+   "d_km": 0.61,
+   "src": "osm:way/79749382"
+  },
+  {
+   "place_id": "icon:mont-saint-michel",
+   "place": "Mont Saint-Michel",
+   "name": "the Couesnon dam",
+   "lat": 48.61755,
+   "lng": -1.51231,
+   "reach_m": 250,
+   "d_km": 2.05,
+   "src": "osm:way/221210833"
+  },
+  {
+   "place_id": "icon:Q20892",
+   "place": "Mont Saint-Michel",
+   "name": "the Couesnon dam",
+   "lat": 48.61755,
+   "lng": -1.51231,
+   "reach_m": 250,
+   "d_km": 2.04,
+   "src": "osm:way/221210833"
+  },
+  {
+   "place_id": "icon:Q41225",
+   "place": "Big Ben & Houses of Parliament",
+   "name": "the South Bank by the London Eye",
+   "lat": 51.5033,
+   "lng": -0.1194,
+   "reach_m": 300,
+   "d_km": 0.46,
+   "src": "wikipedia:London_Eye"
+  },
+  {
+   "place_id": "curated:united-kingdom-london-tower-bridge",
+   "place": "Tower Bridge",
+   "name": "London Bridge",
+   "lat": 51.50806,
+   "lng": -0.08778,
+   "reach_m": 300,
+   "d_km": 0.9,
+   "src": "wikipedia:London_Bridge"
+  },
+  {
+   "place_id": "icon:Q10288",
+   "place": "Acropolis & Parthenon",
+   "name": "Philopappos Hill",
+   "lat": 37.96736,
+   "lng": 23.72137,
+   "reach_m": 250,
+   "d_km": 0.65,
+   "src": "osm:way/442128059"
+  },
+  {
+   "place_id": "wikidata:Q131013",
+   "place": "Acropolis of Athens",
+   "name": "Philopappos Hill",
+   "lat": 37.96736,
+   "lng": 23.72137,
+   "reach_m": 250,
+   "d_km": 0.5,
+   "src": "osm:way/442128059"
+  },
+  {
+   "place_id": "curated:turkey-istanbul-hagia-sophia",
+   "place": "Hagia Sophia",
+   "name": "the Blue Mosque",
+   "lat": 41.00541,
+   "lng": 28.97665,
+   "reach_m": 250,
+   "d_km": 0.46,
+   "src": "osm:relation/18055570"
+  },
+  {
+   "place_id": "icon:Q12512",
+   "place": "St. Peter's Basilica",
+   "name": "Castel Sant'Angelo",
+   "lat": 41.9031,
+   "lng": 12.4663,
+   "reach_m": 300,
+   "d_km": 1.07,
+   "src": "wikipedia:Castel_Sant%27Angelo"
+  },
+  {
+   "place_id": "icon:Q193369",
+   "place": "Prague Castle",
+   "name": "Charles Bridge",
+   "lat": 50.08639,
+   "lng": 14.41194,
+   "reach_m": 300,
+   "d_km": 0.94,
+   "src": "wikipedia:Charles_Bridge"
+  },
+  {
+   "place_id": "icon:Q62939",
+   "place": "Burj Al Arab",
+   "name": "Umm Suqeim beach",
+   "lat": 25.14821,
+   "lng": 55.19428,
+   "reach_m": 600,
+   "d_km": 1.18,
+   "src": "osm:way/89659245"
+  },
+  {
+   "place_id": "icon:Q695604",
+   "place": "Sheikh Zayed Grand Mosque",
+   "name": "Wahat Al Karama",
+   "lat": 24.41347,
+   "lng": 54.47878,
+   "reach_m": 300,
+   "d_km": 0.51,
+   "src": "osm:node/14495219179"
+  },
+  {
+   "place_id": "icon:Q172077",
+   "place": "Dome of the Rock",
+   "name": "the Mount of Olives",
+   "lat": 31.77833,
+   "lng": 35.24389,
+   "reach_m": 500,
+   "d_km": 0.81,
+   "src": "wikipedia:Mount_of_Olives"
+  },
+  {
+   "place_id": "icon:dome-of-the-rock-temple-mount",
+   "place": "Dome of the Rock (Temple Mount)",
+   "name": "the Mount of Olives",
+   "lat": 31.77833,
+   "lng": 35.24389,
+   "reach_m": 500,
+   "d_km": 0.8,
+   "src": "wikipedia:Mount_of_Olives"
+  },
+  {
+   "place_id": "icon:Q213360",
+   "place": "Table Mountain",
+   "name": "Bloubergstrand beach",
+   "lat": -33.7972,
+   "lng": 18.462,
+   "reach_m": 1200,
+   "d_km": 18.88,
+   "src": "wikipedia:Bloubergstrand"
+  },
+  {
+   "place_id": "icon:Q328922",
+   "place": "Mount Kilimanjaro",
+   "name": "Moshi",
+   "lat": -3.34865,
+   "lng": 37.34352,
+   "reach_m": 3000,
+   "d_km": 23.55,
+   "src": "osm:node/255602805"
+  },
+  {
+   "place_id": "icon:Q328922",
+   "place": "Mount Kilimanjaro",
+   "name": "Observation Hill, Amboseli",
+   "lat": -2.67214,
+   "lng": 37.23826,
+   "reach_m": 500,
+   "d_km": 54.35,
+   "src": "osm:node/611260685"
+  },
+  {
+   "place_id": "curated:india-taj-mahal",
+   "place": "Taj Mahal",
+   "name": "Mehtab Bagh",
+   "lat": 27.17967,
+   "lng": 78.04203,
+   "reach_m": 400,
+   "d_km": 0.51,
+   "src": "osm:way/50288686"
+  },
+  {
+   "place_id": "icon:Q39231",
+   "place": "Mount Fuji",
+   "name": "Lake Ashi, Hakone",
+   "lat": 35.20459,
+   "lng": 139.02555,
+   "reach_m": 1500,
+   "d_km": 32.14,
+   "src": "osm:node/8859243632"
+  },
+  {
+   "place_id": "curated:japan-tokyo-tokyo-skytree",
+   "place": "Tokyo Skytree",
+   "name": "Azuma Bridge",
+   "lat": 35.71011,
+   "lng": 139.79893,
+   "reach_m": 250,
+   "d_km": 1.06,
+   "src": "osm:way/554057521"
+  },
+  {
+   "place_id": "icon:Q482485",
+   "place": "Gyeongbokgung Palace",
+   "name": "Gwanghwamun Square",
+   "lat": 37.57274,
+   "lng": 126.97674,
+   "reach_m": 450,
+   "d_km": 0.79,
+   "src": "osm:relation/5672803"
+  },
+  {
+   "place_id": "icon:Q83101",
+   "place": "Taipei 101",
+   "name": "Elephant Mountain",
+   "lat": 25.02687,
+   "lng": 121.57418,
+   "reach_m": 250,
+   "d_km": 1.21,
+   "src": "osm:way/421573191"
+  },
+  {
+   "place_id": "icon:Q71229",
+   "place": "Potala Palace",
+   "name": "Chakpori Hill",
+   "lat": 29.6522,
+   "lng": 91.10947,
+   "reach_m": 300,
+   "d_km": 0.95,
+   "src": "wikipedia:Chagpori"
+  },
+  {
+   "place_id": "icon:Q548679",
+   "place": "Marina Bay Sands SkyPark",
+   "name": "the Supertree Grove",
+   "lat": 1.28207,
+   "lng": 103.864,
+   "reach_m": 350,
+   "d_km": 0.45,
+   "src": "osm:way/171979084"
+  },
+  {
+   "place_id": "icon:Q548679",
+   "place": "Marina Bay Sands SkyPark",
+   "name": "the Helix Bridge",
+   "lat": 1.28762,
+   "lng": 103.8606,
+   "reach_m": 300,
+   "d_km": 0.57,
+   "src": "wikipedia:Helix_Bridge"
+  },
+  {
+   "place_id": "icon:Q548679",
+   "place": "Marina Bay Sands SkyPark",
+   "name": "Merlion Park",
+   "lat": 1.28683,
+   "lng": 103.85453,
+   "reach_m": 300,
+   "d_km": 0.78,
+   "src": "wikipedia:Merlion_Park"
+  },
+  {
+   "place_id": "icon:Q548679",
+   "place": "Marina Bay Sands SkyPark",
+   "name": "the Esplanade waterfront",
+   "lat": 1.28972,
+   "lng": 103.85528,
+   "reach_m": 300,
+   "d_km": 0.96,
+   "src": "wikipedia:Esplanade_%E2%80%93_Theatres_on_the_Bay"
+  },
+  {
+   "place_id": "icon:Q83063",
+   "place": "Petronas Twin Towers",
+   "name": "KLCC Park",
+   "lat": 3.15562,
+   "lng": 101.71479,
+   "reach_m": 500,
+   "d_km": 0.42,
+   "src": "osm:way/10590000"
+  },
+  {
+   "place_id": "icon:Q1045876",
+   "place": "Grand Palace & Wat Phra Kaew",
+   "name": "Sanam Luang",
+   "lat": 13.75516,
+   "lng": 100.49307,
+   "reach_m": 500,
+   "d_km": 0.42,
+   "src": "osm:way/23630232"
+  },
+  {
+   "place_id": "icon:Q43473",
+   "place": "Angkor Wat",
+   "name": "Phnom Bakheng",
+   "lat": 13.42377,
+   "lng": 103.85615,
+   "reach_m": 300,
+   "d_km": 1.69,
+   "src": "osm:way/228284686"
+  },
+  {
+   "place_id": "icon:Q42798",
+   "place": "Borobudur",
+   "name": "Punthuk Setumbu",
+   "lat": -7.60741,
+   "lng": 110.17784,
+   "reach_m": 300,
+   "d_km": 2.87,
+   "src": "osm:node/2024619177"
+  },
+  {
+   "place_id": "curated:australia-sydney-sydney-opera-house",
+   "place": "Sydney Opera House",
+   "name": "Circular Quay West",
+   "lat": -33.85813,
+   "lng": 151.21011,
+   "reach_m": 300,
+   "d_km": 0.5,
+   "src": "osm:way/1308939774"
+  },
+  {
+   "place_id": "curated:australia-sydney-sydney-opera-house",
+   "place": "Sydney Opera House",
+   "name": "Hickson Road Reserve",
+   "lat": -33.85547,
+   "lng": 151.21029,
+   "reach_m": 250,
+   "d_km": 0.49,
+   "src": "osm:way/193989909"
+  },
+  {
+   "place_id": "curated:australia-sydney-sydney-opera-house",
+   "place": "Sydney Opera House",
+   "name": "Mrs Macquarie's Chair",
+   "lat": -33.85971,
+   "lng": 151.22257,
+   "reach_m": 300,
+   "d_km": 0.74,
+   "src": "osm:node/13887214"
+  },
+  {
+   "place_id": "curated:australia-sydney-sydney-opera-house",
+   "place": "Sydney Opera House",
+   "name": "Jeffrey Street Wharf, Kirribilli",
+   "lat": -33.84986,
+   "lng": 151.21391,
+   "reach_m": 250,
+   "d_km": 0.78,
+   "src": "osm:way/207299874"
+  },
+  {
+   "place_id": "curated:australia-sydney-sydney-opera-house",
+   "place": "Sydney Opera House",
+   "name": "Milsons Point",
+   "lat": -33.84988,
+   "lng": 151.21143,
+   "reach_m": 300,
+   "d_km": 0.85,
+   "src": "osm:node/9503981117"
+  },
+  {
+   "place_id": "icon:Q54495",
+   "place": "Sydney Harbour Bridge",
+   "name": "Observatory Hill",
+   "lat": -33.8596,
+   "lng": 151.2047,
+   "reach_m": 300,
+   "d_km": 0.99,
+   "src": "wikipedia:Sydney_Observatory"
+  },
+  {
+   "place_id": "icon:Q54495",
+   "place": "Sydney Harbour Bridge",
+   "name": "Mrs Macquarie's Chair",
+   "lat": -33.85971,
+   "lng": 151.22257,
+   "reach_m": 300,
+   "d_km": 1.38,
+   "src": "osm:node/13887214"
+  },
+  {
+   "place_id": "icon:Q9202",
+   "place": "Statue of Liberty",
+   "name": "Liberty State Park",
+   "lat": 40.69194,
+   "lng": -74.05563,
+   "reach_m": 700,
+   "d_km": 0.99,
+   "src": "osm:way/515955201"
+  },
+  {
+   "place_id": "icon:Q9202",
+   "place": "Statue of Liberty",
+   "name": "Ellis Island",
+   "lat": 40.69911,
+   "lng": -74.03953,
+   "reach_m": 350,
+   "d_km": 1.18,
+   "src": "osm:way/95161971"
+  },
+  {
+   "place_id": "icon:Q9202",
+   "place": "Statue of Liberty",
+   "name": "Governors Island",
+   "lat": 40.68867,
+   "lng": -74.0194,
+   "reach_m": 950,
+   "d_km": 2.11,
+   "src": "osm:relation/2389631"
+  },
+  {
+   "place_id": "icon:Q9202",
+   "place": "Statue of Liberty",
+   "name": "the Battery",
+   "lat": 40.70346,
+   "lng": -74.01677,
+   "reach_m": 350,
+   "d_km": 2.82,
+   "src": "osm:relation/3695755"
+  },
+  {
+   "place_id": "wikidata:Q125050",
+   "place": "Manhattan Bridge",
+   "name": "Washington Street, DUMBO",
+   "lat": 40.70304,
+   "lng": -73.98945,
+   "reach_m": 300,
+   "d_km": 0.48,
+   "src": "osm:node/6681888950"
+  },
+  {
+   "place_id": "icon:Q44440",
+   "place": "Golden Gate Bridge",
+   "name": "Hawk Hill",
+   "lat": 37.82548,
+   "lng": -122.49942,
+   "reach_m": 300,
+   "d_km": 1.94,
+   "src": "wikipedia:Hawk_Hill_%28California%29"
+  },
+  {
+   "place_id": "icon:Q44440",
+   "place": "Golden Gate Bridge",
+   "name": "Crissy Field",
+   "lat": 37.8042,
+   "lng": -122.4597,
+   "reach_m": 700,
+   "d_km": 2.4,
+   "src": "wikipedia:Crissy_Field"
+  },
+  {
+   "place_id": "icon:Q44440",
+   "place": "Golden Gate Bridge",
+   "name": "Baker Beach",
+   "lat": 37.7932,
+   "lng": -122.484,
+   "reach_m": 500,
+   "d_km": 2.99,
+   "src": "wikipedia:Baker_Beach"
+  },
+  {
+   "place_id": "icon:Q180376",
+   "place": "Hollywood Sign",
+   "name": "Griffith Observatory",
+   "lat": 34.11833,
+   "lng": -118.30033,
+   "reach_m": 300,
+   "d_km": 2.63,
+   "src": "wikipedia:Griffith_Observatory"
+  },
+  {
+   "place_id": "icon:Q180376",
+   "place": "Hollywood Sign",
+   "name": "the Hollywood Bowl Overlook",
+   "lat": 34.11682,
+   "lng": -118.34136,
+   "reach_m": 250,
+   "d_km": 2.64,
+   "src": "osm:node/527875754"
+  },
+  {
+   "place_id": "icon:Q180376",
+   "place": "Hollywood Sign",
+   "name": "Hollywood & Highland",
+   "lat": 34.1026,
+   "lng": -118.34026,
+   "reach_m": 350,
+   "d_km": 3.9,
+   "src": "osm:way/151485232"
+  },
+  {
+   "place_id": "curated:united-states-grand-canyon",
+   "place": "Grand Canyon",
+   "name": "the Desert View Watchtower",
+   "lat": 36.04401,
+   "lng": -111.82621,
+   "reach_m": 600,
+   "d_km": 26.7,
+   "src": "osm:way/171444052"
+  },
+  {
+   "place_id": "icon:Q220289",
+   "place": "Grand Canyon South Rim",
+   "name": "the Desert View Watchtower",
+   "lat": 36.04401,
+   "lng": -111.82621,
+   "reach_m": 600,
+   "d_km": 26.62,
+   "src": "osm:way/171444052"
+  },
+  {
+   "place_id": "icon:Q192017",
+   "place": "Monument Valley",
+   "name": "Forrest Gump Point",
+   "lat": 37.10147,
+   "lng": -109.99084,
+   "reach_m": 400,
+   "d_km": 16.32,
+   "src": "osm:node/4337882953"
+  },
+  {
+   "place_id": "icon:Q5317",
+   "place": "Space Needle",
+   "name": "Kerry Park",
+   "lat": 47.62941,
+   "lng": -122.35993,
+   "reach_m": 300,
+   "d_km": 1.29,
+   "src": "osm:node/693337509"
+  },
+  {
+   "place_id": "icon:Q35525",
+   "place": "The White House",
+   "name": "the Ellipse",
+   "lat": 38.89394,
+   "lng": -77.03655,
+   "reach_m": 400,
+   "d_km": 0.43,
+   "src": "osm:way/238456698"
+  },
+  {
+   "place_id": "icon:Q79961",
+   "place": "Christ the Redeemer",
+   "name": "Parque Lage",
+   "lat": -22.96015,
+   "lng": -43.21096,
+   "reach_m": 250,
+   "d_km": 0.92,
+   "src": "osm:way/530421173"
+  },
+  {
+   "place_id": "icon:Q79961",
+   "place": "Christ the Redeemer",
+   "name": "the Mirante Dona Marta",
+   "lat": -22.94505,
+   "lng": -43.19639,
+   "reach_m": 300,
+   "d_km": 1.63,
+   "src": "osm:node/6457499744"
+  },
+  {
+   "place_id": "icon:Q79961",
+   "place": "Christ the Redeemer",
+   "name": "the Rodrigo de Freitas Lagoon",
+   "lat": -22.97163,
+   "lng": -43.20907,
+   "reach_m": 1200,
+   "d_km": 2.2,
+   "src": "osm:relation/2138398"
+  },
+  {
+   "place_id": "icon:Q79961",
+   "place": "Christ the Redeemer",
+   "name": "Botafogo beach",
+   "lat": -22.9454,
+   "lng": -43.17992,
+   "reach_m": 600,
+   "d_km": 3.21,
+   "src": "osm:relation/5548032"
+  },
+  {
+   "place_id": "wikidata:Q506938",
+   "place": "Christ the Redeemer Statue (Corcovado peak)",
+   "name": "Parque Lage",
+   "lat": -22.96015,
+   "lng": -43.21096,
+   "reach_m": 250,
+   "d_km": 0.88,
+   "src": "osm:way/530421173"
+  },
+  {
+   "place_id": "wikidata:Q506938",
+   "place": "Christ the Redeemer Statue (Corcovado peak)",
+   "name": "the Mirante Dona Marta",
+   "lat": -22.94505,
+   "lng": -43.19639,
+   "reach_m": 300,
+   "d_km": 1.66,
+   "src": "osm:node/6457499744"
+  },
+  {
+   "place_id": "wikidata:Q506938",
+   "place": "Christ the Redeemer Statue (Corcovado peak)",
+   "name": "the Rodrigo de Freitas Lagoon",
+   "lat": -22.97163,
+   "lng": -43.20907,
+   "reach_m": 1200,
+   "d_km": 2.16,
+   "src": "osm:relation/2138398"
+  },
+  {
+   "place_id": "wikidata:Q506938",
+   "place": "Christ the Redeemer Statue (Corcovado peak)",
+   "name": "Botafogo beach",
+   "lat": -22.9454,
+   "lng": -43.17992,
+   "reach_m": 600,
+   "d_km": 3.23,
+   "src": "osm:relation/5548032"
+  },
+  {
+   "place_id": "icon:Q210722",
+   "place": "Sugarloaf Mountain",
+   "name": "Botafogo beach",
+   "lat": -22.9454,
+   "lng": -43.17992,
+   "reach_m": 600,
+   "d_km": 2.42,
+   "src": "osm:relation/5548032"
+  },
+  {
+   "place_id": "icon:Q210722",
+   "place": "Sugarloaf Mountain",
+   "name": "the Mirante Dona Marta",
+   "lat": -22.94505,
+   "lng": -43.19639,
+   "reach_m": 300,
+   "d_km": 4.1,
+   "src": "osm:node/6457499744"
+  },
+  {
+   "place_id": "icon:Q676203",
+   "place": "Machu Picchu",
+   "name": "the Sun Gate",
+   "lat": -13.16977,
+   "lng": -72.53391,
+   "reach_m": 250,
+   "d_km": 1.45,
+   "src": "osm:way/614955542"
+  },
+  {
+   "place_id": "wikidata:Q1465660",
+   "place": "Jade Dragon Snow Mountain",
+   "name": "Black Dragon Pool, Lijiang",
+   "lat": 26.88694,
+   "lng": 100.2331,
+   "reach_m": 400,
+   "d_km": 24.2,
+   "src": "osm:nominatim"
+  },
+  {
+   "place_id": "icon:Q524",
+   "place": "Mount Vesuvius",
+   "name": "the Naples waterfront",
+   "lat": 40.82774,
+   "lng": 14.24803,
+   "reach_m": 700,
+   "d_km": 15.25,
+   "src": "osm:nominatim"
+  },
+  {
+   "place_id": "icon:Q16990",
+   "place": "Mount Etna",
+   "name": "the Greek theatre of Taormina",
+   "lat": 37.85237,
+   "lng": 15.29227,
+   "reach_m": 300,
+   "d_km": 28.6,
+   "src": "osm:nominatim"
+  },
+  {
+   "place_id": "icon:mount-ararat",
+   "place": "Mount Ararat",
+   "name": "Khor Virap",
+   "lat": 39.87839,
+   "lng": 44.57635,
+   "reach_m": 500,
+   "d_km": 29.12,
+   "src": "osm:nominatim"
+  }
+ ]
+}

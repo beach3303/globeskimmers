@@ -1,0 +1,4412 @@
+[
+{
+"region": "Europe",
+"landmark": "Eiffel Tower",
+"from": "Eiffel Tower",
+"to": "Champ de Mars lawns (centre)",
+"m": 370.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Eiffel_Tower"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Champ_de_Mars"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Eiffel Tower",
+"from": "Eiffel Tower",
+"to": "Trocadéro gardens and fountains",
+"m": 440.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Eiffel_Tower"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Jardins_du_Trocad%C3%A9ro"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Eiffel Tower",
+"from": "Eiffel Tower",
+"to": "Pont de Bir-Hakeim",
+"m": 580.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Eiffel_Tower"
+],
+[
+"OSM way 183602168",
+"https://www.openstreetmap.org/way/183602168"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Eiffel Tower",
+"from": "Eiffel Tower",
+"to": "Trocadéro esplanade (Parvis des Droits de l'Homme)",
+"m": 610.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Eiffel_Tower"
+],
+[
+"OSM way 79749382",
+"https://www.openstreetmap.org/way/79749382"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Eiffel Tower",
+"from": "Eiffel Tower",
+"to": "Arc de Triomphe",
+"m": 1700.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Eiffel_Tower"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Arc_de_Triomphe"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Eiffel Tower",
+"from": "Eiffel Tower",
+"to": "Montparnasse Tower deck",
+"m": 2700.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Eiffel_Tower"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Tour_Montparnasse"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Eiffel Tower",
+"from": "Eiffel Tower",
+"to": "Sacré-Cœur, Montmartre",
+"m": 4800.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Eiffel_Tower"
+],
+[
+"OSM way 23762981",
+"https://www.openstreetmap.org/way/23762981"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Arc de Triomphe",
+"from": "Arc de Triomphe",
+"to": "Rond-Point des Champs-Élysées",
+"m": 1100.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Arc_de_Triomphe"
+],
+[
+"OSM way 1087781167",
+"https://www.openstreetmap.org/way/1087781167"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Arc de Triomphe",
+"from": "Arc de Triomphe",
+"to": "Place de la Concorde (far end of the avenue)",
+"m": 2100.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Arc_de_Triomphe"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Place_de_la_Concorde"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Mont-Saint-Michel",
+"from": "Mont-Saint-Michel",
+"to": "Couesnon dam viewing deck",
+"m": 2000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 211285890",
+"https://www.openstreetmap.org/way/211285890"
+],
+[
+"OSM way 221210833",
+"https://www.openstreetmap.org/way/221210833"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Mont-Saint-Michel",
+"from": "Mont-Saint-Michel",
+"to": "La Caserne (mainland hotels and shuttle area)",
+"m": 2400.0,
+"role": "arrival point",
+"links": [
+[
+"OSM way 211285890",
+"https://www.openstreetmap.org/way/211285890"
+],
+[
+"OSM node 12294514902",
+"https://www.openstreetmap.org/node/12294514902"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Neuschwanstein",
+"from": "Neuschwanstein Castle",
+"to": "Marienbrücke (Queen Mary's Bridge)",
+"m": 290.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 221601969",
+"https://www.openstreetmap.org/way/221601969"
+],
+[
+"OSM way 41720896",
+"https://www.openstreetmap.org/way/41720896"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Neuschwanstein",
+"from": "Neuschwanstein Castle",
+"to": "Hohenschwangau ticket centre",
+"m": 820.0,
+"role": "arrival point",
+"links": [
+[
+"OSM way 221601969",
+"https://www.openstreetmap.org/way/221601969"
+],
+[
+"OSM way 120931817",
+"https://www.openstreetmap.org/way/120931817"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Colosseum",
+"from": "Colosseum (centre of the arena)",
+"to": "Via Nicola Salvi raised street",
+"m": 80.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 215801333",
+"https://www.openstreetmap.org/way/215801333"
+],
+[
+"OSM way 22885654",
+"https://www.openstreetmap.org/way/22885654"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Colosseum",
+"from": "Colosseum (centre of the arena)",
+"to": "Arch of Constantine, Piazza del Colosseo",
+"m": 160.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"OSM way 215801333",
+"https://www.openstreetmap.org/way/215801333"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Arch_of_Constantine"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Leaning Tower of Pisa",
+"from": "Leaning Tower of Pisa",
+"to": "Baptistery end of the lawn",
+"m": 200.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"OSM relation 12982355",
+"https://www.openstreetmap.org/relation/12982355"
+],
+[
+"OSM way 22945162",
+"https://www.openstreetmap.org/way/22945162"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Leaning Tower of Pisa",
+"from": "Leaning Tower of Pisa",
+"to": "Porta Nuova gate (west entrance to the square)",
+"m": 300.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"OSM relation 12982355",
+"https://www.openstreetmap.org/relation/12982355"
+],
+[
+"OSM node 878603488",
+"https://www.openstreetmap.org/node/878603488"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Sagrada Família",
+"from": "Sagrada Família",
+"to": "Plaça de Gaudí pond park",
+"m": 140.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM relation 9194723",
+"https://www.openstreetmap.org/relation/9194723"
+],
+[
+"OSM relation 7708297",
+"https://www.openstreetmap.org/relation/7708297"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Sagrada Família",
+"from": "Sagrada Família",
+"to": "Turó de la Rovira (Bunkers del Carmel)",
+"m": 2100.0,
+"role": "far or skyline view",
+"links": [
+[
+"OSM relation 9194723",
+"https://www.openstreetmap.org/relation/9194723"
+],
+[
+"OSM node 1249952258",
+"https://www.openstreetmap.org/node/1249952258"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Sagrada Família",
+"from": "Sagrada Família",
+"to": "Park Güell",
+"m": 2200.0,
+"role": "far or skyline view",
+"links": [
+[
+"OSM relation 9194723",
+"https://www.openstreetmap.org/relation/9194723"
+],
+[
+"OSM way 66713401",
+"https://www.openstreetmap.org/way/66713401"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Big Ben",
+"from": "Big Ben (Elizabeth Tower)",
+"to": "Parliament Square",
+"m": 150.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Big_Ben"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Parliament_Square"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Big Ben",
+"from": "Big Ben (Elizabeth Tower)",
+"to": "Westminster Bridge (mid-bridge)",
+"m": 180.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Big_Ben"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Westminster_Bridge"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Big Ben",
+"from": "Big Ben (Elizabeth Tower)",
+"to": "London Eye, South Bank",
+"m": 460.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Big_Ben"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/London_Eye"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Tower Bridge",
+"from": "Tower Bridge",
+"to": "Potters Fields Park (south bank)",
+"m": 280.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Tower_Bridge"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Potters_Fields_Park"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Tower Bridge",
+"from": "Tower Bridge",
+"to": "London Bridge",
+"m": 910.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Tower_Bridge"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/London_Bridge"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Stonehenge",
+"from": "Stonehenge",
+"to": "Stonehenge visitor centre",
+"m": 2300.0,
+"role": "arrival point",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Stonehenge"
+],
+[
+"OSM way 256225995",
+"https://www.openstreetmap.org/way/256225995"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Santorini (Oia)",
+"from": "Oia castle sunset viewpoint",
+"to": "Oia village centre",
+"m": 450.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"OSM node 13581606302",
+"https://www.openstreetmap.org/node/13581606302"
+],
+[
+"OSM node 13564400601",
+"https://www.openstreetmap.org/node/13564400601"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Santorini (Oia)",
+"from": "Oia castle sunset viewpoint",
+"to": "Imerovigli",
+"m": 4900.0,
+"role": "far or skyline view",
+"links": [
+[
+"OSM node 13581606302",
+"https://www.openstreetmap.org/node/13581606302"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Imerovigli"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Santorini (Oia)",
+"from": "Oia castle sunset viewpoint",
+"to": "Fira",
+"m": 7100.0,
+"role": "far or skyline view",
+"links": [
+[
+"OSM node 13581606302",
+"https://www.openstreetmap.org/node/13581606302"
+],
+[
+"OSM node 4411871754",
+"https://www.openstreetmap.org/node/4411871754"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Acropolis",
+"from": "Parthenon (Acropolis)",
+"to": "Areopagus Hill",
+"m": 300.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Parthenon"
+],
+[
+"OSM node 4944879670",
+"https://www.openstreetmap.org/node/4944879670"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Acropolis",
+"from": "Parthenon (Acropolis)",
+"to": "Philopappos Monument hill",
+"m": 650.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Parthenon"
+],
+[
+"OSM way 442128059",
+"https://www.openstreetmap.org/way/442128059"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Acropolis",
+"from": "Parthenon (Acropolis)",
+"to": "Mount Lycabettus summit",
+"m": 1900.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Parthenon"
+],
+[
+"OSM way 64737553",
+"https://www.openstreetmap.org/way/64737553"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Hagia Sophia",
+"from": "Hagia Sophia",
+"to": "Blue Mosque (the park and fountain lie between the two)",
+"m": 440.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 109862851",
+"https://www.openstreetmap.org/way/109862851"
+],
+[
+"OSM relation 18055570",
+"https://www.openstreetmap.org/relation/18055570"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Hagia Sophia",
+"from": "Hagia Sophia",
+"to": "Galata Tower",
+"m": 2000.0,
+"role": "far or skyline view",
+"links": [
+[
+"OSM way 109862851",
+"https://www.openstreetmap.org/way/109862851"
+],
+[
+"OSM way 23236783",
+"https://www.openstreetmap.org/way/23236783"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "St Peter's Basilica",
+"from": "St Peter's Basilica",
+"to": "Castel Sant'Angelo (river end of Via della Conciliazione)",
+"m": 1100.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/St._Peter%27s_Basilica"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Castel_Sant%27Angelo"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Matterhorn",
+"from": "Matterhorn summit",
+"to": "Riffelsee reflection lake",
+"m": 8000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Matterhorn"
+],
+[
+"OSM way 34291839",
+"https://www.openstreetmap.org/way/34291839"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Matterhorn",
+"from": "Matterhorn summit",
+"to": "Kirchbrücke, Zermatt village",
+"m": 8400.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Matterhorn"
+],
+[
+"OSM way 22336310",
+"https://www.openstreetmap.org/way/22336310"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Matterhorn",
+"from": "Matterhorn summit",
+"to": "Gornergrat",
+"m": 9800.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Matterhorn"
+],
+[
+"OSM node 434306780",
+"https://www.openstreetmap.org/node/434306780"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Alhambra",
+"from": "Alhambra",
+"to": "Mirador de San Nicolás",
+"m": 460.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Alhambra"
+],
+[
+"OSM node 1213321729",
+"https://www.openstreetmap.org/node/1213321729"
+]
+]
+},
+{
+"region": "Europe",
+"landmark": "Prague Castle",
+"from": "Prague Castle",
+"to": "Charles Bridge",
+"m": 950.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 1568419131",
+"https://www.openstreetmap.org/way/1568419131"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Charles_Bridge"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Pyramids of Giza",
+"from": "Great Pyramid of Giza",
+"to": "Great Sphinx",
+"m": 540.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Pyramids of Giza",
+"from": "Pyramid of Menkaure",
+"to": "Panorama Point II (desert viewpoint)",
+"m": 680.0,
+"role": "scale reference",
+"links": [
+[
+"OSM way 4420398",
+"https://www.openstreetmap.org/way/4420398"
+],
+[
+"OSM node 9011056546",
+"https://www.openstreetmap.org/node/9011056546"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Pyramids of Giza",
+"from": "Great Pyramid of Giza",
+"to": "Panorama Point II (desert viewpoint)",
+"m": 1500.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+],
+[
+"OSM node 9011056546",
+"https://www.openstreetmap.org/node/9011056546"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Pyramids of Giza",
+"from": "Great Pyramid of Giza",
+"to": "Grand Egyptian Museum",
+"m": 2200.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+],
+[
+"OSM relation 16783121",
+"https://www.openstreetmap.org/relation/16783121"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Burj Khalifa",
+"from": "Burj Khalifa",
+"to": "Dubai Fountain promenade",
+"m": 210.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"OSM way 446646206",
+"https://www.openstreetmap.org/way/446646206"
+],
+[
+"OSM node 14349664701",
+"https://www.openstreetmap.org/node/14349664701"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Burj Khalifa",
+"from": "Burj Khalifa",
+"to": "Burj Park",
+"m": 330.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 446646206",
+"https://www.openstreetmap.org/way/446646206"
+],
+[
+"OSM way 169309443",
+"https://www.openstreetmap.org/way/169309443"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Burj Khalifa",
+"from": "Burj Khalifa",
+"to": "Dubai Frame",
+"m": 5000.0,
+"role": "far or skyline view",
+"links": [
+[
+"OSM way 446646206",
+"https://www.openstreetmap.org/way/446646206"
+],
+[
+"OSM way 386649647",
+"https://www.openstreetmap.org/way/386649647"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Burj Al Arab",
+"from": "Burj Al Arab",
+"to": "Umm Suqeim public (open) beach",
+"m": 1200.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 12700546",
+"https://www.openstreetmap.org/way/12700546"
+],
+[
+"OSM way 89659245",
+"https://www.openstreetmap.org/way/89659245"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Sheikh Zayed Grand Mosque",
+"from": "Sheikh Zayed Grand Mosque",
+"to": "Wahat Al Karama",
+"m": 510.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Sheikh_Zayed_Grand_Mosque"
+],
+[
+"OSM node 14495219179",
+"https://www.openstreetmap.org/node/14495219179"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Dome of the Rock",
+"from": "Dome of the Rock",
+"to": "Mount of Olives",
+"m": 810.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 4709536",
+"https://www.openstreetmap.org/way/4709536"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Mount_of_Olives"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Victoria Falls",
+"from": "Victoria Falls (reference point)",
+"to": "Victoria Falls Bridge",
+"m": 440.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Victoria_Falls"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Victoria_Falls_Bridge"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Table Mountain",
+"from": "Table Mountain",
+"to": "Signal Hill",
+"m": 5000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Table_Mountain"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Signal_Hill_%28Cape_Town%29"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Table Mountain",
+"from": "Table Mountain",
+"to": "V&A Waterfront",
+"m": 6700.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Table_Mountain"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/V%26A_Waterfront"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Table Mountain",
+"from": "Table Mountain",
+"to": "Bloubergstrand beach",
+"m": 19000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Table_Mountain"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Bloubergstrand"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Kilimanjaro",
+"from": "Kilimanjaro (Uhuru Peak)",
+"to": "Moshi town",
+"m": 30000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 32059197",
+"https://www.openstreetmap.org/node/32059197"
+],
+[
+"OSM node 255602805",
+"https://www.openstreetmap.org/node/255602805"
+]
+]
+},
+{
+"region": "Middle East and Africa",
+"landmark": "Kilimanjaro",
+"from": "Kilimanjaro (Uhuru Peak)",
+"to": "Observation Hill, Amboseli",
+"m": 47000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 32059197",
+"https://www.openstreetmap.org/node/32059197"
+],
+[
+"OSM node 611260685",
+"https://www.openstreetmap.org/node/611260685"
+]
+]
+},
+{
+"region": "South Asia",
+"landmark": "Taj Mahal",
+"from": "Taj Mahal mausoleum",
+"to": "Great Gate (Darwaza-i-Rauza)",
+"m": 380.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"OSM way 375257537",
+"https://www.openstreetmap.org/way/375257537"
+],
+[
+"OSM way 59156688",
+"https://www.openstreetmap.org/way/59156688"
+]
+]
+},
+{
+"region": "South Asia",
+"landmark": "Taj Mahal",
+"from": "Taj Mahal mausoleum",
+"to": "Mehtab Bagh (across the Yamuna)",
+"m": 450.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 375257537",
+"https://www.openstreetmap.org/way/375257537"
+],
+[
+"OSM way 50288686",
+"https://www.openstreetmap.org/way/50288686"
+]
+]
+},
+{
+"region": "South Asia",
+"landmark": "Taj Mahal",
+"from": "Taj Mahal mausoleum",
+"to": "Agra Fort",
+"m": 2200.0,
+"role": "far or skyline view",
+"links": [
+[
+"OSM way 375257537",
+"https://www.openstreetmap.org/way/375257537"
+],
+[
+"OSM way 310318567",
+"https://www.openstreetmap.org/way/310318567"
+]
+]
+},
+{
+"region": "South Asia",
+"landmark": "Mount Everest",
+"from": "Mount Everest summit",
+"to": "Kala Patthar",
+"m": 9500.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Mount_Everest"
+],
+[
+"OSM node 564117511",
+"https://www.openstreetmap.org/node/564117511"
+]
+]
+},
+{
+"region": "South Asia",
+"landmark": "Mount Everest",
+"from": "Mount Everest summit",
+"to": "Rongbuk Monastery (Tibet side)",
+"m": 25000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Mount_Everest"
+],
+[
+"OSM node 13840969183",
+"https://www.openstreetmap.org/node/13840969183"
+]
+]
+},
+{
+"region": "South Asia",
+"landmark": "Mount Everest",
+"from": "Mount Everest summit",
+"to": "Tiger Hill, Darjeeling",
+"m": 174000.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Mount_Everest"
+],
+[
+"OSM way 350317405",
+"https://www.openstreetmap.org/way/350317405"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Mount Fuji",
+"from": "Mount Fuji summit",
+"to": "Fuji 5th Station (Komitake Shrine)",
+"m": 3800.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"OSM node 873531353",
+"https://www.openstreetmap.org/node/873531353"
+],
+[
+"OSM node 9983082397",
+"https://www.openstreetmap.org/node/9983082397"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Mount Fuji",
+"from": "Mount Fuji summit",
+"to": "Lake Yamanaka (lake centre)",
+"m": 15000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 873531353",
+"https://www.openstreetmap.org/node/873531353"
+],
+[
+"OSM relation 9440752",
+"https://www.openstreetmap.org/relation/9440752"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Mount Fuji",
+"from": "Mount Fuji summit",
+"to": "Oshino Hakkai",
+"m": 15000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 873531353",
+"https://www.openstreetmap.org/node/873531353"
+],
+[
+"OSM node 9997577947",
+"https://www.openstreetmap.org/node/9997577947"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Mount Fuji",
+"from": "Mount Fuji summit",
+"to": "Kawaguchiko Station (convenience-store street view)",
+"m": 16000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 873531353",
+"https://www.openstreetmap.org/node/873531353"
+],
+[
+"OSM node 11586057993",
+"https://www.openstreetmap.org/node/11586057993"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Mount Fuji",
+"from": "Mount Fuji summit",
+"to": "Chureito Pagoda, Fujiyoshida",
+"m": 17000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 873531353",
+"https://www.openstreetmap.org/node/873531353"
+],
+[
+"OSM way 242668128",
+"https://www.openstreetmap.org/way/242668128"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Mount Fuji",
+"from": "Mount Fuji summit",
+"to": "Lake Motosu (lake centre)",
+"m": 17000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 873531353",
+"https://www.openstreetmap.org/node/873531353"
+],
+[
+"OSM relation 9440754",
+"https://www.openstreetmap.org/relation/9440754"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Mount Fuji",
+"from": "Mount Fuji summit",
+"to": "Oishi Park, Lake Kawaguchi north shore",
+"m": 18000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 873531353",
+"https://www.openstreetmap.org/node/873531353"
+],
+[
+"OSM way 261847135",
+"https://www.openstreetmap.org/way/261847135"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Mount Fuji",
+"from": "Mount Fuji summit",
+"to": "Hakone Shrine, Lake Ashi",
+"m": 32000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 873531353",
+"https://www.openstreetmap.org/node/873531353"
+],
+[
+"OSM node 8859243632",
+"https://www.openstreetmap.org/node/8859243632"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Mount Fuji",
+"from": "Mount Fuji summit",
+"to": "Tokyo Metropolitan Government Building",
+"m": 95000.0,
+"role": "far or skyline view",
+"links": [
+[
+"OSM node 873531353",
+"https://www.openstreetmap.org/node/873531353"
+],
+[
+"OSM way 89877471",
+"https://www.openstreetmap.org/way/89877471"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Fushimi Inari",
+"from": "Fushimi Inari main shrine",
+"to": "JR Inari Station",
+"m": 180.0,
+"role": "arrival point",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Fushimi_Inari-taisha"
+],
+[
+"OSM way 952687107",
+"https://www.openstreetmap.org/way/952687107"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Fushimi Inari",
+"from": "Fushimi Inari main shrine",
+"to": "Yotsutsuji viewpoint",
+"m": 810.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Fushimi_Inari-taisha"
+],
+[
+"OSM node 749327219",
+"https://www.openstreetmap.org/node/749327219"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Fushimi Inari",
+"from": "Fushimi Inari main shrine",
+"to": "Ichinomine summit shrine",
+"m": 1200.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Fushimi_Inari-taisha"
+],
+[
+"OSM way 1384916514",
+"https://www.openstreetmap.org/way/1384916514"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Tokyo Tower",
+"from": "Tokyo Tower",
+"to": "Zojo-ji temple",
+"m": 290.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Tokyo_Tower"
+],
+[
+"OSM way 744348814",
+"https://www.openstreetmap.org/way/744348814"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Tokyo Tower",
+"from": "Tokyo Tower",
+"to": "Roppongi Hills Mori Tower",
+"m": 1500.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Tokyo_Tower"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Roppongi_Hills_Mori_Tower"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Tokyo Skytree",
+"from": "Tokyo Skytree",
+"to": "Azuma Bridge, Sumida River",
+"m": 1100.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Tokyo_Skytree"
+],
+[
+"OSM way 554057521",
+"https://www.openstreetmap.org/way/554057521"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Tokyo Skytree",
+"from": "Tokyo Skytree",
+"to": "Senso-ji, Asakusa",
+"m": 1400.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Tokyo_Skytree"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Sens%C5%8D-ji"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Shibuya Crossing",
+"from": "Shibuya Crossing",
+"to": "Shibuya Scramble Square rooftop deck",
+"m": 180.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Shibuya_Crossing"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Shibuya_Scramble_Square"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Itsukushima torii",
+"from": "Great Torii of Itsukushima",
+"to": "Itsukushima Shrine pavilions",
+"m": 120.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 555763409",
+"https://www.openstreetmap.org/way/555763409"
+],
+[
+"OSM way 1306168429",
+"https://www.openstreetmap.org/way/1306168429"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Himeji Castle",
+"from": "Himeji Castle keep",
+"to": "Himeji Station (start of the castle avenue)",
+"m": 1400.0,
+"role": "arrival point",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Himeji_Castle"
+],
+[
+"OSM node 2525043445",
+"https://www.openstreetmap.org/node/2525043445"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Gyeongbokgung",
+"from": "Geunjeongjeon throne hall",
+"to": "Gyeonghoeru pavilion",
+"m": 160.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"OSM way 170199428",
+"https://www.openstreetmap.org/way/170199428"
+],
+[
+"OSM way 170199469",
+"https://www.openstreetmap.org/way/170199469"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Gyeongbokgung",
+"from": "Geunjeongjeon throne hall",
+"to": "Gwanghwamun gate",
+"m": 290.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"OSM way 170199428",
+"https://www.openstreetmap.org/way/170199428"
+],
+[
+"OSM way 170199440",
+"https://www.openstreetmap.org/way/170199440"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Gyeongbokgung",
+"from": "Gyeongbokgung (palace centre)",
+"to": "Gwanghwamun gate",
+"m": 430.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"OSM relation 5501517",
+"https://www.openstreetmap.org/relation/5501517"
+],
+[
+"OSM way 170199440",
+"https://www.openstreetmap.org/way/170199440"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Gyeongbokgung",
+"from": "Gwanghwamun gate",
+"to": "Gwanghwamun Square (centre)",
+"m": 350.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 170199440",
+"https://www.openstreetmap.org/way/170199440"
+],
+[
+"OSM relation 5672803",
+"https://www.openstreetmap.org/relation/5672803"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "N Seoul Tower",
+"from": "N Seoul Tower",
+"to": "Namsan cable car",
+"m": 430.0,
+"role": "arrival point",
+"links": [
+[
+"OSM node 3863007895",
+"https://www.openstreetmap.org/node/3863007895"
+],
+[
+"OSM way 61855801",
+"https://www.openstreetmap.org/way/61855801"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "N Seoul Tower",
+"from": "N Seoul Tower",
+"to": "Myeong-dong station",
+"m": 1100.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 3863007895",
+"https://www.openstreetmap.org/node/3863007895"
+],
+[
+"OSM node 13626368124",
+"https://www.openstreetmap.org/node/13626368124"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "N Seoul Tower",
+"from": "N Seoul Tower",
+"to": "Gyeongbokgung (palace centre)",
+"m": 3300.0,
+"role": "far or skyline view",
+"links": [
+[
+"OSM node 3863007895",
+"https://www.openstreetmap.org/node/3863007895"
+],
+[
+"OSM relation 5501517",
+"https://www.openstreetmap.org/relation/5501517"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "N Seoul Tower",
+"from": "N Seoul Tower",
+"to": "Naksan Park",
+"m": 3700.0,
+"role": "far or skyline view",
+"links": [
+[
+"OSM node 3863007895",
+"https://www.openstreetmap.org/node/3863007895"
+],
+[
+"OSM way 229027411",
+"https://www.openstreetmap.org/way/229027411"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Taipei 101",
+"from": "Taipei 101",
+"to": "Four Four South Village",
+"m": 370.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 1159328965",
+"https://www.openstreetmap.org/way/1159328965"
+],
+[
+"OSM way 330187862",
+"https://www.openstreetmap.org/way/330187862"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Taipei 101",
+"from": "Taipei 101",
+"to": "Elephant Mountain, Six Giant Rocks platform",
+"m": 1200.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 1159328965",
+"https://www.openstreetmap.org/way/1159328965"
+],
+[
+"OSM way 421573191",
+"https://www.openstreetmap.org/way/421573191"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Victoria Harbour skyline",
+"from": "Tsim Sha Tsui Clock Tower",
+"to": "Central Star Ferry Pier",
+"m": 1100.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 37664321",
+"https://www.openstreetmap.org/way/37664321"
+],
+[
+"OSM way 1483823682",
+"https://www.openstreetmap.org/way/1483823682"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Victoria Harbour skyline",
+"from": "Tsim Sha Tsui Clock Tower",
+"to": "Two IFC, Central",
+"m": 1400.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 37664321",
+"https://www.openstreetmap.org/way/37664321"
+],
+[
+"OSM way 25589595",
+"https://www.openstreetmap.org/way/25589595"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Victoria Harbour skyline",
+"from": "Avenue of Stars, Tsim Sha Tsui",
+"to": "Convention Centre, Wan Chai waterfront",
+"m": 1100.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Avenue_of_Stars,_Hong_Kong"
+],
+[
+"OSM way 26490011",
+"https://www.openstreetmap.org/way/26490011"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Victoria Harbour skyline",
+"from": "Avenue of Stars, Tsim Sha Tsui",
+"to": "Two IFC, Central",
+"m": 1800.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Avenue_of_Stars,_Hong_Kong"
+],
+[
+"OSM way 25589595",
+"https://www.openstreetmap.org/way/25589595"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Victoria Peak",
+"from": "Peak Tower",
+"to": "Two IFC, Central",
+"m": 1800.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 143716612",
+"https://www.openstreetmap.org/way/143716612"
+],
+[
+"OSM way 25589595",
+"https://www.openstreetmap.org/way/25589595"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Victoria Peak",
+"from": "Peak Tower",
+"to": "Tsim Sha Tsui Clock Tower",
+"m": 3200.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 143716612",
+"https://www.openstreetmap.org/way/143716612"
+],
+[
+"OSM way 37664321",
+"https://www.openstreetmap.org/way/37664321"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Victoria Peak",
+"from": "Peak Tower",
+"to": "Victoria Peak summit",
+"m": 790.0,
+"role": "scale reference",
+"links": [
+[
+"OSM way 143716612",
+"https://www.openstreetmap.org/way/143716612"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Victoria_Peak"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Big Buddha",
+"from": "Tian Tan (Big) Buddha",
+"to": "Ngong Ping Village",
+"m": 200.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/The_Big_Buddha_%28Hong_Kong%29"
+],
+[
+"OSM node 186347737",
+"https://www.openstreetmap.org/node/186347737"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Big Buddha",
+"from": "Tian Tan (Big) Buddha",
+"to": "Po Lin Monastery",
+"m": 280.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/The_Big_Buddha_%28Hong_Kong%29"
+],
+[
+"OSM relation 7157639",
+"https://www.openstreetmap.org/relation/7157639"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Big Buddha",
+"from": "Tian Tan (Big) Buddha",
+"to": "Tung Chung cable-car terminal",
+"m": 5200.0,
+"role": "arrival point",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/The_Big_Buddha_%28Hong_Kong%29"
+],
+[
+"OSM node 4490808901",
+"https://www.openstreetmap.org/node/4490808901"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Forbidden City",
+"from": "Forbidden City (centre)",
+"to": "Jingshan Park, Wanchun Pavilion",
+"m": 860.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Forbidden_City"
+],
+[
+"OSM way 26390235",
+"https://www.openstreetmap.org/way/26390235"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Forbidden City",
+"from": "Forbidden City (centre)",
+"to": "Tiananmen gate",
+"m": 940.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Forbidden_City"
+],
+[
+"OSM relation 8847697",
+"https://www.openstreetmap.org/relation/8847697"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Shanghai skyline",
+"from": "Oriental Pearl Tower",
+"to": "The Bund promenade",
+"m": 890.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 40778038",
+"https://www.openstreetmap.org/way/40778038"
+],
+[
+"OSM node 11290954427",
+"https://www.openstreetmap.org/node/11290954427"
+]
+]
+},
+{
+"region": "East Asia",
+"landmark": "Potala Palace",
+"from": "Potala Palace",
+"to": "Chakpori Hill",
+"m": 950.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Potala_Palace"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Chagpori"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Marina Bay Sands",
+"from": "Marina Bay Sands",
+"to": "Supertree Grove",
+"m": 440.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Marina_Bay_Sands"
+],
+[
+"OSM way 171979084",
+"https://www.openstreetmap.org/way/171979084"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Marina Bay Sands",
+"from": "Marina Bay Sands",
+"to": "Helix Bridge",
+"m": 570.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Marina_Bay_Sands"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Helix_Bridge"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Marina Bay Sands",
+"from": "Marina Bay Sands",
+"to": "Merlion Park",
+"m": 780.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Marina_Bay_Sands"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Merlion_Park"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Marina Bay Sands",
+"from": "Marina Bay Sands",
+"to": "Esplanade waterfront",
+"m": 960.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Marina_Bay_Sands"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Esplanade_%E2%80%93_Theatres_on_the_Bay"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Petronas Towers",
+"from": "Petronas Towers",
+"to": "Lake Symphony esplanade",
+"m": 220.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Petronas_Towers"
+],
+[
+"OSM node 1448941202",
+"https://www.openstreetmap.org/node/1448941202"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Petronas Towers",
+"from": "Petronas Towers",
+"to": "KLCC Park (centre)",
+"m": 420.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Petronas_Towers"
+],
+[
+"OSM way 10590000",
+"https://www.openstreetmap.org/way/10590000"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Petronas Towers",
+"from": "Petronas Towers",
+"to": "KL Tower",
+"m": 1000.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Petronas_Towers"
+],
+[
+"OSM node 5839389988",
+"https://www.openstreetmap.org/node/5839389988"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Grand Palace",
+"from": "Grand Palace",
+"to": "Sanam Luang field",
+"m": 590.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM relation 11371481",
+"https://www.openstreetmap.org/relation/11371481"
+],
+[
+"OSM way 23630232",
+"https://www.openstreetmap.org/way/23630232"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Grand Palace",
+"from": "Grand Palace",
+"to": "Wat Arun",
+"m": 690.0,
+"role": "scale reference",
+"links": [
+[
+"OSM relation 11371481",
+"https://www.openstreetmap.org/relation/11371481"
+],
+[
+"OSM node 6463773575",
+"https://www.openstreetmap.org/node/6463773575"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Wat Arun",
+"from": "Wat Arun",
+"to": "Tha Tien pier (opposite bank)",
+"m": 200.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 6463773575",
+"https://www.openstreetmap.org/node/6463773575"
+],
+[
+"OSM way 1020887825",
+"https://www.openstreetmap.org/way/1020887825"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Ha Long Bay",
+"from": "Ha Long International Cruise Port",
+"to": "Ti Top Island",
+"m": 11000.0,
+"role": "arrival point",
+"links": [
+[
+"OSM node 12759133301",
+"https://www.openstreetmap.org/node/12759133301"
+],
+[
+"OSM node 10635540903",
+"https://www.openstreetmap.org/node/10635540903"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Ha Long Bay",
+"from": "Ha Long International Cruise Port",
+"to": "Sung Sot Cave",
+"m": 13000.0,
+"role": "arrival point",
+"links": [
+[
+"OSM node 12759133301",
+"https://www.openstreetmap.org/node/12759133301"
+],
+[
+"OSM way 1479398647",
+"https://www.openstreetmap.org/way/1479398647"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Ha Long Bay",
+"from": "Tuan Chau marina",
+"to": "Ti Top Island",
+"m": 12000.0,
+"role": "arrival point",
+"links": [
+[
+"OSM node 3559342458",
+"https://www.openstreetmap.org/node/3559342458"
+],
+[
+"OSM node 10635540903",
+"https://www.openstreetmap.org/node/10635540903"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Ha Long Bay",
+"from": "Tuan Chau marina",
+"to": "Sung Sot Cave",
+"m": 14000.0,
+"role": "arrival point",
+"links": [
+[
+"OSM node 3559342458",
+"https://www.openstreetmap.org/node/3559342458"
+],
+[
+"OSM way 1479398647",
+"https://www.openstreetmap.org/way/1479398647"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Ha Long Bay",
+"from": "Ti Top Island",
+"to": "Sung Sot Cave",
+"m": 2000.0,
+"role": "scale reference",
+"links": [
+[
+"OSM node 10635540903",
+"https://www.openstreetmap.org/node/10635540903"
+],
+[
+"OSM way 1479398647",
+"https://www.openstreetmap.org/way/1479398647"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Golden Bridge",
+"from": "Golden Bridge (Cau Vang)",
+"to": "Suoi Mo cable-car base station",
+"m": 5000.0,
+"role": "arrival point",
+"links": [
+[
+"OSM way 683416736",
+"https://www.openstreetmap.org/way/683416736"
+],
+[
+"OSM way 359114074",
+"https://www.openstreetmap.org/way/359114074"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Golden Bridge",
+"from": "Golden Bridge (Cau Vang)",
+"to": "Da Nang city",
+"m": 24000.0,
+"role": "arrival point",
+"links": [
+[
+"OSM way 683416736",
+"https://www.openstreetmap.org/way/683416736"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Da_Nang"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Angkor Wat",
+"from": "Angkor Wat central tower",
+"to": "Phnom Bakheng",
+"m": 1700.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Angkor_Wat"
+],
+[
+"OSM way 228284686",
+"https://www.openstreetmap.org/way/228284686"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Borobudur",
+"from": "Borobudur",
+"to": "Punthuk Setumbu",
+"m": 2700.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 11039650593",
+"https://www.openstreetmap.org/node/11039650593"
+],
+[
+"OSM node 2024619177",
+"https://www.openstreetmap.org/node/2024619177"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Mount Agung from Lempuyang",
+"from": "Mount Agung summit",
+"to": "Lempuyang temple gate",
+"m": 15000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 1070157207",
+"https://www.openstreetmap.org/node/1070157207"
+],
+[
+"OSM way 540610100",
+"https://www.openstreetmap.org/way/540610100"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Boracay White Beach",
+"from": "Willy's Rock, White Beach Station 1",
+"to": "White Beach Station 3",
+"m": 2100.0,
+"role": "scale reference",
+"links": [
+[
+"OSM node 11539296269",
+"https://www.openstreetmap.org/node/11539296269"
+],
+[
+"OSM way 31781440",
+"https://www.openstreetmap.org/way/31781440"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Boracay White Beach",
+"from": "Willy's Rock, White Beach Station 1",
+"to": "Puka Beach",
+"m": 3100.0,
+"role": "scale reference",
+"links": [
+[
+"OSM node 11539296269",
+"https://www.openstreetmap.org/node/11539296269"
+],
+[
+"OSM node 10096854712",
+"https://www.openstreetmap.org/node/10096854712"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Boracay White Beach",
+"from": "White Beach Station 3",
+"to": "Cagban Jetty Port",
+"m": 1800.0,
+"role": "arrival point",
+"links": [
+[
+"OSM way 31781440",
+"https://www.openstreetmap.org/way/31781440"
+],
+[
+"OSM node 2258399347",
+"https://www.openstreetmap.org/node/2258399347"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "El Nido",
+"from": "El Nido town",
+"to": "Taraw Peak",
+"m": 300.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/El_Nido,_Palawan"
+],
+[
+"OSM node 6393363008",
+"https://www.openstreetmap.org/node/6393363008"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "El Nido",
+"from": "El Nido town",
+"to": "Las Cabañas Beach",
+"m": 4000.0,
+"role": "scale reference",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/El_Nido,_Palawan"
+],
+[
+"OSM node 6240808185",
+"https://www.openstreetmap.org/node/6240808185"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "El Nido",
+"from": "El Nido town",
+"to": "Big Lagoon, Miniloc Island",
+"m": 8000.0,
+"role": "scale reference",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/El_Nido,_Palawan"
+],
+[
+"OSM way 515556511",
+"https://www.openstreetmap.org/way/515556511"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "El Nido",
+"from": "El Nido town",
+"to": "Small Lagoon, Miniloc Island",
+"m": 8000.0,
+"role": "scale reference",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/El_Nido,_Palawan"
+],
+[
+"OSM way 306433560",
+"https://www.openstreetmap.org/way/306433560"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "El Nido",
+"from": "El Nido town",
+"to": "Matinloc Island",
+"m": 11000.0,
+"role": "scale reference",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/El_Nido,_Palawan"
+],
+[
+"OSM relation 9090169",
+"https://www.openstreetmap.org/relation/9090169"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "El Nido",
+"from": "El Nido town",
+"to": "Nacpan Beach",
+"m": 16000.0,
+"role": "scale reference",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/El_Nido,_Palawan"
+],
+[
+"OSM way 576119742",
+"https://www.openstreetmap.org/way/576119742"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Chocolate Hills",
+"from": "Chocolate Hills (centre of the hill field)",
+"to": "Chocolate Hills Complex, Carmen",
+"m": 13000.0,
+"role": "scale reference",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Chocolate_Hills"
+],
+[
+"OSM relation 15101039",
+"https://www.openstreetmap.org/relation/15101039"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Chocolate Hills",
+"from": "Chocolate Hills Complex, Carmen",
+"to": "Sagbayan Peak",
+"m": 17000.0,
+"role": "scale reference",
+"links": [
+[
+"OSM relation 15101039",
+"https://www.openstreetmap.org/relation/15101039"
+],
+[
+"OSM node 4342578493",
+"https://www.openstreetmap.org/node/4342578493"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Mayon",
+"from": "Mayon crater",
+"to": "Mayon Skyline view deck",
+"m": 3500.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Mayon"
+],
+[
+"OSM node 2548889153",
+"https://www.openstreetmap.org/node/2548889153"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Mayon",
+"from": "Mayon crater",
+"to": "Sumlang Lake",
+"m": 8800.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Mayon"
+],
+[
+"OSM way 552851967",
+"https://www.openstreetmap.org/way/552851967"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Mayon",
+"from": "Mayon crater",
+"to": "Cagsawa Ruins",
+"m": 10000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Mayon"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Cagsawa_Ruins"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Mayon",
+"from": "Mayon crater",
+"to": "Ligñon Hill",
+"m": 12000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Mayon"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Lig%C3%B1on_Hill"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Mayon",
+"from": "Mayon crater",
+"to": "Daraga Church",
+"m": 12000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Mayon"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Daraga_Church"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Mayon",
+"from": "Mayon crater",
+"to": "Legazpi Boulevard",
+"m": 15000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Mayon"
+],
+[
+"OSM way 249320452",
+"https://www.openstreetmap.org/way/249320452"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Taal Volcano",
+"from": "Taal Main Crater Lake",
+"to": "Tagaytay rotunda",
+"m": 12000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM relation 13669605",
+"https://www.openstreetmap.org/relation/13669605"
+],
+[
+"OSM way 155239864",
+"https://www.openstreetmap.org/way/155239864"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Taal Volcano",
+"from": "Taal Main Crater Lake",
+"to": "Tagaytay Picnic Grove",
+"m": 13000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM relation 13669605",
+"https://www.openstreetmap.org/relation/13669605"
+],
+[
+"OSM node 1965036427",
+"https://www.openstreetmap.org/node/1965036427"
+]
+]
+},
+{
+"region": "Southeast Asia",
+"landmark": "Taal Volcano",
+"from": "Taal Main Crater Lake",
+"to": "People's Park in the Sky",
+"m": 15000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM relation 13669605",
+"https://www.openstreetmap.org/relation/13669605"
+],
+[
+"OSM way 34688952",
+"https://www.openstreetmap.org/way/34688952"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Sydney Opera House",
+"from": "Sydney Opera House",
+"to": "Overseas Passenger Terminal, Circular Quay West",
+"m": 480.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM relation 9596872",
+"https://www.openstreetmap.org/relation/9596872"
+],
+[
+"OSM way 1308939774",
+"https://www.openstreetmap.org/way/1308939774"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Sydney Opera House",
+"from": "Sydney Opera House",
+"to": "Hickson Road Reserve, The Rocks",
+"m": 490.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM relation 9596872",
+"https://www.openstreetmap.org/relation/9596872"
+],
+[
+"OSM way 193989909",
+"https://www.openstreetmap.org/way/193989909"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Sydney Opera House",
+"from": "Sydney Opera House",
+"to": "Mrs Macquarie's Chair",
+"m": 740.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM relation 9596872",
+"https://www.openstreetmap.org/relation/9596872"
+],
+[
+"OSM node 13887214",
+"https://www.openstreetmap.org/node/13887214"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Sydney Opera House",
+"from": "Sydney Opera House",
+"to": "Jeffrey Street Wharf, Kirribilli",
+"m": 830.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM relation 9596872",
+"https://www.openstreetmap.org/relation/9596872"
+],
+[
+"OSM way 207299874",
+"https://www.openstreetmap.org/way/207299874"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Sydney Opera House",
+"from": "Sydney Opera House",
+"to": "Milsons Point wharf",
+"m": 880.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM relation 9596872",
+"https://www.openstreetmap.org/relation/9596872"
+],
+[
+"OSM node 9503981117",
+"https://www.openstreetmap.org/node/9503981117"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Sydney Opera House",
+"from": "Sydney Opera House",
+"to": "Sydney Harbour Bridge (mid-span)",
+"m": 700.0,
+"role": "scale reference",
+"links": [
+[
+"OSM relation 9596872",
+"https://www.openstreetmap.org/relation/9596872"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Sydney Harbour Bridge",
+"from": "Sydney Harbour Bridge (mid-span)",
+"to": "Milsons Point wharf",
+"m": 270.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge"
+],
+[
+"OSM node 9503981117",
+"https://www.openstreetmap.org/node/9503981117"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Sydney Harbour Bridge",
+"from": "Sydney Harbour Bridge (mid-span)",
+"to": "Observatory Hill",
+"m": 980.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Sydney_Observatory"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Sydney Harbour Bridge",
+"from": "Sydney Harbour Bridge (mid-span)",
+"to": "Mrs Macquarie's Chair",
+"m": 1400.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge"
+],
+[
+"OSM node 13887214",
+"https://www.openstreetmap.org/node/13887214"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Uluru",
+"from": "Uluru (centre of the rock)",
+"to": "Cultural Centre",
+"m": 2500.0,
+"role": "arrival point",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Uluru"
+],
+[
+"OSM node 2215174731",
+"https://www.openstreetmap.org/node/2215174731"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Uluru",
+"from": "Uluru (centre of the rock)",
+"to": "Car sunset viewing area",
+"m": 3400.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Uluru"
+],
+[
+"OSM node 4688612310",
+"https://www.openstreetmap.org/node/4688612310"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Uluru",
+"from": "Uluru (centre of the rock)",
+"to": "Talinguru Nyakunytjaku",
+"m": 3800.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Uluru"
+],
+[
+"OSM node 2215174742",
+"https://www.openstreetmap.org/node/2215174742"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Uluru",
+"from": "Uluru (centre of the rock)",
+"to": "Yulara resort town",
+"m": 17000.0,
+"role": "arrival point",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Uluru"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Yulara,_Northern_Territory"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Uluru",
+"from": "Uluru (centre of the rock)",
+"to": "Kata Tjuta",
+"m": 31000.0,
+"role": "scale reference",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Uluru"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Kata_Tjuta"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Twelve Apostles",
+"from": "Twelve Apostles main lookout",
+"to": "Twelve Apostles visitor facility",
+"m": 410.0,
+"role": "arrival point",
+"links": [
+[
+"OSM node 448143051",
+"https://www.openstreetmap.org/node/448143051"
+],
+[
+"OSM way 304115747",
+"https://www.openstreetmap.org/way/304115747"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Twelve Apostles",
+"from": "Twelve Apostles main lookout",
+"to": "Gibson Steps",
+"m": 740.0,
+"role": "scale reference",
+"links": [
+[
+"OSM node 448143051",
+"https://www.openstreetmap.org/node/448143051"
+],
+[
+"OSM node 445537312",
+"https://www.openstreetmap.org/node/445537312"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Twelve Apostles",
+"from": "Twelve Apostles main lookout",
+"to": "Loch Ard Gorge",
+"m": 3600.0,
+"role": "scale reference",
+"links": [
+[
+"OSM node 448143051",
+"https://www.openstreetmap.org/node/448143051"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Loch_Ard_Gorge"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Milford Sound",
+"from": "Mitre Peak",
+"to": "Milford foreshore walk",
+"m": 6700.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Mitre_Peak"
+],
+[
+"OSM way 416015828",
+"https://www.openstreetmap.org/way/416015828"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Milford Sound",
+"from": "Mitre Peak",
+"to": "Milford Sound visitor terminal",
+"m": 6900.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Mitre_Peak"
+],
+[
+"OSM way 99468373",
+"https://www.openstreetmap.org/way/99468373"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Milford Sound",
+"from": "Milford Sound visitor terminal",
+"to": "Stirling Falls",
+"m": 7900.0,
+"role": "scale reference",
+"links": [
+[
+"OSM way 99468373",
+"https://www.openstreetmap.org/way/99468373"
+],
+[
+"OSM node 1063574574",
+"https://www.openstreetmap.org/node/1063574574"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Milford Sound",
+"from": "Milford Sound visitor terminal",
+"to": "Dale Point (fiord narrows)",
+"m": 12000.0,
+"role": "scale reference",
+"links": [
+[
+"OSM way 99468373",
+"https://www.openstreetmap.org/way/99468373"
+],
+[
+"OSM node 4742347639",
+"https://www.openstreetmap.org/node/4742347639"
+]
+]
+},
+{
+"region": "Oceania",
+"landmark": "Milford Sound",
+"from": "Milford Sound visitor terminal",
+"to": "St Anne Point (Tasman Sea entrance)",
+"m": 16000.0,
+"role": "scale reference",
+"links": [
+[
+"OSM way 99468373",
+"https://www.openstreetmap.org/way/99468373"
+],
+[
+"OSM node 6594394620",
+"https://www.openstreetmap.org/node/6594394620"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Statue of Liberty",
+"from": "Statue of Liberty",
+"to": "Liberty State Park (Liberation Monument)",
+"m": 990.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Statue_of_Liberty"
+],
+[
+"OSM way 515955201",
+"https://www.openstreetmap.org/way/515955201"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Statue of Liberty",
+"from": "Statue of Liberty",
+"to": "Ellis Island",
+"m": 1200.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Statue_of_Liberty"
+],
+[
+"OSM way 95161971",
+"https://www.openstreetmap.org/way/95161971"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Statue of Liberty",
+"from": "Statue of Liberty",
+"to": "Governors Island",
+"m": 2200.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Statue_of_Liberty"
+],
+[
+"OSM relation 2389631",
+"https://www.openstreetmap.org/relation/2389631"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Statue of Liberty",
+"from": "Statue of Liberty",
+"to": "The Battery (Castle Clinton)",
+"m": 2800.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Statue_of_Liberty"
+],
+[
+"OSM relation 3695755",
+"https://www.openstreetmap.org/relation/3695755"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Statue of Liberty",
+"from": "Statue of Liberty",
+"to": "One World Trade Center",
+"m": 3700.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Statue_of_Liberty"
+],
+[
+"OSM way 713565776",
+"https://www.openstreetmap.org/way/713565776"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Statue of Liberty",
+"from": "Statue of Liberty",
+"to": "Brooklyn Bridge Park, Pier 1",
+"m": 4400.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Statue_of_Liberty"
+],
+[
+"OSM way 328246855",
+"https://www.openstreetmap.org/way/328246855"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Brooklyn Bridge",
+"from": "Brooklyn Bridge (mid-span)",
+"to": "Brooklyn Bridge Park, Pier 1",
+"m": 290.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Brooklyn_Bridge"
+],
+[
+"OSM way 328246855",
+"https://www.openstreetmap.org/way/328246855"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Brooklyn Bridge",
+"from": "Brooklyn Bridge (mid-span)",
+"to": "Pebble Beach, DUMBO",
+"m": 510.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Brooklyn_Bridge"
+],
+[
+"OSM way 328253995",
+"https://www.openstreetmap.org/way/328253995"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Brooklyn Bridge",
+"from": "Brooklyn Bridge (mid-span)",
+"to": "Manhattan Bridge (mid-span)",
+"m": 520.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Brooklyn_Bridge"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Manhattan_Bridge"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Manhattan Bridge street view",
+"from": "Manhattan Bridge (mid-span)",
+"to": "Washington Street, DUMBO",
+"m": 450.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Manhattan_Bridge"
+],
+[
+"OSM node 6681888950",
+"https://www.openstreetmap.org/node/6681888950"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Empire State Building",
+"from": "Empire State Building",
+"to": "Top of the Rock",
+"m": 1300.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Empire_State_Building"
+],
+[
+"OSM node 5844051585",
+"https://www.openstreetmap.org/node/5844051585"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Golden Gate Bridge",
+"from": "Golden Gate Bridge (mid-span)",
+"to": "Battery Spencer",
+"m": 970.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+],
+[
+"OSM way 111530592",
+"https://www.openstreetmap.org/way/111530592"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Golden Gate Bridge",
+"from": "Golden Gate Bridge (mid-span)",
+"to": "Fort Point",
+"m": 1000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+],
+[
+"OSM relation 5504536",
+"https://www.openstreetmap.org/relation/5504536"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Golden Gate Bridge",
+"from": "Golden Gate Bridge (mid-span)",
+"to": "Vista Point (north end)",
+"m": 1200.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+],
+[
+"OSM node 4242428789",
+"https://www.openstreetmap.org/node/4242428789"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Golden Gate Bridge",
+"from": "Golden Gate Bridge (mid-span)",
+"to": "Welcome Center plaza (south end)",
+"m": 1300.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+],
+[
+"OSM node 12139978169",
+"https://www.openstreetmap.org/node/12139978169"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Golden Gate Bridge",
+"from": "Golden Gate Bridge (mid-span)",
+"to": "Hawk Hill",
+"m": 1900.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Hawk_Hill_%28California%29"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Golden Gate Bridge",
+"from": "Golden Gate Bridge (mid-span)",
+"to": "Crissy Field",
+"m": 2400.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Crissy_Field"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Golden Gate Bridge",
+"from": "Golden Gate Bridge (mid-span)",
+"to": "Baker Beach",
+"m": 3000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Baker_Beach"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Golden Gate Bridge",
+"from": "Golden Gate Bridge (mid-span)",
+"to": "Lands End",
+"m": 4500.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Lands_End_%28San_Francisco%29"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Golden Gate Bridge",
+"from": "Golden Gate Bridge (mid-span)",
+"to": "Alcatraz",
+"m": 5000.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Alcatraz_Island"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Golden Gate Bridge",
+"from": "Golden Gate Bridge (mid-span)",
+"to": "Twin Peaks",
+"m": 8000.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Twin_Peaks_%28San_Francisco%29"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Hollywood Sign",
+"from": "Hollywood Sign",
+"to": "Mount Lee Drive (behind and above the sign)",
+"m": 60.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"OSM node 3204926589",
+"https://www.openstreetmap.org/node/3204926589"
+],
+[
+"OSM way 895331046",
+"https://www.openstreetmap.org/way/895331046"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Hollywood Sign",
+"from": "Hollywood Sign",
+"to": "Lake Hollywood Park",
+"m": 890.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 3204926589",
+"https://www.openstreetmap.org/node/3204926589"
+],
+[
+"OSM way 896851218",
+"https://www.openstreetmap.org/way/896851218"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Hollywood Sign",
+"from": "Hollywood Sign",
+"to": "Griffith Observatory",
+"m": 2600.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 3204926589",
+"https://www.openstreetmap.org/node/3204926589"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Griffith_Observatory"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Hollywood Sign",
+"from": "Hollywood Sign",
+"to": "Hollywood Bowl Overlook",
+"m": 2600.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 3204926589",
+"https://www.openstreetmap.org/node/3204926589"
+],
+[
+"OSM node 527875754",
+"https://www.openstreetmap.org/node/527875754"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Hollywood Sign",
+"from": "Hollywood Sign",
+"to": "Ovation Hollywood (Hollywood & Highland)",
+"m": 3900.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 3204926589",
+"https://www.openstreetmap.org/node/3204926589"
+],
+[
+"OSM way 151485232",
+"https://www.openstreetmap.org/way/151485232"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Grand Canyon",
+"from": "Mather Point",
+"to": "Grand Canyon Visitor Center",
+"m": 310.0,
+"role": "arrival point",
+"links": [
+[
+"OSM node 359248419",
+"https://www.openstreetmap.org/node/359248419"
+],
+[
+"OSM way 144432989",
+"https://www.openstreetmap.org/way/144432989"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Grand Canyon",
+"from": "Mather Point",
+"to": "Yavapai Point",
+"m": 930.0,
+"role": "scale reference",
+"links": [
+[
+"OSM node 359248419",
+"https://www.openstreetmap.org/node/359248419"
+],
+[
+"OSM node 4820593829",
+"https://www.openstreetmap.org/node/4820593829"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Grand Canyon",
+"from": "Mather Point",
+"to": "Hopi Point",
+"m": 4500.0,
+"role": "scale reference",
+"links": [
+[
+"OSM node 359248419",
+"https://www.openstreetmap.org/node/359248419"
+],
+[
+"OSM node 1915882342",
+"https://www.openstreetmap.org/node/1915882342"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Grand Canyon",
+"from": "El Tovar, Grand Canyon Village",
+"to": "Hermits Rest",
+"m": 6700.0,
+"role": "scale reference",
+"links": [
+[
+"OSM way 144432994",
+"https://www.openstreetmap.org/way/144432994"
+],
+[
+"OSM way 174994339",
+"https://www.openstreetmap.org/way/174994339"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Grand Canyon",
+"from": "Mather Point",
+"to": "Desert View Watchtower",
+"m": 25000.0,
+"role": "scale reference",
+"links": [
+[
+"OSM node 359248419",
+"https://www.openstreetmap.org/node/359248419"
+],
+[
+"OSM way 171444052",
+"https://www.openstreetmap.org/way/171444052"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Grand Canyon",
+"from": "Hermits Rest",
+"to": "Desert View Watchtower",
+"m": 35000.0,
+"role": "scale reference",
+"links": [
+[
+"OSM way 174994339",
+"https://www.openstreetmap.org/way/174994339"
+],
+[
+"OSM way 171444052",
+"https://www.openstreetmap.org/way/171444052"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Grand Canyon",
+"from": "Mather Point",
+"to": "Bright Angel Point (North Rim)",
+"m": 16000.0,
+"role": "scale reference",
+"links": [
+[
+"OSM node 359248419",
+"https://www.openstreetmap.org/node/359248419"
+],
+[
+"OSM node 359243384",
+"https://www.openstreetmap.org/node/359243384"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Grand Canyon",
+"from": "El Tovar, Grand Canyon Village",
+"to": "Bright Angel Point (North Rim)",
+"m": 17000.0,
+"role": "scale reference",
+"links": [
+[
+"OSM way 144432994",
+"https://www.openstreetmap.org/way/144432994"
+],
+[
+"OSM node 359243384",
+"https://www.openstreetmap.org/node/359243384"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Grand Canyon",
+"from": "Mather Point",
+"to": "Phantom Ranch (canyon floor)",
+"m": 5100.0,
+"role": "scale reference",
+"links": [
+[
+"OSM node 359248419",
+"https://www.openstreetmap.org/node/359248419"
+],
+[
+"OSM relation 15975689",
+"https://www.openstreetmap.org/relation/15975689"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Grand Canyon",
+"from": "Mather Point",
+"to": "Grand Canyon Skywalk",
+"m": 153000.0,
+"role": "scale reference",
+"links": [
+[
+"OSM node 359248419",
+"https://www.openstreetmap.org/node/359248419"
+],
+[
+"OSM way 170214301",
+"https://www.openstreetmap.org/way/170214301"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Horseshoe Bend",
+"from": "Horseshoe Bend overlook",
+"to": "Horseshoe Bend parking area",
+"m": 910.0,
+"role": "arrival point",
+"links": [
+[
+"OSM node 8495480313",
+"https://www.openstreetmap.org/node/8495480313"
+],
+[
+"OSM relation 14724293",
+"https://www.openstreetmap.org/relation/14724293"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Horseshoe Bend",
+"from": "Horseshoe Bend overlook",
+"to": "Glen Canyon Dam",
+"m": 6700.0,
+"role": "scale reference",
+"links": [
+[
+"OSM node 8495480313",
+"https://www.openstreetmap.org/node/8495480313"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Glen_Canyon_Dam"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Monument Valley",
+"from": "West Mitten Butte",
+"to": "Monument Valley visitor centre",
+"m": 1700.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 1595578398",
+"https://www.openstreetmap.org/node/1595578398"
+],
+[
+"OSM node 1183476415",
+"https://www.openstreetmap.org/node/1183476415"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Monument Valley",
+"from": "West Mitten Butte",
+"to": "Forrest Gump Point (US-163)",
+"m": 15000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 1595578398",
+"https://www.openstreetmap.org/node/1595578398"
+],
+[
+"OSM node 4337882953",
+"https://www.openstreetmap.org/node/4337882953"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Niagara Falls",
+"from": "American Falls",
+"to": "Prospect Point observation tower",
+"m": 240.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/American_Falls"
+],
+[
+"OSM way 241500748",
+"https://www.openstreetmap.org/way/241500748"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Niagara Falls",
+"from": "Horseshoe Falls (centre)",
+"to": "Terrapin Point (USA)",
+"m": 320.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"OSM node 708267915",
+"https://www.openstreetmap.org/node/708267915"
+],
+[
+"OSM node 432765429",
+"https://www.openstreetmap.org/node/432765429"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Niagara Falls",
+"from": "Horseshoe Falls (centre)",
+"to": "Table Rock Centre (Canada)",
+"m": 370.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"OSM node 708267915",
+"https://www.openstreetmap.org/node/708267915"
+],
+[
+"OSM way 420548287",
+"https://www.openstreetmap.org/way/420548287"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Niagara Falls",
+"from": "American Falls",
+"to": "Rainbow Bridge",
+"m": 610.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/American_Falls"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Rainbow_Bridge_%28Niagara_Falls%29"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Niagara Falls",
+"from": "Horseshoe Falls (centre)",
+"to": "Skylon Tower",
+"m": 950.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 708267915",
+"https://www.openstreetmap.org/node/708267915"
+],
+[
+"OSM way 241004747",
+"https://www.openstreetmap.org/way/241004747"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Niagara Falls",
+"from": "American Falls",
+"to": "Table Rock Centre (Canada)",
+"m": 960.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/American_Falls"
+],
+[
+"OSM way 420548287",
+"https://www.openstreetmap.org/way/420548287"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Niagara Falls",
+"from": "Horseshoe Falls (centre)",
+"to": "American Falls",
+"m": 950.0,
+"role": "scale reference",
+"links": [
+[
+"OSM node 708267915",
+"https://www.openstreetmap.org/node/708267915"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/American_Falls"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Mount Rushmore",
+"from": "Mount Rushmore (reference point)",
+"to": "Grand View Terrace",
+"m": 320.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Mount_Rushmore"
+],
+[
+"OSM way 168994091",
+"https://www.openstreetmap.org/way/168994091"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Old Faithful",
+"from": "Old Faithful",
+"to": "Old Faithful Inn",
+"m": 250.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Old_Faithful"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Old_Faithful_Inn"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Old Faithful",
+"from": "Old Faithful",
+"to": "Observation Point",
+"m": 560.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Old_Faithful"
+],
+[
+"OSM node 4618075489",
+"https://www.openstreetmap.org/node/4618075489"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Yosemite Tunnel View",
+"from": "Tunnel View",
+"to": "Bridalveil Fall",
+"m": 2700.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Tunnel_View"
+],
+[
+"OSM node 2169177764",
+"https://www.openstreetmap.org/node/2169177764"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Yosemite Tunnel View",
+"from": "Tunnel View",
+"to": "El Capitan",
+"m": 4700.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Tunnel_View"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/El_Capitan"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Yosemite Tunnel View",
+"from": "Tunnel View",
+"to": "Half Dome",
+"m": 13000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Tunnel_View"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Half_Dome"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Half Dome",
+"from": "Half Dome",
+"to": "Glacier Point",
+"m": 4000.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Half_Dome"
+],
+[
+"OSM node 331507160",
+"https://www.openstreetmap.org/node/331507160"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "Space Needle",
+"from": "Space Needle",
+"to": "Kerry Park",
+"m": 1300.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 12903132",
+"https://www.openstreetmap.org/way/12903132"
+],
+[
+"OSM node 693337509",
+"https://www.openstreetmap.org/node/693337509"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "White House",
+"from": "White House",
+"to": "Lafayette Square (north side)",
+"m": 190.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/White_House"
+],
+[
+"OSM relation 21322658",
+"https://www.openstreetmap.org/relation/21322658"
+]
+]
+},
+{
+"region": "North America",
+"landmark": "White House",
+"from": "White House",
+"to": "The Ellipse (south side)",
+"m": 420.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/White_House"
+],
+[
+"OSM way 238456698",
+"https://www.openstreetmap.org/way/238456698"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Christ the Redeemer",
+"from": "Christ the Redeemer",
+"to": "Parque Lage",
+"m": 910.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Christ_the_Redeemer_%28statue%29"
+],
+[
+"OSM way 530421173",
+"https://www.openstreetmap.org/way/530421173"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Christ the Redeemer",
+"from": "Christ the Redeemer",
+"to": "Mirante Dona Marta",
+"m": 1600.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Christ_the_Redeemer_%28statue%29"
+],
+[
+"OSM node 6457499744",
+"https://www.openstreetmap.org/node/6457499744"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Christ the Redeemer",
+"from": "Christ the Redeemer",
+"to": "Rodrigo de Freitas Lagoon",
+"m": 2200.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Christ_the_Redeemer_%28statue%29"
+],
+[
+"OSM relation 2138398",
+"https://www.openstreetmap.org/relation/2138398"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Christ the Redeemer",
+"from": "Christ the Redeemer",
+"to": "Botafogo beach",
+"m": 3100.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Christ_the_Redeemer_%28statue%29"
+],
+[
+"OSM relation 5548032",
+"https://www.openstreetmap.org/relation/5548032"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Christ the Redeemer",
+"from": "Christ the Redeemer",
+"to": "Copacabana beach",
+"m": 3600.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Christ_the_Redeemer_%28statue%29"
+],
+[
+"OSM relation 5514745",
+"https://www.openstreetmap.org/relation/5514745"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Christ the Redeemer",
+"from": "Christ the Redeemer",
+"to": "Sugarloaf summit",
+"m": 5500.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Christ_the_Redeemer_%28statue%29"
+],
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Sugarloaf_Mountain"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Christ the Redeemer",
+"from": "Christ the Redeemer",
+"to": "Niterói (MAC museum)",
+"m": 10000.0,
+"role": "far or skyline view",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Christ_the_Redeemer_%28statue%29"
+],
+[
+"OSM way 29426072",
+"https://www.openstreetmap.org/way/29426072"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Sugarloaf",
+"from": "Sugarloaf summit",
+"to": "Morro da Urca (cable-car mid station)",
+"m": 900.0,
+"role": "on its grounds / at its foot",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Sugarloaf_Mountain"
+],
+[
+"OSM node 4058328010",
+"https://www.openstreetmap.org/node/4058328010"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Sugarloaf",
+"from": "Sugarloaf summit",
+"to": "Praia Vermelha (cable-car base)",
+"m": 1000.0,
+"role": "arrival point",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Sugarloaf_Mountain"
+],
+[
+"OSM way 15059191",
+"https://www.openstreetmap.org/way/15059191"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Sugarloaf",
+"from": "Sugarloaf summit",
+"to": "Botafogo beach",
+"m": 2500.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Sugarloaf_Mountain"
+],
+[
+"OSM relation 5548032",
+"https://www.openstreetmap.org/relation/5548032"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Sugarloaf",
+"from": "Sugarloaf summit",
+"to": "Mirante Dona Marta",
+"m": 4100.0,
+"role": "classic viewpoint",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Sugarloaf_Mountain"
+],
+[
+"OSM node 6457499744",
+"https://www.openstreetmap.org/node/6457499744"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Iguazú Falls",
+"from": "Devil's Throat (Garganta del Diablo)",
+"to": "Brazilian-side walkway viewpoint",
+"m": 150.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM way 27995445",
+"https://www.openstreetmap.org/way/27995445"
+],
+[
+"OSM way 542163312",
+"https://www.openstreetmap.org/way/542163312"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Iguazú Falls",
+"from": "Devil's Throat (Garganta del Diablo)",
+"to": "Garganta train station",
+"m": 990.0,
+"role": "arrival point",
+"links": [
+[
+"OSM way 27995445",
+"https://www.openstreetmap.org/way/27995445"
+],
+[
+"OSM way 779115892",
+"https://www.openstreetmap.org/way/779115892"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Machu Picchu",
+"from": "Machu Picchu (site centre)",
+"to": "Guardhouse terraces",
+"m": 290.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 7107582760",
+"https://www.openstreetmap.org/node/7107582760"
+],
+[
+"OSM way 1591393591",
+"https://www.openstreetmap.org/way/1591393591"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Machu Picchu",
+"from": "Guardhouse terraces",
+"to": "Huayna Picchu summit",
+"m": 970.0,
+"role": "scale reference",
+"links": [
+[
+"OSM way 1591393591",
+"https://www.openstreetmap.org/way/1591393591"
+],
+[
+"OSM node 1696000048",
+"https://www.openstreetmap.org/node/1696000048"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Machu Picchu",
+"from": "Machu Picchu (site centre)",
+"to": "Huayna Picchu summit",
+"m": 680.0,
+"role": "scale reference",
+"links": [
+[
+"OSM node 7107582760",
+"https://www.openstreetmap.org/node/7107582760"
+],
+[
+"OSM node 1696000048",
+"https://www.openstreetmap.org/node/1696000048"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Machu Picchu",
+"from": "Machu Picchu (site centre)",
+"to": "Inti Punku (Sun Gate)",
+"m": 1500.0,
+"role": "classic viewpoint",
+"links": [
+[
+"OSM node 7107582760",
+"https://www.openstreetmap.org/node/7107582760"
+],
+[
+"OSM way 614955542",
+"https://www.openstreetmap.org/way/614955542"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Machu Picchu",
+"from": "Machu Picchu (site centre)",
+"to": "Aguas Calientes",
+"m": 2300.0,
+"role": "arrival point",
+"links": [
+[
+"OSM node 7107582760",
+"https://www.openstreetmap.org/node/7107582760"
+],
+[
+"OSM node 5520633649",
+"https://www.openstreetmap.org/node/5520633649"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Salar de Uyuni",
+"from": "Uyuni town",
+"to": "Colchani (edge of the salt flat)",
+"m": 22000.0,
+"role": "arrival point",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Uyuni"
+],
+[
+"OSM node 4029383803",
+"https://www.openstreetmap.org/node/4029383803"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Salar de Uyuni",
+"from": "Colchani (edge of the salt flat)",
+"to": "Incahuasi Island",
+"m": 72000.0,
+"role": "scale reference",
+"links": [
+[
+"OSM node 4029383803",
+"https://www.openstreetmap.org/node/4029383803"
+],
+[
+"OSM relation 8633977",
+"https://www.openstreetmap.org/relation/8633977"
+]
+]
+},
+{
+"region": "South America",
+"landmark": "Salar de Uyuni",
+"from": "Uyuni town",
+"to": "Incahuasi Island",
+"m": 87000.0,
+"role": "scale reference",
+"links": [
+[
+"Wikipedia",
+"https://en.wikipedia.org/wiki/Uyuni"
+],
+[
+"OSM relation 8633977",
+"https://www.openstreetmap.org/relation/8633977"
+]
+]
+}
+]

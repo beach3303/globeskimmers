@@ -1,0 +1,2694 @@
+{
+"https://en.wikipedia.org/wiki/Eiffel_Tower": {
+"lat": 48.85822222,
+"lng": 2.2945,
+"name": "Eiffel Tower",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Champ_de_Mars": {
+"lat": 48.85611111,
+"lng": 2.29833333,
+"name": "Champ de Mars",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Jardins_du_Trocad%C3%A9ro": {
+"lat": 48.86083333,
+"lng": 2.29,
+"name": "Jardins du Trocadéro",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Arc_de_Triomphe": {
+"lat": 48.87377778,
+"lng": 2.29502778,
+"name": "Arc de Triomphe",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Tour_Montparnasse": {
+"lat": 48.8421,
+"lng": 2.322,
+"name": "Tour Montparnasse",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Place_de_la_Concorde": {
+"lat": 48.8656331,
+"lng": 2.3212357,
+"name": "Place de la Concorde",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Arch_of_Constantine": {
+"lat": 41.88972222,
+"lng": 12.49083333,
+"name": "Arch of Constantine",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Big_Ben": {
+"lat": 51.5007,
+"lng": -0.1245,
+"name": "Big Ben",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Parliament_Square": {
+"lat": 51.50055556,
+"lng": -0.12666667,
+"name": "Parliament Square",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Westminster_Bridge": {
+"lat": 51.50083333,
+"lng": -0.12194444,
+"name": "Westminster Bridge",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/London_Eye": {
+"lat": 51.5033,
+"lng": -0.1194,
+"name": "London Eye",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Tower_Bridge": {
+"lat": 51.5056,
+"lng": -0.0753,
+"name": "Tower Bridge",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Potters_Fields_Park": {
+"lat": 51.5042,
+"lng": -0.0786,
+"name": "Potters Fields Park",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/London_Bridge": {
+"lat": 51.50805556,
+"lng": -0.08777778,
+"name": "London Bridge",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Stonehenge": {
+"lat": 51.17888889,
+"lng": -1.82611111,
+"name": "Stonehenge",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Imerovigli": {
+"lat": 36.43333333,
+"lng": 25.41666667,
+"name": "Imerovigli",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Parthenon": {
+"lat": 37.9715,
+"lng": 23.7266,
+"name": "Parthenon",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/St._Peter%27s_Basilica": {
+"lat": 41.90222222,
+"lng": 12.45333333,
+"name": "St. Peter's Basilica",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Castel_Sant%27Angelo": {
+"lat": 41.9031,
+"lng": 12.4663,
+"name": "Castel Sant'Angelo",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Matterhorn": {
+"lat": 45.97638889,
+"lng": 7.65861111,
+"name": "Matterhorn",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Alhambra": {
+"lat": 37.1775,
+"lng": -3.59,
+"name": "Alhambra",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Charles_Bridge": {
+"lat": 50.08638889,
+"lng": 14.41194444,
+"name": "Charles Bridge",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza": {
+"lat": 29.97916667,
+"lng": 31.13416667,
+"name": "Great Pyramid of Giza",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza": {
+"lat": 29.97526,
+"lng": 31.13758,
+"name": "Great Sphinx of Giza",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Sheikh_Zayed_Grand_Mosque": {
+"lat": 24.412,
+"lng": 54.474,
+"name": "Sheikh Zayed Grand Mosque",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Mount_of_Olives": {
+"lat": 31.77833333,
+"lng": 35.24388889,
+"name": "Mount of Olives",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Victoria_Falls": {
+"lat": -17.92444444,
+"lng": 25.85666667,
+"name": "Victoria Falls",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Victoria_Falls_Bridge": {
+"lat": -17.92833333,
+"lng": 25.85722222,
+"name": "Victoria Falls Bridge",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Table_Mountain": {
+"lat": -33.96218,
+"lng": 18.409883,
+"name": "Table Mountain",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Signal_Hill_%28Cape_Town%29": {
+"lat": -33.91777778,
+"lng": 18.40277778,
+"name": "Signal Hill (Cape Town)",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/V%26A_Waterfront": {
+"lat": -33.90305556,
+"lng": 18.42277778,
+"name": "V&A Waterfront",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Bloubergstrand": {
+"lat": -33.7972,
+"lng": 18.462,
+"name": "Bloubergstrand",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Mount_Everest": {
+"lat": 27.98833333,
+"lng": 86.92527778,
+"name": "Mount Everest",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Fushimi_Inari-taisha": {
+"lat": 34.96722222,
+"lng": 135.77277778,
+"name": "Fushimi Inari-taisha",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Tokyo_Tower": {
+"lat": 35.65861111,
+"lng": 139.74555556,
+"name": "Tokyo Tower",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Roppongi_Hills_Mori_Tower": {
+"lat": 35.66055556,
+"lng": 139.72916667,
+"name": "Roppongi Hills Mori Tower",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Tokyo_Skytree": {
+"lat": 35.7101,
+"lng": 139.8107,
+"name": "Tokyo Skytree",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Sens%C5%8D-ji": {
+"lat": 35.71472222,
+"lng": 139.79675,
+"name": "Sensō-ji",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Shibuya_Crossing": {
+"lat": 35.6595,
+"lng": 139.70056,
+"name": "Shibuya Crossing",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Shibuya_Scramble_Square": {
+"lat": 35.65805556,
+"lng": 139.70138889,
+"name": "Shibuya Scramble Square",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Himeji_Castle": {
+"lat": 34.83944444,
+"lng": 134.69388889,
+"name": "Himeji Castle",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Avenue_of_Stars,_Hong_Kong": {
+"lat": 22.29309722,
+"lng": 114.17476111,
+"name": "Avenue of Stars, Hong Kong",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Victoria_Peak": {
+"lat": 22.27555556,
+"lng": 114.14388889,
+"name": "Victoria Peak",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/The_Big_Buddha_%28Hong_Kong%29": {
+"lat": 22.254106,
+"lng": 113.905144,
+"name": "The Big Buddha (Hong Kong)",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Forbidden_City": {
+"lat": 39.91583333,
+"lng": 116.39083333,
+"name": "Forbidden City",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Potala_Palace": {
+"lat": 29.65777778,
+"lng": 91.11694444,
+"name": "Potala Palace",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Chagpori": {
+"lat": 29.6522043,
+"lng": 91.1094743,
+"name": "Chagpori",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Marina_Bay_Sands": {
+"lat": 1.2825,
+"lng": 103.86,
+"name": "Marina Bay Sands",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Helix_Bridge": {
+"lat": 1.28762222,
+"lng": 103.86059722,
+"name": "Helix Bridge",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Merlion_Park": {
+"lat": 1.28683333,
+"lng": 103.85452778,
+"name": "Merlion Park",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Esplanade_%E2%80%93_Theatres_on_the_Bay": {
+"lat": 1.28972222,
+"lng": 103.85527778,
+"name": "Esplanade – Theatres on the Bay",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Petronas_Towers": {
+"lat": 3.1578,
+"lng": 101.7117,
+"name": "Petronas Towers",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Da_Nang": {
+"lat": 16.06944444,
+"lng": 108.20972222,
+"name": "Da Nang",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Angkor_Wat": {
+"lat": 13.4125,
+"lng": 103.86666667,
+"name": "Angkor Wat",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/El_Nido,_Palawan": {
+"lat": 11.18,
+"lng": 119.39,
+"name": "El Nido, Palawan",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Chocolate_Hills": {
+"lat": 9.91666667,
+"lng": 124.16666667,
+"name": "Chocolate Hills",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Mayon": {
+"lat": 13.25666667,
+"lng": 123.685,
+"name": "Mayon",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Cagsawa_Ruins": {
+"lat": 13.16611111,
+"lng": 123.70111111,
+"name": "Cagsawa Ruins",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Lig%C3%B1on_Hill": {
+"lat": 13.160868,
+"lng": 123.729422,
+"name": "Ligñon Hill",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Daraga_Church": {
+"lat": 13.14986,
+"lng": 123.711998,
+"name": "Daraga Church",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge": {
+"lat": -33.85222222,
+"lng": 151.21055556,
+"name": "Sydney Harbour Bridge",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Sydney_Observatory": {
+"lat": -33.8596,
+"lng": 151.2047,
+"name": "Sydney Observatory",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Uluru": {
+"lat": -25.345,
+"lng": 131.03611111,
+"name": "Uluru",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Yulara,_Northern_Territory": {
+"lat": -25.2069,
+"lng": 130.971,
+"name": "Yulara, Northern Territory",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Kata_Tjuta": {
+"lat": -25.3,
+"lng": 130.73333333,
+"name": "Kata Tjuta",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Loch_Ard_Gorge": {
+"lat": -38.64658333,
+"lng": 143.0705,
+"name": "Loch Ard Gorge",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Mitre_Peak": {
+"lat": -44.6325,
+"lng": 167.85611111,
+"name": "Mitre Peak",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Statue_of_Liberty": {
+"lat": 40.68916667,
+"lng": -74.04444444,
+"name": "Statue of Liberty",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Brooklyn_Bridge": {
+"lat": 40.7057,
+"lng": -73.9964,
+"name": "Brooklyn Bridge",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Manhattan_Bridge": {
+"lat": 40.707,
+"lng": -73.9905,
+"name": "Manhattan Bridge",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Empire_State_Building": {
+"lat": 40.7483,
+"lng": -73.9856,
+"name": "Empire State Building",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Golden_Gate_Bridge": {
+"lat": 37.81972222,
+"lng": -122.47861111,
+"name": "Golden Gate Bridge",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Hawk_Hill_%28California%29": {
+"lat": 37.8254839,
+"lng": -122.4994171,
+"name": "Hawk Hill (California)",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Crissy_Field": {
+"lat": 37.8042,
+"lng": -122.4597,
+"name": "Crissy Field",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Baker_Beach": {
+"lat": 37.7932,
+"lng": -122.484,
+"name": "Baker Beach",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Lands_End_%28San_Francisco%29": {
+"lat": 37.784925,
+"lng": -122.50553,
+"name": "Lands End (San Francisco)",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Alcatraz_Island": {
+"lat": 37.82666667,
+"lng": -122.42277778,
+"name": "Alcatraz Island",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Twin_Peaks_%28San_Francisco%29": {
+"lat": 37.75158628,
+"lng": -122.44772151,
+"name": "Twin Peaks (San Francisco)",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Griffith_Observatory": {
+"lat": 34.11833333,
+"lng": -118.30033333,
+"name": "Griffith Observatory",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Glen_Canyon_Dam": {
+"lat": 36.9375,
+"lng": -111.48444444,
+"name": "Glen Canyon Dam",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/American_Falls": {
+"lat": 43.085,
+"lng": -79.07,
+"name": "American Falls",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Rainbow_Bridge_%28Niagara_Falls%29": {
+"lat": 43.09023333,
+"lng": -79.06774444,
+"name": "Rainbow Bridge (Niagara Falls)",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Mount_Rushmore": {
+"lat": 43.87888889,
+"lng": -103.45916667,
+"name": "Mount Rushmore",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Old_Faithful": {
+"lat": 44.46047,
+"lng": -110.82814,
+"name": "Old Faithful",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Old_Faithful_Inn": {
+"lat": 44.45972222,
+"lng": -110.83111111,
+"name": "Old Faithful Inn",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Tunnel_View": {
+"lat": 37.71576,
+"lng": -119.67718,
+"name": "Tunnel View",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/El_Capitan": {
+"lat": 37.74222222,
+"lng": -119.63583333,
+"name": "El Capitan",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Half_Dome": {
+"lat": 37.7460363,
+"lng": -119.5329397,
+"name": "Half Dome",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/White_House": {
+"lat": 38.89777778,
+"lng": -77.03638889,
+"name": "White House",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Christ_the_Redeemer_%28statue%29": {
+"lat": -22.95194444,
+"lng": -43.21055556,
+"name": "Christ the Redeemer (statue)",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Sugarloaf_Mountain": {
+"lat": -22.9494,
+"lng": -43.1567,
+"name": "Sugarloaf Mountain",
+"tags": {
+"wiki": "en"
+}
+},
+"https://en.wikipedia.org/wiki/Uyuni": {
+"lat": -20.4628,
+"lng": -66.8239,
+"name": "Uyuni",
+"tags": {
+"wiki": "en"
+}
+},
+"https://www.openstreetmap.org/node/13887214": {
+"lat": -33.8597064,
+"lng": 151.222565,
+"name": "Mrs Macquarie's Chair",
+"tags": {
+"amenity": "bench",
+"historic": "memorial",
+"tourism": "attraction"
+}
+},
+"https://www.openstreetmap.org/node/32059197": {
+"lat": -3.0764084,
+"lng": 37.3539987,
+"name": "Uhuru Peak",
+"tags": {
+"natural": "peak"
+}
+},
+"https://www.openstreetmap.org/node/186347737": {
+"lat": 22.2557793,
+"lng": 113.9043404,
+"name": "Ngong Ping Village",
+"tags": {
+"place": "village"
+}
+},
+"https://www.openstreetmap.org/node/255602805": {
+"lat": -3.3486456,
+"lng": 37.3435249,
+"name": "Moshi",
+"tags": {
+"place": "city"
+}
+},
+"https://www.openstreetmap.org/node/331507160": {
+"lat": 37.7306704,
+"lng": -119.5736664,
+"name": "Glacier Point",
+"tags": {
+"natural": "cliff",
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/359243384": {
+"lat": 36.1934151,
+"lng": -112.0486064,
+"name": "Bright Angel Point",
+"tags": {
+"natural": "cliff"
+}
+},
+"https://www.openstreetmap.org/node/359248419": {
+"lat": 36.0616497,
+"lng": -112.1079462,
+"name": "Mather Point",
+"tags": {
+"natural": "cliff",
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/432765429": {
+"lat": 43.0800772,
+"lng": -79.074433,
+"name": "Terrapin Point",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/434306780": {
+"lat": 45.9833098,
+"lng": 7.78463,
+"name": "Gornergrat",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/445537312": {
+"lat": -38.6686286,
+"lng": 143.1121047,
+"name": "Gibson Steps",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/448143051": {
+"lat": -38.6659142,
+"lng": 143.1045796,
+"name": "The Twelve Apostles",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/527875754": {
+"lat": 34.1168228,
+"lng": -118.3413598,
+"name": "Hollywood Bowl Overlook",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/564117511": {
+"lat": 27.9958,
+"lng": 86.8284407,
+"name": "Kala Patthar",
+"tags": {
+"natural": "peak"
+}
+},
+"https://www.openstreetmap.org/node/611260685": {
+"lat": -2.6721352,
+"lng": 37.2382579,
+"name": "Noomotio Observation Point",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/693337509": {
+"lat": 47.6294074,
+"lng": -122.3599259,
+"name": "Kerry Park",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/708267915": {
+"lat": 43.0772492,
+"lng": -79.0750649,
+"name": "Horseshoe Falls",
+"tags": {
+"waterway": "waterfall"
+}
+},
+"https://www.openstreetmap.org/node/749327219": {
+"lat": 34.9690927,
+"lng": 135.7814186,
+"name": "4-Way Junction",
+"tags": {
+"tourism": "attraction"
+}
+},
+"https://www.openstreetmap.org/node/873531353": {
+"lat": 35.3606812,
+"lng": 138.7273506,
+"name": "Kengamine",
+"tags": {
+"natural": "peak"
+}
+},
+"https://www.openstreetmap.org/node/878603488": {
+"lat": 43.7228389,
+"lng": 10.3929228,
+"name": "Porta Nuova",
+"tags": {
+"historic": "city_gate"
+}
+},
+"https://www.openstreetmap.org/node/1063574574": {
+"lat": -44.609207,
+"lng": 167.8711845,
+"name": "Waimānu / Stirling Falls",
+"tags": {
+"waterway": "waterfall"
+}
+},
+"https://www.openstreetmap.org/node/1070157207": {
+"lat": -8.3428923,
+"lng": 115.5072076,
+"name": "Mount Agung",
+"tags": {
+"natural": "volcano"
+}
+},
+"https://www.openstreetmap.org/node/1183476415": {
+"lat": 36.9824101,
+"lng": -110.111803,
+"name": "Monument Valley Visitor Center",
+"tags": {
+"tourism": "museum"
+}
+},
+"https://www.openstreetmap.org/node/1213321729": {
+"lat": 37.1810405,
+"lng": -3.5926619,
+"name": "San Nicolás Viewpoint",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/1249952258": {
+"lat": 41.4192618,
+"lng": 2.1615417,
+"name": "Turó de la Rovira",
+"tags": {
+"natural": "peak"
+}
+},
+"https://www.openstreetmap.org/node/1448941202": {
+"lat": 3.1565548,
+"lng": 101.7132305,
+"name": "Lake Symphony",
+"tags": {
+"amenity": "fountain"
+}
+},
+"https://www.openstreetmap.org/node/1595578398": {
+"lat": 36.9905102,
+"lng": -110.0954839,
+"name": "West Mitten",
+"tags": {
+"natural": "peak"
+}
+},
+"https://www.openstreetmap.org/node/1696000048": {
+"lat": -13.1566647,
+"lng": -72.5459857,
+"name": "Montaña Huayna Picchu",
+"tags": {
+"natural": "peak",
+"tourism": "attraction"
+}
+},
+"https://www.openstreetmap.org/node/1915882342": {
+"lat": 36.0745219,
+"lng": -112.1548851,
+"name": "Hopi Point",
+"tags": {
+"natural": "cliff",
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/1965036427": {
+"lat": 14.1243584,
+"lng": 120.9998509,
+"name": "Station-1 Tagaytay Zipline Picnic Grove",
+"tags": {
+"tourism": "attraction"
+}
+},
+"https://www.openstreetmap.org/node/2024619177": {
+"lat": -7.6074102,
+"lng": 110.1778383,
+"name": "Bukit Punthuk Setumbu",
+"tags": {
+"tourism": "picnic_site"
+}
+},
+"https://www.openstreetmap.org/node/2169177764": {
+"lat": 37.7168053,
+"lng": -119.6467733,
+"name": "Bridalveil Fall",
+"tags": {
+"tourism": "attraction",
+"waterway": "waterfall"
+}
+},
+"https://www.openstreetmap.org/node/2215174731": {
+"lat": -25.3597701,
+"lng": 131.0174131,
+"name": "Uluṟu-Kata Tjuṯa Cultural Centre",
+"tags": {
+"tourism": "information"
+}
+},
+"https://www.openstreetmap.org/node/2215174742": {
+"lat": -25.3696776,
+"lng": 131.062898,
+"name": "Talinguru Nyakunytjaku",
+"tags": {
+"place": "locality"
+}
+},
+"https://www.openstreetmap.org/node/2258399347": {
+"lat": 11.9387145,
+"lng": 121.9393873,
+"name": "Cagban Jetty Port",
+"tags": {
+"amenity": "ferry_terminal"
+}
+},
+"https://www.openstreetmap.org/node/2525043445": {
+"lat": 34.8274201,
+"lng": 134.68941,
+"name": "姫路駅",
+"tags": {
+"highway": "bus_stop"
+}
+},
+"https://www.openstreetmap.org/node/2548889153": {
+"lat": 13.2847696,
+"lng": 123.6712372,
+"name": "Mayon Skyline",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/3204926589": {
+"lat": 34.1340991,
+"lng": -118.321652,
+"name": "Hollywood Sign",
+"tags": {
+"tourism": "attraction"
+}
+},
+"https://www.openstreetmap.org/node/3559342458": {
+"lat": 20.922632,
+"lng": 106.9906593,
+"name": "Tuần Châu International Marina Station",
+"tags": {
+"amenity": "ferry_terminal"
+}
+},
+"https://www.openstreetmap.org/node/3863007895": {
+"lat": 37.55127,
+"lng": 126.9882805,
+"name": "N Seoul Tower Gift Shop",
+"tags": {}
+},
+"https://www.openstreetmap.org/node/4029383803": {
+"lat": -20.3010483,
+"lng": -66.937024,
+"name": "Colchani",
+"tags": {
+"tourism": "information"
+}
+},
+"https://www.openstreetmap.org/node/4058328010": {
+"lat": -22.9517031,
+"lng": -43.1650846,
+"name": "Morro da Urca",
+"tags": {}
+},
+"https://www.openstreetmap.org/node/4242428789": {
+"lat": 37.8296726,
+"lng": -122.4832466,
+"name": "Golden Gate Bridge Vista Point",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/4337882953": {
+"lat": 37.1014683,
+"lng": -109.9908441,
+"name": "Forrest Gump Point",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/4342578493": {
+"lat": 9.925198,
+"lng": 124.0743984,
+"name": "Sagbayan Peak",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/4411871754": {
+"lat": 36.4180767,
+"lng": 25.4319651,
+"name": "2 Brothers Bar Santorini",
+"tags": {
+"amenity": "bar"
+}
+},
+"https://www.openstreetmap.org/node/4490808901": {
+"lat": 22.2892789,
+"lng": 113.9387321,
+"name": "Tung Chung Cable Car Terminal",
+"tags": {
+"highway": "bus_stop"
+}
+},
+"https://www.openstreetmap.org/node/4618075489": {
+"lat": 44.4647113,
+"lng": -110.8244431,
+"name": "Observation Point",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/4688612310": {
+"lat": -25.3353654,
+"lng": 131.0045186,
+"name": "Uluru Car Sunset Viewing Area",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/4742347639": {
+"lat": -44.5986844,
+"lng": 167.8188009,
+"name": "Pukewahia / Dale Point",
+"tags": {
+"natural": "cape",
+"place": "locality"
+}
+},
+"https://www.openstreetmap.org/node/4820593829": {
+"lat": 36.0659572,
+"lng": -112.116805,
+"name": "Yavapai Point",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/4944879670": {
+"lat": 37.9722473,
+"lng": 23.7233487,
+"name": "Areopagus Hill",
+"tags": {
+"tourism": "information"
+}
+},
+"https://www.openstreetmap.org/node/5520633649": {
+"lat": -13.1542838,
+"lng": -72.5256464,
+"name": "Machupicchu Town",
+"tags": {
+"place": "town"
+}
+},
+"https://www.openstreetmap.org/node/5839389988": {
+"lat": 3.152859,
+"lng": 101.7037604,
+"name": "Kuala Lumpur Tower",
+"tags": {
+"man_made": "tower",
+"tourism": "attraction"
+}
+},
+"https://www.openstreetmap.org/node/5844051585": {
+"lat": 40.7590344,
+"lng": -73.9793952,
+"name": "Top of the Rock",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/6240808185": {
+"lat": 11.1440019,
+"lng": 119.3927271,
+"name": "Las Cabanas beach bar",
+"tags": {
+"amenity": "bar"
+}
+},
+"https://www.openstreetmap.org/node/6393363008": {
+"lat": 11.1776413,
+"lng": 119.3886515,
+"name": "Taraw Peak",
+"tags": {
+"natural": "peak"
+}
+},
+"https://www.openstreetmap.org/node/6457499744": {
+"lat": -22.9450548,
+"lng": -43.1963893,
+"name": "Mirante Dona Marta",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/6463773575": {
+"lat": 13.7440526,
+"lng": 100.489838,
+"name": "Wat Arun Ratchawararam",
+"tags": {
+"amenity": "ferry_terminal"
+}
+},
+"https://www.openstreetmap.org/node/6594394620": {
+"lat": -44.573793,
+"lng": 167.7809151,
+"name": "Wharekohu / Saint Anne Point",
+"tags": {
+"natural": "cape"
+}
+},
+"https://www.openstreetmap.org/node/6681888950": {
+"lat": 40.7030398,
+"lng": -73.989446,
+"name": "Salon Dumbo",
+"tags": {}
+},
+"https://www.openstreetmap.org/node/7107582760": {
+"lat": -13.1627841,
+"lng": -72.5453556,
+"name": "Machu Picchu",
+"tags": {
+"place": "locality"
+}
+},
+"https://www.openstreetmap.org/node/8495480313": {
+"lat": 36.8808747,
+"lng": -111.5108627,
+"name": "Horseshoe Bend Viewpoint",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/8859243632": {
+"lat": 35.2045869,
+"lng": 139.0255494,
+"name": "Ryujinsui of Hakone Shrine",
+"tags": {
+"amenity": "drinking_water",
+"man_made": "fountain"
+}
+},
+"https://www.openstreetmap.org/node/9011056546": {
+"lat": 29.9664651,
+"lng": 31.1279181,
+"name": "Panorama point II.",
+"tags": {
+"tourism": "viewpoint"
+}
+},
+"https://www.openstreetmap.org/node/9503981117": {
+"lat": -33.8498799,
+"lng": 151.2114312,
+"name": "Milsons Point Wharf, Alfred St Sth",
+"tags": {
+"highway": "bus_stop"
+}
+},
+"https://www.openstreetmap.org/node/9983082397": {
+"lat": 35.3946541,
+"lng": 138.7335169,
+"name": "冨士山大社 冨士小御嶺神社",
+"tags": {
+"historic": "memorial"
+}
+},
+"https://www.openstreetmap.org/node/9997577947": {
+"lat": 35.4600128,
+"lng": 138.8327784,
+"name": "Oshino Hakkai Springs",
+"tags": {
+"tourism": "information"
+}
+},
+"https://www.openstreetmap.org/node/10096854712": {
+"lat": 11.9959954,
+"lng": 121.9159384,
+"name": "Maisan sa Puka (Sweet Corn)",
+"tags": {
+"amenity": "fast_food"
+}
+},
+"https://www.openstreetmap.org/node/10635540903": {
+"lat": 20.8590207,
+"lng": 107.0809085,
+"name": "G. X. Ti Tốp",
+"tags": {
+"historic": "memorial",
+"tourism": "artwork"
+}
+},
+"https://www.openstreetmap.org/node/11039650593": {
+"lat": -7.6071771,
+"lng": 110.202601,
+"name": "Prasasti Pemugaran Candi Borobudur",
+"tags": {
+"historic": "memorial"
+}
+},
+"https://www.openstreetmap.org/node/11290954427": {
+"lat": 31.2403257,
+"lng": 121.4860368,
+"name": "The Bund",
+"tags": {
+"tourism": "attraction"
+}
+},
+"https://www.openstreetmap.org/node/11539296269": {
+"lat": 11.9685432,
+"lng": 121.9196159,
+"name": "H13 Willy's Rock",
+"tags": {
+"highway": "bus_stop"
+}
+},
+"https://www.openstreetmap.org/node/11586057993": {
+"lat": 35.4983381,
+"lng": 138.768779,
+"name": "Kawaguchiko Station",
+"tags": {
+"highway": "bus_stop"
+}
+},
+"https://www.openstreetmap.org/node/12139978169": {
+"lat": 37.8079899,
+"lng": -122.4755722,
+"name": "Welcome to the Golden Gate Bridge outdoor exhibition",
+"tags": {
+"tourism": "information"
+}
+},
+"https://www.openstreetmap.org/node/12294514902": {
+"lat": 48.6142662,
+"lng": -1.5107037,
+"name": "Mercure Mont Saint Michel",
+"tags": {
+"tourism": "hotel"
+}
+},
+"https://www.openstreetmap.org/node/12759133301": {
+"lat": 20.953275,
+"lng": 107.05571,
+"name": "Cảng tàu khách quốc tế Hạ Long",
+"tags": {
+"amenity": "ferry_terminal"
+}
+},
+"https://www.openstreetmap.org/node/13564400601": {
+"lat": 36.4639592,
+"lng": 25.3760273,
+"name": "1st Choice - Rent A Car Santorini",
+"tags": {
+"amenity": "car_rental"
+}
+},
+"https://www.openstreetmap.org/node/13581606302": {
+"lat": 36.4606281,
+"lng": 25.3732355,
+"name": "Kastro Oia Houses",
+"tags": {
+"tourism": "chalet"
+}
+},
+"https://www.openstreetmap.org/node/13626368124": {
+"lat": 37.5609108,
+"lng": 126.9853212,
+"name": "명동역7번출구",
+"tags": {
+"highway": "bus_stop"
+}
+},
+"https://www.openstreetmap.org/node/13840969183": {
+"lat": 28.1951821,
+"lng": 86.8281779,
+"name": "Rongbuk Monastery",
+"tags": {
+"amenity": "place_of_worship"
+}
+},
+"https://www.openstreetmap.org/node/14349664701": {
+"lat": 25.1954362,
+"lng": 55.2752819,
+"name": "Dubai fountain",
+"tags": {
+"amenity": "fountain"
+}
+},
+"https://www.openstreetmap.org/node/14495219179": {
+"lat": 24.4134662,
+"lng": 54.4787841,
+"name": "Wahat Al Karama",
+"tags": {
+"tourism": "attraction"
+}
+},
+"https://www.openstreetmap.org/way/4420398": {
+"lat": 29.9725095,
+"lng": 31.1282609,
+"name": "Pyramid of Menkaure",
+"tags": {
+"building": "yes",
+"historic": "tomb",
+"tourism": "attraction"
+},
+"half_m": 69
+},
+"https://www.openstreetmap.org/way/4709536": {
+"lat": 31.7780155,
+"lng": 35.2352958,
+"name": "Dome of the Rock",
+"tags": {
+"amenity": "place_of_worship",
+"building": "mosque",
+"tourism": "attraction"
+},
+"half_m": 36
+},
+"https://www.openstreetmap.org/way/10590000": {
+"lat": 3.1556237,
+"lng": 101.7147899,
+"name": "KLCC Park",
+"tags": {
+"leisure": "park"
+},
+"half_m": 340
+},
+"https://www.openstreetmap.org/way/12700546": {
+"lat": 25.1412873,
+"lng": 55.1852863,
+"name": "Jumeirah Burj Al Arab",
+"tags": {
+"building": "hotel",
+"tourism": "hotel"
+},
+"half_m": 66
+},
+"https://www.openstreetmap.org/way/12903132": {
+"lat": 47.6205062,
+"lng": -122.3493037,
+"name": "Space Needle",
+"tags": {
+"building": "tower",
+"man_made": "tower",
+"tourism": "attraction"
+},
+"half_m": 27
+},
+"https://www.openstreetmap.org/way/15059191": {
+"lat": -22.9552293,
+"lng": -43.1645324,
+"name": "Praia Vermelha",
+"tags": {
+"natural": "beach"
+},
+"half_m": 137
+},
+"https://www.openstreetmap.org/way/22336310": {
+"lat": 46.0189122,
+"lng": 7.7480567,
+"name": "Kirch-Brücke",
+"tags": {
+"highway": "pedestrian"
+},
+"half_m": 12
+},
+"https://www.openstreetmap.org/way/22885654": {
+"lat": 41.8914026,
+"lng": 12.4926167,
+"name": "Via Nicola Salvi",
+"tags": {
+"highway": "secondary"
+},
+"half_m": 29
+},
+"https://www.openstreetmap.org/way/22945162": {
+"lat": 43.7232684,
+"lng": 10.3941979,
+"name": "Baptistry of St. John",
+"tags": {
+"amenity": "place_of_worship",
+"building": "chapel"
+},
+"half_m": 28
+},
+"https://www.openstreetmap.org/way/23236783": {
+"lat": 41.0256344,
+"lng": 28.974213,
+"name": "Galata Tower",
+"tags": {
+"building": "yes",
+"historic": "tower",
+"man_made": "tower",
+"tourism": "attraction"
+},
+"half_m": 12
+},
+"https://www.openstreetmap.org/way/23630232": {
+"lat": 13.7551616,
+"lng": 100.4930693,
+"name": "Sanam Luang",
+"tags": {
+"leisure": "park"
+},
+"half_m": 331
+},
+"https://www.openstreetmap.org/way/23762981": {
+"lat": 48.8867961,
+"lng": 2.3430272,
+"name": "Basilica of the Sacred Heart of Paris",
+"tags": {
+"amenity": "place_of_worship",
+"building": "church",
+"tourism": "attraction"
+},
+"half_m": 55
+},
+"https://www.openstreetmap.org/way/25589595": {
+"lat": 22.2852995,
+"lng": 114.1592768,
+"name": "Two International Finance Centre",
+"tags": {
+"building": "yes"
+},
+"half_m": 48
+},
+"https://www.openstreetmap.org/way/26390235": {
+"lat": 39.9235228,
+"lng": 116.3904933,
+"name": "Pavilion of Everlasting Spring (Wanchun-ting)",
+"tags": {
+"amenity": "shelter",
+"building": "yes",
+"historic": "yes"
+},
+"half_m": 9
+},
+"https://www.openstreetmap.org/way/26490011": {
+"lat": 22.2834762,
+"lng": 114.1730058,
+"name": "New Wing",
+"tags": {
+"building": "commercial"
+},
+"half_m": 162
+},
+"https://www.openstreetmap.org/way/27995445": {
+"lat": -25.6950686,
+"lng": -54.4371633,
+"name": "Garganta Del Diablo",
+"tags": {
+"natural": "cliff",
+"waterway": "waterfall"
+},
+"half_m": 178
+},
+"https://www.openstreetmap.org/way/29426072": {
+"lat": -22.9079332,
+"lng": -43.1258687,
+"name": "Niterói Contemporary Art Museum",
+"tags": {
+"building": "yes",
+"tourism": "museum"
+},
+"half_m": 35
+},
+"https://www.openstreetmap.org/way/31781440": {
+"lat": 11.9525237,
+"lng": 121.9301847,
+"name": "Ondus Boracay",
+"tags": {
+"building": "yes",
+"tourism": "hotel"
+},
+"half_m": 34
+},
+"https://www.openstreetmap.org/way/34291839": {
+"lat": 45.9833612,
+"lng": 7.7620516,
+"name": "Riffelsee",
+"tags": {
+"natural": "water",
+"water": "lake"
+},
+"half_m": 58
+},
+"https://www.openstreetmap.org/way/34688952": {
+"lat": 14.1421121,
+"lng": 121.0220633,
+"name": "People's Park in the Sky",
+"tags": {
+"leisure": "park"
+},
+"half_m": 157
+},
+"https://www.openstreetmap.org/way/37664321": {
+"lat": 22.2935925,
+"lng": 114.1695378,
+"name": "Tsim Sha Tsui Clock Tower",
+"tags": {
+"amenity": "clock",
+"building": "service",
+"man_made": "tower"
+},
+"half_m": 7
+},
+"https://www.openstreetmap.org/way/40778038": {
+"lat": 31.2419382,
+"lng": 121.4951673,
+"name": "Oriental Pearl Tower",
+"tags": {
+"building": "yes",
+"man_made": "communications_tower"
+},
+"half_m": 69
+},
+"https://www.openstreetmap.org/way/41720896": {
+"lat": 47.5549573,
+"lng": 10.7494042,
+"name": "Queen Mary's Bridge",
+"tags": {
+"highway": "path",
+"tourism": "attraction"
+},
+"half_m": 15
+},
+"https://www.openstreetmap.org/way/50288686": {
+"lat": 27.1796698,
+"lng": 78.0420345,
+"name": "Mehtab Bagh",
+"tags": {
+"historic": "archaeological_site",
+"leisure": "garden"
+},
+"half_m": 228
+},
+"https://www.openstreetmap.org/way/59156688": {
+"lat": 27.1716834,
+"lng": 78.0421893,
+"name": "Darwaza-i-Rauza",
+"tags": {
+"building": "yes",
+"historic": "monument"
+},
+"half_m": 26
+},
+"https://www.openstreetmap.org/way/61855801": {
+"lat": 37.5544819,
+"lng": 126.9856693,
+"name": "Namsan Cable Car",
+"tags": {},
+"half_m": 275
+},
+"https://www.openstreetmap.org/way/64737553": {
+"lat": 37.982082,
+"lng": 23.7435629,
+"name": "Lycabettus Hill Funicular - Top Station",
+"tags": {
+"building": "train_station"
+},
+"half_m": 11
+},
+"https://www.openstreetmap.org/way/66713401": {
+"lat": 41.4142034,
+"lng": 2.1516022,
+"name": "Park Guell",
+"tags": {
+"historic": "heritage",
+"leisure": "park",
+"tourism": "attraction"
+},
+"half_m": 427
+},
+"https://www.openstreetmap.org/way/79749382": {
+"lat": 48.8621197,
+"lng": 2.28847,
+"name": "Parvise of Freedom and Human Rights",
+"tags": {
+"highway": "pedestrian"
+},
+"half_m": 82
+},
+"https://www.openstreetmap.org/way/89659245": {
+"lat": 25.1482054,
+"lng": 55.1942791,
+"name": "Jumeirah Public Beach",
+"tags": {
+"natural": "beach"
+},
+"half_m": 421
+},
+"https://www.openstreetmap.org/way/89877471": {
+"lat": 35.6895015,
+"lng": 139.69171,
+"name": "Tokyo Metropolitan Government Main Building 1",
+"tags": {
+"building": "public"
+},
+"half_m": 64
+},
+"https://www.openstreetmap.org/way/95161971": {
+"lat": 40.6991123,
+"lng": -74.0395257,
+"name": "Ellis Island Immigration Museum",
+"tags": {
+"building": "yes",
+"historic": "building",
+"tourism": "museum"
+},
+"half_m": 84
+},
+"https://www.openstreetmap.org/way/99468373": {
+"lat": -44.6682183,
+"lng": 167.9270338,
+"name": "Milford Sound Visitor Terminal",
+"tags": {
+"building": "yes"
+},
+"half_m": 46
+},
+"https://www.openstreetmap.org/way/109862851": {
+"lat": 41.0085112,
+"lng": 28.9799976,
+"name": "Hagia Sophia",
+"tags": {
+"amenity": "place_of_worship",
+"building": "church",
+"historic": "church",
+"tourism": "attraction"
+},
+"half_m": 107
+},
+"https://www.openstreetmap.org/way/111530592": {
+"lat": 37.8280188,
+"lng": -122.4818737,
+"name": "Battery Spencer",
+"tags": {
+"historic": "fort",
+"tourism": "ruins"
+},
+"half_m": 64
+},
+"https://www.openstreetmap.org/way/120931817": {
+"lat": 47.5553806,
+"lng": 10.7392721,
+"name": "Ticket-Center Hohenschwangau",
+"tags": {
+"building": "yes"
+},
+"half_m": 18
+},
+"https://www.openstreetmap.org/way/143716612": {
+"lat": 22.2712551,
+"lng": 114.1499859,
+"name": "Peak Tower",
+"tags": {
+"building": "yes"
+},
+"half_m": 40
+},
+"https://www.openstreetmap.org/way/144432989": {
+"lat": 36.0591195,
+"lng": -112.1093345,
+"name": "Grand Canyon Visitor Center (South Rim)",
+"tags": {
+"amenity": "ranger_station",
+"building": "yes",
+"tourism": "information"
+},
+"half_m": 31
+},
+"https://www.openstreetmap.org/way/144432994": {
+"lat": 36.0574585,
+"lng": -112.1376226,
+"name": "El Tovar Hotel",
+"tags": {
+"building": "hotel",
+"tourism": "hotel"
+},
+"half_m": 62
+},
+"https://www.openstreetmap.org/way/151485232": {
+"lat": 34.1025978,
+"lng": -118.3402616,
+"name": "Ovation Hollywood",
+"tags": {},
+"half_m": 167
+},
+"https://www.openstreetmap.org/way/155239864": {
+"lat": 14.115254,
+"lng": 120.9620795,
+"name": "Ninoy Aquino Circle",
+"tags": {
+"highway": "primary"
+},
+"half_m": 12
+},
+"https://www.openstreetmap.org/way/168994091": {
+"lat": 43.8770185,
+"lng": -103.4561319,
+"name": "Grand View Terrace",
+"tags": {
+"highway": "footway"
+},
+"half_m": 30
+},
+"https://www.openstreetmap.org/way/169309443": {
+"lat": 25.194182,
+"lng": 55.2734241,
+"name": "Burj Park",
+"tags": {
+"leisure": "park"
+},
+"half_m": 113
+},
+"https://www.openstreetmap.org/way/170199428": {
+"lat": 37.5785446,
+"lng": 126.9769905,
+"name": "Geunjeongjeon Hall",
+"tags": {
+"building": "yes",
+"historic": "building"
+},
+"half_m": 25
+},
+"https://www.openstreetmap.org/way/170199440": {
+"lat": 37.5759283,
+"lng": 126.9768176,
+"name": "Gwanghwamun Gate",
+"tags": {
+"building": "gatehouse"
+},
+"half_m": 26
+},
+"https://www.openstreetmap.org/way/170199469": {
+"lat": 37.5797503,
+"lng": 126.9759667,
+"name": "Gyeonghoeru Pavilion",
+"tags": {
+"building": "yes",
+"historic": "building"
+},
+"half_m": 27
+},
+"https://www.openstreetmap.org/way/170214301": {
+"lat": 36.011964,
+"lng": -113.8108572,
+"name": "Grand Canyon Skywalk",
+"tags": {
+"highway": "footway"
+},
+"half_m": 16
+},
+"https://www.openstreetmap.org/way/171444052": {
+"lat": 36.0440112,
+"lng": -111.8262065,
+"name": "Desert View Watchtower",
+"tags": {
+"building": "yes",
+"historic": "yes",
+"tourism": "viewpoint"
+},
+"half_m": 6
+},
+"https://www.openstreetmap.org/way/171979084": {
+"lat": 1.2820667,
+"lng": 103.8640021,
+"name": "Supertree Grove",
+"tags": {
+"leisure": "garden",
+"tourism": "attraction"
+},
+"half_m": 167
+},
+"https://www.openstreetmap.org/way/174994339": {
+"lat": 36.0614317,
+"lng": -112.211292,
+"name": "Hermits Rest Access",
+"tags": {
+"highway": "service"
+},
+"half_m": 129
+},
+"https://www.openstreetmap.org/way/183602168": {
+"lat": 48.8556731,
+"lng": 2.2875819,
+"name": "Pont de Bir-Hakeim",
+"tags": {
+"man_made": "bridge"
+},
+"half_m": 133
+},
+"https://www.openstreetmap.org/way/193989909": {
+"lat": -33.855468,
+"lng": 151.2102921,
+"name": "Hickson Road Reserve",
+"tags": {
+"leisure": "park"
+},
+"half_m": 46
+},
+"https://www.openstreetmap.org/way/207299874": {
+"lat": -33.8498568,
+"lng": 151.21391,
+"name": "Jeffrey St Wharf",
+"tags": {
+"man_made": "pier"
+},
+"half_m": 18
+},
+"https://www.openstreetmap.org/way/211285890": {
+"lat": 48.6359741,
+"lng": -1.5114044,
+"name": "Mont Saint-Michel",
+"tags": {
+"natural": "coastline",
+"place": "islet",
+"tourism": "attraction"
+},
+"half_m": 184
+},
+"https://www.openstreetmap.org/way/215801333": {
+"lat": 41.8901896,
+"lng": 12.4924174,
+"name": "Colosseum",
+"tags": {
+"highway": "pedestrian"
+},
+"half_m": 140
+},
+"https://www.openstreetmap.org/way/221210833": {
+"lat": 48.6175473,
+"lng": -1.5123118,
+"name": "Barrage du Mont Saint-Michel",
+"tags": {
+"highway": "pedestrian",
+"waterway": "dam"
+},
+"half_m": 72
+},
+"https://www.openstreetmap.org/way/221601969": {
+"lat": 47.5575482,
+"lng": 10.7495224,
+"name": "Neuschwanstein Castle",
+"tags": {
+"historic": "castle",
+"tourism": "attraction"
+},
+"half_m": 90
+},
+"https://www.openstreetmap.org/way/228284686": {
+"lat": 13.4237688,
+"lng": 103.8561521,
+"name": "Phnom Bakheng",
+"tags": {
+"historic": "ruins",
+"tourism": "attraction"
+},
+"half_m": 123
+},
+"https://www.openstreetmap.org/way/229027411": {
+"lat": 37.5805453,
+"lng": 127.0072143,
+"name": "Naksan park",
+"tags": {
+"leisure": "park"
+},
+"half_m": 316
+},
+"https://www.openstreetmap.org/way/238456698": {
+"lat": 38.8939415,
+"lng": -77.0365501,
+"name": "The Ellipse",
+"tags": {
+"leisure": "park"
+},
+"half_m": 212
+},
+"https://www.openstreetmap.org/way/241004747": {
+"lat": 43.0851404,
+"lng": -79.0796926,
+"name": "Skylon Tower",
+"tags": {
+"building": "yes",
+"man_made": "tower",
+"tourism": "attraction"
+},
+"half_m": 25
+},
+"https://www.openstreetmap.org/way/241500748": {
+"lat": 43.0869371,
+"lng": -79.0688057,
+"name": "Prospect Point Observation Tower",
+"tags": {
+"building": "yes",
+"tourism": "attraction"
+},
+"half_m": 11
+},
+"https://www.openstreetmap.org/way/242668128": {
+"lat": 35.5012871,
+"lng": 138.8013556,
+"name": "Chureito Pagoda",
+"tags": {
+"building": "pagoda",
+"man_made": "tower"
+},
+"half_m": 9
+},
+"https://www.openstreetmap.org/way/249320452": {
+"lat": 13.1450399,
+"lng": 123.7564367,
+"name": "Legazpi Boulevard",
+"tags": {
+"highway": "tertiary"
+},
+"half_m": 129
+},
+"https://www.openstreetmap.org/way/256225995": {
+"lat": 51.1843249,
+"lng": -1.8573325,
+"name": "Stonehenge Visitor Centre",
+"tags": {
+"building": "yes",
+"tourism": "information"
+},
+"half_m": 46
+},
+"https://www.openstreetmap.org/way/261847135": {
+"lat": 35.5227393,
+"lng": 138.7453512,
+"name": "OISHI PARK CAFE",
+"tags": {
+"amenity": "restaurant",
+"building": "yes"
+},
+"half_m": 14
+},
+"https://www.openstreetmap.org/way/304115747": {
+"lat": -38.6621394,
+"lng": 143.1051255,
+"name": "Twelve Apostles - Visitor Facility",
+"tags": {
+"building": "leisure"
+},
+"half_m": 23
+},
+"https://www.openstreetmap.org/way/306433560": {
+"lat": 11.1567018,
+"lng": 119.3211761,
+"name": "Small Lagoon",
+"tags": {
+"natural": "water",
+"tourism": "yes",
+"water": "lagoon"
+},
+"half_m": 92
+},
+"https://www.openstreetmap.org/way/310318567": {
+"lat": 27.1798217,
+"lng": 78.0210426,
+"name": "Agra Fort",
+"tags": {
+"historic": "fort"
+},
+"half_m": 512
+},
+"https://www.openstreetmap.org/way/328246855": {
+"lat": 40.7030721,
+"lng": -73.9962595,
+"name": "Pier 1 Playground",
+"tags": {
+"leisure": "playground"
+},
+"half_m": 19
+},
+"https://www.openstreetmap.org/way/328253995": {
+"lat": 40.7043783,
+"lng": -73.9905922,
+"name": "Pebble Beach",
+"tags": {
+"natural": "beach"
+},
+"half_m": 19
+},
+"https://www.openstreetmap.org/way/330187862": {
+"lat": 25.0313132,
+"lng": 121.5619467,
+"name": "Forty-four South Village",
+"tags": {
+"tourism": "attraction"
+},
+"half_m": 51
+},
+"https://www.openstreetmap.org/way/350317405": {
+"lat": 26.9948965,
+"lng": 88.2853304,
+"name": "Tiger Hill",
+"tags": {
+"man_made": "tower",
+"tourism": "viewpoint"
+},
+"half_m": 7
+},
+"https://www.openstreetmap.org/way/359114074": {
+"lat": 16.0256556,
+"lng": 108.0303402,
+"name": "Suoi Mo Station",
+"tags": {
+"building": "yes"
+},
+"half_m": 42
+},
+"https://www.openstreetmap.org/way/375257537": {
+"lat": 27.175009,
+"lng": 78.0420903,
+"name": "Taj Mahal",
+"tags": {
+"building": "yes",
+"historic": "tomb",
+"tourism": "attraction"
+},
+"half_m": 74
+},
+"https://www.openstreetmap.org/way/386649647": {
+"lat": 25.2354561,
+"lng": 55.3003673,
+"name": "Dubai Frame",
+"tags": {
+"building": "yes",
+"tourism": "museum"
+},
+"half_m": 52
+},
+"https://www.openstreetmap.org/way/416015828": {
+"lat": -44.6708098,
+"lng": 167.9225262,
+"name": "Milford Foreshore Walk",
+"tags": {
+"highway": "path"
+},
+"half_m": 69
+},
+"https://www.openstreetmap.org/way/420548287": {
+"lat": 43.0792141,
+"lng": -79.0790898,
+"name": "Table Rock Centre",
+"tags": {
+"building": "yes"
+},
+"half_m": 81
+},
+"https://www.openstreetmap.org/way/421573191": {
+"lat": 25.0268697,
+"lng": 121.5741775,
+"name": "Six Boulders Photographing Platform",
+"tags": {
+"leisure": "park"
+},
+"half_m": 13
+},
+"https://www.openstreetmap.org/way/442128059": {
+"lat": 37.9673634,
+"lng": 23.7213682,
+"name": "Philopappos Monument",
+"tags": {
+"building": "yes",
+"historic": "archaeological_site",
+"tourism": "attraction"
+},
+"half_m": 15
+},
+"https://www.openstreetmap.org/way/446646206": {
+"lat": 25.1970352,
+"lng": 55.2742132,
+"name": "Burj Khalifa",
+"tags": {
+"building": "yes",
+"tourism": "attraction"
+},
+"half_m": 108
+},
+"https://www.openstreetmap.org/way/515556511": {
+"lat": 11.1547407,
+"lng": 119.3202641,
+"name": "Big Lagoon",
+"tags": {
+"natural": "water",
+"water": "lagoon"
+},
+"half_m": 236
+},
+"https://www.openstreetmap.org/way/515955201": {
+"lat": 40.691944,
+"lng": -74.0556304,
+"name": "Liberation Monument",
+"tags": {
+"historic": "memorial"
+},
+"half_m": 15
+},
+"https://www.openstreetmap.org/way/530421173": {
+"lat": -22.9601523,
+"lng": -43.2109632,
+"name": "Parque Lage Aquarium",
+"tags": {
+"building": "yes",
+"tourism": "aquarium"
+},
+"half_m": 8
+},
+"https://www.openstreetmap.org/way/540610100": {
+"lat": -8.3913836,
+"lng": 115.630631,
+"name": "Pura Penataran Agung Lempuyang",
+"tags": {
+"amenity": "place_of_worship",
+"tourism": "attraction"
+},
+"half_m": 112
+},
+"https://www.openstreetmap.org/way/542163312": {
+"lat": -25.6949109,
+"lng": -54.4361531,
+"name": "Garganta do Diabo",
+"tags": {
+"natural": "cliff",
+"waterway": "waterfall"
+},
+"half_m": 151
+},
+"https://www.openstreetmap.org/way/552851967": {
+"lat": 13.1789128,
+"lng": 123.6714745,
+"name": "Sumlang Lake",
+"tags": {
+"natural": "water",
+"water": "pond"
+},
+"half_m": 241
+},
+"https://www.openstreetmap.org/way/554057521": {
+"lat": 35.710107,
+"lng": 139.798931,
+"name": "Azuma Bridge",
+"tags": {
+"man_made": "bridge"
+},
+"half_m": 87
+},
+"https://www.openstreetmap.org/way/555763409": {
+"lat": 34.2972997,
+"lng": 132.3181348,
+"name": "The Great Torii",
+"tags": {
+"building": "religious",
+"historic": "yes",
+"tourism": "attraction"
+},
+"half_m": 13
+},
+"https://www.openstreetmap.org/way/576119742": {
+"lat": 11.3220821,
+"lng": 119.422056,
+"name": "Nacpan Beach",
+"tags": {
+"natural": "beach"
+},
+"half_m": 1636
+},
+"https://www.openstreetmap.org/way/614955542": {
+"lat": -13.169766,
+"lng": -72.5339121,
+"name": "Sun Gate",
+"tags": {
+"historic": "ruins"
+},
+"half_m": 15
+},
+"https://www.openstreetmap.org/way/683416736": {
+"lat": 15.9949242,
+"lng": 107.9962304,
+"name": "Golden Bridge",
+"tags": {
+"highway": "path",
+"tourism": "attraction"
+},
+"half_m": 59
+},
+"https://www.openstreetmap.org/way/713565776": {
+"lat": 40.7129992,
+"lng": -74.0131894,
+"name": "One World Trade Center",
+"tags": {
+"building": "commercial",
+"tourism": "attraction"
+},
+"half_m": 62
+},
+"https://www.openstreetmap.org/way/744348814": {
+"lat": 35.6571906,
+"lng": 139.7482124,
+"name": "Zōjōji",
+"tags": {
+"amenity": "place_of_worship"
+},
+"half_m": 206
+},
+"https://www.openstreetmap.org/way/779115892": {
+"lat": -25.7011555,
+"lng": -54.4450054,
+"name": "Estación Garganta",
+"tags": {
+"building": "yes"
+},
+"half_m": 10
+},
+"https://www.openstreetmap.org/way/895331046": {
+"lat": 34.1346038,
+"lng": -118.3214302,
+"name": "Mount Lee Drive",
+"tags": {
+"highway": "service"
+},
+"half_m": 9
+},
+"https://www.openstreetmap.org/way/896851218": {
+"lat": 34.1269048,
+"lng": -118.3258698,
+"name": "Lake Hollywood Park",
+"tags": {
+"leisure": "park"
+},
+"half_m": 93
+},
+"https://www.openstreetmap.org/way/952687107": {
+"lat": 34.9668043,
+"lng": 135.7708417,
+"name": "Inari Station",
+"tags": {
+"building": "train_station"
+},
+"half_m": 14
+},
+"https://www.openstreetmap.org/way/1020887825": {
+"lat": 13.7457842,
+"lng": 100.4903861,
+"name": "Tha Tien Pier",
+"tags": {
+"man_made": "pier"
+},
+"half_m": 55
+},
+"https://www.openstreetmap.org/way/1087781167": {
+"lat": 48.8695714,
+"lng": 2.3085932,
+"name": "Rond-Point des Champs-Élysées",
+"tags": {
+"highway": "pedestrian"
+},
+"half_m": 11
+},
+"https://www.openstreetmap.org/way/1159328965": {
+"lat": 25.0339453,
+"lng": 121.5645469,
+"name": "Taipei 101",
+"tags": {
+"building": "yes",
+"tourism": "attraction"
+},
+"half_m": 101
+},
+"https://www.openstreetmap.org/way/1306168429": {
+"lat": 34.2965382,
+"lng": 132.3193001,
+"name": "Itsukushima Shrine",
+"tags": {
+"boundary": "protected_area"
+},
+"half_m": 239
+},
+"https://www.openstreetmap.org/way/1308939774": {
+"lat": -33.8581279,
+"lng": 151.2101146,
+"name": "Overseas Passenger Terminal",
+"tags": {},
+"half_m": 148
+},
+"https://www.openstreetmap.org/way/1384916514": {
+"lat": 34.9669868,
+"lng": 135.7856111,
+"name": "一ノ峰",
+"tags": {
+"place": "locality"
+},
+"half_m": 52
+},
+"https://www.openstreetmap.org/way/1479398647": {
+"lat": 20.8437984,
+"lng": 107.0910899,
+"name": "Surprise Cave",
+"tags": {
+"highway": "path"
+},
+"half_m": 34
+},
+"https://www.openstreetmap.org/way/1483823682": {
+"lat": 22.2870742,
+"lng": 114.1612046,
+"name": "Central Star Ferry Pier",
+"tags": {
+"building": "transportation"
+},
+"half_m": 49
+},
+"https://www.openstreetmap.org/way/1568419131": {
+"lat": 50.0908109,
+"lng": 14.4016545,
+"name": "Prague Castle",
+"tags": {
+"historic": "castle"
+},
+"half_m": 306
+},
+"https://www.openstreetmap.org/way/1591393591": {
+"lat": -13.1652622,
+"lng": -72.5446537,
+"name": "Casa del Guardian",
+"tags": {
+"building": "yes"
+},
+"half_m": 6
+},
+"https://www.openstreetmap.org/relation/2138398": {
+"lat": -22.9716284,
+"lng": -43.2090696,
+"name": "Rodrigo de Freitas Lagoon",
+"tags": {
+"natural": "water",
+"water": "lagoon"
+},
+"half_m": 1334
+},
+"https://www.openstreetmap.org/relation/2389631": {
+"lat": 40.6886726,
+"lng": -74.0193961,
+"name": "Governors Island",
+"tags": {
+"leisure": "park",
+"place": "island"
+},
+"half_m": 798
+},
+"https://www.openstreetmap.org/relation/3695755": {
+"lat": 40.7034606,
+"lng": -74.0167714,
+"name": "Castle Clinton",
+"tags": {
+"building": "yes",
+"historic": "fort"
+},
+"half_m": 44
+},
+"https://www.openstreetmap.org/relation/5501517": {
+"lat": 37.5797662,
+"lng": 126.9769021,
+"name": "Gyeongbokgung Palace",
+"tags": {
+"historic": "castle",
+"tourism": "attraction"
+},
+"half_m": 515
+},
+"https://www.openstreetmap.org/relation/5504536": {
+"lat": 37.8105085,
+"lng": -122.4771042,
+"name": "Fort Point",
+"tags": {
+"building": "fort",
+"historic": "fort",
+"tourism": "attraction"
+},
+"half_m": 58
+},
+"https://www.openstreetmap.org/relation/5514745": {
+"lat": -22.9756944,
+"lng": -43.1809959,
+"name": "Copacabana Beach",
+"tags": {
+"natural": "beach"
+},
+"half_m": 1448
+},
+"https://www.openstreetmap.org/relation/5548032": {
+"lat": -22.9454002,
+"lng": -43.1799244,
+"name": "Botafogo Beach",
+"tags": {
+"natural": "beach"
+},
+"half_m": 347
+},
+"https://www.openstreetmap.org/relation/5672803": {
+"lat": 37.5727402,
+"lng": 126.9767418,
+"name": "Gwanghwamun Square",
+"tags": {
+"highway": "pedestrian",
+"tourism": "attraction"
+},
+"half_m": 264
+},
+"https://www.openstreetmap.org/relation/7157639": {
+"lat": 22.2548273,
+"lng": 113.9062973,
+"name": "Po Lin Monastery",
+"tags": {
+"amenity": "place_of_worship"
+},
+"half_m": 266
+},
+"https://www.openstreetmap.org/relation/7708297": {
+"lat": 41.4044564,
+"lng": 2.1755696,
+"name": "Plaça de Gaudí",
+"tags": {
+"leisure": "park"
+},
+"half_m": 92
+},
+"https://www.openstreetmap.org/relation/8633977": {
+"lat": -20.2425723,
+"lng": -67.6251359,
+"name": "Isla Incahuasi",
+"tags": {
+"natural": "bare_rock",
+"tourism": "attraction"
+},
+"half_m": 495
+},
+"https://www.openstreetmap.org/relation/8847697": {
+"lat": 39.9073385,
+"lng": 116.3912648,
+"name": "Gate of Heavenly Peace",
+"tags": {
+"building": "gatehouse",
+"historic": "city_gate"
+},
+"half_m": 63
+},
+"https://www.openstreetmap.org/relation/9090169": {
+"lat": 11.1748725,
+"lng": 119.2812452,
+"name": "Matinloc Island",
+"tags": {
+"place": "island"
+},
+"half_m": 4455
+},
+"https://www.openstreetmap.org/relation/9194723": {
+"lat": 41.4035047,
+"lng": 2.1742801,
+"name": "Basilica of the Holy Family",
+"tags": {
+"amenity": "place_of_worship",
+"building": "church",
+"historic": "church",
+"tourism": "attraction"
+},
+"half_m": 79
+},
+"https://www.openstreetmap.org/relation/9440752": {
+"lat": 35.4187089,
+"lng": 138.8753904,
+"name": "Lake Yamanaka",
+"tags": {
+"natural": "water",
+"water": "lake"
+},
+"half_m": 2623
+},
+"https://www.openstreetmap.org/relation/9440754": {
+"lat": 35.4643107,
+"lng": 138.5857173,
+"name": "Lake Motosu",
+"tags": {
+"natural": "water",
+"water": "lake"
+},
+"half_m": 2013
+},
+"https://www.openstreetmap.org/relation/9596872": {
+"lat": -33.8571177,
+"lng": 151.2151583,
+"name": "Sydney Opera House",
+"tags": {
+"amenity": "arts_centre",
+"building": "civic",
+"tourism": "attraction"
+},
+"half_m": 113
+},
+"https://www.openstreetmap.org/relation/11371481": {
+"lat": 13.7513281,
+"lng": 100.4920362,
+"name": "Phra Borom Maha Ratchawang Subdistrict",
+"tags": {
+"boundary": "administrative"
+},
+"half_m": 1271
+},
+"https://www.openstreetmap.org/relation/12982355": {
+"lat": 43.7230066,
+"lng": 10.3966324,
+"name": "Leaning Tower of Pisa",
+"tags": {
+"building": "yes",
+"historic": "yes",
+"man_made": "tower",
+"tourism": "attraction"
+},
+"half_m": 12
+},
+"https://www.openstreetmap.org/relation/13669605": {
+"lat": 14.0096278,
+"lng": 120.9976901,
+"name": "Taal Crater Lake",
+"tags": {
+"natural": "water",
+"water": "lake"
+},
+"half_m": 914
+},
+"https://www.openstreetmap.org/relation/14724293": {
+"lat": 36.8762446,
+"lng": -111.5024714,
+"name": "Handicap Parking",
+"tags": {
+"amenity": "parking"
+},
+"half_m": 9
+},
+"https://www.openstreetmap.org/relation/15101039": {
+"lat": 9.798803,
+"lng": 124.167444,
+"name": "Chocolate Hills Complex",
+"tags": {},
+"half_m": 67
+},
+"https://www.openstreetmap.org/relation/15975689": {
+"lat": 36.1060657,
+"lng": -112.0946938,
+"name": "Phantom Ranch Lodge and Canteen",
+"tags": {
+"building": "yes",
+"tourism": "hotel"
+},
+"half_m": 17
+},
+"https://www.openstreetmap.org/relation/16783121": {
+"lat": 29.9945706,
+"lng": 31.1192355,
+"name": "Grand Egyptian Museum",
+"tags": {
+"building": "museum",
+"tourism": "museum"
+},
+"half_m": 357
+},
+"https://www.openstreetmap.org/relation/18055570": {
+"lat": 41.0054066,
+"lng": 28.9766495,
+"name": "Blue Mosque",
+"tags": {
+"amenity": "place_of_worship",
+"building": "mosque",
+"historic": "mosque",
+"tourism": "attraction"
+},
+"half_m": 89
+},
+"https://www.openstreetmap.org/relation/21322658": {
+"lat": 38.8995119,
+"lng": -77.0365382,
+"name": "Lafayette Square",
+"tags": {
+"boundary": "national_park",
+"leisure": "park"
+},
+"half_m": 135
+}
+}

@@ -1,0 +1,407 @@
+{
+"icon:Q1723814|Canlaon City, Negros Oriental": {
+"lat": 10.386953,
+"lng": 123.2186238,
+"cls": "place/city",
+"osm": "Canlaon, Negros Oriental, Negros Island Region, 6223, Philip"
+},
+"icon:Q1723814|Mambukal Resort, Murcia, Negros Occidental": {
+"lat": 10.5112729,
+"lng": 123.1045107,
+"cls": "leisure/resort",
+"osm": "Mambukal Spring Resort, Mambukal Falls trail, Mambukal, Mino"
+},
+"icon:Q1723814|La Castellana, Negros Occidental": {
+"lat": 10.3230498,
+"lng": 123.0187418,
+"cls": "boundary/administrative",
+"osm": "La Castellana, Negros Occidental, Negros Island Region, 6131"
+},
+"icon:Q473435|Irosin, Sorsogon": {
+"lat": 12.7038417,
+"lng": 124.0320966,
+"cls": "place/town",
+"osm": "Irosin, Sorsogon, Bicol Region, 4707, Philippines"
+},
+"icon:Q473435|Bulusan Lake, Sorsogon": {
+"lat": 12.7533016,
+"lng": 124.0940229,
+"cls": "water/lake",
+"osm": "Bulusan Lake, San Roque, Sorsogon, Bicol Region, 4704, Phili"
+},
+"icon:Q473435|Bulusan, Sorsogon": {
+"lat": 12.7517375,
+"lng": 124.1352434,
+"cls": "place/town",
+"osm": "Bulusan, Sorsogon, Bicol Region, 4704, Philippines"
+},
+"icon:Q473435|Casiguran, Sorsogon": {
+"lat": 12.8719998,
+"lng": 124.0067371,
+"cls": "place/town",
+"osm": "Casiguran, Sorsogon, Bicol Region, 4703, Philippines"
+},
+"wikidata:Q128841|Yunohira Observatory, Kagoshima": null,
+"wikidata:Q128841|Sakurajima Ferry Terminal": {
+"lat": 31.5965341,
+"lng": 130.5628009,
+"cls": "amenity/ferry_terminal",
+"osm": "Sakurajima Ferry Terminal, 鹿児島港臨港道路, Yasui-cho, Chuo, Kagosh"
+},
+"wikidata:Q128841|Sakurajima Visitor Center": null,
+"wikidata:Q128841|Kagoshima Aquarium": {
+"lat": 31.5961446,
+"lng": 130.5627627,
+"cls": "highway/bus_stop",
+"osm": "Kagoshima aquarium, 鹿児島港臨港道路, Yasui-cho, Chuo, Kagoshima, Ka"
+},
+"wikidata:Q128841|Shiroyama Observatory, Kagoshima": null,
+"wikidata:Q128841|Arimura Lava Observatory": {
+"lat": 31.5543241,
+"lng": 130.677654,
+"cls": "tourism/attraction",
+"osm": "Arimura lava Observatory, National Highway Route 224, Arimur"
+},
+"icon:popocatepetl|Amecameca de Juárez": {
+"lat": 19.1256011,
+"lng": -98.769633,
+"cls": "landuse/residential",
+"osm": "Amecameca de Juárez, Amecameca, State of Mexico, 56900, Mexi"
+},
+"icon:popocatepetl|Paso de Cortés": {
+"lat": -34.2044821,
+"lng": -54.7739643,
+"cls": "place/locality",
+"osm": "Paso de Cortés, Maldonado, 20500, Uruguay"
+},
+"icon:popocatepetl|San Pedro Cholula": {
+"lat": 19.0724114,
+"lng": -98.3223671,
+"cls": "boundary/administrative",
+"osm": "San Pedro Cholula, Puebla, Mexico"
+},
+"icon:mount-merapi|Kaliurang, Sleman": {
+"lat": -7.6005217,
+"lng": 110.4256299,
+"cls": "place/hamlet",
+"osm": "Kaliurang Barat, Hargobinangun, Pakem, Sleman Regency, Speci"
+},
+"icon:mount-merapi|Ketep Pass": {
+"lat": -7.4953159,
+"lng": 110.3815188,
+"cls": "tourism/viewpoint",
+"osm": "ketep pass, Ketep - Kopeng, Kenayan Wetan, Ketep, Garon Bany"
+},
+"icon:mount-merapi|Kaliadem, Sleman": {
+"lat": -7.5904735,
+"lng": 110.4489791,
+"cls": "place/hamlet",
+"osm": "Kaliadem, Kepuhharjo, Cangkringan, Sleman Regency, Special R"
+},
+"icon:mount-aso|Kusasenri": {
+"lat": 32.8849747,
+"lng": 131.0502492,
+"cls": "tourism/attraction",
+"osm": "Kusasenri Observatory, 阿蘇吉田線, Kurokawa, Aso, Kumamoto Prefec"
+},
+"icon:mount-aso|Aso Volcano Museum": {
+"lat": 32.8855288,
+"lng": 131.0521419,
+"cls": "tourism/museum",
+"osm": "Aso Volcano Museum, 阿蘇吉田線, Kurokawa, Aso, Kumamoto Prefectur"
+},
+"icon:mount-aso|Daikanbo, Aso": {
+"lat": 32.9963743,
+"lng": 131.0672259,
+"cls": "natural/peak",
+"osm": "Daikanbo lookout, Aso, Kumamoto Prefecture, Japan"
+},
+"icon:mount-aso|Aso Station, Kumamoto": {
+"lat": 32.9373742,
+"lng": 131.0800531,
+"cls": "railway/station",
+"osm": "Aso, 阿蘇停車場線, Kurabaru, Aso, Kumamoto Prefecture, 869-2225, J"
+},
+"icon:mount-batur|Penelokan, Kintamani": {
+"lat": -8.2840875,
+"lng": 115.3649658,
+"cls": "place/hamlet",
+"osm": "Penelokan, Batur Tengah, Kintamani, Bangli, Bali, 80652, Ind"
+},
+"icon:mount-batur|Toya Bungkah": null,
+"icon:mount-batur|Kintamani, Bali": {
+"lat": -8.2495163,
+"lng": 115.3482233,
+"cls": "boundary/administrative",
+"osm": "Kintamani, Bangli, Bali, Indonesia"
+},
+"wikidata:Q235539|Whitney Portal": {
+"lat": 36.589185,
+"lng": -118.2270475,
+"cls": "place/hamlet",
+"osm": "Whitney Portal, Inyo County, California, United States"
+},
+"wikidata:Q235539|Mobius Arch, Alabama Hills": null,
+"wikidata:Q235539|Lone Pine, California": {
+"lat": 36.583176,
+"lng": -118.078327,
+"cls": "boundary/census",
+"osm": "Lone Pine, Inyo County, California, 93545, United States"
+},
+"icon:Q39739|Laguna de Horcones, Mendoza": {
+"lat": -33.3164386,
+"lng": -68.7508506,
+"cls": "highway/residential",
+"osm": "Laguna de Horcones, Distrito El Carrizal, Departamento Luján"
+},
+"icon:Q39739|Puente del Inca, Mendoza": {
+"lat": -32.8265027,
+"lng": -69.9112014,
+"cls": "natural/arch",
+"osm": "Puente del Inca, Distrito Potrerillos, Departamento Luján de"
+},
+"icon:Q39739|Plaza de Mulas": {
+"lat": -32.648756,
+"lng": -70.0579685,
+"cls": "place/locality",
+"osm": "Plaza de Mulas, Distrito Las Cuevas, Departamento Las Heras,"
+},
+"icon:Q503433|Imlil, Morocco": {
+"lat": 31.7554271,
+"lng": -7.0121066,
+"cls": "boundary/administrative",
+"osm": "Imlil, caïdat d'Imi-Nifri, cercle d'Oultana, Azilal Province"
+},
+"icon:Q503433|Refuge du Toubkal": {
+"lat": 31.0634848,
+"lng": -7.9375556,
+"cls": "tourism/alpine_hut",
+"osm": "Refuge CAF du Toubkal, Arumd-Sidi Chamarouch-CAF Refuge, Sid"
+},
+"icon:Q503433|Aroumd, Morocco": {
+"lat": 31.1257229,
+"lng": -7.9167884,
+"cls": "place/village",
+"osm": "Aroumd, Asni, Caïdat d'Asni, Cercle d'Asni, Al Haouz Provinc"
+},
+"wikidata:Q1465660|Blue Moon Valley, Lijiang": {
+"lat": 27.1293772,
+"lng": 100.2419291,
+"cls": "tourism/attraction",
+"osm": "Blue Moon Valley, S223, Shangbaishui, Daju, Yulong Nakhi Aut"
+},
+"wikidata:Q1465660|Yak Meadow, Lijiang": {
+"lat": 27.1702126,
+"lng": 100.2417741,
+"cls": "natural/grassland",
+"osm": "Yak Meadow, Daju, Yulong Nakhi Autonomous County, Lijiang Ci"
+},
+"wikidata:Q1465660|Black Dragon Pool, Lijiang": {
+"lat": 26.8869352,
+"lng": 100.2330994,
+"cls": "tourism/attraction",
+"osm": "Black Dragon Pool, 1, The Five-Arch Bridge, Yuhexiacun, Xi'a"
+},
+"wikidata:Q1465660|Lijiang Old Town": {
+"lat": 26.8784602,
+"lng": 100.2330578,
+"cls": "tourism/museum",
+"osm": "Old Town of Lijiang History and Culture Exhibition Hall, Jis"
+},
+"icon:kilauea|Kilauea Visitor Center": {
+"lat": 19.429582,
+"lng": -155.257055,
+"cls": "information/office",
+"osm": "Kilauea Visitor Center, Crater Rim Drive, Hawaiʻi County, Ha"
+},
+"icon:kilauea|Volcano House, Hawaii": {
+"lat": 19.4287122,
+"lng": -155.2583238,
+"cls": "tourism/hotel",
+"osm": "Volcano House, 1, Crater Rim Drive, Hawaiʻi County, Hawaii, "
+},
+"icon:kilauea|Uēkahuna, Hawaii": {
+"lat": 19.4193868,
+"lng": -155.289021,
+"cls": "tourism/viewpoint",
+"osm": "Uekahuna, Crater Rim Trail, Hawaiʻi County, Hawaii, 96718, U"
+},
+"icon:kilauea|Keanakakoi Crater": {
+"lat": 19.3999588,
+"lng": -155.2636531,
+"cls": "natural/cliff",
+"osm": "Keanakākoʻi Crater, Hawaiʻi County, Hawaii, United States"
+},
+"icon:Q524|Herculaneum archaeological site": {
+"lat": 40.805364,
+"lng": 14.347113,
+"cls": "historic/archaeological_site",
+"osm": "Herculaneum, Vico Sacramento, Ercolano, Naples, Campania, 80"
+},
+"icon:Q524|Pompeii archaeological park": {
+"lat": 40.7474268,
+"lng": 14.4852293,
+"cls": "shop/ticket",
+"osm": "Archaeological Park of Pompeii - Ticket Office Piazza Esedra"
+},
+"icon:Q524|Castel dell'Ovo, Naples": {
+"lat": 40.8277417,
+"lng": 14.2480285,
+"cls": "building/yes",
+"osm": "Castle dell'Ovo, Piazzetta Marinari, Pizzofalcone, San Ferdi"
+},
+"icon:Q524|Sorrento, Italy": {
+"lat": 40.624906,
+"lng": 14.374836,
+"cls": "boundary/administrative",
+"osm": "Sorrento, Naples, Campania, 80067, Italy"
+},
+"wikidata:Q455963|Lake Agco, Kidapawan": {
+"lat": 7.0174389,
+"lng": 125.223141,
+"cls": "water/lake",
+"osm": "Lake Agco, Kidapawan, Cotabato, Soccsksargen, 9400, Philippi"
+},
+"wikidata:Q455963|Kapatagan, Digos": {
+"lat": 6.9284447,
+"lng": 125.3428418,
+"cls": "place/town",
+"osm": "Kapatagan, Digos, Davao del Sur, Davao Region, 8002, Philipp"
+},
+"wikidata:Q455963|Kidapawan City": {
+"lat": 7.0090726,
+"lng": 125.0909315,
+"cls": "boundary/administrative",
+"osm": "Kidapawan, Cotabato, Soccsksargen, 9400, Philippines"
+},
+"icon:Q60967|Kundasang, Sabah": {
+"lat": 5.9857273,
+"lng": 116.5744809,
+"cls": "place/town",
+"osm": "Kundasang, Ranau, West Coast Division, Sabah, 89308, Malaysi"
+},
+"icon:Q60967|Pekan Nabalu, Sabah": {
+"lat": 6.0282512,
+"lng": 116.4629369,
+"cls": "place/town",
+"osm": "Pekan Nabalu, Kota Belud, West Coast Division, Sabah, Malays"
+},
+"icon:Q60967|Kinabalu Park Headquarters": null,
+"icon:yushan|Zhushan Station, Alishan": {
+"lat": 23.5101762,
+"lng": 120.8230003,
+"cls": "railway/station",
+"osm": "Zhushan, Zhushan Forest Road, Zhaoping, Zhongzheng Village, "
+},
+"icon:yushan|Alishan Forest Recreation Area": {
+"lat": 23.5324503,
+"lng": 120.8050533,
+"cls": "leisure/nature_reserve",
+"osm": "Alishan National Forest Recreation Area, Alishan Township, C"
+},
+"icon:yushan|Tataka, Nantou": {
+"lat": 23.4872132,
+"lng": 120.8894921,
+"cls": "highway/bus_stop",
+"osm": "Tataka, Alishan Highway, Shangdongbu, Tongfu Village, Xinyi "
+},
+"icon:Q5642786|Seongpanak, Jeju": {
+"lat": 33.3851,
+"lng": 126.6204404,
+"cls": "highway/bus_stop",
+"osm": "Seongpanak, 516-ro, Gyorae-ri, Jocheon, Jeju, 63345, South K"
+},
+"icon:Q5642786|Gwaneumsa, Jeju": {
+"lat": 33.4216061,
+"lng": 126.5497809,
+"cls": "information/office",
+"osm": "Gwaneumsa Information Center, Sallokbuk-ro, Ara-dong, Jeju, "
+},
+"icon:Q5642786|Eorimok, Jeju": {
+"lat": 33.3916274,
+"lng": 126.4953,
+"cls": "tourism/attraction",
+"osm": "Eorimok, Eorimok Hiking Trail, Nohyeong-dong, Jeju, 63077, S"
+},
+"icon:Q5642786|Yeongsil, Jeju": {
+"lat": 33.3403971,
+"lng": 126.4799871,
+"cls": "highway/bus_stop",
+"osm": "Yeongsil Bus Stop, Jungmun-dong, Seogwipo-si, Jeju, 63554, S"
+},
+"icon:Q215138|El Chaltén": {
+"lat": -49.3319564,
+"lng": -72.8860438,
+"cls": "boundary/administrative",
+"osm": "El Chalten, Municipio de El Chaltén, Lago Argentino, Santa C"
+},
+"icon:Q215138|Laguna de los Tres": {
+"lat": -51.1055733,
+"lng": -73.2906372,
+"cls": "water/lake",
+"osm": "Laguna de los Tres, Torres del Paine, Provincia de Última Es"
+},
+"icon:Q200935|Yungay, Ancash": {
+"lat": -9.1513178,
+"lng": -77.6812099,
+"cls": "boundary/administrative",
+"osm": "Province of Yungay, Ancash, Peru"
+},
+"icon:Q200935|Laguna Llanganuco": {
+"lat": -9.0608105,
+"lng": -77.6273408,
+"cls": "water/lake",
+"osm": "Llanganuco Orconcocha, Yungay, Province of Yungay, Ancash, P"
+},
+"icon:mount-ararat|Khor Virap": {
+"lat": 39.8783884,
+"lng": 44.5763497,
+"cls": "amenity/place_of_worship",
+"osm": "Khor Virap, road to Khor Virap, Vedi community, Ararat Provi"
+},
+"icon:mount-ararat|Doğubayazıt": {
+"lat": 39.5483366,
+"lng": 44.0793593,
+"cls": "boundary/administrative",
+"osm": "Doğubayazıt, Ağrı, Eastern Anatolia Region, 04400, Turkey"
+},
+"icon:Q679590|Penanjakan": {
+"lat": -7.9037251,
+"lng": 112.9521356,
+"cls": "natural/peak",
+"osm": "Penanjakan, Pasuruan, East Java, 67254, Indonesia"
+},
+"icon:Q679590|Cemoro Lawang": null,
+"icon:Q679590|Bukit Kingkong, Bromo": null,
+"wikidata:Q665321|Manitou Springs, Colorado": {
+"lat": 38.8585777,
+"lng": -104.917873,
+"cls": "boundary/administrative",
+"osm": "Manitou Springs, El Paso County, Colorado, 80829, United Sta"
+},
+"wikidata:Q665321|Garden of the Gods Visitor Center": {
+"lat": 38.8784352,
+"lng": -104.8702494,
+"cls": "tourism/attraction",
+"osm": "Garden of the Gods Visitor Center, North 30th Street, Colora"
+},
+"icon:Q16990|Rifugio Sapienza": {
+"lat": 37.7002194,
+"lng": 14.9982455,
+"cls": "place/hamlet",
+"osm": "Rifugio Sapienza, Nicolosi, Catania, Sicily, 95052, Italy"
+},
+"icon:Q16990|Teatro Antico di Taormina": {
+"lat": 37.8523709,
+"lng": 15.2922708,
+"cls": "amenity/theatre",
+"osm": "Greek theatre, 1, Via Teatro Greco, Mazzarò, Taormina, Messi"
+},
+"icon:Q948670|Mount Pulag Ranger Station": null,
+"icon:Q948670|Kabayan, Benguet": {
+"lat": 16.6223408,
+"lng": 120.8387994,
+"cls": "place/town",
+"osm": "Kabayan, Benguet, Cordillera Administrative Region, 2606, Ph"
+}
+}
