@@ -1002,19 +1002,26 @@ function StampPlaceModal({ onClose, onDone, preset = null, sharedPhotos = null, 
             <div role="radiogroup" aria-label="Where was this photo taken?" className="mt-1 rounded-xl overflow-hidden" style={{ border: `1px solid ${RULE}` }}>
               {located.options.map((o, i) => {
                 const on = choice === o.key;
-                const away = o.kind === "place" && Number.isFinite(o.meters) ? ` · ${units.formatDistance(o.meters / 1609.34)} from your photo` : "";
+                const away = o.kind === "place" && Number.isFinite(o.meters) ? ` · ${units.formatDistance(o.meters / 1609.34)} away` : "";
+                // A baby stamp beside a choice that has a drawn one (founder, 2026-12-30: "a very very baby mini stamp
+                // next to the name of the place"). The drawing is looked up by the place's own row, or by the city's
+                // name; a choice with no drawing shows none (the image hides itself when there is no file).
+                let mini = null;
+                try { mini = stampArtUrl(o.name, { entityId: o.kind === "place" ? o.key.slice(2) : undefined, country: o.country, city: o.city, region: o.region }); } catch { mini = null; }
                 return (
                   <button key={o.key} type="button" role="radio" aria-checked={on} onClick={() => choose(o, located.at)}
                     className="w-full text-left flex items-center gap-3" style={{ padding: "10px 12px", borderTop: i ? `1px solid ${RULE}` : "none", background: on ? IVORY_2 : "#fff" }}>
                     <span aria-hidden="true" style={{ width: 18, height: 18, borderRadius: 999, border: `2px solid ${on ? STAMP : RULE}`, display: "grid", placeItems: "center", flexShrink: 0 }}>
                       {on ? <span style={{ width: 8, height: 8, borderRadius: 999, background: STAMP }} /> : null}
                     </span>
-                    <span className="min-w-0">
+                    <span className="min-w-0 flex-1">
                       <span style={{ display: "block", fontSize: fs(14), color: INK, fontWeight: 600 }}>
                         {o.name}{o.local ? <span style={{ fontWeight: 400, color: INK2, marginLeft: 6 }}>{o.local}</span> : null}
                       </span>
                       <span className="truncate" style={{ display: "block", fontSize: fs(11.5), color: INK3 }}>{o.sub}{away}</span>
                     </span>
+                    {mini ? <img src={mini} alt="" aria-hidden="true" loading="lazy" onError={(e) => { e.currentTarget.style.display = "none"; }}
+                      style={{ width: 44, height: 44, objectFit: "contain", flexShrink: 0, transform: "rotate(-5deg)" }} /> : null}
                   </button>
                 );
               })}

@@ -88,8 +88,12 @@ export function photoOptions(data) {
     city: p.city || here.city || "", country: p.country || here.country || "", cc: here.cc || "", region: here.region || null,
     sub: [p.city, p.country].filter(Boolean).join(", "), meters: p.meters,
   }));
-  const nCities = Math.min(cities.length, places.length ? 2 : 3);
-  return [...places.slice(0, 3 - nCities), ...cities.slice(0, nCities)];
+  // A famous place and the city around it can share a name (Big Bear Lake, the lake and the town): it is
+  // offered once, as the place, which is the one with the stamp (founder, 2026-12-30).
+  const same = (x, y) => String(x || "").trim().toLowerCase() === String(y || "").trim().toLowerCase();
+  const towns = cities.filter((c) => !places.some((p) => same(p.name, c.name)));
+  const nCities = Math.min(towns.length, places.length ? 2 : 3);
+  return [...places.slice(0, 3 - nCities), ...towns.slice(0, nCities)];
 }
 
 // Where a trip photo was taken, from its location tag: { places, cities } — the famous
