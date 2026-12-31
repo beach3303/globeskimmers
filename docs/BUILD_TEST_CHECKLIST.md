@@ -6064,3 +6064,29 @@ nothing from afar in downtown Los Angeles). OTA 1.0.2612302110 carries the app s
 **Not built yet:** outlines for the 4,079 undrawn wide places and the famous compounds, the hole at closed volcanoes (her
 word pending), the summit and rock medals, the file that brings about 16 mislabelled small places back from a 6 km reach.
 
+## 2026-12-30 (evening) — two reach files run at her word; the place you stand in is always offered
+
+- **The too-wide file RUN 19:01** by Claude at her word ("run the too-wide file"): before the run all 79 rows held their
+  old value; D1 answered 79 queries, 79 rows written; `verify_sql.py` **79 of 79 applied**. Live (19:05–19:16): Mines View
+  Park (600 m), Lahore Zoo (750 m), Fort McHenry (600 m) and Auckland Zoo (750 m) are offered at their own gates;
+  Washington Square Park is no longer offered from Jersey City, Mines View Park from Burnham Park, or the Fuji bus
+  station from Chureito Pagoda (Mount Fuji still is).
+- **The view reach file RUN 19:03** by Claude at her word ("run the view reach file"): before the run all 34 rows were as
+  planned; 34 queries, 34 changes; `verify_sql.py` **34 of 34 applied**. Old points, should a pin ever need to go back:
+  Kīlauea 19.26083, -155.35787 (reach 400) · Pikes Peak 38.90787, -104.98158 (no reach) · the Colosseum 41.88869,
+  12.49546. Live (19:05): People's Park in the Sky (16.4 km) and Picnic Grove (14.0 km) offer Taal Volcano, Legazpi
+  Boulevard Mayon, the V&A Waterfront Table Mountain (6.5 km), the Kīlauea Visitor Center Kīlauea (3.7 km), the top of
+  Pikes Peak Pikes Peak (0 m), Giza's panorama point the Pyramids (1.7 km).
+- **Found by the live check, and NOT yet live-fixed:** four of the 79 are not offered at their own spot (Washington
+  Square Park, the National Gardens in Athens, Artis Zoo in Amsterdam, Mount Sutro in San Francisco). Cause: the prompt's
+  request returns the 12 most read-about stampable places within 2 km, not the ones that hold the phone; 7,185 of 35,272
+  stampable places sit where more than 12 share the box. The stamp itself is still given there (search, photo).
+- **Committed, NOT pushed:** `b1e7b55f` — for the passport's request the server adds the nearest 40 places whose own circle
+  holds the phone; the photo look-up measures every place of its box. `npm run reach-check` 91 checks (crowd.mjs 16, 9 of
+  which fail on the old code). Real rows round six crowded spots, old code against new: the Washington Square arch
+  nothing → the park, the Arch, Blue Note; the National Gardens, Artis and Mount Sutro each offered at their own gate; the
+  Roman Forum 3 → 42; Intramuros unchanged (5).
+- **Activate:** her "push" (worker deploy; no app change, no OTA needed for this). **After the deploy, check live:**
+  `/attractions/nearby` with `covering:true`, `radiusKm:2`, `limit:12` at the Washington Square arch (40.7312, -73.9971)
+  returns Washington Square Park; at 37.9726, 23.7375 the National Gardens; at 52.3660, 4.9165 Natura Artis Magistra Zoo;
+  at 37.7583, -122.4570 Mount Sutro Open Space Reserve.

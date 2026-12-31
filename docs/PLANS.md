@@ -75,25 +75,27 @@ only her words "unlock the photo location rule" change it.
    (2) ~~run the Big Bear Lake file~~ — **RUN 12-30 by Claude at her word (she was away from the Mac), verified 2 of 2**;
    (3) @carolina picks her Big Bear photo again after the OTA.
    If her photo still reads "no location", plan B is a grant: the events log has her phone at the lake on 2026-12-26 11:15.
-0e. **Today's leniency work (2026-12-30), six things in her words, any order:**
-   (1) **"run the view reach file"** — Claude runs `npx wrangler d1 execute globeskimmers-attractions --remote --yes
-   --file=scripts/stamp-art/d1-view-reach-2026-12-30.sql` and checks it with `pin-audit/verify_sql.py`: 33 places reach as
-   far as people really stand (Taal 14 → 18 km so People's Park in the Sky counts, Mayon 16 → 20.5 km so Legazpi Boulevard
-   counts, Uluru, Table Mountain, Kanlaon, Bulusan, Sakurajima, Aconcagua, Vesuvius, Giza…) and 3 pins are put right
-   (Kīlauea, Pikes Peak, the Colosseum). Works with the app as it is; live within the hour.
-   (2) **"push"** — sends today's commits to main: the server learns the stampable spots, the 400 m floor for every place
-   and the new order of a photo's choices; (3) **"run the OTA"** — phones get the baby stamps, the prompt that says "At the
-   Trocadéro", the photo check lock's clip reader.
+0e. **Today's leniency work (2026-12-30), six things in her words, any order. TWO DONE the same evening:**
+   (1) ~~"run the view reach file"~~ — **RUN 2026-12-30 19:03 at her word**, `verify_sql.py` 34 of 34 applied: 33 places
+   reach as far as people really stand (Taal 14 → 18 km, Mayon 16 → 20.5 km, Uluru, Table Mountain, Kanlaon, Bulusan,
+   Sakurajima, Aconcagua, Vesuvius, Giza…) and 3 pins are put right (Kīlauea, Pikes Peak, the Colosseum). Checked live:
+   People's Park in the Sky and Picnic Grove offer Taal Volcano, Legazpi Boulevard Mayon, the V&A Waterfront Table
+   Mountain, the Kīlauea Visitor Center Kīlauea, the top of Pikes Peak Pikes Peak, Giza's panorama point the Pyramids.
+   (2) **"push"** — sends today's commits to main: the server learns the stampable spots, the 400 m floor for every place,
+   the new order of a photo's choices, **and the crowded-city fix (`b1e7b55f`, see 11t: the most useful of them)**;
+   (3) **"run the OTA"** — phones get the baby stamps, the prompt that says "At the Trocadéro", the photo check lock's
+   clip reader.
    (4) **"run the viewpoints file"** — Claude runs `…--file=scripts/stamp-art/d1-stamp-spots-views-2026-12-30.sql` and
    checks it with `pin-audit/verify_spots.py`: creates the spots table and adds 71 classic viewpoints for 46 landmarks.
    It takes effect once (2) is live; harmless before.
    (5) **"run the outlines file"** — Claude runs `…--file=scripts/stamp-art/d1-stamp-spots-outlines-2026-12-30.sql` and
    checks it with `pin-audit/verify_spots.py`: 781 places get their real outline with the band (Big Bear Lake all the way
    round, Lake Como, Lake Tahoe, Yosemite…) and 43 the town of their name (the city of Big Bear Lake). Also needs (2).
-   (6) **"run the too-wide file"** — Claude runs `…--file=scripts/stamp-art/d1-reach-too-wide-2026-12-30.sql` and checks
-   it with `pin-audit/verify_sql.py`: 79 small places come back from a park's reach to their own size (zoos, forts, a
-   single tree, Washington Square Park, Mines View Park in Baguio; the Fuji bus station that carried 20 km). The only
-   file of the four that tightens. Works with the app as it is.
+   (6) ~~"run the too-wide file"~~ — **RUN 2026-12-30 19:01 at her word**, `verify_sql.py` 79 of 79 applied: 79 small
+   places come back from a park's reach to their own size. Checked live: Mines View Park, Lahore Zoo, Fort McHenry and
+   Auckland Zoo are offered at their own gates; Burnham Park, Jersey City and Chureito Pagoda no longer get them.
+   **Four of the 79 are NOT offered at their own spot until the push** (Washington Square Park, the National Gardens in
+   Athens, Artis Zoo in Amsterdam, Mount Sutro in San Francisco): see 11t. They can still be stamped by search or photo.
    The list of every line, in plain words: Desktop folder, file 10.
 0. ~~The pins file, the push, the OTA~~ — **ALL DONE 2026-12-28:** she ran `scripts/stamp-art/d1-pins-2026-12-28.sql` (verified
    105 of 105), said "push" (main `3bfaf841`, website Action only, live globe identical to the pushed file) and "run the OTA"
@@ -263,6 +265,18 @@ only her words "unlock the photo location rule" change it.
     is reached — walk-up, trek, scramble, ride, technical — and whether the top is open, capped, closed, banned or sacred),
     the Philippines and East Asia covered first. Popularity must be evidenced (Wikipedia pageviews, Wikidata, OpenStreetMap
     hiking routes, the national lists). The rock list (11n) is still running too.
+11t. **THE PLACE YOU STAND IN IS ALWAYS OFFERED (found 2026-12-30 evening, after the too-wide file ran).** "Stamp where I
+    am" asked the server for the 12 most read-about stampable places within 2 km and kept the ones whose circle holds the
+    phone; in a crowded city those twelve are a kilometre off, so the member was offered nothing under their feet. The 6 km
+    blanket had hidden it for four of the 79 too-wide places; at the Washington Square arch the live app offers nothing.
+    **One stampable place in five (7,185 of 35,272) sits in such a crowd**; a box in the middle of Rome holds 308.
+    FIXED in the server (`b1e7b55f`, not pushed): for the passport's request every stampable place within 2.1 km is
+    measured and the nearest 40 whose own circle holds the phone ride along; the photo look-up no longer stops at 200
+    places in no order. Tested (`npm run reach-check`, 91 checks; 9 of the new 16 fail on the old code) and run on the
+    real rows round six crowded spots (the arch: nothing → Washington Square Park, the Arch, Blue Note; the Roman Forum:
+    3 → 42 places). Server only: live with her "push", no OTA needed. STILL OPEN, same family: 82 places are wide only
+    by their kind (a national park with no reach of its own: Thingvellir, Krka, Manuel Antonio, Cradle Mountain) and are
+    not found from farther than 2 km, because the list of big places reads the reach column alone.
 11q. **BABY STAMPS WHEREVER A PLACE ALLOWS A STAMP (her word 2026-12-30: "Are we able to do the baby stamps for places that
     allow stamps?").** BUILT (af9b9330, not pushed): Things to Do cards show the place's own stamp small beside its name
     (its drawing, or its lettered stamp when the drawing is held), and the place search in "Stamp a place" shows the
