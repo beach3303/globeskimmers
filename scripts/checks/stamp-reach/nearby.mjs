@@ -7,7 +7,7 @@ const filmsForAttractions = async () => new Map();
 const seedCityNow = async () => {};
 const ppTravelers = async () => ({});
 `;
-const names = ['haversineMilesLoc', 'ppInPolygon', 'ppMetersToShape', 'ppSpotMeters', 'ppSpotBest', 'ppBigReach', 'ppCoveringIds', 'ppSpotsOf', 'ppSpotIndex', 'ppSpotCover', 'handleAttractionsNearby'];
+const names = ['haversineMilesLoc', 'ppInPolygon', 'ppMetersToShape', 'ppSpotMeters', 'ppSpotBest', 'PP_REACH_FLOOR_M', 'PP_FOOTPRINTS', 'ppStampRadius', 'ppBigReach', 'ppCoveringIds', 'ppSpotsOf', 'ppSpotIndex', 'ppSpotCover', 'handleAttractionsNearby'];
 import vm from 'node:vm'; import { lift } from './load.mjs';
 const ctx = vm.createContext({ console: { ...console, error: () => {} }, Math, JSON, Number, String, Array, Map, Set, Date, Promise, Object });
 vm.runInContext(stubs + lift(names) + '\nglobalThis.__h = handleAttractionsNearby;', ctx);
@@ -19,7 +19,9 @@ const row = (id, name, cat, lat, lng, fp, scope = 'world') => `INSERT INTO attra
 const SETUP = `CREATE TABLE attractions (${COLS});
 ${row('icon:big-bear-lake', 'Big Bear Lake', 'lake', 34.25336, -116.93217, 6500, 'regional')}
 ${row('icon:eiffel', 'Eiffel Tower', 'landmark', 48.85837, 2.29448, 400)}
-${row('icon:invalides', 'Les Invalides', 'landmark', 48.85500, 2.31250, null)}`;
+${row('icon:invalides', 'Les Invalides', 'landmark', 48.85500, 2.31250, null)}
+${row('icon:thingvellir', 'Thingvellir National Park', 'national_park', 64.2559, -21.1295, null, 'national')}
+${row('icon:corner-zoo', 'A Zoo', 'zoo', 64.2559, -21.1295, null, 'regional')}`;
 const SPOTS = `CREATE TABLE stamp_spots (place_id TEXT NOT NULL, n INTEGER NOT NULL, kind TEXT NOT NULL, name TEXT, lat REAL NOT NULL, lng REAL NOT NULL, reach_m INTEGER NOT NULL, cover_m INTEGER NOT NULL, ring TEXT, src TEXT, PRIMARY KEY (place_id, n));
 INSERT INTO stamp_spots VALUES ('icon:eiffel', 1, 'view', 'the Trocadéro', 48.86161, 2.28895, 300, 300, NULL, 't');`;
 const ask = async (env, lat, lng, extra = {}) => (await handle({ json: async () => ({ latitude: lat, longitude: lng, radiusKm: 2, limit: 12, includeSecrets: true, stampsOnly: true, covering: true, ...extra }) }, env, null)).body.attractions;
@@ -42,5 +44,11 @@ for (const [label, setup] of [['no spots table yet', SETUP], ['with the spots ta
   a = await ask(env, 48.85837, 2.29448);
   ok(`${label}: under the Eiffel Tower: listed with no mark needed (inside its own circle)`, a.some((x) => x.id === 'icon:eiffel' && !x.covers), show(a));
   ok(`${label}: Les Invalides, 1.4 km away, is never marked`, !a.find((x) => x.id === 'icon:invalides')?.covers);
+  // a national park with no reach of its own is 6 km wide by its kind: it is given 4 km from its point, so it is offered there
+  a = await ask(env, 64.2559, -21.1295 + 4000 / (111320 * Math.cos(64.2559 * Math.PI / 180)));
+  ok(`${label}: 4 km inside a national park that is wide only by its kind: the park is offered`, a.some((x) => x.id === 'icon:thingvellir' && x.covers), show(a));
+  ok(`${label}: …and the zoo at the same point, 600 m wide by its kind, is not`, !a.some((x) => x.id === 'icon:corner-zoo'), show(a));
+  a = await ask(env, 64.2559, -21.1295 + 7000 / (111320 * Math.cos(64.2559 * Math.PI / 180)));
+  ok(`${label}: 7 km from the park's point, past its 6 km: not offered`, !a.some((x) => x.id === 'icon:thingvellir'), show(a));
 }
 console.log(fails ? `\n${fails} FAILED` : '\nALL CHECKS PASSED'); process.exit(fails ? 1 : 0);

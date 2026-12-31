@@ -16688,20 +16688,26 @@ async function handlePhotoPlace(request, env) {
 // national park or a whole coast is stamped far from its one point, but the two ways a stamp is FOUND looked
 // only a couple of kilometres around the phone (the "stampable around you" list, 2 km) or the photo (2.5 km):
 // a member stood at Big Bear Lake on 2026-12-26 and was offered nothing. Read once an hour and kept in KV.
+// The reach is the one a stamp is GIVEN by (ppStampRadius): a row's own, or its kind's. Until 2026-12-30 only
+// the row's own was read, so 82 national parks and reserves that are 6 km wide by their kind alone (Thingvellir,
+// Krka, Manuel Antonio, Cradle Mountain) were given their stamp 5 km from their point but never offered it there.
 async function ppBigReach(env) {
-  const key = 'bigreach:v1';
+  const key = 'bigreach:v2';
   try {
     const hit = env.GLOBESKIMMERS_KV ? await env.GLOBESKIMMERS_KV.get(key, { type: 'json' }) : null;
     if (Array.isArray(hit)) return hit;
   } catch { /* read it from the database below */ }
   if (!env.ATTRACTIONS_DB) return [];
+  // the kinds PP_FOOTPRINTS makes wider than 2 km; ppStampRadius below has the last word
+  const wideKinds = ['national_park', 'national_forest', 'nature_reserve', 'wildlife_refuge', 'ski_resort', 'state_park', 'regional_park', 'botanical_garden', 'arboretum', 'airport'];
   const rs = await env.ATTRACTIONS_DB.prepare(
-    `SELECT id, lat, lng, footprint_radius_m AS fp FROM attractions
-      WHERE footprint_radius_m > 2000
+    `SELECT id, lat, lng, footprint_radius_m, category FROM attractions
+      WHERE (footprint_radius_m > 2000 OR ((footprint_radius_m IS NULL OR footprint_radius_m <= 0) AND (${wideKinds.map((k) => `category LIKE '%${k}%'`).join(' OR ')})))
         AND (class_ban IS NULL OR class_ban = '' OR class_ban LIKE 'review:%')
         AND (tier IS NULL OR tier != 'secret')
         AND coalesce(founder_scope, scope) IN ('world','national','regional')`).all().catch(() => ({ results: [] }));
-  const rows = (rs.results || []).filter((r) => Number.isFinite(+r.lat) && Number.isFinite(+r.lng)).map((r) => [String(r.id), +r.lat, +r.lng, +r.fp]);
+  const rows = (rs.results || []).filter((r) => Number.isFinite(+r.lat) && Number.isFinite(+r.lng))
+    .map((r) => [String(r.id), +r.lat, +r.lng, ppStampRadius(r)]).filter((r) => r[3] > 2000);
   if (env.GLOBESKIMMERS_KV && rows.length) await env.GLOBESKIMMERS_KV.put(key, JSON.stringify(rows), { expirationTtl: 3600 }).catch(() => {});
   return rows;
 }
