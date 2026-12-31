@@ -6090,3 +6090,14 @@ word pending), the summit and rock medals, the file that brings about 16 mislabe
   `/attractions/nearby` with `covering:true`, `radiusKm:2`, `limit:12` at the Washington Square arch (40.7312, -73.9971)
   returns Washington Square Park; at 37.9726, 23.7375 the National Gardens; at 52.3660, 4.9165 Natura Artis Magistra Zoo;
   at 37.7583, -122.4570 Mount Sutro Open Space Reserve.
+- **Also committed, NOT pushed:** `b8ca13d1` — the list of big places uses the rule a stamp is given by, so 82 parks that
+  are 6 km wide by their kind alone are offered as far as their stamp is given (KV key `bigreach:v2`). `npm run
+  reach-check` now 97 checks. The live database answers the new query (5,000 rows: 4,918 by their own reach, 82 by kind).
+- **The mountain-tops list** (`55036541`): 3,062 summits, research data only, nothing in the app reads it.
+- **The summits file, NOT run** (`39f85de5`): `scripts/stamp-art/d1-stamp-spots-summits-2026-12-30.sql`, 157 spots named
+  "the summit" for 157 places. **Activate (5):** `npx wrangler d1 execute globeskimmers-attractions --remote --yes
+  --file=scripts/stamp-art/d1-stamp-spots-summits-2026-12-30.sql` → `python3 scripts/stamp-art/pin-audit/verify_spots.py
+  <file>`. Needs the push (the spots engine) to take effect; any order with the viewpoints and outlines files. **After it
+  and the push, check live:** `/attractions/nearby` with `covering:true` on the top of Ben Nevis (56.7969, -5.0035)
+  returns Ben Nevis with `covers` and `via.name` "the summit"; on Mount Isarog (13.6582, 123.3730) Mount Isarog.
+

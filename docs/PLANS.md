@@ -75,7 +75,7 @@ only her words "unlock the photo location rule" change it.
    (2) ~~run the Big Bear Lake file~~ — **RUN 12-30 by Claude at her word (she was away from the Mac), verified 2 of 2**;
    (3) @carolina picks her Big Bear photo again after the OTA.
    If her photo still reads "no location", plan B is a grant: the events log has her phone at the lake on 2026-12-26 11:15.
-0e. **Today's leniency work (2026-12-30), six things in her words, any order. TWO DONE the same evening:**
+0e. **Today's leniency work (2026-12-30), seven things in her words, any order. TWO DONE the same evening:**
    (1) ~~"run the view reach file"~~ — **RUN 2026-12-30 19:03 at her word**, `verify_sql.py` 34 of 34 applied: 33 places
    reach as far as people really stand (Taal 14 → 18 km, Mayon 16 → 20.5 km, Uluru, Table Mountain, Kanlaon, Bulusan,
    Sakurajima, Aconcagua, Vesuvius, Giza…) and 3 pins are put right (Kīlauea, Pikes Peak, the Colosseum). Checked live:
@@ -96,7 +96,10 @@ only her words "unlock the photo location rule" change it.
    Auckland Zoo are offered at their own gates; Burnham Park, Jersey City and Chureito Pagoda no longer get them.
    **Four of the 79 are NOT offered at their own spot until the push** (Washington Square Park, the National Gardens in
    Athens, Artis Zoo in Amsterdam, Mount Sutro in San Francisco): see 11t. They can still be stamped by search or photo.
-   The list of every line, in plain words: Desktop folder, file 10.
+   (7) **"run the summits file"** (new, 2026-12-30 evening) — Claude runs `…--file=scripts/stamp-art/d1-stamp-spots-summits-2026-12-30.sql`
+   and checks it with `pin-audit/verify_spots.py`: 157 mountains we already stamp become stampable from their own top (Ben
+   Nevis, Mount Elbert, Mount Mitchell, Mount Isarog, Mount Iraya, Titlis; see 11s). Only adds ground. Also needs (2).
+   The list of every line, in plain words: Desktop folder, file 10 (now "the five new files").
 0. ~~The pins file, the push, the OTA~~ — **ALL DONE 2026-12-28:** she ran `scripts/stamp-art/d1-pins-2026-12-28.sql` (verified
    105 of 105), said "push" (main `3bfaf841`, website Action only, live globe identical to the pushed file) and "run the OTA"
    (**1.0.2612282053 on production, iOS + Android**). Phones now have the corrected pins' drawings, the 28 re-tied drawings and
@@ -265,6 +268,27 @@ only her words "unlock the photo location rule" change it.
     is reached — walk-up, trek, scramble, ride, technical — and whether the top is open, capped, closed, banned or sacred),
     the Philippines and East Asia covered first. Popularity must be evidenced (Wikipedia pageviews, Wikidata, OpenStreetMap
     hiking routes, the national lists). The rock list (11n) is still running too.
+    **THE LIST IS IN (2026-12-30 evening, 62f026c5 then 55036541): `scripts/stamp-art/medals/summits-2026-12-30.json`, 3,062
+    summits in 167 countries** (walk-up 2,167, ride 410, scramble 215, technical 147, trek 123; open 2,746, permit or cap
+    177, closed now 54, seasonal 47, sacred or banned 38; the Philippines 136, Japan 273, Taiwan 133, South Korea 111).
+    Built in two passes: the first (2,934) was tested against about 490 well-known tops and one in ten was missing (China's
+    tourist mountains, lift-served tops), so a second pass filled the named gaps; of 481 well-known tops all but one are
+    now on it. How far to trust it is in `scripts/stamp-art/medals/README.md`: more than a third of the "how reached"
+    classes are the researcher's judgement, `open` is an assumption, 150 points are still doubtful, 240 candidates were
+    never looked up on the map. Five Philippine names were not found in open data (Kupapey, Sawi, Bungkol Baka, Costa,
+    Nagchayan). Her readable copy: Desktop folder, file 11. **Her call, not yet asked for an answer:** the 92 tops that are
+    closed, sacred or banned (file 11 lists them); Claude's suggestion is no medal for the 38 sacred or banned ones and,
+    by her own rule for closed zones, a medal for someone already on a closed top.
+11s. **A MOUNTAIN'S OWN TOP EARNS ITS STAMP (found 2026-12-30 with the summit list).** 157 mountains we already stamp could
+    not be stamped from their own top: the hand-made rows are pinned in the gateway town (Ben Nevis in Fort William, 5.9 km
+    from the top; Mount Elbert in Leadville, 19.8 km; Mount Mitchell, 11 km) and a park named after a mountain at its
+    office. BUILT (39f85de5, not run): `scripts/stamp-art/d1-stamp-spots-summits-2026-12-30.sql` adds one spot, "the
+    summit", 500 m round each top; only adds ground; any order with the other spots files; tested on the real list with the
+    worker's own code (19 checks). Left out for her word: 8 sacred or banned tops (Mount Athos and Jabal Thawr have lawful
+    pilgrims) and 14 doubtful points. Closed tops are kept, at her word. Waits for "run the summits file" (0e, 7).
+    By-products noted in the medals README, nothing changed: eight of our rows carry a famous namesake's Wikidata id (our
+    "Arthur's Seat" is the viewpoint near Mahabaleshwar, rated `world` on Edinburgh's fame), and Seongsan Ilchulbong
+    (Jeju's Sunrise Peak) has no row of its own.
 11t. **THE PLACE YOU STAND IN IS ALWAYS OFFERED (found 2026-12-30 evening, after the too-wide file ran).** "Stamp where I
     am" asked the server for the 12 most read-about stampable places within 2 km and kept the ones whose circle holds the
     phone; in a crowded city those twelve are a kilometre off, so the member was offered nothing under their feet. The 6 km
@@ -274,9 +298,10 @@ only her words "unlock the photo location rule" change it.
     measured and the nearest 40 whose own circle holds the phone ride along; the photo look-up no longer stops at 200
     places in no order. Tested (`npm run reach-check`, 91 checks; 9 of the new 16 fail on the old code) and run on the
     real rows round six crowded spots (the arch: nothing → Washington Square Park, the Arch, Blue Note; the Roman Forum:
-    3 → 42 places). Server only: live with her "push", no OTA needed. STILL OPEN, same family: 82 places are wide only
-    by their kind (a national park with no reach of its own: Thingvellir, Krka, Manuel Antonio, Cradle Mountain) and are
-    not found from farther than 2 km, because the list of big places reads the reach column alone.
+    3 → 42 places). Server only: live with her "push", no OTA needed. Same family, FIXED the same evening (`b8ca13d1`, not
+    pushed): 82 places are wide only by their kind (a national park with no reach of its own: Thingvellir, Krka, Manuel
+    Antonio, Cradle Mountain) and were not found from farther than 2 km, because the list of big places read the reach
+    column alone; it now uses the rule a stamp is given by (97 checks in `npm run reach-check`).
 11q. **BABY STAMPS WHEREVER A PLACE ALLOWS A STAMP (her word 2026-12-30: "Are we able to do the baby stamps for places that
     allow stamps?").** BUILT (af9b9330, not pushed): Things to Do cards show the place's own stamp small beside its name
     (its drawing, or its lettered stamp when the drawing is held), and the place search in "Stamp a place" shows the
