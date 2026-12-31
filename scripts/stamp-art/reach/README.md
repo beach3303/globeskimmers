@@ -27,3 +27,12 @@ fetched separately because its row was made that day, is `big-bear-lake-shape.js
 `outlines-2026-12-30.json` (every shape taken, with how far our own point is from it). A shape is taken only when it carries
 the place's own name AND our point sits in it or at its edge; a "town" wider than 30 km is a county and is left out.
 
+## Places that reach too far (the same day, her "yes")
+
+263 rows from the Wikivoyage seeding carry a blanket 6 km because their category says national park or nature reserve.
+`size.py <rows.json> <out.jsonl>` looked each up on OpenStreetMap (the same-named feature nearest our point, its kind, how far
+it runs; kept as `too-wide-sizes-2026-12-30.jsonl`), `decide.py` applies the rule, and `make_too_wide.py <out.sql> <record.json>`
+writes `d1-reach-too-wide-2026-12-30.sql` after reading each row's live value. A place comes back only on evidence: the map
+draws the thing itself at our point and it is small, or the map and its name both say it is a single spot; 27 are set by hand
+from their name. This file only tightens, so it is separate and hers to run or not.
+

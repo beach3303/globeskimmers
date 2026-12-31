@@ -75,7 +75,7 @@ only her words "unlock the photo location rule" change it.
    (2) ~~run the Big Bear Lake file~~ — **RUN 12-30 by Claude at her word (she was away from the Mac), verified 2 of 2**;
    (3) @carolina picks her Big Bear photo again after the OTA.
    If her photo still reads "no location", plan B is a grant: the events log has her phone at the lake on 2026-12-26 11:15.
-0e. **Today's leniency work (2026-12-30), five things in her words, any order:**
+0e. **Today's leniency work (2026-12-30), six things in her words, any order:**
    (1) **"run the view reach file"** — Claude runs `npx wrangler d1 execute globeskimmers-attractions --remote --yes
    --file=scripts/stamp-art/d1-view-reach-2026-12-30.sql` and checks it with `pin-audit/verify_sql.py`: 33 places reach as
    far as people really stand (Taal 14 → 18 km so People's Park in the Sky counts, Mayon 16 → 20.5 km so Legazpi Boulevard
@@ -90,6 +90,10 @@ only her words "unlock the photo location rule" change it.
    (5) **"run the outlines file"** — Claude runs `…--file=scripts/stamp-art/d1-stamp-spots-outlines-2026-12-30.sql` and
    checks it with `pin-audit/verify_spots.py`: 781 places get their real outline with the band (Big Bear Lake all the way
    round, Lake Como, Lake Tahoe, Yosemite…) and 43 the town of their name (the city of Big Bear Lake). Also needs (2).
+   (6) **"run the too-wide file"** — Claude runs `…--file=scripts/stamp-art/d1-reach-too-wide-2026-12-30.sql` and checks
+   it with `pin-audit/verify_sql.py`: 79 small places come back from a park's reach to their own size (zoos, forts, a
+   single tree, Washington Square Park, Mines View Park in Baguio; the Fuji bus station that carried 20 km). The only
+   file of the four that tightens. Works with the app as it is.
    The list of every line, in plain words: Desktop folder, file 10.
 0. ~~The pins file, the push, the OTA~~ — **ALL DONE 2026-12-28:** she ran `scripts/stamp-art/d1-pins-2026-12-28.sql` (verified
    105 of 105), said "push" (main `3bfaf841`, website Action only, live globe identical to the pushed file) and "run the OTA"
@@ -149,9 +153,14 @@ only her words "unlock the photo location rule" change it.
 10e. **Places that reach too far (her word 2026-12-30: "yes" to "shall I prepare a file to bring them back to their own
     size?").** 263 rows from the Wikivoyage seeding carry a blanket 6 km (their category says national park or nature
     reserve); the small ones among them (zoos in Amsterdam, Lahore, Auckland, Blackpool; Washington Square Park; Fort
-    McHenry) are offered from across the city. Claude is sizing each on OpenStreetMap and writing
-    `scripts/stamp-art/d1-reach-too-wide-2026-12-30.sql`: only a place whose real size is known and small comes back
-    (its own size plus a margin, never under the floor); the real parks keep their reach. Hers to run.
+    McHenry) are offered from across the city. **BUILT the same evening** (`scripts/stamp-art/d1-reach-too-wide-2026-12-30.sql`,
+    hers to run: item 0e): all 263 were sized on OpenStreetMap; 50 come back on the map's evidence, 27 by their name (a
+    zoo, a museum, a single tree) and 186 keep their 6 km (102 really are wide; 84 could not be sized). Two more of the
+    same kind are in the file: the Mt Fuji Subaru 5th Station carried Mount Fuji's own 20 km and was offered at Chureito
+    Pagoda (now 1 km; Mount Fuji keeps its 20 km), and Farm Tomita carried 8 km. Seen and LEFT for her eye, not changed:
+    13 single spots that carry a wide reach on purpose or not (Ha Long Bay Cruise Port, Paul Kruger Gate, Wadi Rum
+    Visitor Centre and Xingping Li River Viewpoint at 20 km; Sohoton Natural Bridge at 30 km; Kelingking Beach Viewpoint
+    at 10 km) — each stands for a wide place.
 10d. **Four viewing spots left out by Claude's judgment** (2026-12-30): Myeong-dong station for N Seoul Tower, Senso-ji for
     Tokyo Skytree, the Rond-Point des Champs-Élysées for the Arc de Triomphe, the top of Sugarloaf for Christ the Redeemer.
     Seen from there, but not places people go for that landmark. Hers to overrule.

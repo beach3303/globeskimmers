@@ -1,0 +1,1647 @@
+{
+ "changed": [
+  {
+   "id": "wv:pagudpud-bantay-abot-caves",
+   "name": "Bantay Abot Caves",
+   "city": "Pagudpud",
+   "country": "PH",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a sea cave (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q1010980",
+   "name": "Belvoir Fortress",
+   "city": "Gilboa`",
+   "country": "IL",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a fortress (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q11854236",
+   "name": "Bijambare Caves",
+   "city": "Sarajevo",
+   "country": "BA",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a show cave (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q119475135",
+   "name": "Bonorong Wildlife Sanctuary",
+   "city": "Brighton",
+   "country": "AU",
+   "was": 6000,
+   "new": 600,
+   "why": "the map draws it as tourism/zoo, 166 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q18205266",
+   "name": "Bornean Sun Bear Conservation Centre",
+   "city": "Sandakan",
+   "country": "MY",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a rescue centre (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q3748608",
+   "name": "Castillo San Cristóbal",
+   "city": "San Juan",
+   "country": "PR",
+   "was": 6000,
+   "new": 600,
+   "why": "the map draws it as tourism/attraction, 133 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q2979068",
+   "name": "Cliff Palace",
+   "city": "Mesa Verde National Park",
+   "country": "US",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: one cliff dwelling in Mesa Verde (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q116205441",
+   "name": "Crocosaurus Cove",
+   "city": "Darwin",
+   "country": "AU",
+   "was": 6000,
+   "new": 600,
+   "why": "a single spot on the map (tourism/attraction) and named as one"
+  },
+  {
+   "id": "wikidata:Q3007781",
+   "name": "Curtain Fig Tree",
+   "city": "East Barron",
+   "country": "AU",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a single fig tree (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q4355489",
+   "name": "David Fleay Wildlife Park",
+   "city": "Gold Coast",
+   "country": "AU",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a wildlife park (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q429431",
+   "name": "Drach Caves",
+   "city": "Manacor",
+   "country": "ES",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a show cave (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q10954584",
+   "name": "Farm Tomita",
+   "city": "Furano",
+   "country": "Japan",
+   "was": 8000,
+   "new": 600,
+   "why": "a lavender farm that carried 8 km"
+  },
+  {
+   "id": "wikidata:Q5439615",
+   "name": "Featherdale Wildlife Park",
+   "city": "Sydney",
+   "country": "AU",
+   "was": 6000,
+   "new": 600,
+   "why": "the map draws it as tourism/zoo, 153 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q1438634",
+   "name": "Fort McHenry",
+   "city": "Baltimore",
+   "country": "US",
+   "was": 6000,
+   "new": 600,
+   "why": "the map draws it as historic/fort, 100 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q18125116",
+   "name": "Gilindire Cave",
+   "city": "Mersin",
+   "country": "TR",
+   "was": 6000,
+   "new": 600,
+   "why": "a single spot on the map (natural/cave_entrance) and named as one"
+  },
+  {
+   "id": "wikidata:Q5579263",
+   "name": "Golden Cap",
+   "city": "Stanton St. Gabriel",
+   "country": "GB",
+   "was": 6000,
+   "new": 600,
+   "why": "the map draws it as natural/cliff, 83 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q692370",
+   "name": "Hagerman Fossil Beds Visitor Center",
+   "city": "Hagerman",
+   "country": "US",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a visitor centre (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q15229013",
+   "name": "Iwatayama Monkey Park",
+   "city": "京都市西京区",
+   "country": "JP",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a hilltop monkey park (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q28219616",
+   "name": "Johor Zoo",
+   "city": "Johor Bahru",
+   "country": "MY",
+   "was": 6000,
+   "new": 600,
+   "why": "the map draws it as tourism/zoo, 139 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q1530442",
+   "name": "Kopparhatten",
+   "city": "Söderåsen National Park",
+   "country": "SE",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a viewpoint (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q631128",
+   "name": "Miguasha Natural History Museum",
+   "city": "Nouvelle",
+   "country": "CA",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a museum (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q6864523",
+   "name": "Mines View Park",
+   "city": "Baguio City",
+   "country": "PH",
+   "was": 6000,
+   "new": 600,
+   "why": "the map draws it as leisure/park, 65 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q11454001",
+   "name": "Miyagi Zao Fox Village",
+   "city": "白石市",
+   "country": "JP",
+   "was": 6000,
+   "new": 600,
+   "why": "a single spot on the map (tourism/attraction) and named as one"
+  },
+  {
+   "id": "wikidata:Q3320207",
+   "name": "Monastery of Euthymius",
+   "city": "Ma'ale Adumim",
+   "country": "PS",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a monastery ruin (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q6907907",
+   "name": "Moonlit Sanctuary Wildlife Conservation Park",
+   "city": "Pearcedale",
+   "country": "AU",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a wildlife park (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q646284",
+   "name": "National Gardens",
+   "city": "Αθήνα",
+   "country": "GR",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a city garden beside Syntagma (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q713124",
+   "name": "Natura Artis Magistra Zoo",
+   "city": "Amsterdam",
+   "country": "NL",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a city zoo (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q2672104",
+   "name": "Pinnawala Elephant Orphanage",
+   "city": "Sabaragamuwa Province",
+   "country": "LK",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: an elephant orphanage (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q429318",
+   "name": "Roman Ruins of Milreu",
+   "city": "Faro",
+   "country": "PT",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: one ruin (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q12723870",
+   "name": "Rupea Citadel",
+   "city": "Rupea",
+   "country": "RO",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a citadel (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q7439943",
+   "name": "Sea Lion Caves",
+   "city": "Florence",
+   "country": "US",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a sea cave attraction (the map lookup gave no size)"
+  },
+  {
+   "id": "wv:botanical-tourism-in-singapore-southern-ridges-canopy-walk",
+   "name": "Southern Ridges Canopy Walk",
+   "city": "Singapore",
+   "country": "SG",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a footbridge walk (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q1789423",
+   "name": "Tane Mahuta",
+   "city": "Hamilton",
+   "country": "NZ",
+   "was": 6000,
+   "new": 600,
+   "why": "by its name: a single kauri tree (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q2665285",
+   "name": "Auckland Zoo",
+   "city": "Auckland",
+   "country": "NZ",
+   "was": 6000,
+   "new": 750,
+   "why": "the map draws it as tourism/zoo, 354 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q113800717",
+   "name": "Bird Paradise",
+   "city": "Singapore",
+   "country": "SG",
+   "was": 6000,
+   "new": 750,
+   "why": "the map draws it as tourism/zoo, 364 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q734260",
+   "name": "Blackpool Zoo",
+   "city": "Blackpool",
+   "country": "GB",
+   "was": 6000,
+   "new": 750,
+   "why": "the map draws it as tourism/zoo, 379 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q387656",
+   "name": "Castillo de San Marcos National Monument",
+   "city": "St Augustine",
+   "country": "US",
+   "was": 6000,
+   "new": 750,
+   "why": "the map draws it as boundary/national_park, 259 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q3695337",
+   "name": "Lahore Zoo",
+   "city": "تحصیل لاہور شہر",
+   "country": "PK",
+   "was": 6000,
+   "new": 750,
+   "why": "the map draws it as tourism/zoo, 300 m from centre to corner"
+  },
+  {
+   "id": "wv:tabanan-sangeh-monkey-forest",
+   "name": "Sangeh Monkey Forest",
+   "city": "Badung",
+   "country": "ID",
+   "was": 6000,
+   "new": 750,
+   "why": "the map draws it as natural/wood, 326 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q3218251",
+   "name": "Springs Preserve",
+   "city": "Las Vegas",
+   "country": "US",
+   "was": 6000,
+   "new": 750,
+   "why": "by its name: a 73-hectare garden and museum (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q17489855",
+   "name": "Taman Ujung",
+   "city": "Karangasem",
+   "country": "ID",
+   "was": 6000,
+   "new": 750,
+   "why": "the map draws it as leisure/garden, 263 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q740138",
+   "name": "Tel Hazor",
+   "city": "ראש פינה",
+   "country": "IL",
+   "was": 6000,
+   "new": 750,
+   "why": "the map draws it as historic/archaeological_site, 298 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q909592",
+   "name": "Washington Square Park",
+   "city": "New York",
+   "country": "US",
+   "was": 6000,
+   "new": 750,
+   "why": "the map draws it as leisure/park, 214 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q8022394",
+   "name": "Willowbank Wildlife Reserve",
+   "city": "Christchurch",
+   "country": "NZ",
+   "was": 6000,
+   "new": 750,
+   "why": "the map draws it as tourism/zoo, 230 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q791665",
+   "name": "Avdat",
+   "city": "Mitzpe Ramon",
+   "country": "IL",
+   "was": 6000,
+   "new": 1000,
+   "why": "the map draws it as historic/archaeological_site, 450 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q142686",
+   "name": "Chamizal National Memorial",
+   "city": "El Paso",
+   "country": "US",
+   "was": 6000,
+   "new": 1000,
+   "why": "the map draws it as leisure/park, 404 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q5195193",
+   "name": "Currumbin Wildlife Sanctuary",
+   "city": "Gold Coast",
+   "country": "AU",
+   "was": 6000,
+   "new": 1000,
+   "why": "the map draws it as tourism/zoo, 523 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q48642",
+   "name": "Fort Lytton National Park",
+   "city": "Brisbane",
+   "country": "AU",
+   "was": 6000,
+   "new": 1000,
+   "why": "the map draws it as leisure/nature_reserve, 565 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q5519450",
+   "name": "Galway's Land National Park",
+   "city": "Nuwara Eliya",
+   "country": "LK",
+   "was": 6000,
+   "new": 1000,
+   "why": "the map draws it as boundary/national_park, 522 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q3115846",
+   "name": "Hamilton Zoo",
+   "city": "Hamilton",
+   "country": "NZ",
+   "was": 6000,
+   "new": 1000,
+   "why": "the map draws it as tourism/zoo, 492 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q641873",
+   "name": "Lone Pine Koala Sanctuary",
+   "city": "Brisbane",
+   "country": "AU",
+   "was": 6000,
+   "new": 1000,
+   "why": "the map draws it as tourism/zoo, 454 m from centre to corner"
+  },
+  {
+   "id": "icon:mt-fuji-subaru-5th-station",
+   "name": "Mt Fuji Subaru 5th Station",
+   "city": "Fujikawaguchiko",
+   "country": "Japan",
+   "was": 20000,
+   "new": 1000,
+   "why": "a bus station on the mountain that carried Mount Fuji's own 20 km: it was offered at Chureito Pagoda, 13 km away. Mount Fuji keeps its 20 km"
+  },
+  {
+   "id": "wikidata:Q109711",
+   "name": "Park Avenue",
+   "city": "Grand County",
+   "country": "US",
+   "was": 6000,
+   "new": 1000,
+   "why": "the map draws it as natural/bare_rock, 517 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q1894724",
+   "name": "Rainbow Bridge National Monument",
+   "city": "Page",
+   "country": "US",
+   "was": 6000,
+   "new": 1000,
+   "why": "the map draws it as boundary/national_park, 569 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q1535460",
+   "name": "San Francisco Maritime National Historical Park",
+   "city": "San Francisco",
+   "country": "US",
+   "was": 6000,
+   "new": 1000,
+   "why": "the map draws it as boundary/protected_area, 601 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q123271",
+   "name": "Tanjung Piai National Park",
+   "city": "Serkat",
+   "country": "MY",
+   "was": 6000,
+   "new": 1000,
+   "why": "the map draws it as leisure/nature_reserve, 454 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q208379",
+   "name": "Tel Megiddo & National Park",
+   "city": "מגידו",
+   "country": "IL",
+   "was": 6000,
+   "new": 1000,
+   "why": "the map draws it as boundary/protected_area, 395 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q859906",
+   "name": "Bijilo Forest Park",
+   "city": "Kombo North/Saint Mary",
+   "country": "GM",
+   "was": 6000,
+   "new": 1250,
+   "why": "the map draws it as leisure/nature_reserve, 756 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q967224",
+   "name": "George Washington Carver National Monument",
+   "city": "Diamond",
+   "country": "US",
+   "was": 6000,
+   "new": 1250,
+   "why": "the map draws it as boundary/national_park, 748 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q2750074",
+   "name": "Grand-Pré National Historic Site",
+   "city": "Kings",
+   "country": "CA",
+   "was": 6000,
+   "new": 1250,
+   "why": "the map draws it as leisure/park, 643 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q2915736",
+   "name": "Jerusalem Biblical Zoo",
+   "city": "ירושלים",
+   "country": "IL",
+   "was": 6000,
+   "new": 1250,
+   "why": "the map draws it as tourism/zoo, 799 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q3322124",
+   "name": "Mount Sutro Open Space Reserve",
+   "city": "San Francisco",
+   "country": "US",
+   "was": 6000,
+   "new": 1250,
+   "why": "the map draws it as leisure/nature_reserve, 680 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q657937",
+   "name": "Parc Natural del Penyal d'Ifac",
+   "city": "Calpe",
+   "country": "ES",
+   "was": 6000,
+   "new": 1250,
+   "why": "the map draws it as leisure/nature_reserve, 790 m from centre to corner"
+  },
+  {
+   "id": "wv:samoeng-loop-ratchaphruek-park",
+   "name": "Ratchaphruek Park",
+   "city": "เชียงใหม่",
+   "country": "TH",
+   "was": 6000,
+   "new": 1250,
+   "why": "the map draws it as leisure/park, 640 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q2037692",
+   "name": "Shivta (National Park)",
+   "city": "מועצה אזורית רמת נגב",
+   "country": "IL",
+   "was": 6000,
+   "new": 1250,
+   "why": "the map draws it as boundary/protected_area, 736 m from centre to corner"
+  },
+  {
+   "id": "wv:rotorua-waimangu-volcanic-valley",
+   "name": "Waimangu Volcanic Valley",
+   "city": "Rotorua",
+   "country": "NZ",
+   "was": 6000,
+   "new": 1250,
+   "why": "the map draws it as boundary/protected_area, 744 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q69290437",
+   "name": "Mary Cairncross Scenic Reserve",
+   "city": "Maleny",
+   "country": "AU",
+   "was": 6000,
+   "new": 1500,
+   "why": "the map draws it as leisure/nature_reserve, 843 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q716932",
+   "name": "Yehliu",
+   "city": "新北市",
+   "country": "TW",
+   "was": 6000,
+   "new": 1500,
+   "why": "the map draws it as leisure/park, 941 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q37446",
+   "name": "Fortuna Waterfall",
+   "city": "La Fortuna",
+   "country": "CR",
+   "was": 6000,
+   "new": 1800,
+   "why": "by its name: a waterfall (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q1212567",
+   "name": "Golitha Falls",
+   "city": "Liskeard",
+   "country": "GB",
+   "was": 6000,
+   "new": 1800,
+   "why": "by its name: a waterfall (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q3324477",
+   "name": "Gunlom Falls",
+   "city": "Kakadu",
+   "country": "AU",
+   "was": 6000,
+   "new": 1800,
+   "why": "a single spot on the map (tourism/camp_site) and named as one"
+  },
+  {
+   "id": "wikidata:Q1364942",
+   "name": "Hinulugang Taktak National Park",
+   "city": "Antipolo",
+   "country": "PH",
+   "was": 6000,
+   "new": 1800,
+   "why": "by its name: a small park round one waterfall in Antipolo (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q981506",
+   "name": "Kurşunlu Waterfall",
+   "city": "Aksu",
+   "country": "TR",
+   "was": 6000,
+   "new": 1800,
+   "why": "by its name: a waterfall (the map lookup gave no size)"
+  },
+  {
+   "id": "wikidata:Q1772511",
+   "name": "Mapleton Falls National Park",
+   "city": "Mapleton",
+   "country": "AU",
+   "was": 6000,
+   "new": 1800,
+   "why": "the map draws it as leisure/nature_reserve, 419 m from centre to corner"
+  },
+  {
+   "id": "wikidata:Q37319",
+   "name": "Multnomah Falls",
+   "city": "Bridal Veil",
+   "country": "US",
+   "was": 6000,
+   "new": 1800,
+   "why": "a single spot on the map (waterway/waterfall) and named as one"
+  },
+  {
+   "id": "wikidata:Q957573",
+   "name": "Serpentine Falls",
+   "city": "Serpentine",
+   "country": "AU",
+   "was": 6000,
+   "new": 1800,
+   "why": "a single spot on the map (tourism/viewpoint) and named as one"
+  },
+  {
+   "id": "wikidata:Q38413",
+   "name": "Shaki Waterfall",
+   "city": "Սյունիքի մարզ",
+   "country": "AM",
+   "was": 6000,
+   "new": 1800,
+   "why": "a single spot on the map (waterway/waterfall) and named as one"
+  },
+  {
+   "id": "wikidata:Q38191",
+   "name": "Suruli Falls",
+   "city": "Uthamapalayam",
+   "country": "IN",
+   "was": 6000,
+   "new": 1800,
+   "why": "a single spot on the map (waterway/waterfall) and named as one"
+  },
+  {
+   "id": "wv:hat-yai-ton-nga-chang-waterfall",
+   "name": "Ton Nga Chang Waterfall",
+   "city": "หาดใหญ่",
+   "country": "TH",
+   "was": 6000,
+   "new": 1800,
+   "why": "a single spot on the map (waterway/waterfall) and named as one"
+  }
+ ],
+ "left_as_they_are": [
+  {
+   "id": "wikidata:Q1000285",
+   "name": "Dimmuborgir",
+   "why": "really wide (1.776 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1010677",
+   "name": "Pudacuo (or Putacuo) National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1013311",
+   "name": "Mammoth Hot Springs",
+   "why": "the map match is not the place itself (highway/path)"
+  },
+  {
+   "id": "wikidata:Q1028479",
+   "name": "Guadeloupe National Park",
+   "why": "really wide (26.271 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1063366",
+   "name": "Charles Darwin National Park",
+   "why": "really wide (2.982 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1076030",
+   "name": "Machalilla Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1089272",
+   "name": "Xixi National Wetlands Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q11088091",
+   "name": "Mingchi National Forest Recreation Area",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1120709",
+   "name": "Llanganates National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1123694",
+   "name": "Lauhanvuori National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1124254",
+   "name": "Huerquehue National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1126279",
+   "name": "Connemara National Park",
+   "why": "really wide (5.349 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1139053",
+   "name": "Craters Of The Moon National Monument",
+   "why": "really wide (14.288 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1140299",
+   "name": "The Greenbelt",
+   "why": "the same-named thing on the map is 2.921 km from our point"
+  },
+  {
+   "id": "wikidata:Q1153938",
+   "name": "Point Pelee National Park",
+   "why": "really wide (18.736 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1195839",
+   "name": "Muir Woods National Monument",
+   "why": "really wide (1.987 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q12072131",
+   "name": "Vicksburg National Military Park",
+   "why": "the map match is not the place itself (information/office)"
+  },
+  {
+   "id": "wikidata:Q12665987",
+   "name": "Mo Ku Chumphon National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1278405",
+   "name": "Punta Tombo Pinguinera",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1285154",
+   "name": "Mount Etna Caves National Park",
+   "why": "really wide (2.994 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1336227",
+   "name": "Pulu Keeling National Park",
+   "why": "really wide (3.632 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1363112",
+   "name": "Orakei Korako",
+   "why": "the map match is not the place itself (place/locality)"
+  },
+  {
+   "id": "wikidata:Q1368242",
+   "name": "San Diego Zoo Safari Park",
+   "why": "really wide (1.617 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1369974",
+   "name": "Iberá Wetlands",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1377613",
+   "name": "Kutai National Park",
+   "why": "really wide (42.936 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1401302",
+   "name": "Rak Škocjan",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1430179",
+   "name": "Florissant Fossil Beds National Monument",
+   "why": "really wide (4.26 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1437916",
+   "name": "Forollhogna national park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1438639",
+   "name": "Fort Monroe National Monument",
+   "why": "really wide (2.178 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1464782",
+   "name": "Henbury Meteorites Conservation Reserve",
+   "why": "really wide (1.426 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1474515",
+   "name": "Phu Chong Na Yoi National Park",
+   "why": "really wide (33.764 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1475394",
+   "name": "Great Falls",
+   "why": "really wide (7.782 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1481186",
+   "name": "Medicine Lake",
+   "why": "really wide (2.843 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1515255",
+   "name": "Valkmusa National Park",
+   "why": "really wide (6.34 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1517500",
+   "name": "Ocmulgee Mounds National Historical Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q15206232",
+   "name": "Byeonsan-Bando National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q15253488",
+   "name": "Safari in Minneriya or Kaudulla National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1551842",
+   "name": "Khao Laem Ya - Mu Ko Samet National Park",
+   "why": "really wide (15.538 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q15708580",
+   "name": "Tat Mok National Park",
+   "why": "really wide (17.316 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1574010",
+   "name": "Mljet National Park",
+   "why": "really wide (6.706 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1574284",
+   "name": "Hanauma Bay Nature Preserve",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q15838244",
+   "name": "Orhei National Park",
+   "why": "really wide (23.386 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1603133",
+   "name": "Hells Gate National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1638890",
+   "name": "Tamborine National Park",
+   "why": "really wide (7.904 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1639749",
+   "name": "Thy National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1647964",
+   "name": "Giant Forest",
+   "why": "really wide (3.472 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1669907",
+   "name": "Skurugata",
+   "why": "really wide (1.387 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1670728",
+   "name": "Mungo National Park",
+   "why": "really wide (41.303 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q168421",
+   "name": "Minerva Hills National Park",
+   "why": "really wide (5.284 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1702833",
+   "name": "De Biesbosch",
+   "why": "really wide (10.743 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q17060316",
+   "name": "Organ Mountains Desert Peaks National Monument",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1754183",
+   "name": "Skuleskogen National Park",
+   "why": "really wide (4.874 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1760442",
+   "name": "Tangkoko Nature Reserve",
+   "why": "really wide (8.442 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1760520",
+   "name": "Khao Sok National Park",
+   "why": "really wide (32.559 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q176792",
+   "name": "Silent Valley National Park",
+   "why": "really wide (9.694 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1773441",
+   "name": "Namib-Naukluft National Park",
+   "why": "really wide (253.968 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1778223",
+   "name": "Kodiak National Wildlife Refuge",
+   "why": "a single point on the map (tourism/museum); its size is not known"
+  },
+  {
+   "id": "wikidata:Q1781997",
+   "name": "Nigardsbreen",
+   "why": "really wide (1.454 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1785612",
+   "name": "Mavrovo Lake",
+   "why": "really wide (4.228 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1785861",
+   "name": "Losiny Ostrov National Park",
+   "why": "really wide (12.084 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1815268",
+   "name": "Nuuksio National Park",
+   "why": "really wide (10.102 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q181933",
+   "name": "Rajaji National Park",
+   "why": "really wide (34.57 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1826934",
+   "name": "Linnansaari National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q1934145",
+   "name": "Walnut Canyon National Monument",
+   "why": "really wide (5.511 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1936476",
+   "name": "Ankarafantsika National Park",
+   "why": "really wide (43.705 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1950299",
+   "name": "Mount Coolum National Park",
+   "why": "really wide (3.082 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1968973",
+   "name": "Pha Taem National Park",
+   "why": "really wide (23.173 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q1969045",
+   "name": "Taksin Maharat National Park",
+   "why": "the map match is not the place itself (office/government)"
+  },
+  {
+   "id": "wikidata:Q2006608",
+   "name": "Vrátna valley",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q2052596",
+   "name": "Park an der Ilm",
+   "why": "the map match is not the place itself (information/board)"
+  },
+  {
+   "id": "wikidata:Q2068867",
+   "name": "Penguin Island",
+   "why": "the map match is not the place itself (place/islet)"
+  },
+  {
+   "id": "wikidata:Q2115082",
+   "name": "Mono Lake Tufa SNR",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q2156810",
+   "name": "De Zoom – Kalmthoutse Heide",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q21847956",
+   "name": "Los Arrayanes National Park",
+   "why": "really wide (5.442 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q2253205",
+   "name": "Vedanthangal Bird Sanctuary",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q2351129",
+   "name": "Ashdown Forest",
+   "why": "the map match is not the place itself (place/locality)"
+  },
+  {
+   "id": "wikidata:Q235430",
+   "name": "Königsstuhl",
+   "why": "the map match is not the place itself (highway/bus_stop)"
+  },
+  {
+   "id": "wikidata:Q2365995",
+   "name": "Torrey Pines State Natural Reserve",
+   "why": "really wide (2.891 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q2415778",
+   "name": "Pinnacles Desert Discovery Centre",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q2428291",
+   "name": "Valmiki National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q2429161",
+   "name": "Melghat Tiger Reserve",
+   "why": "really wide (55.631 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q24639570",
+   "name": "RSPB Minsmere",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q2474005",
+   "name": "Washington Slagbaai National Park",
+   "why": "really wide (7.331 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q2509327",
+   "name": "Valles Caldera National Preserve",
+   "why": "really wide (14.174 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q2563959",
+   "name": "Angels Landing",
+   "why": "a single point on the map (natural/peak); its size is not known"
+  },
+  {
+   "id": "wikidata:Q2572243",
+   "name": "Alice Springs Desert Park",
+   "why": "really wide (3.28 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q2639563",
+   "name": "Tadoba National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q2669063",
+   "name": "Vansda National Park",
+   "why": "the same-named thing on the map is 2.5 km from our point"
+  },
+  {
+   "id": "wikidata:Q287883",
+   "name": "Pyhä-Häkki National Park",
+   "why": "really wide (3.449 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q2914966",
+   "name": "Ein Hemed National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q2969113",
+   "name": "Dalzell Estate & Baron's Haugh",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q2985788",
+   "name": "Neora Valley National Park",
+   "why": "really wide (13.003 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q3030642",
+   "name": "Woodbridge Ecological Reserve",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q3047381",
+   "name": "Healesville Sanctuary",
+   "why": "really wide (1.139 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q3073271",
+   "name": "Flamborough Head",
+   "why": "a single point on the map (natural/cape); its size is not known"
+  },
+  {
+   "id": "wikidata:Q3089739",
+   "name": "Cap Tourmente National Wildlife Reserve",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q3091762",
+   "name": "Mount Harriet National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q3092314",
+   "name": "Mahavir Harina Vanasthali National Park",
+   "why": "really wide (5.251 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q314119",
+   "name": "Hainich",
+   "why": "the same-named thing on the map is 1.536 km from our point"
+  },
+  {
+   "id": "wikidata:Q327590",
+   "name": "Racetrack Playa",
+   "why": "really wide (2.621 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q329266",
+   "name": "Crater Lake",
+   "why": "really wide (6.234 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q3301928",
+   "name": "Mistaken Point Ecological Reserve",
+   "why": "really wide (6.512 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q3327298",
+   "name": "Pukaha Mount Bruce National Wildlife Centre",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q3364450",
+   "name": "Gugamal National Park",
+   "why": "really wide (23.226 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q3384562",
+   "name": "Bribie Island National Park",
+   "why": "really wide (16.367 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q370159",
+   "name": "Bako National Park",
+   "why": "really wide (5.831 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q3846171",
+   "name": "Ranganathittu Bird Sanctuary",
+   "why": "really wide (12.978 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q390474",
+   "name": "Parque Natural Los Alcornocales",
+   "why": "really wide (44.926 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q3925383",
+   "name": "Pecos National Historical Park",
+   "why": "really wide (9.266 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q402493",
+   "name": "Großer Ahornboden",
+   "why": "the map match is not the place itself (place/locality)"
+  },
+  {
+   "id": "wikidata:Q4274872",
+   "name": "Cerro de la Estrella National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q4315010",
+   "name": "Hopewell Culture National Historical Park",
+   "why": "really wide (16.232 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q4383812",
+   "name": "Pómac Forest Historical Sanctuary",
+   "why": "really wide (7.865 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q4552264",
+   "name": "Tapantí National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q460219",
+   "name": "Jasmund",
+   "why": "the same-named thing on the map is 13.025 km from our point"
+  },
+  {
+   "id": "wikidata:Q464942",
+   "name": "Garajonay National Park",
+   "why": "really wide (7.302 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q473256",
+   "name": "Kinglake National Park",
+   "why": "really wide (20.861 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q4744652",
+   "name": "Appomattox Court House National Historical Park",
+   "why": "really wide (2.608 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q4806672",
+   "name": "Salim Ali Bird Sanctuary",
+   "why": "really wide (1.178 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q4925823",
+   "name": "Doi Phu Nang National Park",
+   "why": "really wide (30.273 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q4930309",
+   "name": "Kep National Park",
+   "why": "really wide (4.106 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q4974613",
+   "name": "Brookgreen Gardens",
+   "why": "really wide (3.813 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q4998580",
+   "name": "Burgess Falls State Park",
+   "why": "really wide (1.606 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q5096201",
+   "name": "Chickasaw National Recreation Area",
+   "why": "really wide (7.749 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q5099407",
+   "name": "Chimney Rock National Monument",
+   "why": "really wide (5.26 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q510772",
+   "name": "Trollveggen",
+   "why": "the same-named thing on the map is 1.574 km from our point"
+  },
+  {
+   "id": "wikidata:Q515772",
+   "name": "Hortobágy",
+   "why": "really wide (33.597 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q5250137",
+   "name": "Deep Creek Preserve",
+   "why": "really wide (7.343 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q5269900",
+   "name": "Dhoopgarh",
+   "why": "a single point on the map (tourism/attraction); its size is not known"
+  },
+  {
+   "id": "wikidata:Q534596",
+   "name": "Tel Beer Sheva Archeological Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q5367207",
+   "name": "Elora Gorge",
+   "why": "a single point on the map (natural/gorge); its size is not known"
+  },
+  {
+   "id": "wikidata:Q5521913",
+   "name": "Garampani Wildlife Sanctuary",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q626809",
+   "name": "Mount Arayat Trek",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q6430461",
+   "name": "Konza Prairie Biological Station",
+   "why": "really wide (5.122 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q643216",
+   "name": "Sungei Buloh Wetland Reserve",
+   "why": "really wide (1.392 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q6443439",
+   "name": "Jeep Safari in Kumana National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q65040346",
+   "name": "Maobitou",
+   "why": "a single point on the map (natural/cape); its size is not known"
+  },
+  {
+   "id": "wikidata:Q650710",
+   "name": "Noel Kempff Mercado National Park",
+   "why": "really wide (124.602 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q65071172",
+   "name": "Gunung Gading National Park",
+   "why": "a single point on the map (tourism/attraction); its size is not known"
+  },
+  {
+   "id": "wikidata:Q654851",
+   "name": "Golden Gate Highlands National Park",
+   "why": "really wide (17.887 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q6562520",
+   "name": "Wadi Rayan Protected Area",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q6629903",
+   "name": "San Antonio Missions National Historical Park",
+   "why": "really wide (23.376 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q6630347",
+   "name": "Mushrif Park",
+   "why": "really wide (1.169 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q6652787",
+   "name": "Namtok Chet Sao Noi National Park",
+   "why": "really wide (7.252 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q6652850",
+   "name": "Hat Wanakon National Park",
+   "why": "really wide (7.67 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q685479",
+   "name": "Tingo María National Park",
+   "why": "really wide (6.843 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q6974739",
+   "name": "National Park Mountain",
+   "why": "a single point on the map (natural/peak); its size is not known"
+  },
+  {
+   "id": "wikidata:Q7077223",
+   "name": "Odaesan National Park",
+   "why": "really wide (17.62 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q7128500",
+   "name": "Baylands Nature Preserve",
+   "why": "the same-named thing on the map is 2.723 km from our point"
+  },
+  {
+   "id": "wikidata:Q7162231",
+   "name": "Penang National Park",
+   "why": "really wide (3.695 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q7188245",
+   "name": "Phu Langka Forest Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q7261843",
+   "name": "Pushpagiri Wildlife Sanctuary",
+   "why": "really wide (12.521 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q7283821",
+   "name": "Raiganj Wildlife Sanctuary",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q7331703",
+   "name": "MacRitchie Reservoir",
+   "why": "really wide (1.563 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q7339876",
+   "name": "Roaring Mountain",
+   "why": "a single point on the map (natural/peak); its size is not known"
+  },
+  {
+   "id": "wikidata:Q736943",
+   "name": "Vallée des Merveilles",
+   "why": "really wide (1.434 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q7398400",
+   "name": "Safari West",
+   "why": "really wide (1.372 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q7496735",
+   "name": "Shiloh National Military Park",
+   "why": "really wide (4.103 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q7562004",
+   "name": "Sonny Bono Salton Sea National Wildlife Refuge",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q763034",
+   "name": "Navegaon National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q7689930",
+   "name": "Taylor Creek",
+   "why": "really wide (2.232 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q788488",
+   "name": "Coronado National Memorial",
+   "why": "really wide (3.63 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q806458",
+   "name": "Bangan Hill National Park",
+   "why": "the same-named thing on the map is 2.323 km from our point"
+  },
+  {
+   "id": "wikidata:Q82019",
+   "name": "Khangchendzonga",
+   "why": "really wide (40.958 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q829609",
+   "name": "Parque el Condorito",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q835267",
+   "name": "Lane Cove National Park",
+   "why": "really wide (6.3 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q841093",
+   "name": "Mureș Floodplain Natural Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q843444",
+   "name": "Pokljuka",
+   "why": "the map match is not the place itself (place/locality)"
+  },
+  {
+   "id": "wikidata:Q847071",
+   "name": "Warrumbungle National Park",
+   "why": "really wide (17.628 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q855311",
+   "name": "Biamanga National Park",
+   "why": "really wide (14.19 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q862157",
+   "name": "Mingan Archipelago National Park Reserve",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q893407",
+   "name": "Border Ranges National Park",
+   "why": "really wide (24.325 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q894991",
+   "name": "Bouddi National Park",
+   "why": "really wide (5.227 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q9056039",
+   "name": "Parc Natural de la Font Roja",
+   "why": "the same-named thing on the map is 1.992 km from our point"
+  },
+  {
+   "id": "wikidata:Q908287",
+   "name": "Domica",
+   "why": "really wide (2.813 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q928681",
+   "name": "Mount Pico",
+   "why": "a single point on the map (natural/volcano); its size is not known"
+  },
+  {
+   "id": "wikidata:Q952197",
+   "name": "Kaa Iya National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wikidata:Q968859",
+   "name": "Great Falls Park",
+   "why": "really wide (2.456 km from centre to corner)"
+  },
+  {
+   "id": "wikidata:Q975250",
+   "name": "Butrint National Park and Archaeological Site",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wv:cameron-highlands-mossy-forest",
+   "name": "Mossy Forest",
+   "why": "the map match is not the place itself (amenity/parking)"
+  },
+  {
+   "id": "wv:glacier-national-park-british-columbia-rogers-pass-discovery-centre",
+   "name": "Rogers Pass Discovery Centre",
+   "why": "the map match is not the place itself (information/office)"
+  },
+  {
+   "id": "wv:la-palma-los-tilos-laurel-forest",
+   "name": "Los Tilos laurel forest",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wv:natural-wonders-of-india-majuli-island",
+   "name": "Majuli Island",
+   "why": "the map match is not the place itself (place/island)"
+  },
+  {
+   "id": "wv:queretaro-cerro-de-las-campanas-national-park",
+   "name": "Cerro de las Campanas National Park",
+   "why": "not found on the map under its name"
+  },
+  {
+   "id": "wv:sandakan-labuk-bay-proboscis-monkey-sanctuary",
+   "name": "Labuk Bay Proboscis Monkey Sanctuary",
+   "why": "the same-named thing on the map is 2.173 km from our point"
+  },
+  {
+   "id": "wv:tenterfield-girraween-national-park-queensland",
+   "name": "Girraween National Park (Queensland)",
+   "why": "really wide (11.827 km from centre to corner)"
+  }
+ ]
+}
