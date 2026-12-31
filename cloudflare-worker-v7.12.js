@@ -6955,6 +6955,8 @@ async function handleAttractionsNearby(request, env, ctx) {
   // …and the places one of whose other stampable spots holds this point (its outline and band, the town of its
   // name, a classic viewpoint): place id → { kind, name, meters }. See ppSpotCover.
   let spotVia = new Map();
+  // …and the places whose OWN circle holds this point (see below).
+  const hereIds = new Set();
   if (covering === true && stampsOnly === true) {
     try {
       spotVia = await ppSpotCover(env, latitude, longitude).catch(() => new Map());
@@ -6963,9 +6965,25 @@ async function handleAttractionsNearby(request, env, ctx) {
       // corner is farther than radiusKm and was dropped by the circle (Big Bear Lake from its own village, 2.2 km
       // from the lake's point, was offered nothing on 2026-12-30).
       for (const id of all) coveringIds.add(id);
-      const ids = all.filter((id) => !rows.some((r) => String(r.id) === id));
-      if (ids.length) {
-        const more = await env.ATTRACTIONS_DB.prepare(`SELECT * FROM attractions WHERE id IN (${ids.map(() => '?').join(',')})`).bind(...ids).all();
+      // The place a member is standing in is always in the answer. The query above keeps the `limit` most
+      // read-about places of the box, and in a crowded city those are twelve famous places a kilometre off, which
+      // the app then drops for being out of reach: Washington Square Park was not offered at its own arch on
+      // 2026-12-30 (59 stampable places lie within 2 km of it; it is not among the 12 most read about). One
+      // stampable place in five sits in such a crowd, and a box in the middle of Rome holds 308. An ordinary
+      // circle is 2 km at most (a wider place is one of the big places above), so a 2.1 km box holds every place
+      // that can hold the phone: all of them are measured, and the nearest 40 ride along (the app shows five,
+      // after the ones already collected).
+      const hLat = 2.1 / 111, hLng = 2.1 / (111 * Math.cos(latitude * Math.PI / 180) || 1);
+      const hereRs = await env.ATTRACTIONS_DB.prepare(`SELECT id, lat, lng, footprint_radius_m, category FROM attractions WHERE ${wheres.join(' AND ')} LIMIT 3000`)
+        .bind(latitude - hLat, latitude + hLat, longitude - hLng, longitude + hLng, ...params.slice(4)).all();
+      const here = (hereRs.results || [])
+        .map((r) => [String(r.id), haversineMilesLoc(latitude, longitude, r.lat, r.lng) * 1609.34, ppStampRadius(r)])
+        .filter(([, m, reach]) => m <= reach).sort((a, b) => a[1] - b[1]).slice(0, 40);
+      for (const [id] of here) hereIds.add(id);
+      const ids = [...new Set([...all, ...hereIds])].filter((id) => !rows.some((r) => String(r.id) === id));
+      for (let i = 0; i < ids.length; i += 80) {
+        const part = ids.slice(i, i + 80);
+        const more = await env.ATTRACTIONS_DB.prepare(`SELECT * FROM attractions WHERE id IN (${part.map(() => '?').join(',')})`).bind(...part).all();
         for (const r of (more.results || [])) rows.push(r);
       }
     } catch (err) { console.error('attractions/nearby covering failed:', err?.message); }
@@ -7017,7 +7035,7 @@ async function handleAttractionsNearby(request, env, ctx) {
   // corners up to ~1.4x the radius). Re-sort by marquee-first +
   // rating + distance — stable so distance ties preserve the D1
   // ordering.
-  const within = enriched.filter((r) => r.distanceKm <= radiusKm || coveringIds.has(String(r.id)));
+  const within = enriched.filter((r) => r.distanceKm <= radiusKm || coveringIds.has(String(r.id)) || hereIds.has(String(r.id)));
   // The app measures from a place's one point: these it takes at the server's word (`covers`), with the spot
   // that holds the phone (`via`: { kind, name, meters }).
   for (const r of within) {
@@ -16781,7 +16799,9 @@ async function ppPlacesNear(env, lat, lng) {
         AND (class_ban IS NULL OR class_ban = '' OR class_ban LIKE 'review:%')
         AND (tier IS NULL OR tier != 'secret')
         AND coalesce(founder_scope, scope) IN ('world','national','regional')
-      LIMIT 200`).bind(lat - dLat, lat + dLat, lng - dLng, lng + dLng).all().catch(() => ({ results: [] }));
+      LIMIT 5000`).bind(lat - dLat, lat + dLat, lng - dLng, lng + dLng).all().catch(() => ({ results: [] }));
+  // (That limit was 200, in no order: the middle of Rome holds more stampable places than that within 2.5 km, so
+  // the place a photo was taken at could be cut before anything was measured. Every one is measured now.)
   // And the big places whose reach covers the photo from farther than that box (2026-12-30).
   const near = rs.results || [];
   // …and the places one of whose other spots holds the photo (outline and band, the town of its name, a viewpoint).

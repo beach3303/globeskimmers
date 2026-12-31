@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "photo-check": "node scripts/checks/photo-where.mjs",
-    "reach-check": "node scripts/checks/stamp-reach/rule.mjs && node scripts/checks/stamp-reach/nearby.mjs && node scripts/checks/stamp-reach/floor.mjs",
+    "reach-check": "node scripts/checks/stamp-reach/rule.mjs && node scripts/checks/stamp-reach/nearby.mjs && node scripts/checks/stamp-reach/floor.mjs && node scripts/checks/stamp-reach/crowd.mjs",
     "prebuild": "npm run photo-check",
     "build": "vite build",
     "lint": "eslint . --quiet",
