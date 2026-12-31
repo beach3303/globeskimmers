@@ -139,12 +139,19 @@ only her words "unlock the photo location rule" change it.
 10. ~~"There's a stamp for that" in App Store screenshots~~ — **DECIDED 2026-12-27: yes** ("sure yes"), told that it echoes
     Apple's registered "There's an app for that". Goes into the screenshots with the next store build.
 
-10b. **No stamp from INSIDE a volcano's closed danger zone?** (asked 2026-12-30; the study recommends it.) Mayon's 6 km,
-    Taal's island, Kanlaon's and Bulusan's 4 km, Sakurajima's 2 km: the stamp would be earned from the lawful viewpoints
-    and towns only, never by going where it is forbidden. It also decides the Mayon Skyline stamp, which sits 3.5 km from
-    the crater, inside the zone. Claude's recommendation: yes. Needs a small server change (a hole in the reach).
-10c. **A Taal Lake stamp of its own?** (asked 2026-12-30.) There is none: the Taal Volcano drawing is the stamp for the lake
-    and its island. Hers to draw if she wants one.
+10b. ~~No stamp from INSIDE a volcano's closed danger zone?~~ — **DECIDED 2026-12-30: NO HOLE.** Her words: "no, if theyre
+    already there then, let's give it to them." A stamp is given wherever its reach holds the phone, closed zone or not;
+    the Mayon Skyline stamp stays as it is. (Claude and the study had recommended refusing it; overruled. Do not raise it
+    again.) Nothing to build.
+10c. ~~A Taal Lake stamp of its own?~~ — **DECIDED 2026-12-30:** "taal volcano can be taal lake's." No separate drawing: the
+    Taal Volcano stamp is the lake's stamp. With the view reach file (0e) it is earned from the whole lake and the
+    Tagaytay ridge.
+10e. **Places that reach too far (her word 2026-12-30: "yes" to "shall I prepare a file to bring them back to their own
+    size?").** 263 rows from the Wikivoyage seeding carry a blanket 6 km (their category says national park or nature
+    reserve); the small ones among them (zoos in Amsterdam, Lahore, Auckland, Blackpool; Washington Square Park; Fort
+    McHenry) are offered from across the city. Claude is sizing each on OpenStreetMap and writing
+    `scripts/stamp-art/d1-reach-too-wide-2026-12-30.sql`: only a place whose real size is known and small comes back
+    (its own size plus a margin, never under the floor); the real parks keep their reach. Hers to run.
 10d. **Four viewing spots left out by Claude's judgment** (2026-12-30): Myeong-dong station for N Seoul Tower, Senso-ji for
     Tokyo Skytree, the Rond-Point des Champs-Élysées for the Arc de Triomphe, the top of Sugarloaf for Christ the Redeemer.
     Seen from there, but not places people go for that landmark. Hers to overrule.
@@ -235,6 +242,12 @@ only her words "unlock the photo location rule" change it.
     viewpoint it was taken from, then the most famous (5bc29966). Found, NOT yet fixed (Claude to prepare a file for her
     word, since it tightens): about 16 small places carry a park's 6 km reach by a mislabel (zoos in Amsterdam, Lahore,
     Auckland, Blackpool; Washington Square Park), so they are offered from across the city.
+11r. **MOUNTAIN TOPS (her word 2026-12-30, after the rock list): "and mountain tops, please, world's popular ones..
+    realistically being hiked by people".** The list for the summit medals (11m): a research agent is building 1,500 to
+    2,500 popular summits that ordinary hikers reach (scratch `summits/summits.json`: summit point and height, how the top
+    is reached — walk-up, trek, scramble, ride, technical — and whether the top is open, capped, closed, banned or sacred),
+    the Philippines and East Asia covered first. Popularity must be evidenced (Wikipedia pageviews, Wikidata, OpenStreetMap
+    hiking routes, the national lists). The rock list (11n) is still running too.
 11q. **BABY STAMPS WHEREVER A PLACE ALLOWS A STAMP (her word 2026-12-30: "Are we able to do the baby stamps for places that
     allow stamps?").** BUILT (af9b9330, not pushed): Things to Do cards show the place's own stamp small beside its name
     (its drawing, or its lettered stamp when the drawing is held), and the place search in "Stamp a place" shows the
