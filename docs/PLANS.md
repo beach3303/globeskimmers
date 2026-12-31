@@ -202,6 +202,12 @@ only her words "unlock the photo location rule" change it.
     top's point and height, how the top is reached, and whether climbing is allowed or the site is sacred (those are
     flagged and left out: Uluru, Shiprock…). Same engine as the summit medals (11m). To tell her: "Top of the Rock" is also
     the name of Rockefeller Center's observation deck in New York.
+    **THE LIST IS IN (2026-12-30, 49601d5d): `scripts/stamp-art/medals/rocks-2026-12-30.json`, 1,364 rocks and climbing
+    places in 89 countries** (crag 515, a rock you walk or scramble up 284, climbing area 280, via ferrata 115, peak with
+    a rock route 84, big wall 45, boulder area 41; the Philippines 21, all five she named among them). 121 are marked
+    banned or sacred and kept for her call; 675 are hand-picked by the researcher from its own knowledge, 689 automatic
+    with unchecked default flags; 557 have the height of the top. Before a medal relies on it, each top's point and
+    height must be checked. Told to her the same day.
     **A town with the place's name counts too (same message):** "some of the cities might be called Big Bear Lake also … people
     should stamp if they were inside the city". The outline fetch keeps every outlined result of the same name (the lake AND
     the town); the stampable area is their union, each with the 400 m band. She confirmed the 400 m band and loves the medals.
