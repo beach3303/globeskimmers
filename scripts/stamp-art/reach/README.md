@@ -36,3 +36,19 @@ writes `d1-reach-too-wide-2026-12-30.sql` after reading each row's live value. A
 draws the thing itself at our point and it is small, or the map and its name both say it is a single spot; 27 are set by hand
 from their name. This file only tightens, so it is separate and hers to run or not.
 
+## A mountain's own top (the same evening)
+
+The summit list built for the medals (`../medals/summits-2026-12-30.json`, 3,062 tops with checked points) showed that many
+mountains we stamp cannot be stamped from their own top: the hand-made rows are pinned in the gateway town (Ben Nevis in
+Fort William, Mount Elbert in Leadville), and a park named after a mountain is pinned at its office.
+`summit_spots.mjs <rows.json> <summits.json> <out.sql> <record.json>` pairs each stampable row with its summit (the same
+Wikidata item; the same name, when the row says it is a mountain; the park named after it), asks the worker's own rule
+whether someone standing on the top would be given the stamp — of the list as it is, and as it stands once the other reach
+files have run — and writes `d1-stamp-spots-summits-2026-12-30.sql`: one spot, "the summit", 500 m round each refused top
+(157 tops of 157 places). The record, `summits-2026-12-30.json`, holds every pair with its decision. Left out: tops marked
+sacred or banned (the founder's call: Mount Athos, Jabal Thawr and Kata Tjuta among them) and tops whose point is still
+doubtful. A top that is closed now is kept, at her word. It only ever adds ground, and its row numbers (201 and up; 100 for
+a place the viewpoints file also holds) are ones neither other spots file clears, so the three can be run in any order.
+Every pairing was read by eye; two false ones (a fort named Hakodate; a national monument 19 km from the peak of its
+name) became rules in the script.
+
