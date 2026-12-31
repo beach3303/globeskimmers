@@ -453,7 +453,7 @@ Telescope Peak|W|O|
 Mount of the Holy Cross|W|O|
 Scafell|W|O|
 Signal Hill (Cape Town)|R|O|
-Pichincha (volcano)|S|O|TeleferiQo cable car to 3,945 m; the last part of Rucu Pichincha is a scramble
+Pichincha (volcano)|W|O|this entry is Guagua Pichincha (4,784 m), the higher, active top: a 4x4 track to the refuge at about 4,560 m, then a short walk to the crater rim and top; Rucu Pichincha, above the cable car, is a separate entry
 Punchbowl Crater|R|O|
 Island Peak|X|P|
 Klein Matterhorn|R|O|cable car and lift
@@ -956,6 +956,12 @@ Besseggen|S|O|easy scrambling on the ridge
 Korvatunturi|W|P|border-zone permit
 Mount Cilo|X|P|
 Montaña de Tindaya|W|C|sacred mountain with rock engravings; access is not allowed without a permit (curator's memory)
+Stok Kangri|X|C|closed to trekkers and climbers by the local authority since 2020 (curator's memory)
+Cerro Toco|W|O|road to about 5,250 m by the observatories, then a two-hour walk
+Ritacuba Blanco|X|P|guided glacier climb; park permit; sacred to the U'wa, with closures
+Mount Speke|X|P|
+Haba Snow Mountain|X|O|guided snow climb
+Harmukh|X|O|
 Jabal Thawr|W|B|inside Mecca, which non-Muslims may not enter
 Mardi Himal|T|P|trek to the high camp and viewpoint; the summit itself is a climb
 Ball's Pyramid|X|B|climbing banned in 1982; landing only by special permit
@@ -1003,7 +1009,7 @@ Fort Rock|Côte d'Or (escarpment)|Isis Temple|Burgstallkogel|Shenandoah Mountain
 Merrick Butte|Bolaven Plateau|Snežnik (plateau)|Brown Mountain (North Carolina)|Cerro Las Tetas|Tel Beit Shemesh|Banks Peninsula Volcano|Hartshead Pike|
 Smith Volcano|Tavan Bogd|Muotkavaara|Scafells|Mascarin Peak|Lars Christensen Peak|Skopska Crna Gora|
 Mount Disappointment (Australia)|Tavurvur|Mount Darwin (Andes)|Mount Bosavi|Mount Shimbiris|Stanage Edge|The Roaches|Snowdon Massif|Mount Kōya|Mount Sodom|
-Mount Herzl|Parliament Hill|Nob Hill, San Francisco|Telegraph Hill, San Francisco|Raisina Hill|Palatine Hill|Montmartre|Primrose Hill|Mamayev Kurgan|Peak District|Cotswolds|Dolomites|Snowdonia|San Pablo Volcanic Field|Mounts Palay-Palay–Mataas-na-Gulod Protected Landscape|Yellowstone Caldera|Mount Hiyori|Mount Tenpō|Ōeyama (mountain range)|Genting Highlands|Bảy Núi|Lee Garden|Shouson Hill|Fortress Hill|Government Hill|Sacred Hill|Mount Osore|Torpenhow Hill|Forest of Bowland|Putorana Plateau|Mount Kumgang|Mount Paget|Guaita|Ambohimanga|Kuju Mountains|Three Sisters (Oregon)|Arjuno-Welirang|Montale (San Marino)|Montale|Batman's Hill|Mytikas|Sapitwa|Königstein|Laguna Volcanic Field|Rocher de la Tournette|Pic Tyndall|Erzberg mine|Erzberg|Hegau|Kohnstein|Königsstuhl|Hohenzollern|Württemberg (hill)|Bückeberg|Tylöskog|Rauðhólar (Reykjavík)|Grímsnes|Krýsuvík (volcanic system)|Kerlingarfjöll|Billingen|Platåberget"""
+Mount Herzl|Parliament Hill|Nob Hill, San Francisco|Telegraph Hill, San Francisco|Raisina Hill|Palatine Hill|Montmartre|Primrose Hill|Mamayev Kurgan|Peak District|Cotswolds|Dolomites|Snowdonia|San Pablo Volcanic Field|Mounts Palay-Palay–Mataas-na-Gulod Protected Landscape|Yellowstone Caldera|Mount Hiyori|Mount Tenpō|Ōeyama (mountain range)|Genting Highlands|Bảy Núi|Lee Garden|Shouson Hill|Fortress Hill|Government Hill|Sacred Hill|Mount Osore|Torpenhow Hill|Forest of Bowland|Putorana Plateau|Mount Kumgang|Mount Paget|Guaita|Ambohimanga|Kuju Mountains|Three Sisters (Oregon)|Arjuno-Welirang|Montale (San Marino)|Montale|Batman's Hill|Mytikas|Sapitwa|Königstein|Laguna Volcanic Field|McDonald Peak|Rocher de la Tournette|Pic Tyndall|Erzberg mine|Erzberg|Hegau|Kohnstein|Königsstuhl|Hohenzollern|Württemberg (hill)|Bückeberg|Tylöskog|Rauðhólar (Reykjavík)|Grímsnes|Krýsuvík (volcanic system)|Kerlingarfjöll|Billingen|Platåberget"""
 
 # Kept although Wikidata also files them under a class such as 'caldera', 'national park', 'island' or 'mountain range'
 KEEP = """Mont Blanc|Mount Olympus|Mount Tambora|Mount Pinatubo|Vinson Massif|Taal Volcano|Mount Paektu|Mount Nemrut|Nevado del Ruiz|Mount Aso|Snæfellsjökull|

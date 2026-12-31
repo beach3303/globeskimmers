@@ -138,8 +138,9 @@ A("## Limits met (stated plainly)\n")
 A("""- **Wikimedia APIs** answered this client name with HTTP 429 above roughly 500 requests an hour (all services together). The scripts were slowed to one request every 7.6 s. That is why exact page views were fetched one by one for only part of the list and the monthly clickstream dumps (bulk files meant for this) were used for the rest.
 - **Overpass.** `overpass-api.de` returned 406 for this client name and was not used. Two other public servers timed out (504). `overpass.openstreetmap.fr` worked in windows of a few minutes and then refused connections for 5-10 minutes, again and again, at every pace tried (12 s, 30 s and 45 s between requests); batches of 50 points were rejected (HTTP 413). Because of this (a) the world-wide download of peak nodes carrying a Wikidata id stopped after 59 of 116 tiles - everything south of 30 N and the far west of North America - so many European and North American entries were matched to a node only through the per-summit look-up; (b) a world-wide look-up of nodes by Wikidata id was tried once, answered 405 and was dropped as too heavy for a shared server; (c) the per-summit look-up covers only part of the list.
 - **Elevation service** (api.opentopodata.org): about 600 requests in all, under its limit of 1,000 a day and one a second.
-- **Nominatim** was not used.
+- **Nominatim** was not used in the first pass. In the second pass (gap check) it was used for name searches only: about 350 requests, one a second, one job at a time.
 - Web search was not used.
+- **Second pass:** Overpass answered for about eight minutes and then refused connections again, so the last 240 of 391 never-checked candidates are still unchecked.
 """)
 A("## Why candidates were dropped\n\n" + table(reasons, "reason") + "\nPlus %d dropped earlier as 'not one summit' (`dropped_stage1.json`).\n" % len(st1))
 A("## Scripts (run order)\n")
@@ -150,3 +151,43 @@ A("`polite.py` (cached, paced fetching) - `harvest_wd.py`, `wd_extra.py`, `detai
   "`clickstream.py` rebuilds them in about 12 minutes, and `clickstream_cands.json` keeps the monthly numbers of every candidate.\n")
 open("README.md", "w").write("\n".join(L))
 print("README written", len("\n".join(L)), "chars;", N, "summits;", len(flag), "flagged")
+
+# ---------------------------------------------------------------- second pass (gap check) section, appended to the README
+gp = [o for o in out if o.get("gap_check")]
+named = [o for o in gp if o["gap_check"].startswith("named")]
+resc = [o for o in gp if o["gap_check"].startswith("rescued")]
+nf = json.load(open("gap_notfound.json")) if os.path.exists("gap_notfound.json") else []
+pf = json.load(open("point_fix.json")) if os.path.exists("point_fix.json") else {}
+S = []
+S.append("\n## Second pass: gap check of 30 December 2026\n")
+S.append("The coordinator named well-known tops that the first pass had missed (China's tourist mountains above all: Wikidata types them as ranges or scenic areas, so they never entered the pool) and five errors. "
+         "This pass added **%d entries** (%d named by the coordinator, %d rescued by the curator from the first pass's dropped list), all marked `included_because: \"gap check 2026-12-30\"` and `gap_check`.\n" % (len(gp), len(named), len(resc)))
+S.append("""How they were built:
+- **Point.** Each name was searched in OpenStreetMap by name (Nominatim, one request a second) inside a small box around a rough position, in the local script first; Philippine names were matched in the Philippine peak download. The entry is ONE point - the top visitors stand on. Where that is not the mountain's true high point the note says so, `related_article` / the page-view basis says the article is about the whole mountain, and the height is the point's own (OpenStreetMap `ele` tag, else the curator's figure) - never the article's. Three points are not peak nodes: two lift stations and one viewpoint (`coordinate_source` says so).
+- **Reach and status** are the curator's judgement from memory. `reach_basis` says whether the map agrees ("and the map agrees"), merely shows a path, or shows nothing. Two status links come from the research notes (Stromboli's ordinance, the Huangshan rotation).
+- **Page views.** Exact figures were fetched for the %d new articles; entries without an English article of their own have none.
+- **Checks.** The elevation-model check ran on every new and moved point; the point-repair step is switched off for these entries so that a deliberately chosen visitors' point is not moved to the true top.
+""" % len([o for o in gp if (o["pageviews_basis"] or "").startswith("exact")]))
+S.append("| added | country | reach | status | point | height m | note |\n|---|---|---|---|---|---|---|")
+for o in sorted(named, key=lambda o: (o["country"] or "", o["name"])) + sorted(resc, key=lambda o: (o["country"] or "", o["name"])):
+    S.append("| %s%s | %s | %s | %s | %s | %s | %s |" % (o["name"], "" if o["gap_check"].startswith("named") else " (rescued)", o["country"], o["reach"], o["status"], o["coordinate_source"], o["elevation_m"] if o["elevation_m"] is not None else "", (o["status_note"] or "").replace("|", "/")))
+S.append("")
+S.append("**Named but not added**\n")
+S.append("- Not found in OpenStreetMap or Wikidata under any spelling tried: %s." % (", ".join(nf) or "none"))
+S.append("- Already in the first list under another name: Gerlachovský štít; Sandakphu; Pat Sin Leng's high point (as Wong Leng); Vulcano; Mount Jumbo (it is Mount Yangbew, La Trinidad).")
+S.append("")
+S.append("""**Errors fixed**
+1. The four Taiwan entries without a name now carry romanised names (Songbaikeng Shan, Juxing Shan, Tianshang Shan, Dabaliujiu Shan).
+2. Mount Paektu: the Wikidata point was about 156 km off. The point is now the mapped node of Changgun (Janggun) Peak, 41.9934 N 128.0783 E.
+3. Byeonsan: the 10 m height was the elevation model read at a Wikidata point on the coast. The point is now Gwaneumbong, the walkers' top (see its note). Snakehead Hill: 20 m is right (a low headland hill in Penghu that is on the Xiao Baiyue list); the note says so.
+4. Baba Budangiri and Burkhan Khaldun now sit on mapped peak nodes found by name.
+5. %d more doubtful Wikidata points were moved onto mapped peak nodes found by name (same Wikidata id on the node, or same name and a fitting height); `osm_match` begins with 'second pass'. 'Pichincha Volcano' is now stated to be Guagua Pichincha, with Rucu Pichincha as its own entry.
+""" % max(0, len(pf) - 4))
+S.append("""**Also changed in this pass (curator's initiative)**
+- 150 more never-checked candidates were looked up on the map while the server answered; 44 of them now show a path, road or lift and entered under the first pass's ordinary rules (their `included_because` is the usual one, not the gap check).
+- Two machine sanity rules were added: a peak on the list of Alpine 4,000 m peaks, or any top over 5,500 m, is `technical` unless a hand judgement or a mapped T1-T3 path says otherwise. This removed a few glacier peaks that a mapped climbers' line had let in as walks.
+- Hand status added: Stok Kangri closed (curator's memory); Cerro Toco, Ritacuba Blanco, Mount Speke, Haba Snow Mountain and Harmukh given hand classes.
+- Still open: ten gap entries keep a doubtful point check (Stromboli, Hoher Dachstein, Hatu peak, Sierra Negra, San Vicente, Idanre Hills, Mount Polis, Pedra Bonita, Mount Sapari, Mount Baco); Baba Budangiri sits on its mapped node but the model still shows higher ground beside it; which Huangshan peak is in its closed turn, the closed top of Mount Lao and several permit notes are from memory.
+""")
+open("README.md", "a").write("\n".join(S) + "\n")
+print("README second-pass section written:", len(gp), "gap entries")

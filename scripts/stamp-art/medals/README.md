@@ -22,7 +22,7 @@ climbing_allowed, sacred_or_sensitive, wikidata, wikipedia_monthly_views, source
 - Left out on purpose: about 640 one-wiki stubs and 1,600 landforms with no sign anyone goes up them.
 - "Top of the Rock" is also the name of Rockefeller Center's observation deck in New York.
 
-## summits-2026-12-30.json — 2,934 mountain tops that ordinary people reach, in 156 countries and territories
+## summits-2026-12-30.json — 3,062 mountain tops that ordinary people reach, in 167 countries and territories
 
 "Mountain tops, please, world's popular ones.. realistically being hiked by people." One entry per line. The fields, the
 method and every count are in `summits/README.md` (written by the researcher; there the files are called `summits.json`,
@@ -30,31 +30,47 @@ method and every count are in `summits/README.md` (written by the researcher; th
 `summits-not-one-summit-2026-12-30.json`). The scripts that built it are in `summits/`; they fetch politely, cache every
 answer, and skip what they already have. The cache itself (about 200 MB) is not in the repo.
 
-- How the top is reached: walk-up 2,082, ride (lift, railway or road to the top) 385, scramble 211, technical 136, trek 120.
-- Status: open 2,641, permit or cap 162, closed now 49, seasonal 44, banned or sacred 38. The last two groups (87) carry
+- How the top is reached: walk-up 2,167, ride (lift, railway or road to the top) 410, scramble 215, technical 147, trek 123.
+- Status: open 2,746, permit or cap 177, closed now 54, seasonal 47, banned or sacred 38. The last two groups (92) carry
   `flagged_no_medal: true`. Whether a medal is ever given for them is the founder's call, as with the rocks.
-- Philippines 118, Japan 271, Taiwan 132, South Korea 110, Indonesia 66, Hong Kong 61, Malaysia 42, Vietnam 32, Thailand 29.
-- The summit point: an OpenStreetMap peak node for 2,069, a Wikidata point for 680, the elevation model's highest cell for
-  185. `point_check` says `ok` (2,546), `repaired` (214) or `doubtful` (174). A doubtful point must be looked at before any
-  "stood on top" test uses it.
+- Philippines 136, Japan 273, Taiwan 133, South Korea 111, Indonesia 69, Hong Kong 63, Malaysia 42, Vietnam 32, Thailand 29.
+- The summit point: an OpenStreetMap peak node for 2,231, a Wikidata point for 643, the elevation model's highest cell for
+  185, and for three lift-served tops the station or viewpoint where visitors stand. `point_check` says `ok` (2,695),
+  `repaired` (217) or `doubtful` (150). A doubtful point must be looked at before any "stood on top" test uses it.
 
-What was checked after it came back (2026-12-30, by the coordinator, not the researcher):
-- The counts above were recomputed from the file. No Wikidata or OpenStreetMap id appears twice.
-- Against our own places: 386 summits share a Wikidata id with a row in `attractions`. The median gap between the summit
-  point and our pin is 96 m, and 210 are within 150 m. The wide gaps are almost all ours to explain, not the list's: our pin
-  marks a visitor centre or a whole massif, or our row is a namesake that borrowed a famous place's id (see below).
-- Against 497 well-known tops named from memory, region by region: about one in ten was missing. The largest hole was
-  China's tourist mountains (Huangshan, Mount Hua, Wudang, Fanjingshan, Putuo), which Wikidata types as ranges or scenic
-  areas, so they never entered the pool; lift-served tops (Titlis, Kitzsteinhorn) had been dropped as "technical".
-- Errors found in the list: four Taiwan entries with no English name; Mount Paektu's point about 156 km off (a bad Wikidata
-  point, flagged doubtful); Byeonsan at 10 m and Snakehead Hill at 20 m.
+It was built in two passes. The first gave 2,934 summits (commit 62f026c5). What was checked after it came back
+(2026-12-30, by the coordinator, not the researcher):
+- The counts were recomputed from the file. No Wikidata or OpenStreetMap id appears twice.
+- Against our own places: 386 summits shared a Wikidata id with a row in `attractions`. The median gap between the summit
+  point and our pin was 96 m, and 210 were within 150 m. The wide gaps were almost all ours to explain, not the list's: our
+  pin marks a gateway town, a visitor centre or a whole massif, or our row is a namesake that borrowed a famous place's id.
+- Against about 490 well-known tops named from memory, region by region: about one in ten was missing. The largest hole
+  was China's tourist mountains (Huangshan, Mount Hua, Wudang, Fanjingshan, Putuo), which Wikidata types as ranges or
+  scenic areas, so they never entered the pool; lift-served tops (Titlis, Kitzsteinhorn) had been dropped as "technical".
+- Errors found: four Taiwan entries with no English name; Mount Paektu's point about 156 km off (a bad Wikidata point,
+  flagged doubtful); Byeonsan at 10 m.
+
+The second pass (the same evening) added the 92 named gaps it could find in open data (marked
+`included_because: "gap check 2026-12-30"`) and 42 more under the first pass's own rules, took out six technical tops,
+fixed the errors above, and moved 43 doubtful Wikidata points onto mapped nodes. Checked again: the counts above; no
+duplicate ids; every entry named; Paektu on Janggun Peak (41.9934, 128.0783); and of 481 well-known tops, all but one are
+now found (Pieter Both, a rock climb, left out on purpose). Five Philippine names were not found in OpenStreetMap or
+Wikidata under any spelling tried: Mount Kupapey, Mount Sawi, Mount Bungkol Baka, Mount Costa, Mount Nagchayan.
 
 How far to trust it:
-- 1,086 of the "how reached" classes are the researcher's judgement from memory; 332 more are assumed walk-ups because the
-  top is on a hiking list. `reach_confidence` says which is which.
-- Only the 39 flags with a link were read in a source. The rest, and every `open`, are assumptions: `open` means only that
-  nothing was found against it. Volcano levels change overnight.
+- About 1,180 of the "how reached" classes are the researcher's judgement from memory (all 92 gap entries among them; for
+  38 of those the map agrees); 324 more are assumed walk-ups because the top is on a hiking list. `reach_confidence` says
+  which is which.
+- Only the flags with a link were read in a source. The rest, and every `open`, are assumptions: `open` means only that
+  nothing was found against it. Volcano levels change overnight. Read on Wikipedia on 2026-12-30: Mount Banahaw's article
+  says some sections reopened to hikers in 2019 and most remain closed; the articles on Mount Santo Tomas and Pico de
+  Loro's protected landscape say nothing about access, so those two flags rest on memory alone.
 - Page views count readers of English Wikipedia, not hikers.
+- 240 candidates were never looked up on the map (the public map server kept shutting the look-ups out); they are the
+  first place to look for a missing top: `summits-left-out-2026-12-30.json`, `osm_checked: false`.
+
+What it was used for at once: `scripts/stamp-art/d1-stamp-spots-summits-2026-12-30.sql` (see `../reach/README.md`). 157
+mountains we already stamp could not be stamped from their own top, because our point sits in the gateway town.
 
 By-product, for the stamp list (nothing changed; each id was looked up on Wikidata on 2026-12-30):
 - Eight of our rows carry the Wikidata id of a famous namesake somewhere else. `wikidata:Q835407` "Lion Rock" is the one

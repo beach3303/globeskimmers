@@ -21,9 +21,17 @@ LOCAL_LANG = {"JP": ["ja"], "KR": ["ko"], "KP": ["ko"], "TW": ["zh-tw", "zh-hant
               "DK": ["da"], "NL": ["nl"], "BE": ["nl", "fr"], "AL": ["sq"], "MK": ["mk"], "ME": ["sr"], "BA": ["hr", "sr"], "MM": ["my"], "KH": ["km"], "LA": ["lo"], "MN": ["mn"],
               "ET": ["am"], "TZ": ["sw"], "KE": ["sw"], "GB": ["cy", "gd"], "IE": ["ga"], "PK": ["ur"], "BD": ["bn"], "AD": ["ca"], "FO": ["da"], "CU": ["es"], "DO": ["es"]}
 
+NAME_FIX = {"松柏坑山": "Songbaikeng Shan", "聚興山": "Juxing Shan", "天上山": "Tianshang Shan", "大巴六九山": "Dabaliujiu Shan"}
+NOTE_ADD = {
+    "Q10514459": "the 20 m height is right: a low headland hill in Penghu that is on Taiwan's Xiao Baiyue list",
+    "Q483528": "the point is Gwaneumbong (about 425 m), the top walkers reach from Naeso-sa temple; the range's high point, Uisangbong (509 m), is a closed military site (curator's memory)",
+}
+
 def pop_ok(r):
     pv, links, ls, iso = r["pageviews_12mo"] or 0, r["sitelinks"] or 0, r["lists"], r["iso"]
     core = r["core_lists"]
+    if r.get("gap") or r.get("rescue"):
+        return "gap check 2026-12-30"
     if r.get("curated_staple"):
         return "curator's staple list"
     if core:
@@ -62,7 +70,7 @@ def decide(r):
         return False, "low hill with a public road over the top (town hill, not a summit outing)", None, None, None
     if reach == "technical" and not flagged:
         famous = pv >= 30000 or any(l.split(":")[0] in FAMOUS_TECH_LISTS for l in r["lists"]) or \
-            (any(l.startswith("Country high point") for l in r["lists"]) and pv >= 5000) or ("Alpine 4000ers" in r["lists"] and pv >= 8000)
+            (any(l.startswith("Country high point") for l in r["lists"]) and pv >= 5000) or ("Alpine 4000ers" in r["lists"] and pv >= 8000) or r.get("gap") or r.get("rescue")
         if not famous:
             return False, "technical and not famous enough to keep (page views %d)" % pv, None, None, None
         return True, why, reach, basis, conf
@@ -140,6 +148,9 @@ def main():
             "osm_nearest_path_m": ev.get("nearest_path_m") if ev else None, "osm_summit_features": ev.get("summit_features") if ev else None,
             "osm_measured_around_earlier_point_m": ev.get("measured_around_earlier_point_m") if ev else None,
             "included_because": why, "evidence_level": level,
+            "gap_check": ("named by the coordinator" if r.get("gap") else "rescued by the curator from the first pass's dropped list") if (r.get("gap") or r.get("rescue")) else None,
+            "related_article": ("https://en.wikipedia.org/wiki/" + r["related_article"].replace(" ", "_")) if r.get("related_article") else None,
+            "point_wikidata_id": r.get("point_wikidata_id"),
         }
         dm = dem.get(r["key"])
         pr = r.get("point_repair")
@@ -182,6 +193,12 @@ def main():
                 o["point_check"] = "ok"
         else:
             o["point_check"] = "unchecked"
+        if r.get("visited_point") and (o.get("point_check") or "").startswith("doubtful") and "higher within 250 m" in o["point_check"]:
+            o["point_check"] = "ok: this is the place visitors stand, below the mountain's true top (higher ground close by is expected)"
+        if not o["name"]:
+            o["name"] = NAME_FIX.get(o["local_name"]) or o["local_name"]
+        if o["wikidata_id"] in NOTE_ADD:
+            o["status_note"] = ((o["status_note"] + "; ") if o["status_note"] else "") + NOTE_ADD[o["wikidata_id"]]
         out.append(o)
     # ---- one summit, two records (two Wikidata items, or a hand-list name and an article): keep one, fold the other in
     from common import dist_km
