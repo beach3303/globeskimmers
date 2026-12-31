@@ -6027,3 +6027,35 @@ app answered "This photo has no location" and then "We couldn't confirm this pla
   HEIC reader, the `covering` flag and the Big Bear Lake index entry. At that moment the worker deploy was still queued at
   GitHub (40 minutes; Actions degraded), so big places are not yet found by reach on the live server; the photo fix does
   not depend on it. The member can retry her photo now.
+
+## 2026-12-30 (afternoon and evening) — where a stamp can be earned: outline, town, viewpoints, the floor for all
+
+**Deployed today:** the worker of main 5911a9aa (big places found by their reach) landed after three hours in GitHub's
+queue; live checks pass (Lake Como from Lenno, Big Bear Lake from its dam, Mount Fuji from Chureito, Mayon from Cagsawa,
+nothing from afar in downtown Los Angeles). OTA 1.0.2612302110 carries the app side.
+
+**Committed on stamping-v2, NOT pushed, NOT on phones:**
+- `0d1dc2e9` a place is also stampable from its outline (with a band), the town of its name and named viewpoints
+  (D1 table `stamp_spots`, read by the stamp handler, the nearby list, a photo's choices and the photo proof); fixes
+  Big Bear Lake not being offered from its own village.
+- `2482517b` the 400 m floor holds for every place (2,597 rows carried 60 to 350 m of their own).
+- `5bc29966` a photo's choices and the prompt lead with the landmark whose viewpoint you stand on, then the most famous.
+- `af9b9330` baby stamps on Things to Do cards and in the place search.
+- `5bf7e4de` `npm run reach-check` (75 checks, no live services). Earlier today and still unpushed: the photo-location
+  lock (`9f918109`), baby stamps in a photo's choices (`0999a499`), the first 400 m floor (`599b497c`).
+- Gates on the final tree: node --check, eslint (whole src), build (photo-check first), boot-check.
+
+**Activate:**
+1. `npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/d1-view-reach-2026-12-30.sql`
+   (33 reach lines, 3 pins; works with the live worker) → `python3 scripts/stamp-art/pin-audit/verify_sql.py <file>`.
+2. Push to main (worker deploy), then `npm run ota`.
+3. `npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/d1-stamp-spots-views-2026-12-30.sql`
+   (creates `stamp_spots`, 71 viewpoints for 46 landmarks) → `python3 scripts/stamp-art/pin-audit/verify_spots.py <file>`.
+   The spots index is kept an hour in KV (`spotidx:v1`): new spots are seen within the hour.
+4. After 1–3, live checks: `/attractions/nearby` with `covering:true` at the Trocadéro (48.86161, 2.28895) returns the
+   Eiffel Tower with `covers` and `via.name` "the Trocadéro"; at People's Park in the Sky (14.14209, 121.02183) Taal
+   Volcano; at Big Bear Lake village (34.2439, -116.9114) Big Bear Lake; a no-proof stamp still answers 409.
+
+**Not built yet:** the outlines file (shapes fetched for 2,092 drawn wide places), the hole at closed volcanoes (her
+word pending), the summit and rock medals, the file that brings about 16 mislabelled small places back from a 6 km reach.
+

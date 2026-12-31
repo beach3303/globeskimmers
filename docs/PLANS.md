@@ -46,6 +46,13 @@ file is not run (0 of 5 in D1); the events log shows no stamp by anyone since th
 not been tried on a real phone yet. Closed 12-29: the push, the OTA, the home-city choice (A). HeyCatch: the product and
 audience screens are answered.
 
+2026-12-30 afternoon — the worker deploy that GitHub held for three hours landed (run 52833762207) and the live checks
+pass: Lake Como from Lenno, the Amazon from Manaus, Big Bear Lake from its dam, Mount Fuji from Chureito Pagoda, Mayon from
+Cagsawa; downtown Los Angeles is offered nothing from afar. One gap found live and fixed in today's commits: Big Bear Lake
+was not offered from its own village (2.2 km). The study is delivered (Desktop folder, file 8). Built and committed, NOT
+pushed: stampable spots (outline, town, viewpoints), the floor for all places, a viewed landmark first, baby stamps on
+Things to Do and the place search, `npm run reach-check`. Two database files are ready for her word (0e).
+
 **LOCKED 2026-12-30 (her word: "locked, nobody's able to change it even myself"):** the app reads the location and date of
 every kind of photo and clip (JPEG, HEIC, PNG, WebP, TIFF/DNG, MP4/MOV). `npm run photo-check` proves it on real files and
 runs before every build, so nothing that breaks it can be built or sent to phones. The rule is written into CLAUDE.md;
@@ -64,10 +71,23 @@ only her words "unlock the photo location rule" change it.
 0c. **HeyCatch:** carry on with its setup; send each next screen.
 0d. **Big Bear Lake and iPhone photos (found and fixed 2026-12-30, waiting for her):** (1) "push" then "run the OTA" — the
    app now reads the location and date of iPhone HEIC photos, and a big place's reach counts around the phone and around a
-   photo — **pushed 12-30 12:28 (main 5911a9aa); the worker deploy is queued at GitHub**; **OTA 1.0.2612302110 on production 12-30 13:10**;
+   photo — **pushed 12-30 12:28 (main 5911a9aa); the worker deploy landed that afternoon after three hours in GitHub's queue, live checks pass**; **OTA 1.0.2612302110 on production 12-30 13:10**;
    (2) ~~run the Big Bear Lake file~~ — **RUN 12-30 by Claude at her word (she was away from the Mac), verified 2 of 2**;
    (3) @carolina picks her Big Bear photo again after the OTA.
    If her photo still reads "no location", plan B is a grant: the events log has her phone at the lake on 2026-12-26 11:15.
+0e. **Today's leniency work (2026-12-30), four things in her words, any order:**
+   (1) **"run the view reach file"** — Claude runs `npx wrangler d1 execute globeskimmers-attractions --remote --yes
+   --file=scripts/stamp-art/d1-view-reach-2026-12-30.sql` and checks it with `pin-audit/verify_sql.py`: 33 places reach as
+   far as people really stand (Taal 14 → 18 km so People's Park in the Sky counts, Mayon 16 → 20.5 km so Legazpi Boulevard
+   counts, Uluru, Table Mountain, Kanlaon, Bulusan, Sakurajima, Aconcagua, Vesuvius, Giza…) and 3 pins are put right
+   (Kīlauea, Pikes Peak, the Colosseum). Works with the app as it is; live within the hour.
+   (2) **"push"** — sends today's commits to main: the server learns the stampable spots, the 400 m floor for every place
+   and the new order of a photo's choices; (3) **"run the OTA"** — phones get the baby stamps, the prompt that says "At the
+   Trocadéro", the photo check lock's clip reader.
+   (4) **"run the viewpoints file"** — Claude runs `…--file=scripts/stamp-art/d1-stamp-spots-views-2026-12-30.sql` and
+   checks it with `pin-audit/verify_spots.py`: creates the spots table and adds 71 classic viewpoints for 46 landmarks.
+   It takes effect once (2) is live; harmless before.
+   The list of every line, in plain words: Desktop folder, file 10.
 0. ~~The pins file, the push, the OTA~~ — **ALL DONE 2026-12-28:** she ran `scripts/stamp-art/d1-pins-2026-12-28.sql` (verified
    105 of 105), said "push" (main `3bfaf841`, website Action only, live globe identical to the pushed file) and "run the OTA"
    (**1.0.2612282053 on production, iOS + Android**). Phones now have the corrected pins' drawings, the 28 re-tied drawings and
@@ -116,6 +136,15 @@ only her words "unlock the photo location rule" change it.
 10. ~~"There's a stamp for that" in App Store screenshots~~ — **DECIDED 2026-12-27: yes** ("sure yes"), told that it echoes
     Apple's registered "There's an app for that". Goes into the screenshots with the next store build.
 
+10b. **No stamp from INSIDE a volcano's closed danger zone?** (asked 2026-12-30; the study recommends it.) Mayon's 6 km,
+    Taal's island, Kanlaon's and Bulusan's 4 km, Sakurajima's 2 km: the stamp would be earned from the lawful viewpoints
+    and towns only, never by going where it is forbidden. It also decides the Mayon Skyline stamp, which sits 3.5 km from
+    the crater, inside the zone. Claude's recommendation: yes. Needs a small server change (a hole in the reach).
+10c. **A Taal Lake stamp of its own?** (asked 2026-12-30.) There is none: the Taal Volcano drawing is the stamp for the lake
+    and its island. Hers to draw if she wants one.
+10d. **Four viewing spots left out by Claude's judgment** (2026-12-30): Myeong-dong station for N Seoul Tower, Senso-ji for
+    Tokyo Skytree, the Rond-Point des Champs-Élysées for the Arc de Triomphe, the top of Sugarloaf for Christ the Redeemer.
+    Seen from there, but not places people go for that landmark. Hers to overrule.
 11. Four Disney/Universal drawings are LIVE and not on the held list: Disney California Adventure, Universal Studios Florida,
     Disney Springs, Universal Studios Lot (no castle, globe or characters drawn). Hold them like the other seven? (found
     2026-12-27 while building the episode lists; left out of everything given to Grok.)
@@ -139,6 +168,13 @@ only her words "unlock the photo location rule" change it.
     (`count/extent.py` → `outline-drawn.jsonl`, rings as [lat, lng]). To build: an outline table in D1, the worker's
     distance-to-outline test in the stamp handler, the covering list and /photo-place, and the app trusting the server's
     "covers". Until it ships, the circle file (11k) keeps anyone around a place from being refused.
+    **2026-12-30, same day — THE ENGINE IS BUILT (commit 0d1dc2e9, not pushed):** a D1 table `stamp_spots` holds, per place,
+    its outline (ring + band), the town of its name, and named viewpoints (circles); the stamp handler, the nearby list,
+    a photo's choices and the photo proof all read it; the prompt trusts the server's `covers` and says where you stand.
+    Tests: `npm run reach-check` (75 checks; an odd-shaped lake where a circle would be wrong). The outlines for all 2,092
+    drawn wide places are fetched (scratch `count/outline2-drawn.jsonl`: 725 with a same-named outline, 62 with two — a
+    lake and its town); **NEXT: turn them into the outlines file** (check each ring holds our point, band 400 m plus the
+    outline's own coarseness, town rings only when they touch the place), then the 4,079 undrawn wide places.
 11m. **SUMMIT STAMPS (her idea 2026-12-30): "reward them … top of Mount Everest … when they reach the top of each mountain
     globally … like a trophy or a medal".** A second stamp, a medal, earned only on top: the phone within about 150 m of the
     summit point (wider for a flat top, set per mountain) AND, when the phone gives a height, within about 100 m of the
@@ -162,6 +198,12 @@ only her words "unlock the photo location rule" change it.
     the base town, the classic viewpoint and the legal volcano viewpoint really are, so a place is stampable where people
     actually stand, and nobody is asked into a danger zone. When the notes are in: start the report writer, send her the
     report, then turn its numbers into the rule (11k, 11l) and the medals (11m, 11n).
+    **DELIVERED 2026-12-30** (report sent to her phone; Desktop folder file 8; committed a3840baf). Its headline: people
+    stand on the plaza about 290 m out, photograph a building from about 890 m, stop 1 to 7 km from a mountain's top and
+    view it from 3 to 20 km; 0.1 to 5 in 100 reach a big summit; a closed volcano is seen lawfully from 10 to 18 km. Its
+    four choices for her: the town at the foot (she has said yes), a far skyline view (it says no; none is in the files),
+    a hole at closed volcanoes (10b), an airport-only stop for a region (open). Our own check of its famous-views
+    distances against the map sources: 236 of 245 within 10%.
 11p. **THE VIEW COUNTS (her word 2026-12-30, after the notes on famous views): "i agree i also want to be lenient enough for
     fuji and mayon and all other viewpoints out there … id like to honor leniency on situations like these" and "I want to be
     lenient enough for taal lake. View points are far but you could see the lake at a distance and that itself earns stamp
@@ -179,6 +221,18 @@ only her words "unlock the photo location rule" change it.
     viewpoint spots with the outline engine (11l). My suggestion, awaiting her word: no stamp from INSIDE a volcano's closed
     danger zone (Mayon's 6 km, Taal's island): the stamp is earned from the lawful viewpoints, never by going where it is
     forbidden.
+    **BUILT 2026-12-30, the same evening** (files committed f3e7a57b, hers to run: item 0e). Measured against our own list:
+    61 of 81 classic photo spots of famous buildings and 18 of 46 of natural wonders were out of reach. Also found and
+    fixed in code: 2,597 famous places carried a reach of their own under the 400 m floor (the Leaning Tower 200 m, Burj
+    Khalifa 150 m) — the floor now holds for all (2482517b); a photo's three choices lead with the landmark whose
+    viewpoint it was taken from, then the most famous (5bc29966). Found, NOT yet fixed (Claude to prepare a file for her
+    word, since it tightens): about 16 small places carry a park's 6 km reach by a mislabel (zoos in Amsterdam, Lahore,
+    Auckland, Blackpool; Washington Square Park), so they are offered from across the city.
+11q. **BABY STAMPS WHEREVER A PLACE ALLOWS A STAMP (her word 2026-12-30: "Are we able to do the baby stamps for places that
+    allow stamps?").** BUILT (af9b9330, not pushed): Things to Do cards show the place's own stamp small beside its name
+    (its drawing, or its lettered stamp when the drawing is held), and the place search in "Stamp a place" shows the
+    drawing at the end of a result's row, as a photo's choices do. Real screens sent (Desktop folder, file 9). Next places
+    for it if she wants: the "you are here" prompt list and the City Boards.
 11j. **A photo with no location in it: stamp anyway?** (her question 2026-12-30: "what if people want to manually stamp and
     you couldn't read the location are we gonna allow them to stamp where they said they took the photo?") Today: the app
     looks for the place in the picture; if it cannot tell, no stamp. Claude's pick: let it stamp WITHOUT the green check and
