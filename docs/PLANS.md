@@ -75,7 +75,7 @@ only her words "unlock the photo location rule" change it.
    (2) ~~run the Big Bear Lake file~~ — **RUN 12-30 by Claude at her word (she was away from the Mac), verified 2 of 2**;
    (3) @carolina picks her Big Bear photo again after the OTA.
    If her photo still reads "no location", plan B is a grant: the events log has her phone at the lake on 2026-12-26 11:15.
-0e. **Today's leniency work (2026-12-30), four things in her words, any order:**
+0e. **Today's leniency work (2026-12-30), five things in her words, any order:**
    (1) **"run the view reach file"** — Claude runs `npx wrangler d1 execute globeskimmers-attractions --remote --yes
    --file=scripts/stamp-art/d1-view-reach-2026-12-30.sql` and checks it with `pin-audit/verify_sql.py`: 33 places reach as
    far as people really stand (Taal 14 → 18 km so People's Park in the Sky counts, Mayon 16 → 20.5 km so Legazpi Boulevard
@@ -87,6 +87,9 @@ only her words "unlock the photo location rule" change it.
    (4) **"run the viewpoints file"** — Claude runs `…--file=scripts/stamp-art/d1-stamp-spots-views-2026-12-30.sql` and
    checks it with `pin-audit/verify_spots.py`: creates the spots table and adds 71 classic viewpoints for 46 landmarks.
    It takes effect once (2) is live; harmless before.
+   (5) **"run the outlines file"** — Claude runs `…--file=scripts/stamp-art/d1-stamp-spots-outlines-2026-12-30.sql` and
+   checks it with `pin-audit/verify_spots.py`: 781 places get their real outline with the band (Big Bear Lake all the way
+   round, Lake Como, Lake Tahoe, Yosemite…) and 43 the town of their name (the city of Big Bear Lake). Also needs (2).
    The list of every line, in plain words: Desktop folder, file 10.
 0. ~~The pins file, the push, the OTA~~ — **ALL DONE 2026-12-28:** she ran `scripts/stamp-art/d1-pins-2026-12-28.sql` (verified
    105 of 105), said "push" (main `3bfaf841`, website Action only, live globe identical to the pushed file) and "run the OTA"
@@ -173,8 +176,12 @@ only her words "unlock the photo location rule" change it.
     a photo's choices and the photo proof all read it; the prompt trusts the server's `covers` and says where you stand.
     Tests: `npm run reach-check` (75 checks; an odd-shaped lake where a circle would be wrong). The outlines for all 2,092
     drawn wide places are fetched (scratch `count/outline2-drawn.jsonl`: 725 with a same-named outline, 62 with two — a
-    lake and its town); **NEXT: turn them into the outlines file** (check each ring holds our point, band 400 m plus the
-    outline's own coarseness, town rings only when they touch the place), then the 4,079 undrawn wide places.
+    lake and its town). **THE OUTLINES FILE IS BUILT (99e86495; hers to run, item 0e):** 1,468 rings for 816 places —
+    781 outlines (358 parks, 139 beaches, 132 lakes, 130 islands…) and 43 towns of the same name; a shape is taken only
+    when it carries the place's name AND our point sits in it or at its edge; the band is 600 m (her 400 m plus the
+    outline's own coarseness, up to 170 m). 1,276 drawn wide places had no outline of their name on the map, or one not
+    at our point (73, worth a pin look), and keep their circle. NEXT: the 4,079 undrawn wide places; outlines for the
+    famous compounds (Giza, the Alhambra, Angkor) that the study showed are wider than their circle.
 11m. **SUMMIT STAMPS (her idea 2026-12-30): "reward them … top of Mount Everest … when they reach the top of each mountain
     globally … like a trophy or a medal".** A second stamp, a medal, earned only on top: the phone within about 150 m of the
     summit point (wider for a flat top, set per mountain) AND, when the phone gives a height, within about 100 m of the

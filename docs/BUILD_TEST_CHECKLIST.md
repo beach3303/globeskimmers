@@ -6052,10 +6052,12 @@ nothing from afar in downtown Los Angeles). OTA 1.0.2612302110 carries the app s
 3. `npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/d1-stamp-spots-views-2026-12-30.sql`
    (creates `stamp_spots`, 71 viewpoints for 46 landmarks) → `python3 scripts/stamp-art/pin-audit/verify_spots.py <file>`.
    The spots index is kept an hour in KV (`spotidx:v1`): new spots are seen within the hour.
+3b. `npx wrangler d1 execute globeskimmers-attractions --remote --yes --file=scripts/stamp-art/d1-stamp-spots-outlines-2026-12-30.sql`
+   (1,468 outline and town rings for 816 places; commit 99e86495) → `python3 scripts/stamp-art/pin-audit/verify_spots.py <file>`.
 4. After 1–3, live checks: `/attractions/nearby` with `covering:true` at the Trocadéro (48.86161, 2.28895) returns the
    Eiffel Tower with `covers` and `via.name` "the Trocadéro"; at People's Park in the Sky (14.14209, 121.02183) Taal
    Volcano; at Big Bear Lake village (34.2439, -116.9114) Big Bear Lake; a no-proof stamp still answers 409.
 
-**Not built yet:** the outlines file (shapes fetched for 2,092 drawn wide places), the hole at closed volcanoes (her
+**Not built yet:** outlines for the 4,079 undrawn wide places and the famous compounds, the hole at closed volcanoes (her
 word pending), the summit and rock medals, the file that brings about 16 mislabelled small places back from a 6 km reach.
 
