@@ -17,3 +17,13 @@ Run from this folder, in order. `rows.json` is the stamp list, pulled read-only 
 Rules used: a natural wonder's reach is its farthest classic viewpoint within about 20 km, plus 5% and 250 m, to the next
 half kilometre; a viewpoint beyond that, and every classic viewpoint of a built landmark, is a named circle of its own.
 Outside requests carry a generic client name only.
+
+## Outlines (the same day)
+
+`extent.py <wide.json> <out.jsonl> --drawn` fetched, one a second, the outline of each of the 2,092 drawn wide places and of
+anything else carrying its name (the lake AND the town). The fetched shapes (4 MB) are not kept in the repo; Big Bear Lake's,
+fetched separately because its row was made that day, is `big-bear-lake-shape.jsonl`.
+`build_outlines.py <shapes.jsonl[,more.jsonl]> <out.sql> <record.json>` writes `d1-stamp-spots-outlines-2026-12-30.sql` and
+`outlines-2026-12-30.json` (every shape taken, with how far our own point is from it). A shape is taken only when it carries
+the place's own name AND our point sits in it or at its edge; a "town" wider than 30 km is a county and is left out.
+
